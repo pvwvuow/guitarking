@@ -482,9 +482,18 @@ export default function Home() {
                     <p className="gk-overline text-[10px] text-[oklch(0.617_0.093_62)]">
                       Latest Chords
                     </p>
-                    <h2 className="font-fantasy text-4xl sm:text-5xl mt-1.5">
-                      تازه‌ترین آکوردها
-                    </h2>
+                    <div className="flex items-center gap-4 flex-wrap">
+                      <h2 className="font-fantasy text-4xl sm:text-5xl mt-1.5">
+                        تازه‌ترین آکوردها
+                      </h2>
+                      <a
+                        href="#/blog"
+                        className="font-fantasy mt-2 inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/5 px-4 py-1.5 text-sm text-primary transition-all duration-300 hover:bg-primary hover:text-primary-foreground hover:-translate-y-0.5"
+                      >
+                        دیدن همه‌ی آکوردها
+                        <span aria-hidden>←</span>
+                      </a>
+                    </div>
                   </div>
                   <p className="text-sm text-muted-foreground max-w-md leading-7 pb-1.5">
                     روی هر برگه بزن تا اکورد کامل، دیاگرام‌ها و تغییر گام را ببینی.
