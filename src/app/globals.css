@@ -363,8 +363,8 @@ body {
 
 /* Spotify-like shell helpers */
 .gk-panel{background:linear-gradient(180deg,oklch(0.21 0.01 55),oklch(0.16 0.006 60) 340px);border:1px solid oklch(1 0 0/7%);border-radius:1rem}
-.gk-play{background:linear-gradient(145deg,oklch(0.64 0.23 27),oklch(0.5 0.21 25));color:#fff;border:1px solid oklch(0.42 0.18 25);box-shadow:0 10px 26px -8px oklch(0.545 0.212 26/.75),inset 0 1px 0 oklch(1 0 0/.28);transition:transform .2s ease,filter .2s ease,box-shadow .2s ease}
-.gk-play:hover{transform:scale(1.07);filter:brightness(1.1);box-shadow:0 14px 32px -8px oklch(0.545 0.212 26/.85),inset 0 1px 0 oklch(1 0 0/.3)}
+.gk-play{background:var(--primary);color:#fff;transition:background-color .15s ease}
+.gk-play:hover{background:color-mix(in oklab,var(--primary) 88%,#000)}
 .gk-navitem{display:flex;align-items:center;gap:.75rem;border-radius:.65rem;padding:.6rem .8rem;font-weight:700;color:var(--muted-foreground);transition:all .2s}
 .gk-navitem:hover{color:var(--foreground);background:oklch(1 0 0/6%)}
 

@@ -513,21 +513,21 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
               {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className="chord-latin text-sm tracking-normal text-white">{song.tempo}</b> BPM</span></> : null}
               {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span>{song.genre === "پاپ" ? "Pop" : song.genre === "راک" ? "Rock" : "Folk"}</span></> : null}
             </p>
-            <div className="mt-4 flex flex-wrap items-center gap-2">
+            <div dir="rtl" className="absolute right-0 top-full mt-3 inline-flex items-center gap-1 whitespace-nowrap rounded-full bg-black/25 p-1 ring-1 ring-white/20 backdrop-blur-md sm:static sm:mt-4">
               {song.audio && (
-                <button type="button" onClick={toggle} aria-label={playing ? "توقف" : "پخش و دنبال کردن برگه"} title="Space" className="gk-play flex h-11 items-center gap-2 rounded-full ps-4 pe-5 text-sm font-black">
+                <button type="button" onClick={toggle} aria-label={playing ? "توقف" : "پخش و دنبال کردن برگه"} title="Space" className="gk-play flex h-10 items-center gap-1.5 rounded-full ps-3 pe-4 sm:ps-4 sm:pe-5 text-sm font-bold">
                   {playing ? <Pause className="h-5 w-5 fill-white" /> : <Play className="h-5 w-5 fill-white" />}
-                  {playing ? "توقف" : "پخش و دنبال کردن"}
+                  {playing ? "توقف" : <><span className="sm:hidden">پخش</span><span className="hidden sm:inline">پخش و دنبال کردن</span></>}
                 </button>
               )}
-              <button type="button" onClick={handleExport} disabled={exporting} className="flex h-11 items-center gap-2 rounded-full bg-white/10 px-4 text-sm font-bold text-white ring-1 ring-white/25 backdrop-blur-md transition hover:bg-white/20 disabled:opacity-60">
+              <button type="button" onClick={handleExport} disabled={exporting} className="flex h-10 items-center gap-1.5 rounded-full px-2.5 text-sm sm:px-4 font-bold text-white transition-colors hover:bg-white/10 disabled:opacity-60">
                 {exporting ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : <ImageDown className="h-4.5 w-4.5" />}
-                {exporting ? "در حال ساخت…" : "دانلود عکس آکورد"}
+                {exporting ? "در حال ساخت…" : <><span className="hidden min-[430px]:inline sm:hidden">دانلود عکس</span><span className="hidden sm:inline">دانلود عکس آکورد</span></>}
               </button>
-              <button type="button" aria-label="اشتراک" title="اشتراک" onClick={() => { const url = window.location.href; if (navigator.share) navigator.share({ title: `${song.title} — ${song.artist}`, url }).catch(() => {}); else navigator.clipboard?.writeText(url); }} className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white ring-1 ring-white/25 backdrop-blur-md transition hover:bg-white/20"><Share2 className="h-5 w-5" /></button>
-              <div className="flex h-11 items-center gap-0.5 rounded-full bg-white/10 px-1.5 ring-1 ring-white/25 backdrop-blur-md" title="تغییر گام (+ / −)">
+              <button type="button" aria-label="اشتراک" title="اشتراک" onClick={() => { const url = window.location.href; if (navigator.share) navigator.share({ title: `${song.title} — ${song.artist}`, url }).catch(() => {}); else navigator.clipboard?.writeText(url); }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Share2 className="h-5 w-5" /></button>
+              <div className="flex h-10 items-center gap-0.5 border-s border-white/15 ps-1.5" title="تغییر گام (+ / −)">
                 <button type="button" aria-label="نیم‌پرده پایین" onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Minus className="h-4 w-4" /></button>
-                <button type="button" onClick={() => setSemi(0)} title="گام اصلی (0)" className="chord-latin min-w-11 text-center text-base font-black text-white">{currentKey}</button>
+                <button type="button" onClick={() => setSemi(0)} title="گام اصلی (0)" className="chord-latin min-w-9 text-center sm:min-w-11 text-base font-black text-white">{currentKey}</button>
                 <button type="button" aria-label="نیم‌پرده بالا" onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Plus className="h-4 w-4" /></button>
               </div>
             </div>
@@ -536,7 +536,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
         </div>
       </header>
 
-      <section id="chord-sheet" className="relative mt-10 scroll-mt-24">
+      <section id="chord-sheet" className="relative mt-24 scroll-mt-24 sm:mt-7">
         {canFold && (
           <button
             type="button"
@@ -553,7 +553,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
           <img src="emblem.png" alt="" aria-hidden className="pointer-events-none absolute left-1/2 top-24 w-72 -translate-x-1/2 select-none opacity-[0.045] sm:w-96" />
           <div className="relative px-1 py-2 sm:px-6">
             {sheetItems.map((item, ri) => {
-              const gap = ri > 0 && (item.newSection ? "mt-6" : "mt-3");
+              const gap = ri > 0 && (item.newSection ? "mt-4" : "mt-1.5");
               if (item.type === "card") {
                 const live = liveViewRoot === item.vi;
                 const pass = passOf(item.vi);
@@ -569,7 +569,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                         : undefined
                     }
                     className={cn(
-                      "group mx-auto flex w-full max-w-xl flex-wrap items-center justify-center gap-x-3 gap-y-1.5 scroll-mt-32 py-3 text-center transition-opacity",
+                      "group mx-auto flex w-full max-w-xl flex-wrap items-center justify-center gap-x-3 gap-y-1 scroll-mt-32 py-1.5 text-center transition-opacity",
                       gap,
                       live && playing ? "opacity-100" : "opacity-75 hover:opacity-100"
                     )}
@@ -616,7 +616,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
               return (
                 <Fragment key={item.key}>
                 {item.label && (
-                  <div aria-hidden className={cn("mb-5 flex items-center gap-4", ri > 0 && "mt-10")}>
+                  <div aria-hidden className={cn("mb-2.5 flex items-center gap-4", ri > 0 && "mt-7")}>
                     <span className="h-px flex-1 bg-gradient-to-l from-transparent via-primary/35 to-primary/5" />
                     <span className="flex items-center gap-2 text-[11px] font-black tracking-wide text-muted-foreground">
                       <i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />{item.label}<i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />
@@ -629,8 +629,8 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                   id={`sheet-row-${ri}`}
                   style={{ fontSize: rowFont }}
                   className={cn(
-                    "relative flex flex-nowrap justify-center gap-x-1 px-1 py-1 scroll-mt-32 transition-all duration-500 sm:gap-x-2",
-                    ri > 0 && !item.label && "mt-4",
+                    "relative flex flex-nowrap justify-center gap-x-1 px-1 py-0 scroll-mt-32 transition-all duration-500 sm:gap-x-2",
+                    ri > 0 && !item.label && "mt-1.5",
                     rowLive && "scale-[1.015]"
                   )}
                 >
@@ -668,14 +668,14 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                               }
                               disabled={!seekable}
                               className={cn(
-                                "inline-flex min-w-0 flex-col items-start px-0.5 py-0.5 text-start",
+                                "inline-flex min-w-0 flex-col items-start px-0.5 py-0 text-start",
                                 seekable && "cursor-pointer",
                                 isNow && "[text-shadow:0_0_22px_oklch(0.545_0.212_26/.45)]"
                               )}
                             >
                               <b
                                 className={cn(
-                                  "relative inline-block origin-right chord-latin text-[1.06em] font-black leading-7 tracking-wide transition-[color,transform] duration-150",
+                                  "relative inline-block origin-right chord-latin text-[1.06em] font-black leading-6 tracking-wide transition-[color,transform] duration-150",
                                   isChordNow
                                     ? "text-primary scale-110"
                                     : isChordNext
@@ -702,7 +702,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                                 )}
                               </b>
                               {isLiveLine && words.length ? (
-                                <span className="whitespace-nowrap text-[1em] font-medium leading-8">
+                                <span className="whitespace-nowrap text-[1em] font-medium leading-7">
                                   {words.map((w, wi) =>
                                     renderWord(w, off[si] + wi, wi === words.length - 1, true)
                                   )}
@@ -710,7 +710,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                               ) : (
                                 <span
                                   className={cn(
-                                    "whitespace-nowrap text-[1em] font-medium leading-8 transition-colors duration-200",
+                                    "whitespace-nowrap text-[1em] font-medium leading-7 transition-colors duration-200",
                                     isNow ? SUNG : "text-foreground/90"
                                   )}
                                 >
