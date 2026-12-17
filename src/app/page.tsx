@@ -99,14 +99,27 @@ export default function Home() {
   const [theme, setTheme] = useState<"dark"|"light">("dark");
   useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);
   const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");return n;});},[]);
-  useEffect(()=>{/* sliders: wheel scrolls shelf sideways (RTL: down = next) */
+  useEffect(()=>{/* shelves: smooth wheel + drag-to-scroll with inertia (Mohammad: نرم‌تر) */
+    let raf=0; const targets=new WeakMap<HTMLElement,number>();
+    const animate=(shelf:HTMLElement)=>{cancelAnimationFrame(raf);const step=()=>{const t=targets.get(shelf);if(t===undefined)return;const d=t-shelf.scrollLeft;if(Math.abs(d)<0.5){shelf.scrollLeft=t;targets.delete(shelf);return;}shelf.scrollLeft+=d*0.16;raf=requestAnimationFrame(step);};raf=requestAnimationFrame(step);};
     const onWheel=(e:WheelEvent)=>{const shelf=(e.target as HTMLElement).closest?.(".gk-shelf") as HTMLElement|null;
       if(!shelf||shelf.scrollWidth<=shelf.clientWidth)return;
       if(Math.abs(e.deltaY)<=Math.abs(e.deltaX))return;
-      const before=shelf.scrollLeft; shelf.scrollLeft-=e.deltaY;
-      if(shelf.scrollLeft!==before)e.preventDefault();};
+      const max=shelf.scrollWidth-shelf.clientWidth;
+      const cur=targets.get(shelf)??shelf.scrollLeft;
+      const next=Math.max(-max,Math.min(max,cur-e.deltaY));
+      if(next!==cur){targets.set(shelf,next);animate(shelf);e.preventDefault();}};
     document.addEventListener("wheel",onWheel,{passive:false});
-    return ()=>document.removeEventListener("wheel",onWheel);},[]);
+    /* mouse drag (touch keeps native momentum) */
+    let drag:{shelf:HTMLElement,x:number,left:number,moved:boolean,vel:number,lastX:number,lastT:number}|null=null;
+    const onDown=(e:PointerEvent)=>{if(e.pointerType!=="mouse"||e.button!==0)return;const shelf=(e.target as HTMLElement).closest?.(".gk-shelf") as HTMLElement|null;if(!shelf||shelf.scrollWidth<=shelf.clientWidth)return;targets.delete(shelf);drag={shelf,x:e.clientX,left:shelf.scrollLeft,moved:false,vel:0,lastX:e.clientX,lastT:performance.now()};};
+    const onMove=(e:PointerEvent)=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>6&&!drag.moved){drag.moved=true;drag.shelf.classList.add("gk-shelf-dragging");}if(!drag.moved)return;const now=performance.now();drag.vel=(e.clientX-drag.lastX)/Math.max(1,now-drag.lastT);drag.lastX=e.clientX;drag.lastT=now;drag.shelf.scrollLeft=drag.left-dx;e.preventDefault();};
+    const onUp=()=>{if(!drag)return;const d=drag;drag=null;d.shelf.classList.remove("gk-shelf-dragging");if(!d.moved)return;
+      const suppress=(ev:Event)=>{ev.preventDefault();ev.stopPropagation();};document.addEventListener("click",suppress,{capture:true,once:true});setTimeout(()=>document.removeEventListener("click",suppress,true),50);
+      /* inertia */
+      let v=-d.vel*16;const glide=()=>{if(Math.abs(v)<0.4)return;d.shelf.scrollLeft+=v;v*=0.94;raf=requestAnimationFrame(glide);};cancelAnimationFrame(raf);raf=requestAnimationFrame(glide);};
+    document.addEventListener("pointerdown",onDown);document.addEventListener("pointermove",onMove,{passive:false});document.addEventListener("pointerup",onUp);
+    return ()=>{document.removeEventListener("wheel",onWheel);document.removeEventListener("pointerdown",onDown);document.removeEventListener("pointermove",onMove);document.removeEventListener("pointerup",onUp);cancelAnimationFrame(raf);};},[]);
   useEffect(()=>{try{setLikes(JSON.parse(localStorage.getItem("gk-likes")||"[]"));setRecent(JSON.parse(localStorage.getItem("gk-recent")||"[]"));}catch{} setFolders(loadFolders()); setFollowedArtists(loadFollowedArtists());},[]);
   const createFolder=useCallback((name:string)=>{const f:GkFolder={id:newFolderId(),name,songs:[],createdAt:Date.now()};setFolders(prev=>{const n=[f,...prev];saveFolders(n);return n;});return f;},[]);
   const renameFolder=useCallback((id:string,name:string)=>{setFolders(prev=>{const n=prev.map(f=>f.id===id?{...f,name}:f);saveFolders(n);return n;});},[]);
@@ -422,15 +435,13 @@ export default function Home() {
           <a href="#/search" className="hidden md:flex flex-1 max-w-md items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>{tx(enNames,"دنبال چه آکوردی می‌گردی؟","What chord are you looking for?")}</a>
           <nav className="hidden xl:flex items-center gap-6 text-sm font-medium">
             <NavLink href="#top">{tx(enNames,"خانه","Home")}</NavLink>
-            <NavLink href="#featured">{tx(enNames,"آکورد ویژه","Featured chord")}</NavLink>
             <NavLink href="#/chords">{tx(enNames,"آکوردها","Chords")}</NavLink>
             <NavLink href="#/blog">{tx(enNames,"وبلاگ","Blog")}</NavLink>
             <NavLink href="#/upload">{tx(enNames,"آپلود آهنگ","Upload a song")}</NavLink>
           </nav>
           <div className="ms-auto flex shrink-0 items-center gap-2">
-            <button type="button" onClick={()=>setSearchOpen(true)} aria-label={tx(enNames,"جستجو","Search")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50 md:hidden"><Search className="h-5 w-5"/></button>
             <a href="#/account" aria-label={tx(enNames,"پنل کاربری","Your account")} title={tx(enNames,"پنل کاربری","Your account")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><UserRound className="h-5 w-5"/></a>
-            <button type="button" onClick={()=>setEnNames(!enNames)} aria-pressed={enNames} aria-label={enNames?"Names in Persian":"اسم‌ها فینگلیش"} title={enNames?"Names in Persian":"اسم‌ها فینگلیش (EN)"} className="flex h-11 items-center gap-1 rounded-full px-3 text-xs font-black ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><span className={enNames?"opacity-40":"text-primary"}>فا</span><span className="opacity-30">/</span><span className={enNames?"text-primary":"opacity-40"}>EN</span></button>
+            <button type="button" onClick={()=>setEnNames(!enNames)} aria-pressed={enNames} aria-label={enNames?"Names in Persian":"اسم‌ها فینگلیش"} title={enNames?"Names in Persian":"اسم‌ها فینگلیش (EN)"} className="flex h-11 min-w-11 items-center justify-center rounded-full px-3 text-xs font-black ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><span className="text-primary">{enNames?"EN":"فا"}</span></button>
             <button type="button" onClick={toggleTheme} aria-label={theme==="dark"?tx(enNames,"حالت روشن","Light mode"):tx(enNames,"حالت تاریک","Dark mode")} title={theme==="dark"?tx(enNames,"حالت روشن","Light mode"):tx(enNames,"حالت تاریک","Dark mode")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50">{theme==="dark"?<Sun className="h-5 w-5"/>:<Moon className="h-5 w-5"/>}</button>
           </div>
         </div>
@@ -792,7 +803,6 @@ export default function Home() {
                   <p className="font-bold mb-2.5">{tx(enNames,"بخش‌ها","Sections")}</p>
                   <ul className="space-y-1.5 text-muted-foreground">
                     <li><a href="#/chords" className="hover:text-primary transition-colors">{tx(enNames,"آرشیو اکوردها","Chord archive")}</a></li>
-                    <li><a href="#featured" className="hover:text-primary transition-colors">{tx(enNames,"اکورد ویژه","Featured chord")}</a></li>
                     <li><a href="#/blog" className="hover:text-primary transition-colors">{tx(enNames,"وبلاگ و فهرست خواننده‌ها","Blog & artist index")}</a></li>
                     <li><a href="#/upload" className="hover:text-primary transition-colors">{tx(enNames,"آپلود آهنگ","Upload a song")}</a></li>
                     <li><a href="#about" className="hover:text-primary transition-colors">{tx(enNames,"درباره‌ی ما","About us")}</a></li>

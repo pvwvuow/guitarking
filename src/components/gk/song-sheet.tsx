@@ -577,7 +577,11 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
               {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className="chord-latin text-sm tracking-normal text-white">{song.tempo}</b> BPM</span></> : null}
               {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span>{enMode ? genreEn(song.genre) : song.genre}</span></> : null}
             </p>
-            <div className="mt-4 inline-flex max-w-full items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full bg-black/25 p-1 ring-1 ring-white/20 backdrop-blur-md">
+            {exportErr && <p className="mt-2 text-xs font-bold text-red-300">{tx(enMode, "ساخت عکس ناموفق بود، دوباره امتحان کن", "Image export failed, try again")}</p>}
+            {audioErr && <p className="mt-2 text-xs font-bold text-red-300">{tx(enMode, "فایل صوتی لود نشد؛ اتصال اینترنت را چک کن و دوباره پخش را بزن", "The audio file did not load; check your connection and press play again")}</p>}
+          </div>
+        </div>
+            <div dir={enMode?"ltr":"rtl"} className="gk-noscroll mt-4 flex w-fit max-w-full items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full bg-black/25 p-1 ring-1 ring-white/20 backdrop-blur-md sm:ms-40">
               {song.audio && (
                 <button type="button" onClick={toggle} aria-label={playing ? tx(enMode, "توقف", "Stop") : tx(enMode, "پخش و دنبال کردن برگه", "Play and follow the sheet")} title="Space" className="gk-play flex h-10 items-center gap-1.5 rounded-full ps-3 pe-4 sm:ps-4 sm:pe-5 text-sm font-bold">
                   {playing ? <Pause className="h-5 w-5 fill-white" /> : <Play className="h-5 w-5 fill-white" />}
@@ -596,10 +600,6 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
                 <button type="button" aria-label={tx(enMode, "نیم‌پرده بالا", "Half step up")} onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Plus className="h-4 w-4" /></button>
               </div>
             </div>
-            {exportErr && <p className="mt-2 text-xs font-bold text-red-300">{tx(enMode, "ساخت عکس ناموفق بود، دوباره امتحان کن", "Image export failed, try again")}</p>}
-            {audioErr && <p className="mt-2 text-xs font-bold text-red-300">{tx(enMode, "فایل صوتی لود نشد؛ اتصال اینترنت را چک کن و دوباره پخش را بزن", "The audio file did not load; check your connection and press play again")}</p>}
-          </div>
-        </div>
       </header>
 
       <section id="chord-sheet" className="relative mt-16 scroll-mt-24 sm:mt-20">

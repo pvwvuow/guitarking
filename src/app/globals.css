@@ -383,7 +383,8 @@ body {
 .gk-navitem:hover{color:var(--foreground);background:oklch(1 0 0/6%)}
 
 /* app shelves / chips / view transitions */
-.gk-shelf{scrollbar-width:thin;scrollbar-color:oklch(.55 .22 25/.55) transparent;overscroll-behavior-x:contain;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;scroll-padding-inline:1rem}
+.gk-noscroll{scrollbar-width:none}.gk-noscroll::-webkit-scrollbar{display:none}
+.gk-shelf{cursor:grab;scrollbar-width:thin;scrollbar-color:oklch(.55 .22 25/.55) transparent;overscroll-behavior-x:contain;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;scroll-padding-inline:1rem}
 .gk-shelf::-webkit-scrollbar{height:6px}.gk-shelf::-webkit-scrollbar-thumb{background:oklch(.55 .22 25/.55);border-radius:99px}.gk-shelf::-webkit-scrollbar-track{background:transparent}
 /* custom drag ghost + library drop halo — minimal, subtle fantasy glow */
 [draggable] img{-webkit-user-drag:none;user-select:none}
@@ -466,3 +467,6 @@ html.light .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.30),
 
 /* Search: only the outer pill lights up on focus, no inner outline */
 .gk-search-input:focus,.gk-search-input:focus-visible{outline:none!important;box-shadow:none!important}
+
+.gk-shelf-dragging{cursor:grabbing!important;scroll-snap-type:none!important}.gk-shelf-dragging *{pointer-events:none!important}
+@media(max-width:1023px){.gk-shelf{scrollbar-width:none}.gk-shelf::-webkit-scrollbar{display:none}}
