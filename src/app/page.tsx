@@ -779,7 +779,16 @@ function FeaturedCard({ song, onOpen }: { song: SongEntry; onOpen: () => void })
         <div className="grid md:grid-cols-[300px_1fr] gap-8 lg:gap-12 p-6 sm:p-9 items-center">
           {/* square poster + floating badge */}
           <div className="relative mx-auto w-60 md:w-full max-w-[300px]">
-            <div className="rounded-2xl overflow-hidden ring-1 ring-foreground/10 shadow-xl shadow-foreground/20 transition-transform duration-500 hover:scale-[1.02]">
+            {/* fantasy red glow fading out under the poster */}
+            <div
+              aria-hidden
+              className="absolute -inset-x-6 -bottom-10 top-1/3 rounded-full pointer-events-none blur-2xl"
+              style={{
+                background:
+                  "radial-gradient(60% 60% at 50% 65%, oklch(0.545 0.212 26 / 0.38), oklch(0.545 0.212 26 / 0.14) 55%, transparent 78%)",
+              }}
+            />
+            <div className="relative rounded-2xl overflow-hidden ring-1 ring-foreground/10 transition-transform duration-500 hover:scale-[1.02]">
               <Poster song={song} className="w-full aspect-square object-cover block" />
             </div>
             <span className="absolute -top-3 -end-3 inline-flex items-center gap-1.5 rounded-full bg-primary text-primary-foreground text-[11px] font-bold px-3.5 py-1.5 shadow-lg shadow-primary/40">
