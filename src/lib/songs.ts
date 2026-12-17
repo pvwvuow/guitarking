@@ -15,6 +15,7 @@
    verified against a real source (e.g. «بهت قول میدم» showed Em–C–G–D,
    the real loop is Em–D–C–B). A new song needs a verified source. */
 
+import { TELEGRAM_SONGS, TELEGRAM_EN } from "./telegram-songs";
 export interface SheetSeg {
   chord: string;
   text: string;
@@ -132,6 +133,7 @@ export const EN_NAMES: Record<string, { title: string; artist: string }> = {
   "khaneh-sina-sarlak": { title: "Khaneh", artist: "Sina Sarlak" },
   "bekhand-refigh-sina-sarlak": { title: "Bekhand Refigh", artist: "Sina Sarlak" },
 };
+Object.assign(EN_NAMES, TELEGRAM_EN);
 export interface SongEntry {
   slug: string;
   title: string;
@@ -24874,6 +24876,8 @@ export const SONGS: SongEntry[] = [
  ]
 },
 ];
+
+SONGS.push(...TELEGRAM_SONGS);
 
 export const FEATURED_SLUG = "koo-beheshtemoon";
 
