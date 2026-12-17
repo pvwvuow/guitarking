@@ -1,8 +1,12 @@
-/* Renders Guitar King chord sheets as ONE shareable PNG on a canvas.
-   Single tidy column (Mohammad, 2026-12-17): lyrics never split into
-   magazine columns and two lyric lines never share a row — the sheet
-   simply grows taller instead, at a fixed readable type size, rendered
-   at 2x for a crisp PNG. No section captions — one continuous piece.
+/* Renders Guitar King chord sheets as A4 PNG page(s) on a canvas.
+   A4 + single tidy column (Mohammad, 2026-12-17): every page is exact
+   A4 (1240x1754 logical, rendered 2x = 2480x3508, ~300dpi print).
+   Lyrics never split into magazine columns and two lyric lines never
+   share a row. Type stays readable: the largest size that fits one
+   page wins (floor 24 logical ≈ 11.5pt printed); a longer song flows
+   onto further A4 pages (…-p1.png, …-p2.png) instead of shrinking.
+   Instrumental sections print as one compact progression line, not a
+   row of dashes. No section captions — one continuous piece.
    Paper look: warm white, ink+wood double frame, watermark emblem,
    chords above lyrics, guitarking.ir credit at the foot.
    Repeats are written once, like on the page (src/lib/sheet-fold.ts):
@@ -25,9 +29,10 @@ const WOOD = "#b17f4e";
 const PAPER = "#fdfcf7";
 const LINE = "#e6dfd2";
 
-/* A4 portrait @ 150dpi */
+/* A4 portrait: 1240x1754 logical, rendered at SCALE=2 -> 2480x3508 */
 const W = 1240;
-let H = 1754; // song sheet grows taller; bot sheet keeps A4
+const H = 1754;
+const SCALE = 2;
 const M = 88; // page margin
 const CW = W - M * 2; // content width
 
@@ -179,8 +184,15 @@ function drawWatermark(ctx: Ctx, img: HTMLImageElement | null, cy: number) {
   ctx.restore();
 }
 
-function footer(ctx: Ctx, y: number): number {
+function footer(ctx: Ctx, y: number, pageLabel?: string): number {
   ornamentRule(ctx, y);
+  if (pageLabel) {
+    fa(ctx);
+    ctx.textAlign = "left";
+    ctx.font = `500 19px ${F_BODY}`;
+    ctx.fillStyle = MUTED;
+    ctx.fillText(pageLabel, M, y + 42);
+  }
   latin(ctx);
   ctx.textAlign = "center";
   ctx.save();
@@ -241,7 +253,28 @@ async function savePng(canvas: HTMLCanvasElement, name: string) {
 
 interface Row {
   h: number;
+  /** pure air between sections — dropped at the top of a page */
+  spacer?: boolean;
   paint: (ctx: Ctx, colRight: number, colW: number, y: number) => void;
+}
+
+/** pack rows into A4 pages; first page body is shorter (full header) */
+function paginate(rows: Row[], firstBodyH: number, restBodyH: number): Row[][] {
+  const pages: Row[][] = [[]];
+  let cap = firstBodyH;
+  let used = 0;
+  for (const r of rows) {
+    if (r.spacer && used === 0) continue;
+    if (used + r.h > cap && used > 0) {
+      pages.push([]);
+      cap = restBodyH;
+      used = 0;
+      if (r.spacer) continue;
+    }
+    pages[pages.length - 1].push(r);
+    used += r.h;
+  }
+  return pages.filter((pg) => pg.length);
 }
 
 const COL_GAP = 46;
@@ -296,7 +329,7 @@ function layoutSongRows(
   const chordOff = F * 0.92; // chord baseline from row top
   const lyricOff = chordOff + F * 0.2 + F * 0.95; // lyric baseline
   const rowH = lyricOff + F * 0.3; // room for descenders
-  const rowGap = F * 1.5; // air between rows
+  const rowGap = F * 1.08; // air between rows
   const segPad = 4;
   const segGap = Math.max(14, F * 0.55);
 
@@ -341,7 +374,7 @@ function layoutSongRows(
     if (view.kind === "again") continue;
     const sec = song.sections[view.s];
     // a little more air between sections (verse / chorus), like the page
-    if (rows.length) rows.push({ h: F * 0.9, paint: () => {} });
+    if (rows.length) rows.push({ h: F * 0.75, spacer: true, paint: () => {} });
     if (view.kind === "repeat") {
       const src = song.sections[view.of];
       const name = src.label.replace(/^تکرار\s+/, "").trim() || src.label;
@@ -350,6 +383,31 @@ function layoutSongRows(
       noteRow(
         `↻ تکرار «${name}»${part}${times}`,
         runChords(src.lines.slice(view.from, view.from + view.count))
+      );
+      continue;
+    }
+    // instrumental section (no sung words): one compact progression
+    // line — consecutive duplicates and whole-cycle repeats compressed
+    const sung = sec.lines.flat().filter((g) => g.text.trim() && g.text.trim() !== "—" && !g.text.includes("بداهه") && !g.text.includes("سولو"));
+    if (!sung.length) {
+      let prog: string[] = [];
+      for (const g of sec.lines.flat())
+        if (g.chord && prog[prog.length - 1] !== g.chord) prog.push(g.chord);
+      let times = 1;
+      for (let period = 3; period <= prog.length / 2; period++) {
+        const cyc = prog.slice(0, period);
+        let n = 0;
+        while (prog.slice(n * period, (n + 1) * period).join() === cyc.join()) n++;
+        const rest = prog.slice(n * period);
+        if (n >= 2 && rest.every((c, i) => c === cyc[i])) {
+          prog = cyc;
+          times = n;
+          break;
+        }
+      }
+      noteRow(
+        `بداهه‌ی گیتار${times > 1 ? ` ↻ ×${faNum(times)}` : ""}`,
+        prog
       );
       continue;
     }
@@ -432,24 +490,24 @@ function layoutSongRows(
 
 /* header: brand, title, artist, meta line; returns body top y */
 function paintSongHeader(ctx: Ctx, song: SongEntry, semi: number): number {
-  let y = brandRow(ctx, 96) + 26;
+  let y = brandRow(ctx, 88) + 24;
   ornamentRule(ctx, y);
-  y += 78;
+  y += 66;
 
   fa(ctx);
   ctx.textAlign = "center";
-  ctx.font = `700 58px ${F_TITLE}`;
+  ctx.font = `700 54px ${F_TITLE}`;
   ctx.fillStyle = INK;
   let title = song.title;
   while (ctx.measureText(title).width > CW && title.length > 4)
     title = title.slice(0, -2);
   ctx.fillText(title, W / 2, y);
-  y += 56;
+  y += 50;
 
-  ctx.font = `500 28px ${F_BODY}`;
+  ctx.font = `500 27px ${F_BODY}`;
   ctx.fillStyle = MUTED;
   ctx.fillText(song.artist, W / 2, y);
-  y += 52;
+  y += 46;
 
   const parts = [song.genre, `گام ${transposeChord(song.key, semi)}`];
   if (song.tempo) parts.push(`تمپو ${song.tempo}`);
@@ -457,10 +515,25 @@ function paintSongHeader(ctx: Ctx, song: SongEntry, semi: number): number {
   if (semi !== 0)
     parts.push(`تغییر ${semi > 0 ? "+" : ""}${semi} نیم‌پرده`);
   metaLine(ctx, parts, y);
-  y += 30;
+  y += 28;
   ornamentRule(ctx, y);
-  y += 64;
+  y += 56;
   return y;
+}
+
+/** slim header for pages 2+: brand + «title — artist (ادامه)» */
+function paintContinuationHeader(ctx: Ctx, song: SongEntry): number {
+  let y = brandRow(ctx, 88) + 24;
+  ornamentRule(ctx, y);
+  y += 52;
+  fa(ctx);
+  ctx.textAlign = "center";
+  ctx.font = `700 30px ${F_TITLE}`;
+  ctx.fillStyle = INK;
+  ctx.fillText(`${song.title} — ${song.artist} (ادامه)`, W / 2, y);
+  y += 34;
+  ornamentRule(ctx, y);
+  return y + 48;
 }
 
 export async function downloadSongSheetImage(
@@ -476,36 +549,56 @@ export async function downloadSongSheetImage(
   if (!sctx) throw new Error("canvas unavailable");
 
   const bodyTop = paintSongHeader(sctx, song, semi);
-  /* single column, fixed readable size; sheet height follows content */
-  const F = 30;
-  const colW = CW;
-  const rows = layoutSongRows(sctx, song, semi, F, colW, folded);
-  const bodyH = rows.reduce((a, r) => a + r.h, 0);
-  H = Math.max(1754, Math.ceil(bodyTop + bodyH + 28 + 132));
-  const footTop = H - 132;
+  const contTop = paintContinuationHeader(sctx, song);
+  const footTop = H - 118;
+  const firstBodyH = footTop - bodyTop - 20;
+  const restBodyH = footTop - contTop - 20;
 
-  const SCALE = 2; // crisp PNG (2480px wide)
-  const canvas = document.createElement("canvas");
-  canvas.width = W * SCALE;
-  canvas.height = H * SCALE;
-  const ctx = canvas.getContext("2d");
-  if (!ctx) throw new Error("canvas unavailable");
-  ctx.scale(SCALE, SCALE);
-  drawFrame(ctx);
-  ctx.save();
-  ctx.beginPath();
-  ctx.rect(44, 44, W - 88, H - 88);
-  ctx.clip();
-  paintSongHeader(ctx, song, semi);
-  drawWatermark(ctx, emblem, bodyTop + bodyH / 2);
-  let used = 0;
-  for (const r of rows) {
-    r.paint(ctx, W - M, colW, bodyTop + used);
-    used += r.h;
+  /* largest readable size that fits ONE A4 page; if none does, keep a
+     comfortable size and paginate — never cramp, never columns */
+  let pages: Row[][] | null = null;
+  for (const F of [30, 28, 26, 24]) {
+    const rows = layoutSongRows(sctx, song, semi, F, CW, folded);
+    const packed = paginate(rows, firstBodyH, restBodyH);
+    if (packed.length === 1) {
+      pages = packed;
+      break;
+    }
+    if (F === 26) pages = packed; // long song: paginate at F=26
   }
-  ctx.restore();
-  footer(ctx, footTop);
-  await savePng(canvas, `guitarking-${song.slug}-chords.png`);
+  if (!pages) pages = [[]];
+
+  for (let i = 0; i < pages.length; i++) {
+    const canvas = document.createElement("canvas");
+    canvas.width = W * SCALE;
+    canvas.height = H * SCALE;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) throw new Error("canvas unavailable");
+    ctx.scale(SCALE, SCALE);
+    drawFrame(ctx);
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(44, 44, W - 88, H - 88);
+    ctx.clip();
+    const top = i === 0 ? paintSongHeader(ctx, song, semi) : paintContinuationHeader(ctx, song);
+    const bodyH = pages[i].reduce((acc, r) => acc + r.h, 0);
+    drawWatermark(ctx, emblem, top + bodyH / 2);
+    let used = 0;
+    for (const r of pages[i]) {
+      r.paint(ctx, W - M, CW, top + used);
+      used += r.h;
+    }
+    ctx.restore();
+    footer(
+      ctx,
+      footTop,
+      pages.length > 1 ? `صفحه‌ی ${faNum(i + 1)} از ${faNum(pages.length)}` : undefined
+    );
+    const suffix = pages.length > 1 ? `-p${i + 1}` : "";
+    await savePng(canvas, `guitarking-${song.slug}-chords${suffix}.png`);
+    if (i + 1 < pages.length)
+      await new Promise((res) => setTimeout(res, 350));
+  }
 }
 
 /* ── bot analysis sheet (uploaded songs, no lyrics) ───────────────── */
@@ -609,56 +702,47 @@ export async function downloadAnalysisSheetImage(
   const sctx = scratch.getContext("2d");
   if (!sctx) throw new Error("canvas unavailable");
 
-  H = 1754;
   const bodyTop = paintBotHeader(sctx, fileName, r);
-  const footTop = H - 132;
-  const ch = footTop - bodyTop - 28;
+  const footTop = H - 118;
+  const firstBodyH = footTop - bodyTop - 20;
+  const restBodyH = footTop - 150 - 20;
 
-  let chosen: { cols: number; rows: Row[]; colW: number } | null = null;
-  for (const cols of [1, 2, 3]) {
-    const perRow = cols === 1 ? 6 : cols === 2 ? 4 : 3;
-    const colW = (CW - COL_GAP * (cols - 1)) / cols;
-    const rows = layoutBotRows(sctx, r.sections, perRow, colW);
-    if (packRows(rows, ch, cols)) {
-      chosen = { cols, rows, colW };
-      break;
+  /* single column of chips on A4 pages — paginate, never squeeze */
+  const rows = layoutBotRows(sctx, r.sections, 6, CW);
+  const pages = paginate(rows, firstBodyH, restBodyH);
+
+  for (let i = 0; i < pages.length; i++) {
+    const canvas = document.createElement("canvas");
+    canvas.width = W * SCALE;
+    canvas.height = H * SCALE;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) throw new Error("canvas unavailable");
+    ctx.scale(SCALE, SCALE);
+    drawFrame(ctx);
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(44, 44, W - 88, H - 88);
+    ctx.clip();
+    const top = i === 0 ? paintBotHeader(ctx, fileName, r) : 150;
+    if (i > 0) brandRow(ctx, 88);
+    drawWatermark(ctx, emblem, top + (footTop - top) / 2);
+    let used = 0;
+    for (const row of pages[i]) {
+      row.paint(ctx, W - M, CW, top + used);
+      used += row.h;
     }
+    ctx.restore();
+    footer(
+      ctx,
+      footTop,
+      pages.length > 1 ? `صفحه‌ی ${faNum(i + 1)} از ${faNum(pages.length)}` : undefined
+    );
+    const safe =
+      fileName.replace(/[^\w-]+/g, "-").replace(/-+/g, "-").slice(0, 40) ||
+      "chords";
+    const suffix = pages.length > 1 ? `-p${i + 1}` : "";
+    await savePng(canvas, `guitarking-${safe}${suffix}.png`);
+    if (i + 1 < pages.length)
+      await new Promise((res) => setTimeout(res, 350));
   }
-  if (!chosen) {
-    const cols = 3;
-    const colW = (CW - COL_GAP * (cols - 1)) / cols;
-    chosen = { cols, rows: layoutBotRows(sctx, r.sections, 3, colW), colW };
-  }
-
-  const canvas = document.createElement("canvas");
-  canvas.width = W;
-  canvas.height = H;
-  const ctx = canvas.getContext("2d");
-  if (!ctx) throw new Error("canvas unavailable");
-  drawFrame(ctx);
-  ctx.save();
-  ctx.beginPath();
-  ctx.rect(44, 44, W - 88, H - 88);
-  ctx.clip();
-  paintBotHeader(ctx, fileName, r);
-  drawWatermark(ctx, emblem, bodyTop + ch / 2);
-
-  const { rows, colW, cols } = chosen;
-  let used = 0;
-  let col = 0;
-  for (const row of rows) {
-    if (used + row.h > ch) {
-      col += 1;
-      used = 0;
-      if (col >= cols) break;
-    }
-    row.paint(ctx, colLeft(col, colW, cols) + colW, colW, bodyTop + used);
-    used += row.h;
-  }
-  ctx.restore();
-  footer(ctx, footTop);
-  const safe =
-    fileName.replace(/[^\w-]+/g, "-").replace(/-+/g, "-").slice(0, 40) ||
-    "chords";
-  await savePng(canvas, `guitarking-${safe}.png`);
 }
