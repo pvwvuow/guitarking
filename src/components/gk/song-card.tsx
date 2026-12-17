@@ -54,7 +54,7 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
     >
       <div className="transition-all duration-300">
         {/* square photo */}
-        <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[1.4rem] ring-1 ring-foreground/10">
+        <div className="relative aspect-[4/5] overflow-hidden rounded-[1.4rem] ring-1 ring-foreground/10">
           <Poster
             song={song}
             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.06]"

@@ -721,14 +721,13 @@ export default function Home() {
      </div>
       {/* ── bottom player bar ── */}
       {nowSong && (
-        <div className="fixed inset-x-0 bottom-[4.5rem] lg:bottom-5 z-50 px-3 lg:px-6 pointer-events-none">
-          <div className="gk-pill pointer-events-auto mx-auto flex h-16 lg:h-[72px] max-w-3xl items-center gap-3 rounded-full px-3 ps-2 shadow-[0_18px_50px_-12px_rgba(0,0,0,.75)] backdrop-blur-xl">
-            <button onClick={()=>setPlayerOpen(true)} aria-label="باز کردن پلیر" className="shrink-0"><Poster song={nowSong} className="h-11 w-11 lg:h-12 lg:w-12 rounded-full object-cover ring-1 ring-primary/50" /></button>
+        <div className="fixed inset-x-0 bottom-16 lg:bottom-0 z-50">
+          <div className="gk-playerbar mx-auto flex border-t border-foreground/10 h-16 lg:h-[72px] w-full max-w-6xl items-center gap-3 px-4 backdrop-blur-xl">
+            <button onClick={()=>setPlayerOpen(true)} aria-label="باز کردن پلیر" className="shrink-0"><Poster song={nowSong} className="h-11 w-11 lg:h-12 lg:w-12 rounded-xl object-cover ring-1 ring-primary/50" /></button>
             <button onClick={()=>setPlayerOpen(true)} className="min-w-0 flex-1 text-start lg:w-56 lg:flex-none">
               <p className="truncate font-bold leading-6">{nowSong.title}</p><p className="truncate text-xs text-muted-foreground">{nowSong.artist}</p>
             </button>
             <button onClick={()=>toggleLike(nowSong.slug)} aria-label="پسندیدن" className="shrink-0 p-1"><Heart className={cn("h-6 w-6",likes.includes(nowSong.slug)?"fill-primary text-primary":"text-muted-foreground")}/></button>
-            <span className="gk-eq on mx-1 hidden sm:inline-flex" aria-hidden><i/><i/><i/><i/><i/></span>
             <div className="hidden md:flex flex-1 items-center justify-center gap-5 px-6">
               <button type="button" aria-label="آهنگ قبلی" onClick={()=>{const i=SONGS.findIndex(x=>x.slug===nowSong.slug);openSong(SONGS[(i-1+SONGS.length)%SONGS.length].slug);}} className="text-muted-foreground transition hover:text-foreground"><SkipForward className="h-5 w-5 fill-current" /></button>
               <button type="button" onClick={() => openSong(nowSong.slug)} aria-label="پخش و دیدن برگه" title="Space" className="gk-play flex h-10 w-10 items-center justify-center rounded-full"><Play className="h-5 w-5 fill-white" /></button>
@@ -874,7 +873,7 @@ function FeaturedCard({ song, onOpen }: { song: SongEntry; onOpen: () => void })
                   "radial-gradient(60% 60% at 50% 65%, oklch(0.545 0.212 26 / 0.38), oklch(0.545 0.212 26 / 0.14) 55%, transparent 78%)",
               }}
             />
-            <div className="relative overflow-hidden rounded-t-[999px] rounded-b-[2rem] ring-1 ring-foreground/10 transition-transform duration-500 hover:scale-[1.02]">
+            <div className="relative overflow-hidden rounded-[1.6rem] ring-1 ring-foreground/10 transition-transform duration-500 hover:scale-[1.02]">
               <Poster song={song} className="w-full aspect-square object-cover block" />
             </div>
             <span className="absolute -top-3 -end-3 inline-flex items-center gap-1.5 rounded-full bg-primary text-primary-foreground text-[11px] font-bold px-3.5 py-1.5 shadow-lg shadow-primary/40">

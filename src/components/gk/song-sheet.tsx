@@ -19,7 +19,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import type { SheetSeg, SongEntry } from "@/lib/songs";
-import { ARTIST_WALLPAPERS, songChords } from "@/lib/songs";
+import { ARTIST_WALLPAPERS, EN_NAMES, songChords } from "@/lib/songs";
 import { transposeChord } from "@/lib/transpose";
 import { downloadSongSheetImage } from "@/lib/sheet-image";
 import { useAudioClock, VISUAL_LEAD } from "@/lib/use-audio-clock";
@@ -348,7 +348,18 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
         });
         return;
       }
-      const rows = sec.lines.map((_, i) => [i]);
+      // بیت rows like the A4 image (Mohammad 2026-12-17): pair two
+      // consecutive مصرع into one line when the pair fits; a pair that
+      // is already a full بیت (تقاص) stays one مصرع per row
+      const lineLen = (i: number) =>
+        sec.lines[i].reduce((n, sg) => n + sg.text.length, 0);
+      const rows: number[][] = [];
+      for (let i = 0; i < sec.lines.length; i++) {
+        if (i + 1 < sec.lines.length && lineLen(i) + lineLen(i + 1) <= 82) {
+          rows.push([i, i + 1]);
+          i++;
+        } else rows.push([i]);
+      }
       rows.forEach((grp, r) => {
         out.push({
           type: "row",
@@ -486,38 +497,43 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
         بازگشت به آرشیو اکوردها
       </button>
 
-      <header className="relative mt-2 text-center text-white">
-        <div className="relative mx-auto w-fit">
-          <span aria-hidden className="absolute -inset-6 rounded-full bg-primary/35 blur-3xl" />
-          <img src={song.poster} alt={`پوستر ${song.title}`} className="relative h-32 w-28 rounded-t-[999px] rounded-b-[2rem] object-cover shadow-[0_24px_60px_-12px_rgba(0,0,0,.85)] ring-1 ring-white/30 sm:h-36 sm:w-32" />
-        </div>
-        <h1 className="font-fantasy mt-1 text-5xl leading-[1.55] drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl">{song.title}</h1>
-        <p className="text-base font-bold text-white/90 drop-shadow">{song.artist}</p>
-        <p className="mt-1.5 flex items-center justify-center gap-2.5 text-[13px] text-white/70">
-          <span>کلید <b className="chord-latin text-sm text-white">{currentKey}</b></span>
-          {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span>تمپو <b className="chord-latin text-sm text-white">{song.tempo}</b></span></> : null}
-          {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span>{song.genre}</span></> : null}
-        </p>
-        {/* integrated actions: play / download / share / transpose */}
-        <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5">
-          {song.audio && (
-            <button type="button" onClick={toggle} aria-label={playing ? "توقف" : "پخش و دنبال کردن برگه"} title="Space" className="gk-play flex h-12 items-center gap-2.5 rounded-full ps-5 pe-6 text-[15px] font-black">
-              {playing ? <Pause className="h-5 w-5 fill-white" /> : <Play className="h-5 w-5 fill-white" />}
-              {playing ? "توقف" : "پخش و دنبال کردن"}
-            </button>
-          )}
-          <button type="button" onClick={handleExport} disabled={exporting} className="flex h-12 items-center gap-2 rounded-full bg-white/10 px-5 text-sm font-bold text-white ring-1 ring-white/25 backdrop-blur-md transition hover:bg-white/20 disabled:opacity-60">
-            {exporting ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : <ImageDown className="h-4.5 w-4.5" />}
-            {exporting ? "در حال ساخت…" : "دانلود عکس آکورد"}
-          </button>
-          <button type="button" aria-label="اشتراک" title="اشتراک" onClick={() => { const url = window.location.href; if (navigator.share) navigator.share({ title: `${song.title} — ${song.artist}`, url }).catch(() => {}); else navigator.clipboard?.writeText(url); }} className="flex h-12 w-12 items-center justify-center rounded-full bg-white/10 text-white ring-1 ring-white/25 backdrop-blur-md transition hover:bg-white/20"><Share2 className="h-5 w-5" /></button>
-          <div className="flex h-12 items-center gap-1 rounded-full bg-white/10 px-2 ring-1 ring-white/25 backdrop-blur-md" dir="ltr" title="تغییر گام (+ / −)">
-            <button type="button" aria-label="نیم‌پرده پایین" onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-9 w-9 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Minus className="h-4 w-4" /></button>
-            <button type="button" onClick={() => setSemi(0)} title="گام اصلی (0)" className="chord-latin min-w-12 text-center text-lg font-black text-white">{currentKey}</button>
-            <button type="button" aria-label="نیم‌پرده بالا" onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="flex h-9 w-9 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Plus className="h-4 w-4" /></button>
+      <header className="relative mt-6 text-white">
+        {/* corner header (Mohammad 2026-12-17): poster at the side,
+            English artist / title / key beside it, actions underneath */}
+        <div className="flex items-end gap-5 sm:gap-7">
+          <div className="relative shrink-0">
+            <span aria-hidden className="absolute -inset-5 rounded-full bg-primary/30 blur-3xl" />
+            <img src={song.poster} alt={`پوستر ${song.title}`} className="relative h-36 w-32 rounded-[1.6rem] object-cover shadow-[0_24px_60px_-12px_rgba(0,0,0,.85)] ring-1 ring-white/30 sm:h-44 sm:w-40" />
+          </div>
+          <div dir="ltr" className="min-w-0 pb-1 text-left">
+            <p className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow">{EN_NAMES[song.slug]?.artist ?? song.artist}</p>
+            <h1 className="mt-1 truncate text-4xl font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl">{EN_NAMES[song.slug]?.title ?? song.title}</h1>
+            <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] text-white/70">
+              <span>Key <b className="chord-latin text-sm tracking-normal text-white">{currentKey}</b></span>
+              {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className="chord-latin text-sm tracking-normal text-white">{song.tempo}</b> BPM</span></> : null}
+              {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span>{song.genre === "پاپ" ? "Pop" : song.genre === "راک" ? "Rock" : "Folk"}</span></> : null}
+            </p>
+            <div className="mt-4 flex flex-wrap items-center gap-2">
+              {song.audio && (
+                <button type="button" onClick={toggle} aria-label={playing ? "توقف" : "پخش و دنبال کردن برگه"} title="Space" className="gk-play flex h-11 items-center gap-2 rounded-full ps-4 pe-5 text-sm font-black">
+                  {playing ? <Pause className="h-5 w-5 fill-white" /> : <Play className="h-5 w-5 fill-white" />}
+                  {playing ? "توقف" : "پخش و دنبال کردن"}
+                </button>
+              )}
+              <button type="button" onClick={handleExport} disabled={exporting} className="flex h-11 items-center gap-2 rounded-full bg-white/10 px-4 text-sm font-bold text-white ring-1 ring-white/25 backdrop-blur-md transition hover:bg-white/20 disabled:opacity-60">
+                {exporting ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : <ImageDown className="h-4.5 w-4.5" />}
+                {exporting ? "در حال ساخت…" : "دانلود عکس آکورد"}
+              </button>
+              <button type="button" aria-label="اشتراک" title="اشتراک" onClick={() => { const url = window.location.href; if (navigator.share) navigator.share({ title: `${song.title} — ${song.artist}`, url }).catch(() => {}); else navigator.clipboard?.writeText(url); }} className="flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white ring-1 ring-white/25 backdrop-blur-md transition hover:bg-white/20"><Share2 className="h-5 w-5" /></button>
+              <div className="flex h-11 items-center gap-0.5 rounded-full bg-white/10 px-1.5 ring-1 ring-white/25 backdrop-blur-md" title="تغییر گام (+ / −)">
+                <button type="button" aria-label="نیم‌پرده پایین" onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Minus className="h-4 w-4" /></button>
+                <button type="button" onClick={() => setSemi(0)} title="گام اصلی (0)" className="chord-latin min-w-11 text-center text-base font-black text-white">{currentKey}</button>
+                <button type="button" aria-label="نیم‌پرده بالا" onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Plus className="h-4 w-4" /></button>
+              </div>
+            </div>
+            {exportErr && <p className="mt-2 text-xs font-bold text-red-300">ساخت عکس ناموفق بود، دوباره امتحان کن</p>}
           </div>
         </div>
-        {exportErr && <p className="mt-2 text-xs font-bold text-red-300">ساخت عکس ناموفق بود، دوباره امتحان کن</p>}
       </header>
 
       <section id="chord-sheet" className="relative mt-10 scroll-mt-24">
@@ -594,6 +610,8 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                 );
               }
               const rowLive = playing && item.lines.some((l) => l.li === liveLi);
+              const rowChars = item.lines.reduce((n, l) => n + l.line.reduce((m, sg) => m + sg.text.length + 1, 0), 0);
+              const rowFont = `min(18px, ${(94 / Math.max(rowChars * 0.52, 1)).toFixed(2)}vw)`;
               const pass = item.times ? passOf(item.vi) : 0;
               return (
                 <Fragment key={item.key}>
@@ -609,6 +627,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                 <div
                   key={item.key}
                   id={`sheet-row-${ri}`}
+                  style={{ fontSize: rowFont }}
                   className={cn(
                     "relative flex flex-nowrap justify-center gap-x-1 px-1 py-1 scroll-mt-32 transition-all duration-500 sm:gap-x-2",
                     ri > 0 && !item.label && "mt-4",
@@ -656,7 +675,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                             >
                               <b
                                 className={cn(
-                                  "relative inline-block origin-right chord-latin text-[clamp(13px,4vw,19px)] font-black leading-7 tracking-wide transition-[color,transform] duration-150",
+                                  "relative inline-block origin-right chord-latin text-[1.06em] font-black leading-7 tracking-wide transition-[color,transform] duration-150",
                                   isChordNow
                                     ? "text-primary scale-110"
                                     : isChordNext
@@ -683,7 +702,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                                 )}
                               </b>
                               {isLiveLine && words.length ? (
-                                <span className="whitespace-nowrap text-[clamp(13px,3.9vw,18px)] font-medium leading-8">
+                                <span className="whitespace-nowrap text-[1em] font-medium leading-8">
                                   {words.map((w, wi) =>
                                     renderWord(w, off[si] + wi, wi === words.length - 1, true)
                                   )}
@@ -691,7 +710,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                               ) : (
                                 <span
                                   className={cn(
-                                    "whitespace-nowrap text-[clamp(13px,3.9vw,18px)] font-medium leading-8 transition-colors duration-200",
+                                    "whitespace-nowrap text-[1em] font-medium leading-8 transition-colors duration-200",
                                     isNow ? SUNG : "text-foreground/90"
                                   )}
                                 >
