@@ -506,8 +506,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
             English artist / title / key beside it, actions underneath */}
         <div dir="ltr" className="flex items-end gap-5 sm:gap-7">
           <div className="relative shrink-0">
-            <span aria-hidden className="absolute -inset-5 rounded-full bg-primary/30 blur-3xl" />
-            <img src={song.poster} alt={`پوستر ${song.title}`} className="relative h-36 w-32 rounded-[1.6rem] object-cover shadow-[0_24px_60px_-12px_rgba(0,0,0,.85)] ring-1 ring-white/30 sm:h-44 sm:w-40" />
+            <img src={song.poster} alt={`پوستر ${song.title}`} className="relative h-24 w-20 rounded-xl object-cover ring-1 ring-white/25 sm:h-28 sm:w-24" />
           </div>
           <div dir="ltr" className="min-w-0 pb-1 text-left">
             <p className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow">{EN_NAMES[song.slug]?.artist ?? song.artist}</p>

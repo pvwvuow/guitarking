@@ -13,14 +13,15 @@ interface Props {
 }
 
 const STAGES = [
+  "Thinking… در حال فکر کردن و گوش دادن به آهنگ…",
   "در حال جداسازی صداهای هارمونیک…",
-  "استخراج کروماگرام (نقشه‌ی نت‌ها)…",
-  "همگام‌سازی تحلیل با ریتم آهنگ…",
-  "تطبیق الگوهای آکورد…",
-  "تشخیص کلید و گام آهنگ…",
-  "بخش‌بندی ساختاری آهنگ…",
-  "مجموعه‌سازی برگه‌ی آکورد…",
+  "استخراج نقشه‌ی نت‌ها…",
+  "همگام‌سازی با ریتم آهنگ…",
+  "تشخیص کلید، گام و تمپو…",
+  "Almost there… تقریباً آماده‌ست، بخش‌بندی آهنگ…",
+  "در حال نوشتن آکوردها روی برگه…",
 ];
+const STEPS = ["آپلود", "فکر کردن", "تقریباً آماده‌ست", "نوشتن آکوردها", "برگه آماده"];
 
 export function AnalyzingView({ fileName, uploadPct, phase, onCancel }: Props) {
   const [stage, setStage] = useState(0);
@@ -50,14 +51,20 @@ export function AnalyzingView({ fileName, uploadPct, phase, onCancel }: Props) {
           </div>
         </div>
 
-        <h2 className="text-xl font-extrabold mb-1">در حال شنیدن آهنگ…</h2>
+        <ol className="mb-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs font-bold" aria-label="وضعیت پردازش">
+          {STEPS.map((x, i) => { const cur = phase === "uploading" ? 0 : stage < 5 ? 1 : stage === 5 ? 2 : 3; return (
+            <li key={x} aria-current={i === cur ? "step" : undefined} className={i < cur ? "text-primary" : i === cur ? "text-foreground" : "text-muted-foreground/60"}>
+              {i < cur ? "✓ " : ""}{x}{i === cur ? "…" : ""}
+            </li>); })}
+        </ol>
+        <h2 className="text-xl font-extrabold mb-1" aria-live="polite">{phase === "uploading" ? "Uploading… در حال آپلود آهنگ…" : STAGES[stage]}</h2>
         <p className="text-sm text-muted-foreground mb-6 chord-latin max-w-full truncate" dir="ltr">
           {fileName}
         </p>
 
         {phase === "uploading" ? (
           <div className="mb-4">
-            <p className="text-sm mb-2">بارگذاری فایل… {Math.round(uploadPct)}٪</p>
+            <p className="text-sm mb-2" aria-live="polite">بارگذاری فایل… {Math.round(uploadPct)}٪</p>
             <Progress value={uploadPct} className="h-2" />
           </div>
         ) : (
