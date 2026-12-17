@@ -53,7 +53,7 @@ export function BlogView({
       </header>
 
       {/* posts + singers index — the list lives on the right, sticks while scrolling */}
-      <div className="mt-10 flex flex-col gap-12 lg:flex-row-reverse lg:items-start lg:gap-10">
+      <div className="mt-8 flex flex-col gap-8 lg:mt-10 lg:flex-row-reverse lg:items-start lg:gap-10">
         <div className="min-w-0 flex-1 rv on">
           {/* feed — chord sheets + posts, newest first */}
           <div className="space-y-4">
@@ -83,7 +83,7 @@ export function BlogView({
           <Ornament className="mt-10" />
         </div>
 
-        <aside className="shrink-0 self-start lg:w-60 xl:w-72 lg:sticky lg:top-24 rv on">
+        <aside className="order-first w-full shrink-0 self-start lg:order-none lg:w-60 xl:w-72 lg:sticky lg:top-24 rv on">
           <ArtistsSidebar groups={groups} />
         </aside>
       </div>
@@ -101,7 +101,7 @@ export function ArtistsSidebar({
   return (
     <nav
       aria-label="فهرست خواننده‌ها"
-      className="rounded-2xl border border-border/70 bg-card p-5 shadow-sm"
+      className="rounded-2xl border border-border/70 bg-card p-4 shadow-sm sm:p-5"
     >
       <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">
         Artists Index
@@ -115,13 +115,13 @@ export function ArtistsSidebar({
       </p>
 
       {/* one simple column · names only */}
-      <ul className="mt-4 divide-y divide-border/60 border-t border-border/60">
+      <ul className="mt-3 grid max-h-64 grid-cols-2 gap-x-4 overflow-y-auto overscroll-contain border-t border-border/60 ps-1 lg:mt-4 lg:block lg:max-h-none lg:overflow-visible lg:divide-y lg:divide-border/60 lg:ps-0">
         {groups.map((g) => (
           <li key={g.name}>
             <a
               href={`#/artist/${encodeURIComponent(g.name)}`}
               aria-label={`دیدن برگه‌های ${g.name}`}
-              className="group flex items-center gap-2.5 py-2.5"
+              className="group flex min-h-11 items-center gap-2 py-2 lg:gap-2.5 lg:py-2.5"
             >
               <span className="flex-1 truncate text-sm font-bold leading-6 group-hover:text-primary transition-colors">
                 {g.name}
@@ -290,7 +290,7 @@ export function PostView({
       </button>
 
       {/* article + singers index on the right, in reach while reading */}
-      <div className="flex flex-col gap-10 lg:flex-row-reverse lg:items-start lg:gap-10">
+      <div className="flex flex-col gap-8 lg:flex-row-reverse lg:items-start lg:gap-10">
         <article className="min-w-0 flex-1">
 
       <header className="mt-8 rv on">
@@ -350,7 +350,7 @@ export function PostView({
       </footer>
         </article>
 
-        <aside className="shrink-0 self-start lg:w-60 xl:w-72 lg:sticky lg:top-24">
+        <aside className="order-first w-full shrink-0 self-start lg:order-none lg:w-60 xl:w-72 lg:sticky lg:top-24">
           <ArtistsSidebar groups={groups} />
         </aside>
       </div>
