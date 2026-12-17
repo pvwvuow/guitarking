@@ -1,4 +1,4 @@
-:HL["/guitarking/_next/static/css/f8cd38268790cbbd.css","style"]
+:HL["/guitarking/_next/static/chunks/5a75eda799d74c2b.css","style"]
 :HL["https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css","style"]
-:HL["https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel+Decorative:wght@400;700;900&display=swap","style"]
-0:{"buildId":"gpUtPdOIXFlg4Fxf4eM7a","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@400;600;700;900&display=swap","style"]
+0:{"buildId":"wtCldgtSJJGPwKkDg7JX4","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
