@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import type { SongEntry } from "@/lib/songs";
 import { SongCard } from "./song-card";
 import { Ornament } from "./ornament";
+import { artistProfile } from "@/lib/artists";
 
 export interface ArtistGroup {
   name: string;
@@ -50,14 +51,25 @@ export function ArtistView({
         بازگشت به فهرست خواننده‌ها
       </button>
 
-      <header className="mt-8 flex items-center gap-5 rv on">
+      <header className="relative isolate mt-8 overflow-hidden rounded-3xl rv on">
+        {artistProfile(group.name) && (
+          <>
+            <img src={artistProfile(group.name)!.background} alt="" aria-hidden className="absolute inset-0 -z-10 h-full w-full object-cover object-top" />
+            <span aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/35 to-black/10" />
+          </>
+        )}
+        <div className="flex items-end gap-5 px-5 pb-6 pt-36 sm:px-8 sm:pt-48">
+        {artistProfile(group.name) ? (
+          <img src={artistProfile(group.name)!.avatar} alt={`آواتار ${group.name}`} className="h-24 w-24 shrink-0 rounded-full object-cover ring-4 ring-black/30 shadow-2xl sm:h-32 sm:w-32" />
+        ) : (
         <span className="relative w-20 h-20 sm:w-24 sm:h-24 shrink-0 rounded-full bg-gradient-to-br from-primary/15 via-primary/5 to-[oklch(0.72_0.1_62/0.15)] ring-2 ring-primary/25 flex items-center justify-center shadow-lg shadow-primary/10">
           <span className="font-fantasy text-3xl sm:text-4xl text-primary leading-none pb-3">
             {group.name.slice(0, 1)}
           </span>
         </span>
+        )}
         <div>
-          <h1 className="font-fantasy text-3xl sm:text-4xl leading-[1.9]">
+          <h1 className="font-fantasy text-3xl sm:text-4xl leading-[1.9] text-white drop-shadow-[0_2px_16px_rgba(0,0,0,.8)]">
             {group.name}
           </h1>
           <div className="flex flex-wrap gap-2 mt-2 text-xs">
@@ -73,6 +85,7 @@ export function ArtistView({
               </span>
             ))}
           </div>
+        </div>
         </div>
       </header>
 

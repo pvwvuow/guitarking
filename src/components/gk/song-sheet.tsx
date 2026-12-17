@@ -19,7 +19,8 @@ import {
   Sparkles,
 } from "lucide-react";
 import type { SheetSeg, SongEntry } from "@/lib/songs";
-import { ARTIST_WALLPAPERS, EN_NAMES, songChords } from "@/lib/songs";
+import { EN_NAMES, songChords } from "@/lib/songs";
+import { artistProfile, songPoster } from "@/lib/artists";
 import { transposeChord } from "@/lib/transpose";
 import { downloadSongSheetImage } from "@/lib/sheet-image";
 import { useAudioClock, VISUAL_LEAD } from "@/lib/use-audio-clock";
@@ -488,7 +489,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
   return (
     <div className="relative isolate overflow-hidden pb-16">
       {/* singer wallpaper covers the whole song page */}
-      <img src={ARTIST_WALLPAPERS[song.artist] ?? song.poster} alt="" aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[54vh] min-h-[430px] w-full object-cover object-top opacity-90 [mask-image:linear-gradient(to_bottom,black_42%,transparent_100%)]" />
+      <img src={artistProfile(song.artist)?.background ?? songPoster(song)} alt="" aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[54vh] min-h-[430px] w-full object-cover object-top opacity-90 [mask-image:linear-gradient(to_bottom,black_42%,transparent_100%)]" />
       <div aria-hidden className="gk-wall-scrim pointer-events-none absolute inset-x-0 top-0 -z-10 h-[54vh] min-h-[430px]" />
       <div className="mx-auto w-full max-w-5xl px-4">
       {/* back */}
@@ -506,7 +507,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
             English artist / title / key beside it, actions underneath */}
         <div dir="ltr" className="flex items-end gap-5 sm:gap-7">
           <div className="relative shrink-0">
-            <img src={song.poster} alt={`پوستر ${song.title}`} className="relative h-24 w-20 rounded-xl object-cover ring-1 ring-white/25 sm:h-28 sm:w-24" />
+            <img src={songPoster(song)} alt={`پوستر ${song.title}`} className="relative h-24 w-20 rounded-xl object-cover ring-1 ring-white/25 sm:h-28 sm:w-24" />
           </div>
           <div dir="ltr" className="min-w-0 pb-1 text-left">
             <p className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow">{EN_NAMES[song.slug]?.artist ?? song.artist}</p>

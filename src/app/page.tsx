@@ -30,7 +30,8 @@ const BlogView = dynamic(() => import("@/components/gk/blog-view").then(m => m.B
 const PostView = dynamic(() => import("@/components/gk/blog-view").then(m => m.PostView), { ssr: false });
 const ArtistView = dynamic(() => import("@/components/gk/artists-view").then(m => m.ArtistView), { ssr: false });
 const LibraryView = dynamic(() => import("@/components/gk/library-view").then(m => m.LibraryView), { ssr: false });
-import { FolderCover } from "@/components/gk/folder-cover";
+import { LibrarySidebar } from "@/components/gk/library-sidebar";
+import { artistProfile, songPoster } from "@/lib/artists";
 import {
   loadFolders, saveFolders, loadFollowedArtists, saveFollowedArtists, newFolderId,
   type GkFolder,
@@ -351,49 +352,20 @@ export default function Home() {
             <a className="gk-navitem" href="#/upload"><Plus className="w-6 h-6" />آپلود آهنگ</a>
           </nav>
         </div>
-        <div className="rounded-2xl gk-surface p-4 flex-1 min-h-0 flex flex-col">
-          <div className="flex items-center justify-between px-2">
-            <p className="font-bold text-muted-foreground flex items-center gap-2"><Library className="w-5 h-5" />کتابخانه‌ی تو</p>
-            <a href="#/library" aria-label="ساختن پوشه‌ی جدید" title="پوشه‌ی جدید" className="text-muted-foreground hover:text-foreground"><Plus className="w-5 h-5" /></a>
-          </div>
-          <div className="mt-2 flex gap-2 px-1">
-            {(["همه","پلی‌لیست‌ها","خواننده‌ها"] as const).map(f=>(
-              <a key={f} href="#/library" onClick={()=>{setLibFilter(f);setOpenFolderId(null);}} className={cn("gk-chip !px-3 !py-1.5 text-xs",libFilter===f&&"gk-chip-on")}>{f}</a>
-            ))}
-          </div>
-          <div className="mt-2 overflow-y-auto gk-scroll space-y-1 pe-1">
-            <a href="#/library" onClick={()=>{setLibFilter("پسندیده‌ها-detail");setOpenFolderId(null);}} className="flex items-center gap-3 rounded-lg p-2 hover:bg-foreground/[0.06]">
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-gradient-to-br from-primary to-[oklch(0.35_0.15_320)]"><Heart className="h-6 w-6 fill-white text-white"/></span>
-              <span className="min-w-0"><span className="block truncate font-bold">پسندیده‌ها</span><span className="block text-xs text-muted-foreground">پلی‌لیست · {likes.length} آکورد</span></span>
-            </a>
-            {folders.map((f) => (
-              <a key={f.id} href="#/library" onClick={()=>setOpenFolderId(f.id)} className="flex items-center gap-3 rounded-lg p-2 hover:bg-foreground/[0.06]">
-                <FolderCover folder={f} className="h-12 w-12 rounded-md" iconClassName="h-6 w-6" />
-                <span className="min-w-0">
-                  <span className="block truncate font-bold">{f.name}</span>
-                  <span className="block text-xs text-muted-foreground">پلی‌لیست · {f.songs.length} آکورد</span>
-                </span>
-              </a>
-            ))}
-            {followedArtists.map((name) => {
-              const first = SONGS.find((x) => x.artist === name);
-              return (
-                <button key={name} type="button" onClick={() => first ? openArtist(name) : (window.location.hash = "#/library")} className="w-full flex items-center gap-3 rounded-lg p-2 text-start hover:bg-foreground/[0.06] transition-colors">
-                  {first ? <Poster song={first} className="w-12 h-12 rounded-full object-cover shrink-0" /> :
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-foreground/10 font-fantasy text-xl text-primary">{name.slice(0,1)}</span>}
-                  <span className="min-w-0">
-                    <span className="block truncate font-bold">{name}</span>
-                    <span className="block text-xs text-muted-foreground">خواننده</span>
-                  </span>
-                </button>
-              );
-            })}
-            {folders.length===0 && followedArtists.length===0 && (
-              <p className="px-2 py-3 text-sm leading-7 text-muted-foreground">پوشه بساز، آکوردهای محبوبت رو بچین و خواننده‌هات رو اینجا جمع کن.</p>
-            )}
-          </div>
-          <a href="#/upload" className="mt-3"><Button className="gk-btn gk-btn-red w-full gap-1.5"><Music2 className="w-4 h-4" />آپلود آهنگ</Button></a>
-        </div>
+        <LibrarySidebar
+          folders={folders}
+          followedArtists={followedArtists}
+          likesCount={likes.length}
+          libFilter={libFilter}
+          onFilter={(f)=>{setLibFilter(f);setOpenFolderId(null);}}
+          onOpenFolder={(id)=>{setOpenFolderId(id);setLibFilter("همه");}}
+          onOpenArtist={openArtist}
+          onCreateFolder={(name)=>{createFolder(name);}}
+          onRenameFolder={renameFolder}
+          onDeleteFolder={deleteFolder}
+          onToggleArtist={toggleArtist}
+        />
+        <a href="#/upload"><Button className="gk-btn gk-btn-red w-full gap-1.5"><Music2 className="w-4 h-4" />آپلود آهنگ</Button></a>
       </aside>
       <div className="flex-1 min-w-0 gk-panel overflow-hidden">
       {/* ── header (mobile / app bar) ── */}
@@ -532,7 +504,7 @@ export default function Home() {
             <h2 className="mt-12 font-fantasy text-4xl">خواننده‌ها</h2>
             <div className="gk-shelf mt-4 flex gap-5 overflow-x-auto pb-2">{groupByArtist(SONGS).map(g=>(
               <button key={g.name} onClick={()=>openArtist(g.name)} className="group w-32 shrink-0 text-center">
-                <Poster song={g.songs[0]} className="mx-auto h-32 w-32 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.03]"/>
+                <img src={artistProfile(g.name)?.avatar ?? songPoster(g.songs[0])} alt={`آواتار ${g.name}`} loading="lazy" className="mx-auto h-32 w-32 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.03]"/>
                 <span className="mt-3 block truncate font-black">{g.name}</span><span className="text-xs text-muted-foreground">خواننده · {g.songs.length} آکورد</span>
               </button>))}</div>
           </section>
@@ -663,7 +635,7 @@ export default function Home() {
             <section className="mx-auto max-w-6xl px-4 pt-16"><h2 className="font-fantasy text-4xl">خواننده‌ها</h2>
               <div className="gk-shelf mt-4 flex gap-5 overflow-x-auto pb-2">{groupByArtist(SONGS).map(g=>(
                 <button key={g.name} onClick={()=>openArtist(g.name)} className="group w-32 shrink-0 text-center">
-                  <Poster song={g.songs[0]} className="mx-auto h-32 w-32 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.03]"/>
+                  <img src={artistProfile(g.name)?.avatar ?? songPoster(g.songs[0])} alt={`آواتار ${g.name}`} loading="lazy" className="mx-auto h-32 w-32 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.03]"/>
                   <span className="mt-3 block truncate font-black">{g.name}</span><span className="text-xs text-muted-foreground">خواننده · {g.songs.length} آکورد</span>
                 </button>))}</div>
             </section>
@@ -895,7 +867,7 @@ function Poster({ song, className }: { song: SongEntry; className?: string }) {
   return (
      
     <img
-      src={song.poster}
+      src={songPoster(song)}
       alt={`پوستر ${song.title} — ${song.artist}`}
       loading="lazy"
       onError={() => setErr(true)}

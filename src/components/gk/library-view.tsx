@@ -23,6 +23,7 @@ import {
   X,
 } from "lucide-react";
 import { EN_NAMES, getSong, type SongEntry } from "@/lib/songs";
+import { artistProfile, songPoster } from "@/lib/artists";
 import type { GkFolder } from "@/lib/library";
 import { cn } from "@/lib/utils";
 import { FolderCover } from "./folder-cover";
@@ -236,7 +237,7 @@ export function LibraryView(p: LibraryViewProps) {
                   aria-label={songs.length ? `صفحه‌ی ${name}` : name}
                 >
                   {songs[0] ? (
-                    <img src={songs[0].poster} alt="" loading="lazy" className="h-14 w-14 shrink-0 rounded-full object-cover" />
+                    <img src={artistProfile(name)?.avatar ?? songs[0].poster} alt="" loading="lazy" className="h-14 w-14 shrink-0 rounded-full object-cover" />
                   ) : (
                     <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-foreground/10 font-fantasy text-2xl text-primary">
                       {name.slice(0, 1)}
@@ -465,7 +466,7 @@ function FolderDetail(
               const inside = p.folder!.songs.includes(song.slug);
               return (
                 <div key={song.slug} className="flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
-                  <img src={song.poster} alt="" loading="lazy" className="h-11 w-11 shrink-0 rounded object-cover" />
+                  <img src={songPoster(song)} alt="" loading="lazy" className="h-11 w-11 shrink-0 rounded object-cover" />
                   <span className="min-w-0 flex-1">
                     <span className="block truncate font-bold">{song.title}</span>
                     <span className="block truncate text-sm text-muted-foreground">{song.artist}</span>
@@ -551,7 +552,7 @@ function LibSongRow({
   return (
     <div className="group relative flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
       <button onClick={onOpen} aria-label={`باز کردن آکورد ${song.title}`} className="relative shrink-0">
-        <img src={song.poster} alt="" loading="lazy" className="h-12 w-12 rounded object-cover" />
+        <img src={songPoster(song)} alt="" loading="lazy" className="h-12 w-12 rounded object-cover" />
         <span className="absolute inset-0 hidden items-center justify-center bg-black/50 group-hover:flex">
           <Play className="h-5 w-5 fill-white text-white" aria-hidden />
         </span>

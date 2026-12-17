@@ -133,7 +133,7 @@ export function ArtistsSidebar({
                 {g.songs.length}
               </span>
               <ArrowLeft
-                className="w-3.5 h-3.5 shrink-0 text-muted-foreground/30 group-hover:text-primary group-hover:-translate-x-0.5 transition-all"
+                className="hidden w-3.5 h-3.5 shrink-0 text-muted-foreground/30 group-hover:text-primary group-hover:-translate-x-0.5 transition-all lg:block"
                 aria-hidden
               />
             </a>

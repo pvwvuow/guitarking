@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Bot, BookOpen, Heart, Play } from "lucide-react";
 import type { SongEntry } from "@/lib/songs";
+import { songPoster } from "@/lib/artists";
 import { cn } from "@/lib/utils";
 
 /* Poster with graceful fallback (initial letter on brand gradient) */
@@ -32,7 +33,7 @@ export function Poster({
   }
   return (
     <img
-      src={song.poster}
+      src={songPoster(song)}
       alt={`پوستر ${song.title} — ${song.artist}`}
       loading="lazy"
       onError={() => setErr(true)}

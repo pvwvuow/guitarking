@@ -1,0 +1,311 @@
+"use client";
+
+/* ── ستون «کتابخانه‌ی تو» (Mohammad 2026-12-17) ─────────────────────
+   Spotify-like sidebar column: sort menu, right-click context menu
+   (open / rename / delete / unfollow / pin / add), drag-to-reorder
+   folders and followed artists. Order, pins and sort persist in
+   localStorage. The … button mirrors right-click for touch/keyboard. */
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  ArrowDownWideNarrow, Check, FolderPlus, GripVertical, Heart, Library,
+  MoreHorizontal, Pencil, Pin, PinOff, Plus, Trash2, UserMinus, UserPlus, X,
+} from "lucide-react";
+import { SONGS } from "@/lib/songs";
+import { artistProfile } from "@/lib/artists";
+import type { GkFolder } from "@/lib/library";
+import { FolderCover } from "./folder-cover";
+import { cn } from "@/lib/utils";
+
+type SortMode = "custom" | "name" | "recent" | "type";
+const SORT_LABELS: Record<SortMode, string> = {
+  custom: "ترتیب خودم (درگ کن)",
+  name: "اسم (الفبا)",
+  recent: "تازه‌ترین اول",
+  type: "نوع (پوشه، بعد خواننده)",
+};
+const ORDER_KEY = "gk-library-order";
+const PINS_KEY = "gk-library-pins";
+const SORT_KEY = "gk-library-sort";
+
+type Item =
+  | { id: string; kind: "folder"; folder: GkFolder; label: string; ts: number }
+  | { id: string; kind: "artist"; name: string; label: string; ts: number };
+
+const load = <T,>(key: string, fallback: T): T => {
+  try { return JSON.parse(localStorage.getItem(key) || "") as T; } catch { return fallback; }
+};
+const save = (key: string, v: unknown) => { try { localStorage.setItem(key, JSON.stringify(v)); } catch {} };
+
+export function LibrarySidebar(p: {
+  folders: GkFolder[];
+  followedArtists: string[];
+  likesCount: number;
+  libFilter: string;
+  onFilter: (f: string) => void;
+  onOpenFolder: (id: string) => void;
+  onOpenArtist: (name: string) => void;
+  onCreateFolder: (name: string) => void;
+  onRenameFolder: (id: string, name: string) => void;
+  onDeleteFolder: (id: string) => void;
+  onToggleArtist: (name: string) => void;
+}) {
+  const [sort, setSort] = useState<SortMode>("custom");
+  const [order, setOrder] = useState<string[]>([]);
+  const [pins, setPins] = useState<string[]>([]);
+  const [menu, setMenu] = useState<{ x: number; y: number; item: Item | null } | null>(null);
+  const [sortOpen, setSortOpen] = useState(false);
+  const [adding, setAdding] = useState<null | "folder" | "artist">(null);
+  const [draft, setDraft] = useState("");
+  const [renaming, setRenaming] = useState<string | null>(null);
+  const [dragId, setDragId] = useState<string | null>(null);
+  const [overId, setOverId] = useState<string | null>(null);
+  const menuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setSort(load<SortMode>(SORT_KEY, "custom"));
+    setOrder(load<string[]>(ORDER_KEY, []));
+    setPins(load<string[]>(PINS_KEY, []));
+  }, []);
+  useEffect(() => {
+    if (!menu && !sortOpen) return;
+    const close = (e: MouseEvent) => {
+      if (menuRef.current && !menuRef.current.contains(e.target as Node)) { setMenu(null); setSortOpen(false); }
+    };
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") { setMenu(null); setSortOpen(false); } };
+    document.addEventListener("mousedown", close);
+    document.addEventListener("keydown", esc);
+    return () => { document.removeEventListener("mousedown", close); document.removeEventListener("keydown", esc); };
+  }, [menu, sortOpen]);
+
+  const items = useMemo<Item[]>(() => {
+    const all: Item[] = [
+      ...p.folders.map((f): Item => ({ id: `folder:${f.id}`, kind: "folder", folder: f, label: f.name, ts: f.createdAt || 0 })),
+      ...p.followedArtists.map((name, i): Item => ({ id: `artist:${name}`, kind: "artist", name, label: name, ts: -i })),
+    ];
+    const filtered = all.filter((it) =>
+      p.libFilter === "پلی‌لیست‌ها" ? it.kind === "folder" :
+      p.libFilter === "خواننده‌ها" ? it.kind === "artist" : true);
+    const idx = (id: string) => { const i = order.indexOf(id); return i < 0 ? 9999 : i; };
+    const sorted = [...filtered].sort((a, b) => {
+      const pa = pins.includes(a.id) ? 0 : 1, pb = pins.includes(b.id) ? 0 : 1;
+      if (pa !== pb) return pa - pb;
+      if (sort === "name") return a.label.localeCompare(b.label, "fa");
+      if (sort === "recent") return b.ts - a.ts;
+      if (sort === "type") return (a.kind === b.kind ? a.label.localeCompare(b.label, "fa") : a.kind === "folder" ? -1 : 1);
+      return idx(a.id) - idx(b.id);
+    });
+    return sorted;
+  }, [p.folders, p.followedArtists, p.libFilter, sort, order, pins]);
+
+  const applySort = (s: SortMode) => { setSort(s); save(SORT_KEY, s); setSortOpen(false); };
+  const togglePin = (id: string) => {
+    const next = pins.includes(id) ? pins.filter((x) => x !== id) : [id, ...pins];
+    setPins(next); save(PINS_KEY, next); setMenu(null);
+  };
+  const dropOn = (targetId: string, transferId?: string) => {
+    const sourceId = transferId || dragId;
+    if (!sourceId || sourceId === targetId) return;
+    const ids = items.map((i) => i.id);
+    const from = ids.indexOf(sourceId), to = ids.indexOf(targetId);
+    if (from < 0 || to < 0) return;
+    ids.splice(to, 0, ids.splice(from, 1)[0]);
+    /* keep ids hidden by the current filter after the visible ones */
+    const rest = order.filter((id) => !ids.includes(id));
+    const next = [...ids, ...rest];
+    setOrder(next); save(ORDER_KEY, next);
+    if (sort !== "custom") applySort("custom");
+    setDragId(null); setOverId(null);
+  };
+  const openItem = (it: Item) => {
+    setMenu(null);
+    if (it.kind === "folder") { p.onOpenFolder(it.folder.id); window.location.hash = "#/library"; }
+    else if (SONGS.some((s) => s.artist === it.name)) p.onOpenArtist(it.name);
+    else window.location.hash = "#/library";
+  };
+  const submitAdd = () => {
+    const v = draft.trim(); if (!v) return;
+    if (adding === "folder") p.onCreateFolder(v);
+    else if (!p.followedArtists.includes(v)) p.onToggleArtist(v);
+    setDraft(""); setAdding(null);
+  };
+  const artistSuggestions = useMemo(
+    () => [...new Set(SONGS.map((s) => s.artist))].filter((a) => !p.followedArtists.includes(a)),
+    [p.followedArtists]);
+
+  const menuBtn = "flex w-full items-center gap-2.5 rounded-md px-3 py-2 text-start text-sm transition hover:bg-foreground/[0.08]";
+
+  return (
+    <div className="rounded-2xl gk-surface p-4 flex-1 min-h-0 flex flex-col relative">
+      <div className="flex items-center justify-between px-2">
+        <p className="font-bold text-muted-foreground flex items-center gap-2">
+          <Library className="w-5 h-5" />کتابخانه‌ی تو
+        </p>
+        <span className="flex items-center gap-1">
+          <button type="button" aria-label="مرتب‌سازی کتابخانه" title="مرتب‌سازی"
+            onClick={(e) => { e.stopPropagation(); setSortOpen((v) => !v); setMenu(null); }}
+            className="rounded-full p-1.5 text-muted-foreground transition hover:bg-foreground/[0.08] hover:text-foreground">
+            <ArrowDownWideNarrow className="w-5 h-5" />
+          </button>
+          <button type="button" aria-label="افزودن به کتابخانه" title="افزودن"
+            onClick={(e) => { const r = (e.currentTarget as HTMLElement).getBoundingClientRect(); setMenu({ x: r.left, y: r.bottom + 4, item: null }); setSortOpen(false); }}
+            className="rounded-full p-1.5 text-muted-foreground transition hover:bg-foreground/[0.08] hover:text-foreground">
+            <Plus className="w-5 h-5" />
+          </button>
+        </span>
+      </div>
+
+      {sortOpen && (
+        <div ref={menuRef} role="menu" aria-label="مرتب‌سازی" className="absolute end-3 top-12 z-50 w-56 rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
+          {(Object.keys(SORT_LABELS) as SortMode[]).map((s) => (
+            <button key={s} type="button" role="menuitemradio" aria-checked={sort === s} onClick={() => applySort(s)} className={menuBtn}>
+              <span className="flex-1">{SORT_LABELS[s]}</span>
+              {sort === s && <Check className="h-4 w-4 text-primary" />}
+            </button>
+          ))}
+        </div>
+      )}
+
+      <div className="mt-2 flex gap-2 px-1">
+        {(["همه", "پلی‌لیست‌ها", "خواننده‌ها"] as const).map((f) => (
+          <button key={f} type="button" onClick={() => p.onFilter(f)}
+            className={cn("gk-chip !px-3 !py-1.5 text-xs", p.libFilter === f && "gk-chip-on")}>{f}</button>
+        ))}
+      </div>
+
+      {adding && (
+        <div className="mt-3 rounded-xl bg-foreground/[0.05] p-2.5">
+          <label className="text-xs font-bold text-muted-foreground">
+            {adding === "folder" ? "اسم پوشه‌ی جدید" : "اسم خواننده"}
+          </label>
+          <div className="mt-1.5 flex gap-1.5">
+            <input autoFocus value={draft} onChange={(e) => setDraft(e.target.value)}
+              onKeyDown={(e) => { if (e.key === "Enter") submitAdd(); if (e.key === "Escape") setAdding(null); }}
+              list={adding === "artist" ? "gk-artist-suggestions" : undefined}
+              placeholder={adding === "folder" ? "مثلاً تمرین‌های من" : "مثلاً شادمهر عقیلی"}
+              className="min-w-0 flex-1 rounded-lg bg-foreground/[0.07] px-3 py-2 text-sm outline-none ring-1 ring-foreground/10 focus:ring-primary/60" />
+            {adding === "artist" && (
+              <datalist id="gk-artist-suggestions">
+                {artistSuggestions.map((a) => <option key={a} value={a} />)}
+              </datalist>
+            )}
+            <button type="button" onClick={submitAdd} className="rounded-lg bg-primary px-3 text-sm font-bold text-primary-foreground">افزودن</button>
+            <button type="button" aria-label="بستن" onClick={() => setAdding(null)} className="rounded-lg px-2 text-muted-foreground hover:text-foreground"><X className="h-4 w-4" /></button>
+          </div>
+        </div>
+      )}
+
+      <div className="mt-2 overflow-y-auto gk-scroll space-y-1 pe-1">
+        <a href="#/library" onClick={() => p.onFilter("پسندیده‌ها-detail")}
+          className="flex items-center gap-3 rounded-lg p-2 hover:bg-foreground/[0.06]">
+          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-gradient-to-br from-primary to-[oklch(0.35_0.15_320)]">
+            <Heart className="h-6 w-6 fill-white text-white" />
+          </span>
+          <span className="min-w-0">
+            <span className="block truncate font-bold">پسندیده‌ها</span>
+            <span className="block text-xs text-muted-foreground">پلی‌لیست · {p.likesCount} آکورد</span>
+          </span>
+          <Pin className="ms-auto h-3.5 w-3.5 shrink-0 text-primary" aria-label="پین‌شده" />
+        </a>
+
+        {items.map((it) => (
+          <div key={it.id}
+            draggable={renaming !== it.id}
+            onDragStart={(e) => { setDragId(it.id); e.dataTransfer.effectAllowed = "move"; e.dataTransfer.setData("text/plain", it.id); }}
+            onDragEnd={() => { setDragId(null); setOverId(null); }}
+            onDragOver={(e) => { e.preventDefault(); setOverId(it.id); }}
+            onDrop={(e) => { e.preventDefault(); dropOn(it.id, e.dataTransfer.getData("text/plain") || undefined); }}
+            onContextMenu={(e) => { e.preventDefault(); setMenu({ x: e.clientX, y: e.clientY, item: it }); setSortOpen(false); }}
+            className={cn("group flex items-center gap-2 rounded-lg p-2 transition hover:bg-foreground/[0.06]",
+              dragId === it.id && "opacity-40",
+              overId === it.id && dragId !== it.id && "ring-1 ring-primary/70 bg-primary/[0.06]")}>
+            <GripVertical className="h-4 w-4 shrink-0 cursor-grab text-muted-foreground/50 opacity-0 transition group-hover:opacity-100" aria-hidden />
+            <button type="button" onClick={() => openItem(it)}
+              className="flex min-w-0 flex-1 items-center gap-3 text-start"
+              aria-label={it.kind === "folder" ? `پوشه‌ی ${it.label}` : `خواننده ${it.label}`}>
+              {it.kind === "folder" ? (
+                <FolderCover folder={it.folder} className="h-12 w-12 rounded-md" iconClassName="h-6 w-6" />
+              ) : artistProfile(it.name) ? (
+                <img src={artistProfile(it.name)!.avatar} alt="" loading="lazy" className="h-12 w-12 shrink-0 rounded-full object-cover" />
+              ) : (
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-foreground/10 font-fantasy text-xl text-primary">{it.name.slice(0, 1)}</span>
+              )}
+              <span className="min-w-0 flex-1">
+                {renaming === it.id && it.kind === "folder" ? (
+                  <input autoFocus defaultValue={it.folder.name} aria-label="اسم جدید پوشه"
+                    onClick={(e) => e.stopPropagation()}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter") { const v = (e.target as HTMLInputElement).value.trim(); if (v) p.onRenameFolder(it.folder.id, v); setRenaming(null); }
+                      if (e.key === "Escape") setRenaming(null);
+                    }}
+                    onBlur={(e) => { const v = e.target.value.trim(); if (v) p.onRenameFolder(it.folder.id, v); setRenaming(null); }}
+                    className="w-full rounded-md bg-foreground/[0.08] px-2 py-1 text-sm font-bold outline-none ring-1 ring-primary/60" />
+                ) : (
+                  <span className="block truncate font-bold">{it.label}</span>
+                )}
+                <span className="block text-xs text-muted-foreground">
+                  {it.kind === "folder" ? `پلی‌لیست · ${it.folder.songs.length} آکورد` : "خواننده"}
+                </span>
+              </span>
+            </button>
+            {pins.includes(it.id) && <Pin className="h-3.5 w-3.5 shrink-0 text-primary" aria-label="پین‌شده" />}
+            <button type="button" aria-label={`گزینه‌های ${it.label}`}
+              onClick={(e) => { const r = (e.currentTarget as HTMLElement).getBoundingClientRect(); setMenu({ x: r.left - 180, y: r.bottom + 4, item: it }); }}
+              className="shrink-0 rounded-full p-1.5 text-muted-foreground opacity-0 transition hover:bg-foreground/[0.08] hover:text-foreground focus:opacity-100 group-hover:opacity-100">
+              <MoreHorizontal className="h-5 w-5" />
+            </button>
+          </div>
+        ))}
+
+        {p.folders.length === 0 && p.followedArtists.length === 0 && (
+          <p className="px-2 py-3 text-sm leading-7 text-muted-foreground">
+            پوشه بساز، آکوردهای محبوبت رو بچین و خواننده‌هات رو اینجا جمع کن. راست‌کلیک کن یا درگ کن تا بچینیشون.
+          </p>
+        )}
+      </div>
+
+      {menu && (
+        <div ref={menuRef} role="menu"
+          style={{ left: Math.min(menu.x, (typeof window !== "undefined" ? window.innerWidth : 1200) - 230), top: menu.y }}
+          className="fixed z-[90] w-56 rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
+          {menu.item ? (
+            <>
+              <button type="button" role="menuitem" className={menuBtn} onClick={() => openItem(menu.item!)}>باز کردن</button>
+              <button type="button" role="menuitem" className={menuBtn} onClick={() => togglePin(menu.item!.id)}>
+                {pins.includes(menu.item.id) ? <PinOff className="h-4 w-4" /> : <Pin className="h-4 w-4" />}
+                {pins.includes(menu.item.id) ? "برداشتن پین" : "پین کردن بالا"}
+              </button>
+              {menu.item.kind === "folder" && (
+                <>
+                  <button type="button" role="menuitem" className={menuBtn}
+                    onClick={() => { setRenaming(menu.item!.id); setMenu(null); }}>
+                    <Pencil className="h-4 w-4" />تغییر اسم
+                  </button>
+                  <button type="button" role="menuitem" className={cn(menuBtn, "text-red-400")}
+                    onClick={() => { p.onDeleteFolder((menu.item as { folder: GkFolder }).folder.id); setMenu(null); }}>
+                    <Trash2 className="h-4 w-4" />حذف پوشه
+                  </button>
+                </>
+              )}
+              {menu.item.kind === "artist" && (
+                <button type="button" role="menuitem" className={cn(menuBtn, "text-red-400")}
+                  onClick={() => { p.onToggleArtist((menu.item as { name: string }).name); setMenu(null); }}>
+                  <UserMinus className="h-4 w-4" />حذف از کتابخانه
+                </button>
+              )}
+              <div className="my-1 h-px bg-foreground/10" />
+            </>
+          ) : null}
+          <button type="button" role="menuitem" className={menuBtn}
+            onClick={() => { setAdding("folder"); setDraft(""); setMenu(null); }}>
+            <FolderPlus className="h-4 w-4" />پوشه‌ی جدید
+          </button>
+          <button type="button" role="menuitem" className={menuBtn}
+            onClick={() => { setAdding("artist"); setDraft(""); setMenu(null); }}>
+            <UserPlus className="h-4 w-4" />افزودن خواننده
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
