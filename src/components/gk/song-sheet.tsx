@@ -455,9 +455,10 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
         بازگشت به آرشیو اکوردها
       </button>
 
-      {/* header */}
-      <div className="mt-5 grid sm:grid-cols-[220px_1fr] gap-6 sm:gap-8 items-start">
-        <div className="rounded-2xl overflow-hidden ring-1 ring-foreground/10 shadow-xl shadow-foreground/15 mx-auto w-52 sm:w-full">
+      {/* header — Spotify track page */}
+      <div className="relative mt-5 overflow-hidden rounded-2xl p-5 sm:p-7" style={{background:"linear-gradient(180deg, oklch(0.38 0.13 26 / 0.85), oklch(0.2 0.02 40 / 0.9) 78%)"}}>
+       <div className="grid sm:grid-cols-[220px_1fr] gap-6 sm:gap-8 items-end">
+        <div className="rounded-2xl overflow-hidden ring-1 ring-foreground/10 shadow-2xl shadow-black/60 mx-auto w-52 sm:w-full">
           <img
             src={song.poster}
             alt={`پوستر ${song.title}`}
@@ -465,7 +466,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
           />
         </div>
         <div>
-          <p className="font-display text-[11px] tracking-[0.35em] text-[oklch(0.617_0.093_62)] mb-1">
+          <p className="font-display text-[11px] tracking-[0.35em] text-white/70 mb-1">
             {song.genre.toUpperCase()}
           </p>
           <h1 className="font-fantasy text-4xl sm:text-5xl leading-[1.9]">
@@ -490,10 +491,11 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
             )}
           </div>
 
-          <p className="text-sm leading-7 text-muted-foreground mt-4">
+          <p className="text-sm leading-7 text-white/75 mt-4">
             {song.description}
           </p>
         </div>
+       </div>
       </div>
 
       {/* transpose toolbar */}

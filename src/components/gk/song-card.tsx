@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Bot, BookOpen } from "lucide-react";
+import { Bot, BookOpen, Play } from "lucide-react";
 import type { SongEntry } from "@/lib/songs";
 import { cn } from "@/lib/utils";
 
@@ -60,7 +60,7 @@ export function SongCard({
       className="group text-start rv"
       aria-label={`دیدن اکورد ${song.title} از ${song.artist}`}
     >
-      <div className="rounded-2xl border border-border/70 bg-card overflow-hidden shadow-sm transition-all duration-300 group-hover:-translate-y-1.5 group-hover:shadow-xl group-hover:shadow-foreground/10 group-hover:border-primary/40">
+      <div className="rounded-xl bg-[oklch(0.21_0.008_60)] p-3 overflow-hidden transition-all duration-300 group-hover:bg-[oklch(0.26_0.01_60)]">
         {/* square photo */}
         <div className="relative aspect-square overflow-hidden">
           <Poster
@@ -80,18 +80,16 @@ export function SongCard({
             {song.key}
           </span>
 
-          {/* hover CTA — floating round play/read button */}
-          <span className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
-            <span className="w-12 h-12 rounded-full bg-white/95 shadow-xl flex items-center justify-center scale-75 group-hover:scale-100 transition-transform duration-300">
-              <BookOpen className="w-5 h-5 text-primary" aria-hidden />
-            </span>
+          {/* Spotify-style green play */}
+          <span className="gk-play absolute bottom-3 start-3 flex h-12 w-12 translate-y-2 items-center justify-center rounded-full opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+            <Play className="h-6 w-6 fill-black" aria-hidden />
           </span>
         </div>
 
         {/* body */}
-        <div className="p-4">
+        <div className="px-1 pt-3 pb-1">
           <p className="flex items-center gap-2 text-[11px]">
-            <span className="rounded-full bg-secondary px-2.5 py-0.5 font-bold text-[oklch(0.45_0.07_62)]">
+            <span className="rounded-full bg-secondary px-2.5 py-0.5 font-bold text-[oklch(0.78_0.09_62)]">
               {song.genre}
             </span>
             <span className="text-muted-foreground">{song.dateFa}</span>
@@ -114,7 +112,7 @@ export function SongCard({
                 </>
               ) : (
                 <>
-                  <span className="w-5 h-5 rounded-full bg-secondary flex items-center justify-center text-[oklch(0.45_0.07_62)]">
+                  <span className="w-5 h-5 rounded-full bg-secondary flex items-center justify-center text-[oklch(0.78_0.09_62)]">
                     <BookOpen className="w-3 h-3" aria-hidden />
                   </span>
                   تحریریه

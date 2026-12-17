@@ -7,6 +7,11 @@ import {
   Clock3,
   Loader2,
   Music2,
+  Home as HomeIcon,
+  Library,
+  Play,
+  Plus,
+  Search,
   Sparkles,
   TriangleAlert,
 } from "lucide-react";
@@ -234,10 +239,45 @@ export default function Home() {
   const featured = getSong(FEATURED_SLUG);
   const filtered = genre === "همه" ? SONGS : SONGS.filter((s) => s.genre === genre);
 
+  const nowSong = (view?.startsWith("song:") ? getSong(view.slice(5)) : featured) ?? SONGS[0];
   return (
-    <div className="min-h-screen flex flex-col">
-      {/* ── header ── */}
-      <header className="sticky top-0 z-40 bg-background/85 backdrop-blur-md border-b">
+    <div className="min-h-screen bg-black text-foreground lg:p-2 lg:pb-24 pb-36">
+     <div className="flex gap-2 items-start">
+      {/* ── Spotify-like sidebar (desktop) ── */}
+      <aside className="hidden lg:flex w-72 shrink-0 sticky top-2 h-[calc(100vh-7rem)] flex-col gap-2">
+        <div className="rounded-2xl bg-[oklch(0.16_0.006_60)] p-4">
+          <a href="#top" className="flex items-center gap-2.5 px-2 py-1">
+            <img src="emblem.png" alt="لوگوی گیتار کینگ" className="w-9 h-auto" />
+            <span className="font-display font-bold text-lg">Guitar King</span>
+          </a>
+          <nav className="mt-4 space-y-1 text-[15px]">
+            <a className="gk-navitem" href="#top"><HomeIcon className="w-6 h-6" />خانه</a>
+            <a className="gk-navitem" href="#archive"><Search className="w-6 h-6" />جستجو</a>
+            <a className="gk-navitem" href="#/blog"><Library className="w-6 h-6" />کتابخانه‌ی آکوردها</a>
+          </nav>
+        </div>
+        <div className="rounded-2xl bg-[oklch(0.16_0.006_60)] p-4 flex-1 min-h-0 flex flex-col">
+          <div className="flex items-center justify-between px-2">
+            <p className="font-bold text-muted-foreground flex items-center gap-2"><Library className="w-5 h-5" />کتابخانه‌ی تو</p>
+            <a href="#bot" aria-label="آپلود آهنگ" className="text-muted-foreground hover:text-foreground"><Plus className="w-5 h-5" /></a>
+          </div>
+          <div className="mt-3 overflow-y-auto gk-scroll space-y-1 pe-1">
+            {SONGS.map((song) => (
+              <button key={song.slug} type="button" onClick={() => openSong(song.slug)} className="w-full flex items-center gap-3 rounded-lg p-2 text-start hover:bg-white/[0.06] transition-colors">
+                <Poster song={song} className="w-12 h-12 rounded-md object-cover shrink-0" />
+                <span className="min-w-0">
+                  <span className="block font-bold truncate">{song.title}</span>
+                  <span className="block text-xs text-muted-foreground truncate">{song.artist} · <span className="chord-latin">{song.key}</span></span>
+                </span>
+              </button>
+            ))}
+          </div>
+          <a href="#bot" className="mt-3"><Button className="gk-btn gk-btn-red w-full gap-1.5"><Music2 className="w-4 h-4" />آپلود آهنگ</Button></a>
+        </div>
+      </aside>
+      <div className="flex-1 min-w-0 gk-panel overflow-hidden">
+      {/* ── header (mobile / app bar) ── */}
+      <header className="sticky top-0 z-40 bg-[oklch(0.16_0.006_60)]/90 backdrop-blur-md lg:rounded-t-2xl">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
           <a href="#top" className="flex items-center gap-2.5 shrink-0">
             { }
@@ -352,7 +392,7 @@ export default function Home() {
                 }}
               />
               <div className="max-w-4xl mx-auto px-4 pt-14 pb-16 text-center relative">
-                <p className="inline-flex items-center gap-3 text-xs font-medium text-[oklch(0.617_0.093_62)]">
+                <p className="inline-flex items-center gap-3 text-xs font-medium text-[oklch(0.72_0.1_62)]">
                   <i className="w-1.5 h-1.5 bg-primary rotate-45 inline-block" aria-hidden />
                   آرشیو اکورد گیتار · اکوردنویس آنلاین گیتارکینگ
                   <i className="w-1.5 h-1.5 bg-primary rotate-45 inline-block" aria-hidden />
@@ -387,7 +427,7 @@ export default function Home() {
                       className="absolute left-1/2 top-1/2 h-48 w-48 -translate-x-1/2 -translate-y-1/2 rounded-full sm:h-56 sm:w-56"
                       style={{
                         background:
-                          "radial-gradient(circle, oklch(0.995 0.002 85 / 0.9) 52%, transparent 74%)",
+                          "radial-gradient(circle, oklch(0.545 0.212 26 / 0.22) 52%, transparent 74%)",
                       }}
                     />
                     <div
@@ -396,12 +436,12 @@ export default function Home() {
                     />
                     <div
                       aria-hidden
-                      className="gk-spin-slow absolute left-1/2 top-1/2 h-[172px] w-[172px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-[oklch(0.617_0.093_62/0.55)] sm:h-[204px] sm:w-[204px]"
+                      className="gk-spin-slow absolute left-1/2 top-1/2 h-[172px] w-[172px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-[oklch(0.72_0.1_62/0.55)] sm:h-[204px] sm:w-[204px]"
                     />
                     <img
                       src="emblem.png"
                       alt="نشان گیتار کینگ: تاج و گیتار"
-                      className="relative h-auto w-36 drop-shadow-[0_18px_28px_oklch(0.235_0.012_60/0.25)] sm:w-44"
+                      className="relative h-auto w-36 drop-shadow-[0_18px_28px_oklch(0_0_0/0.6)] sm:w-44"
                     />
                   </div>
                 </div>
@@ -434,15 +474,15 @@ export default function Home() {
                 </div>
                 <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-10 text-sm text-muted-foreground">
                   <span className="inline-flex items-center gap-2">
-                    <i className="w-1.5 h-1.5 bg-[oklch(0.617_0.093_62)] rotate-45 inline-block" aria-hidden />
+                    <i className="w-1.5 h-1.5 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
                     {SONGS.length} اکورد در آرشیو
                   </span>
                   <span className="inline-flex items-center gap-2">
-                    <i className="w-1.5 h-1.5 bg-[oklch(0.617_0.093_62)] rotate-45 inline-block" aria-hidden />
+                    <i className="w-1.5 h-1.5 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
                     تغییر گام با یک کلیک
                   </span>
                   <span className="inline-flex items-center gap-2">
-                    <i className="w-1.5 h-1.5 bg-[oklch(0.617_0.093_62)] rotate-45 inline-block" aria-hidden />
+                    <i className="w-1.5 h-1.5 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
                     رایگان برای گیتاریست‌ها
                   </span>
                 </div>
@@ -457,7 +497,7 @@ export default function Home() {
                 <div className="rv">
                   <div className="flex items-end justify-between gap-4 flex-wrap">
                     <div>
-                      <p className="gk-overline text-[10px] text-[oklch(0.617_0.093_62)]">
+                      <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">
                         Chord of the Week
                       </p>
                       <h2 className="font-fantasy text-4xl sm:text-5xl mt-1.5">
@@ -479,7 +519,7 @@ export default function Home() {
               <div className="rv">
                 <div className="flex items-end justify-between gap-4 flex-wrap">
                   <div>
-                    <p className="gk-overline text-[10px] text-[oklch(0.617_0.093_62)]">
+                    <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">
                       Latest Chords
                     </p>
                     <div className="flex items-center gap-4 flex-wrap">
@@ -696,7 +736,7 @@ export default function Home() {
               </div>
               <div
                 aria-hidden
-                className="font-display font-black text-center text-[15vw] leading-[0.9] select-none text-transparent overflow-hidden [-webkit-text-stroke:1.2px_oklch(0.617_0.093_62/0.38)]"
+                className="font-display font-black text-center text-[15vw] leading-[0.9] select-none text-transparent overflow-hidden [-webkit-text-stroke:1.2px_oklch(0.72_0.1_62/0.35)]"
               >
                 Guitar King
               </div>
@@ -730,6 +770,34 @@ export default function Home() {
           </>
         )}
       </main>
+      </div>
+     </div>
+      {/* ── bottom player bar ── */}
+      {nowSong && (
+        <div className="fixed inset-x-0 bottom-16 lg:bottom-0 z-50 px-2 lg:px-0">
+          <div className="mx-auto flex h-[68px] lg:h-20 max-w-none items-center gap-3 rounded-xl lg:rounded-none bg-[oklch(0.22_0.01_55)]/95 lg:bg-black px-3 shadow-2xl shadow-black/60 backdrop-blur">
+            <Poster song={nowSong} className="h-12 w-12 lg:h-14 lg:w-14 rounded-md object-cover shrink-0" />
+            <div className="min-w-0 flex-1 lg:flex-none lg:w-56">
+              <p className="truncate font-bold leading-6">{nowSong.title}</p>
+              <p className="truncate text-xs text-muted-foreground">{nowSong.artist}</p>
+            </div>
+            <div className="hidden md:flex flex-1 flex-col items-center gap-1.5 px-6">
+              <button type="button" onClick={() => openSong(nowSong.slug)} aria-label="پخش و دیدن برگه" className="gk-play flex h-10 w-10 items-center justify-center rounded-full"><Play className="h-5 w-5 fill-black" /></button>
+              <div className="h-1 w-full max-w-md overflow-hidden rounded-full bg-white/20"><div className="h-full w-1/3 rounded-full bg-white" /></div>
+            </div>
+            <span className="chord-latin hidden sm:block rounded-md bg-white/10 px-2.5 py-1 text-sm font-black text-primary">{nowSong.key}</span>
+            <button type="button" onClick={() => openSong(nowSong.slug)} aria-label="پخش و دیدن برگه" className="gk-play flex h-11 w-11 shrink-0 items-center justify-center rounded-full md:hidden"><Play className="h-5 w-5 fill-black" /></button>
+          </div>
+        </div>
+      )}
+      {/* ── mobile bottom nav (app feel) ── */}
+      <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-4 bg-black/95 backdrop-blur lg:hidden" aria-label="ناوبری اصلی">
+        {[{href:"#top",label:"خانه",Icon:HomeIcon},{href:"#archive",label:"جستجو",Icon:Search},{href:"#/blog",label:"کتابخانه",Icon:Library},{href:"#bot",label:"آپلود",Icon:Plus}].map(({href,label,Icon})=>(
+          <a key={label} href={href} className="flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold text-muted-foreground active:text-foreground">
+            <Icon className="h-6 w-6" />{label}
+          </a>
+        ))}
+      </nav>
     </div>
   );
 }
@@ -892,7 +960,7 @@ function FeaturedCard({ song, onOpen }: { song: SongEntry; onOpen: () => void })
       {/* faint sparkles around the card */}
       <Sparkles
         aria-hidden
-        className="absolute -top-5 start-10 w-4 h-4 text-[oklch(0.617_0.093_62)] opacity-70"
+        className="absolute -top-5 start-10 w-4 h-4 text-[oklch(0.72_0.1_62)] opacity-70"
       />
       <Sparkles
         aria-hidden

@@ -42,7 +42,7 @@ export function BlogView({
       </button>
 
       <header className="mt-8 text-center rv on">
-        <p className="gk-overline text-[10px] text-[oklch(0.617_0.093_62)]">
+        <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">
           Guitar King Blog
         </p>
         <h1 className="font-fantasy text-4xl sm:text-5xl mt-2">وبلاگ گیتار کینگ</h1>
@@ -103,7 +103,7 @@ export function ArtistsSidebar({
       aria-label="فهرست خواننده‌ها"
       className="rounded-2xl border border-border/70 bg-card p-5 shadow-sm"
     >
-      <p className="gk-overline text-[10px] text-[oklch(0.617_0.093_62)]">
+      <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">
         Artists Index
       </p>
       <h2 className="font-fantasy text-2xl leading-relaxed mt-1.5">
@@ -175,11 +175,11 @@ export function SongPostRow({
               اکوردها
             </span>
             {song.dateFa}
-            <i className="w-1 h-1 bg-[oklch(0.617_0.093_62)] rotate-45 inline-block" aria-hidden />
+            <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
             <span className="inline-flex items-center gap-1">
               {song.artist}
             </span>
-            <i className="w-1 h-1 bg-[oklch(0.617_0.093_62)] rotate-45 inline-block" aria-hidden />
+            <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
             <span className="inline-flex items-center gap-1">
               گام <b className="chord-latin">{song.key}</b>
             </span>
@@ -236,7 +236,7 @@ export function PostRow({
               {post.kind}
             </span>
             {post.dateFa}
-            <i className="w-1 h-1 bg-[oklch(0.617_0.093_62)] rotate-45 inline-block" aria-hidden />
+            <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
             <span className="inline-flex items-center gap-1">
               <Clock3 className="w-3.5 h-3.5" aria-hidden />
               <span className="chord-latin">{post.minutes}</span> دقیقه خواندن
@@ -264,7 +264,7 @@ export function PostRow({
 function cnKind(kind: Post["kind"]) {
   return kind === "خبر"
     ? "bg-primary text-primary-foreground"
-    : "bg-[oklch(0.617_0.093_62/0.14)] text-[oklch(0.45_0.07_62)]";
+    : "bg-[oklch(0.72_0.1_62/0.14)] text-[oklch(0.78_0.09_62)]";
 }
 
 /* ── single post ────────────────────────────────────────────────────── */
@@ -301,7 +301,7 @@ export function PostView({
             {post.kind}
           </span>
           {post.dateFa}
-          <i className="w-1 h-1 bg-[oklch(0.617_0.093_62)] rotate-45 inline-block" aria-hidden />
+          <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
           <span className="inline-flex items-center gap-1">
             <Clock3 className="w-3.5 h-3.5" aria-hidden />
             <span className="chord-latin">{post.minutes}</span> دقیقه خواندن
