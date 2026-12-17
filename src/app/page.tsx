@@ -458,7 +458,7 @@ export default function Home() {
           <section className="gk-view mx-auto max-w-6xl px-4 py-8">
             <h2 className="font-fantasy text-4xl">جستجو</h2>
             <label className="mt-5 flex items-center gap-3 rounded-full bg-foreground/[0.08] px-5 py-3.5 ring-1 ring-foreground/10 focus-within:ring-2 focus-within:ring-primary">
-              <Search className="h-6 w-6 shrink-0"/><input autoFocus value={query} onChange={e=>setQuery(e.target.value)} placeholder="آهنگ، خواننده یا کلید… مثلا Em" className="w-full bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
+              <Search className="h-6 w-6 shrink-0"/><input autoFocus value={query} onChange={e=>setQuery(e.target.value)} placeholder="آهنگ، خواننده یا کلید… مثلا Em" className="gk-search-input w-full bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
             </label>
             <div className="mt-4 flex flex-wrap gap-2">{GENRES.map(g=><button key={g} onClick={()=>setGenre(g as typeof genre)} className={cn("gk-chip",genre===g&&"gk-chip-on")}>{g}</button>)}</div>
             {(()=>{const q=query.trim();const list=SONGS.filter(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,q));return list.length?<div className="mt-7 space-y-1">{list.map(song=><SongRow key={song.slug} song={song} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>openSong(song.slug)}/>)}</div>:<p className="py-16 text-center text-muted-foreground">چیزی پیدا نشد؛ یه اسم دیگه امتحان کن.</p>;})()}
@@ -773,7 +773,7 @@ export default function Home() {
             <div className="flex items-center gap-3">
               <label className="flex flex-1 items-center gap-3 rounded-full bg-foreground/[0.08] px-5 py-3.5 ring-1 ring-foreground/10 focus-within:ring-2 focus-within:ring-primary">
                 <Search className="h-6 w-6 shrink-0 text-primary"/>
-                <input autoFocus value={query} onChange={e=>setQuery(e.target.value)} onKeyDown={e=>{if(e.key==="Enter"){const first=SONGS.find(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,query.trim()));if(first){setSearchOpen(false);openSong(first.slug);}}}} placeholder="آهنگ، خواننده یا کلید… مثلا Em" className="w-full bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
+                <input autoFocus value={query} onChange={e=>setQuery(e.target.value)} onKeyDown={e=>{if(e.key==="Enter"){const first=SONGS.find(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,query.trim()));if(first){setSearchOpen(false);openSong(first.slug);}}}} placeholder="آهنگ، خواننده یا کلید… مثلا Em" className="gk-search-input w-full bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
               </label>
               <button type="button" onClick={()=>setSearchOpen(false)} aria-label="بستن جستجو" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full ring-1 ring-foreground/15"><X className="h-6 w-6"/></button>
             </div>

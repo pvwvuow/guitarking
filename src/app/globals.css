@@ -432,3 +432,6 @@ html.light .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.30),
 .gk-skip:focus{top:1rem}
 :focus-visible{outline:3px solid var(--ring);outline-offset:2px;border-radius:6px}
 @media (prefers-reduced-motion:reduce){.gk-view{animation:none}}
+
+/* Search: only the outer pill lights up on focus, no inner outline */
+.gk-search-input:focus,.gk-search-input:focus-visible{outline:none!important;box-shadow:none!important}
