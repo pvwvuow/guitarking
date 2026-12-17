@@ -58,25 +58,31 @@ export function setGkDrag(e: React.DragEvent, payload: GkDragPayload) {
   e.dataTransfer.effectAllowed = "copy";
   e.dataTransfer.setData(GK_DRAG, JSON.stringify(payload));
   e.dataTransfer.setData("text/plain", payload.kind === "song" ? payload.slug : payload.name);
-  /* Custom drag ghost (Mohammad): halo + fun wiggle following the pointer,
-     native system drag image hidden. Library column gets a halo via
-     body.gk-dragging so the drop target is obvious. */
+  /* Custom drag ghost (Mohammad): floating poster, subtle glow, Persian
+     name beside it — no animation, no label pill. Native drag image must
+     not show behind it: use an in-DOM transparent image as drag image
+     (a detached canvas is ignored by Chrome, leaving the native ghost). */
   try {
     const src = e.currentTarget as HTMLElement;
     const img = src.querySelector("img") || src.closest("[draggable]")?.querySelector("img")
       || src.parentElement?.closest("div")?.querySelector("img");
+    const altTitle = (img?.getAttribute("alt") || "").replace(/^پوستر\s*/, "").split(" — ")[0].trim();
     const label = payload.kind === "artist" ? payload.name
-      : ((src.textContent || "").trim().split("\n")[0]
-        || (src.getAttribute("aria-label") || "").replace(/^آکورد\s*/, "")).slice(0, 28);
+      : (altTitle || src.querySelector("h3")?.textContent?.trim()
+        || (src.getAttribute("aria-label") || "").replace(/^(?:دیدن اکورد|آکورد)\s*/, "").split(" از ")[0]).slice(0, 28);
     const ghost = document.createElement("div");
     ghost.className = "gk-drag-ghost";
-    ghost.innerHTML = `${img ? `<img src="${(img as HTMLImageElement).src}" alt="">` : ""}<span></span>`;
+    ghost.innerHTML = `${img ? `<img src="${(img as HTMLImageElement).src}" alt="" draggable="false">` : ""}<span></span>`;
     ghost.querySelector("span")!.textContent = label;
     document.body.appendChild(ghost);
-    const place = (x: number, y: number) => { ghost.style.transform = `translate(${x - 44}px, ${y - 52}px)`; };
+    const place = (x: number, y: number) => { ghost.style.transform = `translate(${x - 28}px, ${y - 28}px)`; };
     place(e.clientX, e.clientY);
-    const blank = document.createElement("canvas"); blank.width = blank.height = 1;
+    const blank = document.createElement("img");
+    blank.src = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+    blank.style.cssText = "position:fixed;left:-10px;top:-10px;width:1px;height:1px;opacity:.01;pointer-events:none";
+    document.body.appendChild(blank);
     e.dataTransfer.setDragImage(blank, 0, 0);
+    setTimeout(() => blank.remove(), 0);
     document.body.classList.add("gk-dragging");
     const move = (ev: DragEvent) => { if (ev.clientX || ev.clientY) place(ev.clientX, ev.clientY); };
     const done = () => {
