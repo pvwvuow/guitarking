@@ -6,6 +6,7 @@ import type { SongEntry } from "@/lib/songs";
 import { songPoster } from "@/lib/artists";
 import { cn } from "@/lib/utils";
 import { setGkDrag } from "@/lib/library";
+import { homeEn } from "@/lib/home-en";
 
 /* Poster with graceful fallback (initial letter on brand gradient) */
 export function Poster({
@@ -45,7 +46,8 @@ export function Poster({
 
 /* Archive card — modern minimal: a soft white tile with a square
    photo, floating key chip, gentle hover lift and red accents. */
-export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist}:{song:SongEntry;onOpen:()=>void;delay:number;liked?:boolean;onLike?:()=>void;onOpenArtist?:(n:string)=>void}) {
+export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,enNames}:{song:SongEntry;onOpen:()=>void;delay:number;liked?:boolean;onLike?:()=>void;onOpenArtist?:(n:string)=>void;enNames?:boolean}) {
+  const en = enNames ? homeEn(song) : null;
   return (
     <div draggable title="بکش و بنداز تو کتابخانه یا پوشه" onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} style={{ transitionDelay: `${delay}s` }} className="group rv relative cursor-grab active:cursor-grabbing">
     <button
@@ -88,8 +90,8 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist}:{song:Son
             </span>
             <span className="text-muted-foreground">{song.dateFa}</span>
           </p>
-          <h3 className="font-extrabold text-[17px] leading-7 mt-2 line-clamp-1 group-hover:text-primary transition-colors">
-            {song.title}
+          <h3 className={en ? "font-magazine font-extrabold text-[19px] leading-7 mt-2 line-clamp-1 group-hover:text-primary transition-colors" : "font-extrabold text-[17px] leading-7 mt-2 line-clamp-1 group-hover:text-primary transition-colors"}>
+            {en ? en.title : song.title}
           </h3>
         </div>
       </div>
@@ -97,7 +99,7 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist}:{song:Son
     <p className="px-1 text-center">
       <button type="button" draggable title="بکش و بنداز تو کتابخانه" onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})}
         onClick={()=>onOpenArtist?onOpenArtist(song.artist):onOpen()}
-        className="text-xs text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline">{song.artist}</button>
+        className={en ? "font-magazine-artist text-[10px] font-bold text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline" : "text-xs text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline"}>{en ? en.artist : song.artist}</button>
     </p>
     <button type="button" onClick={onOpen} className="block w-full text-start" aria-label={`دیدن اکورد ${song.title}`}>
       <div><div className="px-1">

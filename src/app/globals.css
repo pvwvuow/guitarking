@@ -119,6 +119,20 @@ body {
   line-height: 2.1;
   font-weight: 400;
 }
+/* magazine serif for English names on the homepage (test 2026-12-17) */
+.font-magazine {
+  font-family: "Playfair Display", "Cinzel", serif;
+  direction: ltr;
+  unicode-bidi: isolate;
+  letter-spacing: 0.01em;
+}
+.font-magazine-artist {
+  font-family: "Playfair Display", "Cinzel", serif;
+  direction: ltr;
+  unicode-bidi: isolate;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
 /* small letterspaced Latin overline labels */
 .gk-overline {
   font-family: "Cinzel", "Vazirmatn", serif;
