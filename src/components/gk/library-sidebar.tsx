@@ -16,8 +16,6 @@ import { artistProfile } from "@/lib/artists";
 import { getGkDrag, isGkDrag, type GkFolder } from "@/lib/library";
 import { FolderCover } from "./folder-cover";
 import { cn } from "@/lib/utils";
-import { homeArtistEn } from "@/lib/home-en";
-import { useEnNames } from "@/lib/name-mode";
 
 type SortMode = "custom" | "name" | "recent" | "type";
 const SORT_LABELS: Record<SortMode, string> = {
@@ -54,7 +52,6 @@ export function LibrarySidebar(p: {
   onDropSong?: (slug: string, folderId?: string) => void;
   onDropArtist?: (name: string) => void;
 }) {
-  const enMode = useEnNames();
   const [sort, setSort] = useState<SortMode>("custom");
   const [order, setOrder] = useState<string[]>([]);
   const [pins, setPins] = useState<string[]>([]);
@@ -298,7 +295,7 @@ export function LibrarySidebar(p: {
                     onBlur={(e) => { const v = e.target.value.trim(); if (v) p.onRenameFolder(it.folder.id, v); setRenaming(null); }}
                     className="w-full rounded-md bg-foreground/[0.08] px-2 py-1 text-sm font-bold outline-none ring-1 ring-primary/60" />
                 ) : (
-                  <span className={(enMode&&it.kind==="artist"?"font-magazine ":"")+"block truncate font-bold"}>{enMode&&it.kind==="artist"?homeArtistEn(it.name):it.label}</span>
+                  <span className="block truncate font-bold">{it.label}</span>
                 )}
                 <span className="block text-xs text-muted-foreground">
                   {it.kind === "folder" ? `پلی‌لیست · ${it.folder.songs.length} آکورد` : "خواننده"}
