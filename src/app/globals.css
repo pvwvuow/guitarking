@@ -80,7 +80,10 @@
   --sidebar-ring: oklch(0.62 0.22 26);
   --wood: oklch(0.72 0.1 62);
   --ink: oklch(0.96 0.004 85);
-  --play: oklch(0.72 0.19 150);
+  --play: oklch(0.58 0.22 26);
+  --gk-shell:#000;
+  --gk-surface:oklch(0.16 0.006 60);
+  --gk-player:oklch(0.18 0.008 55);
 }
 
 @layer base {
@@ -360,8 +363,8 @@ body {
 
 /* Spotify-like shell helpers */
 .gk-panel{background:linear-gradient(180deg,oklch(0.21 0.01 55),oklch(0.16 0.006 60) 340px);border:1px solid oklch(1 0 0/7%);border-radius:1rem}
-.gk-play{background:var(--play);color:#000;box-shadow:0 8px 24px -8px oklch(0.72 0.19 150/.7);transition:transform .2s ease,filter .2s ease}
-.gk-play:hover{transform:scale(1.06);filter:brightness(1.08)}
+.gk-play{background:linear-gradient(145deg,oklch(0.64 0.23 27),oklch(0.5 0.21 25));color:#fff;border:1px solid oklch(0.42 0.18 25);box-shadow:0 10px 26px -8px oklch(0.545 0.212 26/.75),inset 0 1px 0 oklch(1 0 0/.28);transition:transform .2s ease,filter .2s ease,box-shadow .2s ease}
+.gk-play:hover{transform:scale(1.07);filter:brightness(1.1);box-shadow:0 14px 32px -8px oklch(0.545 0.212 26/.85),inset 0 1px 0 oklch(1 0 0/.3)}
 .gk-navitem{display:flex;align-items:center;gap:.75rem;border-radius:.65rem;padding:.6rem .8rem;font-weight:700;color:var(--muted-foreground);transition:all .2s}
 .gk-navitem:hover{color:var(--foreground);background:oklch(1 0 0/6%)}
 
@@ -369,3 +372,29 @@ body {
 .gk-shelf{scrollbar-width:none}.gk-shelf::-webkit-scrollbar{display:none}
 .gk-chip{border-radius:999px;background:oklch(1 0 0/.08);padding:.45rem 1rem;font-size:.875rem;font-weight:700;transition:.2s}.gk-chip:hover{background:oklch(1 0 0/.15)}.gk-chip-on{background:#fff;color:#000}
 .gk-view{animation:gkIn .35s cubic-bezier(.2,.8,.2,1)}@keyframes gkIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* shell surfaces (theme-aware) */
+.gk-shell{background:var(--gk-shell)}
+.gk-surface{background:var(--gk-surface)}
+.gk-surface-blur{background:color-mix(in oklab,var(--gk-surface) 90%,transparent)}
+.gk-playerbar{background:color-mix(in oklab,var(--gk-player) 96%,transparent)}
+/* ── light mode ── */
+html.light{
+  --background:oklch(0.97 0.006 80);--foreground:oklch(0.22 0.012 55);
+  --card:oklch(1 0 0);--card-foreground:oklch(0.22 0.012 55);
+  --popover:oklch(1 0 0);--popover-foreground:oklch(0.22 0.012 55);
+  --primary:oklch(0.55 0.22 26);--secondary:oklch(0.93 0.008 75);--secondary-foreground:oklch(0.28 0.012 55);
+  --muted:oklch(0.94 0.006 75);--muted-foreground:oklch(0.45 0.014 60);
+  --accent:oklch(0.92 0.012 70);--accent-foreground:oklch(0.25 0.012 55);
+  --border:oklch(0.22 0.012 55/12%);--input:oklch(0.22 0.012 55/16%);
+  --sidebar:oklch(0.95 0.006 78);--sidebar-foreground:oklch(0.22 0.012 55);
+  --sidebar-accent:oklch(0.9 0.01 72);--sidebar-accent-foreground:oklch(0.22 0.012 55);--sidebar-border:oklch(0.22 0.012 55/10%);
+  --ink:oklch(0.22 0.012 55);--gk-shell:oklch(0.9 0.01 78);--gk-surface:oklch(0.985 0.004 82);--gk-player:oklch(1 0 0);
+}
+html.light .gk-panel{background:linear-gradient(180deg,oklch(0.99 0.004 82),oklch(0.965 0.007 80) 340px);border-color:oklch(0.22 0.012 55/9%)}
+html.light .gk-chip{background:oklch(0.22 0.012 55/.07)}html.light .gk-chip:hover{background:oklch(0.22 0.012 55/.13)}
+html.light .gk-chip-on{background:oklch(0.22 0.012 55);color:#fff}
+html.light .gk-navitem:hover{background:oklch(0.22 0.012 55/.06)}
+html.light .gk-btn-royal{background:oklch(0.96 0.006 78);border-color:oklch(0.22 0.012 55/.18);color:oklch(0.25 0.012 55)}
+html.light .gk-scroll::-webkit-scrollbar-thumb{background:oklch(0.22 0.012 55/.22)}
+html.light .gk-string{background:linear-gradient(90deg,transparent,oklch(0.4 0.03 60/.45) 16%,oklch(0.4 0.03 60/.45) 84%,transparent)}

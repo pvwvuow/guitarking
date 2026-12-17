@@ -18,6 +18,8 @@ import {
   SkipBack,
   SkipForward,
   Sparkles,
+  Sun,
+  Moon,
   TriangleAlert,
 } from "lucide-react";
 import type { AnalysisResult } from "@/lib/types";
@@ -65,6 +67,9 @@ export default function Home() {
   const [query, setQuery] = useState("");
   const [libFilter, setLibFilter] = useState("همه");
   const [playerOpen, setPlayerOpen] = useState(false);
+  const [theme, setTheme] = useState<"dark"|"light">("dark");
+  useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);
+  const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");return n;});},[]);
   useEffect(()=>{try{setLikes(JSON.parse(localStorage.getItem("gk-likes")||"[]"));setRecent(JSON.parse(localStorage.getItem("gk-recent")||"[]"));}catch{}},[]);
   const toggleLike=useCallback((slug:string)=>{setLikes(prev=>{const n=prev.includes(slug)?prev.filter(x=>x!==slug):[slug,...prev];localStorage.setItem("gk-likes",JSON.stringify(n));return n;});},[]);
   const xhrRef = useRef<XMLHttpRequest | null>(null);
@@ -257,11 +262,11 @@ export default function Home() {
 
   const nowSong = (view?.startsWith("song:") ? getSong(view.slice(5)) : featured) ?? SONGS[0];
   return (
-    <div className="min-h-screen bg-black text-foreground lg:p-2 lg:pb-24 pb-36">
+    <div className="min-h-screen gk-shell text-foreground lg:p-2 lg:pb-24 pb-36">
      <div className="flex gap-2 items-start">
       {/* ── Spotify-like sidebar (desktop) ── */}
       <aside className="hidden lg:flex w-72 shrink-0 sticky top-2 h-[calc(100vh-7rem)] flex-col gap-2">
-        <div className="rounded-2xl bg-[oklch(0.16_0.006_60)] p-4">
+        <div className="rounded-2xl gk-surface p-4">
           <a href="#top" className="flex items-center gap-2.5 px-2 py-1">
             <img src="emblem.png" alt="لوگوی گیتار کینگ" className="w-9 h-auto" />
             <span className="font-display font-bold text-lg">Guitar King</span>
@@ -272,18 +277,18 @@ export default function Home() {
             <a className="gk-navitem" href="#/library"><Library className="w-6 h-6" />کتابخانه‌ی آکوردها</a>
           </nav>
         </div>
-        <div className="rounded-2xl bg-[oklch(0.16_0.006_60)] p-4 flex-1 min-h-0 flex flex-col">
+        <div className="rounded-2xl gk-surface p-4 flex-1 min-h-0 flex flex-col">
           <div className="flex items-center justify-between px-2">
             <p className="font-bold text-muted-foreground flex items-center gap-2"><Library className="w-5 h-5" />کتابخانه‌ی تو</p>
             <a href="#bot" aria-label="آپلود آهنگ" className="text-muted-foreground hover:text-foreground"><Plus className="w-5 h-5" /></a>
           </div>
-          <a href="#/library" onClick={()=>setLibFilter("پسندیده‌ها")} className="mt-3 flex items-center gap-3 rounded-lg p-2 hover:bg-white/[0.06]">
+          <a href="#/library" onClick={()=>setLibFilter("پسندیده‌ها")} className="mt-3 flex items-center gap-3 rounded-lg p-2 hover:bg-foreground/[0.06]">
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-gradient-to-br from-primary to-[oklch(0.35_0.15_320)]"><Heart className="h-6 w-6 fill-white text-white"/></span>
             <span><span className="block font-bold">پسندیده‌ها</span><span className="block text-xs text-muted-foreground">{likes.length} آکورد</span></span>
           </a>
           <div className="mt-1 overflow-y-auto gk-scroll space-y-1 pe-1">
             {SONGS.map((song) => (
-              <button key={song.slug} type="button" onClick={() => openSong(song.slug)} className="w-full flex items-center gap-3 rounded-lg p-2 text-start hover:bg-white/[0.06] transition-colors">
+              <button key={song.slug} type="button" onClick={() => openSong(song.slug)} className="w-full flex items-center gap-3 rounded-lg p-2 text-start hover:bg-foreground/[0.06] transition-colors">
                 <Poster song={song} className="w-12 h-12 rounded-md object-cover shrink-0" />
                 <span className="min-w-0">
                   <span className="block font-bold truncate">{song.title}</span>
@@ -297,7 +302,7 @@ export default function Home() {
       </aside>
       <div className="flex-1 min-w-0 gk-panel overflow-hidden">
       {/* ── header (mobile / app bar) ── */}
-      <header className="sticky top-0 z-40 bg-[oklch(0.16_0.006_60)]/90 backdrop-blur-md lg:rounded-t-2xl">
+      <header className="sticky top-0 z-40 gk-surface-blur backdrop-blur-md lg:rounded-t-2xl">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
           <a href="#top" className="flex items-center gap-2.5 shrink-0">
             { }
@@ -306,7 +311,7 @@ export default function Home() {
               Guitar King
             </span>
           </a>
-          <a href="#/search" className="hidden md:flex flex-1 max-w-md items-center gap-2 rounded-full bg-white/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-white/10 transition hover:bg-white/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>دنبال چه آکوردی می‌گردی؟</a>
+          <a href="#/search" className="hidden md:flex flex-1 max-w-md items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>دنبال چه آکوردی می‌گردی؟</a>
           <nav className="hidden xl:flex items-center gap-6 text-sm font-medium">
             <NavLink href="#top">خانه</NavLink>
             <NavLink href="#featured">آکورد ویژه</NavLink>
@@ -314,6 +319,7 @@ export default function Home() {
             <NavLink href="#/blog">وبلاگ</NavLink>
             <NavLink href="#bot">گیتارکینگ</NavLink>
           </nav>
+          <button type="button" onClick={toggleTheme} aria-label={theme==="dark"?"حالت روشن":"حالت تاریک"} title={theme==="dark"?"حالت روشن":"حالت تاریک"} className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50">{theme==="dark"?<Sun className="h-5 w-5"/>:<Moon className="h-5 w-5"/>}</button>
           <a href="#bot" className="shrink-0">
             <Button size="sm" className="gk-btn gk-btn-red gap-1.5">
               <Music2 className="w-4 h-4" aria-hidden />
@@ -380,7 +386,7 @@ export default function Home() {
             />
             <section className="mx-auto max-w-6xl px-4 pb-14">
               <div className="flex items-center justify-between"><h3 className="flex items-center gap-2 text-xl font-black"><ListMusic className="h-6 w-6 text-primary"/>بعدی در صف</h3>
-              <button onClick={()=>toggleLike(song.slug)} className={cn("flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold ring-1 ring-white/15",likes.includes(song.slug)?"text-primary":"text-muted-foreground")}><Heart className={cn("h-5 w-5",likes.includes(song.slug)&&"fill-primary")}/>{likes.includes(song.slug)?"پسندیدی":"بپسند"}</button></div>
+              <button onClick={()=>toggleLike(song.slug)} className={cn("flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold ring-1 ring-foreground/15",likes.includes(song.slug)?"text-primary":"text-muted-foreground")}><Heart className={cn("h-5 w-5",likes.includes(song.slug)&&"fill-primary")}/>{likes.includes(song.slug)?"پسندیدی":"بپسند"}</button></div>
               <div className="mt-4 space-y-1">{SONGS.filter(x=>x.slug!==song.slug).map(x=><SongRow key={x.slug} song={x} liked={likes.includes(x.slug)} onLike={()=>toggleLike(x.slug)} onOpen={()=>openSong(x.slug)}/>)}</div>
             </section></div>
           ) : null;
@@ -390,7 +396,7 @@ export default function Home() {
         {phase === "idle" && view === "/search" && (
           <section className="gk-view mx-auto max-w-6xl px-4 py-8">
             <h2 className="font-fantasy text-4xl">جستجو</h2>
-            <label className="mt-5 flex items-center gap-3 rounded-full bg-white/[0.08] px-5 py-3.5 ring-1 ring-white/10 focus-within:ring-2 focus-within:ring-primary">
+            <label className="mt-5 flex items-center gap-3 rounded-full bg-foreground/[0.08] px-5 py-3.5 ring-1 ring-foreground/10 focus-within:ring-2 focus-within:ring-primary">
               <Search className="h-6 w-6 shrink-0"/><input autoFocus value={query} onChange={e=>setQuery(e.target.value)} placeholder="آهنگ، خواننده یا کلید… مثلا Em" className="w-full bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
             </label>
             <div className="mt-4 flex flex-wrap gap-2">{["همه","پاپ","فولک","راک"].map(g=><button key={g} onClick={()=>setGenre(g as typeof genre)} className={cn("gk-chip",genre===g&&"gk-chip-on")}>{g}</button>)}</div>
@@ -426,18 +432,38 @@ export default function Home() {
         {phase === "idle" && !view && (
           <>
             {/* app home: greeting + quick picks + shelves */}
-            <section id="top" className="relative overflow-hidden bg-gradient-to-b from-[oklch(0.32_0.12_27)] via-[oklch(0.2_0.03_40)] to-transparent">
+            <section id="top" className="relative overflow-hidden bg-gradient-to-b from-[oklch(0.32_0.12_27)] via-[oklch(0.2_0.03_40)] to-transparent text-white">
               <div className="mx-auto max-w-6xl px-4 pb-8 pt-7">
-                <div className="flex items-center justify-between gap-3">
-                  <div><p className="text-xs font-bold text-white/70">Guitar King</p><h1 className="font-fantasy text-4xl sm:text-5xl">{new Date().getHours()<12?"صبح بخیر":new Date().getHours()<18?"ظهر بخیر":"عصر بخیر"}</h1></div>
-                  <img src="emblem.png" alt="نشان گیتار کینگ" className="h-16 w-auto drop-shadow-2xl sm:h-20"/>
+                {/* main emblem over guitar strings — the old hero artwork */}
+                <div className="relative mx-auto flex h-52 w-full items-center justify-center sm:h-60">
+                  <div aria-hidden className="absolute left-1/2 top-1/2 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 sm:h-[480px] sm:w-[480px]"><div className="gk-rays absolute inset-0 rounded-full" /></div>
+                  <div aria-hidden className="absolute left-1/2 top-1/2 w-[min(720px,92vw)] -translate-x-1/2 -translate-y-1/2">
+                    <div className="flex h-16 flex-col justify-between">
+                      <i className="gk-string h-px opacity-45" /><i className="gk-string h-px opacity-55" />
+                      <i className="gk-string h-[1.5px] opacity-65" /><i className="gk-string h-[1.5px] opacity-75" />
+                      <i className="gk-string h-0.5 opacity-85" /><i className="gk-string h-0.5" />
+                    </div>
+                  </div>
+                  <div className="gk-float relative z-10">
+                    <div aria-hidden className="absolute left-1/2 top-1/2 h-44 w-44 -translate-x-1/2 -translate-y-1/2 rounded-full sm:h-52 sm:w-52" style={{background:"radial-gradient(circle, oklch(0.995 0.002 85 / 0.92) 52%, transparent 74%)"}} />
+                    <div aria-hidden className="absolute left-1/2 top-1/2 h-44 w-44 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/25 sm:h-52 sm:w-52" />
+                    <div aria-hidden className="gk-spin-slow absolute left-1/2 top-1/2 h-[158px] w-[158px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-[oklch(0.72_0.1_62/0.6)] sm:h-[188px] sm:w-[188px]" />
+                    <img src="emblem.png" alt="نشان گیتار کینگ: تاج و گیتار" className="relative h-auto w-32 drop-shadow-[0_18px_28px_oklch(0_0_0/0.45)] sm:w-40" />
+                  </div>
+                </div>
+                <div className="mt-1 text-center">
+                  <p className="font-display text-3xl font-black tracking-wide sm:text-4xl">Guitar King</p>
+                  <p className="font-fantasy text-2xl text-[oklch(0.82_0.09_45)] sm:text-3xl">گیتارکینگ برات آکورد می‌نویسه</p>
+                </div>
+                <div className="mt-5 flex items-center justify-between gap-3">
+                  <h1 className="font-fantasy text-4xl sm:text-5xl">{new Date().getHours()<12?"صبح بخیر":new Date().getHours()<18?"ظهر بخیر":"عصر بخیر"}</h1>
                 </div>
                 <div className="mt-6 grid grid-cols-2 gap-2 lg:grid-cols-3">
                   {SONGS.slice(0,6).map(song=>(
-                    <button key={song.slug} onClick={()=>openSong(song.slug)} className="group flex items-center gap-3 overflow-hidden rounded-md bg-white/[0.09] text-start transition hover:bg-white/[0.16]">
+                    <button key={song.slug} onClick={()=>openSong(song.slug)} className="group flex items-center gap-3 overflow-hidden rounded-md bg-black/30 ring-1 ring-white/10 text-start transition hover:bg-black/45">
                       <Poster song={song} className="h-14 w-14 shrink-0 object-cover sm:h-16 sm:w-16"/>
-                      <span className="min-w-0 flex-1"><span className="block truncate font-black">{song.title}</span><span className="block truncate text-xs text-muted-foreground">{song.artist}</span></span>
-                      <span className="gk-play me-3 hidden h-10 w-10 shrink-0 items-center justify-center rounded-full opacity-0 shadow-xl transition group-hover:opacity-100 sm:flex"><Play className="h-5 w-5 fill-black"/></span>
+                      <span className="min-w-0 flex-1"><span className="block truncate font-black">{song.title}</span><span className="block truncate text-xs text-white/65">{song.artist}</span></span>
+                      <span className="gk-play me-3 hidden h-10 w-10 shrink-0 items-center justify-center rounded-full opacity-0 shadow-xl transition group-hover:opacity-100 sm:flex"><Play className="h-5 w-5 fill-white"/></span>
                     </button>))}
                 </div>
               </div>
@@ -734,24 +760,24 @@ export default function Home() {
       {/* ── bottom player bar ── */}
       {nowSong && (
         <div className="fixed inset-x-0 bottom-16 lg:bottom-0 z-50 px-2 lg:px-0">
-          <div className="mx-auto flex h-[68px] lg:h-20 max-w-none items-center gap-3 rounded-xl lg:rounded-none bg-[oklch(0.22_0.01_55)]/95 lg:bg-black px-3 shadow-2xl shadow-black/60 backdrop-blur">
+          <div className="mx-auto flex h-[68px] lg:h-20 max-w-none items-center gap-3 rounded-xl lg:rounded-none gk-playerbar px-3 shadow-2xl shadow-black/60 backdrop-blur">
             <button onClick={()=>setPlayerOpen(true)} aria-label="باز کردن پلیر" className="shrink-0"><Poster song={nowSong} className="h-12 w-12 lg:h-14 lg:w-14 rounded-md object-cover" /></button>
             <button onClick={()=>setPlayerOpen(true)} className="min-w-0 flex-1 text-start lg:w-56 lg:flex-none">
               <p className="truncate font-bold leading-6">{nowSong.title}</p><p className="truncate text-xs text-muted-foreground">{nowSong.artist}</p>
             </button>
             <button onClick={()=>toggleLike(nowSong.slug)} aria-label="پسندیدن" className="shrink-0 p-1"><Heart className={cn("h-6 w-6",likes.includes(nowSong.slug)?"fill-primary text-primary":"text-muted-foreground")}/></button>
             <div className="hidden md:flex flex-1 flex-col items-center gap-1.5 px-6">
-              <button type="button" onClick={() => openSong(nowSong.slug)} aria-label="پخش و دیدن برگه" className="gk-play flex h-10 w-10 items-center justify-center rounded-full"><Play className="h-5 w-5 fill-black" /></button>
-              <div className="h-1 w-full max-w-md overflow-hidden rounded-full bg-white/20"><div className="h-full w-1/3 rounded-full bg-white" /></div>
+              <button type="button" onClick={() => openSong(nowSong.slug)} aria-label="پخش و دیدن برگه" className="gk-play flex h-10 w-10 items-center justify-center rounded-full"><Play className="h-5 w-5 fill-white" /></button>
+              <div className="h-1 w-full max-w-md overflow-hidden rounded-full bg-foreground/20"><div className="h-full w-1/3 rounded-full bg-foreground" /></div>
             </div>
-            <span className="chord-latin hidden sm:block rounded-md bg-white/10 px-2.5 py-1 text-sm font-black text-primary">{nowSong.key}</span>
-            <button type="button" onClick={() => openSong(nowSong.slug)} aria-label="پخش و دیدن برگه" className="gk-play flex h-11 w-11 shrink-0 items-center justify-center rounded-full md:hidden"><Play className="h-5 w-5 fill-black" /></button>
+            <span className="chord-latin hidden sm:block rounded-md bg-foreground/10 px-2.5 py-1 text-sm font-black text-primary">{nowSong.key}</span>
+            <button type="button" onClick={() => openSong(nowSong.slug)} aria-label="پخش و دیدن برگه" className="gk-play flex h-11 w-11 shrink-0 items-center justify-center rounded-full md:hidden"><Play className="h-5 w-5 fill-white" /></button>
           </div>
         </div>
       )}
 
       {playerOpen&&nowSong&&(
-        <div className="gk-view fixed inset-0 z-[60] overflow-y-auto bg-gradient-to-b from-[oklch(0.35_0.13_27)] to-black px-5 pb-24 pt-5">
+        <div className="gk-view fixed inset-0 z-[60] overflow-y-auto bg-gradient-to-b from-[oklch(0.35_0.13_27)] to-black px-5 text-white [&_.text-muted-foreground]:text-white/60 pb-24 pt-5">
           <div className="mx-auto max-w-lg">
             <div className="flex items-center justify-between"><button onClick={()=>setPlayerOpen(false)} aria-label="بستن پلیر"><ChevronDown className="h-8 w-8"/></button><p className="text-xs font-black">در حال پخش از کتابخانه‌ی تو</p><span className="w-8"/></div>
             <Poster song={nowSong} className="mt-8 aspect-square w-full rounded-xl object-cover shadow-2xl shadow-black/70"/>
@@ -760,7 +786,7 @@ export default function Home() {
             <div className="mt-6 h-1 overflow-hidden rounded-full bg-white/25"><div className="h-full w-1/3 bg-white"/></div>
             <div className="mt-6 flex items-center justify-center gap-8">
               <button aria-label="قبلی" onClick={()=>{const i=SONGS.findIndex(x=>x.slug===nowSong.slug);openSong(SONGS[(i-1+SONGS.length)%SONGS.length].slug);}}><SkipForward className="h-9 w-9 fill-white"/></button>
-              <button aria-label="دیدن برگه" onClick={()=>openSong(nowSong.slug)} className="gk-play flex h-16 w-16 items-center justify-center rounded-full shadow-2xl"><Play className="h-8 w-8 fill-black"/></button>
+              <button aria-label="دیدن برگه" onClick={()=>openSong(nowSong.slug)} className="gk-play flex h-16 w-16 items-center justify-center rounded-full shadow-2xl"><Play className="h-8 w-8 fill-white"/></button>
               <button aria-label="بعدی" onClick={()=>{const i=SONGS.findIndex(x=>x.slug===nowSong.slug);openSong(SONGS[(i+1)%SONGS.length].slug);}}><SkipBack className="h-9 w-9 fill-white"/></button>
             </div>
             <h3 className="mt-9 flex items-center gap-2 font-black"><ListMusic className="h-5 w-5 text-primary"/>صف بعدی</h3>
@@ -768,7 +794,7 @@ export default function Home() {
           </div>
         </div>)}
       {/* ── mobile bottom nav (app feel) ── */}
-      <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-4 bg-black/95 backdrop-blur lg:hidden" aria-label="ناوبری اصلی">
+      <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-4 gk-playerbar backdrop-blur lg:hidden" aria-label="ناوبری اصلی">
         {[{href:"#top",label:"خانه",Icon:HomeIcon},{href:"#/search",label:"جستجو",Icon:Search},{href:"#/library",label:"کتابخانه",Icon:Library},{href:"#bot",label:"آپلود",Icon:Plus}].map(({href,label,Icon})=>(
           <a key={label} href={href} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",((href==="#/search"&&view==="/search")||(href==="#/library"&&view==="/library")||(href==="#top"&&!view))?"text-foreground":"text-muted-foreground")}>
             <Icon className="h-6 w-6" />{label}
@@ -783,10 +809,10 @@ export default function Home() {
 
 
 function SongRow({song,liked,onLike,onOpen}:{song:SongEntry;liked:boolean;onLike:()=>void;onOpen:()=>void}){
-  return <div className="group flex items-center gap-3 rounded-lg p-2 transition hover:bg-white/[0.07]">
+  return <div className="group flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
     <button onClick={onOpen} className="relative shrink-0"><Poster song={song} className="h-12 w-12 rounded object-cover"/><span className="absolute inset-0 hidden items-center justify-center bg-black/50 group-hover:flex"><Play className="h-5 w-5 fill-white"/></span></button>
     <button onClick={onOpen} className="min-w-0 flex-1 text-start"><span className="block truncate font-bold">{song.title}</span><span className="block truncate text-sm text-muted-foreground">{song.artist}</span></button>
-    <span className="chord-latin hidden rounded bg-white/10 px-2 py-0.5 text-xs font-black text-primary sm:block">{song.key}</span>
+    <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">{song.key}</span>
     <span className="hidden text-sm text-muted-foreground md:block">{song.genre}</span>
     <button onClick={onLike} aria-label="پسندیدن" className="p-2"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-muted-foreground opacity-0 group-hover:opacity-100")}/></button>
   </div>;

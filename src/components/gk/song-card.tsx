@@ -73,9 +73,9 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
             {song.key}
           </span>
 
-          {/* Spotify-style green play */}
+          {/* red play button */}
           <span className="gk-play absolute bottom-3 start-3 flex h-12 w-12 translate-y-2 items-center justify-center rounded-full opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
-            <Play className="h-6 w-6 fill-black" aria-hidden />
+            <Play className="h-6 w-6 fill-white" aria-hidden />
           </span>
         </div>
 

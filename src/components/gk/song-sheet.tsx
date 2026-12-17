@@ -456,7 +456,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
       </button>
 
       {/* header — Spotify track page */}
-      <div className="relative mt-5 overflow-hidden rounded-2xl p-5 sm:p-7" style={{background:"linear-gradient(180deg, oklch(0.38 0.13 26 / 0.85), oklch(0.2 0.02 40 / 0.9) 78%)"}}>
+      <div className="relative mt-5 overflow-hidden rounded-2xl p-5 sm:p-7 text-white [&_.text-muted-foreground]:text-white/65" style={{background:"linear-gradient(180deg, oklch(0.38 0.13 26 / 0.85), oklch(0.2 0.02 40 / 0.9) 78%)"}}>
        <div className="grid sm:grid-cols-[220px_1fr] gap-6 sm:gap-8 items-end">
         <div className="rounded-2xl overflow-hidden ring-1 ring-foreground/10 shadow-2xl shadow-black/60 mx-auto w-52 sm:w-full">
           <img
