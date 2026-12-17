@@ -37,7 +37,7 @@ const M = 88; // page margin
 const CW = W - M * 2; // content width
 
 const F_BODY = 'Vazirmatn, "Segoe UI", Tahoma, sans-serif';
-const F_TITLE = '"Noto Nastaliq Urdu", "IranNastaliq", Gulzar, Vazirmatn, serif'; // Nastaliq song title (Mohammad)
+const F_TITLE = 'Gulzar, Vazirmatn, serif'; // same as homepage .font-fantasy headings (Mohammad)
 const F_BRAND = '"Cinzel Decorative", Vazirmatn, serif';
 
 export const SHEET_CREDIT = "guitarking.ir";
@@ -70,8 +70,8 @@ async function ensureFonts(): Promise<void> {
     '700 22px Vazirmatn',
     '800 29px Vazirmatn',
     '700 24px "Cinzel Decorative"',
-    '700 58px "Noto Nastaliq Urdu"',
-    '700 34px "Noto Nastaliq Urdu"',
+    '400 58px Gulzar',
+    '400 34px Gulzar',
   ];
   try {
     await Promise.all(
@@ -524,7 +524,7 @@ function paintSongHeader(ctx: Ctx, song: SongEntry, semi: number): number {
 
   fa(ctx);
   ctx.textAlign = "center";
-  ctx.font = `700 58px ${F_TITLE}`;
+  ctx.font = `400 58px ${F_TITLE}`;
   ctx.fillStyle = INK;
   let title = song.title;
   while (ctx.measureText(title).width > CW && title.length > 4)
@@ -556,7 +556,7 @@ function paintContinuationHeader(ctx: Ctx, song: SongEntry): number {
   y += 52;
   fa(ctx);
   ctx.textAlign = "center";
-  ctx.font = `700 34px ${F_TITLE}`;
+  ctx.font = `400 34px ${F_TITLE}`;
   ctx.fillStyle = INK;
   ctx.fillText(`${song.title} — ${song.artist} (ادامه)`, W / 2, y);
   y += 34;
