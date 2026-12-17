@@ -78,9 +78,11 @@ export function LibrarySidebar(p: {
   const menuRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    setSort(load<SortMode>(SORT_KEY, "custom"));
-    setOrder(load<string[]>(ORDER_KEY, []));
-    setPins(load<string[]>(PINS_KEY, []));
+    const s = load<string>(SORT_KEY, "custom");
+    setSort((["custom", "name", "recent", "type"] as string[]).includes(s) ? (s as SortMode) : "custom");
+    const arr = (k: string) => { const v = load<unknown>(k, []); return Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : []; };
+    setOrder(arr(ORDER_KEY));
+    setPins(arr(PINS_KEY));
   }, []);
   /* Dragging a song/artist in from outside the column: the source is not
      one of these items, so no onDragEnd fires here — without this the red

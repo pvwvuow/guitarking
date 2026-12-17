@@ -6,7 +6,7 @@ import type { SongEntry } from "@/lib/songs";
 import { songPoster } from "@/lib/artists";
 import { cn } from "@/lib/utils";
 import { setGkDrag } from "@/lib/library";
-import { homeEn, isReallyNew } from "@/lib/home-en";
+import { homeEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
 import { tx, dateEn } from "@/lib/ui-text";
 
@@ -68,7 +68,7 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
-          {isReallyNew(song.slug) && (
+          {song.isNew && (
             <span className="absolute top-3 start-3 bg-primary text-primary-foreground text-[10px] font-bold px-2.5 py-1 rounded-full shadow-lg shadow-primary/40">
               {en ? "new" : "جدید"}
             </span>

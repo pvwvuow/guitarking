@@ -8,7 +8,7 @@ export interface GkProfile { name: string; email: string; createdAt: number; }
 export const PROFILE_KEY = "gk-profile";
 export const USER_KEYS = [
   "gk-profile","gk-likes","gk-recent","gk-folders","gk-followed-artists",
-  "gk-library-order","gk-library-pins","gk-library-sort","gk-theme",
+  "gk-library-order","gk-library-pins","gk-library-sort","gk-theme","gk-name-mode",
 ] as const;
 
 export function loadProfile(): GkProfile {

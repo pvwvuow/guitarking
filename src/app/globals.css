@@ -452,7 +452,7 @@ html.light .gk-rule{background:linear-gradient(to left,oklch(0.545 0.212 26/.6),
 
 /* song-page wallpaper scrim: readable sheet in both themes */
 .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.35),transparent 45%,var(--background))}
-html.light .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.30),oklch(1 0 0/.55) 42%,var(--background) 78%)}
+html.light .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.48),oklch(0 0 0/.28) 42%,oklch(1 0 0/.35) 62%,var(--background) 82%)}
 
 /* accessibility */
 .gk-skip{position:fixed;top:-100px;right:1rem;z-index:100;background:color-mix(in oklab,var(--background) 72%,transparent);border:1px solid color-mix(in oklab,var(--primary) 50%,transparent);color:var(--foreground);backdrop-filter:blur(14px);padding:.6rem 1rem;border-radius:999px;font-weight:800}

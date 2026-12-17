@@ -304,7 +304,7 @@ export function PostView({
 
       {/* article + singers index on the right, in reach while reading */}
       <div className="flex flex-col gap-8 lg:flex-row-reverse lg:items-start lg:gap-10">
-        <article className="min-w-0 flex-1">
+        <article dir="rtl" className="min-w-0 flex-1">
 
       <header className="mt-8 rv on">
         <p className="flex items-center gap-2 text-[11px] text-muted-foreground">

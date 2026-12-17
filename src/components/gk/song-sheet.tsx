@@ -296,7 +296,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
       if (el.closest("input,textarea,select,[contenteditable]")) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const a = audioRef.current;
-      if (e.code === "Space" || e.key.toLowerCase() === "k") { e.preventDefault(); toggle(); }
+      if ((e.code === "Space" || e.key.toLowerCase() === "k") && song.audio) { e.preventDefault(); toggle(); }
       else if (e.key === "ArrowRight") { e.preventDefault(); seek(clock + 5); }
       else if (e.key === "ArrowLeft") { e.preventDefault(); seek(clock - 5); }
       else if (e.key.toLowerCase() === "l") seek(clock + 10);
@@ -571,7 +571,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
           </div>
           <div className="min-w-0 pb-1 text-start">
             <a href={`#/artist/${encodeURIComponent(song.artist)}`} title={enMode ? en.artist : song.artist} className={(enMode?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline"}>{enMode ? en.artist : song.artist}</a>
-            <h1 className={(enMode?"font-magazine italic ":"")+"mt-1 truncate text-4xl font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl"}>{enMode ? en.title : song.title}</h1>
+            <h1 className={(enMode?"font-magazine italic ":"")+"mt-1 break-words text-[1.7rem] font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl"}>{enMode ? en.title : song.title}</h1>
             <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] text-white/70">
               <span>{tx(enMode,"کلید","Key")} <b className="chord-latin text-sm normal-case tracking-normal text-white">{currentKey}</b></span>
               {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className="chord-latin text-sm tracking-normal text-white">{song.tempo}</b> BPM</span></> : null}
@@ -593,7 +593,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
               )}
               <button type="button" onClick={handleExport} disabled={exporting} className="flex h-10 items-center gap-1.5 rounded-full px-2.5 text-sm sm:px-4 font-bold text-white transition-colors hover:bg-white/10 disabled:opacity-60">
                 {exporting ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : <ImageDown className="h-4.5 w-4.5" />}
-                {exporting ? tx(enMode, "در حال ساخت…", "Making…") : <><span className="hidden min-[430px]:inline sm:hidden">{tx(enMode, "دانلود عکس", "Download image")}</span><span className="hidden sm:inline">{tx(enMode, "دانلود عکس آکورد", "Download chord image")}</span></>}
+                {exporting ? tx(enMode, "در حال ساخت…", "Making…") : <><span className="sm:hidden">{tx(enMode, "دانلود عکس", "Download")}</span><span className="hidden sm:inline">{tx(enMode, "دانلود عکس آکورد", "Download chord image")}</span></>}
               </button>
               <button type="button" aria-label={tx(enMode, "اشتراک", "Share")} title={shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک", "Share")} onClick={async () => { const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } } catch { /* user cancelled */ } }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10">{shared ? <Check className="h-5 w-5 text-emerald-300" /> : <Share2 className="h-5 w-5" />}</button>
               {onLike && <button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} title={tx(enMode, "پسندیدن", "Like")} onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
@@ -620,7 +620,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
         )}
         <div className="relative">
           <img src="emblem.svg" alt="" aria-hidden className="pointer-events-none absolute left-1/2 top-24 w-72 -translate-x-1/2 select-none opacity-[0.045] sm:w-96" />
-          <div className="relative px-1 py-2 sm:px-6">
+          <div dir="rtl" className="relative px-1 py-2 sm:px-6">
             {sheetItems.map((item, ri) => {
               const gap = ri > 0 && (item.newSection ? "mt-4" : "mt-1.5");
               if (item.type === "card") {
@@ -930,8 +930,8 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
               </div>
             ))}
           </div>
-          {onPlayDemo && (
-            <Button className="mt-5" onClick={onPlayDemo}>
+          {onPlayDemo && song.slug === "koo-beheshtemoon" && (
+            <Button className="mt-5 gk-btn gk-btn-red" onClick={onPlayDemo}>
               {tx(enMode, "پخش و تحلیل کامل این آهنگ", "Play and fully analyze this song")}
             </Button>
           )}

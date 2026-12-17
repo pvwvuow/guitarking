@@ -12,7 +12,10 @@ const GENRE_EN: Record<string, string> = {
   "تلفیقی": "Fusion", "الکترونیک": "Electronic", "بلوز": "Blues",
 };
 export function genreEn(g: string): string { return GENRE_EN[g] ?? g; }
-const DATE_EN: Record<string, string> = { "امروز": "Today", "دیروز": "Yesterday" };
+const DATE_EN: Record<string, string> = {
+  "امروز": "Today", "دیروز": "Yesterday", "این هفته": "This week",
+  "۳ روز پیش": "3 days ago", "۲ هفته پیش": "2 weeks ago", "۳ هفته پیش": "3 weeks ago",
+};
 export function dateEn(d: string): string {
   if (DATE_EN[d]) return DATE_EN[d];
   /* «۲۶ آذر ۱۴۰۵» -> keep readable Finglish-ish: convert digits, keep month word mapped */

@@ -15,6 +15,20 @@ export const metadata: Metadata = {
     "guitar king",
     "گیتارکینگ",
   ],
+  openGraph: {
+    title: "Guitar King | پادشاه اکوردها",
+    description:
+      "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها + اکوردنویس آنلاین گیتارکینگ.",
+    type: "website",
+    locale: "fa_IR",
+    siteName: "Guitar King",
+  },
+  twitter: {
+    card: "summary",
+    title: "Guitar King | پادشاه اکوردها",
+    description:
+      "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها + اکوردنویس آنلاین گیتارکینگ.",
+  },
 };
 
 export default function RootLayout({
@@ -25,6 +39,8 @@ export default function RootLayout({
   return (
     <html lang="fa" dir="rtl" suppressHydrationWarning>
       <head>
+        <link rel="icon" href="favicon.ico" sizes="any" />
+        <link rel="apple-touch-icon" href="apple-touch-icon.png" />
         <link
           rel="stylesheet"
           href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"

@@ -10,7 +10,12 @@ export function readEnNames(): boolean {
     const v = localStorage.getItem(KEY);
     if (v === "en") return true;
     if (v === "fa") return false;
-    return !!(localStorage.getItem("gk-likes") || localStorage.getItem("gk-recent") || localStorage.getItem("gk-folders"));
+    /* Decide once and persist it: otherwise a brand-new user who
+       creates their first folder / likes a song silently flips to EN
+       on the next visit without ever choosing it. */
+    const legacy = !!(localStorage.getItem("gk-likes") || localStorage.getItem("gk-recent") || localStorage.getItem("gk-folders"));
+    try { localStorage.setItem(KEY, legacy ? "en" : "fa"); } catch {}
+    return legacy;
   } catch { return false; }
 }
 export function setEnNames(en: boolean) {

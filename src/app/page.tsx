@@ -42,7 +42,7 @@ import {
 import { groupByArtist } from "@/components/gk/artists-view";
 import { getPost } from "@/lib/posts";
 import { Button } from "@/components/ui/button";
-import { SONGS, FEATURED_SLUG, EN_NAMES, getSong, type SongEntry } from "@/lib/songs";
+import { SONGS, FEATURED_SLUG, getSong, type SongEntry } from "@/lib/songs";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames, setEnNames } from "@/lib/name-mode";
 import { tx, genreEn } from "@/lib/ui-text";
@@ -64,12 +64,12 @@ const GENRES = ["همه", ...Array.from(new Set(SONGS.map((x) => x.genre)))] as 
 
 /** search match: Persian/Arabic letters, ZWNJ and English names all count */
 const normQ = (v: string) =>
-  v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[\u200c\s]+/g, "");
+  v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[\u200c\s'-]+/g, "");
 const matchSong = (x: SongEntry, q: string) => {
   const n = normQ(q);
   if (!n) return true;
-  const en = EN_NAMES[x.slug];
-  return [x.title, x.artist, x.key, en?.title ?? "", en?.artist ?? ""].some((v) =>
+  const en = homeEn(x);
+  return [x.title, x.artist, x.key, en.title, en.artist].some((v) =>
     normQ(v).includes(n)
   );
 };
@@ -120,7 +120,7 @@ export default function Home() {
       let v=-d.vel*16;const glide=()=>{if(Math.abs(v)<0.4)return;d.shelf.scrollLeft+=v;v*=0.94;raf=requestAnimationFrame(glide);};cancelAnimationFrame(raf);raf=requestAnimationFrame(glide);};
     document.addEventListener("pointerdown",onDown);document.addEventListener("pointermove",onMove,{passive:false});document.addEventListener("pointerup",onUp);
     return ()=>{document.removeEventListener("wheel",onWheel);document.removeEventListener("pointerdown",onDown);document.removeEventListener("pointermove",onMove);document.removeEventListener("pointerup",onUp);cancelAnimationFrame(raf);};},[]);
-  useEffect(()=>{try{setLikes(JSON.parse(localStorage.getItem("gk-likes")||"[]"));setRecent(JSON.parse(localStorage.getItem("gk-recent")||"[]"));}catch{} setFolders(loadFolders()); setFollowedArtists(loadFollowedArtists());},[]);
+  useEffect(()=>{const arr=(k:string)=>{try{const v=JSON.parse(localStorage.getItem(k)||"[]");return Array.isArray(v)?v.filter((x):x is string=>typeof x==="string"):[];}catch{return[];}};setLikes(arr("gk-likes"));setRecent(arr("gk-recent"));setFolders(loadFolders());setFollowedArtists(loadFollowedArtists());},[]);
   const createFolder=useCallback((name:string)=>{const f:GkFolder={id:newFolderId(),name,songs:[],createdAt:Date.now()};setFolders(prev=>{const n=[f,...prev];saveFolders(n);return n;});return f;},[]);
   const renameFolder=useCallback((id:string,name:string)=>{setFolders(prev=>{const n=prev.map(f=>f.id===id?{...f,name}:f);saveFolders(n);return n;});},[]);
   const deleteFolder=useCallback((id:string)=>{setFolders(prev=>{const n=prev.filter(f=>f.id!==id);saveFolders(n);return n;});setOpenFolderId(cur=>cur===id?null:cur);},[]);
@@ -188,6 +188,11 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
+    /* EN mode is a full LTR UI (Mohammad: every term English) — without
+       this, headings/menus stayed right-aligned RTL in EN. Persian
+       lyric/blog-body containers pin dir="rtl" themselves. */
+    document.documentElement.dir = enNames ? "ltr" : "rtl";
+    document.documentElement.lang = enNames ? "en" : "fa";
     if (view) window.scrollTo({ top: 0 });
     document.title = view?.startsWith("song:")
       ? (()=>{const sg=getSong(view.slice(5));return sg?`${enNames?homeEn(sg).artist:sg.artist} / ${enNames?homeEn(sg).title:sg.title} — ${tx(enNames,"آکورد","Chords")} | Guitar King`:"Guitar King";})()
@@ -722,23 +727,23 @@ export default function Home() {
 
             {/* bot */}
             <section id="bot" className="max-w-6xl mx-auto px-4 pt-20">
-              <div className="relative overflow-hidden rounded-3xl bg-primary text-primary-foreground p-7 sm:p-12 rv">
-                <i aria-hidden className="absolute -right-24 -top-28 w-80 h-80 rounded-full border border-white/20 pointer-events-none" />
-                <i aria-hidden className="absolute -left-16 -bottom-20 w-56 h-56 rounded-full border border-dashed border-white/25 pointer-events-none" />
+              <div className="relative overflow-hidden rounded-3xl bg-card text-card-foreground ring-1 ring-primary/25 shadow-[0_0_60px_-18px_oklch(0.545_0.212_26/0.55)] p-7 sm:p-12 rv">
+                <i aria-hidden className="absolute -right-24 -top-28 w-80 h-80 rounded-full border border-primary/20 pointer-events-none" />
+                <i aria-hidden className="absolute -left-16 -bottom-20 w-56 h-56 rounded-full border border-dashed border-primary/25 pointer-events-none" />
                 <div className="grid lg:grid-cols-2 gap-10 items-center relative">
                   <div>
                     <h2 className="font-fantasy text-3xl sm:text-4xl flex items-center gap-3">
                       <Bot className="w-8 h-8" aria-hidden />
                       {tx(enNames,"آهنگ خودت را بفرست","Send your own song")}
                     </h2>
-                    <p className="mt-3 leading-8 text-primary-foreground/90">
+                    <p className="mt-3 leading-8 text-muted-foreground">
                       {tx(enNames,"گیتارکینگ آهنگ تو را می‌شنود و برگه‌ی اکورد کامل با کلید و تمپو تحویل می‌دهد — همه‌چیز آنلاین و در چند دقیقه.","Guitar King hears your song and delivers a complete chord sheet with key and tempo — all online, in a few minutes.")}
                     </p>
                     <div className="flex flex-wrap gap-x-7 gap-y-3 mt-6 text-sm">
                       {[tx(enNames,"فایل را آپلود کن","Upload the file"), tx(enNames,"گیتارکینگ گوش می‌دهد","Guitar King listens"), tx(enNames,"برگه‌ی اکورد آماده","Chord sheet ready")].map(
                         (s, i) => (
                           <span key={s} className="inline-flex items-center gap-2">
-                            <i className="chord-latin w-6 h-6 rounded-full border border-white/70 flex items-center justify-center text-[11px] font-black">
+                            <i className="chord-latin w-6 h-6 rounded-full border border-primary/60 text-primary flex items-center justify-center text-[11px] font-black">
                               {i + 1}
                             </i>
                             {s}
@@ -746,13 +751,13 @@ export default function Home() {
                         )
                       )}
                     </div>
-                    <div className="mt-7 rounded-xl bg-white/10 border border-white/20 p-4 flex items-center gap-3 flex-wrap">
-                      <span className="w-10 h-10 rounded-lg bg-white/15 flex items-center justify-center shrink-0">
+                    <div className="mt-7 rounded-xl bg-foreground/[0.05] border border-foreground/10 p-4 flex items-center gap-3 flex-wrap">
+                      <span className="w-10 h-10 rounded-lg bg-primary/15 text-primary flex items-center justify-center shrink-0">
                         <Music2 className="w-5 h-5" aria-hidden />
                       </span>
                       <span className="text-sm leading-6 flex-1 min-w-40">
                         {tx(enNames,"نمونه‌ی آماده: امین قباد — «کو بهشتمون»","Ready sample: Amin Ghobad — “Koo Beheshtemoon”")}
-                        <span className="block text-xs text-primary-foreground/70">
+                        <span className="block text-xs text-muted-foreground">
                           {tx(enNames,"تحلیل کامل شده توسط گیتارکینگ؛ بدون آپلود ببین و پخش کن","Fully analyzed by Guitar King; view and play it without uploading")}
                         </span>
                       </span>
@@ -760,7 +765,7 @@ export default function Home() {
                         variant="ghost"
                         size="sm"
                         onClick={loadDemo}
-                        className="bg-transparent text-primary-foreground border-white/60 hover:bg-white hover:text-primary rounded-full"
+                        className="gk-btn gk-btn-red rounded-full"
                       >
                         {tx(enNames,"نمایش آکوردها","Show chords")}
                       </Button>
@@ -827,7 +832,7 @@ export default function Home() {
               </div>
               <div
                 aria-hidden
-                className="font-display font-black text-center text-[15vw] leading-[0.9] select-none text-transparent overflow-hidden [-webkit-text-stroke:1.2px_oklch(0.72_0.1_62/0.35)]"
+                className="font-display font-black text-center text-[13vw] leading-[1.15] pb-4 select-none text-transparent overflow-hidden [-webkit-text-stroke:1.2px_oklch(0.72_0.1_62/0.35)]"
               >
                 Guitar King
               </div>

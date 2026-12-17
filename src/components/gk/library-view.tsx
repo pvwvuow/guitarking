@@ -22,7 +22,7 @@ import {
   UserPlus,
   X,
 } from "lucide-react";
-import { EN_NAMES, getSong, type SongEntry } from "@/lib/songs";
+import { getSong, type SongEntry } from "@/lib/songs";
 import { artistProfile, songPoster } from "@/lib/artists";
 import type { GkFolder } from "@/lib/library";
 import { cn } from "@/lib/utils";
@@ -32,12 +32,12 @@ import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 
 const normQ = (v: string) =>
-  v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[\u200c\s]+/g, "");
+  v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[\u200c\s'-]+/g, "");
 const matchSong = (x: SongEntry, q: string) => {
   const n = normQ(q);
   if (!n) return true;
-  const en = EN_NAMES[x.slug];
-  return [x.title, x.artist, x.key, en?.title ?? "", en?.artist ?? ""].some((v) =>
+  const en = homeEn(x);
+  return [x.title, x.artist, x.key, en.title, en.artist].some((v) =>
     normQ(v).includes(n)
   );
 };
@@ -68,6 +68,7 @@ const FILTER_EN: Record<string, string> = { "همه": "All", "پلی‌لیست�
 export function LibraryView(p: LibraryViewProps) {
   const enMode = useEnNames();
   const [query, setQuery] = useState("");
+  const [allShown, setAllShown] = useState(24);
   const [dialog, setDialog] = useState<null | "folder" | "artist">(null);
   const [toast, setToast] = useState("");
   const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -277,7 +278,14 @@ export function LibraryView(p: LibraryViewProps) {
       {showSongs && (
         <div className="mt-8">
           <h2 className="mb-2 text-xl font-black">{tx(enMode, "همه‌ی آکوردها", "All Chords")}</h2>
-          <SongList list={songsShown} empty={tx(enMode, "چیزی پیدا نشد.", "Nothing found.")} {...p} showToast={showToast} />
+          <SongList list={songsShown.slice(0, allShown)} empty={tx(enMode, "چیزی پیدا نشد.", "Nothing found.")} {...p} showToast={showToast} />
+          {songsShown.length > allShown && (
+            <div className="mt-6 text-center">
+              <button type="button" onClick={() => setAllShown((n) => n + 48)} className="gk-btn gk-btn-red px-6 py-2.5 text-sm font-bold">
+                {tx(enMode, `نمایش بیشتر (${songsShown.length - allShown} تای دیگه)`, `Show more (${songsShown.length - allShown} more)`)}
+              </button>
+            </div>
+          )}
         </div>
       )}
 
@@ -468,7 +476,7 @@ function FolderDetail(
             />
           </label>
           <div className="mt-3 max-h-96 overflow-y-auto gk-scroll">
-            {p.songs.filter((s) => matchSong(s, addQuery)).map((song) => {
+            {p.songs.filter((s) => matchSong(s, addQuery)).slice(0, 30).map((song) => {
               const inside = p.folder!.songs.includes(song.slug);
               return (
                 <div key={song.slug} className="flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">

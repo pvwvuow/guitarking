@@ -8,6 +8,11 @@ const CHORD_RE = /^([A-G])(#|b)?(.*)$/;
 /** Transpose a chord like "Am7" / "F#m" / "Bb" by n semitones. */
 export function transposeChord(chord: string, semi: number): string {
   if (semi === 0) return chord;
+  /* slash chords: the bass note transposes too (C#m/E +2 → D#m/F#) */
+  const slash = chord.indexOf("/");
+  if (slash > 0) {
+    return transposeChord(chord.slice(0, slash), semi) + "/" + transposeChord(chord.slice(slash + 1), semi);
+  }
   const m = chord.match(CHORD_RE);
   if (!m) return chord;
   const [, letter, acc, suffix] = m;
@@ -79,6 +84,7 @@ const E_SHAPE: Record<string, FretVec> = {
   m: [0, 2, 2, 0, 0, 0],
   "7": [0, 2, 0, 1, 0, 0],
   m7: [0, 2, 0, 0, 0, 0],
+  m6: [0, 2, 2, 0, 2, 0],
 };
 const A_SHAPE: Record<string, FretVec> = {
   "": [-1, 0, 2, 2, 2, 0],
@@ -86,9 +92,10 @@ const A_SHAPE: Record<string, FretVec> = {
   "7": [-1, 0, 2, 0, 2, 0],
   m7: [-1, 0, 2, 0, 1, 0],
   maj7: [-1, 0, 2, 1, 2, 0],
+  m6: [-1, 0, 2, 2, 1, 2],
 };
 
-const QUALITY_RE = /^(maj7|m7|maj|sus4|sus2|dim|aug|5|m|7|\+)?(.*)$/;
+const QUALITY_RE = /^(maj7|m7|m6|maj|sus4|sus2|dim|aug|5|m|7|\+)?(.*)$/;
 
 /** Build a playable fingering for any maj/m/7/m7/maj7 chord. */
 export function chordShape(chord: string): ChordShape | null {
