@@ -1,10 +1,14 @@
 /* Renders Guitar King chord sheets as A4 PNG page(s) on a canvas.
    A4 + single tidy column (Mohammad, 2026-12-17): every page is exact
    A4 (1240x1754 logical, rendered 2x = 2480x3508, ~300dpi print).
-   Lyrics never split into magazine columns and two lyric lines never
-   share a row. Type stays readable: the largest size that fits one
-   page wins (floor 24 logical ≈ 11.5pt printed); a longer song flows
-   onto further A4 pages (…-p1.png, …-p2.png) instead of shrinking.
+   Lyrics never split into magazine columns, but two consecutive مصرع
+   share one بیت row (small diamond between them) whenever the pair
+   fits the column at a readable size — Mohammad asked for this so a
+   song lands on ONE A4 page when it can. A pair that is too wide
+   (e.g. تقاص, whose lines are already full بیت) stays one مصرع per
+   row. Type stays readable: the largest size that fits one page wins;
+   a longer song flows onto further A4 pages (…-p1.png, …-p2.png)
+   instead of shrinking below the floor.
    Instrumental sections print as one compact progression line, not a
    row of dashes. No section captions — one continuous piece.
    Paper look: warm white, ink+wood double frame, watermark emblem,
@@ -335,12 +339,12 @@ function layoutSongRows(
   /* vertical rhythm: compact chord↔lyric pairing — the user asked to
      kill the dead air between a chord and its word; rows still breathe
      enough that a chord can't be misread as belonging to the line above */
-  const chordOff = F * 0.92; // chord baseline from row top
-  const lyricOff = chordOff + F * 1.05; // lyric baseline
-  const rowH = lyricOff + F * 0.3; // room for descenders
-  const rowGap = F * 1.35; // air between rows
+  const chordOff = F * 0.88; // chord baseline from row top
+  const lyricOff = chordOff + F * 1.0; // lyric baseline
+  const rowH = lyricOff + F * 0.28; // room for descenders
+  const rowGap = F * 0.72; // air between rows (tight enough for بیت rows)
   const segPad = 4;
-  const segGap = Math.max(6, F * 0.28);
+  const segGap = Math.max(8, F * 0.32);
 
   fa(ctx);
   ctx.font = textFont();
@@ -356,7 +360,7 @@ function layoutSongRows(
 
   const rows: Row[] = [];
   const fold = foldSections(song.sections, folded);
-  const noteH = F * 1.45;
+  const noteH = F * 1.25;
   /** one muted note line: "↻ …" (Persian) + chords (Latin, red) */
   const noteRow = (label: string, chords: string[]) =>
     rows.push({
@@ -393,7 +397,7 @@ function layoutSongRows(
     if (view.kind === "again") continue;
     const sec = song.sections[view.s];
     // a little more air between sections (verse / chorus), like the page
-    if (rows.length) rows.push({ h: F * 0.75, spacer: true, paint: () => {} });
+    if (rows.length) rows.push({ h: F * 0.5, spacer: true, paint: () => {} });
     if (view.kind === "repeat") {
       const src = song.sections[view.of];
       const name = src.label.replace(/^تکرار\s+/, "").trim() || src.label;
@@ -430,8 +434,33 @@ function layoutSongRows(
       );
       continue;
     }
-    // ONE lyric line per row — never pair two lines side by side
-    for (const grp of sec.lines.map((_, i) => [i])) {
+    /* بیت rows (Mohammad, 2026-12-17): pair two consecutive مصرع into
+       one row when the pair fits the column at this size, so the sheet
+       can land on one A4 page. Pairs keep بیت alignment (0+1, 2+3…);
+       a pair too wide for the column stays one مصرع per row, and an
+       odd last مصرع sits alone. Chords keep their exact anchor words. */
+    const dividerW = F * 0.9;
+    const lineWidth = (i: number) => {
+      let w = 0;
+      sec.lines[i].forEach((sg, si) => {
+        const chord = hidesChord(sec.lines[i], si) ? "" : sg.chord;
+        w += Math.max(textW(sg.text), chord ? chordW(t(chord)) : 0) + segPad * 2 + segGap;
+      });
+      return w - segGap;
+    };
+    const groups: number[][] = [];
+    for (let i = 0; i < sec.lines.length; i += 2) {
+      if (
+        i + 1 < sec.lines.length &&
+        lineWidth(i) + dividerW + segGap + lineWidth(i + 1) <= colW
+      ) {
+        groups.push([i, i + 1]);
+      } else {
+        groups.push([i]);
+        if (i + 1 < sec.lines.length) groups.push([i + 1]);
+      }
+    }
+    for (const grp of groups) {
       const line: (SheetSeg | null)[] = [];
       grp.forEach((i, n) => {
         if (n > 0) line.push(null);
@@ -489,7 +518,7 @@ function layoutSongRows(
       for (const seg of line) {
         if (!seg) {
           // the beyt divider; dropped when the row wraps right here
-          const w = segPad * 2;
+          const w = dividerW;
           if (cur.length && curW + w <= colW) {
             cur.push({ chord: "", text: "", w, k: 1, spacer: true });
             curW += w + segGap;
@@ -582,17 +611,19 @@ export async function downloadSongSheetImage(
   const firstBodyH = footTop - bodyTop - 20;
   const restBodyH = footTop - contTop - 20;
 
-  /* largest readable size that fits ONE A4 page; if none does, keep a
-     comfortable size and paginate — never cramp, never columns */
+  /* largest readable size that fits ONE A4 page (بیت pairing kicks in
+     as the size steps down and pairs start fitting the column); if
+     none does, paginate at the readable floor — never cramp below it,
+     never magazine columns */
   let pages: Row[][] | null = null;
-  for (const F of [30, 28, 26, 24]) {
+  for (const F of [28, 27, 26, 25, 24, 23, 22]) {
     const rows = layoutSongRows(sctx, song, semi, F, CW, folded);
     const packed = paginate(rows, firstBodyH, restBodyH);
     if (packed.length === 1) {
       pages = packed;
       break;
     }
-    if (F === 26) pages = packed; // long song: paginate at F=26
+    if (F === 22) pages = packed; // long song: paginate at the floor
   }
   if (!pages) pages = [[]];
 
