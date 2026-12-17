@@ -547,33 +547,44 @@ export default function Home() {
           <>
             {/* main: featured chord leads, then continue where you left off */}
             <section id="top" className="gk-hero relative overflow-hidden">
-              <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 pb-10 pt-10 md:grid-cols-[1fr_300px]">
-                <div>
-                  <p className="text-sm font-bold text-muted-foreground">{new Date().getHours()<12?"صبح بخیر":new Date().getHours()<18?"ظهر بخیر":"عصر بخیر"} · آکورد ویژه‌ی این هفته</p>
-                  {featured && <>
-                    <h1 className="font-fantasy mt-2 text-5xl leading-[1.7] sm:text-6xl">{featured.title}</h1>
-                    <p className="mt-1 text-lg text-muted-foreground">{featured.artist} · کلید <b className="chord-latin text-primary">{featured.key}</b>{featured.tempo?<> · <span className="chord-latin">{featured.tempo} BPM</span></>:null}</p>
-                    <div className="mt-6 flex flex-wrap gap-3">
+              {/* brand: emblem over guitar strings */}
+              <div className="relative mx-auto max-w-6xl px-4 pt-8 text-center sm:pt-12">
+                <div aria-hidden className="pointer-events-none absolute inset-x-0 top-8 flex flex-col items-stretch gap-[7px] sm:top-12">
+                  {[1,1.4,1.8,2.2,2.7,3.2].map((h,i)=>(<span key={i} className="gk-string w-full" style={{height:h}}/>))}
+                </div>
+                <img src="emblem.png" alt="لوگوی گیتارکینگ" className="relative mx-auto w-14 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-20" />
+                <h1 className="font-display relative mt-3 text-[1.65rem] font-black leading-tight tracking-[0.14em] sm:text-5xl">GUITAR KING</h1>
+                <p className="font-fantasy relative mt-1 text-2xl leading-[1.9] text-primary sm:text-3xl">گیتارکینگ برگشته</p>
+              </div>
+              {/* featured chord: compact app card, poster beside title */}
+              {featured && (
+              <div className="mx-auto max-w-6xl px-4 pb-2 pt-5 sm:pt-8">
+                <p className="text-xs font-black opacity-70">{new Date().getHours()<12?"صبح بخیر":new Date().getHours()<18?"ظهر بخیر":"عصر بخیر"} · آکورد ویژه‌ی این هفته</p>
+                <div className="mt-3 flex items-center gap-4 sm:gap-7">
+                  <button onClick={()=>openSong(featured.slug)} aria-label={`آکورد ${featured.title}`} className="group relative w-28 shrink-0 sm:w-44 md:w-52">
+                    <span aria-hidden className="absolute -inset-x-4 -bottom-5 top-1/3 rounded-full blur-2xl" style={{background:"radial-gradient(60% 60% at 50% 65%, oklch(0.545 0.212 26 / 0.35), transparent 78%)"}}/>
+                    <Poster song={featured} className="relative aspect-square w-full rounded-2xl object-cover ring-1 ring-foreground/10 transition group-hover:scale-[1.02] sm:rounded-[1.6rem]"/>
+                  </button>
+                  <div className="min-w-0 flex-1 py-1">
+                    <h2 className="font-fantasy px-1 text-3xl leading-[1.85] sm:text-5xl">{featured.title}</h2>
+                    <p className="mt-0.5 text-sm opacity-80 sm:text-lg">{featured.artist} · کلید <b className="chord-latin text-primary">{featured.key}</b>{featured.tempo?<> · <span className="chord-latin">{featured.tempo} BPM</span></>:null}</p>
+                    <div className="mt-4 flex flex-wrap gap-2 sm:mt-6 sm:gap-3">
                       <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red gap-2"><Play className="h-4 w-4 fill-white"/>باز کردن آکورد</Button>
                       <a href="#/chords"><Button variant="outline" className="gk-btn">همه‌ی آکوردها</Button></a>
-                      <a href="#/upload"><Button variant="ghost" className="gk-btn">آپلود آهنگ خودت</Button></a>
+                      <a href="#/upload" className="hidden sm:inline"><Button variant="ghost" className="gk-btn">آپلود آهنگ خودت</Button></a>
                     </div>
-                  </>}
+                  </div>
                 </div>
-                {featured && <button onClick={()=>openSong(featured.slug)} aria-label={`آکورد ${featured.title}`} className="group relative mx-auto w-56 md:w-full">
-                  <span aria-hidden className="absolute -inset-x-6 -bottom-8 top-1/3 rounded-full blur-2xl" style={{background:"radial-gradient(60% 60% at 50% 65%, oklch(0.545 0.212 26 / 0.35), transparent 78%)"}}/>
-                  <Poster song={featured} className="relative aspect-square w-full rounded-[1.6rem] object-cover ring-1 ring-foreground/10 transition group-hover:scale-[1.02]"/>
-                </button>}
-              </div>
+              </div>)}
               {(()=>{const cont=[...recent.map(getSong),...SONGS.filter(x=>likes.includes(x.slug)),...SONGS].filter(Boolean) as SongEntry[];const uniq=[...new Map(cont.map(x=>[x.slug,x])).values()].slice(0,6);return (
-              <div className="mx-auto max-w-6xl px-4 pb-8">
-                <h2 className="text-sm font-black text-muted-foreground">{recent.length?"ادامه بده":"شروع کن"}</h2>
-                <div className="mt-3 grid grid-cols-2 gap-x-6 gap-y-1 lg:grid-cols-3">
+              <div className="mx-auto max-w-6xl px-4 pb-8 pt-6">
+                <h2 className="text-base font-black">{recent.length?"ادامه بده":"شروع کن"}</h2>
+                <div className="mt-2 grid grid-cols-1 gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
                   {uniq.map(song=>(
-                    <button key={song.slug} onClick={()=>openSong(song.slug)} className="group flex items-center gap-3 border-b border-foreground/[0.07] py-2.5 text-start">
+                    <button key={song.slug} onClick={()=>openSong(song.slug)} className="group flex min-h-14 items-center gap-3 border-b border-foreground/[0.08] py-2 text-start">
                       <Poster song={song} className="h-11 w-11 shrink-0 rounded-lg object-cover"/>
-                      <span className="min-w-0 flex-1"><span className="block truncate font-bold">{song.title}</span><span className="block truncate text-xs text-muted-foreground">{song.artist}</span></span>
-                      <span className="chord-latin text-xs font-black text-primary">{song.key}</span>
+                      <span className="min-w-0 flex-1"><span className="block truncate font-bold">{song.title}</span><span className="block truncate text-xs opacity-70">{song.artist}</span></span>
+                      <span className="chord-latin shrink-0 text-xs font-black text-primary">{song.key}</span>
                     </button>))}
                 </div>
               </div>);})()}
