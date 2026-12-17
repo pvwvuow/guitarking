@@ -691,7 +691,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                   key={item.key}
                   id={`sheet-row-${ri}`}
                   className={cn(
-                    "flex flex-wrap justify-center gap-x-2 gap-y-1 sm:gap-x-3 sm:gap-y-1.5 scroll-mt-32 rounded-xl px-1 transition-colors duration-300",
+                    "flex flex-nowrap justify-center gap-x-1 sm:gap-x-2 scroll-mt-32 rounded-xl px-1 transition-colors duration-300",
                     gap,
                     rowLive && "bg-primary/[0.04]"
                   )}
@@ -730,14 +730,14 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                               }
                               disabled={!seekable}
                               className={cn(
-                                "inline-flex flex-col min-w-8 sm:min-w-10 items-start rounded-lg px-1 py-0.5 -mx-1 text-start transition-colors duration-200",
+                                "inline-flex flex-col min-w-0 items-start rounded-lg px-0.5 py-0.5 text-start transition-colors duration-200",
                                 seekable && "cursor-pointer hover:bg-secondary/60",
                                 isNow && "bg-primary/10 ring-1 ring-primary/25"
                               )}
                             >
                               <b
                                 className={cn(
-                                  "relative inline-block origin-right chord-latin text-lg font-black leading-6 transition-[color,transform] duration-150",
+                                  "relative inline-block origin-right chord-latin text-[clamp(12px,3.8vw,18px)] font-black leading-6 transition-[color,transform] duration-150",
                                   isChordNow
                                     ? "text-primary scale-110"
                                     : isChordNext
@@ -764,7 +764,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                                 )}
                               </b>
                               {isLiveLine && words.length ? (
-                                <span className="text-sm leading-6">
+                                <span className="whitespace-nowrap text-[clamp(10px,3.1vw,14px)] leading-6">
                                   {words.map((w, wi) =>
                                     renderWord(w, off[si] + wi, wi === words.length - 1, true)
                                   )}
@@ -772,7 +772,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                               ) : (
                                 <span
                                   className={cn(
-                                    "text-sm leading-6 transition-colors duration-200",
+                                    "whitespace-nowrap text-[clamp(10px,3.1vw,14px)] leading-6 transition-colors duration-200",
                                     isNow ? SUNG : "text-foreground/90"
                                   )}
                                 >

@@ -338,7 +338,7 @@ function layoutSongRows(
   const rowH = lyricOff + F * 0.3; // room for descenders
   const rowGap = F * 1.35; // air between rows
   const segPad = 4;
-  const segGap = Math.max(14, F * 0.55);
+  const segGap = Math.max(6, F * 0.28);
 
   fa(ctx);
   ctx.font = textFont();
