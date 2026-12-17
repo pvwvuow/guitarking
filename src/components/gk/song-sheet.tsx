@@ -616,9 +616,9 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
             aria-hidden
             className="pointer-events-none absolute left-1/2 top-1/2 w-64 -translate-x-1/2 -translate-y-1/2 select-none opacity-[0.05] sm:w-80"
           />
-          <div className="relative p-5 sm:p-8">
+          <div className="relative p-4 sm:p-6">
             {sheetItems.map((item, ri) => {
-              const gap = ri > 0 && (item.newSection ? "mt-8" : "mt-5");
+              const gap = ri > 0 && (item.newSection ? "mt-6" : "mt-3");
               if (item.type === "card") {
                 const live = liveViewRoot === item.vi;
                 const pass = passOf(item.vi);
@@ -683,7 +683,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                   key={item.key}
                   id={`sheet-row-${ri}`}
                   className={cn(
-                    "flex flex-wrap justify-center gap-x-5 gap-y-2 sm:gap-x-7 sm:gap-y-3 scroll-mt-32 rounded-xl px-2 transition-colors duration-300",
+                    "flex flex-wrap justify-center gap-x-2 gap-y-1 sm:gap-x-3 sm:gap-y-1.5 scroll-mt-32 rounded-xl px-1 transition-colors duration-300",
                     gap,
                     rowLive && "bg-primary/[0.04]"
                   )}
@@ -722,7 +722,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                               }
                               disabled={!seekable}
                               className={cn(
-                                "inline-flex flex-col min-w-10 sm:min-w-14 items-start rounded-lg px-2 py-1 -mx-2 text-start transition-colors duration-200",
+                                "inline-flex flex-col min-w-8 sm:min-w-10 items-start rounded-lg px-1 py-0.5 -mx-1 text-start transition-colors duration-200",
                                 seekable && "cursor-pointer hover:bg-secondary/60",
                                 isNow && "bg-primary/10 ring-1 ring-primary/25"
                               )}
