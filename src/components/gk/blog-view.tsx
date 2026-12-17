@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { ArrowLeft, ArrowRight, Clock3 } from "lucide-react";
 import { POSTS, type Post } from "@/lib/posts";
 import { SONGS, type SongEntry } from "@/lib/songs";
@@ -19,6 +20,7 @@ export function BlogView({
   onBack: () => void;
 }) {
   const groups = groupByArtist(SONGS);
+  const [shown, setShown] = useState(12);
 
   /* blog feed = chord sheets (category «اکوردها») + editorial posts,
      chords first like the newest entries */
@@ -57,7 +59,7 @@ export function BlogView({
         <div className="min-w-0 flex-1 rv on">
           {/* feed — chord sheets + posts, newest first */}
           <div className="space-y-4">
-            {items.map((it, i) =>
+            {items.slice(0, shown).map((it, i) =>
               it.kind === "song" ? (
                 <SongPostRow
                   key={it.song.slug}
@@ -80,6 +82,7 @@ export function BlogView({
               )
             )}
           </div>
+          {items.length>shown&&<div className="mt-8 text-center"><button onClick={()=>setShown(n=>n+12)} className="gk-btn gk-btn-red">نمایش بیشتر</button></div>}
           <Ornament className="mt-10" />
         </div>
 
@@ -276,6 +279,7 @@ export function PostView({
   onBack: () => void;
 }) {
   const groups = groupByArtist(SONGS);
+  const [shown, setShown] = useState(12);
 
   return (
     <div className="w-full max-w-5xl mx-auto px-4 pb-16">
