@@ -2817,7 +2817,7 @@ export const SONGS: SongEntry[] = [
  "isNew": true,
  "key": "Cm",
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/taghdir.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ تقدیر از شادمهر عقیلی در گام Cm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -3031,7 +3031,7 @@ export const SONGS: SongEntry[] = [
  "isNew": true,
  "key": "Dm",
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/adat.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ عادت از شادمهر عقیلی در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -3231,7 +3231,7 @@ export const SONGS: SongEntry[] = [
  "isNew": true,
  "key": "Bm",
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/nashkan-delamo.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ نشکن دلمو از محسن یگانه در گام Bm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -3320,7 +3320,7 @@ export const SONGS: SongEntry[] = [
  "isNew": true,
  "key": "A#m",
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/sokoot.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ سکوت از محسن یگانه در گام A#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -3630,7 +3630,7 @@ export const SONGS: SongEntry[] = [
  "isNew": true,
  "key": "F#m",
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/man-amadeh-am.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ من آمده‌ام از گوگوش در گام F#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -3866,7 +3866,7 @@ export const SONGS: SongEntry[] = [
  "isNew": true,
  "key": "Gm",
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/do-panjereh.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ دو پنجره از گوگوش در گام Gm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -4172,7 +4172,7 @@ export const SONGS: SongEntry[] = [
  "isNew": true,
  "key": "F#m",
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/pol.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ پل از گوگوش در گام F#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -4599,7 +4599,7 @@ export const SONGS: SongEntry[] = [
  "key": "Am",
  "tempo": 72,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/gol-e-baroon-zadeh-dariush.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ گل بارون‌زده از داریوش در گام Am — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -4963,7 +4963,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 92,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/booy-e-gandom-dariush.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ بوی گندم از داریوش در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -5282,7 +5282,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bm",
  "tempo": 76,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/cheshm-e-man-dariush.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ چشم من از داریوش در گام Bm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -5680,7 +5680,7 @@ export const SONGS: SongEntry[] = [
  "key": "Cm",
  "tempo": 84,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/khalij-e-fars-ebi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ خلیج فارس از ابی در گام Cm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -5942,7 +5942,7 @@ export const SONGS: SongEntry[] = [
  "key": "Cm",
  "tempo": 80,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/setareha-ye-sorbi-ebi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ ستاره‌های سربی از ابی در گام Cm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -6203,7 +6203,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 118,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/ghesse-ye-eshgh-ebi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ قصه‌ی عشق از ابی در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -6436,7 +6436,7 @@ export const SONGS: SongEntry[] = [
  "key": "C#m",
  "tempo": 76,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/soghati-hayedeh.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ سوغاتی از هایده در گام C#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -6814,7 +6814,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 70,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/roozha-ye-roshan-hayedeh.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ روزای روشن از هایده در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -7198,7 +7198,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 102,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/bahar-bahar-hayedeh.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ بهار بهار از هایده در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -7399,7 +7399,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/bia-benevisim-mahasti.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ بیا بنویسیم از مهستی در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -7685,7 +7685,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/goldoon-e-atlasi-mahasti.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ گلدون اطلسی از مهستی در گام Bm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -7892,7 +7892,7 @@ export const SONGS: SongEntry[] = [
  "key": "Gm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/taghat-mahasti.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ طاقت از مهستی در گام Gm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -8218,7 +8218,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/shazdeh-khanoom-sattar.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ شازده خانوم از ستار در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -8428,7 +8428,7 @@ export const SONGS: SongEntry[] = [
  "key": "Db",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/gol-e-pooneh-sattar.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ گل پونه از ستار در گام Db — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -8680,7 +8680,7 @@ export const SONGS: SongEntry[] = [
  "key": "Gm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/hamsafar-sattar.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ همسفر از ستار در گام Gm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -8861,7 +8861,7 @@ export const SONGS: SongEntry[] = [
  "key": "Gm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/kaftar-e-kakol-besar-moein.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ کفتر کاکل به سر از معین در گام Gm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -9004,7 +9004,7 @@ export const SONGS: SongEntry[] = [
  "key": "Cm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/khalegh-moein.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ خالق از معین در گام Cm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -9264,7 +9264,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/bahaneh-moein.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ بهانه از معین در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -9468,7 +9468,7 @@ export const SONGS: SongEntry[] = [
  "key": "Am",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/panjereh-siavash-ghomayshi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ پنجره از سیاوش قمیشی در گام Am — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -9649,7 +9649,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bbm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/jazireh-siavash-ghomayshi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ جزیره از سیاوش قمیشی در گام Bbm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -9948,7 +9948,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/yadegari-siavash-ghomayshi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ یادگاری از سیاوش قمیشی در گام Bm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -10135,7 +10135,7 @@ export const SONGS: SongEntry[] = [
  "key": "D#m",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/del-ey-del-leila-forouhar.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ دل ای دل از لیلا فروهر در گام D#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -10318,7 +10318,7 @@ export const SONGS: SongEntry[] = [
  "key": "Fm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/bahaneh-leila-forouhar.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ بهانه از لیلا فروهر در گام Fm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -10411,7 +10411,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/neshooni-leila-forouhar.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ نشونی از لیلا فروهر در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -10605,7 +10605,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/diar-shahram-shabpareh.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ دیار از شهرام شب‌پره در گام Bm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -10821,7 +10821,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/mosafer-shahram-shabpareh.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ مسافر از شهرام شب‌پره در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -11032,7 +11032,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/golab-shahram-shabpareh.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ گلاب از شهرام شب‌پره در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -11282,7 +11282,7 @@ export const SONGS: SongEntry[] = [
  "key": "C",
  "tempo": 116,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/tavallod-andy.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ تولد از اندی در گام C — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -11722,7 +11722,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 92,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/salam-e-asheghooneh-andy.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ سلام عاشقونه از اندی در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -11939,7 +11939,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bm",
  "tempo": 84,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/khodahafez-andy.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ خداحافظ از اندی در گام Bm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -12240,7 +12240,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 124,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/naz-nakon-kouros.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ ناز نکن از کوروس در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -12527,7 +12527,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 96,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/yasaman-kouros.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ یاسمن از کوروس در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -12765,7 +12765,7 @@ export const SONGS: SongEntry[] = [
  "key": "Ebm",
  "tempo": 118,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/dokhtare-hamsayeh-kouros.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ دختر همسایه از کوروس در گام Ebm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -13025,7 +13025,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bm",
  "tempo": 88,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/age-ye-rooz-beri-safar-faramarz-aslani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ اگه یه روز بری سفر از فرامرز اصلانی در گام Bm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -13227,7 +13227,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 76,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/ahoo-ye-vahshi-faramarz-aslani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ آهوی وحشی از فرامرز اصلانی در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -13626,7 +13626,7 @@ export const SONGS: SongEntry[] = [
  "key": "Am",
  "tempo": 100,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/del-asireh-faramarz-aslani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ دل اسیره از فرامرز اصلانی در گام Am — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -13800,7 +13800,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 82,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/mard-e-tanha-ye-shab-habib.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ مرد تنهای شب از حبیب در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -13939,7 +13939,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 76,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/madar-habib.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ مادر از حبیب در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -14118,7 +14118,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bm",
  "tempo": 88,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/kharchangha-ye-mordabi-habib.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ خرچنگ‌های مردابی از حبیب در گام Bm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -14303,7 +14303,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 72,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/jomeh-farhad-mehrad.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ جمعه از فرهاد مهراد در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -14495,7 +14495,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 84,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/mard-e-tanha-farhad-mehrad.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ مرد تنها از فرهاد مهراد در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -14670,7 +14670,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bm",
  "tempo": 96,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/gonjeshkak-e-ashi-mashi-farhad-mehrad.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ گنجشکک اشی‌مشی از فرهاد مهراد در گام Bm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -14834,7 +14834,7 @@ export const SONGS: SongEntry[] = [
  "key": "C#m",
  "tempo": 118,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/vaysa-donya-reza-sadeghi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ وایسا دنیا از رضا صادقی در گام C#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -15155,7 +15155,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 92,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/meshki-rang-e-eshghe-reza-sadeghi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ مشکی رنگ عشقه از رضا صادقی در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -15367,7 +15367,7 @@ export const SONGS: SongEntry[] = [
  "key": "Am",
  "tempo": 84,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/mamnoonam-reza-sadeghi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ ممنونم از رضا صادقی در گام Am — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -15628,7 +15628,7 @@ export const SONGS: SongEntry[] = [
  "key": "Fm",
  "tempo": 68,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/salam-e-akhar-ehsan-khajeh-amiri.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ سلام آخر از احسان خواجه‌امیری در گام Fm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -15961,7 +15961,7 @@ export const SONGS: SongEntry[] = [
  "key": "Fm",
  "tempo": 76,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/nabordeh-ranj-ehsan-khajeh-amiri.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ نابرده رنج از احسان خواجه‌امیری در گام Fm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -16268,7 +16268,7 @@ export const SONGS: SongEntry[] = [
  "key": "Am",
  "tempo": 72,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/bara-ye-akharin-bar-ehsan-khajeh-amiri.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ برای آخرین بار از احسان خواجه‌امیری در گام Am — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -16436,7 +16436,7 @@ export const SONGS: SongEntry[] = [
  "key": "Abm",
  "tempo": 66,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/madar-e-sefr-darajeh-alireza-ghorbani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ مدار صفر درجه از علیرضا قربانی در گام Abm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -16694,7 +16694,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 74,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/khial-e-khosh-alireza-ghorbani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ خیال خوش از علیرضا قربانی در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -17010,7 +17010,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 70,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/shab-e-dahom-alireza-ghorbani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ شب دهم از علیرضا قربانی در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -17287,7 +17287,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 72,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/chera-rafti-homayoun-shajarian.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ چرا رفتی از همایون شجریان در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -17458,7 +17458,7 @@ export const SONGS: SongEntry[] = [
  "key": "C#m",
  "tempo": 80,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/havaye-geryeh-homayoun-shajarian.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ هوای گریه از همایون شجریان در گام C#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -17626,7 +17626,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 84,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/iran-e-man-homayoun-shajarian.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ ایران من از همایون شجریان در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -17779,7 +17779,7 @@ export const SONGS: SongEntry[] = [
  "key": "F#",
  "tempo": 80,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/morgh-e-sahar-mohammad-reza-shajarian.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ مرغ سحر از محمدرضا شجریان در گام F# — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -18107,7 +18107,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 72,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/bebaar-ey-baaroon-mohammad-reza-shajarian.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ ببار ای بارون از محمدرضا شجریان در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -18309,7 +18309,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 96,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/iran-ey-saraye-omid-mohammad-reza-shajarian.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ ایران ای سرای امید از محمدرضا شجریان در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -18563,7 +18563,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bbm",
  "tempo": 118,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/ghors-e-ghamar-behnam-bani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ قرص قمر از بهنام بانی در گام Bbm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -18732,7 +18732,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 105,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/akhmato-va-kon-behnam-bani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ اخماتو وا کن از بهنام بانی در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -18893,7 +18893,7 @@ export const SONGS: SongEntry[] = [
  "key": "Am",
  "tempo": 103,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/hame-ye-donyam-behnam-bani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ همه دنیام از بهنام بانی در گام Am — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -19010,7 +19010,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 92,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/cheraghooni-ali-yasini.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ چراغونی از علی یاسینی در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -19153,7 +19153,7 @@ export const SONGS: SongEntry[] = [
  "key": "Gm",
  "tempo": 86,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/har-ja-ye-shahr-ali-yasini.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ هر جای شهر از علی یاسینی در گام Gm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -19340,7 +19340,7 @@ export const SONGS: SongEntry[] = [
  "key": "C#m",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/jang-ali-yasini.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ جنگ از علی یاسینی در گام C#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -19581,7 +19581,7 @@ export const SONGS: SongEntry[] = [
  "key": "C#m",
  "tempo": 110,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/janam-bash-aron-afshar.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ جانم باش از آرون افشار در گام C#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -19763,7 +19763,7 @@ export const SONGS: SongEntry[] = [
  "key": "C#m",
  "tempo": 118,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/shab-e-royayi-aron-afshar.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ شب رویایی از آرون افشار در گام C#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -19986,7 +19986,7 @@ export const SONGS: SongEntry[] = [
  "key": "C#m",
  "tempo": 116,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/tabib-e-maher-aron-afshar.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ طبیب ماهر از آرون افشار در گام C#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -20191,7 +20191,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bm",
  "tempo": 88,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/asheghaneh-farzad-farzin.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ عاشقانه از فرزاد فرزین در گام Bm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -20468,7 +20468,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 100,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/mankan-farzad-farzin.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ مانکن از فرزاد فرزین در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -20748,7 +20748,7 @@ export const SONGS: SongEntry[] = [
  "key": "F#m",
  "tempo": 90,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/dooriet-farzad-farzin.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ دوریت از فرزاد فرزین در گام F#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -20960,7 +20960,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 78,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/man-o-baroon-babak-jahanbakhsh.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ من و بارون از بابک جهانبخش در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -21182,7 +21182,7 @@ export const SONGS: SongEntry[] = [
  "key": "Gm",
  "tempo": 84,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/eghrar-babak-jahanbakhsh.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ اقرار از بابک جهانبخش در گام Gm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -21385,7 +21385,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 100,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/dooset-daram-babak-jahanbakhsh.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ دوست دارم از بابک جهانبخش در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -21674,7 +21674,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 86,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/emperatoor-mehdi-yarrahi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ امپراطور از مهدی یراحی در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -21874,7 +21874,7 @@ export const SONGS: SongEntry[] = [
  "key": "Dm",
  "tempo": 82,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/mesl-e-mojasameh-mehdi-yarrahi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ مثل مجسمه از مهدی یراحی در گام Dm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -22087,7 +22087,7 @@ export const SONGS: SongEntry[] = [
  "key": "Cm",
  "tempo": 104,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/ashoob-mehdi-yarrahi.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ آشوب از مهدی یراحی در گام Cm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -22271,7 +22271,7 @@ export const SONGS: SongEntry[] = [
  "key": "Am",
  "tempo": 92,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/esmet-ke-miad-roozbeh-bemani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ اسمت که میاد از روزبه بمانی در گام Am — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -22619,7 +22619,7 @@ export const SONGS: SongEntry[] = [
  "key": "Cm",
  "tempo": 76,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/bi-to-boodan-roozbeh-bemani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ بی تو بودن از روزبه بمانی در گام Cm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -22856,7 +22856,7 @@ export const SONGS: SongEntry[] = [
  "key": "C#m",
  "tempo": 84,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/mikham-bebakhsham-khodamo-roozbeh-bemani.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ می‌خوام ببخشم خودمو از روزبه بمانی در گام C#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -23194,7 +23194,7 @@ export const SONGS: SongEntry[] = [
  "key": "C#m",
  "tempo": 72,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/lalaei-ali-zand-vakili.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ لالایی از علی زند وکیلی در گام C#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -23542,7 +23542,7 @@ export const SONGS: SongEntry[] = [
  "key": "Em",
  "tempo": 80,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/be-sooye-to-ali-zand-vakili.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ به سوی تو از علی زند وکیلی در گام Em — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -23764,7 +23764,7 @@ export const SONGS: SongEntry[] = [
  "key": "Bm",
  "tempo": 92,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/daman-keshan-ali-zand-vakili.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ دامن‌کشان از علی زند وکیلی در گام Bm — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -23993,7 +23993,7 @@ export const SONGS: SongEntry[] = [
  "key": "C#m",
  "tempo": 78,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/yar-e-ghadimi-sina-sarlak.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ یار قدیمی از سینا سرلک در گام C#m — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -24282,7 +24282,7 @@ export const SONGS: SongEntry[] = [
  "key": "D",
  "tempo": 84,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/khaneh-sina-sarlak.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ خانه از سینا سرلک در گام D — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
@@ -24606,7 +24606,7 @@ export const SONGS: SongEntry[] = [
  "key": "E",
  "tempo": 88,
  "difficulty": "متوسط",
- "poster": "emblem.png",
+ "poster": "posters/bekhand-refigh-sina-sarlak.svg",
  "source": "editorial",
  "description": "آکورد گیتار آهنگ بخند رفیق از سینا سرلک در گام E — متن و آکورد بازبینی‌شده گیتارکینگ.",
  "sections": [
