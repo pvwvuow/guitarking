@@ -32,14 +32,14 @@ import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 
 const normQ = (v: string) =>
-  v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[\u200c\s'-]+/g, "");
+  v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/آ/g, "ا")
+    .replace(/[\u200c\s'-]+/g, "");
 const matchSong = (x: SongEntry, q: string) => {
-  const n = normQ(q);
-  if (!n) return true;
+  const tokens = q.split(/\s+/).map(normQ).filter(Boolean);
+  if (!tokens.length) return true;
   const en = homeEn(x);
-  return [x.title, x.artist, x.key, en.title, en.artist].some((v) =>
-    normQ(v).includes(n)
-  );
+  const hay = [x.title, x.artist, en.title, en.artist].map(normQ).join(" ");
+  return tokens.every((n) => hay.includes(n) || normQ(x.key) === n);
 };
 
 export interface LibraryViewProps {
@@ -97,6 +97,7 @@ export function LibraryView(p: LibraryViewProps) {
   if (openFolder || p.filter === "پسندیده‌ها-detail") {
     return (
       <FolderDetail
+        key={openFolder?.id ?? "liked"}
         {...p}
         folder={openFolder}
         likedSongs={likedSongs}

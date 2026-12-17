@@ -294,6 +294,8 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
     const onKey = (e: KeyboardEvent) => {
       const el = e.target as HTMLElement;
       if (el.closest("input,textarea,select,[contenteditable]")) return;
+      /* Space/arrows belong to the focused control (button/slider) */
+      if (el.closest("button,a,[role='slider']") && ["Space","ArrowRight","ArrowLeft","ArrowUp","ArrowDown"].includes(e.code)) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const a = audioRef.current;
       if ((e.code === "Space" || e.key.toLowerCase() === "k") && song.audio) { e.preventDefault(); toggle(); }
@@ -595,7 +597,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
                 {exporting ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : <ImageDown className="h-4.5 w-4.5" />}
                 {exporting ? tx(enMode, "در حال ساخت…", "Making…") : <><span className="sm:hidden">{tx(enMode, "دانلود عکس", "Download")}</span><span className="hidden sm:inline">{tx(enMode, "دانلود عکس آکورد", "Download chord image")}</span></>}
               </button>
-              <button type="button" aria-label={tx(enMode, "اشتراک", "Share")} title={shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک", "Share")} onClick={async () => { const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } } catch { /* user cancelled */ } }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10">{shared ? <Check className="h-5 w-5 text-emerald-300" /> : <Share2 className="h-5 w-5" />}</button>
+              <button type="button" aria-label={tx(enMode, "اشتراک", "Share")} title={shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک", "Share")} onClick={async () => { const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { throw new Error("no-share"); } } catch (err) { if ((err as Error)?.name === "AbortError") return; try { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } catch {} } }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10">{shared ? <Check className="h-5 w-5 text-emerald-300" /> : <Share2 className="h-5 w-5" />}</button>
               {onLike && <button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} title={tx(enMode, "پسندیدن", "Like")} onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
               <div className="flex h-10 items-center gap-0.5 border-s border-white/15 ps-1.5" title={tx(enMode, "تغییر گام (+ / −)", "Transpose (+ / −)")}>
                 <button type="button" aria-label={tx(enMode, "نیم‌پرده پایین", "Half step down")} onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Minus className="h-4 w-4" /></button>

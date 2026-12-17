@@ -97,7 +97,7 @@ export function UploadZone({ onFile, disabled }: Props) {
           e.preventDefault();
           if (!disabled) setDragOver(true);
         }}
-        onDragLeave={() => setDragOver(false)}
+        onDragLeave={(e) => { if (!e.currentTarget.contains(e.relatedTarget as Node)) setDragOver(false); }}
         onDrop={handleDrop}
         className={cn(
           "w-full rounded-2xl border-2 border-dashed p-8 sm:p-12 text-center transition-all",
@@ -123,7 +123,7 @@ export function UploadZone({ onFile, disabled }: Props) {
           ref={inputRef}
           type="file"
           className="sr-only"
-          accept=".mp3,.wav,.m4a,.ogg,.oga,.flac,.aac,audio/*"
+          accept=".mp3,.wav,.m4a,.ogg,.oga,.flac,.aac,.mp4,.webm,audio/*,video/mp4,video/webm"
           onChange={handlePick}
           disabled={disabled}
         />

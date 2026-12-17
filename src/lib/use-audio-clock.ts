@@ -20,7 +20,8 @@ export function useAudioClock(
   useEffect(() => {
     const a = audioRef.current;
     if (!a) return;
-    if (src && a.getAttribute("src") !== src) a.src = src;
+    if (src && a.getAttribute("src") !== src) { a.src = src; setTime(0); setDuration(0); setPlaying(false); }
+    if (!src && a.getAttribute("src")) { a.pause(); a.removeAttribute("src"); a.load(); setTime(0); setDuration(0); setPlaying(false); }
     let raf = 0;
     const read = () => setTime(a.currentTime);
     const loop = () => {
@@ -49,6 +50,7 @@ export function useAudioClock(
     if (!a.paused) start();
     return () => {
       cancelAnimationFrame(raf);
+      a.pause();
       a.removeEventListener("play", start);
       a.removeEventListener("playing", start);
       a.removeEventListener("pause", stop);
@@ -62,9 +64,10 @@ export function useAudioClock(
   const seekTo = useCallback(
     (sec: number) => {
       const a = audioRef.current;
-      if (!a) return;
-      a.currentTime = sec;
-      setTime(sec);
+      if (!a || !Number.isFinite(sec)) return;
+      const clamped = Math.max(0, Number.isFinite(a.duration) && a.duration > 0 ? Math.min(sec, a.duration) : sec);
+      a.currentTime = clamped;
+      setTime(clamped);
     },
     [audioRef]
   );

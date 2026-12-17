@@ -16,7 +16,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
   const download = () => {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([exportUserData()], { type: "application/json" }));
-    a.download = "guitarking-backup.json"; a.click(); URL.revokeObjectURL(a.href);
+    a.download = "guitarking-backup.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
     setMsg(tx(enMode, "فایل پشتیبان دانلود شد ✓", "Backup file downloaded ✓"));
   };
   const restore = async (f: File) => {

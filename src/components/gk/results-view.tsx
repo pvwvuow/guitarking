@@ -135,7 +135,7 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
     a.href = url;
     a.download = `${fileName.replace(/\.[^.]+$/, "") || "chords"}-chords.txt`;
     a.click();
-    URL.revokeObjectURL(url);
+    setTimeout(() => URL.revokeObjectURL(url), 5000);
     toast({ title: tx(en, "دانلود شد", "Downloaded"), description: tx(en, "برگه‌ی آکورد ذخیره شد.", "The chord sheet was saved.") });
   };
 

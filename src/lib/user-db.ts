@@ -8,13 +8,13 @@ export interface GkProfile { name: string; email: string; createdAt: number; }
 export const PROFILE_KEY = "gk-profile";
 export const USER_KEYS = [
   "gk-profile","gk-likes","gk-recent","gk-folders","gk-followed-artists",
-  "gk-library-order","gk-library-pins","gk-library-sort","gk-theme","gk-name-mode",
+  "gk-library-order","gk-library-pins","gk-library-sort","gk-theme","gk-name-mode","gk-sync-offset",
 ] as const;
 
 export function loadProfile(): GkProfile {
   try {
     const p = JSON.parse(localStorage.getItem(PROFILE_KEY) || "null");
-    if (p && typeof p.name === "string") return { email: "", createdAt: Date.now(), ...p };
+    if (p && typeof p.name === "string") return { name: p.name, email: typeof p.email === "string" ? p.email : "", createdAt: typeof p.createdAt === "number" ? p.createdAt : Date.now() };
   } catch {}
   return { name: "", email: "", createdAt: Date.now() };
 }
@@ -31,10 +31,30 @@ export function exportUserData(): string {
 }
 export function importUserData(json: string): boolean {
   try {
+    if (json.length > 2_000_000) return false;
     const data = JSON.parse(json);
     if (!data || data.app !== "guitarking") return false;
+    const strArr = (v: unknown) => Array.isArray(v) && v.every((x) => typeof x === "string");
+    const valid: Record<string, (v: unknown) => boolean> = {
+      "gk-profile": (v) => !!v && typeof v === "object" && typeof (v as GkProfile).name === "string",
+      "gk-likes": strArr, "gk-recent": strArr, "gk-followed-artists": strArr,
+      "gk-library-order": strArr, "gk-library-pins": strArr,
+      "gk-folders": (v) => Array.isArray(v) && v.every((f) => f && typeof f.id === "string" && typeof f.name === "string" && strArr(f.songs)),
+      "gk-library-sort": (v) => ["custom", "name", "recent", "type"].includes(v as string),
+      "gk-theme": (v) => v === "dark" || v === "light",
+      "gk-name-mode": (v) => v === "en" || v === "fa",
+      "gk-sync-offset": (v) => typeof v === "string" && Number.isFinite(Number(v)),
+    };
+    /* restore = replace, not merge: keys absent from the backup are
+       cleared so deleted folders/likes do not resurrect */
     for (const k of USER_KEYS) {
-      if (k in data) localStorage.setItem(k, typeof data[k] === "string" ? data[k] : JSON.stringify(data[k]));
+      if (k in data && valid[k]?.(data[k])) {
+        localStorage.setItem(k, typeof data[k] === "string" ? data[k] : JSON.stringify(data[k]));
+      } else if (k in data) {
+        return false;
+      } else {
+        localStorage.removeItem(k);
+      }
     }
     return true;
   } catch { return false; }

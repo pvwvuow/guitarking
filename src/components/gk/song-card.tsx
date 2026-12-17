@@ -18,8 +18,9 @@ export function Poster({
   song: SongEntry;
   className?: string;
 }) {
-  const [err, setErr] = useState(false);
-  if (err) {
+  const [errSrc, setErrSrc] = useState("");
+  const src = songPoster(song);
+  if (errSrc === src) {
     return (
       <div
         className={cn(
@@ -37,10 +38,10 @@ export function Poster({
   }
   return (
     <img
-      src={songPoster(song)}
+      src={src}
       alt={`پوستر ${song.title} — ${song.artist}`}
       loading="lazy"
-      onError={() => setErr(true)}
+      onError={() => setErrSrc(src)}
       className={className}
     />
   );

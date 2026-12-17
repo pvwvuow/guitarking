@@ -64,14 +64,15 @@ const GENRES = ["همه", ...Array.from(new Set(SONGS.map((x) => x.genre)))] as 
 
 /** search match: Persian/Arabic letters, ZWNJ and English names all count */
 const normQ = (v: string) =>
-  v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[\u200c\s'-]+/g, "");
+  v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/آ/g, "ا")
+    .replace(/[۰-۹]/g, (c) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(c)))
+    .replace(/[\u200c\s'-]+/g, "");
 const matchSong = (x: SongEntry, q: string) => {
-  const n = normQ(q);
-  if (!n) return true;
+  const tokens = q.split(/\s+/).map(normQ).filter(Boolean);
+  if (!tokens.length) return true;
   const en = homeEn(x);
-  return [x.title, x.artist, x.key, en.title, en.artist].some((v) =>
-    normQ(v).includes(n)
-  );
+  const hay = [x.title, x.artist, en.title, en.artist].map(normQ).join(" ");
+  return tokens.every((n) => hay.includes(n) || normQ(x.key) === n);
 };
 
 export default function Home() {
@@ -118,8 +119,8 @@ export default function Home() {
       const suppress=(ev:Event)=>{ev.preventDefault();ev.stopPropagation();};document.addEventListener("click",suppress,{capture:true,once:true});setTimeout(()=>document.removeEventListener("click",suppress,true),50);
       /* inertia */
       let v=-d.vel*16;const glide=()=>{if(Math.abs(v)<0.4)return;d.shelf.scrollLeft+=v;v*=0.94;raf=requestAnimationFrame(glide);};cancelAnimationFrame(raf);raf=requestAnimationFrame(glide);};
-    document.addEventListener("pointerdown",onDown);document.addEventListener("pointermove",onMove,{passive:false});document.addEventListener("pointerup",onUp);
-    return ()=>{document.removeEventListener("wheel",onWheel);document.removeEventListener("pointerdown",onDown);document.removeEventListener("pointermove",onMove);document.removeEventListener("pointerup",onUp);cancelAnimationFrame(raf);};},[]);
+    document.addEventListener("pointerdown",onDown);document.addEventListener("pointermove",onMove,{passive:false});document.addEventListener("pointerup",onUp);document.addEventListener("pointercancel",onUp);
+    return ()=>{document.removeEventListener("wheel",onWheel);document.removeEventListener("pointerdown",onDown);document.removeEventListener("pointermove",onMove);document.removeEventListener("pointerup",onUp);document.removeEventListener("pointercancel",onUp);cancelAnimationFrame(raf);};},[]);
   useEffect(()=>{const arr=(k:string)=>{try{const v=JSON.parse(localStorage.getItem(k)||"[]");return Array.isArray(v)?v.filter((x):x is string=>typeof x==="string"):[];}catch{return[];}};setLikes(arr("gk-likes"));setRecent(arr("gk-recent"));setFolders(loadFolders());setFollowedArtists(loadFollowedArtists());},[]);
   const createFolder=useCallback((name:string)=>{const f:GkFolder={id:newFolderId(),name,songs:[],createdAt:Date.now()};setFolders(prev=>{const n=[f,...prev];saveFolders(n);return n;});return f;},[]);
   const renameFolder=useCallback((id:string,name:string)=>{setFolders(prev=>{const n=prev.map(f=>f.id===id?{...f,name}:f);saveFolders(n);return n;});},[]);
@@ -128,7 +129,8 @@ export default function Home() {
   const toggleArtist=useCallback((name:string)=>{setFollowedArtists(prev=>{const n=prev.includes(name)?prev.filter(x=>x!==name):[name,...prev];saveFollowedArtists(n);return n;});},[]);
   const toggleLike=useCallback((slug:string)=>{setLikes(prev=>{const n=prev.includes(slug)?prev.filter(x=>x!==slug):[slug,...prev];localStorage.setItem("gk-likes",JSON.stringify(n));return n;});},[]);
   const [toast,setToast]=useState("");
-  const showToast=useCallback((m:string)=>{setToast(m);setTimeout(()=>setToast(""),2600);},[]);
+  const toastTimer=useRef<ReturnType<typeof setTimeout>|null>(null);
+  const showToast=useCallback((m:string)=>{setToast(m);if(toastTimer.current)clearTimeout(toastTimer.current);toastTimer.current=setTimeout(()=>setToast(""),2600);},[]);
   const dropSong=useCallback((slug:string,folderId?:string)=>{
     const song=getSong(slug); if(!song)return;
     if(folderId){ setFolders(prev=>{const n=prev.map(f=>f.id===folderId&&!f.songs.includes(slug)?{...f,songs:[...f.songs,slug]}:f);saveFolders(n);return n;});
@@ -142,6 +144,14 @@ export default function Home() {
   },[showToast,enNames]);
   const xhrRef = useRef<XMLHttpRequest | null>(null);
 
+  /* dropping a file outside the zone must not open it / lose the app */
+  useEffect(() => {
+    const pd = (e: DragEvent) => e.preventDefault();
+    window.addEventListener("dragover", pd);
+    window.addEventListener("drop", pd);
+    return () => { window.removeEventListener("dragover", pd); window.removeEventListener("drop", pd); };
+  }, []);
+
   /* ── hash-based view switching (single-route sandbox) ── */
   useEffect(() => {
     const apply = () => {
@@ -153,7 +163,8 @@ export default function Home() {
       } else if ((m = h.match(/^#\/post\/([\w-]+)$/))) {
         v = getPost(m[1]) ? `post:${m[1]}` : null;
       } else if ((m = h.match(/^#\/artist\/(.+)$/))) {
-        const name = decodeURIComponent(m[1]);
+        let name = m[1];
+        try { name = decodeURIComponent(m[1]); } catch { /* malformed % escape: keep raw, no match */ }
         v = groupByArtist(SONGS).some((g) => g.name === name)
           ? `artist:${name}`
           : null;
@@ -166,6 +177,7 @@ export default function Home() {
         /* artists are indexed inside the blog now — old links land there */
         v = "/blog";
       }
+      if (h === "#main") { setMounted(true); return; }
       setView(v); setMounted(true);
       /* any explicit navigation is an exit from the analyzer flow —
          view links AND home anchors (#top/#archive/#bot…) alike;
@@ -249,6 +261,7 @@ export default function Home() {
     setUploadPct(0);
     setPhase("uploading");
 
+    xhrRef.current?.abort();
     const form = new FormData();
     form.append("file", file);
     const xhr = new XMLHttpRequest();
@@ -265,11 +278,11 @@ export default function Home() {
     xhr.addEventListener("load", () => {
       try {
         const data = JSON.parse(xhr.responseText);
-        if (xhr.status >= 200 && xhr.status < 300 && data.ok) {
+        if (xhr.status >= 200 && xhr.status < 300 && data.ok && Array.isArray(data.sections) && Array.isArray(data.chordSeconds) && data.key) {
           setResult(data as AnalysisResult);
           setPhase("done");
         } else {
-          setError(data.error || tx(enNames,"پردازش ناموفق بود.","Processing failed."));
+          setError(typeof data.error === "string" ? data.error : tx(enNames,"پردازش ناموفق بود.","Processing failed."));
           setPhase("error");
         }
       } catch {

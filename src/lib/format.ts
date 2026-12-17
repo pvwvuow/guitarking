@@ -4,6 +4,7 @@ const NOTE_FA: Record<string, string> = {
   C: "دو", "C#": "دو دیز", D: "ر", "D#": "ر دیز", E: "می",
   F: "فا", "F#": "فا دیز", G: "سل", "G#": "سل دیز",
   A: "لا", "A#": "لا دیز", B: "سی",
+  Db: "ر بمل", Eb: "می بمل", Gb: "سل بمل", Ab: "لا بمل", Bb: "سی بمل",
 };
 
 /** Format seconds as m:ss (latin digits, standard for players). */
@@ -16,7 +17,7 @@ export function fmtTime(t: number): string {
 
 /** Root note (latin) of a chord label like "Am7" -> "A", "C#" -> "C#". */
 export function chordRoot(chord: string): string {
-  const m = chord.match(/^([A-G]#?)/);
+  const m = chord.match(/^([A-G][#b]?)/);
   return m ? m[1] : "";
 }
 
@@ -41,6 +42,10 @@ export function chordQuality(chord: string): string {
   if (chord.endsWith("m7")) return "مینور هفتم";
   if (chord.endsWith("maj7")) return "ماژور هفتم";
   if (chord.endsWith("7")) return "دومینانت هفتم";
+  if (chord.includes("dim")) return "کاسته";
+  if (chord.includes("aug")) return "افزوده";
+  if (chord.includes("sus")) return "معلق";
+  if (chord.endsWith("m6")) return "مینور ششم";
   if (chord.endsWith("m")) return "مینور";
   return "ماژور";
 }
