@@ -85,9 +85,9 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
             </span>
           )}
 
-          {/* red play button */}
+          {/* glass play button */}
           <span className="gk-play absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/3 items-center justify-center rounded-full opacity-0 transition-all duration-300 group-hover:-translate-y-1/2 group-hover:opacity-100">
-            <Play className="h-6 w-6 fill-white" aria-hidden />
+            <Play className="h-6 w-6 fill-current" aria-hidden />
           </span>
         </div>
 

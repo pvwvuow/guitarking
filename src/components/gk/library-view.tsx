@@ -382,7 +382,7 @@ function FolderDetail(
               onClick={() => p.onOpenSong(songs[0].slug)}
               className="gk-btn gk-btn-red flex items-center gap-2 px-5 py-2.5 text-sm font-bold"
             >
-              <Play className="h-5 w-5 fill-white" aria-hidden /> {tx(enMode, "پخش از اول", "Play from start")}
+              <Play className="h-5 w-5 fill-current" aria-hidden /> {tx(enMode, "پخش از اول", "Play from start")}
             </button>
           )}
           {!isLiked && (
@@ -487,7 +487,7 @@ function FolderDetail(
                     className={cn(
                       "flex shrink-0 items-center gap-1 rounded-full px-4 py-1.5 text-sm font-bold transition",
                       inside
-                        ? "bg-primary text-white"
+                        ? "gk-glass-on"
                         : "ring-1 ring-foreground/25 hover:ring-primary/60 hover:text-primary"
                     )}
                   >
@@ -874,7 +874,7 @@ function Toast({ msg }: { msg: string }) {
   return (
     <div
       role="status"
-      className="fixed bottom-24 start-1/2 z-[80] -translate-x-1/2 whitespace-nowrap rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-white shadow-2xl shadow-primary/40 lg:bottom-8"
+      className="fixed bottom-24 start-1/2 z-[80] -translate-x-1/2 whitespace-nowrap gk-glass rounded-full px-5 py-2.5 text-sm font-bold shadow-2xl lg:bottom-8"
     >
       {msg}
     </div>

@@ -137,9 +137,9 @@ export function PlayerCard({
               aria-label={playing ? tx(en, "مکث", "Pause") : tx(en, "پخش", "Play")}
             >
               {playing ? (
-                <Pause className="h-6 w-6 fill-white" aria-hidden />
+                <Pause className="h-6 w-6 fill-current" aria-hidden />
               ) : (
-                <Play className="h-6 w-6 fill-white" aria-hidden />
+                <Play className="h-6 w-6 fill-current" aria-hidden />
               )}
             </Button>
             <div className="flex-1" dir="ltr">

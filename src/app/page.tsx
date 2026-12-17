@@ -630,7 +630,7 @@ export default function Home() {
                     <h2 className={(enNames?"font-magazine italic ":"")+"px-1 text-start text-[1.55rem] font-black leading-tight sm:text-5xl"}>{enNames?homeEn(featured).title:featured.title}</h2>
                     <p className="mt-1 px-1 text-sm opacity-80">{tx(enNames,"کلید","Key")} <b className="chord-latin text-primary">{featured.key}</b>{featured.tempo?<> · <span className="chord-latin">{featured.tempo} BPM</span></>:null}</p>
                     <div className="mt-4 flex flex-wrap gap-2 sm:mt-6 sm:gap-3">
-                      <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red gap-2"><Play className="h-4 w-4 fill-white"/>{tx(enNames,"باز کردن آکورد","Open chords")}</Button>
+                      <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red gap-2"><Play className="h-4 w-4 fill-current"/>{tx(enNames,"باز کردن آکورد","Open chords")}</Button>
                       <a href="#/chords"><Button variant="outline" className="gk-btn">{tx(enNames,"همه‌ی آکوردها","All chords")}</Button></a>
                       <a href="#/upload" className="hidden sm:inline"><Button variant="ghost" className="gk-btn">{tx(enNames,"آپلود آهنگ خودت","Upload your song")}</Button></a>
                     </div>
@@ -693,7 +693,7 @@ export default function Home() {
                     className={cn(
                       "rounded-full px-5 py-2 text-sm border transition-all duration-300",
                       genre === g
-                        ? "bg-gradient-to-l from-[oklch(0.6_0.215_27)] to-primary text-primary-foreground border-transparent shadow-lg shadow-primary/30 -translate-y-0.5"
+                        ? "gk-glass-on -translate-y-0.5"
                         : "border-border bg-card text-muted-foreground hover:border-primary/40 hover:text-primary hover:-translate-y-0.5"
                     )}
                   >
@@ -757,7 +757,7 @@ export default function Home() {
                         </span>
                       </span>
                       <Button
-                        variant="outline"
+                        variant="ghost"
                         size="sm"
                         onClick={loadDemo}
                         className="bg-transparent text-primary-foreground border-white/60 hover:bg-white hover:text-primary rounded-full"
@@ -881,7 +881,7 @@ export default function Home() {
           </div>
         </div>
       )}
-      {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 rounded-full bg-primary px-5 py-2.5 font-bold text-primary-foreground shadow-2xl lg:bottom-8">{toast}</div>}
+      {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 gk-glass rounded-full px-5 py-2.5 font-bold shadow-2xl lg:bottom-8">{toast}</div>}
       {/* ── mobile bottom nav (app feel) ── */}
       <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-5 gk-playerbar backdrop-blur lg:hidden" aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
         {[{href:"#top",label:"خانه",labelEn:"Home",Icon:HomeIcon},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search},{href:"#/chords",label:"آکوردها",labelEn:"Chords",Icon:Music2},{href:"#/upload",label:"آپلود",labelEn:"Upload",Icon:Plus},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library}].map(({href,label,labelEn,Icon})=>(
@@ -911,7 +911,7 @@ function Shelf({title,songs,likes,onLike,onOpen,more,onOpenArtist}:{title:string
   const ref=useRef<HTMLDivElement>(null);
   if(!songs.length)return null;
   const scroll=(dir:number)=>ref.current?.scrollBy({left:dir*ref.current.clientWidth*0.8,behavior:"smooth"});
-  return <section className="mx-auto max-w-6xl px-4 pt-9"><div className="flex items-end justify-between"><h2 className="text-2xl font-black hover:underline">{title}</h2><span className="flex items-center gap-2">{more&&<a href={more} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</a>}<button type="button" aria-label={tx(enMode,"اسکرول به راست","Scroll right")} onClick={()=>scroll(1)} className="flex h-9 w-9 items-center justify-center rounded-full bg-foreground/[0.07] text-lg transition hover:bg-primary hover:text-primary-foreground">›</button><button type="button" aria-label={tx(enMode,"اسکرول به چپ","Scroll left")} onClick={()=>scroll(-1)} className="flex h-9 w-9 items-center justify-center rounded-full bg-foreground/[0.07] text-lg transition hover:bg-primary hover:text-primary-foreground">‹</button></span></div>
+  return <section className="mx-auto max-w-6xl px-4 pt-9"><div className="flex items-end justify-between"><h2 className="text-2xl font-black hover:underline">{title}</h2><span className="flex items-center gap-2">{more&&<a href={more} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</a>}<button type="button" aria-label={tx(enMode,"اسکرول به راست","Scroll right")} onClick={()=>scroll(1)} className="flex h-9 w-9 items-center justify-center rounded-full bg-foreground/[0.07] text-lg transition hover:bg-foreground/15">›</button><button type="button" aria-label={tx(enMode,"اسکرول به چپ","Scroll left")} onClick={()=>scroll(-1)} className="flex h-9 w-9 items-center justify-center rounded-full bg-foreground/[0.07] text-lg transition hover:bg-foreground/15">‹</button></span></div>
   <div ref={ref} className="gk-shelf -mx-4 mt-3 flex snap-x gap-2 overflow-x-auto px-4 pb-2">{songs.map(song=>(
     <div key={song.slug} className="w-40 shrink-0 snap-start sm:w-44"><SongCard song={song} delay={0} liked={likes.includes(song.slug)} onLike={()=>onLike(song.slug)} onOpen={()=>onOpen(song.slug)} onOpenArtist={onOpenArtist}/></div>))}</div></section>;
 }

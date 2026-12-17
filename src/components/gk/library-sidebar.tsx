@@ -245,7 +245,7 @@ export function LibrarySidebar(p: {
                 {artistSuggestions.map((a) => <option key={a} value={enMode?homeArtistEn(a):a} />)}
               </datalist>
             )}
-            <button type="button" onClick={submitAdd} className="rounded-lg bg-primary px-3 text-sm font-bold text-primary-foreground">{tx(enMode,"افزودن","Add")}</button>
+            <button type="button" onClick={submitAdd} className="gk-glass rounded-full px-4 text-sm font-bold">{tx(enMode,"افزودن","Add")}</button>
             <button type="button" aria-label={tx(enMode,"بستن","Close")} onClick={() => setAdding(null)} className="rounded-lg px-2 text-muted-foreground hover:text-foreground"><X className="h-4 w-4" /></button>
           </div>
         </div>

@@ -587,7 +587,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
             <div dir={enMode?"ltr":"rtl"} className={"gk-noscroll relative z-10 mt-4 flex w-fit max-w-full items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full bg-black/25 p-1 ring-1 ring-white/20 backdrop-blur-md " + (enMode ? "ml-3 mr-auto sm:ml-8" : "mr-3 ml-auto sm:mr-8")}>
               {song.audio && (
                 <button type="button" onClick={toggle} aria-label={playing ? tx(enMode, "توقف", "Stop") : tx(enMode, "پخش و دنبال کردن برگه", "Play and follow the sheet")} title="Space" className="gk-play flex h-10 items-center gap-1.5 rounded-full ps-3 pe-4 sm:ps-4 sm:pe-5 text-sm font-bold">
-                  {playing ? <Pause className="h-5 w-5 fill-white" /> : <Play className="h-5 w-5 fill-white" />}
+                  {playing ? <Pause className="h-5 w-5 fill-current" /> : <Play className="h-5 w-5 fill-current" />}
                   {playing ? tx(enMode, "توقف", "Stop") : <><span className="sm:hidden">{tx(enMode, "پخش", "Play")}</span><span className="hidden sm:inline">{tx(enMode, "پخش و دنبال کردن", "Play and follow")}</span></>}
                 </button>
               )}
@@ -877,7 +877,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
             setFollow(true);
             scrollToRow(activeRow);
           }}
-          className="fixed bottom-5 left-1/2 -translate-x-1/2 z-40 inline-flex items-center gap-1.5 rounded-full bg-primary text-primary-foreground px-4 py-2 text-xs shadow-lg shadow-primary/30"
+          className="fixed bottom-5 left-1/2 -translate-x-1/2 z-40 inline-flex items-center gap-1.5 gk-glass rounded-full px-4 py-2 text-xs shadow-lg"
         >
           <LocateFixed className="w-4 h-4" aria-hidden />
           {tx(enMode, "برگرد به خطی که پخش می‌شود", "Back to the playing line")}

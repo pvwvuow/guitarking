@@ -174,7 +174,7 @@ export function SongPostRow({
       <article className="flex gap-4 sm:gap-5">
         {typeof index === "number" && (
           <span
-            className="chord-latin shrink-0 w-10 h-10 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground font-black text-sm flex items-center justify-center transition-colors duration-300"
+            className="chord-latin shrink-0 w-10 h-10 rounded-xl bg-primary/10 text-primary group-hover:bg-foreground/15 font-black text-sm flex items-center justify-center transition-colors duration-300"
             aria-hidden
           >
             {String(index).padStart(2, "0")}
@@ -233,7 +233,7 @@ export function PostRow({
       <article className="flex gap-4 sm:gap-5">
         {typeof index === "number" && (
           <span
-            className="chord-latin shrink-0 w-10 h-10 rounded-xl bg-secondary text-foreground/40 group-hover:bg-primary group-hover:text-primary-foreground font-black text-sm flex items-center justify-center transition-colors duration-300"
+            className="chord-latin shrink-0 w-10 h-10 rounded-xl bg-secondary text-foreground/40 group-hover:bg-foreground/15 font-black text-sm flex items-center justify-center transition-colors duration-300"
             aria-hidden
           >
             {String(index).padStart(2, "0")}
