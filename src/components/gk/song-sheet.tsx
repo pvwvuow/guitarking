@@ -506,8 +506,8 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
         {/* corner header (Mohammad 2026-12-17): poster at the side,
             English artist / title / key beside it, actions underneath */}
         <div dir="ltr" className="flex items-end gap-5 sm:gap-7">
-          <div className="relative shrink-0">
-            <img src={songPoster(song)} alt={`پوستر ${song.title}`} className="relative h-24 w-20 rounded-xl object-cover ring-1 ring-white/25 sm:h-28 sm:w-24" />
+          <div className="relative aspect-square h-28 w-28 shrink-0 sm:h-32 sm:w-32">
+            <img src={songPoster(song)} alt={`پوستر ${song.title}`} className="relative block h-full w-full rounded-xl object-cover ring-1 ring-white/25" />
           </div>
           <div dir="ltr" className="min-w-0 pb-1 text-left">
             <p className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow">{EN_NAMES[song.slug]?.artist ?? song.artist}</p>
