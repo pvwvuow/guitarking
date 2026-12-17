@@ -55,6 +55,10 @@ export function newFolderId(): string {
 export const GK_DRAG = "application/x-guitarking";
 export type GkDragPayload = { kind: "song"; slug: string } | { kind: "artist"; name: string };
 export function setGkDrag(e: React.DragEvent, payload: GkDragPayload) {
+  /* Artist name sits inside the draggable song card: without this the
+     dragstart bubbles to the card and its song payload/ghost overwrite
+     the artist's, so dragging the singer dragged the song too. */
+  e.stopPropagation();
   e.dataTransfer.effectAllowed = "copy";
   e.dataTransfer.setData(GK_DRAG, JSON.stringify(payload));
   e.dataTransfer.setData("text/plain", payload.kind === "song" ? payload.slug : payload.name);
