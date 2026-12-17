@@ -253,12 +253,20 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
     wordP = s1 > s0 ? Math.min(1, Math.max(0, (time - s0) / (s1 - s0))) : 1;
   }
 
+  // instrumental hole after the active segment: stop lighting/scrolling
+  // to it instead of stalling there until the next lyric starts
+  const inGap =
+    !!active &&
+    !!karaoke &&
+    time > karaoke.starts[karaoke.starts.length - 1] + 2.5 &&
+    karaoke.tNext - time > 1.5;
+
   // where that is on the DRAWN sheet (a folded repeat lights its original)
   let liveLi = -1;
   let liveSi = -1;
   let liveG = -1;
-  const liveCur = !!karaoke && wordIdx >= 0;
-  if (active) {
+  const liveCur = !!karaoke && wordIdx >= 0 && !inGap;
+  if (active && !inGap) {
     liveLi = fold.alias[active.li] ?? active.li;
     const m = mapWord(
       flatLines[active.li],

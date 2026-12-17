@@ -118,6 +118,10 @@ export function cleanWordTimes(
     if (i > 0) {
       if (s < exact[i - 1] - 1e-3) return null;
       if (s - exact[i - 1] < 0.05) dupes++;
+      // a multi-second hole between two words of one segment is a broken
+      // alignment (e.g. a missing repeat stretched over both passes):
+      // the follower would stall on one word, so fall back to spreading
+      if (s - exact[i - 1] > 2.0) return null;
     }
   }
   if (exact[0] - t0 > 1.0) return null;
