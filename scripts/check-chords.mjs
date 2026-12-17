@@ -19,7 +19,7 @@ const src = readFileSync(new URL("../src/lib/songs.ts", import.meta.url), "utf8"
 const start = Math.max(src.indexOf(`slug: '${slug}'`), src.indexOf(`slug: "${slug}"`));
 if (start < 0) { console.error(`song ${slug} not found`); process.exit(2); }
 const rest = src.slice(start);
-const ends = [rest.indexOf("\n{\n  slug:", 10), rest.indexOf("\n    slug:", 10)].filter((n) => n > 0);
+const ends = [rest.indexOf("\n{\n  slug:", 10), rest.indexOf("\n    slug:", 10), rest.indexOf("\n{\n slug:", 10)].filter((n) => n > 0);
 const end = ends.length ? Math.min(...ends) : -1;
 const block = end > 0 ? rest.slice(0, end) : rest;
 
