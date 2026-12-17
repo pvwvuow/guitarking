@@ -488,7 +488,7 @@ export default function Home() {
                       </h2>
                       <a
                         href="#/blog"
-                        className="font-fantasy mt-2 inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/5 px-4 py-1.5 text-sm text-primary transition-all duration-300 hover:bg-primary hover:text-primary-foreground hover:-translate-y-0.5"
+                        className="mt-2 inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-primary"
                       >
                         دیدن همه‌ی آکوردها
                         <span aria-hidden>←</span>
