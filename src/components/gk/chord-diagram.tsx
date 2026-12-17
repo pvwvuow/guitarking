@@ -1,6 +1,8 @@
 "use client";
 
 import { chordShape } from "@/lib/transpose";
+import { useEnNames } from "@/lib/name-mode";
+import { tx } from "@/lib/ui-text";
 import { cn } from "@/lib/utils";
 
 const RED = "oklch(0.545 0.212 26)";
@@ -14,6 +16,7 @@ interface Props {
 
 /** Small SVG fretboard diagram for one chord. */
 export function ChordDiagram({ chord, className }: Props) {
+  const en = useEnNames();
   const shape = chordShape(chord);
   const W = 92;
   const H = 118;
@@ -35,7 +38,7 @@ export function ChordDiagram({ chord, className }: Props) {
         <span className="chord-latin text-sm font-black text-primary">
           {chord}
         </span>
-        <span className="mt-1 text-[9px] text-muted-foreground">دیاگرام ندارد</span>
+        <span className="mt-1 text-[9px] text-muted-foreground">{tx(en, "دیاگرام ندارد", "No diagram")}</span>
       </div>
     );
   }
@@ -58,7 +61,7 @@ export function ChordDiagram({ chord, className }: Props) {
         viewBox={`0 0 ${W} ${H - 20}`}
         className="mt-0.5"
         role="img"
-        aria-label={`دیاگرام آکورد ${chord}`}
+        aria-label={tx(en, `دیاگرام آکورد ${chord}`, `${chord} chord diagram`)}
       >
         {/* nut or base label */}
         {showNut ? (

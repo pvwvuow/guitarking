@@ -29,6 +29,7 @@ import { cn } from "@/lib/utils";
 import { FolderCover } from "./folder-cover";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
+import { tx } from "@/lib/ui-text";
 
 const normQ = (v: string) =>
   v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[\u200c\s]+/g, "");
@@ -62,6 +63,7 @@ export interface LibraryViewProps {
 }
 
 const FILTERS = ["همه", "پلی‌لیست‌ها", "خواننده‌ها", "پسندیده‌ها", "اخیرا دیده‌شده"];
+const FILTER_EN: Record<string, string> = { "همه": "All", "پلی‌لیست‌ها": "Playlists", "خواننده‌ها": "Singers", "پسندیده‌ها": "Liked", "اخیرا دیده‌شده": "Recently viewed" };
 
 export function LibraryView(p: LibraryViewProps) {
   const enMode = useEnNames();
@@ -107,7 +109,7 @@ export function LibraryView(p: LibraryViewProps) {
   const showArtists = p.filter === "همه" || p.filter === "خواننده‌ها";
   const showSongs = p.filter === "همه";
   const foldersShown = p.folders.filter((f) => matchName(f.name));
-  const artistsShown = p.followedArtists.filter(matchName);
+  const artistsShown = p.followedArtists.filter((n) => matchName(n) || (enMode && matchName(homeArtistEn(n))));
   const songsShown = p.songs.filter((s) => matchSong(s, q));
 
   return (
@@ -118,10 +120,10 @@ export function LibraryView(p: LibraryViewProps) {
           <Library className="h-12 w-12 text-white" aria-hidden />
         </span>
         <div className="min-w-0 flex-1">
-          <p className="text-xs font-bold">کتابخانه‌ی تو</p>
-          <h1 id="library-h" className="font-fantasy text-4xl leading-[1.6] sm:text-5xl">آکوردهای من</h1>
+          <p className="text-xs font-bold">{tx(enMode, "کتابخانه‌ی تو", "Your Library")}</p>
+          <h1 id="library-h" className="font-fantasy text-4xl leading-[1.6] sm:text-5xl">{tx(enMode, "آکوردهای من", "My Chords")}</h1>
           <p className="text-sm text-muted-foreground">
-            {p.folders.length} پوشه · {p.followedArtists.length} خواننده · {p.likes.length} پسندیده
+            {enMode ? `${p.folders.length} folders · ${p.followedArtists.length} singers · ${p.likes.length} liked` : `${p.folders.length} پوشه · ${p.followedArtists.length} خواننده · ${p.likes.length} پسندیده`}
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -130,14 +132,14 @@ export function LibraryView(p: LibraryViewProps) {
             onClick={() => setDialog("folder")}
             className="gk-btn gk-btn-red flex items-center gap-2 px-5 py-2.5 text-sm font-bold"
           >
-            <FolderPlus className="h-5 w-5" aria-hidden /> پوشه‌ی جدید
+            <FolderPlus className="h-5 w-5" aria-hidden /> {tx(enMode, "پوشه‌ی جدید", "New Folder")}
           </button>
           <button
             type="button"
             onClick={() => setDialog("artist")}
             className="flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold ring-1 ring-foreground/20 transition hover:ring-primary/60 hover:text-primary"
           >
-            <UserPlus className="h-5 w-5" aria-hidden /> افزودن خواننده
+            <UserPlus className="h-5 w-5" aria-hidden /> {tx(enMode, "افزودن خواننده", "Add Singer")}
           </button>
         </div>
       </div>
@@ -152,7 +154,7 @@ export function LibraryView(p: LibraryViewProps) {
             onClick={() => p.setFilter(f)}
             className={cn("gk-chip shrink-0", p.filter === f && "gk-chip-on")}
           >
-            {f}
+            {tx(enMode, f, FILTER_EN[f] ?? f)}
           </button>
         ))}
         <label className="ms-auto flex min-w-52 flex-1 items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2 ring-1 ring-foreground/10 focus-within:ring-primary sm:max-w-xs">
@@ -160,12 +162,12 @@ export function LibraryView(p: LibraryViewProps) {
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="جستجو در کتابخانه…"
-            aria-label="جستجو در کتابخانه"
+            placeholder={tx(enMode, "جستجو در کتابخانه…", "Search your library…")}
+            aria-label={tx(enMode, "جستجو در کتابخانه", "Search your library")}
             className="gk-search-input w-full bg-transparent text-sm outline-none placeholder:text-muted-foreground"
           />
           {query && (
-            <button type="button" aria-label="پاک کردن جستجو" onClick={() => setQuery("")}>
+            <button type="button" aria-label={tx(enMode, "پاک کردن جستجو", "Clear search")} onClick={() => setQuery("")}>
               <X className="h-4 w-4" />
             </button>
           )}
@@ -176,7 +178,7 @@ export function LibraryView(p: LibraryViewProps) {
       {p.filter === "پسندیده‌ها" && (
         <SongList
           list={likedSongs.filter((s) => matchSong(s, q))}
-          empty="اینجا هنوز خالیه؛ روی قلب یه آکورد بزن تا بیاد اینجا."
+          empty={tx(enMode, "اینجا هنوز خالیه؛ روی قلب یه آکورد بزن تا بیاد اینجا.", "Nothing here yet — tap the heart on a chord and it will show up here.")}
           {...p}
           showToast={showToast}
         />
@@ -184,7 +186,7 @@ export function LibraryView(p: LibraryViewProps) {
       {p.filter === "اخیرا دیده‌شده" && (
         <SongList
           list={recentSongs.filter((s) => matchSong(s, q))}
-          empty="هنوز آکوردی ندیدی؛ از صفحه‌ی آکوردها یکی رو باز کن."
+          empty={tx(enMode, "هنوز آکوردی ندیدی؛ از صفحه‌ی آکوردها یکی رو باز کن.", "You have not viewed any chords yet — open one from the chords page.")}
           {...p}
           showToast={showToast}
         />
@@ -193,7 +195,7 @@ export function LibraryView(p: LibraryViewProps) {
       {/* playlists */}
       {showPlaylists && (
         <div className="mt-6">
-          {p.filter === "همه" && <h2 className="mb-2 text-xl font-black">پلی‌لیست‌ها</h2>}
+          {p.filter === "همه" && <h2 className="mb-2 text-xl font-black">{tx(enMode, "پلی‌لیست‌ها", "Playlists")}</h2>}
           <button
             type="button"
             onClick={() => p.setFilter("پسندیده‌ها-detail")}
@@ -203,8 +205,8 @@ export function LibraryView(p: LibraryViewProps) {
               <Heart className="h-7 w-7 fill-white text-white" aria-hidden />
             </span>
             <span className="min-w-0 flex-1">
-              <span className="block truncate font-bold">پسندیده‌ها</span>
-              <span className="block text-sm text-muted-foreground">پلی‌لیست · {likedSongs.length} آکورد</span>
+              <span className="block truncate font-bold">{tx(enMode, "پسندیده‌ها", "Liked")}</span>
+              <span className="block text-sm text-muted-foreground">{enMode ? `Playlist · ${likedSongs.length} chord(s)` : `پلی‌لیست · ${likedSongs.length} آکورد`}</span>
             </span>
           </button>
           {foldersShown.map((f) => (
@@ -212,13 +214,13 @@ export function LibraryView(p: LibraryViewProps) {
               key={f.id}
               folder={f}
               onOpen={() => p.setOpenFolderId(f.id)}
-              onRename={(name) => { p.onRenameFolder(f.id, name); showToast("اسم پوشه عوض شد"); }}
-              onDelete={() => { p.onDeleteFolder(f.id); showToast(`پوشه‌ی «${f.name}» حذف شد`); }}
+              onRename={(name) => { p.onRenameFolder(f.id, name); showToast(tx(enMode, "اسم پوشه عوض شد", "Folder renamed")); }}
+              onDelete={() => { p.onDeleteFolder(f.id); showToast(enMode ? `Folder "${f.name}" deleted` : `پوشه‌ی «${f.name}» حذف شد`); }}
             />
           ))}
           {p.folders.length === 0 && (
             <p className="py-4 text-sm leading-7 text-muted-foreground">
-              هنوز پوشه‌ای نداری. با «پوشه‌ی جدید» یه پلی‌لیست بساز و آکوردهایی که دوست داری رو توش بچین.
+              {tx(enMode, "هنوز پوشه‌ای نداری. با «پوشه‌ی جدید» یه پلی‌لیست بساز و آکوردهایی که دوست داری رو توش بچین.", "You do not have any folders yet. Use \u201CNew Folder\u201D to make a playlist and arrange the chords you like in it.")}
             </p>
           )}
         </div>
@@ -227,7 +229,7 @@ export function LibraryView(p: LibraryViewProps) {
       {/* followed artists */}
       {showArtists && (
         <div className="mt-8">
-          {p.filter === "همه" && <h2 className="mb-2 text-xl font-black">خواننده‌های تو</h2>}
+          {p.filter === "همه" && <h2 className="mb-2 text-xl font-black">{tx(enMode, "خواننده‌های تو", "Your Singers")}</h2>}
           {artistsShown.map((name) => {
             const songs = artistGroups.get(name) ?? [];
             return (
@@ -237,35 +239,35 @@ export function LibraryView(p: LibraryViewProps) {
                   disabled={songs.length === 0}
                   onClick={() => p.onOpenArtist(name)}
                   className="flex min-w-0 flex-1 items-center gap-3 text-start disabled:cursor-default"
-                  aria-label={songs.length ? `صفحه‌ی ${name}` : name}
+                  aria-label={songs.length ? (enMode ? `${homeArtistEn(name)} page` : `صفحه‌ی ${name}`) : (enMode ? homeArtistEn(name) : name)}
                 >
                   {songs[0] ? (
                     <img src={artistProfile(name)?.avatar ?? songs[0].poster} alt="" loading="lazy" className="h-14 w-14 shrink-0 rounded-full object-cover" />
                   ) : (
                     <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-foreground/10 font-fantasy text-2xl text-primary">
-                      {name.slice(0, 1)}
+                      {enMode ? homeArtistEn(name).slice(0, 1) : name.slice(0, 1)}
                     </span>
                   )}
                   <span className="min-w-0">
                     <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeArtistEn(name):name}</span>
                     <span className="block text-sm text-muted-foreground">
-                      خواننده · {songs.length ? `${songs.length} آکورد` : "هنوز آکوردی ازش نداریم"}
+                      {enMode ? `Singer · ${songs.length ? `${songs.length} chord(s)` : "no chords yet"}` : `خواننده · ${songs.length ? `${songs.length} آکورد` : "هنوز آکوردی ازش نداریم"}`}
                     </span>
                   </span>
                 </button>
                 <button
                   type="button"
-                  onClick={() => { p.onToggleArtist(name); showToast(`${name} از کتابخانه حذف شد`); }}
+                  onClick={() => { p.onToggleArtist(name); showToast(enMode ? `${homeArtistEn(name)} removed from your library` : `${name} از کتابخانه حذف شد`); }}
                   className="shrink-0 rounded-full px-4 py-1.5 text-sm font-bold ring-1 ring-foreground/25 transition hover:ring-primary/60 hover:text-primary"
                 >
-                  دنبال می‌کنی
+                  {tx(enMode, "دنبال می‌کنی", "Following")}
                 </button>
               </div>
             );
           })}
           {p.followedArtists.length === 0 && (
             <p className="py-4 text-sm leading-7 text-muted-foreground">
-              هنوز خواننده‌ای به کتابخانه‌ت اضافه نکردی. اسمش رو با «افزودن خواننده» بزن تا اینجا بیاد.
+              {tx(enMode, "هنوز خواننده‌ای به کتابخانه‌ت اضافه نکردی. اسمش رو با «افزودن خواننده» بزن تا اینجا بیاد.", "You have not added any singers to your library yet. Use \u201CAdd Singer\u201D and type a name to see them here.")}
             </p>
           )}
         </div>
@@ -274,23 +276,23 @@ export function LibraryView(p: LibraryViewProps) {
       {/* all songs, add-to-folder from here */}
       {showSongs && (
         <div className="mt-8">
-          <h2 className="mb-2 text-xl font-black">همه‌ی آکوردها</h2>
-          <SongList list={songsShown} empty="چیزی پیدا نشد." {...p} showToast={showToast} />
+          <h2 className="mb-2 text-xl font-black">{tx(enMode, "همه‌ی آکوردها", "All Chords")}</h2>
+          <SongList list={songsShown} empty={tx(enMode, "چیزی پیدا نشد.", "Nothing found.")} {...p} showToast={showToast} />
         </div>
       )}
 
       {dialog === "folder" && (
         <NameDialog
-          title="پوشه‌ی جدید"
-          label="اسم پوشه"
-          placeholder="مثلا: تمرین‌های من"
-          submit="ساختن پوشه"
+          title={tx(enMode, "پوشه‌ی جدید", "New Folder")}
+          label={tx(enMode, "اسم پوشه", "Folder name")}
+          placeholder={tx(enMode, "مثلا: تمرین‌های من", "e.g. My practice")}
+          submit={tx(enMode, "ساختن پوشه", "Create folder")}
           onClose={() => setDialog(null)}
           onSubmit={(name) => {
             const f = p.onCreateFolder(name);
             setDialog(null);
             p.setOpenFolderId(f.id);
-            showToast(`پوشه‌ی «${name}» ساخته شد`);
+            showToast(enMode ? `Folder "${name}" created` : `پوشه‌ی «${name}» ساخته شد`);
           }}
         />
       )}
@@ -303,7 +305,7 @@ export function LibraryView(p: LibraryViewProps) {
           onAdd={(name) => {
             p.onToggleArtist(name);
             setDialog(null);
-            showToast(`${name} به کتابخانه اضافه شد`);
+            showToast(enMode ? `${homeArtistEn(name)} added to your library` : `${name} به کتابخانه اضافه شد`);
           }}
         />
       )}
@@ -334,7 +336,7 @@ function FolderDetail(
   return (
     <section className="gk-view mx-auto max-w-6xl px-4 py-8" aria-labelledby="folder-h">
       <button type="button" onClick={back} className="inline-flex items-center gap-2 text-sm text-muted-foreground transition hover:text-primary">
-        <ArrowRight className="h-4 w-4" aria-hidden /> بازگشت به کتابخانه
+        <ArrowRight className="h-4 w-4" aria-hidden /> {tx(enMode, "بازگشت به کتابخانه", "Back to library")}
       </button>
       <div className="mt-6 flex flex-wrap items-end gap-5">
         {isLiked ? (
@@ -345,14 +347,14 @@ function FolderDetail(
           <FolderCover folder={p.folder!} className="h-28 w-28 rounded-xl" iconClassName="h-12 w-12" />
         )}
         <div className="min-w-0 flex-1">
-          <p className="text-xs font-bold">پلی‌لیست</p>
+          <p className="text-xs font-bold">{tx(enMode, "پلی‌لیست", "Playlist")}</p>
           {renaming && p.folder ? (
             <form
               className="mt-1 flex items-center gap-2"
               onSubmit={(e) => {
                 e.preventDefault();
                 const n = name.trim();
-                if (n) { p.onRenameFolder(p.folder!.id, n); p.showToast("اسم پوشه عوض شد"); }
+                if (n) { p.onRenameFolder(p.folder!.id, n); p.showToast(tx(enMode, "اسم پوشه عوض شد", "Folder renamed")); }
                 setRenaming(false);
               }}
             >
@@ -360,18 +362,18 @@ function FolderDetail(
                 autoFocus
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                aria-label="اسم جدید پوشه"
+                aria-label={tx(enMode, "اسم جدید پوشه", "New folder name")}
                 className="w-full max-w-sm rounded-lg bg-foreground/[0.08] px-4 py-2 text-2xl font-black outline-none ring-1 ring-primary"
               />
-              <button type="submit" className="gk-btn gk-btn-red px-4 py-2 text-sm font-bold">ذخیره</button>
-              <button type="button" onClick={() => setRenaming(false)} className="px-2 text-sm text-muted-foreground">لغو</button>
+              <button type="submit" className="gk-btn gk-btn-red px-4 py-2 text-sm font-bold">{tx(enMode, "ذخیره", "Save")}</button>
+              <button type="button" onClick={() => setRenaming(false)} className="px-2 text-sm text-muted-foreground">{tx(enMode, "لغو", "Cancel")}</button>
             </form>
           ) : (
             <h1 id="folder-h" className="font-fantasy text-4xl leading-[1.6] sm:text-5xl">
-              {isLiked ? "پسندیده‌ها" : p.folder!.name}
+              {isLiked ? tx(enMode, "پسندیده‌ها", "Liked") : p.folder!.name}
             </h1>
           )}
-          <p className="text-sm text-muted-foreground">{songs.length} آکورد</p>
+          <p className="text-sm text-muted-foreground">{enMode ? `${songs.length} chord(s)` : `${songs.length} آکورد`}</p>
         </div>
         <div className="flex flex-wrap gap-2">
           {songs[0] && (
@@ -380,7 +382,7 @@ function FolderDetail(
               onClick={() => p.onOpenSong(songs[0].slug)}
               className="gk-btn gk-btn-red flex items-center gap-2 px-5 py-2.5 text-sm font-bold"
             >
-              <Play className="h-5 w-5 fill-white" aria-hidden /> پخش از اول
+              <Play className="h-5 w-5 fill-white" aria-hidden /> {tx(enMode, "پخش از اول", "Play from start")}
             </button>
           )}
           {!isLiked && (
@@ -391,13 +393,13 @@ function FolderDetail(
                 aria-expanded={adding}
                 className="flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold ring-1 ring-foreground/20 transition hover:ring-primary/60 hover:text-primary"
               >
-                <Plus className="h-5 w-5" aria-hidden /> افزودن آکورد
+                <Plus className="h-5 w-5" aria-hidden /> {tx(enMode, "افزودن آکورد", "Add chord")}
               </button>
               <button
                 type="button"
                 onClick={() => { setName(p.folder!.name); setRenaming(true); }}
                 className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/20 transition hover:text-primary"
-                aria-label="تغییر اسم پوشه"
+                aria-label={tx(enMode, "تغییر اسم پوشه", "Rename folder")}
               >
                 <Pencil className="h-5 w-5" />
               </button>
@@ -406,10 +408,10 @@ function FolderDetail(
                 onClick={() => {
                   p.onDeleteFolder(p.folder!.id);
                   p.setOpenFolderId(null);
-                  p.showToast(`پوشه‌ی «${p.folder!.name}» حذف شد`);
+                  p.showToast(enMode ? `Folder "${p.folder!.name}" deleted` : `پوشه‌ی «${p.folder!.name}» حذف شد`);
                 }}
                 className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/20 transition hover:text-primary"
-                aria-label="حذف پوشه"
+                aria-label={tx(enMode, "حذف پوشه", "Delete folder")}
               >
                 <Trash2 className="h-5 w-5" />
               </button>
@@ -430,14 +432,14 @@ function FolderDetail(
               folders={p.folders}
               onToggleInFolder={(fid) => {
                 p.onToggleSongInFolder(fid, song.slug);
-                p.showToast("پوشه به‌روز شد");
+                p.showToast(tx(enMode, "پوشه به‌روز شد", "Folder updated"));
               }}
               onRemove={
                 isLiked
                   ? undefined
                   : () => {
                       p.onToggleSongInFolder(p.folder!.id, song.slug);
-                      p.showToast(`«${song.title}» از پوشه حذف شد`);
+                      p.showToast(enMode ? `"${homeEn(song).title}" removed from folder` : `«${song.title}» از پوشه حذف شد`);
                     }
               }
             />
@@ -445,23 +447,23 @@ function FolderDetail(
         ) : (
           <p className="py-14 text-center leading-8 text-muted-foreground">
             {isLiked
-              ? "اینجا هنوز خالیه؛ روی قلب یه آکورد بزن تا بیاد اینجا."
-              : "این پوشه خالیه؛ با «افزودن آکورد» آهنگ‌هایی که دوست داری رو بچین توش."}
+              ? tx(enMode, "اینجا هنوز خالیه؛ روی قلب یه آکورد بزن تا بیاد اینجا.", "Nothing here yet — tap the heart on a chord and it will show up here.")
+              : tx(enMode, "این پوشه خالیه؛ با «افزودن آکورد» آهنگ‌هایی که دوست داری رو بچین توش.", "This folder is empty — use \u201CAdd chord\u201D to arrange the songs you like in it.")}
           </p>
         )}
       </div>
 
       {!isLiked && adding && (
         <div className="mt-8 rounded-2xl bg-foreground/[0.04] p-4 ring-1 ring-foreground/10">
-          <h2 className="text-lg font-black">افزودن به این پوشه</h2>
+          <h2 className="text-lg font-black">{tx(enMode, "افزودن به این پوشه", "Add to this folder")}</h2>
           <label className="mt-3 flex items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 ring-1 ring-foreground/10 focus-within:ring-primary">
             <Search className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
             <input
               autoFocus
               value={addQuery}
               onChange={(e) => setAddQuery(e.target.value)}
-              placeholder="آهنگ یا خواننده…"
-              aria-label="جستجوی آکورد برای افزودن"
+              placeholder={tx(enMode, "آهنگ یا خواننده…", "Song or singer…")}
+              aria-label={tx(enMode, "جستجوی آکورد برای افزودن", "Search chords to add")}
               className="gk-search-input w-full bg-transparent text-sm outline-none placeholder:text-muted-foreground"
             />
           </label>
@@ -480,7 +482,7 @@ function FolderDetail(
                     aria-pressed={inside}
                     onClick={() => {
                       p.onToggleSongInFolder(p.folder!.id, song.slug);
-                      p.showToast(inside ? `«${song.title}» از پوشه حذف شد` : `«${song.title}» به پوشه اضافه شد`);
+                      p.showToast(enMode ? (inside ? `"${homeEn(song).title}" removed from folder` : `"${homeEn(song).title}" added to folder`) : (inside ? `«${song.title}» از پوشه حذف شد` : `«${song.title}» به پوشه اضافه شد`));
                     }}
                     className={cn(
                       "flex shrink-0 items-center gap-1 rounded-full px-4 py-1.5 text-sm font-bold transition",
@@ -489,7 +491,7 @@ function FolderDetail(
                         : "ring-1 ring-foreground/25 hover:ring-primary/60 hover:text-primary"
                     )}
                   >
-                    {inside ? <><Check className="h-4 w-4" aria-hidden /> تو پوشه‌ست</> : <><Plus className="h-4 w-4" aria-hidden /> افزودن</>}
+                    {inside ? <><Check className="h-4 w-4" aria-hidden /> {tx(enMode, "تو پوشه‌ست", "In folder")}</> : <><Plus className="h-4 w-4" aria-hidden /> {tx(enMode, "افزودن", "Add")}</>}
                   </button>
                 </div>
               );
@@ -507,6 +509,7 @@ function FolderDetail(
 function SongList(
   p: LibraryViewProps & { list: SongEntry[]; empty: string; showToast: (m: string) => void }
 ) {
+  const enMode = useEnNames();
   if (!p.list.length)
     return <p className="py-14 text-center text-muted-foreground">{p.empty}</p>;
   return (
@@ -524,9 +527,13 @@ function SongList(
             const inside = folder?.songs.includes(song.slug);
             p.onToggleSongInFolder(fid, song.slug);
             p.showToast(
-              inside
-                ? `«${song.title}» از «${folder?.name}» حذف شد`
-                : `«${song.title}» به «${folder?.name}» اضافه شد`
+              enMode
+                ? inside
+                  ? `"${homeEn(song).title}" removed from "${folder?.name}"`
+                  : `"${homeEn(song).title}" added to "${folder?.name}"`
+                : inside
+                  ? `«${song.title}» از «${folder?.name}» حذف شد`
+                  : `«${song.title}» به «${folder?.name}» اضافه شد`
             );
           }}
         />
@@ -556,7 +563,7 @@ function LibSongRow({
   const [menu, setMenu] = useState(false);
   return (
     <div className="group relative flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
-      <button onClick={onOpen} aria-label={`باز کردن آکورد ${song.title}`} className="relative shrink-0">
+      <button onClick={onOpen} aria-label={enMode ? `Open the ${homeEn(song).title} chord sheet` : `باز کردن آکورد ${song.title}`} className="relative shrink-0">
         <img src={songPoster(song)} alt="" loading="lazy" className="h-12 w-12 rounded object-cover" />
         <span className="absolute inset-0 hidden items-center justify-center bg-black/50 group-hover:flex">
           <Play className="h-5 w-5 fill-white text-white" aria-hidden />
@@ -571,7 +578,7 @@ function LibSongRow({
       </span>
       <button
         onClick={onLike}
-        aria-label={liked ? `حذف ${song.title} از پسندیده‌ها` : `پسندیدن ${song.title}`}
+        aria-label={enMode ? (liked ? `Remove ${homeEn(song).title} from Liked` : `Like ${homeEn(song).title}`) : liked ? `حذف ${song.title} از پسندیده‌ها` : `پسندیدن ${song.title}`}
         aria-pressed={liked}
         className="flex h-11 w-11 items-center justify-center"
       >
@@ -580,7 +587,7 @@ function LibSongRow({
       {onRemove && (
         <button
           onClick={onRemove}
-          aria-label={`حذف ${song.title} از این پوشه`}
+          aria-label={enMode ? `Remove ${homeEn(song).title} from this folder` : `حذف ${song.title} از این پوشه`}
           className="flex h-11 w-11 items-center justify-center text-muted-foreground transition hover:text-primary"
         >
           <X className="h-5 w-5" />
@@ -588,7 +595,7 @@ function LibSongRow({
       )}
       <button
         onClick={() => setMenu((v) => !v)}
-        aria-label={`افزودن ${song.title} به پوشه`}
+        aria-label={enMode ? `Add ${homeEn(song).title} to a folder` : `افزودن ${song.title} به پوشه`}
         aria-expanded={menu}
         className="flex h-11 w-11 items-center justify-center text-muted-foreground transition hover:text-foreground"
       >
@@ -599,13 +606,13 @@ function LibSongRow({
           <button aria-hidden tabIndex={-1} className="fixed inset-0 z-10 cursor-default" onClick={() => setMenu(false)} />
           <div
             role="menu"
-            aria-label="افزودن به پوشه"
+            aria-label={tx(enMode, "افزودن به پوشه", "Add to folder")}
             className="absolute end-2 top-14 z-20 w-60 rounded-xl bg-[var(--gk-surface)] p-1.5 shadow-2xl ring-1 ring-foreground/15"
           >
-            <p className="px-3 py-2 text-xs font-bold text-muted-foreground">افزودن به پوشه</p>
+            <p className="px-3 py-2 text-xs font-bold text-muted-foreground">{tx(enMode, "افزودن به پوشه", "Add to folder")}</p>
             {folders.length === 0 && (
               <p className="px-3 pb-2 text-sm leading-6 text-muted-foreground">
-                هنوز پوشه‌ای نداری؛ اول از بالای کتابخانه یه پوشه بساز.
+                {tx(enMode, "هنوز پوشه‌ای نداری؛ اول از بالای کتابخانه یه پوشه بساز.", "You do not have any folders yet — create one at the top of your library first.")}
               </p>
             )}
             {folders.map((f) => {
@@ -642,21 +649,22 @@ function FolderRow({
   onRename: (name: string) => void;
   onDelete: () => void;
 }) {
+  const enMode = useEnNames();
   const [menu, setMenu] = useState(false);
   const [renaming, setRenaming] = useState(false);
   const [name, setName] = useState(folder.name);
   return (
     <div className="group relative flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
-      <button onClick={onOpen} className="flex min-w-0 flex-1 items-center gap-3 text-start" aria-label={`باز کردن پوشه‌ی ${folder.name}`}>
+      <button onClick={onOpen} className="flex min-w-0 flex-1 items-center gap-3 text-start" aria-label={enMode ? `Open folder ${folder.name}` : `باز کردن پوشه‌ی ${folder.name}`}>
         <FolderCover folder={folder} className="h-14 w-14 rounded-md" />
         <span className="min-w-0">
           <span className="block truncate font-bold">{folder.name}</span>
-          <span className="block text-sm text-muted-foreground">پلی‌لیست · {folder.songs.length} آکورد</span>
+          <span className="block text-sm text-muted-foreground">{enMode ? `Playlist · ${folder.songs.length} chord(s)` : `پلی‌لیست · ${folder.songs.length} آکورد`}</span>
         </span>
       </button>
       <button
         onClick={() => setMenu((v) => !v)}
-        aria-label={`گزینه‌های پوشه‌ی ${folder.name}`}
+        aria-label={enMode ? `Options for folder ${folder.name}` : `گزینه‌های پوشه‌ی ${folder.name}`}
         aria-expanded={menu}
         className="flex h-11 w-11 items-center justify-center text-muted-foreground transition hover:text-foreground"
       >
@@ -671,24 +679,24 @@ function FolderRow({
               onClick={() => { setMenu(false); setName(folder.name); setRenaming(true); }}
               className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-start text-sm font-bold transition hover:bg-foreground/[0.08]"
             >
-              <Pencil className="h-4 w-4" aria-hidden /> تغییر اسم
+              <Pencil className="h-4 w-4" aria-hidden /> {tx(enMode, "تغییر اسم", "Rename")}
             </button>
             <button
               role="menuitem"
               onClick={() => { setMenu(false); onDelete(); }}
               className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-start text-sm font-bold text-primary transition hover:bg-foreground/[0.08]"
             >
-              <Trash2 className="h-4 w-4" aria-hidden /> حذف پوشه
+              <Trash2 className="h-4 w-4" aria-hidden /> {tx(enMode, "حذف پوشه", "Delete folder")}
             </button>
           </div>
         </>
       )}
       {renaming && (
         <NameDialog
-          title="تغییر اسم پوشه"
-          label="اسم پوشه"
-          placeholder="اسم پوشه"
-          submit="ذخیره"
+          title={tx(enMode, "تغییر اسم پوشه", "Rename folder")}
+          label={tx(enMode, "اسم پوشه", "Folder name")}
+          placeholder={tx(enMode, "اسم پوشه", "Folder name")}
+          submit={tx(enMode, "ذخیره", "Save")}
           initial={name}
           onClose={() => setRenaming(false)}
           onSubmit={(n) => { onRename(n); setRenaming(false); }}
@@ -709,6 +717,7 @@ function DialogShell({
   onClose: () => void;
   children: React.ReactNode;
 }) {
+  const enMode = useEnNames();
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") { e.stopPropagation(); onClose(); }
@@ -727,7 +736,7 @@ function DialogShell({
       >
         <div className="flex items-center justify-between">
           <h2 className="text-xl font-black">{title}</h2>
-          <button type="button" onClick={onClose} aria-label="بستن" className="flex h-11 w-11 items-center justify-center rounded-full transition hover:bg-foreground/[0.08]">
+          <button type="button" onClick={onClose} aria-label={tx(enMode, "بستن", "Close")} className="flex h-11 w-11 items-center justify-center rounded-full transition hover:bg-foreground/[0.08]">
             <X className="h-5 w-5" />
           </button>
         </div>
@@ -796,16 +805,17 @@ function AddArtistDialog({
   onClose: () => void;
   onAdd: (name: string) => void;
 }) {
+  const enMode = useEnNames();
   const [name, setName] = useState("");
   const q = name.trim();
   const suggestions = artists
-    .filter((a) => !followed.includes(a) && (!q || normQ(a).includes(normQ(q))))
+    .filter((a) => !followed.includes(a) && (!q || normQ(a).includes(normQ(q)) || normQ(homeArtistEn(a)).includes(normQ(q))))
     .sort((a, b) => a.localeCompare(b, "fa"));
   const exact = artists.find((a) => normQ(a) === normQ(q));
   return (
-    <DialogShell title="افزودن خواننده" onClose={onClose}>
+    <DialogShell title={tx(enMode, "افزودن خواننده", "Add Singer")} onClose={onClose}>
       <p className="mt-2 text-sm leading-7 text-muted-foreground">
-        اسم خواننده رو بنویس تا به کتابخانه‌ت اضافه بشه.
+        {tx(enMode, "اسم خواننده رو بنویس تا به کتابخانه‌ت اضافه بشه.", "Type a singer name to add them to your library.")}
       </p>
       <form
         className="mt-3 flex gap-2"
@@ -820,13 +830,13 @@ function AddArtistDialog({
           autoFocus
           value={name}
           onChange={(e) => setName(e.target.value)}
-          placeholder="مثلا: شادمهر عقیلی"
-          aria-label="اسم خواننده"
+          placeholder={tx(enMode, "مثلا: شادمهر عقیلی", "e.g. Shadmehr Aghili")}
+          aria-label={tx(enMode, "اسم خواننده", "Singer name")}
           maxLength={60}
           className="min-w-0 flex-1 rounded-xl bg-foreground/[0.08] px-4 py-3 font-bold outline-none ring-1 ring-foreground/15 focus:ring-primary"
         />
         <button type="submit" disabled={!q} className="gk-btn gk-btn-red shrink-0 px-5 font-bold disabled:opacity-40">
-          افزودن
+          {tx(enMode, "افزودن", "Add")}
         </button>
       </form>
       <div className="mt-4 max-h-72 overflow-y-auto gk-scroll">
@@ -838,11 +848,11 @@ function AddArtistDialog({
             className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-start transition hover:bg-foreground/[0.08]"
           >
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-foreground/10 font-fantasy text-xl text-primary">
-              {a.slice(0, 1)}
+              {enMode ? homeArtistEn(a).slice(0, 1) : a.slice(0, 1)}
             </span>
             <span className="min-w-0 flex-1">
-              <span className="block truncate font-bold">{a}</span>
-              <span className="block text-xs text-muted-foreground">خواننده · {counts.get(a) ?? 0} آکورد</span>
+              <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeArtistEn(a):a}</span>
+              <span className="block text-xs text-muted-foreground">{enMode ? `Singer · ${counts.get(a) ?? 0} chord(s)` : `خواننده · ${counts.get(a) ?? 0} آکورد`}</span>
             </span>
             <Plus className="h-5 w-5 shrink-0 text-muted-foreground" aria-hidden />
           </button>
@@ -850,8 +860,8 @@ function AddArtistDialog({
         {suggestions.length === 0 && (
           <p className="py-3 text-sm leading-7 text-muted-foreground">
             {q
-              ? "از این خواننده هنوز آکوردی نداریم، ولی با «افزودن» میاد تو کتابخانه‌ت."
-              : "همه‌ی خواننده‌ها رو دنبال می‌کنی."}
+              ? tx(enMode, "از این خواننده هنوز آکوردی نداریم، ولی با «افزودن» میاد تو کتابخانه‌ت.", "We do not have any chords by this singer yet, but \u201CAdd\u201D will put them in your library.")
+              : tx(enMode, "همه‌ی خواننده‌ها رو دنبال می‌کنی.", "You already follow every singer.")}
           </p>
         )}
       </div>

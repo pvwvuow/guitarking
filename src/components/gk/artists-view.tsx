@@ -7,6 +7,7 @@ import { Ornament } from "./ornament";
 import { artistProfile } from "@/lib/artists";
 import { homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
+import { tx } from "@/lib/ui-text";
 
 export interface ArtistGroup {
   name: string;
@@ -62,17 +63,17 @@ export function ArtistView({
         className="mt-6 inline-flex items-center gap-2 text-sm text-white/85 drop-shadow transition-colors hover:text-white"
       >
         <ArrowRight className="w-4 h-4" aria-hidden />
-        بازگشت به فهرست خواننده‌ها
+        {tx(enMode, "بازگشت به فهرست خواننده‌ها", "Back to artists index")}
       </button>
 
       <header className="relative rv on">
         <div className="flex items-end gap-5 pb-2 pt-[38vh] sm:pt-[44vh]">
         {profile ? (
-          <img src={profile.avatar} alt={`آواتار ${group.name}`} className="h-24 w-24 shrink-0 rounded-full object-cover ring-4 ring-black/30 shadow-2xl sm:h-32 sm:w-32" />
+          <img src={profile.avatar} alt={enMode ? `${homeArtistEn(group.name)} avatar` : `آواتار ${group.name}`} className="h-24 w-24 shrink-0 rounded-full object-cover ring-4 ring-black/30 shadow-2xl sm:h-32 sm:w-32" />
         ) : (
         <span className="relative w-20 h-20 sm:w-24 sm:h-24 shrink-0 rounded-full bg-gradient-to-br from-primary/15 via-primary/5 to-[oklch(0.72_0.1_62/0.15)] ring-2 ring-primary/25 flex items-center justify-center shadow-lg shadow-primary/10">
           <span className="font-fantasy text-3xl sm:text-4xl text-primary leading-none pb-3">
-            {group.name.slice(0, 1)}
+            {enMode ? homeArtistEn(group.name).slice(0, 1) : group.name.slice(0, 1)}
           </span>
         </span>
         )}
@@ -82,7 +83,7 @@ export function ArtistView({
           </h1>
           <div className="flex flex-wrap gap-2 mt-2 text-xs">
             <span className="chord-latin rounded-full border border-white/25 bg-black/30 px-3 py-1 text-white/90 backdrop-blur-md">
-              {group.songs.length} برگه‌ی اکورد
+              {enMode ? `${group.songs.length} chord sheet${group.songs.length === 1 ? "" : "s"}` : `${group.songs.length} برگه‌ی اکورد`}
             </span>
             {group.keys.map((k) => (
               <span

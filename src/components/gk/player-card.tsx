@@ -4,7 +4,9 @@ import type { RefObject } from "react";
 import { Play, Pause } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Slider } from "@/components/ui/slider";
-import { fmtTime, chordDisplay, chordRootFa, chordQuality } from "@/lib/format";
+import { fmtTime, chordDisplay, chordRoot, chordRootFa, chordQuality } from "@/lib/format";
+import { useEnNames } from "@/lib/name-mode";
+import { tx } from "@/lib/ui-text";
 
 interface Props {
   audioRef: RefObject<HTMLAudioElement | null>;
@@ -30,10 +32,22 @@ interface Props {
 
 const STEP = 0.05;
 
-function offsetLabel(v: number) {
-  if (Math.abs(v) < 0.005) return "هم‌زمان";
+function offsetLabel(v: number, en: boolean) {
+  if (Math.abs(v) < 0.005) return tx(en, "هم‌زمان", "In sync");
   const s = Math.abs(v).toFixed(2);
-  return v > 0 ? `${s} ثانیه زودتر` : `${s} ثانیه دیرتر`;
+  return v > 0
+    ? tx(en, `${s} ثانیه زودتر`, `${s}s earlier`)
+    : tx(en, `${s} ثانیه دیرتر`, `${s}s later`);
+}
+
+/** English chord quality, mirroring chordQuality() in lib/format. */
+function chordQualityEn(chord: string): string {
+  if (chord === "N") return "no chord";
+  if (chord.endsWith("m7")) return "minor seventh";
+  if (chord.endsWith("maj7")) return "major seventh";
+  if (chord.endsWith("7")) return "dominant seventh";
+  if (chord.endsWith("m")) return "minor";
+  return "major";
 }
 
 export function PlayerCard({
@@ -51,6 +65,7 @@ export function PlayerCard({
   syncOffset = 0,
   onSyncOffset,
 }: Props) {
+  const en = useEnNames();
   const isN = currentChord === "N";
   const showBeats = typeof beatInBar === "number" && !!bpb && bpb > 1;
   const showNext = !!nextChord && nextChord !== "N" && nextChord !== currentChord;
@@ -65,7 +80,7 @@ export function PlayerCard({
           aria-live="polite"
         >
           <div className="text-center">
-            <p className="mb-1 flex items-center justify-center gap-2 text-[11px] text-muted-foreground">آکورد همین حالا<span className={`gk-eq ${playing?"on":""}`} aria-hidden><i/><i/><i/><i/><i/></span></p>
+            <p className="mb-1 flex items-center justify-center gap-2 text-[11px] text-muted-foreground">{tx(en, "آکورد همین حالا", "Current chord")}<span className={`gk-eq ${playing?"on":""}`} aria-hidden><i/><i/><i/><i/><i/></span></p>
             <p
               key={currentChord}
               className={`chord-latin text-4xl sm:text-5xl font-black leading-none transition-transform duration-150 ${
@@ -75,7 +90,7 @@ export function PlayerCard({
               {chordDisplay(currentChord)}
             </p>
             <p className="text-xs text-muted-foreground mt-1.5">
-              {isN ? "بدون آکورد مشخص" : `${chordRootFa(currentChord)} — ${chordQuality(currentChord)}`}
+              {isN ? tx(en, "بدون آکورد مشخص", "No clear chord") : tx(en, `${chordRootFa(currentChord)} — ${chordQuality(currentChord)}`, `${chordRoot(currentChord)} — ${chordQualityEn(currentChord)}`)}
             </p>
             {showBeats && (
               <div className="flex justify-center gap-1.5 mt-2.5" dir="ltr" aria-hidden>
@@ -99,12 +114,12 @@ export function PlayerCard({
                   soon ? "text-primary font-bold" : "text-muted-foreground"
                 }`}
               >
-                بعدی:{" "}
+                {tx(en, "بعدی:", "Next:")}{" "}
                 <b className="chord-latin text-foreground">{chordDisplay(nextChord as string)}</b>
                 {typeof beatsToNext === "number" && beatsToNext > 0 && beatsToNext <= 16 && (
                   <>
                     {" · "}
-                    <span className="chord-latin tabular-nums">{beatsToNext}</span> ضرب دیگر
+                    <span className="chord-latin tabular-nums">{beatsToNext}</span> {tx(en, "ضرب دیگر", beatsToNext === 1 ? "beat to go" : "beats to go")}
                   </>
                 )}
               </p>
@@ -119,7 +134,7 @@ export function PlayerCard({
               size="icon"
               onClick={onToggle}
               className="gk-play h-14 w-14 shrink-0 rounded-full"
-              aria-label={playing ? "مکث" : "پخش"}
+              aria-label={playing ? tx(en, "مکث", "Pause") : tx(en, "پخش", "Play")}
             >
               {playing ? (
                 <Pause className="h-6 w-6 fill-white" aria-hidden />
@@ -133,7 +148,7 @@ export function PlayerCard({
                 max={duration || 1}
                 step={0.1}
                 onValueChange={(v) => onSeek(v[0])}
-                aria-label="جلو و عقب بردن آهنگ"
+                aria-label={tx(en, "جلو و عقب بردن آهنگ", "Seek through the song")}
               />
             </div>
             <span className="chord-latin text-xs text-muted-foreground tabular-nums shrink-0" dir="ltr">
@@ -142,25 +157,25 @@ export function PlayerCard({
           </div>
           {onSyncOffset && (
             <div className="mt-3 flex flex-wrap items-center justify-center gap-1.5 text-[11px] text-muted-foreground sm:justify-start">
-              <span>هماهنگی متن با صدا:</span>
+              <span>{tx(en, "هماهنگی متن با صدا:", "Lyrics sync offset:")}</span>
               <button
                 type="button"
                 onClick={() => onSyncOffset(syncOffset - STEP)}
                 className="min-h-9 rounded-full px-3 py-1 font-bold transition-colors hover:bg-foreground/[0.07] hover:text-primary"
-                title="متن و آکورد کمی دیرتر روشن شوند (مثلاً با هدفون بی‌سیم)"
+                title={tx(en, "متن و آکورد کمی دیرتر روشن شوند (مثلاً با هدفون بی‌سیم)", "Light up lyrics and chords a bit later (e.g. with wireless headphones)")}
               >
-                دیرتر
+                {tx(en, "دیرتر", "Later")}
               </button>
               <span className="min-w-24 text-center tabular-nums text-foreground">
-                {offsetLabel(syncOffset)}
+                {offsetLabel(syncOffset, en)}
               </span>
               <button
                 type="button"
                 onClick={() => onSyncOffset(syncOffset + STEP)}
                 className="min-h-9 rounded-full px-3 py-1 font-bold transition-colors hover:bg-foreground/[0.07] hover:text-primary"
-                title="متن و آکورد کمی زودتر روشن شوند"
+                title={tx(en, "متن و آکورد کمی زودتر روشن شوند", "Light up lyrics and chords a bit earlier")}
               >
-                زودتر
+                {tx(en, "زودتر", "Earlier")}
               </button>
               {Math.abs(syncOffset) >= 0.005 && (
                 <button
@@ -168,7 +183,7 @@ export function PlayerCard({
                   onClick={() => onSyncOffset(0)}
                   className="px-1.5 py-0.5 hover:text-primary transition-colors"
                 >
-                  بازنشانی
+                  {tx(en, "بازنشانی", "Reset")}
                 </button>
               )}
             </div>

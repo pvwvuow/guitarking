@@ -18,6 +18,7 @@ import type { AnalysisResult } from "@/lib/types";
 import {
   buildChordSheet,
   chordDisplay,
+  chordRoot,
   chordRootFa,
   fmtTime,
   keyLabelFa,
@@ -35,6 +36,8 @@ import { PlayerCard } from "./player-card";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
 import { cn } from "@/lib/utils";
+import { useEnNames } from "@/lib/name-mode";
+import { tx } from "@/lib/ui-text";
 
 interface Props {
   result: AnalysisResult;
@@ -44,6 +47,7 @@ interface Props {
 }
 
 export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
+  const en = useEnNames();
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const listRef = useRef<HTMLDivElement | null>(null);
   const { toast } = useToast();
@@ -116,9 +120,9 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
   const copySheet = async () => {
     try {
       await navigator.clipboard.writeText(buildChordSheet(fileName, result));
-      toast({ title: "کپی شد", description: "برگه‌ی آکورد در کلیپ‌بورد است." });
+      toast({ title: tx(en, "کپی شد", "Copied"), description: tx(en, "برگه‌ی آکورد در کلیپ‌بورد است.", "The chord sheet is on your clipboard.") });
     } catch {
-      toast({ title: "کپی ناموفق بود", variant: "destructive" });
+      toast({ title: tx(en, "کپی ناموفق بود", "Copy failed"), variant: "destructive" });
     }
   };
 
@@ -132,7 +136,7 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
     a.download = `${fileName.replace(/\.[^.]+$/, "") || "chords"}-chords.txt`;
     a.click();
     URL.revokeObjectURL(url);
-    toast({ title: "دانلود شد", description: "برگه‌ی آکورد ذخیره شد." });
+    toast({ title: tx(en, "دانلود شد", "Downloaded"), description: tx(en, "برگه‌ی آکورد ذخیره شد.", "The chord sheet was saved.") });
   };
 
   const [exportingImg, setExportingImg] = useState(false);
@@ -140,9 +144,9 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
     setExportingImg(true);
     try {
       await downloadAnalysisSheetImage(fileName, result);
-      toast({ title: "عکس ساخته شد", description: "برگه‌ی اکورد به‌صورت تصویر ذخیره شد." });
+      toast({ title: tx(en, "عکس ساخته شد", "Image created"), description: tx(en, "برگه‌ی اکورد به‌صورت تصویر ذخیره شد.", "The chord sheet was saved as an image.") });
     } catch {
-      toast({ title: "ساخت عکس ناموفق بود", variant: "destructive" });
+      toast({ title: tx(en, "ساخت عکس ناموفق بود", "Image export failed"), variant: "destructive" });
     } finally {
       setExportingImg(false);
     }
@@ -151,27 +155,33 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
   const stats = [
     {
       icon: KeyRound,
-      label: "کلید آهنگ",
-      value: keyLabelFa(result.key),
-      sub: keyLabelLatin(result.key),
+      label: tx(en, "کلید آهنگ", "Song key"),
+      value: en ? keyLabelLatin(result.key) : keyLabelFa(result.key),
+      sub: tx(en, keyLabelLatin(result.key), "Tonic and mode"),
+      big: true,
     },
     {
       icon: Gauge,
-      label: "تمپو",
+      label: tx(en, "تمپو", "Tempo"),
       value: `${Math.round(result.tempo)}`,
-      sub: result.bpb === 3 ? "ضرب در دقیقه · سه‌ضربی" : "ضرب در دقیقه",
+      sub: result.bpb === 3
+        ? tx(en, "ضرب در دقیقه · سه‌ضربی", "beats per minute · triple time")
+        : tx(en, "ضرب در دقیقه", "beats per minute"),
+      big: false,
     },
     {
       icon: Clock3,
-      label: "مدت آهنگ",
+      label: tx(en, "مدت آهنگ", "Song length"),
       value: fmtTime(result.duration),
-      sub: "از اول تا آخر",
+      sub: tx(en, "از اول تا آخر", "start to finish"),
+      big: false,
     },
     {
       icon: Sparkles,
-      label: "اطمینان تشخیص",
-      value: `${Math.round(result.confidence * 100)}٪`,
-      sub: "میانگین تطبیق الگوها",
+      label: tx(en, "اطمینان تشخیص", "Detection confidence"),
+      value: tx(en, `${Math.round(result.confidence * 100)}٪`, `${Math.round(result.confidence * 100)}%`),
+      sub: tx(en, "میانگین تطبیق الگوها", "average pattern match"),
+      big: false,
     },
   ];
 
@@ -184,13 +194,13 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
         className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
       >
         <ArrowRight className="w-4 h-4" aria-hidden />
-        بازگشت
+        {tx(en, "بازگشت", "Back")}
       </button>
 
       {/* header row */}
       <div className="flex items-center justify-between gap-3 flex-wrap">
         <div className="min-w-0">
-          <h2 className="text-lg font-extrabold">برگه‌ی آکورد آماده است!</h2>
+          <h2 className="text-lg font-extrabold">{tx(en, "برگه‌ی آکورد آماده است!", "Your chord sheet is ready!")}</h2>
           <p className="text-sm text-muted-foreground chord-latin truncate max-w-sm" dir="ltr">
             {fileName}
           </p>
@@ -202,19 +212,19 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
             ) : (
               <ImageDown className="w-4 h-4" aria-hidden />
             )}
-            خروجی عکس
+            {tx(en, "خروجی عکس", "Export image")}
           </Button>
           <Button variant="outline" size="sm" onClick={downloadSheet}>
             <Download className="w-4 h-4" aria-hidden />
-            دانلود برگه
+            {tx(en, "دانلود برگه", "Download sheet")}
           </Button>
           <Button variant="outline" size="sm" onClick={copySheet}>
             <Copy className="w-4 h-4" aria-hidden />
-            کپی متن
+            {tx(en, "کپی متن", "Copy text")}
           </Button>
           <Button variant="secondary" size="sm" onClick={onReset}>
             <RotateCcw className="w-4 h-4" aria-hidden />
-            آهنگ جدید
+            {tx(en, "آهنگ جدید", "New song")}
           </Button>
         </div>
       </div>
@@ -230,7 +240,7 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
             <p
               className={cn(
                 "text-xl font-extrabold",
-                s.label === "کلید آهنگ" && "text-lg"
+                s.big && "text-lg"
               )}
             >
               {s.value}
@@ -259,7 +269,7 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
       <div>
         <p className="text-xs text-muted-foreground mb-2 flex items-center gap-1.5">
           <ListMusic className="w-4 h-4" aria-hidden />
-          روی خط زمانی کلیک کن تا پخش از آن نقطه شروع شود:
+          {tx(en, "روی خط زمانی کلیک کن تا پخش از آن نقطه شروع شود:", "Click the timeline to start playback from that point:")}
         </p>
         <div
           dir="ltr"
@@ -269,7 +279,7 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
             className="flex h-20 w-full cursor-pointer bg-secondary/50"
             onClick={ribbonSeek}
             role="slider"
-            aria-label="خط زمانی آکوردها"
+            aria-label={tx(en, "خط زمانی آکوردها", "Chord timeline")}
             aria-valuenow={Math.round(clock)}
             aria-valuemin={0}
             aria-valuemax={Math.round(result.duration)}
@@ -328,7 +338,7 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
 
       {/* all chords in order */}
       <div className="rounded-xl border bg-card/70">
-        <p className="text-sm font-bold px-4 pt-3 pb-2">همه‌ی آکوردها به ترتیب</p>
+        <p className="text-sm font-bold px-4 pt-3 pb-2">{tx(en, "همه‌ی آکوردها به ترتیب", "All chords in order")}</p>
         <div ref={listRef} className="relative max-h-96 overflow-y-auto gk-scroll border-t">
           {result.segments.map((sg, i) => {
             const active = i === curIdx;
@@ -359,7 +369,7 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
                   {chordDisplay(sg.chord)}
                 </span>
                 <span className="text-[10px] text-muted-foreground">
-                  {active ? "◄ همین حالا" : `${chordRootFa(sg.chord)}`}
+                  {active ? tx(en, "◄ همین حالا", "◄ Now") : en ? chordRoot(sg.chord) : chordRootFa(sg.chord)}
                 </span>
               </button>
             );
@@ -368,9 +378,7 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
       </div>
 
       <p className="text-[11px] text-muted-foreground leading-6 px-1">
-        نکته: تشخیص آکورد به‌صورت خودکار با تحلیل طیف هارمونیک انجام می‌شود و در
-        آهنگ‌های پیچیده ممکن است خطا داشته باشد؛ برگه را به‌عنوان نقطه‌ی شروع
-        تمرین در نظر بگیر.
+        {tx(en, "نکته: تشخیص آکورد به‌صورت خودکار با تحلیل طیف هارمونیک انجام می‌شود و در آهنگ‌های پیچیده ممکن است خطا داشته باشد؛ برگه را به‌عنوان نقطه‌ی شروع تمرین در نظر بگیر.", "Note: chords are detected automatically by harmonic spectrum analysis and may be wrong in complex songs; treat this sheet as a starting point for practice.")}
       </p>
     </div>
   );

@@ -50,6 +50,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { homeEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
+import { tx, genreEn } from "@/lib/ui-text";
 
 interface Props {
   song: SongEntry;
@@ -61,6 +62,61 @@ interface Props {
 
 const SEG_NOTE =
   "متن‌های داخل برگه برای نمایش چیدمان اکورد نمونه‌سازی شده‌اند و به‌زودی با متن رسمی ترانه جایگزین می‌شوند.";
+
+const SEG_NOTE_EN =
+  "The lyrics in this sheet are placeholders for the chord layout and will soon be replaced with the official lyrics.";
+
+/** Section labels are UI terms (بند/همخوان/پل…), so EN mode translates
+    them; quoted lyric fragments inside a label stay Persian. */
+const SECTION_EN: Record<string, string> = {
+  "بند پایانی": "Final verse",
+  "همخوان پایانی": "Final chorus",
+  "پرسش و پاسخ": "Call and response",
+};
+function sectionLabelEn(label: string): string {
+  if (SECTION_EN[label]) return SECTION_EN[label];
+  let s = label
+    .replace(/\u200c/g, "")
+    .replace(/،/g, ",")
+    .replace(/[۰-۹]/g, (c) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(c)));
+  const rep: [RegExp, string][] = [
+    [/مصرع پایانی بند/g, "final line of verse"],
+    [/مصرع اول تکرار/g, "first line repeats"],
+    [/مصرع اول/g, "first line"],
+    [/بین بندها/g, "between verses"],
+    [/بعد از هر بند/g, "after each verse"],
+    [/در پایان/g, "at the end"],
+    [/در اجرا/g, "in performance"],
+    [/تکرار میشود/g, "repeats"],
+    [/پیشهمخوان/g, "pre-chorus"],
+    [/ترجیعبند/g, "chorus"],
+    [/همخوان/g, "chorus"],
+    [/بندها/g, "verses"],
+    [/بند/g, "verse"],
+    [/ورس/g, "verse"],
+    [/بریج/g, "bridge"],
+    [/پل/g, "bridge"],
+    [/کراس/g, "chorus"],
+    [/سولو|سلو/g, "solo"],
+    [/اینترو/g, "intro"],
+    [/اوترو/g, "outro"],
+    [/پایان/g, "ending"],
+    [/پایانی/g, "final"],
+    [/مصرع/g, "line"],
+    [/تکرار/g, "repeat"],
+    [/سپس/g, "then"],
+    [/اول/g, "1"],
+    [/دوم/g, "2"],
+    [/سوم/g, "3"],
+    [/چهارم/g, "4"],
+    [/پنجم/g, "5"],
+    [/ششم/g, "6"],
+    [/ و /g, " and "],
+  ];
+  for (const [re, to] of rep) s = s.replace(re, to);
+  return s.replace(/\s+/g, " ").trim().replace(/[a-z]/, (c) => c.toUpperCase());
+}
+
 
 const SUNG = "text-[oklch(0.545_0.212_26)]";
 const OFFSET_KEY = "gk-sync-offset";
@@ -138,6 +194,7 @@ function cardLabel(label: string) {
 
 export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
   const enMode = useEnNames(); const en = homeEn(song);
+  const num = (n: number) => (enMode ? String(n) : faNum(n));
   const [semi, setSemi] = useState(0);
   const [exporting, setExporting] = useState(false);
   const [exportErr, setExportErr] = useState(false);
@@ -502,7 +559,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
         className="mt-4 inline-flex text-white/80 hover:text-white items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
       >
         <ArrowRight className="w-4 h-4" aria-hidden />
-        بازگشت به آرشیو اکوردها
+        {tx(enMode, "بازگشت به آرشیو اکوردها", "Back to the chord archive")}
       </button>
 
       <header className="relative mt-6 text-white">
@@ -510,37 +567,37 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
             English artist / title / key beside it, actions underneath */}
         <div dir="ltr" className="flex items-end gap-5 sm:gap-7">
           <div className="relative aspect-square h-28 w-28 shrink-0 sm:h-32 sm:w-32">
-            <img src={songPoster(song)} alt={`پوستر ${song.title}`} className="relative block h-full w-full rounded-xl object-cover ring-1 ring-white/25" />
+            <img src={songPoster(song)} alt={tx(enMode, `پوستر ${song.title}`, `Poster for ${en.title}`)} className="relative block h-full w-full rounded-xl object-cover ring-1 ring-white/25" />
           </div>
           <div dir="ltr" className="min-w-0 pb-1 text-left">
-            <a href={`#/artist/${encodeURIComponent(song.artist)}`} title={song.artist} className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline">{enMode ? en.artist : song.artist}</a>
+            <a href={`#/artist/${encodeURIComponent(song.artist)}`} title={enMode ? en.artist : song.artist} className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline">{enMode ? en.artist : song.artist}</a>
             <h1 className={(enMode?"font-magazine italic ":"")+"mt-1 truncate text-4xl font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl"}>{enMode ? en.title : song.title}</h1>
             <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] text-white/70">
               <span>Key <b className="chord-latin text-sm normal-case tracking-normal text-white">{currentKey}</b></span>
               {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className="chord-latin text-sm tracking-normal text-white">{song.tempo}</b> BPM</span></> : null}
-              {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span>{song.genre === "پاپ" ? "Pop" : song.genre === "راک" ? "Rock" : "Folk"}</span></> : null}
+              {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span>{enMode ? genreEn(song.genre) : song.genre === "پاپ" ? "Pop" : song.genre === "راک" ? "Rock" : "Folk"}</span></> : null}
             </p>
             <div dir="rtl" className="absolute right-0 top-full mt-3 inline-flex items-center gap-1 whitespace-nowrap rounded-full bg-black/25 p-1 ring-1 ring-white/20 backdrop-blur-md sm:static sm:mt-4">
               {song.audio && (
-                <button type="button" onClick={toggle} aria-label={playing ? "توقف" : "پخش و دنبال کردن برگه"} title="Space" className="gk-play flex h-10 items-center gap-1.5 rounded-full ps-3 pe-4 sm:ps-4 sm:pe-5 text-sm font-bold">
+                <button type="button" onClick={toggle} aria-label={playing ? tx(enMode, "توقف", "Stop") : tx(enMode, "پخش و دنبال کردن برگه", "Play and follow the sheet")} title="Space" className="gk-play flex h-10 items-center gap-1.5 rounded-full ps-3 pe-4 sm:ps-4 sm:pe-5 text-sm font-bold">
                   {playing ? <Pause className="h-5 w-5 fill-white" /> : <Play className="h-5 w-5 fill-white" />}
-                  {playing ? "توقف" : <><span className="sm:hidden">پخش</span><span className="hidden sm:inline">پخش و دنبال کردن</span></>}
+                  {playing ? tx(enMode, "توقف", "Stop") : <><span className="sm:hidden">{tx(enMode, "پخش", "Play")}</span><span className="hidden sm:inline">{tx(enMode, "پخش و دنبال کردن", "Play and follow")}</span></>}
                 </button>
               )}
               <button type="button" onClick={handleExport} disabled={exporting} className="flex h-10 items-center gap-1.5 rounded-full px-2.5 text-sm sm:px-4 font-bold text-white transition-colors hover:bg-white/10 disabled:opacity-60">
                 {exporting ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : <ImageDown className="h-4.5 w-4.5" />}
-                {exporting ? "در حال ساخت…" : <><span className="hidden min-[430px]:inline sm:hidden">دانلود عکس</span><span className="hidden sm:inline">دانلود عکس آکورد</span></>}
+                {exporting ? tx(enMode, "در حال ساخت…", "Making…") : <><span className="hidden min-[430px]:inline sm:hidden">{tx(enMode, "دانلود عکس", "Download image")}</span><span className="hidden sm:inline">{tx(enMode, "دانلود عکس آکورد", "Download chord image")}</span></>}
               </button>
-              <button type="button" aria-label="اشتراک" title={shared ? "لینک کپی شد" : "اشتراک"} onClick={async () => { const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: `${song.title} — ${song.artist}`, url }); } else { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } } catch { /* user cancelled */ } }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10">{shared ? <Check className="h-5 w-5 text-emerald-300" /> : <Share2 className="h-5 w-5" />}</button>
-              {onLike && <button type="button" aria-label="پسندیدن" title="پسندیدن" onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
-              <div className="flex h-10 items-center gap-0.5 border-s border-white/15 ps-1.5" title="تغییر گام (+ / −)">
-                <button type="button" aria-label="نیم‌پرده پایین" onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Minus className="h-4 w-4" /></button>
-                <button type="button" onClick={() => setSemi(0)} title="گام اصلی (0)" className="chord-latin min-w-9 text-center sm:min-w-11 text-base font-black text-white">{currentKey}</button>
-                <button type="button" aria-label="نیم‌پرده بالا" onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Plus className="h-4 w-4" /></button>
+              <button type="button" aria-label={tx(enMode, "اشتراک", "Share")} title={shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک", "Share")} onClick={async () => { const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.title} — ${en.artist}` : `${song.title} — ${song.artist}`, url }); } else { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } } catch { /* user cancelled */ } }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10">{shared ? <Check className="h-5 w-5 text-emerald-300" /> : <Share2 className="h-5 w-5" />}</button>
+              {onLike && <button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} title={tx(enMode, "پسندیدن", "Like")} onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
+              <div className="flex h-10 items-center gap-0.5 border-s border-white/15 ps-1.5" title={tx(enMode, "تغییر گام (+ / −)", "Transpose (+ / −)")}>
+                <button type="button" aria-label={tx(enMode, "نیم‌پرده پایین", "Half step down")} onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Minus className="h-4 w-4" /></button>
+                <button type="button" onClick={() => setSemi(0)} title={tx(enMode, "گام اصلی (0)", "Original key (0)")} className="chord-latin min-w-9 text-center sm:min-w-11 text-base font-black text-white">{currentKey}</button>
+                <button type="button" aria-label={tx(enMode, "نیم‌پرده بالا", "Half step up")} onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Plus className="h-4 w-4" /></button>
               </div>
             </div>
-            {exportErr && <p className="mt-2 text-xs font-bold text-red-300">ساخت عکس ناموفق بود، دوباره امتحان کن</p>}
-            {audioErr && <p className="mt-2 text-xs font-bold text-red-300">فایل صوتی لود نشد؛ اتصال اینترنت را چک کن و دوباره پخش را بزن</p>}
+            {exportErr && <p className="mt-2 text-xs font-bold text-red-300">{tx(enMode, "ساخت عکس ناموفق بود، دوباره امتحان کن", "Image export failed, try again")}</p>}
+            {audioErr && <p className="mt-2 text-xs font-bold text-red-300">{tx(enMode, "فایل صوتی لود نشد؛ اتصال اینترنت را چک کن و دوباره پخش را بزن", "The audio file did not load; check your connection and press play again")}</p>}
           </div>
         </div>
       </header>
@@ -554,8 +611,8 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
           >
             <Repeat className="w-3.5 h-3.5" aria-hidden />
             {folded
-              ? "بخش‌های تکراری با همان اکوردها یک بار نوشته شده‌اند · نمایش کامل"
-              : "جمع کردن بخش‌های تکراری"}
+              ? tx(enMode, "بخش‌های تکراری با همان اکوردها یک بار نوشته شده‌اند · نمایش کامل", "Repeated sections are written once with the same chords · Show all")
+              : tx(enMode, "جمع کردن بخش‌های تکراری", "Fold repeated sections")}
           </button>
         )}
         <div className="relative">
@@ -585,22 +642,22 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
                   >
                     <span className="inline-flex items-center gap-1.5 text-sm font-bold">
                       <Repeat className="w-4 h-4 text-primary" aria-hidden />
-                      تکرار «{item.label}»
+                      {tx(enMode, `تکرار «${item.label}»`, `Repeat “${sectionLabelEn(item.label)}”`)}
                       {item.view.count < song.sections[item.view.of].lines.length && (
                         <span className="font-normal text-xs text-muted-foreground">
-                          ({faNum(item.view.count)} خط)
+                          ({num(item.view.count)} {tx(enMode, "خط", item.view.count === 1 ? "line" : "lines")})
                         </span>
                       )}
                     </span>
                     {item.view.times > 1 && (
                       <span className="rounded-full bg-primary text-primary-foreground text-[11px] px-2 py-0.5">
                         {live && pass > 0
-                          ? `دور ${faNum(pass)} از ${faNum(item.view.times)}`
-                          : `${faNum(item.view.times)} بار`}
+                          ? tx(enMode, `دور ${faNum(pass)} از ${faNum(item.view.times)}`, `Round ${pass} of ${item.view.times}`)
+                          : tx(enMode, `${faNum(item.view.times)} بار`, `${item.view.times} times`)}
                       </span>
                     )}
                     {live && playing && (
-                      <span className="text-[11px] text-primary">در حال پخش، همان بالا را بخوان</span>
+                      <span className="text-[11px] text-primary">{tx(enMode, "در حال پخش، همان بالا را بخوان", "Playing now — read it up above")}</span>
                     )}
                     <span className="flex flex-wrap gap-1" dir="ltr">
                       {chords.map((c, i) => (
@@ -628,7 +685,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
                   <div aria-hidden className={cn("mb-2.5 flex items-center gap-4", ri > 0 && "mt-7")}>
                     <span className="h-px flex-1 bg-gradient-to-l from-transparent via-primary/35 to-primary/5" />
                     <span className="flex items-center gap-2 text-[11px] font-black tracking-wide text-muted-foreground">
-                      <i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />{item.label}<i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />
+                      <i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />{tx(enMode, item.label, sectionLabelEn(item.label))}<i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />
                     </span>
                     <span className="h-px flex-1 bg-gradient-to-r from-transparent via-primary/35 to-primary/5" />
                   </div>
@@ -696,7 +753,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
                                 )}
                                 title={
                                   seg.auto && !hide
-                                    ? "این اکورد را موتور گیتارکینگ وسط خط شنیده"
+                                    ? tx(enMode, "این اکورد را موتور گیتارکینگ وسط خط شنیده", "GuitarKing's engine heard this chord mid-line")
                                     : undefined
                                 }
                                 aria-hidden={hide || undefined}
@@ -743,8 +800,8 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
                     >
                       <Repeat className="w-3 h-3" aria-hidden />
                       {pass > 0 && playing
-                        ? `دور ${faNum(pass)} از ${faNum(item.times)}`
-                        : `${faNum(item.times)} بار`}
+                        ? tx(enMode, `دور ${faNum(pass)} از ${faNum(item.times)}`, `Round ${pass} of ${item.times}`)
+                        : tx(enMode, `${faNum(item.times)} بار`, `${item.times} times`)}
                     </span>
                   )}
                 </div>
@@ -755,13 +812,13 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
         </div>
         <p className="mt-8 text-center text-[11px] leading-6 text-muted-foreground">
           {song.source === "bot"
-            ? "اکوردها بر پایه‌ی شنیده‌ی گیتارکینگ است. "
-            : "اکوردها توسط گیتارکینگ نوشته شده. "}
-          {!song.officialLyrics && SEG_NOTE}
+            ? tx(enMode, "اکوردها بر پایه‌ی شنیده‌ی گیتارکینگ است. ", "Chords are based on what GuitarKing heard. ")
+            : tx(enMode, "اکوردها توسط گیتارکینگ نوشته شده. ", "Chords written by GuitarKing. ")}
+          {!song.officialLyrics && tx(enMode, SEG_NOTE, SEG_NOTE_EN)}
         </p>
         {song.sourceRef && (
           <p className="mt-1.5 text-center text-[11px] text-muted-foreground">
-            منبع متن و آهنگ:{" "}
+            {tx(enMode, "منبع متن و آهنگ:", "Lyrics and song source:")}{" "}
             <a
               href={song.sourceRef.url}
               target="_blank"
@@ -779,7 +836,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
 
       {/* chord diagrams */}
       <section className="mt-8">
-        <SectionTitle>دیاگرام اکوردهای این برگه</SectionTitle>
+        <SectionTitle>{tx(enMode, "دیاگرام اکوردهای این برگه", "Chord diagrams for this sheet")}</SectionTitle>
         <div className="flex flex-wrap justify-center gap-x-5 gap-y-3" dir="ltr">
           {diagrams.map((c, i) => (
             <ChordDiagram key={`${c}-${i}`} chord={c} />
@@ -790,7 +847,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
       {/* play-along player — follows the sheet word by word, chords on the beat */}
       {hasSync && (
         <section className="mt-8">
-          <SectionTitle>پخش همراه برگه</SectionTitle>
+          <SectionTitle>{tx(enMode, "پخش همراه برگه", "Play along with the sheet")}</SectionTitle>
           <PlayerCard
             audioRef={audioRef}
             playing={playing}
@@ -820,7 +877,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
           className="fixed bottom-5 left-1/2 -translate-x-1/2 z-40 inline-flex items-center gap-1.5 rounded-full bg-primary text-primary-foreground px-4 py-2 text-xs shadow-lg shadow-primary/30"
         >
           <LocateFixed className="w-4 h-4" aria-hidden />
-          برگرد به خطی که پخش می‌شود
+          {tx(enMode, "برگرد به خطی که پخش می‌شود", "Back to the playing line")}
         </button>
       )}
 
@@ -829,19 +886,19 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
         <section className="mx-auto mt-12 max-w-2xl">
           <p className="flex items-center gap-2 font-extrabold">
             <Sparkles className="w-4.5 h-4.5 text-primary" aria-hidden />
-            تحلیل خودکار گیتارکینگ
+            {tx(enMode, "تحلیل خودکار گیتارکینگ", "GuitarKing auto analysis")}
           </p>
           <div className="flex flex-wrap gap-2 mt-3">
             {song.bot.duration ? (
-              <Chip>مدت: <b className="chord-latin">{song.bot.duration}</b></Chip>
+              <Chip>{tx(enMode, "مدت:", "Duration:")} <b className="chord-latin">{song.bot.duration}</b></Chip>
             ) : null}
-            <Chip>تمپو: <b>{song.bot.tempo}</b></Chip>
-            <Chip>کلید: <b className="chord-latin">{song.bot.key}</b></Chip>
+            <Chip>{tx(enMode, "تمپو:", "Tempo:")} <b>{song.bot.tempo}</b></Chip>
+            <Chip>{tx(enMode, "کلید:", "Key:")} <b className="chord-latin">{song.bot.key}</b></Chip>
             <Chip>
-              اطمینان:{" "}
+              {tx(enMode, "اطمینان:", "Confidence:")}{" "}
               <b>
                 {botConfidence(song.bot.confidence)}
-                ٪
+                {tx(enMode, "٪", "%")}
               </b>
             </Chip>
           </div>
@@ -872,7 +929,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
           </div>
           {onPlayDemo && (
             <Button className="mt-5" onClick={onPlayDemo}>
-              پخش و تحلیل کامل این آهنگ
+              {tx(enMode, "پخش و تحلیل کامل این آهنگ", "Play and fully analyze this song")}
             </Button>
           )}
         </section>

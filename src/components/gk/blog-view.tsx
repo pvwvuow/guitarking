@@ -9,6 +9,10 @@ import { Ornament } from "./ornament";
 import { cn } from "@/lib/utils";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
+import { tx, dateEn } from "@/lib/ui-text";
+
+/* post kind is a UI category chip, so it translates; post title/body stay Persian */
+const kindEn = (k: Post["kind"]) => (k === "خبر" ? "News" : k === "آموزش" ? "Tutorial" : k);
 
 /* ── blog index · modern card list + artists directory ────────────── */
 
@@ -21,6 +25,7 @@ export function BlogView({
   onOpenSong?: (slug: string) => void;
   onBack: () => void;
 }) {
+  const enMode = useEnNames();
   const groups = groupByArtist(SONGS);
   const [shown, setShown] = useState(12);
 
@@ -42,17 +47,17 @@ export function BlogView({
         className="mt-6 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
       >
         <ArrowRight className="w-4 h-4" aria-hidden />
-        بازگشت به خانه
+        {tx(enMode, "بازگشت به خانه", "Back to home")}
       </button>
 
       <header className="mt-8 text-center rv on">
         <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">
           Guitar King Blog
         </p>
-        <h1 className="font-fantasy text-4xl sm:text-5xl mt-2">وبلاگ گیتار کینگ</h1>
+        <h1 className="font-fantasy text-4xl sm:text-5xl mt-2">{tx(enMode, "وبلاگ گیتار کینگ", "Guitar King Blog")}</h1>
         <div className="gk-titlebar mx-auto mt-3" aria-hidden />
         <p className="text-muted-foreground mt-3 max-w-xl mx-auto leading-8">
-          آموزش‌های گیتار، خبرهای سایت و پشت‌صحنه‌ی گیتارکینگ.
+          {tx(enMode, "آموزش‌های گیتار، خبرهای سایت و پشت‌صحنه‌ی گیتارکینگ.", "Guitar tutorials, site news and behind the scenes at GuitarKing.")}
         </p>
       </header>
 
@@ -84,7 +89,7 @@ export function BlogView({
               )
             )}
           </div>
-          {items.length>shown&&<div className="mt-8 text-center"><button onClick={()=>setShown(n=>n+12)} className="gk-btn gk-btn-red">نمایش بیشتر</button></div>}
+          {items.length>shown&&<div className="mt-8 text-center"><button onClick={()=>setShown(n=>n+12)} className="gk-btn gk-btn-red">{tx(enMode, "نمایش بیشتر", "Show more")}</button></div>}
           <Ornament className="mt-10" />
         </div>
 
@@ -106,18 +111,17 @@ export function ArtistsSidebar({
   const enMode = useEnNames();
   return (
     <nav
-      aria-label="فهرست خواننده‌ها"
+      aria-label={tx(enMode, "فهرست خواننده‌ها", "Artists index")}
       className="rounded-2xl border border-border/70 bg-card p-4 shadow-sm sm:p-5"
     >
       <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">
         Artists Index
       </p>
       <h2 className="font-fantasy text-2xl leading-relaxed mt-1.5">
-        فهرست خواننده‌ها
+        {tx(enMode, "فهرست خواننده‌ها", "Artists")}
       </h2>
       <p className="text-[11px] text-muted-foreground mt-1">
-        <span className="chord-latin font-bold">{groups.length}</span> خواننده ·
-        به ترتیب الفبا
+        {enMode ? <><span className="chord-latin font-bold">{groups.length}</span> singers · alphabetical</> : <><span className="chord-latin font-bold">{groups.length}</span> خواننده · به ترتیب الفبا</>}
       </p>
 
       {/* one simple column · names only */}
@@ -126,7 +130,7 @@ export function ArtistsSidebar({
           <li key={g.name}>
             <a
               href={`#/artist/${encodeURIComponent(g.name)}`}
-              aria-label={`دیدن برگه‌های ${g.name}`}
+              aria-label={enMode ? `View chord sheets by ${homeArtistEn(g.name)}` : `دیدن برگه‌های ${g.name}`}
               className="group flex min-h-11 items-center gap-2 py-2 lg:gap-2.5 lg:py-2.5"
             >
               <span className={(enMode?"font-magazine ":"")+"flex-1 truncate text-sm font-bold leading-6 group-hover:text-primary transition-colors"}>
@@ -179,25 +183,25 @@ export function SongPostRow({
         <div className="min-w-0">
           <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[11px] text-muted-foreground">
             <span className="bg-primary text-primary-foreground rounded-full text-[10px] font-bold px-2.5 py-0.5">
-              اکوردها
+              {tx(enMode, "اکوردها", "Chords")}
             </span>
-            {song.dateFa}
+            {enMode ? dateEn(song.dateFa) : song.dateFa}
             <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
             <a href={`#/artist/${encodeURIComponent(song.artist)}`} onClick={(e)=>e.stopPropagation()}
               className={(enMode?"font-magazine-artist text-[10px] ":"")+"inline-flex items-center gap-1 font-bold transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</a>
             <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
             <span className="inline-flex items-center gap-1">
-              گام <b className="chord-latin">{song.key}</b>
+              {tx(enMode, "گام", "Key")} <b className="chord-latin">{song.key}</b>
             </span>
           </p>
           <h2 className="font-extrabold text-xl sm:text-[22px] leading-8 mt-2 group-hover:text-primary transition-colors">
-            اکورد «{enMode?homeEn(song).title:song.title}»
+            {enMode ? `"${homeEn(song).title}" Chords` : `اکورد «${song.title}»`}
           </h2>
           <p className="text-sm text-muted-foreground leading-7 mt-1 line-clamp-2">
             {song.description}
           </p>
           <span className="inline-flex items-center gap-2 text-[13px] font-bold text-primary mt-3">
-            دیدن برگه‌ی اکورد
+            {tx(enMode, "دیدن برگه‌ی اکورد", "View chord sheet")}
             <ArrowLeft
               className="w-4 h-4 transition-transform group-hover:-translate-x-1"
               aria-hidden
@@ -219,6 +223,7 @@ export function PostRow({
   onOpen: () => void;
   index?: number;
 }) {
+  const enMode = useEnNames();
   return (
     <button
       type="button"
@@ -239,13 +244,13 @@ export function PostRow({
             <span
               className={cnKind(post.kind) + " rounded-full text-[10px] font-bold px-2.5 py-0.5"}
             >
-              {post.kind}
+              {enMode ? kindEn(post.kind) : post.kind}
             </span>
-            {post.dateFa}
+            {enMode ? dateEn(post.dateFa) : post.dateFa}
             <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
             <span className="inline-flex items-center gap-1">
               <Clock3 className="w-3.5 h-3.5" aria-hidden />
-              <span className="chord-latin">{post.minutes}</span> دقیقه خواندن
+              <span className="chord-latin">{post.minutes}</span> {tx(enMode, "دقیقه خواندن", "min read")}
             </span>
           </p>
           <h2 className="font-extrabold text-xl sm:text-[22px] leading-8 mt-2 group-hover:text-primary transition-colors">
@@ -255,7 +260,7 @@ export function PostRow({
             {post.excerpt}
           </p>
           <span className="inline-flex items-center gap-2 text-[13px] font-bold text-primary mt-3">
-            ادامه‌ی مطلب
+            {tx(enMode, "ادامه‌ی مطلب", "Read more")}
             <ArrowLeft
               className="w-4 h-4 transition-transform group-hover:-translate-x-1"
               aria-hidden
@@ -282,6 +287,7 @@ export function PostView({
   post: Post;
   onBack: () => void;
 }) {
+  const enMode = useEnNames();
   const groups = groupByArtist(SONGS);
   const [shown, setShown] = useState(12);
 
@@ -293,7 +299,7 @@ export function PostView({
         className="mt-6 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
       >
         <ArrowRight className="w-4 h-4" aria-hidden />
-        بازگشت به وبلاگ
+        {tx(enMode, "بازگشت به وبلاگ", "Back to blog")}
       </button>
 
       {/* article + singers index on the right, in reach while reading */}
@@ -305,13 +311,13 @@ export function PostView({
           <span
             className={cnKind(post.kind) + " rounded-full text-[10px] font-bold px-2.5 py-1"}
           >
-            {post.kind}
+            {enMode ? kindEn(post.kind) : post.kind}
           </span>
-          {post.dateFa}
+          {enMode ? dateEn(post.dateFa) : post.dateFa}
           <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
           <span className="inline-flex items-center gap-1">
             <Clock3 className="w-3.5 h-3.5" aria-hidden />
-            <span className="chord-latin">{post.minutes}</span> دقیقه خواندن
+            <span className="chord-latin">{post.minutes}</span> {tx(enMode, "دقیقه خواندن", "min read")}
           </span>
         </p>
         <h1 className="font-fantasy text-3xl sm:text-4xl leading-[1.9] mt-3">
@@ -336,22 +342,22 @@ export function PostView({
 
       {/* CTA card */}
       <footer className="mt-12 rounded-3xl bg-secondary/60 border border-border/60 p-7 text-center">
-        <p className="font-fantasy text-2xl">آماده‌ای آهنگ بعدی را بزنی؟</p>
+        <p className="font-fantasy text-2xl">{tx(enMode, "آماده‌ای آهنگ بعدی را بزنی؟", "Ready to play your next song?")}</p>
         <p className="text-sm text-muted-foreground mt-2 leading-7">
-          از آرشیو اکوردها یک آهنگ بردار، یا آهنگ خودت را به گیتارکینگ بده تا برگه‌اش را بنویسد.
+          {tx(enMode, "از آرشیو اکوردها یک آهنگ بردار، یا آهنگ خودت را به گیتارکینگ بده تا برگه‌اش را بنویسد.", "Pick a song from the chord archive, or give your own song to GuitarKing and it will write its chord sheet.")}
         </p>
         <div className="flex flex-wrap gap-3 justify-center mt-5">
           <a
             href="#archive"
             className="gk-btn gk-btn-red text-sm px-6 py-2.5"
           >
-            آرشیو اکوردها
+            {tx(enMode, "آرشیو اکوردها", "Chord archive")}
           </a>
           <a
             href="#bot"
             className="gk-btn gk-btn-royal text-sm px-6 py-2.5"
           >
-            گیتارکینگ
+            {tx(enMode, "گیتارکینگ", "GuitarKing")}
           </a>
         </div>
       </footer>

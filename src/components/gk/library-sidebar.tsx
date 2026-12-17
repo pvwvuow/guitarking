@@ -18,6 +18,7 @@ import { FolderCover } from "./folder-cover";
 import { cn } from "@/lib/utils";
 import { homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
+import { tx } from "@/lib/ui-text";
 
 type SortMode = "custom" | "name" | "recent" | "type";
 const SORT_LABELS: Record<SortMode, string> = {
@@ -25,6 +26,12 @@ const SORT_LABELS: Record<SortMode, string> = {
   name: "اسم (الفبا)",
   recent: "تازه‌ترین اول",
   type: "نوع (پوشه، بعد خواننده)",
+};
+const SORT_LABELS_EN: Record<SortMode, string> = {
+  custom: "Custom order (drag)",
+  name: "Name (A–Z)",
+  recent: "Newest first",
+  type: "Type (playlists, then artists)",
 };
 const ORDER_KEY = "gk-library-order";
 const PINS_KEY = "gk-library-pins";
@@ -167,7 +174,11 @@ export function LibrarySidebar(p: {
   const submitAdd = () => {
     const v = draft.trim(); if (!v) return;
     if (adding === "folder") p.onCreateFolder(v);
-    else if (!p.followedArtists.includes(v)) p.onToggleArtist(v);
+    else {
+      /* EN mode shows Finglish names in the datalist; store the canonical name */
+      const name = [...new Set(SONGS.map((x) => x.artist))].find((a) => a === v || homeArtistEn(a) === v) ?? v;
+      if (!p.followedArtists.includes(name)) p.onToggleArtist(name);
+    }
     setDraft(""); setAdding(null);
   };
   const artistSuggestions = useMemo(
@@ -181,18 +192,18 @@ export function LibrarySidebar(p: {
       onDragOver={(e)=>{if(isGkDrag(e)){e.preventDefault();e.dataTransfer.dropEffect="copy";}}}
       onDragLeave={(e)=>{if(!e.currentTarget.contains(e.relatedTarget as Node)){setOverId(null);setOverEnd(false);}}}
       onDrop={(e)=>{const d=getGkDrag(e);setDragId(null);setOverId(null);setOverEnd(false);if(!d)return;e.preventDefault();if(d.kind==="song")p.onDropSong?.(d.slug);else p.onDropArtist?.(d.name);}}>
-      <div className="gk-drop-hint pointer-events-none absolute inset-x-3 top-14 z-40 rounded-full bg-primary/15 px-3 py-1.5 text-center text-xs font-bold text-foreground ring-1 ring-primary/40 backdrop-blur">بنداز اینجا تو کتابخانه ↓</div>
+      <div className="gk-drop-hint pointer-events-none absolute inset-x-3 top-14 z-40 rounded-full bg-primary/15 px-3 py-1.5 text-center text-xs font-bold text-foreground ring-1 ring-primary/40 backdrop-blur">{tx(enMode,"بنداز اینجا تو کتابخانه ↓","Drop here into your library ↓")}</div>
       <div className="flex items-center justify-between px-2">
         <p className="font-bold text-muted-foreground flex items-center gap-2">
-          <Library className="w-5 h-5" />کتابخانه‌ی تو
+          <Library className="w-5 h-5" />{tx(enMode,"کتابخانه‌ی تو","Your library")}
         </p>
         <span className="flex items-center gap-1">
-          <button type="button" aria-label="مرتب‌سازی کتابخانه" title="مرتب‌سازی"
+          <button type="button" aria-label={tx(enMode,"مرتب‌سازی کتابخانه","Sort library")} title={tx(enMode,"مرتب‌سازی","Sort")}
             onClick={(e) => { e.stopPropagation(); setSortOpen((v) => !v); setMenu(null); }}
             className="rounded-full p-1.5 text-muted-foreground transition hover:bg-foreground/[0.08] hover:text-foreground">
             <ArrowDownWideNarrow className="w-5 h-5" />
           </button>
-          <button type="button" aria-label="افزودن به کتابخانه" title="افزودن"
+          <button type="button" aria-label={tx(enMode,"افزودن به کتابخانه","Add to library")} title={tx(enMode,"افزودن","Add")}
             onClick={(e) => { const r = (e.currentTarget as HTMLElement).getBoundingClientRect(); setMenu({ x: r.left, y: r.bottom + 4, item: null }); setSortOpen(false); }}
             className="rounded-full p-1.5 text-muted-foreground transition hover:bg-foreground/[0.08] hover:text-foreground">
             <Plus className="w-5 h-5" />
@@ -201,10 +212,10 @@ export function LibrarySidebar(p: {
       </div>
 
       {sortOpen && (
-        <div data-gk-menu role="menu" aria-label="مرتب‌سازی" className="absolute end-3 top-12 z-50 w-56 rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
+        <div data-gk-menu role="menu" aria-label={tx(enMode,"مرتب‌سازی","Sort")} className="absolute end-3 top-12 z-50 w-56 rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
           {(Object.keys(SORT_LABELS) as SortMode[]).map((s) => (
             <button key={s} type="button" role="menuitemradio" aria-checked={sort === s} onClick={() => applySort(s)} className={menuBtn}>
-              <span className="flex-1">{SORT_LABELS[s]}</span>
+              <span className="flex-1">{tx(enMode,SORT_LABELS[s],SORT_LABELS_EN[s])}</span>
               {sort === s && <Check className="h-4 w-4 text-primary" />}
             </button>
           ))}
@@ -214,28 +225,28 @@ export function LibrarySidebar(p: {
       <div className="mt-2 flex gap-2 px-1">
         {(["همه", "پلی‌لیست‌ها", "خواننده‌ها"] as const).map((f) => (
           <button key={f} type="button" onClick={() => p.onFilter(f)}
-            className={cn("gk-chip !px-3 !py-1.5 text-xs", p.libFilter === f && "gk-chip-on")}>{f}</button>
+            className={cn("gk-chip !px-3 !py-1.5 text-xs", p.libFilter === f && "gk-chip-on")}>{tx(enMode,f,f==="همه"?"All":f==="پلی‌لیست‌ها"?"Playlists":"Artists")}</button>
         ))}
       </div>
 
       {adding && (
         <div className="mt-3 rounded-xl bg-foreground/[0.05] p-2.5">
           <label className="text-xs font-bold text-muted-foreground">
-            {adding === "folder" ? "اسم پوشه‌ی جدید" : "اسم خواننده"}
+            {adding === "folder" ? tx(enMode,"اسم پوشه‌ی جدید","New folder name") : tx(enMode,"اسم خواننده","Artist name")}
           </label>
           <div className="mt-1.5 flex gap-1.5">
             <input autoFocus value={draft} onChange={(e) => setDraft(e.target.value)}
               onKeyDown={(e) => { if (e.key === "Enter") submitAdd(); if (e.key === "Escape") setAdding(null); }}
               list={adding === "artist" ? "gk-artist-suggestions" : undefined}
-              placeholder={adding === "folder" ? "مثلاً تمرین‌های من" : "مثلاً شادمهر عقیلی"}
+              placeholder={adding === "folder" ? tx(enMode,"مثلاً تمرین‌های من","e.g. My practice") : tx(enMode,"مثلاً شادمهر عقیلی","e.g. Shadmehr Aghili")}
               className="min-w-0 flex-1 rounded-lg bg-foreground/[0.07] px-3 py-2 text-sm outline-none ring-1 ring-foreground/10 focus:ring-primary/60" />
             {adding === "artist" && (
               <datalist id="gk-artist-suggestions">
-                {artistSuggestions.map((a) => <option key={a} value={a} />)}
+                {artistSuggestions.map((a) => <option key={a} value={enMode?homeArtistEn(a):a} />)}
               </datalist>
             )}
-            <button type="button" onClick={submitAdd} className="rounded-lg bg-primary px-3 text-sm font-bold text-primary-foreground">افزودن</button>
-            <button type="button" aria-label="بستن" onClick={() => setAdding(null)} className="rounded-lg px-2 text-muted-foreground hover:text-foreground"><X className="h-4 w-4" /></button>
+            <button type="button" onClick={submitAdd} className="rounded-lg bg-primary px-3 text-sm font-bold text-primary-foreground">{tx(enMode,"افزودن","Add")}</button>
+            <button type="button" aria-label={tx(enMode,"بستن","Close")} onClick={() => setAdding(null)} className="rounded-lg px-2 text-muted-foreground hover:text-foreground"><X className="h-4 w-4" /></button>
           </div>
         </div>
       )}
@@ -250,10 +261,10 @@ export function LibrarySidebar(p: {
             <Heart className="h-6 w-6 fill-white text-white" />
           </span>
           <span className="min-w-0">
-            <span className="block truncate font-bold">پسندیده‌ها</span>
-            <span className="block text-xs text-muted-foreground">پلی‌لیست · {p.likesCount} آکورد</span>
+            <span className="block truncate font-bold">{tx(enMode,"پسندیده‌ها","Liked songs")}</span>
+            <span className="block text-xs text-muted-foreground">{tx(enMode,`پلی‌لیست · ${p.likesCount} آکورد`,`Playlist · ${p.likesCount} chord(s)`)}</span>
           </span>
-          <Pin className="ms-auto h-3.5 w-3.5 shrink-0 text-primary" aria-label="پین‌شده" />
+          <Pin className="ms-auto h-3.5 w-3.5 shrink-0 text-primary" aria-label={tx(enMode,"پین‌شده","Pinned")} />
         </a>
 
         {items.map((it) => (
@@ -279,7 +290,7 @@ export function LibrarySidebar(p: {
             <GripVertical className="h-4 w-4 shrink-0 cursor-grab text-muted-foreground/50 opacity-0 transition group-hover:opacity-100" aria-hidden />
             <button type="button" onClick={() => openItem(it)}
               className="flex min-w-0 flex-1 items-center gap-3 text-start"
-              aria-label={it.kind === "folder" ? `پوشه‌ی ${it.label}` : `خواننده ${it.label}`}>
+              aria-label={it.kind === "folder" ? tx(enMode,`پوشه‌ی ${it.label}`,`Folder ${it.label}`) : tx(enMode,`خواننده ${it.label}`,`Artist ${homeArtistEn(it.label)}`)}>
               {it.kind === "folder" ? (
                 <FolderCover folder={it.folder} className="h-12 w-12 rounded-md" iconClassName="h-6 w-6" />
               ) : artistProfile(it.name) ? (
@@ -289,7 +300,7 @@ export function LibrarySidebar(p: {
               )}
               <span className="min-w-0 flex-1">
                 {renaming === it.id && it.kind === "folder" ? (
-                  <input autoFocus defaultValue={it.folder.name} aria-label="اسم جدید پوشه"
+                  <input autoFocus defaultValue={it.folder.name} aria-label={tx(enMode,"اسم جدید پوشه","New folder name")}
                     onClick={(e) => e.stopPropagation()}
                     onKeyDown={(e) => {
                       if (e.key === "Enter") { const v = (e.target as HTMLInputElement).value.trim(); if (v) p.onRenameFolder(it.folder.id, v); setRenaming(null); }
@@ -301,12 +312,12 @@ export function LibrarySidebar(p: {
                   <span className={(enMode&&it.kind==="artist"?"font-magazine ":"")+"block truncate font-bold"}>{enMode&&it.kind==="artist"?homeArtistEn(it.name):it.label}</span>
                 )}
                 <span className="block text-xs text-muted-foreground">
-                  {it.kind === "folder" ? `پلی‌لیست · ${it.folder.songs.length} آکورد` : "خواننده"}
+                  {it.kind === "folder" ? tx(enMode,`پلی‌لیست · ${it.folder.songs.length} آکورد`,`Playlist · ${it.folder.songs.length} chord(s)`) : tx(enMode,"خواننده","Artist")}
                 </span>
               </span>
             </button>
-            {pins.includes(it.id) && <Pin className="h-3.5 w-3.5 shrink-0 text-primary" aria-label="پین‌شده" />}
-            <button type="button" aria-label={`گزینه‌های ${it.label}`}
+            {pins.includes(it.id) && <Pin className="h-3.5 w-3.5 shrink-0 text-primary" aria-label={tx(enMode,"پین‌شده","Pinned")} />}
+            <button type="button" aria-label={tx(enMode,`گزینه‌های ${it.label}`,`Options for ${it.kind==="artist"?homeArtistEn(it.label):it.label}`)}
               onClick={(e) => { const r = (e.currentTarget as HTMLElement).getBoundingClientRect(); setMenu({ x: r.left - 180, y: r.bottom + 4, item: it }); }}
               className="shrink-0 rounded-full p-1.5 text-muted-foreground opacity-0 transition hover:bg-foreground/[0.08] hover:text-foreground focus:opacity-100 group-hover:opacity-100">
               <MoreHorizontal className="h-5 w-5" />
@@ -324,11 +335,11 @@ export function LibrarySidebar(p: {
             setOverEnd(false); }}
           className={cn("gk-drop-end flex min-h-16 items-center justify-center rounded-lg border border-dashed border-transparent px-3 py-3 text-center text-xs text-muted-foreground/70",
             (dragId || overEnd) && "border-primary/30", overEnd && "gk-drop-end-on text-foreground")}>
-          {dragId ? "بنداز اینجا — میره ته لیست ↓" : "اینجا هم می‌تونی بندازی ↓"}
+          {dragId ? tx(enMode,"بنداز اینجا — میره ته لیست ↓","Drop here — goes to the end of the list ↓") : tx(enMode,"اینجا هم می‌تونی بندازی ↓","You can drop here too ↓")}
         </div>
         {p.folders.length === 0 && p.followedArtists.length === 0 && (
           <p className="px-2 py-3 text-sm leading-7 text-muted-foreground">
-            پوشه بساز و هر آهنگ یا خواننده‌ای رو از سایت بکش بنداز اینجا یا تو پوشه‌ت. راست‌کلیک و درگ برای چیدن هم هست.
+            {tx(enMode,"پوشه بساز و هر آهنگ یا خواننده‌ای رو از سایت بکش بنداز اینجا یا تو پوشه‌ت. راست‌کلیک و درگ برای چیدن هم هست.","Make a folder and drag any song or artist from the site in here or into your folder. Right-click and drag to arrange.")}
           </p>
         )}
       </div>
@@ -339,29 +350,29 @@ export function LibrarySidebar(p: {
           className="fixed z-[90] w-56 rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
           {menu.item ? (
             <>
-              <button type="button" role="menuitem" className={menuBtn} onClick={() => openItem(menu.item!)}>باز کردن</button>
-              <button type="button" role="menuitem" className={menuBtn} onClick={() => moveItem(menu.item!.id, -1)}><ArrowUp className="h-4 w-4" />بیار بالاتر</button>
-              <button type="button" role="menuitem" className={menuBtn} onClick={() => moveItem(menu.item!.id, 1)}><ArrowDown className="h-4 w-4" />ببر پایین‌تر</button>
+              <button type="button" role="menuitem" className={menuBtn} onClick={() => openItem(menu.item!)}>{tx(enMode,"باز کردن","Open")}</button>
+              <button type="button" role="menuitem" className={menuBtn} onClick={() => moveItem(menu.item!.id, -1)}><ArrowUp className="h-4 w-4" />{tx(enMode,"بیار بالاتر","Move up")}</button>
+              <button type="button" role="menuitem" className={menuBtn} onClick={() => moveItem(menu.item!.id, 1)}><ArrowDown className="h-4 w-4" />{tx(enMode,"ببر پایین‌تر","Move down")}</button>
               <button type="button" role="menuitem" className={menuBtn} onClick={() => togglePin(menu.item!.id)}>
                 {pins.includes(menu.item.id) ? <PinOff className="h-4 w-4" /> : <Pin className="h-4 w-4" />}
-                {pins.includes(menu.item.id) ? "برداشتن پین" : "پین کردن بالا"}
+                {pins.includes(menu.item.id) ? tx(enMode,"برداشتن پین","Unpin") : tx(enMode,"پین کردن بالا","Pin to top")}
               </button>
               {menu.item.kind === "folder" && (
                 <>
                   <button type="button" role="menuitem" className={menuBtn}
                     onClick={() => { setRenaming(menu.item!.id); setMenu(null); }}>
-                    <Pencil className="h-4 w-4" />تغییر اسم
+                    <Pencil className="h-4 w-4" />{tx(enMode,"تغییر اسم","Rename")}
                   </button>
                   <button type="button" role="menuitem" className={cn(menuBtn, "text-red-400")}
                     onClick={() => { p.onDeleteFolder((menu.item as { folder: GkFolder }).folder.id); setMenu(null); }}>
-                    <Trash2 className="h-4 w-4" />حذف پوشه
+                    <Trash2 className="h-4 w-4" />{tx(enMode,"حذف پوشه","Delete folder")}
                   </button>
                 </>
               )}
               {menu.item.kind === "artist" && (
                 <button type="button" role="menuitem" className={cn(menuBtn, "text-red-400")}
                   onClick={() => { p.onToggleArtist((menu.item as { name: string }).name); setMenu(null); }}>
-                  <UserMinus className="h-4 w-4" />حذف از کتابخانه
+                  <UserMinus className="h-4 w-4" />{tx(enMode,"حذف از کتابخانه","Remove from library")}
                 </button>
               )}
               <div className="my-1 h-px bg-foreground/10" />
@@ -369,11 +380,11 @@ export function LibrarySidebar(p: {
           ) : null}
           <button type="button" role="menuitem" className={menuBtn}
             onClick={() => { setAdding("folder"); setDraft(""); setMenu(null); }}>
-            <FolderPlus className="h-4 w-4" />پوشه‌ی جدید
+            <FolderPlus className="h-4 w-4" />{tx(enMode,"پوشه‌ی جدید","New folder")}
           </button>
           <button type="button" role="menuitem" className={menuBtn}
             onClick={() => { setAdding("artist"); setDraft(""); setMenu(null); }}>
-            <UserPlus className="h-4 w-4" />افزودن خواننده
+            <UserPlus className="h-4 w-4" />{tx(enMode,"افزودن خواننده","Add artist")}
           </button>
         </div>
       )}
