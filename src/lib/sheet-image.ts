@@ -1,8 +1,8 @@
 /* Renders Guitar King chord sheets as ONE shareable PNG on a canvas.
-   Fixed A4 portrait sheet (1240×1754 @150dpi). Long songs never spill
-   into extra images: the flow first widens into magazine columns
-   (1 → 2 → 3) and only then steps the type size down until everything
-   fits the single sheet. No section captions — one continuous piece.
+   Single tidy column (Mohammad, 2026-12-17): lyrics never split into
+   magazine columns and two lyric lines never share a row — the sheet
+   simply grows taller instead, at a fixed readable type size, rendered
+   at 2x for a crisp PNG. No section captions — one continuous piece.
    Paper look: warm white, ink+wood double frame, watermark emblem,
    chords above lyrics, guitarking.ir credit at the foot.
    Repeats are written once, like on the page (src/lib/sheet-fold.ts):
@@ -12,7 +12,6 @@
 
 import type { AnalysisResult, ChordSegment } from "./types";
 import type { SheetSeg, SongEntry } from "./songs";
-import { beytRows } from "./sheet-rows";
 import { faNum, foldSections, hidesChord, runChords } from "./sheet-fold";
 import { transposeChord } from "./transpose";
 import { fmtTime, keyLabelLatin } from "./format";
@@ -28,7 +27,7 @@ const LINE = "#e6dfd2";
 
 /* A4 portrait @ 150dpi */
 const W = 1240;
-const H = 1754;
+let H = 1754; // song sheet grows taller; bot sheet keeps A4
 const M = 88; // page margin
 const CW = W - M * 2; // content width
 
@@ -245,9 +244,6 @@ interface Row {
   paint: (ctx: Ctx, colRight: number, colW: number, y: number) => void;
 }
 
-const FONT_SIZES = [
-  34, 32, 30, 29, 28, 27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15,
-];
 const COL_GAP = 46;
 
 /** greedy pack rows into `cols` columns of height `ch`; false if overflow */
@@ -300,9 +296,9 @@ function layoutSongRows(
   const chordOff = F * 0.92; // chord baseline from row top
   const lyricOff = chordOff + F * 0.2 + F * 0.95; // lyric baseline
   const rowH = lyricOff + F * 0.3; // room for descenders
-  const rowGap = F * 1.35; // air between rows
-  const segPad = 8;
-  const segGap = Math.max(20, F * 1.2);
+  const rowGap = F * 1.5; // air between rows
+  const segPad = 4;
+  const segGap = Math.max(14, F * 0.55);
 
   fa(ctx);
   ctx.font = textFont();
@@ -357,8 +353,8 @@ function layoutSongRows(
       );
       continue;
     }
-    // two short lines of a beyt share one row (src/lib/sheet-rows.ts)
-    for (const grp of beytRows(sec.lines)) {
+    // ONE lyric line per row — never pair two lines side by side
+    for (const grp of sec.lines.map((_, i) => [i])) {
       const line: (SheetSeg | null)[] = [];
       grp.forEach((i, n) => {
         if (n > 0) line.push(null);
@@ -480,54 +476,31 @@ export async function downloadSongSheetImage(
   if (!sctx) throw new Error("canvas unavailable");
 
   const bodyTop = paintSongHeader(sctx, song, semi);
+  /* single column, fixed readable size; sheet height follows content */
+  const F = 30;
+  const colW = CW;
+  const rows = layoutSongRows(sctx, song, semi, F, colW, folded);
+  const bodyH = rows.reduce((a, r) => a + r.h, 0);
+  H = Math.max(1754, Math.ceil(bodyTop + bodyH + 28 + 132));
   const footTop = H - 132;
-  const ch = footTop - bodyTop - 28;
 
-  /* find the first (size, columns) combo where everything fits */
-  let chosen: { F: number; cols: number; rows: Row[]; colW: number } | null =
-    null;
-  outer: for (const F of FONT_SIZES) {
-    for (const cols of [1, 2, 3]) {
-      const colW = (CW - COL_GAP * (cols - 1)) / cols;
-      const rows = layoutSongRows(sctx, song, semi, F, colW, folded);
-      if (packRows(rows, ch, cols)) {
-        chosen = { F, cols, rows, colW };
-        break outer;
-      }
-    }
-  }
-  /* extreme fallback: smallest type, 3 columns, may clip the tail */
-  if (!chosen) {
-    const F = FONT_SIZES[FONT_SIZES.length - 1];
-    const cols = 3;
-    const colW = (CW - COL_GAP * (cols - 1)) / cols;
-    chosen = { F, cols, rows: layoutSongRows(sctx, song, semi, F, colW, folded), colW };
-  }
-
+  const SCALE = 2; // crisp PNG (2480px wide)
   const canvas = document.createElement("canvas");
-  canvas.width = W;
-  canvas.height = H;
+  canvas.width = W * SCALE;
+  canvas.height = H * SCALE;
   const ctx = canvas.getContext("2d");
   if (!ctx) throw new Error("canvas unavailable");
+  ctx.scale(SCALE, SCALE);
   drawFrame(ctx);
   ctx.save();
   ctx.beginPath();
   ctx.rect(44, 44, W - 88, H - 88);
   ctx.clip();
   paintSongHeader(ctx, song, semi);
-  drawWatermark(ctx, emblem, bodyTop + ch / 2);
-
-  /* paint the columns right→left */
-  const { rows, colW, cols } = chosen;
+  drawWatermark(ctx, emblem, bodyTop + bodyH / 2);
   let used = 0;
-  let col = 0;
   for (const r of rows) {
-    if (used + r.h > ch) {
-      col += 1;
-      used = 0;
-      if (col >= cols) break; // overflow guard (should not happen)
-    }
-    r.paint(ctx, colLeft(col, colW, cols) + colW, colW, bodyTop + used);
+    r.paint(ctx, W - M, colW, bodyTop + used);
     used += r.h;
   }
   ctx.restore();
@@ -636,6 +609,7 @@ export async function downloadAnalysisSheetImage(
   const sctx = scratch.getContext("2d");
   if (!sctx) throw new Error("canvas unavailable");
 
+  H = 1754;
   const bodyTop = paintBotHeader(sctx, fileName, r);
   const footTop = H - 132;
   const ch = footTop - bodyTop - 28;
