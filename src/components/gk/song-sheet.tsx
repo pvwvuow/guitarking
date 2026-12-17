@@ -483,102 +483,17 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
         بازگشت به آرشیو اکوردها
       </button>
 
-      {/* header — Frame-style: singer wallpaper backdrop, poster center */}
-      <div className="relative mt-2 text-white">
-        <div className="relative mx-auto flex max-w-2xl flex-col items-center px-2 pb-4 pt-4 text-center">
-          <div className="relative w-28 overflow-hidden rounded-2xl shadow-2xl shadow-black/70 ring-1 ring-white/25 sm:w-32">
-            <img src={song.poster} alt={`پوستر ${song.title}`} className="aspect-square w-full object-cover" />
-            <span className="absolute inset-x-0 bottom-0 h-1 bg-primary" aria-hidden />
-          </div>
-          <h1 className="font-fantasy mt-2 text-4xl leading-[1.7] drop-shadow-lg sm:text-5xl">{song.title}</h1>
-          <p className="font-bold text-white/85">{song.artist} · {song.dateFa}</p>
-          <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
-            <GlassChip>{song.genre}</GlassChip>
-            <GlassChip>کلید <b className="chord-latin">{currentKey}</b></GlassChip>
-            {song.tempo && <GlassChip>تمپو <b className="chord-latin">{song.tempo}</b></GlassChip>}
-            <GlassChip>سطح {song.difficulty}</GlassChip>
-            <GlassChip>{song.source === "bot" ? "شنیده‌شده توسط گیتارکینگ" : "برگه‌ی تحریریه"}</GlassChip>
-          </div>
-          {song.audio ? (
-            <button type="button" onClick={toggle} className="gk-btn gk-btn-red mt-4 flex w-full max-w-md items-center justify-center gap-3 px-8 py-3" title="Space">
-              {playing ? <Pause className="h-6 w-6 fill-white" /> : <Play className="h-6 w-6 fill-white" />}
-              {playing ? "توقف پخش" : "پخش آهنگ و دنبال کردن برگه"}
-            </button>
-          ) : null}
-          <div className="mt-4 flex items-start justify-center gap-3 sm:gap-5">
-            <ActionCircle label="خروجی عکس" onClick={handleExport}><ImageDown className="h-6 w-6" /></ActionCircle>
-            <ActionCircle label="اشتراک" onClick={() => { const url = window.location.href; if (navigator.share) navigator.share({ title: `${song.title} — ${song.artist}`, url }).catch(() => {}); else navigator.clipboard?.writeText(url); }}><Share2 className="h-6 w-6" /></ActionCircle>
-            <ActionCircle label="برگه‌ی آکورد" onClick={() => document.getElementById("chord-sheet")?.scrollIntoView({ behavior: "smooth" })}><BookOpen className="h-6 w-6" /></ActionCircle>
-            <ActionCircle label="آرشیو" onClick={onBack}><ArrowRight className="h-6 w-6" /></ActionCircle>
-          </div>
+      <div className="relative mt-3 flex items-center gap-4 text-white">
+        <img src={song.poster} alt={`پوستر ${song.title}`} className="h-20 w-20 shrink-0 rounded-full object-cover shadow-2xl shadow-black/70 ring-2 ring-primary/60 sm:h-24 sm:w-24" />
+        <div className="min-w-0">
+          <h1 className="font-fantasy text-4xl leading-[1.6] drop-shadow-lg sm:text-5xl">{song.title}</h1>
+          <p className="font-bold text-white/85">{song.artist} · <span className="chord-latin text-primary">{currentKey}</span>{song.tempo ? <> · <span className="chord-latin">{song.tempo}</span></> : null}</p>
         </div>
+        <button type="button" aria-label="اشتراک" title="اشتراک" onClick={() => { const url = window.location.href; if (navigator.share) navigator.share({ title: `${song.title} — ${song.artist}`, url }).catch(() => {}); else navigator.clipboard?.writeText(url); }} className="ms-auto shrink-0 rounded-full bg-white/10 p-2.5 ring-1 ring-white/20 backdrop-blur transition hover:bg-primary"><Share2 className="h-5 w-5" /></button>
       </div>
 
-      {/* transpose toolbar */}
-      <div className="mt-3 flex flex-wrap items-center gap-3 rounded-2xl border border-border/70 bg-card/90 p-3 shadow-sm backdrop-blur sm:px-5">
-        <p className="font-bold text-sm">تغییر گام:</p>
-        <div className="flex items-center gap-2" dir="ltr">
-          <Button
-            size="icon"
-            variant="outline"
-            aria-label="نیم‌پرده پایین"
-            onClick={() => setSemi((s) => Math.max(s - 1, -6))}
-          >
-            <Minus className="w-4 h-4" aria-hidden />
-          </Button>
-          <span className="chord-latin text-2xl font-black text-primary w-20 text-center">
-            {currentKey}
-          </span>
-          <Button
-            size="icon"
-            variant="outline"
-            aria-label="نیم‌پرده بالا"
-            onClick={() => setSemi((s) => Math.min(s + 1, 6))}
-          >
-            <Plus className="w-4 h-4" aria-hidden />
-          </Button>
-        </div>
-        {semi !== 0 && (
-          <>
-            <span className="text-xs bg-secondary rounded-full px-3 py-1 chord-latin">
-              {semi > 0 ? `+${semi}` : semi} نیم‌پرده
-            </span>
-            <button
-              type="button"
-              onClick={() => setSemi(0)}
-              className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-primary transition-colors"
-            >
-              <RotateCcw className="w-3.5 h-3.5" aria-hidden />
-              گام اصلی
-            </button>
-          </>
-        )}
-        <Button
-          size="sm"
-          variant="outline"
-          onClick={handleExport}
-          disabled={exporting}
-          className="gap-1.5 sm:ms-auto"
-        >
-          {exporting ? (
-            <Loader2 className="w-4 h-4 animate-spin" aria-hidden />
-          ) : (
-            <ImageDown className="w-4 h-4" aria-hidden />
-          )}
-          {exporting ? "در حال ساخت عکس…" : "خروجی عکس برگه"}
-        </Button>
-        {exportErr && (
-          <p className="text-xs text-destructive w-full">ساخت عکس ناموفق بود؛ دوباره تلاش کنید.</p>
-        )}
-      </div>
-
-      <p className="mt-2 hidden flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-muted-foreground md:flex">
-        <span><span className="gk-kbd">Space</span> پخش</span>
-        <span><span className="gk-kbd">←</span><span className="gk-kbd">→</span> ۵ ثانیه</span>
-        <span><span className="gk-kbd">+</span><span className="gk-kbd">−</span> گام</span>
-        <span><span className="gk-kbd">?</span> همه کلیدها</span>
-      </p>
-      {/* sheet — one uniform flow, no section labels, faint circular rays behind */}
+      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_220px] lg:items-start lg:gap-6">
+      <div className="min-w-0">
       <section id="chord-sheet" className="mt-5 scroll-mt-24">
         <SectionTitle>برگه‌ی اکورد</SectionTitle>
         {canFold && (
@@ -819,6 +734,26 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
           ))}
         </div>
       </section>
+      </div>
+      <aside className="gk-pill mt-5 flex flex-wrap items-center justify-center gap-3 rounded-[2rem] px-4 py-4 backdrop-blur-xl lg:sticky lg:top-24 lg:flex-col lg:py-6">
+        {song.audio && (
+          <button type="button" onClick={toggle} aria-label={playing ? "توقف" : "پخش و دنبال کردن"} title="Space" className="gk-play flex h-14 w-14 shrink-0 items-center justify-center rounded-full">
+            {playing ? <Pause className="h-6 w-6 fill-white" /> : <Play className="h-6 w-6 fill-white" />}
+          </button>
+        )}
+        <div className="flex items-center gap-2" dir="ltr">
+          <button type="button" aria-label="نیم‌پرده پایین" onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="rounded-full p-1.5 text-muted-foreground transition hover:text-primary"><Minus className="h-4 w-4" /></button>
+          <span className="chord-latin w-14 text-center text-xl font-black text-primary">{currentKey}</span>
+          <button type="button" aria-label="نیم‌پرده بالا" onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="rounded-full p-1.5 text-muted-foreground transition hover:text-primary"><Plus className="h-4 w-4" /></button>
+        </div>
+        {semi !== 0 && <button type="button" onClick={() => setSemi(0)} className="text-xs text-muted-foreground hover:text-primary">گام اصلی</button>}
+        <button type="button" onClick={handleExport} disabled={exporting} className="gk-btn gk-btn-red flex items-center gap-2 px-5 py-2.5 text-sm">
+          {exporting ? <Loader2 className="h-4 w-4 animate-spin" /> : <ImageDown className="h-4 w-4" />}
+          {exporting ? "در حال ساخت…" : "دانلود عکس آکورد"}
+        </button>
+        {exportErr && <p className="text-xs text-destructive">ساخت عکس ناموفق بود</p>}
+      </aside>
+      </div>
 
       {/* play-along player — follows the sheet word by word, chords on the beat */}
       {hasSync && (
