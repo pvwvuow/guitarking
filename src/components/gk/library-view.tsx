@@ -115,7 +115,7 @@ export function LibraryView(p: LibraryViewProps) {
         </span>
         <div className="min-w-0 flex-1">
           <p className="text-xs font-bold">کتابخانه‌ی تو</p>
-          <h1 id="library-h" className="font-fantasy text-5xl leading-[1.6]">آکوردهای من</h1>
+          <h1 id="library-h" className="font-fantasy text-4xl leading-[1.6] sm:text-5xl">آکوردهای من</h1>
           <p className="text-sm text-muted-foreground">
             {p.folders.length} پوشه · {p.followedArtists.length} خواننده · {p.likes.length} پسندیده
           </p>
@@ -362,7 +362,7 @@ function FolderDetail(
               <button type="button" onClick={() => setRenaming(false)} className="px-2 text-sm text-muted-foreground">لغو</button>
             </form>
           ) : (
-            <h1 id="folder-h" className="font-fantasy text-5xl leading-[1.6]">
+            <h1 id="folder-h" className="font-fantasy text-4xl leading-[1.6] sm:text-5xl">
               {isLiked ? "پسندیده‌ها" : p.folder!.name}
             </h1>
           )}
