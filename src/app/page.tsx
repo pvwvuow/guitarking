@@ -774,18 +774,8 @@ function FeaturedCard({ song, onOpen }: { song: SongEntry; onOpen: () => void })
 
   return (
     <div className="relative mt-9 rv">
-      {/* soft red aura behind the card */}
-      <div
-        aria-hidden
-        className="absolute -inset-8 rounded-[48px] pointer-events-none"
-        style={{
-          background:
-            "radial-gradient(55% 55% at 72% 18%, oklch(0.545 0.212 26 / 0.1), transparent 72%)",
-        }}
-      />
-
       {/* the card */}
-      <div className="relative rounded-3xl border border-border/70 bg-card overflow-hidden shadow-[0_34px_70px_-42px_oklch(0.235_0.012_60/0.45)]">
+      <div className="relative rounded-3xl border border-border/70 bg-card overflow-hidden">
         <div className="grid md:grid-cols-[300px_1fr] gap-8 lg:gap-12 p-6 sm:p-9 items-center">
           {/* square poster + floating badge */}
           <div className="relative mx-auto w-60 md:w-full max-w-[300px]">
