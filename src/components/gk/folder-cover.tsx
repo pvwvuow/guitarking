@@ -18,9 +18,9 @@ export function FolderCover({
   const posters = folder.songs.map(getSong).filter(Boolean).slice(0, 4) as SongEntry[];
   if (posters.length >= 4) {
     return (
-      <span className={cn("grid shrink-0 grid-cols-2 overflow-hidden", className)} aria-hidden>
+      <span className={cn("grid shrink-0 grid-cols-2 grid-rows-2 overflow-hidden bg-foreground/10", className)} aria-hidden>
         {posters.map((s) => (
-          <img key={s.slug} src={songPoster(s)} alt="" loading="lazy" className="h-full w-full object-cover" />
+          <img key={s.slug} src={songPoster(s)} alt="" loading="lazy" className="block h-full min-h-0 w-full min-w-0 object-cover" />
         ))}
       </span>
     );

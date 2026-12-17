@@ -113,31 +113,31 @@ export function LibraryView(p: LibraryViewProps) {
   const songsShown = p.songs.filter((s) => matchSong(s, q));
 
   return (
-    <section className="gk-view mx-auto max-w-6xl px-4 py-8" aria-labelledby="library-h">
+    <section dir={enMode ? "ltr" : "rtl"} className="gk-view mx-auto max-w-6xl px-4 py-6 sm:py-8" aria-labelledby="library-h">
       {/* header */}
-      <div className="flex flex-wrap items-end gap-5">
-        <span className="flex h-24 w-24 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-[oklch(0.35_0.15_320)] shadow-2xl shadow-primary/30 sm:h-28 sm:w-28">
-          <Library className="h-12 w-12 text-white" aria-hidden />
+      <div className="flex flex-wrap items-center gap-4 sm:items-end sm:gap-5">
+        <span className="flex h-20 w-20 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-[oklch(0.35_0.15_320)] shadow-2xl shadow-primary/30 sm:h-28 sm:w-28">
+          <Library className="h-10 w-10 text-white sm:h-12 sm:w-12" aria-hidden />
         </span>
-        <div className="min-w-0 flex-1">
-          <p className="text-xs font-bold">{tx(enMode, "کتابخانه‌ی تو", "Your Library")}</p>
-          <h1 id="library-h" className="font-fantasy text-4xl leading-[1.6] sm:text-5xl">{tx(enMode, "آکوردهای من", "My Chords")}</h1>
-          <p className="text-sm text-muted-foreground">
+        <div className="min-w-0 flex-1 basis-44">
+          <p className="whitespace-nowrap text-xs font-bold">{tx(enMode, "کتابخانه‌ی تو", "Your Library")}</p>
+          <h1 id="library-h" className="whitespace-nowrap font-fantasy text-[32px] leading-tight sm:text-5xl sm:leading-[1.4]">{tx(enMode, "آکوردهای من", "My Chords")}</h1>
+          <p className="mt-1 whitespace-nowrap text-[13px] text-muted-foreground sm:text-sm">
             {enMode ? `${p.folders.length} folders · ${p.followedArtists.length} singers · ${p.likes.length} liked` : `${p.folders.length} پوشه · ${p.followedArtists.length} خواننده · ${p.likes.length} پسندیده`}
           </p>
         </div>
-        <div className="flex flex-wrap gap-2">
+        <div className="flex w-full gap-2 sm:w-auto sm:flex-wrap">
           <button
             type="button"
             onClick={() => setDialog("folder")}
-            className="gk-btn gk-btn-red flex items-center gap-2 px-5 py-2.5 text-sm font-bold"
+            className="gk-btn gk-btn-red flex flex-1 items-center justify-center gap-2 whitespace-nowrap px-3 py-2.5 text-sm font-bold sm:flex-none sm:px-5"
           >
             <FolderPlus className="h-5 w-5" aria-hidden /> {tx(enMode, "پوشه‌ی جدید", "New Folder")}
           </button>
           <button
             type="button"
             onClick={() => setDialog("artist")}
-            className="flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold ring-1 ring-foreground/20 transition hover:ring-primary/60 hover:text-primary"
+            className="flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-full px-3 py-2.5 text-sm font-bold ring-1 ring-foreground/20 transition hover:ring-primary/60 hover:text-primary sm:flex-none sm:px-5"
           >
             <UserPlus className="h-5 w-5" aria-hidden /> {tx(enMode, "افزودن خواننده", "Add Singer")}
           </button>
@@ -157,7 +157,7 @@ export function LibraryView(p: LibraryViewProps) {
             {tx(enMode, f, FILTER_EN[f] ?? f)}
           </button>
         ))}
-        <label className="ms-auto flex min-w-52 flex-1 items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2 ring-1 ring-foreground/10 focus-within:ring-primary sm:max-w-xs">
+        <label className="flex basis-full items-center sm:ms-auto sm:min-w-52 sm:flex-1 sm:basis-auto gap-2 rounded-full bg-foreground/[0.07] px-4 py-2 ring-1 ring-foreground/10 focus-within:ring-primary sm:max-w-xs">
           <Search className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
           <input
             value={query}
@@ -334,20 +334,20 @@ function FolderDetail(
   };
 
   return (
-    <section className="gk-view mx-auto max-w-6xl px-4 py-8" aria-labelledby="folder-h">
+    <section dir={enMode ? "ltr" : "rtl"} className="gk-view mx-auto max-w-6xl px-4 py-6 sm:py-8" aria-labelledby="folder-h">
       <button type="button" onClick={back} className="inline-flex items-center gap-2 text-sm text-muted-foreground transition hover:text-primary">
         <ArrowRight className="h-4 w-4" aria-hidden /> {tx(enMode, "بازگشت به کتابخانه", "Back to library")}
       </button>
-      <div className="mt-6 flex flex-wrap items-end gap-5">
+      <div className="mt-6 flex flex-wrap items-center gap-4 sm:items-end sm:gap-5">
         {isLiked ? (
-          <span className="flex h-28 w-28 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-[oklch(0.35_0.15_320)] shadow-2xl shadow-primary/30">
+          <span className="flex h-20 w-20 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-[oklch(0.35_0.15_320)] shadow-2xl shadow-primary/30 sm:h-28 sm:w-28">
             <Heart className="h-14 w-14 fill-white text-white" aria-hidden />
           </span>
         ) : (
-          <FolderCover folder={p.folder!} className="h-28 w-28 rounded-xl" iconClassName="h-12 w-12" />
+          <FolderCover folder={p.folder!} className="h-20 w-20 rounded-xl sm:h-28 sm:w-28" iconClassName="h-10 w-10 sm:h-12 sm:w-12" />
         )}
-        <div className="min-w-0 flex-1">
-          <p className="text-xs font-bold">{tx(enMode, "پلی‌لیست", "Playlist")}</p>
+        <div className="min-w-0 flex-1 basis-44">
+          <p className="whitespace-nowrap text-xs font-bold">{tx(enMode, "پلی‌لیست", "Playlist")}</p>
           {renaming && p.folder ? (
             <form
               className="mt-1 flex items-center gap-2"
@@ -369,13 +369,13 @@ function FolderDetail(
               <button type="button" onClick={() => setRenaming(false)} className="px-2 text-sm text-muted-foreground">{tx(enMode, "لغو", "Cancel")}</button>
             </form>
           ) : (
-            <h1 id="folder-h" className="font-fantasy text-4xl leading-[1.6] sm:text-5xl">
+            <h1 id="folder-h" className="break-words font-fantasy text-[32px] leading-tight sm:text-5xl sm:leading-[1.4]">
               {isLiked ? tx(enMode, "پسندیده‌ها", "Liked") : p.folder!.name}
             </h1>
           )}
           <p className="text-sm text-muted-foreground">{enMode ? `${songs.length} chord(s)` : `${songs.length} آکورد`}</p>
         </div>
-        <div className="flex flex-wrap gap-2">
+        <div className="flex w-full flex-wrap gap-2 sm:w-auto">
           {songs[0] && (
             <button
               type="button"
