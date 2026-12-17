@@ -102,6 +102,6 @@ export const artistProfile = (name: string): ArtistProfile | undefined =>
 
 /** song poster, or the artist's avatar when the song has no real poster */
 export const songPoster = (song: { poster: string; artist: string }): string =>
-  song.poster && song.poster !== "emblem.png"
+  song.poster && song.poster !== "emblem.svg"
     ? song.poster
     : (ARTIST_PROFILES[song.artist]?.avatar ?? song.poster);

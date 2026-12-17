@@ -616,7 +616,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
           </button>
         )}
         <div className="relative">
-          <img src="emblem.png" alt="" aria-hidden className="pointer-events-none absolute left-1/2 top-24 w-72 -translate-x-1/2 select-none opacity-[0.045] sm:w-96" />
+          <img src="emblem.svg" alt="" aria-hidden className="pointer-events-none absolute left-1/2 top-24 w-72 -translate-x-1/2 select-none opacity-[0.045] sm:w-96" />
           <div className="relative px-1 py-2 sm:px-6">
             {sheetItems.map((item, ri) => {
               const gap = ri > 0 && (item.newSection ? "mt-4" : "mt-1.5");

@@ -391,7 +391,7 @@ export default function Home() {
       <aside className="hidden lg:flex w-72 shrink-0 sticky top-2 h-[calc(100vh-1rem)] flex-col gap-2">
         <div className="rounded-2xl gk-surface p-4">
           <a href="#top" className="flex items-center gap-2.5 px-2 py-1">
-            <img src="emblem.png" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-9 h-auto" />
+            <img src="emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-9 h-auto" />
             <span className="font-display font-bold text-lg">Guitar King</span>
           </a>
           <nav className="mt-4 space-y-1 text-[15px]">
@@ -427,7 +427,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
           <a href="#top" className="flex items-center gap-2.5 shrink-0">
             { }
-            <img src="emblem.png" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-8 h-auto" />
+            <img src="emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-8 h-auto" />
             <span className="font-display font-bold text-lg tracking-wide">
               Guitar King
             </span>
@@ -612,7 +612,7 @@ export default function Home() {
                 <div aria-hidden className="pointer-events-none absolute inset-x-0 top-8 flex flex-col items-stretch gap-[7px] sm:top-12">
                   {[1,1.4,1.8,2.2,2.7,3.2].map((h,i)=>(<span key={i} className="gk-string w-full" style={{height:h}}/>))}
                 </div>
-                <img src="emblem.png" alt={tx(enNames,"لوگوی گیتارکینگ","Guitar King logo")} className="relative mx-auto w-14 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-20" />
+                <img src="emblem.svg" alt={tx(enNames,"لوگوی گیتارکینگ","Guitar King logo")} className="relative mx-auto w-14 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-20" />
                 <h1 className="font-display relative mt-3 text-[1.65rem] font-black leading-tight tracking-[0.14em] sm:text-5xl">GUITAR KING</h1>
                 <p className="font-fantasy relative mt-1 text-2xl leading-[1.9] text-primary sm:text-3xl">{tx(enNames,"گیتارکینگ برگشته","Guitar King is back")}</p>
               </div>
@@ -792,7 +792,7 @@ export default function Home() {
                 <div>
                   <span className="flex items-center gap-2.5">
                     { }
-                    <img src="emblem.png" alt="" className="w-7 h-auto" aria-hidden />
+                    <img src="emblem.svg" alt="" className="w-7 h-auto" aria-hidden />
                     <b className="font-display text-base tracking-wide">Guitar King</b>
                   </span>
                   <p className="text-muted-foreground mt-3 leading-7">

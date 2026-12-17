@@ -61,7 +61,7 @@ function loadImage(src: string): Promise<HTMLImageElement> {
 
 async function loadEmblem(): Promise<HTMLImageElement | null> {
   try {
-    return await loadImage("emblem.png");
+    return await loadImage("emblem.svg");
   } catch {
     return null;
   }
