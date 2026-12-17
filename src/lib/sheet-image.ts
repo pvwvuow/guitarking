@@ -108,10 +108,12 @@ function diamond(ctx: Ctx, cx: number, cy: number, s: number, color: string) {
 /** set latin (LTR) text mode */
 function latin(ctx: Ctx) {
   ctx.direction = "ltr";
+  try { (ctx as Ctx & { letterSpacing: string }).letterSpacing = "0px"; } catch { /* noop */ }
 }
 /** set persian (RTL) text mode */
 function fa(ctx: Ctx) {
   ctx.direction = "rtl";
+  try { (ctx as Ctx & { letterSpacing: string }).letterSpacing = "0px"; } catch { /* noop */ }
 }
 
 /* ── page furniture ───────────────────────────────────────────────────── */
@@ -332,9 +334,9 @@ function layoutSongRows(
      kill the dead air between a chord and its word; rows still breathe
      enough that a chord can't be misread as belonging to the line above */
   const chordOff = F * 0.92; // chord baseline from row top
-  const lyricOff = chordOff + F * 0.2 + F * 0.95; // lyric baseline
+  const lyricOff = chordOff + F * 1.05; // lyric baseline
   const rowH = lyricOff + F * 0.3; // room for descenders
-  const rowGap = F * 1.08; // air between rows
+  const rowGap = F * 1.35; // air between rows
   const segPad = 4;
   const segGap = Math.max(14, F * 0.55);
 
@@ -357,20 +359,30 @@ function layoutSongRows(
   const noteRow = (label: string, chords: string[]) =>
     rows.push({
       h: noteH + rowGap * 0.6,
-      paint: (c2, colRight, _cw, y) => {
+      paint: (c2, colRight, cw, y) => {
         const base = y + F * 0.55;
+        fa(c2);
+        c2.font = `500 ${Math.max(12, F * 0.82)}px ${F_BODY}`;
+        const lw = c2.measureText(label).width;
+        let chw = 0;
+        if (chords.length) {
+          latin(c2);
+          c2.font = `800 ${Math.max(12, F * 0.82)}px ${F_BODY}`;
+          chw = c2.measureText(chords.map(t).join("   ")).width + F * 0.6;
+        }
+        // centered on the page, like the lyric rows
+        const right = colRight - Math.max(0, (cw - (lw + chw)) / 2);
         fa(c2);
         c2.textAlign = "right";
         c2.font = `500 ${Math.max(12, F * 0.82)}px ${F_BODY}`;
         c2.fillStyle = MUTED;
-        c2.fillText(label, colRight, base);
-        const lw = c2.measureText(label).width;
+        c2.fillText(label, right, base);
         if (chords.length) {
           latin(c2);
           c2.textAlign = "right";
           c2.font = `800 ${Math.max(12, F * 0.82)}px ${F_BODY}`;
           c2.fillStyle = RED;
-          c2.fillText(chords.map(t).join("   "), colRight - lw - F * 0.6, base);
+          c2.fillText(chords.map(t).join("   "), right - lw - F * 0.6, base);
         }
       },
     });
@@ -433,8 +445,13 @@ function layoutSongRows(
         const segs = cur;
         rows.push({
           h: rowH + rowGap,
-          paint: (c2, colRight, _cw, y) => {
-            let x = colRight; // RTL flow, from the right edge
+          paint: (c2, colRight, cw, y) => {
+            // lyric column centered on the page (Mohammad 2026-12-17):
+            // RTL flow, but the whole row is centered, not right-aligned
+            const totalW =
+              segs.reduce((acc, sg) => acc + sg.w, 0) +
+              segGap * Math.max(0, segs.length - 1);
+            let x = colRight - Math.max(0, (cw - totalW) / 2);
             for (const sg of segs) {
               const cx = x - sg.w / 2;
               const k = sg.k;
@@ -452,10 +469,11 @@ function layoutSongRows(
                 // anchor above the first word (RTL: right edge of the text)
                 const textRight = cx + ((sg.tw ?? sg.w) * k) / 2;
                 const anchor = textRight - ((sg.fw ?? sg.tw ?? sg.w) * k) / 2;
-                c2.fillText(t(sg.chord), anchor, y);
+                c2.fillText(t(sg.chord), anchor, y + chordOff);
               }
               // lyric
               fa(c2);
+              c2.textAlign = "center";
               c2.font = textFont(k);
               c2.fillStyle = INK_SOFT;
               c2.fillText(sg.text, cx, y + lyricOff);

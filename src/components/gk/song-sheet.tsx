@@ -27,7 +27,6 @@ import {
   lastAtOrBefore,
   wordTimes,
 } from "@/lib/sheet-sync";
-import { beytRows } from "@/lib/sheet-rows";
 import {
   faNum,
   foldSections,
@@ -290,7 +289,8 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
   const beatsToNext =
     chordNext && beats.length > 1 ? beatsBetween(beats, time, chordNext.ct) : null;
 
-  // the sheet: beyt rows (src/lib/sheet-rows.ts) + one card per folded repeat
+  // the sheet: ONE lyric line per row, single centered column — same
+  // tidy order as the A4 image export (Mohammad 2026-12-17) + repeat cards
   const sheetItems = useMemo(() => {
     const out: SheetItem[] = [];
     fold.views.forEach((view, vi) => {
@@ -314,7 +314,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
         });
         return;
       }
-      const rows = beytRows(sec.lines);
+      const rows = sec.lines.map((_, i) => [i]);
       rows.forEach((grp, r) => {
         out.push({
           type: "row",
@@ -618,7 +618,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
           />
           <div className="relative p-5 sm:p-8">
             {sheetItems.map((item, ri) => {
-              const gap = ri > 0 && (item.newSection ? "mt-7" : "mt-3");
+              const gap = ri > 0 && (item.newSection ? "mt-8" : "mt-5");
               if (item.type === "card") {
                 const live = liveViewRoot === item.vi;
                 const pass = passOf(item.vi);
@@ -634,7 +634,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                         : undefined
                     }
                     className={cn(
-                      "w-full text-start rounded-xl border border-dashed px-3 py-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 scroll-mt-32 transition-colors duration-200",
+                      "w-full text-center rounded-xl border border-dashed px-3 py-2.5 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 scroll-mt-32 transition-colors duration-200",
                       gap,
                       live && playing
                         ? "border-primary/60 bg-primary/5 ring-1 ring-primary/25"
@@ -683,7 +683,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                   key={item.key}
                   id={`sheet-row-${ri}`}
                   className={cn(
-                    "flex flex-wrap gap-x-4 gap-y-2 sm:gap-x-8 sm:gap-y-3 scroll-mt-32 rounded-xl px-2 -mx-2 transition-colors duration-300",
+                    "flex flex-wrap justify-center gap-x-5 gap-y-2 sm:gap-x-7 sm:gap-y-3 scroll-mt-32 rounded-xl px-2 transition-colors duration-300",
                     gap,
                     rowLive && "bg-primary/[0.04]"
                   )}

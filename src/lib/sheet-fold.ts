@@ -36,7 +36,7 @@ export function hidesChord(line: SheetSeg[], si: number): boolean {
   const seg = line[si];
   if (!seg) return false;
   if (seg.carry) return true;
-  return si > 0 && !!line[si - 1] && line[si - 1].chord === seg.chord;
+  return si > 0 && !!line[si - 1] && !line[si - 1].carry && line[si - 1].chord === seg.chord;
 }
 
 export function segWords(seg: SheetSeg): string[] {
