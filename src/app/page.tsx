@@ -13,6 +13,7 @@ import {
   Heart,
   ListMusic,
   Sparkles,
+  UserRound,
   Sun,
   Moon,
   TriangleAlert,
@@ -30,10 +31,11 @@ const BlogView = dynamic(() => import("@/components/gk/blog-view").then(m => m.B
 const PostView = dynamic(() => import("@/components/gk/blog-view").then(m => m.PostView), { ssr: false });
 const ArtistView = dynamic(() => import("@/components/gk/artists-view").then(m => m.ArtistView), { ssr: false });
 const LibraryView = dynamic(() => import("@/components/gk/library-view").then(m => m.LibraryView), { ssr: false });
+const AccountView = dynamic(() => import("@/components/gk/account-view").then(m => m.AccountView), { ssr: false });
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
 import { artistProfile, songPoster } from "@/lib/artists";
 import {
-  loadFolders, saveFolders, loadFollowedArtists, saveFollowedArtists, newFolderId,
+  loadFolders, saveFolders, loadFollowedArtists, saveFollowedArtists, newFolderId, setGkDrag,
   type GkFolder,
 } from "@/lib/library";
 import { groupByArtist } from "@/components/gk/artists-view";
@@ -97,6 +99,19 @@ export default function Home() {
   const toggleSongInFolder=useCallback((folderId:string,slug:string)=>{setFolders(prev=>{const n=prev.map(f=>f.id===folderId?{...f,songs:f.songs.includes(slug)?f.songs.filter(x=>x!==slug):[...f.songs,slug]}:f);saveFolders(n);return n;});},[]);
   const toggleArtist=useCallback((name:string)=>{setFollowedArtists(prev=>{const n=prev.includes(name)?prev.filter(x=>x!==name):[name,...prev];saveFollowedArtists(n);return n;});},[]);
   const toggleLike=useCallback((slug:string)=>{setLikes(prev=>{const n=prev.includes(slug)?prev.filter(x=>x!==slug):[slug,...prev];localStorage.setItem("gk-likes",JSON.stringify(n));return n;});},[]);
+  const [toast,setToast]=useState("");
+  const showToast=useCallback((m:string)=>{setToast(m);setTimeout(()=>setToast(""),2600);},[]);
+  const dropSong=useCallback((slug:string,folderId?:string)=>{
+    const song=getSong(slug); if(!song)return;
+    if(folderId){ setFolders(prev=>{const n=prev.map(f=>f.id===folderId&&!f.songs.includes(slug)?{...f,songs:[...f.songs,slug]}:f);saveFolders(n);return n;});
+      showToast(`«${song.title}» رفت تو پوشه ✓`); }
+    else { setLikes(prev=>{if(prev.includes(slug))return prev;const n=[slug,...prev];localStorage.setItem("gk-likes",JSON.stringify(n));return n;});
+      showToast(`«${song.title}» به کتابخانه‌ت اضافه شد ✓`); }
+  },[showToast]);
+  const dropArtist=useCallback((name:string)=>{
+    setFollowedArtists(prev=>{if(prev.includes(name))return prev;const n=[name,...prev];saveFollowedArtists(n);return n;});
+    showToast(`${name} به کتابخانه‌ت اضافه شد ✓`);
+  },[showToast]);
   const xhrRef = useRef<XMLHttpRequest | null>(null);
 
   /* ── hash-based view switching (single-route sandbox) ── */
@@ -116,6 +131,7 @@ export default function Home() {
           : null;
       } else if (h === "#/search") { v = "/search";
       } else if (h === "#/library") { v = "/library";
+      } else if (h === "#/account") { v = "/account";
       } else if (h === "#/chords") { v = "/chords";
       } else if (h === "#/upload") { v = "/upload";
       } else if (h === "#/blog" || h === "#/artists") {
@@ -149,8 +165,10 @@ export default function Home() {
       ? `${getSong(view.slice(5))?.title ?? ""} — آکورد | Guitar King`
       : view === "/search"
         ? "جستجو | Guitar King"
+        : view === "/account"
+          ? "پنل کاربری | Guitar King"
         : view === "/library"
-          ? "کتابخانه‌ی آکوردها | Guitar King"
+          ? "کتابخانه‌ی تو | Guitar King"
           : view === "/chords"
             ? "همه‌ی آکوردها | Guitar King"
             : view === "/upload"
@@ -350,6 +368,7 @@ export default function Home() {
             <a className="gk-navitem" href="#/library"><Library className="w-6 h-6" />کتابخانه‌ی تو</a>
             <a className="gk-navitem" href="#/blog"><Sparkles className="w-6 h-6" />وبلاگ</a>
             <a className="gk-navitem" href="#/upload"><Plus className="w-6 h-6" />آپلود آهنگ</a>
+            <a className="gk-navitem" href="#/account"><UserRound className="w-6 h-6" />پنل کاربری</a>
           </nav>
         </div>
         <LibrarySidebar
@@ -364,6 +383,8 @@ export default function Home() {
           onRenameFolder={renameFolder}
           onDeleteFolder={deleteFolder}
           onToggleArtist={toggleArtist}
+          onDropSong={dropSong}
+          onDropArtist={dropArtist}
         />
         <a href="#/upload"><Button className="gk-btn gk-btn-red w-full gap-1.5"><Music2 className="w-4 h-4" />آپلود آهنگ</Button></a>
       </aside>
@@ -388,6 +409,7 @@ export default function Home() {
           </nav>
           <div className="ms-auto flex shrink-0 items-center gap-2">
             <button type="button" onClick={()=>setSearchOpen(true)} aria-label="جستجو" className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50 md:hidden"><Search className="h-5 w-5"/></button>
+            <a href="#/account" aria-label="پنل کاربری" title="پنل کاربری" className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><UserRound className="h-5 w-5"/></a>
             <button type="button" onClick={toggleTheme} aria-label={theme==="dark"?"حالت روشن":"حالت تاریک"} title={theme==="dark"?"حالت روشن":"حالت تاریک"} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50">{theme==="dark"?<Sun className="h-5 w-5"/>:<Moon className="h-5 w-5"/>}</button>
           </div>
         </div>
@@ -455,7 +477,7 @@ export default function Home() {
             <section className="mx-auto max-w-6xl px-4 pb-14">
               <div className="flex items-center justify-between"><h3 className="flex items-center gap-2 text-xl font-black"><ListMusic className="h-6 w-6 text-primary"/>بعدی در صف</h3>
               <button onClick={()=>toggleLike(song.slug)} className={cn("flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold ring-1 ring-foreground/15",likes.includes(song.slug)?"text-primary":"text-muted-foreground")}><Heart className={cn("h-5 w-5",likes.includes(song.slug)&&"fill-primary")}/>{likes.includes(song.slug)?"پسندیدی":"بپسند"}</button></div>
-              <div className="mt-4 space-y-1">{SONGS.filter(x=>x.slug!==song.slug).map(x=><SongRow key={x.slug} song={x} liked={likes.includes(x.slug)} onLike={()=>toggleLike(x.slug)} onOpen={()=>openSong(x.slug)}/>)}</div>
+              <div className="mt-4 space-y-1">{SONGS.filter(x=>x.slug!==song.slug).map(x=><SongRow key={x.slug} song={x} liked={likes.includes(x.slug)} onLike={()=>toggleLike(x.slug)} onOpen={()=>openSong(x.slug)} onOpenArtist={openArtist}/>)}</div>
             </section></div>
           ) : null;
         })()}
@@ -468,8 +490,12 @@ export default function Home() {
               <Search className="h-6 w-6 shrink-0"/><input autoFocus value={query} onChange={e=>setQuery(e.target.value)} placeholder="آهنگ، خواننده یا کلید… مثلا Em" className="gk-search-input w-full bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
             </label>
             <div className="mt-4 flex flex-wrap gap-2">{GENRES.map(g=><button key={g} onClick={()=>setGenre(g as typeof genre)} className={cn("gk-chip",genre===g&&"gk-chip-on")}>{g}</button>)}</div>
-            {(()=>{const q=query.trim();const list=SONGS.filter(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,q));return list.length?<div className="mt-7 space-y-1">{list.map(song=><SongRow key={song.slug} song={song} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>openSong(song.slug)}/>)}</div>:<p className="py-16 text-center text-muted-foreground">چیزی پیدا نشد؛ یه اسم دیگه امتحان کن.</p>;})()}
+            {(()=>{const q=query.trim();const list=SONGS.filter(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,q));return list.length?<div className="mt-7 space-y-1">{list.map(song=><SongRow key={song.slug} song={song} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>openSong(song.slug)} onOpenArtist={openArtist}/>)}</div>:<p className="py-16 text-center text-muted-foreground">چیزی پیدا نشد؛ یه اسم دیگه امتحان کن.</p>;})()}
           </section>
+        )}
+        {phase === "idle" && view === "/account" && (
+          <AccountView likes={likes.length} recent={recent.length} folders={folders.length}
+            artists={followedArtists.length} folderSongs={folders.reduce((a,f)=>a+f.songs.length,0)} />
         )}
         {phase === "idle" && view === "/library" && (
           <LibraryView
@@ -498,12 +524,12 @@ export default function Home() {
             <p className="mt-1 text-muted-foreground">{SONGS.length} آکورد · تازه‌ترین‌ها و همه‌ی آرشیو</p>
             <div className="mt-5 flex flex-wrap gap-2" role="group" aria-label="فیلتر سبک">{GENRES.map(g=><button key={g} aria-pressed={genre===g} onClick={()=>setGenre(g)} className={cn("gk-chip",genre===g&&"gk-chip-on")}>{g}</button>)}</div>
             <div className="mt-6 grid grid-cols-2 gap-x-5 gap-y-8 lg:grid-cols-4">
-              {filtered.map((song,i)=><SongCard key={song.slug} song={song} delay={i*0.05} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>openSong(song.slug)}/>)}
+              {filtered.map((song,i)=><SongCard key={song.slug} song={song} delay={i*0.05} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>openSong(song.slug)} onOpenArtist={openArtist}/>)}
             </div>
             {filtered.length===0&&<p className="py-16 text-center text-muted-foreground">در این سبک هنوز آکوردی منتشر نشده.</p>}
             <h2 className="mt-12 font-fantasy text-4xl">خواننده‌ها</h2>
             <div className="gk-shelf mt-4 flex gap-5 overflow-x-auto pb-2">{groupByArtist(SONGS).map(g=>(
-              <button key={g.name} onClick={()=>openArtist(g.name)} className="group w-32 shrink-0 text-center">
+              <button key={g.name} draggable title="بکش و بنداز تو کتابخانه" onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:g.name})} onClick={()=>openArtist(g.name)} className="group w-32 shrink-0 cursor-grab text-center">
                 <img src={artistProfile(g.name)?.avatar ?? songPoster(g.songs[0])} alt={`آواتار ${g.name}`} loading="lazy" className="mx-auto h-32 w-32 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.03]"/>
                 <span className="mt-3 block truncate font-black">{g.name}</span><span className="text-xs text-muted-foreground">خواننده · {g.songs.length} آکورد</span>
               </button>))}</div>
@@ -561,13 +587,13 @@ export default function Home() {
               <div className="mx-auto max-w-6xl px-4 pb-2 pt-5 sm:pt-8">
                 <p className="text-xs font-black opacity-70">{new Date().getHours()<12?"صبح بخیر":new Date().getHours()<18?"ظهر بخیر":"عصر بخیر"} · آکورد ویژه‌ی این هفته</p>
                 <div className="mt-3 flex items-center gap-4 sm:gap-7">
-                  <button onClick={()=>openSong(featured.slug)} aria-label={`آکورد ${featured.title}`} className="group relative w-28 shrink-0 sm:w-44 md:w-52">
+                  <button draggable onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:featured.slug})} title="بکش و بنداز تو کتابخانه" onClick={()=>openSong(featured.slug)} aria-label={`آکورد ${featured.title}`} className="group relative w-28 shrink-0 cursor-grab sm:w-44 md:w-52">
                     <span aria-hidden className="absolute -inset-x-4 -bottom-5 top-1/3 rounded-full blur-2xl" style={{background:"radial-gradient(60% 60% at 50% 65%, oklch(0.545 0.212 26 / 0.35), transparent 78%)"}}/>
                     <Poster song={featured} className="relative aspect-square w-full rounded-2xl object-cover ring-1 ring-foreground/10 transition group-hover:scale-[1.02] sm:rounded-[1.6rem]"/>
                   </button>
                   <div className="min-w-0 flex-1 py-1">
                     <h2 className="font-fantasy px-1 text-3xl leading-[1.85] sm:text-5xl">{featured.title}</h2>
-                    <p className="mt-0.5 text-sm opacity-80 sm:text-lg">{featured.artist} · کلید <b className="chord-latin text-primary">{featured.key}</b>{featured.tempo?<> · <span className="chord-latin">{featured.tempo} BPM</span></>:null}</p>
+                    <p className="mt-0.5 text-sm opacity-80 sm:text-lg"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:featured.artist})} onClick={()=>openArtist(featured.artist)} className="font-bold transition hover:text-primary hover:underline">{featured.artist}</button> · کلید <b className="chord-latin text-primary">{featured.key}</b>{featured.tempo?<> · <span className="chord-latin">{featured.tempo} BPM</span></>:null}</p>
                     <div className="mt-4 flex flex-wrap gap-2 sm:mt-6 sm:gap-3">
                       <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red gap-2"><Play className="h-4 w-4 fill-white"/>باز کردن آکورد</Button>
                       <a href="#/chords"><Button variant="outline" className="gk-btn">همه‌ی آکوردها</Button></a>
@@ -581,16 +607,23 @@ export default function Home() {
                 <h2 className="text-base font-black">{recent.length?"ادامه بده":"شروع کن"}</h2>
                 <div className="mt-2 grid grid-cols-1 gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
                   {uniq.map(song=>(
-                    <button key={song.slug} onClick={()=>openSong(song.slug)} className="group flex min-h-14 items-center gap-3 border-b border-foreground/[0.08] py-2 text-start">
-                      <Poster song={song} className="h-11 w-11 shrink-0 rounded-lg object-cover"/>
-                      <span className="min-w-0 flex-1"><span className="block truncate font-bold">{song.title}</span><span className="block truncate text-xs opacity-70">{song.artist}</span></span>
-                      <span className="chord-latin shrink-0 text-xs font-black text-primary">{song.key}</span>
-                    </button>))}
+                    <div key={song.slug} draggable title="بکش و بنداز تو کتابخانه یا پوشه" onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})}
+                      className="group flex min-h-14 cursor-grab items-center gap-3 rounded-xl border-b border-foreground/[0.08] px-2 py-2 transition duration-200 hover:-translate-y-0.5 hover:bg-foreground/[0.07] hover:shadow-lg active:cursor-grabbing">
+                      <button onClick={()=>openSong(song.slug)} aria-label={`آکورد ${song.title}`} className="relative shrink-0">
+                        <Poster song={song} className="h-11 w-11 rounded-lg object-cover transition duration-300 group-hover:scale-105"/>
+                        <span className="absolute inset-0 flex items-center justify-center rounded-lg bg-black/55 opacity-0 transition group-hover:opacity-100"><Play className="h-5 w-5 fill-white text-white"/></span>
+                      </button>
+                      <span className="min-w-0 flex-1">
+                        <button onClick={()=>openSong(song.slug)} className="block max-w-full truncate text-start font-bold transition group-hover:text-primary">{song.title}</button>
+                        <button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})} onClick={()=>openArtist(song.artist)} className="block max-w-full truncate text-start text-xs opacity-70 transition hover:text-primary hover:underline">{song.artist}</button>
+                      </span>
+                      <span className="chord-latin shrink-0 text-xs font-black text-primary transition group-hover:scale-110">{song.key}</span>
+                    </div>))}
                 </div>
               </div>);})()}
             </section>
-            {recent.length>0&&<Shelf title="اخیرا دیدی" songs={recent.map(getSong).filter(Boolean) as SongEntry[]} likes={likes} onLike={toggleLike} onOpen={openSong}/>}
-            {likes.length>0&&<Shelf title="پسندیده‌های تو" songs={SONGS.filter(x=>likes.includes(x.slug))} likes={likes} onLike={toggleLike} onOpen={openSong}/>}
+            {recent.length>0&&<Shelf title="اخیرا دیدی" songs={recent.map(getSong).filter(Boolean) as SongEntry[]} likes={likes} onLike={toggleLike} onOpen={openSong} onOpenArtist={openArtist}/>}
+            {likes.length>0&&<Shelf title="پسندیده‌های تو" songs={SONGS.filter(x=>likes.includes(x.slug))} likes={likes} onLike={toggleLike} onOpen={openSong} onOpenArtist={openArtist}/>}
             {/* archive */}
             <section id="archive" className="max-w-6xl mx-auto px-4 pt-16">
               <div className="rv">
@@ -638,14 +671,14 @@ export default function Home() {
               )}
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-8 mt-9">
                 {filtered.slice(0,8).map((song, i) => (
-                  <SongCard key={song.slug} song={song} delay={i*0.05} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>openSong(song.slug)}/>
+                  <SongCard key={song.slug} song={song} delay={i*0.05} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>openSong(song.slug)} onOpenArtist={openArtist}/>
                 ))}
               </div>
             </section>
 
             <section className="mx-auto max-w-6xl px-4 pt-16"><h2 className="font-fantasy text-4xl">خواننده‌ها</h2>
               <div className="gk-shelf mt-4 flex gap-5 overflow-x-auto pb-2">{groupByArtist(SONGS).map(g=>(
-                <button key={g.name} onClick={()=>openArtist(g.name)} className="group w-32 shrink-0 text-center">
+                <button key={g.name} draggable title="بکش و بنداز تو کتابخانه" onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:g.name})} onClick={()=>openArtist(g.name)} className="group w-32 shrink-0 cursor-grab text-center">
                   <img src={artistProfile(g.name)?.avatar ?? songPoster(g.songs[0])} alt={`آواتار ${g.name}`} loading="lazy" className="mx-auto h-32 w-32 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.03]"/>
                   <span className="mt-3 block truncate font-black">{g.name}</span><span className="text-xs text-muted-foreground">خواننده · {g.songs.length} آکورد</span>
                 </button>))}</div>
@@ -717,7 +750,7 @@ export default function Home() {
               <h2 className="font-fantasy text-3xl sm:text-4xl">درباره‌ی گیتار کینگ</h2>
               <p className="text-muted-foreground mt-4 leading-8">
                 ما برای گیتاریست‌ها اکورد می‌نویسیم. هر آهنگی که منتشر شود، اکوردش را
-                با گوشِ گیتارکینگ و چشمِ تحریریه اینجا پیدا می‌کنی؛ و اگر آهنگ خودت را داری،
+                با گوشِ گیتارکینگ اینجا پیدا می‌کنی؛ و اگر آهنگ خودت را داری،
                 گیتارکینگ برایت می‌نویسد. ساده، سریع و همیشه رایگان.
               </p>
             </section>
@@ -803,7 +836,7 @@ export default function Home() {
               <button type="button" onClick={()=>setSearchOpen(false)} aria-label="بستن جستجو" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full ring-1 ring-foreground/15"><X className="h-6 w-6"/></button>
             </div>
             <div className="mt-4 flex gap-2 overflow-x-auto gk-shelf pb-1">{GENRES.map(g=><button key={g} onClick={()=>setGenre(g)} className={cn("gk-chip shrink-0",genre===g&&"gk-chip-on")}>{g}</button>)}</div>
-            {(()=>{const q=query.trim();const list=SONGS.filter(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,q));return list.length?<div className="mt-5 space-y-1">{list.map(song=><SongRow key={song.slug} song={song} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>{setSearchOpen(false);openSong(song.slug);}}/>)}</div>:<p className="py-16 text-center text-muted-foreground">چیزی پیدا نشد؛ یه اسم دیگه امتحان کن.</p>;})()}
+            {(()=>{const q=query.trim();const list=SONGS.filter(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,q));return list.length?<div className="mt-5 space-y-1">{list.map(song=><SongRow key={song.slug} song={song} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>{setSearchOpen(false);openSong(song.slug);}} onOpenArtist={(n)=>{setSearchOpen(false);openArtist(n);}}/>)}</div>:<p className="py-16 text-center text-muted-foreground">چیزی پیدا نشد؛ یه اسم دیگه امتحان کن.</p>;})()}
           </div>
         </div>)}
       {keysOpen && (
@@ -818,6 +851,7 @@ export default function Home() {
           </div>
         </div>
       )}
+      {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 rounded-full bg-primary px-5 py-2.5 font-bold text-primary-foreground shadow-2xl lg:bottom-8">{toast}</div>}
       {/* ── mobile bottom nav (app feel) ── */}
       <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-5 gk-playerbar backdrop-blur lg:hidden" aria-label="ناوبری اصلی">
         {[{href:"#top",label:"خانه",Icon:HomeIcon},{href:"#/search",label:"جستجو",Icon:Search},{href:"#/chords",label:"آکوردها",Icon:Music2},{href:"#/upload",label:"آپلود",Icon:Plus},{href:"#/library",label:"کتابخانه",Icon:Library}].map(({href,label,Icon})=>(
@@ -833,20 +867,20 @@ export default function Home() {
 /* ── small components ─────────────────────────────────────────────────── */
 
 
-function SongRow({song,liked,onLike,onOpen}:{song:SongEntry;liked:boolean;onLike:()=>void;onOpen:()=>void}){
-  return <div className="group flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
+function SongRow({song,liked,onLike,onOpen,onOpenArtist}:{song:SongEntry;liked:boolean;onLike:()=>void;onOpen:()=>void;onOpenArtist?:(n:string)=>void}){
+  return <div draggable title="بکش و بنداز تو کتابخانه یا پوشه" onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="group flex cursor-grab items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
     <button onClick={onOpen} aria-label={`باز کردن آکورد ${song.title}`} className="relative shrink-0"><Poster song={song} className="h-12 w-12 rounded object-cover"/><span className="absolute inset-0 hidden items-center justify-center bg-black/50 group-hover:flex"><Play className="h-5 w-5 fill-white"/></span></button>
-    <button onClick={onOpen} className="min-w-0 flex-1 text-start"><span className="block truncate font-bold">{song.title}</span><span className="block truncate text-sm text-muted-foreground">{song.artist}</span></button>
+    <span className="min-w-0 flex-1"><button onClick={onOpen} className="block max-w-full truncate text-start font-bold transition hover:text-primary">{song.title}</button><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})} onClick={()=>onOpenArtist?onOpenArtist(song.artist):onOpen()} className="block max-w-full truncate text-start text-sm text-muted-foreground transition hover:text-primary hover:underline">{song.artist}</button></span>
     <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">{song.key}</span>
     <span className="hidden text-sm text-muted-foreground md:block">{song.genre}</span>
     <button onClick={onLike} aria-label={liked?`حذف ${song.title} از پسندیده‌ها`:`پسندیدن ${song.title}`} aria-pressed={liked} className="flex h-11 w-11 items-center justify-center"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-muted-foreground opacity-0 group-hover:opacity-100")}/></button>
   </div>;
 }
-function Shelf({title,songs,likes,onLike,onOpen,more}:{title:string;songs:SongEntry[];likes:string[];onLike:(s:string)=>void;onOpen:(s:string)=>void;more?:string}){
+function Shelf({title,songs,likes,onLike,onOpen,more,onOpenArtist}:{title:string;songs:SongEntry[];likes:string[];onLike:(s:string)=>void;onOpen:(s:string)=>void;more?:string;onOpenArtist?:(n:string)=>void}){
   if(!songs.length)return null;
   return <section className="mx-auto max-w-6xl px-4 pt-9"><div className="flex items-end justify-between"><h2 className="text-2xl font-black hover:underline">{title}</h2>{more&&<a href={more} className="text-sm font-bold text-muted-foreground hover:underline">دیدن همه</a>}</div>
   <div className="gk-shelf -mx-4 mt-3 flex snap-x gap-2 overflow-x-auto px-4 pb-2">{songs.map(song=>(
-    <div key={song.slug} className="w-40 shrink-0 snap-start sm:w-44"><SongCard song={song} delay={0} liked={likes.includes(song.slug)} onLike={()=>onLike(song.slug)} onOpen={()=>onOpen(song.slug)}/></div>))}</div></section>;
+    <div key={song.slug} className="w-40 shrink-0 snap-start sm:w-44"><SongCard song={song} delay={0} liked={likes.includes(song.slug)} onLike={()=>onLike(song.slug)} onOpen={()=>onOpen(song.slug)} onOpenArtist={onOpenArtist}/></div>))}</div></section>;
 }
 function NavLink({ href, children }: { href: string; children: React.ReactNode }) {
   return (
@@ -938,7 +972,7 @@ function FeaturedCard({ song, onOpen }: { song: SongEntry; onOpen: () => void })
                 </span>
               )}
               <span className="rounded-full border border-border bg-card px-3 py-1.5 text-muted-foreground">
-                {song.source === "bot" ? "شنیده‌ی گیتارکینگ" : "برگه‌ی تحریریه"}
+                {song.source === "bot" ? "شنیده‌ی گیتارکینگ" : "برگه‌ی گیتارکینگ"}
               </span>
             </div>
 

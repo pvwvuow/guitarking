@@ -510,7 +510,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
             <img src={songPoster(song)} alt={`پوستر ${song.title}`} className="relative block h-full w-full rounded-xl object-cover ring-1 ring-white/25" />
           </div>
           <div dir="ltr" className="min-w-0 pb-1 text-left">
-            <p className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow">{EN_NAMES[song.slug]?.artist ?? song.artist}</p>
+            <a href={`#/artist/${encodeURIComponent(song.artist)}`} title={song.artist} className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline">{EN_NAMES[song.slug]?.artist ?? song.artist}</a>
             <h1 className="mt-1 truncate text-4xl font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl">{EN_NAMES[song.slug]?.title ?? song.title}</h1>
             <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] text-white/70">
               <span>Key <b className="chord-latin text-sm normal-case tracking-normal text-white">{currentKey}</b></span>
@@ -753,7 +753,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
         <p className="mt-8 text-center text-[11px] leading-6 text-muted-foreground">
           {song.source === "bot"
             ? "اکوردها بر پایه‌ی شنیده‌ی گیتارکینگ است. "
-            : "اکوردها توسط تحریریه‌ی گیتارکینگ نوشته شده. "}
+            : "اکوردها توسط گیتارکینگ نوشته شده. "}
           {!song.officialLyrics && SEG_NOTE}
         </p>
         {song.sourceRef && (

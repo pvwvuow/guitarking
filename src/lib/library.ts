@@ -50,3 +50,16 @@ export function saveFollowedArtists(names: string[]) {
 export function newFolderId(): string {
   return `f${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`;
 }
+
+/* ── درگ‌ودراپ به کتابخانه ── */
+export const GK_DRAG = "application/x-guitarking";
+export type GkDragPayload = { kind: "song"; slug: string } | { kind: "artist"; name: string };
+export function setGkDrag(e: React.DragEvent, payload: GkDragPayload) {
+  e.dataTransfer.effectAllowed = "copy";
+  e.dataTransfer.setData(GK_DRAG, JSON.stringify(payload));
+  e.dataTransfer.setData("text/plain", payload.kind === "song" ? payload.slug : payload.name);
+}
+export function getGkDrag(e: React.DragEvent): GkDragPayload | null {
+  try { const v = JSON.parse(e.dataTransfer.getData(GK_DRAG)); return v?.kind ? v : null; } catch { return null; }
+}
+export const isGkDrag = (e: React.DragEvent) => e.dataTransfer.types.includes(GK_DRAG);

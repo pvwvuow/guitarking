@@ -108,7 +108,7 @@ body {
 
 /* display typefaces */
 .font-display {
-  font-family: "Cinzel Decorative", "Vazirmatn", serif;
+  font-family: "Cinzel", "Vazirmatn", serif;
   direction: ltr;
   unicode-bidi: isolate;
 }
@@ -121,7 +121,7 @@ body {
 }
 /* small letterspaced Latin overline labels */
 .gk-overline {
-  font-family: "Cinzel Decorative", "Vazirmatn", serif;
+  font-family: "Cinzel", "Vazirmatn", serif;
   direction: ltr;
   unicode-bidi: isolate;
   letter-spacing: 0.34em;

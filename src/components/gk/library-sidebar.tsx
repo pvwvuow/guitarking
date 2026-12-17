@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { SONGS } from "@/lib/songs";
 import { artistProfile } from "@/lib/artists";
-import type { GkFolder } from "@/lib/library";
+import { getGkDrag, isGkDrag, type GkFolder } from "@/lib/library";
 import { FolderCover } from "./folder-cover";
 import { cn } from "@/lib/utils";
 
@@ -49,6 +49,8 @@ export function LibrarySidebar(p: {
   onRenameFolder: (id: string, name: string) => void;
   onDeleteFolder: (id: string) => void;
   onToggleArtist: (name: string) => void;
+  onDropSong?: (slug: string, folderId?: string) => void;
+  onDropArtist?: (name: string) => void;
 }) {
   const [sort, setSort] = useState<SortMode>("custom");
   const [order, setOrder] = useState<string[]>([]);
@@ -136,7 +138,9 @@ export function LibrarySidebar(p: {
   const menuBtn = "flex w-full items-center gap-2.5 rounded-md px-3 py-2 text-start text-sm transition hover:bg-foreground/[0.08]";
 
   return (
-    <div className="rounded-2xl gk-surface p-4 flex-1 min-h-0 flex flex-col relative">
+    <div className="rounded-2xl gk-surface p-4 flex-1 min-h-0 flex flex-col relative"
+      onDragOver={(e)=>{if(isGkDrag(e)){e.preventDefault();e.dataTransfer.dropEffect="copy";}}}
+      onDrop={(e)=>{const d=getGkDrag(e);if(!d)return;e.preventDefault();if(d.kind==="song")p.onDropSong?.(d.slug);else p.onDropArtist?.(d.name);}}>
       <div className="flex items-center justify-between px-2">
         <p className="font-bold text-muted-foreground flex items-center gap-2">
           <Library className="w-5 h-5" />کتابخانه‌ی تو
@@ -214,7 +218,10 @@ export function LibrarySidebar(p: {
             onDragStart={(e) => { setDragId(it.id); e.dataTransfer.effectAllowed = "move"; e.dataTransfer.setData("text/plain", it.id); }}
             onDragEnd={() => { setDragId(null); setOverId(null); }}
             onDragOver={(e) => { e.preventDefault(); setOverId(it.id); }}
-            onDrop={(e) => { e.preventDefault(); dropOn(it.id, e.dataTransfer.getData("text/plain") || undefined); }}
+            onDrop={(e) => { e.preventDefault(); e.stopPropagation(); const d=getGkDrag(e);
+              if(d?.kind==="song" && it.kind==="folder"){ p.onDropSong?.(d.slug, it.folder.id); setOverId(null); return; }
+              if(d?.kind==="artist"){ p.onDropArtist?.(d.name); setOverId(null); return; }
+              dropOn(it.id, e.dataTransfer.getData("text/plain") || undefined); }}
             onContextMenu={(e) => { e.preventDefault(); setMenu({ x: e.clientX, y: e.clientY, item: it }); setSortOpen(false); }}
             className={cn("group flex items-center gap-2 rounded-lg p-2 transition hover:bg-foreground/[0.06]",
               dragId === it.id && "opacity-40",
@@ -259,7 +266,7 @@ export function LibrarySidebar(p: {
 
         {p.folders.length === 0 && p.followedArtists.length === 0 && (
           <p className="px-2 py-3 text-sm leading-7 text-muted-foreground">
-            پوشه بساز، آکوردهای محبوبت رو بچین و خواننده‌هات رو اینجا جمع کن. راست‌کلیک کن یا درگ کن تا بچینیشون.
+            پوشه بساز و هر آهنگ یا خواننده‌ای رو از سایت بکش بنداز اینجا یا تو پوشه‌ت. راست‌کلیک و درگ برای چیدن هم هست.
           </p>
         )}
       </div>

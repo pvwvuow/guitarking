@@ -5,6 +5,7 @@ import { Bot, BookOpen, Heart, Play } from "lucide-react";
 import type { SongEntry } from "@/lib/songs";
 import { songPoster } from "@/lib/artists";
 import { cn } from "@/lib/utils";
+import { setGkDrag } from "@/lib/library";
 
 /* Poster with graceful fallback (initial letter on brand gradient) */
 export function Poster({
@@ -44,9 +45,9 @@ export function Poster({
 
 /* Archive card — modern minimal: a soft white tile with a square
    photo, floating key chip, gentle hover lift and red accents. */
-export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen:()=>void;delay:number;liked?:boolean;onLike?:()=>void}) {
+export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist}:{song:SongEntry;onOpen:()=>void;delay:number;liked?:boolean;onLike?:()=>void;onOpenArtist?:(n:string)=>void}) {
   return (
-    <div style={{ transitionDelay: `${delay}s` }} className="group rv relative">
+    <div draggable title="بکش و بنداز تو کتابخانه یا پوشه" onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} style={{ transitionDelay: `${delay}s` }} className="group rv relative cursor-grab active:cursor-grabbing">
     <button
       type="button"
       onClick={onOpen}
@@ -90,9 +91,16 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
           <h3 className="font-extrabold text-[17px] leading-7 mt-2 line-clamp-1 group-hover:text-primary transition-colors">
             {song.title}
           </h3>
-          <p className="text-xs text-muted-foreground mt-0.5 line-clamp-1">
-            {song.artist}
-          </p>
+        </div>
+      </div>
+    </button>
+    <p className="px-1 text-center">
+      <button type="button" draggable title="بکش و بنداز تو کتابخانه" onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})}
+        onClick={()=>onOpenArtist?onOpenArtist(song.artist):onOpen()}
+        className="text-xs text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline">{song.artist}</button>
+    </p>
+    <button type="button" onClick={onOpen} className="block w-full text-start" aria-label={`دیدن اکورد ${song.title}`}>
+      <div><div className="px-1">
 
           <div className="mt-2.5 flex items-center justify-center">
             <span className="text-[10px] text-muted-foreground inline-flex items-center gap-1.5">
@@ -108,7 +116,7 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
                   <span className="w-5 h-5 rounded-full bg-secondary flex items-center justify-center text-[var(--gold)]">
                     <BookOpen className="w-3 h-3" aria-hidden />
                   </span>
-                  تحریریه
+                  گیتارکینگ
                 </>
               )}
             </span>
