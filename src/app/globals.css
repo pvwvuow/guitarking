@@ -422,3 +422,7 @@ html.light .gk-quick{background:oklch(1 0 0/.75);box-shadow:inset 0 0 0 1px oklc
 html.light .gk-quick:hover{background:#fff}
 html.light .gk-hero .gk-hero-sub{color:var(--muted-foreground)}
 html.light .gk-rule{background:linear-gradient(to left,oklch(0.545 0.212 26/.6),oklch(0.617 0.093 62/.35) 34%,oklch(0.22 0.012 55/.14) 78%,transparent)}
+
+/* song-page wallpaper scrim: readable sheet in both themes */
+.gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.35),transparent 45%,var(--background))}
+html.light .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.30),oklch(1 0 0/.55) 42%,var(--background) 78%)}

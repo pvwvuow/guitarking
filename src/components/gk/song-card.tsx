@@ -45,11 +45,11 @@ export function Poster({
    photo, floating key chip, gentle hover lift and red accents. */
 export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen:()=>void;delay:number;liked?:boolean;onLike?:()=>void}) {
   return (
+    <div style={{ transitionDelay: `${delay}s` }} className="group rv relative">
     <button
       type="button"
       onClick={onOpen}
-      style={{ transitionDelay: `${delay}s` }}
-      className="group text-start rv"
+      className="block w-full text-start"
       aria-label={`دیدن اکورد ${song.title} از ${song.artist}`}
     >
       <div className="transition-all duration-300">
@@ -67,7 +67,6 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
             </span>
           )}
 
-          {onLike&&<span role="button" aria-label="پسندیدن" onClick={e=>{e.stopPropagation();onLike();}} className="absolute end-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-black/45 backdrop-blur transition hover:scale-110"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-white")}/></span>}
           {/* key chip — always visible, glassy */}
           <span className="absolute bottom-3 end-3 rounded-lg bg-black/35 backdrop-blur-md text-white chord-latin text-xs font-black px-2.5 py-1 ring-1 ring-white/25">
             {song.key}
@@ -120,5 +119,7 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
         </div>
       </div>
     </button>
+    {onLike&&<button type="button" aria-label="پسندیدن" aria-pressed={!!liked} onClick={onLike} className="absolute end-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/45 backdrop-blur transition hover:scale-110"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-white")}/></button>}
+    </div>
   );
 }

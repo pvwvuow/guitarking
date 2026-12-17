@@ -339,7 +339,7 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
                 data-seg={i}
                 onClick={() => seek(sg.start + 0.01)}
                 className={cn(
-                  "w-full grid grid-cols-[70px_1fr_auto] items-center px-4 py-2 text-sm transition-colors duration-100 hover:bg-secondary/70",
+                  "w-full grid grid-cols-[70px_1fr_auto] items-center ps-4 pe-7 py-2 text-sm transition-colors duration-100 hover:bg-secondary/70",
                   active && "bg-primary/15",
                   i > 0 && "border-t"
                 )}

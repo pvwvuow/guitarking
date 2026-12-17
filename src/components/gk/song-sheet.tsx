@@ -4,7 +4,6 @@ import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowRight,
   Bot,
-  BookOpen,
   ExternalLink,
   ImageDown,
   Loader2,
@@ -14,8 +13,9 @@ import {
   Pause,
   Play,
   Repeat,
-  RotateCcw,
   Share2,
+  Heart,
+  Check,
   Sparkles,
 } from "lucide-react";
 import type { SheetSeg, SongEntry } from "@/lib/songs";
@@ -52,6 +52,8 @@ interface Props {
   song: SongEntry;
   onBack: () => void;
   onPlayDemo?: () => void;
+  liked?: boolean;
+  onLike?: () => void;
 }
 
 const SEG_NOTE =
@@ -131,10 +133,12 @@ function cardLabel(label: string) {
   return label.replace(/^تکرار\s+/, "").trim() || label;
 }
 
-export function SongSheet({ song, onBack, onPlayDemo }: Props) {
+export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
   const [semi, setSemi] = useState(0);
   const [exporting, setExporting] = useState(false);
   const [exportErr, setExportErr] = useState(false);
+  const [audioErr, setAudioErr] = useState(false);
+  const [shared, setShared] = useState(false);
   const [folded, setFolded] = useState(true);
   const [follow, setFollow] = useState(true);
   const [syncOffset, setSyncOffset] = useState(0);
@@ -214,7 +218,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
   const toggle = () => {
     const a = audioRef.current;
     if (!a) return;
-    if (a.paused) a.play().catch(() => {});
+    if (a.paused) a.play().then(() => setAudioErr(false)).catch(() => setAudioErr(true));
     else a.pause();
   };
 
@@ -485,7 +489,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
     <div className="relative isolate overflow-hidden pb-16">
       {/* singer wallpaper covers the whole song page */}
       <img src={ARTIST_WALLPAPERS[song.artist] ?? song.poster} alt="" aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[72vh] min-h-[540px] w-full object-cover object-top opacity-90 [mask-image:linear-gradient(to_bottom,black_55%,transparent_100%)]" />
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[72vh] min-h-[540px] bg-gradient-to-b from-black/35 via-transparent to-background" />
+      <div aria-hidden className="gk-wall-scrim pointer-events-none absolute inset-x-0 top-0 -z-10 h-[72vh] min-h-[540px]" />
       <div className="mx-auto w-full max-w-5xl px-4">
       {/* back */}
       <button
@@ -509,7 +513,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
             <p className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow">{EN_NAMES[song.slug]?.artist ?? song.artist}</p>
             <h1 className="mt-1 truncate text-4xl font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl">{EN_NAMES[song.slug]?.title ?? song.title}</h1>
             <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] text-white/70">
-              <span>Key <b className="chord-latin text-sm tracking-normal text-white">{currentKey}</b></span>
+              <span>Key <b className="chord-latin text-sm normal-case tracking-normal text-white">{currentKey}</b></span>
               {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className="chord-latin text-sm tracking-normal text-white">{song.tempo}</b> BPM</span></> : null}
               {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span>{song.genre === "پاپ" ? "Pop" : song.genre === "راک" ? "Rock" : "Folk"}</span></> : null}
             </p>
@@ -524,7 +528,8 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
                 {exporting ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : <ImageDown className="h-4.5 w-4.5" />}
                 {exporting ? "در حال ساخت…" : <><span className="hidden min-[430px]:inline sm:hidden">دانلود عکس</span><span className="hidden sm:inline">دانلود عکس آکورد</span></>}
               </button>
-              <button type="button" aria-label="اشتراک" title="اشتراک" onClick={() => { const url = window.location.href; if (navigator.share) navigator.share({ title: `${song.title} — ${song.artist}`, url }).catch(() => {}); else navigator.clipboard?.writeText(url); }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Share2 className="h-5 w-5" /></button>
+              <button type="button" aria-label="اشتراک" title={shared ? "لینک کپی شد" : "اشتراک"} onClick={async () => { const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: `${song.title} — ${song.artist}`, url }); } else { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } } catch { /* user cancelled */ } }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10">{shared ? <Check className="h-5 w-5 text-emerald-300" /> : <Share2 className="h-5 w-5" />}</button>
+              {onLike && <button type="button" aria-label="پسندیدن" title="پسندیدن" onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
               <div className="flex h-10 items-center gap-0.5 border-s border-white/15 ps-1.5" title="تغییر گام (+ / −)">
                 <button type="button" aria-label="نیم‌پرده پایین" onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Minus className="h-4 w-4" /></button>
                 <button type="button" onClick={() => setSemi(0)} title="گام اصلی (0)" className="chord-latin min-w-9 text-center sm:min-w-11 text-base font-black text-white">{currentKey}</button>
@@ -532,6 +537,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
               </div>
             </div>
             {exportErr && <p className="mt-2 text-xs font-bold text-red-300">ساخت عکس ناموفق بود، دوباره امتحان کن</p>}
+            {audioErr && <p className="mt-2 text-xs font-bold text-red-300">فایل صوتی لود نشد؛ اتصال اینترنت را چک کن و دوباره پخش را بزن</p>}
           </div>
         </div>
       </header>
@@ -541,7 +547,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
           <button
             type="button"
             onClick={() => setFolded((f) => !f)}
-            className="mx-auto mb-2 flex items-center gap-1.5 text-xs text-muted-foreground transition-colors hover:text-primary"
+            className="mx-auto mb-2 flex items-center gap-1.5 rounded-full bg-background/70 px-3 py-1.5 text-xs font-bold text-muted-foreground backdrop-blur transition-colors hover:text-primary"
           >
             <Repeat className="w-3.5 h-3.5" aria-hidden />
             {folded
@@ -766,6 +772,8 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
         )}
       </section>
 
+      {song.audio && !hasSync && <audio ref={audioRef} preload="auto" className="hidden" onError={() => setAudioErr(true)} />}
+
       {/* chord diagrams */}
       <section className="mt-8">
         <SectionTitle>دیاگرام اکوردهای این برگه</SectionTitle>
@@ -896,14 +904,3 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
   );
 }
 
-function GlassChip({ children }: { children: React.ReactNode }) {
-  return <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-bold text-white/90 ring-1 ring-white/20 backdrop-blur [&_b]:text-white">{children}</span>;
-}
-function ActionCircle({ label, onClick, children }: { label: string; onClick: () => void; children: React.ReactNode }) {
-  return (
-    <button type="button" onClick={onClick} className="group flex w-16 flex-col items-center gap-2 text-xs font-bold text-white/75 transition hover:text-white">
-      <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/[0.07] ring-1 ring-white/25 backdrop-blur transition group-hover:bg-primary group-hover:ring-primary">{children}</span>
-      {label}
-    </button>
-  );
-}
