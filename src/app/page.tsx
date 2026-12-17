@@ -768,21 +768,20 @@ export default function Home() {
      </div>
       {/* ── bottom player bar ── */}
       {nowSong && (
-        <div className="fixed inset-x-0 bottom-16 lg:bottom-0 z-50 px-2 lg:px-0">
-          <div className="mx-auto flex h-[68px] lg:h-20 max-w-none items-center gap-3 rounded-xl lg:rounded-none gk-playerbar px-3 shadow-2xl shadow-black/60 backdrop-blur">
-            <button onClick={()=>setPlayerOpen(true)} aria-label="باز کردن پلیر" className="shrink-0"><Poster song={nowSong} className="h-12 w-12 lg:h-14 lg:w-14 rounded-md object-cover" /></button>
+        <div className="fixed inset-x-0 bottom-[4.5rem] lg:bottom-5 z-50 px-3 lg:px-6 pointer-events-none">
+          <div className="gk-pill pointer-events-auto mx-auto flex h-16 lg:h-[72px] max-w-3xl items-center gap-3 rounded-full px-3 ps-2 shadow-[0_18px_50px_-12px_rgba(0,0,0,.75)] backdrop-blur-xl">
+            <button onClick={()=>setPlayerOpen(true)} aria-label="باز کردن پلیر" className="shrink-0"><Poster song={nowSong} className="h-11 w-11 lg:h-12 lg:w-12 rounded-full object-cover ring-1 ring-primary/50" /></button>
             <button onClick={()=>setPlayerOpen(true)} className="min-w-0 flex-1 text-start lg:w-56 lg:flex-none">
               <p className="truncate font-bold leading-6">{nowSong.title}</p><p className="truncate text-xs text-muted-foreground">{nowSong.artist}</p>
             </button>
             <button onClick={()=>toggleLike(nowSong.slug)} aria-label="پسندیدن" className="shrink-0 p-1"><Heart className={cn("h-6 w-6",likes.includes(nowSong.slug)?"fill-primary text-primary":"text-muted-foreground")}/></button>
-            <span className="gk-eq on mx-1 hidden sm:inline-flex" aria-hidden><i/><i/><i/><i/></span>
+            <span className="gk-eq on mx-1 hidden sm:inline-flex" aria-hidden><i/><i/><i/></span>
             <div className="hidden md:flex flex-1 items-center justify-center gap-5 px-6">
               <button type="button" aria-label="آهنگ قبلی" onClick={()=>{const i=SONGS.findIndex(x=>x.slug===nowSong.slug);openSong(SONGS[(i-1+SONGS.length)%SONGS.length].slug);}} className="text-muted-foreground transition hover:text-foreground"><SkipForward className="h-5 w-5 fill-current" /></button>
               <button type="button" onClick={() => openSong(nowSong.slug)} aria-label="پخش و دیدن برگه" title="Space" className="gk-play flex h-10 w-10 items-center justify-center rounded-full"><Play className="h-5 w-5 fill-white" /></button>
               <button type="button" aria-label="آهنگ بعدی" onClick={()=>{const i=SONGS.findIndex(x=>x.slug===nowSong.slug);openSong(SONGS[(i+1)%SONGS.length].slug);}} className="text-muted-foreground transition hover:text-foreground"><SkipBack className="h-5 w-5 fill-current" /></button>
             </div>
-            <button type="button" onClick={() => setKeysOpen(true)} aria-label="کلیدهای میانبر" title="کلیدهای میانبر (?)" className="gk-kbd hidden lg:inline-flex">?</button>
-            <span className="chord-latin hidden sm:block rounded-md bg-foreground/10 px-2.5 py-1 text-sm font-black text-primary">{nowSong.key}</span>
+            <span className="chord-latin hidden sm:block text-sm font-black tracking-wide text-primary">{nowSong.key}</span>
             <button type="button" onClick={() => openSong(nowSong.slug)} aria-label="پخش و دیدن برگه" className="gk-play flex h-11 w-11 shrink-0 items-center justify-center rounded-full md:hidden"><Play className="h-5 w-5 fill-white" /></button>
           </div>
         </div>

@@ -378,6 +378,7 @@ body {
 .gk-surface{background:var(--gk-surface)}
 .gk-surface-blur{background:color-mix(in oklab,var(--gk-surface) 90%,transparent)}
 .gk-playerbar{background:color-mix(in oklab,var(--gk-player) 96%,transparent)}
+.gk-pill{background:color-mix(in oklab,var(--gk-player) 82%,transparent);border:1px solid color-mix(in oklab,var(--primary) 28%,transparent);box-shadow:inset 0 1px 0 oklch(1 0 0/.08),0 0 32px -10px oklch(0.545 0.212 26/.45)}
 /* ── light mode ── */
 html.light{
   --background:oklch(0.97 0.006 80);--foreground:oklch(0.22 0.012 55);
@@ -400,8 +401,8 @@ html.light .gk-scroll::-webkit-scrollbar-thumb{background:oklch(0.22 0.012 55/.2
 html.light .gk-string{background:linear-gradient(90deg,transparent,oklch(0.4 0.03 60/.45) 16%,oklch(0.4 0.03 60/.45) 84%,transparent)}
 
 /* minimal equalizer (bottom player) */
-.gk-eq{display:inline-flex;align-items:flex-end;gap:2.5px;height:14px}
-.gk-eq i{width:3px;border-radius:2px;background:var(--primary);height:35%}
+.gk-eq{display:inline-flex;align-items:center;gap:3px;height:14px}
+.gk-eq i{width:2px;border-radius:99px;background:linear-gradient(var(--gold),var(--primary));height:35%}
 .gk-eq.on i{animation:gkEq 0.9s ease-in-out infinite}
 .gk-eq i:nth-child(2){animation-delay:.18s}.gk-eq i:nth-child(3){animation-delay:.36s}.gk-eq i:nth-child(4){animation-delay:.1s}
 @keyframes gkEq{0%,100%{height:30%}50%{height:100%}}

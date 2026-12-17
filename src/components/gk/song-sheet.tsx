@@ -19,7 +19,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import type { SheetSeg, SongEntry } from "@/lib/songs";
-import { songChords } from "@/lib/songs";
+import { ARTIST_WALLPAPERS, songChords } from "@/lib/songs";
 import { transposeChord } from "@/lib/transpose";
 import { downloadSongSheetImage } from "@/lib/sheet-image";
 import { useAudioClock, VISUAL_LEAD } from "@/lib/use-audio-clock";
@@ -470,8 +470,8 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
   return (
     <div className="relative isolate overflow-hidden pb-16">
       {/* singer wallpaper covers the whole song page */}
-      <img src={song.poster} alt="" aria-hidden className="pointer-events-none absolute inset-0 -z-10 h-full w-full scale-110 object-cover object-top opacity-75 blur-[2px]" />
-      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-black/45 via-background/38 to-background/88" />
+      <img src={ARTIST_WALLPAPERS[song.artist] ?? song.poster} alt="" aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[72vh] min-h-[540px] w-full object-cover object-top opacity-90 [mask-image:linear-gradient(to_bottom,black_55%,transparent_100%)]" />
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[72vh] min-h-[540px] bg-gradient-to-b from-black/35 via-transparent to-background" />
       <div className="mx-auto w-full max-w-5xl px-4">
       {/* back */}
       <button
