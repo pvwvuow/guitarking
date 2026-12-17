@@ -5,6 +5,8 @@ import type { SongEntry } from "@/lib/songs";
 import { SongCard } from "./song-card";
 import { Ornament } from "./ornament";
 import { artistProfile } from "@/lib/artists";
+import { homeArtistEn } from "@/lib/home-en";
+import { useEnNames } from "@/lib/name-mode";
 
 export interface ArtistGroup {
   name: string;
@@ -41,6 +43,7 @@ export function ArtistView({
   onBack: () => void;
 }) {
   const profile = artistProfile(group.name);
+  const enMode = useEnNames();
   return (
     <div className="relative isolate overflow-hidden pb-16">
       {/* singer wallpaper covers the whole profile page, like the chord
@@ -74,8 +77,8 @@ export function ArtistView({
         </span>
         )}
         <div>
-          <h1 className="font-fantasy text-3xl sm:text-4xl leading-[1.9] text-white drop-shadow-[0_2px_16px_rgba(0,0,0,.8)]">
-            {group.name}
+          <h1 className={(enMode?"font-magazine italic ":"font-fantasy leading-[1.9] ")+"text-3xl sm:text-4xl text-white drop-shadow-[0_2px_16px_rgba(0,0,0,.8)]"}>
+            {enMode?homeArtistEn(group.name):group.name}
           </h1>
           <div className="flex flex-wrap gap-2 mt-2 text-xs">
             <span className="chord-latin rounded-full border border-white/25 bg-black/30 px-3 py-1 text-white/90 backdrop-blur-md">

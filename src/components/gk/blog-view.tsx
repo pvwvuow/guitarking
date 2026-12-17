@@ -7,6 +7,8 @@ import { SONGS, type SongEntry } from "@/lib/songs";
 import { groupByArtist } from "./artists-view";
 import { Ornament } from "./ornament";
 import { cn } from "@/lib/utils";
+import { homeEn, homeArtistEn } from "@/lib/home-en";
+import { useEnNames } from "@/lib/name-mode";
 
 /* ── blog index · modern card list + artists directory ────────────── */
 
@@ -101,6 +103,7 @@ export function ArtistsSidebar({
 }: {
   groups: ReturnType<typeof groupByArtist>;
 }) {
+  const enMode = useEnNames();
   return (
     <nav
       aria-label="فهرست خواننده‌ها"
@@ -126,8 +129,8 @@ export function ArtistsSidebar({
               aria-label={`دیدن برگه‌های ${g.name}`}
               className="group flex min-h-11 items-center gap-2 py-2 lg:gap-2.5 lg:py-2.5"
             >
-              <span className="flex-1 truncate text-sm font-bold leading-6 group-hover:text-primary transition-colors">
-                {g.name}
+              <span className={(enMode?"font-magazine ":"")+"flex-1 truncate text-sm font-bold leading-6 group-hover:text-primary transition-colors"}>
+                {enMode?homeArtistEn(g.name):g.name}
               </span>
               <span
                 className="shrink-0 chord-latin text-[10px] font-bold text-muted-foreground/50 group-hover:text-primary transition-colors"
@@ -157,6 +160,7 @@ export function SongPostRow({
   onOpen: () => void;
   index?: number;
 }) {
+  const enMode = useEnNames();
   return (
     <button
       type="button"
@@ -180,14 +184,14 @@ export function SongPostRow({
             {song.dateFa}
             <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
             <a href={`#/artist/${encodeURIComponent(song.artist)}`} onClick={(e)=>e.stopPropagation()}
-              className="inline-flex items-center gap-1 font-bold transition hover:text-primary hover:underline">{song.artist}</a>
+              className={(enMode?"font-magazine-artist text-[10px] ":"")+"inline-flex items-center gap-1 font-bold transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</a>
             <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
             <span className="inline-flex items-center gap-1">
               گام <b className="chord-latin">{song.key}</b>
             </span>
           </p>
           <h2 className="font-extrabold text-xl sm:text-[22px] leading-8 mt-2 group-hover:text-primary transition-colors">
-            اکورد «{song.title}»
+            اکورد «{enMode?homeEn(song).title:song.title}»
           </h2>
           <p className="text-sm text-muted-foreground leading-7 mt-1 line-clamp-2">
             {song.description}

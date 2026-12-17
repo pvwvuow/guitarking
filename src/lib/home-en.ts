@@ -89,5 +89,9 @@ export function homeEn(song: SongEntry): { title: string; artist: string } {
   };
 }
 
+/* Only genuinely recent releases carry the new tag (Mohammad:
+   older bank/Telegram songs are not new). Add slugs here on release. */
+export const isReallyNew = (slug: string) => slug === "vali-man";
+
 export const homeArtistEn = (name: string): string =>
   artistProfile(name)?.en ?? name;

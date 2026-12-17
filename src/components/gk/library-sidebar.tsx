@@ -16,6 +16,8 @@ import { artistProfile } from "@/lib/artists";
 import { getGkDrag, isGkDrag, type GkFolder } from "@/lib/library";
 import { FolderCover } from "./folder-cover";
 import { cn } from "@/lib/utils";
+import { homeArtistEn } from "@/lib/home-en";
+import { useEnNames } from "@/lib/name-mode";
 
 type SortMode = "custom" | "name" | "recent" | "type";
 const SORT_LABELS: Record<SortMode, string> = {
@@ -52,6 +54,7 @@ export function LibrarySidebar(p: {
   onDropSong?: (slug: string, folderId?: string) => void;
   onDropArtist?: (name: string) => void;
 }) {
+  const enMode = useEnNames();
   const [sort, setSort] = useState<SortMode>("custom");
   const [order, setOrder] = useState<string[]>([]);
   const [pins, setPins] = useState<string[]>([]);
@@ -71,6 +74,20 @@ export function LibrarySidebar(p: {
     setSort(load<SortMode>(SORT_KEY, "custom"));
     setOrder(load<string[]>(ORDER_KEY, []));
     setPins(load<string[]>(PINS_KEY, []));
+  }, []);
+  /* Dragging a song/artist in from outside the column: the source is not
+     one of these items, so no onDragEnd fires here — without this the red
+     drop highlight (overId/overEnd) stayed on after drop/cancel. Clear on
+     every drop/dragend anywhere (capture; handlers below still read the
+     current render's dragId/dropAfter, so reordering is unaffected). */
+  useEffect(() => {
+    const clear = () => { setDragId(null); setOverId(null); setOverEnd(false); setDropAfter(false); };
+    document.addEventListener("dragend", clear, true);
+    document.addEventListener("drop", clear, true);
+    return () => {
+      document.removeEventListener("dragend", clear, true);
+      document.removeEventListener("drop", clear, true);
+    };
   }, []);
   useEffect(() => {
     if (!menu && !sortOpen) return;
@@ -162,7 +179,8 @@ export function LibrarySidebar(p: {
   return (
     <div className="gk-library-drop rounded-2xl gk-surface p-4 flex-1 min-h-0 flex flex-col relative transition-shadow"
       onDragOver={(e)=>{if(isGkDrag(e)){e.preventDefault();e.dataTransfer.dropEffect="copy";}}}
-      onDrop={(e)=>{const d=getGkDrag(e);if(!d)return;e.preventDefault();if(d.kind==="song")p.onDropSong?.(d.slug);else p.onDropArtist?.(d.name);}}>
+      onDragLeave={(e)=>{if(!e.currentTarget.contains(e.relatedTarget as Node)){setOverId(null);setOverEnd(false);}}}
+      onDrop={(e)=>{const d=getGkDrag(e);setDragId(null);setOverId(null);setOverEnd(false);if(!d)return;e.preventDefault();if(d.kind==="song")p.onDropSong?.(d.slug);else p.onDropArtist?.(d.name);}}>
       <div className="gk-drop-hint pointer-events-none absolute inset-x-3 top-14 z-40 rounded-full bg-primary/15 px-3 py-1.5 text-center text-xs font-bold text-foreground ring-1 ring-primary/40 backdrop-blur">بنداز اینجا تو کتابخانه ↓</div>
       <div className="flex items-center justify-between px-2">
         <p className="font-bold text-muted-foreground flex items-center gap-2">
@@ -247,8 +265,10 @@ export function LibrarySidebar(p: {
               const r = e.currentTarget.getBoundingClientRect();
               setDropAfter(e.clientY > r.top + r.height / 2); setOverId(it.id); setOverEnd(false); }}
             onDrop={(e) => { e.preventDefault(); e.stopPropagation(); const d=getGkDrag(e);
-              if(d?.kind==="song" && it.kind==="folder"){ p.onDropSong?.(d.slug, it.folder.id); setOverId(null); return; }
-              if(d?.kind==="artist"){ p.onDropArtist?.(d.name); setOverId(null); return; }
+              setOverId(null); setOverEnd(false);
+              if(d?.kind==="song" && it.kind==="folder"){ p.onDropSong?.(d.slug, it.folder.id); return; }
+              if(d?.kind==="artist"){ p.onDropArtist?.(d.name); return; }
+              if(d) return; /* song dropped on an artist row: nothing to do, just clear */
               dropOn(it.id, e.dataTransfer.getData("application/x-gk-library-item") || undefined, dropAfter); }}
             onContextMenu={(e) => { e.preventDefault(); setMenu({ x: e.clientX, y: e.clientY, item: it }); setSortOpen(false); }}
             className={cn("group flex items-center gap-2 rounded-lg p-2 transition hover:bg-foreground/[0.06]",
@@ -278,7 +298,7 @@ export function LibrarySidebar(p: {
                     onBlur={(e) => { const v = e.target.value.trim(); if (v) p.onRenameFolder(it.folder.id, v); setRenaming(null); }}
                     className="w-full rounded-md bg-foreground/[0.08] px-2 py-1 text-sm font-bold outline-none ring-1 ring-primary/60" />
                 ) : (
-                  <span className="block truncate font-bold">{it.label}</span>
+                  <span className={(enMode&&it.kind==="artist"?"font-magazine ":"")+"block truncate font-bold"}>{enMode&&it.kind==="artist"?homeArtistEn(it.name):it.label}</span>
                 )}
                 <span className="block text-xs text-muted-foreground">
                   {it.kind === "folder" ? `پلی‌لیست · ${it.folder.songs.length} آکورد` : "خواننده"}

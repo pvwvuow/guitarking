@@ -27,6 +27,8 @@ import { artistProfile, songPoster } from "@/lib/artists";
 import type { GkFolder } from "@/lib/library";
 import { cn } from "@/lib/utils";
 import { FolderCover } from "./folder-cover";
+import { homeEn, homeArtistEn } from "@/lib/home-en";
+import { useEnNames } from "@/lib/name-mode";
 
 const normQ = (v: string) =>
   v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/[\u200c\s]+/g, "");
@@ -62,6 +64,7 @@ export interface LibraryViewProps {
 const FILTERS = ["همه", "پلی‌لیست‌ها", "خواننده‌ها", "پسندیده‌ها", "اخیرا دیده‌شده"];
 
 export function LibraryView(p: LibraryViewProps) {
+  const enMode = useEnNames();
   const [query, setQuery] = useState("");
   const [dialog, setDialog] = useState<null | "folder" | "artist">(null);
   const [toast, setToast] = useState("");
@@ -244,7 +247,7 @@ export function LibraryView(p: LibraryViewProps) {
                     </span>
                   )}
                   <span className="min-w-0">
-                    <span className="block truncate font-bold">{name}</span>
+                    <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeArtistEn(name):name}</span>
                     <span className="block text-sm text-muted-foreground">
                       خواننده · {songs.length ? `${songs.length} آکورد` : "هنوز آکوردی ازش نداریم"}
                     </span>
@@ -314,6 +317,7 @@ export function LibraryView(p: LibraryViewProps) {
 function FolderDetail(
   p: LibraryViewProps & { folder: GkFolder | null; likedSongs: SongEntry[]; showToast: (m: string) => void; toast: string }
 ) {
+  const enMode = useEnNames();
   const [adding, setAdding] = useState(false);
   const [addQuery, setAddQuery] = useState("");
   const [renaming, setRenaming] = useState(false);
@@ -468,8 +472,8 @@ function FolderDetail(
                 <div key={song.slug} className="flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
                   <img src={songPoster(song)} alt="" loading="lazy" className="h-11 w-11 shrink-0 rounded object-cover" />
                   <span className="min-w-0 flex-1">
-                    <span className="block truncate font-bold">{song.title}</span>
-                    <span className="block truncate text-sm text-muted-foreground">{song.artist}</span>
+                    <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeEn(song).title:song.title}</span>
+                    <span className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block truncate text-muted-foreground"}>{enMode?homeEn(song).artist:song.artist}</span>
                   </span>
                   <button
                     type="button"
@@ -548,6 +552,7 @@ function LibSongRow({
   onToggleInFolder: (folderId: string) => void;
   onRemove?: () => void;
 }) {
+  const enMode = useEnNames(); const en = enMode ? homeEn(song) : null;
   const [menu, setMenu] = useState(false);
   return (
     <div className="group relative flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
@@ -558,8 +563,8 @@ function LibSongRow({
         </span>
       </button>
       <button onClick={onOpen} className="min-w-0 flex-1 text-start">
-        <span className="block truncate font-bold">{song.title}</span>
-        <span className="block truncate text-sm text-muted-foreground">{song.artist}</span>
+        <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeEn(song).title:song.title}</span>
+        <span className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block truncate text-muted-foreground"}>{enMode?homeEn(song).artist:song.artist}</span>
       </button>
       <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">
         {song.key}

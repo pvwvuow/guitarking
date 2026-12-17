@@ -48,6 +48,8 @@ import { ChordDiagram } from "./chord-diagram";
 import { PlayerCard } from "./player-card";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { homeEn } from "@/lib/home-en";
+import { useEnNames } from "@/lib/name-mode";
 
 interface Props {
   song: SongEntry;
@@ -135,6 +137,7 @@ function cardLabel(label: string) {
 }
 
 export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
+  const enMode = useEnNames(); const en = homeEn(song);
   const [semi, setSemi] = useState(0);
   const [exporting, setExporting] = useState(false);
   const [exportErr, setExportErr] = useState(false);
@@ -510,8 +513,8 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
             <img src={songPoster(song)} alt={`پوستر ${song.title}`} className="relative block h-full w-full rounded-xl object-cover ring-1 ring-white/25" />
           </div>
           <div dir="ltr" className="min-w-0 pb-1 text-left">
-            <a href={`#/artist/${encodeURIComponent(song.artist)}`} title={song.artist} className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline">{EN_NAMES[song.slug]?.artist ?? song.artist}</a>
-            <h1 className="mt-1 truncate text-4xl font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl">{EN_NAMES[song.slug]?.title ?? song.title}</h1>
+            <a href={`#/artist/${encodeURIComponent(song.artist)}`} title={song.artist} className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline">{enMode ? en.artist : song.artist}</a>
+            <h1 className={(enMode?"font-magazine italic ":"")+"mt-1 truncate text-4xl font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl"}>{enMode ? en.title : song.title}</h1>
             <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] text-white/70">
               <span>Key <b className="chord-latin text-sm normal-case tracking-normal text-white">{currentKey}</b></span>
               {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className="chord-latin text-sm tracking-normal text-white">{song.tempo}</b> BPM</span></> : null}
