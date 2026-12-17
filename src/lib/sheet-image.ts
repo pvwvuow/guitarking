@@ -308,6 +308,11 @@ interface Seg {
   w: number;
   /** local shrink factor for over-wide segments (rare) */
   k: number;
+  /** lyric text width + first-word width: the chord anchors above the
+      FIRST word of its segment (where the change happens), never the
+      middle of a long segment */
+  tw?: number;
+  fw?: number;
   /** the small diamond between the two halves of a beyt */
   spacer?: boolean;
 }
@@ -444,7 +449,10 @@ function layoutSongRows(
                 c2.textAlign = "center";
                 c2.font = chordFont(k);
                 c2.fillStyle = RED;
-                c2.fillText(t(sg.chord), cx, y);
+                // anchor above the first word (RTL: right edge of the text)
+                const textRight = cx + ((sg.tw ?? sg.w) * k) / 2;
+                const anchor = textRight - ((sg.fw ?? sg.tw ?? sg.w) * k) / 2;
+                c2.fillText(t(sg.chord), anchor, y);
               }
               // lyric
               fa(c2);
@@ -478,7 +486,7 @@ function layoutSongRows(
           w = colW;
         }
         if (curW + w > colW && cur.length) flush();
-        cur.push({ chord: seg.chord, text: seg.text, w, k });
+        cur.push({ chord: seg.chord, text: seg.text, w, k, tw, fw: textW(seg.text.split(/\s+/)[0] || seg.text) });
         curW += w + segGap;
       }
       flush();
