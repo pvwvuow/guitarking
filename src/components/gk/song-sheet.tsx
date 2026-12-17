@@ -488,8 +488,8 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
   return (
     <div className="relative isolate overflow-hidden pb-16">
       {/* singer wallpaper covers the whole song page */}
-      <img src={ARTIST_WALLPAPERS[song.artist] ?? song.poster} alt="" aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[72vh] min-h-[540px] w-full object-cover object-top opacity-90 [mask-image:linear-gradient(to_bottom,black_55%,transparent_100%)]" />
-      <div aria-hidden className="gk-wall-scrim pointer-events-none absolute inset-x-0 top-0 -z-10 h-[72vh] min-h-[540px]" />
+      <img src={ARTIST_WALLPAPERS[song.artist] ?? song.poster} alt="" aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[54vh] min-h-[430px] w-full object-cover object-top opacity-90 [mask-image:linear-gradient(to_bottom,black_42%,transparent_100%)]" />
+      <div aria-hidden className="gk-wall-scrim pointer-events-none absolute inset-x-0 top-0 -z-10 h-[54vh] min-h-[430px]" />
       <div className="mx-auto w-full max-w-5xl px-4">
       {/* back */}
       <button
@@ -504,7 +504,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
       <header className="relative mt-6 text-white">
         {/* corner header (Mohammad 2026-12-17): poster at the side,
             English artist / title / key beside it, actions underneath */}
-        <div className="flex items-end gap-5 sm:gap-7">
+        <div dir="ltr" className="flex items-end gap-5 sm:gap-7">
           <div className="relative shrink-0">
             <span aria-hidden className="absolute -inset-5 rounded-full bg-primary/30 blur-3xl" />
             <img src={song.poster} alt={`پوستر ${song.title}`} className="relative h-36 w-32 rounded-[1.6rem] object-cover shadow-[0_24px_60px_-12px_rgba(0,0,0,.85)] ring-1 ring-white/30 sm:h-44 sm:w-40" />
@@ -542,7 +542,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
         </div>
       </header>
 
-      <section id="chord-sheet" className="relative mt-24 scroll-mt-24 sm:mt-7">
+      <section id="chord-sheet" className="relative mt-40 scroll-mt-24 sm:mt-32">
         {canFold && (
           <button
             type="button"
