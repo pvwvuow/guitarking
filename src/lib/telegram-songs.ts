@@ -860,7 +860,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Ab",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg0.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ اقیانوس از فرزاد فرزین در گام Ab — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -1161,7 +1161,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "artists/kamran-hooman-avatar.svg",
+  "poster": "posters/tg1.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ اگه دنیا دست من بود از کامران و هومن در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -1512,7 +1512,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "B",
   "difficulty": "متوسط",
-  "poster": "artists/kamran-hooman-avatar.svg",
+  "poster": "posters/tg2.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بهترینی از کامران و هومن در گام B — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -1771,7 +1771,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A",
   "difficulty": "متوسط",
-  "poster": "artists/kamran-hooman-avatar.svg",
+  "poster": "posters/tg3.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دارم دیوونه میشم از کامران و هومن در گام A — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -2221,7 +2221,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "artists/kamran-hooman-avatar.svg",
+  "poster": "posters/tg4.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ فرشته نجات از کامران و هومن در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -2553,7 +2553,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "artists/kamran-hooman-avatar.svg",
+  "poster": "posters/tg5.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ منطق ندارم از کامران و هومن در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -2828,7 +2828,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "E",
   "difficulty": "متوسط",
-  "poster": "artists/kamran-hooman-avatar.svg",
+  "poster": "posters/tg6.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ مال تو از کامران و هومن در گام E — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -3192,7 +3192,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "artists/seven-band-avatar.svg",
+  "poster": "posters/tg7.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دیره از سون بند در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -3589,7 +3589,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#",
   "difficulty": "متوسط",
-  "poster": "artists/seven-band-avatar.svg",
+  "poster": "posters/tg8.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دنیای بعد تو از سون بند در گام C# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -3857,7 +3857,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/seven-band-avatar.svg",
+  "poster": "posters/tg9.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ حواسم به توئه از سون بند در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -4130,7 +4130,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "artists/maziar-fallahi-avatar.svg",
+  "poster": "posters/tg10.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ ازت متشکرم از مازیار فلاحی در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -4499,7 +4499,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "D",
   "difficulty": "متوسط",
-  "poster": "artists/maziar-fallahi-avatar.svg",
+  "poster": "posters/tg11.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ میرسم به تو از مازیار فلاحی در گام D — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -4709,7 +4709,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#m",
   "difficulty": "متوسط",
-  "poster": "artists/maziar-fallahi-avatar.svg",
+  "poster": "posters/tg12.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دل دیوونم از تو از مازیار فلاحی در گام F#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -4914,7 +4914,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "artists/maziar-fallahi-avatar.svg",
+  "poster": "posters/tg13.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دلم تنگه از مازیار فلاحی در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -5231,7 +5231,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bbm",
   "difficulty": "متوسط",
-  "poster": "artists/maziar-fallahi-avatar.svg",
+  "poster": "posters/tg14.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ حواست به منه از مازیار فلاحی در گام Bbm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -5620,7 +5620,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "artists/maziar-fallahi-avatar.svg",
+  "poster": "posters/tg15.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نفرین به تو از مازیار فلاحی در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -5993,7 +5993,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A",
   "difficulty": "متوسط",
-  "poster": "artists/mohsen-chavoshi-avatar.svg",
+  "poster": "posters/tg16.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بیست هزار آرزو از محسن چاوشی در گام A — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -6180,7 +6180,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bb",
   "difficulty": "متوسط",
-  "poster": "artists/mohsen-chavoshi-avatar.svg",
+  "poster": "posters/tg17.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ فندک تب دار از محسن چاوشی در گام Bb — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -6457,7 +6457,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "artists/mohsen-chavoshi-avatar.svg",
+  "poster": "posters/tg18.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ زندان از محسن چاوشی در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -6611,7 +6611,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Gm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg19.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ هر چی تو بخوای از محسن یگانه در گام Gm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -6866,7 +6866,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg20.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ من از محسن یگانه در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -7126,7 +7126,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg22.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ پا به پای تو از محسن یگانه در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -7301,7 +7301,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg23.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ وابستگی از محسن یگانه در گام Bm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -7709,7 +7709,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#m",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg24.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بعد تو از محسن یگانه در گام C#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -7899,7 +7899,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg25.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ عبور از محسن یگانه در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -8073,7 +8073,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Gm",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg26.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ اشتباه از محمد علیزاده در گام Gm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -8288,7 +8288,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg27.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ هواتو کردم از محمد علیزاده در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -8480,7 +8480,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Ab",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg28.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ میشه نگام کنی از محمد علیزاده در گام Ab — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -8629,7 +8629,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#m",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg29.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ ماه عسل از محمد علیزاده در گام C#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -8789,7 +8789,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bb",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg30.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ گاهی بخند از محمد علیزاده در گام Bb — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -9034,7 +9034,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Ab",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg31.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ ۴۰ درجه از محمد علیزاده در گام Ab — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -9220,7 +9220,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg32.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ آدم دیگه ای از محمد علیزاده در گام F# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -9443,7 +9443,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "E",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg33.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بی معرفت از محمد علیزاده در گام E — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -9670,7 +9670,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg34.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بیمارم از محمد علیزاده در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -9933,7 +9933,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg35.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ عشقم این روزا از محمد علیزاده در گام F# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -10147,7 +10147,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg36.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ عشق من از محمد علیزاده در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -10354,7 +10354,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg37.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ خستم از محمد علیزاده در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -10588,7 +10588,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg38.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ خدانگهدار از محمد علیزاده در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -10881,7 +10881,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#m",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg39.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ تصمیمتو بگیر از محمد علیزاده در گام F#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -11059,7 +11059,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg40.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ شهر باران از محمد علیزاده در گام C — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -11205,7 +11205,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A#m",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-alizadeh-avatar.svg",
+  "poster": "posters/tg41.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ زخم از محمد علیزاده در گام A#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -11508,7 +11508,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#m",
   "difficulty": "متوسط",
-  "poster": "artists/mohammadreza-golzar-avatar.svg",
+  "poster": "posters/tg42.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دلم شکست از محمدرضا گلزار در گام C#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -11666,7 +11666,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#m",
   "difficulty": "متوسط",
-  "poster": "artists/mohammadreza-golzar-avatar.svg",
+  "poster": "posters/tg43.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ لعنتی از محمدرضا گلزار در گام C#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -11973,7 +11973,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "artists/morteza-pashaei-avatar.svg",
+  "poster": "posters/tg44.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بارون از مرتضی پاشایی در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -12416,7 +12416,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "D#m",
   "difficulty": "متوسط",
-  "poster": "artists/morteza-pashaei-avatar.svg",
+  "poster": "posters/tg45.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بغض از مرتضی پاشایی در گام D#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -12657,7 +12657,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#",
   "difficulty": "متوسط",
-  "poster": "artists/morteza-pashaei-avatar.svg",
+  "poster": "posters/tg46.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ گریه کن از مرتضی پاشایی در گام C# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -12910,7 +12910,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Gm",
   "difficulty": "متوسط",
-  "poster": "artists/morteza-pashaei-avatar.svg",
+  "poster": "posters/tg47.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ قلبم رو تکراره از مرتضی پاشایی در گام Gm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -13276,7 +13276,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/morteza-pashaei-avatar.svg",
+  "poster": "posters/tg48.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ غیر ممکن از مرتضی پاشایی در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -13610,7 +13610,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Ebm",
   "difficulty": "متوسط",
-  "poster": "artists/morteza-pashaei-avatar.svg",
+  "poster": "posters/tg49.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ هم نفس از مرتضی پاشایی در گام Ebm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -13832,7 +13832,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "artists/morteza-pashaei-avatar.svg",
+  "poster": "posters/tg50.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ کجایی از مرتضی پاشایی در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -14155,7 +14155,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "artists/morteza-pashaei-avatar.svg",
+  "poster": "posters/tg51.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ سه شنبه سرد از مرتضی پاشایی در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -14363,7 +14363,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#",
   "difficulty": "متوسط",
-  "poster": "artists/morteza-pashaei-avatar.svg",
+  "poster": "posters/tg52.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ سرت رو برنگردوندی از مرتضی پاشایی در گام C# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -14523,7 +14523,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-hosseini-avatar.svg",
+  "poster": "posters/tg53.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ آخر شب از مهدی حسینی در گام F# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -14707,7 +14707,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "artists/masoud-sadeghloo-avatar.svg",
+  "poster": "posters/tg54.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نیمه گمشده از مسعود صادقلو در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -14935,7 +14935,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Gm",
   "difficulty": "متوسط",
-  "poster": "artists/masoud-sadeghloo-avatar.svg",
+  "poster": "posters/tg55.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ رفت از مسعود صادقلو در گام Gm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -15240,7 +15240,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/masoud-sadeghloo-avatar.svg",
+  "poster": "posters/tg56.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ هوس باز از مسعود صادقلو در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -15534,7 +15534,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G",
   "difficulty": "متوسط",
-  "poster": "artists/masoud-sadeghloo-avatar.svg",
+  "poster": "posters/tg57.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ هیچ از مسعود صادقلو در گام G — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -15914,7 +15914,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G",
   "difficulty": "متوسط",
-  "poster": "artists/masoud-sadeghloo-avatar.svg",
+  "poster": "posters/tg58.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ برگرد دوباره از مسعود صادقلو در گام G — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -16089,7 +16089,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "B",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg59.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دو تا چتر از مهدی احمدوند در گام B — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -16342,7 +16342,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg60.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ حالم بده از مهدی احمدوند در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -16616,7 +16616,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#m",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg61.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نه نگو از مهدی احمدوند در گام C#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -16874,7 +16874,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg62.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ ساعت ۷ از مهدی احمدوند در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -17172,7 +17172,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg63.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دل نشکن از مهدی احمدوند در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -17440,7 +17440,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "B",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg64.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ عشق اول از مهدی احمدوند در گام B — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -17837,7 +17837,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A#m",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg65.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ خونه‌ی غرور از مهدی احمدوند در گام A#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -17945,7 +17945,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg66.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بغض از مهدی احمدوند در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -18191,7 +18191,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#m",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg67.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ اگه بارون بباره از مهدی احمدوند در گام F#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -18447,7 +18447,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg68.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ چجوری میتونی از مهدی احمدوند در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -18621,7 +18621,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bm",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg69.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دلتنگی از مهدی احمدوند در گام Bm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -18988,7 +18988,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "B",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-jahani-avatar.svg",
+  "poster": "posters/tg70.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ عادت کردم از مهدی جهانی در گام B — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -19297,7 +19297,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-jahani-avatar.svg",
+  "poster": "posters/tg71.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ عاشق شدم از مهدی جهانی در گام G — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -19503,7 +19503,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-jahani-avatar.svg",
+  "poster": "posters/tg72.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دلخور از مهدی جهانی در گام F — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -19778,7 +19778,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-jahani-avatar.svg",
+  "poster": "posters/tg73.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ ای جونم از مهدی جهانی در گام F — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -19978,7 +19978,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-jahani-avatar.svg",
+  "poster": "posters/tg74.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ قربونت برم الهی از مهدی جهانی در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -20211,7 +20211,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-jahani-avatar.svg",
+  "poster": "posters/tg75.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ کوه درد از مهدی جهانی در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -20337,7 +20337,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-jahani-avatar.svg",
+  "poster": "posters/tg76.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ زیباتر از تو از مهدی جهانی در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -20502,7 +20502,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G#m",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg77.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نفس از مهدی یراحی در گام G#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -20904,7 +20904,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Gm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg78.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ آینه ی قدی از مهدی یراحی در گام Gm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -21057,7 +21057,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg79.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بی سرزمین از مهدی یراحی در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -21308,7 +21308,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg80.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ همین ساعت از مهدی یراحی در گام A — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -21498,7 +21498,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg81.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ سرما نزدیکه از مهدی یراحی در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -21788,7 +21788,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg82.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ شال گردن از مهدی یراحی در گام G — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -21993,7 +21993,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg83.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ تو که میرفتی از مهدی یراحی در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -22204,7 +22204,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "D",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-yaghmaei-avatar.svg",
+  "poster": "posters/tg84.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ عاشق نبودی از مهدی یغمایی در گام D — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -22805,7 +22805,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "artists/meysam-ebrahimi-avatar.svg",
+  "poster": "posters/tg86.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ حس تو از میثم ابراهیمی در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -23016,7 +23016,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/meysam-ebrahimi-avatar.svg",
+  "poster": "posters/tg87.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بی انصاف از میثم ابراهیمی در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -23256,7 +23256,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "E",
   "difficulty": "متوسط",
-  "poster": "artists/meysam-ebrahimi-avatar.svg",
+  "poster": "posters/tg88.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دنیای بی رحم از میثم ابراهیمی در گام E — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -23580,7 +23580,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bm",
   "difficulty": "متوسط",
-  "poster": "artists/meysam-ebrahimi-avatar.svg",
+  "poster": "posters/tg89.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ غم از میثم ابراهیمی در گام Bm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -23831,7 +23831,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "D#m",
   "difficulty": "متوسط",
-  "poster": "artists/meysam-ebrahimi-avatar.svg",
+  "poster": "posters/tg90.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ یادته از میثم ابراهیمی در گام D#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -24109,7 +24109,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bm",
   "difficulty": "متوسط",
-  "poster": "artists/meysam-ebrahimi-avatar.svg",
+  "poster": "posters/tg91.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نبض از میثم ابراهیمی در گام Bm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -24294,7 +24294,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "B",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg92.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ ای وای از بابک جهانبخش در گام B — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -24543,7 +24543,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A",
   "difficulty": "متوسط",
-  "poster": "artists/ehaam-avatar.svg",
+  "poster": "posters/tg93.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ چشمانت آرزوست از ایهام در گام A — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -24747,7 +24747,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bbm",
   "difficulty": "متوسط",
-  "poster": "artists/masih-arash-avatar.svg",
+  "poster": "posters/tg94.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ خواب خوب از مسیح و آرش در گام Bbm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -24947,7 +24947,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Gm",
   "difficulty": "متوسط",
-  "poster": "artists/puzzle-band-avatar.svg",
+  "poster": "posters/tg95.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ صاف و ساده از پازل بند در گام Gm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -25170,7 +25170,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg96.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ سیاره از حمید عسکری در گام G — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -25332,7 +25332,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bb",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg97.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ آدم سنگی از امین قباد در گام Bb — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -25594,7 +25594,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bm",
   "difficulty": "متوسط",
-  "poster": "artists/ahmad-saeedi-avatar.svg",
+  "poster": "posters/tg98.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ با من بمان از احمد سعیدی در گام Bm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -25785,7 +25785,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bb",
   "difficulty": "متوسط",
-  "poster": "artists/meysam-ebrahimi-avatar.svg",
+  "poster": "posters/tg99.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بی قرارم از میثم ابراهیمی در گام Bb — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -25987,7 +25987,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "artists/mahan-bahramkhan-avatar.svg",
+  "poster": "posters/tg100.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ روان پریش از ماهان بهرام خان در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -26122,7 +26122,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A",
   "difficulty": "متوسط",
-  "poster": "artists/shayan-shayegan-avatar.svg",
+  "poster": "posters/tg101.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ قمر در عقرب از شایان شایگان در گام A — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -26426,7 +26426,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "E",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg102.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ وای وای از علی یاسینی در گام E — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -26571,7 +26571,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#",
   "difficulty": "متوسط",
-  "poster": "artists/meysam-ebrahimi-avatar.svg",
+  "poster": "posters/tg103.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ علاقه از میثم ابراهیمی در گام F# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -26861,7 +26861,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg104.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ فکر تو از محسن یگانه در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -27133,7 +27133,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Gm",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg105.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دیوار از مهدی احمدوند در گام Gm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -27397,7 +27397,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "artists/morteza-pashaei-avatar.svg",
+  "poster": "posters/tg106.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ حسرت از مرتضی پاشایی در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -28026,7 +28026,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bb",
   "difficulty": "متوسط",
-  "poster": "artists/milad-babaei-avatar.svg",
+  "poster": "posters/tg108.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ پیر شدم از میلاد بابایی در گام Bb — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -28228,7 +28228,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "artists/hoorosh-band-avatar.svg",
+  "poster": "posters/tg109.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ به کی پز میدی از هوروش بند در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -28385,7 +28385,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/hoorosh-band-avatar.svg",
+  "poster": "posters/tg110.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ یاد تو میفتم از هوروش بند در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -28509,7 +28509,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "D#m",
   "difficulty": "متوسط",
-  "poster": "artists/yousef-zamani-avatar.svg",
+  "poster": "posters/tg111.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دلتنگی از یوسف زمانی در گام D#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -28809,7 +28809,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G#m",
   "difficulty": "متوسط",
-  "poster": "artists/yousef-zamani-avatar.svg",
+  "poster": "posters/tg112.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ زخمای عاشقی از یوسف زمانی در گام G#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -29074,7 +29074,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#m",
   "difficulty": "متوسط",
-  "poster": "artists/yousef-zamani-avatar.svg",
+  "poster": "posters/tg113.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ آی مهربونم از یوسف زمانی در گام F#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -29271,7 +29271,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bb",
   "difficulty": "متوسط",
-  "poster": "artists/yousef-zamani-avatar.svg",
+  "poster": "posters/tg114.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نامه از یوسف زمانی در گام Bb — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -29496,7 +29496,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G#m",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg115.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ تلقین از مهدی یراحی در گام G#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -29712,7 +29712,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G",
   "difficulty": "متوسط",
-  "poster": "artists/mohammad-lotfi-avatar.svg",
+  "poster": "posters/tg116.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نارفیق از محمد لطفی در گام G — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -29925,7 +29925,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/saman-jalili-avatar.svg",
+  "poster": "posters/tg117.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ قلب تو از سامان جلیلی در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -30094,7 +30094,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-jahani-avatar.svg",
+  "poster": "posters/tg118.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ من دلم تنگه از مهدی جهانی در گام F — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -30276,7 +30276,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bm",
   "difficulty": "متوسط",
-  "poster": "artists/yousef-zamani-avatar.svg",
+  "poster": "posters/tg119.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ اسمشو چی بزارم از یوسف زمانی در گام Bm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -30700,7 +30700,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#",
   "difficulty": "متوسط",
-  "poster": "artists/rastak-avatar.svg",
+  "poster": "posters/tg121.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ زیبایی از رستاک در گام C# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -30929,7 +30929,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bb",
   "difficulty": "متوسط",
-  "poster": "artists/hamed-miran-avatar.svg",
+  "poster": "posters/tg122.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ عکس یادگاری از حامد میران در گام Bb — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -31263,7 +31263,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "artists/ahmad-safaei-avatar.svg",
+  "poster": "posters/tg123.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ حس ناب از احمد صفایی در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -31486,7 +31486,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg124.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ سی سالگی از احسان خواجه‌امیری در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -31825,7 +31825,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "E",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg126.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ کجایی از احسان خواجه‌امیری در گام E — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -32097,7 +32097,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bb",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg127.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ تموم قلب من از احسان خواجه‌امیری در گام Bb — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -32370,7 +32370,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg128.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ تاوان از احسان خواجه‌امیری در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -32689,7 +32689,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G#m",
   "difficulty": "متوسط",
-  "poster": "artists/ahmad-saeedi-avatar.svg",
+  "poster": "posters/tg129.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ حست میکنم از احمد سعیدی در گام G#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -32862,7 +32862,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "artists/ahmad-saeedi-avatar.svg",
+  "poster": "posters/tg130.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ کنارتم از احمد سعیدی در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -33017,7 +33017,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/ahmad-saeedi-avatar.svg",
+  "poster": "posters/tg131.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ خوشبختی از احمد سعیدی در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -33410,7 +33410,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bm",
   "difficulty": "متوسط",
-  "poster": "artists/ashvan-avatar.svg",
+  "poster": "posters/tg132.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ من آدم رویای تو نیستم از اشوان در گام Bm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -33545,7 +33545,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G#m",
   "difficulty": "متوسط",
-  "poster": "artists/ashvan-avatar.svg",
+  "poster": "posters/tg133.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ شمع هارو روشن کن از اشوان در گام G#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -33819,7 +33819,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "D#m",
   "difficulty": "متوسط",
-  "poster": "artists/ashvan-avatar.svg",
+  "poster": "posters/tg134.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ تنها شدم از اشوان در گام D#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -34149,7 +34149,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#m",
   "difficulty": "متوسط",
-  "poster": "artists/emo-band-avatar.svg",
+  "poster": "posters/tg135.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ شبت بخیر از امو بند در گام F#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -34365,7 +34365,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#m",
   "difficulty": "متوسط",
-  "poster": "artists/emo-band-avatar.svg",
+  "poster": "posters/tg136.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نمیری از ذهنم بیرون از امو بند در گام F#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -34623,7 +34623,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bbm",
   "difficulty": "متوسط",
-  "poster": "artists/amirabbas-golab-avatar.svg",
+  "poster": "posters/tg137.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ ارباب از امیرعباس گلاب در گام Bbm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -34887,7 +34887,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F",
   "difficulty": "متوسط",
-  "poster": "artists/amirabbas-golab-avatar.svg",
+  "poster": "posters/tg138.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ ازدواج از امیرعباس گلاب در گام F — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -35183,7 +35183,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "artists/amirabbas-golab-avatar.svg",
+  "poster": "posters/tg139.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ توسل از امیرعباس گلاب در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -35324,7 +35324,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "E",
   "difficulty": "متوسط",
-  "poster": "artists/amirabbas-golab-avatar.svg",
+  "poster": "posters/tg140.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دلفریب از امیرعباس گلاب در گام E — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -35532,7 +35532,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#",
   "difficulty": "متوسط",
-  "poster": "artists/amirabbas-golab-avatar.svg",
+  "poster": "posters/tg141.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بانو جان از امیرعباس گلاب در گام F# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -35775,7 +35775,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bbm",
   "difficulty": "متوسط",
-  "poster": "artists/amirabbas-golab-avatar.svg",
+  "poster": "posters/tg142.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ گونه از امیرعباس گلاب در گام Bbm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -36048,7 +36048,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F",
   "difficulty": "متوسط",
-  "poster": "artists/amirali-bahadori-avatar.svg",
+  "poster": "posters/tg143.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بهار خاکستری از امیرعلی بهادری در گام F — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -36386,7 +36386,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "artists/amirali-bahadori-avatar.svg",
+  "poster": "posters/tg144.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ خاطره از امیرعلی بهادری در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -37138,7 +37138,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg147.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بوی عیدی از بابک جهانبخش در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -37429,7 +37429,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Gm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg148.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ روزای ابری از بابک جهانبخش در گام Gm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -37756,7 +37756,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F",
   "difficulty": "متوسط",
-  "poster": "artists/puzzle-band-avatar.svg",
+  "poster": "posters/tg149.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ به سرم زده از پازل بند در گام F — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -37943,7 +37943,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G#m",
   "difficulty": "متوسط",
-  "poster": "artists/puzzle-band-avatar.svg",
+  "poster": "posters/tg150.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دریا از پازل بند در گام G#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -38217,7 +38217,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G#m",
   "difficulty": "متوسط",
-  "poster": "artists/puzzle-band-avatar.svg",
+  "poster": "posters/tg151.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دنیامیا از پازل بند در گام G#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -38419,7 +38419,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bm",
   "difficulty": "متوسط",
-  "poster": "artists/puzzle-band-avatar.svg",
+  "poster": "posters/tg152.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ حقم اینه از پازل بند در گام Bm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -38673,7 +38673,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/puzzle-band-avatar.svg",
+  "poster": "posters/tg153.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ خدا به همرات از پازل بند در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -38794,7 +38794,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#",
   "difficulty": "متوسط",
-  "poster": "artists/puzzle-band-avatar.svg",
+  "poster": "posters/tg154.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نگم برات از پازل بند در گام F# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -38948,7 +38948,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bbm",
   "difficulty": "متوسط",
-  "poster": "artists/puzzle-band-avatar.svg",
+  "poster": "posters/tg155.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ یادم نرفته از پازل بند در گام Bbm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -39160,7 +39160,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "artists/puzzle-band-avatar.svg",
+  "poster": "posters/tg156.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ از خودت برام بگو از پازل بند در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -39417,7 +39417,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bm",
   "difficulty": "متوسط",
-  "poster": "artists/amir-tataloo-avatar.svg",
+  "poster": "posters/tg157.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ با تو از امیر تتلو در گام Bm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -39597,7 +39597,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bm",
   "difficulty": "متوسط",
-  "poster": "artists/amir-tataloo-avatar.svg",
+  "poster": "posters/tg158.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ الو از امیر تتلو در گام Bm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -40046,7 +40046,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "E",
   "difficulty": "متوسط",
-  "poster": "artists/amir-tataloo-avatar.svg",
+  "poster": "posters/tg160.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ مثل شیر از امیر تتلو در گام E — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -40346,7 +40346,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "artists/amir-tataloo-avatar.svg",
+  "poster": "posters/tg161.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نوازش از امیر تتلو در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -40621,7 +40621,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#m",
   "difficulty": "متوسط",
-  "poster": "artists/amir-tataloo-avatar.svg",
+  "poster": "posters/tg162.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ تیمار از امیر تتلو در گام F#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -40794,7 +40794,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "artists/hamed-homayoun-avatar.svg",
+  "poster": "posters/tg163.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دیوونگی از حامد همایون در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -40982,7 +40982,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/hamed-homayoun-avatar.svg",
+  "poster": "posters/tg164.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دوباره عشق از حامد همایون در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -41126,7 +41126,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A",
   "difficulty": "متوسط",
-  "poster": "artists/hamed-homayoun-avatar.svg",
+  "poster": "posters/tg165.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ قسمت از حامد همایون در گام A — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -41335,7 +41335,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "artists/hamed-homayoun-avatar.svg",
+  "poster": "posters/tg166.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ حاکم احساس از حامد همایون در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -41487,7 +41487,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "artists/hamed-homayoun-avatar.svg",
+  "poster": "posters/tg167.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ میروم از حامد همایون در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -41662,7 +41662,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "artists/hamed-homayoun-avatar.svg",
+  "poster": "posters/tg168.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ چتر خیس از حامد همایون در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -41777,7 +41777,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "artists/hamed-homayoun-avatar.svg",
+  "poster": "posters/tg169.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ مجنون از حامد همایون در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -42017,7 +42017,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C",
   "difficulty": "متوسط",
-  "poster": "artists/hamed-homayoun-avatar.svg",
+  "poster": "posters/tg170.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ شیدایی از حامد همایون در گام C — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -42183,7 +42183,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#m",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg171.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ عشق تو از حمید عسکری در گام F#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -42433,7 +42433,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#m",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg172.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ اگه به تو نمیرسم از حمید عسکری در گام F#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -42590,7 +42590,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#m",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg173.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بزن بارون از حمید عسکری در گام F#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -42778,7 +42778,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg174.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ اهنگی که دوست داشتی از حمید عسکری در گام A — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -43178,7 +43178,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg175.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ آخه تو عزیز قصه هامی از حمید عسکری در گام G — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -43295,7 +43295,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#m",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg176.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ فاز فراموشی از حمید عسکری در گام C#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -43505,7 +43505,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg177.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ قمار از حمید عسکری در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -43690,7 +43690,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg179.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ خونه خوبه از حمید عسکری در گام F# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -43877,7 +43877,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg180.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ ایده آل از حمید عسکری در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -44160,7 +44160,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg181.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ وای از عشق از حمید عسکری در گام A — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -44417,7 +44417,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg182.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ آواز پری ها از داریوش در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -44694,7 +44694,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "D",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg183.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ چکاوک از داریوش در گام D — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -45143,7 +45143,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg184.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دل من از داریوش در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -45483,7 +45483,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg185.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ سلول بی مرز از داریوش در گام C — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -45724,7 +45724,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Gm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg186.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ طاقت از داریوش در گام Gm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -46013,7 +46013,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "G",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg187.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ یعنی درد از رضا صادقی در گام G — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -46394,7 +46394,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Dm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg188.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ ساده تر از اونی که فکر میکردم از رضا صادقی در گام Dm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -46770,7 +46770,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C",
   "difficulty": "متوسط",
-  "poster": "artists/zaniar-avatar.svg",
+  "poster": "posters/tg189.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ چشمای رویایی از زانیار در گام C — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -47074,7 +47074,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "artists/zaniar-avatar.svg",
+  "poster": "posters/tg190.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ حس کمیاب از زانیار در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -47339,7 +47339,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "artists/zaniar-avatar.svg",
+  "poster": "posters/tg191.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ هی تو از زانیار در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -47519,7 +47519,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Ab",
   "difficulty": "متوسط",
-  "poster": "artists/zaniar-avatar.svg",
+  "poster": "posters/tg192.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ من نمی خوام عوض بشم از زانیار در گام Ab — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -47727,7 +47727,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "artists/zaniar-avatar.svg",
+  "poster": "posters/tg193.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ تو نباشی از زانیار در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -47983,7 +47983,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "D#m",
   "difficulty": "متوسط",
-  "poster": "artists/zaniar-avatar.svg",
+  "poster": "posters/tg194.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ اگه میموندی از زانیار در گام D#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -48361,7 +48361,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#m",
   "difficulty": "متوسط",
-  "poster": "artists/zaniar-avatar.svg",
+  "poster": "posters/tg195.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ حسودیم میشه از زانیار در گام F#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -48631,7 +48631,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "artists/alireza-talischi-avatar.svg",
+  "poster": "posters/tg196.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ آهنگ غمگین از علیرضا طلیسچی در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -48840,7 +48840,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "artists/alireza-talischi-avatar.svg",
+  "poster": "posters/tg197.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ به خودم بد کردم از علیرضا طلیسچی در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -49087,7 +49087,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bb",
   "difficulty": "متوسط",
-  "poster": "artists/alireza-talischi-avatar.svg",
+  "poster": "posters/tg198.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ بگو نه از علیرضا طلیسچی در گام Bb — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -49322,7 +49322,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "artists/alireza-talischi-avatar.svg",
+  "poster": "posters/tg199.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نفس کی بودی تو از علیرضا طلیسچی در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -49601,7 +49601,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Am",
   "difficulty": "متوسط",
-  "poster": "artists/alireza-talischi-avatar.svg",
+  "poster": "posters/tg200.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ زخمای من از علیرضا طلیسچی در گام Am — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -49867,7 +49867,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A#",
   "difficulty": "متوسط",
-  "poster": "artists/alireza-talischi-avatar.svg",
+  "poster": "posters/tg201.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دلگیرم از علیرضا طلیسچی در گام A# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -50267,7 +50267,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "A#",
   "difficulty": "متوسط",
-  "poster": "artists/alireza-talischi-avatar.svg",
+  "poster": "posters/tg202.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ رد داده بودی از علیرضا طلیسچی در گام A# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -50566,7 +50566,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#m",
   "difficulty": "متوسط",
-  "poster": "artists/alireza-talischi-avatar.svg",
+  "poster": "posters/tg203.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ دلم پیش تونه از علیرضا طلیسچی در گام C#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -51185,7 +51185,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Fm",
   "difficulty": "متوسط",
-  "poster": "artists/macan-band-avatar.svg",
+  "poster": "posters/tg207.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ پیشم بخند از ماکان بند در گام Fm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -51398,7 +51398,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Em",
   "difficulty": "متوسط",
-  "poster": "artists/mehdi-ahmadvand-avatar.svg",
+  "poster": "posters/tg208.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ وابسته از مهدی احمدوند در گام Em — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -51630,7 +51630,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Ab",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg209.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ تصویر از شادمهر عقیلی در گام Ab — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -51814,7 +51814,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Bbm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg210.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ فرصت از شادمهر عقیلی در گام Bbm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -52008,7 +52008,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "D#m",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg211.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ یه قفس از شادمهر عقیلی در گام D#m — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -52195,7 +52195,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "Cm",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg212.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ نقطه ضعف از شادمهر عقیلی در گام Cm — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -52399,7 +52399,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "E",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg213.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ صدام بزن از شادمهر عقیلی در گام E — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -52588,7 +52588,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "C#",
   "difficulty": "متوسط",
-  "poster": "emblem.png",
+  "poster": "posters/tg214.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ اعتراف از شادمهر عقیلی در گام C# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
@@ -52844,7 +52844,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   "isNew": true,
   "key": "F#",
   "difficulty": "متوسط",
-  "poster": "artists/amirali-avatar.svg",
+  "poster": "posters/tg216.svg",
   "source": "editorial",
   "description": "آکورد گیتار آهنگ خونه خراب از امیرعلی در گام F# — برگه‌ی گیتارکینگ، بازبینی‌شده.",
   "sections": [
