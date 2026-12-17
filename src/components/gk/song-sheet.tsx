@@ -11,8 +11,11 @@ import {
   LocateFixed,
   Minus,
   Plus,
+  Pause,
+  Play,
   Repeat,
   RotateCcw,
+  Share2,
   Sparkles,
 } from "lucide-react";
 import type { SheetSeg, SongEntry } from "@/lib/songs";
@@ -444,7 +447,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
   };
 
   return (
-    <div className="w-full max-w-4xl mx-auto px-4 pb-16">
+    <div className="w-full max-w-5xl mx-auto px-4 pb-16">
       {/* back */}
       <button
         type="button"
@@ -455,47 +458,39 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
         بازگشت به آرشیو اکوردها
       </button>
 
-      {/* header — Spotify track page */}
-      <div className="relative mt-5 overflow-hidden rounded-2xl p-5 sm:p-7 text-white [&_.text-muted-foreground]:text-white/65" style={{background:"linear-gradient(180deg, oklch(0.38 0.13 26 / 0.85), oklch(0.2 0.02 40 / 0.9) 78%)"}}>
-       <div className="grid sm:grid-cols-[220px_1fr] gap-6 sm:gap-8 items-end">
-        <div className="rounded-2xl overflow-hidden ring-1 ring-foreground/10 shadow-2xl shadow-black/60 mx-auto w-52 sm:w-full">
-          <img
-            src={song.poster}
-            alt={`پوستر ${song.title}`}
-            className="w-full aspect-square object-cover"
-          />
-        </div>
-        <div>
-          <p className="font-display text-[11px] tracking-[0.35em] text-white/70 mb-1">
-            {song.genre.toUpperCase()}
-          </p>
-          <h1 className="font-fantasy text-4xl sm:text-5xl leading-[1.9]">
-            {song.title}
-          </h1>
-          <p className="text-lg text-muted-foreground mt-1">{song.artist}</p>
-
-          <div className="flex flex-wrap gap-2 mt-4">
-            <Chip>کلید اصلی: <b className="chord-latin">{song.key}</b></Chip>
-            {song.tempo && <Chip>تمپو: <b>{song.tempo}</b></Chip>}
-            <Chip>سطح: <b>{song.difficulty}</b></Chip>
-            {song.source === "bot" ? (
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-primary text-primary-foreground px-3 py-1 text-xs">
-                <Bot className="w-3.5 h-3.5" aria-hidden />
-                شنیده‌شده توسط گیتارکینگ
-              </span>
-            ) : (
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1 text-xs text-muted-foreground">
-                <BookOpen className="w-3.5 h-3.5" aria-hidden />
-                برگه‌ی تحریریه
-              </span>
-            )}
+      {/* header — Frame-style: singer wallpaper backdrop, poster center */}
+      <div className="relative mt-4 overflow-hidden rounded-3xl text-white shadow-2xl shadow-black/50">
+        <img src={song.poster} alt="" aria-hidden className="absolute inset-0 h-full w-full scale-110 object-cover object-top blur-[2px]" />
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/45 to-[oklch(0.13_0.01_40)]" />
+        <div aria-hidden className="absolute inset-0" style={{background:"radial-gradient(70% 55% at 50% 30%, transparent, oklch(0 0 0 / 0.55))"}} />
+        <div className="relative mx-auto flex max-w-2xl flex-col items-center px-5 pb-9 pt-10 text-center sm:pt-14">
+          <div className="relative w-44 overflow-hidden rounded-2xl shadow-2xl shadow-black/70 ring-1 ring-white/25 sm:w-52">
+            <img src={song.poster} alt={`پوستر ${song.title}`} className="aspect-square w-full object-cover" />
+            <span className="absolute inset-x-0 bottom-0 h-1 bg-primary" aria-hidden />
           </div>
-
-          <p className="text-sm leading-7 text-white/75 mt-4">
-            {song.description}
-          </p>
+          <h1 className="font-fantasy mt-5 text-5xl leading-[1.8] drop-shadow-lg sm:text-6xl">{song.title}</h1>
+          <p className="text-lg font-bold text-white/85">{song.artist} · {song.dateFa}</p>
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
+            <GlassChip>{song.genre}</GlassChip>
+            <GlassChip>کلید <b className="chord-latin">{currentKey}</b></GlassChip>
+            {song.tempo && <GlassChip>تمپو <b className="chord-latin">{song.tempo}</b></GlassChip>}
+            <GlassChip>سطح {song.difficulty}</GlassChip>
+            <GlassChip>{song.source === "bot" ? "شنیده‌شده توسط گیتارکینگ" : "برگه‌ی تحریریه"}</GlassChip>
+          </div>
+          {song.audio ? (
+            <button type="button" onClick={toggle} className="gk-btn gk-btn-red mt-7 flex w-full max-w-xl items-center justify-center gap-3 px-8 py-4 text-lg">
+              {playing ? <Pause className="h-6 w-6 fill-white" /> : <Play className="h-6 w-6 fill-white" />}
+              {playing ? "توقف پخش" : "پخش آهنگ و دنبال کردن برگه"}
+            </button>
+          ) : null}
+          <div className="mt-7 flex items-start justify-center gap-3 sm:gap-5">
+            <ActionCircle label="خروجی عکس" onClick={handleExport}><ImageDown className="h-6 w-6" /></ActionCircle>
+            <ActionCircle label="اشتراک" onClick={() => { const url = window.location.href; if (navigator.share) navigator.share({ title: `${song.title} — ${song.artist}`, url }).catch(() => {}); else navigator.clipboard?.writeText(url); }}><Share2 className="h-6 w-6" /></ActionCircle>
+            <ActionCircle label="برگه‌ی آکورد" onClick={() => document.getElementById("chord-sheet")?.scrollIntoView({ behavior: "smooth" })}><BookOpen className="h-6 w-6" /></ActionCircle>
+            <ActionCircle label="آرشیو" onClick={onBack}><ArrowRight className="h-6 w-6" /></ActionCircle>
+          </div>
+          {song.description && <p className="mt-7 max-w-xl text-sm leading-8 text-white/75">{song.description}</p>}
         </div>
-       </div>
       </div>
 
       {/* transpose toolbar */}
@@ -598,7 +593,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
       )}
 
       {/* sheet — one uniform flow, no section labels, faint circular rays behind */}
-      <section className="mt-10">
+      <section id="chord-sheet" className="mt-10 scroll-mt-24">
         <SectionTitle>برگه‌ی اکورد</SectionTitle>
         {canFold && (
           <button
@@ -924,5 +919,17 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
       <i className="w-2.5 h-2.5 border-2 border-primary rotate-45 inline-block" aria-hidden />
       {children}
     </h2>
+  );
+}
+
+function GlassChip({ children }: { children: React.ReactNode }) {
+  return <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-bold text-white/90 ring-1 ring-white/20 backdrop-blur [&_b]:text-white">{children}</span>;
+}
+function ActionCircle({ label, onClick, children }: { label: string; onClick: () => void; children: React.ReactNode }) {
+  return (
+    <button type="button" onClick={onClick} className="group flex w-16 flex-col items-center gap-2 text-xs font-bold text-white/75 transition hover:text-white">
+      <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/[0.07] ring-1 ring-white/25 backdrop-blur transition group-hover:bg-primary group-hover:ring-primary">{children}</span>
+      {label}
+    </button>
   );
 }
