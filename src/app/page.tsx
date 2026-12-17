@@ -17,12 +17,12 @@ import { ResultsView } from "@/components/gk/results-view";
 import { SongSheet } from "@/components/gk/song-sheet";
 import { SongCard } from "@/components/gk/song-card";
 import { Ornament } from "@/components/gk/ornament";
-import { BlogView, PostView, PostRow } from "@/components/gk/blog-view";
+import { BlogView, PostView } from "@/components/gk/blog-view";
 import {
   ArtistView,
   groupByArtist,
 } from "@/components/gk/artists-view";
-import { POSTS, getPost } from "@/lib/posts";
+import { getPost } from "@/lib/posts";
 import { Button } from "@/components/ui/button";
 import { SONGS, FEATURED_SLUG, getSong, type SongEntry } from "@/lib/songs";
 import { transposeChord } from "@/lib/transpose";
@@ -248,7 +248,8 @@ export default function Home() {
           </a>
           <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
             <NavLink href="#top">خانه</NavLink>
-            <NavLink href="#featured">اکورد ویژه</NavLink>
+            <NavLink href="#featured">آکورد ویژه</NavLink>
+            <NavLink href="#archive">آکوردها</NavLink>
             <NavLink href="#/blog">وبلاگ</NavLink>
             <NavLink href="#bot">گیتارکینگ</NavLink>
           </nav>
@@ -450,6 +451,29 @@ export default function Home() {
 
             <Ornament />
 
+            {/* featured */}
+            {featured && (
+              <section id="featured" className="max-w-6xl mx-auto px-4 pt-20">
+                <div className="rv">
+                  <div className="flex items-end justify-between gap-4 flex-wrap">
+                    <div>
+                      <p className="gk-overline text-[10px] text-[oklch(0.617_0.093_62)]">
+                        Chord of the Week
+                      </p>
+                      <h2 className="font-fantasy text-4xl sm:text-5xl mt-1.5">
+                        آکورد ویژه‌ی این هفته
+                      </h2>
+                    </div>
+                    <p className="text-sm text-muted-foreground max-w-md leading-7 pb-1.5">
+                      برگه‌ای که گیتارکینگ شنیده و تحریریه چک کرده؛ با تغییر گام زنده.
+                    </p>
+                  </div>
+                  <div className="gk-rule mt-5" aria-hidden />
+                </div>
+                <FeaturedCard song={featured} onOpen={() => openSong(featured.slug)} />
+              </section>
+            )}
+
             {/* archive */}
             <section id="archive" className="max-w-6xl mx-auto px-4 pt-16">
               <div className="rv">
@@ -459,7 +483,7 @@ export default function Home() {
                       Latest Chords
                     </p>
                     <h2 className="font-fantasy text-4xl sm:text-5xl mt-1.5">
-                      تازه‌ترین اکوردها
+                      تازه‌ترین آکوردها
                     </h2>
                   </div>
                   <p className="text-sm text-muted-foreground max-w-md leading-7 pb-1.5">
@@ -495,61 +519,6 @@ export default function Home() {
                     onOpen={() => openSong(song.slug)}
                   />
                 ))}
-              </div>
-            </section>
-
-            {/* featured */}
-            {featured && (
-              <section id="featured" className="max-w-6xl mx-auto px-4 pt-20">
-                <div className="rv">
-                  <div className="flex items-end justify-between gap-4 flex-wrap">
-                    <div>
-                      <p className="gk-overline text-[10px] text-[oklch(0.617_0.093_62)]">
-                        Chord of the Week
-                      </p>
-                      <h2 className="font-fantasy text-4xl sm:text-5xl mt-1.5">
-                        اکورد ویژه‌ی این هفته
-                      </h2>
-                    </div>
-                    <p className="text-sm text-muted-foreground max-w-md leading-7 pb-1.5">
-                      برگه‌ای که گیتارکینگ شنیده و تحریریه چک کرده؛ با تغییر گام زنده.
-                    </p>
-                  </div>
-                  <div className="gk-rule mt-5" aria-hidden />
-                </div>
-                <FeaturedCard song={featured} onOpen={() => openSong(featured.slug)} />
-              </section>
-            )}
-
-            {/* blog teaser */}
-            <section id="blog" className="max-w-6xl mx-auto px-4 pt-20">
-              <div className="rv">
-                <div className="flex items-end justify-between gap-4 flex-wrap">
-                  <div>
-                    <p className="gk-overline text-[10px] text-[oklch(0.617_0.093_62)]">
-                      From the Blog
-                    </p>
-                    <h2 className="font-fantasy text-4xl sm:text-5xl mt-1.5">
-                      تازه‌های وبلاگ
-                    </h2>
-                  </div>
-                  <p className="text-sm text-muted-foreground max-w-md leading-7 pb-1.5">
-                    آموزش‌های گیتار، خبرهای سایت و پشت‌صحنه‌ی گیتارکینگ.
-                  </p>
-                </div>
-                <div className="gk-rule mt-5" aria-hidden />
-              </div>
-              <div className="max-w-3xl mx-auto mt-4 rv">
-                {POSTS.slice(0, 3).map((p) => (
-                  <PostRow key={p.slug} post={p} onOpen={() => openPost(p.slug)} />
-                ))}
-              </div>
-              <div className="text-center mt-8 rv">
-                <a href="#/blog">
-                  <Button variant="outline" className="gk-btn gk-btn-royal px-8">
-                    همه‌ی مطالب و فهرست خواننده‌ها
-                  </Button>
-                </a>
               </div>
             </section>
 
