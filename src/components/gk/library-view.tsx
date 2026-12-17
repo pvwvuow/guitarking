@@ -474,8 +474,8 @@ function FolderDetail(
                 <div key={song.slug} className="flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
                   <img src={songPoster(song)} alt="" loading="lazy" className="h-11 w-11 shrink-0 rounded object-cover" />
                   <span className="min-w-0 flex-1">
-                    <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeEn(song).title:song.title}</span>
                     <span className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block truncate text-muted-foreground"}>{enMode?homeEn(song).artist:song.artist}</span>
+                    <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeEn(song).title:song.title}</span>
                   </span>
                   <button
                     type="button"
@@ -570,8 +570,8 @@ function LibSongRow({
         </span>
       </button>
       <button onClick={onOpen} className="min-w-0 flex-1 text-start">
-        <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeEn(song).title:song.title}</span>
         <span className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block truncate text-muted-foreground"}>{enMode?homeEn(song).artist:song.artist}</span>
+                    <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeEn(song).title:song.title}</span>
       </button>
       <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">
         {song.key}

@@ -559,25 +559,25 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
         className="mt-4 inline-flex text-white/80 hover:text-white items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
       >
         <ArrowRight className="w-4 h-4" aria-hidden />
-        {tx(enMode, "بازگشت به آرشیو اکوردها", "Back to the chord archive")}
+        {tx(enMode, "آکوردها", "Chords")} <span aria-hidden className="opacity-50">/</span> <span className={enMode?"font-magazine-artist text-[10px]":""}>{enMode?en.artist:song.artist}</span> <span aria-hidden className="opacity-50">/</span> <span className="font-bold text-white">{enMode?en.title:song.title}</span>
       </button>
 
       <header className="relative mt-6 text-white">
         {/* corner header (Mohammad 2026-12-17): poster at the side,
             English artist / title / key beside it, actions underneath */}
-        <div dir="ltr" className="flex items-end gap-5 sm:gap-7">
+        <div dir={enMode?"ltr":"rtl"} className="flex items-end gap-5 sm:gap-7">
           <div className="relative aspect-square h-28 w-28 shrink-0 sm:h-32 sm:w-32">
             <img src={songPoster(song)} alt={tx(enMode, `پوستر ${song.title}`, `Poster for ${en.title}`)} className="relative block h-full w-full rounded-xl object-cover ring-1 ring-white/25" />
           </div>
-          <div dir="ltr" className="min-w-0 pb-1 text-left">
-            <a href={`#/artist/${encodeURIComponent(song.artist)}`} title={enMode ? en.artist : song.artist} className="text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline">{enMode ? en.artist : song.artist}</a>
+          <div className="min-w-0 pb-1 text-start">
+            <a href={`#/artist/${encodeURIComponent(song.artist)}`} title={enMode ? en.artist : song.artist} className={(enMode?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline"}>{enMode ? en.artist : song.artist}</a>
             <h1 className={(enMode?"font-magazine italic ":"")+"mt-1 truncate text-4xl font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl"}>{enMode ? en.title : song.title}</h1>
             <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] text-white/70">
-              <span>Key <b className="chord-latin text-sm normal-case tracking-normal text-white">{currentKey}</b></span>
+              <span>{tx(enMode,"کلید","Key")} <b className="chord-latin text-sm normal-case tracking-normal text-white">{currentKey}</b></span>
               {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className="chord-latin text-sm tracking-normal text-white">{song.tempo}</b> BPM</span></> : null}
-              {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span>{enMode ? genreEn(song.genre) : song.genre === "پاپ" ? "Pop" : song.genre === "راک" ? "Rock" : "Folk"}</span></> : null}
+              {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span>{enMode ? genreEn(song.genre) : song.genre}</span></> : null}
             </p>
-            <div dir="rtl" className="absolute right-0 top-full mt-3 inline-flex items-center gap-1 whitespace-nowrap rounded-full bg-black/25 p-1 ring-1 ring-white/20 backdrop-blur-md sm:static sm:mt-4">
+            <div className="mt-4 inline-flex max-w-full items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full bg-black/25 p-1 ring-1 ring-white/20 backdrop-blur-md">
               {song.audio && (
                 <button type="button" onClick={toggle} aria-label={playing ? tx(enMode, "توقف", "Stop") : tx(enMode, "پخش و دنبال کردن برگه", "Play and follow the sheet")} title="Space" className="gk-play flex h-10 items-center gap-1.5 rounded-full ps-3 pe-4 sm:ps-4 sm:pe-5 text-sm font-bold">
                   {playing ? <Pause className="h-5 w-5 fill-white" /> : <Play className="h-5 w-5 fill-white" />}
@@ -588,7 +588,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
                 {exporting ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : <ImageDown className="h-4.5 w-4.5" />}
                 {exporting ? tx(enMode, "در حال ساخت…", "Making…") : <><span className="hidden min-[430px]:inline sm:hidden">{tx(enMode, "دانلود عکس", "Download image")}</span><span className="hidden sm:inline">{tx(enMode, "دانلود عکس آکورد", "Download chord image")}</span></>}
               </button>
-              <button type="button" aria-label={tx(enMode, "اشتراک", "Share")} title={shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک", "Share")} onClick={async () => { const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.title} — ${en.artist}` : `${song.title} — ${song.artist}`, url }); } else { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } } catch { /* user cancelled */ } }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10">{shared ? <Check className="h-5 w-5 text-emerald-300" /> : <Share2 className="h-5 w-5" />}</button>
+              <button type="button" aria-label={tx(enMode, "اشتراک", "Share")} title={shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک", "Share")} onClick={async () => { const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } } catch { /* user cancelled */ } }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10">{shared ? <Check className="h-5 w-5 text-emerald-300" /> : <Share2 className="h-5 w-5" />}</button>
               {onLike && <button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} title={tx(enMode, "پسندیدن", "Like")} onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
               <div className="flex h-10 items-center gap-0.5 border-s border-white/15 ps-1.5" title={tx(enMode, "تغییر گام (+ / −)", "Transpose (+ / −)")}>
                 <button type="button" aria-label={tx(enMode, "نیم‌پرده پایین", "Half step down")} onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Minus className="h-4 w-4" /></button>
@@ -602,7 +602,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
         </div>
       </header>
 
-      <section id="chord-sheet" className="relative mt-40 scroll-mt-24 sm:mt-32">
+      <section id="chord-sheet" className="relative mt-16 scroll-mt-24 sm:mt-20">
         {canFold && (
           <button
             type="button"

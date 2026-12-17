@@ -177,7 +177,7 @@ export default function Home() {
   useEffect(() => {
     if (view) window.scrollTo({ top: 0 });
     document.title = view?.startsWith("song:")
-      ? `${enNames && getSong(view.slice(5)) ? homeEn(getSong(view.slice(5))!).title : getSong(view.slice(5))?.title ?? ""} — ${tx(enNames,"آکورد","Chords")} | Guitar King`
+      ? (()=>{const sg=getSong(view.slice(5));return sg?`${enNames?homeEn(sg).artist:sg.artist} / ${enNames?homeEn(sg).title:sg.title} — ${tx(enNames,"آکورد","Chords")} | Guitar King`:"Guitar King";})()
       : view === "/search"
         ? tx(enNames,"جستجو | Guitar King","Search | Guitar King")
         : view === "/account"
@@ -615,8 +615,9 @@ export default function Home() {
                     <Poster song={featured} className="relative aspect-square w-full rounded-2xl object-cover ring-1 ring-foreground/10 transition group-hover:scale-[1.02] sm:rounded-[1.6rem]"/>
                   </button>
                   <div className="min-w-0 flex-1 py-1">
-                    <h2 className={(enNames?"font-magazine italic ":"")+"px-1 text-right text-[1.55rem] font-black leading-tight sm:text-5xl"}>{enNames?homeEn(featured).title:featured.title}</h2>
-                    <p className="mt-0.5 text-sm opacity-80 sm:text-lg"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:featured.artist})} onClick={()=>openArtist(featured.artist)} className={(enNames?"font-magazine-artist ":"")+"text-[11px] font-bold transition hover:text-primary hover:underline sm:text-xs"}>{enNames?homeEn(featured).artist:featured.artist}</button> · {tx(enNames,"کلید","Key")} <b className="chord-latin text-primary">{featured.key}</b>{featured.tempo?<> · <span className="chord-latin">{featured.tempo} BPM</span></>:null}</p>
+                    <p className="px-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:featured.artist})} onClick={()=>openArtist(featured.artist)} className={(enNames?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.22em] opacity-75 transition hover:text-primary hover:underline sm:text-xs"}>{enNames?homeEn(featured).artist:featured.artist}</button></p>
+                    <h2 className={(enNames?"font-magazine italic ":"")+"px-1 text-start text-[1.55rem] font-black leading-tight sm:text-5xl"}>{enNames?homeEn(featured).title:featured.title}</h2>
+                    <p className="mt-1 px-1 text-sm opacity-80">{tx(enNames,"کلید","Key")} <b className="chord-latin text-primary">{featured.key}</b>{featured.tempo?<> · <span className="chord-latin">{featured.tempo} BPM</span></>:null}</p>
                     <div className="mt-4 flex flex-wrap gap-2 sm:mt-6 sm:gap-3">
                       <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red gap-2"><Play className="h-4 w-4 fill-white"/>{tx(enNames,"باز کردن آکورد","Open chords")}</Button>
                       <a href="#/chords"><Button variant="outline" className="gk-btn">{tx(enNames,"همه‌ی آکوردها","All chords")}</Button></a>
@@ -637,8 +638,8 @@ export default function Home() {
                         <span className="absolute inset-0 flex items-center justify-center rounded-lg bg-black/55 opacity-0 transition group-hover:opacity-100"><Play className="h-5 w-5 fill-white text-white"/></span>
                       </button>
                       <span className="min-w-0 flex-1">
-                        <button onClick={()=>openSong(song.slug)} className={(enNames?"font-magazine ":"")+"block max-w-full truncate text-start text-[17px] font-extrabold transition group-hover:text-primary"}>{enNames?homeEn(song).title:song.title}</button>
                         <button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})} onClick={()=>openArtist(song.artist)} className={(enNames?"font-magazine-artist ":"text-xs ")+"block max-w-full truncate text-start text-[10px] font-bold opacity-70 transition hover:text-primary hover:underline"}>{enNames?homeEn(song).artist:song.artist}</button>
+                        <button onClick={()=>openSong(song.slug)} className={(enNames?"font-magazine ":"")+"block max-w-full truncate text-start text-[17px] font-extrabold transition group-hover:text-primary"}>{enNames?homeEn(song).title:song.title}</button>
                       </span>
                       <span className="chord-latin shrink-0 text-xs font-black text-primary transition group-hover:scale-110">{song.key}</span>
                     </div>))}
@@ -890,7 +891,7 @@ function SongRow({song,liked,onLike,onOpen,onOpenArtist}:{song:SongEntry;liked:b
   const enMode=useEnNames(); const en=enMode?homeEn(song):null;
   return <div draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="group flex cursor-grab items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
     <button onClick={onOpen} aria-label={tx(enMode,`باز کردن آکورد ${song.title}`,`Open ${homeEn(song).title} chord(s)`)} className="relative shrink-0"><Poster song={song} className="h-12 w-12 rounded object-cover"/><span className="absolute inset-0 hidden items-center justify-center bg-black/50 group-hover:flex"><Play className="h-5 w-5 fill-white"/></span></button>
-    <span className="min-w-0 flex-1"><button onClick={onOpen} className={(en?"font-magazine text-[17px] ":"")+"block max-w-full truncate text-start font-bold transition hover:text-primary"}>{en?en.title:song.title}</button><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})} onClick={()=>onOpenArtist?onOpenArtist(song.artist):onOpen()} className={(en?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{en?en.artist:song.artist}</button></span>
+    <span className="min-w-0 flex-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})} onClick={()=>onOpenArtist?onOpenArtist(song.artist):onOpen()} className={(en?"font-magazine-artist text-[10px] font-bold ":"text-xs font-bold ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{en?en.artist:song.artist}</button><button onClick={onOpen} className={(en?"font-magazine text-[17px] ":"")+"block max-w-full truncate text-start font-bold leading-6 transition hover:text-primary"}>{en?en.title:song.title}</button></span>
     <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">{song.key}</span>
     <button onClick={onLike} aria-label={liked?tx(enMode,`حذف ${song.title} از پسندیده‌ها`,`Remove ${homeEn(song).title} from liked songs`):tx(enMode,`پسندیدن ${song.title}`,`Like ${homeEn(song).title}`)} aria-pressed={liked} className="flex h-11 w-11 items-center justify-center"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-muted-foreground opacity-0 group-hover:opacity-100")}/></button>
   </div>;
