@@ -224,6 +224,27 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
   /** jump so that the sheet lights up exactly at lyric time `lt` */
   const seekLyric = (lt: number) => seek(lt + 0.01 - VISUAL_LEAD - syncOffset);
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const el = e.target as HTMLElement;
+      if (el.closest("input,textarea,select,[contenteditable]")) return;
+      const a = audioRef.current;
+      if (e.code === "Space" || e.key.toLowerCase() === "k") { e.preventDefault(); toggle(); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); seek(clock + 5); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); seek(clock - 5); }
+      else if (e.key.toLowerCase() === "l") seek(clock + 10);
+      else if (e.key.toLowerCase() === "j") seek(clock - 10);
+      else if (e.key === "ArrowUp" && a) { e.preventDefault(); a.volume = Math.min(1, a.volume + 0.1); }
+      else if (e.key === "ArrowDown" && a) { e.preventDefault(); a.volume = Math.max(0, a.volume - 0.1); }
+      else if (e.key.toLowerCase() === "m" && a) a.muted = !a.muted;
+      else if (e.key === "+" || e.key === "=") setSemi(v => Math.min(v + 1, 6));
+      else if (e.key === "-" || e.key === "_") setSemi(v => Math.max(v - 1, -6));
+      else if (e.key === "0") setSemi(0);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
+
   // which lyric segment is being sung right now?
   const activeIdx = hasSync ? lastAtOrBefore(lyricStarts, time) : -1;
   const active = activeIdx >= 0 ? timed[activeIdx] : null;
@@ -447,30 +468,31 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
   };
 
   return (
-    <div className="w-full max-w-5xl mx-auto px-4 pb-16">
+    <div className="relative isolate overflow-hidden pb-16">
+      {/* singer wallpaper covers the whole song page */}
+      <img src={song.poster} alt="" aria-hidden className="pointer-events-none absolute inset-0 -z-10 h-full w-full scale-110 object-cover object-top opacity-75 blur-[2px]" />
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-black/45 via-background/38 to-background/88" />
+      <div className="mx-auto w-full max-w-5xl px-4">
       {/* back */}
       <button
         type="button"
         onClick={onBack}
-        className="mt-6 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
+        className="mt-4 inline-flex text-white/80 hover:text-white items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
       >
         <ArrowRight className="w-4 h-4" aria-hidden />
         بازگشت به آرشیو اکوردها
       </button>
 
       {/* header — Frame-style: singer wallpaper backdrop, poster center */}
-      <div className="relative mt-4 overflow-hidden rounded-3xl text-white shadow-2xl shadow-black/50">
-        <img src={song.poster} alt="" aria-hidden className="absolute inset-0 h-full w-full scale-110 object-cover object-top blur-[2px]" />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/45 to-[oklch(0.13_0.01_40)]" />
-        <div aria-hidden className="absolute inset-0" style={{background:"radial-gradient(70% 55% at 50% 30%, transparent, oklch(0 0 0 / 0.55))"}} />
-        <div className="relative mx-auto flex max-w-2xl flex-col items-center px-5 pb-9 pt-10 text-center sm:pt-14">
-          <div className="relative w-44 overflow-hidden rounded-2xl shadow-2xl shadow-black/70 ring-1 ring-white/25 sm:w-52">
+      <div className="relative mt-2 text-white">
+        <div className="relative mx-auto flex max-w-2xl flex-col items-center px-2 pb-4 pt-4 text-center">
+          <div className="relative w-28 overflow-hidden rounded-2xl shadow-2xl shadow-black/70 ring-1 ring-white/25 sm:w-32">
             <img src={song.poster} alt={`پوستر ${song.title}`} className="aspect-square w-full object-cover" />
             <span className="absolute inset-x-0 bottom-0 h-1 bg-primary" aria-hidden />
           </div>
-          <h1 className="font-fantasy mt-5 text-5xl leading-[1.8] drop-shadow-lg sm:text-6xl">{song.title}</h1>
-          <p className="text-lg font-bold text-white/85">{song.artist} · {song.dateFa}</p>
-          <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
+          <h1 className="font-fantasy mt-2 text-4xl leading-[1.7] drop-shadow-lg sm:text-5xl">{song.title}</h1>
+          <p className="font-bold text-white/85">{song.artist} · {song.dateFa}</p>
+          <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
             <GlassChip>{song.genre}</GlassChip>
             <GlassChip>کلید <b className="chord-latin">{currentKey}</b></GlassChip>
             {song.tempo && <GlassChip>تمپو <b className="chord-latin">{song.tempo}</b></GlassChip>}
@@ -478,23 +500,22 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
             <GlassChip>{song.source === "bot" ? "شنیده‌شده توسط گیتارکینگ" : "برگه‌ی تحریریه"}</GlassChip>
           </div>
           {song.audio ? (
-            <button type="button" onClick={toggle} className="gk-btn gk-btn-red mt-7 flex w-full max-w-xl items-center justify-center gap-3 px-8 py-4 text-lg">
+            <button type="button" onClick={toggle} className="gk-btn gk-btn-red mt-4 flex w-full max-w-md items-center justify-center gap-3 px-8 py-3" title="Space">
               {playing ? <Pause className="h-6 w-6 fill-white" /> : <Play className="h-6 w-6 fill-white" />}
               {playing ? "توقف پخش" : "پخش آهنگ و دنبال کردن برگه"}
             </button>
           ) : null}
-          <div className="mt-7 flex items-start justify-center gap-3 sm:gap-5">
+          <div className="mt-4 flex items-start justify-center gap-3 sm:gap-5">
             <ActionCircle label="خروجی عکس" onClick={handleExport}><ImageDown className="h-6 w-6" /></ActionCircle>
             <ActionCircle label="اشتراک" onClick={() => { const url = window.location.href; if (navigator.share) navigator.share({ title: `${song.title} — ${song.artist}`, url }).catch(() => {}); else navigator.clipboard?.writeText(url); }}><Share2 className="h-6 w-6" /></ActionCircle>
             <ActionCircle label="برگه‌ی آکورد" onClick={() => document.getElementById("chord-sheet")?.scrollIntoView({ behavior: "smooth" })}><BookOpen className="h-6 w-6" /></ActionCircle>
             <ActionCircle label="آرشیو" onClick={onBack}><ArrowRight className="h-6 w-6" /></ActionCircle>
           </div>
-          {song.description && <p className="mt-7 max-w-xl text-sm leading-8 text-white/75">{song.description}</p>}
         </div>
       </div>
 
       {/* transpose toolbar */}
-      <div className="rounded-2xl border border-border/70 bg-card shadow-sm mt-8 p-4 sm:px-6 flex flex-wrap items-center gap-3">
+      <div className="mt-3 flex flex-wrap items-center gap-3 rounded-2xl border border-border/70 bg-card/90 p-3 shadow-sm backdrop-blur sm:px-5">
         <p className="font-bold text-sm">تغییر گام:</p>
         <div className="flex items-center gap-2" dir="ltr">
           <Button
@@ -549,51 +570,16 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
         {exportErr && (
           <p className="text-xs text-destructive w-full">ساخت عکس ناموفق بود؛ دوباره تلاش کنید.</p>
         )}
-        <p className="text-[11px] text-muted-foreground w-full sm:w-auto">
-          خروجی یک عکس A4 است؛ اگر برگه بلند باشد، متن خودکار ستون‌بندی می‌شود. اول گام را عوض کن، بعد خروجی بگیر.
-        </p>
       </div>
 
-      {/* chord diagrams */}
-      <section className="mt-8">
-        <SectionTitle>دیاگرام اکوردهای این برگه</SectionTitle>
-        <div className="flex flex-wrap gap-2.5" dir="ltr">
-          {diagrams.map((c, i) => (
-            <ChordDiagram key={`${c}-${i}`} chord={c} />
-          ))}
-        </div>
-      </section>
-
-      {/* play-along player — follows the sheet word by word, chords on the beat */}
-      {hasSync && (
-        <section className="mt-8">
-          <SectionTitle>پخش همراه برگه</SectionTitle>
-          <PlayerCard
-            audioRef={audioRef}
-            playing={playing}
-            time={clock}
-            duration={duration}
-            currentChord={chordNow ? t(chordNow.chord) : "N"}
-            onToggle={toggle}
-            onSeek={seek}
-            nextChord={chordNext ? t(chordNext.chord) : null}
-            beatsToNext={beatsToNext}
-            beatInBar={beatNow ? beatNow.inBar : null}
-            bpb={beats.length > 1 ? bpb : undefined}
-            syncOffset={syncOffset}
-            onSyncOffset={changeOffset}
-          />
-          <p className="text-[11px] text-muted-foreground mt-2.5 leading-6">
-            پخش کن؛ هر کلمه همان لحظه که خوانده می‌شود پر می‌شود، اکورد هر بخش سرِ
-            ضربش روشن می‌شود و اکورد بعدی دو ضرب قبل خبر می‌دهد. صفحه خودش همراهی
-            می‌کند (اگر خودت اسکرول کنی، چند ثانیه صبر می‌کند). روی هر بخش برگه
-            کلیک کنی، پخش از همان‌جا شروع می‌شود.
-          </p>
-        </section>
-      )}
-
+      <p className="mt-2 hidden flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-muted-foreground md:flex">
+        <span><span className="gk-kbd">Space</span> پخش</span>
+        <span><span className="gk-kbd">←</span><span className="gk-kbd">→</span> ۵ ثانیه</span>
+        <span><span className="gk-kbd">+</span><span className="gk-kbd">−</span> گام</span>
+        <span><span className="gk-kbd">?</span> همه کلیدها</span>
+      </p>
       {/* sheet — one uniform flow, no section labels, faint circular rays behind */}
-      <section id="chord-sheet" className="mt-10 scroll-mt-24">
+      <section id="chord-sheet" className="mt-5 scroll-mt-24">
         <SectionTitle>برگه‌ی اکورد</SectionTitle>
         {canFold && (
           <button
@@ -607,7 +593,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
               : "جمع کردن بخش‌های تکراری"}
           </button>
         )}
-        <div className="relative overflow-hidden rounded-2xl border border-border/70 bg-card shadow-sm">
+        <div className="relative overflow-hidden rounded-2xl border border-border/70 bg-card/92 shadow-sm backdrop-blur">
           {/* faint circular light rays behind the text — square canvas +
               radial mask so no rectangle edge ever shows */}
           <div
@@ -806,8 +792,6 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
           {song.source === "bot"
             ? "اکوردها بر پایه‌ی شنیده‌ی گیتارکینگ است. "
             : "اکوردها توسط تحریریه‌ی گیتارکینگ نوشته شده. "}
-          {hasAuto &&
-            "اکوردهای نقطه‌چین را موتور گیتارکینگ وسط خط شنیده و به برگه افزوده است. "}
           {!song.officialLyrics && SEG_NOTE}
         </p>
         {song.sourceRef && (
@@ -825,6 +809,38 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
           </p>
         )}
       </section>
+
+      {/* chord diagrams */}
+      <section className="mt-8">
+        <SectionTitle>دیاگرام اکوردهای این برگه</SectionTitle>
+        <div className="flex flex-wrap gap-2.5" dir="ltr">
+          {diagrams.map((c, i) => (
+            <ChordDiagram key={`${c}-${i}`} chord={c} />
+          ))}
+        </div>
+      </section>
+
+      {/* play-along player — follows the sheet word by word, chords on the beat */}
+      {hasSync && (
+        <section className="mt-8">
+          <SectionTitle>پخش همراه برگه</SectionTitle>
+          <PlayerCard
+            audioRef={audioRef}
+            playing={playing}
+            time={clock}
+            duration={duration}
+            currentChord={chordNow ? t(chordNow.chord) : "N"}
+            onToggle={toggle}
+            onSeek={seek}
+            nextChord={chordNext ? t(chordNext.chord) : null}
+            beatsToNext={beatsToNext}
+            beatInBar={beatNow ? beatNow.inBar : null}
+            bpb={beats.length > 1 ? bpb : undefined}
+            syncOffset={syncOffset}
+            onSyncOffset={changeOffset}
+          />
+        </section>
+      )}
 
       {/* back to the line that is playing (after the user scrolled away) */}
       {hasSync && playing && !follow && activeRow >= 0 && (
@@ -894,6 +910,7 @@ export function SongSheet({ song, onBack, onPlayDemo }: Props) {
           )}
         </section>
       )}
+      </div>
     </div>
   );
 }

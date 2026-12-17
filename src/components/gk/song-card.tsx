@@ -52,7 +52,7 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
       className="group text-start rv"
       aria-label={`دیدن اکورد ${song.title} از ${song.artist}`}
     >
-      <div className="rounded-xl bg-[oklch(0.21_0.008_60)] p-3 overflow-hidden transition-all duration-300 group-hover:bg-[oklch(0.26_0.01_60)]">
+      <div className="rounded-xl bg-card ring-1 ring-border/60 p-3 overflow-hidden transition-all duration-300 group-hover:bg-accent">
         {/* square photo */}
         <div className="relative aspect-square overflow-hidden">
           <Poster
@@ -82,7 +82,7 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
         {/* body */}
         <div className="px-1 pt-3 pb-1">
           <p className="flex items-center gap-2 text-[11px]">
-            <span className="rounded-full bg-secondary px-2.5 py-0.5 font-bold text-[oklch(0.78_0.09_62)]">
+            <span className="rounded-full bg-secondary px-2.5 py-0.5 font-bold text-[var(--gold)]">
               {song.genre}
             </span>
             <span className="text-muted-foreground">{song.dateFa}</span>
@@ -105,7 +105,7 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
                 </>
               ) : (
                 <>
-                  <span className="w-5 h-5 rounded-full bg-secondary flex items-center justify-center text-[oklch(0.78_0.09_62)]">
+                  <span className="w-5 h-5 rounded-full bg-secondary flex items-center justify-center text-[var(--gold)]">
                     <BookOpen className="w-3 h-3" aria-hidden />
                   </span>
                   تحریریه

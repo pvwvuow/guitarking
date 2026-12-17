@@ -57,17 +57,15 @@ export function PlayerCard({
   const soon = showNext && typeof beatsToNext === "number" && beatsToNext > 0 && beatsToNext <= 2;
 
   return (
-    <div className="rounded-2xl border bg-card p-4 sm:p-6">
+    <div className="rounded-2xl border bg-card/92 p-4 backdrop-blur sm:p-5">
       <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
         {/* current chord */}
         <div
-          className={`flex items-center gap-4 sm:gap-5 rounded-xl bg-secondary/70 border px-5 py-4 min-w-40 justify-center ${
-            playing && !isN ? "gk-glow" : ""
-          }`}
+          className="flex min-w-36 items-center justify-center px-3 py-2"
           aria-live="polite"
         >
           <div className="text-center">
-            <p className="text-[11px] text-muted-foreground mb-1">آکورد همین حالا</p>
+            <p className="mb-1 flex items-center justify-center gap-2 text-[11px] text-muted-foreground">آکورد همین حالا<span className={`gk-eq ${playing?"on":""}`} aria-hidden><i/><i/><i/><i/></span></p>
             <p
               key={currentChord}
               className={`chord-latin text-4xl sm:text-5xl font-black leading-none transition-transform duration-150 ${
@@ -142,9 +140,6 @@ export function PlayerCard({
               {fmtTime(time)} / {fmtTime(duration)}
             </span>
           </div>
-          <p className="text-[11px] text-muted-foreground mt-2">
-            روی هر آکورد در بخش‌ها یا خط زمانی کلیک کن تا پخش از همان‌جا شروع شود.
-          </p>
           {onSyncOffset && (
             <div className="flex flex-wrap items-center gap-1.5 mt-2.5 text-[11px] text-muted-foreground">
               <span>هماهنگی متن با صدا:</span>

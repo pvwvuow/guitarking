@@ -4,8 +4,8 @@ import { chordShape } from "@/lib/transpose";
 import { cn } from "@/lib/utils";
 
 const RED = "oklch(0.545 0.212 26)";
-const WOOD = "oklch(0.617 0.093 62)";
-const INK = "oklch(0.235 0.012 60)";
+const WOOD = "oklch(0.72 0.1 62)";
+const INK = "var(--ink)";
 
 interface Props {
   chord: string;

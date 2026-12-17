@@ -264,7 +264,7 @@ export function PostRow({
 function cnKind(kind: Post["kind"]) {
   return kind === "خبر"
     ? "bg-primary text-primary-foreground"
-    : "bg-[oklch(0.72_0.1_62/0.14)] text-[oklch(0.78_0.09_62)]";
+    : "bg-[oklch(0.72_0.1_62/0.14)] text-[var(--gold)]";
 }
 
 /* ── single post ────────────────────────────────────────────────────── */
