@@ -8,7 +8,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
-  ArrowDownWideNarrow, Check, FolderPlus, GripVertical, Heart, Library,
+  ArrowDown, ArrowDownWideNarrow, ArrowUp, Check, FolderPlus, GripVertical, Heart, Library,
   MoreHorizontal, Pencil, Pin, PinOff, Plus, Trash2, UserMinus, UserPlus, X,
 } from "lucide-react";
 import { SONGS } from "@/lib/songs";
@@ -62,6 +62,9 @@ export function LibrarySidebar(p: {
   const [renaming, setRenaming] = useState<string | null>(null);
   const [dragId, setDragId] = useState<string | null>(null);
   const [overId, setOverId] = useState<string | null>(null);
+  const [overEnd, setOverEnd] = useState(false);
+  const [dropAfter, setDropAfter] = useState(false);
+  const listRef = useRef<HTMLDivElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -72,7 +75,7 @@ export function LibrarySidebar(p: {
   useEffect(() => {
     if (!menu && !sortOpen) return;
     const close = (e: MouseEvent) => {
-      if (menuRef.current && !menuRef.current.contains(e.target as Node)) { setMenu(null); setSortOpen(false); }
+      if (!(e.target as HTMLElement).closest?.("[data-gk-menu]")) { setMenu(null); setSortOpen(false); }
     };
     const esc = (e: KeyboardEvent) => { if (e.key === "Escape") { setMenu(null); setSortOpen(false); } };
     document.addEventListener("mousedown", close);
@@ -105,19 +108,38 @@ export function LibrarySidebar(p: {
     const next = pins.includes(id) ? pins.filter((x) => x !== id) : [id, ...pins];
     setPins(next); save(PINS_KEY, next); setMenu(null);
   };
-  const dropOn = (targetId: string, transferId?: string) => {
+  const dropOn = (targetId: string, transferId?: string, after = false) => {
     const sourceId = transferId || dragId;
     if (!sourceId || sourceId === targetId) return;
     const ids = items.map((i) => i.id);
-    const from = ids.indexOf(sourceId), to = ids.indexOf(targetId);
-    if (from < 0 || to < 0) return;
-    ids.splice(to, 0, ids.splice(from, 1)[0]);
+    const from = ids.indexOf(sourceId);
+    if (from < 0) return;
+    const [moved] = ids.splice(from, 1);
+    if (targetId === "__end") ids.push(moved);
+    else {
+      const to = ids.indexOf(targetId);
+      if (to < 0) return;
+      ids.splice(after ? to + 1 : to, 0, moved);
+    }
     /* keep ids hidden by the current filter after the visible ones */
     const rest = order.filter((id) => !ids.includes(id));
     const next = [...ids, ...rest];
     setOrder(next); save(ORDER_KEY, next);
     if (sort !== "custom") applySort("custom");
-    setDragId(null); setOverId(null);
+    setDragId(null); setOverId(null); setOverEnd(false);
+  };
+  const moveItem = (id: string, dir: -1 | 1) => {
+    const ids = items.map((i) => i.id); const i = ids.indexOf(id); const j = i + dir;
+    if (i < 0 || j < 0 || j >= ids.length) return;
+    [ids[i], ids[j]] = [ids[j], ids[i]];
+    const next = [...ids, ...order.filter((x) => !ids.includes(x))];
+    setOrder(next); save(ORDER_KEY, next); if (sort !== "custom") applySort("custom"); setMenu(null);
+  };
+  const autoScroll = (clientY: number) => {
+    const el = listRef.current; if (!el) return;
+    const r = el.getBoundingClientRect();
+    if (clientY < r.top + 56) el.scrollTop -= 14;
+    else if (clientY > r.bottom - 56) el.scrollTop += 14;
   };
   const openItem = (it: Item) => {
     setMenu(null);
@@ -161,7 +183,7 @@ export function LibrarySidebar(p: {
       </div>
 
       {sortOpen && (
-        <div ref={menuRef} role="menu" aria-label="مرتب‌سازی" className="absolute end-3 top-12 z-50 w-56 rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
+        <div data-gk-menu role="menu" aria-label="مرتب‌سازی" className="absolute end-3 top-12 z-50 w-56 rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
           {(Object.keys(SORT_LABELS) as SortMode[]).map((s) => (
             <button key={s} type="button" role="menuitemradio" aria-checked={sort === s} onClick={() => applySort(s)} className={menuBtn}>
               <span className="flex-1">{SORT_LABELS[s]}</span>
@@ -200,8 +222,11 @@ export function LibrarySidebar(p: {
         </div>
       )}
 
-      <div className="mt-2 overflow-y-auto gk-scroll space-y-1 pe-1">
+      <div ref={listRef} className="mt-2 min-h-24 flex-1 overflow-y-auto gk-scroll space-y-1 pe-1"
+        onDragOver={(e) => { e.preventDefault(); autoScroll(e.clientY); if (isGkDrag(e)) e.dataTransfer.dropEffect = "copy"; }}>
         <a href="#/library" onClick={() => p.onFilter("پسندیده‌ها-detail")}
+          onDragOver={(e) => { if (isGkDrag(e)) { e.preventDefault(); e.stopPropagation(); } }}
+          onDrop={(e) => { const d = getGkDrag(e); if (d?.kind === "song") { e.preventDefault(); e.stopPropagation(); p.onDropSong?.(d.slug); } }}
           className="flex items-center gap-3 rounded-lg p-2 hover:bg-foreground/[0.06]">
           <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-gradient-to-br from-primary to-[oklch(0.35_0.15_320)]">
             <Heart className="h-6 w-6 fill-white text-white" />
@@ -216,17 +241,21 @@ export function LibrarySidebar(p: {
         {items.map((it) => (
           <div key={it.id}
             draggable={renaming !== it.id}
-            onDragStart={(e) => { setDragId(it.id); e.dataTransfer.effectAllowed = "move"; e.dataTransfer.setData("text/plain", it.id); }}
-            onDragEnd={() => { setDragId(null); setOverId(null); }}
-            onDragOver={(e) => { e.preventDefault(); setOverId(it.id); }}
+            onDragStart={(e) => { setDragId(it.id); e.dataTransfer.effectAllowed = "move"; e.dataTransfer.setData("application/x-gk-library-item", it.id); e.dataTransfer.setData("text/plain", it.id); }}
+            onDragEnd={() => { setDragId(null); setOverId(null); setOverEnd(false); }}
+            onDragOver={(e) => { e.preventDefault(); e.stopPropagation(); autoScroll(e.clientY);
+              const r = e.currentTarget.getBoundingClientRect();
+              setDropAfter(e.clientY > r.top + r.height / 2); setOverId(it.id); setOverEnd(false); }}
             onDrop={(e) => { e.preventDefault(); e.stopPropagation(); const d=getGkDrag(e);
               if(d?.kind==="song" && it.kind==="folder"){ p.onDropSong?.(d.slug, it.folder.id); setOverId(null); return; }
               if(d?.kind==="artist"){ p.onDropArtist?.(d.name); setOverId(null); return; }
-              dropOn(it.id, e.dataTransfer.getData("text/plain") || undefined); }}
+              dropOn(it.id, e.dataTransfer.getData("application/x-gk-library-item") || undefined, dropAfter); }}
             onContextMenu={(e) => { e.preventDefault(); setMenu({ x: e.clientX, y: e.clientY, item: it }); setSortOpen(false); }}
             className={cn("group flex items-center gap-2 rounded-lg p-2 transition hover:bg-foreground/[0.06]",
               dragId === it.id && "opacity-40",
-              overId === it.id && "ring-1 ring-primary/50 bg-primary/[0.07] shadow-[0_0_16px_oklch(0.6_0.24_25/0.22)]")}>
+              overId === it.id && dragId !== it.id && (dropAfter
+                ? "shadow-[inset_0_-2px_0_oklch(0.6_0.24_25/0.8)] bg-primary/[0.05]"
+                : "shadow-[inset_0_2px_0_oklch(0.6_0.24_25/0.8)] bg-primary/[0.05]"))}>
             <GripVertical className="h-4 w-4 shrink-0 cursor-grab text-muted-foreground/50 opacity-0 transition group-hover:opacity-100" aria-hidden />
             <button type="button" onClick={() => openItem(it)}
               className="flex min-w-0 flex-1 items-center gap-3 text-start"
@@ -265,6 +294,18 @@ export function LibrarySidebar(p: {
           </div>
         ))}
 
+        <div aria-hidden
+          onDragOver={(e) => { e.preventDefault(); e.stopPropagation(); autoScroll(e.clientY); setOverEnd(true); setOverId(null); if (isGkDrag(e)) e.dataTransfer.dropEffect = "copy"; }}
+          onDragLeave={() => setOverEnd(false)}
+          onDrop={(e) => { e.preventDefault(); e.stopPropagation(); const d = getGkDrag(e);
+            if (d?.kind === "song") p.onDropSong?.(d.slug);
+            else if (d?.kind === "artist") p.onDropArtist?.(d.name);
+            else dropOn("__end", e.dataTransfer.getData("application/x-gk-library-item") || undefined);
+            setOverEnd(false); }}
+          className={cn("gk-drop-end flex min-h-16 items-center justify-center rounded-lg border border-dashed border-transparent px-3 py-3 text-center text-xs text-muted-foreground/70",
+            (dragId || overEnd) && "border-primary/30", overEnd && "gk-drop-end-on text-foreground")}>
+          {dragId ? "بنداز اینجا — میره ته لیست ↓" : "اینجا هم می‌تونی بندازی ↓"}
+        </div>
         {p.folders.length === 0 && p.followedArtists.length === 0 && (
           <p className="px-2 py-3 text-sm leading-7 text-muted-foreground">
             پوشه بساز و هر آهنگ یا خواننده‌ای رو از سایت بکش بنداز اینجا یا تو پوشه‌ت. راست‌کلیک و درگ برای چیدن هم هست.
@@ -273,12 +314,14 @@ export function LibrarySidebar(p: {
       </div>
 
       {menu && (
-        <div ref={menuRef} role="menu"
-          style={{ left: Math.min(menu.x, (typeof window !== "undefined" ? window.innerWidth : 1200) - 230), top: menu.y }}
+        <div data-gk-menu role="menu"
+          style={{ left: Math.max(8, Math.min(menu.x, (typeof window !== "undefined" ? window.innerWidth : 1200) - 232)), top: Math.max(8, Math.min(menu.y, (typeof window !== "undefined" ? window.innerHeight : 800) - 330)) }}
           className="fixed z-[90] w-56 rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
           {menu.item ? (
             <>
               <button type="button" role="menuitem" className={menuBtn} onClick={() => openItem(menu.item!)}>باز کردن</button>
+              <button type="button" role="menuitem" className={menuBtn} onClick={() => moveItem(menu.item!.id, -1)}><ArrowUp className="h-4 w-4" />بیار بالاتر</button>
+              <button type="button" role="menuitem" className={menuBtn} onClick={() => moveItem(menu.item!.id, 1)}><ArrowDown className="h-4 w-4" />ببر پایین‌تر</button>
               <button type="button" role="menuitem" className={menuBtn} onClick={() => togglePin(menu.item!.id)}>
                 {pins.includes(menu.item.id) ? <PinOff className="h-4 w-4" /> : <Pin className="h-4 w-4" />}
                 {pins.includes(menu.item.id) ? "برداشتن پین" : "پین کردن بالا"}

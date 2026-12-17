@@ -21,17 +21,18 @@ import {
 } from "lucide-react";
 import type { AnalysisResult } from "@/lib/types";
 import dynamic from "next/dynamic";
-const UploadZone = dynamic(() => import("@/components/gk/upload-zone").then(m => m.UploadZone), { ssr: false });
-const AnalyzingView = dynamic(() => import("@/components/gk/analyzing-view").then(m => m.AnalyzingView), { ssr: false });
-const ResultsView = dynamic(() => import("@/components/gk/results-view").then(m => m.ResultsView), { ssr: false });
-const SongSheet = dynamic(() => import("@/components/gk/song-sheet").then(m => m.SongSheet), { ssr: false });
+import { ViewSkeleton } from "@/components/gk/skeleton";
+const UploadZone = dynamic(() => import("@/components/gk/upload-zone").then(m => m.UploadZone), { ssr: false, loading: () => <ViewSkeleton /> });
+const AnalyzingView = dynamic(() => import("@/components/gk/analyzing-view").then(m => m.AnalyzingView), { ssr: false, loading: () => <ViewSkeleton /> });
+const ResultsView = dynamic(() => import("@/components/gk/results-view").then(m => m.ResultsView), { ssr: false, loading: () => <ViewSkeleton /> });
+const SongSheet = dynamic(() => import("@/components/gk/song-sheet").then(m => m.SongSheet), { ssr: false, loading: () => <ViewSkeleton /> });
 import { SongCard } from "@/components/gk/song-card";
 import { Ornament } from "@/components/gk/ornament";
-const BlogView = dynamic(() => import("@/components/gk/blog-view").then(m => m.BlogView), { ssr: false });
-const PostView = dynamic(() => import("@/components/gk/blog-view").then(m => m.PostView), { ssr: false });
-const ArtistView = dynamic(() => import("@/components/gk/artists-view").then(m => m.ArtistView), { ssr: false });
-const LibraryView = dynamic(() => import("@/components/gk/library-view").then(m => m.LibraryView), { ssr: false });
-const AccountView = dynamic(() => import("@/components/gk/account-view").then(m => m.AccountView), { ssr: false });
+const BlogView = dynamic(() => import("@/components/gk/blog-view").then(m => m.BlogView), { ssr: false, loading: () => <ViewSkeleton /> });
+const PostView = dynamic(() => import("@/components/gk/blog-view").then(m => m.PostView), { ssr: false, loading: () => <ViewSkeleton /> });
+const ArtistView = dynamic(() => import("@/components/gk/artists-view").then(m => m.ArtistView), { ssr: false, loading: () => <ViewSkeleton /> });
+const LibraryView = dynamic(() => import("@/components/gk/library-view").then(m => m.LibraryView), { ssr: false, loading: () => <ViewSkeleton /> });
+const AccountView = dynamic(() => import("@/components/gk/account-view").then(m => m.AccountView), { ssr: false, loading: () => <ViewSkeleton /> });
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
 import { artistProfile, songPoster } from "@/lib/artists";
 import {
@@ -90,6 +91,7 @@ export default function Home() {
   const [keysOpen, setKeysOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [chordsShown, setChordsShown] = useState(24);
+  const [mounted, setMounted] = useState(false);
   const [theme, setTheme] = useState<"dark"|"light">("dark");
   useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);
   const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");return n;});},[]);
@@ -147,7 +149,7 @@ export default function Home() {
         /* artists are indexed inside the blog now — old links land there */
         v = "/blog";
       }
-      setView(v);
+      setView(v); setMounted(true);
       /* any explicit navigation is an exit from the analyzer flow —
          view links AND home anchors (#top/#archive/#bot…) alike;
          previously the results view trapped the user with no way back */
@@ -187,31 +189,36 @@ export default function Home() {
             : "Guitar King | پادشاه اکوردها";
   }, [view]);
 
-  /* ── scroll reveal ── */
+  /* ── scroll reveal ──
+     First-load bug: sections rendered after localStorage/dynamic chunks
+     arrived were never observed, so .rv stayed opacity:0 until the user
+     navigated away and back. Observe DOM mutations too, reveal anything
+     already in view immediately, and never leave content hidden. */
   useEffect(() => {
     if (phase !== "idle") return;
-    const els = document.querySelectorAll(".rv");
+    const reveal = (el: Element) => el.classList.add("on");
     if (!("IntersectionObserver" in window)) {
-      els.forEach((el) => el.classList.add("on"));
+      document.querySelectorAll(".rv").forEach(reveal);
       return;
     }
     const io = new IntersectionObserver(
-      (es) =>
-        es.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add("on");
-            io.unobserve(e.target);
-          }
-        }),
-      { threshold: 0.08 }
+      (es) => es.forEach((e) => { if (e.isIntersecting) { reveal(e.target); io.unobserve(e.target); } }),
+      { threshold: 0.04, rootMargin: "80px 0px" }
     );
-    els.forEach((el) => {
+    const scan = () => document.querySelectorAll(".rv:not(.on)").forEach((el) => {
       const r = el.getBoundingClientRect();
-      if (r.top < window.innerHeight && r.bottom > 0) el.classList.add("on");
+      if (r.top < window.innerHeight + 80 && r.bottom > -80) reveal(el);
       else io.observe(el);
     });
-    return () => io.disconnect();
-  }, [phase, view, genre]);
+    scan();
+    const mo = new MutationObserver(() => requestAnimationFrame(scan));
+    mo.observe(document.body, { childList: true, subtree: true });
+    const fallback = setTimeout(() => document.querySelectorAll(".rv:not(.on)").forEach((el) => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 1.5) reveal(el);
+    }), 900);
+    return () => { io.disconnect(); mo.disconnect(); clearTimeout(fallback); };
+  }, [phase, view, genre, mounted, likes, recent, folders, followedArtists]);
 
   /* ── analyzer flow (unchanged engine) ── */
   const startUpload = useCallback((file: File) => {
@@ -426,6 +433,7 @@ export default function Home() {
 
       <a href="#main" className="gk-skip">پرش به محتوا</a>
       <main id="main" tabIndex={-1} className="flex-1 outline-none">
+        {!mounted && <ViewSkeleton />}
         {/* ── analyzer states (replace page content) ── */}
         {(phase === "uploading" || phase === "analyzing") && (
           <div className="py-14">
@@ -579,7 +587,7 @@ export default function Home() {
         })()}
 
         {/* ── home ── */}
-        {phase === "idle" && !view && (
+        {mounted && phase === "idle" && !view && (
           <>
             {/* main: featured chord leads, then continue where you left off */}
             <section id="top" className="gk-hero relative overflow-hidden">

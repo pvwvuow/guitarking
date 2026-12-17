@@ -66,14 +66,22 @@ export function setGkDrag(e: React.DragEvent, payload: GkDragPayload) {
     const src = e.currentTarget as HTMLElement;
     const img = src.querySelector("img") || src.closest("[draggable]")?.querySelector("img")
       || src.parentElement?.closest("div")?.querySelector("img");
-    const altTitle = (img?.getAttribute("alt") || "").replace(/^پوستر\s*/, "").split(" — ")[0].trim();
-    const label = payload.kind === "artist" ? payload.name
+    const alt = (img?.getAttribute("alt") || "").replace(/^پوستر\s*/, "");
+    const [altTitle, altArtist] = alt.split(" — ").map((x) => x.trim());
+    const root = src.closest("[draggable]") || src.parentElement || src;
+    const texts = [...root.querySelectorAll("button,h3,p,span")].map((x) => x.textContent?.trim() || "").filter(Boolean);
+    const title = payload.kind === "artist" ? payload.name
       : (altTitle || src.querySelector("h3")?.textContent?.trim()
-        || (src.getAttribute("aria-label") || "").replace(/^(?:دیدن اکورد|آکورد)\s*/, "").split(" از ")[0]).slice(0, 28);
+        || (src.getAttribute("aria-label") || "").replace(/^(?:دیدن اکورد|آکورد)\s*/, "").split(" از ")[0]
+        || texts[0] || payload.slug).slice(0, 32);
+    const artist = payload.kind === "song"
+      ? (altArtist || texts.find((t) => t !== title && t.length < 40 && !/^(کلید|BPM|[A-G][#b]?m?)$/.test(t)) || "")
+      : "";
     const ghost = document.createElement("div");
-    ghost.className = "gk-drag-ghost";
-    ghost.innerHTML = `${img ? `<img src="${(img as HTMLImageElement).src}" alt="" draggable="false">` : ""}<span></span>`;
-    ghost.querySelector("span")!.textContent = label;
+    ghost.className = `gk-drag-ghost ${payload.kind === "artist" ? "gk-drag-artist" : "gk-drag-song"}`;
+    ghost.innerHTML = `${img ? `<img src="${(img as HTMLImageElement).src}" alt="" draggable="false">` : ""}<span><strong></strong>${artist ? "<small></small>" : ""}</span>`;
+    ghost.querySelector("strong")!.textContent = title;
+    if (artist) ghost.querySelector("small")!.textContent = artist.slice(0, 32);
     document.body.appendChild(ghost);
     const place = (x: number, y: number) => { ghost.style.transform = `translate(${x - 28}px, ${y - 28}px)`; };
     place(e.clientX, e.clientY);

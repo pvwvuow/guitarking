@@ -373,9 +373,17 @@ body {
 .gk-shelf::-webkit-scrollbar{height:6px}.gk-shelf::-webkit-scrollbar-thumb{background:oklch(.55 .22 25/.55);border-radius:99px}.gk-shelf::-webkit-scrollbar-track{background:transparent}
 /* custom drag ghost + library drop halo — minimal, subtle fantasy glow */
 [draggable] img{-webkit-user-drag:none;user-select:none}
-.gk-drag-ghost{direction:ltr;position:fixed;left:0;top:0;z-index:9999;display:flex;align-items:center;gap:10px;pointer-events:none;will-change:transform}
+.gk-drag-ghost{direction:rtl;position:fixed;left:0;top:0;z-index:9999;display:flex;align-items:center;gap:10px;pointer-events:none;will-change:transform}
 .gk-drag-ghost img{width:56px;height:56px;object-fit:cover;border-radius:14px;display:block;box-shadow:0 0 0 1px oklch(.6 .24 25/.35),0 0 18px oklch(.6 .24 25/.28),0 10px 24px rgb(0 0 0/.35)}
-.gk-drag-ghost span{color:#fff;font-size:14px;font-weight:800;white-space:nowrap;text-shadow:0 1px 8px rgb(0 0 0/.75),0 0 14px oklch(.6 .24 25/.35)}
+.gk-drag-ghost span{display:flex;flex-direction:column;gap:1px;color:#fff;white-space:nowrap;text-shadow:0 1px 8px rgb(0 0 0/.8),0 0 14px oklch(.6 .24 25/.35)}
+.gk-drag-ghost strong{font-size:15px;font-weight:900;line-height:1.25}
+.gk-drag-ghost small{font-size:12px;font-weight:700;opacity:.82;line-height:1.25}
+.gk-drag-artist img{border-radius:999px!important}
+.gk-skeleton{position:relative;overflow:hidden;background:oklch(.55 .02 60/.16);border-radius:14px}
+.gk-skeleton::after{content:"";position:absolute;inset:0;transform:translateX(100%);background:linear-gradient(90deg,transparent,oklch(1 0 0/.14),transparent);animation:gk-shimmer 1.25s infinite}
+@keyframes gk-shimmer{to{transform:translateX(-100%)}}
+.gk-drop-end{transition:all .18s}
+.gk-drop-end-on{background:oklch(.6 .24 25/.1);box-shadow:inset 0 0 0 1px oklch(.6 .24 25/.45)}
 body.gk-dragging .gk-library-drop{box-shadow:0 0 0 1px oklch(.6 .24 25/.45),0 0 22px oklch(.6 .24 25/.18)}
 .gk-drop-hint{opacity:0;transition:opacity .2s}
 body.gk-dragging .gk-drop-hint{opacity:1}
