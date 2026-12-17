@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Bot, BookOpen, Play } from "lucide-react";
+import { Bot, BookOpen, Heart, Play } from "lucide-react";
 import type { SongEntry } from "@/lib/songs";
 import { cn } from "@/lib/utils";
 
@@ -43,15 +43,7 @@ export function Poster({
 
 /* Archive card — modern minimal: a soft white tile with a square
    photo, floating key chip, gentle hover lift and red accents. */
-export function SongCard({
-  song,
-  onOpen,
-  delay,
-}: {
-  song: SongEntry;
-  onOpen: () => void;
-  delay: number;
-}) {
+export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen:()=>void;delay:number;liked?:boolean;onLike?:()=>void}) {
   return (
     <button
       type="button"
@@ -75,6 +67,7 @@ export function SongCard({
             </span>
           )}
 
+          {onLike&&<span role="button" aria-label="پسندیدن" onClick={e=>{e.stopPropagation();onLike();}} className="absolute end-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-black/45 backdrop-blur transition hover:scale-110"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-white")}/></span>}
           {/* key chip — always visible, glassy */}
           <span className="absolute bottom-3 end-3 rounded-lg bg-black/35 backdrop-blur-md text-white chord-latin text-xs font-black px-2.5 py-1 ring-1 ring-white/25">
             {song.key}
