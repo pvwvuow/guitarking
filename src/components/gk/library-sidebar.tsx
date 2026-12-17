@@ -138,9 +138,10 @@ export function LibrarySidebar(p: {
   const menuBtn = "flex w-full items-center gap-2.5 rounded-md px-3 py-2 text-start text-sm transition hover:bg-foreground/[0.08]";
 
   return (
-    <div className="rounded-2xl gk-surface p-4 flex-1 min-h-0 flex flex-col relative"
+    <div className="gk-library-drop rounded-2xl gk-surface p-4 flex-1 min-h-0 flex flex-col relative transition-shadow"
       onDragOver={(e)=>{if(isGkDrag(e)){e.preventDefault();e.dataTransfer.dropEffect="copy";}}}
       onDrop={(e)=>{const d=getGkDrag(e);if(!d)return;e.preventDefault();if(d.kind==="song")p.onDropSong?.(d.slug);else p.onDropArtist?.(d.name);}}>
+      <div className="gk-drop-hint pointer-events-none absolute inset-x-3 top-14 z-40 rounded-xl bg-primary px-3 py-2 text-center text-sm font-black text-primary-foreground shadow-2xl">بنداز اینجا تو کتابخانه ↓</div>
       <div className="flex items-center justify-between px-2">
         <p className="font-bold text-muted-foreground flex items-center gap-2">
           <Library className="w-5 h-5" />کتابخانه‌ی تو
@@ -225,7 +226,7 @@ export function LibrarySidebar(p: {
             onContextMenu={(e) => { e.preventDefault(); setMenu({ x: e.clientX, y: e.clientY, item: it }); setSortOpen(false); }}
             className={cn("group flex items-center gap-2 rounded-lg p-2 transition hover:bg-foreground/[0.06]",
               dragId === it.id && "opacity-40",
-              overId === it.id && dragId !== it.id && "ring-1 ring-primary/70 bg-primary/[0.06]")}>
+              overId === it.id && "ring-2 ring-primary bg-primary/[0.12] shadow-[0_0_28px_oklch(0.6_0.24_25/0.75)] scale-[1.02]")}>
             <GripVertical className="h-4 w-4 shrink-0 cursor-grab text-muted-foreground/50 opacity-0 transition group-hover:opacity-100" aria-hidden />
             <button type="button" onClick={() => openItem(it)}
               className="flex min-w-0 flex-1 items-center gap-3 text-start"

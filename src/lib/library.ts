@@ -58,6 +58,37 @@ export function setGkDrag(e: React.DragEvent, payload: GkDragPayload) {
   e.dataTransfer.effectAllowed = "copy";
   e.dataTransfer.setData(GK_DRAG, JSON.stringify(payload));
   e.dataTransfer.setData("text/plain", payload.kind === "song" ? payload.slug : payload.name);
+  /* Custom drag ghost (Mohammad): halo + fun wiggle following the pointer,
+     native system drag image hidden. Library column gets a halo via
+     body.gk-dragging so the drop target is obvious. */
+  try {
+    const src = e.currentTarget as HTMLElement;
+    const img = src.querySelector("img") || src.closest("[draggable]")?.querySelector("img")
+      || src.parentElement?.closest("div")?.querySelector("img");
+    const label = payload.kind === "artist" ? payload.name
+      : ((src.textContent || "").trim().split("\n")[0]
+        || (src.getAttribute("aria-label") || "").replace(/^آکورد\s*/, "")).slice(0, 28);
+    const ghost = document.createElement("div");
+    ghost.className = "gk-drag-ghost";
+    ghost.innerHTML = `${img ? `<img src="${(img as HTMLImageElement).src}" alt="">` : ""}<span></span>`;
+    ghost.querySelector("span")!.textContent = label;
+    document.body.appendChild(ghost);
+    const place = (x: number, y: number) => { ghost.style.transform = `translate(${x - 44}px, ${y - 52}px)`; };
+    place(e.clientX, e.clientY);
+    const blank = document.createElement("canvas"); blank.width = blank.height = 1;
+    e.dataTransfer.setDragImage(blank, 0, 0);
+    document.body.classList.add("gk-dragging");
+    const move = (ev: DragEvent) => { if (ev.clientX || ev.clientY) place(ev.clientX, ev.clientY); };
+    const done = () => {
+      ghost.remove(); document.body.classList.remove("gk-dragging");
+      document.removeEventListener("dragover", move, true);
+      document.removeEventListener("dragend", done, true);
+      document.removeEventListener("drop", done, true);
+    };
+    document.addEventListener("dragover", move, true);
+    document.addEventListener("dragend", done, true);
+    document.addEventListener("drop", done, true);
+  } catch {}
 }
 export function getGkDrag(e: React.DragEvent): GkDragPayload | null {
   try { const v = JSON.parse(e.dataTransfer.getData(GK_DRAG)); return v?.kind ? v : null; } catch { return null; }

@@ -93,6 +93,14 @@ export default function Home() {
   const [theme, setTheme] = useState<"dark"|"light">("dark");
   useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);
   const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");return n;});},[]);
+  useEffect(()=>{/* sliders: wheel scrolls shelf sideways (RTL: down = next) */
+    const onWheel=(e:WheelEvent)=>{const shelf=(e.target as HTMLElement).closest?.(".gk-shelf") as HTMLElement|null;
+      if(!shelf||shelf.scrollWidth<=shelf.clientWidth)return;
+      if(Math.abs(e.deltaY)<=Math.abs(e.deltaX))return;
+      const before=shelf.scrollLeft; shelf.scrollLeft-=e.deltaY;
+      if(shelf.scrollLeft!==before)e.preventDefault();};
+    document.addEventListener("wheel",onWheel,{passive:false});
+    return ()=>document.removeEventListener("wheel",onWheel);},[]);
   useEffect(()=>{try{setLikes(JSON.parse(localStorage.getItem("gk-likes")||"[]"));setRecent(JSON.parse(localStorage.getItem("gk-recent")||"[]"));}catch{} setFolders(loadFolders()); setFollowedArtists(loadFollowedArtists());},[]);
   const createFolder=useCallback((name:string)=>{const f:GkFolder={id:newFolderId(),name,songs:[],createdAt:Date.now()};setFolders(prev=>{const n=[f,...prev];saveFolders(n);return n;});return f;},[]);
   const renameFolder=useCallback((id:string,name:string)=>{setFolders(prev=>{const n=prev.map(f=>f.id===id?{...f,name}:f);saveFolders(n);return n;});},[]);
@@ -879,9 +887,11 @@ function SongRow({song,liked,onLike,onOpen,onOpenArtist}:{song:SongEntry;liked:b
   </div>;
 }
 function Shelf({title,songs,likes,onLike,onOpen,more,onOpenArtist}:{title:string;songs:SongEntry[];likes:string[];onLike:(s:string)=>void;onOpen:(s:string)=>void;more?:string;onOpenArtist?:(n:string)=>void}){
+  const ref=useRef<HTMLDivElement>(null);
   if(!songs.length)return null;
-  return <section className="mx-auto max-w-6xl px-4 pt-9"><div className="flex items-end justify-between"><h2 className="text-2xl font-black hover:underline">{title}</h2>{more&&<a href={more} className="text-sm font-bold text-muted-foreground hover:underline">دیدن همه</a>}</div>
-  <div className="gk-shelf -mx-4 mt-3 flex snap-x gap-2 overflow-x-auto px-4 pb-2">{songs.map(song=>(
+  const scroll=(dir:number)=>ref.current?.scrollBy({left:dir*ref.current.clientWidth*0.8,behavior:"smooth"});
+  return <section className="mx-auto max-w-6xl px-4 pt-9"><div className="flex items-end justify-between"><h2 className="text-2xl font-black hover:underline">{title}</h2><span className="flex items-center gap-2">{more&&<a href={more} className="text-sm font-bold text-muted-foreground hover:underline">دیدن همه</a>}<button type="button" aria-label="اسکرول به راست" onClick={()=>scroll(1)} className="flex h-9 w-9 items-center justify-center rounded-full bg-foreground/[0.07] text-lg transition hover:bg-primary hover:text-primary-foreground">›</button><button type="button" aria-label="اسکرول به چپ" onClick={()=>scroll(-1)} className="flex h-9 w-9 items-center justify-center rounded-full bg-foreground/[0.07] text-lg transition hover:bg-primary hover:text-primary-foreground">‹</button></span></div>
+  <div ref={ref} className="gk-shelf -mx-4 mt-3 flex snap-x gap-2 overflow-x-auto px-4 pb-2">{songs.map(song=>(
     <div key={song.slug} className="w-40 shrink-0 snap-start sm:w-44"><SongCard song={song} delay={0} liked={likes.includes(song.slug)} onLike={()=>onLike(song.slug)} onOpen={()=>onOpen(song.slug)} onOpenArtist={onOpenArtist}/></div>))}</div></section>;
 }
 function NavLink({ href, children }: { href: string; children: React.ReactNode }) {
