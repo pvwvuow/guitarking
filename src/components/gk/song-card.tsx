@@ -52,9 +52,9 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
       className="group text-start rv"
       aria-label={`دیدن اکورد ${song.title} از ${song.artist}`}
     >
-      <div className="rounded-xl bg-card ring-1 ring-border/60 p-3 overflow-hidden transition-all duration-300 group-hover:bg-accent">
+      <div className="transition-all duration-300">
         {/* square photo */}
-        <div className="relative aspect-square overflow-hidden">
+        <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[1.4rem] ring-1 ring-foreground/10">
           <Poster
             song={song}
             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.06]"
@@ -80,8 +80,8 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
         </div>
 
         {/* body */}
-        <div className="px-1 pt-3 pb-1">
-          <p className="flex items-center gap-2 text-[11px]">
+        <div className="px-1 pt-3.5 text-center">
+          <p className="flex items-center justify-center gap-2 text-[11px]">
             <span className="rounded-full bg-secondary px-2.5 py-0.5 font-bold text-[var(--gold)]">
               {song.genre}
             </span>
@@ -94,7 +94,7 @@ export function SongCard({song,onOpen,delay,liked,onLike}:{song:SongEntry;onOpen
             {song.artist}
           </p>
 
-          <div className="mt-3 pt-3 border-t border-border/60 flex items-center justify-between">
+          <div className="mt-2.5 flex items-center justify-center">
             <span className="text-[10px] text-muted-foreground inline-flex items-center gap-1.5">
               {song.source === "bot" ? (
                 <>

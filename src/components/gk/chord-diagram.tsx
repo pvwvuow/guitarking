@@ -27,7 +27,7 @@ export function ChordDiagram({ chord, className }: Props) {
     return (
       <div
         className={cn(
-          "flex h-[118px] w-[92px] flex-col items-center justify-center rounded-lg border bg-card",
+          "flex h-[118px] w-[92px] flex-col items-center justify-center",
           className
         )}
         aria-hidden
@@ -47,7 +47,7 @@ export function ChordDiagram({ chord, className }: Props) {
   return (
     <div
       className={cn(
-        "flex h-[118px] w-[92px] flex-col items-center rounded-lg border bg-card px-1 pt-1",
+        "flex h-[118px] w-[92px] flex-col items-center px-1 pt-1",
         className
       )}
     >

@@ -57,7 +57,7 @@ export function PlayerCard({
   const soon = showNext && typeof beatsToNext === "number" && beatsToNext > 0 && beatsToNext <= 2;
 
   return (
-    <div className="rounded-2xl border bg-card/92 p-4 backdrop-blur sm:p-5">
+    <div className="relative mx-auto max-w-2xl px-2 py-4">
       <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
         {/* current chord */}
         <div
@@ -65,7 +65,7 @@ export function PlayerCard({
           aria-live="polite"
         >
           <div className="text-center">
-            <p className="mb-1 flex items-center justify-center gap-2 text-[11px] text-muted-foreground">آکورد همین حالا<span className={`gk-eq ${playing?"on":""}`} aria-hidden><i/><i/><i/><i/></span></p>
+            <p className="mb-1 flex items-center justify-center gap-2 text-[11px] text-muted-foreground">آکورد همین حالا<span className={`gk-eq ${playing?"on":""}`} aria-hidden><i/><i/><i/><i/><i/></span></p>
             <p
               key={currentChord}
               className={`chord-latin text-4xl sm:text-5xl font-black leading-none transition-transform duration-150 ${
@@ -118,13 +118,13 @@ export function PlayerCard({
             <Button
               size="icon"
               onClick={onToggle}
-              className="w-12 h-12 rounded-full shrink-0"
+              className="gk-play h-14 w-14 shrink-0 rounded-full"
               aria-label={playing ? "مکث" : "پخش"}
             >
               {playing ? (
-                <Pause className="w-5 h-5" aria-hidden />
+                <Pause className="h-6 w-6 fill-white" aria-hidden />
               ) : (
-                <Play className="w-5 h-5 -me-0.5" aria-hidden />
+                <Play className="h-6 w-6 fill-white" aria-hidden />
               )}
             </Button>
             <div className="flex-1" dir="ltr">
@@ -141,12 +141,12 @@ export function PlayerCard({
             </span>
           </div>
           {onSyncOffset && (
-            <div className="flex flex-wrap items-center gap-1.5 mt-2.5 text-[11px] text-muted-foreground">
+            <div className="mt-3 flex flex-wrap items-center justify-center gap-1.5 text-[11px] text-muted-foreground sm:justify-start">
               <span>هماهنگی متن با صدا:</span>
               <button
                 type="button"
                 onClick={() => onSyncOffset(syncOffset - STEP)}
-                className="rounded-md border px-2 py-0.5 hover:border-primary hover:text-primary transition-colors"
+                className="min-h-9 rounded-full px-3 py-1 font-bold transition-colors hover:bg-foreground/[0.07] hover:text-primary"
                 title="متن و آکورد کمی دیرتر روشن شوند (مثلاً با هدفون بی‌سیم)"
               >
                 دیرتر
@@ -157,7 +157,7 @@ export function PlayerCard({
               <button
                 type="button"
                 onClick={() => onSyncOffset(syncOffset + STEP)}
-                className="rounded-md border px-2 py-0.5 hover:border-primary hover:text-primary transition-colors"
+                className="min-h-9 rounded-full px-3 py-1 font-bold transition-colors hover:bg-foreground/[0.07] hover:text-primary"
                 title="متن و آکورد کمی زودتر روشن شوند"
               >
                 زودتر

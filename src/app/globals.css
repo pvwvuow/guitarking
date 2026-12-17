@@ -400,12 +400,18 @@ html.light .gk-btn-royal{background:oklch(0.96 0.006 78);border-color:oklch(0.22
 html.light .gk-scroll::-webkit-scrollbar-thumb{background:oklch(0.22 0.012 55/.22)}
 html.light .gk-string{background:linear-gradient(90deg,transparent,oklch(0.4 0.03 60/.45) 16%,oklch(0.4 0.03 60/.45) 84%,transparent)}
 
-/* minimal equalizer (bottom player) */
-.gk-eq{display:inline-flex;align-items:center;gap:3px;height:14px}
-.gk-eq i{width:2px;border-radius:99px;background:linear-gradient(var(--gold),var(--primary));height:35%}
-.gk-eq.on i{animation:gkEq 0.9s ease-in-out infinite}
-.gk-eq i:nth-child(2){animation-delay:.18s}.gk-eq i:nth-child(3){animation-delay:.36s}.gk-eq i:nth-child(4){animation-delay:.1s}
-@keyframes gkEq{0%,100%{height:30%}50%{height:100%}}
+/* equalizer: 5 symmetric bars, transform-only, calm when paused */
+.gk-eq{display:inline-flex;align-items:center;justify-content:center;gap:2.5px;height:16px;width:20px}
+.gk-eq i{width:2.5px;height:100%;border-radius:99px;background:linear-gradient(to top,var(--primary),var(--gold));transform:scaleY(.22);transform-origin:center;transition:transform .35s ease}
+.gk-eq i:nth-child(1),.gk-eq i:nth-child(5){transform:scaleY(.16)}
+.gk-eq i:nth-child(2),.gk-eq i:nth-child(4){transform:scaleY(.34)}
+.gk-eq i:nth-child(3){transform:scaleY(.5)}
+.gk-eq.on i{animation:gkEq 1.1s ease-in-out infinite}
+.gk-eq.on i:nth-child(2),.gk-eq.on i:nth-child(4){animation-delay:.16s}
+.gk-eq.on i:nth-child(3){animation-delay:.32s}
+.gk-eq.on i:nth-child(5){animation-delay:.08s}
+@keyframes gkEq{0%,100%{transform:scaleY(.22)}50%{transform:scaleY(.95)}}
+@media (prefers-reduced-motion:reduce){.gk-eq.on i{animation:none}}
 .gk-kbd{display:inline-flex;min-width:1.55rem;justify-content:center;border-radius:.375rem;border:1px solid var(--border);border-bottom-width:2px;background:var(--secondary);padding:.05rem .35rem;font-size:11px;font-weight:800;line-height:1.5;direction:ltr}
 /* hero theme-aware */
 .gk-hero{background:linear-gradient(180deg,oklch(0.32 0.12 27),oklch(0.2 0.03 40) 70%,transparent);color:#fff}
