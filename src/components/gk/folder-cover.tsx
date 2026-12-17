@@ -1,0 +1,42 @@
+"use client";
+
+import { ListMusic } from "lucide-react";
+import { getSong, type SongEntry } from "@/lib/songs";
+import type { GkFolder } from "@/lib/library";
+import { cn } from "@/lib/utils";
+
+export function FolderCover({
+  folder,
+  className,
+  iconClassName,
+}: {
+  folder: GkFolder;
+  className?: string;
+  iconClassName?: string;
+}) {
+  const posters = folder.songs.map(getSong).filter(Boolean).slice(0, 4) as SongEntry[];
+  if (posters.length >= 4) {
+    return (
+      <span className={cn("grid shrink-0 grid-cols-2 overflow-hidden", className)} aria-hidden>
+        {posters.map((s) => (
+          <img key={s.slug} src={s.poster} alt="" loading="lazy" className="h-full w-full object-cover" />
+        ))}
+      </span>
+    );
+  }
+  if (posters[0]) {
+    return <img src={posters[0].poster} alt="" loading="lazy" className={cn("shrink-0 object-cover", className)} />;
+  }
+  return (
+    <span
+      className={cn(
+        "flex shrink-0 items-center justify-center bg-gradient-to-br from-foreground/25 to-foreground/5",
+        className
+      )}
+      aria-hidden
+    >
+      <ListMusic className={cn("text-muted-foreground", iconClassName ?? "h-7 w-7")} />
+    </span>
+  );
+}
+
