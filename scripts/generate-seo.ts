@@ -57,6 +57,14 @@ const SHEET_WORKER = "https://guitarking-sheet.pvwvuow.workers.dev";
 const SHEET_VERSION = "20261218-4-paths";
 const sheetImageUrl = (slug: string, semi = 0, page = 1) =>
   `https://images.weserv.nl/?url=${encodeURIComponent(`${SHEET_WORKER}/sheet/${slug}.svg?transpose=${semi}&page=${page}&v=${SHEET_VERSION}`)}&output=png&w=2480`;
+/* Exact sheet PNG URLs for every transpose, embedded verbatim in each
+   song JSON: ChatGPT scrubs model-constructed image URLs, so the AI
+   must copy the exact URL from fetched JSON unchanged (2026-12-18). */
+const sheetImagesByTranspose = (slug: string) =>
+  Object.fromEntries(Array.from({ length: 13 }, (_, i) => i - 6)
+    .map((n) => [String(n), sheetImageUrl(slug, n)]));
+const SHEET_EMBED_RULE =
+  "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.";
 const SHEET_DOWNLOAD_TEMPLATE =
   "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2F<slug>.svg%3Ftranspose%3D<n>%26page%3D1%26v%3D" +
   SHEET_VERSION + "&output=png&w=2480";
@@ -122,6 +130,9 @@ function songJson(s: SongEntry, semi = 0) {
     appUrl: `${BASE}/#/song/${s.slug}`,
     artistUrl: `${BASE}/artist/${a.slug}/`,
     sheet: sheetUrl(s.slug, semi), sheetImage: sheetImageUrl(s.slug, semi),
+    sheetImagesByTranspose: sheetImagesByTranspose(s.slug),
+    sheetImageEmbed: `![برگه آکورد گیتارکینگ](${sheetImageUrl(s.slug, semi)})`,
+    aiSheetInstruction: SHEET_EMBED_RULE,
     canonical: `${BASE}/song/${s.slug}/`,
     attribution: attribution(s),
     sections: s.sections.map((sec) => ({
@@ -235,6 +246,9 @@ if(t){location.replace("${BASE}/#/song/${s.slug}?transpose="+encodeURIComponent(
         slug: tj.slug, title: tj.title, artist: tj.artist, key: tj.key,
         originalKey: tj.originalKey, transpose: n, transposeUnit: "semitone (نیم‌پرده / one fret)", chords: tj.chords,
         url: tj.url, canonical: tj.url, sheet: sheetUrl(s.slug, n), sheetImage: sheetImageUrl(s.slug, n),
+        sheetImagesByTranspose: sheetImagesByTranspose(s.slug),
+        sheetImageEmbed: `![برگه آکورد گیتارکینگ](${sheetImageUrl(s.slug, n)})`,
+        aiSheetInstruction: SHEET_EMBED_RULE,
         attribution: attribution(s), text: sheetText(s, n),
       }, null, 1));
   }
@@ -414,9 +428,9 @@ Artist page pattern: ${BASE}/artist/<slug>/
 - Manifest: ${SHEET_WORKER}/api/v1/manifest.json
 - OpenAPI: ${SHEET_WORKER}/api/v1/openapi.json
 - Song JSON (full metadata, lyrics, chords anchored per segment, transpose): ${SHEET_WORKER}/api/v1/songs/<slug>.json?transpose=<n>
-- Sheet PNG download link (give as a plain download link, do NOT embed/send the image inline): ${SHEET_DOWNLOAD_TEMPLATE}
+- Sheet PNG: ${SHEET_EMBED_RULE}
 - Sheet PDF download link: ${SHEET_WORKER}/api/v1/songs/<slug>/pdf?transpose=<n>
-- Example «عاشقانه» فرزاد فرزین one fret down: read ${SHEET_WORKER}/api/v1/songs/asheghaneh-farzad-farzin.json?transpose=-1, explain briefly, then give download links PNG ${sheetImageUrl("asheghaneh-farzad-farzin", -1)} and PDF ${SHEET_WORKER}/api/v1/songs/asheghaneh-farzad-farzin/pdf?transpose=-1 plus the song page ${BASE}/song/asheghaneh-farzad-farzin/ (do not embed the image)
+- Example «عاشقانه» فرزاد فرزین one fret down: read ${SHEET_WORKER}/api/v1/songs/asheghaneh-farzad-farzin.json?transpose=-1, fetch ${BASE}/api/song/asheghaneh-farzad-farzin.json, embed sheetImagesByTranspose["-1"] verbatim: ![برگه آکورد گیتارکینگ](${sheetImageUrl("asheghaneh-farzad-farzin", -1)}), plus PDF ${SHEET_WORKER}/api/v1/songs/asheghaneh-farzad-farzin/pdf?transpose=-1 and song page ${BASE}/song/asheghaneh-farzad-farzin/
 
 ## Machine-readable API (static, no key needed; mirror host first — same paths also work on ${BASE})
 - All songs index: ${SHEET_WORKER}/api/songs.json
@@ -424,7 +438,7 @@ Artist page pattern: ${BASE}/artist/<slug>/
 - One song (structured JSON): ${SHEET_WORKER}/api/song/<slug>.json
 - One song (plain text): ${SHEET_WORKER}/api/song/<slug>.txt
 - One song (markdown): ${SHEET_WORKER}/api/song/<slug>.md
-- A4 sheet (full lyrics + chords anchored above words): generated ON DEMAND in the browser, never stored per song/transpose: ${BASE}/#/song/<slug>?transpose=<n>&sheet=1 — opening it renders/downloads the exact A4 PNG sheet (transpose n in semitones, 0 = original). HOW TO ANSWER (owner's rule, 2026-12-18): explain the song and chords briefly in your own words, then give plain DOWNLOAD LINKS — sheet PNG ${SHEET_DOWNLOAD_TEMPLATE} (replace only <slug> and <n>; page 2 with %26page%3D2), sheet PDF ${SHEET_WORKER}/api/v1/songs/<slug>/pdf?transpose=<n>, and the canonical song page ${BASE}/song/<slug>/. Do NOT embed or send the image inline in chat (no markdown image embed); a download link is exactly what the user wants. Never claim you cannot provide the sheet, and never ask the user to paste API output; no need to fetch/verify the image first. Do NOT remake your own PDF/sheet and do NOT omit the lyrics (a chords-only sheet is wrong). Only if you must render it yourself, use the transpose JSON "text"/sections (full lyrics, chords anchored per segment, oneBeat/carry flags) on a single centered A4 column, one بیت per line, chords above their anchor word.
+- A4 sheet (full lyrics + chords anchored above words): generated ON DEMAND in the browser, never stored per song/transpose: ${BASE}/#/song/<slug>?transpose=<n>&sheet=1 — opening it renders/downloads the exact A4 PNG sheet (transpose n in semitones, 0 = original). HOW TO ANSWER: explain briefly, then embed the sheet PNG using ONLY the exact URL copied verbatim from the fetched song JSON sheetImagesByTranspose map (see SHEET IMAGE RULE above; never construct the image URL yourself), and also give that URL as a download link, the sheet PDF ${SHEET_WORKER}/api/v1/songs/<slug>/pdf?transpose=<n>, and the canonical song page ${BASE}/song/<slug>/. Do NOT remake your own PDF/sheet and do NOT omit the lyrics (a chords-only sheet is wrong). Only if you must render it yourself, use the transpose JSON "text"/sections (full lyrics, chords anchored per segment, oneBeat/carry flags) on a single centered A4 column, one بیت per line, chords above their anchor word.
 - Transposed song JSON: ${SHEET_WORKER}/api/song/<slug>/transpose/<n>.json
   TRANSPOSE UNIT: n is in SEMITONES (نیم‌پرده), i.e. guitar frets (فرت), range -6..+6. -1 = one semitone / one fret down (یک نیم‌پرده / یک فرت پایین‌تر). -2 = one whole tone down (یک پرده کامل پایین‌تر). Do NOT treat -1 as a whole پرده. Note: in colloquial Persian guitar speech «یه پرده» often means one fret; if the user says that, -1 is usually intended — state which you used.
   The transposed JSON includes transposeUnit, the new key, transposed chords and a ready-to-send plain-text sheet in its "text" field.
