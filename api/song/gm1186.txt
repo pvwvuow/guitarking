@@ -1,6 +1,6 @@
 آکورد آهنگ این خیابونا از ماکان بند
 گام: F#m
-https://pvwvuow.github.io/guitarking/song/gm1186/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1186/
 
 [بند ۱]
 F#m  B  C#m  F#m  G#m
@@ -13,3 +13,5 @@ C#m  G#m  F#m  G#m
 این خیابونا عطرتو دارن همیشه عطرتو که کم نمیشه عطرتو که کم نمیشه
 A  B  A  G#m  C#m
 این خیابونا منو که بی تو میبینن زیرپای من میشینن تا رسیدن
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1186/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

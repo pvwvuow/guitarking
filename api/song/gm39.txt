@@ -1,6 +1,6 @@
 آکورد آهنگ تا اومدی از امو بند
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/gm39/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm39/
 
 [بند ۱]
 Bm  F#m
@@ -23,3 +23,5 @@ Bm  F#m
 غیر تو از همه دنیا دیگه سیره قلبم ... واسه تو داره میره هر ثانیه دیگه قلبم
 G  Em  F#m  A
 دست من نیست اگه میزنه به سرم هی هواتو ... نمیدونی که چه خوابایی دیدم براتو
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm39/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

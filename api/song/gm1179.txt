@@ -1,6 +1,6 @@
 آکورد آهنگ چشم تو از مهدی یراحی
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/gm1179/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1179/
 
 [بند ۱]
 C#m  B
@@ -24,3 +24,5 @@ G#m  A  B  F#m  G#
 
 [↻ تکرار «چشم تو»]
 چشم تو …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1179/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
