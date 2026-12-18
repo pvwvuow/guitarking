@@ -192,7 +192,7 @@ function drawWatermark(ctx: Ctx, img: HTMLImageElement | null, cy: number) {
   ctx.restore();
 }
 
-function footer(ctx: Ctx, y: number, pageLabel?: string): number {
+function footer(ctx: Ctx, y: number, pageLabel?: string, credit?: string): number {
   ornamentRule(ctx, y);
   if (pageLabel) {
     fa(ctx);
@@ -211,7 +211,7 @@ function footer(ctx: Ctx, y: number, pageLabel?: string): number {
   }
   ctx.font = `700 21px ${F_BRAND}`;
   ctx.fillStyle = INK_SOFT;
-  ctx.fillText(SHEET_CREDIT, W / 2, y + 42);
+  ctx.fillText(credit ? `${SHEET_CREDIT}  ·  ${credit}` : SHEET_CREDIT, W / 2, y + 42);
   ctx.restore();
   return y + 42;
 }
@@ -651,7 +651,8 @@ export async function downloadSongSheetImage(
     footer(
       ctx,
       footTop,
-      pages.length > 1 ? `صفحه‌ی ${faNum(i + 1)} از ${faNum(pages.length)}` : undefined
+      pages.length > 1 ? `صفحه‌ی ${faNum(i + 1)} از ${faNum(pages.length)}` : undefined,
+      song.credit?.name
     );
     const suffix = pages.length > 1 ? `-p${i + 1}` : "";
     await savePng(canvas, `guitarking-${song.slug}-chords${suffix}.png`);

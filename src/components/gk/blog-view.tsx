@@ -12,7 +12,7 @@ import { useEnNames } from "@/lib/name-mode";
 import { tx, dateEn } from "@/lib/ui-text";
 
 /* post kind is a UI category chip, so it translates; post title/body stay Persian */
-const kindEn = (k: Post["kind"]) => (k === "خبر" ? "News" : k === "آموزش" ? "Tutorial" : k);
+const kindEn = (k: Post["kind"]) => (k === "خبر" ? "News" : k === "آموزش" ? "Tutorial" : k === "یادبود" ? "Tribute" : k);
 
 /* ── blog index · modern card list + artists directory ────────────── */
 
@@ -64,6 +64,14 @@ export function BlogView({
       {/* posts + singers index — the list lives on the right, sticks while scrolling */}
       <div className="mt-8 flex flex-col gap-8 lg:mt-10 lg:flex-row-reverse lg:items-start lg:gap-10">
         <div className="min-w-0 flex-1 rv on">
+          <a href="#/post/guitareman" className="group mb-4 flex items-center gap-4 rounded-2xl border border-primary/30 bg-card p-5 shadow-sm transition hover:border-primary/60">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xl" aria-hidden>🎸</span>
+            <span className="min-w-0">
+              <span className="block text-[11px] font-bold text-primary">{tx(enMode, "یادبود", "Tribute")}</span>
+              <span className="block truncate font-extrabold leading-7 group-hover:text-primary">{tx(enMode, "گیتارمن؛ هم‌دوره‌ی قدیمی گیتارکینگ", "GuitareMan, our old contemporary")}</span>
+              <span className="block truncate text-sm text-muted-foreground">{tx(enMode, "یادی از حامد جعفری و آرشیو ۱٬۰۹۶ برگه‌ی آکورد گیتارمن", "Remembering Hamed Jafari and the 1,096-sheet GuitareMan archive")}</span>
+            </span>
+          </a>
           {/* feed — chord sheets + posts, newest first */}
           <div className="space-y-4">
             {items.slice(0, shown).map((it, i) =>

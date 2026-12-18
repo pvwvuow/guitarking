@@ -16,6 +16,7 @@
    the real loop is Em–D–C–B). A new song needs a verified source. */
 
 import { TELEGRAM_SONGS, TELEGRAM_EN } from "./telegram-songs";
+import { GUITAREMAN_SONGS, GUITAREMAN_EN } from "./guitareman-songs";
 export interface SheetSeg {
   chord: string;
   text: string;
@@ -133,7 +134,7 @@ export const EN_NAMES: Record<string, { title: string; artist: string }> = {
   "khaneh-sina-sarlak": { title: "Khaneh", artist: "Sina Sarlak" },
   "bekhand-refigh-sina-sarlak": { title: "Bekhand Refigh", artist: "Sina Sarlak" },
 };
-Object.assign(EN_NAMES, TELEGRAM_EN);
+Object.assign(EN_NAMES, TELEGRAM_EN, GUITAREMAN_EN);
 export interface SongEntry {
   slug: string;
   title: string;
@@ -151,6 +152,8 @@ export interface SongEntry {
   audio?: string;
   /** source site credited on the song page (با ذکر منبع) */
   sourceRef?: { name: string; url: string };
+  /** sheet credit shown under the sheet (e.g. «گیتارمن» archive sheets) */
+  credit?: { name: string; url?: string; profile?: string };
   /** lyric texts are the official ones (not layout samples) */
   officialLyrics?: boolean;
   sections: SheetSection[];
@@ -24877,7 +24880,7 @@ export const SONGS: SongEntry[] = [
 },
 ];
 
-SONGS.push(...TELEGRAM_SONGS);
+SONGS.push(...TELEGRAM_SONGS, ...GUITAREMAN_SONGS);
 
 export const FEATURED_SLUG = "koo-beheshtemoon";
 

@@ -186,6 +186,7 @@ export default function Home() {
       } else if (h === "#/account") { v = "/account";
       } else if (h === "#/chords") { v = "/chords";
       } else if (h === "#/upload") { v = "/notfound"; /* upload temporarily removed (Mohammad 2026-12-18) */
+      } else if (h === "#/guitareman") { v = "post:guitareman";
       } else if (h === "#/blog" || h === "#/artists") {
         /* artists are indexed inside the blog now — old links land there */
         v = "/blog";
@@ -790,6 +791,7 @@ export default function Home() {
                   <ul className="space-y-1.5 text-muted-foreground">
                     <li><a href="#/chords" className="hover:text-primary transition-colors">{tx(enNames,"آرشیو اکوردها","Chord archive")}</a></li>
                     <li><a href="#/blog" className="hover:text-primary transition-colors">{tx(enNames,"وبلاگ و فهرست خواننده‌ها","Blog & artist index")}</a></li>
+                    <li><a href="#/guitareman" className="hover:text-primary transition-colors">{tx(enNames,"یادبود گیتارمن","GuitareMan tribute")}</a></li>
                     <li><a href="#about" className="hover:text-primary transition-colors">{tx(enNames,"درباره‌ی ما","About us")}</a></li>
                   </ul>
                 </div>

@@ -822,6 +822,21 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
             : tx(enMode, "اکوردها توسط گیتارکینگ نوشته شده. ", "Chords written by GuitarKing. ")}
           {!song.officialLyrics && tx(enMode, SEG_NOTE, SEG_NOTE_EN)}
         </p>
+        {song.credit && (
+          <p className="mt-2 flex items-center justify-center gap-1.5 text-center text-[12px] font-bold text-muted-foreground">
+            <Bot className="w-4 h-4 text-primary" aria-hidden />
+            {song.credit.profile ? (
+              <a href={song.credit.profile} className="text-primary hover:underline">{song.credit.name}</a>
+            ) : (
+              <span className="text-primary">{song.credit.name}</span>
+            )}
+            {song.credit.url && (
+              <a href={song.credit.url} target="_blank" rel="noopener noreferrer" aria-label={tx(enMode, "برگه‌ی اصلی در گیتارمن", "Original sheet at GuitareMan")} className="inline-flex items-center text-muted-foreground transition hover:text-primary">
+                <ExternalLink className="w-3 h-3" aria-hidden />
+              </a>
+            )}
+          </p>
+        )}
         {song.sourceRef && (
           <p className="mt-1.5 text-center text-[11px] text-muted-foreground">
             {tx(enMode, "منبع متن و آهنگ:", "Lyrics and song source:")}{" "}
