@@ -154,6 +154,15 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "فرهان صادقی": p("farhan-sadeghi", "Farhan Sadeghi"),
   "Mahsun Kırmızıgül": p("mahsun-kirmizigul", "Mahsun Kırmızıgül"),
   "عارف": p("aref", "Aref"),
+  /* GuitareMan channel batch 2 (2026-12-18) */
+  "Koray Avcı": p("koray-avci", "Koray Avcı"),
+  "Mustafa Ceceli, Cinare Melikzade": p("mustafa-ceceli-cinare-melikzade", "Mustafa Ceceli & Cinare Melikzade"),
+  "Erol Evgin ft Sıla": p("erol-evgin-sila", "Erol Evgin & Sıla"),
+  "مانی رهنما": p("mani-rahnama", "Mani Rahnama"),
+  "مسعود ابراهیم خانی": p("masoud-ebrahimkhani", "Masoud Ebrahimkhani"),
+  "پیام شیاری": p("payam-shiari", "Payam Shiari"),
+  "صاحب اسماعیلی": p("saheb-esmaeili", "Saheb Esmaeili"),
+  "هوروش": p("hoorosh-band", "Hoorosh Band"),
 };
 
 export const artistProfile = (name: string): ArtistProfile | undefined =>
