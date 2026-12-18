@@ -1,0 +1,222 @@
+{
+ "slug": "gm1224",
+ "title": "بانوی مو بلند",
+ "artist": "والایار",
+ "titleEn": "Banooye Moo Boland",
+ "artistEn": "Valayar",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Dm",
+  "Cm",
+  "Eb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1224/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1224",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/valayar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1224.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "موهاتو وا نکن بانوی مو بلند باد عاشقت میشه آهسته‌تر بخند",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "موهاتو وا نکن"
+      },
+      {
+       "chord": "Dm",
+       "text": "بانوی مو بلند"
+      },
+      {
+       "chord": "Cm",
+       "text": "باد عاشقت میشه"
+      },
+      {
+       "chord": "Dm",
+       "text": "آهسته‌تر بخند"
+      }
+     ]
+    },
+    {
+     "text": "شهر من این شبا تو فکر سرقت واسه گرفتنت دنبال فرصت",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "شهر من این شبا"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو فکر سرقت"
+      },
+      {
+       "chord": "Cm",
+       "text": "واسه گرفتنت دنبال"
+      },
+      {
+       "chord": "Dm",
+       "text": "فرصت"
+      }
+     ]
+    },
+    {
+     "text": "سهم من از هوات چند قطره بارونه چیزی مثه یه دست دست دوتا مونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "سهم من از هوات"
+      },
+      {
+       "chord": "Cm",
+       "text": "چند قطره بارونه"
+      },
+      {
+       "chord": "Gm",
+       "text": "چیزی مثه یه"
+      },
+      {
+       "chord": "Cm",
+       "text": "دست دست دوتا"
+      },
+      {
+       "chord": "Dm",
+       "text": "مونه"
+      }
+     ]
+    },
+    {
+     "text": "از خاطراتمون من رو جدا نکن کنار پنجره موهاتو وا نکن … …",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "از خاطراتمون من رو"
+      },
+      {
+       "chord": "Cm",
+       "text": "جدا نکن کنار"
+      },
+      {
+       "chord": "Gm",
+       "text": "پنجره موهاتو"
+      },
+      {
+       "chord": "Cm",
+       "text": "وا"
+      },
+      {
+       "chord": "Dm",
+       "text": "نکن"
+      },
+      {
+       "chord": "Cm",
+       "text": "…"
+      },
+      {
+       "chord": "Eb",
+       "text": "…"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «موهاتو وا نکن»",
+   "lines": [
+    {
+     "text": "موهاتو وا نکن …",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "موهاتو وا نکن …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "پاییز من تویی پاییز تو منم باشی من از خودم حرفی نمیزنم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "پاییز من تویی"
+      },
+      {
+       "chord": "Cm",
+       "text": "پاییز تو منم"
+      },
+      {
+       "chord": "Gm",
+       "text": "باشی من از"
+      },
+      {
+       "chord": "Cm",
+       "text": "خودم حرفی"
+      },
+      {
+       "chord": "Dm",
+       "text": "نمیزنم"
+      }
+     ]
+    },
+    {
+     "text": "تو کوچه‌های من آروم قدم بزن بارون و برگ و عشق با تو شروع شدن … …",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو کوچه‌های من"
+      },
+      {
+       "chord": "Cm",
+       "text": "آروم قدم بزن"
+      },
+      {
+       "chord": "Gm",
+       "text": "بارون و برگ و"
+      },
+      {
+       "chord": "Cm",
+       "text": "عشق با تو شروع"
+      },
+      {
+       "chord": "Dm",
+       "text": "شدن"
+      },
+      {
+       "chord": "Cm",
+       "text": "…"
+      },
+      {
+       "chord": "Eb",
+       "text": "…"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «موهاتو وا نکن»",
+   "lines": [
+    {
+     "text": "موهاتو وا نکن …",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "موهاتو وا نکن …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

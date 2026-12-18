@@ -1,0 +1,320 @@
+{
+ "slug": "gm1187",
+ "title": "آقا کمک کن",
+ "artist": "امیر تتلو",
+ "titleEn": "Agha Komak Kon",
+ "artistEn": "Amir Tataloo",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Ab",
+  "Gm",
+  "Bb",
+  "Fm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1187/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1187",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amir-tataloo/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1187.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "صدای تبل و سنج و بوی اسپند ... همه یک رنگن و چه خوبه حسم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "صدای تبل و"
+      },
+      {
+       "chord": "Ab",
+       "text": "سنج و بوی"
+      },
+      {
+       "chord": "Gm",
+       "text": "اسپند ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "همه یک"
+      },
+      {
+       "chord": "Ab",
+       "text": "رنگن و چه"
+      },
+      {
+       "chord": "Gm",
+       "text": "خوبه حسم"
+      }
+     ]
+    },
+    {
+     "text": "همه چشم انتظارن یه نگاه کن ... ببین با بوی هیئت خو گرفتن",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "همه چشم"
+      },
+      {
+       "chord": "Ab",
+       "text": "انتظارن یه"
+      },
+      {
+       "chord": "Fm",
+       "text": "نگاه کن ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "ببین با بوی هیئت"
+      },
+      {
+       "chord": "Gm",
+       "text": "خو گرفتن"
+      }
+     ]
+    },
+    {
+     "text": "هنوزم کوچه هامون تکیه داره ... تو نذری هامونم هرکی فکر کاره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "هنوزم کوچه"
+      },
+      {
+       "chord": "Bb",
+       "text": "هامون تکیه"
+      },
+      {
+       "chord": "Gm",
+       "text": "داره ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "تو نذری"
+      },
+      {
+       "chord": "Bb",
+       "text": "هامونم هرکی"
+      },
+      {
+       "chord": "Gm",
+       "text": "فکر کاره"
+      }
+     ]
+    },
+    {
+     "text": "هنوزم عاشقت خیلی زیاده ... فدات زندگیم با یک اشاره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "هنوزم عاشقت"
+      },
+      {
+       "chord": "Ab",
+       "text": "خیلی"
+      },
+      {
+       "chord": "Bb",
+       "text": "زیاده ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "فدات"
+      },
+      {
+       "chord": "Ab",
+       "text": "زندگیم با یک"
+      },
+      {
+       "chord": "Gm",
+       "text": "اشاره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "منم اشک چشام خون دلم آقا کمک کن ... میخوام دردا از این خونه برن آقا کمک کن",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "منم اشک چشام"
+      },
+      {
+       "chord": "Ab",
+       "text": "خون دلم"
+      },
+      {
+       "chord": "Gm",
+       "text": "آقا کمک کن ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "میخوام دردا از"
+      },
+      {
+       "chord": "Ab",
+       "text": "این خونه برن"
+      },
+      {
+       "chord": "Gm",
+       "text": "آقا کمک کن"
+      }
+     ]
+    },
+    {
+     "text": "منم محتاجم و غرق گناهم ... میخوام به قول مردونه بدم آقا کمک کن آقا کمک کن",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "منم محتاجم"
+      },
+      {
+       "chord": "Ab",
+       "text": "و غرق"
+      },
+      {
+       "chord": "Fm",
+       "text": "گناهم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "میخوام به قول"
+      },
+      {
+       "chord": "Fm",
+       "text": "مردونه بدم"
+      },
+      {
+       "chord": "Gm",
+       "text": "آقا کمک"
+      },
+      {
+       "chord": "Ab",
+       "text": "کن"
+      },
+      {
+       "chord": "Gm",
+       "text": "آقا کمک کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "من از این زمزمه غافل نمیشم ... همون دیوونم و عاقل نمیشم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من از این"
+      },
+      {
+       "chord": "Ab",
+       "text": "زمزمه"
+      },
+      {
+       "chord": "Fm",
+       "text": "غافل نمیشم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "همون دیوونم و عاقل"
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیشم"
+      }
+     ]
+    },
+    {
+     "text": "منم خب این دلم آروم نداره ... مگه آدم بدا عاشق نمیشن",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "منم خب این"
+      },
+      {
+       "chord": "Ab",
+       "text": "دلم"
+      },
+      {
+       "chord": "Fm",
+       "text": "آروم نداره ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "مگه آدم بدا عاشق"
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیشن"
+      }
+     ]
+    },
+    {
+     "text": "منم دل دارم و دلشوره دارم ... میدونم رو سیاهم دوره راهم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "منم دل"
+      },
+      {
+       "chord": "Ab",
+       "text": "دارم و"
+      },
+      {
+       "chord": "Fm",
+       "text": "دلشوره دارم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "میدونم رو سیاهم دوره"
+      },
+      {
+       "chord": "Gm",
+       "text": "راهم"
+      }
+     ]
+    },
+    {
+     "text": "مگه بعد خدا جز تو کسی هست ... به دستش باشه گره ی کور کارم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "مگه بعد"
+      },
+      {
+       "chord": "Ab",
+       "text": "خدا جز"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو کسی هست ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "به دستش باشه گره ی کور"
+      },
+      {
+       "chord": "Gm",
+       "text": "کارم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

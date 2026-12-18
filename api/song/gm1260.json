@@ -1,0 +1,177 @@
+{
+ "slug": "gm1260",
+ "title": "زندگی",
+ "artist": "محمد علیزاده",
+ "titleEn": "Zendegi",
+ "artistEn": "Mohammad Alizadeh",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Fm",
+  "F#",
+  "Ab",
+  "Bbm",
+  "D#m",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1260/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1260",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-alizadeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1260.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "زندگی زندگی منی تو … زندگی زندگی چرا نمیشه بی تو",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "زندگی زندگی منی تو …"
+      },
+      {
+       "chord": "F#",
+       "text": "زندگی زندگی"
+      },
+      {
+       "chord": "Fm",
+       "text": "چرا نمیشه"
+      },
+      {
+       "chord": "F#",
+       "text": "بی تو"
+      }
+     ]
+    },
+    {
+     "text": "جون و دل کی بودی بگو آخه چی بودی … دل منو به این زودی بگو چرا ازم ربودی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "جون و دل کی بودی بگو آخه چی بودی …"
+      },
+      {
+       "chord": "Ab",
+       "text": "دل منو به این زودی بگو"
+      },
+      {
+       "chord": "Fm",
+       "text": "چرا ازم ربودی"
+      }
+     ]
+    },
+    {
+     "text": "دل بیچاره گیر افتاد عاشق تو شدم ای داد … همیشه هواتو میخواد اون دلی که دادی به باد",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دل بیچاره گیر افتاد عاشق تو شدم ای داد …"
+      },
+      {
+       "chord": "F#",
+       "text": "همیشه هواتو میخواد"
+      },
+      {
+       "chord": "D#m",
+       "text": "اون دلی که"
+      },
+      {
+       "chord": "Fm",
+       "text": "دادی به باد"
+      }
+     ]
+    },
+    {
+     "text": "آرامش من باید بشه من کاری بکنم بشه تو بشی دنیای من",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "آرامش من"
+      },
+      {
+       "chord": "Fm",
+       "text": "باید بشه من"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کاری بکنم بشه"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو بشی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دنیای"
+      },
+      {
+       "chord": "F#",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "رویای منی دنیای منی اینقدر خواستنی عشقم من تو شدم یا تو منی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "رویای منی دنیای منی اینقدر خواستنی"
+      },
+      {
+       "chord": "Fm",
+       "text": "عشقم من تو شدم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "یا تو"
+      },
+      {
+       "chord": "F#",
+       "text": "منی"
+      }
+     ]
+    },
+    {
+     "text": "نمیبینم هیشکیو آخه تورو دیگه دارمت … معمولی نه ها تورو طور دیگه دارمت آره جور دیگه دارمت",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نمیبینم هیشکیو آخه تورو دیگه دارمت …"
+      },
+      {
+       "chord": "Fm",
+       "text": "معمولی نه ها تورو طور دیگه دارمت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "آره جور دیگه"
+      },
+      {
+       "chord": "Fm",
+       "text": "دارمت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «آرامش من»",
+   "lines": [
+    {
+     "text": "آرامش من …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "آرامش من …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

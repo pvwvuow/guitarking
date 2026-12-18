@@ -1,0 +1,156 @@
+{
+ "slug": "gm1171",
+ "title": "وای دل بی قرارم",
+ "artist": "بهنام بانی",
+ "titleEn": "Vay Dele Bighararam",
+ "artistEn": "Behnam Bani",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "A",
+  "G",
+  "F#m",
+  "Em"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1171/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1171",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/behnam-bani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1171.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دو سه روزه دلم یه حال خوبی داره ... تورو دیدن چقد رو من اثر میذاره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دو سه روزه دلم یه حال خوبی داره"
+      },
+      {
+       "chord": "A",
+       "text": "... تورو دیدن چقد رو من اثر میذاره"
+      }
+     ]
+    },
+    {
+     "text": "دو سه روزه عجیب چشام همش دنبال توئه کاره توئه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "دو سه روزه عجیب چشام"
+      },
+      {
+       "chord": "F#m",
+       "text": "همش دنبال توئه کاره توئه"
+      }
+     ]
+    },
+    {
+     "text": "دو سه روزه بهت حواسم هرجا پرته ... دو سه روزه عجیبه دلم هواتو کرده",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دو سه روزه بهت حواسم هرجا پرته"
+      },
+      {
+       "chord": "A",
+       "text": "... دو سه روزه عجیبه دلم هواتو کرده"
+      }
+     ]
+    },
+    {
+     "text": "داره تو قلب من چی میشه اینا کاره توئه کاره توئه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "داره تو قلب من چی میشه"
+      },
+      {
+       "chord": "F#m",
+       "text": "اینا کاره توئه کاره توئه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "وای دل بی قرارم دیگه دل ندارم ... دیگه تا کی باید این عشقو به روم نیارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "وای دل بی قرارم"
+      },
+      {
+       "chord": "Em",
+       "text": "دیگه دل ندارم"
+      },
+      {
+       "chord": "G",
+       "text": "... دیگه تا کی باید"
+      },
+      {
+       "chord": "A",
+       "text": "این عشقو به روم نیارم"
+      }
+     ]
+    },
+    {
+     "text": "وای دل بی قرارم کیو جز تو دارم ... توی آسمون دنیام تویی تک ستارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "وای دل بی قرارم"
+      },
+      {
+       "chord": "Em",
+       "text": "کیو جز تو دارم"
+      },
+      {
+       "chord": "G",
+       "text": "... توی آسمون"
+      },
+      {
+       "chord": "A",
+       "text": "دنیام تویی"
+      },
+      {
+       "chord": "Bm",
+       "text": "تک ستارم"
+      }
+     ]
+    },
+    {
+     "text": "دل و دلدار تویی غم و غمخوار منم ... به خدا یار تویی دل بیمار منم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دل و دلدار تویی"
+      },
+      {
+       "chord": "Em",
+       "text": "غم و غمخوار منم"
+      },
+      {
+       "chord": "G",
+       "text": "... به خدا یار تویی"
+      },
+      {
+       "chord": "A",
+       "text": "دل بیمار منم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

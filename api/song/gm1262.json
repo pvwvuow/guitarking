@@ -1,0 +1,188 @@
+{
+ "slug": "gm1262",
+ "title": "شمال",
+ "artist": "فرزاد فرزین",
+ "titleEn": "Shomal",
+ "artistEn": "Farzad Farzin",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Bbm",
+  "Fm",
+  "Ab",
+  "Gb",
+  "Ebm",
+  "Db",
+  "F",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1262/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1262",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farzad-farzin/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1262.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بازم بارونه و این وقت سال هواشو کرده … بازم یه عالمه فکرو خیال هواشو کردم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بازم بارونه و این وقت سال هواشو کرده …"
+      },
+      {
+       "chord": "Fm",
+       "text": "بازم یه عالمه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "فکرو خیال"
+      },
+      {
+       "chord": "Fm",
+       "text": "هواشو کردم"
+      }
+     ]
+    },
+    {
+     "text": "دلم یجوری تنگشه نمیتونی بفهمی … باید همین روزا برم شمال هواشو کردم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "دلم یجوری تنگشه نمیتونی بفهمی …"
+      },
+      {
+       "chord": "Gb",
+       "text": "باید همین روزا برم"
+      },
+      {
+       "chord": "Ebm",
+       "text": "شمال"
+      },
+      {
+       "chord": "Fm",
+       "text": "هواشو کردم"
+      }
+     ]
+    },
+    {
+     "text": "به من نگو تمام دنیام از این دقیقه درده محاله من خودم ندونم قراره برنگرده",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "به من نگو تمام دنیام از این دقیقه درده"
+      },
+      {
+       "chord": "Ab",
+       "text": "محاله من خودم ندونم"
+      },
+      {
+       "chord": "Fm",
+       "text": "قراره"
+      },
+      {
+       "chord": "Gb",
+       "text": "برنگرده"
+      }
+     ]
+    },
+    {
+     "text": "تمام آدما تو این شهر دلتنگیامو دیدن … مگه میشه خودش ندونه دلم هواشو کرده",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تمام آدما تو این شهر دلتنگیامو دیدن …"
+      },
+      {
+       "chord": "Ab",
+       "text": "مگه میشه خودش ندونه"
+      },
+      {
+       "chord": "Fm",
+       "text": "دلم هواشو"
+      },
+      {
+       "chord": "Gb",
+       "text": "کرده"
+      }
+     ]
+    },
+    {
+     "text": "دلم هواشو کرده",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "دلم هواشو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کرده"
+      }
+     ]
+    },
+    {
+     "text": "نزدیک تو که میشم حسم پر از غروره … حالم یجوریه که هرچی که باشه خوبه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نزدیک تو که میشم حسم پر از غروره …"
+      },
+      {
+       "chord": "Ebm",
+       "text": "حالم یجوریه که"
+      },
+      {
+       "chord": "Ab",
+       "text": "هرچی که باشه"
+      },
+      {
+       "chord": "Db",
+       "text": "خوبه"
+      }
+     ]
+    },
+    {
+     "text": "جوری که لحظه لحظه درگیرتم همیشه … صد سال دیگم این حس بی تو باز نمیشه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "جوری که لحظه لحظه درگیرتم همیشه …"
+      },
+      {
+       "chord": "Ebm",
+       "text": "صد سال دیگم این حس"
+      },
+      {
+       "chord": "Ab",
+       "text": "بی تو باز"
+      },
+      {
+       "chord": "F",
+       "text": "نمیشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «به من نگو تمام دنیام»",
+   "lines": [
+    {
+     "text": "به من نگو تمام دنیام …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "به من نگو تمام دنیام …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

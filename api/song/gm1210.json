@@ -1,0 +1,321 @@
+{
+ "slug": "gm1210",
+ "title": "حوای من",
+ "artist": "بابک جهانبخش",
+ "titleEn": "Havvaye Man",
+ "artistEn": "Babak Jahanbakhsh",
+ "key": "A#m",
+ "originalKey": "A#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "D#m",
+  "A#m",
+  "G#m",
+  "B",
+  "C#",
+  "F#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1210/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1210",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1210.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "از عطر تو حوای من تموم زندگیم بره / حسم بهت فراتر از تصوره تصوره",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "از عطر"
+      },
+      {
+       "chord": "A#m",
+       "text": "تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "حوای من"
+      },
+      {
+       "chord": "B",
+       "text": "تموم زندگیم"
+      },
+      {
+       "chord": "A#m",
+       "text": "بره /"
+      },
+      {
+       "chord": "D#m",
+       "text": "حسم"
+      },
+      {
+       "chord": "A#m",
+       "text": "بهت"
+      },
+      {
+       "chord": "G#m",
+       "text": "فراتر از"
+      },
+      {
+       "chord": "B",
+       "text": "تصوره"
+      },
+      {
+       "chord": "A#m",
+       "text": "تصوره"
+      }
+     ]
+    },
+    {
+     "text": "جنگیدم با دنیا جنگیدم سر کسی که حقمه که حقمه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "جنگیدم با دنیا"
+      },
+      {
+       "chord": "C#",
+       "text": "جنگیدم سر کسی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "حقمه"
+      },
+      {
+       "chord": "B",
+       "text": "که"
+      },
+      {
+       "chord": "C#",
+       "text": "حقمه"
+      }
+     ]
+    },
+    {
+     "text": "حقمه به عشق تو به عشق تو بریدم از بریدم از همه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "حقمه به عشق تو"
+      },
+      {
+       "chord": "C#",
+       "text": "به عشق تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "بریدم از"
+      },
+      {
+       "chord": "B",
+       "text": "بریدم از"
+      },
+      {
+       "chord": "A#m",
+       "text": "همه"
+      },
+      {
+       "chord": "B",
+       "text": ""
+      },
+      {
+       "chord": "C#",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "دنیا  عوض شده برام از اون شبی که دیدمت",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دنیا"
+      },
+      {
+       "chord": "A#m",
+       "text": ""
+      },
+      {
+       "chord": "G#m",
+       "text": "عوض شده برام"
+      },
+      {
+       "chord": "A#m",
+       "text": "از"
+      },
+      {
+       "chord": "C#",
+       "text": "اون"
+      },
+      {
+       "chord": "F#",
+       "text": "شبی که دیدمت"
+      }
+     ]
+    },
+    {
+     "text": "بی خستگی یه عمره که دارم با عشق ادامه میدمت",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "بی خستگی یه عمره که"
+      },
+      {
+       "chord": "B",
+       "text": "دارم"
+      },
+      {
+       "chord": "C#",
+       "text": "با عشق"
+      },
+      {
+       "chord": "B",
+       "text": "ادامه"
+      },
+      {
+       "chord": "A#m",
+       "text": "میدمت"
+      }
+     ]
+    },
+    {
+     "text": "تنها  برای تو بسم با عشق شدی همه کسم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تنها"
+      },
+      {
+       "chord": "A#m",
+       "text": ""
+      },
+      {
+       "chord": "G#m",
+       "text": "برای تو بسم"
+      },
+      {
+       "chord": "A#m",
+       "text": "با عشق"
+      },
+      {
+       "chord": "C#",
+       "text": "شدی"
+      },
+      {
+       "chord": "F#",
+       "text": "همه کسم"
+      }
+     ]
+    },
+    {
+     "text": "خوبم با تو خوبم به خنده های تو قسم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "خوبم با تو خوبم به"
+      },
+      {
+       "chord": "C#",
+       "text": "خنده های"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو"
+      },
+      {
+       "chord": "A#m",
+       "text": "قسم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "برای هم شدیم دنیا چیکاره بوده که دلش نخواد دلش نخواد",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "برای هم شدیم دنیا چیکاره بوده که"
+      },
+      {
+       "chord": "D#m",
+       "text": "دلش نخواد"
+      },
+      {
+       "chord": "B",
+       "text": "دلش نخواد"
+      }
+     ]
+    },
+    {
+     "text": "خدا کنه تا جون دارم اون روزی که تو نیستی نیاد نیستی نیاد",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "خدا کنه تا جون دارم اون روزی که تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "نیستی نیاد"
+      },
+      {
+       "chord": "B",
+       "text": "نیستی نیاد"
+      }
+     ]
+    },
+    {
+     "text": "چه حال خوبیه حال هردومون / فقط تا آخرش همینجوری بمون",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "چه حال خوبیه حال هردومون /"
+      },
+      {
+       "chord": "B",
+       "text": "فقط تا آخرش"
+      },
+      {
+       "chord": "D#m",
+       "text": "همینجوری"
+      },
+      {
+       "chord": "B",
+       "text": "بمون"
+      }
+     ]
+    },
+    {
+     "text": "چه حال خوبیه این که کنارمی / دار و ندارتم دار و ندارمی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "چه حال خوبیه این که کنارمی /"
+      },
+      {
+       "chord": "B",
+       "text": "دار و ندارتم"
+      },
+      {
+       "chord": "C#",
+       "text": "دار و"
+      },
+      {
+       "chord": "G#m",
+       "text": "ندارمی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

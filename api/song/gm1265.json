@@ -1,0 +1,190 @@
+{
+ "slug": "gm1265",
+ "title": "من به جهنم",
+ "artist": "فرزاد فرزین",
+ "titleEn": "Man Be Jahannam",
+ "artistEn": "Farzad Farzin",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#",
+  "A",
+  "F#m",
+  "Em",
+  "G",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1265/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1265",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farzad-farzin/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1265.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "این قلب از عشق تو نابود من این نفسای بغض‌آلود من دلتنگیای زود به زود من",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "این قلب از عشق تو"
+      },
+      {
+       "chord": "F#",
+       "text": "نابود من"
+      },
+      {
+       "chord": "Bm",
+       "text": "این نفسای"
+      },
+      {
+       "chord": "F#",
+       "text": "بغض‌آلود من"
+      },
+      {
+       "chord": "A",
+       "text": "دلتنگیای زود به"
+      },
+      {
+       "chord": "F#m",
+       "text": "زود من"
+      }
+     ]
+    },
+    {
+     "text": "سرگیجه‌های گیج هر روزم تو خاطره‌های تلخ دیروزم تو آتیشی که توش میسوزم تو",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "سرگیجه‌های گیج هر روزم تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "خاطره‌های تلخ دیروزم تو"
+      },
+      {
+       "chord": "Em",
+       "text": "آتیشی که"
+      },
+      {
+       "chord": "Bm",
+       "text": "توش میسوزم"
+      },
+      {
+       "chord": "G",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "اصلا من به جهنم ولی این بارون نم نم … دلش تنگ میشه مارو توی این کوچه نبینه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اصلا من به جهنم ولی این بارون نم نم …"
+      },
+      {
+       "chord": "F#m",
+       "text": "دلش تنگ میشه مارو توی"
+      },
+      {
+       "chord": "Em",
+       "text": "این کوچه"
+      },
+      {
+       "chord": "F#m",
+       "text": "نبینه"
+      }
+     ]
+    },
+    {
+     "text": "اصلا من به جهنم ولی این بارون نم نم … دلش میگیره تورو با کسی دیگه ببینه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "اصلا من به جهنم ولی این بارون نم نم …"
+      },
+      {
+       "chord": "F#m",
+       "text": "دلش میگیره"
+      },
+      {
+       "chord": "Em",
+       "text": "تورو با کسی"
+      },
+      {
+       "chord": "Bm",
+       "text": "دیگه ببینه"
+      }
+     ]
+    },
+    {
+     "text": "این زندگی بی‌اسم تو هی درده هی فکر تو هی دوش آب سرده عشقت منو دیدی روانی کرده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "این زندگی بی‌اسم تو هی درده"
+      },
+      {
+       "chord": "Bm",
+       "text": "هی فکر تو هی دوش آب سرده"
+      },
+      {
+       "chord": "Em",
+       "text": "عشقت منو دیدی"
+      },
+      {
+       "chord": "Bm",
+       "text": "روانی"
+      },
+      {
+       "chord": "G",
+       "text": "کرده"
+      }
+     ]
+    },
+    {
+     "text": "چشم من از عشق تو حلق آویزه بارون اشکام بعد تو میریزه پاییز هی پاییزه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چشم من از عشق تو حلق آویزه"
+      },
+      {
+       "chord": "Bm",
+       "text": "بارون اشکام بعد تو میریزه"
+      },
+      {
+       "chord": "Bm",
+       "text": "پاییز هی"
+      },
+      {
+       "chord": "G",
+       "text": "پاییزه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «اصلا من به جهنم»",
+   "lines": [
+    {
+     "text": "اصلا من به جهنم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "اصلا من به جهنم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "slug": "gm1233",
+ "title": "کوچ",
+ "artist": "حمید حامی",
+ "titleEn": "Kooch",
+ "artistEn": "Hamid Hami",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "Bm",
+  "C",
+  "G",
+  "Am",
+  "B",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1233/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1233",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-hami/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1233.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تا کوچ من به تو چیزی نمونده بود وقتی نگاه تو از گریه می‌سرود",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تا کوچ"
+      },
+      {
+       "chord": "D",
+       "text": "من به"
+      },
+      {
+       "chord": "Bm",
+       "text": "تو چیزی"
+      },
+      {
+       "chord": "Em",
+       "text": "نمونده بود"
+      },
+      {
+       "chord": "C",
+       "text": "وقتی"
+      },
+      {
+       "chord": "D",
+       "text": "نگاه تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "از گریه"
+      },
+      {
+       "chord": "Em",
+       "text": "می‌سرود"
+      }
+     ]
+    },
+    {
+     "text": "با تو چه ساده بود هم‌آسمون شدن وقتی که آینه‌ها شعله به شب زدند",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "با تو"
+      },
+      {
+       "chord": "D",
+       "text": "چه ساده بود"
+      },
+      {
+       "chord": "Bm",
+       "text": "هم‌آسمون"
+      },
+      {
+       "chord": "Em",
+       "text": "شدن وقتی که"
+      },
+      {
+       "chord": "C",
+       "text": "آینه‌ها"
+      },
+      {
+       "chord": "D",
+       "text": "شعله به"
+      },
+      {
+       "chord": "Bm",
+       "text": "شب"
+      },
+      {
+       "chord": "Em",
+       "text": "زدند"
+      }
+     ]
+    },
+    {
+     "text": "چیزی نمونده بود تا خواب رازقی تا ناز نسترن تا فصل عاشقی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چیزی نمونده"
+      },
+      {
+       "chord": "G",
+       "text": "بود تا خواب"
+      },
+      {
+       "chord": "Am",
+       "text": "رازقی تا"
+      },
+      {
+       "chord": "D",
+       "text": "ناز نسترن"
+      },
+      {
+       "chord": "C",
+       "text": "تا فصل"
+      },
+      {
+       "chord": "Em",
+       "text": "عاشقی"
+      }
+     ]
+    },
+    {
+     "text": "چیزی نمونده بود با تو یکی بشم با تو رها از این آواره گریه شم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چیزی نمونده"
+      },
+      {
+       "chord": "G",
+       "text": "بود با تو"
+      },
+      {
+       "chord": "Am",
+       "text": "یکی بشم"
+      },
+      {
+       "chord": "D",
+       "text": "با تو رها از"
+      },
+      {
+       "chord": "C",
+       "text": "این آواره"
+      },
+      {
+       "chord": "Em",
+       "text": "گریه شم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "من مثل تو هنوز باور نمیکنم روزی از این قفس هجرت کنیم بهم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من"
+      },
+      {
+       "chord": "B",
+       "text": "مثل تو"
+      },
+      {
+       "chord": "C",
+       "text": "هنوز باور"
+      },
+      {
+       "chord": "B",
+       "text": "نمیکنم"
+      },
+      {
+       "chord": "Em",
+       "text": "روزی از"
+      },
+      {
+       "chord": "B",
+       "text": "این قفس"
+      },
+      {
+       "chord": "C",
+       "text": "هجرت"
+      },
+      {
+       "chord": "B",
+       "text": "کنیم"
+      },
+      {
+       "chord": "Am",
+       "text": "بهم"
+      }
+     ]
+    },
+    {
+     "text": "باید سفر کنم از پشت پنجره شاید نگاه تو از یاد من بره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "باید"
+      },
+      {
+       "chord": "B",
+       "text": "سفر کنم"
+      },
+      {
+       "chord": "Em",
+       "text": "از پشت"
+      },
+      {
+       "chord": "C",
+       "text": "پنجره"
+      },
+      {
+       "chord": "Am",
+       "text": "شاید نگاه"
+      },
+      {
+       "chord": "C",
+       "text": "تو از"
+      },
+      {
+       "chord": "Em",
+       "text": "یاد من"
+      },
+      {
+       "chord": "Am",
+       "text": "بره"
+      }
+     ]
+    },
+    {
+     "text": "حرفی نزن به من از موج و از نسیم چیزی نمونده بود تا هم‌نفس بشیم —",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "حرفی"
+      },
+      {
+       "chord": "B",
+       "text": "نزن به من"
+      },
+      {
+       "chord": "Em",
+       "text": "از موج"
+      },
+      {
+       "chord": "C",
+       "text": "و از نسیم"
+      },
+      {
+       "chord": "Am",
+       "text": "چیزی نمونده"
+      },
+      {
+       "chord": "D",
+       "text": "بود تا"
+      },
+      {
+       "chord": "Bm",
+       "text": "هم‌نفس"
+      },
+      {
+       "chord": "Em",
+       "text": "بشیم"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "چیزی نمونده بود تا هم‌نفس بشیم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "چیزی نمونده"
+      },
+      {
+       "chord": "Bm",
+       "text": "بود تا هم‌نفس"
+      },
+      {
+       "chord": "Em",
+       "text": "بشیم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «من مثل تو هنوز»",
+   "lines": [
+    {
+     "text": "↻ تکرار «من مثل تو هنوز...»",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «من مثل تو هنوز...»"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "slug": "gm1222",
+ "title": "نصیحت",
+ "artist": "عارف",
+ "titleEn": "Nasihat",
+ "artistEn": "Aref",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C",
+  "C#",
+  "Fm",
+  "Eb",
+  "Bbm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1222/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1222",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/aref/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1222.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "بزار تنها باشم تنها بمیرم ... دیگه از درد و غم آروم بگیرم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بزار تنها باشم"
+      },
+      {
+       "chord": "C#",
+       "text": "تنها بمیرم ..."
+      },
+      {
+       "chord": "C",
+       "text": "دیگه از درد و"
+      },
+      {
+       "chord": "C#",
+       "text": "غم آروم"
+      },
+      {
+       "chord": "C",
+       "text": "بگیرم"
+      }
+     ]
+    },
+    {
+     "text": "برم پیدا کنم یه جای خلوت ... بشینم اشک بریزم تا قیامت",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "برم پیدا کنم یه"
+      },
+      {
+       "chord": "Eb",
+       "text": "جای خلوت ... بشینم"
+      },
+      {
+       "chord": "C#",
+       "text": "اشک بریزم تا"
+      },
+      {
+       "chord": "C",
+       "text": "قیامت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "برو ای دل بخواب که وقت خوابه ... سلام تو همیشه بی جوابه",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "برو ای دل"
+      },
+      {
+       "chord": "C#",
+       "text": "بخواب که وقت"
+      },
+      {
+       "chord": "C",
+       "text": "خوابه ... سلام تو"
+      },
+      {
+       "chord": "Eb",
+       "text": "همیشه"
+      },
+      {
+       "chord": "C#",
+       "text": "بی"
+      },
+      {
+       "chord": "C",
+       "text": "جوابه"
+      }
+     ]
+    },
+    {
+     "text": "به تو بی دست و پا از من نصیحت ... اگه عاشق بشی خونت خرابه",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "به تو بی دست و"
+      },
+      {
+       "chord": "C#",
+       "text": "پا از من"
+      },
+      {
+       "chord": "C",
+       "text": "نصیحت ... اگه"
+      },
+      {
+       "chord": "Eb",
+       "text": "عاشق بشی"
+      },
+      {
+       "chord": "C#",
+       "text": "خونت"
+      },
+      {
+       "chord": "C",
+       "text": "خرابه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "چرا ای دل تو اینقدر سر به زیری ... به دام این و اون هر دم اسیری",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "چرا ای دل تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "اینقدر سر به"
+      },
+      {
+       "chord": "C",
+       "text": "زیری ... به دام"
+      },
+      {
+       "chord": "Fm",
+       "text": "این و اون هر"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دم"
+      },
+      {
+       "chord": "C",
+       "text": "اسیری"
+      }
+     ]
+    },
+    {
+     "text": "چرا گول میخوری با یک اشاره ... سحر شد تو هنوز چشمات بیداره …",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "چرا گول"
+      },
+      {
+       "chord": "Eb",
+       "text": "میخوری با یک"
+      },
+      {
+       "chord": "Fm",
+       "text": "اشاره ... سحر"
+      },
+      {
+       "chord": "Eb",
+       "text": "شد تو هنوز"
+      },
+      {
+       "chord": "C#",
+       "text": "چشمات"
+      },
+      {
+       "chord": "Eb",
+       "text": "بیداره"
+      },
+      {
+       "chord": "C",
+       "text": "…"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «برو ای دل بخواب»",
+   "lines": [
+    {
+     "text": "برو ای دل بخواب …",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "برو ای دل بخواب …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

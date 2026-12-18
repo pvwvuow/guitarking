@@ -1,0 +1,155 @@
+{
+ "slug": "gm1182",
+ "title": "چمدون",
+ "artist": "رستاک",
+ "titleEn": "Chamedoon",
+ "artistEn": "Rastaak",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "G",
+  "F#",
+  ""
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1182/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1182",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/rastak/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1182.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "دست بردار ایندفعه نمیتونی برگردی تو، ببین با زندگیم چیکار کردی تو، چجوری یادم بره نامردی تو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دست بردار ایندفعه نمیتونی"
+      },
+      {
+       "chord": "Em",
+       "text": "برگردی تو، ببین با زندگیم"
+      },
+      {
+       "chord": "Bm",
+       "text": "چیکار کردی تو،"
+      },
+      {
+       "chord": "G",
+       "text": "چجوری یادم بره"
+      },
+      {
+       "chord": "F#",
+       "text": "نامردی تو"
+      }
+     ]
+    },
+    {
+     "text": "دست بردار همه ی پلا رو خراب کردی باز، تو که رفتنو انتخاب کردی باز، چجوری دلمو جواب کردی باز",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دست بردار همه ی پلا رو"
+      },
+      {
+       "chord": "Em",
+       "text": "خراب کردی باز، تو که رفتنو"
+      },
+      {
+       "chord": "Bm",
+       "text": "انتخاب کردی باز،"
+      },
+      {
+       "chord": "G",
+       "text": "چجوری دلمو جواب"
+      },
+      {
+       "chord": "F#",
+       "text": "کردی باز"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "چمدونتو که بازم جمع کردی، دوباره اینجوری نگاهم کردی، به خدا بری نباید برگردی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "چمدونتو که بازم"
+      },
+      {
+       "chord": "Em",
+       "text": "جمع کردی، دوباره اینجوری"
+      },
+      {
+       "chord": "Bm",
+       "text": "نگاهم کردی،"
+      },
+      {
+       "chord": "G",
+       "text": "به خدا بری نباید"
+      },
+      {
+       "chord": "F#",
+       "text": "برگردی"
+      }
+     ]
+    },
+    {
+     "text": "وای همه ی پلارو خراب کردی باز، رو دلت زیادی حساب کردی باز، من دارم میمیرم و خونسردی باز",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "وای همه ی پلارو"
+      },
+      {
+       "chord": "Bm",
+       "text": "خراب کردی باز،"
+      },
+      {
+       "chord": "Em",
+       "text": "رو دلت زیادی"
+      },
+      {
+       "chord": "Bm",
+       "text": "حساب کردی باز،"
+      },
+      {
+       "chord": "G",
+       "text": "من دارم میمیرم و"
+      },
+      {
+       "chord": "F#",
+       "text": "خونسردی باز"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «دست بردار»",
+   "lines": [
+    {
+     "text": "دست بردار …",
+     "segments": [
+      {
+       "chord": "",
+       "text": "دست بردار …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

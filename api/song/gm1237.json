@@ -1,0 +1,147 @@
+{
+ "slug": "gm1237",
+ "title": "کوک حالم",
+ "artist": "سینا درخشنده",
+ "titleEn": "Kook-e Halam",
+ "artistEn": "Sina Derakhshandeh",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Bbm",
+  "Ab",
+  "F#",
+  "Fm",
+  "F",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1237/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1237",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-derakhshandeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1237.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "اینجوری که من آخه دلمو دادم برا تو اینجوری دلم داره هی میکنه هواتو",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "اینجوری که من آخه دلمو دادم برا تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "اینجوری دلم داره هی میکنه هواتو"
+      }
+     ]
+    },
+    {
+     "text": "عاشقت شدم کسی ام نمیاد به جا تو توی دل من آخه حک شد اون چشاتو",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "عاشقت شدم کسی ام نمیاد به جا تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "توی دل من آخه حک شد اون"
+      },
+      {
+       "chord": "F",
+       "text": "چشاتو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (×۲ در برگه)",
+   "lines": [
+    {
+     "text": "کوک کوکه حالم آخه عشقه تو دست و بالم دل تو رو میخواد میگن شده خوش به حالم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "کوک کوکه حالم آخه عشقه تو دست و بالم"
+      },
+      {
+       "chord": "Ab",
+       "text": "دل تو رو میخواد میگن شده خوش به حالم"
+      }
+     ]
+    },
+    {
+     "text": "شوخی که ندارم عشق شوخی سرش نمیشه جوری تورو میخوام هیشکی باورش نمیشه —",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "شوخی که ندارم عشق شوخی سرش نمیشه"
+      },
+      {
+       "chord": "Fm",
+       "text": "جوری تورو میخوام هیشکی باورش"
+      },
+      {
+       "chord": "F",
+       "text": "نمیشه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بگه هر کی هر چی تو فقط دلبر منی دستی دستی دیدی اومدی دلو ببری",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بگه هر کی هر چی تو فقط دلبر منی"
+      },
+      {
+       "chord": "Ab",
+       "text": "دستی دستی دیدی اومدی دلو ببری"
+      }
+     ]
+    },
+    {
+     "text": "خاصی واسم آخه میدونم از همه سری",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "خاصی واسم آخه میدونم"
+      },
+      {
+       "chord": "F",
+       "text": "از همه سری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «کوک کوکه حالم»",
+   "lines": [
+    {
+     "text": "↻ تکرار «کوک کوکه حالم...»",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «کوک کوکه حالم...»"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

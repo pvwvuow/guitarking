@@ -1,0 +1,273 @@
+{
+ "slug": "gm1203",
+ "title": "نزدیکای پاییز",
+ "artist": "سینا شعبانخانی",
+ "titleEn": "Nazdikaye Paeez",
+ "artistEn": "Sina Shabankhani",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Dm",
+  "F",
+  "Eb",
+  "Bb",
+  "Cm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1203/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1203",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-shabankhani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1203.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "هیچ وقت با جای خالیت سر نکردم ... باور کن من هرگز باور نکردم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "هیچ وقت با جای خالیت"
+      },
+      {
+       "chord": "Dm",
+       "text": "سر نکردم ..."
+      },
+      {
+       "chord": "F",
+       "text": "باور کن من هرگز"
+      },
+      {
+       "chord": "Eb",
+       "text": "باور نکردم"
+      }
+     ]
+    },
+    {
+     "text": "ای وای از این عشقای طولانی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "ای وای از این"
+      },
+      {
+       "chord": "Bb",
+       "text": "عشقای طولانی"
+      }
+     ]
+    },
+    {
+     "text": "تو گفتی رفتی اما من ندیدم ... من هیچ نشونی از رفتن ندیدم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو گفتی رفتی اما من"
+      },
+      {
+       "chord": "Dm",
+       "text": "ندیدم ... من هیچ"
+      },
+      {
+       "chord": "F",
+       "text": "نشونی از رفتن"
+      },
+      {
+       "chord": "Eb",
+       "text": "ندیدم"
+      }
+     ]
+    },
+    {
+     "text": "تو هستی اصلا این حرفا نیست",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تو هستی اصلا"
+      },
+      {
+       "chord": "Bb",
+       "text": "این حرفا نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "وابستگی یه درد بی درمونه ... من درد دارم غیر از تو کی میدونه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "وابستگی یه درد بی"
+      },
+      {
+       "chord": "Eb",
+       "text": "درمونه ... من"
+      },
+      {
+       "chord": "F",
+       "text": "درد دارم غیر از"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو کی میدونه"
+      }
+     ]
+    },
+    {
+     "text": "درمونم کن آخه فقط تو میتونی عزیز دلم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "درمونم کن آخه"
+      },
+      {
+       "chord": "Cm",
+       "text": "فقط تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "میتونی"
+      },
+      {
+       "chord": "Gm",
+       "text": "عزیز"
+      },
+      {
+       "chord": "Dm",
+       "text": "دلم"
+      }
+     ]
+    },
+    {
+     "text": "دل دل نکن دل دادم به احساست ... قربون اون قلب پاک حساست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دل دل نکن دل دادم"
+      },
+      {
+       "chord": "Eb",
+       "text": "به احساست ..."
+      },
+      {
+       "chord": "F",
+       "text": "قربون اون قلب"
+      },
+      {
+       "chord": "Dm",
+       "text": "پاک حساست"
+      }
+     ]
+    },
+    {
+     "text": "یک کلمه بگو با من میمونی عزیز دلم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "یک کلمه"
+      },
+      {
+       "chord": "Cm",
+       "text": "بگو با من"
+      },
+      {
+       "chord": "Dm",
+       "text": "میمونی"
+      },
+      {
+       "chord": "Gm",
+       "text": "عزیز دلم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "هوای تو که ابریه میفهمم نزدیکای پاییزه ... کنارمی کنارتم دست خودم نیست قلبم میریزه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "هوای تو که"
+      },
+      {
+       "chord": "Eb",
+       "text": "ابریه"
+      },
+      {
+       "chord": "F",
+       "text": "میفهمم نزدیکای"
+      },
+      {
+       "chord": "Dm",
+       "text": "پاییزه ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "کنارمی"
+      },
+      {
+       "chord": "Gm",
+       "text": "کنارتم"
+      },
+      {
+       "chord": "Eb",
+       "text": "دست خودم"
+      },
+      {
+       "chord": "F",
+       "text": "نیست"
+      },
+      {
+       "chord": "Dm",
+       "text": "قلبم"
+      },
+      {
+       "chord": "Bb",
+       "text": "میریزه"
+      }
+     ]
+    },
+    {
+     "text": "تو تنهایی منم تنها یه فکری کن به حال ما فقط تو موندی واسم از همه دنیا",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو تنهایی"
+      },
+      {
+       "chord": "Gm",
+       "text": "منم تنها"
+      },
+      {
+       "chord": "Cm",
+       "text": "یه فکری کن"
+      },
+      {
+       "chord": "Gm",
+       "text": "به حال ما"
+      },
+      {
+       "chord": "Dm",
+       "text": "فقط تو موندی"
+      },
+      {
+       "chord": "Gm",
+       "text": "واسم از همه دنیا"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

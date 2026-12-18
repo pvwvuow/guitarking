@@ -1,0 +1,146 @@
+{
+ "slug": "gm1176",
+ "title": "بهترین اتفاق",
+ "artist": "امو بند",
+ "titleEn": "Behtarin Etefagh",
+ "artistEn": "Emo Band",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "G#m",
+  "A",
+  "F#m",
+  "B"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1176/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1176",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/emo-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1176.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نه مگه میشه که چشم از رو تو برداشت بی تو زندگیم یه چیزی کم داشت تورو میخوام فقط مال خودم باش",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نه مگه میشه که چشم از رو تو برداشت"
+      },
+      {
+       "chord": "G#m",
+       "text": "بی تو زندگیم یه چیزی کم داشت"
+      },
+      {
+       "chord": "A",
+       "text": "تورو میخوام فقط مال خودم"
+      },
+      {
+       "chord": "G#m",
+       "text": "باش"
+      }
+     ]
+    },
+    {
+     "text": "نه نمیتونم ازت جداشم مگه میشه دوست نداشته باشم تویه فکر منی هر جا که باشم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نه نمیتونم ازت جداشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "مگه میشه دوست نداشته باشم"
+      },
+      {
+       "chord": "F#m",
+       "text": "تویه فکر منی"
+      },
+      {
+       "chord": "B",
+       "text": "هر جا که"
+      },
+      {
+       "chord": "G#m",
+       "text": "باشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تویی بهترین اتفاق زندگی من دوست دارم تورو بیشتر از خودم چه حس خوبی داره عاشقت شدن",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تویی بهترین اتفاق زندگی من"
+      },
+      {
+       "chord": "G#m",
+       "text": "دوست دارم تورو بیشتر از خودم"
+      },
+      {
+       "chord": "A",
+       "text": "چه حس خوبی داره عاشقت"
+      },
+      {
+       "chord": "G#m",
+       "text": "شدن"
+      }
+     ]
+    },
+    {
+     "text": "صدبار اگه بمیرمو زنده بشم بازم میشی اونی که من عاشقشم عشقم محاله که ازت دست بکشم من",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "صدبار اگه بمیرمو زنده بشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "بازم میشی اونی که من عاشقشم"
+      },
+      {
+       "chord": "A",
+       "text": "عشقم محاله که ازت دست بکشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "چشمات اخه تمومه زندگیم شده از تو حسی تو دلم کم نشده باید تو بمونی فقط مال خود من",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "چشمات اخه تمومه زندگیم شده"
+      },
+      {
+       "chord": "G#m",
+       "text": "از تو حسی تو دلم کم نشده"
+      },
+      {
+       "chord": "A",
+       "text": "باید تو بمونی فقط مال خود"
+      },
+      {
+       "chord": "G#m",
+       "text": "من"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

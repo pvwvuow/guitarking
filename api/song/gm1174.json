@@ -1,0 +1,213 @@
+{
+ "slug": "gm1174",
+ "title": "شمال",
+ "artist": "امین رستمی",
+ "titleEn": "Shomal",
+ "artistEn": "Amin Rostami",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "G",
+  "F",
+  "Dm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1174/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1174",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amin-rostami/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1174.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "هنوز زنگ میزنم به تلفن خاموش بعد یه سال ... جات خالی من بازم دارم تنها میرم شمال",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "هنوز زنگ میزنم"
+      },
+      {
+       "chord": "Am",
+       "text": "به تلفن خاموش"
+      },
+      {
+       "chord": "G",
+       "text": "بعد یه سال"
+      },
+      {
+       "chord": "F",
+       "text": "... جات خالی من"
+      },
+      {
+       "chord": "G",
+       "text": "بازم دارم"
+      },
+      {
+       "chord": "F",
+       "text": "تنها میرم"
+      },
+      {
+       "chord": "Em",
+       "text": "شمال"
+      }
+     ]
+    },
+    {
+     "text": "جاده ها دلشون تنگه واسه ی ما دوتا ... عشق من برگرد من نیستم مال این بازیا",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "جاده ها دلشون تنگه"
+      },
+      {
+       "chord": "Am",
+       "text": "واسه ی ما دوتا"
+      },
+      {
+       "chord": "G",
+       "text": "... عشق من"
+      },
+      {
+       "chord": "F",
+       "text": "برگرد من"
+      },
+      {
+       "chord": "G",
+       "text": "نیستم"
+      },
+      {
+       "chord": "F",
+       "text": "مال این"
+      },
+      {
+       "chord": "Em",
+       "text": "بازیا"
+      }
+     ]
+    },
+    {
+     "text": "بهت وابستم هنوز به تو دل بستم هنوز ... کاش برگردی یه روز دل ساده بسوز",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "بهت وابستم"
+      },
+      {
+       "chord": "G",
+       "text": "هنوز"
+      },
+      {
+       "chord": "Em",
+       "text": "به تو دل"
+      },
+      {
+       "chord": "F",
+       "text": "بستم"
+      },
+      {
+       "chord": "Dm",
+       "text": "هنوز"
+      },
+      {
+       "chord": "F",
+       "text": "... کاش"
+      },
+      {
+       "chord": "Em",
+       "text": "برگردی یه روز"
+      },
+      {
+       "chord": "F",
+       "text": "دل ساده"
+      },
+      {
+       "chord": "F",
+       "text": "بسوز"
+      },
+      {
+       "chord": "G",
+       "text": ""
+      },
+      {
+       "chord": "Am",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "یه لحظش یه سال یه سال و چجور طاقت آورد دلت ... عشق من خوب بیا بگو چی بوده مشکلت",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یه لحظش یه سال"
+      },
+      {
+       "chord": "Am",
+       "text": "یه سال و چجور"
+      },
+      {
+       "chord": "G",
+       "text": "طاقت آورد"
+      },
+      {
+       "chord": "F",
+       "text": "دلت"
+      },
+      {
+       "chord": "G",
+       "text": "... عشق من خوب"
+      },
+      {
+       "chord": "F",
+       "text": "بیا بگو چی بوده"
+      },
+      {
+       "chord": "Em",
+       "text": "مشکلت"
+      }
+     ]
+    },
+    {
+     "text": "چی شده مگه میشه تموم بشه اونقد عشق ... از دلت چجوری یه دفعه یهو پر زدش",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چی شده مگه میشه"
+      },
+      {
+       "chord": "Am",
+       "text": "تموم بشه"
+      },
+      {
+       "chord": "G",
+       "text": "اونقد عشق"
+      },
+      {
+       "chord": "F",
+       "text": "... از دلت"
+      },
+      {
+       "chord": "G",
+       "text": "چجوری"
+      },
+      {
+       "chord": "F",
+       "text": "یه دفعه یهو پر"
+      },
+      {
+       "chord": "Em",
+       "text": "زدش"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

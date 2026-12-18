@@ -1,0 +1,411 @@
+{
+ "slug": "gm1191",
+ "title": "اتفاقی دیدمت",
+ "artist": "علیرضا طلیسچی",
+ "titleEn": "Etefaghi Didamet",
+ "artistEn": "Alireza Talischi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Cm",
+  "Gm",
+  "Ab",
+  "Fm",
+  "Bb",
+  "Eb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1191/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1191",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/alireza-talischi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1191.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "تو خلوتم پا بذار بشکنم بذار با فکرت حس عاشقی بمیره توم تا دل بکنم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو خلوتم پا"
+      },
+      {
+       "chord": "Gm",
+       "text": "بذار بشکنم بذار با"
+      },
+      {
+       "chord": "Gm",
+       "text": "فکرت"
+      },
+      {
+       "chord": "Ab",
+       "text": "حس عاشقی"
+      },
+      {
+       "chord": "Cm",
+       "text": "بمیره"
+      },
+      {
+       "chord": "Fm",
+       "text": "توم تا دل بکنم"
+      }
+     ]
+    },
+    {
+     "text": "باید بگذره تا یادم بره مقصر تموم لحظه های بی کسیم خود منم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "باید"
+      },
+      {
+       "chord": "Ab",
+       "text": "بگذره تا"
+      },
+      {
+       "chord": "Eb",
+       "text": "یادم"
+      },
+      {
+       "chord": "Bb",
+       "text": "بره مقصر"
+      },
+      {
+       "chord": "Ab",
+       "text": "تموم لحظه های"
+      },
+      {
+       "chord": "Fm",
+       "text": "بی کسیم"
+      },
+      {
+       "chord": "Cm",
+       "text": "خود منم"
+      }
+     ]
+    },
+    {
+     "text": "ببین زخممو هنوز مونده جاش هنوز روی قلبم از تو یادگاریه هوامو داشته باش",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ببین زخممو هنوز"
+      },
+      {
+       "chord": "Gm",
+       "text": "مونده جاش هنوز روی قلبم"
+      },
+      {
+       "chord": "Ab",
+       "text": "از تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "یادگاریه"
+      },
+      {
+       "chord": "Fm",
+       "text": "هوامو داشته باش"
+      }
+     ]
+    },
+    {
+     "text": "دلم پیشته خوب این نمیشه که تو غرق زندگیتو دلم هنوز تو اشک و گریه هاش",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دلم"
+      },
+      {
+       "chord": "Fm",
+       "text": "پیشته خوب"
+      },
+      {
+       "chord": "Ab",
+       "text": "این نمیشه که"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو غرق زندگیتو"
+      },
+      {
+       "chord": "Bb",
+       "text": "دلم هنوز تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "اشک و گریه"
+      },
+      {
+       "chord": "Cm",
+       "text": "هاش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بعد چند سال اتفاقی دیدمت انگار یکی پاهامو پابند زد",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بعد"
+      },
+      {
+       "chord": "Bb",
+       "text": "چند"
+      },
+      {
+       "chord": "Ab",
+       "text": "سال اتفاقی"
+      },
+      {
+       "chord": "Gm",
+       "text": "دیدمت"
+      },
+      {
+       "chord": "Ab",
+       "text": "انگار یکی"
+      },
+      {
+       "chord": "Bb",
+       "text": "پاهامو"
+      },
+      {
+       "chord": "Ab",
+       "text": "پابند"
+      },
+      {
+       "chord": "Gm",
+       "text": "زد"
+      }
+     ]
+    },
+    {
+     "text": "با یه بچه رد شدی که خیریه شد به من یه لبخند زد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "با یه بچه رد شدی"
+      },
+      {
+       "chord": "Ab",
+       "text": "که خیریه شد به من"
+      },
+      {
+       "chord": "Gm",
+       "text": "یه لبخند"
+      },
+      {
+       "chord": "Cm",
+       "text": "زد"
+      },
+      {
+       "chord": "Gm",
+       "text": ""
+      },
+      {
+       "chord": "Fm",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "اتفاقی دیدمش چقدر شبیه تو مثه ماهه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اتفاقی دیدمش"
+      },
+      {
+       "chord": "Ab",
+       "text": "چقدر شبیه تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "مثه ماهه"
+      },
+      {
+       "chord": "Ab",
+       "text": ""
+      },
+      {
+       "chord": "Gm",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "سهم من سکوته و (ادامه مسیر و این راهه) (۲ مرتبه)",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "سهم من"
+      },
+      {
+       "chord": "Ab",
+       "text": "سکوته و (ادامه"
+      },
+      {
+       "chord": "Gm",
+       "text": "مسیر و این"
+      },
+      {
+       "chord": "Cm",
+       "text": "راهه)"
+      },
+      {
+       "chord": "Gm",
+       "text": "(۲"
+      },
+      {
+       "chord": "Fm",
+       "text": "مرتبه)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "بی تو لحظه های من نمیگذرن ازم عطر تو هنوز مونده روی پیرهنم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بی تو لحظه های من"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمیگذرن"
+      },
+      {
+       "chord": "Gm",
+       "text": "ازم عطر"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو هنوز"
+      },
+      {
+       "chord": "Gm",
+       "text": "مونده روی"
+      },
+      {
+       "chord": "Ab",
+       "text": "پیرهنم"
+      }
+     ]
+    },
+    {
+     "text": "خوب ببین منو وقتی میشکنم میشکنم ولی یه لحظه دل نمیکنم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خوب"
+      },
+      {
+       "chord": "Ab",
+       "text": "ببین منو"
+      },
+      {
+       "chord": "Cm",
+       "text": "وقتی"
+      },
+      {
+       "chord": "Fm",
+       "text": "میشکنم"
+      },
+      {
+       "chord": "Ab",
+       "text": "میشکنم ولی"
+      },
+      {
+       "chord": "Gm",
+       "text": "یه لحظه دل"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمیکنم"
+      }
+     ]
+    },
+    {
+     "text": "بعد تو نمیدونی دلم چه حالیه بارون میاد و عطرش    این حوالیه هوا عالیه جات خالیه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بعد تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیدونی"
+      },
+      {
+       "chord": "Ab",
+       "text": "دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "چه حالیه بارون"
+      },
+      {
+       "chord": "Ab",
+       "text": "میاد و عطرش"
+      },
+      {
+       "chord": "Fm",
+       "text": ""
+      },
+      {
+       "chord": "Gm",
+       "text": ""
+      },
+      {
+       "chord": "Ab",
+       "text": ""
+      },
+      {
+       "chord": "Gm",
+       "text": "این حوالیه هوا"
+      },
+      {
+       "chord": "Cm",
+       "text": "عالیه جات خالیه"
+      }
+     ]
+    },
+    {
+     "text": "تو چه میدونی دلم الان چه حالیه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو چه"
+      },
+      {
+       "chord": "Ab",
+       "text": "میدونی دلم"
+      },
+      {
+       "chord": "Gm",
+       "text": "الان چه"
+      },
+      {
+       "chord": "Cm",
+       "text": "حالیه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

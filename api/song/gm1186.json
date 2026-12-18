@@ -1,0 +1,137 @@
+{
+ "slug": "gm1186",
+ "title": "این خیابونا",
+ "artist": "ماکان بند",
+ "titleEn": "In Khiaboona",
+ "artistEn": "Macan Band",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "B",
+  "C#m",
+  "G#m",
+  "A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1186/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1186",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/macan-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1186.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "راه میوفتم تو خیابون هر جارو میبینم ... یاد تو میوفتم یاد قدم هات",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "راه میوفتم تو"
+      },
+      {
+       "chord": "B",
+       "text": "خیابون"
+      },
+      {
+       "chord": "C#m",
+       "text": "هر جارو"
+      },
+      {
+       "chord": "F#m",
+       "text": "میبینم ... یاد تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "میوفتم یاد قدم هات"
+      }
+     ]
+    },
+    {
+     "text": "راه میوفتم تو خیابون پر بغض تو سینم ... یادته میگفتم مال من غمات مال من غمات",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "راه میوفتم تو"
+      },
+      {
+       "chord": "B",
+       "text": "خیابون"
+      },
+      {
+       "chord": "C#m",
+       "text": "پر بغض"
+      },
+      {
+       "chord": "F#m",
+       "text": "تو سینم ... یادته"
+      },
+      {
+       "chord": "G#m",
+       "text": "میگفتم مال من غمات مال من"
+      },
+      {
+       "chord": "A",
+       "text": "غمات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "این خیابونا عطرتو دارن همیشه عطرتو که کم نمیشه عطرتو که کم نمیشه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "این خیابونا"
+      },
+      {
+       "chord": "G#m",
+       "text": "عطرتو دارن همیشه"
+      },
+      {
+       "chord": "F#m",
+       "text": "عطرتو که کم نمیشه"
+      },
+      {
+       "chord": "G#m",
+       "text": "عطرتو که کم نمیشه"
+      }
+     ]
+    },
+    {
+     "text": "این خیابونا منو که بی تو میبینن زیرپای من میشینن تا رسیدن",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "این خیابونا"
+      },
+      {
+       "chord": "B",
+       "text": "منو که بی تو"
+      },
+      {
+       "chord": "A",
+       "text": "میبینن"
+      },
+      {
+       "chord": "G#m",
+       "text": "زیرپای من میشینن"
+      },
+      {
+       "chord": "C#m",
+       "text": "تا رسیدن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

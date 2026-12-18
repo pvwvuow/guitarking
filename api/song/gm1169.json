@@ -1,0 +1,217 @@
+{
+ "slug": "gm1169",
+ "title": "پاییز",
+ "artist": "امین بانی",
+ "titleEn": "Paeez",
+ "artistEn": "Amin Bani",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "D#m",
+  "G#m",
+  "E",
+  "F#",
+  "C#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1169/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1169",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amin-bani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1169.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "پاییز یعنی یک غمه دیگه یعنی یه سال مبهمه دیگه ... من از همون پاییز که رفتی کلا شدم یک آدمه دیگه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "پاییز یعنی"
+      },
+      {
+       "chord": "G#m",
+       "text": "یک غمه دیگه"
+      },
+      {
+       "chord": "E",
+       "text": "یعنی یه سال"
+      },
+      {
+       "chord": "F#",
+       "text": "مبهمه دیگه"
+      },
+      {
+       "chord": "D#m",
+       "text": "... من از همون"
+      },
+      {
+       "chord": "C#m",
+       "text": "پاییز که رفتی"
+      },
+      {
+       "chord": "G#m",
+       "text": "کلا شدم یک"
+      },
+      {
+       "chord": "D#m",
+       "text": "آدمه دیگه"
+      }
+     ]
+    },
+    {
+     "text": "با اولین برگی که میریزه دلتنگی های من شروع میشه ... جوری تنم می لرزه که یک شب با موج سرما روبرو میشه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "با اولین برگی"
+      },
+      {
+       "chord": "G#m",
+       "text": "که میریزه"
+      },
+      {
+       "chord": "E",
+       "text": "دلتنگی های من"
+      },
+      {
+       "chord": "F#",
+       "text": "شروع میشه"
+      },
+      {
+       "chord": "D#m",
+       "text": "... جوری تنم"
+      },
+      {
+       "chord": "C#m",
+       "text": "می لرزه که"
+      },
+      {
+       "chord": "G#m",
+       "text": "یک شب با موج سرما"
+      },
+      {
+       "chord": "D#m",
+       "text": "روبرو میشه"
+      }
+     ]
+    },
+    {
+     "text": "منو زخمی رها کردی ببین با من چه کردی ... خلاصم کن همین حالا اگه قراره برگردی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "منو زخمی"
+      },
+      {
+       "chord": "D#m",
+       "text": "رها کردی"
+      },
+      {
+       "chord": "E",
+       "text": "ببین با من"
+      },
+      {
+       "chord": "D#m",
+       "text": "چه کردی"
+      },
+      {
+       "chord": "C#m",
+       "text": "... خلاصم کن"
+      },
+      {
+       "chord": "G#m",
+       "text": "همین حالا"
+      },
+      {
+       "chord": "F#",
+       "text": "اگه"
+      },
+      {
+       "chord": "E",
+       "text": "قراره"
+      },
+      {
+       "chord": "D#m",
+       "text": "برگردی"
+      }
+     ]
+    },
+    {
+     "text": "با اولین برگی که میریزه انگار که تو قطبه این خونه ... از بعد اون پاییز یک عمره هر روز این خونه زمستونه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "با اولین برگی"
+      },
+      {
+       "chord": "G#m",
+       "text": "که میریزه"
+      },
+      {
+       "chord": "E",
+       "text": "انگار که تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "قطبه این خونه"
+      },
+      {
+       "chord": "C#m",
+       "text": "... از بعد اون"
+      },
+      {
+       "chord": "F#",
+       "text": "پاییز یک عمره"
+      },
+      {
+       "chord": "D#m",
+       "text": "هر روز این خونه"
+      },
+      {
+       "chord": "G#m",
+       "text": "زمستونه"
+      }
+     ]
+    },
+    {
+     "text": "راحت نمیتونم بفهمونم حس کردن این درد یعنی چی ... یک روز تنها شی بهت میگم تنهایی یک مرد یعنی چی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "راحت نمیتونم"
+      },
+      {
+       "chord": "G#m",
+       "text": "بفهمونم حس"
+      },
+      {
+       "chord": "F#",
+       "text": "کردن این درد"
+      },
+      {
+       "chord": "C#m",
+       "text": "یعنی چی"
+      },
+      {
+       "chord": "F#",
+       "text": "... یک روز تنها شی"
+      },
+      {
+       "chord": "E",
+       "text": "بهت میگم تنهایی یک مرد"
+      },
+      {
+       "chord": "D#m",
+       "text": "یعنی چی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

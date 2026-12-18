@@ -1,0 +1,140 @@
+{
+ "slug": "gm1216",
+ "title": "درد دل",
+ "artist": "محسن ابراهیم‌زاده",
+ "titleEn": "Dard-e Del",
+ "artistEn": "Mohsen Ebrahimzadeh",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G#m",
+  "E",
+  "C#m",
+  "D#m",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1216/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1216",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohsen-ebrahimzadeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1216.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یکی بیاد منو آروم کنه به این دلم مفهوم کنه ... تکلیف بی قراریمو واسه من معلوم کنه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "یکی بیاد منو آروم کنه"
+      },
+      {
+       "chord": "E",
+       "text": "به این دلم مفهوم کنه ..."
+      },
+      {
+       "chord": "C#m",
+       "text": "تکلیف بی قراریمو"
+      },
+      {
+       "chord": "D#m",
+       "text": "واسه من معلوم کنه"
+      }
+     ]
+    },
+    {
+     "text": "دلم میخواد جار بزنم اشکامو کنار بزنم ... آخه دیوونم کرده دله اینا درد دله",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "دلم میخواد جار بزنم"
+      },
+      {
+       "chord": "E",
+       "text": "اشکامو کنار بزنم ..."
+      },
+      {
+       "chord": "C#m",
+       "text": "آخه دیوونم کرده"
+      },
+      {
+       "chord": "D#m",
+       "text": "دله اینا درد دله"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "هرکی تو دلم اومد فرداش با دلم بد شد ... از این دل بی قرار من راحت رد شد (×۲)",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "هرکی تو دلم اومد"
+      },
+      {
+       "chord": "E",
+       "text": "فرداش با دلم بد شد ..."
+      },
+      {
+       "chord": "C#m",
+       "text": "از این دل بی قرار من"
+      },
+      {
+       "chord": "D#m",
+       "text": "راحت رد شد (×۲)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "به خیالت شرایط عادی دارم نمیدونی چه حالت حادی دارم توی دلم یه داد بی دادی دارم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "به خیالت شرایط عادی دارم"
+      },
+      {
+       "chord": "E",
+       "text": "نمیدونی چه حالت حادی دارم"
+      },
+      {
+       "chord": "C#m",
+       "text": "توی دلم یه داد"
+      },
+      {
+       "chord": "D#m",
+       "text": "بی دادی دارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «دلم میخواد جار بزنم»",
+   "lines": [
+    {
+     "text": "دلم میخواد جار بزنم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "دلم میخواد جار بزنم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

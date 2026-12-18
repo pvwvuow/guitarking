@@ -1,0 +1,237 @@
+{
+ "slug": "gm1223",
+ "title": "اومدی پیشم",
+ "artist": "میلاد بابایی",
+ "titleEn": "Oomadi Pisham",
+ "artistEn": "Milad Babaei",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "F",
+  "G",
+  "Em",
+  "Dm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1223/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1223",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/milad-babaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1223.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "اومدی پیشم محو تو میشم حالا با دستای من آرومی ... منو بی‌خوابی خیلی جذابی من بمیرم تو انقدر خانومی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اومدی پیشم محو"
+      },
+      {
+       "chord": "F",
+       "text": "تو میشم حالا"
+      },
+      {
+       "chord": "G",
+       "text": "با دستای من"
+      },
+      {
+       "chord": "Em",
+       "text": "آرومی ... منو"
+      },
+      {
+       "chord": "G",
+       "text": "بی‌خوابی خیلی"
+      },
+      {
+       "chord": "F",
+       "text": "جذابی من بمیرم"
+      },
+      {
+       "chord": "G",
+       "text": "تو انقدر"
+      },
+      {
+       "chord": "Am",
+       "text": "خانومی"
+      }
+     ]
+    },
+    {
+     "text": "حس تو چشام بهت بیماره یه جوری که از همه بیزاره ... انقده مهم شدی واسم که همه چی بهت بستگی داره …",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "حس تو چشام"
+      },
+      {
+       "chord": "Dm",
+       "text": "بهت بیماره"
+      },
+      {
+       "chord": "Em",
+       "text": "یه جوری که از"
+      },
+      {
+       "chord": "Dm",
+       "text": "همه بیزاره ..."
+      },
+      {
+       "chord": "Am",
+       "text": "انقده مهم"
+      },
+      {
+       "chord": "G",
+       "text": "شدی واسم"
+      },
+      {
+       "chord": "F",
+       "text": "که همه چی"
+      },
+      {
+       "chord": "Em",
+       "text": "بهت بستگی"
+      },
+      {
+       "chord": "G",
+       "text": "داره"
+      },
+      {
+       "chord": "F",
+       "text": "…"
+      }
+     ]
+    },
+    {
+     "text": "همه میگن تو زیادشی نمیشه که واسه من تو عادی شی ... اگه دستات برای من باشه همین روزا عاشق من میشی …",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "همه میگن تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "زیادشی نمیشه"
+      },
+      {
+       "chord": "Em",
+       "text": "که واسه من"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو عادی شی ..."
+      },
+      {
+       "chord": "Am",
+       "text": "اگه دستات"
+      },
+      {
+       "chord": "G",
+       "text": "برای من"
+      },
+      {
+       "chord": "F",
+       "text": "باشه همین"
+      },
+      {
+       "chord": "Em",
+       "text": "روزا عاشق"
+      },
+      {
+       "chord": "G",
+       "text": "من میشی"
+      },
+      {
+       "chord": "F",
+       "text": "…"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «اومدی پیشم»",
+   "lines": [
+    {
+     "text": "اومدی پیشم …",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اومدی پیشم …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "دیگه با تو خوشبختی نزدیکه با خودم بدم نباشی که ... اما میدونی واسه من اینجا تو باشی همه چی رومانتیکه … …",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دیگه با تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "خوشبختی نزدیکه"
+      },
+      {
+       "chord": "Em",
+       "text": "با خودم بدم"
+      },
+      {
+       "chord": "Dm",
+       "text": "نباشی که ..."
+      },
+      {
+       "chord": "Am",
+       "text": "اما میدونی"
+      },
+      {
+       "chord": "G",
+       "text": "واسه من اینجا"
+      },
+      {
+       "chord": "F",
+       "text": "تو باشی همه"
+      },
+      {
+       "chord": "Em",
+       "text": "چی رومانتیکه"
+      },
+      {
+       "chord": "G",
+       "text": "…"
+      },
+      {
+       "chord": "F",
+       "text": "…"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «همه میگن تو زیادشی»",
+   "lines": [
+    {
+     "text": "همه میگن تو زیادشی …",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "همه میگن تو زیادشی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "slug": "gm1175",
+ "title": "غصه نخور",
+ "artist": "معین راهبر",
+ "titleEn": "Ghose Nakhor",
+ "artistEn": "Moein Rahbar",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Gm",
+  "Ab",
+  "Cm",
+  "Fm",
+  "Eb",
+  "Bb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1175/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1175",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/moein-rahbar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1175.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "واسه ی اونکه رفته دیگه غصه نخور با خودت اینجوری نکن از همه نبر",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "واسه ی اونکه رفته دیگه"
+      },
+      {
+       "chord": "Ab",
+       "text": "غصه نخور با خودت"
+      },
+      {
+       "chord": "Gm",
+       "text": "اینجوری نکن"
+      },
+      {
+       "chord": "Ab",
+       "text": "از همه نبر"
+      }
+     ]
+    },
+    {
+     "text": "اون اگه دوست داشت به پات می موند کارو به اینجا نمیکشوند تو رو ته خط نمیرسوند",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اون اگه دوست داشت"
+      },
+      {
+       "chord": "Gm",
+       "text": "به پات می موند"
+      },
+      {
+       "chord": "Ab",
+       "text": "کارو به اینجا نمیکشوند"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو رو ته خط نمیرسوند"
+      }
+     ]
+    },
+    {
+     "text": "شب تا صبح بیدار که چی پشت هم سیگار که چی گریه واسه اونی که گفت تنهام بذار که چی",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "شب تا صبح بیدار"
+      },
+      {
+       "chord": "Fm",
+       "text": "که چی"
+      },
+      {
+       "chord": "Ab",
+       "text": "پشت هم سیگار"
+      },
+      {
+       "chord": "Gm",
+       "text": "که چی"
+      },
+      {
+       "chord": "Bb",
+       "text": "گریه واسه"
+      },
+      {
+       "chord": "Ab",
+       "text": "اونی که گفت"
+      },
+      {
+       "chord": "Fm",
+       "text": "تنهام بذار"
+      },
+      {
+       "chord": "Gm",
+       "text": "که چی"
+      }
+     ]
+    },
+    {
+     "text": "هر چی میگفت نمی مونه باورت نشد هر چی میخواست بفهمی اما سرت نشد",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "هر چی میگفت"
+      },
+      {
+       "chord": "Fm",
+       "text": "نمی مونه باورت نشد"
+      },
+      {
+       "chord": "Eb",
+       "text": "هر چی میخواست"
+      },
+      {
+       "chord": "Fm",
+       "text": "بفهمی اما سرت نشد"
+      }
+     ]
+    },
+    {
+     "text": "تو سرش یه رویای دیگه بود تویه یه دنیای دیگه بود دلش اصلا جای دیگه بود",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو سرش یه رویای دیگه بود"
+      },
+      {
+       "chord": "Gm",
+       "text": "تویه یه دنیای دیگه بود"
+      },
+      {
+       "chord": "Ab",
+       "text": "دلش اصلا جای"
+      },
+      {
+       "chord": "Fm",
+       "text": "دیگه بود"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

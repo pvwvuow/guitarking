@@ -1,0 +1,234 @@
+{
+ "slug": "gm1202",
+ "title": "منزوی",
+ "artist": "رستاک",
+ "titleEn": "Monzavi",
+ "artistEn": "Rastaak",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Bm",
+  "G",
+  "Am",
+  "B",
+  "D",
+  "C"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1202/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1202",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/rastak/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1202.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خودمو دور کردم از چشمات که بیوفته تبت از آغوشم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خودمو دور کردم از چشمات"
+      },
+      {
+       "chord": "Bm",
+       "text": "که بیوفته تبت از آغوشم"
+      }
+     ]
+    },
+    {
+     "text": "از همون شب موهام سفید شد و از همون شب سیاه می پوشم از همون شب",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "از همون شب موهام سفید شد"
+      },
+      {
+       "chord": "Am",
+       "text": "و از همون شب سیاه می پوشم"
+      },
+      {
+       "chord": "B",
+       "text": "از همون شب"
+      }
+     ]
+    },
+    {
+     "text": "ترک کردم هوای دختریو که هواییم کرده بود چشاش",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ترک کردم هوای دختریو"
+      },
+      {
+       "chord": "Bm",
+       "text": "که هواییم کرده بود چشاش"
+      }
+     ]
+    },
+    {
+     "text": "توی تب سوختم نفهمیدی تب واگیر من مراقب باش مراقب باش",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "توی تب سوختم نفهمیدی"
+      },
+      {
+       "chord": "Am",
+       "text": "تب واگیر من مراقب باش"
+      },
+      {
+       "chord": "B",
+       "text": "مراقب باش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "فک کردی تمام مشکل تو توی آغوش گرم حل کردی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "فک"
+      },
+      {
+       "chord": "D",
+       "text": "کردی تمام"
+      },
+      {
+       "chord": "Em",
+       "text": "مشکل"
+      },
+      {
+       "chord": "D",
+       "text": "تو توی"
+      },
+      {
+       "chord": "G",
+       "text": "آغوش گرم حل"
+      },
+      {
+       "chord": "C",
+       "text": "کردی"
+      }
+     ]
+    },
+    {
+     "text": "نه عزیزم کدوم آرامش منه دیوونه رو بغل کردی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نه عزیزم کدوم"
+      },
+      {
+       "chord": "B",
+       "text": "آرامش منه"
+      },
+      {
+       "chord": "C",
+       "text": "دیوونه رو بغل کردی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "همه میگن که مردا معمولا زیر آواره غم قوی میشن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "همه میگن که مردا"
+      },
+      {
+       "chord": "D",
+       "text": "معمولا"
+      },
+      {
+       "chord": "G",
+       "text": "زیر آواره غم"
+      },
+      {
+       "chord": "C",
+       "text": "قوی میشن"
+      }
+     ]
+    },
+    {
+     "text": "بعضی از مردا اما میشکنن شکل شعرای منزوی میشن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بعضی از مردا"
+      },
+      {
+       "chord": "B",
+       "text": "اما میشکنن"
+      },
+      {
+       "chord": "Am",
+       "text": "شکل شعرای"
+      },
+      {
+       "chord": "B",
+       "text": "منزوی میشن"
+      }
+     ]
+    },
+    {
+     "text": "تو دل خونه نه عزیز دلم مردا تو راه خونه میبارن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تو دل خونه نه"
+      },
+      {
+       "chord": "D",
+       "text": "عزیز دلم"
+      },
+      {
+       "chord": "G",
+       "text": "مردا تو راه"
+      },
+      {
+       "chord": "C",
+       "text": "خونه میبارن"
+      }
+     ]
+    },
+    {
+     "text": "مثل ابرای سرد و سنگینن که همیشه شبونه میبارن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مثل ابرای سرد و"
+      },
+      {
+       "chord": "B",
+       "text": "سنگینن که"
+      },
+      {
+       "chord": "Am",
+       "text": "همیشه شبونه"
+      },
+      {
+       "chord": "B",
+       "text": "میبارن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "slug": "gm1240",
+ "title": "انفرادی",
+ "artist": "حمید هیراد",
+ "titleEn": "Enferadi",
+ "artistEn": "Hamid Hiraad",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G#m",
+  "C#m",
+  "A",
+  "F#m",
+  "B"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1240/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1240",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-hirad/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1240.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "گر با دگران سحر کنی وای بر من ... از کوی دگر گذر کنی وای بر من",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "گر با دگران"
+      },
+      {
+       "chord": "C#m",
+       "text": "سحر کنی وای"
+      },
+      {
+       "chord": "A",
+       "text": "بر من ... از کوی"
+      },
+      {
+       "chord": "F#m",
+       "text": "دگر گذر کنی وای"
+      },
+      {
+       "chord": "G#m",
+       "text": "بر من"
+      }
+     ]
+    },
+    {
+     "text": "چه آشوبی شوم هر دم که دل میبری از هر کس ... چه جنجالی به پا کردی تو در این قلب دلواپس",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "چه آشوبی"
+      },
+      {
+       "chord": "G#m",
+       "text": "شوم هر دم"
+      },
+      {
+       "chord": "C#m",
+       "text": "که دل میبری"
+      },
+      {
+       "chord": "G#m",
+       "text": "از هر کس ..."
+      },
+      {
+       "chord": "C#m",
+       "text": "چه جنجالی"
+      },
+      {
+       "chord": "F#m",
+       "text": "به پا کردی تو در"
+      },
+      {
+       "chord": "B",
+       "text": "این قلب"
+      },
+      {
+       "chord": "F#m",
+       "text": "دلواپس"
+      }
+     ]
+    },
+    {
+     "text": "چه جنجالی به پا کردی تو در این قلب دلواپس",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "چه جنجالی به پا"
+      },
+      {
+       "chord": "F#m",
+       "text": "کردی تو در این"
+      },
+      {
+       "chord": "G#m",
+       "text": "قلب دلواپس"
+      }
+     ]
+    },
+    {
+     "text": "انفرادی شده سلول به سلول تنم ... خود من در خود من در خود من زندانیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "انفرادی شده سلول"
+      },
+      {
+       "chord": "B",
+       "text": "به سلول"
+      },
+      {
+       "chord": "A",
+       "text": "تنم ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "خود من در"
+      },
+      {
+       "chord": "B",
+       "text": "خود من در"
+      },
+      {
+       "chord": "A",
+       "text": "خود"
+      },
+      {
+       "chord": "G#m",
+       "text": "من"
+      },
+      {
+       "chord": "F#m",
+       "text": "زندانیست"
+      }
+     ]
+    },
+    {
+     "text": "انفرادی همه شب من به خیابون میزنم ... خسته از حال و هوایی که به این ویرانیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "انفرادی همه شب"
+      },
+      {
+       "chord": "B",
+       "text": "من به"
+      },
+      {
+       "chord": "A",
+       "text": "خیابون میزنم ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "خسته از"
+      },
+      {
+       "chord": "B",
+       "text": "حال و هوایی"
+      },
+      {
+       "chord": "A",
+       "text": "که به این"
+      },
+      {
+       "chord": "G#m",
+       "text": "ویرانیست"
+      }
+     ]
+    },
+    {
+     "text": "از تو بگذشتم و بگذاشتمت با دگران ... رفتم از کوی تو اما عقب سر نگران",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "از تو بگذشتم و"
+      },
+      {
+       "chord": "A",
+       "text": "بگذاشتمت با دگران ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "رفتم از کوی تو اما عقب"
+      },
+      {
+       "chord": "G#m",
+       "text": "سر نگران"
+      }
+     ]
+    },
+    {
+     "text": "ما گذشتیم و گذشت آنچه تو با ما کردی ... تو بمان با دگران وای به حال دگران",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "ما گذشتیم"
+      },
+      {
+       "chord": "G#m",
+       "text": "و گذشت"
+      },
+      {
+       "chord": "C#m",
+       "text": "آنچه تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "با ما کردی ..."
+      },
+      {
+       "chord": "C#m",
+       "text": "تو بمان"
+      },
+      {
+       "chord": "F#m",
+       "text": "با دگران"
+      },
+      {
+       "chord": "A",
+       "text": "وای به حال"
+      },
+      {
+       "chord": "G#m",
+       "text": "دگران"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «انفرادی شده»",
+   "lines": [
+    {
+     "text": "انفرادی شده …",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "انفرادی شده …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

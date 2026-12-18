@@ -1,0 +1,209 @@
+{
+ "slug": "gm1208",
+ "title": "صدای بارون",
+ "artist": "امیرعباس گلاب",
+ "titleEn": "Sedaye Baroon",
+ "artistEn": "Amirabbas Golab",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "C",
+  "Am",
+  "Bm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1208/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1208",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amirabbas-golab/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1208.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "صدای بارون من سرگردون هنوز تو فکرم تو فکرت خانوم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "صدای بارون"
+      },
+      {
+       "chord": "D",
+       "text": "من"
+      },
+      {
+       "chord": "Em",
+       "text": "سرگردون"
+      },
+      {
+       "chord": "D",
+       "text": "هنوز"
+      },
+      {
+       "chord": "Em",
+       "text": "تو"
+      },
+      {
+       "chord": "D",
+       "text": "فکرم تو"
+      },
+      {
+       "chord": "Em",
+       "text": "فکرت"
+      },
+      {
+       "chord": "D",
+       "text": "خانوم"
+      }
+     ]
+    },
+    {
+     "text": "صدای بارون من سرگردون (دارم میمیرم ولی آروم آروم) (×۲)",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "صدای بارون"
+      },
+      {
+       "chord": "D",
+       "text": "من"
+      },
+      {
+       "chord": "Em",
+       "text": "سرگردون"
+      },
+      {
+       "chord": "D",
+       "text": "(دارم"
+      },
+      {
+       "chord": "Em",
+       "text": "میمیرم"
+      },
+      {
+       "chord": "D",
+       "text": "ولی"
+      },
+      {
+       "chord": "C",
+       "text": "آروم"
+      },
+      {
+       "chord": "D",
+       "text": "آروم) (×۲)"
+      }
+     ]
+    },
+    {
+     "text": "هوا سرده جلو سرابه نرو تنها نرو نفس بی تو برام عذابه نرو تنها نرو خانوم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "هوا سرده"
+      },
+      {
+       "chord": "D",
+       "text": "جلو"
+      },
+      {
+       "chord": "Em",
+       "text": "سرابه"
+      },
+      {
+       "chord": "D",
+       "text": "نرو تنها"
+      },
+      {
+       "chord": "Em",
+       "text": "نرو"
+      },
+      {
+       "chord": "D",
+       "text": "نفس بی تو"
+      },
+      {
+       "chord": "Em",
+       "text": "برام عذابه نرو تنها نرو"
+      },
+      {
+       "chord": "D",
+       "text": "خانوم"
+      }
+     ]
+    },
+    {
+     "text": "در این دنیا تک و تنها شدم گیاهی در دل صحرا دل صحرا شدم من",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "در این دنیا"
+      },
+      {
+       "chord": "D",
+       "text": "تک و"
+      },
+      {
+       "chord": "C",
+       "text": "تنها شدم"
+      },
+      {
+       "chord": "D",
+       "text": "گیاهی"
+      },
+      {
+       "chord": "Em",
+       "text": "در دل صحرا"
+      },
+      {
+       "chord": "D",
+       "text": "دل صحرا"
+      },
+      {
+       "chord": "C",
+       "text": "شدم"
+      },
+      {
+       "chord": "D",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "چو مجنونی که از مردم گریزد شتابان در پی لیلا شدم من",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چو مجنونی که از مردم"
+      },
+      {
+       "chord": "D",
+       "text": "گریزد"
+      },
+      {
+       "chord": "C",
+       "text": "شتابان"
+      },
+      {
+       "chord": "Am",
+       "text": "در پی"
+      },
+      {
+       "chord": "Bm",
+       "text": "لیلا شدم"
+      },
+      {
+       "chord": "Em",
+       "text": "من"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

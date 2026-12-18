@@ -1,0 +1,181 @@
+{
+ "slug": "gm1167",
+ "title": "کار دادی دستم",
+ "artist": "پازل بند",
+ "titleEn": "Kar Dadi Dastam",
+ "artistEn": "Puzzle Band",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G#m",
+  "F#",
+  "D#m",
+  "E",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1167/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1167",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/puzzle-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1167.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "عشقت افتاده به قلبم وای از دلم ... بستم دل به دلی که برده دلم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "عشقت افتاده به قلبم"
+      },
+      {
+       "chord": "F#",
+       "text": "وای از دلم ..."
+      },
+      {
+       "chord": "D#m",
+       "text": "بستم"
+      },
+      {
+       "chord": "G#m",
+       "text": "دل به"
+      },
+      {
+       "chord": "F#",
+       "text": "دلی که"
+      },
+      {
+       "chord": "D#m",
+       "text": "برده دلم"
+      }
+     ]
+    },
+    {
+     "text": "تو که میخندی قلبم آروم میگیره ... ناراحت میشی بارون میگیره",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "تو که میخندی قلبم"
+      },
+      {
+       "chord": "D#m",
+       "text": "آروم میگیره ..."
+      },
+      {
+       "chord": "F#",
+       "text": "ناراحت میشی"
+      },
+      {
+       "chord": "E",
+       "text": "بارون میگیره"
+      }
+     ]
+    },
+    {
+     "text": "دنیام آرومه وقتی آرومی ... همه عشق و آرزومی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "دنیام آرومه وقتی"
+      },
+      {
+       "chord": "F#",
+       "text": "آرومی ..."
+      },
+      {
+       "chord": "D#m",
+       "text": "همه عشق و"
+      },
+      {
+       "chord": "G#m",
+       "text": "آرزومی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دارم مست تو میشم تو چشمات آسمونه ... آخه دست خودت نیست تو چشمات مهربونه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "دارم مست تو میشم تو چشمات آسمونه ... آخه دست خودت نیست"
+      },
+      {
+       "chord": "F#",
+       "text": "تو چشمات مهربونه"
+      }
+     ]
+    },
+    {
+     "text": "کار دادی دستم یار دیوونه ...دلم تا آخرش با تو میمونه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "کار دادی دستم یار دیوونه ...دلم"
+      },
+      {
+       "chord": "E",
+       "text": "تا آخرش با تو میمونه"
+      }
+     ]
+    },
+    {
+     "text": "ببین عشقت به قلب من داره حس جنون میده ... تو هستی که بهم دنیا قشنگیشو نشون میده",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "ببین عشقت به قلب من"
+      },
+      {
+       "chord": "F#",
+       "text": "داره حس"
+      },
+      {
+       "chord": "D#m",
+       "text": "جنون میده ..."
+      },
+      {
+       "chord": "F#",
+       "text": "تو هستی که"
+      },
+      {
+       "chord": "E",
+       "text": "بهم دنیا"
+      },
+      {
+       "chord": "D#m",
+       "text": "قشنگیشو"
+      },
+      {
+       "chord": "G#m",
+       "text": "نشون میده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «تو که میخندی قلبم»",
+   "lines": [
+    {
+     "text": "تو که میخندی قلبم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "تو که میخندی قلبم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

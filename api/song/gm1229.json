@@ -1,0 +1,354 @@
+{
+ "slug": "gm1229",
+ "title": "کوه",
+ "artist": "سیامک عباسی",
+ "titleEn": "Kooh",
+ "artistEn": "Siamak Abbasi",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Am",
+  "C",
+  "Bb",
+  "Gm",
+  "F",
+  "D"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1229/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1229",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siamak-abbasi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1229.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نگاه کن برف جای تو نشسته از اون بیرون ببین از پشت شیشه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نگاه کن"
+      },
+      {
+       "chord": "Am",
+       "text": "برف جای تو"
+      },
+      {
+       "chord": "C",
+       "text": "نشسته از اون"
+      },
+      {
+       "chord": "Am",
+       "text": "بیرون ببین"
+      },
+      {
+       "chord": "Bb",
+       "text": "از پشت شیشه"
+      }
+     ]
+    },
+    {
+     "text": "هوا انقدر سرده توی خونه درو که وا بذاری گرم میشه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "هوا انقدر سرده"
+      },
+      {
+       "chord": "C",
+       "text": "توی خونه"
+      },
+      {
+       "chord": "Am",
+       "text": "درو که وا"
+      },
+      {
+       "chord": "Bb",
+       "text": "بذاری گرم"
+      },
+      {
+       "chord": "Gm",
+       "text": "میشه"
+      }
+     ]
+    },
+    {
+     "text": "تو از رفتن به من چیزی نگفتی نمی‌دونم چرا محرم نبودم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تو از رفتن"
+      },
+      {
+       "chord": "Am",
+       "text": "به من چیزی"
+      },
+      {
+       "chord": "Dm",
+       "text": "نگفتی"
+      },
+      {
+       "chord": "C",
+       "text": "نمی‌دونم"
+      },
+      {
+       "chord": "Am",
+       "text": "چرا محرم"
+      },
+      {
+       "chord": "Dm",
+       "text": "نبودم"
+      }
+     ]
+    },
+    {
+     "text": "بریدی دوختی اما عزیزم عزیزم من مگه آدم نبودم — — —",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بریدی"
+      },
+      {
+       "chord": "Gm",
+       "text": "دوختی اما"
+      },
+      {
+       "chord": "C",
+       "text": "عزیزم"
+      },
+      {
+       "chord": "Am",
+       "text": "عزیزم من"
+      },
+      {
+       "chord": "Bb",
+       "text": "مگه آدم"
+      },
+      {
+       "chord": "C",
+       "text": "نبودم"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Bb",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "حالا من با چهار تا دیوار و شب‌های بیدار و پاکت سیگار و",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "حالا من با چهار تا دیوار"
+      },
+      {
+       "chord": "Bb",
+       "text": "و شب‌های"
+      },
+      {
+       "chord": "C",
+       "text": "بیدار و پاکت"
+      },
+      {
+       "chord": "Am",
+       "text": "سیگار و"
+      }
+     ]
+    },
+    {
+     "text": "گریه تنها موندم یه شب که سردم بود عکساتو سوزوندم از همه جا موندم وقتی رفتی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "گریه تنها موندم"
+      },
+      {
+       "chord": "Bb",
+       "text": "یه شب که"
+      },
+      {
+       "chord": "C",
+       "text": "سردم بود"
+      },
+      {
+       "chord": "Bb",
+       "text": "عکساتو سوزوندم"
+      },
+      {
+       "chord": "Gm",
+       "text": "از همه جا موندم"
+      },
+      {
+       "chord": "Dm",
+       "text": "وقتی رفتی"
+      }
+     ]
+    },
+    {
+     "text": "دیگه از آبروم چیزی نمونده همین ته موندشم باید بریزی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دیگه از"
+      },
+      {
+       "chord": "Bb",
+       "text": "آبروم چیزی"
+      },
+      {
+       "chord": "Dm",
+       "text": "نمونده"
+      },
+      {
+       "chord": "F",
+       "text": "همین ته"
+      },
+      {
+       "chord": "Am",
+       "text": "موندشم"
+      },
+      {
+       "chord": "D",
+       "text": "باید"
+      },
+      {
+       "chord": "Gm",
+       "text": "بریزی"
+      }
+     ]
+    },
+    {
+     "text": "آهای کوهی که پشت من نموندی تو روی دوشم باشی عزیزی — —",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "آهای کوهی"
+      },
+      {
+       "chord": "Bb",
+       "text": "که پشت من"
+      },
+      {
+       "chord": "Am",
+       "text": "نموندی"
+      },
+      {
+       "chord": "Gm",
+       "text": "تو روی"
+      },
+      {
+       "chord": "C",
+       "text": "دوشم باشی"
+      },
+      {
+       "chord": "F",
+       "text": "عزیزی"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "ببین توو زندگیم انقد دویدم دیگه جون زمین خوردن ندارم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "ببین توو"
+      },
+      {
+       "chord": "Am",
+       "text": "زندگیم انقد"
+      },
+      {
+       "chord": "Dm",
+       "text": "دویدم دیگه"
+      },
+      {
+       "chord": "C",
+       "text": "جون زمین"
+      },
+      {
+       "chord": "Am",
+       "text": "خوردن"
+      },
+      {
+       "chord": "Dm",
+       "text": "ندارم"
+      }
+     ]
+    },
+    {
+     "text": "نه اینکه زندگی جذاب باشه فقط حوصله‌ی مردن ندارم — — —",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نه اینکه"
+      },
+      {
+       "chord": "Gm",
+       "text": "زندگی جذاب"
+      },
+      {
+       "chord": "C",
+       "text": "باشه فقط"
+      },
+      {
+       "chord": "Am",
+       "text": "حوصله‌ی"
+      },
+      {
+       "chord": "Bb",
+       "text": "مردن"
+      },
+      {
+       "chord": "C",
+       "text": "ندارم"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Bb",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

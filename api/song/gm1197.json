@@ -1,0 +1,227 @@
+{
+ "slug": "gm1197",
+ "title": "دارم واست",
+ "artist": "مرتضی اشرفی",
+ "titleEn": "Daram Vasat",
+ "artistEn": "Morteza Ashrafi",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "F",
+  "Dm",
+  "Bb",
+  "A",
+  "C",
+  "Am"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1197/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1197",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/morteza-ashrafi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1197.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه شبه شدم بد عالم واست اینجوری که نمی مونه دارم واست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "یه شبه شدم بد"
+      },
+      {
+       "chord": "F",
+       "text": "عالم واست"
+      },
+      {
+       "chord": "Gm",
+       "text": "اینجوری که"
+      },
+      {
+       "chord": "F",
+       "text": "نمی مونه دارم واست"
+      }
+     ]
+    },
+    {
+     "text": "یه شبه داری میری و تنها میشم تو که منو دوسم داشتی تا دیشب",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "یه شبه داری میری و"
+      },
+      {
+       "chord": "Dm",
+       "text": "تنها میشم"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو که منو"
+      },
+      {
+       "chord": "A",
+       "text": "دوسم داشتی تا دیشب"
+      }
+     ]
+    },
+    {
+     "text": "عشق یکی دیگه شدی من دق کردم تو خیالم دیگه تو رو عاشق کردم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "عشق یکی دیگه شدی"
+      },
+      {
+       "chord": "F",
+       "text": "من دق کردم"
+      },
+      {
+       "chord": "Gm",
+       "text": "تو خیالم دیگه"
+      },
+      {
+       "chord": "F",
+       "text": "تو رو عاشق کردم"
+      }
+     ]
+    },
+    {
+     "text": "ولی حالا رفتی و تنها موندم چی میکشم از این دله واموندم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ولی حالا رفتی و"
+      },
+      {
+       "chord": "Dm",
+       "text": "تنها موندم"
+      },
+      {
+       "chord": "Bb",
+       "text": "چی میکشم از"
+      },
+      {
+       "chord": "A",
+       "text": "این دله واموندم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دلت از هر کی پر بود سر من خالی کردی خبردار شدی باختم خوشحالی کردی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلت از هر کی پر بود"
+      },
+      {
+       "chord": "Bb",
+       "text": "سر"
+      },
+      {
+       "chord": "C",
+       "text": "من خالی"
+      },
+      {
+       "chord": "Dm",
+       "text": "کردی"
+      },
+      {
+       "chord": "Gm",
+       "text": "خبردار شدی باختم"
+      },
+      {
+       "chord": "C",
+       "text": "خوشحالی کردی"
+      }
+     ]
+    },
+    {
+     "text": "باهات بد نبودم دروغ بلد نبودم ببین مشکله من اینه که تو برنمیگردی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "باهات بد نبودم"
+      },
+      {
+       "chord": "F",
+       "text": "دروغ بلد نبودم ببین"
+      },
+      {
+       "chord": "Am",
+       "text": "مشکله من اینه"
+      },
+      {
+       "chord": "Gm",
+       "text": "که تو برنمیگردی"
+      }
+     ]
+    },
+    {
+     "text": "یکی نبود یکی هست دلمو بردی از قصد نیستی ببینی دلم بعد تو از زندگی خستست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "یکی نبود یکی هست"
+      },
+      {
+       "chord": "Bb",
+       "text": "دلمو بردی"
+      },
+      {
+       "chord": "Am",
+       "text": "از"
+      },
+      {
+       "chord": "C",
+       "text": "قصد"
+      },
+      {
+       "chord": "F",
+       "text": "نیستی"
+      },
+      {
+       "chord": "Bb",
+       "text": "ببینی دلم"
+      },
+      {
+       "chord": "Am",
+       "text": "بعد تو از زندگی خستست"
+      }
+     ]
+    },
+    {
+     "text": "کاری از این دله تنگ بر نمیاد وقتی شکستست",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "کاری از این دله"
+      },
+      {
+       "chord": "Am",
+       "text": "تنگ بر نمیاد"
+      },
+      {
+       "chord": "Gm",
+       "text": "وقتی"
+      },
+      {
+       "chord": "Am",
+       "text": "شکستست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

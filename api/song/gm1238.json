@@ -1,0 +1,293 @@
+{
+ "slug": "gm1238",
+ "title": "گرداب",
+ "artist": "احسان خواجه‌امیری",
+ "titleEn": "Gerdab",
+ "artistEn": "Ehsan Khajeh Amiri",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Cm",
+  "Fm",
+  "C#",
+  "Eb",
+  "Bbm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1238/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1238",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ehsan-khajeh-amiri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1238.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو آمده‌ای جان به لب من برسانی من پای تو یک عمر بمانم تو نمانی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو آمده‌ای"
+      },
+      {
+       "chord": "Fm",
+       "text": "جان به لب من"
+      },
+      {
+       "chord": "C#",
+       "text": "برسانی"
+      },
+      {
+       "chord": "Cm",
+       "text": "من پای تو"
+      },
+      {
+       "chord": "C#",
+       "text": "یک عمر"
+      },
+      {
+       "chord": "Fm",
+       "text": "بمانم تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمانی"
+      }
+     ]
+    },
+    {
+     "text": "من عشق به تو دادم و عمری تو به من درد این عشق چرا این همه بی‌رحم ترت کرد",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من عشق به تو دادم"
+      },
+      {
+       "chord": "C#",
+       "text": "و عمری تو به من"
+      },
+      {
+       "chord": "Eb",
+       "text": "درد"
+      },
+      {
+       "chord": "C#",
+       "text": "این عشق چرا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "این همه بی‌رحم ترت"
+      },
+      {
+       "chord": "Cm",
+       "text": "کرد"
+      }
+     ]
+    },
+    {
+     "text": "من خوب شدم عشق تو پروانگی‌ام بود این خوب شدن هدیه‌ی دیوانگی‌ام بود",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من خوب شدم عشق تو"
+      },
+      {
+       "chord": "C#",
+       "text": "پروانگی‌ام"
+      },
+      {
+       "chord": "Eb",
+       "text": "بود"
+      },
+      {
+       "chord": "C#",
+       "text": "این خوب شدن"
+      },
+      {
+       "chord": "Bbm",
+       "text": "هدیه‌ی دیوانگی‌ام"
+      },
+      {
+       "chord": "Cm",
+       "text": "بود"
+      }
+     ]
+    },
+    {
+     "text": "از آن نفسی که به دلم عشق تو کم شد چرخیدن من دور تو گرداب خودم شد",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "از آن نفسی که به دلم"
+      },
+      {
+       "chord": "C#",
+       "text": "عشق تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "کم شد"
+      },
+      {
+       "chord": "Eb",
+       "text": "چرخیدن من"
+      },
+      {
+       "chord": "C#",
+       "text": "دور تو گرداب"
+      },
+      {
+       "chord": "Cm",
+       "text": "خودم شد"
+      }
+     ]
+    },
+    {
+     "text": "با اینکه همه عمر مرا کشت خیالت هر آنچه گرفتی ز من و عشق حلالت",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "با اینکه همه عمر مرا"
+      },
+      {
+       "chord": "C#",
+       "text": "کشت"
+      },
+      {
+       "chord": "Cm",
+       "text": "خیالت"
+      },
+      {
+       "chord": "Eb",
+       "text": "هر آنچه"
+      },
+      {
+       "chord": "C#",
+       "text": "گرفتی ز من و عشق"
+      },
+      {
+       "chord": "Cm",
+       "text": "حلالت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "سلو",
+   "lines": [
+    {
+     "text": "— — — — — —",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "Fm",
+       "text": "—"
+      },
+      {
+       "chord": "C#",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تو دورترین ساحل قلب من بی‌دل در غربت پارو زدن کشتی در گل",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو دورترین"
+      },
+      {
+       "chord": "C#",
+       "text": "ساحل قلب من"
+      },
+      {
+       "chord": "Eb",
+       "text": "بی‌دل در"
+      },
+      {
+       "chord": "Cm",
+       "text": "غربت پارو"
+      },
+      {
+       "chord": "C#",
+       "text": "زدن کشتی"
+      },
+      {
+       "chord": "Fm",
+       "text": "در گل"
+      }
+     ]
+    },
+    {
+     "text": "از داغ بزرگی که نگاهت به دلم دوخت یک شهر به حال من دیوانه دلش سوخت (×۲)",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "از داغ بزرگی"
+      },
+      {
+       "chord": "C#",
+       "text": "که نگاهت"
+      },
+      {
+       "chord": "Eb",
+       "text": "به دلم دوخت"
+      },
+      {
+       "chord": "C#",
+       "text": "یک شهر به"
+      },
+      {
+       "chord": "Bbm",
+       "text": "حال من دیوانه"
+      },
+      {
+       "chord": "Cm",
+       "text": "دلش سوخت (×۲)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «از آن نفسی که»",
+   "lines": [
+    {
+     "text": "↻ تکرار «از آن نفسی که...»",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «از آن نفسی که...»"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

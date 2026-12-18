@@ -1,0 +1,247 @@
+{
+ "slug": "gm1255",
+ "title": "بهترین وقت",
+ "artist": "سیامک عباسی",
+ "titleEn": "Behtarin Vaght",
+ "artistEn": "Siamak Abbasi",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Dm",
+  "Em",
+  "F",
+  "G"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1255/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1255",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siamak-abbasi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1255.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تنهام و از همه دلسرد صدامو بشنو و برگرد فاصله دیوونه ترم کرد",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تنهام و از همه"
+      },
+      {
+       "chord": "Dm",
+       "text": "دلسرد صدامو"
+      },
+      {
+       "chord": "Em",
+       "text": "بشنو و برگرد فاصله"
+      },
+      {
+       "chord": "Am",
+       "text": "دیوونه ترم کرد"
+      }
+     ]
+    },
+    {
+     "text": "آخه تو خود بهاری بیا تا عشقو بیاری واسه تو که نداره کاری",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آخه تو خود"
+      },
+      {
+       "chord": "Dm",
+       "text": "بهاری بیا تا"
+      },
+      {
+       "chord": "Em",
+       "text": "عشقو بیاری واسه تو"
+      },
+      {
+       "chord": "Am",
+       "text": "که نداره کاری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "حالا بهترین وقته واسه اینکه دوباره برگردی هرگز یادم نمیره لحظه ای رو که عاشقم کردی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "حالا"
+      },
+      {
+       "chord": "F",
+       "text": "بهترین"
+      },
+      {
+       "chord": "G",
+       "text": "وقته واسه"
+      },
+      {
+       "chord": "Dm",
+       "text": "اینکه دوباره"
+      },
+      {
+       "chord": "Em",
+       "text": "برگردی"
+      },
+      {
+       "chord": "G",
+       "text": "هرگز"
+      },
+      {
+       "chord": "Em",
+       "text": "یادم نمیره"
+      },
+      {
+       "chord": "F",
+       "text": "لحظه ای رو"
+      },
+      {
+       "chord": "G",
+       "text": "که عاشقم"
+      },
+      {
+       "chord": "Am",
+       "text": "کردی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار همخوان",
+   "lines": [
+    {
+     "text": "حالا بهترین وقته …",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "حالا بهترین وقته …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خسته نشو از دست دلی که دل به تو و عشق تو بسته بازم با تو می سازم همه پل هایی که بینمون شکسته",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "خسته"
+      },
+      {
+       "chord": "G",
+       "text": "نشو از"
+      },
+      {
+       "chord": "F",
+       "text": "دست دلی"
+      },
+      {
+       "chord": "Dm",
+       "text": "که دل به تو"
+      },
+      {
+       "chord": "Em",
+       "text": "و عشق تو"
+      },
+      {
+       "chord": "G",
+       "text": "بسته"
+      },
+      {
+       "chord": "Em",
+       "text": "بازم با تو"
+      },
+      {
+       "chord": "F",
+       "text": "می سازم همه"
+      },
+      {
+       "chord": "G",
+       "text": "پل هایی که بینمون"
+      },
+      {
+       "chord": "Am",
+       "text": "شکسته"
+      }
+     ]
+    },
+    {
+     "text": "وقتی وسط سختی دستمو گرفتی راهمون یکی شه این غم دوری مون از هم نمیمونه میگذره خاطره میشه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی"
+      },
+      {
+       "chord": "G",
+       "text": "وسط"
+      },
+      {
+       "chord": "F",
+       "text": "سختی دستمو"
+      },
+      {
+       "chord": "Dm",
+       "text": "گرفتی راهمون"
+      },
+      {
+       "chord": "Em",
+       "text": "یکی شه"
+      },
+      {
+       "chord": "G",
+       "text": "این غم"
+      },
+      {
+       "chord": "Em",
+       "text": "دوری مون از هم"
+      },
+      {
+       "chord": "F",
+       "text": "نمیمونه"
+      },
+      {
+       "chord": "G",
+       "text": "میگذره خاطره"
+      },
+      {
+       "chord": "Am",
+       "text": "میشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «حالا بهترین وقته»",
+   "lines": [
+    {
+     "text": "حالا بهترین وقته …",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "حالا بهترین وقته …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

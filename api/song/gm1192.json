@@ -1,0 +1,247 @@
+{
+ "slug": "gm1192",
+ "title": "سرنوشت",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Sarnevesht",
+ "artistEn": "Shadmehr Aghili",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "C",
+  "Am",
+  "Bm",
+  "Adim7"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1192/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1192",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1192.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "خونه مون میدون جنگ نیست من به خاطر تو اینجام ... سر چی باید بجنگیم من ازت چیزی نمیخوام",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خونه مون"
+      },
+      {
+       "chord": "D",
+       "text": "میدون جنگ"
+      },
+      {
+       "chord": "Em",
+       "text": "نیست من به"
+      },
+      {
+       "chord": "C",
+       "text": "خاطر تو"
+      },
+      {
+       "chord": "D",
+       "text": "اینجام ... سر"
+      },
+      {
+       "chord": "Am",
+       "text": "چی باید"
+      },
+      {
+       "chord": "C",
+       "text": "بجنگیم من"
+      },
+      {
+       "chord": "Em",
+       "text": "ازت چیزی نمیخوام"
+      }
+     ]
+    },
+    {
+     "text": "جز یه عشق که بین ما هست هر چی دوست داری خراب کن ... مثل هرشب سرنوشت هردوموننننن انتخاب کن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "جز"
+      },
+      {
+       "chord": "D",
+       "text": "یه عشق"
+      },
+      {
+       "chord": "Em",
+       "text": "که بین"
+      },
+      {
+       "chord": "C",
+       "text": "ما هست هر"
+      },
+      {
+       "chord": "Am",
+       "text": "چی دوست"
+      },
+      {
+       "chord": "D",
+       "text": "داری خراب"
+      },
+      {
+       "chord": "C",
+       "text": "کن ... مثل"
+      },
+      {
+       "chord": "D",
+       "text": "هرشب سرنوشت"
+      },
+      {
+       "chord": "Bm",
+       "text": "هردوموننننن"
+      },
+      {
+       "chord": "Em",
+       "text": "انتخاب کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "من ، من که تسلیم تو بودم از چه جنگی زخم خوردی ... با کی میجنگی عزیزم من ببازم تو نبردی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من ،"
+      },
+      {
+       "chord": "Em",
+       "text": "من که تسلیم"
+      },
+      {
+       "chord": "Am",
+       "text": "تو بودم از"
+      },
+      {
+       "chord": "Em",
+       "text": "چه جنگی زخم خوردی ..."
+      },
+      {
+       "chord": "D",
+       "text": "با کی"
+      },
+      {
+       "chord": "C",
+       "text": "میجنگی"
+      },
+      {
+       "chord": "D",
+       "text": "عزیزم من"
+      },
+      {
+       "chord": "C",
+       "text": "ببازم تو نبردی"
+      }
+     ]
+    },
+    {
+     "text": "دستمو ، دستمو بالا گرفتم نه واسه عقب نشینی ... روبروت آینه گذاشتم زندگیمون ببینی ببینی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دستمو ،"
+      },
+      {
+       "chord": "Em",
+       "text": "دستمو بالا"
+      },
+      {
+       "chord": "Am",
+       "text": "گرفتم نه"
+      },
+      {
+       "chord": "Em",
+       "text": "واسه عقب نشینی ..."
+      },
+      {
+       "chord": "D",
+       "text": "روبروت"
+      },
+      {
+       "chord": "C",
+       "text": "آینه"
+      },
+      {
+       "chord": "D",
+       "text": "گذاشتم"
+      },
+      {
+       "chord": "C",
+       "text": "زندگیمون"
+      },
+      {
+       "chord": "Adim7",
+       "text": "ببینی"
+      },
+      {
+       "chord": "Em",
+       "text": "ببینی"
+      }
+     ]
+    },
+    {
+     "text": "نه غریبه م نه یه دشمن نه تو این خونه اسیری ... نمیخوام کسی فدا شه نمیخواد سنگر بگیری",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "نه غریبه م"
+      },
+      {
+       "chord": "D",
+       "text": "نه یه دشمن"
+      },
+      {
+       "chord": "Em",
+       "text": "نه تو"
+      },
+      {
+       "chord": "C",
+       "text": "این خونه"
+      },
+      {
+       "chord": "Am",
+       "text": "اسیری ..."
+      },
+      {
+       "chord": "D",
+       "text": "نمیخوام"
+      },
+      {
+       "chord": "C",
+       "text": "کسی فدا شه"
+      },
+      {
+       "chord": "D",
+       "text": "نمیخواد"
+      },
+      {
+       "chord": "Bm",
+       "text": "سنگر"
+      },
+      {
+       "chord": "Em",
+       "text": "بگیری"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

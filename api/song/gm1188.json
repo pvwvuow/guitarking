@@ -1,0 +1,165 @@
+{
+ "slug": "gm1188",
+ "title": "خالیه جای تو",
+ "artist": "هوروش بند",
+ "titleEn": "Khalie Jaye To",
+ "artistEn": "Hoorosh Band",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Cm",
+  "Ab",
+  "Bb",
+  "Fm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1188/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1188",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hoorosh-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1188.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "خالیه جای تو بستم پر و بال تو که نری من دورت باشم بگردم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "خالیه"
+      },
+      {
+       "chord": "Ab",
+       "text": "جای تو بستم پر و"
+      },
+      {
+       "chord": "Bb",
+       "text": "بال تو که نری"
+      },
+      {
+       "chord": "Cm",
+       "text": "من دورت باشم بگردم"
+      }
+     ]
+    },
+    {
+     "text": "تو دلت میخواست بری گم شدی تو این شبا از کجا پیدات کنم کجا دنبالت بگردم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو دلت میخواست"
+      },
+      {
+       "chord": "Ab",
+       "text": "بری گم شدی تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "این شبا از کجا"
+      },
+      {
+       "chord": "Cm",
+       "text": "پیدات کنم کجا دنبالت بگردم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "(دیوونم کردی تو آخه چیو آتیش میزنی هر چقدر دور میشی بازم تو بهم نزدیک تری",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "(دیوونم کردی تو آخه چیو آتیش میزنی"
+      },
+      {
+       "chord": "Bb",
+       "text": "هر چقدر دور میشی بازم تو بهم نزدیک تری"
+      }
+     ]
+    },
+    {
+     "text": "با تو آخه دیگه عقلم از توی این سر پرید مثل باد و مثل بارون رفتی سریع) (۲ مرتبه)",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "با تو آخه دیگه عقلم از توی این سر پرید"
+      },
+      {
+       "chord": "Ab",
+       "text": "مثل باد و مثل بارون رفتی سریع) (۲ مرتبه)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "خالیه جای تو پیشم من میترسم تا ابد طاقت نیارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "خالیه"
+      },
+      {
+       "chord": "Bb",
+       "text": "جای تو پیشم من"
+      },
+      {
+       "chord": "Fm",
+       "text": "میترسم تا ابد"
+      },
+      {
+       "chord": "Ab",
+       "text": "طاقت نیارم"
+      }
+     ]
+    },
+    {
+     "text": "عالیه اگه تو باشی من به این دوری دیگه اصلا عادت ندارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "عالیه اگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو باشی من"
+      },
+      {
+       "chord": "Fm",
+       "text": "به این دوری"
+      },
+      {
+       "chord": "Ab",
+       "text": "دیگه اصلا"
+      },
+      {
+       "chord": "Cm",
+       "text": "عادت ندارم"
+      }
+     ]
+    },
+    {
+     "text": "↻ تکرار «دیوونم کردی...»",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «دیوونم کردی...»"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

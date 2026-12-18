@@ -1,0 +1,241 @@
+{
+ "slug": "gm1241",
+ "title": "خیلی ممنون",
+ "artist": "افشین آذری",
+ "titleEn": "Kheyli Mamnoon",
+ "artistEn": "Afshin Azari",
+ "key": "Eb",
+ "originalKey": "Eb",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Eb",
+  "Bbm",
+  "Ab",
+  "C#",
+  "Cm",
+  "Fm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1241/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1241",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/afshin-azari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1241.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو که تقصیری نداری من یکم سادگی کردم ... که کنارت عاشقونه موندم و زندگی کردم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "تو که"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تقصیری"
+      },
+      {
+       "chord": "Ab",
+       "text": "نداری"
+      },
+      {
+       "chord": "C#",
+       "text": "من یکم"
+      },
+      {
+       "chord": "Ab",
+       "text": "سادگی"
+      },
+      {
+       "chord": "C#",
+       "text": "کردم ... که"
+      },
+      {
+       "chord": "Eb",
+       "text": "کنارت عاشقونه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "موندم و"
+      },
+      {
+       "chord": "C#",
+       "text": "زندگی کردم"
+      }
+     ]
+    },
+    {
+     "text": "من مقصرم که با تو بی ریا و ساده بودم ... که تموم زندگیمو به دروغات داده بودم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من مقصرم که"
+      },
+      {
+       "chord": "C#",
+       "text": "با تو بی ریا"
+      },
+      {
+       "chord": "Eb",
+       "text": "و ساده بودم ..."
+      },
+      {
+       "chord": "C#",
+       "text": "که تموم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "زندگیمو به دروغات"
+      },
+      {
+       "chord": "Cm",
+       "text": "داده بودم"
+      }
+     ]
+    },
+    {
+     "text": "تو که تقصیری نداری من خودم پای تو موندم ... کاش منم دل میشکستم کاش منم دل میسوزوندم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو که تقصیری نداری"
+      },
+      {
+       "chord": "C#",
+       "text": "من خودم"
+      },
+      {
+       "chord": "Eb",
+       "text": "پای تو موندم ..."
+      },
+      {
+       "chord": "C#",
+       "text": "کاش منم دل میشکستم کاش منم"
+      },
+      {
+       "chord": "Cm",
+       "text": "دل میسوزوندم"
+      }
+     ]
+    },
+    {
+     "text": "من بلد نبودم عشقو این تقاص سادگییمه ... زخمی که زدی به قلبم یادگار عاشقیمه",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "من بلد نبودم"
+      },
+      {
+       "chord": "Cm",
+       "text": "عشقو این تقاص"
+      },
+      {
+       "chord": "Eb",
+       "text": "سادگییمه ..."
+      },
+      {
+       "chord": "C#",
+       "text": "زخمی که زدی"
+      },
+      {
+       "chord": "Cm",
+       "text": "به قلبم یادگار"
+      },
+      {
+       "chord": "Fm",
+       "text": "عاشقیمه"
+      }
+     ]
+    },
+    {
+     "text": "خیلی ممنون واسه هر چی که سر دلم آوردی ... بازیمون دیگه تموم شد من شکست خوردم تو بردی",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "خیلی ممنون"
+      },
+      {
+       "chord": "Bbm",
+       "text": "واسه هر چی"
+      },
+      {
+       "chord": "Ab",
+       "text": "که سر"
+      },
+      {
+       "chord": "C#",
+       "text": "دلم"
+      },
+      {
+       "chord": "Ab",
+       "text": "آوردی ..."
+      },
+      {
+       "chord": "C#",
+       "text": "بازیمون دیگه"
+      },
+      {
+       "chord": "Eb",
+       "text": "تموم شد من"
+      },
+      {
+       "chord": "Bbm",
+       "text": "شکست خوردم"
+      },
+      {
+       "chord": "C#",
+       "text": "تو بردی"
+      }
+     ]
+    },
+    {
+     "text": "خیلی لطف کردی عزیزم به تو مدیونم همیشه ... تو یادم دادی به آدم نقطه ضعفش سادگییشه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "خیلی لطف کردی"
+      },
+      {
+       "chord": "C#",
+       "text": "عزیزم به تو"
+      },
+      {
+       "chord": "Eb",
+       "text": "مدیونم همیشه ..."
+      },
+      {
+       "chord": "C#",
+       "text": "تو یادم دادی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "به آدم نقطه ضعفش"
+      },
+      {
+       "chord": "Cm",
+       "text": "سادگییشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «تو که تقصیری نداری»",
+   "lines": [
+    {
+     "text": "تو که تقصیری نداری …",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "تو که تقصیری نداری …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

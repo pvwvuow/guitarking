@@ -1,0 +1,319 @@
+{
+ "slug": "gm1200",
+ "title": "روانی",
+ "artist": "امین قباد",
+ "titleEn": "Ravani",
+ "artistEn": "Amin Ghobad",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Bbm",
+  "Ebm",
+  "Gb",
+  "Ab",
+  "Fm",
+  "D#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1200/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1200",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amin-ghobad/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1200.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه شب خواب دیدم کنارم نبودی ... تا از خواب پریدم کنارم نبودی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "یه شب خواب دیدم"
+      },
+      {
+       "chord": "Ebm",
+       "text": "کنارم نبودی"
+      },
+      {
+       "chord": "Gb",
+       "text": "..."
+      },
+      {
+       "chord": "Ab",
+       "text": "تا از خواب پریدم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کنارم"
+      },
+      {
+       "chord": "Gb",
+       "text": "نبودی"
+      }
+     ]
+    },
+    {
+     "text": "میگفتی تا آخر با همدیگه باشیم ... به آخر رسیدم کنارم نبودی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "میگفتی تا آخر"
+      },
+      {
+       "chord": "Ebm",
+       "text": "با همدیگه"
+      },
+      {
+       "chord": "Gb",
+       "text": "باشیم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "به آخر رسیدم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کنارم"
+      },
+      {
+       "chord": "Gb",
+       "text": "نبودی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "به تو فکر کردن به کار کشنده ست ... به تو فکر کردن روانی کننده ست",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "به"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو فکر"
+      },
+      {
+       "chord": "Fm",
+       "text": "کردن"
+      },
+      {
+       "chord": "Gb",
+       "text": "به کار کشنده"
+      },
+      {
+       "chord": "Gb",
+       "text": "ست ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "به تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "فکر کردن"
+      },
+      {
+       "chord": "Ab",
+       "text": "روانی کننده ست"
+      }
+     ]
+    },
+    {
+     "text": "به تو فکر کردن به کار کشنده ست روانی به تو فکر کردن روانی کننده ست",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "به تو"
+      },
+      {
+       "chord": "Gb",
+       "text": "فکر کردن"
+      },
+      {
+       "chord": "D#m",
+       "text": "به کار"
+      },
+      {
+       "chord": "Ab",
+       "text": "کشنده"
+      },
+      {
+       "chord": "D#m",
+       "text": "ست"
+      },
+      {
+       "chord": "Gb",
+       "text": "روانی"
+      },
+      {
+       "chord": "Ab",
+       "text": "به تو فکر"
+      },
+      {
+       "chord": "Gb",
+       "text": "کردن روانی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کننده ست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دیگه زیر بارون به یادم نیا ... توی هر خیابون به یادم نیا",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دیگه زیر"
+      },
+      {
+       "chord": "Ab",
+       "text": "بارون"
+      },
+      {
+       "chord": "Gb",
+       "text": "به یادم"
+      },
+      {
+       "chord": "Fm",
+       "text": "نیا ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "توی هر"
+      },
+      {
+       "chord": "Gb",
+       "text": "خیابون"
+      },
+      {
+       "chord": "Ab",
+       "text": "به یادم"
+      },
+      {
+       "chord": "Gb",
+       "text": "نیا"
+      }
+     ]
+    },
+    {
+     "text": "حالم خوب نیست قسم میدمت ... واسه خوبیامون به یادم نیا",
+     "segments": [
+      {
+       "chord": "Gb",
+       "text": "حالم"
+      },
+      {
+       "chord": "Ab",
+       "text": "خوب نیست"
+      },
+      {
+       "chord": "D#m",
+       "text": "قسم"
+      },
+      {
+       "chord": "Gb",
+       "text": "میدمت ..."
+      },
+      {
+       "chord": "Gb",
+       "text": "واسه"
+      },
+      {
+       "chord": "Ab",
+       "text": "خوبیامون به یادم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نیا"
+      }
+     ]
+    },
+    {
+     "text": "به تو فکر کردم که پاییز شد ... چشام با یه دریا گلاویز شد",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "به تو فکر"
+      },
+      {
+       "chord": "Ab",
+       "text": "کردم که"
+      },
+      {
+       "chord": "Gb",
+       "text": "پاییز"
+      },
+      {
+       "chord": "Fm",
+       "text": "شد ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "چشام با"
+      },
+      {
+       "chord": "Gb",
+       "text": "یه دریا"
+      },
+      {
+       "chord": "Ab",
+       "text": "گلاویز"
+      },
+      {
+       "chord": "Gb",
+       "text": "شد"
+      }
+     ]
+    },
+    {
+     "text": "به تو فکر کردم که بارون گرفت ... ازت پر شدم گریه سر ریز شد",
+     "segments": [
+      {
+       "chord": "Gb",
+       "text": "به تو فکر"
+      },
+      {
+       "chord": "Ab",
+       "text": "کردم که"
+      },
+      {
+       "chord": "D#m",
+       "text": "بارون"
+      },
+      {
+       "chord": "Gb",
+       "text": "گرفت ..."
+      },
+      {
+       "chord": "Gb",
+       "text": "ازت پر"
+      },
+      {
+       "chord": "Ab",
+       "text": "شدم گریه سر ریز"
+      },
+      {
+       "chord": "Bbm",
+       "text": "شد"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

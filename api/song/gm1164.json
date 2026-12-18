@@ -1,0 +1,161 @@
+{
+ "slug": "gm1164",
+ "title": "با تو آرومم",
+ "artist": "ماکان بند",
+ "titleEn": "Ba To Aroomam",
+ "artistEn": "Macan Band",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Am",
+  "Bb",
+  "C",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1164/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1164",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/macan-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1164.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دیوونتم عشق پر احساسم ... میدونم اینو که نباشی هوا نیست واسم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دیوونتم"
+      },
+      {
+       "chord": "Am",
+       "text": "عشق پر احساسم ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "میدونم اینو که نباشی"
+      },
+      {
+       "chord": "C",
+       "text": "هوا نیست واسم"
+      }
+     ]
+    },
+    {
+     "text": "بیا دل بده به عمق احساسم ... میدونم اینو که نباشی هوا نیست واسم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بیا دل بده"
+      },
+      {
+       "chord": "Am",
+       "text": "به عمق احساسم ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "میدونم اینو که نباشی"
+      },
+      {
+       "chord": "C",
+       "text": "هوا نیست واسم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من اینو میدونم با تو آرومم ... اسمتو میارم همه جا میگم تویی تویی خانومم (×۲)",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من اینو میدونم"
+      },
+      {
+       "chord": "Am",
+       "text": "با تو آرومم ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "اسمتو میارم همه جا میگم"
+      },
+      {
+       "chord": "C",
+       "text": "تویی تویی خانومم (×۲)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اگه من تو رو میخوامت ... میخوامت نمیشم بی خیالت",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اگه من تو رو"
+      },
+      {
+       "chord": "C",
+       "text": "میخوامت ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "میخوامت نمیشم"
+      },
+      {
+       "chord": "C",
+       "text": "بی خیالت"
+      }
+     ]
+    },
+    {
+     "text": "بی خیال درد و بد بیاری ... تویی که خنده رو رو لبم میاری",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بی خیال درد و"
+      },
+      {
+       "chord": "C",
+       "text": "بد بیاری ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "تویی که خنده رو"
+      },
+      {
+       "chord": "C",
+       "text": "رو لبم میاری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «من اینو میدونم با تو آرومم»",
+   "lines": [
+    {
+     "text": "من اینو میدونم با تو آرومم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "من اینو میدونم با تو آرومم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
