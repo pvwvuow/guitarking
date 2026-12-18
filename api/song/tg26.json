@@ -58,7 +58,8 @@
      "segments": [
       {
        "chord": "C",
-       "text": "غیر من"
+       "text": "غیر من",
+       "carry": true
       },
       {
        "chord": "Gm",
@@ -107,7 +108,8 @@
      "segments": [
       {
        "chord": "C",
-       "text": "اونم که"
+       "text": "اونم که",
+       "carry": true
       },
       {
        "chord": "Gm",

@@ -1,0 +1,164 @@
+{
+ "slug": "tg52",
+ "title": "سرت رو برنگردوندی",
+ "artist": "مرتضی پاشایی",
+ "titleEn": "سرت رو برنگردوندی",
+ "artistEn": "Morteza Pashaei",
+ "key": "C#",
+ "originalKey": "C#",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "C#",
+  "G#m",
+  "A#m",
+  "C",
+  "A#",
+  "B"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg52/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg52",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/morteza-pashaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg52.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "سرت رو برنگردوندی ببینی داره دنیا سرم آوار میشه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "سرت رو"
+      },
+      {
+       "chord": "C#",
+       "text": "برنگردوندی"
+      },
+      {
+       "chord": "G#m",
+       "text": "ببینی"
+      },
+      {
+       "chord": "C#",
+       "text": "داره دنیا"
+      },
+      {
+       "chord": "A#m",
+       "text": "سرم آوار"
+      },
+      {
+       "chord": "D#m",
+       "text": "میشه"
+      }
+     ]
+    },
+    {
+     "text": "چقدر این صحنه‌ی تاریک رفتن داره تو زندگیم تکرار میشه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "چقدر این"
+      },
+      {
+       "chord": "C#",
+       "text": "صحنه‌ی"
+      },
+      {
+       "chord": "G#m",
+       "text": "تاریک"
+      },
+      {
+       "chord": "C#",
+       "text": "رفتن داره"
+      },
+      {
+       "chord": "A#m",
+       "text": "تو زندگیم تکرار"
+      },
+      {
+       "chord": "D#m",
+       "text": "میشه"
+      }
+     ]
+    },
+    {
+     "text": "سرت رو برنگردوندی ببینی چقدر خواهش توی چشمام دارم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "سرت رو"
+      },
+      {
+       "chord": "A#m",
+       "text": "برنگردوندی"
+      },
+      {
+       "chord": "G#m",
+       "text": "ببینی"
+      },
+      {
+       "chord": "A#",
+       "text": "چقدر خواهش"
+      },
+      {
+       "chord": "G#m",
+       "text": "توی چشمام"
+      },
+      {
+       "chord": "A#",
+       "text": "دارم"
+      }
+     ]
+    },
+    {
+     "text": "ببینی کاری از من بر نمیاد",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "ببینی"
+      },
+      {
+       "chord": "G#m",
+       "text": "کاری از من"
+      },
+      {
+       "chord": "C#",
+       "text": "بر نمیاد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "به جز اینکه ازت چشم برندارم..",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "به جز"
+      },
+      {
+       "chord": "B",
+       "text": "اینکه"
+      },
+      {
+       "chord": "C#",
+       "text": "ازت چشم"
+      },
+      {
+       "chord": "D#m",
+       "text": "برندارم.."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

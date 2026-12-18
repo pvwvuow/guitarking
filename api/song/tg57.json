@@ -1,0 +1,355 @@
+{
+ "slug": "tg57",
+ "title": "هیچ",
+ "artist": "مسعود صادقلو",
+ "titleEn": "هیچ",
+ "artistEn": "Masoud Sadeghloo",
+ "key": "G",
+ "originalKey": "G",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "G",
+  "F#m",
+  "A"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg57/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg57",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/masoud-sadeghloo/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg57.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تا وابستت شدم تو گذاشتی رفتی فهمیدی دوست دارم باهام بازی کردی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تا وابستت"
+      },
+      {
+       "chord": "G",
+       "text": "شدم تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "گذاشتی"
+      },
+      {
+       "chord": "Bm",
+       "text": "رفتی فهمیدی"
+      },
+      {
+       "chord": "F#m",
+       "text": "دوست دارم"
+      },
+      {
+       "chord": "G",
+       "text": "باهام بازی"
+      },
+      {
+       "chord": "F#m",
+       "text": "کردی"
+      }
+     ]
+    },
+    {
+     "text": "تو میگفتی که عاشقمی نفست میره واسه دلم چی شد اون همه خاطره‌ها به همه چی بگم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو میگفتی"
+      },
+      {
+       "chord": "G",
+       "text": "که عاشقمی"
+      },
+      {
+       "chord": "A",
+       "text": "نفست میره"
+      },
+      {
+       "chord": "F#m",
+       "text": "واسه دلم"
+      },
+      {
+       "chord": "Bm",
+       "text": "چی شد اون"
+      },
+      {
+       "chord": "G",
+       "text": "همه خاطره‌ها"
+      },
+      {
+       "chord": "A",
+       "text": "به همه چی"
+      },
+      {
+       "chord": "F#m",
+       "text": "بگم"
+      }
+     ]
+    },
+    {
+     "text": "Kor Kurak Bir Ask Buyutdum Cok Uzak Ellerim De Buz Eritdim Hep Tutak",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Kor Kurak"
+      },
+      {
+       "chord": "G",
+       "text": "Bir Ask"
+      },
+      {
+       "chord": "Bm",
+       "text": "Buyutdum Cok"
+      },
+      {
+       "chord": "G",
+       "text": "Uzak Ellerim"
+      },
+      {
+       "chord": "A",
+       "text": "De Buz Eritdim"
+      },
+      {
+       "chord": "F#m",
+       "text": "Hep Tutak"
+      }
+     ]
+    },
+    {
+     "text": "Bir Siirle Cok Yetindim Gel Kurtar Gozlerimde Yas Suketdin Don Eya",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Bir Siirle"
+      },
+      {
+       "chord": "A",
+       "text": "Cok"
+      },
+      {
+       "chord": "G",
+       "text": "Yetindim Gel"
+      },
+      {
+       "chord": "Bm",
+       "text": "Kurtar Gozlerimde"
+      },
+      {
+       "chord": "G",
+       "text": "Yas Suketdin"
+      },
+      {
+       "chord": "A",
+       "text": "Don Eya"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "نگرفتی دستمو نمیدونی حس‌مو نمیفهمی قسمو تو ندیدی عشقمو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "نگرفتی"
+      },
+      {
+       "chord": "F#m",
+       "text": "دستمو"
+      },
+      {
+       "chord": "Bm",
+       "text": "نمیدونی"
+      },
+      {
+       "chord": "A",
+       "text": "حس‌مو"
+      },
+      {
+       "chord": "Bm",
+       "text": "نمیفهمی"
+      },
+      {
+       "chord": "F#m",
+       "text": "قسمو تو ندیدی"
+      },
+      {
+       "chord": "A",
+       "text": "عشقمو"
+      }
+     ]
+    },
+    {
+     "text": "تو میگفتی که عاشقمی نفست میره واسه دلم چی شد اون همه خاطره‌ها به همه چی بگم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو میگفتی"
+      },
+      {
+       "chord": "G",
+       "text": "که عاشقمی"
+      },
+      {
+       "chord": "A",
+       "text": "نفست میره"
+      },
+      {
+       "chord": "F#m",
+       "text": "واسه دلم"
+      },
+      {
+       "chord": "Bm",
+       "text": "چی شد اون"
+      },
+      {
+       "chord": "G",
+       "text": "همه خاطره‌ها"
+      },
+      {
+       "chord": "A",
+       "text": "به همه چی"
+      },
+      {
+       "chord": "F#m",
+       "text": "بگم"
+      }
+     ]
+    },
+    {
+     "text": "باورم نمیشد اینجوری تنها شم اون واست چیکار کرده که من کم گذاشتم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "باورم نمیشد"
+      },
+      {
+       "chord": "G",
+       "text": "اینجوری"
+      },
+      {
+       "chord": "Bm",
+       "text": "تنها شم"
+      },
+      {
+       "chord": "G",
+       "text": "اون واست"
+      },
+      {
+       "chord": "A",
+       "text": "چیکار کرده که من کم"
+      },
+      {
+       "chord": "F#m",
+       "text": "گذاشتم"
+      }
+     ]
+    },
+    {
+     "text": "قلبمو شکستی رفتی خیلی نامردی همون کارارو باهات میکنه که بامن کردی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "قلبمو شکستی"
+      },
+      {
+       "chord": "G",
+       "text": "رفتی خیلی"
+      },
+      {
+       "chord": "Bm",
+       "text": "نامردی همون"
+      },
+      {
+       "chord": "G",
+       "text": "کارارو"
+      },
+      {
+       "chord": "A",
+       "text": "باهات میکنه که بامن"
+      },
+      {
+       "chord": "F#m",
+       "text": "کردی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "Kor Kurak Bir Ask Buyutdum Cok Uzak Ellerim De Buz Eritdim Hep Tutak",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Kor Kurak"
+      },
+      {
+       "chord": "G",
+       "text": "Bir Ask"
+      },
+      {
+       "chord": "Bm",
+       "text": "Buyutdum Cok"
+      },
+      {
+       "chord": "G",
+       "text": "Uzak Ellerim"
+      },
+      {
+       "chord": "A",
+       "text": "De Buz Eritdim"
+      },
+      {
+       "chord": "F#m",
+       "text": "Hep Tutak"
+      }
+     ]
+    },
+    {
+     "text": "Bir Siirle Cok Yetindim Gel Kurtar Gozlerimde Yas Suketdin Don Eya",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Bir Siirle"
+      },
+      {
+       "chord": "A",
+       "text": "Cok"
+      },
+      {
+       "chord": "G",
+       "text": "Yetindim Gel"
+      },
+      {
+       "chord": "Bm",
+       "text": "Kurtar Gozlerimde"
+      },
+      {
+       "chord": "G",
+       "text": "Yas Suketdin"
+      },
+      {
+       "chord": "A",
+       "text": "Don Eya"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

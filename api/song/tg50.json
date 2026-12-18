@@ -1,0 +1,326 @@
+{
+ "slug": "tg50",
+ "title": "کجایی",
+ "artist": "مرتضی پاشایی",
+ "titleEn": "کجایی",
+ "artistEn": "Morteza Pashaei",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "Bm",
+  "C",
+  "D",
+  "E7"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg50/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg50",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/morteza-pashaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg50.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "امشبم مثل هر شب دوباره برات گریه کردم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "امشبم مثل هر شب"
+      },
+      {
+       "chord": "Am",
+       "text": "دوباره برات گریه کردم"
+      }
+     ]
+    },
+    {
+     "text": "گریه کردم گریه کردم که شاید بدونی بگی برمیگردم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "گریه کردم"
+      },
+      {
+       "chord": "C",
+       "text": "گریه کردم"
+      },
+      {
+       "chord": "D",
+       "text": "که شاید"
+      },
+      {
+       "chord": "Am",
+       "text": "بدونی بگی"
+      },
+      {
+       "chord": "Em",
+       "text": "برمیگردم"
+      }
+     ]
+    },
+    {
+     "text": "امشبم زول زدم مثل هرشب به عکست رو دیوار",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "امشبم زول زدم مثل هرشب"
+      },
+      {
+       "chord": "Am",
+       "text": "به عکست رو دیوار"
+      }
+     ]
+    },
+    {
+     "text": "گریه کردم گریه کردم که شاید بگیری تو دستای سردم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "گریه کردم"
+      },
+      {
+       "chord": "C",
+       "text": "گریه کردم"
+      },
+      {
+       "chord": "D",
+       "text": "که شاید"
+      },
+      {
+       "chord": "Am",
+       "text": "بگیری تو"
+      },
+      {
+       "chord": "Em",
+       "text": "دستای سردم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "کجایی بیا خیلی تنهام کجایی که تاریکه دنیام",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "کجایی"
+      },
+      {
+       "chord": "D",
+       "text": "بیا"
+      },
+      {
+       "chord": "C",
+       "text": "خیلی تنهام"
+      },
+      {
+       "chord": "Em",
+       "text": "کجایی"
+      },
+      {
+       "chord": "D",
+       "text": "که"
+      },
+      {
+       "chord": "C",
+       "text": "تاریکه دنیام"
+      }
+     ]
+    },
+    {
+     "text": "برات مینویسم یه نامه کجایی که غم تو چشامه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "برات"
+      },
+      {
+       "chord": "E7",
+       "text": "مینویسم"
+      },
+      {
+       "chord": "Am",
+       "text": "یه نامه"
+      },
+      {
+       "chord": "C",
+       "text": "کجایی"
+      },
+      {
+       "chord": "Bm",
+       "text": "که غم تو"
+      },
+      {
+       "chord": "Em",
+       "text": "چشامه"
+      }
+     ]
+    },
+    {
+     "text": "کجایی که من بی‌قرارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "کجایی"
+      },
+      {
+       "chord": "D",
+       "text": "که من"
+      },
+      {
+       "chord": "C",
+       "text": "بی‌قرارم"
+      }
+     ]
+    },
+    {
+     "text": "کجایی که طاقت ندارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "کجایی"
+      },
+      {
+       "chord": "D",
+       "text": "که"
+      },
+      {
+       "chord": "C",
+       "text": "طاقت ندارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "کجایی بیا بسه دوری",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "کجایی"
+      },
+      {
+       "chord": "E7",
+       "text": "بیا"
+      },
+      {
+       "chord": "Am",
+       "text": "بسه دوری"
+      }
+     ]
+    },
+    {
+     "text": "چجوری تونستی چجوری",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "چجوری"
+      },
+      {
+       "chord": "Bm",
+       "text": "تونستی"
+      },
+      {
+       "chord": "Em",
+       "text": "چجوری"
+      }
+     ]
+    },
+    {
+     "text": "امشبم مثل هرشب یه نامه برات مینویسم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "امشبم مثل هرشب"
+      },
+      {
+       "chord": "Am",
+       "text": "یه نامه برات مینویسم"
+      }
+     ]
+    },
+    {
+     "text": "مینویسم مینویسم میخوام خون بشه چشم خیسم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "مینویسم"
+      },
+      {
+       "chord": "C",
+       "text": "مینویسم"
+      },
+      {
+       "chord": "D",
+       "text": "میخوام"
+      },
+      {
+       "chord": "Am",
+       "text": "خون بشه"
+      },
+      {
+       "chord": "Em",
+       "text": "چشم خیسم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "امشبم پُر شده کاغذ از اسمت از اشک چشمم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "امشبم پُر شده کاغذ"
+      },
+      {
+       "chord": "Am",
+       "text": "از اسمت از اشک چشمم"
+      }
+     ]
+    },
+    {
+     "text": "مینویسم مینویسم میخوام باورت شه دیوونم عزیزم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "مینویسم"
+      },
+      {
+       "chord": "C",
+       "text": "مینویسم"
+      },
+      {
+       "chord": "D",
+       "text": "میخوام"
+      },
+      {
+       "chord": "Am",
+       "text": "باورت شه"
+      },
+      {
+       "chord": "Em",
+       "text": "دیوونم عزیزم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

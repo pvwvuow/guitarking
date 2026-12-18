@@ -1,0 +1,284 @@
+{
+ "slug": "tg56",
+ "title": "هوس باز",
+ "artist": "مسعود صادقلو",
+ "titleEn": "هوس باز",
+ "artistEn": "Masoud Sadeghloo",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Dm",
+  "Eb",
+  "F",
+  "Cm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg56/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg56",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/masoud-sadeghloo/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg56.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من قلبمو دادم واسه اون چشماى زیبات تو رفتی با غریبه‌ها نشستی هوس باز",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من قلبمو"
+      },
+      {
+       "chord": "Dm",
+       "text": "دادم واسه"
+      },
+      {
+       "chord": "Eb",
+       "text": "اون چشماى"
+      },
+      {
+       "chord": "Dm",
+       "text": "زیبات تو"
+      },
+      {
+       "chord": "F",
+       "text": "رفتی با"
+      },
+      {
+       "chord": "Eb",
+       "text": "غریبه‌ها نشستی"
+      },
+      {
+       "chord": "Gm",
+       "text": "هوس باز"
+      }
+     ]
+    },
+    {
+     "text": "من عمرمو دادم واسه اون نگاه گیرات تو یه بی‌لیاقتی ندیدی منو نگو نه دست بردار",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من عمرمو"
+      },
+      {
+       "chord": "Dm",
+       "text": "دادم واسه"
+      },
+      {
+       "chord": "Eb",
+       "text": "اون نگاه"
+      },
+      {
+       "chord": "Dm",
+       "text": "گیرات تو"
+      },
+      {
+       "chord": "F",
+       "text": "یه بی‌لیاقتی"
+      },
+      {
+       "chord": "Eb",
+       "text": "ندیدی منو"
+      },
+      {
+       "chord": "Dm",
+       "text": "نگو نه"
+      },
+      {
+       "chord": "Cm",
+       "text": "دست بردار"
+      }
+     ]
+    },
+    {
+     "text": "آخه دیوونهههه چرا نمی‌فهمی من عاشقتم دیوونه کی مثل من اینجوری با تو میمونه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "آخه"
+      },
+      {
+       "chord": "F",
+       "text": "دیوونهههه"
+      },
+      {
+       "chord": "Eb",
+       "text": "چرا"
+      },
+      {
+       "chord": "Gm",
+       "text": "نمی‌فهمی"
+      },
+      {
+       "chord": "Cm",
+       "text": "من عاشقتم"
+      },
+      {
+       "chord": "Dm",
+       "text": "دیوونه کی"
+      },
+      {
+       "chord": "F",
+       "text": "مثل من"
+      },
+      {
+       "chord": "Eb",
+       "text": "اینجوری با تو"
+      },
+      {
+       "chord": "F",
+       "text": "میمونه"
+      }
+     ]
+    },
+    {
+     "text": "دیوونه رد نشو از عشق من",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "دیوونه رد"
+      },
+      {
+       "chord": "Dm",
+       "text": "نشو از عشق من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اخه دیوونهههههه کی مثه من اینجوری میمیره برات دیوونه کی مثه من اینجوری قدر میدونه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اخه"
+      },
+      {
+       "chord": "F",
+       "text": "دیوونهههههه"
+      },
+      {
+       "chord": "Eb",
+       "text": "کی مثه من"
+      },
+      {
+       "chord": "Gm",
+       "text": "اینجوری میمیره"
+      },
+      {
+       "chord": "Cm",
+       "text": "برات دیوونه"
+      },
+      {
+       "chord": "Dm",
+       "text": "کی مثه من"
+      },
+      {
+       "chord": "F",
+       "text": "اینجوری"
+      },
+      {
+       "chord": "Eb",
+       "text": "قدر"
+      },
+      {
+       "chord": "F",
+       "text": "میدونه"
+      }
+     ]
+    },
+    {
+     "text": "دیوونه رد نشو از عشق من",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "دیوونه رد"
+      },
+      {
+       "chord": "Dm",
+       "text": "نشو از عشق من"
+      }
+     ]
+    },
+    {
+     "text": "عشقم نگم برات بزا میگم برات اونا یه شب دو شب عاشقتن بعد دیگه بای بای",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "عشقم نگم"
+      },
+      {
+       "chord": "Dm",
+       "text": "برات بزا"
+      },
+      {
+       "chord": "Gm",
+       "text": "میگم برات"
+      },
+      {
+       "chord": "F",
+       "text": "اونا یه شب"
+      },
+      {
+       "chord": "Eb",
+       "text": "دو شب عاشقتن بعد دیگه"
+      },
+      {
+       "chord": "Dm",
+       "text": "بای بای"
+      }
+     ]
+    },
+    {
+     "text": "من مردونه خواستمت نفهمیدی ای وااااااااااااای",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "من مردونه"
+      },
+      {
+       "chord": "Eb",
+       "text": "خواستمت"
+      },
+      {
+       "chord": "Dm",
+       "text": "نفهمیدی"
+      },
+      {
+       "chord": "Cm",
+       "text": "ای"
+      },
+      {
+       "chord": "Gm",
+       "text": "وااااااااااااای"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "آخه دیوونه چرا نمی‌فهمی من عاشقتم ...",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "آخه دیوونه چرا نمی‌فهمی من عاشقتم ...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

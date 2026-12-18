@@ -1,0 +1,182 @@
+{
+ "slug": "tg58",
+ "title": "برگرد دوباره",
+ "artist": "مسعود صادقلو",
+ "titleEn": "برگرد دوباره",
+ "artistEn": "Masoud Sadeghloo",
+ "key": "G",
+ "originalKey": "G",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "F",
+  "Em",
+  "G",
+  "Dm",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg58/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg58",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/masoud-sadeghloo/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg58.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چه شبایی که زدم قدم پیاده چه تنها بودم هر شب شاید بیادش",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چه شبایی"
+      },
+      {
+       "chord": "F",
+       "text": "که زدم قدم"
+      },
+      {
+       "chord": "Em",
+       "text": "پیاده چه"
+      },
+      {
+       "chord": "G",
+       "text": "تنها بودم هر شب"
+      },
+      {
+       "chord": "Dm",
+       "text": "شاید بیادش"
+      }
+     ]
+    },
+    {
+     "text": "به یادش میفتم هر شب غمگین و خسته کاش بخوادش قلبی که اینجا شکسته",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "به یادش میفتم"
+      },
+      {
+       "chord": "Am",
+       "text": "هر شب غمگین و خسته"
+      },
+      {
+       "chord": "G",
+       "text": "کاش بخوادش"
+      },
+      {
+       "chord": "Am",
+       "text": "قلبی که اینجا شکسته"
+      }
+     ]
+    },
+    {
+     "text": "(من موندمو دردو غمام بدون تو سخته برام برگرد دوباره برگرد دوباره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "(من موندمو"
+      },
+      {
+       "chord": "G",
+       "text": "دردو غمام"
+      },
+      {
+       "chord": "F",
+       "text": "بدون تو سخته"
+      },
+      {
+       "chord": "G",
+       "text": "برام برگرد دوباره"
+      },
+      {
+       "chord": "C",
+       "text": "برگرد دوباره"
+      }
+     ]
+    },
+    {
+     "text": "درنمیام دیگه صدام کاش باز اون روزا بیاد این قلب خسترو باشی کنارش)۲",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "درنمیام دیگه صدام"
+      },
+      {
+       "chord": "F",
+       "text": "کاش باز اون روزا"
+      },
+      {
+       "chord": "G",
+       "text": "بیاد این قلب"
+      },
+      {
+       "chord": "Am",
+       "text": "خسترو باشی کنارش)۲"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "من عشقو با تو تجربه کردم هم نفسم تو بودی دورت بگردم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من عشقو با تو"
+      },
+      {
+       "chord": "G",
+       "text": "تجربه کردم"
+      },
+      {
+       "chord": "F",
+       "text": "هم نفسم تو بودی"
+      },
+      {
+       "chord": "G",
+       "text": "دورت بگردم"
+      }
+     ]
+    },
+    {
+     "text": "حرف دلم رو با تو همیشه گفته بودم اما همیشه تنهام گفتی برنمیگردم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "حرف دلم رو با تو"
+      },
+      {
+       "chord": "F",
+       "text": "همیشه گفته بودم"
+      },
+      {
+       "chord": "G",
+       "text": "اما همیشه تنهام"
+      },
+      {
+       "chord": "Em",
+       "text": "گفتی برنمیگردم"
+      }
+     ]
+    },
+    {
+     "text": "من موندمو دردو غمام بدون تو سخته برام...",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من موندمو دردو غمام بدون تو سخته برام...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
