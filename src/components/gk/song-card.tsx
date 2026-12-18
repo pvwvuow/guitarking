@@ -40,7 +40,7 @@ export function Poster({
     <img
       src={src}
       alt={`پوستر ${song.title} — ${song.artist}`}
-      loading="lazy"
+      loading="lazy" decoding="async"
       onError={() => setErrSrc(src)}
       className={className}
     />

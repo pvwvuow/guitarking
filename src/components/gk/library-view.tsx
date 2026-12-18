@@ -244,7 +244,7 @@ export function LibraryView(p: LibraryViewProps) {
                   aria-label={songs.length ? (enMode ? `${homeArtistEn(name)} page` : `صفحه‌ی ${name}`) : (enMode ? homeArtistEn(name) : name)}
                 >
                   {songs[0] ? (
-                    <img src={artistProfile(name)?.avatar ?? songs[0].poster} alt="" loading="lazy" className="h-14 w-14 shrink-0 rounded-full object-cover" />
+                    <img src={artistProfile(name)?.avatar ?? songs[0].poster} alt="" loading="lazy" decoding="async" className="h-14 w-14 shrink-0 rounded-full object-cover" />
                   ) : (
                     <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-foreground/10 font-fantasy text-2xl text-primary">
                       {enMode ? homeArtistEn(name).slice(0, 1) : name.slice(0, 1)}
@@ -482,7 +482,7 @@ function FolderDetail(
               const inside = p.folder!.songs.includes(song.slug);
               return (
                 <div key={song.slug} className="flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
-                  <button type="button" onClick={() => p.onOpenSong(song.slug)} aria-label={enMode ? `Open ${homeEn(song).title}` : `باز کردن ${song.title}`} className="shrink-0"><img src={songPoster(song)} alt="" loading="lazy" className="h-11 w-11 rounded object-cover" /></button>
+                  <button type="button" onClick={() => p.onOpenSong(song.slug)} aria-label={enMode ? `Open ${homeEn(song).title}` : `باز کردن ${song.title}`} className="shrink-0"><img src={songPoster(song)} alt="" loading="lazy" decoding="async" className="h-11 w-11 rounded object-cover" /></button>
                   <span className="min-w-0 flex-1">
                     <button type="button" onClick={() => p.onOpenArtist(song.artist)} className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</button>
                     <button type="button" onClick={() => p.onOpenSong(song.slug)} className={(enMode?"font-magazine ":"")+"block max-w-full truncate text-start font-bold transition hover:text-primary"}>{enMode?homeEn(song).title:song.title}</button>
@@ -577,7 +577,7 @@ function LibSongRow({
   return (
     <div className="group relative flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
       <button onClick={onOpen} aria-label={enMode ? `Open the ${homeEn(song).title} chord sheet` : `باز کردن آکورد ${song.title}`} className="relative shrink-0">
-        <img src={songPoster(song)} alt="" loading="lazy" className="h-12 w-12 rounded object-cover" />
+        <img src={songPoster(song)} alt="" loading="lazy" decoding="async" className="h-12 w-12 rounded object-cover" />
       </button>
       <span className="min-w-0 flex-1 text-start">
         <button type="button" onClick={() => onOpenArtist ? onOpenArtist(song.artist) : (window.location.hash = `#/artist/${encodeURIComponent(song.artist)}`)} className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</button>

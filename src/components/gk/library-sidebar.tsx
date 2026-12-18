@@ -296,7 +296,7 @@ export function LibrarySidebar(p: {
               {it.kind === "folder" ? (
                 <FolderCover folder={it.folder} className="h-12 w-12 rounded-md" iconClassName="h-6 w-6" />
               ) : artistProfile(it.name) ? (
-                <img src={artistProfile(it.name)!.avatar} alt="" loading="lazy" className="h-12 w-12 shrink-0 rounded-full object-cover" />
+                <img src={artistProfile(it.name)!.avatar} alt="" loading="lazy" decoding="async" className="h-12 w-12 shrink-0 rounded-full object-cover" />
               ) : (
                 <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-foreground/10 font-fantasy text-xl text-primary">{it.name.slice(0, 1)}</span>
               )}

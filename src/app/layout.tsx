@@ -1,8 +1,11 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 
+const SITE_URL = "https://pvwvuow.github.io/guitarking/";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Guitar King | پادشاه اکوردها",
   description:
     "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها؛ برگه‌ی اکورد را با تغییر گام و پخش همزمان بگیر.",
@@ -15,20 +18,62 @@ export const metadata: Metadata = {
     "guitar king",
     "گیتارکینگ",
   ],
+  alternates: { canonical: SITE_URL },
+  robots: { index: true, follow: true },
+  manifest: "manifest.webmanifest",
   openGraph: {
     title: "Guitar King | پادشاه اکوردها",
-    description:
-      "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها.",
+    description: "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها.",
     type: "website",
     locale: "fa_IR",
     siteName: "Guitar King",
+    url: SITE_URL,
+    images: [{ url: "emblem.png", alt: "Guitar King" }],
   },
   twitter: {
     card: "summary",
     title: "Guitar King | پادشاه اکوردها",
-    description:
-      "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها.",
+    description: "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها.",
+    images: ["emblem.png"],
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: dark)", color: "#0a0a0a" },
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+  ],
+};
+
+/* GitHub Pages cannot set response headers, so the CSP ships as a meta
+   tag. Next's static export needs inline script/style, hence
+   'unsafe-inline' there; everything else is locked to self plus the
+   font CDNs and the external audio hosts actually used by songs.
+   frame-ancestors / X-Frame-Options cannot be set via meta — that
+   needs a real host or CDN in front (see docs/LAUNCH.md). */
+const CSP = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline'",
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net",
+  "font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net",
+  "img-src 'self' data: blob:",
+  "media-src 'self' blob: https://dl.gisomusic.com https://dl.mahanmusic.net https://dl.hamavayetaraneh.com https://dl.rozmusic.com",
+  "connect-src 'self'",
+  "worker-src 'self' blob:",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+].join("; ");
+
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Guitar King",
+  alternateName: "گیتارکینگ",
+  url: SITE_URL,
+  inLanguage: "fa-IR",
+  description:
+    "آرشیو اکورد آهنگ‌های فارسی برای گیتاریست‌ها با تغییر گام و پخش همزمان.",
 };
 
 export default function RootLayout({
@@ -39,8 +84,13 @@ export default function RootLayout({
   return (
     <html lang="fa" dir="rtl" suppressHydrationWarning>
       <head>
+        <meta httpEquiv="Content-Security-Policy" content={CSP} />
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
         <link rel="icon" href="emblem.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="emblem.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
         <link
           rel="stylesheet"
           href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
@@ -48,6 +98,10 @@ export default function RootLayout({
         <link
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,600;1,800&display=swap"
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
         />
       </head>
       <script dangerouslySetInnerHTML={{__html:"try{if(localStorage.getItem('gk-theme')==='light')document.documentElement.classList.add('light')}catch(e){}"}} />

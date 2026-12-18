@@ -620,7 +620,7 @@ export default function Home() {
             <h2 className="mt-12 font-fantasy text-4xl">{tx(enNames,"خواننده‌ها","Artists")}</h2>
             <div className="gk-shelf mt-4 flex gap-5 overflow-x-auto pb-2">{groupByArtist(SONGS).map(g=>(
               <button key={g.name} draggable title={tx(enNames,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:g.name})} onClick={()=>openArtist(g.name)} className="group w-32 shrink-0 cursor-grab text-center">
-                <img src={artistProfile(g.name)?.avatar ?? songPoster(g.songs[0])} alt={tx(enNames,`آواتار ${g.name}`,`${homeArtistEn(g.name)} avatar`)} loading="lazy" className="mx-auto h-32 w-32 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.03]"/>
+                <img src={artistProfile(g.name)?.avatar ?? songPoster(g.songs[0])} alt={tx(enNames,`آواتار ${g.name}`,`${homeArtistEn(g.name)} avatar`)} loading="lazy" decoding="async" className="mx-auto h-32 w-32 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.03]"/>
                 <span dir={enNames?"ltr":undefined} className={(enNames?"font-magazine ":"")+"mt-3 block w-full truncate text-center text-[17px] font-extrabold"}>{enNames?homeArtistEn(g.name):g.name}</span><span dir={enNames?"ltr":undefined} className="block w-full text-center text-xs text-muted-foreground">{tx(enNames,`خواننده · ${g.songs.length} آکورد`,`Artist · ${g.songs.length} chord(s)`)}</span>
               </button>))}</div>
           </section>
@@ -764,7 +764,7 @@ export default function Home() {
             <section className="mx-auto max-w-6xl px-4 pt-16"><h2 className="font-fantasy text-4xl">{tx(enNames,"خواننده‌ها","Artists")}</h2>
               <div className="gk-shelf mt-4 flex gap-5 overflow-x-auto pb-2">{groupByArtist(SONGS).map(g=>(
                 <button key={g.name} draggable title={tx(enNames,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:g.name})} onClick={()=>openArtist(g.name)} className="group w-32 shrink-0 cursor-grab text-center">
-                  <img src={artistProfile(g.name)?.avatar ?? songPoster(g.songs[0])} alt={tx(enNames,`آواتار ${g.name}`,`${homeArtistEn(g.name)} avatar`)} loading="lazy" className="mx-auto h-32 w-32 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.03]"/>
+                  <img src={artistProfile(g.name)?.avatar ?? songPoster(g.songs[0])} alt={tx(enNames,`آواتار ${g.name}`,`${homeArtistEn(g.name)} avatar`)} loading="lazy" decoding="async" className="mx-auto h-32 w-32 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.03]"/>
                   <span dir={enNames?"ltr":undefined} className={(enNames?"font-magazine ":"")+"mt-3 block w-full truncate text-center text-[17px] font-extrabold"}>{enNames?homeArtistEn(g.name):g.name}</span><span dir={enNames?"ltr":undefined} className="block w-full text-center text-xs text-muted-foreground">{tx(enNames,`خواننده · ${g.songs.length} آکورد`,`Artist · ${g.songs.length} chord(s)`)}</span>
                 </button>))}</div>
             </section>
@@ -947,7 +947,7 @@ function Poster({ song, className }: { song: SongEntry; className?: string }) {
     <img
       src={songPoster(song)}
       alt={tx(enMode,`پوستر ${song.title} — ${song.artist}`,`${homeEn(song).title} poster — ${homeEn(song).artist}`)}
-      loading="lazy"
+      loading="lazy" decoding="async"
       onError={() => setErr(true)}
       className={className}
     />

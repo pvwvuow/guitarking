@@ -1,0 +1,16 @@
+{
+  "name": "Guitar King | گیتارکینگ",
+  "short_name": "GuitarKing",
+  "description": "آرشیو اکورد آهنگ‌های فارسی برای گیتاریست‌ها",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    { "src": "emblem.png", "sizes": "512x548", "type": "image/png", "purpose": "any" },
+    { "src": "emblem.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

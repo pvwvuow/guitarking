@@ -20,13 +20,13 @@ export function FolderCover({
     return (
       <span className={cn("grid shrink-0 grid-cols-2 grid-rows-2 overflow-hidden bg-foreground/10", className)} aria-hidden>
         {posters.map((s) => (
-          <img key={s.slug} src={songPoster(s)} alt="" loading="lazy" className="block h-full min-h-0 w-full min-w-0 object-cover" />
+          <img key={s.slug} src={songPoster(s)} alt="" loading="lazy" decoding="async" className="block h-full min-h-0 w-full min-w-0 object-cover" />
         ))}
       </span>
     );
   }
   if (posters[0]) {
-    return <img src={songPoster(posters[0])} alt="" loading="lazy" className={cn("shrink-0 object-cover", className)} />;
+    return <img src={songPoster(posters[0])} alt="" loading="lazy" decoding="async" className={cn("shrink-0 object-cover", className)} />;
   }
   return (
     <span

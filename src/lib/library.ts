@@ -83,7 +83,18 @@ export function setGkDrag(e: React.DragEvent, payload: GkDragPayload) {
       : "";
     const ghost = document.createElement("div");
     ghost.className = `gk-drag-ghost ${payload.kind === "artist" ? "gk-drag-artist" : "gk-drag-song"}`;
-    ghost.innerHTML = `${img ? `<img src="${(img as HTMLImageElement).src}" alt="" draggable="false">` : ""}<span><strong></strong>${artist ? "<small></small>" : ""}</span>`;
+    /* build via DOM, never innerHTML: img.src is page data and must
+       not be interpolated into markup (XSS hardening) */
+    if (img) {
+      const gi = document.createElement("img");
+      gi.src = (img as HTMLImageElement).src;
+      gi.alt = ""; gi.draggable = false;
+      ghost.appendChild(gi);
+    }
+    const gspan = document.createElement("span");
+    gspan.appendChild(document.createElement("strong"));
+    if (artist) gspan.appendChild(document.createElement("small"));
+    ghost.appendChild(gspan);
     ghost.querySelector("strong")!.textContent = title;
     if (artist) ghost.querySelector("small")!.textContent = artist.slice(0, 32);
     document.body.appendChild(ghost);
