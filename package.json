@@ -11,7 +11,7 @@
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate dev",
     "db:reset": "prisma migrate reset",
-    "build:pages": "STATIC_EXPORT=1 NEXT_PUBLIC_STATIC=1 next build"
+    "build:pages": "STATIC_EXPORT=1 NEXT_PUBLIC_STATIC=1 next build && bun scripts/generate-seo.ts && python3 scripts/generate-sheet-pngs.py"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
