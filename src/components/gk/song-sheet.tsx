@@ -42,6 +42,8 @@ import {
   faNum,
   foldSections,
   hidesChord,
+  chordLabel,
+  lastDrawnChord,
   isSilent,
   mapChord,
   mapWord,
@@ -150,6 +152,7 @@ interface TimedSeg {
 function buildTimed(song: SongEntry): TimedSeg[] {
   const out: TimedSeg[] = [];
   let li = 0;
+  let prevChord: string | undefined;
   song.sections.forEach((sec) => {
     sec.lines.forEach((line) => {
       line.forEach((seg, si) => {
@@ -162,9 +165,10 @@ function buildTimed(song: SongEntry): TimedSeg[] {
             chord: seg.chord,
             text: seg.text,
             w: seg.w,
-            cont: hidesChord(line, si),
+            cont: hidesChord(line, si, prevChord),
           });
       });
+      prevChord = lastDrawnChord(line, prevChord);
       li++;
     });
   });
@@ -475,6 +479,20 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
     });
     return out;
   }, [song, fold]);
+  /** last drawn chord before each flat line (cross-line dedupe) */
+  const prevChordOfLine = useMemo(() => {
+    const m = new Map<number, string | undefined>();
+    let prev: string | undefined;
+    let li = 0;
+    song.sections.forEach((sec) =>
+      sec.lines.forEach((line) => {
+        m.set(li, prev);
+        prev = lastDrawnChord(line, prev);
+        li++;
+      })
+    );
+    return m;
+  }, [song]);
   const rowOfLine = useMemo(() => {
     const m = new Map<number, number>();
     sheetItems.forEach((it, ri) => {
@@ -759,7 +777,7 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
                           const isChordNext =
                             nextP > 0 && li === nextAt.li && si === nextAt.si && !isChordNow;
                           const seekable = typeof seg.t === "number" && hasSync;
-                          const hide = hidesChord(line, si);
+                          const hide = hidesChord(line, si, prevChordOfLine.get(li));
                           const words = segWords(seg);
                           return (
                             <button
@@ -800,7 +818,7 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
                                 }
                                 aria-hidden={hide || undefined}
                               >
-                                {hide ? "\u00a0" : t(seg.chord)}
+                                {hide ? "\u00a0" : chordLabel(seg, t(seg.chord))}
                                 {isChordNext && !hide && (
                                   <i
                                     aria-hidden

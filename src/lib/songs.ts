@@ -1260,7 +1260,8 @@ export const SONGS: SongEntry[] = [
       "w": [
        22.142
       ],
-      "ct": 22.175
+      "ct": 22.175,
+      "one": true
      },
      {
       "chord": "A",
@@ -1375,7 +1376,8 @@ export const SONGS: SongEntry[] = [
       "w": [
        44.323
       ],
-      "ct": 44.606
+      "ct": 44.606,
+      "one": true
      },
      {
       "chord": "A",
@@ -1496,7 +1498,8 @@ export const SONGS: SongEntry[] = [
       "w": [
        66.465
       ],
-      "ct": 67.222
+      "ct": 67.222,
+      "one": true
      }
     ],
     [
@@ -1526,7 +1529,8 @@ export const SONGS: SongEntry[] = [
       "w": [
        70.149
       ],
-      "ct": 70.914
+      "ct": 70.914,
+      "one": true
      },
      {
       "chord": "B",
@@ -1597,7 +1601,8 @@ export const SONGS: SongEntry[] = [
       "w": [
        82.02
       ],
-      "ct": 81.99
+      "ct": 81.99,
+      "one": true
      },
      {
       "chord": "B",
@@ -1720,7 +1725,8 @@ export const SONGS: SongEntry[] = [
        116.514,
        116.754
       ],
-      "ct": 116.564
+      "ct": 116.564,
+      "one": true
      },
      {
       "chord": "C#m",
@@ -1810,7 +1816,8 @@ export const SONGS: SongEntry[] = [
       "w": [
        131.749
       ],
-      "ct": 132.772
+      "ct": 132.772,
+      "one": true
      },
      {
       "chord": "A",
@@ -1819,7 +1826,8 @@ export const SONGS: SongEntry[] = [
       "w": [
        132.95
       ],
-      "ct": 133.213
+      "ct": 133.213,
+      "one": true
      },
      {
       "chord": "F#m",
@@ -2065,7 +2073,8 @@ export const SONGS: SongEntry[] = [
       "w": [
        175.572
       ],
-      "ct": 176.379
+      "ct": 176.379,
+      "one": true
      },
      {
       "chord": "B",

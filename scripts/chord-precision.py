@@ -19,7 +19,12 @@ on the exact word sounding at / first sung after its beat time (ct):
     anchors that line).
 Word times come from forced alignment of the official lyrics.
 
-Usage: chord-precision.py <engine.json> <sections.json> <out.json>
+Usage: chord-precision.py <engine.json> <sections.json> <out.json> [beat-tempo]
+beat-tempo = engine beat tempo (e.g. 129 for «عطر موهات», whose sheet
+tempo 65 is half-time); segments lasting ~one beat get "one": true and
+are drawn with a trailing hyphen toward the next chord (B- A = B-A).
+A chord continuing over a line boundary is written once at the end of
+the earlier line: the next line's first segment becomes carry.
 sections.json: {"sections":[{label,lines:[[{chord,text,t,w}]]}]} (word
 times in `w`); output is the rebuilt sections list.
 """
@@ -31,7 +36,7 @@ NORM = {"Abm": "G#m", "Abm7": "G#m", "Emaj7": "E", "Amaj7": "A",
         "F#m7": "F#m", "C#m7": "C#m", "E/Ab": "E"}
 
 
-def build(engine, secs):
+def build(engine, secs, beat_tempo=None):
     lines = []
     for si, sec in enumerate(secs):
         for li, line in enumerate(sec["lines"]):
@@ -165,20 +170,36 @@ def build(engine, secs):
                            "ct": round(s["start"], 3)}
                     if carry:
                         seg["carry"] = True
+                    elif beat_tempo and 0 < s["end"] - s["start"] <= 1.3 * 60 / beat_tempo:
+                        seg["one"] = True
                     nl.append(seg)
             newlines.append(nl)
         out.append({"label": sec["label"], "lines": newlines})
+    # cross-line dedupe: continuing chord written once, at the end of
+    # the earlier line; the next line starts as carry (Mohammad QA)
+    prev = None
+    for sec in out:
+        for line in sec["lines"]:
+            if line and prev and not line[0].get("carry") \
+                    and line[0]["chord"] == prev:
+                line[0]["carry"] = True
+                line[0].pop("one", None)
+            for si, g in enumerate(line):
+                hide = g.get("carry") or (si > 0 and not line[si - 1].get("carry")
+                                          and line[si - 1]["chord"] == g["chord"])
+                if not hide and g["chord"]:
+                    prev = g["chord"]
     return out
 
 
 if __name__ == "__main__":
     engine = json.load(open(sys.argv[1]))
     secs = json.load(open(sys.argv[2]))["sections"]
-    out = build(engine, secs)
+    out = build(engine, secs, float(sys.argv[4]) if len(sys.argv) > 4 else None)
     json.dump(out, open(sys.argv[3], "w"), ensure_ascii=False, indent=1)
     for sec in out:
         print(sec["label"])
         for line in sec["lines"]:
             print("  " + " | ".join(
-                f"[{g['chord']}{'~' if g.get('carry') else ''} ct{g['ct']}] {g['text'] or '(empty)'}"
+                f"[{g['chord']}{'-' if g.get('one') else ''}{'~' if g.get('carry') else ''} ct{g['ct']}] {g['text'] or '(empty)'}"
                 for g in line))

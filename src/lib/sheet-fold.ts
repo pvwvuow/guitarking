@@ -22,6 +22,10 @@ declare module "./songs" {
         change, still on the previous line's chord - drawn without a
         chord label and never a chord change */
     carry?: boolean;
+    /** one-beat chord (Mohammad 2026-12-18): drawn with a trailing
+        hyphen joining it to the next chord, e.g. B- over «جا» then A
+        over «گذاشتی» reads B-A = B lasts a single beat */
+    one?: boolean;
   }
 }
 
@@ -31,12 +35,33 @@ export function isSilent(text: string | undefined) {
 }
 
 /** a segment drawn without a chord label: the previous line's chord
-    (carry), or the same chord as the piece before it in the line */
-export function hidesChord(line: SheetSeg[], si: number): boolean {
+    (carry), the same chord as the piece before it in the line, or —
+    Mohammad 2026-12-18 — the same chord the previous line ended on:
+    a continuing chord is written once at the end of that line, never
+    repeated at the start of the next (prevChord = last drawn chord
+    of the previous line) */
+export function hidesChord(line: SheetSeg[], si: number, prevChord?: string): boolean {
   const seg = line[si];
   if (!seg) return false;
   if (seg.carry) return true;
-  return si > 0 && !!line[si - 1] && !line[si - 1].carry && line[si - 1].chord === seg.chord;
+  if (si === 0) return !!prevChord && prevChord === seg.chord;
+  return !!line[si - 1] && !line[si - 1].carry && line[si - 1].chord === seg.chord;
+}
+
+/** drawn label of a chord segment: one-beat chords carry a trailing
+    hyphen toward the next chord (B- … A reads B-A) */
+export function chordLabel(seg: SheetSeg, transposed: string): string {
+  return seg.one ? `${transposed}-` : transposed;
+}
+
+/** last drawn chord of a line (for cross-line dedupe), given the
+    chord the line before it ended on */
+export function lastDrawnChord(line: SheetSeg[], prevChord?: string): string | undefined {
+  let last = prevChord;
+  line.forEach((seg, si) => {
+    if (!hidesChord(line, si, prevChord) && seg.chord) last = seg.chord;
+  });
+  return last;
 }
 
 export function segWords(seg: SheetSeg): string[] {

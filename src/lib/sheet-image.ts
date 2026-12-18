@@ -20,7 +20,7 @@
 
 import type { AnalysisResult, ChordSegment } from "./types";
 import type { SheetSeg, SongEntry } from "./songs";
-import { faNum, foldSections, hidesChord, runChords } from "./sheet-fold";
+import { chordLabel, faNum, foldSections, hidesChord, lastDrawnChord, runChords } from "./sheet-fold";
 import { transposeChord } from "./transpose";
 import { fmtTime, keyLabelLatin } from "./format";
 
@@ -393,6 +393,7 @@ function layoutSongRows(
       },
     });
 
+  let prevChord: string | undefined;
   for (const view of fold.views) {
     if (view.kind === "again") continue;
     const sec = song.sections[view.s];
@@ -432,6 +433,7 @@ function layoutSongRows(
         `بداهه‌ی گیتار${times > 1 ? ` ↻ ×${faNum(times)}` : ""}`,
         prog
       );
+      if (prog.length) prevChord = prog[prog.length - 1];
       continue;
     }
     /* بیت rows (Mohammad, 2026-12-17): pair two consecutive مصرع into
@@ -440,10 +442,19 @@ function layoutSongRows(
        a pair too wide for the column stays one مصرع per row, and an
        odd last مصرع sits alone. Chords keep their exact anchor words. */
     const dividerW = F * 0.9;
+    const prevOf: (string | undefined)[] = [];
+    {
+      let p = prevChord;
+      sec.lines.forEach((ln) => {
+        prevOf.push(p);
+        p = lastDrawnChord(ln, p);
+      });
+      prevChord = p;
+    }
     const lineWidth = (i: number) => {
       let w = 0;
       sec.lines[i].forEach((sg, si) => {
-        const chord = hidesChord(sec.lines[i], si) ? "" : sg.chord;
+        const chord = hidesChord(sec.lines[i], si, prevOf[i]) ? "" : chordLabel(sg, sg.chord);
         w += Math.max(textW(sg.text), chord ? chordW(t(chord)) : 0) + segPad * 2 + segGap;
       });
       return w - segGap;
@@ -465,7 +476,11 @@ function layoutSongRows(
       grp.forEach((i, n) => {
         if (n > 0) line.push(null);
         sec.lines[i].forEach((sg, si) =>
-          line.push(hidesChord(sec.lines[i], si) ? { ...sg, chord: "" } : sg)
+          line.push(
+            hidesChord(sec.lines[i], si, prevOf[i])
+              ? { ...sg, chord: "" }
+              : { ...sg, chord: chordLabel(sg, sg.chord) }
+          )
         );
       });
       // measure segments; wrap into visual lines within colW
