@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
 2:I[47257,["/guitarking/_next/static/chunks/2f236954d6a65e12.js"],"ClientPageRoot"]
-3:I[52683,["/guitarking/_next/static/chunks/195c216f52dae3f8.js","/guitarking/_next/static/chunks/feba1a8cf7117824.js","/guitarking/_next/static/chunks/034ebcd3e6ce998a.js","/guitarking/_next/static/chunks/d3d23c6e22039019.js","/guitarking/_next/static/chunks/a7fd2678bf604beb.js"],"default"]
+3:I[52683,["/guitarking/_next/static/chunks/195c216f52dae3f8.js","/guitarking/_next/static/chunks/feba1a8cf7117824.js","/guitarking/_next/static/chunks/034ebcd3e6ce998a.js","/guitarking/_next/static/chunks/20a8bfb255bf90a6.js","/guitarking/_next/static/chunks/a7fd2678bf604beb.js"],"default"]
 6:I[97367,["/guitarking/_next/static/chunks/2f236954d6a65e12.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"buildId":"VQwSf4R5K3ov3mi3XSIRK","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/guitarking/_next/static/chunks/034ebcd3e6ce998a.js","async":true}],["$","script","script-1",{"src":"/guitarking/_next/static/chunks/d3d23c6e22039019.js","async":true}],["$","script","script-2",{"src":"/guitarking/_next/static/chunks/a7fd2678bf604beb.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"Mxmopd_KxiJMPGlDpJXbI","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/guitarking/_next/static/chunks/034ebcd3e6ce998a.js","async":true}],["$","script","script-1",{"src":"/guitarking/_next/static/chunks/20a8bfb255bf90a6.js","async":true}],["$","script","script-2",{"src":"/guitarking/_next/static/chunks/a7fd2678bf604beb.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
 4:{}
 5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
 8:null
