@@ -1,0 +1,220 @@
+{
+ "slug": "gmc549",
+ "title": "آرومم با تو",
+ "artist": "مهدی قدرتی",
+ "titleEn": "Aroomam Ba To",
+ "artistEn": "Mehdi Ghodrati",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "F",
+  "C",
+  "Gm",
+  "Am",
+  "Bb",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc549/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc549",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-ghodrati/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc549.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چشمات دل من و دیوونه کرده بهترین اتفاق عشقی که تو قلبم خونه کرده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "چشمات دل من و"
+      },
+      {
+       "chord": "F",
+       "text": "دیوونه کرده"
+      },
+      {
+       "chord": "C",
+       "text": "بهترین"
+      },
+      {
+       "chord": "Gm",
+       "text": "اتفاق عشقی که تو"
+      },
+      {
+       "chord": "Am",
+       "text": "قلبم خونه کرده"
+      }
+     ]
+    },
+    {
+     "text": "بارون عاشقونه کرده هوارو کوچه و خیابونای خیس داره صدا میزنه ما رو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بارون عاشقونه کرده"
+      },
+      {
+       "chord": "F",
+       "text": "هوارو"
+      },
+      {
+       "chord": "C",
+       "text": "کوچه و"
+      },
+      {
+       "chord": "Am",
+       "text": "خیابونای"
+      },
+      {
+       "chord": "Gm",
+       "text": "خیس داره صدا"
+      },
+      {
+       "chord": "Am",
+       "text": "میزنه ما رو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "آرومم با تو زندگی خوبه وقتی نگاتو میدوزی تو نگاهم و میگی دارم هوا تو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آرومم با تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "زندگی خوبه وقتی"
+      },
+      {
+       "chord": "Bb",
+       "text": "نگاتو میدوزی تو"
+      },
+      {
+       "chord": "C",
+       "text": "نگاهم و میگی"
+      },
+      {
+       "chord": "Am",
+       "text": "دارم هوا تو"
+      }
+     ]
+    },
+    {
+     "text": "عاشق تر میشم روزای که تو میمونی پیشم وقتی دستات و میگیرم بیشتر دیوونه میشم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "عاشق تر میشم"
+      },
+      {
+       "chord": "C",
+       "text": "روزای که تو میمونی پیشم وقتی دستات و میگیرم"
+      },
+      {
+       "chord": "Bb",
+       "text": "بیشتر"
+      },
+      {
+       "chord": "Gm",
+       "text": "دیوونه"
+      },
+      {
+       "chord": "Am",
+       "text": "میشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "عشقت زندگیمو زیر و رو کرده از وقتی تورو دارم انگار خوشبختی بهم رو کرده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "عشقت زندگیمو"
+      },
+      {
+       "chord": "F",
+       "text": "زیر و رو کرده"
+      },
+      {
+       "chord": "C",
+       "text": "از وقتی"
+      },
+      {
+       "chord": "Gm",
+       "text": "تورو دارم انگار خوشبختی بهم"
+      },
+      {
+       "chord": "Am",
+       "text": "رو کرده"
+      }
+     ]
+    },
+    {
+     "text": "وقتی سرتو میذاری رو شونم میگم توی آروم جونم فقط میخوام با تو بمونم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی"
+      },
+      {
+       "chord": "Dm",
+       "text": "سرتو میذاری رو"
+      },
+      {
+       "chord": "F",
+       "text": "شونم میگم توی"
+      },
+      {
+       "chord": "C",
+       "text": "آروم"
+      },
+      {
+       "chord": "Am",
+       "text": "جونم فقط"
+      },
+      {
+       "chord": "Gm",
+       "text": "میخوام با تو"
+      },
+      {
+       "chord": "Am",
+       "text": "بمونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «آرومم با تو»",
+   "lines": [
+    {
+     "text": "آرومم با تو …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "آرومم با تو …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

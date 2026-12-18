@@ -1,0 +1,228 @@
+{
+ "slug": "gmc553",
+ "title": "دیدار",
+ "artist": "احمد سعیدی",
+ "titleEn": "Didar",
+ "artistEn": "Ahmad Saeedi",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "B",
+  "A",
+  "E",
+  "F#m",
+  "Ab",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc553/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc553",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ahmad-saeedi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc553.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خوبه تمومه لحظه هام کنار من تو باشی... نبینم اون روز و که تو دوسم نداشته باشی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "خوبه تمومه لحظه هام کنار من تو باشی..."
+      },
+      {
+       "chord": "B",
+       "text": "نبینم اون روز و که تو"
+      },
+      {
+       "chord": "C#m",
+       "text": "دوسم نداشته"
+      },
+      {
+       "chord": "B",
+       "text": "باشی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "واست میشم همونی که باید باشم واسه ی تو جونمو میدم عشقم... هر بار میگی خدانگهدار بازم واسه دیدار دلتنگت میشم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "واست میشم همونی که باید باشم واسه ی تو"
+      },
+      {
+       "chord": "B",
+       "text": "جونمو میدم عشقم..."
+      },
+      {
+       "chord": "E",
+       "text": "هر بار میگی"
+      },
+      {
+       "chord": "F#m",
+       "text": "خدانگهدار"
+      },
+      {
+       "chord": "Ab",
+       "text": "بازم واسه"
+      },
+      {
+       "chord": "A",
+       "text": "دیدار"
+      },
+      {
+       "chord": "B",
+       "text": "دلتنگت"
+      },
+      {
+       "chord": "E",
+       "text": "میشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "اینترلود",
+   "lines": [
+    {
+     "text": "… … … … … … … …",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "…"
+      },
+      {
+       "chord": "B",
+       "text": "…"
+      },
+      {
+       "chord": "A",
+       "text": "…"
+      },
+      {
+       "chord": "Ab",
+       "text": "…"
+      },
+      {
+       "chord": "C#m",
+       "text": "…"
+      },
+      {
+       "chord": "B",
+       "text": "…"
+      },
+      {
+       "chord": "A",
+       "text": "…"
+      },
+      {
+       "chord": "Ab",
+       "text": "…"
+      }
+     ]
+    },
+    {
+     "text": "… … … … … … … …",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "…"
+      },
+      {
+       "chord": "B",
+       "text": "…"
+      },
+      {
+       "chord": "A",
+       "text": "…"
+      },
+      {
+       "chord": "Ab",
+       "text": "…"
+      },
+      {
+       "chord": "F#m",
+       "text": "…"
+      },
+      {
+       "chord": "B",
+       "text": "…"
+      },
+      {
+       "chord": "A",
+       "text": "…"
+      },
+      {
+       "chord": "Ab",
+       "text": "…"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بدون این احساس فقط ماله ماست تا این اندازه من نبودم حساس... تو کاری کردی با این قلبم که تویه نگاهم همیشه عشق پیداس",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "بدون این احساس فقط ماله ماست"
+      },
+      {
+       "chord": "A",
+       "text": "تا این اندازه من نبودم حساس..."
+      },
+      {
+       "chord": "F#m",
+       "text": "تو کاری کردی با این قلبم"
+      },
+      {
+       "chord": "Ab",
+       "text": "که تویه"
+      },
+      {
+       "chord": "B",
+       "text": "نگاهم همیشه"
+      },
+      {
+       "chord": "A",
+       "text": "عشق"
+      },
+      {
+       "chord": "F#m",
+       "text": "پیداس"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «واست میشم همونی»",
+   "lines": [
+    {
+     "text": "واست میشم همونی که باید باشم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "واست میشم همونی که باید باشم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

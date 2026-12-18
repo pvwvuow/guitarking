@@ -1,0 +1,314 @@
+{
+ "slug": "gmc543",
+ "title": "من و تو",
+ "artist": "سامان جلیلی",
+ "titleEn": "Man o To",
+ "artistEn": "Saman Jalili",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "C",
+  "G",
+  "Am",
+  "Bm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc543/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc543",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/saman-jalili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc543.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من و تو و من حرف تو رو دوست دارم روی نقطه ضعف تو باشه دست نمیذارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من و تو و"
+      },
+      {
+       "chord": "D",
+       "text": "من حرف تو رو دوست دارم"
+      },
+      {
+       "chord": "Em",
+       "text": "روی"
+      },
+      {
+       "chord": "D",
+       "text": "نقطه ضعف تو"
+      },
+      {
+       "chord": "C",
+       "text": "باشه دست"
+      },
+      {
+       "chord": "Em",
+       "text": "نمیذارم"
+      }
+     ]
+    },
+    {
+     "text": "هی میگم بمونو ترو طاقتم داره تاق میشه ولی باز نمیگی دوست دارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "هی میگم بمونو ترو طاقتم داره"
+      },
+      {
+       "chord": "C",
+       "text": "تاق میشه"
+      },
+      {
+       "chord": "D",
+       "text": "ولی باز"
+      },
+      {
+       "chord": "G",
+       "text": "نمیگی دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "به همین به حرف من تو چه وسواسی داری نمیاد بهت ولی دل حساسی داری",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "به همین به حرف من تو چه"
+      },
+      {
+       "chord": "Am",
+       "text": "وسواسی داری"
+      },
+      {
+       "chord": "Em",
+       "text": "نمیاد بهت ولی"
+      },
+      {
+       "chord": "Am",
+       "text": "دل حساسی داری"
+      }
+     ]
+    },
+    {
+     "text": "آخه من چجوری دلو راضی کنم نگو نه نمیشه نمیخوام ولت کنم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "آخه من"
+      },
+      {
+       "chord": "D",
+       "text": "چجوری"
+      },
+      {
+       "chord": "C",
+       "text": "دلو"
+      },
+      {
+       "chord": "Em",
+       "text": "راضی کنم"
+      },
+      {
+       "chord": "C",
+       "text": "نگو نه"
+      },
+      {
+       "chord": "D",
+       "text": "نمیشه"
+      },
+      {
+       "chord": "C",
+       "text": "نمیخوام"
+      },
+      {
+       "chord": "Em",
+       "text": "ولت کنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تو که تو قلب منی عشق منی دل نکن از من دوست دارم عزیزم بمونو دل نکن از من",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو که تو قلب منی"
+      },
+      {
+       "chord": "C",
+       "text": "عشق منی"
+      },
+      {
+       "chord": "D",
+       "text": "دل نکن"
+      },
+      {
+       "chord": "Em",
+       "text": "از من"
+      },
+      {
+       "chord": "C",
+       "text": "دوست دارم"
+      },
+      {
+       "chord": "D",
+       "text": "عزیزم بمونو"
+      },
+      {
+       "chord": "Em",
+       "text": "دل نکن از من"
+      }
+     ]
+    },
+    {
+     "text": "که تو قلب منی عشق منی دل نکن از من چی کم دارم عزیزم که به من هی میگی اصلا",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "که تو قلب منی"
+      },
+      {
+       "chord": "C",
+       "text": "عشق منی"
+      },
+      {
+       "chord": "D",
+       "text": "دل نکن"
+      },
+      {
+       "chord": "Em",
+       "text": "از من"
+      },
+      {
+       "chord": "C",
+       "text": "چی کم دارم"
+      },
+      {
+       "chord": "D",
+       "text": "عزیزم که به من"
+      },
+      {
+       "chord": "Em",
+       "text": "هی میگی اصلا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "من که دیوونم منو میشناسی منو کشتی تو خیلی حساسی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "من که"
+      },
+      {
+       "chord": "Em",
+       "text": "دیوونم"
+      },
+      {
+       "chord": "Bm",
+       "text": "منو"
+      },
+      {
+       "chord": "Em",
+       "text": "میشناسی"
+      },
+      {
+       "chord": "C",
+       "text": "منو"
+      },
+      {
+       "chord": "D",
+       "text": "کشتی"
+      },
+      {
+       "chord": "Bm",
+       "text": "تو خیلی"
+      },
+      {
+       "chord": "Em",
+       "text": "حساسی"
+      }
+     ]
+    },
+    {
+     "text": "تو که هر کاری کنی می مونم منو از عشقت تو نترسونم تو نترسو نم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو که"
+      },
+      {
+       "chord": "C",
+       "text": "هر کاری"
+      },
+      {
+       "chord": "Bm",
+       "text": "کنی می"
+      },
+      {
+       "chord": "Em",
+       "text": "مونم"
+      },
+      {
+       "chord": "G",
+       "text": "منو از"
+      },
+      {
+       "chord": "D",
+       "text": "عشقت تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "نترسونم"
+      },
+      {
+       "chord": "Em",
+       "text": "تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "نترسو"
+      },
+      {
+       "chord": "Em",
+       "text": "نم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «تو که تو قلب منی»",
+   "lines": [
+    {
+     "text": "تو که تو قلب منی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "تو که تو قلب منی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

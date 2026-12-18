@@ -1,0 +1,278 @@
+{
+ "slug": "gmc548",
+ "title": "شیرین",
+ "artist": "منصور",
+ "titleEn": "Shirin",
+ "artistEn": "Mansour",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Am",
+  "Gm",
+  "C",
+  "Bb",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc548/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc548",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mansour/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc548.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "شیرین تر از این نیست شیرین تر از این یار... راهو به دلم بست چشمهای همین یار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "شیرین تر از این نیست"
+      },
+      {
+       "chord": "Am",
+       "text": "شیرین تر از این"
+      },
+      {
+       "chord": "Dm",
+       "text": "یار... راهو به دلم بست"
+      },
+      {
+       "chord": "Gm",
+       "text": "چشمهای"
+      },
+      {
+       "chord": "Dm",
+       "text": "همین یار"
+      }
+     ]
+    },
+    {
+     "text": "دلبر دلمو برد تا هر جا دلش خواست... این دلبر شیرین شیرینتر از ایناست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دلبر دلمو برد"
+      },
+      {
+       "chord": "Am",
+       "text": "تا هر جا دلش خواست..."
+      },
+      {
+       "chord": "Dm",
+       "text": "این دلبر شیرین"
+      },
+      {
+       "chord": "Gm",
+       "text": "شیرینتر از"
+      },
+      {
+       "chord": "Dm",
+       "text": "ایناست"
+      }
+     ]
+    },
+    {
+     "text": "شیرین شیرینه یار... شیرین شیرینه یار... شیرین شیرینه یار... شیرین شیرینه یار",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "شیرین شیرینه"
+      },
+      {
+       "chord": "Dm",
+       "text": "یار... شیرین"
+      },
+      {
+       "chord": "C",
+       "text": "شیرینه"
+      },
+      {
+       "chord": "Dm",
+       "text": "یار... شیرین"
+      },
+      {
+       "chord": "Am",
+       "text": "شیرینه"
+      },
+      {
+       "chord": "Dm",
+       "text": "یار... شیرین"
+      },
+      {
+       "chord": "C",
+       "text": "شیرینه"
+      },
+      {
+       "chord": "Dm",
+       "text": "یار"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "من عاشقمو تو از خداته... این عاشقی از خیر چشاته",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من عاشقمو تو از خداته..."
+      },
+      {
+       "chord": "C",
+       "text": "این عاشقی از خیر چشاته"
+      }
+     ]
+    },
+    {
+     "text": "تا دل دادمو دور تو گشتم... از خیر همه دنیا گذشتم... از خیر همه دنیا گذشتم از خیر همه دنیا گذشتم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تا دل دادمو دور تو"
+      },
+      {
+       "chord": "C",
+       "text": "گشتم... از خیر"
+      },
+      {
+       "chord": "Am",
+       "text": "همه دنیا"
+      },
+      {
+       "chord": "Bb",
+       "text": "گذشتم... از خیر"
+      },
+      {
+       "chord": "Dm",
+       "text": "همه دنیا"
+      },
+      {
+       "chord": "C",
+       "text": "گذشتم"
+      },
+      {
+       "chord": "Am",
+       "text": "از خیر همه دنیا"
+      },
+      {
+       "chord": "Dm",
+       "text": "گذشتم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «شیرین شیرینه یار»",
+   "lines": [
+    {
+     "text": "شیرین شیرینه یار …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "شیرین شیرینه یار …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "از سر تا پا نازه این قد و قواره... این صورت ماهو کی دیده ستاره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "از سر تا پا"
+      },
+      {
+       "chord": "Dm",
+       "text": "نازه این"
+      },
+      {
+       "chord": "Gm",
+       "text": "قد و قواره..."
+      },
+      {
+       "chord": "Dm",
+       "text": "این صورت"
+      },
+      {
+       "chord": "C",
+       "text": "ماهو"
+      },
+      {
+       "chord": "Am",
+       "text": "کی دیده"
+      },
+      {
+       "chord": "Dm",
+       "text": "ستاره"
+      }
+     ]
+    },
+    {
+     "text": "از پا قدم یار روزگار ورق خورد... یار اومد و با عشق خوشبختی رو اورد …",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "از پا قدم یار"
+      },
+      {
+       "chord": "Dm",
+       "text": "روزگار"
+      },
+      {
+       "chord": "Gm",
+       "text": "ورق خورد..."
+      },
+      {
+       "chord": "Dm",
+       "text": "یار اومد و با"
+      },
+      {
+       "chord": "C",
+       "text": "عشق"
+      },
+      {
+       "chord": "Am",
+       "text": "خوشبختی رو"
+      },
+      {
+       "chord": "Bb",
+       "text": "اورد"
+      },
+      {
+       "chord": "Dm",
+       "text": "…"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «شیرین تر از این نیست»",
+   "lines": [
+    {
+     "text": "شیرین تر از این نیست …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "شیرین تر از این نیست …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
