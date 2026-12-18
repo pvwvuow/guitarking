@@ -694,7 +694,7 @@ export default function Home() {
               <button type="button" aria-expanded={artistsExpanded} onClick={()=>setArtistsExpanded(v=>!v)} className="shrink-0 text-sm font-bold text-muted-foreground transition hover:text-primary hover:underline">{artistsExpanded?tx(enNames,"بستن فهرست","Close list"):tx(enNames,`همه‌ی ${ARTIST_GROUPS.length} خواننده`,`All ${ARTIST_GROUPS.length} singers`)}</button>
             </div>
             {!artistsExpanded && (
-              <div className="gk-shelf -mx-4 mt-3 flex items-start gap-5 overflow-x-auto px-4 pb-2">
+              <div className="gk-shelf -mx-4 mt-1 flex items-start gap-5 overflow-x-auto px-4 pb-2 pt-2">
                 {ARTISTS_BY_COUNT.map((g,i)=><ArtistOrb key={g.name} name={g.name} count={g.songs.length} poster={songPoster(g.songs[0])} big={i<3} onOpen={()=>openArtist(g.name)}/>)}
               </div>
             )}
@@ -875,7 +875,7 @@ export default function Home() {
             </section>
 
             <section className="mx-auto max-w-6xl px-4 pt-16"><h2 className="font-fantasy text-4xl">{tx(enNames,"خواننده‌ها","Artists")}</h2>
-              <div className="gk-shelf -mx-4 mt-4 flex items-start gap-5 overflow-x-auto px-4 pb-2">{ARTISTS_BY_COUNT.map((g,i)=>(
+              <div className="gk-shelf -mx-4 mt-2 flex items-start gap-5 overflow-x-auto px-4 pb-2 pt-2">{ARTISTS_BY_COUNT.map((g,i)=>(
                 <ArtistOrb key={g.name} name={g.name} count={g.songs.length} poster={songPoster(g.songs[0])} big={i<3} onOpen={()=>openArtist(g.name)}/>))}</div>
             </section>
             <Ornament />
@@ -1005,9 +1005,9 @@ export default function Home() {
 /* singer orb: circular avatar, name + chord count; draggable to library */
 function ArtistOrb({name,count,poster,big,onOpen}:{name:string;count:number;poster:string;big?:boolean;onOpen:()=>void}){
   const enMode=useEnNames();
-  return <button type="button" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name})} onClick={onOpen} className={cn("group shrink-0 cursor-grab text-center",big?"w-36":"w-28")}>
+  return <button type="button" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name})} onClick={onOpen} className="group w-28 shrink-0 cursor-grab text-center">
     <span className="relative mx-auto block w-fit">
-      <img src={artistProfile(name)?.avatar ?? poster} alt={tx(enMode,`آواتار ${name}`,`${homeArtistEn(name)} avatar`)} loading="lazy" decoding="async" className={cn("rounded-full object-cover shadow-2xl ring-1 ring-foreground/10 transition group-hover:scale-[1.04]",big?"h-36 w-36 ring-2 ring-primary/50":"h-28 w-28")}/>
+      <img src={artistProfile(name)?.avatar ?? poster} alt={tx(enMode,`آواتار ${name}`,`${homeArtistEn(name)} avatar`)} loading="lazy" decoding="async" className={cn("h-28 w-28 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.04]",big?"border-2 border-primary":"ring-1 ring-foreground/10")}/>
       <span className="chord-latin absolute -bottom-1 end-0 rounded-full bg-black/55 px-2 py-0.5 text-[11px] font-black text-white ring-1 ring-white/25 backdrop-blur-md">{count}</span>
     </span>
     <span dir={enMode?"ltr":undefined} className={(enMode?"font-magazine ":"")+"mt-3 block w-full truncate text-center text-[16px] font-extrabold transition group-hover:text-primary"}>{enMode?homeArtistEn(name):name}</span>
