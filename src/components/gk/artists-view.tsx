@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Check, Plus } from "lucide-react";
 import type { SongEntry } from "@/lib/songs";
 import { SongCard } from "./song-card";
 import { Ornament } from "./ornament";
@@ -39,11 +39,16 @@ export function ArtistView({
   onOpenSong,
   onBack,
   onOpenKey,
+  followed = false,
+  onToggleFollow,
 }: {
   group: ArtistGroup;
   onOpenSong: (slug: string) => void;
   onBack: () => void;
   onOpenKey?: (key: string) => void;
+  /** singer is in the user's library (followed artists) */
+  followed?: boolean;
+  onToggleFollow?: (name: string) => void;
 }) {
   const profile = artistProfile(group.name);
   const enMode = useEnNames();
@@ -82,10 +87,28 @@ export function ArtistView({
           </span>
         </span>
         )}
-        <div>
-          <h1 className={(enMode?"font-magazine italic ":"font-fantasy leading-[1.9] ")+"text-3xl sm:text-4xl text-white drop-shadow-[0_2px_16px_rgba(0,0,0,.8)]"}>
-            {enMode?homeArtistEn(group.name):group.name}
-          </h1>
+        <div className="min-w-0">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+            <h1 className={(enMode?"font-magazine italic ":"font-fantasy leading-[1.9] ")+"text-3xl sm:text-4xl text-white drop-shadow-[0_2px_16px_rgba(0,0,0,.8)]"}>
+              {enMode?homeArtistEn(group.name):group.name}
+            </h1>
+            {onToggleFollow && (
+              <button
+                type="button"
+                aria-pressed={followed}
+                onClick={() => onToggleFollow(group.name)}
+                title={followed
+                  ? tx(enMode, "حذف از کتابخانه‌ت", "Remove from your library")
+                  : tx(enMode, "اضافه به کتابخانه‌ت", "Add to your library")}
+                className={followed
+                  ? "inline-flex shrink-0 items-center gap-1.5 rounded-full border border-red-400/60 bg-red-600/25 px-4 py-1.5 text-sm font-bold text-white shadow-[0_6px_24px_rgba(220,38,38,.35)] backdrop-blur-md transition hover:bg-red-600/40 active:scale-95"
+                  : "inline-flex shrink-0 items-center gap-1.5 rounded-full border border-white/25 bg-black/35 px-4 py-1.5 text-sm font-bold text-white backdrop-blur-md transition hover:border-red-400/60 hover:bg-red-600/25 active:scale-95"}
+              >
+                {followed ? <Check className="h-4 w-4" aria-hidden /> : <Plus className="h-4 w-4" aria-hidden />}
+                {followed ? tx(enMode, "دنبال می‌کنی", "Following") : tx(enMode, "دنبال کردن", "Follow")}
+              </button>
+            )}
+          </div>
           <div className="flex flex-wrap gap-2 mt-2 text-xs">
             <span className="chord-latin rounded-full border border-white/25 bg-black/30 px-3 py-1 text-white/90 backdrop-blur-md">
               {enMode ? `${group.songs.length} chord sheet${group.songs.length === 1 ? "" : "s"}` : `${group.songs.length} برگه‌ی اکورد`}

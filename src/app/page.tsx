@@ -205,6 +205,13 @@ export default function Home() {
     setFollowedArtists(prev=>{if(prev.includes(name))return prev;const n=[name,...prev];saveFollowedArtists(n);return n;});
     showToast(tx(enNames,`${name} به کتابخانه‌ت اضافه شد ✓`,`${homeArtistEn(name)} added to your library ✓`));
   },[showToast,enNames]);
+  const followArtist=useCallback((name:string)=>{
+    const was=followedArtists.includes(name);
+    toggleArtist(name);
+    showToast(was
+      ? tx(enNames,`${name} از کتابخانه‌ت حذف شد`,`${homeArtistEn(name)} removed from your library`)
+      : tx(enNames,`${name} به کتابخانه‌ت اضافه شد ✓`,`${homeArtistEn(name)} added to your library ✓`));
+  },[followedArtists,toggleArtist,showToast,enNames]);
   const xhrRef = useRef<XMLHttpRequest | null>(null);
 
   /* dropping a file outside the zone must not open it / lose the app */
@@ -745,7 +752,7 @@ export default function Home() {
           const name = decodeURIComponent(view.slice(7));
           const group = groupByArtist(SONGS).find((g) => g.name === name);
           return group ? (
-            <ArtistView group={group} onOpenSong={openSong} onBack={goArtists} onOpenKey={openKey} />
+            <ArtistView group={group} onOpenSong={openSong} onBack={goArtists} onOpenKey={openKey} followed={followedArtists.includes(group.name)} onToggleFollow={followArtist} />
           ) : null;
         })()}
 
