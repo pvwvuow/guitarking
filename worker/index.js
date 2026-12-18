@@ -11,6 +11,10 @@
 //      GitHub Pages fine (the sheet renderer already depends on it).
 // Renders/proxies at request time; nothing stored per song.
 const BASE = "https://pvwvuow.github.io/guitarking";
+// Bump when the sheet design changes: weserv caches rasterized PNGs by the
+// source SVG URL, so a version param forces it to re-fetch the new sheet
+// instead of serving the old cached image.
+const SHEET_VERSION = "20261218-2";
 const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 // ---- SVG sheet: exact site A4 design (port of sheet-image.ts) -----------
 // Same layout as PDF/site: cream paper, ink+wood double frame, corner
@@ -251,11 +255,11 @@ async function v1(u){
   if(m[2]==="image"){
    // Try direct PNG bytes first (browser UA); weserv has blocked CF egress
    // before, so fall back to 302 — chat clients follow it to image/png.
-   const src=encodeURIComponent(`${o}/sheet/${m[1]}.svg?transpose=${t}&page=${page}`);
+   const src=encodeURIComponent(`${o}/sheet/${m[1]}.svg?transpose=${t}&page=${page}&v=${SHEET_VERSION}`);
    const target=`https://images.weserv.nl/?url=${src}&output=png&w=1240`;
    try{const r=await fetch(target,{headers:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36","accept":"image/png"}});
     if(r.ok&&(r.headers.get("content-type")||"").includes("image/png"))return new Response(r.body,{headers:{...CORS,"content-type":"image/png","cache-control":"public, max-age=86400"}});}catch(e){}
-   return new Response(null,{status:302,headers:{...CORS,"location":target,"cache-control":"public, max-age=3600"}});}
+   return new Response(null,{status:302,headers:{...CORS,"location":target,"cache-control":"public, max-age=300"}});}
   // PDF: generated in-Worker as embedded-font text PDF (no weserv —
   // it blocks CF egress, which made this endpoint 502 live).
   const fonts=await loadFonts();
@@ -606,13 +610,13 @@ export default {
       // straight to weserv, which rasterizes this Worker's .svg on demand
       // (libvips) and serves a real image/png. Markdown image embeds in AI
       // chats follow the redirect. Nothing is stored per song.
-      const src = encodeURIComponent(`${u.origin}/sheet/${m[1]}.svg?transpose=${t}&page=${page}`);
+      const src = encodeURIComponent(`${u.origin}/sheet/${m[1]}.svg?transpose=${t}&page=${page}&v=${SHEET_VERSION}`);
       return new Response(null, {status:302, headers:{
         "location":`https://images.weserv.nl/?url=${src}&output=png&w=1240`,
-        "cache-control":"public, max-age=3600",
+        "cache-control":"public, max-age=300",
         "access-control-allow-origin":"*"}});
     }
     const svg = await renderSheet(d, page);
-    return new Response(svg, {headers:{"content-type":"image/svg+xml; charset=utf-8","cache-control":"public, max-age=86400","access-control-allow-origin":"*"}});
+    return new Response(svg, {headers:{"content-type":"image/svg+xml; charset=utf-8","cache-control":"public, max-age=300, must-revalidate","access-control-allow-origin":"*"}});
   }
 };
