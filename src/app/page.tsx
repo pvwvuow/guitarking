@@ -472,9 +472,16 @@ export default function Home() {
           onDropArtist={dropArtist}
         />
       </aside>
-      <div className="flex-1 min-w-0 gk-panel overflow-clip">
+      <div className="relative isolate flex-1 min-w-0 gk-panel overflow-clip">
+      {/* ambient page backdrop extends behind the transparent header on
+          every page without its own wallpaper (home hero / song / artist
+          paint theirs), so no black strip sits above any page —
+          Mohammad 2026-12-18 */}
+      {!view?.startsWith("song:") && !view?.startsWith("artist:") && view && (
+        <div aria-hidden className="gk-ambient pointer-events-none absolute inset-x-0 top-0 -z-10 h-[440px]" />
+      )}
       {/* ── header (mobile / app bar) ── */}
-      <header className={"sticky top-0 z-40 backdrop-blur-md lg:rounded-t-2xl " + (view?.startsWith("song:") || view?.startsWith("artist:") ? "bg-transparent text-white" : "gk-surface-blur")}>
+      <header className={"sticky top-0 z-40 bg-transparent backdrop-blur-xl lg:rounded-t-2xl " + (view?.startsWith("song:") || view?.startsWith("artist:") ? "text-white" : "text-foreground")}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
           <a href="#top" className="flex items-center gap-2.5 shrink-0">
             { }
@@ -658,10 +665,10 @@ export default function Home() {
         {mounted && phase === "idle" && !view && (
           <>
             {/* main: featured chord leads, then continue where you left off */}
-            <section id="top" className="gk-hero relative overflow-hidden">
+            <section id="top" className="gk-hero relative -mt-16 overflow-hidden">
               {/* brand: emblem over guitar strings */}
-              <div className="relative mx-auto max-w-6xl px-4 pt-8 text-center sm:pt-12">
-                <div aria-hidden className="pointer-events-none absolute inset-x-0 top-8 flex flex-col items-stretch gap-[7px] sm:top-12">
+              <div className="relative mx-auto max-w-6xl px-4 pt-24 text-center sm:pt-28">
+                <div aria-hidden className="pointer-events-none absolute inset-x-0 top-24 flex flex-col items-stretch gap-[7px] sm:top-28">
                   {[1,1.4,1.8,2.2,2.7,3.2].map((h,i)=>(<span key={i} className="gk-string w-full" style={{height:h}}/>))}
                 </div>
                 <img src="emblem.svg" alt={tx(enNames,"لوگوی گیتارکینگ","Guitar King logo")} className="relative mx-auto w-14 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-20" />
