@@ -350,7 +350,7 @@ for (let p = 0; p < songIndexPages; p++) {
 {
   const homePath = join(OUT, "index.html");
   let home = readFileSync(homePath, "utf8");
-  if (!home.includes("gk-static-index")) {
+  if (!home.includes("gk-noscript-index")) {
     const headLinks = [
       `<link rel="alternate" type="text/plain" title="GuitarKing llms.txt" href="${BASE}/llms.txt">`,
       `<link rel="alternate" type="application/json" title="GuitarKing songs API" href="${BASE}/api/songs.json">`,
@@ -359,20 +359,15 @@ for (let p = 0; p < songIndexPages; p++) {
     home = home.replace("</head>", `${headLinks}</head>`);
     const aiLinks = `<p>برای هوش مصنوعی و جستجو: <a href="${BASE}/llms.txt">llms.txt</a> · <a href="${BASE}/llms-full.txt">llms-full.txt</a> · <a href="${BASE}/api/songs.json">api/songs.json</a> · <a href="${BASE}/api/artists.json">api/artists.json</a> · <a href="${BASE}/sitemap.xml">sitemap.xml</a></p>
 <p>مثال: <a href="${BASE}/song/atre-moohat/">آکورد آهنگ عطر موهات از بابک جهانبخش</a> — واحد ترنسپوز نیم‌پرده (یک فرت) است: ‎-۱ یعنی یک نیم‌پرده/یک فرت پایین‌تر: <a href="${BASE}/api/song/atre-moohat/transpose/-1.json">api/song/atre-moohat/transpose/-1.json</a> و ‎-۲ یعنی یک پرده کامل (whole tone) پایین‌تر: <a href="${BASE}/api/song/atre-moohat/transpose/-2.json">api/song/atre-moohat/transpose/-2.json</a></p>`;
-    const noscript = `<noscript><section dir="rtl" lang="fa" style="max-width:760px;margin:0 auto;padding:24px 18px;line-height:2">
+    const noscript = `<noscript id="gk-noscript-index"><section dir="rtl" lang="fa" style="max-width:760px;margin:0 auto;padding:24px 18px;line-height:2">
 <h1>گیتارکینگ — پادشاه آکوردها</h1>
 <p>آرشیو آماده آکورد ${SONGS.length} آهنگ فارسی از ${artists.size} خواننده، با متن کامل ترانه و تغییر گام. این سایت آپلودر/استخراج‌کننده فایل صوتی نیست؛ آکورد هر آهنگ آماده است. جستجوی تعاملی به جاوااسکریپت نیاز دارد، ولی فهرست کامل بدون جاوااسکریپت اینجاست:</p>
 <p><a href="${BASE}/songs/">فهرست همه آهنگ‌ها</a> · <a href="${BASE}/artists/">فهرست خواننده‌ها</a></p>
 ${aiLinks}
-</section></noscript>`;
-    const footer = `<footer id="gk-static-index" dir="rtl" lang="fa" style="max-width:960px;margin:0 auto;padding:16px 18px 40px;font-size:14px;line-height:2;opacity:.85">
-<p><strong>گیتارکینگ — آرشیو آماده آکورد ${SONGS.length} آهنگ از ${artists.size} خواننده</strong> (آپلودر فایل صوتی نیست). <a href="${BASE}/songs/">فهرست همه آهنگ‌ها</a> · <a href="${BASE}/artists/">فهرست خواننده‌ها</a></p>
-${aiLinks}
-<details><summary>فهرست کامل آهنگ‌ها و خواننده‌ها</summary>
 <h2>آهنگ‌ها</h2><ul>${sortedSongs.map(songLink).join("")}</ul>
 <h2>خواننده‌ها</h2><ul>${sortedArtists.map(artistLink).join("")}</ul>
-</details></footer>`;
-    home = home.replace("</body>", `${noscript}${footer}</body>`);
+</section></noscript>`;
+    home = home.replace("</body>", `${noscript}</body>`);
     writeFileSync(homePath, home);
   }
 }
