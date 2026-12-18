@@ -31,6 +31,7 @@ const ArtistView = dynamic(() => import("@/components/gk/artists-view").then(m =
 const LibraryView = dynamic(() => import("@/components/gk/library-view").then(m => m.LibraryView), { ssr: false, loading: () => <LibrarySkeleton /> });
 const AccountView = dynamic(() => import("@/components/gk/account-view").then(m => m.AccountView), { ssr: false, loading: () => <AccountSkeleton /> });
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
+import { MiniPlayer } from "@/components/gk/mini-player";
 import { artistProfile, songPoster } from "@/lib/artists";
 import {
   loadFolders, saveFolders, loadFollowedArtists, saveFollowedArtists, newFolderId, setGkDrag,
@@ -471,7 +472,7 @@ export default function Home() {
           onDropArtist={dropArtist}
         />
       </aside>
-      <div className="flex-1 min-w-0 gk-panel overflow-hidden">
+      <div className="flex-1 min-w-0 gk-panel overflow-clip">
       {/* ── header (mobile / app bar) ── */}
       <header className="sticky top-0 z-40 gk-surface-blur backdrop-blur-md lg:rounded-t-2xl">
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
@@ -495,6 +496,10 @@ export default function Home() {
           </div>
         </div>
       </header>
+
+      {/* sticky mini-player: appears on Play, stays under the header
+          while scrolling and across pages */}
+      <MiniPlayer currentSlug={view?.startsWith("song:") ? view.slice(5) : null} />
 
       <a href="#main" className="gk-skip">{tx(enNames,"پرش به محتوا","Skip to content")}</a>
       <main id="main" tabIndex={-1} className="flex-1 outline-none">

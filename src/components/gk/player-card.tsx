@@ -9,7 +9,9 @@ import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 
 interface Props {
-  audioRef: RefObject<HTMLAudioElement | null>;
+  /** only the analyzer results view owns an element; song pages use
+      the global player and pass nothing */
+  audioRef?: RefObject<HTMLAudioElement | null>;
   playing: boolean;
   time: number;
   duration: number;
@@ -189,7 +191,7 @@ export function PlayerCard({
           )}
         </div>
       </div>
-      <audio ref={audioRef} preload="auto" className="hidden" />
+      {audioRef && <audio ref={audioRef} preload="auto" className="hidden" />}
     </div>
   );
 }

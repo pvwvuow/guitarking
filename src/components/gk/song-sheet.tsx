@@ -26,7 +26,14 @@ import { EN_NAMES, songChords } from "@/lib/songs";
 import { artistProfile, songPoster } from "@/lib/artists";
 import { transposeChord } from "@/lib/transpose";
 import { downloadSongSheetImage } from "@/lib/sheet-image";
-import { useAudioClock, VISUAL_LEAD } from "@/lib/use-audio-clock";
+import { VISUAL_LEAD } from "@/lib/use-audio-clock";
+import {
+  playerSeek,
+  playerSetVolume,
+  playerToggleMute,
+  playerToggleSong,
+  usePlayer,
+} from "@/lib/player-store";
 import {
   beatPositions,
   beatState,
@@ -127,7 +134,6 @@ function sectionLabelEn(label: string): string {
 
 const SUNG = "text-[oklch(0.545_0.212_26)]";
 const OFFSET_KEY = "gk-sync-offset";
-const VOLUME_KEY = "gk-volume";
 const FOLLOW_PAUSE_MS = 4000;
 
 interface TimedSeg {
@@ -206,26 +212,44 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
   const [semi, setSemi] = useState(0);
   const [exporting, setExporting] = useState(false);
   const [exportErr, setExportErr] = useState(false);
-  const [audioErr, setAudioErr] = useState(false);
   const [shared, setShared] = useState(false);
   const [folded, setFolded] = useState(true);
   const [follow, setFollow] = useState(true);
   const [syncOffset, setSyncOffset] = useState(0);
   // transport strip (seek + volume) pops open under the action pill
-  // the first time Play is pressed and stays for the visit
-  const [transportOpen, setTransportOpen] = useState(false);
-  const [volume, setVolume] = useState(1);
-  const [muted, setMuted] = useState(false);
+  // while this song is the global player's current song
   const t = useMemo(() => (c: string) => transposeChord(c, semi), [semi]);
   const currentKey = t(song.key);
   const diagrams = useMemo(() => songChords(song).map(t), [song, t]);
 
-  // ---- play-along (karaoke) state: frame-accurate clock ----
-  const audioRef = useRef<HTMLAudioElement | null>(null);
-  const { time: clock, playing, duration, seekTo } = useAudioClock(
-    audioRef,
-    song.audio
-  );
+  // ---- play-along (karaoke) state: the global player owns the audio
+  // element, so playback survives navigation; this sheet only reads it
+  const player = usePlayer();
+  const isCurrent = player.song?.slug === song.slug;
+  const transportOpen = isCurrent;
+  const playing = isCurrent && player.playing;
+  const clock = isCurrent ? player.time : 0;
+  const volume = player.volume;
+  const muted = player.muted;
+  const audioErr = isCurrent && player.error;
+  // duration for display before first play: metadata probe only,
+  // never plays and never touches the global player
+  const [probeDuration, setProbeDuration] = useState(0);
+  useEffect(() => {
+    if (!song.audio) return;
+    const probe = new Audio();
+    probe.preload = "metadata";
+    const onMeta = () =>
+      setProbeDuration(Number.isFinite(probe.duration) ? probe.duration : 0);
+    probe.addEventListener("loadedmetadata", onMeta);
+    probe.src = song.audio;
+    return () => {
+      probe.removeEventListener("loadedmetadata", onMeta);
+      probe.removeAttribute("src");
+      probe.load();
+    };
+  }, [song.audio]);
+  const duration = isCurrent && player.duration ? player.duration : probeDuration;
   // the user's own latency fix (wireless headphones) on top of the lead
   const time = clock + VISUAL_LEAD + syncOffset;
   const timed = useMemo(() => buildTimed(song), [song]);
@@ -249,33 +273,7 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
     }
   };
 
-  useEffect(() => {
-    try {
-      const raw = window.localStorage.getItem(VOLUME_KEY);
-      const v = raw === null ? NaN : Number(raw);
-      if (Number.isFinite(v) && v >= 0 && v <= 1) setVolume(v);
-    } catch {
-      /* private mode */
-    }
-  }, []);
-  // keep the element in step (it mounts with the sync player or alone)
-  useEffect(() => {
-    const a = audioRef.current;
-    if (a) {
-      a.volume = volume;
-      a.muted = muted;
-    }
-  }, [volume, muted, playing]);
-  const changeVolume = (v: number) => {
-    const c = Math.max(0, Math.min(1, v));
-    setVolume(c);
-    if (c > 0) setMuted(false);
-    try {
-      window.localStorage.setItem(VOLUME_KEY, String(c));
-    } catch {
-      /* private mode */
-    }
-  };
+  const changeVolume = (v: number) => playerSetVolume(v);
 
   // repeats written once (src/lib/sheet-fold.ts)
   const fold = useMemo(() => foldSections(song.sections, folded), [song, folded]);
@@ -318,16 +316,21 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
   }, [beats, song.tempo]);
 
   const toggle = () => {
-    const a = audioRef.current;
-    if (!a) return;
-    setTransportOpen(true);
-    if (a.paused) a.play().then(() => setAudioErr(false)).catch(() => setAudioErr(true));
-    else a.pause();
+    if (!song.audio) return;
+    playerToggleSong({
+      slug: song.slug,
+      title: song.title,
+      artist: song.artist,
+      titleEn: en.title,
+      artistEn: en.artist,
+      poster: songPoster(song),
+      audio: song.audio,
+    });
   };
 
   const seek = (sec: number) => {
-    if (!duration) return;
-    seekTo(Math.min(Math.max(sec, 0), duration - 0.2));
+    if (!isCurrent || !duration) return;
+    playerSeek(Math.min(Math.max(sec, 0), duration - 0.2));
   };
   /** jump so that the sheet lights up exactly at lyric time `lt` */
   const seekLyric = (lt: number) => seek(lt + 0.01 - VISUAL_LEAD - syncOffset);
@@ -339,15 +342,14 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
       /* Space/arrows belong to the focused control (button/slider) */
       if (el.closest("button,a,[role='slider']") && ["Space","ArrowRight","ArrowLeft","ArrowUp","ArrowDown"].includes(e.code)) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
-      const a = audioRef.current;
       if ((e.code === "Space" || e.key.toLowerCase() === "k") && song.audio) { e.preventDefault(); toggle(); }
       else if (e.key === "ArrowRight") { e.preventDefault(); seek(clock + 5); }
       else if (e.key === "ArrowLeft") { e.preventDefault(); seek(clock - 5); }
       else if (e.key.toLowerCase() === "l") seek(clock + 10);
       else if (e.key.toLowerCase() === "j") seek(clock - 10);
-      else if (e.key === "ArrowUp" && a) { e.preventDefault(); changeVolume(volume + 0.1); }
-      else if (e.key === "ArrowDown" && a) { e.preventDefault(); changeVolume(volume - 0.1); }
-      else if (e.key.toLowerCase() === "m" && a) setMuted((m) => !m);
+      else if (e.key === "ArrowUp") { e.preventDefault(); changeVolume(volume + 0.1); }
+      else if (e.key === "ArrowDown") { e.preventDefault(); changeVolume(volume - 0.1); }
+      else if (e.key.toLowerCase() === "m") playerToggleMute();
       else if (e.key === "+" || e.key === "=") setSemi(v => Math.min(v + 1, 6));
       else if (e.key === "-" || e.key === "_") setSemi(v => Math.max(v - 1, -6));
       else if (e.key === "0") setSemi(0);
@@ -679,7 +681,7 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
                     <div className="flex shrink-0 items-center gap-1.5 border-s border-white/15 ps-2">
                       <button
                         type="button"
-                        onClick={() => setMuted((m) => !m)}
+                        onClick={playerToggleMute}
                         aria-label={muted || volume === 0 ? tx(enMode, "صدا را روشن کن", "Unmute") : tx(enMode, "صدا را قطع کن", "Mute")}
                         title={tx(enMode, "صدا (M)", "Volume (M)")}
                         tabIndex={transportOpen ? undefined : -1}
@@ -955,8 +957,6 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
         )}
       </section>
 
-      {song.audio && !hasSync && <audio ref={audioRef} preload="auto" className="hidden" onError={() => setAudioErr(true)} />}
-
       {/* chord diagrams */}
       <section className="mt-8">
         <SectionTitle>{tx(enMode, "دیاگرام اکوردهای این برگه", "Chord diagrams for this sheet")}</SectionTitle>
@@ -972,7 +972,6 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
         <section className="mt-8">
           <SectionTitle>{tx(enMode, "پخش همراه برگه", "Play along with the sheet")}</SectionTitle>
           <PlayerCard
-            audioRef={audioRef}
             playing={playing}
             time={clock}
             duration={duration}
