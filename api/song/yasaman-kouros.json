@@ -1,0 +1,253 @@
+{
+ "slug": "yasaman-kouros",
+ "title": "یاسمن",
+ "artist": "کوروس",
+ "titleEn": "Yasaman",
+ "artistEn": "Kouros",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 96,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Gm",
+  "Bb",
+  "C",
+  "A",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/yasaman-kouros/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/yasaman-kouros",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/kouros/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/yasaman-kouros.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "ای یاسمن، ای یاس من،  ای دونه‌ی الماس  من",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ای یاسمن، ای یاس من، "
+      },
+      {
+       "chord": "Gm",
+       "text": "ای دونه‌ی الماس "
+      },
+      {
+       "chord": "Dm",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "کاشکی می‌دونستی چیه  عشق من و  احساس من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "کاشکی می‌دونستی چیه "
+      },
+      {
+       "chord": "C",
+       "text": "عشق من و "
+      },
+      {
+       "chord": "Dm",
+       "text": "احساس من"
+      }
+     ]
+    },
+    {
+     "text": "شکوفه‌ی بهار من،  آخر انتظار  من",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "شکوفه‌ی بهار من، "
+      },
+      {
+       "chord": "Gm",
+       "text": "آخر انتظار "
+      },
+      {
+       "chord": "Dm",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "تو اومدی که تا ابد  بمونی در کنار  من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تو اومدی که تا ابد "
+      },
+      {
+       "chord": "A",
+       "text": "بمونی در کنار "
+      },
+      {
+       "chord": "Dm",
+       "text": "من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "یاسی‌جون، وقتی میاد  صدای تو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یاسی‌جون، وقتی میاد "
+      },
+      {
+       "chord": "Gm",
+       "text": "صدای تو"
+      }
+     ]
+    },
+    {
+     "text": "یاسی‌جون، قربون اون  قد و  بالات",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "یاسی‌جون، قربون اون "
+      },
+      {
+       "chord": "C",
+       "text": "قد و "
+      },
+      {
+       "chord": "Dm",
+       "text": "بالات"
+      }
+     ]
+    },
+    {
+     "text": "یاسی‌جون، فدای اون  ناز و ادات",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یاسی‌جون، فدای اون "
+      },
+      {
+       "chord": "Gm",
+       "text": "ناز و ادات"
+      }
+     ]
+    },
+    {
+     "text": "غم و غصه‌هامو از  من  می‌گیره",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "غم و غصه‌هامو از "
+      },
+      {
+       "chord": "A",
+       "text": "من "
+      },
+      {
+       "chord": "Dm",
+       "text": "می‌گیره"
+      }
+     ]
+    },
+    {
+     "text": "وقتی که خنده  می‌شینه رو  لبات",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "وقتی که خنده "
+      },
+      {
+       "chord": "C",
+       "text": "می‌شینه رو "
+      },
+      {
+       "chord": "Dm",
+       "text": "لبات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (سپس همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "دوست دارم ای یاسمن،  تویی تو تنها عشق  من",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دوست دارم ای یاسمن، "
+      },
+      {
+       "chord": "Gm",
+       "text": "تویی تو تنها عشق "
+      },
+      {
+       "chord": "Dm",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "دیوونتم، عاشقتم،  باید که باشی مال  من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دیوونتم، عاشقتم، "
+      },
+      {
+       "chord": "A",
+       "text": "باید که باشی مال "
+      },
+      {
+       "chord": "Dm",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "ای یاسمن،  هزار ساله",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ای یاسمن، "
+      },
+      {
+       "chord": "Dm",
+       "text": "هزار ساله",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "یاسی‌جون، فدای اون  ناز و  ادات",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "یاسی‌جون، فدای اون "
+      },
+      {
+       "chord": "A",
+       "text": "ناز و "
+      },
+      {
+       "chord": "Dm",
+       "text": "ادات"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

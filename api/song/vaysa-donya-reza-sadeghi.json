@@ -1,0 +1,346 @@
+{
+ "slug": "vaysa-donya-reza-sadeghi",
+ "title": "وایسا دنیا",
+ "artist": "رضا صادقی",
+ "titleEn": "Vaysa Donya",
+ "artistEn": "Reza Sadeghi",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": 118,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "B",
+  "A",
+  "F#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/vaysa-donya-reza-sadeghi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/vaysa-donya-reza-sadeghi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/vaysa-donya-reza-sadeghi.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "من دیگه خسته  شدم بس که چشمام بارونیه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "من دیگه خسته "
+      },
+      {
+       "chord": "C#m",
+       "text": "شدم بس که چشمام بارونیه",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "پس دلم تا  کی فضای غصه رو مهمونیه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "پس دلم تا "
+      },
+      {
+       "chord": "B",
+       "text": "کی فضای غصه رو",
+       "carry": true
+      },
+      {
+       "chord": "A",
+       "text": "مهمونیه"
+      }
+     ]
+    },
+    {
+     "text": "من دیگه بسه  برام تحمل این همه غم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "من دیگه بسه "
+      },
+      {
+       "chord": "C#m",
+       "text": "برام تحمل این همه غم",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "بسه جنگ بی‌ثمر برای هر  زیاد و کم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "بسه جنگ بی‌ثمر برای هر "
+      },
+      {
+       "chord": "A",
+       "text": "زیاد و کم"
+      }
+     ]
+    },
+    {
+     "text": "وقتی فایده‌ای نداره  غصه خوردن واسه چی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "وقتی فایده‌ای نداره "
+      },
+      {
+       "chord": "F#m",
+       "text": "غصه خوردن واسه چی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "واسه عشقای توخالی ساده مردن  واسه چی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "واسه عشقای توخالی ساده مردن "
+      },
+      {
+       "chord": "B",
+       "text": "واسه چی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پیش‌همخوان",
+   "lines": [
+    {
+     "text": "نمی‌خوام چوب حراجی  رو به قلبم بزنم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نمی‌خوام چوب حراجی "
+      },
+      {
+       "chord": "C#m",
+       "text": "رو به قلبم بزنم",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "نمی‌خوام گناه بی‌عشقی  بیفته گردنم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "نمی‌خوام گناه بی‌عشقی "
+      },
+      {
+       "chord": "A",
+       "text": "بیفته گردنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "نمی‌خوام دربه‌در پیچ‌وخم  این جاده شم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نمی‌خوام دربه‌در پیچ‌وخم "
+      },
+      {
+       "chord": "C#m",
+       "text": "این جاده شم",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "واسه آتیش همه یه هیزم  آماده شم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "واسه آتیش همه یه هیزم "
+      },
+      {
+       "chord": "A",
+       "text": "آماده شم"
+      }
+     ]
+    },
+    {
+     "text": "یا یه موجود  کم و خالی پرافاده شم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "یا یه موجود "
+      },
+      {
+       "chord": "F#m",
+       "text": "کم و خالی پرافاده شم",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "وایسا دنیا، وایسا دنیا،  من می‌خوام پیاده شم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "وایسا دنیا، وایسا دنیا، "
+      },
+      {
+       "chord": "C#m",
+       "text": "من می‌خوام پیاده شم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "همه حرف خوب  می‌زنن اما کی  خوبه این وسط",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "همه حرف خوب "
+      },
+      {
+       "chord": "C#m",
+       "text": "می‌زنن اما کی ",
+       "carry": true
+      },
+      {
+       "chord": "C#m",
+       "text": "خوبه این وسط",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "بد و خوبش  به شما، ما که رسیدیم ته خط",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "بد و خوبش "
+      },
+      {
+       "chord": "B",
+       "text": "به شما، ما که رسیدیم",
+       "carry": true
+      },
+      {
+       "chord": "A",
+       "text": "ته خط"
+      }
+     ]
+    },
+    {
+     "text": "قربونت برم خدا،  چقدر غریبی رو زمین",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "قربونت برم خدا، "
+      },
+      {
+       "chord": "F#m",
+       "text": "چقدر غریبی رو زمین",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "آره دنیا ما  نخواستیم دلو با خودت ببین",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "آره دنیا ما "
+      },
+      {
+       "chord": "A",
+       "text": "نخواستیم دلو با",
+       "carry": true
+      },
+      {
+       "chord": "B",
+       "text": "خودت ببین"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "این همه چرخیدی  و چرخوندی آخرش چی شد",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "این همه چرخیدی "
+      },
+      {
+       "chord": "C#m",
+       "text": "و چرخوندی آخرش چی شد",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "اون بلیط شانس دائم بگو  قسمت کی شد",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "اون بلیط شانس دائم بگو "
+      },
+      {
+       "chord": "A",
+       "text": "قسمت کی شد"
+      }
+     ]
+    },
+    {
+     "text": "همه درویش، همه  عارف، جای عاشق پس کجاست",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "همه درویش، همه "
+      },
+      {
+       "chord": "F#m",
+       "text": "عارف، جای عاشق پس کجاست",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "این همه طلسم  و ورد، جای خوش‌دعا کجاست",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "این همه طلسم "
+      },
+      {
+       "chord": "A",
+       "text": "و ورد، جای خوش‌دعا",
+       "carry": true
+      },
+      {
+       "chord": "B",
+       "text": "کجاست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

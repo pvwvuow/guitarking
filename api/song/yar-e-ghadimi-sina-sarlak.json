@@ -1,0 +1,316 @@
+{
+ "slug": "yar-e-ghadimi-sina-sarlak",
+ "title": "یار قدیمی",
+ "artist": "سینا سرلک",
+ "titleEn": "Yar-e Ghadimi",
+ "artistEn": "Sina Sarlak",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": 78,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "G#m",
+  "B",
+  "A",
+  "F#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/yar-e-ghadimi-sina-sarlak/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/yar-e-ghadimi-sina-sarlak",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-sarlak/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/yar-e-ghadimi-sina-sarlak.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "از آن کوچه که  نگذشتیم با هم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "از آن کوچه که "
+      },
+      {
+       "chord": "C#m",
+       "text": "نگذشتیم با",
+       "carry": true
+      },
+      {
+       "chord": "C#m",
+       "text": "هم",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "از آن باران نم‌نم که  نبارید",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "از آن باران نم‌نم که "
+      },
+      {
+       "chord": "G#m",
+       "text": "نبارید",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "از آن چتر دوتایی که  نداریم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "از آن چتر دوتایی که "
+      },
+      {
+       "chord": "B",
+       "text": "نداریم"
+      }
+     ]
+    },
+    {
+     "text": "از آن مهتاب که  بر ما نتابید",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "از آن مهتاب که "
+      },
+      {
+       "chord": "A",
+       "text": "بر ما",
+       "carry": true
+      },
+      {
+       "chord": "B",
+       "text": "نتابید"
+      }
+     ]
+    },
+    {
+     "text": "گذشتم بی تو ای یار  قدیمی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "گذشتم بی تو ای یار "
+      },
+      {
+       "chord": "G#m",
+       "text": "قدیمی"
+      }
+     ]
+    },
+    {
+     "text": "از آن کافه‌ی دنج  عاشقانه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "از آن کافه‌ی دنج "
+      },
+      {
+       "chord": "C#m",
+       "text": "عاشقانه"
+      }
+     ]
+    },
+    {
+     "text": "که هرگز روبه‌رویم  ننشستی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "که هرگز روبه‌رویم "
+      },
+      {
+       "chord": "F#m",
+       "text": "ننشستی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "از آن قهوه‌ی یخ‌کرده‌ی  چشمم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "از آن قهوه‌ی یخ‌کرده‌ی "
+      },
+      {
+       "chord": "A",
+       "text": "چشمم"
+      }
+     ]
+    },
+    {
+     "text": "که با نوشیدنش بیگانه  هستی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "که با نوشیدنش بیگانه "
+      },
+      {
+       "chord": "B",
+       "text": "هستی"
+      }
+     ]
+    },
+    {
+     "text": "گذشتم بی تو ای یار  قدیمی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "گذشتم بی تو ای یار "
+      },
+      {
+       "chord": "G#m",
+       "text": "قدیمی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "کجایی گندمی‌روی  قشنگم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "کجایی گندمی‌روی "
+      },
+      {
+       "chord": "C#m",
+       "text": "قشنگم",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "کجایی موی من جوگندمی  شد",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "کجایی موی من جوگندمی "
+      },
+      {
+       "chord": "G#m",
+       "text": "شد",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "اگر بودی تو سهم  من از این عشق",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "اگر بودی تو سهم "
+      },
+      {
+       "chord": "B",
+       "text": "من از این",
+       "carry": true
+      },
+      {
+       "chord": "B",
+       "text": "عشق",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "چروک و خط پیشانی  نمی‌شد",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "چروک و خط پیشانی "
+      },
+      {
+       "chord": "A",
+       "text": "نمی‌شد",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "گذشتم از تو من بی‌ اعتراضی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "گذشتم از تو من بی‌"
+      },
+      {
+       "chord": "C#m",
+       "text": "اعتراضی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "شکستم داد این معشوقه‌ بازی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "شکستم داد این معشوقه‌"
+      },
+      {
+       "chord": "G#m",
+       "text": "بازی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "گذشتم از تمام  خاطراتی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "گذشتم از تمام "
+      },
+      {
+       "chord": "B",
+       "text": "خاطراتی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "که راضی نیستی با من  بسازی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "که راضی نیستی با من "
+      },
+      {
+       "chord": "A",
+       "text": "بسازی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "با من  بسازی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "با من "
+      },
+      {
+       "chord": "C#m",
+       "text": "بسازی",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
