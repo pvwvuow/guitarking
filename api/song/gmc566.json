@@ -1,0 +1,320 @@
+{
+ "slug": "gmc566",
+ "title": "یمبو صحنه",
+ "artist": "ناصر عبداللهی",
+ "titleEn": "Yembo Sahne",
+ "artistEn": "Naser Abdollahi",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Cm",
+  "F",
+  "Eb",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc566/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc566",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/naser-abdollahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc566.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "هویلا هویلا هویلا به شر شیطان هویلا هویلا",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "هویلا هویلا"
+      },
+      {
+       "chord": "Cm",
+       "text": "هویلا به شر"
+      },
+      {
+       "chord": "F",
+       "text": "شیطان هویلا"
+      },
+      {
+       "chord": "Gm",
+       "text": "هویلا"
+      }
+     ]
+    },
+    {
+     "text": "هویلا هویلا هویلا به چاه و زندان هویلا هویلا",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "هویلا هویلا"
+      },
+      {
+       "chord": "Cm",
+       "text": "هویلا به چاه"
+      },
+      {
+       "chord": "F",
+       "text": "و زندان هویلا"
+      },
+      {
+       "chord": "Gm",
+       "text": "هویلا"
+      }
+     ]
+    },
+    {
+     "text": "او که یاد بهار انا یمبو سنته ... گرگ با میش کنار انا یمبو سنته",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "او که یاد"
+      },
+      {
+       "chord": "Cm",
+       "text": "بهار انا"
+      },
+      {
+       "chord": "F",
+       "text": "یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "گرگ با"
+      },
+      {
+       "chord": "Cm",
+       "text": "میش کنار"
+      },
+      {
+       "chord": "F",
+       "text": "انا یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته"
+      }
+     ]
+    },
+    {
+     "text": "کینه از سینه جدا یمبو سنته ... مهر انا وفا انا یمبو سنته",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "کینه از سینه"
+      },
+      {
+       "chord": "Cm",
+       "text": "جدا"
+      },
+      {
+       "chord": "F",
+       "text": "یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "مهر انا"
+      },
+      {
+       "chord": "Eb",
+       "text": "وفا انا"
+      },
+      {
+       "chord": "F",
+       "text": "یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "ماک ما هله یمبو سنته ... اک ماک ما ماک ما هله یمبو سنته",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ماک ما"
+      },
+      {
+       "chord": "Eb",
+       "text": "هله"
+      },
+      {
+       "chord": "F",
+       "text": "یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "اک ماک ما"
+      },
+      {
+       "chord": "Cm",
+       "text": "ماک ما هله"
+      },
+      {
+       "chord": "F",
+       "text": "یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "همه مهمون خدا یمبو سنته... دل پر از شکر و ثنا یمبو سنته",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "همه مهمون"
+      },
+      {
+       "chord": "Cm",
+       "text": "خدا"
+      },
+      {
+       "chord": "F",
+       "text": "یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته..."
+      },
+      {
+       "chord": "Gm",
+       "text": "دل پر از"
+      },
+      {
+       "chord": "Cm",
+       "text": "شکر و ثنا"
+      },
+      {
+       "chord": "F",
+       "text": "یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته"
+      }
+     ]
+    },
+    {
+     "text": "دور شیطون سر او یمبو سنته... از سرت دوره بلا یمبو سنته",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دور شیطون"
+      },
+      {
+       "chord": "Cm",
+       "text": "سر او"
+      },
+      {
+       "chord": "F",
+       "text": "یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته..."
+      },
+      {
+       "chord": "Gm",
+       "text": "از سرت"
+      },
+      {
+       "chord": "Cm",
+       "text": "دوره بلا"
+      },
+      {
+       "chord": "F",
+       "text": "یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار همخوان",
+   "lines": [
+    {
+     "text": "ماک ما هله یمبو سنته …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "ماک ما هله یمبو سنته …"
+      }
+     ]
+    },
+    {
+     "text": "ماک ما هله یمبو سنته ... ماک ما هله یمبو سنته",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ماک ما"
+      },
+      {
+       "chord": "Eb",
+       "text": "هله"
+      },
+      {
+       "chord": "F",
+       "text": "یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "ماک ما"
+      },
+      {
+       "chord": "Eb",
+       "text": "هله"
+      },
+      {
+       "chord": "F",
+       "text": "یمبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنته"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

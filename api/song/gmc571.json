@@ -1,0 +1,223 @@
+{
+ "slug": "gmc571",
+ "title": "امروز و فردا",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Emrooz o Farda",
+ "artistEn": "Shadmehr Aghili",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C",
+  "Am",
+  "B",
+  "Em",
+  "F",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc571/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc571",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc571.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دیدی امروزو فردا کردی رفتش، پر زد، دیدی پر زد و رفتش (×۲)",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دیدی امروزو"
+      },
+      {
+       "chord": "Am",
+       "text": "فردا کردی"
+      },
+      {
+       "chord": "B",
+       "text": "رفتش، پر زد،"
+      },
+      {
+       "chord": "C",
+       "text": "دیدی پر"
+      },
+      {
+       "chord": "Am",
+       "text": "زد و"
+      },
+      {
+       "chord": "B",
+       "text": "رفتش (×۲)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دل بسه گریه نکن دیگه رفت صداش نکن ... از تو قاب پنجره بیخودی نگاش نکن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دل بسه"
+      },
+      {
+       "chord": "C",
+       "text": "گریه نکن"
+      },
+      {
+       "chord": "Am",
+       "text": "دیگه رفت"
+      },
+      {
+       "chord": "Em",
+       "text": "صداش نکن ..."
+      },
+      {
+       "chord": "C",
+       "text": "از تو قاب"
+      },
+      {
+       "chord": "Am",
+       "text": "پنجره بیخودی نگاش نکن"
+      }
+     ]
+    },
+    {
+     "text": "دیگه هم رنگ تو نیست دیگه دل تنگ تو نیست ... میدونه یه ذره عشق تو دل سنگ تو نیست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دیگه هم"
+      },
+      {
+       "chord": "Am",
+       "text": "رنگ تو"
+      },
+      {
+       "chord": "C",
+       "text": "نیست دیگه"
+      },
+      {
+       "chord": "Am",
+       "text": "دل تنگ تو"
+      },
+      {
+       "chord": "C",
+       "text": "نیست ... میدونه"
+      },
+      {
+       "chord": "B",
+       "text": "یه ذره"
+      },
+      {
+       "chord": "C",
+       "text": "عشق تو دل"
+      },
+      {
+       "chord": "B",
+       "text": "سنگ تو نیست"
+      }
+     ]
+    },
+    {
+     "text": "اینو بهت میگفتش",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "اینو بهت"
+      },
+      {
+       "chord": "B",
+       "text": "میگفتش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بهت میگفت میرم جایی که قدرمو بدونن ... واسه رنگ نگاهم تا سحر غزل بخونن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بهت"
+      },
+      {
+       "chord": "B",
+       "text": "میگفت میرم"
+      },
+      {
+       "chord": "C",
+       "text": "جایی که"
+      },
+      {
+       "chord": "Am",
+       "text": "قدرمو بدونن ..."
+      },
+      {
+       "chord": "F",
+       "text": "واسه رنگ نگاهم"
+      },
+      {
+       "chord": "B",
+       "text": "تا سحر غزل بخونن"
+      }
+     ]
+    },
+    {
+     "text": "اینقد این پا و اون پا اومدی از تو بریدش ... دیدی کبوتر عشق تو از قفس پریدش",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "اینقد این"
+      },
+      {
+       "chord": "Am",
+       "text": "پا و اون"
+      },
+      {
+       "chord": "C",
+       "text": "پا اومدی"
+      },
+      {
+       "chord": "Am",
+       "text": "از تو بریدش ..."
+      },
+      {
+       "chord": "F",
+       "text": "دیدی کبوتر"
+      },
+      {
+       "chord": "B",
+       "text": "عشق تو از قفس پریدش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار همخوان",
+   "lines": [
+    {
+     "text": "دیدی امروزو فردا کردی رفتش …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "دیدی امروزو فردا کردی رفتش …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

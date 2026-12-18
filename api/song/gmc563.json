@@ -1,0 +1,275 @@
+{
+ "slug": "gmc563",
+ "title": "اون شب",
+ "artist": "علی عبدالمالکی",
+ "titleEn": "Oon Shab",
+ "artistEn": "Ali Abdolmaleki",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "D",
+  "Am",
+  "C",
+  "Bm-C-D",
+  "↻",
+  "G"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc563/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc563",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-abdolmaleki/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc563.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "خدا کنه که بارون بباره بباره بباره ... آخه تو رو به یاد من میاره میاره میاره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "خدا کنه که"
+      },
+      {
+       "chord": "Em",
+       "text": "بارون"
+      },
+      {
+       "chord": "D",
+       "text": "بباره"
+      },
+      {
+       "chord": "Am",
+       "text": "بباره"
+      },
+      {
+       "chord": "C",
+       "text": "بباره ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "آخه تو رو"
+      },
+      {
+       "chord": "Em",
+       "text": "به یاد من"
+      },
+      {
+       "chord": "D",
+       "text": "میاره"
+      },
+      {
+       "chord": "Am",
+       "text": "میاره"
+      },
+      {
+       "chord": "C",
+       "text": "میاره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "به یاد اون شبی که واسه آخرین بار دیدمت ... چطور دلت اومد بری من که تورو میپرستیدمت",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "به یاد اون"
+      },
+      {
+       "chord": "D",
+       "text": "شبی که"
+      },
+      {
+       "chord": "C",
+       "text": "واسه آخرین"
+      },
+      {
+       "chord": "D",
+       "text": "بار دیدمت ..."
+      },
+      {
+       "chord": "Am",
+       "text": "چطور دلت"
+      },
+      {
+       "chord": "D",
+       "text": "اومد بری"
+      },
+      {
+       "chord": "C",
+       "text": "من که"
+      },
+      {
+       "chord": "D",
+       "text": "تورو"
+      },
+      {
+       "chord": "Am",
+       "text": "میپرستیدمت"
+      }
+     ]
+    },
+    {
+     "text": "… ملودی … …",
+     "segments": [
+      {
+       "chord": "Bm-C-D",
+       "text": "… ملودی …"
+      },
+      {
+       "chord": "Bm-C-D",
+       "text": "…"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار همخوان",
+   "lines": [
+    {
+     "text": "خدا کنه که بارون بباره …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "خدا کنه که بارون بباره …"
+      }
+     ]
+    },
+    {
+     "text": "به یاد اون شبی ...",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "به یاد اون شبی ..."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اون شب یه جور دیگه منو نگاه میکردی ... یادمه اون شب با بغض منو صدا میکردی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اون شب"
+      },
+      {
+       "chord": "G",
+       "text": "یه جور دیگه"
+      },
+      {
+       "chord": "D",
+       "text": "منو نگاه"
+      },
+      {
+       "chord": "Em",
+       "text": "میکردی ..."
+      },
+      {
+       "chord": "C",
+       "text": "یادمه"
+      },
+      {
+       "chord": "Bm",
+       "text": "اون شب"
+      },
+      {
+       "chord": "G",
+       "text": "با بغض"
+      },
+      {
+       "chord": "D",
+       "text": "منو"
+      },
+      {
+       "chord": "Em",
+       "text": "صدا"
+      },
+      {
+       "chord": "C",
+       "text": "میکردی"
+      }
+     ]
+    },
+    {
+     "text": "اون شب برای آخرین بار دست منو گرفتی ... گفتی خدانگهدار تنهام گذاشتی رفتی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "اون شب برای"
+      },
+      {
+       "chord": "D",
+       "text": "آخرین بار"
+      },
+      {
+       "chord": "Am",
+       "text": "دست منو"
+      },
+      {
+       "chord": "C",
+       "text": "گرفتی ..."
+      },
+      {
+       "chord": "Em",
+       "text": "گفتی خدانگهدار"
+      },
+      {
+       "chord": "D",
+       "text": "تنهام"
+      },
+      {
+       "chord": "Am",
+       "text": "گذاشتی"
+      },
+      {
+       "chord": "C",
+       "text": "رفتی"
+      }
+     ]
+    },
+    {
+     "text": "تنهام گذاشتی رفتی",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "تنهام"
+      },
+      {
+       "chord": "C",
+       "text": "گذاشتی"
+      },
+      {
+       "chord": "Bm",
+       "text": "رفتی"
+      }
+     ]
+    },
+    {
+     "text": "خدا کنه که بارون ...",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "خدا کنه که بارون ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

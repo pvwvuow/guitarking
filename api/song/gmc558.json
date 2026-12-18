@@ -1,0 +1,46 @@
+{
+ "slug": "gmc558",
+ "title": "خواب ستاره",
+ "artist": "عارف",
+ "titleEn": "Khabe Setare",
+ "artistEn": "Aref",
+ "key": "—",
+ "originalKey": "—",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "—"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc558/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc558",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/aref/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc558.svg",
+ "sections": [
+  {
+   "label": "نت و تبلچر (ملودی)",
+   "lines": [
+    {
+     "text": "میزان‌های ۱ تا ۸ — نت و تبلچر ملودی (Moderate، ♩=160)، بدون متن و آکورد روی برگه",
+     "segments": [
+      {
+       "chord": "—",
+       "text": "میزان‌های ۱ تا ۸ — نت و تبلچر ملودی (Moderate، ♩=160)، بدون متن و آکورد روی برگه"
+      }
+     ]
+    },
+    {
+     "text": "میزان‌های ۹ تا ۱۴ — ادامه‌ی نت و تبلچر ملودی",
+     "segments": [
+      {
+       "chord": "—",
+       "text": "میزان‌های ۹ تا ۱۴ — ادامه‌ی نت و تبلچر ملودی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

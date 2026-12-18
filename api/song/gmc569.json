@@ -1,0 +1,296 @@
+{
+ "slug": "gmc569",
+ "title": "عاشقم باش",
+ "artist": "فرزاد فرزین",
+ "titleEn": "Ashegham Bash",
+ "artistEn": "Farzad Farzin",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Gm",
+  "Bb",
+  "A7",
+  "Am",
+  "Dm-C-Bb",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc569/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc569",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farzad-farzin/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc569.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دوباره بوی عید و دوباره از تو گفتن... از همه توی این شهر اسم تورو شنفتن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دوباره"
+      },
+      {
+       "chord": "C",
+       "text": "بوی عید و"
+      },
+      {
+       "chord": "Gm",
+       "text": "دوباره از تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "گفتن... از همه"
+      },
+      {
+       "chord": "Dm",
+       "text": "توی این شهر اسم تورو شنفتن"
+      }
+     ]
+    },
+    {
+     "text": "تویی که تو وجودم همیشه ریشه داری... سایه به سایه ت هستم منو همیشه داری",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تویی که تو"
+      },
+      {
+       "chord": "C",
+       "text": "وجودم همیشه"
+      },
+      {
+       "chord": "Bb",
+       "text": "ریشه داری..."
+      },
+      {
+       "chord": "Gm",
+       "text": "سایه به سایه ت"
+      },
+      {
+       "chord": "A7",
+       "text": "هستم منو همیشه داری"
+      }
+     ]
+    },
+    {
+     "text": "کنار من که باشی دنیا دیگه مال ماست... تو باشی خوشبختی ام همیشه دنبال ماست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "کنار من که"
+      },
+      {
+       "chord": "C",
+       "text": "باشی"
+      },
+      {
+       "chord": "Am",
+       "text": "دنیا دیگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "مال ماست..."
+      },
+      {
+       "chord": "Dm",
+       "text": "تو باشی"
+      },
+      {
+       "chord": "C",
+       "text": "خوشبختی"
+      },
+      {
+       "chord": "Am",
+       "text": "ام همیشه"
+      },
+      {
+       "chord": "Dm-C-Bb",
+       "text": "دنبال ماست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دوباره یه فصل تازه توی زندگی من باش... توی لحظه ها بمونو عاشقم باش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دوباره یه"
+      },
+      {
+       "chord": "Am",
+       "text": "فصل تازه"
+      },
+      {
+       "chord": "Dm",
+       "text": "توی زندگی"
+      },
+      {
+       "chord": "Am",
+       "text": "من باش... توی"
+      },
+      {
+       "chord": "Gm",
+       "text": "لحظه ها"
+      },
+      {
+       "chord": "C",
+       "text": "بمونو"
+      },
+      {
+       "chord": "Dm",
+       "text": "عاشقم باش"
+      }
+     ]
+    },
+    {
+     "text": "منو از خودت بدون همصدا کن هردومونو... تو بمون تا پای جون و عاشقم باش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "منو"
+      },
+      {
+       "chord": "Am",
+       "text": "از خودت"
+      },
+      {
+       "chord": "Dm",
+       "text": "بدون"
+      },
+      {
+       "chord": "Am",
+       "text": "همصدا کن"
+      },
+      {
+       "chord": "Gm",
+       "text": "هردومونو... تو"
+      },
+      {
+       "chord": "C",
+       "text": "بمون تا پای"
+      },
+      {
+       "chord": "Dm",
+       "text": "جون و عاشقم باش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دلیل حال خوبمی مثل دعای مادر... نمیشه از تو رد بشم چه حسی از تو بهتر",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلیل حال"
+      },
+      {
+       "chord": "Am",
+       "text": "خوبمی مثل"
+      },
+      {
+       "chord": "C",
+       "text": "دعای مادر..."
+      },
+      {
+       "chord": "Am",
+       "text": "نمیشه از تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "رد بشم چه حسی از تو بهتر"
+      }
+     ]
+    },
+    {
+     "text": "چه حسی از تو بهتر، چه حسی از تو بهتر",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "چه حسی از"
+      },
+      {
+       "chord": "Am",
+       "text": "تو بهتر،"
+      },
+      {
+       "chord": "Dm",
+       "text": "چه حسی از تو بهتر"
+      }
+     ]
+    },
+    {
+     "text": "نفس بکش کنار من هوامو تازه تر کن... میدونی که قلب منی دنیارو باخبر کن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نفس بکش"
+      },
+      {
+       "chord": "Am",
+       "text": "کنار من"
+      },
+      {
+       "chord": "C",
+       "text": "هوامو تازه"
+      },
+      {
+       "chord": "Am",
+       "text": "تر کن..."
+      },
+      {
+       "chord": "Bb",
+       "text": "میدونی که قلب منی دنیارو باخبر کن"
+      }
+     ]
+    },
+    {
+     "text": "دنیارو باخبر کن، دنیارو باخبر کن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دنیارو باخبر"
+      },
+      {
+       "chord": "Am",
+       "text": "کن،"
+      },
+      {
+       "chord": "Dm",
+       "text": "دنیارو باخبر کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «دوباره یه فصل تازه»",
+   "lines": [
+    {
+     "text": "دوباره یه فصل تازه …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "دوباره یه فصل تازه …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

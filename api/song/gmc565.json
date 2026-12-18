@@ -1,0 +1,257 @@
+{
+ "slug": "gmc565",
+ "title": "یه حالی دارم این روزا",
+ "artist": "علیرضا قرایی‌منش",
+ "titleEn": "Ye Hali Daram In Rooza",
+ "artistEn": "Alireza Gharaei Manesh",
+ "key": "A#m",
+ "originalKey": "A#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "A#m",
+  "Ab",
+  "F#",
+  "Fm",
+  "D#m",
+  "Ab-F#-A#m",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc565/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc565",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/alireza-gharaei-manesh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc565.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چه جوری شد نمیدونم که عشق افتاده به جونم ... خودت خونسردی اما من نه اینطوری نمیتونم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "چه جوری شد"
+      },
+      {
+       "chord": "Ab",
+       "text": "نمیدونم که"
+      },
+      {
+       "chord": "F#",
+       "text": "عشق افتاده"
+      },
+      {
+       "chord": "Fm",
+       "text": "به جونم ..."
+      },
+      {
+       "chord": "A#m",
+       "text": "خودت خونسردی"
+      },
+      {
+       "chord": "Ab",
+       "text": "اما من"
+      },
+      {
+       "chord": "F#",
+       "text": "نه اینطوری"
+      },
+      {
+       "chord": "Fm",
+       "text": "نمیتونم"
+      }
+     ]
+    },
+    {
+     "text": "دارم حس میکنم هر روز به تو وابسته تر میشم ... تو انگار حواست نیست دارم دیوونه تر میشم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دارم حس میکنم"
+      },
+      {
+       "chord": "A#m",
+       "text": "هر روز"
+      },
+      {
+       "chord": "Ab",
+       "text": "به تو وابسته"
+      },
+      {
+       "chord": "Fm",
+       "text": "تر میشم ..."
+      },
+      {
+       "chord": "D#m",
+       "text": "تو انگار"
+      },
+      {
+       "chord": "A#m",
+       "text": "حواست نیست"
+      },
+      {
+       "chord": "Ab",
+       "text": "دارم دیوونه"
+      },
+      {
+       "chord": "Fm",
+       "text": "تر میشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "یه حالی دارم این روزا نه آرومم نه آشوبم ... به حالم اعتباری نیست تو که خوبی منم خوبم",
+     "segments": [
+      {
+       "chord": "Ab-F#-A#m",
+       "text": "یه حالی دارم این روزا"
+      },
+      {
+       "chord": "Ab",
+       "text": "نه آرومم"
+      },
+      {
+       "chord": "A#m",
+       "text": "نه آشوبم ..."
+      },
+      {
+       "chord": "Ab-F#-A#m",
+       "text": "به حالم اعتباری نیست"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو که خوبی"
+      },
+      {
+       "chord": "A#m",
+       "text": "منم خوبم"
+      }
+     ]
+    },
+    {
+     "text": "تو که خوبی منم خوبم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "تو که خوبی"
+      },
+      {
+       "chord": "A#m",
+       "text": "منم خوبم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بگو با من چیکار کردی که اینجور درب و داغونم ... نه گریونم نه خندونم مثل موهات پریشونم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "بگو با من"
+      },
+      {
+       "chord": "Ab",
+       "text": "چیکار کردی"
+      },
+      {
+       "chord": "F#",
+       "text": "که اینجور درب"
+      },
+      {
+       "chord": "Fm",
+       "text": "و داغونم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "نه گریونم"
+      },
+      {
+       "chord": "F#",
+       "text": "نه خندونم"
+      },
+      {
+       "chord": "Fm",
+       "text": "مثل موهات"
+      },
+      {
+       "chord": "A#m",
+       "text": "پریشونم"
+      }
+     ]
+    },
+    {
+     "text": "من از فکر و خیال تو همش سر درد میگیرم ... سر تو با خودم با تو با یه دنیا درگیرم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "من از فکر"
+      },
+      {
+       "chord": "Ab",
+       "text": "و خیال تو"
+      },
+      {
+       "chord": "F#",
+       "text": "همش سر درد"
+      },
+      {
+       "chord": "Fm",
+       "text": "میگیرم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "سر تو با"
+      },
+      {
+       "chord": "F#",
+       "text": "خودم با تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "با یه دنیا"
+      },
+      {
+       "chord": "A#m",
+       "text": "درگیرم"
+      }
+     ]
+    },
+    {
+     "text": "یه حالی دارم این روزا...",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "یه حالی دارم این روزا..."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار بند 1",
+   "lines": [
+    {
+     "text": "چه جوری شد نمیدونم که عشق افتاده به جونم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "چه جوری شد نمیدونم که عشق افتاده به جونم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

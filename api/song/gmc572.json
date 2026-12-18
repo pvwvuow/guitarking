@@ -1,0 +1,213 @@
+{
+ "slug": "gmc572",
+ "title": "همخونه",
+ "artist": "سینا شعبانخانی",
+ "titleEn": "Hamkhoone",
+ "artistEn": "Sina Shabankhani",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "C#m",
+  "Bm",
+  "D",
+  "E",
+  "A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc572/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc572",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-shabankhani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc572.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "از کنارم نرو این راهش نیست پشیمون میشی این راهش نیست",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "از کنارم نرو"
+      },
+      {
+       "chord": "C#m",
+       "text": "این راهش نیست"
+      },
+      {
+       "chord": "Bm",
+       "text": "پشیمون میشی"
+      },
+      {
+       "chord": "C#m",
+       "text": "این راهش نیست"
+      }
+     ]
+    },
+    {
+     "text": "با دل من بساز ای همخونه بریدن که اسمش سازش نیست",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "با دل من بساز"
+      },
+      {
+       "chord": "C#m",
+       "text": "ای همخونه"
+      },
+      {
+       "chord": "Bm",
+       "text": "بریدن که"
+      },
+      {
+       "chord": "C#m",
+       "text": "اسمش سازش نیست"
+      }
+     ]
+    },
+    {
+     "text": "روزگار من و تو دنیای پاییزه ... آدمای خوب شهر برگه که میریزه (×۲)",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "روزگار من و"
+      },
+      {
+       "chord": "Bm",
+       "text": "تو"
+      },
+      {
+       "chord": "D",
+       "text": "دنیای پاییزه ..."
+      },
+      {
+       "chord": "C#m",
+       "text": "آدمای"
+      },
+      {
+       "chord": "E",
+       "text": "خوب"
+      },
+      {
+       "chord": "D",
+       "text": "شهر"
+      },
+      {
+       "chord": "C#m",
+       "text": "برگه"
+      },
+      {
+       "chord": "F#m",
+       "text": "که میریزه (×۲)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تو تنهام نذار تو غم هام نذار می میرم اگه نباشی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "تو تنهام نذار"
+      },
+      {
+       "chord": "A",
+       "text": "تو غم هام نذار"
+      },
+      {
+       "chord": "Bm",
+       "text": "می میرم"
+      },
+      {
+       "chord": "E",
+       "text": "اگه"
+      },
+      {
+       "chord": "F#m",
+       "text": "نباشی"
+      }
+     ]
+    },
+    {
+     "text": "دنیای منی فردای منی می میرم اگه نباشی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دنیای منی"
+      },
+      {
+       "chord": "A",
+       "text": "فردای منی"
+      },
+      {
+       "chord": "Bm",
+       "text": "می میرم"
+      },
+      {
+       "chord": "E",
+       "text": "اگه"
+      },
+      {
+       "chord": "C#m",
+       "text": "نباشی"
+      }
+     ]
+    },
+    {
+     "text": "بی تو تو دلم آتیشی به پاست دنیای منی دنیامو از هم نباشی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "بی تو تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "دلم آتیشی"
+      },
+      {
+       "chord": "E",
+       "text": "به پاست"
+      },
+      {
+       "chord": "D",
+       "text": "دنیای منی"
+      },
+      {
+       "chord": "C#m",
+       "text": "دنیامو"
+      },
+      {
+       "chord": "D",
+       "text": "از"
+      },
+      {
+       "chord": "E",
+       "text": "هم"
+      },
+      {
+       "chord": "Bm",
+       "text": "نباشی"
+      }
+     ]
+    },
+    {
+     "text": "نباشی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نباشی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

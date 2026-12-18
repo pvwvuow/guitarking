@@ -1,0 +1,285 @@
+{
+ "slug": "gmc568",
+ "title": "آن شب که تو بی من بودی",
+ "artist": "عارف",
+ "titleEn": "An Shab Ke To Bi Man Boodi",
+ "artistEn": "Aref",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "G",
+  "F",
+  "Dm",
+  "C",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc568/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc568",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/aref/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc568.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آن شب که تو بی من بودی گل ناز ... با آن بزم طلایی بگو یار که بودی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "آن شب که"
+      },
+      {
+       "chord": "Am",
+       "text": "تو بی من بودی"
+      },
+      {
+       "chord": "G",
+       "text": "گل ناز ..."
+      },
+      {
+       "chord": "F",
+       "text": "با آن بزم"
+      },
+      {
+       "chord": "Dm",
+       "text": "طلایی بگو"
+      },
+      {
+       "chord": "Em",
+       "text": "یار که بودی"
+      }
+     ]
+    },
+    {
+     "text": "آن شب که فکندی جان من بی دل ... در سوز جدایی گرفتار که بودی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "آن شب که"
+      },
+      {
+       "chord": "Am",
+       "text": "فکندی جان من"
+      },
+      {
+       "chord": "G",
+       "text": "بی دل ..."
+      },
+      {
+       "chord": "F",
+       "text": "در سوز"
+      },
+      {
+       "chord": "Dm",
+       "text": "جدایی گرفتار"
+      },
+      {
+       "chord": "Em",
+       "text": "که بودی"
+      }
+     ]
+    },
+    {
+     "text": "آغوشت در رقص طرب جای که بود ... در گوشت آوای دل آرای که بود (×۲)",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "آغوشت"
+      },
+      {
+       "chord": "C",
+       "text": "در رقص طرب"
+      },
+      {
+       "chord": "Dm",
+       "text": "جای که بود ..."
+      },
+      {
+       "chord": "Am",
+       "text": "در گوشت"
+      },
+      {
+       "chord": "Dm",
+       "text": "آوای دل"
+      },
+      {
+       "chord": "Am",
+       "text": "آرای که"
+      },
+      {
+       "chord": "Em",
+       "text": "بود (×۲)"
+      }
+     ]
+    },
+    {
+     "text": "بی من آن بالای بلا کجا خرامی ... بی من از مینای لبت که باده نوشید",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بی من آن"
+      },
+      {
+       "chord": "F",
+       "text": "بالای بلا"
+      },
+      {
+       "chord": "Dm",
+       "text": "کجا"
+      },
+      {
+       "chord": "F",
+       "text": "خرامی ..."
+      },
+      {
+       "chord": "Em",
+       "text": "بی من از"
+      },
+      {
+       "chord": "F",
+       "text": "مینای"
+      },
+      {
+       "chord": "Dm",
+       "text": "لبت که"
+      },
+      {
+       "chord": "F",
+       "text": "باده"
+      },
+      {
+       "chord": "Em",
+       "text": "نوشید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بی من چه لبی بوسه زد از روی هوس بر رخت ای ماه جهان تاب",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بی من"
+      },
+      {
+       "chord": "F",
+       "text": "چه لبی بوسه"
+      },
+      {
+       "chord": "Em",
+       "text": "زد از روی"
+      },
+      {
+       "chord": "F",
+       "text": "هوس بر رخت"
+      },
+      {
+       "chord": "Em",
+       "text": "ای ماه جهان تاب"
+      }
+     ]
+    },
+    {
+     "text": "بی من تو بگو لرزش غم از چه در افکندی بر آن گیسوی بی تاب",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بی من تو"
+      },
+      {
+       "chord": "F",
+       "text": "بگو لرزش"
+      },
+      {
+       "chord": "Em",
+       "text": "غم از چه"
+      },
+      {
+       "chord": "F",
+       "text": "در افکندی"
+      },
+      {
+       "chord": "Em",
+       "text": "بر آن گیسوی بی تاب"
+      }
+     ]
+    },
+    {
+     "text": "بیا تا که به اشک غم ز گلبرگ رخت شویم من آن گرد گنه را",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بیا تا که"
+      },
+      {
+       "chord": "G",
+       "text": "به اشک غم"
+      },
+      {
+       "chord": "F",
+       "text": "ز گلبرگ رخت"
+      },
+      {
+       "chord": "Dm",
+       "text": "شویم من"
+      },
+      {
+       "chord": "Em",
+       "text": "آن گرد گنه را"
+      }
+     ]
+    },
+    {
+     "text": "بیا جان مرا بستان مکن شعله سپر بر جان تو آن نور نگه را",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بیا جان مرا"
+      },
+      {
+       "chord": "G",
+       "text": "بستان مکن"
+      },
+      {
+       "chord": "F",
+       "text": "شعله سپر"
+      },
+      {
+       "chord": "Dm",
+       "text": "بر جان تو"
+      },
+      {
+       "chord": "Em",
+       "text": "آن نور نگه را"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «آن شب که تو بی من»",
+   "lines": [
+    {
+     "text": "آن شب که تو بی من …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "آن شب که تو بی من …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

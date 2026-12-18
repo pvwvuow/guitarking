@@ -1,0 +1,219 @@
+{
+ "slug": "gmc556",
+ "title": "عوض نشو",
+ "artist": "امیرعلی بهادری",
+ "titleEn": "Avaz Nasho",
+ "artistEn": "Amirali Bahadori",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "F",
+  "Cm",
+  "Eb",
+  "Bb",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc556/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc556",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amirali-bahadori/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc556.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دوباره اگه به دنیا بیام از این بیشترم بشه سختیام ... بهتر از توام بیاد سر راهم من تو رو می خوامممم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دوباره اگه"
+      },
+      {
+       "chord": "F",
+       "text": "به دنیا"
+      },
+      {
+       "chord": "Gm",
+       "text": "بیام از این"
+      },
+      {
+       "chord": "F",
+       "text": "بیشترم"
+      },
+      {
+       "chord": "Cm",
+       "text": "بشه سختیام ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "بهتر از توام بیاد"
+      },
+      {
+       "chord": "F",
+       "text": "سر راهم من تو رو می"
+      },
+      {
+       "chord": "Gm",
+       "text": "خوامممم"
+      }
+     ]
+    },
+    {
+     "text": "وقتی خسته بودی از زمین و آسمون منو تنها آخرین تکیه‌گاه بدون",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "وقتی خسته بودی"
+      },
+      {
+       "chord": "F",
+       "text": "از زمین و آسمون"
+      },
+      {
+       "chord": "Gm",
+       "text": "منو تنها"
+      },
+      {
+       "chord": "F",
+       "text": "آخرین تکیه‌گاه بدون"
+      }
+     ]
+    },
+    {
+     "text": "دور شد از هم اگه یروز راهمون یاد من بمون بازم یاد من بمون",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دور شد از هم"
+      },
+      {
+       "chord": "Gm",
+       "text": "اگه یروز راهمون"
+      },
+      {
+       "chord": "F",
+       "text": "یاد من بمون"
+      },
+      {
+       "chord": "Gm",
+       "text": "بازم یاد من بمون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "هیچ‌وقت عوض نشو از پیشم هیچ‌جا نرو ... هیچ‌وقت عوض نشو جایی نرو تنهاش نذاااااار این دیوونه رو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "هیچ‌وقت عوض نشو از پیشم"
+      },
+      {
+       "chord": "Cm",
+       "text": "هیچ‌جا نرو ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "هیچ‌وقت"
+      },
+      {
+       "chord": "Cm",
+       "text": "عوض نشو"
+      },
+      {
+       "chord": "Eb",
+       "text": "جایی نرو"
+      },
+      {
+       "chord": "F",
+       "text": "تنهاش نذاااااار"
+      },
+      {
+       "chord": "Gm",
+       "text": "این"
+      },
+      {
+       "chord": "F",
+       "text": "دیوونه"
+      },
+      {
+       "chord": "Gm",
+       "text": "رو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "زود به زود دلتنگت میشم نیست دست خودم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "زود به زود"
+      },
+      {
+       "chord": "F",
+       "text": "دلتنگت میشم"
+      },
+      {
+       "chord": "Gm",
+       "text": "نیست دست خودم"
+      }
+     ]
+    },
+    {
+     "text": "فهمیدم بیشتر عاشقت شدم و نمیزارم هیچکی این حسو بگیره از من و از تو",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "فهمیدم بیشتر"
+      },
+      {
+       "chord": "Eb",
+       "text": "عاشقت شدم"
+      },
+      {
+       "chord": "Bb",
+       "text": "و نمیزارم"
+      },
+      {
+       "chord": "F",
+       "text": "هیچکی این حسو"
+      },
+      {
+       "chord": "Gm",
+       "text": "بگیره از من و از تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار همخوان",
+   "lines": [
+    {
+     "text": "هیچ‌وقت عوض نشو از پیشم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "هیچ‌وقت عوض نشو از پیشم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
