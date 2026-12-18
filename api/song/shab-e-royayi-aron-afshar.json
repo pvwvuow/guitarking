@@ -1,0 +1,255 @@
+{
+ "slug": "shab-e-royayi-aron-afshar",
+ "title": "شب رویایی",
+ "artist": "آرون افشار",
+ "titleEn": "Shab-e Royayi",
+ "artistEn": "Aron Afshar",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": 118,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "B",
+  "F#m",
+  "A",
+  "E",
+  "G#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/shab-e-royayi-aron-afshar/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/shab-e-royayi-aron-afshar",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/aron-afshar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/shab-e-royayi-aron-afshar.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "من در تب و  تاب توام",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "من در تب و "
+      },
+      {
+       "chord": "C#m",
+       "text": "تاب توام",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "خانه‌خراب توام",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "خانه‌خراب توام"
+      }
+     ]
+    },
+    {
+     "text": "من منه دیوانه‌ی  عاشق",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "من منه دیوانه‌ی "
+      },
+      {
+       "chord": "A",
+       "text": "عاشق"
+      }
+     ]
+    },
+    {
+     "text": "ای تو سر و  سامان من",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "ای تو سر و "
+      },
+      {
+       "chord": "B",
+       "text": "سامان من",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "نیمه‌ی پنهان من",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "نیمه‌ی پنهان من"
+      }
+     ]
+    },
+    {
+     "text": "جان تو و  جان یه عاشق",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "جان تو و "
+      },
+      {
+       "chord": "F#m",
+       "text": "جان یه"
+      },
+      {
+       "chord": "E",
+       "text": "عاشق"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "من عاشقتم تا ابد",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "من عاشقتم تا ابد"
+      }
+     ]
+    },
+    {
+     "text": "دور شود چشم بد",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "دور شود چشم بد"
+      }
+     ]
+    },
+    {
+     "text": "از تو و  دنیای من و تو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "از تو و "
+      },
+      {
+       "chord": "A",
+       "text": "دنیای من و تو"
+      }
+     ]
+    },
+    {
+     "text": "ای ماه الهی فقط",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "ای ماه الهی فقط"
+      }
+     ]
+    },
+    {
+     "text": "کم نشود سایه‌ات",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "کم نشود سایه‌ات"
+      }
+     ]
+    },
+    {
+     "text": "از شب و  روزای من و تو",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "از شب و "
+      },
+      {
+       "chord": "F#m",
+       "text": "روزای من و"
+      },
+      {
+       "chord": "E",
+       "text": "تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "سوگند به لبخند تو،  دل من بند تو",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "سوگند به لبخند تو، "
+      },
+      {
+       "chord": "F#m",
+       "text": "دل من بند تو"
+      }
+     ]
+    },
+    {
+     "text": "ای مهر و ماه،  تو جان بخواه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "ای مهر و ماه، "
+      },
+      {
+       "chord": "B",
+       "text": "تو جان بخواه"
+      }
+     ]
+    },
+    {
+     "text": "ای تو همه‌ی خواهشم،  تویی آرامشم",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "ای تو همه‌ی خواهشم، "
+      },
+      {
+       "chord": "G#m",
+       "text": "تویی آرامشم"
+      }
+     ]
+    },
+    {
+     "text": "من با تو پر  از شوقم و در حیرتم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "من با تو پر "
+      },
+      {
+       "chord": "C#m",
+       "text": "از شوقم و در",
+       "carry": true
+      },
+      {
+       "chord": "F#m",
+       "text": "حیرتم"
+      }
+     ]
+    },
+    {
+     "text": "از این شب رویایی،  رویایی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "از این شب رویایی، "
+      },
+      {
+       "chord": "E",
+       "text": "رویایی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

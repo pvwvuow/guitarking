@@ -1,0 +1,721 @@
+{
+ "slug": "taghas",
+ "title": "تقاص",
+ "artist": "حمید عسکری",
+ "titleEn": "Taghas",
+ "artistEn": "Hamid Askari",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": 96,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "F",
+  "E",
+  "Em",
+  "Dm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/taghas/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/taghas",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-askari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/taghas.svg",
+ "sections": [
+  {
+   "label": "اینترو",
+   "lines": [
+    {
+     "text": "بداهه‌ی گیتار — — — — — — —",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بداهه‌ی گیتار"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "E",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "E",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند اول",
+   "lines": [
+    {
+     "text": "دل من عاشق و می سوزونی و به اشکام میخندی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دل من عاشق و"
+      },
+      {
+       "chord": "Am",
+       "text": "می سوزونی و به",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "اشکام میخندی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "چرا منه ساده فکر می کردم که به عشقت پا بندی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چرا منه ساده فکر"
+      },
+      {
+       "chord": "Em",
+       "text": "می کردم که به",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "عشقت پا بندی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "رو کارات چشمامو میبندم تو رو من چشم می بندی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "رو کارات چشمامو میبندم"
+      },
+      {
+       "chord": "E",
+       "text": "تو رو من چشم"
+      },
+      {
+       "chord": "E",
+       "text": "می بندی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "بگو مگه دلت پیش کی گیره بگو واسه کی میمیری",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بگو مگه دلت"
+      },
+      {
+       "chord": "Am",
+       "text": "پیش کی گیره",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "بگو واسه کی",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "میمیری"
+      }
+     ]
+    },
+    {
+     "text": "بگو از من تو انتقام ، چی رو داری میگیری",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بگو از من تو انتقام"
+      },
+      {
+       "chord": "Em",
+       "text": "، چی رو داری میگیری",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "چی شده که تو از من و عشقم داری فاصله میگیری",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "چی شده که تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "از من و عشقم",
+       "carry": true
+      },
+      {
+       "chord": "E",
+       "text": "داری فاصله میگیری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "آه تو که یه روز عشق منی و یه روز دیگه عشق یکی دیگه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آه تو که یه روز"
+      },
+      {
+       "chord": "Am",
+       "text": "عشق منی و",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "یه روز دیگه",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "عشق یکی دیگه",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "خدا اشکام و دید یه روزی خودش تقاص کاراتو میده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا اشکام و"
+      },
+      {
+       "chord": "Em",
+       "text": "دید یه روزی",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "خودش تقاص",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "کاراتو میده",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "پشیمون میشی یه روزی که دیره، تو قلبم یکی جاتو می گیره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "پشیمون میشی یه"
+      },
+      {
+       "chord": "Dm",
+       "text": "روزی که دیره،",
+       "carry": true
+      },
+      {
+       "chord": "Dm",
+       "text": "تو قلبم یکی جاتو",
+       "carry": true
+      },
+      {
+       "chord": "E",
+       "text": "می گیره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان دوم",
+   "lines": [
+    {
+     "text": "آه تو که یه روز عشق منی و یه روز دیگه عشق یکی دیگه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آه تو که یه روز"
+      },
+      {
+       "chord": "Am",
+       "text": "عشق منی و",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "یه روز دیگه",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "عشق یکی دیگه",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "خدا اشکام و دید یه روزی خودش تقاص کاراتو میده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا اشکام و"
+      },
+      {
+       "chord": "Em",
+       "text": "دید یه روزی",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "خودش تقاص",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "کاراتو میده",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "پشیمون میشی یه روزی که دیره، تو قلبم یکی جاتو می گیره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "پشیمون میشی یه"
+      },
+      {
+       "chord": "Dm",
+       "text": "روزی که دیره،",
+       "carry": true
+      },
+      {
+       "chord": "Dm",
+       "text": "تو قلبم یکی جاتو",
+       "carry": true
+      },
+      {
+       "chord": "E",
+       "text": "می گیره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "سلو",
+   "lines": [
+    {
+     "text": "سولوی گیتار — — — — — — — — —",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سولوی گیتار"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "E",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "E",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند دوم",
+   "lines": [
+    {
+     "text": "دل من عاشق و می سوزونی و به اشکام میخندی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دل من عاشق و"
+      },
+      {
+       "chord": "Am",
+       "text": "می سوزونی و به",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "اشکام میخندی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "چرا منه ساده فکر می کردم که به عشقت پا بندی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چرا منه ساده فکر"
+      },
+      {
+       "chord": "Em",
+       "text": "می کردم که به",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "عشقت پا بندی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "رو کارات چشمامو میبندم تو رو من چشم می بندی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "رو کارات چشمامو میبندم"
+      },
+      {
+       "chord": "E",
+       "text": "تو رو من چشم"
+      },
+      {
+       "chord": "E",
+       "text": "می بندی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "بگو مگه دلت پیش کی گیره بگو واسه کی میمیری",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بگو مگه دلت"
+      },
+      {
+       "chord": "Am",
+       "text": "پیش کی گیره",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "بگو واسه کی",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "میمیری"
+      }
+     ]
+    },
+    {
+     "text": "بگو از من تو انتقام ، چی رو داری میگیری",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بگو از من تو انتقام"
+      },
+      {
+       "chord": "Em",
+       "text": "، چی رو داری میگیری",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "چی شده که تو از من و عشقم داری فاصله میگیری",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "چی شده که تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "از من و عشقم",
+       "carry": true
+      },
+      {
+       "chord": "E",
+       "text": "داری فاصله میگیری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان سوم",
+   "lines": [
+    {
+     "text": "آه تو که یه روز عشق منی و یه روز دیگه عشق یکی دیگه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آه تو که یه روز"
+      },
+      {
+       "chord": "Am",
+       "text": "عشق منی و",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "یه روز دیگه",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "عشق یکی دیگه",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "خدا اشکام و دید یه روزی خودش تقاص کاراتو میده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا اشکام و"
+      },
+      {
+       "chord": "Em",
+       "text": "دید یه روزی",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "خودش تقاص",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "کاراتو میده",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "پشیمون میشی یه روزی که دیره، تو قلبم یکی جاتو می گیره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "پشیمون میشی یه"
+      },
+      {
+       "chord": "Dm",
+       "text": "روزی که دیره،",
+       "carry": true
+      },
+      {
+       "chord": "Dm",
+       "text": "تو قلبم یکی جاتو",
+       "carry": true
+      },
+      {
+       "chord": "E",
+       "text": "می گیره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان چهارم",
+   "lines": [
+    {
+     "text": "آه تو که یه روز عشق منی و یه روز دیگه عشق یکی دیگه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آه تو که یه روز"
+      },
+      {
+       "chord": "Am",
+       "text": "عشق منی و",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "یه روز دیگه",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "عشق یکی دیگه",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "خدا اشکام و دید یه روزی خودش تقاص کاراتو میده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا اشکام و"
+      },
+      {
+       "chord": "Em",
+       "text": "دید یه روزی",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "خودش تقاص",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "کاراتو میده",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "پشیمون میشی یه روزی که دیره، تو قلبم یکی جاتو می گیره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "پشیمون میشی یه"
+      },
+      {
+       "chord": "Dm",
+       "text": "روزی که دیره،",
+       "carry": true
+      },
+      {
+       "chord": "Dm",
+       "text": "تو قلبم یکی جاتو",
+       "carry": true
+      },
+      {
+       "chord": "E",
+       "text": "می گیره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پایان",
+   "lines": [
+    {
+     "text": "تو قلبم یکی جاتو می گیره —",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو قلبم"
+      },
+      {
+       "chord": "Dm",
+       "text": "یکی",
+       "carry": true
+      },
+      {
+       "chord": "Dm",
+       "text": "جاتو",
+       "carry": true
+      },
+      {
+       "chord": "E",
+       "text": "می گیره"
+      },
+      {
+       "chord": "E",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "اوترو",
+   "lines": [
+    {
+     "text": "بداهه‌ی گیتار — — — — —",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بداهه‌ی گیتار"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "E",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

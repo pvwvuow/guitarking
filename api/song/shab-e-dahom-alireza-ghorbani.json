@@ -1,0 +1,300 @@
+{
+ "slug": "shab-e-dahom-alireza-ghorbani",
+ "title": "شب دهم",
+ "artist": "علیرضا قربانی",
+ "titleEn": "Shab E Dahom",
+ "artistEn": "Alireza Ghorbani",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 70,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "Dm",
+  "F",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/shab-e-dahom-alireza-ghorbani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/shab-e-dahom-alireza-ghorbani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/alireza-ghorbani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/shab-e-dahom-alireza-ghorbani.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "مرز در عقل و جنون  باریک است",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "مرز در عقل و جنون "
+      },
+      {
+       "chord": "Am",
+       "text": "باریک است"
+      }
+     ]
+    },
+    {
+     "text": "کفر و ایمان  چه به هم  نزدیک است",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "کفر و ایمان "
+      },
+      {
+       "chord": "F",
+       "text": "چه به هم "
+      },
+      {
+       "chord": "G",
+       "text": "نزدیک است"
+      }
+     ]
+    },
+    {
+     "text": "عشق هم در دل ما  سردرگم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "عشق هم در دل ما "
+      },
+      {
+       "chord": "Am",
+       "text": "سردرگم"
+      }
+     ]
+    },
+    {
+     "text": "مثل ویرانی و  بهت  مردم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "مثل ویرانی و "
+      },
+      {
+       "chord": "F",
+       "text": "بهت "
+      },
+      {
+       "chord": "Em",
+       "text": "مردم"
+      }
+     ]
+    },
+    {
+     "text": "گیسویت تعزیتی از  رؤیا",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "گیسویت تعزیتی از "
+      },
+      {
+       "chord": "Am",
+       "text": "رؤیا"
+      }
+     ]
+    },
+    {
+     "text": "شب طولانی خون تا  فردا",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "شب طولانی خون تا "
+      },
+      {
+       "chord": "G",
+       "text": "فردا"
+      }
+     ]
+    },
+    {
+     "text": "خون چرا در رگ من  زنجیر است",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خون چرا در رگ من "
+      },
+      {
+       "chord": "Am",
+       "text": "زنجیر است"
+      }
+     ]
+    },
+    {
+     "text": "زخم من تشنه‌تر از  شمشیر است",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "زخم من تشنه‌تر از "
+      },
+      {
+       "chord": "Em",
+       "text": "شمشیر است"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (در پایان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "مستم از جام  تهی حیرانی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مستم از جام "
+      },
+      {
+       "chord": "Em",
+       "text": "تهی حیرانی"
+      }
+     ]
+    },
+    {
+     "text": "باده نوشیده شده  پنهانی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "باده نوشیده شده "
+      },
+      {
+       "chord": "F",
+       "text": "پنهانی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "عشق تو پشت جنون  محو شده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "عشق تو پشت جنون "
+      },
+      {
+       "chord": "Am",
+       "text": "محو شده"
+      }
+     ]
+    },
+    {
+     "text": "هوشیاری‌ست،  مگو سهو  شده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "هوشیاری‌ست، "
+      },
+      {
+       "chord": "F",
+       "text": "مگو سهو "
+      },
+      {
+       "chord": "G",
+       "text": "شده"
+      }
+     ]
+    },
+    {
+     "text": "من و رسوایی و  این بار گناه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من و رسوایی و "
+      },
+      {
+       "chord": "Am",
+       "text": "این بار گناه"
+      }
+     ]
+    },
+    {
+     "text": "تو و تنهایی و  آن چشم  سیاه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو و تنهایی و "
+      },
+      {
+       "chord": "F",
+       "text": "آن چشم "
+      },
+      {
+       "chord": "Em",
+       "text": "سیاه"
+      }
+     ]
+    },
+    {
+     "text": "از من تازه‌مسلمان  بگذر",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "از من تازه‌مسلمان "
+      },
+      {
+       "chord": "Am",
+       "text": "بگذر"
+      }
+     ]
+    },
+    {
+     "text": "بگذر از سر  پیمان  بگذر",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بگذر از سر "
+      },
+      {
+       "chord": "F",
+       "text": "پیمان "
+      },
+      {
+       "chord": "G",
+       "text": "بگذر"
+      }
+     ]
+    },
+    {
+     "text": "دین دیوانه به  دین عشق تو شد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دین دیوانه به "
+      },
+      {
+       "chord": "Am",
+       "text": "دین عشق تو شد"
+      }
+     ]
+    },
+    {
+     "text": "جاده‌ی شک به  یقین عشق تو شد",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "جاده‌ی شک به "
+      },
+      {
+       "chord": "F",
+       "text": "یقین"
+      },
+      {
+       "chord": "Em",
+       "text": "عشق تو شد"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

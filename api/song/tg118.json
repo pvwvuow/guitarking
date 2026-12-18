@@ -1,0 +1,196 @@
+{
+ "slug": "tg118",
+ "title": "من دلم تنگه",
+ "artist": "مهدی جهانی",
+ "titleEn": "من دلم تنگه",
+ "artistEn": "Mehdi Jahani",
+ "key": "F",
+ "originalKey": "F",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "Bm",
+  "F",
+  "Em",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg118/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg118",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-jahani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg118.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دلتنگه — چشماتم هیچ وقت اینقد تو زندگیم نمیخواستمت — —",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دلتنگه"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "Bm",
+       "text": "چشماتم"
+      },
+      {
+       "chord": "F",
+       "text": "هیچ وقت اینقد تو زندگیم"
+      },
+      {
+       "chord": "Em",
+       "text": "نمیخواستمت"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "حسرت تو دنیامه کاش هیچ وقت من تو رو از — دست نمیدادمت —",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "حسرت تو",
+       "carry": true
+      },
+      {
+       "chord": "F",
+       "text": "دنیامه کاش هیچ وقت من تو رو از"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "دست نمیدادمت"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "من دلم تنگه بوی بارونه اونکه ترکت کرد الان پشیمونه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من دلم تنگه بوی",
+       "carry": true
+      },
+      {
+       "chord": "G",
+       "text": "بارونه اونکه ترکت کرد الان پشیمونه"
+      }
+     ]
+    },
+    {
+     "text": "دستاتو میخوام تو دستای سردم کاش نمیرفتم ترکت نمیکردم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دستاتو میخوام تو دستای"
+      },
+      {
+       "chord": "G",
+       "text": "سردم کاش نمیرفتم ترکت نمیکردم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "هر جا باشی به خدا اونجاست دلم خواهشا نرو نه نیار روو خواهشم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "هر جا باشی به خدا اونجاست دلم"
+      },
+      {
+       "chord": "F",
+       "text": "خواهشا نرو نه نیار روو خواهشم"
+      }
+     ]
+    },
+    {
+     "text": "دنیای من چشماتو بده دنیامو بگیر از این قلبه عاشقم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دنیای",
+       "carry": true
+      },
+      {
+       "chord": "C",
+       "text": "من چشماتو"
+      },
+      {
+       "chord": "Em",
+       "text": "بده دنیامو بگیر از این قلبه عاشقم"
+      }
+     ]
+    },
+    {
+     "text": "فکر تو گره خورد به لحظه های من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "فکر تو گره خورد به لحظه های من"
+      }
+     ]
+    },
+    {
+     "text": "بدونه من جایی نرو که سخته واسه من نرو سردمه نزن به خاطراته من",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "بدونه من جایی نرو که سخته واسه من نرو"
+      },
+      {
+       "chord": "C",
+       "text": "سردمه"
+      },
+      {
+       "chord": "G",
+       "text": "نزن به خاطراته من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "من دلم تنگه بوی بارونه.......",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من دلم تنگه بوی بارونه.......",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

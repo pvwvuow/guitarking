@@ -1,0 +1,241 @@
+{
+ "slug": "tg11",
+ "title": "میرسم به تو",
+ "artist": "مازیار فلاحی",
+ "titleEn": "میرسم به تو",
+ "artistEn": "Maziar Fallahi",
+ "key": "D",
+ "originalKey": "D",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G",
+  "D",
+  "Bm",
+  "C",
+  "Am",
+  "Em",
+  "E",
+  "E7"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg11/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg11",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/maziar-fallahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg11.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من وقتی با تو باشم چی میخوام از دنیا",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من وقتی با تو"
+      },
+      {
+       "chord": "D",
+       "text": "باشم چی میخوام از دنیا"
+      }
+     ]
+    },
+    {
+     "text": "با غیر تو غریبست این آدم تنها",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "با غیر تو"
+      },
+      {
+       "chord": "D",
+       "text": "غریبست این آدم تنها"
+      }
+     ]
+    },
+    {
+     "text": "میخوام — — — بمونی پیشم وقتی دلم میگیره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "میخوام"
+      },
+      {
+       "chord": "D",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "بمونی پیشم وقتی دلم"
+      },
+      {
+       "chord": "D",
+       "text": "میگیره"
+      }
+     ]
+    },
+    {
+     "text": "تا غم بیاد سراغم میبینه هستی میره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تا غم بیاد"
+      },
+      {
+       "chord": "D",
+       "text": "سراغم میبینه"
+      },
+      {
+       "chord": "Am",
+       "text": "هستی میره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "به فکرمی حتی وقتی من حواسم نیست",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "به فکرمی حتی وقتی من حواسم نیست"
+      }
+     ]
+    },
+    {
+     "text": "جز تو هیچی اون چیزی که من میخواستم نیست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "جز تو هیچی اون چیزی که من میخواستم نیست"
+      }
+     ]
+    },
+    {
+     "text": "تو بهتر از هر کی میدونی وایستم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو بهتر از هر کی میدونی وایستم"
+      }
+     ]
+    },
+    {
+     "text": "به تو به تو به تو دوس دارم حرفاتو",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "به تو به"
+      },
+      {
+       "chord": "E",
+       "text": "تو به تو"
+      },
+      {
+       "chord": "E7",
+       "text": "دوس دارم حرفاتو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "از هر مسیری برم آخرش میرسم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "از هر مسیری برم آخرش میرسم"
+      }
+     ]
+    },
+    {
+     "text": "به تو به تو به تو",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "به تو به تو به تو"
+      }
+     ]
+    },
+    {
+     "text": "من اونجوری که باید نبودم تو ببخش",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من اونجوری که"
+      },
+      {
+       "chord": "D",
+       "text": "باید نبودم تو ببخش"
+      }
+     ]
+    },
+    {
+     "text": "من اونجوری که باید ندونستم قدرتو",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من اونجوری که"
+      },
+      {
+       "chord": "D",
+       "text": "باید ندونستم قدرتو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "تو کاری کردی لحظه لحظه‌هام دوباره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو کاری کردی لحظه لحظه‌هام دوباره"
+      }
+     ]
+    },
+    {
+     "text": "پر شه از عطر تو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "پر شه از عطر تو"
+      }
+     ]
+    },
+    {
+     "text": "تا با تو آشنا شم تا عاشق تو باشم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تا با تو آشنا"
+      },
+      {
+       "chord": "D",
+       "text": "شم تا عاشق تو باشم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

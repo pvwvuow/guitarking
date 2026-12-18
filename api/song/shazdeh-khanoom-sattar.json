@@ -1,0 +1,227 @@
+{
+ "slug": "shazdeh-khanoom-sattar",
+ "title": "شازده خانوم",
+ "artist": "ستار",
+ "titleEn": "Shazdeh Khanoom",
+ "artistEn": "Sattar",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Em",
+  "B7"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/shazdeh-khanoom-sattar/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/shazdeh-khanoom-sattar",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sattar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/shazdeh-khanoom-sattar.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "دوتا دستام مرکبی تموم شعرام خط‌خطی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دوتا دستام مرکبی تموم"
+      },
+      {
+       "chord": "Am",
+       "text": "شعرام خط‌خطی",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "پیش شما شازده خانوم  منم حقیر پاپتی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "پیش شما شازده خانوم "
+      },
+      {
+       "chord": "B7",
+       "text": "منم حقیر پاپتی"
+      }
+     ]
+    },
+    {
+     "text": "غرورو وردار و ببر دلم می‌گه دلم می‌گه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "غرورو وردار و ببر"
+      },
+      {
+       "chord": "Am",
+       "text": "دلم می‌گه دلم می‌گه",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "غلامی رو به جون بخر  دلم می‌گه دلم می‌گه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "غلامی رو به جون بخر "
+      },
+      {
+       "chord": "B7",
+       "text": "دلم می‌گه دلم می‌گه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "شازده خانوم قابل باشم باید بگم به شعر من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "شازده خانوم قابل باشم"
+      },
+      {
+       "chord": "Am",
+       "text": "باید بگم به شعر",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "من",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "خوش آمدی خوش آمدی  خوش آمدی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خوش آمدی خوش آمدی "
+      },
+      {
+       "chord": "B7",
+       "text": "خوش آمدی"
+      }
+     ]
+    },
+    {
+     "text": "شازده خانوم چه پاکی و چه بی‌ریا",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "شازده خانوم چه پاکی"
+      },
+      {
+       "chord": "Am",
+       "text": "و چه بی‌ریا",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "به منزل خود آمدی  خود آمدی خود آمدی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "به منزل خود آمدی "
+      },
+      {
+       "chord": "B7",
+       "text": "خود آمدی خود آمدی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "عجب عجب چه رند و چه بلا شده دل پدرسوخته‌م",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عجب عجب چه رند"
+      },
+      {
+       "chord": "Am",
+       "text": "و چه بلا شده",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "دل پدرسوخته‌م",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "باور کنید از شوقتون  اشکی شده چشم به در دوخته‌م",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "باور کنید از شوقتون "
+      },
+      {
+       "chord": "B7",
+       "text": "اشکی شده چشم به"
+      },
+      {
+       "chord": "B7",
+       "text": "در دوخته‌م",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "فرصت بدین عاشقی رو خدمتتون عرض می‌کنم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "فرصت بدین عاشقی رو"
+      },
+      {
+       "chord": "Am",
+       "text": "خدمتتون عرض می‌کنم",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "واسه فرار از دلم دو پا دارم دو پا دیگه قرض می‌کنم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "واسه فرار از دلم"
+      },
+      {
+       "chord": "Em",
+       "text": "دو پا دارم",
+       "carry": true
+      },
+      {
+       "chord": "B7",
+       "text": "دو پا دیگه قرض می‌کنم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

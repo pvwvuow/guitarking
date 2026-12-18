@@ -1,0 +1,407 @@
+{
+ "slug": "roozha-ye-roshan-hayedeh",
+ "title": "روزای روشن",
+ "artist": "هایده",
+ "titleEn": "Roozha Ye Roshan",
+ "artistEn": "Hayedeh",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 70,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Gm",
+  "Bb",
+  "C",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/roozha-ye-roshan-hayedeh/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/roozha-ye-roshan-hayedeh",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hayedeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/roozha-ye-roshan-hayedeh.svg",
+ "sections": [
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "روزای روشن  خداحافظ",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "روزای روشن "
+      },
+      {
+       "chord": "Gm",
+       "text": "خداحافظ"
+      }
+     ]
+    },
+    {
+     "text": "سرزمین من  خداحافظ،  خداحافظ",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "سرزمین من "
+      },
+      {
+       "chord": "C",
+       "text": "خداحافظ، "
+      },
+      {
+       "chord": "Dm",
+       "text": "خداحافظ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "روزای خوبت  بگو کجا رفت",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "روزای خوبت "
+      },
+      {
+       "chord": "Gm",
+       "text": "بگو کجا رفت"
+      }
+     ]
+    },
+    {
+     "text": "تو قصه‌ها رفت  یا از اینجا  رفت",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تو قصه‌ها رفت "
+      },
+      {
+       "chord": "C",
+       "text": "یا از اینجا "
+      },
+      {
+       "chord": "Dm",
+       "text": "رفت"
+      }
+     ]
+    },
+    {
+     "text": "انگار که اینجا  هیچکی زنده نیست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "انگار که اینجا "
+      },
+      {
+       "chord": "Gm",
+       "text": "هیچکی زنده نیست"
+      }
+     ]
+    },
+    {
+     "text": "گریه فراوون،  وقت خنده  نیست",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "گریه فراوون، "
+      },
+      {
+       "chord": "C",
+       "text": "وقت خنده "
+      },
+      {
+       "chord": "Dm",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "گونه‌ها خیسه،  دلا پاییزه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "گونه‌ها خیسه، "
+      },
+      {
+       "chord": "C",
+       "text": "دلا پاییزه"
+      }
+     ]
+    },
+    {
+     "text": "بارون قحطی از  ابر می‌ریزه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بارون قحطی از "
+      },
+      {
+       "chord": "C",
+       "text": "ابر"
+      },
+      {
+       "chord": "Dm",
+       "text": "می‌ریزه"
+      }
+     ]
+    },
+    {
+     "text": "همه با هم قهر،  همه از هم دور",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "همه با هم قهر، "
+      },
+      {
+       "chord": "C",
+       "text": "همه از هم دور"
+      }
+     ]
+    },
+    {
+     "text": "روزا مثل شب،  شبا سوت و  کور",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "روزا مثل شب، "
+      },
+      {
+       "chord": "C",
+       "text": "شبا سوت و "
+      },
+      {
+       "chord": "Dm",
+       "text": "کور"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "همه عزادار،  سر به گریبون",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "همه عزادار، "
+      },
+      {
+       "chord": "Gm",
+       "text": "سر به گریبون"
+      }
+     ]
+    },
+    {
+     "text": "مردا سر دار،  زنا تو  زندون",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "مردا سر دار، "
+      },
+      {
+       "chord": "C",
+       "text": "زنا تو "
+      },
+      {
+       "chord": "Dm",
+       "text": "زندون"
+      }
+     ]
+    },
+    {
+     "text": "نه تو آسمون،  نه رو زمینیم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نه تو آسمون، "
+      },
+      {
+       "chord": "Gm",
+       "text": "نه رو زمینیم"
+      }
+     ]
+    },
+    {
+     "text": "انگار که خوابیم،  کابوس  می‌بینیم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "انگار که خوابیم، "
+      },
+      {
+       "chord": "C",
+       "text": "کابوس "
+      },
+      {
+       "chord": "Dm",
+       "text": "می‌بینیم"
+      }
+     ]
+    },
+    {
+     "text": "نوبت می‌گیریم،  گیج و بی‌هدف",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "نوبت می‌گیریم، "
+      },
+      {
+       "chord": "C",
+       "text": "گیج و بی‌هدف"
+      }
+     ]
+    },
+    {
+     "text": "واسه‌ی مردن هم  باید رفت تو  صف",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "واسه‌ی مردن هم "
+      },
+      {
+       "chord": "C",
+       "text": "باید رفت تو "
+      },
+      {
+       "chord": "Dm",
+       "text": "صف"
+      }
+     ]
+    },
+    {
+     "text": "روزا و شبا  اینجور می‌گذرن",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "روزا و شبا "
+      },
+      {
+       "chord": "C",
+       "text": "اینجور می‌گذرن"
+      }
+     ]
+    },
+    {
+     "text": "هرجا که می‌خوان،  ما رو  می‌برن",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "هرجا که می‌خوان، "
+      },
+      {
+       "chord": "C",
+       "text": "ما رو "
+      },
+      {
+       "chord": "Dm",
+       "text": "می‌برن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳ (در پایان، «همه عزادار» و «پاشو کاری کن» تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "آخه تا به کی  آروم بشینیم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آخه تا به کی "
+      },
+      {
+       "chord": "Gm",
+       "text": "آروم بشینیم"
+      }
+     ]
+    },
+    {
+     "text": "حسرت بکشیم،  گریه  ببینیم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "حسرت بکشیم، "
+      },
+      {
+       "chord": "C",
+       "text": "گریه "
+      },
+      {
+       "chord": "Dm",
+       "text": "ببینیم"
+      }
+     ]
+    },
+    {
+     "text": "ای زن تنها،  مرد آواره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ای زن تنها، "
+      },
+      {
+       "chord": "Gm",
+       "text": "مرد آواره"
+      }
+     ]
+    },
+    {
+     "text": "وطن دل توست،  شده  صدپاره",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "وطن دل توست، "
+      },
+      {
+       "chord": "C",
+       "text": "شده "
+      },
+      {
+       "chord": "Dm",
+       "text": "صدپاره"
+      }
+     ]
+    },
+    {
+     "text": "پاشو کاری کن،  فکر چاره باش",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "پاشو کاری کن، "
+      },
+      {
+       "chord": "C",
+       "text": "فکر چاره باش"
+      }
+     ]
+    },
+    {
+     "text": "فکر این دل  پاره‌پاره  باش",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "فکر این دل "
+      },
+      {
+       "chord": "C",
+       "text": "پاره‌پاره "
+      },
+      {
+       "chord": "Dm",
+       "text": "باش"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

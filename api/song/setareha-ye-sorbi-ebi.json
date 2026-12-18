@@ -1,0 +1,280 @@
+{
+ "slug": "setareha-ye-sorbi-ebi",
+ "title": "ستاره‌های سربی",
+ "artist": "ابی",
+ "titleEn": "Setareha Ye Sorbi",
+ "artistEn": "Ebi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": 80,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Ab",
+  "Bb",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/setareha-ye-sorbi-ebi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/setareha-ye-sorbi-ebi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ebi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/setareha-ye-sorbi-ebi.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "ستاره‌های سربی،  فانوسکای خاموش",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ستاره‌های سربی، "
+      },
+      {
+       "chord": "Ab",
+       "text": "فانوسکای خاموش"
+      }
+     ]
+    },
+    {
+     "text": "من و هجوم گریه، از  یاد تو فراموش",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "من و هجوم گریه، از "
+      },
+      {
+       "chord": "Cm",
+       "text": "یاد تو فراموش"
+      }
+     ]
+    },
+    {
+     "text": "تو بال و پر گرفتی به چیدن ستاره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو بال و پر"
+      },
+      {
+       "chord": "Cm",
+       "text": "گرفتی به",
+       "carry": true
+      },
+      {
+       "chord": "Ab",
+       "text": "چیدن ستاره"
+      }
+     ]
+    },
+    {
+     "text": "دادی منو به خاک  این غربت دوباره",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دادی منو به خاک "
+      },
+      {
+       "chord": "Cm",
+       "text": "این غربت دوباره"
+      }
+     ]
+    },
+    {
+     "text": "دقیقه‌های بی‌تو،  پرنده‌های خسته‌ن",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "دقیقه‌های بی‌تو، "
+      },
+      {
+       "chord": "Bb",
+       "text": "پرنده‌های خسته‌ن"
+      }
+     ]
+    },
+    {
+     "text": "آیینه‌های خالی،  دروازه‌های  بسته‌ن",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "آیینه‌های خالی، "
+      },
+      {
+       "chord": "G",
+       "text": "دروازه‌های "
+      },
+      {
+       "chord": "Cm",
+       "text": "بسته‌ن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "اگه نرفته بودی،  جاده پر از ترانه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اگه نرفته بودی، "
+      },
+      {
+       "chord": "Bb",
+       "text": "جاده پر از ترانه"
+      }
+     ]
+    },
+    {
+     "text": "کوچه پر از غزل بود، به سوی تو روانه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "کوچه پر از غزل"
+      },
+      {
+       "chord": "Ab",
+       "text": "بود، به",
+       "carry": true
+      },
+      {
+       "chord": "Bb",
+       "text": "سوی تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "روانه"
+      }
+     ]
+    },
+    {
+     "text": "اگه نرفته بودی،  گریه منو نمی‌برد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اگه نرفته بودی، "
+      },
+      {
+       "chord": "Bb",
+       "text": "گریه منو نمی‌برد"
+      }
+     ]
+    },
+    {
+     "text": "پرنده پر نمی‌سوخت،  آیینه چین  نمی‌خورد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "پرنده پر نمی‌سوخت، "
+      },
+      {
+       "chord": "G",
+       "text": "آیینه چین "
+      },
+      {
+       "chord": "Cm",
+       "text": "نمی‌خورد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "شبانه‌های بی‌تو،  یعنی حضور گریه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "شبانه‌های بی‌تو، "
+      },
+      {
+       "chord": "Ab",
+       "text": "یعنی حضور گریه"
+      }
+     ]
+    },
+    {
+     "text": "با من نبودن تو،  یعنی وفور گریه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "با من نبودن تو، "
+      },
+      {
+       "chord": "Cm",
+       "text": "یعنی وفور گریه"
+      }
+     ]
+    },
+    {
+     "text": "از تو به آیینه گفتم، از تو به شب رسیدم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "از تو به آیینه"
+      },
+      {
+       "chord": "Cm",
+       "text": "گفتم، از",
+       "carry": true
+      },
+      {
+       "chord": "Ab",
+       "text": "تو به شب رسیدم"
+      }
+     ]
+    },
+    {
+     "text": "نوشتمت رو گلبرگ،  تو رو نفس کشیدم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نوشتمت رو گلبرگ، "
+      },
+      {
+       "chord": "Cm",
+       "text": "تو رو نفس کشیدم"
+      }
+     ]
+    },
+    {
+     "text": "از رفتن تو گفتم،  ستاره دربدر شد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "از رفتن تو گفتم، "
+      },
+      {
+       "chord": "Bb",
+       "text": "ستاره دربدر شد"
+      }
+     ]
+    },
+    {
+     "text": "شبنم به گریه افتاد،  پروانه شعله‌ور  شد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "شبنم به گریه افتاد، "
+      },
+      {
+       "chord": "G",
+       "text": "پروانه شعله‌ور "
+      },
+      {
+       "chord": "Cm",
+       "text": "شد"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

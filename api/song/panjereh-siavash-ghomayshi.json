@@ -1,0 +1,203 @@
+{
+ "slug": "panjereh-siavash-ghomayshi",
+ "title": "پنجره",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Panjereh",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "F",
+  "E",
+  "Dm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/panjereh-siavash-ghomayshi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/panjereh-siavash-ghomayshi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siavash-ghomayshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/panjereh-siavash-ghomayshi.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "وقتی که تنگ غروب  بارون به شیشه می‌زنه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی که تنگ غروب "
+      },
+      {
+       "chord": "G",
+       "text": "بارون به شیشه می‌زنه"
+      }
+     ]
+    },
+    {
+     "text": "همه غصه‌های دنیا  توی سینه‌ی منه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "همه غصه‌های دنیا "
+      },
+      {
+       "chord": "E",
+       "text": "توی سینه‌ی منه"
+      }
+     ]
+    },
+    {
+     "text": "توی قطره‌های بارون  می‌شکنه بغض صدام",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "توی قطره‌های بارون "
+      },
+      {
+       "chord": "G",
+       "text": "می‌شکنه بغض صدام"
+      }
+     ]
+    },
+    {
+     "text": "دیگه غیر از یه دونه پنجره هیچی نمی‌خوام",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دیگه غیر از یه"
+      },
+      {
+       "chord": "F",
+       "text": "دونه پنجره",
+       "carry": true
+      },
+      {
+       "chord": "E",
+       "text": "هیچی نمی‌خوام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "پشت این پنجره می‌شینم و  آواز می‌خونم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "پشت این پنجره می‌شینم و "
+      },
+      {
+       "chord": "Am",
+       "text": "آواز می‌خونم"
+      }
+     ]
+    },
+    {
+     "text": "منتظر واسه رسیدنت  تو بارون می‌مونم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "منتظر واسه رسیدنت "
+      },
+      {
+       "chord": "Am",
+       "text": "تو بارون می‌مونم"
+      }
+     ]
+    },
+    {
+     "text": "زیر بارون انتظارت  رنگ تازه‌ای داره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "زیر بارون انتظارت "
+      },
+      {
+       "chord": "Am",
+       "text": "رنگ تازه‌ای داره"
+      }
+     ]
+    },
+    {
+     "text": "منم عاشق‌ترم انگار  وقتی بارون می‌باره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "منم عاشق‌ترم انگار "
+      },
+      {
+       "chord": "E",
+       "text": "وقتی بارون می‌باره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "بعضی وقتا که میای  سر روی شونم می‌ذاری",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بعضی وقتا که میای "
+      },
+      {
+       "chord": "G",
+       "text": "سر روی شونم می‌ذاری"
+      }
+     ]
+    },
+    {
+     "text": "تموم غصه‌ها رو از  دل من برمی‌داری",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تموم غصه‌ها رو از "
+      },
+      {
+       "chord": "E",
+       "text": "دل من برمی‌داری"
+      }
+     ]
+    },
+    {
+     "text": "اما این فقط یه خوابه،  خواب پشت پنجره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اما این فقط یه خوابه، "
+      },
+      {
+       "chord": "G",
+       "text": "خواب پشت پنجره"
+      }
+     ]
+    },
+    {
+     "text": "وقت بیداری بازم  غم می‌شینه تو حنجره",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "وقت بیداری بازم "
+      },
+      {
+       "chord": "E",
+       "text": "غم می‌شینه تو حنجره"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

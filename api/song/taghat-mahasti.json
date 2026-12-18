@@ -1,0 +1,388 @@
+{
+ "slug": "taghat-mahasti",
+ "title": "طاقت",
+ "artist": "مهستی",
+ "titleEn": "Taghat",
+ "artistEn": "Mahasti",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Fm",
+  "Cm",
+  "Bb",
+  "Ab"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/taghat-mahasti/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/taghat-mahasti",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mahasti/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/taghat-mahasti.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "من هنوز چیزی نگفتم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من هنوز چیزی نگفتم"
+      }
+     ]
+    },
+    {
+     "text": "که تو طاقتت  تموم شد",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "که تو طاقتت "
+      },
+      {
+       "chord": "Gm",
+       "text": "تموم شد"
+      }
+     ]
+    },
+    {
+     "text": "باقیشو بگم می‌بینی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "باقیشو بگم می‌بینی"
+      }
+     ]
+    },
+    {
+     "text": "گریه‌هات کلی  حروم شد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "گریه‌هات کلی "
+      },
+      {
+       "chord": "Gm",
+       "text": "حروم شد"
+      }
+     ]
+    },
+    {
+     "text": "من که آسمون نبودم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من که آسمون نبودم"
+      }
+     ]
+    },
+    {
+     "text": "اما عشق تو یه  ماهه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "اما عشق تو یه "
+      },
+      {
+       "chord": "Gm",
+       "text": "ماهه"
+      }
+     ]
+    },
+    {
+     "text": "سرزنش نکن دلم رو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "سرزنش نکن دلم رو"
+      }
+     ]
+    },
+    {
+     "text": "به خدا اون  بی‌گناهه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "به خدا اون "
+      },
+      {
+       "chord": "Gm",
+       "text": "بی‌گناهه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "باز که ابری شد نگاهت",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "باز که ابری شد نگاهت"
+      }
+     ]
+    },
+    {
+     "text": "بغضتم واسم عزیزه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بغضتم واسم عزیزه"
+      }
+     ]
+    },
+    {
+     "text": "اما اشکاتو نگه دار",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اما اشکاتو نگه دار"
+      }
+     ]
+    },
+    {
+     "text": "نذار اینجوری  بریزه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نذار اینجوری "
+      },
+      {
+       "chord": "Gm",
+       "text": "بریزه"
+      }
+     ]
+    },
+    {
+     "text": "حال من خیلی عجیبه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "حال من خیلی عجیبه"
+      }
+     ]
+    },
+    {
+     "text": "دوست دارم پیشم بشینی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دوست دارم پیشم بشینی"
+      }
+     ]
+    },
+    {
+     "text": "من نگاهت بکنم تا",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "من نگاهت بکنم تا"
+      }
+     ]
+    },
+    {
+     "text": "تو چشام عشقو  ببینی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو چشام عشقو "
+      },
+      {
+       "chord": "Gm",
+       "text": "ببینی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "بدجوری دیوونتم من",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بدجوری دیوونتم من"
+      }
+     ]
+    },
+    {
+     "text": "فکر نکن این  اعتراضه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "فکر نکن این "
+      },
+      {
+       "chord": "Gm",
+       "text": "اعتراضه"
+      }
+     ]
+    },
+    {
+     "text": "همیشه نبودن تو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "همیشه نبودن تو"
+      }
+     ]
+    },
+    {
+     "text": "کرده این دلو  کلافه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "کرده این دلو "
+      },
+      {
+       "chord": "Gm",
+       "text": "کلافه"
+      }
+     ]
+    },
+    {
+     "text": "می‌دونم فرقی نداره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "می‌دونم فرقی نداره"
+      }
+     ]
+    },
+    {
+     "text": "واسه‌ت عاشق  بودن من",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "واسه‌ت عاشق "
+      },
+      {
+       "chord": "Gm",
+       "text": "بودن من"
+      }
+     ]
+    },
+    {
+     "text": "می‌دونم واسه‌ت یکی شد",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "می‌دونم واسه‌ت یکی شد"
+      }
+     ]
+    },
+    {
+     "text": "بودن و نبودن  من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بودن و نبودن "
+      },
+      {
+       "chord": "Gm",
+       "text": "من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۴",
+   "lines": [
+    {
+     "text": "اولش گفتم یه حسه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اولش گفتم یه حسه"
+      }
+     ]
+    },
+    {
+     "text": "یا یه احترام  ساده",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "یا یه احترام "
+      },
+      {
+       "chord": "Gm",
+       "text": "ساده"
+      }
+     ]
+    },
+    {
+     "text": "اما بعد دیدم یه عشقه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اما بعد دیدم یه عشقه"
+      }
+     ]
+    },
+    {
+     "text": "آخه اندازه‌ش  زیاده",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "آخه اندازه‌ش "
+      },
+      {
+       "chord": "Gm",
+       "text": "زیاده"
+      }
+     ]
+    },
+    {
+     "text": "بیا و مثل گذشته",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بیا و مثل گذشته"
+      }
+     ]
+    },
+    {
+     "text": "جز به من به همه شک کن",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "جز به من به"
+      },
+      {
+       "chord": "Cm",
+       "text": "همه شک کن",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "من بدون تو می‌میرم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "من بدون تو می‌میرم"
+      }
+     ]
+    },
+    {
+     "text": "بیا و بهم کمک کن",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بیا و بهم کمک کن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

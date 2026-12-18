@@ -1,0 +1,270 @@
+{
+ "slug": "tg105",
+ "title": "دیوار",
+ "artist": "مهدی احمدوند",
+ "titleEn": "دیوار",
+ "artistEn": "Mehdi Ahmadvand",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Gm",
+  "Cm",
+  "Ab",
+  "Bb",
+  "Fm",
+  "Eb"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg105/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg105",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-ahmadvand/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg105.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دوری تو چشممو میسوزونه مث دود گفتی میخوامت دلم عاشق این قصه بود",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دوری",
+       "carry": true
+      },
+      {
+       "chord": "Gm",
+       "text": "تو چشممو"
+      },
+      {
+       "chord": "Cm",
+       "text": "میسوزونه مث دود"
+      },
+      {
+       "chord": "Gm",
+       "text": "گفتی میخوامت دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "عاشق این قصه بود"
+      }
+     ]
+    },
+    {
+     "text": "قصه ی تو ته کشید منو آتیش کشید وقتی حرفتو رفتو چشمای تو پیش کشید",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "قصه ی",
+       "carry": true
+      },
+      {
+       "chord": "Ab",
+       "text": "تو ته کشید منو"
+      },
+      {
+       "chord": "Bb",
+       "text": "آتیش کشید"
+      },
+      {
+       "chord": "Gm",
+       "text": "وقتی حرفتو رفتو چشمای تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "پیش کشید"
+      }
+     ]
+    },
+    {
+     "text": "رفتی به من سخت گذشت لعنت به این سرگذشت دیوونگی عادیه آب که از سر گذشت",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "رفتی به من سخت گذشت"
+      },
+      {
+       "chord": "Bb",
+       "text": "لعنت به این"
+      },
+      {
+       "chord": "Gm",
+       "text": "سرگذشت دیوونگی عادیه"
+      },
+      {
+       "chord": "Ab",
+       "text": "آب که از سر گذشت"
+      }
+     ]
+    },
+    {
+     "text": "بین منو خودت دیوار میکشی بعد میگی چرا سیگار میکشی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "بین منو خودت",
+       "carry": true
+      },
+      {
+       "chord": "Bb",
+       "text": "دیوار"
+      },
+      {
+       "chord": "Fm",
+       "text": "میکشی بعد میگی چرا"
+      },
+      {
+       "chord": "Bb",
+       "text": "سیگار میکشی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "چشمای من چقدر شب و روز برای تو بیداری کشید",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "چشمای",
+       "carry": true
+      },
+      {
+       "chord": "Gm",
+       "text": "من چقدر شب و روز برای تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "بیداری کشید"
+      }
+     ]
+    },
+    {
+     "text": "حس منو اول میکشی بعد میگی چقدر سیگار میکشی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "حس منو",
+       "carry": true
+      },
+      {
+       "chord": "Bb",
+       "text": "اول میکشی بعد میگی"
+      },
+      {
+       "chord": "Ab",
+       "text": "چقدر سیگار میکشی"
+      }
+     ]
+    },
+    {
+     "text": "هر روز میمیرم واسه تو تو منو ماهی سی بار میکشی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "هر",
+       "carry": true
+      },
+      {
+       "chord": "Gm",
+       "text": "روز میمیرم واسه تو تو منو"
+      },
+      {
+       "chord": "Fm",
+       "text": "ماهی سی بار میکشی"
+      }
+     ]
+    },
+    {
+     "text": "پنجره ی قلب تو به روی من بسته شد گفتی دلم اشتباهی به تو وابسته شد",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "پنجره ی قلب تو به"
+      },
+      {
+       "chord": "Gm",
+       "text": "روی من بسته شد"
+      },
+      {
+       "chord": "Cm",
+       "text": "گفتی دلم اشتباهی"
+      },
+      {
+       "chord": "Gm",
+       "text": "به تو وابسته"
+      },
+      {
+       "chord": "Cm",
+       "text": "شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "اشتباهم اینجا بود سکوت هی سکوت فهمیدم میخوای بری نیاوردم به روت",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اشتباهم اینجا بود"
+      },
+      {
+       "chord": "Bb",
+       "text": "سکوت هی سکوت فهمیدم"
+      },
+      {
+       "chord": "Gm",
+       "text": "میخوای بری نیاوردم"
+      },
+      {
+       "chord": "Fm",
+       "text": "به روت"
+      }
+     ]
+    },
+    {
+     "text": "وای سرنوشت چرا قصمون بد نوشت چرا دارم این روزا میمیرم از درد عشق",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "وای سرنوشت چرا"
+      },
+      {
+       "chord": "Bb",
+       "text": "قصمون بد نوشت"
+      },
+      {
+       "chord": "Gm",
+       "text": "چرا دارم این روزا میمیرم"
+      },
+      {
+       "chord": "Ab",
+       "text": "از درد عشق"
+      }
+     ]
+    },
+    {
+     "text": "بین منو خودت دیوار میکشی ........",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "بین منو خودت دیوار میکشی ........",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

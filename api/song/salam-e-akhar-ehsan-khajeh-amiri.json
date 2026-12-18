@@ -1,0 +1,364 @@
+{
+ "slug": "salam-e-akhar-ehsan-khajeh-amiri",
+ "title": "سلام آخر",
+ "artist": "احسان خواجه‌امیری",
+ "titleEn": "Salam E Akhar",
+ "artistEn": "Ehsan Khajeh Amiri",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": 68,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Bbm",
+  "Eb",
+  "Db",
+  "Ab",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/salam-e-akhar-ehsan-khajeh-amiri/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/salam-e-akhar-ehsan-khajeh-amiri",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ehsan-khajeh-amiri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/salam-e-akhar-ehsan-khajeh-amiri.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "سلام ای غروب  غریبانه‌ی  دل",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "سلام ای غروب "
+      },
+      {
+       "chord": "Bbm",
+       "text": "غریبانه‌ی "
+      },
+      {
+       "chord": "Fm",
+       "text": "دل"
+      }
+     ]
+    },
+    {
+     "text": "سلام ای طلوع  سحرگاه رفتن",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "سلام ای طلوع "
+      },
+      {
+       "chord": "Bbm",
+       "text": "سحرگاه رفتن"
+      }
+     ]
+    },
+    {
+     "text": "سلام ای غم  لحظه‌های جدایی",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "سلام ای غم "
+      },
+      {
+       "chord": "Ab",
+       "text": "لحظه‌های جدایی"
+      }
+     ]
+    },
+    {
+     "text": "خداحافظ ای  شعر  شب‌های روشن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خداحافظ ای "
+      },
+      {
+       "chord": "Eb",
+       "text": "شعر "
+      },
+      {
+       "chord": "Bbm",
+       "text": "شب‌های روشن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (مصرع اول تکرار بند ۱)",
+   "lines": [
+    {
+     "text": "خداحافظ ای  قصه‌ی عاشقانه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خداحافظ ای "
+      },
+      {
+       "chord": "Bbm",
+       "text": "قصه‌ی عاشقانه"
+      }
+     ]
+    },
+    {
+     "text": "خداحافظ ای  آبی روشن عشق",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "خداحافظ ای "
+      },
+      {
+       "chord": "Ab",
+       "text": "آبی روشن عشق"
+      }
+     ]
+    },
+    {
+     "text": "خداحافظ ای  عطر  شعر شبانه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خداحافظ ای "
+      },
+      {
+       "chord": "Eb",
+       "text": "عطر "
+      },
+      {
+       "chord": "Bbm",
+       "text": "شعر شبانه"
+      }
+     ]
+    },
+    {
+     "text": "خداحافظ ای  همنشین همیشه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "خداحافظ ای "
+      },
+      {
+       "chord": "Db",
+       "text": "همنشین همیشه"
+      }
+     ]
+    },
+    {
+     "text": "خداحافظ ای  داغ بر دل نشسته",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "خداحافظ ای "
+      },
+      {
+       "chord": "Eb",
+       "text": "داغ بر دل نشسته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پل",
+   "lines": [
+    {
+     "text": "تو تنها نمی‌مانی  ای مانده بی‌من",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "تو تنها نمی‌مانی "
+      },
+      {
+       "chord": "Eb",
+       "text": "ای مانده بی‌من",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "تو را می‌سپارم به  دل‌های خسته",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو را می‌سپارم به "
+      },
+      {
+       "chord": "Db",
+       "text": "دل‌های خسته"
+      }
+     ]
+    },
+    {
+     "text": "تو را می‌سپارم به  مینای مهتاب",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو را می‌سپارم به "
+      },
+      {
+       "chord": "Db",
+       "text": "مینای مهتاب"
+      }
+     ]
+    },
+    {
+     "text": "تو را می‌سپارم به  دامان دریا",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "تو را می‌سپارم به "
+      },
+      {
+       "chord": "Eb",
+       "text": "دامان دریا"
+      }
+     ]
+    },
+    {
+     "text": "اگر شب‌نشینم، اگر شب‌شکسته",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "اگر شب‌نشینم، اگر شب‌شکسته"
+      }
+     ]
+    },
+    {
+     "text": "تو را می‌سپارم به  رؤیای فردا",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "تو را می‌سپارم به "
+      },
+      {
+       "chord": "Eb",
+       "text": "رؤیای فردا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند پایانی",
+   "lines": [
+    {
+     "text": "به شب می‌سپارم  تو را تا نسوزد",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "به شب می‌سپارم "
+      },
+      {
+       "chord": "Bbm",
+       "text": "تو را تا نسوزد"
+      }
+     ]
+    },
+    {
+     "text": "به دل می‌سپارم  تو را تا نمیرد",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "به دل می‌سپارم "
+      },
+      {
+       "chord": "Bbm",
+       "text": "تو را تا نمیرد"
+      }
+     ]
+    },
+    {
+     "text": "اگر چشمه‌ی واژه از  غم نخشکد",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "اگر چشمه‌ی واژه از "
+      },
+      {
+       "chord": "Ab",
+       "text": "غم نخشکد"
+      }
+     ]
+    },
+    {
+     "text": "اگر روزگار  این صدا را  نگیرد",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "اگر روزگار "
+      },
+      {
+       "chord": "Eb",
+       "text": "این صدا را "
+      },
+      {
+       "chord": "Bbm",
+       "text": "نگیرد"
+      }
+     ]
+    },
+    {
+     "text": "خداحافظ ای  برگ و بار دل من",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خداحافظ ای "
+      },
+      {
+       "chord": "Bbm",
+       "text": "برگ و بار دل من"
+      }
+     ]
+    },
+    {
+     "text": "خداحافظ ای  سایه‌سار همیشه",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "خداحافظ ای "
+      },
+      {
+       "chord": "Bbm",
+       "text": "سایه‌سار همیشه"
+      }
+     ]
+    },
+    {
+     "text": "اگر سبز رفتی،  اگر زرد ماندم",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "اگر سبز رفتی، "
+      },
+      {
+       "chord": "Ab",
+       "text": "اگر زرد ماندم"
+      }
+     ]
+    },
+    {
+     "text": "خداحافظ ای  نوبهار  همیشه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خداحافظ ای "
+      },
+      {
+       "chord": "Eb",
+       "text": "نوبهار "
+      },
+      {
+       "chord": "Bbm",
+       "text": "همیشه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

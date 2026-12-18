@@ -1,0 +1,411 @@
+{
+ "slug": "soghati-hayedeh",
+ "title": "سوغاتی",
+ "artist": "هایده",
+ "titleEn": "Soghati",
+ "artistEn": "Hayedeh",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": 76,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "E",
+  "F#m",
+  "G#",
+  "A",
+  "C#",
+  "D"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/soghati-hayedeh/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/soghati-hayedeh",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hayedeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/soghati-hayedeh.svg",
+ "sections": [
+  {
+   "label": "بند ۱ (در پایان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "وقتی میای  صدای پات",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "وقتی میای "
+      },
+      {
+       "chord": "E",
+       "text": "صدای پات"
+      }
+     ]
+    },
+    {
+     "text": "از همه  جاده‌ها  میاد",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "از همه "
+      },
+      {
+       "chord": "G#",
+       "text": "جاده‌ها "
+      },
+      {
+       "chord": "C#m",
+       "text": "میاد"
+      }
+     ]
+    },
+    {
+     "text": "انگار نه از یه  شهر دور",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "انگار نه از یه "
+      },
+      {
+       "chord": "G#",
+       "text": "شهر دور"
+      }
+     ]
+    },
+    {
+     "text": "که از همه‌ی  دنیا میاد",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "که از همه‌ی "
+      },
+      {
+       "chord": "C#m",
+       "text": "دنیا میاد"
+      }
+     ]
+    },
+    {
+     "text": "تا وقتی که در  وا می‌شه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تا وقتی که در "
+      },
+      {
+       "chord": "E",
+       "text": "وا می‌شه"
+      }
+     ]
+    },
+    {
+     "text": "لحظه‌ی  دیدن  می‌رسه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "لحظه‌ی "
+      },
+      {
+       "chord": "G#",
+       "text": "دیدن "
+      },
+      {
+       "chord": "C#m",
+       "text": "می‌رسه"
+      }
+     ]
+    },
+    {
+     "text": "هر چی که جاده‌ست رو  زمین",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "هر چی که جاده‌ست رو "
+      },
+      {
+       "chord": "G#",
+       "text": "زمین"
+      }
+     ]
+    },
+    {
+     "text": "به سینه‌ی من  می‌رسه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "به سینه‌ی من "
+      },
+      {
+       "chord": "C#m",
+       "text": "می‌رسه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "ای که تویی  همه کسم،  بی‌تو می‌گیره نفسم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "ای که تویی "
+      },
+      {
+       "chord": "C#m",
+       "text": "همه کسم، "
+      },
+      {
+       "chord": "A",
+       "text": "بی‌تو می‌گیره نفسم"
+      }
+     ]
+    },
+    {
+     "text": "اگه تو رو  داشته باشم، به  هر چی می‌خوام می‌رسم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "اگه تو رو "
+      },
+      {
+       "chord": "C#m",
+       "text": "داشته باشم، به "
+      },
+      {
+       "chord": "A",
+       "text": "هر چی می‌خوام"
+      },
+      {
+       "chord": "G#",
+       "text": "می‌رسم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "وقتی تو نیستی  قلبمو",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "وقتی تو نیستی "
+      },
+      {
+       "chord": "C#",
+       "text": "قلبمو"
+      }
+     ]
+    },
+    {
+     "text": "واسه‌ی کی  تکرار بکنم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "واسه‌ی کی "
+      },
+      {
+       "chord": "C#m",
+       "text": "تکرار بکنم"
+      }
+     ]
+    },
+    {
+     "text": "گل‌های خواب‌آلوده رو",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "گل‌های خواب‌آلوده رو"
+      }
+     ]
+    },
+    {
+     "text": "واسه‌ی کی  بیدار بکنم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "واسه‌ی کی "
+      },
+      {
+       "chord": "C#m",
+       "text": "بیدار بکنم"
+      }
+     ]
+    },
+    {
+     "text": "دست کبوترای  عشق",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "دست کبوترای "
+      },
+      {
+       "chord": "C#",
+       "text": "عشق"
+      }
+     ]
+    },
+    {
+     "text": "واسه‌ی کی  دونه بپاشه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "واسه‌ی کی "
+      },
+      {
+       "chord": "C#m",
+       "text": "دونه بپاشه"
+      }
+     ]
+    },
+    {
+     "text": "مگه تن من  می‌تونه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "مگه تن من "
+      },
+      {
+       "chord": "F#m",
+       "text": "می‌تونه"
+      }
+     ]
+    },
+    {
+     "text": "بدون تو  زنده  باشه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "بدون تو "
+      },
+      {
+       "chord": "G#",
+       "text": "زنده "
+      },
+      {
+       "chord": "F#m",
+       "text": "باشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "عزیزترین  سوغاتیه",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "عزیزترین "
+      },
+      {
+       "chord": "C#",
+       "text": "سوغاتیه"
+      }
+     ]
+    },
+    {
+     "text": "غبار  پیراهن تو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "غبار "
+      },
+      {
+       "chord": "C#m",
+       "text": "پیراهن تو"
+      }
+     ]
+    },
+    {
+     "text": "عمر دوباره‌ی  منه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "عمر دوباره‌ی "
+      },
+      {
+       "chord": "F#m",
+       "text": "منه"
+      }
+     ]
+    },
+    {
+     "text": "دیدن و  بوییدن تو",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دیدن و "
+      },
+      {
+       "chord": "E",
+       "text": "بوییدن تو"
+      }
+     ]
+    },
+    {
+     "text": "نه من تو رو  واسه‌ی خودم",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "نه من تو رو "
+      },
+      {
+       "chord": "C#",
+       "text": "واسه‌ی خودم"
+      }
+     ]
+    },
+    {
+     "text": "نه از سر  هوس می‌خوام",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نه از سر "
+      },
+      {
+       "chord": "C#m",
+       "text": "هوس می‌خوام"
+      }
+     ]
+    },
+    {
+     "text": "عمر دوباره‌ی  منی",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "عمر دوباره‌ی "
+      },
+      {
+       "chord": "F#m",
+       "text": "منی"
+      }
+     ]
+    },
+    {
+     "text": "تو رو واسه‌ی  نفس  می‌خوام",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو رو واسه‌ی "
+      },
+      {
+       "chord": "G#",
+       "text": "نفس "
+      },
+      {
+       "chord": "F#m",
+       "text": "می‌خوام"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

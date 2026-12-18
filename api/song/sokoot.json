@@ -1,0 +1,173 @@
+{
+ "slug": "sokoot",
+ "title": "سکوت",
+ "artist": "محسن یگانه",
+ "titleEn": "Sokoot",
+ "artistEn": "Mohsen Yeganeh",
+ "key": "A#m",
+ "originalKey": "A#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "A#m",
+  "B",
+  "G#m",
+  "G#",
+  "D#m",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/sokoot/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/sokoot",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohsen-yeganeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/sokoot.svg",
+ "sections": [
+  {
+   "label": "ورس ۱",
+   "lines": [
+    {
+     "text": "روزای سخت نبودن با تو خلا امیدو تجربه کردم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "روزای سخت نبودن با تو"
+      },
+      {
+       "chord": "B",
+       "text": "خلا امیدو تجربه کردم"
+      }
+     ]
+    },
+    {
+     "text": "داغ دلم که بی تو تازه میشد همنفسم شد سایه سردم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "داغ دلم که بی تو تازه میشد"
+      },
+      {
+       "chord": "G#m",
+       "text": "همنفسم شد سایه سردم"
+      }
+     ]
+    },
+    {
+     "text": "تورو میدیدم از اونور ابرا که میخوای سرسری از من رد شی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "تورو میدیدم از اونور ابرا"
+      },
+      {
+       "chord": "A#m",
+       "text": "که میخوای سرسری از من رد شی"
+      }
+     ]
+    },
+    {
+     "text": "آسمونو بی تو خط خطی کردم چه جوری میتونی اینقده بد شی",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "آسمونو بی تو خط خطی کردم"
+      },
+      {
+       "chord": "G#",
+       "text": "چه جوری میتونی اینقده بد شی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "سکوت قلبتو بشکن و برگرد نذار این فاصله بیشتر از این شه",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "سکوت قلبتو بشکن و برگرد"
+      },
+      {
+       "chord": "G#",
+       "text": "نذار این فاصله بیشتر از این شه"
+      }
+     ]
+    },
+    {
+     "text": "نمیخوام مثل گذشته که رفتی دوباره آخر قصه همین شه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "نمیخوام مثل گذشته که رفتی"
+      },
+      {
+       "chord": "F",
+       "text": "دوباره آخر قصه همین شه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ورس ۲",
+   "lines": [
+    {
+     "text": "روزای سخت نبودن با تو دور نبودنتو خط کشیدم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "روزای سخت نبودن با تو"
+      },
+      {
+       "chord": "B",
+       "text": "دور نبودنتو خط کشیدم"
+      }
+     ]
+    },
+    {
+     "text": "تازه میفهمم اشتباهم این بود چهره ی عشقمو غلط کشیدم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "تازه میفهمم اشتباهم این بود"
+      },
+      {
+       "chord": "B",
+       "text": "چهره ی عشقمو غلط کشیدم"
+      }
+     ]
+    },
+    {
+     "text": "عشق تو دار و ندار دلم بود اومدی دار و ندارمو بردی",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "عشق تو دار و ندار دلم بود"
+      },
+      {
+       "chord": "B",
+       "text": "اومدی دار و ندارمو بردی"
+      }
+     ]
+    },
+    {
+     "text": "بیا سکوتتو بشکن و برگرد که هنوزم تو دل من نمردی",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "بیا سکوتتو بشکن و برگرد"
+      },
+      {
+       "chord": "G#",
+       "text": "که هنوزم تو دل من نمردی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

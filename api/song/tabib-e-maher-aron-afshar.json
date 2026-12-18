@@ -1,0 +1,228 @@
+{
+ "slug": "tabib-e-maher-aron-afshar",
+ "title": "طبیب ماهر",
+ "artist": "آرون افشار",
+ "titleEn": "Tabib-e Maher",
+ "artistEn": "Aron Afshar",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": 116,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "F#m",
+  "B",
+  "A"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tabib-e-maher-aron-afshar/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tabib-e-maher-aron-afshar",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/aron-afshar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tabib-e-maher-aron-afshar.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "لحظه‌ای کاش کمی  صبر کنی به خاطر من",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "لحظه‌ای کاش کمی "
+      },
+      {
+       "chord": "F#m",
+       "text": "صبر کنی به خاطر من"
+      }
+     ]
+    },
+    {
+     "text": "مرهم حال دلم باش،  طبیب ماهر من",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "مرهم حال دلم باش، "
+      },
+      {
+       "chord": "C#m",
+       "text": "طبیب ماهر من"
+      }
+     ]
+    },
+    {
+     "text": "من به قربان تو و  حالت جذاب نگاهت",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "من به قربان تو و "
+      },
+      {
+       "chord": "F#m",
+       "text": "حالت جذاب نگاهت"
+      }
+     ]
+    },
+    {
+     "text": "مبتلای توام و  باخته‌ام دل به نگاهت",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "مبتلای توام و "
+      },
+      {
+       "chord": "C#m",
+       "text": "باخته‌ام دل به نگاهت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "ای وای، هوایی شده  این دل، چه حالی شده",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "ای وای، هوایی شده "
+      },
+      {
+       "chord": "F#m",
+       "text": "این دل، چه حالی شده"
+      }
+     ]
+    },
+    {
+     "text": "از حال دلت  باخبرم کن",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "از حال دلت "
+      },
+      {
+       "chord": "C#m",
+       "text": "باخبرم کن"
+      }
+     ]
+    },
+    {
+     "text": "ای وای، هوایی شده  این دل، چه حالی شده",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "ای وای، هوایی شده "
+      },
+      {
+       "chord": "F#m",
+       "text": "این دل، چه حالی شده"
+      }
+     ]
+    },
+    {
+     "text": "تو مرا  عاشق‌ترم کن",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "تو مرا "
+      },
+      {
+       "chord": "C#m",
+       "text": "عاشق‌ترم کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "ای وای، به چشمان  تو سوگند، که نقاشی لبخند تو",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "ای وای، به چشمان "
+      },
+      {
+       "chord": "A",
+       "text": "تو سوگند، که",
+       "carry": true
+      },
+      {
+       "chord": "F#m",
+       "text": "نقاشی لبخند تو"
+      }
+     ]
+    },
+    {
+     "text": "ایمان مرا  برد",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "ایمان مرا "
+      },
+      {
+       "chord": "C#m",
+       "text": "برد"
+      }
+     ]
+    },
+    {
+     "text": "ای وای، ببین برق نگاهت،  آن صورت ماهت",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "ای وای، ببین برق نگاهت، "
+      },
+      {
+       "chord": "F#m",
+       "text": "آن صورت ماهت"
+      }
+     ]
+    },
+    {
+     "text": "چه بلایی  سرم آورد",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "چه بلایی "
+      },
+      {
+       "chord": "C#m",
+       "text": "سرم آورد"
+      }
+     ]
+    },
+    {
+     "text": "دل به دریا زده‌ام  سمت نگاه تو عزیزم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دل به دریا زده‌ام "
+      },
+      {
+       "chord": "F#m",
+       "text": "سمت نگاه تو عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "دل من یوسف افتاده به  چاه تو عزیزم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "دل من یوسف افتاده به "
+      },
+      {
+       "chord": "C#m",
+       "text": "چاه تو عزیزم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

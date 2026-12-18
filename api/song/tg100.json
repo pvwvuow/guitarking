@@ -1,0 +1,149 @@
+{
+ "slug": "tg100",
+ "title": "روان پریش",
+ "artist": "ماهان بهرام خان",
+ "titleEn": "روان پریش",
+ "artistEn": "Mahan Bahramkhan",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "Em",
+  "F",
+  "Dm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg100/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg100",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mahan-bahramkhan/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg100.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "میدونی این حرفا رو جز تو به هیچکس نمیگم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میدونی این حرفا رو جز تو به هیچکس"
+      },
+      {
+       "chord": "G",
+       "text": "نمیگم"
+      }
+     ]
+    },
+    {
+     "text": "من قبل از تو بستم با خودم که عاشق نمیشم تو عاقلی و من یه عاشقه روان پریشم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من قبل از تو بستم با خودم"
+      },
+      {
+       "chord": "F",
+       "text": "که عاشق"
+      },
+      {
+       "chord": "Dm",
+       "text": "نمیشم تو عاقلی و من یه عاشقه"
+      },
+      {
+       "chord": "Em",
+       "text": "روان پریشم"
+      }
+     ]
+    },
+    {
+     "text": "دیوونه میشم وقتی شب چشمای تو توو چشمام خیره میشن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دیوونه میشم وقتی شب چشمای"
+      },
+      {
+       "chord": "G",
+       "text": "تو توو چشمام خیره میشن"
+      }
+     ]
+    },
+    {
+     "text": "وقتی پیشم هستی میشم عاشقی که یه دنیا حریفش نمیشن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "وقتی پیشم هستی میشم عاشقی"
+      },
+      {
+       "chord": "F",
+       "text": "که یه دنیا حریفش"
+      },
+      {
+       "chord": "Am",
+       "text": "نمیشن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بدونه تو نذار ابری شم هی چقدر خوبه که قلبت پیشمه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بدونه تو نذار"
+      },
+      {
+       "chord": "G",
+       "text": "ابری شم هی چقدر خوبه که"
+      },
+      {
+       "chord": "F",
+       "text": "قلبت پیشمه"
+      }
+     ]
+    },
+    {
+     "text": "بذار آروم بشه دلم با دیدنت دستات از جنسه ابریشمه ، از جنسه ابریشمه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بذار آروم بشه دلم با"
+      },
+      {
+       "chord": "G",
+       "text": "دیدنت دستات از جنسه"
+      },
+      {
+       "chord": "F",
+       "text": "ابریشمه ، از جنسه"
+      },
+      {
+       "chord": "Em",
+       "text": "ابریشمه"
+      }
+     ]
+    },
+    {
+     "text": "دیوونه میشم ..........",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دیوونه میشم ..........",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "slug": "salam-e-asheghooneh-andy",
+ "title": "سلام عاشقونه",
+ "artist": "اندی",
+ "titleEn": "Salam E Asheghooneh",
+ "artistEn": "Andy",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 92,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "B7",
+  "Em",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/salam-e-asheghooneh-andy/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/salam-e-asheghooneh-andy",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/andy/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/salam-e-asheghooneh-andy.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "قصه از کجا  شروع شد، از  گل و باغ و  جوونه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "قصه از کجا "
+      },
+      {
+       "chord": "Am",
+       "text": "شروع شد، از",
+       "carry": true
+      },
+      {
+       "chord": "B7",
+       "text": " گل و باغ و "
+      },
+      {
+       "chord": "Em",
+       "text": "جوونه"
+      }
+     ]
+    },
+    {
+     "text": "از صدای مهربون و یه  سلام عاشقونه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "از صدای مهربون و یه "
+      },
+      {
+       "chord": "B7",
+       "text": "سلام"
+      },
+      {
+       "chord": "Em",
+       "text": "عاشقونه"
+      }
+     ]
+    },
+    {
+     "text": "اومدم به مهربونی  که بگم با تو  یه‌رنگم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اومدم به مهربونی "
+      },
+      {
+       "chord": "Am",
+       "text": "که بگم با تو",
+       "carry": true
+      },
+      {
+       "chord": "B7",
+       "text": " یه‌رنگم"
+      }
+     ]
+    },
+    {
+     "text": "تا بگم چه نازنینی،  ای شکوفه‌ی  قشنگم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تا بگم چه نازنینی، "
+      },
+      {
+       "chord": "B7",
+       "text": "ای شکوفه‌ی "
+      },
+      {
+       "chord": "Em",
+       "text": "قشنگم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "ای سلام  عاشقونه، ای  عزیز آشیونه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ای سلام "
+      },
+      {
+       "chord": "Em",
+       "text": "عاشقونه، ای",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": " عزیز آشیونه"
+      }
+     ]
+    },
+    {
+     "text": "عشقمون کاشکی  همین‌جوری  بمونه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "عشقمون کاشکی "
+      },
+      {
+       "chord": "B7",
+       "text": "همین‌جوری "
+      },
+      {
+       "chord": "Em",
+       "text": "بمونه"
+      }
+     ]
+    },
+    {
+     "text": "عشق تو برای  قلبم، اولین و  آخرینه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "عشق تو برای "
+      },
+      {
+       "chord": "Em",
+       "text": "قلبم، اولین و",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": " آخرینه"
+      }
+     ]
+    },
+    {
+     "text": "تویی تنها هم‌زبونم که  همیشه  نازنینه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تویی تنها هم‌زبونم که "
+      },
+      {
+       "chord": "B7",
+       "text": "همیشه "
+      },
+      {
+       "chord": "Em",
+       "text": "نازنینه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (سپس همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "اگه ده سال،  اگه صد سال شب و روز با تو  باشم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اگه ده سال، "
+      },
+      {
+       "chord": "Am",
+       "text": "اگه صد سال",
+       "carry": true
+      },
+      {
+       "chord": "B7",
+       "text": "شب و روز با تو "
+      },
+      {
+       "chord": "Em",
+       "text": "باشم"
+      }
+     ]
+    },
+    {
+     "text": "تو واسم هنوز  همونی که برام عزیزترینی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو واسم هنوز "
+      },
+      {
+       "chord": "Am",
+       "text": "همونی که برام",
+       "carry": true
+      },
+      {
+       "chord": "B7",
+       "text": "عزیزترینی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

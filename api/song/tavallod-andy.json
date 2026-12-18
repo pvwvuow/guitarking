@@ -1,0 +1,453 @@
+{
+ "slug": "tavallod-andy",
+ "title": "تولد",
+ "artist": "اندی",
+ "titleEn": "Tavallod",
+ "artistEn": "Andy",
+ "key": "C",
+ "originalKey": "C",
+ "transpose": 0,
+ "tempo": 116,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "E",
+  "C",
+  "A",
+  "Dm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tavallod-andy/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tavallod-andy",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/andy/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tavallod-andy.svg",
+ "sections": [
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "جشن تو جشن  تولد  تموم خوبی‌هاست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "جشن تو جشن "
+      },
+      {
+       "chord": "E",
+       "text": "تولد "
+      },
+      {
+       "chord": "Am",
+       "text": "تموم خوبی‌هاست"
+      }
+     ]
+    },
+    {
+     "text": "جشن تو شروع  زیبای  تموم شادی‌هاست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "جشن تو شروع "
+      },
+      {
+       "chord": "E",
+       "text": "زیبای "
+      },
+      {
+       "chord": "Am",
+       "text": "تموم شادی‌هاست"
+      }
+     ]
+    },
+    {
+     "text": "تولدت مبارک،  تولدت مبارک",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تولدت مبارک، "
+      },
+      {
+       "chord": "C",
+       "text": "تولدت مبارک",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "تولدت مبارک،  تولدت مبارک",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تولدت مبارک، "
+      },
+      {
+       "chord": "C",
+       "text": "تولدت مبارک",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "امشب شب ما  غرق گل و شادی و  شوره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "امشب شب ما "
+      },
+      {
+       "chord": "C",
+       "text": "غرق گل و شادی و",
+       "carry": true
+      },
+      {
+       "chord": "A",
+       "text": " شوره"
+      }
+     ]
+    },
+    {
+     "text": "از جشن ستاره  آسمون یه پارچه  نوره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "از جشن ستاره "
+      },
+      {
+       "chord": "E",
+       "text": "آسمون یه پارچه "
+      },
+      {
+       "chord": "Am",
+       "text": "نوره"
+      }
+     ]
+    },
+    {
+     "text": "امشب خونمون  پر از طنین  دلنوازه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "امشب خونمون "
+      },
+      {
+       "chord": "C",
+       "text": "پر از طنین",
+       "carry": true
+      },
+      {
+       "chord": "A",
+       "text": " دلنوازه"
+      }
+     ]
+    },
+    {
+     "text": "تو کوچه پر از  نوای دلنشین  سازه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو کوچه پر از "
+      },
+      {
+       "chord": "E",
+       "text": "نوای دلنشین "
+      },
+      {
+       "chord": "Am",
+       "text": "سازه"
+      }
+     ]
+    },
+    {
+     "text": "عزیزم هدیه‌ی من  برات یه دنیا  عشقه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عزیزم هدیه‌ی من "
+      },
+      {
+       "chord": "E",
+       "text": "برات یه دنیا "
+      },
+      {
+       "chord": "Am",
+       "text": "عشقه"
+      }
+     ]
+    },
+    {
+     "text": "زندگیم با بودنت  درست مثل  بهشته",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "زندگیم با بودنت "
+      },
+      {
+       "chord": "E",
+       "text": "درست مثل "
+      },
+      {
+       "chord": "Am",
+       "text": "بهشته"
+      }
+     ]
+    },
+    {
+     "text": "تو خونه سبدسبد  گل‌های سرخ و  میخک",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تو خونه سبدسبد "
+      },
+      {
+       "chord": "A",
+       "text": "گل‌های سرخ و "
+      },
+      {
+       "chord": "Dm",
+       "text": "میخک"
+      }
+     ]
+    },
+    {
+     "text": "عزیزم دوستت دارم  تولدت  مبارک",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عزیزم دوستت دارم "
+      },
+      {
+       "chord": "E",
+       "text": "تولدت "
+      },
+      {
+       "chord": "Am",
+       "text": "مبارک"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "جشن تو جشن  تولد  تموم خوبی‌هاست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "جشن تو جشن "
+      },
+      {
+       "chord": "E",
+       "text": "تولد "
+      },
+      {
+       "chord": "Am",
+       "text": "تموم خوبی‌هاست"
+      }
+     ]
+    },
+    {
+     "text": "جشن تو شروع  زیبای  تموم شادی‌هاست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "جشن تو شروع "
+      },
+      {
+       "chord": "E",
+       "text": "زیبای "
+      },
+      {
+       "chord": "Am",
+       "text": "تموم شادی‌هاست"
+      }
+     ]
+    },
+    {
+     "text": "جشن تو طلوع  یک روز مقدسه  برام",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "جشن تو طلوع "
+      },
+      {
+       "chord": "A",
+       "text": "یک روز مقدسه "
+      },
+      {
+       "chord": "Dm",
+       "text": "برام"
+      }
+     ]
+    },
+    {
+     "text": "وقت شکرگزاریه به سوی  درگاه  خداست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقت شکرگزاریه به سوی "
+      },
+      {
+       "chord": "E",
+       "text": "درگاه "
+      },
+      {
+       "chord": "Am",
+       "text": "خداست"
+      }
+     ]
+    },
+    {
+     "text": "عزیزم هدیه‌ی من  برات یه دنیا  عشقه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عزیزم هدیه‌ی من "
+      },
+      {
+       "chord": "E",
+       "text": "برات یه دنیا "
+      },
+      {
+       "chord": "Am",
+       "text": "عشقه"
+      }
+     ]
+    },
+    {
+     "text": "زندگیم با بودنت  درست مثل  بهشته",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "زندگیم با بودنت "
+      },
+      {
+       "chord": "E",
+       "text": "درست مثل "
+      },
+      {
+       "chord": "Am",
+       "text": "بهشته"
+      }
+     ]
+    },
+    {
+     "text": "تو خونه سبدسبد  گل‌های سرخ و  میخک",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تو خونه سبدسبد "
+      },
+      {
+       "chord": "A",
+       "text": "گل‌های سرخ و "
+      },
+      {
+       "chord": "Dm",
+       "text": "میخک"
+      }
+     ]
+    },
+    {
+     "text": "عزیزم دوستت دارم  تولدت  مبارک",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عزیزم دوستت دارم "
+      },
+      {
+       "chord": "E",
+       "text": "تولدت "
+      },
+      {
+       "chord": "Am",
+       "text": "مبارک"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳ (سپس همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "امشب تو ببین  چه شور و حالی و  صفایی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "امشب تو ببین "
+      },
+      {
+       "chord": "C",
+       "text": "چه شور و حالی و",
+       "carry": true
+      },
+      {
+       "chord": "A",
+       "text": " صفایی"
+      }
+     ]
+    },
+    {
+     "text": "راستی که گل  سرسبد محفل  مایی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "راستی که گل "
+      },
+      {
+       "chord": "E",
+       "text": "سرسبد محفل "
+      },
+      {
+       "chord": "Am",
+       "text": "مایی"
+      }
+     ]
+    },
+    {
+     "text": "امشب رو لبا  گل‌های خنده  واسه‌ی توست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "امشب رو لبا "
+      },
+      {
+       "chord": "C",
+       "text": "گل‌های خنده",
+       "carry": true
+      },
+      {
+       "chord": "A",
+       "text": " واسه‌ی توست"
+      }
+     ]
+    },
+    {
+     "text": "آرزوی ما  بخت بلند در  طالع توست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آرزوی ما "
+      },
+      {
+       "chord": "E",
+       "text": "بخت بلند در "
+      },
+      {
+       "chord": "Am",
+       "text": "طالع توست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

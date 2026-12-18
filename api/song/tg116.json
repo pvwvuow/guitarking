@@ -1,0 +1,216 @@
+{
+ "slug": "tg116",
+ "title": "نارفیق",
+ "artist": "محمد لطفی",
+ "titleEn": "نارفیق",
+ "artistEn": "Mohammad Lotfi",
+ "key": "G",
+ "originalKey": "G",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "A",
+  "G",
+  "D",
+  "Em",
+  "F#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg116/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg116",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-lotfi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg116.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "در قلبتو رو کسی وا نکنیا خودتو تو دل کسی جا نکنیا منو تنها نزاريا تنها نزاريا",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "در قلبتو رو"
+      },
+      {
+       "chord": "A",
+       "text": "کسی وا نکنیا خودتو"
+      },
+      {
+       "chord": "G",
+       "text": "تو دل کسی جا"
+      },
+      {
+       "chord": "D",
+       "text": "نکنیا منو"
+      },
+      {
+       "chord": "G",
+       "text": "تنها نزاريا تنها نزاريا"
+      }
+     ]
+    },
+    {
+     "text": "هرچی هم بد بشی بازم تورو میخوام کی میگه کم تورو میخوام من که گفتم تورو میخوام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "هرچی هم بد بشی"
+      },
+      {
+       "chord": "A",
+       "text": "بازم تورو میخوام کی میگه"
+      },
+      {
+       "chord": "G",
+       "text": "کم تورو میخوام من که گفتم"
+      },
+      {
+       "chord": "A",
+       "text": "تورو میخوام"
+      }
+     ]
+    },
+    {
+     "text": "نگفتم تورو میخوام ؟",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "نگفتم تورو"
+      },
+      {
+       "chord": "D",
+       "text": "میخوام"
+      },
+      {
+       "chord": "Bm",
+       "text": "؟"
+      }
+     ]
+    },
+    {
+     "text": "آخه من نمیگم همه میگن عشق تو وفا نداره نمیدم پس نمیدم این دلو به تو دوباره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "آخه",
+       "carry": true
+      },
+      {
+       "chord": "A",
+       "text": "من"
+      },
+      {
+       "chord": "G",
+       "text": "نمیگم همه"
+      },
+      {
+       "chord": "A",
+       "text": "میگن عشق"
+      },
+      {
+       "chord": "G",
+       "text": "تو وفا نداره نمیدم پس نمیدم"
+      },
+      {
+       "chord": "Em",
+       "text": "این دلو به تو دوباره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "همه نارفیقن آی رفیقم کجایی دلم گرفته دیگه نا نداره دل بیقرارم به کی بگم گرفته",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "همه نارفیقن"
+      },
+      {
+       "chord": "A",
+       "text": "آی رفیقم"
+      },
+      {
+       "chord": "G",
+       "text": "کجایی دلم"
+      },
+      {
+       "chord": "A",
+       "text": "گرفته دیگه نا نداره دل"
+      },
+      {
+       "chord": "G",
+       "text": "بیقرارم"
+      },
+      {
+       "chord": "F#m",
+       "text": "به کی"
+      },
+      {
+       "chord": "G",
+       "text": "بگم گرفته"
+      }
+     ]
+    },
+    {
+     "text": "دلی دوست دارم خیلی دوست دارم خودتم بخوای بری عمرا نمیزارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دلی دوست"
+      },
+      {
+       "chord": "A",
+       "text": "دارم خیلی دوست دارم"
+      },
+      {
+       "chord": "G",
+       "text": "خودتم بخوای بری"
+      },
+      {
+       "chord": "A",
+       "text": "عمرا نمیزارم"
+      }
+     ]
+    },
+    {
+     "text": "آخه نفسی جونی چرا نمیدونی بی خبر از حال خراب من مجنونی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "آخه نفسی جونی"
+      },
+      {
+       "chord": "A",
+       "text": "چرا نمیدونی"
+      },
+      {
+       "chord": "G",
+       "text": "بی خبر از حال"
+      },
+      {
+       "chord": "F#m",
+       "text": "خراب من مجنونی"
+      }
+     ]
+    },
+    {
+     "text": "آخه من نمیگم همه میگن........",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "آخه من نمیگم همه میگن........",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

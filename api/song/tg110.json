@@ -1,0 +1,142 @@
+{
+ "slug": "tg110",
+ "title": "یاد تو میفتم",
+ "artist": "هوروش بند",
+ "titleEn": "یاد تو میفتم",
+ "artistEn": "Hoorosh Band",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Dm",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg110/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg110",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hoorosh-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg110.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بارون که میزنه یاد تو می افتم داغونم این همه یادته میگفتم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بارون که میزنه یاد تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "می افتم داغونم این همه یادته میگفتم"
+      }
+     ]
+    },
+    {
+     "text": "من تو زیر بارون هر دو هردوتامون از هم سیریم دور از هم میمیریم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من تو زیر بارون هر"
+      },
+      {
+       "chord": "Dm",
+       "text": "دو هردوتامون از هم سیریم دور از هم میمیریم"
+      }
+     ]
+    },
+    {
+     "text": "وای بستم من قلبی با حسرت خستم کردو داغون",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وای بستم من قلبی با"
+      },
+      {
+       "chord": "Dm",
+       "text": "حسرت خستم کردو داغون"
+      }
+     ]
+    },
+    {
+     "text": "وای بستند ایوان منو بازم با این بارون",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وای بستند ایوان منو"
+      },
+      {
+       "chord": "Dm",
+       "text": "بازم با این بارون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "چشمات شکست منو دیوونه بسته واسم دلم دیگه داغونه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چشمات شکست منو"
+      },
+      {
+       "chord": "E",
+       "text": "دیوونه بسته"
+      },
+      {
+       "chord": "Dm",
+       "text": "واسم دلم دیگه داغونه"
+      }
+     ]
+    },
+    {
+     "text": "منو غصه ی عشق تو بسمه شده عادتی واسه تو از غمه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "منو غصه ی عشق",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "تو بسمه شده عادتی واسه تو از غمه"
+      }
+     ]
+    },
+    {
+     "text": "منو دیر اومدن بگم این همه منو عاشقی پای تو بسمه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "منو دیر اومدن بگم",
+       "carry": true
+      },
+      {
+       "chord": "Dm",
+       "text": "این همه منو عاشقی پای تو بسمه"
+      }
+     ]
+    },
+    {
+     "text": "وای بستم من قلبی با..",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "وای بستم من قلبی با..",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

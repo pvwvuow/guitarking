@@ -1,0 +1,309 @@
+{
+ "slug": "tg107",
+ "title": "اون منم",
+ "artist": "میلاد بابایی",
+ "titleEn": "اون منم",
+ "artistEn": "Milad Babaei",
+ "key": "A",
+ "originalKey": "A",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "E",
+  "F#m",
+  "A",
+  "G#",
+  "B"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg107/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg107",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/milad-babaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg107.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من نباشم کی بهت میگه که بی تو میمیره",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "من نباشم کی"
+      },
+      {
+       "chord": "E",
+       "text": "بهت میگه که"
+      },
+      {
+       "chord": "F#m",
+       "text": "بی تو میمیره"
+      }
+     ]
+    },
+    {
+     "text": "من نباشم واسه کی دلت بهونه میگیره",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "من نباشم واسه"
+      },
+      {
+       "chord": "A",
+       "text": "کی دلت"
+      },
+      {
+       "chord": "G#",
+       "text": "بهونه میگیره"
+      }
+     ]
+    },
+    {
+     "text": "توی این جاده ی تاریک که تنش رنگ شبه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "توی این جاده ی"
+      },
+      {
+       "chord": "E",
+       "text": "تاریک که"
+      },
+      {
+       "chord": "F#m",
+       "text": "تنش رنگ شبه"
+      }
+     ]
+    },
+    {
+     "text": "کی قدم قدم میادو بی تو جایی نمیره",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "کی قدم قدم"
+      },
+      {
+       "chord": "A",
+       "text": "میادو بی تو"
+      },
+      {
+       "chord": "G#",
+       "text": "جایی نمیره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اون منم اون منم اون منم اون منم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "اون منم"
+      },
+      {
+       "chord": "A",
+       "text": "اون منم"
+      },
+      {
+       "chord": "F#m",
+       "text": "اون منم"
+      },
+      {
+       "chord": "G#",
+       "text": "اون منم"
+      }
+     ]
+    },
+    {
+     "text": "اونی که میگه باهاتم بی تو جون میده تنم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "اونی که میگه"
+      },
+      {
+       "chord": "E",
+       "text": "باهاتم بی تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "جون میده تنم"
+      }
+     ]
+    },
+    {
+     "text": "میگه تو نباشی پیشم زیر آسمون شهر",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "میگه تو نباشی"
+      },
+      {
+       "chord": "A",
+       "text": "پیشم زیر"
+      },
+      {
+       "chord": "A",
+       "text": "آسمون شهر",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "همیشه مراقبت هست همه جا دنبالته",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "همیشه مراقبت"
+      },
+      {
+       "chord": "E",
+       "text": "هست همه جا"
+      },
+      {
+       "chord": "F#m",
+       "text": "دنبالته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "آره اونکه با تو میسوزه و میسازه منم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "آره اونکه با تو"
+      },
+      {
+       "chord": "A",
+       "text": "میسوزه و"
+      },
+      {
+       "chord": "A",
+       "text": "میسازه منم",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "اون منم اون منم اون منم اون",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "اون منم"
+      },
+      {
+       "chord": "A",
+       "text": "اون منم"
+      },
+      {
+       "chord": "F#m",
+       "text": "اون منم"
+      },
+      {
+       "chord": "G#",
+       "text": "اون"
+      }
+     ]
+    },
+    {
+     "text": "میدونم آخر این قصه زمستونی میشه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "میدونم آخر این"
+      },
+      {
+       "chord": "B",
+       "text": "قصه زمستونی"
+      },
+      {
+       "chord": "A",
+       "text": "میشه"
+      }
+     ]
+    },
+    {
+     "text": "سهم هردومون شای بادو بارونی میشه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "سهم هردومون شای بادو"
+      },
+      {
+       "chord": "A",
+       "text": "بارونی میشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "ته این رابطه ی سردو سیاه لعنتی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "ته این رابطه ی"
+      },
+      {
+       "chord": "B",
+       "text": "سردو سیاه لعنتی"
+      }
+     ]
+    },
+    {
+     "text": "کسی که میبازه و غرق پشیمونی میشه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "کسی که میبازه"
+      },
+      {
+       "chord": "A",
+       "text": "و غرق"
+      },
+      {
+       "chord": "G#",
+       "text": "پشیمونی میشه"
+      }
+     ]
+    },
+    {
+     "text": "اون تویی اون تویی اون تویی اون تویی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "اون تویی"
+      },
+      {
+       "chord": "A",
+       "text": "اون تویی"
+      },
+      {
+       "chord": "F#m",
+       "text": "اون تویی"
+      },
+      {
+       "chord": "G#",
+       "text": "اون تویی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "slug": "tg12",
+ "title": "دل دیوونم از تو",
+ "artist": "مازیار فلاحی",
+ "titleEn": "دل دیوونم از تو",
+ "artistEn": "Maziar Fallahi",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m",
+  "Em",
+  "G",
+  "A",
+  "D"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg12/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg12",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/maziar-fallahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg12.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دل دیوونم از تو ، تنها نشونم از تو ... یه عکس یادگاری ، که خودتم نداری",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دل دیوونم از تو ،"
+      },
+      {
+       "chord": "F#m",
+       "text": "تنها نشونم از تو ..."
+      },
+      {
+       "chord": "Em",
+       "text": "یه عکس یادگاری ،"
+      },
+      {
+       "chord": "F#m",
+       "text": "که خودتم نداری"
+      }
+     ]
+    },
+    {
+     "text": "شده رفیق شبهام ، وقتی که خیلی تنهام ... — میگیرمش رو به روم ، — بازم میشی آرزوم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "شده رفیق شبهام ،"
+      },
+      {
+       "chord": "A",
+       "text": "وقتی که خیلی"
+      },
+      {
+       "chord": "A",
+       "text": "تنهام ..."
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "A",
+       "text": "میگیرمش رو به روم ،"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "Bm",
+       "text": "بازم میشی آرزوم"
+      }
+     ]
+    },
+    {
+     "text": "وقتی تو رو ندارم ، وقتی که بیقرارم چشامو باز میبندم ، شاید بیای کنارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "وقتی تو رو ندارم ،"
+      },
+      {
+       "chord": "F#m",
+       "text": "وقتی که بیقرارم"
+      },
+      {
+       "chord": "Em",
+       "text": "چشامو باز میبندم ،"
+      },
+      {
+       "chord": "F#m",
+       "text": "شاید بیای کنارم"
+      }
+     ]
+    },
+    {
+     "text": "دل دیوونم از تو...",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دل دیوونم از تو...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "داره بارون میباره ، اما چه فایده داره ... وقتی تو رو ندارم ، که بشینی کنارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "داره"
+      },
+      {
+       "chord": "G",
+       "text": "بارون میباره ،"
+      },
+      {
+       "chord": "A",
+       "text": "اما چه فایده داره ..."
+      },
+      {
+       "chord": "D",
+       "text": "وقتی تو رو ندارم ،"
+      },
+      {
+       "chord": "F#m",
+       "text": "که بشینی"
+      },
+      {
+       "chord": "A",
+       "text": "کنارم"
+      }
+     ]
+    },
+    {
+     "text": "چشامو باز میبندم ، به گریه هام میخندم ... تو رو صدا میزنم ، شاید — بیای دیدنم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "چشامو باز میبندم ،"
+      },
+      {
+       "chord": "Em",
+       "text": "به گریه هام میخندم ..."
+      },
+      {
+       "chord": "A",
+       "text": "تو رو صدا میزنم ،"
+      },
+      {
+       "chord": "A",
+       "text": "شاید"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "F#m",
+       "text": "بیای"
+      },
+      {
+       "chord": "Bm",
+       "text": "دیدنم"
+      }
+     ]
+    },
+    {
+     "text": "یه عکس یادگاری ، شده رفیق شبهام ... میگیرمش روبه‌روم ، وقتی که خیلی تنهام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "یه عکس یادگاری ،"
+      },
+      {
+       "chord": "F#m",
+       "text": "شده رفیق شبهام ..."
+      },
+      {
+       "chord": "Em",
+       "text": "میگیرمش روبه‌روم ،"
+      },
+      {
+       "chord": "F#m",
+       "text": "وقتی که خیلی تنهام"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

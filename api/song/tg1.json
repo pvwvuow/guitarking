@@ -1,0 +1,370 @@
+{
+ "slug": "tg1",
+ "title": "اگه دنیا دست من بود",
+ "artist": "کامران و هومن",
+ "titleEn": "اگه دنیا دست من بود",
+ "artistEn": "Kamran & Hooman",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Eb",
+  "Bb",
+  "Fm",
+  "Gm",
+  "Ab"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg1/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg1",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/kamran-hooman/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg1.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "اگه دنیا دست من بود دنیا رو به پات میریختم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه دنیا دست من"
+      },
+      {
+       "chord": "Eb",
+       "text": "بود"
+      },
+      {
+       "chord": "Bb",
+       "text": "دنیا رو به پات"
+      },
+      {
+       "chord": "Cm",
+       "text": "میریختم"
+      }
+     ]
+    },
+    {
+     "text": "جای غصه شادیها رو پای گریه‌هات میریختم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "جای غصه شادیها"
+      },
+      {
+       "chord": "Eb",
+       "text": "رو"
+      },
+      {
+       "chord": "Bb",
+       "text": "پای گریه‌هات"
+      },
+      {
+       "chord": "Cm",
+       "text": "میریختم"
+      }
+     ]
+    },
+    {
+     "text": "اگه دنیا دست من بود خورشید رو برات میچیدم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه دنیا دست من"
+      },
+      {
+       "chord": "Eb",
+       "text": "بود خورشید"
+      },
+      {
+       "chord": "Bb",
+       "text": "رو برات"
+      },
+      {
+       "chord": "Cm",
+       "text": "میچیدم"
+      }
+     ]
+    },
+    {
+     "text": "عکس اون نگاتو روی دریا میکشیدم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "عکس اون نگاتو"
+      },
+      {
+       "chord": "Eb",
+       "text": "روی"
+      },
+      {
+       "chord": "Bb",
+       "text": "دریا"
+      },
+      {
+       "chord": "Cm",
+       "text": "میکشیدم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اگه دنیا دست من بود قصه‌مون نوشته میشد",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه دنیا دست من بود قصه‌مون"
+      },
+      {
+       "chord": "Fm",
+       "text": "نوشته میشد"
+      }
+     ]
+    },
+    {
+     "text": "توی قصه باز به آدم عاشق فرشته میشد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "توی قصه باز به"
+      },
+      {
+       "chord": "Gm",
+       "text": "آدم عاشق"
+      },
+      {
+       "chord": "Cm",
+       "text": "فرشته میشد"
+      }
+     ]
+    },
+    {
+     "text": "اگه دنیا دست من بود هرچی خوبیه میدیدی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه دنیا دست من بود هرچی"
+      },
+      {
+       "chord": "Fm",
+       "text": "خوبیه میدیدی"
+      }
+     ]
+    },
+    {
+     "text": "به تموم آرزوهات خیلی ساده میرسیدی",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "به تموم آرزوهات"
+      },
+      {
+       "chord": "Gm",
+       "text": "خیلی ساده"
+      },
+      {
+       "chord": "Cm",
+       "text": "میرسیدی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "اگه دنیا دست من بود",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه دنیا دست من"
+      },
+      {
+       "chord": "Bb",
+       "text": "بود"
+      }
+     ]
+    },
+    {
+     "text": "اگه دنیا دست من بود",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اگه دنیا دست من"
+      },
+      {
+       "chord": "Ab",
+       "text": "بود"
+      }
+     ]
+    },
+    {
+     "text": "اگه دنیا دست من بود",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اگه دنیا دست من"
+      },
+      {
+       "chord": "Gm",
+       "text": "بود"
+      }
+     ]
+    },
+    {
+     "text": "واسه چشمهای تو کم بود",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "واسه چشمهای تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "کم بود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "اگه دنیا دست من بود مینوشتم سرنوشت رو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه دنیا دست من بود"
+      },
+      {
+       "chord": "Fm",
+       "text": "مینوشتم سرنوشت رو"
+      }
+     ]
+    },
+    {
+     "text": "واسه تولد تو هدیه میدادم بهشتو",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "واسه تولد تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "هدیه میدادم"
+      },
+      {
+       "chord": "Cm",
+       "text": "بهشتو"
+      }
+     ]
+    },
+    {
+     "text": "اگه دنیا دست من بود عاشقی تنها نمیموند",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه دنیا دست من بود"
+      },
+      {
+       "chord": "Fm",
+       "text": "عاشقی تنها نمیموند"
+      }
+     ]
+    },
+    {
+     "text": "دیگه هیچ کسی تو دنیا از غم و غصه نمیخوند",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دیگه هیچ کسی تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "دنیا از غم و"
+      },
+      {
+       "chord": "Cm",
+       "text": "غصه نمیخوند"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 5",
+   "lines": [
+    {
+     "text": "اگه دنیا دست من بود...",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه دنیا دست من بود...",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "تموم دنیا رو میدم تو مال من باش",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تموم دنیا رو"
+      },
+      {
+       "chord": "Gm",
+       "text": "میدم تو مال"
+      },
+      {
+       "chord": "Cm",
+       "text": "من باش"
+      }
+     ]
+    },
+    {
+     "text": "این قلب تنها رو میدم تو مال من باش",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "این قلب تنها رو"
+      },
+      {
+       "chord": "Gm",
+       "text": "میدم تو مال"
+      },
+      {
+       "chord": "Cm",
+       "text": "من باش"
+      }
+     ]
+    },
+    {
+     "text": "دوست دارم دوست دارم با همه دردها و اشکاش",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دوست دارم دوست دارم با"
+      },
+      {
+       "chord": "Gm",
+       "text": "همه دردها و"
+      },
+      {
+       "chord": "Cm",
+       "text": "اشکاش"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

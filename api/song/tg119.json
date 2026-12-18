@@ -1,0 +1,244 @@
+{
+ "slug": "tg119",
+ "title": "اسمشو چی بزارم",
+ "artist": "یوسف زمانی",
+ "titleEn": "اسمشو چی بزارم",
+ "artistEn": "Yousef Zamani",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "G",
+  "Em",
+  "A",
+  "F#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg119/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg119",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/yousef-zamani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg119.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "همه چی تمومه شدی ماله قلبم دیگه کسی جز تو نمیخوره به دردم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "همه چی تمومه شدی"
+      },
+      {
+       "chord": "G",
+       "text": "ماله قلبم"
+      },
+      {
+       "chord": "Em",
+       "text": "دیگه کسی جز تو نمیخوره"
+      },
+      {
+       "chord": "Bm",
+       "text": "به دردم"
+      }
+     ]
+    },
+    {
+     "text": "با تو دیگه میشه یه شبه ره صد ساله رو رفت",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "با تو دیگه",
+       "carry": true
+      },
+      {
+       "chord": "G",
+       "text": "میشه یه شبه ره صد ساله رو رفت"
+      }
+     ]
+    },
+    {
+     "text": "همه خوبیا رو میخوام از ته دلم واست همه دنیام شدی جونم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "همه"
+      },
+      {
+       "chord": "F#m",
+       "text": "خوبیا رو میخوام از ته"
+      },
+      {
+       "chord": "G",
+       "text": "دلم"
+      },
+      {
+       "chord": "F#m",
+       "text": "واست همه"
+      },
+      {
+       "chord": "Bm",
+       "text": "دنیام شدی جونم"
+      }
+     ]
+    },
+    {
+     "text": "با تو یه جوریه — که هر چی که بخوامو دارم بیقراره بیقرارم با تو خوبه حالم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "با تو یه جوریه"
+      },
+      {
+       "chord": "F#m",
+       "text": "—"
+      },
+      {
+       "chord": "F#m",
+       "text": "که هر چی که"
+      },
+      {
+       "chord": "Bm",
+       "text": "بخوامو"
+      },
+      {
+       "chord": "F#m",
+       "text": "دارم"
+      },
+      {
+       "chord": "Bm",
+       "text": "بیقراره"
+      },
+      {
+       "chord": "F#m",
+       "text": "بیقرارم"
+      },
+      {
+       "chord": "Bm",
+       "text": "با تو خوبه حالم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دیگه دل ندارم دیگه با تو رو روالم نمیدونم حاله الانمو اسمشو چی بذارم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "دیگه دل"
+      },
+      {
+       "chord": "F#m",
+       "text": "ندارم دیگه با تو رو"
+      },
+      {
+       "chord": "G",
+       "text": "روالم"
+      },
+      {
+       "chord": "A",
+       "text": "نمیدونم"
+      },
+      {
+       "chord": "Bm",
+       "text": "حاله الانمو"
+      },
+      {
+       "chord": "F#m",
+       "text": "اسمشو چی"
+      },
+      {
+       "chord": "Bm",
+       "text": "بذارم"
+      }
+     ]
+    },
+    {
+     "text": "جاتو تو دلم — دیگه به هیچ کسی نمیدم چه بخوای نخوای به خاطرت از همه دست کشیدم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "جاتو تو دلم"
+      },
+      {
+       "chord": "F#m",
+       "text": "—"
+      },
+      {
+       "chord": "F#m",
+       "text": "دیگه به هیچ"
+      },
+      {
+       "chord": "Bm",
+       "text": "کسی نمیدم"
+      },
+      {
+       "chord": "F#m",
+       "text": "چه بخوای"
+      },
+      {
+       "chord": "Bm",
+       "text": "نخوای به"
+      },
+      {
+       "chord": "F#m",
+       "text": "خاطرت از همه"
+      },
+      {
+       "chord": "Em",
+       "text": "دست کشیدم"
+      }
+     ]
+    },
+    {
+     "text": "تو فوق العاده ای درمونو چاره ای نمیدونی ولی واسه من یه نفسه دوباره ای",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو فوق العاده ای",
+       "carry": true
+      },
+      {
+       "chord": "F#m",
+       "text": "درمونو چاره"
+      },
+      {
+       "chord": "A",
+       "text": "ای نمیدونی"
+      },
+      {
+       "chord": "Bm",
+       "text": "ولی واسه من"
+      },
+      {
+       "chord": "F#m",
+       "text": "یه نفسه"
+      },
+      {
+       "chord": "Bm",
+       "text": "دوباره ای"
+      }
+     ]
+    },
+    {
+     "text": "با تو یه جوریه که هر چی که بخوامو دارم............",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "با تو یه جوریه که هر چی که بخوامو دارم............",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
