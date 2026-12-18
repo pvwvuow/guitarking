@@ -34,18 +34,17 @@ export function isSilent(text: string | undefined) {
   return !t || t === "—";
 }
 
-/** a segment drawn without a chord label: the previous line's chord
-    (carry), the same chord as the piece before it in the line, or —
-    Mohammad 2026-12-18 — the same chord the previous line ended on:
-    a continuing chord is written once at the end of that line, never
-    repeated at the start of the next (prevChord = last drawn chord
-    of the previous line) */
-export function hidesChord(line: SheetSeg[], si: number, prevChord?: string): boolean {
+/** a segment drawn without a chord label: ONLY carry (words sung
+    before the line's first written chord, still on that chord).
+    Every written chord label is shown exactly as in the source —
+    repeats across lines, same-chord repeats inside a line and
+    one-beat chords included (Mohammad 2026-12-18 evening, tg35:
+    hiding repeats made the sheet look like chords were missing;
+    this overrides the earlier no-duplicate display rule) */
+export function hidesChord(line: SheetSeg[], si: number, _prevChord?: string): boolean {
   const seg = line[si];
   if (!seg) return false;
-  if (seg.carry) return true;
-  if (si === 0) return !!prevChord && prevChord === seg.chord;
-  return !!line[si - 1] && !line[si - 1].carry && line[si - 1].chord === seg.chord;
+  return !!seg.carry;
 }
 
 /** drawn label of a chord segment: one-beat chords carry a trailing
