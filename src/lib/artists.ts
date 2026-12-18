@@ -141,6 +141,19 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "علیرضا مهدوی": p("alireza-mahdavi", "Alireza Mahdavi"),
   "بابک جهانبخش و رضا صادقی": p("babak-jahanbakhsh-reza-sadeghi", "Babak Jahanbakhsh & Reza Sadeghi"),
   "رامین بی باک و کاروئل": p("ramin-bibak-karoel", "Ramin Bibak & Karoel"),
+  /* GuitareMan channel batch 1 (2026-12-18) */
+  "رامین بی‌باک": p("ramin-bibak", "Ramin Bibak"),
+  "سینا پارسیان": p("sina-parsian", "Sina Parsian"),
+  "سارا نائینی": p("sara-naeini", "Sara Naeini"),
+  "محمد ستایش": p("mohammad-setayesh", "Mohammad Setayesh"),
+  "رضا عادلی": p("reza-adeli", "Reza Adeli"),
+  "سجاد فلاحی": p("sajjad-fallahi", "Sajjad Fallahi"),
+  "علی منتظری": p("ali-montazeri", "Ali Montazeri"),
+  "محمد اسماعیلی و حسین تقی زاده": p("mohammad-esmaeili-hossein-taghizadeh", "Mohammad Esmaeili & Hossein Taghizadeh"),
+  "علیرضا ادیب": p("alireza-adib", "Alireza Adib"),
+  "فرهان صادقی": p("farhan-sadeghi", "Farhan Sadeghi"),
+  "Mahsun Kırmızıgül": p("mahsun-kirmizigul", "Mahsun Kırmızıgül"),
+  "عارف": p("aref", "Aref"),
 };
 
 export const artistProfile = (name: string): ArtistProfile | undefined =>
