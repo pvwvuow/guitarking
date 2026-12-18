@@ -205,8 +205,13 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "امیرعباس گلاب و امین قباد": p("amirabbas-golab-amin-ghobad", "Amirabbas Golab & Amin Ghobad"),
   "مسعود سعیدی": p("masoud-saeedi", "Masoud Saeedi"),
   "بهنام صفوی": p("behnam-safavi", "Behnam Safavi"),
-  /* new songs 2026-12-18 */
-  "سوگند": p("sogand", "Sogand"),
+  /* GuitareMan channel batch 7 (2026-12-18) */
+  "علیرضا بهلولی": p("alireza-bohlouli", "Alireza Bohlouli"),
+  "شاهرخ": p("shahrokh", "Shahrokh"),
+  "سامی بیگی": p("sami-beigi", "Sami Beigi"),
+  "شهریار": p("shahriar", "Shahriar"),
+  "امیر تاجیک": p("amir-tajik", "Amir Tajik"),
+  "سعید شهروز": p("saeed-shahrouz", "Saeed Shahrouz"),
 };
 
 export const artistProfile = (name: string): ArtistProfile | undefined =>
