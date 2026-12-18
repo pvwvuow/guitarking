@@ -1,12 +1,15 @@
 "use client";
 
-/** Sticky mini-player: in-flow under the header (pushes page content
-    down, no black band behind it — wallpaper pages extend their photo
-    up behind the glass pill), appears once a song is playing
-    and stays there while scrolling and across pages (the audio lives in
-    the global player store, above routing). Poster carries play/pause;
-    clicking the bar anywhere else opens that song's chord page. */
+/** Floating mini-player: fixed overlay, NO band/strip behind it and it
+    takes no space in the page flow (content is never pushed down).
+    Drag it vertically (pointer/touch, anywhere on the pill except the
+    controls): pull it down and release and it drops/snaps floating at
+    the bottom; pull it up and it snaps back under the header. The
+    chosen dock persists in localStorage. Audio lives in the global
+    player store, so it survives scrolling and page changes. Poster
+    carries play/pause; clicking the bar elsewhere opens the song. */
 
+import { useEffect, useRef, useState } from "react";
 import { Pause, Play, Volume1, Volume2, VolumeX, X } from "lucide-react";
 import {
   playerClose,
@@ -22,9 +25,50 @@ import { fmtTime } from "@/lib/format";
 import { SeekBar } from "./seek-bar";
 import { Slider } from "@/components/ui/slider";
 
+type Dock = "top" | "bottom";
+const DOCK_KEY = "gk-mini-dock";
+const TOP_OFFSET = 72; // just under the 64px header
+
 export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const enMode = useEnNames();
   const { song, playing, time, duration, volume, muted, error } = usePlayer();
+  const [dock, setDock] = useState<Dock>("top");
+  const [dragY, setDragY] = useState<number | null>(null); // live top px while dragging
+  const [bounds, setBounds] = useState<{ left: number; width: number; top: number } | null>(null);
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const dragRef = useRef<{ startClientY: number; startTop: number; moved: boolean } | null>(null);
+  const suppressClickRef = useRef(false);
+
+  // restore persisted dock
+  useEffect(() => {
+    try {
+      if (window.localStorage.getItem(DOCK_KEY) === "bottom") setDock("bottom");
+    } catch {}
+  }, []);
+
+  // keep the floating bar aligned with the app panel (not the sidebar)
+  // and recompute its docked top on resize
+  useEffect(() => {
+    if (!song) return;
+    const measure = () => {
+      const wrap = wrapRef.current;
+      if (!wrap) return;
+      const panel = wrap.parentElement?.getBoundingClientRect();
+      const h = wrap.offsetHeight || 56;
+      const bottomGap = window.innerWidth < 1024 ? 76 : 14; // above mobile nav
+      const top =
+        dock === "top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
+      setBounds({
+        left: panel ? panel.left : 0,
+        width: panel ? panel.width : window.innerWidth,
+        top,
+      });
+    };
+    measure();
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, [song, dock]);
+
   if (!song) return null;
 
   const onThisSong = currentSlug === song.slug;
@@ -32,8 +76,58 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     if (!onThisSong) window.location.hash = `#/song/${song.slug}`;
   };
 
+  const clampTop = (y: number) => {
+    const h = wrapRef.current?.offsetHeight || 56;
+    const bottomGap = window.innerWidth < 1024 ? 76 : 14;
+    return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap));
+  };
+
+  const onPointerDown = (e: React.PointerEvent) => {
+    if ((e.target as HTMLElement).closest("button,input,[role='slider']")) return;
+    dragRef.current = {
+      startClientY: e.clientY,
+      startTop: dragY ?? bounds?.top ?? TOP_OFFSET,
+      moved: false,
+    };
+    (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId);
+  };
+  const onPointerMove = (e: React.PointerEvent) => {
+    const d = dragRef.current;
+    if (!d) return;
+    const dy = e.clientY - d.startClientY;
+    if (Math.abs(dy) > 6) d.moved = true;
+    if (d.moved) setDragY(clampTop(d.startTop + dy));
+  };
+  const endDrag = () => {
+    const d = dragRef.current;
+    dragRef.current = null;
+    if (!d || !d.moved) {
+      setDragY(null);
+      return;
+    }
+    suppressClickRef.current = true;
+    const h = wrapRef.current?.offsetHeight || 56;
+    const mid = (dragY ?? TOP_OFFSET) + h / 2;
+    const next: Dock = mid > window.innerHeight / 2 ? "bottom" : "top";
+    setDock(next);
+    try {
+      window.localStorage.setItem(DOCK_KEY, next);
+    } catch {}
+    setDragY(null); // transition animates the drop/snap to the dock
+  };
+
   return (
-    <div className="sticky top-16 z-30 bg-transparent px-3 pt-2 sm:px-4" dir={enMode ? "ltr" : "rtl"}>
+    <div
+      ref={wrapRef}
+      className="pointer-events-none fixed z-40 bg-transparent px-3 sm:px-4"
+      dir={enMode ? "ltr" : "rtl"}
+      style={{
+        left: bounds?.left ?? 0,
+        width: bounds?.width ?? "100%",
+        top: dragY ?? bounds?.top ?? TOP_OFFSET,
+        transition: dragY === null ? "top .45s cubic-bezier(.22,1,.36,1)" : "none",
+      }}
+    >
       <div
         key={song.slug}
         role={onThisSong ? undefined : "button"}
@@ -43,7 +137,16 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
             ? undefined
             : tx(enMode, `رفتن به برگه‌ی آکورد ${song.title}`, `Open the chord sheet for ${song.titleEn}`)
         }
+        title={tx(enMode, "بکش بالا یا پایین تا جاش عوض بشه", "Drag up or down to move the player")}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={endDrag}
+        onPointerCancel={endDrag}
         onClick={(e) => {
+          if (suppressClickRef.current) {
+            suppressClickRef.current = false;
+            return;
+          }
           if ((e.target as HTMLElement).closest("button,input,[role='slider']")) return;
           openSong();
         }}
@@ -51,8 +154,8 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           if (e.key === "Enter" && e.target === e.currentTarget) openSong();
         }}
         className={
-          "gk-mini-pop mx-auto flex w-full max-w-5xl items-center gap-2.5 rounded-full bg-black/35 py-1.5 pe-2 ps-1.5 ring-1 ring-white/20 shadow-[0_18px_40px_-18px_rgba(0,0,0,.75)] backdrop-blur-xl sm:gap-3 sm:pe-3 " +
-          (onThisSong ? "" : "cursor-pointer")
+          "gk-mini-pop pointer-events-auto mx-auto flex w-full max-w-5xl touch-none select-none items-center gap-2.5 rounded-full bg-black/35 py-1.5 pe-2 ps-1.5 ring-1 ring-white/20 shadow-[0_18px_40px_-18px_rgba(0,0,0,.75)] backdrop-blur-xl sm:gap-3 sm:pe-3 " +
+          (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
         {/* poster with play/pause on it */}
@@ -63,7 +166,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           className="group relative h-11 w-11 shrink-0 overflow-hidden rounded-full ring-1 ring-white/30 transition hover:ring-primary/70"
         >
-          <img src={song.poster} alt="" aria-hidden className="h-full w-full object-cover" />
+          <img src={song.poster} alt="" aria-hidden className="h-full w-full object-cover" draggable={false} />
           <span className="absolute inset-0 flex items-center justify-center bg-black/45 text-white transition group-hover:bg-black/60">
             {playing ? (
               <Pause className="h-5 w-5 fill-current" aria-hidden />
