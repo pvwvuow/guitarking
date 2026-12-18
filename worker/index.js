@@ -137,36 +137,329 @@ async function v1(u){
    try{const r=await fetch(target,{headers:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36","accept":"image/png"}});
     if(r.ok&&(r.headers.get("content-type")||"").includes("image/png"))return new Response(r.body,{headers:{...CORS,"content-type":"image/png","cache-control":"public, max-age=86400"}});}catch(e){}
    return new Response(null,{status:302,headers:{...CORS,"location":target,"cache-control":"public, max-age=3600"}});}
-  // PDF: on-demand, all pages, each page = sheet PNG embedded as JPEG via weserv
-  const lines=(d.text||"").split("\n").length,pages=Math.max(1,Math.ceil(lines/28));
-  const imgs=[];
-  for(let pg=1;pg<=pages;pg++){const src=encodeURIComponent(`${o}/sheet/${m[1]}.svg?transpose=${t}&page=${pg}`);
-   try{const r=await fetch(`https://images.weserv.nl/?url=${src}&output=jpg&w=1240&q=88`,{headers:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36","accept":"image/jpeg"}});
-    if(r.ok)imgs.push(new Uint8Array(await r.arrayBuffer()));}catch(e){}}
-  if(!imgs.length)return jsonRes({error:"pdf render unavailable right now; use image endpoint",image:`${o}/api/v1/songs/${m[1]}/image?transpose=${t}`},502);
-  return new Response(makePdf(imgs),{headers:{...CORS,"content-type":"application/pdf","content-disposition":`inline; filename="guitarking-${m[1]}.pdf"`,"cache-control":"public, max-age=86400"}});}
+  // PDF: generated in-Worker as embedded-font text PDF (no weserv —
+  // it blocks CF egress, which made this endpoint 502 live).
+  const fonts=await loadFonts();
+  if(!fonts)return jsonRes({error:"pdf font unavailable right now; use image endpoint",image:`${o}/api/v1/songs/${m[1]}/image?transpose=${t}`},502);
+  const base=t===0?d:(await fetchSong(m[1],0))||d;
+  const song={...base,slug:m[1]};
+  const emblem=await loadEmblem();
+  return new Response(await makeSheetPdf(song,t,fonts,emblem),{headers:{...CORS,"content-type":"application/pdf","content-disposition":`inline; filename="guitarking-${m[1]}.pdf"`,"cache-control":"public, max-age=86400"}});}
  return jsonRes({error:"unknown v1 endpoint",manifest:`${o}/api/v1/manifest.json`},404);
 }
-function makePdf(imgs){ // minimal PDF, one A4 page per JPEG (1240x1754)
- const enc=new TextEncoder();let out=[],off=[],pos=0;
- const push=b=>{out.push(b);pos+=b.length;};
- const txt=s=>push(enc.encode(s));
- txt("%PDF-1.4\n");const n=imgs.length,objs=2+n*3;
- const catalog=1,pagesId=2;
- const pageId=i=>3+i*3,imgId=i=>4+i*3,contId=i=>5+i*3;
- const begin=id=>{off[id]=pos;txt(`${id} 0 obj\n`);};
- begin(catalog);txt(`<< /Type /Catalog /Pages ${pagesId} 0 R >>\nendobj\n`);
- begin(pagesId);txt(`<< /Type /Pages /Kids [${imgs.map((_,i)=>pageId(i)+" 0 R").join(" ")}] /Count ${n} >>\nendobj\n`);
- imgs.forEach((im,i)=>{
-  begin(pageId(i));txt(`<< /Type /Page /Parent ${pagesId} 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /Im${i} ${imgId(i)} 0 R >> >> /Contents ${contId(i)} 0 R >>\nendobj\n`);
-  begin(imgId(i));txt(`<< /Type /XObject /Subtype /Image /Width 1240 /Height 1754 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${im.length} >>\nstream\n`);push(im);txt("\nendstream\nendobj\n");
-  const c=`q 595 0 0 842 0 0 cm /Im${i} Do Q\n`;begin(contId(i));txt(`<< /Length ${c.length} >>\nstream\n${c}endstream\nendobj\n`);});
- const xref=pos;txt(`xref\n0 ${objs+1}\n0000000000 65535 f \n`);
- for(let i=1;i<=objs;i++)txt(String(off[i]).padStart(10,"0")+" 00000 n \n");
- txt(`trailer\n<< /Size ${objs+1} /Root ${catalog} 0 R >>\nstartxref\n${xref}\n%%EOF`);
- const buf=new Uint8Array(pos);let k=0;for(const b of out){buf.set(b,k);k+=b.length;}return buf;
-}
-
+// ---- PDF: exact site sheet design, vector replica -----------------------
+// weserv blocks Cloudflare egress, so the old JPEG-embed PDF always 502'd
+// live. Mohammad: PDF must be the SAME sheet as the site image download,
+// no different design. So this ports src/lib/sheet-image.ts layout to
+// vector PDF: warm paper, ink+wood double frame, corner diamonds,
+// Cinzel brand, ornament rules, meta line with red diamonds, بیت rows
+// (two مصرع per row when they fit), chords above their anchor word,
+// emblem watermark, Cinzel credit footer. Fonts (Vazirmatn 400/500/800,
+// Cinzel Decorative 700, OFL) are runtime-fetched and embedded whole
+// (FontFile2, Identity-H); Persian is shaped to presentation forms
+// (Vazirmatn carries them) with simplified bidi. Title uses Vazirmatn
+// ExtraBold: Gulzar (Nastaliq) has no presentation forms and needs
+// GSUB/GPOS shaping a paste-deployed Worker cannot do. Nothing stored
+// per song.
+const SHAPE={1569:[65152,0,0,0],1570:[65153,65154,0,0],1571:[65155,65156,0,0],1572:[65157,65158,0,0],1573:[65159,65160,0,0],1574:[65161,65162,65163,65164],1575:[65165,65166,0,0],1576:[65167,65168,65169,65170],1577:[65171,65172,0,0],1578:[65173,65174,65175,65176],1579:[65177,65178,65179,65180],1580:[65181,65182,65183,65184],1581:[65185,65186,65187,65188],1582:[65189,65190,65191,65192],1583:[65193,65194,0,0],1584:[65195,65196,0,0],1585:[65197,65198,0,0],1586:[65199,65200,0,0],1587:[65201,65202,65203,65204],1588:[65205,65206,65207,65208],1589:[65209,65210,65211,65212],1590:[65213,65214,65215,65216],1591:[65217,65218,65219,65220],1592:[65221,65222,65223,65224],1593:[65225,65226,65227,65228],1594:[65229,65230,65231,65232],1601:[65233,65234,65235,65236],1602:[65237,65238,65239,65240],1603:[65241,65242,65243,65244],1604:[65245,65246,65247,65248],1605:[65249,65250,65251,65252],1606:[65253,65254,65255,65256],1607:[65257,65258,65259,65260],1608:[65261,65262,0,0],1609:[65263,65264,64488,64489],1610:[65265,65266,65267,65268],1649:[64336,64337,0,0],1655:[64477,0,0,0],1657:[64358,64359,64360,64361],1658:[64350,64351,64352,64353],1659:[64338,64339,64340,64341],1662:[64342,64343,64344,64345],1663:[64354,64355,64356,64357],1664:[64346,64347,64348,64349],1667:[64374,64375,64376,64377],1668:[64370,64371,64372,64373],1670:[64378,64379,64380,64381],1671:[64382,64383,64384,64385],1672:[64392,64393,0,0],1676:[64388,64389,0,0],1677:[64386,64387,0,0],1678:[64390,64391,0,0],1681:[64396,64397,0,0],1688:[64394,64395,0,0],1700:[64362,64363,64364,64365],1702:[64366,64367,64368,64369],1705:[64398,64399,64400,64401],1709:[64467,64468,64469,64470],1711:[64402,64403,64404,64405],1713:[64410,64411,64412,64413],1715:[64406,64407,64408,64409],1722:[64414,64415,0,0],1723:[64416,64417,64418,64419],1726:[64426,64427,64428,64429],1728:[64420,64421,0,0],1729:[64422,64423,64424,64425],1733:[64480,64481,0,0],1734:[64473,64474,0,0],1735:[64471,64472,0,0],1736:[64475,64476,0,0],1737:[64482,64483,0,0],1739:[64478,64479,0,0],1740:[64508,64509,64510,64511],1744:[64484,64485,64486,64487],1746:[64430,64431,0,0],1747:[64432,64433,0,0]};
+const LAMALEF={1570:[65159,65160],1571:[65161,65162],1573:[65163,65164],1575:[65165,65166]};
+const isDual=cp=>{const f=SHAPE[cp];return !!(f&&(f[2]||f[3]));};
+const isJoiner=cp=>!!SHAPE[cp];
+const isTransparent=cp=>(cp>=0x64B&&cp<=0x65F)||cp===0x670||cp===0x200D;
+function shapeLogical(cps){
+ const out=[];
+ for(let i=0;i<cps.length;i++){const cp=cps[i];
+  if(cp===0x200C)continue;
+  if(isTransparent(cp)){out.push({cp,orig:cp});continue;}
+  if(!SHAPE[cp]){out.push({cp,orig:cp});continue;}
+  let prev=null;for(let j=i-1;j>=0;j--){if(isTransparent(cps[j]))continue;prev=cps[j];break;}
+  let next=null;for(let j=i+1;j<cps.length;j++){if(isTransparent(cps[j]))continue;next=cps[j];break;}
+  const prevJoin=prev!==null&&isDual(prev);
+  if(cp===1604&&next!==null&&LAMALEF[next]&&cps[i+1]===next){
+   out.push({cp:LAMALEF[next][prevJoin?1:0],orig:cp});i++;continue;}
+  const nextJoin=next!==null&&isJoiner(next)&&isDual(cp);
+  const f=SHAPE[cp];
+  const form=(prevJoin&&nextJoin)?(f[3]||f[1]||f[0]):prevJoin?(f[1]||f[0]):nextJoin?(f[2]||f[0]):f[0];
+  out.push({cp:form||cp,orig:cp});}
+ return out;}
+function visualOrder(text){
+ const cps=[...text].map(c=>c.codePointAt(0));
+ const shaped=shapeLogical(cps);
+ const cls=o=>{const cp=o.orig;
+  if((cp>=0x41&&cp<=0x5A)||(cp>=0x61&&cp<=0x7A)||(cp>=0x30&&cp<=0x39))return "L";
+  if(cp>=0x590&&cp<=0x8FF)return "R";
+  return "N";};
+ if(!shaped.some(o=>cls(o)==="R"))return shaped;
+ const runs=[];for(const o of shaped){const c=cls(o);
+  if(runs.length&&runs[runs.length-1].c===c)runs[runs.length-1].items.push(o);
+  else runs.push({c,items:[o]});}
+ for(let i=0;i<runs.length;i++){if(runs[i].c!=="N")continue;
+  const a=i>0?runs[i-1].c:null,b=i<runs.length-1?runs[i+1].c:null;
+  runs[i].c=(a&&a===b)?a:"R";}
+ const merged=[];for(const r of runs){
+  if(merged.length&&merged[merged.length-1].c===r.c)merged[merged.length-1].items.push(...r.items);
+  else merged.push({c:r.c,items:[...r.items]});}
+ const out=[];const mirror={40:41,41:40,91:93,93:91,123:125,125:123,60:62,62:60};
+ for(let i=merged.length-1;i>=0;i--){const r=merged[i];
+  if(r.c==="R")out.push(...[...r.items].reverse().map(o=>mirror[o.cp]?{cp:mirror[o.cp],orig:o.orig}:o));
+  else out.push(...r.items);}
+ return out;}
+function parseFont(buf){
+ const dv=new DataView(buf.buffer,buf.byteOffset,buf.byteLength);
+ const u16=o=>dv.getUint16(o),i16=o=>dv.getInt16(o),u32=o=>dv.getUint32(o);
+ const tables={};const n=u16(4);
+ for(let i=0;i<n;i++){const o=12+i*16;const tag=String.fromCharCode(buf[o],buf[o+1],buf[o+2],buf[o+3]);
+  tables[tag]={off:u32(o+8),len:u32(o+12)};}
+ const upem=u16(tables.head.off+18);
+ const bbox=[i16(tables.head.off+36),i16(tables.head.off+38),i16(tables.head.off+40),i16(tables.head.off+42)];
+ const ascent=i16(tables.hhea.off+4),descent=i16(tables.hhea.off+6);
+ const numH=u16(tables.hhea.off+34);
+ const adv=g=>u16(tables.hmtx.off+Math.min(g,numH-1)*4);
+ const cmapOff=tables.cmap.off,nSub=u16(cmapOff+2);let sub12=0,sub4=0;
+ for(let i=0;i<nSub;i++){const o=cmapOff+4+i*8,so=cmapOff+u32(o+4),fmt=u16(so);
+  if(fmt===12)sub12=so;else if(fmt===4)sub4=so;}
+ const glyph=cp=>{
+  if(sub12){const nG=u32(sub12+12);let lo=0,hi=nG-1;
+   while(lo<=hi){const mid=(lo+hi)>>1,o=sub12+16+mid*12;
+    const s=u32(o),e=u32(o+4),g=u32(o+8);
+    if(cp<s)hi=mid-1;else if(cp>e)lo=mid+1;else return g+(cp-s);}
+   return 0;}
+  if(sub4&&cp<=0xFFFF){const segX2=u16(sub4+6),seg=segX2/2;
+   const endOff=sub4+14,startOff=endOff+segX2+2,deltaOff=startOff+segX2,rangeOff=deltaOff+segX2;
+   for(let i=0;i<seg;i++){const end=u16(endOff+i*2);if(cp>end)continue;
+    const start=u16(startOff+i*2);if(cp<start)return 0;
+    const delta=i16(deltaOff+i*2),ro=u16(rangeOff+i*2);
+    if(!ro)return (cp+delta)&0xFFFF;
+    const g=u16(rangeOff+i*2+ro+(cp-start)*2);
+    return g?(g+delta)&0xFFFF:0;}
+   return 0;}
+  return 0;};
+ return {buf,upem,bbox,ascent,descent,adv,glyph};}
+const FONT_URLS={
+ reg:["https://fonts.gstatic.com/s/vazirmatn/v16/Dxx78j6PP2D_kU2muijPEe1n2vVbfJRklWgzORc.ttf","https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/fonts/ttf/Vazirmatn-Regular.ttf"],
+ med:["https://fonts.gstatic.com/s/vazirmatn/v16/Dxx78j6PP2D_kU2muijPEe1n2vVbfJRklVozORc.ttf","https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/fonts/ttf/Vazirmatn-Medium.ttf"],
+ xbold:["https://fonts.gstatic.com/s/vazirmatn/v16/Dxx78j6PP2D_kU2muijPEe1n2vVbfJRkleg0ORc.ttf","https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/fonts/ttf/Vazirmatn-ExtraBold.ttf"],
+ cinzel:["https://fonts.gstatic.com/s/cinzeldecorative/v19/daaHSScvJGqLYhG8nNt8KPPswUAPniZoaelD.ttf"]};
+let fontCache=null;
+async function loadFonts(){
+ if(fontCache)return fontCache;
+ const load=async urls=>{for(const url of urls){try{
+   const r=await fetch(url,{cf:{cacheTtl:86400},headers:{"user-agent":"GuitarKingPDF/1.0"}});
+   if(r.ok){const b=new Uint8Array(await r.arrayBuffer());
+    if(b.length>20000&&b[0]===0&&b[1]===1)return parseFont(b);}}catch(e){}}
+  return null;};
+ const reg=await load(FONT_URLS.reg);
+ if(!reg)return null;
+ const med=await load(FONT_URLS.med),xbold=await load(FONT_URLS.xbold),cinzel=await load(FONT_URLS.cinzel);
+ fontCache={reg,med:med||reg,xbold:xbold||reg,cinzel:cinzel||reg};
+ return fontCache;}
+// emblem.png (RGBA) -> {w,h,rgb,alpha} raw, for watermark XObject+SMask
+let emblemCache=undefined;
+async function loadEmblem(){
+ if(emblemCache!==undefined)return emblemCache;
+ try{
+  const r=await fetch(`${BASE}/emblem.png`,{cf:{cacheTtl:86400}});
+  if(!r.ok)throw 0;
+  const b=new Uint8Array(await r.arrayBuffer());
+  const dv=new DataView(b.buffer,b.byteOffset,b.byteLength);
+  let w=0,h=0,bitDepth=8,colorType=6;const idat=[];
+  for(let o=8;o<b.length;){const len=dv.getUint32(o);
+   const type=String.fromCharCode(b[o+4],b[o+5],b[o+6],b[o+7]);
+   if(type==="IHDR"){w=dv.getUint32(o+8);h=dv.getUint32(o+12);bitDepth=b[o+16];colorType=b[o+17];}
+   else if(type==="IDAT")idat.push(b.slice(o+8,o+8+len));
+   else if(type==="IEND")break;
+   o+=12+len;}
+  if(bitDepth!==8||(colorType!==6&&colorType!==2))throw 0;
+  const ch=colorType===6?4:3;
+  const joined=new Uint8Array(idat.reduce((s,a)=>s+a.length,0));
+  let k=0;for(const a of idat){joined.set(a,k);k+=a.length;}
+  const raw=new Uint8Array(await new Response(
+   new Blob([joined]).stream().pipeThrough(new DecompressionStream("deflate"))).arrayBuffer());
+  const stride=w*ch,px=new Uint8Array(w*h*ch);
+  for(let y=0;y<h;y++){const f=raw[y*(stride+1)],row=y*stride,src=y*(stride+1)+1;
+   for(let i=0;i<stride;i++){const a=i>=ch?px[row+i-ch]:0,bb=y>0?px[row-stride+i]:0,
+     c=(i>=ch&&y>0)?px[row-stride+i-ch]:0;let v=raw[src+i];
+    if(f===1)v=(v+a)&255;else if(f===2)v=(v+bb)&255;
+    else if(f===3)v=(v+((a+bb)>>1))&255;
+    else if(f===4){const p=a+bb-c,pa=Math.abs(p-a),pb=Math.abs(p-bb),pc=Math.abs(p-c);
+     v=(v+(pa<=pb&&pa<=pc?a:pb<=pc?bb:c))&255;}
+    px[row+i]=v;}}
+  const rgb=new Uint8Array(w*h*3),alpha=new Uint8Array(w*h);
+  for(let i=0;i<w*h;i++){rgb.set(px.subarray(i*ch,i*ch+3),i*3);
+   alpha[i]=ch===4?px[i*4+3]:255;}
+  emblemCache={w,h,rgb,alpha};
+ }catch(e){emblemCache=null;}
+ return emblemCache;}
+async function deflate(bytes){
+ return new Uint8Array(await new Response(
+  new Blob([bytes]).stream().pipeThrough(new CompressionStream("deflate"))).arrayBuffer());}
+const faNum=n=>String(n).replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[d]);
+async function makeSheetPdf(song,t,fonts,emblem){
+ // logical sheet coords 1240x1754 -> A4 pt
+ const S=595/1240,X=x=>x*S,Y=y=>842-y*(842/1754),SZ=s=>s*S;
+ const INK="0.180 0.161 0.141",INK_SOFT="0.239 0.216 0.188",
+  MUTED="0.478 0.447 0.392",RED="0.757 0.231 0.196",WOOD="0.694 0.498 0.306",
+  PAPER="0.992 0.988 0.969",LINE="0.902 0.875 0.824";
+ const W=1240,H=1754,M=88,CW=W-M*2;
+ const used={reg:new Map(),med:new Map(),xbold:new Map(),cinzel:new Map()};
+ const layout=(text,key,size,ls=0)=>{
+  const font=fonts[key];
+  const items=visualOrder(text).map(o=>({gid:font.glyph(o.cp),orig:o.orig}));
+  for(const it of items)if(!used[key].has(it.gid))used[key].set(it.gid,it.orig);
+  const w=items.reduce((s,it)=>s+font.adv(it.gid),0)/font.upem*size+ls*Math.max(0,items.length-1);
+  return {items,w};};
+ const hex=items=>"<"+items.map(it=>it.gid.toString(16).padStart(4,"0")).join("")+">";
+ const text=(str,key,size,color,cx,y,ls=0)=>{ // centered at logical cx, baseline y
+  const lay=layout(str,key,size,ls);
+  return `${color} rg BT /F${key} ${SZ(size).toFixed(2)} Tf ${SZ(ls).toFixed(2)} Tc 1 0 0 1 ${X(cx-lay.w/2).toFixed(2)} ${Y(y).toFixed(2)} Tm ${hex(lay.items)} Tj ET\n`;};
+ const textAt=(str,key,size,color,x,y,align="center")=>{
+  const lay=layout(str,key,size);
+  const sx=align==="center"?x-lay.w/2:align==="right"?x-lay.w:x;
+  return `${color} rg BT /F${key} ${SZ(size).toFixed(2)} Tf 0 Tc 1 0 0 1 ${X(sx).toFixed(2)} ${Y(y).toFixed(2)} Tm ${hex(lay.items)} Tj ET\n`;};
+ const diamond=(cx,cy,s,color)=>`${color} rg ${X(cx).toFixed(2)} ${Y(cy-s).toFixed(2)} m ${X(cx+s).toFixed(2)} ${Y(cy).toFixed(2)} l ${X(cx).toFixed(2)} ${Y(cy+s).toFixed(2)} l ${X(cx-s).toFixed(2)} ${Y(cy).toFixed(2)} l h f\n`;
+ const rule=y=>`${LINE} RG ${(1.2*S).toFixed(2)} w ${X(M).toFixed(2)} ${Y(y).toFixed(2)} m ${X(W-M).toFixed(2)} ${Y(y).toFixed(2)} l S\n`+diamond(W/2,y,5,WOOD);
+ const brand=y=>{let c=text("GUITAR KING","cinzel",22,INK,W/2,y,5);
+  const bw=Math.max(layout("GUITAR KING","cinzel",22,5).w+30,190);
+  c+=diamond(W/2-bw/2-20,y-8,4.5,RED)+diamond(W/2+bw/2+20,y-8,4.5,RED);return c;};
+ // rows (port of layoutSongRows, بیت pairing, chord above first word)
+ const buildRows=F=>{
+  const chordOff=F*0.88,lyricOff=chordOff+F,rowH=lyricOff+F*0.28,rowGap=F*0.72;
+  const segPad=4,segGap=Math.max(8,F*0.32),dividerW=F*0.9;
+  const textW=s=>layout(s,"reg",F).w;
+  const chordW=s=>layout(s,"xbold",F+2).w;
+  const rows=[];
+  const segOf=sg=>({chord:sg.carry?"":(sg.chord?(transposeChord(sg.chord,t)+(sg.one?"-":"")):""),
+   text:(sg.text||"").trim()});
+  for(const sec of song.sections||[]){
+   if(rows.length)rows.push({h:F*0.5,spacer:true,paint:()=>""});
+   const lines=(sec.lines||[]).map(ln=>(ln.segments||[]).map(segOf));
+   const lineWidth=segs=>segs.reduce((w,sg)=>w+Math.max(textW(sg.text),sg.chord?chordW(sg.chord):0)+segPad*2+segGap,-segGap);
+   const groups=[];
+   for(let i=0;i<lines.length;i+=2){
+    if(i+1<lines.length&&lineWidth(lines[i])+dividerW+segGap+lineWidth(lines[i+1])<=CW)groups.push([i,i+1]);
+    else{groups.push([i]);if(i+1<lines.length)groups.push([i+1]);}}
+   for(const grp of groups){
+    const line=[];
+    grp.forEach((i,n)=>{if(n>0)line.push(null);line.push(...lines[i]);});
+    let cur=[],curW=0;
+    const flush=()=>{if(!cur.length)return;const segs=cur;
+     rows.push({h:rowH+rowGap,paint:y=>{
+      const totalW=segs.reduce((a,sg)=>a+sg.w,0)+segGap*Math.max(0,segs.length-1);
+      let x=W-M-Math.max(0,(CW-totalW)/2);let c="";
+      for(const sg of segs){const cx=x-sg.w/2;
+       if(sg.spacer){c+=diamond(cx,y+lyricOff-F*0.35,Math.max(2.5,F*0.12),WOOD);}
+       else{
+        if(sg.chord){const anchor=cx+sg.tw/2-sg.fw/2;
+         c+=textAt(sg.chord,"xbold",F+2,RED,anchor,y+chordOff);}
+        if(sg.text)c+=textAt(sg.text,"reg",F,INK_SOFT,cx,y+lyricOff);}
+       x-=sg.w+segGap;}
+      return c;}});
+     cur=[];curW=0;};
+    for(const seg of line){
+     if(!seg){if(cur.length&&curW+dividerW<=CW){
+       cur.push({spacer:true,w:dividerW});curW+=dividerW+segGap;}continue;}
+     const tw=textW(seg.text),chw=seg.chord?chordW(seg.chord):0;
+     const w=Math.min(CW,Math.max(tw,chw)+segPad*2);
+     if(curW+w>CW&&cur.length)flush();
+     cur.push({...seg,w,tw:Math.min(tw,w),fw:textW((seg.text.split(/\s+/)[0]||seg.text))});
+     curW+=w+segGap;}
+    flush();}}
+  return rows;};
+ const header=()=>{
+  let c=brand(88);let y=88+24;c+=rule(y);y+=78;
+  c+=text(song.title||"","xbold",52,INK,W/2,y);y+=66;
+  c+=text(song.artist||"","med",27,MUTED,W/2,y);y+=46;
+  const parts=[song.genre,`گام ${transposeChord(song.key||"",t)}`];
+  if(song.tempo)parts.push(`تمپو ${song.tempo}`);
+  if(song.difficulty)parts.push(`سطح ${song.difficulty}`);
+  if(t!==0)parts.push(`تغییر ${t>0?"+":""}${t} نیم‌پرده`);
+  const gap=26,widths=parts.map(p=>layout(p,"med",21).w);
+  const total=widths.reduce((a,b)=>a+b,0)+gap*2*(parts.length-1);
+  let x=W/2+total/2; // first part rightmost (RTL, as on site sheet)
+  parts.forEach((p,i)=>{c+=textAt(p,"med",21,INK_SOFT,x,y,"right");
+   x-=widths[i]+gap;
+   if(i<parts.length-1){c+=diamond(x,y-7,4,RED);x-=gap;}});
+  y+=28;c+=rule(y);y+=56;return {c,top:y};};
+ const contHeader=()=>{
+  let c=brand(88);let y=88+24;c+=rule(y);y+=52;
+  c+=text(`${song.title||""} — ${song.artist||""} (ادامه)`,"xbold",34,INK,W/2,y);y+=34;
+  c+=rule(y);return {c,top:y+48};};
+ const footTop=H-118;
+ const firstTop=header().top,restTop=contHeader().top;
+ const paginate=rows=>{
+  const pages=[[]];let cap=footTop-firstTop-20,usedH=0;
+  for(const r of rows){
+   if(r.spacer&&usedH===0)continue;
+   if(usedH+r.h>cap&&usedH>0){pages.push([]);cap=footTop-restTop-20;usedH=0;
+    if(r.spacer)continue;}
+   pages[pages.length-1].push(r);usedH+=r.h;}
+  return pages.filter(pg=>pg.length);};
+ let pages=null;
+ for(const F of [28,27,26,25,24,23,22]){
+  const packed=paginate(buildRows(F));
+  if(packed.length===1||F===22){pages=packed;break;}}
+ if(!pages)pages=[[]];
+ const pageContents=pages.map((rows,i)=>{
+  let c=`${PAPER} rg 0 0 595 842 re f\n`;
+  c+=`${INK} RG ${(2*S).toFixed(2)} w ${X(24).toFixed(2)} ${Y(H-24).toFixed(2)} ${X(W-48).toFixed(2)} ${((H-48)*842/H).toFixed(2)} re S\n`;
+  c+=`/GSwood gs ${WOOD} RG ${(1.4*S).toFixed(2)} w ${X(36).toFixed(2)} ${Y(H-36).toFixed(2)} ${X(W-72).toFixed(2)} ${((H-72)*842/H).toFixed(2)} re S /GS1 gs\n`;
+  for(const [cx,cy] of [[36,36],[W-36,36],[36,H-36],[W-36,H-36]])c+=diamond(cx,cy,5,WOOD);
+  const hd=i===0?header():contHeader();c+=hd.c;
+  const bodyH=rows.reduce((a,r)=>a+r.h,0);
+  if(emblem){const eh=700,ew=emblem.w/emblem.h*eh,cy=hd.top+bodyH/2;
+   c+=`/GSwm gs q ${X(ew).toFixed(2)} 0 0 ${((eh)*842/H).toFixed(2)} ${X(W/2-ew/2).toFixed(2)} ${Y(cy+eh/2).toFixed(2)} cm /Im0 Do Q /GS1 gs\n`;}
+  let usedH=0;for(const r of rows){c+=r.paint(hd.top+usedH);usedH+=r.h;}
+  c+=rule(footTop);
+  if(pages.length>1)c+=textAt(`صفحه‌ی ${faNum(i+1)} از ${faNum(pages.length)}`,"med",19,MUTED,M,footTop+42,"left");
+  const credit=song.credit&&song.credit.name?`GuitarKing · pvwvuow.github.io/guitarking  ·  ${song.credit.name}`:"GuitarKing · pvwvuow.github.io/guitarking";
+  c+=text(credit,"cinzel",21,INK_SOFT,W/2,footTop+42,2);
+  return c;});
+ // assemble PDF objects
+ const enc=new TextEncoder();const objs=new Map();let nextId=1;
+ const add=content=>{const id=nextId++;objs.set(id,content);return id;};
+ const streamObj=(dict,bytes)=>{const head=enc.encode(`<< ${dict} /Length ${bytes.length} >>\nstream\n`);
+  const tail=enc.encode("\nendstream");const b=new Uint8Array(head.length+bytes.length+tail.length);
+  b.set(head);b.set(bytes,head.length);b.set(tail,head.length+bytes.length);return b;};
+ const fontObj=(font,name,usedMap)=>{
+  const fileId=add(streamObj(`/Length1 ${font.buf.length}`,font.buf));
+  const sc=1000/font.upem,r=v=>Math.round(v*sc);
+  const descId=add(enc.encode(`<< /Type /FontDescriptor /FontName /${name} /Flags 4 /FontBBox [${font.bbox.map(r).join(" ")}] /ItalicAngle 0 /Ascent ${r(font.ascent)} /Descent ${r(font.descent)} /CapHeight 700 /StemV 80 /FontFile2 ${fileId} 0 R >>`));
+  const widths=[...usedMap.keys()].sort((a,b)=>a-b).map(g=>`${g} [${r(font.adv(g))}]`).join(" ");
+  const cidId=add(enc.encode(`<< /Type /Font /Subtype /CIDFontType2 /BaseFont /${name} /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> /FontDescriptor ${descId} 0 R /DW 500 /W [${widths}] >>`));
+  const entries=[...usedMap.entries()].filter(([g])=>g>0);
+  let tu="/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def\n/CMapName /Adobe-Identity-UCS def\n/CMapType 2 def\n1 begincodespacerange\n<0000> <FFFF>\nendcodespacerange\n";
+  for(let i=0;i<entries.length;i+=100){const chunk=entries.slice(i,i+100);
+   tu+=`${chunk.length} beginbfchar\n`+chunk.map(([g,cp])=>`<${g.toString(16).padStart(4,"0")}> <${cp.toString(16).padStart(4,"0")}>`).join("\n")+"\nendbfchar\n";}
+  tu+="endcmap\nCMapName currentdict /CMap defineresource pop\nend\nend";
+  const tuId=add(streamObj("",enc.encode(tu)));
+  return add(enc.encode(`<< /Type /Font /Subtype /Type0 /BaseFont /${name} /Encoding /Identity-H /DescendantFonts [${cidId} 0 R] /ToUnicode ${tuId} 0 R >>`));};
+ const fontIds={reg:fontObj(fonts.reg,"Vazirmatn",used.reg),
+  med:fontObj(fonts.med,"Vazirmatn-Medium",used.med),
+  xbold:fontObj(fonts.xbold,"Vazirmatn-ExtraBold",used.xbold),
+  cinzel:fontObj(fonts.cinzel,"CinzelDecorative-Bold",used.cinzel)};
+ let imgId=null;
+ if(emblem){
+  const alphaZ=await deflate(emblem.alpha),rgbZ=await deflate(emblem.rgb);
+  const smaskId=add(streamObj(`/Type /XObject /Subtype /Image /Width ${emblem.w} /Height ${emblem.h} /ColorSpace /DeviceGray /BitsPerComponent 8 /Filter /FlateDecode`,alphaZ));
+  imgId=add(streamObj(`/Type /XObject /Subtype /Image /Width ${emblem.w} /Height ${emblem.h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /FlateDecode /SMask ${smaskId} 0 R`,rgbZ));}
+ const gsWm=add(enc.encode("<< /Type /ExtGState /ca 0.06 /CA 0.06 >>"));
+ const gsWood=add(enc.encode("<< /Type /ExtGState /ca 0.75 /CA 0.75 >>"));
+ const gs1=add(enc.encode("<< /Type /ExtGState /ca 1 /CA 1 >>"));
+ const pagesId=add(null);
+ const catalogId=add(enc.encode(`<< /Type /Catalog /Pages ${pagesId} 0 R >>`));
+ const pageIds=[];
+ for(const content of pageContents){
+  const contId=add(streamObj("",enc.encode(content)));
+  pageIds.push(add(enc.encode(`<< /Type /Page /Parent ${pagesId} 0 R /MediaBox [0 0 595 842] /Resources << /Font << /Freg ${fontIds.reg} 0 R /Fmed ${fontIds.med} 0 R /Fxbold ${fontIds.xbold} 0 R /Fcinzel ${fontIds.cinzel} 0 R >> /ExtGState << /GSwm ${gsWm} 0 R /GSwood ${gsWood} 0 R /GS1 ${gs1} 0 R >> ${imgId?`/XObject << /Im0 ${imgId} 0 R >>`:""} >> /Contents ${contId} 0 R >>`)));}
+ objs.set(pagesId,enc.encode(`<< /Type /Pages /Kids [${pageIds.map(id=>id+" 0 R").join(" ")}] /Count ${pageIds.length} >>`));
+ const out=[];let pos=0;const push=b=>{out.push(b);pos+=b.length;};
+ const txt=s=>push(enc.encode(s));txt("%PDF-1.4\n%\xE2\xE3\xCF\xD3\n");
+ const off={};const total=nextId-1;
+ for(let id=1;id<=total;id++){off[id]=pos;txt(`${id} 0 obj\n`);push(objs.get(id));txt("\nendobj\n");}
+ const xref=pos;txt(`xref\n0 ${total+1}\n0000000000 65535 f \n`);
+ for(let id=1;id<=total;id++)txt(String(off[id]).padStart(10,"0")+" 00000 n \n");
+ txt(`trailer\n<< /Size ${total+1} /Root ${catalogId} 0 R >>\nstartxref\n${xref}\n%%EOF`);
+ const buf=new Uint8Array(pos);let k=0;for(const b of out){buf.set(b,k);k+=b.length;}return buf;}
 export default {
   async fetch(req) {
     const u = new URL(req.url);
