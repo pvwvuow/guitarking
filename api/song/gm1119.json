@@ -1,0 +1,199 @@
+{
+ "slug": "gm1119",
+ "title": "بسمه",
+ "artist": "بهنام بانی",
+ "titleEn": "Basame",
+ "artistEn": "Behnam Bani",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Cm",
+  "Gm",
+  "Fm",
+  "Ab",
+  "Bb",
+  "Ab-Bb-Cm",
+  "Fm-Gm-Ab"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1119/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1119",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/behnam-bani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1119.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بسمه هرچی تنها شدم شکستم دیگه بسمه / دلمو بازی نمیدم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بسمه"
+      },
+      {
+       "chord": "Gm",
+       "text": "هرچی تنها شدم"
+      },
+      {
+       "chord": "Cm",
+       "text": "شکستم دیگه بسمه /"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلمو بازی نمیدم"
+      }
+     ]
+    },
+    {
+     "text": "دیگه بسمه تنهایی / بزار حس کنم اینجایی / تو که میدونی هنوزم زخمه دلم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دیگه بسمه تنهایی /"
+      },
+      {
+       "chord": "Fm",
+       "text": "بزار حس کنم اینجایی /"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو که میدونی هنوزم زخمه"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلم"
+      }
+     ]
+    },
+    {
+     "text": "تو بری همه چی داغونه / همه چیه منی دیوونه / چجوری جداییتو بفهمه دلم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو بری همه چی داغونه /"
+      },
+      {
+       "chord": "Fm",
+       "text": "همه چیه منی دیوونه /"
+      },
+      {
+       "chord": "Ab",
+       "text": "چجوری جداییتو بفهمه"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "نرو رد نشو از دله سادم / نرو من که اجازه ندادم / نرو لعنتی اشک یه مرد و نریز",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نرو رد نشو از دله سادم /"
+      },
+      {
+       "chord": "Bb",
+       "text": "نرو من که اجازه ندادم /"
+      },
+      {
+       "chord": "Ab",
+       "text": "نرو لعنتی اشک یه مرد و"
+      },
+      {
+       "chord": "Gm",
+       "text": "نریز"
+      }
+     ]
+    },
+    {
+     "text": "نرو بسه غرورم و نشکن / نگو خسته شدی دیگه از من / نرو لعنتی هیچکی شبیه تو نیس",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نرو بسه غرورم و نشکن /"
+      },
+      {
+       "chord": "Bb",
+       "text": "نگو خسته شدی دیگه از من /"
+      },
+      {
+       "chord": "Ab",
+       "text": "نرو لعنتی هیچکی شبیه تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "نیس"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "چی به روز تو اومده آخه بگو / پس علاقه و عشق تو کو / چرا انقد سردی باهام",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چی به روز تو اومده آخه بگو /"
+      },
+      {
+       "chord": "Ab-Bb-Cm",
+       "text": "پس علاقه و عشق تو کو /"
+      },
+      {
+       "chord": "Fm-Gm-Ab",
+       "text": "چرا انقد"
+      },
+      {
+       "chord": "Ab",
+       "text": "سردی"
+      },
+      {
+       "chord": "Gm",
+       "text": "باهام"
+      }
+     ]
+    },
+    {
+     "text": "بخاطر من بگو اون که دل تو رو برده کیه / بگو فرقی که داره چیه / تو چرا بد کردی باهام",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بخاطر من بگو اون که دل تو رو برده کیه /"
+      },
+      {
+       "chord": "Ab-Bb-Cm",
+       "text": "بگو فرقی که داره چیه /"
+      },
+      {
+       "chord": "Fm-Gm-Ab",
+       "text": "تو چرا"
+      },
+      {
+       "chord": "Ab",
+       "text": "بد کردی"
+      },
+      {
+       "chord": "Gm",
+       "text": "باهام"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

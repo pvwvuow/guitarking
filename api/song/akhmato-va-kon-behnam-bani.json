@@ -1,0 +1,179 @@
+{
+ "slug": "akhmato-va-kon-behnam-bani",
+ "title": "اخماتو وا کن",
+ "artist": "بهنام بانی",
+ "titleEn": "Akhmato Va Kon",
+ "artistEn": "Behnam Bani",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 105,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "C",
+  "Gm",
+  "Am"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/akhmato-va-kon-behnam-bani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/akhmato-va-kon-behnam-bani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/behnam-bani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/akhmato-va-kon-behnam-bani.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "نه نمیشه از تو  دست کشید و",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نه نمیشه از تو "
+      },
+      {
+       "chord": "Bb",
+       "text": "دست کشید و"
+      }
+     ]
+    },
+    {
+     "text": "بدون تو  نفس کشید و",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بدون تو "
+      },
+      {
+       "chord": "Dm",
+       "text": "نفس کشید و"
+      }
+     ]
+    },
+    {
+     "text": "نمیشه بی‌تو  زندگی کرد، مگه کسی هست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نمیشه بی‌تو "
+      },
+      {
+       "chord": "Am",
+       "text": "زندگی کرد،"
+      },
+      {
+       "chord": "Dm",
+       "text": "مگه کسی هست"
+      }
+     ]
+    },
+    {
+     "text": "با عشقشم بتونه  بد شه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "با عشقشم بتونه "
+      },
+      {
+       "chord": "Bb",
+       "text": "بد شه"
+      }
+     ]
+    },
+    {
+     "text": "از این همه  علاقه رد شه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "از این همه "
+      },
+      {
+       "chord": "Dm",
+       "text": "علاقه رد شه"
+      }
+     ]
+    },
+    {
+     "text": "نمیشه آخه  بچگی کرد، مگه دسته توئه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نمیشه آخه "
+      },
+      {
+       "chord": "Am",
+       "text": "بچگی کرد،"
+      },
+      {
+       "chord": "Dm",
+       "text": "مگه دسته توئه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "دیوونه دیگه  اخماتو وا کن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دیوونه دیگه "
+      },
+      {
+       "chord": "Bb",
+       "text": "اخماتو وا کن"
+      }
+     ]
+    },
+    {
+     "text": "منو عشقم صدا کن،  توی چشمام نگاه کن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "منو عشقم صدا کن، "
+      },
+      {
+       "chord": "Dm",
+       "text": "توی چشمام نگاه کن"
+      }
+     ]
+    },
+    {
+     "text": "دیوونه دیگه  دارم هواتو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دیوونه دیگه "
+      },
+      {
+       "chord": "Am",
+       "text": "دارم هواتو"
+      }
+     ]
+    },
+    {
+     "text": "دلم آرومه با تو،  نبینم گریه‌هاتو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلم آرومه با تو، "
+      },
+      {
+       "chord": "Bb",
+       "text": "نبینم"
+      },
+      {
+       "chord": "C",
+       "text": "گریه‌هاتو"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

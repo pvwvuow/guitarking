@@ -1,0 +1,224 @@
+{
+ "slug": "gm-idx-19",
+ "title": "یک عشق و نصف",
+ "artist": "مسیح",
+ "titleEn": "Yek Eshgh-o Nesf",
+ "artistEn": "Masih",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Fm",
+  "Bb",
+  "Eb",
+  "Gm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm-idx-19/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-idx-19",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/masih/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm-idx-19.svg",
+ "sections": [
+  {
+   "label": "Verse",
+   "lines": [
+    {
+     "text": "Tonight can't come too soon, tomorrow can't be late Just because",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "Tonight can't come"
+      },
+      {
+       "chord": "Fm",
+       "text": "too soon,"
+      },
+      {
+       "chord": "Bb",
+       "text": "tomorrow"
+      },
+      {
+       "chord": "Eb",
+       "text": "can't be late"
+      },
+      {
+       "chord": "Cm",
+       "text": "Just because"
+      }
+     ]
+    },
+    {
+     "text": "lately I've been high on you, and it'll never fade cause every time",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "lately I've been high on you,"
+      },
+      {
+       "chord": "Fm",
+       "text": "and it'll never"
+      },
+      {
+       "chord": "Gm",
+       "text": "fade cause"
+      },
+      {
+       "chord": "Fm",
+       "text": "every"
+      },
+      {
+       "chord": "Cm",
+       "text": "time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Chorus",
+   "lines": [
+    {
+     "text": "You're comin', comin', comin' in that door",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "You're comin', comin',"
+      },
+      {
+       "chord": "Fm",
+       "text": "comin' in that door"
+      }
+     ]
+    },
+    {
+     "text": "I'm fallin' fallin' fallin' like never before",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "I'm fallin' fallin' fallin'"
+      },
+      {
+       "chord": "Eb",
+       "text": "like never before"
+      }
+     ]
+    },
+    {
+     "text": "So deep and deep and deeper than I've ever been",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "So deep and deep and deeper than"
+      },
+      {
+       "chord": "Fm",
+       "text": "I've ever been"
+      }
+     ]
+    },
+    {
+     "text": "And they you leave and make me fall in deeper again",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "And they you leave and make me"
+      },
+      {
+       "chord": "Eb",
+       "text": "fall in deeper"
+      },
+      {
+       "chord": "Cm",
+       "text": "again"
+      }
+     ]
+    },
+    {
+     "text": "again again again again",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "again again"
+      },
+      {
+       "chord": "Bb",
+       "text": "again"
+      },
+      {
+       "chord": "Eb",
+       "text": "again"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Verse 2",
+   "lines": [
+    {
+     "text": "And ooh baby you strike my heart coming in, and you leave with a parting shot",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "And ooh baby you strike my heart coming in,"
+      },
+      {
+       "chord": "Fm",
+       "text": "and you leave"
+      },
+      {
+       "chord": "Bb",
+       "text": "with a"
+      },
+      {
+       "chord": "Eb",
+       "text": "parting"
+      },
+      {
+       "chord": "Cm",
+       "text": "shot"
+      }
+     ]
+    },
+    {
+     "text": "I love you just like that, what we have is a love and a half",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "I love you just like that,"
+      },
+      {
+       "chord": "Fm",
+       "text": "what we have is"
+      },
+      {
+       "chord": "Gm",
+       "text": "a love"
+      },
+      {
+       "chord": "Fm",
+       "text": "and a"
+      },
+      {
+       "chord": "Cm",
+       "text": "half"
+      }
+     ]
+    },
+    {
+     "text": "You're comin' ...",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "You're comin' ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

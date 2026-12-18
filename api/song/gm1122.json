@@ -1,0 +1,257 @@
+{
+ "slug": "gm1122",
+ "title": "حیف 2",
+ "artist": "سامان جلیلی",
+ "titleEn": "Heyf 2",
+ "artistEn": "Saman Jalili",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m-G-A",
+  "Em-F#m-G",
+  "F#m",
+  "G",
+  "A",
+  "Em",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1122/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1122",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/saman-jalili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1122.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "اومدی عاشقم کنی یا که عذابم بشی درد دلامو یادته",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اومدی"
+      },
+      {
+       "chord": "F#m-G-A",
+       "text": "عاشقم کنی"
+      },
+      {
+       "chord": "F#m-G-A",
+       "text": "یا که عذابم بشی"
+      },
+      {
+       "chord": "Em-F#m-G",
+       "text": "درد دلامو یادته"
+      }
+     ]
+    },
+    {
+     "text": "رفتی که با نبودنت به گریه عادتم بدی بغض صدامو یادته",
+     "segments": [
+      {
+       "chord": "F#m-G-A",
+       "text": "رفتی که با نبودنت"
+      },
+      {
+       "chord": "F#m-G-A",
+       "text": "به گریه عادتم بدی"
+      },
+      {
+       "chord": "Em-F#m-G",
+       "text": "بغض صدامو یادته"
+      }
+     ]
+    },
+    {
+     "text": "لحظه شماری میکنم واسه روز تولدت واسه من آرزو شده که دعوتم کنی خودت",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "لحظه شماری میکنم"
+      },
+      {
+       "chord": "F#m",
+       "text": "واسه روز تولدت"
+      },
+      {
+       "chord": "G",
+       "text": "واسه من آرزو شده"
+      },
+      {
+       "chord": "F#m",
+       "text": "که دعوتم کنی خودت"
+      }
+     ]
+    },
+    {
+     "text": "من حتی راضیم به این نگاه بی تفاوت",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من حتی"
+      },
+      {
+       "chord": "A",
+       "text": "راضیم به این"
+      },
+      {
+       "chord": "Em",
+       "text": "نگاه"
+      },
+      {
+       "chord": "F#m",
+       "text": "بی تفاوت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "حیف دوست داشتنش حیف دل کنده بود حیف عاشق نبود حیف",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "حیف دوست داشتنش حیف"
+      },
+      {
+       "chord": "A",
+       "text": "دل کنده بود حیف"
+      },
+      {
+       "chord": "G",
+       "text": "عاشق نبود"
+      },
+      {
+       "chord": "F#m",
+       "text": "حیف"
+      }
+     ]
+    },
+    {
+     "text": "حیف دوس دارمش حیف دلتنگشم حیف عاشقشم حیف",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "حیف دوس دارمش حیف"
+      },
+      {
+       "chord": "A",
+       "text": "دلتنگشم حیف"
+      },
+      {
+       "chord": "G",
+       "text": "عاشقشم"
+      },
+      {
+       "chord": "F#m",
+       "text": "حیف"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "همیشه نیمه های شب تو رو بهونه میکنم دلتنگیامو یادته",
+     "segments": [
+      {
+       "chord": "F#m-G-A",
+       "text": "همیشه نیمه های شب"
+      },
+      {
+       "chord": "F#m-G-A",
+       "text": "تو رو بهونه میکنم"
+      },
+      {
+       "chord": "Em-F#m-G",
+       "text": "دلتنگیامو یادته"
+      }
+     ]
+    },
+    {
+     "text": "تو نیستی و برای من شبیه تو کسی نبود تنهایامو یادته",
+     "segments": [
+      {
+       "chord": "F#m-G-A",
+       "text": "تو نیستی و برای من"
+      },
+      {
+       "chord": "F#m-G-A",
+       "text": "شبیه تو کسی نبود"
+      },
+      {
+       "chord": "Em-F#m-G",
+       "text": "تنهایامو یادته"
+      }
+     ]
+    },
+    {
+     "text": "برای قاب عکس تو دوباره هدیه میخرم خودمو با خیال تو با گریه خونه میبرم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "برای قاب عکس تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "دوباره هدیه میخرم"
+      },
+      {
+       "chord": "G",
+       "text": "خودمو با خیال تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "با گریه خونه میبرم"
+      }
+     ]
+    },
+    {
+     "text": "من و دیوونه تر نکن بی تو چی اومده سرم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من و"
+      },
+      {
+       "chord": "A",
+       "text": "دیوونه تر نکن"
+      },
+      {
+       "chord": "Em",
+       "text": "بی تو چی"
+      },
+      {
+       "chord": "F#m",
+       "text": "اومده سرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «حیف دوست داشتنش»",
+   "lines": [
+    {
+     "text": "حیف دوست داشتنش …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "حیف دوست داشتنش …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

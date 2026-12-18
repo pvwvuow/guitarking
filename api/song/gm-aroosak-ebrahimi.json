@@ -1,0 +1,184 @@
+{
+ "slug": "gm-aroosak-ebrahimi",
+ "title": "عروسک",
+ "artist": "میثم ابراهیمی",
+ "titleEn": "Aroosak",
+ "artistEn": "Meysam Ebrahimi",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "D#m",
+  "G#m",
+  "B",
+  "Bbm",
+  "C#",
+  ""
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm-aroosak-ebrahimi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-aroosak-ebrahimi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/meysam-ebrahimi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm-aroosak-ebrahimi.svg",
+ "sections": [
+  {
+   "label": "برگه",
+   "lines": [
+    {
+     "text": "دست و دلم میلرزه نبینمت یه لحظه ... لبات اگه بخنده به گریه هام می ارزه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دست و دلم میلرزه نبینمت یه لحظه ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "لبات اگه بخنده به گریه هام می ارزه"
+      }
+     ]
+    },
+    {
+     "text": "شب شد و گیج و خستم در خونتون نشستم ... سوگولی نگاه کن من به ساز تو برقصم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "شب شد و گیج و خستم در خونتون نشستم ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "سوگولی نگاه کن من به ساز تو برقصم"
+      }
+     ]
+    },
+    {
+     "text": "نگو دیره نه نگو دیره دل من آروم نمیگیره ... آخه بگو توی دل من کی میتونه جتو بگیره",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "نگو دیره نه نگو دیره"
+      },
+      {
+       "chord": "B",
+       "text": "دل من آروم نمیگیره ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "آخه بگو توی دل من کی"
+      },
+      {
+       "chord": "D#m",
+       "text": "میتونه جتو بگیره"
+      }
+     ]
+    },
+    {
+     "text": "تو چشمات یه عشقه میباره چیکه چیکه ... بغل کن تو دستات بشم من تیکه تیکه —",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تو چشمات"
+      },
+      {
+       "chord": "B",
+       "text": "یه عشقه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میباره چیکه چیکه ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "بغل کن"
+      },
+      {
+       "chord": "C#",
+       "text": "تو دستات"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بشم من"
+      },
+      {
+       "chord": "G#m",
+       "text": "تیکه تیکه"
+      },
+      {
+       "chord": "D#m",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "تو چشمات یه عشقه میباره چیکه چیکه ... بغل کن تو دستات بشم من تیکه تیکه —",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تو چشمات"
+      },
+      {
+       "chord": "B",
+       "text": "یه عشقه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میباره چیکه چیکه ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "بغل کن"
+      },
+      {
+       "chord": "C#",
+       "text": "تو دستات"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بشم من"
+      },
+      {
+       "chord": "G#m",
+       "text": "تیکه تیکه"
+      },
+      {
+       "chord": "D#m",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "آهای عروسک جون واسه منه سرگردون ... ناز نکن شب من و توئه خوبه حال دوتامون (2)",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "آهای عروسک جون واسه منه سرگردون ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "ناز نکن شب من و"
+      },
+      {
+       "chord": "C#",
+       "text": "توئه خوبه حال"
+      },
+      {
+       "chord": "D#m",
+       "text": "دوتامون (2)"
+      }
+     ]
+    },
+    {
+     "text": "تو چشمات یه عشقه",
+     "segments": [
+      {
+       "chord": "",
+       "text": "تو چشمات یه عشقه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

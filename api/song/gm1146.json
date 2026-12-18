@@ -1,0 +1,250 @@
+{
+ "slug": "gm1146",
+ "title": "گیسو",
+ "artist": "فریدون آسرایی",
+ "titleEn": "Gisoo",
+ "artistEn": "Fereydoun Asraei",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "Am",
+  "Gm",
+  "C",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1146/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1146",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/fereydoun-asraei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1146.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "به دست امن یار من پرنده اعتماد میکرد ... شنیدن صداش انگار عمر منو زیاد میکرد",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "به دست امن"
+      },
+      {
+       "chord": "Bb",
+       "text": "یار من پرنده"
+      },
+      {
+       "chord": "Am",
+       "text": "اعتماد میکرد ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "شنیدن صداش"
+      },
+      {
+       "chord": "Bb",
+       "text": "انگار عمر"
+      },
+      {
+       "chord": "Am",
+       "text": "منو زیاد میکرد"
+      }
+     ]
+    },
+    {
+     "text": "مثال قاصدک تو باد نکنه بی دفاس یارم ... نمیومد به چشماش خب یعنی الان کجاس یارم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "مثال قاصدک"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو باد"
+      },
+      {
+       "chord": "Gm",
+       "text": "نکنه بی"
+      },
+      {
+       "chord": "Am",
+       "text": "دفاس یارم ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "نمیومد به"
+      },
+      {
+       "chord": "Bb",
+       "text": "چشماش خب"
+      },
+      {
+       "chord": "Gm",
+       "text": "یعنی الان"
+      },
+      {
+       "chord": "Am",
+       "text": "کجاس یارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "نصیبم از رخ ماهش به جز بغض غروبی نیست ... دریغا بخت ما انگار امانت دار خوبی نیست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نصیبم از"
+      },
+      {
+       "chord": "C",
+       "text": "رخ ماهش"
+      },
+      {
+       "chord": "Gm",
+       "text": "به جز بغض غروبی"
+      },
+      {
+       "chord": "Am",
+       "text": "نیست ..."
+      },
+      {
+       "chord": "C",
+       "text": "دریغا بخت ما"
+      },
+      {
+       "chord": "Gm",
+       "text": "انگار امانت دار"
+      },
+      {
+       "chord": "Am",
+       "text": "خوبی نیست"
+      }
+     ]
+    },
+    {
+     "text": "حسود به ما شبیخون دل بی کس دل تنها ... دیگه این یادگاری رو نمیشه پس گرفت از ما",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "حسود به ما"
+      },
+      {
+       "chord": "Am",
+       "text": "شبیخون دل"
+      },
+      {
+       "chord": "Gm",
+       "text": "بی کس دل"
+      },
+      {
+       "chord": "Am",
+       "text": "تنها ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "دیگه این یادگاری"
+      },
+      {
+       "chord": "Bb",
+       "text": "رو نمیشه پس"
+      },
+      {
+       "chord": "Am",
+       "text": "گرفت از ما"
+      }
+     ]
+    },
+    {
+     "text": "بگو طعنه زدن مردم دل بی صاحب مارو ... یه دم طاقت نمیاورد کسی مصائب مارو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بگو طعنه"
+      },
+      {
+       "chord": "Bb",
+       "text": "زدن مردم"
+      },
+      {
+       "chord": "Am",
+       "text": "دل بی صاحب مارو ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "یه دم طاقت"
+      },
+      {
+       "chord": "Bb",
+       "text": "نمیاورد کسی"
+      },
+      {
+       "chord": "Am",
+       "text": "مصائب مارو"
+      }
+     ]
+    },
+    {
+     "text": "نپرسیدم که اون چشما ادامه ی کدوم دریاس ... قسم به اون نگاه مست قیامت تو همین دنیاس",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نپرسیدم که"
+      },
+      {
+       "chord": "Bb",
+       "text": "اون چشما"
+      },
+      {
+       "chord": "Gm",
+       "text": "ادامه ی کدوم"
+      },
+      {
+       "chord": "Am",
+       "text": "دریاس ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "قسم به اون"
+      },
+      {
+       "chord": "Bb",
+       "text": "نگاه مست"
+      },
+      {
+       "chord": "Gm",
+       "text": "قیامت تو"
+      },
+      {
+       "chord": "Am",
+       "text": "همین دنیاس"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «به دست امن یار من»",
+   "lines": [
+    {
+     "text": "به دست امن یار من …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "به دست امن یار من …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "slug": "gm-negar-ehaam",
+ "title": "نگار",
+ "artist": "ایهام",
+ "titleEn": "Negar",
+ "artistEn": "Ehaam",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Bbm",
+  "C#",
+  "B",
+  "D#m",
+  "F#",
+  "G#m",
+  ""
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm-negar-ehaam/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-negar-ehaam",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ehaam/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm-negar-ehaam.svg",
+ "sections": [
+  {
+   "label": "برگه",
+   "lines": [
+    {
+     "text": "هی تو پروانه من همچو شمعم که هست رفتن تو بسوزم —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "هی تو پروانه من"
+      },
+      {
+       "chord": "C#",
+       "text": "همچو شمعم که هست"
+      },
+      {
+       "chord": "B",
+       "text": "رفتن"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو بسوزم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "رفته ای بی من ای بی وفا تو چه آورده ای به روزم —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "رفته ای بی من ای بی"
+      },
+      {
+       "chord": "C#",
+       "text": "وفا تو چه آورده"
+      },
+      {
+       "chord": "B",
+       "text": "ای به"
+      },
+      {
+       "chord": "D#m",
+       "text": "روزم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "بی خبر رفته ای و خبر از دل بی قرارم نداری",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "بی خبر رفته ای و"
+      },
+      {
+       "chord": "C#",
+       "text": "خبر از دل بی"
+      },
+      {
+       "chord": "B",
+       "text": "قرارم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نداری"
+      }
+     ]
+    },
+    {
+     "text": "آتشم میزند این تب عاشقی این غم بی قراری",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "آتشم میزند این"
+      },
+      {
+       "chord": "B",
+       "text": "تب عاشقی این"
+      },
+      {
+       "chord": "F#",
+       "text": "غم بی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "قراری"
+      }
+     ]
+    },
+    {
+     "text": "بی قرارم نگارم تیره شد روزگارم ابریم همچون باران",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "بی قرارم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نگارم"
+      },
+      {
+       "chord": "D#m",
+       "text": "تیره شد"
+      },
+      {
+       "chord": "Bbm",
+       "text": "روزگارم"
+      },
+      {
+       "chord": "D#m",
+       "text": "ابریم"
+      },
+      {
+       "chord": "F#",
+       "text": "همچون باران"
+      }
+     ]
+    },
+    {
+     "text": "کجایی ای جان که طاقت ندارم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "کجایی ای جان که"
+      },
+      {
+       "chord": "Bbm",
+       "text": "طاقت ندارم"
+      }
+     ]
+    },
+    {
+     "text": "بی قرارم نگارم ...",
+     "segments": [
+      {
+       "chord": "",
+       "text": "بی قرارم نگارم ..."
+      }
+     ]
+    },
+    {
+     "text": "در قفس مانده ام بی نفس مانده ام ای امان از جدایی",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "در قفس مانده ام بی"
+      },
+      {
+       "chord": "B",
+       "text": "نفس مانده ام ای"
+      },
+      {
+       "chord": "Bbm",
+       "text": "امان از"
+      },
+      {
+       "chord": "D#m",
+       "text": "جدایی"
+      }
+     ]
+    },
+    {
+     "text": "همچو لالایی خواب شیرین تو را خواهم ای دوست کجایی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "همچو لالایی خواب"
+      },
+      {
+       "chord": "G#m",
+       "text": "شیرین تو را"
+      },
+      {
+       "chord": "B",
+       "text": "خواهم ای دوست"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کجایی"
+      }
+     ]
+    },
+    {
+     "text": "همچو ماهی که در برکه قلب من عکس رویت نباشد",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "همچو ماهی که در"
+      },
+      {
+       "chord": "B",
+       "text": "برکه قلب من"
+      },
+      {
+       "chord": "Bbm",
+       "text": "عکس رویت"
+      },
+      {
+       "chord": "D#m",
+       "text": "نباشد"
+      }
+     ]
+    },
+    {
+     "text": "رفته ای تا دگر شوق دیدار من آرزویت نباشد آرزویت نباشد",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "رفته ای تا دگر شوق"
+      },
+      {
+       "chord": "G#m",
+       "text": "دیدار من آرزویت"
+      },
+      {
+       "chord": "B",
+       "text": "نباشد آرزویت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نباشد"
+      }
+     ]
+    },
+    {
+     "text": "آرزویت نباشد —",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "آرزویت"
+      },
+      {
+       "chord": "G#m",
+       "text": "نباشد"
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "بی قرارم نگارم ...",
+     "segments": [
+      {
+       "chord": "",
+       "text": "بی قرارم نگارم ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

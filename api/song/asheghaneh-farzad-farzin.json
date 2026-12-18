@@ -1,0 +1,320 @@
+{
+ "slug": "asheghaneh-farzad-farzin",
+ "title": "عاشقانه",
+ "artist": "فرزاد فرزین",
+ "titleEn": "Asheghaneh",
+ "artistEn": "Farzad Farzin",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": 88,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m",
+  "G",
+  "A",
+  "F#",
+  "D",
+  "Em"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/asheghaneh-farzad-farzin/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/asheghaneh-farzad-farzin",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farzad-farzin/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/asheghaneh-farzad-farzin.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "وقتی یاد تو میفتم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "وقتی یاد تو میفتم"
+      }
+     ]
+    },
+    {
+     "text": "بایدم تو هر نفس  بغضم بگیره",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "بایدم تو هر نفس "
+      },
+      {
+       "chord": "G",
+       "text": "بغضم بگیره"
+      }
+     ]
+    },
+    {
+     "text": "من فراموشی بگیرم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "من فراموشی بگیرم"
+      }
+     ]
+    },
+    {
+     "text": "اون همه خاطره رو  یادم نمیره، نمیره",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "اون همه خاطره رو "
+      },
+      {
+       "chord": "G",
+       "text": "یادم"
+      },
+      {
+       "chord": "D",
+       "text": "نمیره، نمیره"
+      }
+     ]
+    },
+    {
+     "text": "همه جا با توام عشقم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "همه جا با توام عشقم"
+      }
+     ]
+    },
+    {
+     "text": "همه جا کنارمی  واسه همیشه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "همه جا کنارمی "
+      },
+      {
+       "chord": "G",
+       "text": "واسه همیشه"
+      }
+     ]
+    },
+    {
+     "text": "هر جای دنیا که باشیم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "هر جای دنیا که باشیم"
+      }
+     ]
+    },
+    {
+     "text": "ما که حسمون بهم  عوض نمیشه، نمیشه",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "ما که حسمون بهم "
+      },
+      {
+       "chord": "G",
+       "text": "عوض"
+      },
+      {
+       "chord": "D",
+       "text": "نمیشه، نمیشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "میدونی دوست دارم هر  جا باشی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "میدونی دوست دارم هر "
+      },
+      {
+       "chord": "G",
+       "text": "جا باشی"
+      }
+     ]
+    },
+    {
+     "text": "حتی از من اگه  جدا شی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "حتی از من اگه "
+      },
+      {
+       "chord": "Em",
+       "text": "جدا شی"
+      }
+     ]
+    },
+    {
+     "text": "بازم بغضت تو صدامه و",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "بازم بغضت تو صدامه و"
+      }
+     ]
+    },
+    {
+     "text": "عشقت تنها تکیه‌گاهمه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "عشقت تنها تکیه‌گاهمه"
+      }
+     ]
+    },
+    {
+     "text": "دوست دارم آرزومی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "دوست دارم آرزومی"
+      }
+     ]
+    },
+    {
+     "text": "هر جا میرم روبه‌رومی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "هر جا میرم روبه‌رومی"
+      }
+     ]
+    },
+    {
+     "text": "حسم با تو عاشقونه‌ست و",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "حسم با تو عاشقونه‌ست و"
+      }
+     ]
+    },
+    {
+     "text": "این حال من یه  نشونه‌ست",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "این حال من یه "
+      },
+      {
+       "chord": "F#",
+       "text": "نشونه‌ست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (سپس همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "من که زندگی ندارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "من که زندگی ندارم"
+      }
+     ]
+    },
+    {
+     "text": "واسه من درد نبودن تو  کم نیست",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "واسه من درد نبودن تو "
+      },
+      {
+       "chord": "G",
+       "text": "کم نیست"
+      }
+     ]
+    },
+    {
+     "text": "آره زنده موندم اما",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "آره زنده موندم اما"
+      }
+     ]
+    },
+    {
+     "text": "زندگی نکردنم  دست خودم نیست",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "زندگی نکردنم "
+      },
+      {
+       "chord": "D",
+       "text": "دست خودم نیست"
+      }
+     ]
+    },
+    {
+     "text": "شاید از خودت بپرسی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "شاید از خودت بپرسی"
+      }
+     ]
+    },
+    {
+     "text": "عشق دیوونم چرا  آدم نمیشه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "عشق دیوونم چرا "
+      },
+      {
+       "chord": "G",
+       "text": "آدم نمیشه"
+      }
+     ]
+    },
+    {
+     "text": "چرا بعد این همه سال",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "چرا بعد این همه سال"
+      }
+     ]
+    },
+    {
+     "text": "حتی یک شب به  تو حسم کم نمیشه، نمیشه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "حتی یک شب به "
+      },
+      {
+       "chord": "D",
+       "text": "تو حسم"
+      },
+      {
+       "chord": "G",
+       "text": "کم"
+      },
+      {
+       "chord": "F#",
+       "text": "نمیشه، نمیشه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,562 @@
+{
+ "slug": "atre-moohat",
+ "title": "عطر موهات",
+ "artist": "بابک جهانبخش",
+ "titleEn": "Atre Moohat",
+ "artistEn": "Babak Jahanbakhsh",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": 65,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G#m",
+  "E",
+  "C#m",
+  "B",
+  "A",
+  "F#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/atre-moohat/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/atre-moohat",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/atre-moohat.svg",
+ "sections": [
+  {
+   "label": "اینترو",
+   "lines": [
+    {
+     "text": "— — — —",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "—"
+      },
+      {
+       "chord": "E",
+       "text": "—"
+      },
+      {
+       "chord": "G#m",
+       "text": "—"
+      },
+      {
+       "chord": "E",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند اول",
+   "lines": [
+    {
+     "text": "زندگیمو با خودت بردی ولی تا می‌شد خاطره جا گذاشتی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "زندگیمو با خودت"
+      },
+      {
+       "chord": "G#m",
+       "text": "بردی"
+      },
+      {
+       "chord": "C#m",
+       "text": "ولی تا می‌شد"
+      },
+      {
+       "chord": "C#m",
+       "text": "خاطره"
+      },
+      {
+       "chord": "B",
+       "text": "جا"
+      },
+      {
+       "chord": "A",
+       "text": "گذاشتی"
+      }
+     ]
+    },
+    {
+     "text": "رو تموم لحظه‌های خوبمون چشماتو بستی و پا گذاشتی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "رو تموم"
+      },
+      {
+       "chord": "C#m",
+       "text": "لحظه‌های خوبمون"
+      },
+      {
+       "chord": "B",
+       "text": "چشماتو"
+      },
+      {
+       "chord": "A",
+       "text": "بستی و پا"
+      },
+      {
+       "chord": "A",
+       "text": "گذاشتی"
+      }
+     ]
+    },
+    {
+     "text": "تنهایی سهم من از عشق توئه منی که زیاده خواهی کردم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "تنهایی"
+      },
+      {
+       "chord": "E",
+       "text": "سهم من از"
+      },
+      {
+       "chord": "E",
+       "text": "عشق توئه"
+      },
+      {
+       "chord": "C#m",
+       "text": "منی که زیاده"
+      },
+      {
+       "chord": "B",
+       "text": "خواهی"
+      },
+      {
+       "chord": "A",
+       "text": "کردم"
+      }
+     ]
+    },
+    {
+     "text": "وقتی ساکتو می‌بستی ندیدی قبل تو قلبمو راهی کردم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "وقتی ساکتو"
+      },
+      {
+       "chord": "C#m",
+       "text": "می‌بستی ندیدی"
+      },
+      {
+       "chord": "B",
+       "text": "قبل تو قلبمو"
+      },
+      {
+       "chord": "A",
+       "text": "راهی"
+      },
+      {
+       "chord": "G#m",
+       "text": "کردم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "غم دوری تو از کنار من حتی وقتایی که شادم نمیره",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "غم دوری"
+      },
+      {
+       "chord": "C#m",
+       "text": "تو از کنار"
+      },
+      {
+       "chord": "C#m",
+       "text": "من حتی"
+      },
+      {
+       "chord": "G#m",
+       "text": "وقتایی که شادم"
+      },
+      {
+       "chord": "E",
+       "text": "نمیره"
+      }
+     ]
+    },
+    {
+     "text": "هرچقد دور شده باشی بازم عطر موهاتو که یادم نمیره",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "هرچقد"
+      },
+      {
+       "chord": "B",
+       "text": "دور شده"
+      },
+      {
+       "chord": "C#m",
+       "text": "باشی"
+      },
+      {
+       "chord": "B",
+       "text": "بازم"
+      },
+      {
+       "chord": "A",
+       "text": "عطر"
+      },
+      {
+       "chord": "G#m",
+       "text": "موهاتو که یادم"
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیره"
+      }
+     ]
+    },
+    {
+     "text": "ساده دل کندی از این عشق ولی دل من اگه بخوادم نمیره",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "ساده دل"
+      },
+      {
+       "chord": "B",
+       "text": "کندی از این"
+      },
+      {
+       "chord": "C#m",
+       "text": "عشق"
+      },
+      {
+       "chord": "B",
+       "text": "ولی"
+      },
+      {
+       "chord": "A",
+       "text": "دل من"
+      },
+      {
+       "chord": "E",
+       "text": "اگه بخوادم"
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "میان‌نوازی",
+   "lines": [
+    {
+     "text": "— — — — — — —",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "—"
+      },
+      {
+       "chord": "C#m",
+       "text": "—"
+      },
+      {
+       "chord": "F#m",
+       "text": "—"
+      },
+      {
+       "chord": "G#m",
+       "text": "—"
+      },
+      {
+       "chord": "E",
+       "text": "—"
+      },
+      {
+       "chord": "G#m",
+       "text": "—"
+      },
+      {
+       "chord": "A",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند دوم",
+   "lines": [
+    {
+     "text": "این همه عکسی که جا مونده ازت شک ندارم عمرمو میده به باد",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "این"
+      },
+      {
+       "chord": "F#m",
+       "text": "همه"
+      },
+      {
+       "chord": "A",
+       "text": "عکسی که جا"
+      },
+      {
+       "chord": "C#m",
+       "text": "مونده ازت شک"
+      },
+      {
+       "chord": "B",
+       "text": "ندارم"
+      },
+      {
+       "chord": "A",
+       "text": "عمرمو"
+      },
+      {
+       "chord": "G#m",
+       "text": "میده به باد"
+      }
+     ]
+    },
+    {
+     "text": "یقه‌مو می‌گیره پرت می‌کنه سمت هر خاطره که دلش بخواد",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "یقه‌مو"
+      },
+      {
+       "chord": "E",
+       "text": "می‌گیره پرت"
+      },
+      {
+       "chord": "B",
+       "text": "می‌کنه سمت"
+      },
+      {
+       "chord": "A",
+       "text": "هر"
+      },
+      {
+       "chord": "G#m",
+       "text": "خاطره"
+      },
+      {
+       "chord": "A",
+       "text": "که"
+      },
+      {
+       "chord": "F#m",
+       "text": "دلش بخواد"
+      }
+     ]
+    },
+    {
+     "text": "هنوز آروم‌ترین جای جهان واسه من میون آغوش توئه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "هنوز آروم‌ترین"
+      },
+      {
+       "chord": "A",
+       "text": "جای"
+      },
+      {
+       "chord": "B",
+       "text": "جهان"
+      },
+      {
+       "chord": "C#m",
+       "text": "واسه"
+      },
+      {
+       "chord": "B",
+       "text": "من"
+      },
+      {
+       "chord": "A",
+       "text": "میون آغوش"
+      },
+      {
+       "chord": "G#m",
+       "text": "توئه"
+      }
+     ]
+    },
+    {
+     "text": "مقصد هر شب دلتنگی‌هام گوشی همیشه خاموش توئه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "مقصد"
+      },
+      {
+       "chord": "E",
+       "text": "هر شب دلتنگی‌هام"
+      },
+      {
+       "chord": "B",
+       "text": "گوشی"
+      },
+      {
+       "chord": "A",
+       "text": "همیشه"
+      },
+      {
+       "chord": "G#m",
+       "text": "خاموش"
+      },
+      {
+       "chord": "F#m",
+       "text": "توئه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "میان‌نوازی",
+   "lines": [
+    {
+     "text": "— —",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "—"
+      },
+      {
+       "chord": "F#m",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار)",
+   "lines": [
+    {
+     "text": "غم دوری تو از کنار من حتی وقتایی که شادم نمیره",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "غم دوری"
+      },
+      {
+       "chord": "C#m",
+       "text": "تو از کنار"
+      },
+      {
+       "chord": "C#m",
+       "text": "من حتی"
+      },
+      {
+       "chord": "G#m",
+       "text": "وقتایی که شادم"
+      },
+      {
+       "chord": "G#m",
+       "text": "نمیره"
+      }
+     ]
+    },
+    {
+     "text": "هرچقد دور شده باشی بازم عطر موهاتو که یادم نمیره",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "هرچقد"
+      },
+      {
+       "chord": "B",
+       "text": "دور شده"
+      },
+      {
+       "chord": "C#m",
+       "text": "باشی"
+      },
+      {
+       "chord": "B",
+       "text": "بازم"
+      },
+      {
+       "chord": "A",
+       "text": "عطر"
+      },
+      {
+       "chord": "G#m",
+       "text": "موهاتو که یادم"
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیره"
+      }
+     ]
+    },
+    {
+     "text": "ساده دل کندی از این عشق ولی دل من اگه بخوادم نمیره",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "ساده دل"
+      },
+      {
+       "chord": "B",
+       "text": "کندی از این"
+      },
+      {
+       "chord": "C#m",
+       "text": "عشق"
+      },
+      {
+       "chord": "B",
+       "text": "ولی"
+      },
+      {
+       "chord": "A",
+       "text": "دل من"
+      },
+      {
+       "chord": "E",
+       "text": "اگه بخوادم"
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "اوترو",
+   "lines": [
+    {
+     "text": "—",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

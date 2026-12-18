@@ -1,0 +1,156 @@
+{
+ "slug": "cheraghooni-ali-yasini",
+ "title": "چراغونی",
+ "artist": "علی یاسینی",
+ "titleEn": "Cheraghooni",
+ "artistEn": "Ali Yasini",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 92,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "F",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/cheraghooni-ali-yasini/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/cheraghooni-ali-yasini",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-yasini/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/cheraghooni-ali-yasini.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "گفته بودم بری  زندگی نمی‌کنم یه  روزم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "گفته بودم بری "
+      },
+      {
+       "chord": "Am",
+       "text": "زندگی نمی‌کنم یه "
+      },
+      {
+       "chord": "F",
+       "text": "روزم"
+      }
+     ]
+    },
+    {
+     "text": "گفته بودم بعد تو  می‌میرم و زندم هنوزم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "گفته بودم بعد تو "
+      },
+      {
+       "chord": "Am",
+       "text": "می‌میرم و"
+      },
+      {
+       "chord": "F",
+       "text": "زندم"
+      },
+      {
+       "chord": "G",
+       "text": "هنوزم"
+      }
+     ]
+    },
+    {
+     "text": "ولی یه زخمایی هست  بدتر از مرگه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ولی یه زخمایی هست "
+      },
+      {
+       "chord": "F",
+       "text": "بدتر از مرگه"
+      }
+     ]
+    },
+    {
+     "text": "بد شدی، بد نبودم  باهات یه دفعه‌م که",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بد شدی، بد نبودم "
+      },
+      {
+       "chord": "Em",
+       "text": "باهات یه"
+      },
+      {
+       "chord": "F",
+       "text": "دفعه‌م که"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "تو کجایی الان",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو کجایی الان"
+      }
+     ]
+    },
+    {
+     "text": "ببین دنبال تو  چجوری می‌گردم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ببین دنبال تو "
+      },
+      {
+       "chord": "F",
+       "text": "چجوری می‌گردم"
+      }
+     ]
+    },
+    {
+     "text": "بودی شهرو  چراغونی می‌کردم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بودی شهرو "
+      },
+      {
+       "chord": "G",
+       "text": "چراغونی می‌کردم"
+      }
+     ]
+    },
+    {
+     "text": "من تو رو  زندونی می‌کردم که  نری فقط",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من تو رو "
+      },
+      {
+       "chord": "Am",
+       "text": "زندونی می‌کردم که "
+      },
+      {
+       "chord": "F",
+       "text": "نری فقط"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

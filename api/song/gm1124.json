@@ -1,0 +1,248 @@
+{
+ "slug": "gm1124",
+ "title": "ماه دلم",
+ "artist": "هوروش بند",
+ "titleEn": "Mah-e Delam",
+ "artistEn": "Hoorosh Band",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "C#m",
+  "E",
+  "Bm",
+  "D",
+  "C#m-Bm-A",
+  "Bm-C#m-D-E",
+  "E-Bm-C#m-D",
+  "Bm-C#m",
+  "E-A",
+  "E-D"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1124/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1124",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hoorosh-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1124.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ای ماه دلم اشکامو ببین ببین که از توو سینه پر میزنه به هر دری در میزنه تو رو خدا ببین",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "ای"
+      },
+      {
+       "chord": "E",
+       "text": "ماه"
+      },
+      {
+       "chord": "C#m",
+       "text": "دلم"
+      },
+      {
+       "chord": "E",
+       "text": "اشکامو"
+      },
+      {
+       "chord": "Bm",
+       "text": "ببین ببین"
+      },
+      {
+       "chord": "D",
+       "text": "که از توو سینه پر میزنه"
+      },
+      {
+       "chord": "E",
+       "text": "به هر دری"
+      },
+      {
+       "chord": "C#m-Bm-A",
+       "text": "در میزنه تو رو خدا ببین"
+      }
+     ]
+    },
+    {
+     "text": "درمونه دلم، دیدار توئه چجوری آرومشم کنم دلی رو که اینجوری گرفتاره توئه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "درمونه"
+      },
+      {
+       "chord": "E",
+       "text": "دلم،"
+      },
+      {
+       "chord": "C#m",
+       "text": "دیدار"
+      },
+      {
+       "chord": "E",
+       "text": "توئه"
+      },
+      {
+       "chord": "Bm",
+       "text": "چجوری"
+      },
+      {
+       "chord": "D",
+       "text": "آرومشم کنم"
+      },
+      {
+       "chord": "E",
+       "text": "دلی رو که"
+      },
+      {
+       "chord": "C#m-Bm-A",
+       "text": "اینجوری گرفتاره توئه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بیا پیشه دلم؛ باش یکم / یا بیا و نیفت از چشمم / یا که این دل و از جاش بکن ماه من",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "بیا پیشه دلم؛ باش یکم /"
+      },
+      {
+       "chord": "Bm",
+       "text": "یا بیا و نیفت از چشمم /"
+      },
+      {
+       "chord": "C#m",
+       "text": "یا که این دل و از جاش بکن ماه من"
+      }
+     ]
+    },
+    {
+     "text": "بیا پیشه دلم باش یکم",
+     "segments": [
+      {
+       "chord": "Bm-C#m-D-E",
+       "text": "بیا پیشه دلم"
+      },
+      {
+       "chord": "C#m",
+       "text": "باش یکم"
+      }
+     ]
+    },
+    {
+     "text": "یا بیا و نیفت از چشمم",
+     "segments": [
+      {
+       "chord": "Bm-C#m-D-E",
+       "text": "یا بیا و نیفت از چشمم"
+      }
+     ]
+    },
+    {
+     "text": "یا که این دل و از جاش بکن ماه من",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "یا که"
+      },
+      {
+       "chord": "E-Bm-C#m-D",
+       "text": "این دل و از جاش"
+      },
+      {
+       "chord": "Bm-C#m",
+       "text": "بکن"
+      },
+      {
+       "chord": "E",
+       "text": "ماه من"
+      }
+     ]
+    },
+    {
+     "text": "هیــــ",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "هیــــ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تموم این شبا رو با یادت قدم زدم این کوچه ها شاهد بپرس چجوره حال این عاشق",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تموم"
+      },
+      {
+       "chord": "E-A",
+       "text": "این شبا رو با"
+      },
+      {
+       "chord": "C#m",
+       "text": "یادت"
+      },
+      {
+       "chord": "E-D",
+       "text": "قدم زدم این کوچه ها"
+      },
+      {
+       "chord": "Bm",
+       "text": "شاهد بپرس"
+      },
+      {
+       "chord": "C#m",
+       "text": "چجوره حال این عاشق"
+      }
+     ]
+    },
+    {
+     "text": "همه درا رو بستی روم آخر چجور بیام سراغ تو تا که بشینم این گوشه دری واشه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "همه"
+      },
+      {
+       "chord": "E-A",
+       "text": "درا رو بستی"
+      },
+      {
+       "chord": "C#m",
+       "text": "روم"
+      },
+      {
+       "chord": "E-D",
+       "text": "آخر چجور بیام"
+      },
+      {
+       "chord": "Bm",
+       "text": "سراغ تو تا که"
+      },
+      {
+       "chord": "C#m",
+       "text": "بشینم این گوشه دری واشه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

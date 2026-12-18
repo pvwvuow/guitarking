@@ -1,0 +1,186 @@
+{
+ "slug": "gm-bilmece-yalcintas",
+ "title": "Bilmece",
+ "artist": "İlyas Yalçıntaş",
+ "titleEn": "Bilmece",
+ "artistEn": "İlyas Yalçıntaş",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "Em",
+  "A",
+  "Bm",
+  "G"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm-bilmece-yalcintas/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-bilmece-yalcintas",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ilyas-yalcintas/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm-bilmece-yalcintas.svg",
+ "sections": [
+  {
+   "label": "برگه",
+   "lines": [
+    {
+     "text": "Gel aşka çare bulunmuş bize",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Gel aşka çare bulunmuş"
+      },
+      {
+       "chord": "Em",
+       "text": "bize"
+      }
+     ]
+    },
+    {
+     "text": "Bitti o bilmece",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "Bitti o bilmece"
+      }
+     ]
+    },
+    {
+     "text": "Son şarkı bu küskün hallere",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Son şarkı bu küskün"
+      },
+      {
+       "chord": "Em",
+       "text": "hallere"
+      }
+     ]
+    },
+    {
+     "text": "Ayrı kalma öylece içimde mevsim hep ılık",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "Ayrı kalma"
+      },
+      {
+       "chord": "Bm",
+       "text": "öylece"
+      },
+      {
+       "chord": "A",
+       "text": "içimde mevsim"
+      },
+      {
+       "chord": "G",
+       "text": "hep ılık"
+      }
+     ]
+    },
+    {
+     "text": "Gönüllere gün doğmalık Dön Artık",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "Gönüllere gün"
+      },
+      {
+       "chord": "F#m",
+       "text": "doğmalık Dön"
+      },
+      {
+       "chord": "Bm",
+       "text": "Artık"
+      }
+     ]
+    },
+    {
+     "text": "Yüzümden oldu ayrılık",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "Yüzümden oldu"
+      },
+      {
+       "chord": "G",
+       "text": "ayrılık"
+      }
+     ]
+    },
+    {
+     "text": "Bağışla kalbi tertemiz saflık —",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "Bağışla kalbi"
+      },
+      {
+       "chord": "A",
+       "text": "tertemiz"
+      },
+      {
+       "chord": "G",
+       "text": "saflık"
+      },
+      {
+       "chord": "F#m",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "Ben Ağlarım Seninle Ağlarım",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Ben Ağlarım Seninle Ağlarım"
+      }
+     ]
+    },
+    {
+     "text": "Yazarız derdi tüm şehirlere Cennet Yanım",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "Yazarız derdi tüm şehirlere"
+      },
+      {
+       "chord": "G",
+       "text": "Cennet"
+      },
+      {
+       "chord": "Bm",
+       "text": "Yanım"
+      }
+     ]
+    },
+    {
+     "text": "Yolunla bağlıyım Gideriz belki tüm şehirlere",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "Yolunla bağlıyım"
+      },
+      {
+       "chord": "A",
+       "text": "Gideriz belki"
+      },
+      {
+       "chord": "G",
+       "text": "tüm"
+      },
+      {
+       "chord": "F#m",
+       "text": "şehirlere"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

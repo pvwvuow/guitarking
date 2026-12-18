@@ -1,0 +1,236 @@
+{
+ "slug": "gm1144",
+ "title": "نوش دارو",
+ "artist": "احسان خواجه‌امیری",
+ "titleEn": "Noosh Daroo",
+ "artistEn": "Ehsan Khajeh Amiri",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "F",
+  "Bb",
+  "C",
+  "Am",
+  "Gm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1144/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1144",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ehsan-khajeh-amiri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1144.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "مست و بی جان ای دیوانه ... خوابت برده در میخانه ای دیوانه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "مست"
+      },
+      {
+       "chord": "F",
+       "text": "و بی جان"
+      },
+      {
+       "chord": "Bb",
+       "text": "ای"
+      },
+      {
+       "chord": "Dm",
+       "text": "دیوانه ..."
+      },
+      {
+       "chord": "F",
+       "text": "خوابت برده"
+      },
+      {
+       "chord": "C",
+       "text": "در"
+      },
+      {
+       "chord": "Dm",
+       "text": "میخانه"
+      },
+      {
+       "chord": "Bb",
+       "text": "ای"
+      },
+      {
+       "chord": "Dm",
+       "text": "دیوانه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بزن و برقص و بنوش دل من بی عقل و هوش غم تو مگر کم شود از دوش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بزن و برقص"
+      },
+      {
+       "chord": "Bb",
+       "text": "و بنوش دل من بی عقل و هوش غم تو مگر"
+      },
+      {
+       "chord": "Am",
+       "text": "کم شود از دوش"
+      }
+     ]
+    },
+    {
+     "text": "نفس من و جان من غم خوش پنهان من تو همه ی درمان من ای من ای یار ای عشق",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نفس من و جان"
+      },
+      {
+       "chord": "Bb",
+       "text": "من غم خوش پنهان من تو همه ی درمان"
+      },
+      {
+       "chord": "Am",
+       "text": "من ای من"
+      },
+      {
+       "chord": "Bb",
+       "text": "ای یار"
+      },
+      {
+       "chord": "Dm",
+       "text": "ای عشق"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "آن دم خوش سحر آن که میزند به در کاش خود خود تو باشی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آن"
+      },
+      {
+       "chord": "Am",
+       "text": "دم"
+      },
+      {
+       "chord": "Dm",
+       "text": "خوش سحر"
+      },
+      {
+       "chord": "Am",
+       "text": "آن که"
+      },
+      {
+       "chord": "C",
+       "text": "میزند"
+      },
+      {
+       "chord": "Bb",
+       "text": "به در کاش خود"
+      },
+      {
+       "chord": "Am",
+       "text": "خود تو باشی"
+      }
+     ]
+    },
+    {
+     "text": "از شراب در بدن آنچه میرسد به من کاش خود خود تو باشی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "از"
+      },
+      {
+       "chord": "Am",
+       "text": "شراب در"
+      },
+      {
+       "chord": "Dm",
+       "text": "بدن"
+      },
+      {
+       "chord": "Am",
+       "text": "آنچه"
+      },
+      {
+       "chord": "C",
+       "text": "میرسد"
+      },
+      {
+       "chord": "Bb",
+       "text": "به من کاش خود"
+      },
+      {
+       "chord": "Am",
+       "text": "خود تو باشی"
+      }
+     ]
+    },
+    {
+     "text": "کاش خود خود تو باشی ... کاش خود خود تو باشی",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "کاش خود"
+      },
+      {
+       "chord": "C",
+       "text": "خود تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "باشی ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "کاش خود"
+      },
+      {
+       "chord": "C",
+       "text": "خود تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "باشی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «بزن و برقص و بنوش»",
+   "lines": [
+    {
+     "text": "بزن و برقص و بنوش …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "بزن و برقص و بنوش …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

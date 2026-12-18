@@ -1,0 +1,259 @@
+{
+ "slug": "ghesse-ye-eshgh-ebi",
+ "title": "قصه‌ی عشق",
+ "artist": "ابی",
+ "titleEn": "Ghesse Ye Eshgh",
+ "artistEn": "Ebi",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 118,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "A",
+  "Dm",
+  "Bb",
+  "Gm",
+  "D",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/ghesse-ye-eshgh-ebi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/ghesse-ye-eshgh-ebi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ebi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/ghesse-ye-eshgh-ebi.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "شب به اون چشمات  خواب نرسه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "شب به اون چشمات "
+      },
+      {
+       "chord": "Dm",
+       "text": "خواب نرسه"
+      }
+     ]
+    },
+    {
+     "text": "به تو می‌خوام  مهتاب نرسه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "به تو می‌خوام "
+      },
+      {
+       "chord": "Dm",
+       "text": "مهتاب نرسه"
+      }
+     ]
+    },
+    {
+     "text": "بریم اونجا، اونجا که دیگه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "بریم اونجا، اونجا که دیگه"
+      }
+     ]
+    },
+    {
+     "text": "به تو دست  آفتاب نرسه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "به تو دست "
+      },
+      {
+       "chord": "Dm",
+       "text": "آفتاب نرسه"
+      }
+     ]
+    },
+    {
+     "text": "عاشقت بودن  عشق منه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "عاشقت بودن "
+      },
+      {
+       "chord": "Dm",
+       "text": "عشق منه"
+      }
+     ]
+    },
+    {
+     "text": "اینو قلبم  فریاد می‌زنه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "اینو قلبم "
+      },
+      {
+       "chord": "Dm",
+       "text": "فریاد می‌زنه"
+      }
+     ]
+    },
+    {
+     "text": "گریه‌ی مستی  داره صدام",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "گریه‌ی مستی "
+      },
+      {
+       "chord": "Dm",
+       "text": "داره صدام"
+      }
+     ]
+    },
+    {
+     "text": "این صدای  عاشق شدنه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "این صدای "
+      },
+      {
+       "chord": "Dm",
+       "text": "عاشق شدنه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "قصه‌ی عشقت  باز تو  صدامه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "قصه‌ی عشقت "
+      },
+      {
+       "chord": "Bb",
+       "text": "باز تو "
+      },
+      {
+       "chord": "Dm",
+       "text": "صدامه"
+      }
+     ]
+    },
+    {
+     "text": "یه شب مستی  باز سر رامه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یه شب مستی "
+      },
+      {
+       "chord": "A",
+       "text": "باز سر رامه"
+      }
+     ]
+    },
+    {
+     "text": "یه نفس بیشتر  فاصله‌مون نیست",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "یه نفس بیشتر "
+      },
+      {
+       "chord": "Bb",
+       "text": "فاصله‌مون نیست"
+      }
+     ]
+    },
+    {
+     "text": "چه تب و تابی  باز تو شبامه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "چه تب و تابی "
+      },
+      {
+       "chord": "A",
+       "text": "باز تو شبامه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پل (سپس بند ۱ و همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "تو که مهتابی  تو شب  من",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو که مهتابی "
+      },
+      {
+       "chord": "D",
+       "text": "تو شب "
+      },
+      {
+       "chord": "Dm",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "تو که آوازی رو  لب من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تو که آوازی رو "
+      },
+      {
+       "chord": "C",
+       "text": "لب من"
+      }
+     ]
+    },
+    {
+     "text": "اومدی موندی  شکل  دعا",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اومدی موندی "
+      },
+      {
+       "chord": "D",
+       "text": "شکل "
+      },
+      {
+       "chord": "Dm",
+       "text": "دعا"
+      }
+     ]
+    },
+    {
+     "text": "توی هر یارب،  یارب من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "توی هر یارب، "
+      },
+      {
+       "chord": "C",
+       "text": "یارب من"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

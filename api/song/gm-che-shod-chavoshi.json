@@ -1,0 +1,185 @@
+{
+ "slug": "gm-che-shod-chavoshi",
+ "title": "چه شد",
+ "artist": "محسن چاوشی",
+ "titleEn": "Che Shod",
+ "artistEn": "Mohsen Chavoshi",
+ "key": "Ab",
+ "originalKey": "Ab",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Ab",
+  "Fm",
+  "Bbm",
+  "Db",
+  "Ebm",
+  "Bb",
+  ""
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm-che-shod-chavoshi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-che-shod-chavoshi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohsen-chavoshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm-che-shod-chavoshi.svg",
+ "sections": [
+  {
+   "label": "برگه",
+   "lines": [
+    {
+     "text": "چه شد که بار دگر یاد آشنا کردی ... چه شد که شیوه ی بیگانگی رها کردی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "چه شد که بار دگر"
+      },
+      {
+       "chord": "Fm",
+       "text": "یاد آشنا کردی ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "چه شد که"
+      },
+      {
+       "chord": "Fm",
+       "text": "شیوه ی بیگانگی"
+      },
+      {
+       "chord": "Ab",
+       "text": "رها کردی"
+      }
+     ]
+    },
+    {
+     "text": "به قهر رفتن و جور و جفا شعار تو بود ... چه شد که بر سر مهر آمدی وفا کردی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "به قهر رفتن و جور و جفا"
+      },
+      {
+       "chord": "Db",
+       "text": "شعار تو بود ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "چه شد که بر سر مهر آمدی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "وفا کردی"
+      }
+     ]
+    },
+    {
+     "text": "منم که جور و جفا دیدم و وفا کردم ... تویی که مهر و وفا دیدی و جفا کردی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "منم که جور و جفا دیدم و"
+      },
+      {
+       "chord": "Fm",
+       "text": "وفا کردم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "تویی که مهر و"
+      },
+      {
+       "chord": "Bb",
+       "text": "وفا دیدی و"
+      },
+      {
+       "chord": "Ebm",
+       "text": "جفا کردی"
+      }
+     ]
+    },
+    {
+     "text": "بیا که چشم تو تا شرم و ناز دارد کس ... نپرسد از تو که این ماجرا چرا کردی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بیا که چشم تو تا شرم و"
+      },
+      {
+       "chord": "Fm",
+       "text": "ناز دارد کس ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "نپرسد از تو که این"
+      },
+      {
+       "chord": "Ebm",
+       "text": "ماجرا چرا کردی"
+      }
+     ]
+    },
+    {
+     "text": "بیا که با همه نامهربانیت ای ماه ... خوش آمدی و گل آوردی و صفا کردی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "بیا که با همه"
+      },
+      {
+       "chord": "Fm",
+       "text": "نامهربانیت ای ماه ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "خوش آمدی و"
+      },
+      {
+       "chord": "Fm",
+       "text": "گل آوردی و"
+      },
+      {
+       "chord": "Ab",
+       "text": "صفا کردی"
+      }
+     ]
+    },
+    {
+     "text": "اگرچه کار جهان بر مراد ما نشود ... بیا که کار جهان بر مراد ما کردی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "اگرچه کار جهان بر"
+      },
+      {
+       "chord": "Fm",
+       "text": "مراد ما نشود ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "بیا که کار جهان بر"
+      },
+      {
+       "chord": "Bb",
+       "text": "مراد ما"
+      },
+      {
+       "chord": "Ebm",
+       "text": "کردی"
+      }
+     ]
+    },
+    {
+     "text": "بیا که چشم تو ...",
+     "segments": [
+      {
+       "chord": "",
+       "text": "بیا که چشم تو ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

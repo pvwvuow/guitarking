@@ -1,0 +1,110 @@
+{
+ "slug": "bahaneh-leila-forouhar",
+ "title": "بهانه",
+ "artist": "لیلا فروهر",
+ "titleEn": "Bahaneh",
+ "artistEn": "Leila Forouhar",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Bbm",
+  "Db",
+  "Eb"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/bahaneh-leila-forouhar/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/bahaneh-leila-forouhar",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/leila-forouhar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/bahaneh-leila-forouhar.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بهانه‌ی ترانه‌ی ساده‌ی عاشقونمی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بهانه‌ی ترانه‌ی ساده‌ی عاشقونمی"
+      }
+     ]
+    },
+    {
+     "text": "برای زنده بودنم  تو بهترین بهانه‌می",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "برای زنده بودنم "
+      },
+      {
+       "chord": "Fm",
+       "text": "تو بهترین بهانه‌می"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "تو مثه یه روز قشنگ  آفتابی",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "تو مثه یه روز قشنگ "
+      },
+      {
+       "chord": "Eb",
+       "text": "آفتابی"
+      }
+     ]
+    },
+    {
+     "text": "اومدی به آسمون قلبم  بتابی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "اومدی به آسمون قلبم "
+      },
+      {
+       "chord": "Bbm",
+       "text": "بتابی"
+      }
+     ]
+    },
+    {
+     "text": "اومدی از سرزمین  آرزو",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "اومدی از سرزمین "
+      },
+      {
+       "chord": "Eb",
+       "text": "آرزو"
+      }
+     ]
+    },
+    {
+     "text": "نقره‌ای‌تر از شبای  مهتابی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "نقره‌ای‌تر از شبای "
+      },
+      {
+       "chord": "Bbm",
+       "text": "مهتابی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "slug": "do-panjereh",
+ "title": "دو پنجره",
+ "artist": "گوگوش",
+ "titleEn": "Do Panjereh",
+ "artistEn": "Googoosh",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "F",
+  "Eb",
+  "Cm",
+  "D"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/do-panjereh/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/do-panjereh",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/googoosh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/do-panjereh.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "توی یک دیوار سنگی،  دو تا پنجره  اسیرن، دو تا خسته دو تا تنها،  یکیشون تو  یکیشون  من",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "توی یک دیوار سنگی، "
+      },
+      {
+       "chord": "F",
+       "text": "دو تا پنجره "
+      },
+      {
+       "chord": "Eb",
+       "text": "اسیرن، دو تا خسته دو تا تنها، "
+      },
+      {
+       "chord": "Cm",
+       "text": "یکیشون تو "
+      },
+      {
+       "chord": "F",
+       "text": "یکیشون "
+      },
+      {
+       "chord": "Gm",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "دیوار از سنگ سیاهه،  سنگ سرد و سخت  خارا، زده قفل بی‌صدایی  به لبای خسته‌ی  ما",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دیوار از سنگ سیاهه، "
+      },
+      {
+       "chord": "F",
+       "text": "سنگ سرد و سخت "
+      },
+      {
+       "chord": "Eb",
+       "text": "خارا، زده قفل بی‌صدایی "
+      },
+      {
+       "chord": "Cm",
+       "text": "به لبای خسته‌ی "
+      },
+      {
+       "chord": "Gm",
+       "text": "ما"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌تونیم  که بجنبیم، زیر سنگینی  دیوار، همه‌ی عشق من و  تو، قصه هست  قصه‌ی  دیوار",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نمی‌تونیم "
+      },
+      {
+       "chord": "Gm",
+       "text": "که بجنبیم، زیر سنگینی "
+      },
+      {
+       "chord": "Cm",
+       "text": "دیوار، همه‌ی عشق من و "
+      },
+      {
+       "chord": "Gm",
+       "text": "تو، قصه هست "
+      },
+      {
+       "chord": "Eb",
+       "text": "قصه‌ی "
+      },
+      {
+       "chord": "D",
+       "text": "دیوار"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "همیشه فاصله بوده،  بین دستای من و  تو، با همین تلخی گذشته،  شب و  روزای  من و  تو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "همیشه فاصله بوده، "
+      },
+      {
+       "chord": "Eb",
+       "text": "بین دستای من و "
+      },
+      {
+       "chord": "F",
+       "text": "تو، با همین تلخی گذشته، "
+      },
+      {
+       "chord": "Eb",
+       "text": "شب و "
+      },
+      {
+       "chord": "Cm",
+       "text": "روزای "
+      },
+      {
+       "chord": "F",
+       "text": "من و "
+      },
+      {
+       "chord": "Gm",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "راه دوری بین ما نیست،  اما باز اینم  زیاده، تنها پیوند من و  تو، دست  مهربون  باده",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "راه دوری بین ما نیست، "
+      },
+      {
+       "chord": "Eb",
+       "text": "اما باز اینم "
+      },
+      {
+       "chord": "F",
+       "text": "زیاده، تنها پیوند من و "
+      },
+      {
+       "chord": "Eb",
+       "text": "تو، دست "
+      },
+      {
+       "chord": "Cm",
+       "text": "مهربون "
+      },
+      {
+       "chord": "Gm",
+       "text": "باده"
+      }
+     ]
+    },
+    {
+     "text": "ما باید  اسیر بمونیم، زنده هستیم تا  اسیریم، واسه ما رهایی  مرگه، تا رها  بشیم  می‌میریم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ما باید "
+      },
+      {
+       "chord": "Gm",
+       "text": "اسیر بمونیم، زنده هستیم تا "
+      },
+      {
+       "chord": "Cm",
+       "text": "اسیریم، واسه ما رهایی "
+      },
+      {
+       "chord": "Gm",
+       "text": "مرگه، تا رها "
+      },
+      {
+       "chord": "Eb",
+       "text": "بشیم "
+      },
+      {
+       "chord": "D",
+       "text": "می‌میریم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پایان",
+   "lines": [
+    {
+     "text": "کاشکی این  دیوار خراب شه،  من و تو  با هم  بمیریم، توی یک  دنیای  دیگه، دستای همو  بگیریم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "کاشکی این "
+      },
+      {
+       "chord": "Eb",
+       "text": "دیوار خراب شه، "
+      },
+      {
+       "chord": "Gm",
+       "text": "من و تو "
+      },
+      {
+       "chord": "Eb",
+       "text": "با هم "
+      },
+      {
+       "chord": "Gm",
+       "text": "بمیریم، توی یک "
+      },
+      {
+       "chord": "Cm",
+       "text": "دنیای "
+      },
+      {
+       "chord": "F",
+       "text": "دیگه، دستای همو "
+      },
+      {
+       "chord": "D",
+       "text": "بگیریم"
+      }
+     ]
+    },
+    {
+     "text": "شاید  اونجا توی دل‌ها،  درد  بیزاری  نباشه، میون  پنجره‌هاشون،  دیگه دیواری  نباشه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "شاید "
+      },
+      {
+       "chord": "Eb",
+       "text": "اونجا توی دل‌ها، "
+      },
+      {
+       "chord": "Gm",
+       "text": "درد "
+      },
+      {
+       "chord": "Eb",
+       "text": "بیزاری "
+      },
+      {
+       "chord": "Gm",
+       "text": "نباشه، میون "
+      },
+      {
+       "chord": "Cm",
+       "text": "پنجره‌هاشون، "
+      },
+      {
+       "chord": "F",
+       "text": "دیگه دیواری "
+      },
+      {
+       "chord": "Gm",
+       "text": "نباشه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

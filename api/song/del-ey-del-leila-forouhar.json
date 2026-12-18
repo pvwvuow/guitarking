@@ -1,0 +1,207 @@
+{
+ "slug": "del-ey-del-leila-forouhar",
+ "title": "دل ای دل",
+ "artist": "لیلا فروهر",
+ "titleEn": "Del Ey Del",
+ "artistEn": "Leila Forouhar",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "G#m",
+  "F#",
+  "C#m",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/del-ey-del-leila-forouhar/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/del-ey-del-leila-forouhar",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/leila-forouhar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/del-ey-del-leila-forouhar.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دل ای دل، دل ای دل",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دل ای دل، دل"
+      },
+      {
+       "chord": "D#m",
+       "text": "ای دل"
+      }
+     ]
+    },
+    {
+     "text": "ای دل تو خریداری نداری",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "ای دل تو خریداری نداری"
+      }
+     ]
+    },
+    {
+     "text": "افسون شدی و  یاری نداری",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "افسون شدی و "
+      },
+      {
+       "chord": "D#m",
+       "text": "یاری نداری"
+      }
+     ]
+    },
+    {
+     "text": "نفرین به تو ای دل،  دل غافل",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "نفرین به تو ای دل، "
+      },
+      {
+       "chord": "C#m",
+       "text": "دل غافل"
+      }
+     ]
+    },
+    {
+     "text": "تو که گرمی بازاری  نداری",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "تو که گرمی بازاری "
+      },
+      {
+       "chord": "D#m",
+       "text": "نداری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "عشق مثل کبوتر  میاد یه روز رو بامت",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "عشق مثل کبوتر "
+      },
+      {
+       "chord": "F#",
+       "text": "میاد یه روز رو بامت"
+      }
+     ]
+    },
+    {
+     "text": "تن می‌ده به دامت،  می‌شه اسیر و رامت",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "تن می‌ده به دامت، "
+      },
+      {
+       "chord": "D#m",
+       "text": "می‌شه اسیر و رامت"
+      }
+     ]
+    },
+    {
+     "text": "روزی صد هزار بار  زنده می‌شی، می‌میری",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "روزی صد هزار بار "
+      },
+      {
+       "chord": "F#",
+       "text": "زنده می‌شی، می‌میری"
+      }
+     ]
+    },
+    {
+     "text": "با گوشه‌ی چشمی  دوباره جون می‌گیری",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "با گوشه‌ی چشمی "
+      },
+      {
+       "chord": "D#m",
+       "text": "دوباره جون می‌گیری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "تو که از عاشقی  خیری ندیدی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تو که از عاشقی "
+      },
+      {
+       "chord": "F#",
+       "text": "خیری ندیدی"
+      }
+     ]
+    },
+    {
+     "text": "یه عمری در پی عشقی  دویدی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "یه عمری در پی عشقی "
+      },
+      {
+       "chord": "D#m",
+       "text": "دویدی"
+      }
+     ]
+    },
+    {
+     "text": "ندیدی، ندیدی، یه  روز خوش ندیدی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "ندیدی، ندیدی، یه "
+      },
+      {
+       "chord": "F#",
+       "text": "روز خوش ندیدی"
+      }
+     ]
+    },
+    {
+     "text": "به حرفم رسیدی، به  عشقت نرسیدی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "به حرفم رسیدی، به "
+      },
+      {
+       "chord": "D#m",
+       "text": "عشقت نرسیدی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

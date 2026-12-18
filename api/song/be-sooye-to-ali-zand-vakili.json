@@ -1,0 +1,234 @@
+{
+ "slug": "be-sooye-to-ali-zand-vakili",
+ "title": "به سوی تو",
+ "artist": "علی زند وکیلی",
+ "titleEn": "Be Sooye To",
+ "artistEn": "Ali Zand Vakili",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 80,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "F",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/be-sooye-to-ali-zand-vakili/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/be-sooye-to-ali-zand-vakili",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-zand-vakili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/be-sooye-to-ali-zand-vakili.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "به سوی تو به شوق  روی تو به طرف کوی تو",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "به سوی تو به شوق "
+      },
+      {
+       "chord": "Am",
+       "text": "روی تو به طرف"
+      },
+      {
+       "chord": "F",
+       "text": "کوی تو"
+      }
+     ]
+    },
+    {
+     "text": "سپیده‌دم آیم مگر تو را  جویم، بگو کجایی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "سپیده‌دم آیم مگر تو را "
+      },
+      {
+       "chord": "G",
+       "text": "جویم، بگو کجایی"
+      }
+     ]
+    },
+    {
+     "text": "نشان تو گه از  زمین گاهی ز آسمان جویم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "نشان تو گه از "
+      },
+      {
+       "chord": "Em",
+       "text": "زمین گاهی ز"
+      },
+      {
+       "chord": "Am",
+       "text": "آسمان جویم"
+      }
+     ]
+    },
+    {
+     "text": "ببین چه بی‌پروا ره تو  می‌پویم، بگو کجایی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "ببین چه بی‌پروا ره تو "
+      },
+      {
+       "chord": "G",
+       "text": "می‌پویم، بگو کجایی"
+      }
+     ]
+    },
+    {
+     "text": "کی رود رخ ماهت از  نظرم، نظرم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "کی رود رخ ماهت از "
+      },
+      {
+       "chord": "Em",
+       "text": "نظرم، نظرم"
+      }
+     ]
+    },
+    {
+     "text": "به غیر نامت کی  نام دگر ببرم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "به غیر نامت کی "
+      },
+      {
+       "chord": "F",
+       "text": "نام دگر"
+      },
+      {
+       "chord": "G",
+       "text": "ببرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "اگر تو را جویم  حدیث دل گویم، بگو کجایی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "اگر تو را جویم "
+      },
+      {
+       "chord": "Em",
+       "text": "حدیث دل"
+      },
+      {
+       "chord": "G",
+       "text": "گویم، بگو کجایی"
+      }
+     ]
+    },
+    {
+     "text": "به دست تو دادم دل  پریشانم، دگر چه خواهی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "به دست تو دادم دل "
+      },
+      {
+       "chord": "Em",
+       "text": "پریشانم، دگر چه خواهی"
+      }
+     ]
+    },
+    {
+     "text": "فتاده‌ام از پا بگو  که از جانم، دگر چه خواهی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "فتاده‌ام از پا بگو "
+      },
+      {
+       "chord": "F",
+       "text": "که از"
+      },
+      {
+       "chord": "G",
+       "text": "جانم، دگر چه خواهی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "یک دم از خیال  من نمی‌روی ای غزال من",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یک دم از خیال "
+      },
+      {
+       "chord": "Em",
+       "text": "من نمی‌روی"
+      },
+      {
+       "chord": "Am",
+       "text": "ای غزال من"
+      }
+     ]
+    },
+    {
+     "text": "دگر چه پرسی ز  حال من",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دگر چه پرسی ز "
+      },
+      {
+       "chord": "G",
+       "text": "حال من"
+      }
+     ]
+    },
+    {
+     "text": "تا هستم من اسیر  کوی توام",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تا هستم من اسیر "
+      },
+      {
+       "chord": "Em",
+       "text": "کوی توام"
+      }
+     ]
+    },
+    {
+     "text": "به آرزوی  توام",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "به آرزوی "
+      },
+      {
+       "chord": "G",
+       "text": "توام"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

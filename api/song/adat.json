@@ -1,0 +1,219 @@
+{
+ "slug": "adat",
+ "title": "عادت",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Adat",
+ "artistEn": "Shadmehr Aghili",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 72,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Bb",
+  "Am",
+  "Gm",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/adat/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/adat",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/adat.svg",
+ "sections": [
+  {
+   "label": "ورس ۱",
+   "lines": [
+    {
+     "text": "آغوشتو به غیر من،  به روی هیشکی  وا نکن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آغوشتو به غیر من، "
+      },
+      {
+       "chord": "C",
+       "text": "به روی هیشکی "
+      },
+      {
+       "chord": "Bb",
+       "text": "وا نکن"
+      }
+     ]
+    },
+    {
+     "text": "منو از این دلخوشی و  آرامشم،  جدا نکن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "منو از این دلخوشی و "
+      },
+      {
+       "chord": "Bb",
+       "text": "آرامشم، "
+      },
+      {
+       "chord": "Gm",
+       "text": "جدا نکن"
+      }
+     ]
+    },
+    {
+     "text": "من برای با تو بودن،  پر عشق و خواهشم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "من برای با تو بودن، "
+      },
+      {
+       "chord": "F",
+       "text": "پر عشق و خواهشم"
+      }
+     ]
+    },
+    {
+     "text": "واسه بودن کنارت،  تو بگو  به هر کجا  پر می‌کشم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "واسه بودن کنارت، "
+      },
+      {
+       "chord": "Bb",
+       "text": "تو بگو "
+      },
+      {
+       "chord": "Gm",
+       "text": "به هر کجا "
+      },
+      {
+       "chord": "F",
+       "text": "پر می‌کشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "کراس",
+   "lines": [
+    {
+     "text": "منو تو آغوشت بگیر،  آغوش تو مقدسه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "منو تو آغوشت بگیر، "
+      },
+      {
+       "chord": "Gm",
+       "text": "آغوش تو مقدسه"
+      }
+     ]
+    },
+    {
+     "text": "بوسیدنت برای من،  تولد یک نفسه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بوسیدنت برای من، "
+      },
+      {
+       "chord": "Gm",
+       "text": "تولد یک نفسه"
+      }
+     ]
+    },
+    {
+     "text": "چشمای مهربون تو،  منو به آتیش می‌کشه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "چشمای مهربون تو، "
+      },
+      {
+       "chord": "Am",
+       "text": "منو به آتیش می‌کشه"
+      }
+     ]
+    },
+    {
+     "text": "نوازش دستای تو،  عادت ترکم نمی‌شه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نوازش دستای تو، "
+      },
+      {
+       "chord": "Gm",
+       "text": "عادت ترکم نمی‌شه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ورس ۲",
+   "lines": [
+    {
+     "text": "فقط تو آغوش خودم،  دغدغه‌هاتو  جا بذار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "فقط تو آغوش خودم، "
+      },
+      {
+       "chord": "C",
+       "text": "دغدغه‌هاتو "
+      },
+      {
+       "chord": "Bb",
+       "text": "جا بذار"
+      }
+     ]
+    },
+    {
+     "text": "به پای عشق من بمون،  هیچ‌کسو جای من نیار",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "به پای عشق من بمون، "
+      },
+      {
+       "chord": "Bb",
+       "text": "هیچ‌کسو جای من نیار"
+      }
+     ]
+    },
+    {
+     "text": "مهر لباتو رو تن و،  روی لب کسی نزن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مهر لباتو رو تن و، "
+      },
+      {
+       "chord": "Gm",
+       "text": "روی لب کسی نزن"
+      }
+     ]
+    },
+    {
+     "text": "فقط به من بوسه بزن،  به روح و جسم و تن من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "فقط به من بوسه بزن، "
+      },
+      {
+       "chord": "Gm",
+       "text": "به روح و جسم و تن من"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

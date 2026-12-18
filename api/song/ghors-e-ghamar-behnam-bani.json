@@ -1,0 +1,189 @@
+{
+ "slug": "ghors-e-ghamar-behnam-bani",
+ "title": "قرص قمر",
+ "artist": "بهنام بانی",
+ "titleEn": "Ghors-e Ghamar",
+ "artistEn": "Behnam Bani",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": 118,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "F#",
+  "C#",
+  "G#",
+  "B"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/ghors-e-ghamar-behnam-bani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/ghors-e-ghamar-behnam-bani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/behnam-bani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/ghors-e-ghamar-behnam-bani.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "عاشق و دربه‌درم،  تویی قرص قمرم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "عاشق و دربه‌درم، "
+      },
+      {
+       "chord": "F#",
+       "text": "تویی قرص قمرم"
+      }
+     ]
+    },
+    {
+     "text": "زده امشب به سرم که  دلت رو ببرم",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "زده امشب به سرم که "
+      },
+      {
+       "chord": "G#",
+       "text": "دلت رو ببرم"
+      }
+     ]
+    },
+    {
+     "text": "تویی طناز دلم،  محرم راز دلم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تویی طناز دلم، "
+      },
+      {
+       "chord": "F#",
+       "text": "محرم راز دلم"
+      }
+     ]
+    },
+    {
+     "text": "بس که دل بردی ازم،  دلبر و ناز دلم",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "بس که دل بردی ازم، "
+      },
+      {
+       "chord": "G#",
+       "text": "دلبر و ناز دلم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "دل، دل شده  دیوونه و مست",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "دل، دل شده "
+      },
+      {
+       "chord": "C#",
+       "text": "دیوونه و مست"
+      }
+     ]
+    },
+    {
+     "text": "عاشق‌تر از این دل  مگه هست",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "عاشق‌تر از این دل "
+      },
+      {
+       "chord": "G#",
+       "text": "مگه هست"
+      }
+     ]
+    },
+    {
+     "text": "تا تو نفس و  جان منی، تا تو سر و سامان منی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تا تو نفس و "
+      },
+      {
+       "chord": "Bbm",
+       "text": "جان منی، تا"
+      },
+      {
+       "chord": "F#",
+       "text": "تو سر و سامان منی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "عشقو مدیون توام،  آره مجنون توام",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "عشقو مدیون توام، "
+      },
+      {
+       "chord": "F#",
+       "text": "آره مجنون توام"
+      }
+     ]
+    },
+    {
+     "text": "من مجنونو ببین که  پریشون توام",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "من مجنونو ببین که "
+      },
+      {
+       "chord": "G#",
+       "text": "پریشون توام"
+      }
+     ]
+    },
+    {
+     "text": "تو که ماه و صنمی،  عاشقم شو یکمی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تو که ماه و صنمی، "
+      },
+      {
+       "chord": "F#",
+       "text": "عاشقم شو یکمی"
+      }
+     ]
+    },
+    {
+     "text": "تو که ماه و صنمی،  عاشقم شو یکمی",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "تو که ماه و صنمی، "
+      },
+      {
+       "chord": "G#",
+       "text": "عاشقم شو یکمی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

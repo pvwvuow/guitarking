@@ -1,0 +1,221 @@
+{
+ "slug": "gm1135",
+ "title": "خدا منو ببین",
+ "artist": "فرزاد فرزین",
+ "titleEn": "Khoda Mano Bebin",
+ "artistEn": "Farzad Farzin",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm-G-Bm",
+  "F#m-G-F#m",
+  "Em-F#m-G",
+  "Bm-Em-Bm",
+  "Em",
+  "F#m",
+  "G",
+  "A",
+  "D",
+  "B",
+  "G-A-Bm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1135/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1135",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farzad-farzin/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1135.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "امان از این تنهایی شدم مث دریایی که هر طرف می چرخه تو ساحلش تویی",
+     "segments": [
+      {
+       "chord": "Bm-G-Bm",
+       "text": "امان از این تنهایی"
+      },
+      {
+       "chord": "F#m-G-F#m",
+       "text": "شدم مث دریایی"
+      },
+      {
+       "chord": "Em-F#m-G",
+       "text": "که هر طرف می چرخه"
+      },
+      {
+       "chord": "Bm-Em-Bm",
+       "text": "تو ساحلش تویی"
+      }
+     ]
+    },
+    {
+     "text": "سرابتو می بینه تو قلب هر آیینه تمام فکرش اینه مقابلش تویی",
+     "segments": [
+      {
+       "chord": "Bm-G-Bm",
+       "text": "سرابتو می بینه"
+      },
+      {
+       "chord": "F#m-G-F#m",
+       "text": "تو قلب هر آیینه"
+      },
+      {
+       "chord": "Em",
+       "text": "تمام فکرش اینه"
+      },
+      {
+       "chord": "F#m",
+       "text": "مقابلش تویی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "خدا منو ببین این زندگی رویای من نیست میدونم اینجا جای من نیست خدا منو ببین",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "خدا منو ببین"
+      },
+      {
+       "chord": "Em",
+       "text": "این زندگی رویای من نیست"
+      },
+      {
+       "chord": "A",
+       "text": "میدونم"
+      },
+      {
+       "chord": "D",
+       "text": "اینجا جای من نیست"
+      },
+      {
+       "chord": "G",
+       "text": "خدا منو"
+      },
+      {
+       "chord": "F#m",
+       "text": "ببین"
+      }
+     ]
+    },
+    {
+     "text": "خدا منو ببین رویامو برگردون به شب هام من زندگیمو از تو میخوام خدا منو ببین خدا منو ببین",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "خدا منو ببین"
+      },
+      {
+       "chord": "Em",
+       "text": "رویامو برگردون"
+      },
+      {
+       "chord": "A",
+       "text": "به شب هام من"
+      },
+      {
+       "chord": "D",
+       "text": "زندگیمو از تو"
+      },
+      {
+       "chord": "B",
+       "text": "میخوام"
+      },
+      {
+       "chord": "G",
+       "text": "خدا منو ببین"
+      },
+      {
+       "chord": "F#m",
+       "text": "خدا منو"
+      },
+      {
+       "chord": "G",
+       "text": "ببین"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "رفیق هرشبم تنهاییامه اینو نگاه من به همه میگه",
+     "segments": [
+      {
+       "chord": "G-A-Bm",
+       "text": "رفیق"
+      },
+      {
+       "chord": "F#m",
+       "text": "هرشبم"
+      },
+      {
+       "chord": "A",
+       "text": "تنهاییامه"
+      },
+      {
+       "chord": "B",
+       "text": "اینو نگاه من"
+      },
+      {
+       "chord": "Em",
+       "text": "به همه میگه"
+      }
+     ]
+    },
+    {
+     "text": "اگه فکر نجات هردومونی به من فرصت بده یه بار دیگه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "اگه فکر نجات"
+      },
+      {
+       "chord": "F#m",
+       "text": "هردومونی"
+      },
+      {
+       "chord": "D",
+       "text": "به من فرصت بده"
+      },
+      {
+       "chord": "Em",
+       "text": "یه بار"
+      },
+      {
+       "chord": "F#m",
+       "text": "دیگه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «خدا منو ببین»",
+   "lines": [
+    {
+     "text": "خدا منو ببین …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "خدا منو ببین …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

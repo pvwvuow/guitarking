@@ -1,0 +1,245 @@
+{
+ "slug": "gm-idx-17",
+ "title": "شاید اونم",
+ "artist": "بابک مافی",
+ "titleEn": "Shayad Oonam",
+ "artistEn": "Babak Mafi",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "A",
+  "Bm",
+  "Em",
+  "D",
+  "G"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm-idx-17/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-idx-17",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-mafi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm-idx-17.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بگو میدونی چه حسی دارم ... چجوری میشه به روت نیارم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "بگو"
+      },
+      {
+       "chord": "A",
+       "text": "میدونی"
+      },
+      {
+       "chord": "Bm",
+       "text": "چه حسی"
+      },
+      {
+       "chord": "F#m",
+       "text": "دارم ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "چجوری"
+      },
+      {
+       "chord": "F#m",
+       "text": "میشه"
+      },
+      {
+       "chord": "Bm",
+       "text": "به روت"
+      },
+      {
+       "chord": "F#m",
+       "text": "نیارم"
+      }
+     ]
+    },
+    {
+     "text": "چرا از عشقت من خسته نمیشم ... به هیچکی جز تو دلبسته نمیشم نمیشم —",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "چرا از"
+      },
+      {
+       "chord": "A",
+       "text": "عشقت من"
+      },
+      {
+       "chord": "Bm",
+       "text": "خسته"
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیشم ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "به هیچکی"
+      },
+      {
+       "chord": "F#m",
+       "text": "جز تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "دلبسته"
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیشم"
+      },
+      {
+       "chord": "Em",
+       "text": "نمیشم"
+      },
+      {
+       "chord": "F#m",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "شاید اونم که برات عاشق ترینه که برا تو بهترینه کی میدونه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "شاید اونم که"
+      },
+      {
+       "chord": "Em",
+       "text": "برات عاشق"
+      },
+      {
+       "chord": "Bm",
+       "text": "ترینه که"
+      },
+      {
+       "chord": "Em",
+       "text": "برا تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "بهترینه"
+      },
+      {
+       "chord": "F#m",
+       "text": "کی میدونه"
+      }
+     ]
+    },
+    {
+     "text": "شاید اونم که براش تو بهترینی که براش مهم ترینی کی میدونه —",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "شاید اونم که"
+      },
+      {
+       "chord": "D",
+       "text": "براش تو"
+      },
+      {
+       "chord": "A",
+       "text": "بهترینی که"
+      },
+      {
+       "chord": "D",
+       "text": "براش مهم"
+      },
+      {
+       "chord": "F#m",
+       "text": "ترینی"
+      },
+      {
+       "chord": "G",
+       "text": "کی میدونه"
+      },
+      {
+       "chord": "F#m",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "حالا که عشق تو رفته توی جونم مثل ریشه مینویسم با نفس هام روی شیشه من همونم که کنار تو میمونم تا همیشه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "حالا که"
+      },
+      {
+       "chord": "Bm",
+       "text": "عشق تو"
+      },
+      {
+       "chord": "Em",
+       "text": "رفته توی"
+      },
+      {
+       "chord": "Bm",
+       "text": "جونم مثل"
+      },
+      {
+       "chord": "F#m",
+       "text": "ریشه"
+      },
+      {
+       "chord": "G",
+       "text": "مینویسم"
+      },
+      {
+       "chord": "F#m",
+       "text": "با نفس هام"
+      },
+      {
+       "chord": "A",
+       "text": "روی شیشه"
+      },
+      {
+       "chord": "D",
+       "text": "من همونم که"
+      },
+      {
+       "chord": "F#m",
+       "text": "کنار تو میمونم"
+      },
+      {
+       "chord": "Bm",
+       "text": "تا همیشه"
+      }
+     ]
+    },
+    {
+     "text": "شاید اونم که برات ...",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "شاید اونم که برات ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

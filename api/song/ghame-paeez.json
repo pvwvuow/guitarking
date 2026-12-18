@@ -1,0 +1,322 @@
+{
+ "slug": "ghame-paeez",
+ "title": "غم پاییز",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Ghame Paeez",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": 65,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C",
+  "Db",
+  "Eb",
+  "Fm",
+  "Ab"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/ghame-paeez/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/ghame-paeez",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siavash-ghomayshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/ghame-paeez.svg",
+ "sections": [
+  {
+   "label": "اینترو",
+   "lines": [
+    {
+     "text": "بداهه‌ی گیتار",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بداهه‌ی گیتار"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند",
+   "lines": [
+    {
+     "text": "بعد از تو گذشته همه عمر و هنوزم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بعد از تو گذشته"
+      },
+      {
+       "chord": "C",
+       "text": "همه عمر و هنوزم"
+      }
+     ]
+    },
+    {
+     "text": "از حافظه من غم پاییز نرفته",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "از حافظه من"
+      },
+      {
+       "chord": "Db",
+       "text": "غم پاییز نرفته"
+      }
+     ]
+    },
+    {
+     "text": "سردرگم اینم که چرا از دل تقویم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "سردرگم اینم که"
+      },
+      {
+       "chord": "Eb",
+       "text": "چرا از دل تقویم"
+      }
+     ]
+    },
+    {
+     "text": "سنگینی این فصل غم‌انگیز نرفته",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "سنگینی"
+      },
+      {
+       "chord": "Eb",
+       "text": "این فصل غم‌انگیز نرفته"
+      }
+     ]
+    },
+    {
+     "text": "—",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "از نم‌نم بارون توی هر کوچه گرفته",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "از نم‌نم بارون"
+      },
+      {
+       "chord": "C",
+       "text": "توی هر کوچه گرفته"
+      }
+     ]
+    },
+    {
+     "text": "تا زردی برگای زمین خاطره دارم",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "تا زردی برگای"
+      },
+      {
+       "chord": "Db",
+       "text": "زمین خاطره دارم"
+      }
+     ]
+    },
+    {
+     "text": "با یاد تو هر گوشه این شهر به سمت",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "با یاد تو هر"
+      },
+      {
+       "chord": "Eb",
+       "text": "گوشه این شهر به سمت"
+      }
+     ]
+    },
+    {
+     "text": "پاییزی ترین خاطره‌ها پنجره دارم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "پاییزی"
+      },
+      {
+       "chord": "Eb",
+       "text": "ترین خاطره‌ها پنجره دارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "میان‌نوازی",
+   "lines": [
+    {
+     "text": "—",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من موندم و این آه عمیق رفتی که رفتی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "من موندم و این"
+      },
+      {
+       "chord": "Ab",
+       "text": "آه عمیق رفتی که رفتی"
+      }
+     ]
+    },
+    {
+     "text": "من موندم و این چشمای خیس رفتی که رفتی",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "من موندم و این"
+      },
+      {
+       "chord": "Eb",
+       "text": "چشمای خیس رفتی که رفتی"
+      }
+     ]
+    },
+    {
+     "text": "دور منو یه عالمه تنهایی گرفته",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "دور منو یه"
+      },
+      {
+       "chord": "Db",
+       "text": "عالمه تنهایی گرفته"
+      }
+     ]
+    },
+    {
+     "text": "من موندم و آغوشی که نیست رفتی که رفتی",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "من موندم و آغوشی"
+      },
+      {
+       "chord": "Db",
+       "text": "که نیست رفتی که رفتی"
+      }
+     ]
+    },
+    {
+     "text": "—",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار)",
+   "lines": [
+    {
+     "text": "من موندم و این آه عمیق رفتی که رفتی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "من موندم و این"
+      },
+      {
+       "chord": "Ab",
+       "text": "آه عمیق رفتی که رفتی"
+      }
+     ]
+    },
+    {
+     "text": "من موندم و این چشمای خیس رفتی که رفتی",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "من موندم و این"
+      },
+      {
+       "chord": "Eb",
+       "text": "چشمای خیس رفتی که رفتی"
+      }
+     ]
+    },
+    {
+     "text": "دور منو یه عالمه تنهایی گرفته",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "دور منو یه"
+      },
+      {
+       "chord": "Db",
+       "text": "عالمه تنهایی گرفته"
+      }
+     ]
+    },
+    {
+     "text": "من موندم و آغوشی که نیست رفتی که رفتی",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "من موندم و آغوشی"
+      },
+      {
+       "chord": "Db",
+       "text": "که نیست رفتی که رفتی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "اوترو",
+   "lines": [
+    {
+     "text": "— — — —",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Db",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

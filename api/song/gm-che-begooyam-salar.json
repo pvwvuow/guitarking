@@ -1,0 +1,259 @@
+{
+ "slug": "gm-che-begooyam-salar",
+ "title": "چه بگویم",
+ "artist": "سالار عقیلی",
+ "titleEn": "Che Begooyam",
+ "artistEn": "Salar Aghili",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Gm",
+  "Bb",
+  "Fm",
+  "Ab",
+  "Eb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm-che-begooyam-salar/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-che-begooyam-salar",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/salar-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm-che-begooyam-salar.svg",
+ "sections": [
+  {
+   "label": "برگه",
+   "lines": [
+    {
+     "text": "چه بگویم ، نگفته هم پیداست غم این دل مگر یکی و دوتاست",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چه بگویم ، نگفته هم"
+      },
+      {
+       "chord": "Gm",
+       "text": "پیداست غم این دل"
+      },
+      {
+       "chord": "Bb",
+       "text": "مگر یکی و"
+      },
+      {
+       "chord": "Fm",
+       "text": "دوتاست"
+      }
+     ]
+    },
+    {
+     "text": "به هم ریخته است گیسوی به هم ریخته است مدت هاست —",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "به هم ریخته است"
+      },
+      {
+       "chord": "Gm",
+       "text": "گیسوی به هم ریخته"
+      },
+      {
+       "chord": "Eb",
+       "text": "است مدت"
+      },
+      {
+       "chord": "Fm",
+       "text": "هاست"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "چه بگویم نگفته هم پیداست غم این دل مگر یکی و دوتاست",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چه بگویم نگفته هم"
+      },
+      {
+       "chord": "Gm",
+       "text": "پیداست غم این دل"
+      },
+      {
+       "chord": "Bb",
+       "text": "مگر یکی و"
+      },
+      {
+       "chord": "Fm",
+       "text": "دوتاست"
+      }
+     ]
+    },
+    {
+     "text": "به هم ریخته است گیسوی به هم ریخته است مدت هاست —",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "به هم ریخته است"
+      },
+      {
+       "chord": "Gm",
+       "text": "گیسوی به هم ریخته"
+      },
+      {
+       "chord": "Eb",
+       "text": "است مدت"
+      },
+      {
+       "chord": "Fm",
+       "text": "هاست"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "یا برگرد ، یا آن دل را برگردان یا بنشین یا این آتش را بنشان",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "یا برگرد ، یا آن دل را"
+      },
+      {
+       "chord": "Gm",
+       "text": "برگردان یا"
+      },
+      {
+       "chord": "Bb",
+       "text": "بنشین یا این"
+      },
+      {
+       "chord": "Fm",
+       "text": "آتش را بنشان"
+      }
+     ]
+    },
+    {
+     "text": "آه ای جان ، آخر تا کی سرگردان ای زیبا ای رویا —",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "آه ای جان ، آخر تا"
+      },
+      {
+       "chord": "Gm",
+       "text": "کی سرگردان ای"
+      },
+      {
+       "chord": "Fm",
+       "text": "زیبا ای"
+      },
+      {
+       "chord": "Cm",
+       "text": "رویا"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "یا برگرد ، یا آن دل را برگردان یا بنشین یا این آتش را بنشان",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "یا برگرد ، یا آن دل را"
+      },
+      {
+       "chord": "Gm",
+       "text": "برگردان یا"
+      },
+      {
+       "chord": "Bb",
+       "text": "بنشین یا این"
+      },
+      {
+       "chord": "Fm",
+       "text": "آتش را بنشان"
+      }
+     ]
+    },
+    {
+     "text": "آه ای جان ، آخر تا کی سرگردان ای زیبا ای رویا —",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "آه ای جان ، آخر تا"
+      },
+      {
+       "chord": "Gm",
+       "text": "کی سرگردان ای"
+      },
+      {
+       "chord": "Fm",
+       "text": "زیبا ای"
+      },
+      {
+       "chord": "Cm",
+       "text": "رویا"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "یا برگرد ، یا آن دل را برگردان یا بنشین یا این آتش را بنشان",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "یا برگرد ، یا آن دل را"
+      },
+      {
+       "chord": "Gm",
+       "text": "برگردان یا"
+      },
+      {
+       "chord": "Bb",
+       "text": "بنشین یا این"
+      },
+      {
+       "chord": "Fm",
+       "text": "آتش را بنشان"
+      }
+     ]
+    },
+    {
+     "text": "آه ای جان ، آخر تا کی سرگردان ای آغاز ای پایان",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "آه ای جان ، آخر تا"
+      },
+      {
+       "chord": "Gm",
+       "text": "کی سرگردان ای"
+      },
+      {
+       "chord": "Fm",
+       "text": "آغاز ای"
+      },
+      {
+       "chord": "Gm",
+       "text": "پایان"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

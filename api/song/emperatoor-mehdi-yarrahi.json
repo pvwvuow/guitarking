@@ -1,0 +1,241 @@
+{
+ "slug": "emperatoor-mehdi-yarrahi",
+ "title": "امپراطور",
+ "artist": "مهدی یراحی",
+ "titleEn": "Emperatoor",
+ "artistEn": "Mehdi Yarrahi",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 86,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "C",
+  "Bm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/emperatoor-mehdi-yarrahi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/emperatoor-mehdi-yarrahi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-yarrahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/emperatoor-mehdi-yarrahi.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "ناراحتت کردم دم رفتن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ناراحتت کردم دم رفتن"
+      }
+     ]
+    },
+    {
+     "text": "خواستم که ناامید بشی  از من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "خواستم که ناامید بشی "
+      },
+      {
+       "chord": "Am",
+       "text": "از من"
+      }
+     ]
+    },
+    {
+     "text": "این عادلانه نیست میدونم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "این عادلانه نیست میدونم"
+      }
+     ]
+    },
+    {
+     "text": "ازم نپرس چطور میتونم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "ازم نپرس چطور میتونم"
+      }
+     ]
+    },
+    {
+     "text": "یکم واست لازمه بی‌رحمی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یکم واست لازمه بی‌رحمی"
+      }
+     ]
+    },
+    {
+     "text": "دلیلشو حالا نمیفهمی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دلیلشو حالا نمیفهمی"
+      }
+     ]
+    },
+    {
+     "text": "به بغض وادارم نکن انقدر",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "به بغض وادارم نکن انقدر"
+      }
+     ]
+    },
+    {
+     "text": "این گریه‌ها باشه برای بعد",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "این گریه‌ها باشه برای بعد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "تو قلب من یه امپراطوره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو قلب من یه امپراطوره"
+      }
+     ]
+    },
+    {
+     "text": "تسلیم میشه چون که مجبوره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تسلیم میشه چون که مجبوره"
+      }
+     ]
+    },
+    {
+     "text": "برو نباید مال من باشی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "برو نباید مال من باشی"
+      }
+     ]
+    },
+    {
+     "text": "خواهش نکردم، این یه  دستوره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "خواهش نکردم، این یه "
+      },
+      {
+       "chord": "Em",
+       "text": "دستوره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (سپس همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "نفرین به این وجدان بیهودم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "نفرین به این وجدان بیهودم"
+      }
+     ]
+    },
+    {
+     "text": "ای کاش من خودخواه‌تر بودم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ای کاش من خودخواه‌تر بودم"
+      }
+     ]
+    },
+    {
+     "text": "غرور من این بار  حق داره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "غرور من این بار "
+      },
+      {
+       "chord": "C",
+       "text": "حق داره"
+      }
+     ]
+    },
+    {
+     "text": "دنیا به من خیلی بدهکاره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دنیا به من خیلی بدهکاره"
+      }
+     ]
+    },
+    {
+     "text": "سکوت یعنی مرده فریادم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "سکوت یعنی مرده فریادم"
+      }
+     ]
+    },
+    {
+     "text": "باید تو رو از  دست میدادم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "باید تو رو از "
+      },
+      {
+       "chord": "Am",
+       "text": "دست میدادم"
+      }
+     ]
+    },
+    {
+     "text": "از من به تو  پنجره‌ای وا نیست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "از من به تو "
+      },
+      {
+       "chord": "C",
+       "text": "پنجره‌ای وا نیست"
+      }
+     ]
+    },
+    {
+     "text": "وقتی که خوشبختیت اینجا نیست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "وقتی که خوشبختیت اینجا نیست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

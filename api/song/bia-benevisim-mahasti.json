@@ -1,0 +1,306 @@
+{
+ "slug": "bia-benevisim-mahasti",
+ "title": "بیا بنویسیم",
+ "artist": "مهستی",
+ "titleEn": "Bia Benevisim",
+ "artistEn": "Mahasti",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "A",
+  "Gm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/bia-benevisim-mahasti/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/bia-benevisim-mahasti",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mahasti/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/bia-benevisim-mahasti.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بیا بنویسیم روی خاک رو درخت",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بیا بنویسیم روی خاک"
+      },
+      {
+       "chord": "Dm",
+       "text": "رو درخت"
+      }
+     ]
+    },
+    {
+     "text": "رو پر پرنده رو  ابرا",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "رو پر پرنده رو "
+      },
+      {
+       "chord": "A",
+       "text": "ابرا"
+      }
+     ]
+    },
+    {
+     "text": "بیا بنویسیم روی برگ روی آب",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بیا بنویسیم روی برگ"
+      },
+      {
+       "chord": "Dm",
+       "text": "روی آب"
+      }
+     ]
+    },
+    {
+     "text": "توی دفتر موج رو  دریا",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "توی دفتر موج رو "
+      },
+      {
+       "chord": "Dm",
+       "text": "دریا"
+      }
+     ]
+    },
+    {
+     "text": "بیا بنویسیم که خدا ته قلب آینه‌ست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بیا بنویسیم که خدا"
+      },
+      {
+       "chord": "Dm",
+       "text": "ته قلب آینه‌ست"
+      }
+     ]
+    },
+    {
+     "text": "مثل شور فریاد یا نفس  تو حصار سینه‌ست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "مثل شور فریاد یا نفس "
+      },
+      {
+       "chord": "A",
+       "text": "تو حصار سینه‌ست"
+      }
+     ]
+    },
+    {
+     "text": "با همیشه موندن وقتی که هیچی موندنی نیست",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "با همیشه موندن وقتی"
+      },
+      {
+       "chord": "Bb",
+       "text": "که هیچی موندنی نیست"
+      }
+     ]
+    },
+    {
+     "text": "اوج هر صدای عاشقه که  شکستنی نیست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اوج هر صدای عاشقه که "
+      },
+      {
+       "chord": "A",
+       "text": "شکستنی نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "با صدام میام همه‌جا تو رو می‌نویسم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "با صدام میام همه‌جا"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو رو می‌نویسم"
+      }
+     ]
+    },
+    {
+     "text": "روی آینه‌ی گریه‌هام  گونه‌های خیسم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "روی آینه‌ی گریه‌هام "
+      },
+      {
+       "chord": "A",
+       "text": "گونه‌های خیسم"
+      }
+     ]
+    },
+    {
+     "text": "ای که معنی اسم تو آسمون پاکه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ای که معنی اسم"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو آسمون پاکه"
+      }
+     ]
+    },
+    {
+     "text": "ریشه‌ی صدا نبض عشق  زیر پوست خاکه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ریشه‌ی صدا نبض عشق "
+      },
+      {
+       "chord": "Dm",
+       "text": "زیر پوست خاکه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "توی خواب خاک ریشه‌ها موسم شکفتن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "توی خواب خاک ریشه‌ها"
+      },
+      {
+       "chord": "Dm",
+       "text": "موسم شکفتن"
+      }
+     ]
+    },
+    {
+     "text": "همصدای من می‌خونن  وقت از تو گفتن",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "همصدای من می‌خونن "
+      },
+      {
+       "chord": "A",
+       "text": "وقت از تو گفتن"
+      }
+     ]
+    },
+    {
+     "text": "چشم بستمو تو بیا به سپیده وا کن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "چشم بستمو تو بیا"
+      },
+      {
+       "chord": "Dm",
+       "text": "به سپیده وا کن"
+      }
+     ]
+    },
+    {
+     "text": "با ترانه‌ی نفسات  باغچه رو صدا کن",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "با ترانه‌ی نفسات "
+      },
+      {
+       "chord": "Dm",
+       "text": "باغچه رو صدا کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "با ترانه‌ی نفسات من ترانه می‌گم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "با ترانه‌ی نفسات من"
+      },
+      {
+       "chord": "Dm",
+       "text": "ترانه می‌گم"
+      }
+     ]
+    },
+    {
+     "text": "اسمتو مثل یه غزل  عاشقانه می‌گم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اسمتو مثل یه غزل "
+      },
+      {
+       "chord": "A",
+       "text": "عاشقانه می‌گم"
+      }
+     ]
+    },
+    {
+     "text": "بیا که دیگه وقتشه وقت برگشتنه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بیا که دیگه وقتشه"
+      },
+      {
+       "chord": "Dm",
+       "text": "وقت برگشتنه"
+      }
+     ]
+    },
+    {
+     "text": "بوی پیرهنت که بیاد  لحظه‌ی دیدنه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بوی پیرهنت که بیاد "
+      },
+      {
+       "chord": "Dm",
+       "text": "لحظه‌ی دیدنه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

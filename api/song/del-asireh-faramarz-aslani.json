@@ -1,0 +1,182 @@
+{
+ "slug": "del-asireh-faramarz-aslani",
+ "title": "دل اسیره",
+ "artist": "فرامرز اصلانی",
+ "titleEn": "Del Asireh",
+ "artistEn": "Faramarz Aslani",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": 100,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Dm",
+  "G",
+  "F",
+  "E",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/del-asireh-faramarz-aslani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/del-asireh-faramarz-aslani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/faramarz-aslani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/del-asireh-faramarz-aslani.svg",
+ "sections": [
+  {
+   "label": "بند ۱ (در پایان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "می‌دونی دل اسیره،  اسیره تا  بمیره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "می‌دونی دل اسیره، "
+      },
+      {
+       "chord": "Dm",
+       "text": "اسیره تا "
+      },
+      {
+       "chord": "G",
+       "text": "بمیره"
+      }
+     ]
+    },
+    {
+     "text": "می‌دونی بدون تو  دلم  آروم  نگیره",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "می‌دونی بدون تو "
+      },
+      {
+       "chord": "Dm",
+       "text": "دلم "
+      },
+      {
+       "chord": "E",
+       "text": "آروم "
+      },
+      {
+       "chord": "Am",
+       "text": "نگیره"
+      }
+     ]
+    },
+    {
+     "text": "می‌دونی دل تنگ تو،  نموده آهنگ  تو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "می‌دونی دل تنگ تو، "
+      },
+      {
+       "chord": "Dm",
+       "text": "نموده آهنگ "
+      },
+      {
+       "chord": "G",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "ولی بیهوده جوید،  بسی  بیهوده  پوید",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "ولی بیهوده جوید، "
+      },
+      {
+       "chord": "Dm",
+       "text": "بسی "
+      },
+      {
+       "chord": "E",
+       "text": "بیهوده "
+      },
+      {
+       "chord": "Am",
+       "text": "پوید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "به من بگو بی‌وفا،  حالا یار که  هستی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "به من بگو بی‌وفا، "
+      },
+      {
+       "chord": "G",
+       "text": "حالا یار که"
+      },
+      {
+       "chord": "C",
+       "text": " هستی"
+      }
+     ]
+    },
+    {
+     "text": "خزان عمرم رسید،  نوبهار که  هستی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "خزان عمرم رسید، "
+      },
+      {
+       "chord": "E",
+       "text": "نوبهار که "
+      },
+      {
+       "chord": "Am",
+       "text": "هستی"
+      }
+     ]
+    },
+    {
+     "text": "می‌خوام برم دور دورا،  دلم طاقت  نداره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "می‌خوام برم دور دورا، "
+      },
+      {
+       "chord": "G",
+       "text": "دلم طاقت"
+      },
+      {
+       "chord": "Am",
+       "text": " نداره"
+      }
+     ]
+    },
+    {
+     "text": "دست غم تو داره  روزامو  می‌شماره",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دست غم تو داره "
+      },
+      {
+       "chord": "E",
+       "text": "روزامو "
+      },
+      {
+       "chord": "Am",
+       "text": "می‌شماره"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

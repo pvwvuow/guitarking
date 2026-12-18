@@ -1,0 +1,204 @@
+{
+ "slug": "bahaneh-moein",
+ "title": "بهانه",
+ "artist": "معین",
+ "titleEn": "Bahaneh",
+ "artistEn": "Moein",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "B",
+  "D",
+  "A"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/bahaneh-moein/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/bahaneh-moein",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/moein/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/bahaneh-moein.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "ای تو بهانه واسه موندن ای نهایت رسیدن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ای تو بهانه واسه"
+      },
+      {
+       "chord": "Em",
+       "text": "موندن ای نهایت رسیدن"
+      }
+     ]
+    },
+    {
+     "text": "ای تو خود لحظه‌ی بودن تا طلوع صبح خورشید و دمیدن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ای تو خود لحظه‌ی"
+      },
+      {
+       "chord": "Am",
+       "text": "بودن تا"
+      },
+      {
+       "chord": "B",
+       "text": "طلوع صبح خورشید و دمیدن"
+      }
+     ]
+    },
+    {
+     "text": "ای همه خوبی همه پاکی تو کلام آخر من",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ای همه خوبی همه"
+      },
+      {
+       "chord": "Em",
+       "text": "پاکی تو کلام آخر"
+      },
+      {
+       "chord": "Em",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "ای تو پر از وسوسه‌ی عشق تو شدی تمامی زندگی من",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "ای تو پر از"
+      },
+      {
+       "chord": "D",
+       "text": "وسوسه‌ی عشق"
+      },
+      {
+       "chord": "Em",
+       "text": "تو شدی تمامی زندگی من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "اسم تو هر چی که می‌گم همه تکرار تو حرف‌های دل من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اسم تو هر چی"
+      },
+      {
+       "chord": "Am",
+       "text": "که می‌گم همه تکرار"
+      },
+      {
+       "chord": "Am",
+       "text": "تو حرف‌های دل من"
+      }
+     ]
+    },
+    {
+     "text": "چشم تو هر جا که می‌رم جاری تو چشم‌های منتظر من",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "چشم تو هر جا"
+      },
+      {
+       "chord": "D",
+       "text": "که می‌رم"
+      },
+      {
+       "chord": "B",
+       "text": "جاری تو چشم‌های منتظر من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "تو رو اون لحظه که دیدم به بهانه‌هام رسیدم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو رو اون لحظه"
+      },
+      {
+       "chord": "Em",
+       "text": "که دیدم به بهانه‌هام"
+      },
+      {
+       "chord": "Em",
+       "text": "رسیدم"
+      }
+     ]
+    },
+    {
+     "text": "از تو تصویری کشیدم که  اونو هیچ‌جا ندیدم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "از تو تصویری کشیدم که "
+      },
+      {
+       "chord": "B",
+       "text": "اونو هیچ‌جا ندیدم"
+      }
+     ]
+    },
+    {
+     "text": "تو رو از نگات شناختم قصه از عشق تو ساختم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو رو از نگات"
+      },
+      {
+       "chord": "Em",
+       "text": "شناختم قصه از عشق"
+      },
+      {
+       "chord": "Em",
+       "text": "تو ساختم"
+      }
+     ]
+    },
+    {
+     "text": "تو رو از خودت گرفتم با تو یک خاطره ساختم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "تو رو از خودت"
+      },
+      {
+       "chord": "A",
+       "text": "گرفتم با"
+      },
+      {
+       "chord": "B",
+       "text": "تو یک خاطره ساختم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

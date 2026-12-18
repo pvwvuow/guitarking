@@ -1,0 +1,217 @@
+{
+ "slug": "age-ye-rooz-beri-safar-faramarz-aslani",
+ "title": "اگه یه روز بری سفر",
+ "artist": "فرامرز اصلانی",
+ "titleEn": "Age Ye Rooz Beri Safar",
+ "artistEn": "Faramarz Aslani",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": 88,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "A",
+  "G",
+  "F#"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/age-ye-rooz-beri-safar-faramarz-aslani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/age-ye-rooz-beri-safar-faramarz-aslani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/faramarz-aslani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/age-ye-rooz-beri-safar-faramarz-aslani.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "اگه یه روز بری سفر،  بری ز پیشم بی‌خبر",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اگه یه روز بری سفر، "
+      },
+      {
+       "chord": "A",
+       "text": "بری ز پیشم بی‌خبر"
+      }
+     ]
+    },
+    {
+     "text": "اسیر رویاها می‌شم،  دوباره باز تنها می‌شم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "اسیر رویاها می‌شم، "
+      },
+      {
+       "chord": "F#",
+       "text": "دوباره باز تنها می‌شم"
+      }
+     ]
+    },
+    {
+     "text": "به شب می‌گم  پیشم بمونه، به باد می‌گم تا صبح بخونه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "به شب می‌گم "
+      },
+      {
+       "chord": "Bm",
+       "text": "پیشم بمونه، به"
+      },
+      {
+       "chord": "F#",
+       "text": "باد می‌گم تا صبح بخونه"
+      }
+     ]
+    },
+    {
+     "text": "بخونه از دیار یاری،  چرا می‌ری  تنهام می‌ذاری",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "بخونه از دیار یاری، "
+      },
+      {
+       "chord": "F#",
+       "text": "چرا می‌ری "
+      },
+      {
+       "chord": "Bm",
+       "text": "تنهام می‌ذاری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "اگه فراموشم کنی،  ترک آغوشم کنی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اگه فراموشم کنی، "
+      },
+      {
+       "chord": "A",
+       "text": "ترک آغوشم کنی"
+      }
+     ]
+    },
+    {
+     "text": "پرنده‌ی دریا می‌شم،  تو چنگ موج رها می‌شم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "پرنده‌ی دریا می‌شم، "
+      },
+      {
+       "chord": "F#",
+       "text": "تو چنگ موج رها می‌شم"
+      }
+     ]
+    },
+    {
+     "text": "به دل می‌گم خاموش بمونه،  می‌رم که هر کسی بدونه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "به دل می‌گم خاموش بمونه، "
+      },
+      {
+       "chord": "F#",
+       "text": "می‌رم که هر کسی بدونه"
+      }
+     ]
+    },
+    {
+     "text": "می‌رم به سوی  اون دیاری که توش منو تنها  نذاری",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "می‌رم به سوی "
+      },
+      {
+       "chord": "Bm",
+       "text": "اون دیاری که توش منو"
+      },
+      {
+       "chord": "F#",
+       "text": "تنها "
+      },
+      {
+       "chord": "Bm",
+       "text": "نذاری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "اگه یه روزی نوم تو  تو گوش من صدا کنه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اگه یه روزی نوم تو "
+      },
+      {
+       "chord": "A",
+       "text": "تو گوش من صدا کنه"
+      }
+     ]
+    },
+    {
+     "text": "دوباره باز غمت میاد،  منو ز غم رها کنه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "دوباره باز غمت میاد، "
+      },
+      {
+       "chord": "F#",
+       "text": "منو ز غم رها کنه"
+      }
+     ]
+    },
+    {
+     "text": "اگه بازم دلت می‌خواد  یار یکدگر باشیم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اگه بازم دلت می‌خواد "
+      },
+      {
+       "chord": "A",
+       "text": "یار یکدگر باشیم"
+      }
+     ]
+    },
+    {
+     "text": "تموم جونم که باز  تو رو  صدا کنه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تموم جونم که باز "
+      },
+      {
+       "chord": "F#",
+       "text": "تو رو "
+      },
+      {
+       "chord": "Bm",
+       "text": "صدا کنه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "slug": "bekhand-refigh-sina-sarlak",
+ "title": "بخند رفیق",
+ "artist": "سینا سرلک",
+ "titleEn": "Bekhand Refigh",
+ "artistEn": "Sina Sarlak",
+ "key": "E",
+ "originalKey": "E",
+ "transpose": 0,
+ "tempo": 88,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "E",
+  "C#m",
+  "A",
+  "B"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/bekhand-refigh-sina-sarlak/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/bekhand-refigh-sina-sarlak",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-sarlak/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/bekhand-refigh-sina-sarlak.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "تو کوچه بارونه بمون  من جای تو میرم از اینجا",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "تو کوچه بارونه بمون "
+      },
+      {
+       "chord": "E",
+       "text": "من جای تو میرم از"
+      },
+      {
+       "chord": "C#m",
+       "text": "اینجا"
+      }
+     ]
+    },
+    {
+     "text": "پاییزو می‌شناسم یه عمره  می‌شکنم تنهای تنها",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "پاییزو می‌شناسم یه عمره "
+      },
+      {
+       "chord": "A",
+       "text": "می‌شکنم تنهای"
+      },
+      {
+       "chord": "B",
+       "text": "تنها"
+      }
+     ]
+    },
+    {
+     "text": "این خونه بی تو دیوونه‌ خونه‌ست",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "این خونه بی تو دیوونه‌"
+      },
+      {
+       "chord": "C#m",
+       "text": "خونه‌ست"
+      }
+     ]
+    },
+    {
+     "text": "گناه یه دنیا رو  بنداز گردنم بگو نموندش",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "گناه یه دنیا رو "
+      },
+      {
+       "chord": "A",
+       "text": "بنداز گردنم بگو"
+      },
+      {
+       "chord": "B",
+       "text": "نموندش"
+      }
+     ]
+    },
+    {
+     "text": "نگو که خودخواهی تو  قصه رو به اینجا رسوندش",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "نگو که خودخواهی تو "
+      },
+      {
+       "chord": "E",
+       "text": "قصه رو به اینجا"
+      },
+      {
+       "chord": "C#m",
+       "text": "رسوندش"
+      }
+     ]
+    },
+    {
+     "text": "بگو خودش خواست، بگو  دیوونه‌ست",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "بگو خودش خواست، بگو "
+      },
+      {
+       "chord": "B",
+       "text": "دیوونه‌ست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "غم جای تو منو  بغل کرد بخند رفیق",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "غم جای تو منو "
+      },
+      {
+       "chord": "E",
+       "text": "بغل کرد"
+      },
+      {
+       "chord": "C#m",
+       "text": "بخند رفیق"
+      }
+     ]
+    },
+    {
+     "text": "اشکای من شهرو خبر کرد  بخند رفیق",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "اشکای من شهرو خبر کرد "
+      },
+      {
+       "chord": "B",
+       "text": "بخند رفیق"
+      }
+     ]
+    },
+    {
+     "text": "چرا هنوز نرفته من  دلتنگتم",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "چرا هنوز نرفته من "
+      },
+      {
+       "chord": "C#m",
+       "text": "دلتنگتم"
+      }
+     ]
+    },
+    {
+     "text": "چرا هنوز من عاشق  لبخندتم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "چرا هنوز من عاشق "
+      },
+      {
+       "chord": "B",
+       "text": "لبخندتم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "چقدر واسه تو راحته، چقدر  بی‌خیالی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "چقدر واسه تو راحته، چقدر "
+      },
+      {
+       "chord": "C#m",
+       "text": "بی‌خیالی"
+      }
+     ]
+    },
+    {
+     "text": "نه می‌بینی منو اصلاً  نه حتی یه سوالی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "نه می‌بینی منو اصلاً "
+      },
+      {
+       "chord": "A",
+       "text": "نه حتی یه"
+      },
+      {
+       "chord": "B",
+       "text": "سوالی"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌دونی دارم دل می‌کنم،  من با چه حالی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "نمی‌دونی دارم دل می‌کنم، "
+      },
+      {
+       "chord": "E",
+       "text": "من با چه"
+      },
+      {
+       "chord": "C#m",
+       "text": "حالی"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌دونی چقدر سخته نباشی تو  پیشم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "نمی‌دونی چقدر سخته نباشی تو "
+      },
+      {
+       "chord": "B",
+       "text": "پیشم"
+      }
+     ]
+    },
+    {
+     "text": "اگه بگذره صد سال  هم دیگه آروم نمی‌شم",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "اگه بگذره صد سال "
+      },
+      {
+       "chord": "E",
+       "text": "هم دیگه آروم"
+      },
+      {
+       "chord": "C#m",
+       "text": "نمی‌شم"
+      }
+     ]
+    },
+    {
+     "text": "هنوز دور نشده ازت  دارم دیوونه می‌شم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "هنوز دور نشده ازت "
+      },
+      {
+       "chord": "A",
+       "text": "دارم دیوونه"
+      },
+      {
+       "chord": "B",
+       "text": "می‌شم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

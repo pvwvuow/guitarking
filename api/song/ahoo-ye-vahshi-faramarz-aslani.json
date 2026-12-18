@@ -1,0 +1,414 @@
+{
+ "slug": "ahoo-ye-vahshi-faramarz-aslani",
+ "title": "آهوی وحشی",
+ "artist": "فرامرز اصلانی",
+ "titleEn": "Ahoo Ye Vahshi",
+ "artistEn": "Faramarz Aslani",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 76,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "C",
+  "B7"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/ahoo-ye-vahshi-faramarz-aslani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/ahoo-ye-vahshi-faramarz-aslani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/faramarz-aslani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/ahoo-ye-vahshi-faramarz-aslani.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "الا ای آهوی  وحشی،  کجایی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "الا ای آهوی "
+      },
+      {
+       "chord": "Em",
+       "text": "وحشی،"
+      },
+      {
+       "chord": "Am",
+       "text": " کجایی"
+      }
+     ]
+    },
+    {
+     "text": "مرا با توست  چندین  آشنایی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مرا با توست "
+      },
+      {
+       "chord": "B7",
+       "text": "چندین "
+      },
+      {
+       "chord": "Em",
+       "text": "آشنایی"
+      }
+     ]
+    },
+    {
+     "text": "دو تنها و دو  سرگردان، دو  بی‌کس",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دو تنها و دو "
+      },
+      {
+       "chord": "Em",
+       "text": "سرگردان، دو"
+      },
+      {
+       "chord": "Am",
+       "text": " بی‌کس"
+      }
+     ]
+    },
+    {
+     "text": "دد و دامت کمین از  پیش و از  پس",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دد و دامت کمین از "
+      },
+      {
+       "chord": "B7",
+       "text": "پیش و از "
+      },
+      {
+       "chord": "Em",
+       "text": "پس"
+      }
+     ]
+    },
+    {
+     "text": "بیا تا حال  یکدیگر  بدانیم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بیا تا حال "
+      },
+      {
+       "chord": "Em",
+       "text": "یکدیگر"
+      },
+      {
+       "chord": "Am",
+       "text": " بدانیم"
+      }
+     ]
+    },
+    {
+     "text": "مراد هم بجوییم  ار  توانیم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مراد هم بجوییم "
+      },
+      {
+       "chord": "B7",
+       "text": "ار "
+      },
+      {
+       "chord": "Em",
+       "text": "توانیم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "که می‌بینم که  این دشت  مشوش",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "که می‌بینم که "
+      },
+      {
+       "chord": "Em",
+       "text": "این دشت"
+      },
+      {
+       "chord": "Am",
+       "text": " مشوش"
+      }
+     ]
+    },
+    {
+     "text": "چراگاهی ندارد  خرم و  خوش",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "چراگاهی ندارد "
+      },
+      {
+       "chord": "B7",
+       "text": "خرم و "
+      },
+      {
+       "chord": "Em",
+       "text": "خوش"
+      }
+     ]
+    },
+    {
+     "text": "که خواهد شد،  بگویید ای  رفیقان",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "که خواهد شد، "
+      },
+      {
+       "chord": "Em",
+       "text": "بگویید ای"
+      },
+      {
+       "chord": "Am",
+       "text": " رفیقان"
+      }
+     ]
+    },
+    {
+     "text": "رفیق بی‌کسان،  یار  غریبان",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "رفیق بی‌کسان، "
+      },
+      {
+       "chord": "B7",
+       "text": "یار "
+      },
+      {
+       "chord": "Em",
+       "text": "غریبان"
+      }
+     ]
+    },
+    {
+     "text": "مگر خضر مبارک‌پی  درآید",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "مگر خضر مبارک‌پی "
+      },
+      {
+       "chord": "Am",
+       "text": "درآید"
+      }
+     ]
+    },
+    {
+     "text": "ز یمن همتش  کاری  گشاید",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "ز یمن همتش "
+      },
+      {
+       "chord": "B7",
+       "text": "کاری "
+      },
+      {
+       "chord": "Em",
+       "text": "گشاید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "چو آن سرو روان  شد کاروانی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چو آن سرو روان "
+      },
+      {
+       "chord": "Am",
+       "text": "شد کاروانی"
+      }
+     ]
+    },
+    {
+     "text": "ز شاخ سرو می‌کن  سایبانی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "ز شاخ سرو می‌کن "
+      },
+      {
+       "chord": "B7",
+       "text": "سایبانی"
+      }
+     ]
+    },
+    {
+     "text": "لب سرچشمه‌ای و  طرف جویی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "لب سرچشمه‌ای و "
+      },
+      {
+       "chord": "Am",
+       "text": "طرف جویی"
+      }
+     ]
+    },
+    {
+     "text": "نم اشکی و با خود  گفت‌وگویی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "نم اشکی و با خود "
+      },
+      {
+       "chord": "B7",
+       "text": "گفت‌وگویی"
+      }
+     ]
+    },
+    {
+     "text": "به یاد رفتگان و  دوستداران",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "به یاد رفتگان و "
+      },
+      {
+       "chord": "Am",
+       "text": "دوستداران"
+      }
+     ]
+    },
+    {
+     "text": "موافق گرد با  ابر  بهاران",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "موافق گرد با "
+      },
+      {
+       "chord": "B7",
+       "text": "ابر "
+      },
+      {
+       "chord": "Em",
+       "text": "بهاران"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۴",
+   "lines": [
+    {
+     "text": "چو نالان آمدت  آب روان پیش",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چو نالان آمدت "
+      },
+      {
+       "chord": "Am",
+       "text": "آب روان پیش"
+      }
+     ]
+    },
+    {
+     "text": "مدد بخشش ز آب  دیده‌ی  خویش",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مدد بخشش ز آب "
+      },
+      {
+       "chord": "B7",
+       "text": "دیده‌ی "
+      },
+      {
+       "chord": "Em",
+       "text": "خویش"
+      }
+     ]
+    },
+    {
+     "text": "نکرد آن همدم  دیرین مدارا",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "نکرد آن همدم "
+      },
+      {
+       "chord": "Am",
+       "text": "دیرین مدارا"
+      }
+     ]
+    },
+    {
+     "text": "مسلمانان، مسلمانان،  خدا را",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مسلمانان، مسلمانان، "
+      },
+      {
+       "chord": "B7",
+       "text": "خدا را "
+      }
+     ]
+    },
+    {
+     "text": "مگر خضر مبارک‌پی  تواند",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "مگر خضر مبارک‌پی "
+      },
+      {
+       "chord": "Am",
+       "text": "تواند"
+      }
+     ]
+    },
+    {
+     "text": "که این تنها بدان  تنها  رساند",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "که این تنها بدان "
+      },
+      {
+       "chord": "B7",
+       "text": "تنها "
+      },
+      {
+       "chord": "Em",
+       "text": "رساند"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

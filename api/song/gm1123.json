@@ -1,0 +1,282 @@
+{
+ "slug": "gm1123",
+ "title": "دیوونه جان",
+ "artist": "بابک جهانبخش",
+ "titleEn": "Divoone Jan",
+ "artistEn": "Babak Jahanbakhsh",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Bb",
+  "Dm",
+  "Gm",
+  "C",
+  "F"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1123/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1123",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1123.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چشمام تورو دارن و فکرت فقط با من و با تو همیشه غرق رویام",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چشمام"
+      },
+      {
+       "chord": "Bb",
+       "text": "تورو"
+      },
+      {
+       "chord": "Am",
+       "text": "دارن و"
+      },
+      {
+       "chord": "Bb",
+       "text": "فکرت"
+      },
+      {
+       "chord": "Am",
+       "text": "فقط با من و"
+      },
+      {
+       "chord": "Dm",
+       "text": "با تو همیشه"
+      },
+      {
+       "chord": "Gm",
+       "text": "غرق رویام"
+      }
+     ]
+    },
+    {
+     "text": "دستم اگه خالیه حسم ولی عالیه مگه من از خدا چی میخوام",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دستم"
+      },
+      {
+       "chord": "Am",
+       "text": "اگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "خالیه"
+      },
+      {
+       "chord": "Am",
+       "text": "حسم"
+      },
+      {
+       "chord": "C",
+       "text": "ولی عالیه"
+      },
+      {
+       "chord": "Bb",
+       "text": "مگه من از"
+      },
+      {
+       "chord": "Am",
+       "text": "خدا چی میخوام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دیوونه جان جنون من تموم نمیشه رسیده عشق تو به ریشه به ریشه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دیوونه"
+      },
+      {
+       "chord": "C",
+       "text": "جان"
+      },
+      {
+       "chord": "Bb",
+       "text": "جنون"
+      },
+      {
+       "chord": "Am",
+       "text": "من تموم"
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیشه رسیده"
+      },
+      {
+       "chord": "C",
+       "text": "عشق تو به ریشه به"
+      },
+      {
+       "chord": "Am",
+       "text": "ریشه"
+      }
+     ]
+    },
+    {
+     "text": "عشقم الان که بهت پناه آوردم خودم رو دست تو سپردم نترس که آخرش چی میشه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "عشقم"
+      },
+      {
+       "chord": "C",
+       "text": "الان که"
+      },
+      {
+       "chord": "Bb",
+       "text": "بهت"
+      },
+      {
+       "chord": "C",
+       "text": "پناه"
+      },
+      {
+       "chord": "Am",
+       "text": "آوردم خودم رو"
+      },
+      {
+       "chord": "Bb",
+       "text": "دست تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سپردم نترس که"
+      },
+      {
+       "chord": "Am",
+       "text": "آخرش چی میشه"
+      }
+     ]
+    },
+    {
+     "text": "عشقم باور نمیکنم که اینجام کنار تو صاحب دنیام بگو که با منی همیشه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "عشقم"
+      },
+      {
+       "chord": "C",
+       "text": "باور"
+      },
+      {
+       "chord": "Bb",
+       "text": "نمیکنم که"
+      },
+      {
+       "chord": "C",
+       "text": "اینجام"
+      },
+      {
+       "chord": "Am",
+       "text": "کنار تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "صاحب"
+      },
+      {
+       "chord": "Gm",
+       "text": "دنیام بگو که"
+      },
+      {
+       "chord": "Am",
+       "text": "با منی همیشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تقدیر تو مشتمه مثل کوه پشتمه محاله که تورو بازم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تقدیر"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو"
+      },
+      {
+       "chord": "Am",
+       "text": "مشتمه"
+      },
+      {
+       "chord": "Bb",
+       "text": "مثل"
+      },
+      {
+       "chord": "Am",
+       "text": "کوه"
+      },
+      {
+       "chord": "Dm",
+       "text": "پشتمه محاله که"
+      },
+      {
+       "chord": "Gm",
+       "text": "تورو بازم"
+      }
+     ]
+    },
+    {
+     "text": "آرامش خندته این حس مثبته باز خودمو با تو میسازم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "آرامش"
+      },
+      {
+       "chord": "Am",
+       "text": "خندته"
+      },
+      {
+       "chord": "Bb",
+       "text": "این"
+      },
+      {
+       "chord": "Am",
+       "text": "حس"
+      },
+      {
+       "chord": "C",
+       "text": "مثبته"
+      },
+      {
+       "chord": "Bb",
+       "text": "باز خودمو با تو"
+      },
+      {
+       "chord": "Am",
+       "text": "میسازم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

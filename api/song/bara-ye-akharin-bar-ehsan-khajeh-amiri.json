@@ -1,0 +1,189 @@
+{
+ "slug": "bara-ye-akharin-bar-ehsan-khajeh-amiri",
+ "title": "برای آخرین بار",
+ "artist": "احسان خواجه‌امیری",
+ "titleEn": "Bara Ye Akharin Bar",
+ "artistEn": "Ehsan Khajeh Amiri",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": 72,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "F",
+  "G",
+  "Dm",
+  "A7"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/bara-ye-akharin-bar-ehsan-khajeh-amiri/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/bara-ye-akharin-bar-ehsan-khajeh-amiri",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ehsan-khajeh-amiri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/bara-ye-akharin-bar-ehsan-khajeh-amiri.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "برای آخرین بار،  خدا کنه بباره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "برای آخرین بار، "
+      },
+      {
+       "chord": "F",
+       "text": "خدا کنه بباره"
+      }
+     ]
+    },
+    {
+     "text": "تو این شب کویری، یه  قطره از ستاره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تو این شب کویری، یه "
+      },
+      {
+       "chord": "Am",
+       "text": "قطره از ستاره"
+      }
+     ]
+    },
+    {
+     "text": "همیشه بودی و من  تو رو ندیدم انگار",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "همیشه بودی و من "
+      },
+      {
+       "chord": "F",
+       "text": "تو رو ندیدم انگار"
+      }
+     ]
+    },
+    {
+     "text": "بگو، بگو که هستی،  برای آخرین بار",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "بگو، بگو که هستی، "
+      },
+      {
+       "chord": "Am",
+       "text": "برای آخرین بار"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (در پایان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "وقتی دوری،  تنهایی‌م نزدیکه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "وقتی دوری، "
+      },
+      {
+       "chord": "Am",
+       "text": "تنهایی‌م نزدیکه"
+      }
+     ]
+    },
+    {
+     "text": "قلبم بی‌تو  می‌ترسه،  تاریکه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "قلبم بی‌تو "
+      },
+      {
+       "chord": "G",
+       "text": "می‌ترسه، "
+      },
+      {
+       "chord": "Am",
+       "text": "تاریکه"
+      }
+     ]
+    },
+    {
+     "text": "چه لحظه‌ها که بی‌تو  یکی‌یکی گذشتن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "چه لحظه‌ها که بی‌تو "
+      },
+      {
+       "chord": "Am",
+       "text": "یکی‌یکی گذشتن"
+      }
+     ]
+    },
+    {
+     "text": "عمرمو بردن اما یه  لحظه برنگشتن",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "عمرمو بردن اما یه "
+      },
+      {
+       "chord": "G",
+       "text": "لحظه"
+      },
+      {
+       "chord": "Am",
+       "text": "برنگشتن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پایان",
+   "lines": [
+    {
+     "text": "تو چشم من نگاه کن،  منو به گریه نسپار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو چشم من نگاه کن، "
+      },
+      {
+       "chord": "Am",
+       "text": "منو به گریه نسپار"
+      }
+     ]
+    },
+    {
+     "text": "حالا که با تو هستم،  برای اولین بار",
+     "segments": [
+      {
+       "chord": "A7",
+       "text": "حالا که با تو هستم، "
+      },
+      {
+       "chord": "Dm",
+       "text": "برای اولین بار"
+      }
+     ]
+    },
+    {
+     "text": "برای آخرین بار",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "برای آخرین بار"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

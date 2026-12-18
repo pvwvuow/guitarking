@@ -1,0 +1,291 @@
+{
+ "slug": "gm-khooneh-arezoo-moein",
+ "title": "خونه ی آرزو",
+ "artist": "معین",
+ "titleEn": "Khoone-ye Arezoo",
+ "artistEn": "Moein",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Bbm",
+  "Bb7",
+  "D#m",
+  "Ab",
+  "F#",
+  "Fm",
+  ""
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm-khooneh-arezoo-moein/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-khooneh-arezoo-moein",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/moein/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm-khooneh-arezoo-moein.svg",
+ "sections": [
+  {
+   "label": "برگه",
+   "lines": [
+    {
+     "text": "داری میری از خونه ی آرزو جدا میشم از تو چه آواره",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "داری میری از خونه ی"
+      },
+      {
+       "chord": "Bb7",
+       "text": "آرزو جدا میشم از"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو چه آواره"
+      }
+     ]
+    },
+    {
+     "text": "کنارت نمیزارم از زندگیم برو زندگی کن بزارم کنار",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "کنارت نمیزارم از"
+      },
+      {
+       "chord": "F#",
+       "text": "زندگیم برو"
+      },
+      {
+       "chord": "Ab",
+       "text": "زندگی کن"
+      },
+      {
+       "chord": "Fm",
+       "text": "بزارم کنار"
+      }
+     ]
+    },
+    {
+     "text": "پی آرزوهای بد از منی منم غصه هام رو به دوش میکشم",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "پی آرزوهای بد از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "منی منم"
+      },
+      {
+       "chord": "Bb7",
+       "text": "غصه هام رو به"
+      },
+      {
+       "chord": "D#m",
+       "text": "دوش میکشم"
+      }
+     ]
+    },
+    {
+     "text": "میتونیم از عشقت بمیرم ولی نمیتونم عشق یکی دیگه شم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "میتونیم از عشقت"
+      },
+      {
+       "chord": "D#m",
+       "text": "بمیرم ولی"
+      },
+      {
+       "chord": "F#",
+       "text": "نمیتونم عشق"
+      },
+      {
+       "chord": "Fm",
+       "text": "یکی دیگه شم"
+      }
+     ]
+    },
+    {
+     "text": "واست بهترین ها میخوام جون واسه اولین بار فهمیدمت",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "واست بهترین ها"
+      },
+      {
+       "chord": "D#m",
+       "text": "میخوام جون واسه"
+      },
+      {
+       "chord": "Ab",
+       "text": "اولین بار"
+      },
+      {
+       "chord": "Fm",
+       "text": "فهمیدمت"
+      }
+     ]
+    },
+    {
+     "text": "واسه آخرین بار عاشق شدم واسه اولین بار بخشیدمت",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "واسه آخرین بار"
+      },
+      {
+       "chord": "D#m",
+       "text": "عاشق شدم واسه"
+      },
+      {
+       "chord": "Ab",
+       "text": "اولین بار"
+      },
+      {
+       "chord": "Fm",
+       "text": "بخشیدمت"
+      }
+     ]
+    },
+    {
+     "text": "به امید رویای بوسیدنت به عشق تو چشمام رو خواب میکنم",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "به امید رویای"
+      },
+      {
+       "chord": "D#m",
+       "text": "بوسیدنت به عشق"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو چشمام رو"
+      },
+      {
+       "chord": "Fm",
+       "text": "خواب میکنم"
+      }
+     ]
+    },
+    {
+     "text": "اگه صد دفعه باز به دنیا بیام میدونم تو رو انتخاب میکنم",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "اگه صد دفعه باز به"
+      },
+      {
+       "chord": "D#m",
+       "text": "دنیا بیام میدونم"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو رو انتخاب"
+      },
+      {
+       "chord": "Fm",
+       "text": "میکنم"
+      }
+     ]
+    },
+    {
+     "text": "اگه بعضی وقتا دلت تنگ شد یه گوشه مثل من فقط گریه کن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "اگه بعضی وقتا دلت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تنگ شد یه گوشه مثل من فقط گریه کن"
+      }
+     ]
+    },
+    {
+     "text": "رو اون نامه که تشنه ی حرفته به جای نوشتن فقط گریه کن",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "رو اون نامه که"
+      },
+      {
+       "chord": "Ab",
+       "text": "تشنه ی حرفته به"
+      },
+      {
+       "chord": "F#",
+       "text": "جای نوشتن فقط"
+      },
+      {
+       "chord": "Fm",
+       "text": "گریه کن"
+      }
+     ]
+    },
+    {
+     "text": "همین که دلم با توئه کافیه نمیخوام بدونم دلت با کیه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "همین که دلم با"
+      },
+      {
+       "chord": "F#",
+       "text": "توئه"
+      },
+      {
+       "chord": "Fm",
+       "text": "کافیه"
+      },
+      {
+       "chord": "Ab",
+       "text": "نمیخوام بدونم"
+      },
+      {
+       "chord": "F#",
+       "text": "دلت با"
+      },
+      {
+       "chord": "Fm",
+       "text": "کیه"
+      }
+     ]
+    },
+    {
+     "text": "من آلودم اما نجاتم نده که آلوده بودن به تو باکیه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "من آلودم اما"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نجاتم نده که"
+      },
+      {
+       "chord": "F#",
+       "text": "آلوده بودن به"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو باکیه"
+      }
+     ]
+    },
+    {
+     "text": "واست بهترین ها میخوام جون ...",
+     "segments": [
+      {
+       "chord": "",
+       "text": "واست بهترین ها میخوام جون ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

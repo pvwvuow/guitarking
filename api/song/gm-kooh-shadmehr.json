@@ -1,0 +1,307 @@
+{
+ "slug": "gm-kooh-shadmehr",
+ "title": "کوه",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Kooh",
+ "artistEn": "Shadmehr Aghili",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Fm",
+  "Eb",
+  "Cm",
+  "Ab",
+  "Bb",
+  ""
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm-kooh-shadmehr/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-kooh-shadmehr",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm-kooh-shadmehr.svg",
+ "sections": [
+  {
+   "label": "برگه",
+   "lines": [
+    {
+     "text": "آروم آروم مرد میشد رنگ چهره ش زرد میشد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "آروم آروم مرد میشد"
+      },
+      {
+       "chord": "Fm",
+       "text": "رنگ چهره ش زرد میشد"
+      }
+     ]
+    },
+    {
+     "text": "... از بلندی پرت میشد قصه این بود قصه این بود",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "... از بلندی پرت میشد"
+      },
+      {
+       "chord": "Cm",
+       "text": "قصه این بود"
+      },
+      {
+       "chord": "Gm",
+       "text": "قصه این بود"
+      }
+     ]
+    },
+    {
+     "text": "با یه مشت حرفای تازه بعد یه عمر روبرو شد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "با یه مشت حرفای تازه"
+      },
+      {
+       "chord": "Cm",
+       "text": "بعد یه عمر روبرو شد"
+      }
+     ]
+    },
+    {
+     "text": "این تموم ماجرا بود قصه اینجوری شروع شد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "این تموم ماجرا بود"
+      },
+      {
+       "chord": "Fm",
+       "text": "قصه اینجوری شروع شد"
+      }
+     ]
+    },
+    {
+     "text": "اون کی بود اون که دوست داشت ؟ بگو واقعا کی بود کی ؟",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اون کی بود اون که دوست داشت ؟"
+      },
+      {
+       "chord": "Cm",
+       "text": "بگو واقعا کی بود کی ؟"
+      }
+     ]
+    },
+    {
+     "text": "حالش مثل قبل نشد از وقتی با تو روبرو شد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "حالش مثل قبل نشد از"
+      },
+      {
+       "chord": "Ab",
+       "text": "وقتی با تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "روبرو شد"
+      }
+     ]
+    },
+    {
+     "text": "من بودم اون کوهی که به چشمای تو کوچیکه —",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "من بودم اون کوهی که"
+      },
+      {
+       "chord": "Fm",
+       "text": "به چشمای تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "کوچیکه"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "منم من همون آغوشی که یه روزی خونه ت بود —",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "منم من همون آغوشی که"
+      },
+      {
+       "chord": "Fm",
+       "text": "یه روزی"
+      },
+      {
+       "chord": "Bb",
+       "text": "خونه ت"
+      },
+      {
+       "chord": "Ab",
+       "text": "بود"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "من بودم آی دیوونه حیف یادت نمی مونه —",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "من بودم آی دیوونه"
+      },
+      {
+       "chord": "Fm",
+       "text": "حیف یادت"
+      },
+      {
+       "chord": "Bb",
+       "text": "نمی مونه"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "یادت رفته این آدم یه روز دیوونه ت بود —",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "یادت رفته این آدم"
+      },
+      {
+       "chord": "Fm",
+       "text": "یه روز"
+      },
+      {
+       "chord": "Bb",
+       "text": "دیوونه ت"
+      },
+      {
+       "chord": "Ab",
+       "text": "بود"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "آروم آروم مرد میشد با خودش همدرد میشد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "آروم آروم مرد میشد با"
+      },
+      {
+       "chord": "Fm",
+       "text": "خودش همدرد میشد"
+      }
+     ]
+    },
+    {
+     "text": "... یخ میزد خونسرد میشد قصه این بود قصه این بود",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "... یخ میزد خونسرد میشد"
+      },
+      {
+       "chord": "Cm",
+       "text": "قصه این بود"
+      },
+      {
+       "chord": "Gm",
+       "text": "قصه این بود"
+      }
+     ]
+    },
+    {
+     "text": "با یه مشت حرفای تازه بعد یه عمر روبرو شد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "با یه مشت حرفای تازه"
+      },
+      {
+       "chord": "Cm",
+       "text": "بعد یه عمر روبرو شد"
+      }
+     ]
+    },
+    {
+     "text": "این تموم ماجرا بود قصه اینجوری شروع شد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "این تموم ماجرا بود"
+      },
+      {
+       "chord": "Fm",
+       "text": "قصه اینجوری شروع شد"
+      }
+     ]
+    },
+    {
+     "text": "اون کی بود اون که دوست داشت ؟ بگو واقعا کی بود کی ؟",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اون کی بود اون که دوست داشت ؟"
+      },
+      {
+       "chord": "Cm",
+       "text": "بگو واقعا کی بود کی ؟"
+      }
+     ]
+    },
+    {
+     "text": "حالش مثل قبل نشد از وقتی با تو روبرو شد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "حالش مثل قبل نشد از"
+      },
+      {
+       "chord": "Ab",
+       "text": "وقتی با تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "روبرو شد"
+      }
+     ]
+    },
+    {
+     "text": "من بودم اون کوهی که ...",
+     "segments": [
+      {
+       "chord": "",
+       "text": "من بودم اون کوهی که ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

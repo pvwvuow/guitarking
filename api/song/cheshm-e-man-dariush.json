@@ -1,0 +1,428 @@
+{
+ "slug": "cheshm-e-man-dariush",
+ "title": "چشم من",
+ "artist": "داریوش",
+ "titleEn": "Cheshm E Man",
+ "artistEn": "Dariush",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": 76,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "A",
+  "D",
+  "F#",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/cheshm-e-man-dariush/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/cheshm-e-man-dariush",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/dariush/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/cheshm-e-man-dariush.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "چشم من بیا منو  یاری بکن",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "چشم من بیا منو "
+      },
+      {
+       "chord": "Em",
+       "text": "یاری بکن"
+      }
+     ]
+    },
+    {
+     "text": "گونه‌هام خشکیده شد،  کاری  بکن",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "گونه‌هام خشکیده شد، "
+      },
+      {
+       "chord": "D",
+       "text": "کاری "
+      },
+      {
+       "chord": "F#",
+       "text": "بکن"
+      }
+     ]
+    },
+    {
+     "text": "غیر گریه مگه  کاری می‌شه کرد",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "غیر گریه مگه "
+      },
+      {
+       "chord": "Em",
+       "text": "کاری می‌شه کرد"
+      }
+     ]
+    },
+    {
+     "text": "کاری از ما نمیاد،  زاری  بکن",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "کاری از ما نمیاد، "
+      },
+      {
+       "chord": "D",
+       "text": "زاری "
+      },
+      {
+       "chord": "F#",
+       "text": "بکن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "اون که رفته دیگه  هیچ‌وقت  نمیاد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "اون که رفته دیگه "
+      },
+      {
+       "chord": "A",
+       "text": "هیچ‌وقت "
+      },
+      {
+       "chord": "Bm",
+       "text": "نمیاد"
+      }
+     ]
+    },
+    {
+     "text": "تا قیامت  دل من  گریه می‌خواد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تا قیامت "
+      },
+      {
+       "chord": "A",
+       "text": "دل من "
+      },
+      {
+       "chord": "Bm",
+       "text": "گریه می‌خواد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "هر چی دریا رو زمین  داره خدا",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "هر چی دریا رو زمین "
+      },
+      {
+       "chord": "Em",
+       "text": "داره خدا"
+      }
+     ]
+    },
+    {
+     "text": "با تموم  ابرای  آسمونا",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "با تموم "
+      },
+      {
+       "chord": "D",
+       "text": "ابرای "
+      },
+      {
+       "chord": "F#",
+       "text": "آسمونا"
+      }
+     ]
+    },
+    {
+     "text": "کاشکی می‌داد همه رو به  چشم من",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "کاشکی می‌داد همه رو به "
+      },
+      {
+       "chord": "Em",
+       "text": "چشم من"
+      }
+     ]
+    },
+    {
+     "text": "تا چشمام به حال من  گریه  کنن",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "تا چشمام به حال من "
+      },
+      {
+       "chord": "D",
+       "text": "گریه "
+      },
+      {
+       "chord": "F#",
+       "text": "کنن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پل ۱",
+   "lines": [
+    {
+     "text": "قصه‌ی گذشته‌های  خوب من",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "قصه‌ی گذشته‌های "
+      },
+      {
+       "chord": "G",
+       "text": "خوب من"
+      }
+     ]
+    },
+    {
+     "text": "خیلی زود مثل یه خواب  تموم شدن",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "خیلی زود مثل یه خواب "
+      },
+      {
+       "chord": "A",
+       "text": "تموم شدن"
+      }
+     ]
+    },
+    {
+     "text": "حالا باید سر رو  زانوم بذارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "حالا باید سر رو "
+      },
+      {
+       "chord": "G",
+       "text": "زانوم بذارم"
+      }
+     ]
+    },
+    {
+     "text": "تا قیامت  اشک حسرت ببارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تا قیامت "
+      },
+      {
+       "chord": "A",
+       "text": "اشک حسرت ببارم"
+      }
+     ]
+    },
+    {
+     "text": "دل هیشکی مثل من  غم نداره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دل هیشکی مثل من "
+      },
+      {
+       "chord": "G",
+       "text": "غم نداره"
+      }
+     ]
+    },
+    {
+     "text": "مثل من غربت و  ماتم نداره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "مثل من غربت و "
+      },
+      {
+       "chord": "A",
+       "text": "ماتم نداره"
+      }
+     ]
+    },
+    {
+     "text": "حالا که گریه  دوای دردمه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "حالا که گریه "
+      },
+      {
+       "chord": "G",
+       "text": "دوای دردمه"
+      }
+     ]
+    },
+    {
+     "text": "چرا چشمام  اشکشو کم میاره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "چرا چشمام "
+      },
+      {
+       "chord": "A",
+       "text": "اشکشو کم میاره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "خورشید روشن ما رو  دزدیدن",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "خورشید روشن ما رو "
+      },
+      {
+       "chord": "Em",
+       "text": "دزدیدن"
+      }
+     ]
+    },
+    {
+     "text": "زیر اون  ابرای سنگین  کشیدن",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "زیر اون "
+      },
+      {
+       "chord": "D",
+       "text": "ابرای سنگین "
+      },
+      {
+       "chord": "F#",
+       "text": "کشیدن"
+      }
+     ]
+    },
+    {
+     "text": "همه‌جا رنگ سیاه  ماتمه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "همه‌جا رنگ سیاه "
+      },
+      {
+       "chord": "Em",
+       "text": "ماتمه"
+      }
+     ]
+    },
+    {
+     "text": "فرصت موندنمون  خیلی  کمه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "فرصت موندنمون "
+      },
+      {
+       "chord": "D",
+       "text": "خیلی "
+      },
+      {
+       "chord": "F#",
+       "text": "کمه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پل ۲",
+   "lines": [
+    {
+     "text": "سرنوشت چشاش کوره،  نمی‌بینه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "سرنوشت چشاش کوره، "
+      },
+      {
+       "chord": "G",
+       "text": "نمی‌بینه"
+      }
+     ]
+    },
+    {
+     "text": "زخم خنجرش می‌مونه  تو سینه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "زخم خنجرش می‌مونه "
+      },
+      {
+       "chord": "A",
+       "text": "تو سینه"
+      }
+     ]
+    },
+    {
+     "text": "لب بسته،  سینه‌ی غرق به خون",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "لب بسته، "
+      },
+      {
+       "chord": "G",
+       "text": "سینه‌ی غرق به خون"
+      }
+     ]
+    },
+    {
+     "text": "قصه‌ی موندن آدم  همینه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "قصه‌ی موندن آدم "
+      },
+      {
+       "chord": "A",
+       "text": "همینه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

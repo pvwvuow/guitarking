@@ -1,0 +1,236 @@
+{
+ "slug": "diar-shahram-shabpareh",
+ "title": "دیار",
+ "artist": "شهرام شب‌پره",
+ "titleEn": "Diar",
+ "artistEn": "Shahram Shabpareh",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#",
+  "Em",
+  "D"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/diar-shahram-shabpareh/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/diar-shahram-shabpareh",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shahram-shabpareh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/diar-shahram-shabpareh.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "من به چشم خویشتن دیدم  نگارم می‌رود",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "من به چشم خویشتن دیدم "
+      },
+      {
+       "chord": "F#",
+       "text": "نگارم می‌رود"
+      }
+     ]
+    },
+    {
+     "text": "سرخی رخسارم از دنبال  یارم می‌رود",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "سرخی رخسارم از دنبال "
+      },
+      {
+       "chord": "Bm",
+       "text": "یارم می‌رود"
+      }
+     ]
+    },
+    {
+     "text": "من گرفتارم به طوفان در  دل دریای عشق",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "من گرفتارم به طوفان در "
+      },
+      {
+       "chord": "F#",
+       "text": "دل دریای عشق"
+      }
+     ]
+    },
+    {
+     "text": "یار من با کشتی نوح از کنارم می‌رود",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یار من با کشتی"
+      },
+      {
+       "chord": "Em",
+       "text": "نوح از"
+      },
+      {
+       "chord": "Bm",
+       "text": "کنارم می‌رود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "وای که چه حالی دارم،  هوای دیارو دارم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "وای که چه حالی دارم، "
+      },
+      {
+       "chord": "Em",
+       "text": "هوای دیارو دارم"
+      }
+     ]
+    },
+    {
+     "text": "تو این دیار غربت،  فقط خدا رو دارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو این دیار غربت، "
+      },
+      {
+       "chord": "F#",
+       "text": "فقط خدا رو دارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "آخه من به کی بگم از این قلب شکسته‌م",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "آخه من به کی"
+      },
+      {
+       "chord": "Bm",
+       "text": "بگم از"
+      },
+      {
+       "chord": "F#",
+       "text": "این قلب شکسته‌م"
+      }
+     ]
+    },
+    {
+     "text": "چی بخونم دیگه من با  این صدای خسته‌م",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چی بخونم دیگه من با "
+      },
+      {
+       "chord": "Bm",
+       "text": "این صدای خسته‌م"
+      }
+     ]
+    },
+    {
+     "text": "دل من پر می‌کشه به  اون دیار و شهرم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دل من پر می‌کشه به "
+      },
+      {
+       "chord": "F#",
+       "text": "اون دیار و شهرم"
+      }
+     ]
+    },
+    {
+     "text": "چه کنم عاشقم و  عهدمو اونجا بسته‌م",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چه کنم عاشقم و "
+      },
+      {
+       "chord": "Bm",
+       "text": "عهدمو اونجا بسته‌م"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "ای رفیق با چشم خود  مردن دیدن مشکل است",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "ای رفیق با چشم خود "
+      },
+      {
+       "chord": "F#",
+       "text": "مردن دیدن مشکل است"
+      }
+     ]
+    },
+    {
+     "text": "از برای مرغ پربسته  پریدن مشکل است",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "از برای مرغ پربسته "
+      },
+      {
+       "chord": "Bm",
+       "text": "پریدن مشکل است"
+      }
+     ]
+    },
+    {
+     "text": "لب من می‌خنده، افسوس  پر از رنجه دلم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "لب من می‌خنده، افسوس "
+      },
+      {
+       "chord": "F#",
+       "text": "پر از رنجه دلم"
+      }
+     ]
+    },
+    {
+     "text": "به خدا برای تهرون قشنگ  تنگه دلم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "به خدا برای تهرون قشنگ "
+      },
+      {
+       "chord": "Bm",
+       "text": "تنگه دلم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

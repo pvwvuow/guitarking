@@ -1,0 +1,221 @@
+{
+ "slug": "bebaar-ey-baaroon-mohammad-reza-shajarian",
+ "title": "ببار ای بارون",
+ "artist": "محمدرضا شجریان",
+ "titleEn": "Bebaar Ey Baaroon",
+ "artistEn": "Mohammad Reza Shajarian",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 72,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Gm",
+  "A"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/bebaar-ey-baaroon-mohammad-reza-shajarian/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/bebaar-ey-baaroon-mohammad-reza-shajarian",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammadreza-shajarian/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/bebaar-ey-baaroon-mohammad-reza-shajarian.svg",
+ "sections": [
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "ببار ای بارون  ببار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ببار ای بارون "
+      },
+      {
+       "chord": "Gm",
+       "text": "ببار"
+      }
+     ]
+    },
+    {
+     "text": "با دلم گریه کن  خون ببار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "با دلم گریه کن "
+      },
+      {
+       "chord": "A",
+       "text": "خون ببار"
+      }
+     ]
+    },
+    {
+     "text": "در شبای تیره چون  زلف یار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "در شبای تیره چون "
+      },
+      {
+       "chord": "Gm",
+       "text": "زلف یار"
+      }
+     ]
+    },
+    {
+     "text": "بهر لیلی چو مجنون  ببار، ای بارون",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بهر لیلی چو مجنون "
+      },
+      {
+       "chord": "A",
+       "text": "ببار،"
+      },
+      {
+       "chord": "Dm",
+       "text": "ای بارون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "دلا خون شو،  خون ببار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلا خون شو، "
+      },
+      {
+       "chord": "Gm",
+       "text": "خون ببار"
+      }
+     ]
+    },
+    {
+     "text": "بر کوه و دشت و  هامون ببار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بر کوه و دشت و "
+      },
+      {
+       "chord": "A",
+       "text": "هامون ببار"
+      }
+     ]
+    },
+    {
+     "text": "به سرخی لب‌های  سرخ یار",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "به سرخی لب‌های "
+      },
+      {
+       "chord": "Dm",
+       "text": "سرخ یار"
+      }
+     ]
+    },
+    {
+     "text": "به یاد عاشقای این  دیار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "به یاد عاشقای این "
+      },
+      {
+       "chord": "A",
+       "text": "دیار"
+      }
+     ]
+    },
+    {
+     "text": "به کام عاشقای  بی‌مزار، ای بارون",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "به کام عاشقای "
+      },
+      {
+       "chord": "Dm",
+       "text": "بی‌مزار،"
+      },
+      {
+       "chord": "A",
+       "text": "ای بارون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "ببار ای ابر  بهار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ببار ای ابر "
+      },
+      {
+       "chord": "Gm",
+       "text": "بهار"
+      }
+     ]
+    },
+    {
+     "text": "با دلم به هوای  زلف یار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "با دلم به هوای "
+      },
+      {
+       "chord": "A",
+       "text": "زلف یار"
+      }
+     ]
+    },
+    {
+     "text": "داد و بیداد از این  روزگار",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "داد و بیداد از این "
+      },
+      {
+       "chord": "Dm",
+       "text": "روزگار"
+      }
+     ]
+    },
+    {
+     "text": "ماهو دادن به شب‌های  تار، ای بارون",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ماهو دادن به شب‌های "
+      },
+      {
+       "chord": "A",
+       "text": "تار،"
+      },
+      {
+       "chord": "Dm",
+       "text": "ای بارون"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

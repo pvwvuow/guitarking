@@ -1,0 +1,218 @@
+{
+ "slug": "bahar-bahar-hayedeh",
+ "title": "بهار بهار",
+ "artist": "هایده",
+ "titleEn": "Bahar Bahar",
+ "artistEn": "Hayedeh",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 102,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Bb",
+  "Am",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/bahar-bahar-hayedeh/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/bahar-bahar-hayedeh",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hayedeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/bahar-bahar-hayedeh.svg",
+ "sections": [
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "بهار بهار،  باز اومده دوباره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بهار بهار، "
+      },
+      {
+       "chord": "C",
+       "text": "باز اومده دوباره"
+      }
+     ]
+    },
+    {
+     "text": "باز تموم دل‌ها  چه بی‌قراره",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "باز تموم دل‌ها "
+      },
+      {
+       "chord": "Am",
+       "text": "چه بی‌قراره"
+      }
+     ]
+    },
+    {
+     "text": "اما برای من،  دور ز خونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اما برای من، "
+      },
+      {
+       "chord": "C",
+       "text": "دور ز خونه"
+      }
+     ]
+    },
+    {
+     "text": "بهارا هم مثل  خزون  می‌مونه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بهارا هم مثل "
+      },
+      {
+       "chord": "Am",
+       "text": "خزون "
+      },
+      {
+       "chord": "Dm",
+       "text": "می‌مونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "بهار خونه  بوی دیگه داره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بهار خونه "
+      },
+      {
+       "chord": "C",
+       "text": "بوی دیگه داره"
+      }
+     ]
+    },
+    {
+     "text": "هوای خونه  همیشه بهاره",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "هوای خونه "
+      },
+      {
+       "chord": "Am",
+       "text": "همیشه بهاره"
+      }
+     ]
+    },
+    {
+     "text": "اما برای من،  دور ز خونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اما برای من، "
+      },
+      {
+       "chord": "C",
+       "text": "دور ز خونه"
+      }
+     ]
+    },
+    {
+     "text": "بهارا هم مثل  خزون  می‌مونه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بهارا هم مثل "
+      },
+      {
+       "chord": "Am",
+       "text": "خزون "
+      },
+      {
+       "chord": "Dm",
+       "text": "می‌مونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "خونه هزار هزارتا  یاد و یادگاری داره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "خونه هزار هزارتا "
+      },
+      {
+       "chord": "Dm",
+       "text": "یاد و یادگاری داره"
+      }
+     ]
+    },
+    {
+     "text": "بچگی و قلک و عیدی به یادم میاره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بچگی و قلک و"
+      },
+      {
+       "chord": "C",
+       "text": "عیدی به"
+      },
+      {
+       "chord": "Bb",
+       "text": "یادم"
+      },
+      {
+       "chord": "Am",
+       "text": "میاره"
+      }
+     ]
+    },
+    {
+     "text": "گلدون یاس رازقی،  بنفشه‌های باغچه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "گلدون یاس رازقی، "
+      },
+      {
+       "chord": "Dm",
+       "text": "بنفشه‌های باغچه"
+      }
+     ]
+    },
+    {
+     "text": "آیینه و شمعدون جهاز مادرو  تو  طاقچه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "آیینه و شمعدون جهاز مادرو "
+      },
+      {
+       "chord": "Bb",
+       "text": "تو "
+      },
+      {
+       "chord": "Dm",
+       "text": "طاقچه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

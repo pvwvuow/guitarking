@@ -1,0 +1,2430 @@
+{
+ "site": "GuitarKing گیتارکینگ",
+ "base": "https://pvwvuow.github.io/guitarking",
+ "count": 185,
+ "artists": [
+  {
+   "name": "سوگند",
+   "nameEn": "Sogand",
+   "slug": "sogand",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sogand/",
+   "songs": [
+    "farari"
+   ]
+  },
+  {
+   "name": "بابک جهانبخش",
+   "nameEn": "Babak Jahanbakhsh",
+   "slug": "babak-jahanbakhsh",
+   "songCount": 17,
+   "url": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
+   "songs": [
+    "atre-moohat",
+    "man-o-baroon-babak-jahanbakhsh",
+    "eghrar-babak-jahanbakhsh",
+    "dooset-daram-babak-jahanbakhsh",
+    "tg92",
+    "tg147",
+    "tg148",
+    "gm-idx-18",
+    "gm1215",
+    "gm1210",
+    "gm1123",
+    "gmc188",
+    "gmc486",
+    "gmc504",
+    "gmc520",
+    "gmc521",
+    "gmc523"
+   ]
+  },
+  {
+   "name": "سیاوش قمیشی",
+   "nameEn": "Siavash Ghomayshi",
+   "slug": "siavash-ghomayshi",
+   "songCount": 13,
+   "url": "https://pvwvuow.github.io/guitarking/artist/siavash-ghomayshi/",
+   "songs": [
+    "ghame-paeez",
+    "panjereh-siavash-ghomayshi",
+    "jazireh-siavash-ghomayshi",
+    "yadegari-siavash-ghomayshi",
+    "gm1204",
+    "gmc232",
+    "gmc233",
+    "gmc234",
+    "gmc235",
+    "gmc237",
+    "gmc248",
+    "gmc249",
+    "gmc421"
+   ]
+  },
+  {
+   "name": "شروین حاجی‌پور",
+   "nameEn": "Shervin Hajipour",
+   "slug": "shervin-hajipour",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/shervin-hajipour/",
+   "songs": [
+    "vali-man"
+   ]
+  },
+  {
+   "name": "والایار",
+   "nameEn": "Valayar",
+   "slug": "valayar",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/valayar/",
+   "songs": [
+    "bazi",
+    "gm1224"
+   ]
+  },
+  {
+   "name": "حمید عسکری",
+   "nameEn": "Hamid Askari",
+   "slug": "hamid-askari",
+   "songCount": 18,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hamid-askari/",
+   "songs": [
+    "taghas",
+    "tg96",
+    "tg171",
+    "tg172",
+    "tg173",
+    "tg174",
+    "tg175",
+    "tg176",
+    "tg177",
+    "tg179",
+    "tg180",
+    "tg181",
+    "gmc161",
+    "gmc347",
+    "gmc519",
+    "gmc525",
+    "gmc532",
+    "gmc534"
+   ]
+  },
+  {
+   "name": "رامین بی باک",
+   "nameEn": "Ramin Bibak",
+   "slug": "ramin-bibak",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ramin-bibak/",
+   "songs": [
+    "sad-gozashtam"
+   ]
+  },
+  {
+   "name": "امین قباد",
+   "nameEn": "Amin Ghobad",
+   "slug": "amin-ghobad",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amin-ghobad/",
+   "songs": [
+    "koo-beheshtemoon",
+    "tg97",
+    "gm1200"
+   ]
+  },
+  {
+   "name": "شادمهر عقیلی",
+   "nameEn": "Shadmehr Aghili",
+   "slug": "shadmehr-aghili",
+   "songCount": 21,
+   "url": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+   "songs": [
+    "dehati",
+    "taghdir",
+    "adat",
+    "tg209",
+    "tg210",
+    "tg211",
+    "tg212",
+    "tg213",
+    "tg214",
+    "gm-kooh-shadmehr",
+    "gm1213",
+    "gm1192",
+    "gm1166",
+    "gmc431",
+    "gmc436",
+    "gmc441",
+    "gmc442",
+    "gmc444",
+    "gmc453",
+    "gmc464",
+    "gmc503"
+   ]
+  },
+  {
+   "name": "محسن یگانه",
+   "nameEn": "Mohsen Yeganeh",
+   "slug": "mohsen-yeganeh",
+   "songCount": 11,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohsen-yeganeh/",
+   "songs": [
+    "nashkan-delamo",
+    "sokoot",
+    "behet-ghol-midam",
+    "tg19",
+    "tg20",
+    "tg22",
+    "tg23",
+    "tg24",
+    "tg25",
+    "tg104",
+    "gmc467"
+   ]
+  },
+  {
+   "name": "گوگوش",
+   "nameEn": "Googoosh",
+   "slug": "googoosh",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/googoosh/",
+   "songs": [
+    "man-amadeh-am",
+    "do-panjereh",
+    "pol",
+    "gmc89"
+   ]
+  },
+  {
+   "name": "داریوش",
+   "nameEn": "Dariush",
+   "slug": "dariush",
+   "songCount": 9,
+   "url": "https://pvwvuow.github.io/guitarking/artist/dariush/",
+   "songs": [
+    "gol-e-baroon-zadeh-dariush",
+    "booy-e-gandom-dariush",
+    "cheshm-e-man-dariush",
+    "tg182",
+    "tg183",
+    "tg184",
+    "tg185",
+    "tg186",
+    "gmc103"
+   ]
+  },
+  {
+   "name": "ابی",
+   "nameEn": "Ebi",
+   "slug": "ebi",
+   "songCount": 8,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ebi/",
+   "songs": [
+    "khalij-e-fars-ebi",
+    "setareha-ye-sorbi-ebi",
+    "ghesse-ye-eshgh-ebi",
+    "gmc300",
+    "gmc351",
+    "gmc379",
+    "gmc432",
+    "gmc456"
+   ]
+  },
+  {
+   "name": "هایده",
+   "nameEn": "Hayedeh",
+   "slug": "hayedeh",
+   "songCount": 5,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hayedeh/",
+   "songs": [
+    "soghati-hayedeh",
+    "roozha-ye-roshan-hayedeh",
+    "bahar-bahar-hayedeh",
+    "gmc124",
+    "gmc413"
+   ]
+  },
+  {
+   "name": "مهستی",
+   "nameEn": "Mahasti",
+   "slug": "mahasti",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mahasti/",
+   "songs": [
+    "bia-benevisim-mahasti",
+    "goldoon-e-atlasi-mahasti",
+    "taghat-mahasti"
+   ]
+  },
+  {
+   "name": "ستار",
+   "nameEn": "Sattar",
+   "slug": "sattar",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sattar/",
+   "songs": [
+    "shazdeh-khanoom-sattar",
+    "gol-e-pooneh-sattar",
+    "hamsafar-sattar"
+   ]
+  },
+  {
+   "name": "معین",
+   "nameEn": "Moein",
+   "slug": "moein",
+   "songCount": 5,
+   "url": "https://pvwvuow.github.io/guitarking/artist/moein/",
+   "songs": [
+    "kaftar-e-kakol-besar-moein",
+    "khalegh-moein",
+    "bahaneh-moein",
+    "gm-khooneh-arezoo-moein",
+    "gmc477"
+   ]
+  },
+  {
+   "name": "لیلا فروهر",
+   "nameEn": "Leila Forouhar",
+   "slug": "leila-forouhar",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/leila-forouhar/",
+   "songs": [
+    "del-ey-del-leila-forouhar",
+    "bahaneh-leila-forouhar",
+    "neshooni-leila-forouhar",
+    "gmc123"
+   ]
+  },
+  {
+   "name": "شهرام شب‌پره",
+   "nameEn": "Shahram Shabpareh",
+   "slug": "shahram-shabpareh",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/shahram-shabpareh/",
+   "songs": [
+    "diar-shahram-shabpareh",
+    "mosafer-shahram-shabpareh",
+    "golab-shahram-shabpareh"
+   ]
+  },
+  {
+   "name": "اندی",
+   "nameEn": "Andy",
+   "slug": "andy",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/andy/",
+   "songs": [
+    "tavallod-andy",
+    "salam-e-asheghooneh-andy",
+    "khodahafez-andy"
+   ]
+  },
+  {
+   "name": "کوروس",
+   "nameEn": "Kouros",
+   "slug": "kouros",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/kouros/",
+   "songs": [
+    "naz-nakon-kouros",
+    "yasaman-kouros",
+    "dokhtare-hamsayeh-kouros"
+   ]
+  },
+  {
+   "name": "فرامرز اصلانی",
+   "nameEn": "Faramarz Aslani",
+   "slug": "faramarz-aslani",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/faramarz-aslani/",
+   "songs": [
+    "age-ye-rooz-beri-safar-faramarz-aslani",
+    "ahoo-ye-vahshi-faramarz-aslani",
+    "del-asireh-faramarz-aslani",
+    "gm33"
+   ]
+  },
+  {
+   "name": "حبیب",
+   "nameEn": "Habib",
+   "slug": "habib",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/habib/",
+   "songs": [
+    "mard-e-tanha-ye-shab-habib",
+    "madar-habib",
+    "kharchangha-ye-mordabi-habib"
+   ]
+  },
+  {
+   "name": "فرهاد مهراد",
+   "nameEn": "Farhad Mehrad",
+   "slug": "farhad-mehrad",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/farhad-mehrad/",
+   "songs": [
+    "jomeh-farhad-mehrad",
+    "mard-e-tanha-farhad-mehrad",
+    "gonjeshkak-e-ashi-mashi-farhad-mehrad",
+    "gmc143"
+   ]
+  },
+  {
+   "name": "رضا صادقی",
+   "nameEn": "Reza Sadeghi",
+   "slug": "reza-sadeghi",
+   "songCount": 21,
+   "url": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+   "songs": [
+    "vaysa-donya-reza-sadeghi",
+    "meshki-rang-e-eshghe-reza-sadeghi",
+    "mamnoonam-reza-sadeghi",
+    "tg187",
+    "tg188",
+    "gm1318",
+    "gm-idx-16",
+    "gm41",
+    "gm1252",
+    "gmc15",
+    "gmc58",
+    "gmc114",
+    "gmc253",
+    "gmc356",
+    "gmc359",
+    "gmc362",
+    "gmc366",
+    "gmc404",
+    "gmc409",
+    "gmc470",
+    "gmc500"
+   ]
+  },
+  {
+   "name": "احسان خواجه‌امیری",
+   "nameEn": "Ehsan Khajeh Amiri",
+   "slug": "ehsan-khajeh-amiri",
+   "songCount": 16,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ehsan-khajeh-amiri/",
+   "songs": [
+    "salam-e-akhar-ehsan-khajeh-amiri",
+    "nabordeh-ranj-ehsan-khajeh-amiri",
+    "bara-ye-akharin-bar-ehsan-khajeh-amiri",
+    "tg124",
+    "tg126",
+    "tg127",
+    "tg128",
+    "gm1238",
+    "gm1144",
+    "gmc199",
+    "gmc260",
+    "gmc342",
+    "gmc458",
+    "gmc471",
+    "gmc475",
+    "gmc476"
+   ]
+  },
+  {
+   "name": "علیرضا قربانی",
+   "nameEn": "Alireza Ghorbani",
+   "slug": "alireza-ghorbani",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/alireza-ghorbani/",
+   "songs": [
+    "madar-e-sefr-darajeh-alireza-ghorbani",
+    "khial-e-khosh-alireza-ghorbani",
+    "shab-e-dahom-alireza-ghorbani"
+   ]
+  },
+  {
+   "name": "همایون شجریان",
+   "nameEn": "Homayoun Shajarian",
+   "slug": "homayoun-shajarian",
+   "songCount": 5,
+   "url": "https://pvwvuow.github.io/guitarking/artist/homayoun-shajarian/",
+   "songs": [
+    "chera-rafti-homayoun-shajarian",
+    "havaye-geryeh-homayoun-shajarian",
+    "iran-e-man-homayoun-shajarian",
+    "gmc111",
+    "gmc112"
+   ]
+  },
+  {
+   "name": "محمدرضا شجریان",
+   "nameEn": "Mohammad Reza Shajarian",
+   "slug": "mohammadreza-shajarian",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohammadreza-shajarian/",
+   "songs": [
+    "morgh-e-sahar-mohammad-reza-shajarian",
+    "bebaar-ey-baaroon-mohammad-reza-shajarian",
+    "iran-ey-saraye-omid-mohammad-reza-shajarian"
+   ]
+  },
+  {
+   "name": "بهنام بانی",
+   "nameEn": "Behnam Bani",
+   "slug": "behnam-bani",
+   "songCount": 10,
+   "url": "https://pvwvuow.github.io/guitarking/artist/behnam-bani/",
+   "songs": [
+    "ghors-e-ghamar-behnam-bani",
+    "akhmato-va-kon-behnam-bani",
+    "hame-ye-donyam-behnam-bani",
+    "gm1171",
+    "gm1119",
+    "gmc108",
+    "gmc116",
+    "gmc121",
+    "gmc389",
+    "gmc390"
+   ]
+  },
+  {
+   "name": "علی یاسینی",
+   "nameEn": "Ali Yasini",
+   "slug": "ali-yasini",
+   "songCount": 11,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ali-yasini/",
+   "songs": [
+    "cheraghooni-ali-yasini",
+    "har-ja-ye-shahr-ali-yasini",
+    "jang-ali-yasini",
+    "tg102",
+    "gm-idx-13",
+    "gm1243",
+    "gm1219",
+    "gm1194",
+    "gm1133",
+    "gmc167",
+    "gmc200"
+   ]
+  },
+  {
+   "name": "آرون افشار",
+   "nameEn": "Aron Afshar",
+   "slug": "aron-afshar",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/aron-afshar/",
+   "songs": [
+    "janam-bash-aron-afshar",
+    "shab-e-royayi-aron-afshar",
+    "tabib-e-maher-aron-afshar"
+   ]
+  },
+  {
+   "name": "فرزاد فرزین",
+   "nameEn": "Farzad Farzin",
+   "slug": "farzad-farzin",
+   "songCount": 15,
+   "url": "https://pvwvuow.github.io/guitarking/artist/farzad-farzin/",
+   "songs": [
+    "asheghaneh-farzad-farzin",
+    "mankan-farzad-farzin",
+    "dooriet-farzad-farzin",
+    "tg0",
+    "gm1266",
+    "gm1265",
+    "gm1263",
+    "gm1262",
+    "gm1261",
+    "gm1256",
+    "gm1230",
+    "gm1158",
+    "gm1135",
+    "gmc227",
+    "gmc530"
+   ]
+  },
+  {
+   "name": "مهدی یراحی",
+   "nameEn": "Mehdi Yarrahi",
+   "slug": "mehdi-yarrahi",
+   "songCount": 18,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mehdi-yarrahi/",
+   "songs": [
+    "emperatoor-mehdi-yarrahi",
+    "mesl-e-mojasameh-mehdi-yarrahi",
+    "ashoob-mehdi-yarrahi",
+    "tg77",
+    "tg78",
+    "tg79",
+    "tg80",
+    "tg81",
+    "tg82",
+    "tg83",
+    "tg115",
+    "gm1179",
+    "gm1151",
+    "gmc56",
+    "gmc211",
+    "gmc218",
+    "gmc411",
+    "gmc509"
+   ]
+  },
+  {
+   "name": "روزبه بمانی",
+   "nameEn": "Roozbeh Bemani",
+   "slug": "roozbeh-bemani",
+   "songCount": 12,
+   "url": "https://pvwvuow.github.io/guitarking/artist/roozbeh-bemani/",
+   "songs": [
+    "esmet-ke-miad-roozbeh-bemani",
+    "bi-to-boodan-roozbeh-bemani",
+    "mikham-bebakhsham-khodamo-roozbeh-bemani",
+    "gmc46",
+    "gmc47",
+    "gmc53",
+    "gmc113",
+    "gmc142",
+    "gmc222",
+    "gmc230",
+    "gmc418",
+    "gmc459"
+   ]
+  },
+  {
+   "name": "علی زند وکیلی",
+   "nameEn": "Ali Zand Vakili",
+   "slug": "ali-zand-vakili",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ali-zand-vakili/",
+   "songs": [
+    "lalaei-ali-zand-vakili",
+    "be-sooye-to-ali-zand-vakili",
+    "daman-keshan-ali-zand-vakili",
+    "gmc122"
+   ]
+  },
+  {
+   "name": "سینا سرلک",
+   "nameEn": "Sina Sarlak",
+   "slug": "sina-sarlak",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sina-sarlak/",
+   "songs": [
+    "yar-e-ghadimi-sina-sarlak",
+    "khaneh-sina-sarlak",
+    "bekhand-refigh-sina-sarlak"
+   ]
+  },
+  {
+   "name": "کامران و هومن",
+   "nameEn": "Kamran & Hooman",
+   "slug": "kamran-hooman",
+   "songCount": 6,
+   "url": "https://pvwvuow.github.io/guitarking/artist/kamran-hooman/",
+   "songs": [
+    "tg1",
+    "tg2",
+    "tg3",
+    "tg4",
+    "tg5",
+    "tg6"
+   ]
+  },
+  {
+   "name": "سون بند",
+   "nameEn": "Seven Band",
+   "slug": "seven-band",
+   "songCount": 6,
+   "url": "https://pvwvuow.github.io/guitarking/artist/seven-band/",
+   "songs": [
+    "tg7",
+    "tg8",
+    "tg9",
+    "gm1249",
+    "gmc371",
+    "gmc373"
+   ]
+  },
+  {
+   "name": "مازیار فلاحی",
+   "nameEn": "Maziar Fallahi",
+   "slug": "maziar-fallahi",
+   "songCount": 11,
+   "url": "https://pvwvuow.github.io/guitarking/artist/maziar-fallahi/",
+   "songs": [
+    "tg10",
+    "tg11",
+    "tg12",
+    "tg13",
+    "tg14",
+    "tg15",
+    "gm-idx-15",
+    "gm37",
+    "gm1130",
+    "gmc182",
+    "gmc473"
+   ]
+  },
+  {
+   "name": "محسن چاوشی",
+   "nameEn": "Mohsen Chavoshi",
+   "slug": "mohsen-chavoshi",
+   "songCount": 13,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohsen-chavoshi/",
+   "songs": [
+    "tg16",
+    "tg17",
+    "tg18",
+    "gm-che-shod-chavoshi",
+    "gm32",
+    "gm1226",
+    "gmc21",
+    "gmc59",
+    "gmc66",
+    "gmc87",
+    "gmc407",
+    "gmc514",
+    "gmc535"
+   ]
+  },
+  {
+   "name": "محمد علیزاده",
+   "nameEn": "Mohammad Alizadeh",
+   "slug": "mohammad-alizadeh",
+   "songCount": 19,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohammad-alizadeh/",
+   "songs": [
+    "tg26",
+    "tg27",
+    "tg28",
+    "tg29",
+    "tg30",
+    "tg31",
+    "tg32",
+    "tg33",
+    "tg34",
+    "tg35",
+    "tg36",
+    "tg37",
+    "tg38",
+    "tg39",
+    "tg40",
+    "tg41",
+    "gm1260",
+    "gmc14",
+    "gmc516"
+   ]
+  },
+  {
+   "name": "محمدرضا گلزار",
+   "nameEn": "Mohammadreza Golzar",
+   "slug": "mohammadreza-golzar",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohammadreza-golzar/",
+   "songs": [
+    "tg42",
+    "tg43",
+    "gmc281"
+   ]
+  },
+  {
+   "name": "مرتضی پاشایی",
+   "nameEn": "Morteza Pashaei",
+   "slug": "morteza-pashaei",
+   "songCount": 10,
+   "url": "https://pvwvuow.github.io/guitarking/artist/morteza-pashaei/",
+   "songs": [
+    "tg44",
+    "tg45",
+    "tg46",
+    "tg47",
+    "tg48",
+    "tg49",
+    "tg50",
+    "tg51",
+    "tg52",
+    "tg106"
+   ]
+  },
+  {
+   "name": "مهدی حسینی",
+   "nameEn": "Mehdi Hosseini",
+   "slug": "mehdi-hosseini",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mehdi-hosseini/",
+   "songs": [
+    "tg53"
+   ]
+  },
+  {
+   "name": "مسعود صادقلو",
+   "nameEn": "Masoud Sadeghloo",
+   "slug": "masoud-sadeghloo",
+   "songCount": 6,
+   "url": "https://pvwvuow.github.io/guitarking/artist/masoud-sadeghloo/",
+   "songs": [
+    "tg54",
+    "tg55",
+    "tg56",
+    "tg57",
+    "tg58",
+    "gm36"
+   ]
+  },
+  {
+   "name": "مهدی احمدوند",
+   "nameEn": "Mehdi Ahmadvand",
+   "slug": "mehdi-ahmadvand",
+   "songCount": 14,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mehdi-ahmadvand/",
+   "songs": [
+    "tg59",
+    "tg60",
+    "tg61",
+    "tg62",
+    "tg63",
+    "tg64",
+    "tg65",
+    "tg66",
+    "tg67",
+    "tg68",
+    "tg69",
+    "tg105",
+    "tg208",
+    "gm1239"
+   ]
+  },
+  {
+   "name": "مهدی جهانی",
+   "nameEn": "Mehdi Jahani",
+   "slug": "mehdi-jahani",
+   "songCount": 11,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mehdi-jahani/",
+   "songs": [
+    "tg70",
+    "tg71",
+    "tg72",
+    "tg73",
+    "tg74",
+    "tg75",
+    "tg76",
+    "tg118",
+    "gm1218",
+    "gmc189",
+    "gmc207"
+   ]
+  },
+  {
+   "name": "مهدی یغمایی",
+   "nameEn": "Mehdi Yaghmaei",
+   "slug": "mehdi-yaghmaei",
+   "songCount": 5,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mehdi-yaghmaei/",
+   "songs": [
+    "tg84",
+    "gmc353",
+    "gmc397",
+    "gmc490",
+    "gmc539"
+   ]
+  },
+  {
+   "name": "میثم ابراهیمی",
+   "nameEn": "Meysam Ebrahimi",
+   "slug": "meysam-ebrahimi",
+   "songCount": 15,
+   "url": "https://pvwvuow.github.io/guitarking/artist/meysam-ebrahimi/",
+   "songs": [
+    "tg85",
+    "tg86",
+    "tg87",
+    "tg88",
+    "tg89",
+    "tg90",
+    "tg91",
+    "tg99",
+    "tg103",
+    "gm1314",
+    "gm-aroosak-ebrahimi",
+    "gm1159",
+    "gmc19",
+    "gmc107",
+    "gmc402"
+   ]
+  },
+  {
+   "name": "ایهام",
+   "nameEn": "Ehaam",
+   "slug": "ehaam",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ehaam/",
+   "songs": [
+    "tg93",
+    "gm-negar-ehaam"
+   ]
+  },
+  {
+   "name": "مسیح و آرش",
+   "nameEn": "Masih & Arash",
+   "slug": "masih-arash",
+   "songCount": 6,
+   "url": "https://pvwvuow.github.io/guitarking/artist/masih-arash/",
+   "songs": [
+    "tg94",
+    "gm1228",
+    "gm1207",
+    "gm1190",
+    "gmc115",
+    "gmc268"
+   ]
+  },
+  {
+   "name": "پازل بند",
+   "nameEn": "Puzzle Band",
+   "slug": "puzzle-band",
+   "songCount": 14,
+   "url": "https://pvwvuow.github.io/guitarking/artist/puzzle-band/",
+   "songs": [
+    "tg95",
+    "tg149",
+    "tg150",
+    "tg151",
+    "tg152",
+    "tg153",
+    "tg154",
+    "tg155",
+    "tg156",
+    "gm1167",
+    "gmc156",
+    "gmc334",
+    "gmc465",
+    "gmc484"
+   ]
+  },
+  {
+   "name": "احمد سعیدی",
+   "nameEn": "Ahmad Saeedi",
+   "slug": "ahmad-saeedi",
+   "songCount": 6,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ahmad-saeedi/",
+   "songs": [
+    "tg98",
+    "tg129",
+    "tg130",
+    "tg131",
+    "gmc109",
+    "gmc512"
+   ]
+  },
+  {
+   "name": "ماهان بهرام خان",
+   "nameEn": "Mahan Bahramkhan",
+   "slug": "mahan-bahramkhan",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mahan-bahramkhan/",
+   "songs": [
+    "tg100"
+   ]
+  },
+  {
+   "name": "شایان شایگان",
+   "nameEn": "Shayan Shayegan",
+   "slug": "shayan-shayegan",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/shayan-shayegan/",
+   "songs": [
+    "tg101"
+   ]
+  },
+  {
+   "name": "میلاد بابایی",
+   "nameEn": "Milad Babaei",
+   "slug": "milad-babaei",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/milad-babaei/",
+   "songs": [
+    "tg107",
+    "tg108",
+    "gm1223"
+   ]
+  },
+  {
+   "name": "هوروش بند",
+   "nameEn": "Hoorosh Band",
+   "slug": "hoorosh-band",
+   "songCount": 8,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hoorosh-band/",
+   "songs": [
+    "tg109",
+    "tg110",
+    "gm1231",
+    "gm1188",
+    "gm1124",
+    "gmc52",
+    "gmc88",
+    "gmc105"
+   ]
+  },
+  {
+   "name": "یوسف زمانی",
+   "nameEn": "Yousef Zamani",
+   "slug": "yousef-zamani",
+   "songCount": 6,
+   "url": "https://pvwvuow.github.io/guitarking/artist/yousef-zamani/",
+   "songs": [
+    "tg111",
+    "tg112",
+    "tg113",
+    "tg114",
+    "tg119",
+    "gm1310"
+   ]
+  },
+  {
+   "name": "محمد لطفی",
+   "nameEn": "Mohammad Lotfi",
+   "slug": "mohammad-lotfi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohammad-lotfi/",
+   "songs": [
+    "tg116"
+   ]
+  },
+  {
+   "name": "سامان جلیلی",
+   "nameEn": "Saman Jalili",
+   "slug": "saman-jalili",
+   "songCount": 11,
+   "url": "https://pvwvuow.github.io/guitarking/artist/saman-jalili/",
+   "songs": [
+    "tg117",
+    "gm1122",
+    "gm1121",
+    "gm1120",
+    "gmc11",
+    "gmc85",
+    "gmc117",
+    "gmc221",
+    "gmc394",
+    "gmc460",
+    "gmc495"
+   ]
+  },
+  {
+   "name": "یوسف بهراد",
+   "nameEn": "Yousef Behrad",
+   "slug": "yousef-behrad",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/yousef-behrad/",
+   "songs": [
+    "tg120"
+   ]
+  },
+  {
+   "name": "رستاک",
+   "nameEn": "Rastak",
+   "slug": "rastak",
+   "songCount": 5,
+   "url": "https://pvwvuow.github.io/guitarking/artist/rastak/",
+   "songs": [
+    "tg121",
+    "gm1234",
+    "gm1202",
+    "gm1182",
+    "gmc522"
+   ]
+  },
+  {
+   "name": "حامد میران",
+   "nameEn": "Hamed Miran",
+   "slug": "hamed-miran",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hamed-miran/",
+   "songs": [
+    "tg122"
+   ]
+  },
+  {
+   "name": "احمد صفایی",
+   "nameEn": "Ahmad Safaei",
+   "slug": "ahmad-safaei",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ahmad-safaei/",
+   "songs": [
+    "tg123",
+    "gm1253"
+   ]
+  },
+  {
+   "name": "اشوان",
+   "nameEn": "Ashvan",
+   "slug": "ashvan",
+   "songCount": 6,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ashvan/",
+   "songs": [
+    "tg132",
+    "tg133",
+    "tg134",
+    "gm47",
+    "gm1227",
+    "gmc338"
+   ]
+  },
+  {
+   "name": "امو بند",
+   "nameEn": "Emo Band",
+   "slug": "emo-band",
+   "songCount": 7,
+   "url": "https://pvwvuow.github.io/guitarking/artist/emo-band/",
+   "songs": [
+    "tg135",
+    "tg136",
+    "gm39",
+    "gm1195",
+    "gm1176",
+    "gm1126",
+    "gmc375"
+   ]
+  },
+  {
+   "name": "امیرعباس گلاب",
+   "nameEn": "Amirabbas Golab",
+   "slug": "amirabbas-golab",
+   "songCount": 12,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amirabbas-golab/",
+   "songs": [
+    "tg137",
+    "tg138",
+    "tg139",
+    "tg140",
+    "tg141",
+    "tg142",
+    "gm1208",
+    "gm1177",
+    "gm1137",
+    "gmc280",
+    "gmc325",
+    "gmc496"
+   ]
+  },
+  {
+   "name": "امیرعلی بهادری",
+   "nameEn": "Amirali Bahadori",
+   "slug": "amirali-bahadori",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amirali-bahadori/",
+   "songs": [
+    "tg143",
+    "tg144",
+    "tg145"
+   ]
+  },
+  {
+   "name": "امین رستمی",
+   "nameEn": "Amin Rostami",
+   "slug": "amin-rostami",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amin-rostami/",
+   "songs": [
+    "tg146",
+    "gm1174",
+    "gmc146",
+    "gmc447"
+   ]
+  },
+  {
+   "name": "امیر تتلو",
+   "nameEn": "Amir Tataloo",
+   "slug": "amir-tataloo",
+   "songCount": 8,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amir-tataloo/",
+   "songs": [
+    "tg157",
+    "tg158",
+    "tg159",
+    "tg160",
+    "tg161",
+    "tg162",
+    "gm1187",
+    "gmc527"
+   ]
+  },
+  {
+   "name": "حامد همایون",
+   "nameEn": "Hamed Homayoun",
+   "slug": "hamed-homayoun",
+   "songCount": 11,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hamed-homayoun/",
+   "songs": [
+    "tg163",
+    "tg164",
+    "tg165",
+    "tg166",
+    "tg167",
+    "tg168",
+    "tg169",
+    "tg170",
+    "gm1160",
+    "gmc428",
+    "gmc434"
+   ]
+  },
+  {
+   "name": "زانیار",
+   "nameEn": "Zaniar",
+   "slug": "zaniar",
+   "songCount": 9,
+   "url": "https://pvwvuow.github.io/guitarking/artist/zaniar/",
+   "songs": [
+    "tg189",
+    "tg190",
+    "tg191",
+    "tg192",
+    "tg193",
+    "tg194",
+    "tg195",
+    "gm1149",
+    "gmc533"
+   ]
+  },
+  {
+   "name": "علیرضا طلیسچی",
+   "nameEn": "Alireza Talischi",
+   "slug": "alireza-talischi",
+   "songCount": 13,
+   "url": "https://pvwvuow.github.io/guitarking/artist/alireza-talischi/",
+   "songs": [
+    "tg196",
+    "tg197",
+    "tg198",
+    "tg199",
+    "tg200",
+    "tg201",
+    "tg202",
+    "tg203",
+    "gm35",
+    "gm1251",
+    "gm1191",
+    "gm1162",
+    "gmc510"
+   ]
+  },
+  {
+   "name": "فاطمه",
+   "nameEn": "Fatemeh",
+   "slug": "fatemeh",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/fatemeh/",
+   "songs": [
+    "tg204",
+    "tg205"
+   ]
+  },
+  {
+   "name": "ماکان بند",
+   "nameEn": "Macan Band",
+   "slug": "macan-band",
+   "songCount": 11,
+   "url": "https://pvwvuow.github.io/guitarking/artist/macan-band/",
+   "songs": [
+    "tg207",
+    "gm1235",
+    "gm1198",
+    "gm1186",
+    "gm1165",
+    "gm1164",
+    "gm1163",
+    "gm1161",
+    "gm1132",
+    "gmc91",
+    "gmc346"
+   ]
+  },
+  {
+   "name": "امیرعلی",
+   "nameEn": "Amirali",
+   "slug": "amirali",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amirali/",
+   "songs": [
+    "tg216"
+   ]
+  },
+  {
+   "name": "فرشید ادهمی",
+   "nameEn": "Farshid Adhami",
+   "slug": "farshid-adhami",
+   "songCount": 5,
+   "url": "https://pvwvuow.github.io/guitarking/artist/farshid-adhami/",
+   "songs": [
+    "gm1317",
+    "gm1309",
+    "gm49",
+    "gm1147",
+    "gmc254"
+   ]
+  },
+  {
+   "name": "علی لهراسبی",
+   "nameEn": "Ali Lohrasbi",
+   "slug": "ali-lohrasbi",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ali-lohrasbi/",
+   "songs": [
+    "gm1316",
+    "gm1313",
+    "gm-padshah-ghalbam-lohrasbi",
+    "gmc220"
+   ]
+  },
+  {
+   "name": "رضا بهرام",
+   "nameEn": "Reza Bahram",
+   "slug": "reza-bahram",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/reza-bahram/",
+   "songs": [
+    "gm1315",
+    "gm-idx-10",
+    "gmc17",
+    "gmc74"
+   ]
+  },
+  {
+   "name": "رضا شیری",
+   "nameEn": "Reza Shiri",
+   "slug": "reza-shiri",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/reza-shiri/",
+   "songs": [
+    "gm1312",
+    "gm1125"
+   ]
+  },
+  {
+   "name": "گرشا رضایی",
+   "nameEn": "Garsha Rezaei",
+   "slug": "garsha-rezaei",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/garsha-rezaei/",
+   "songs": [
+    "gm1311",
+    "gm1259",
+    "gm1248"
+   ]
+  },
+  {
+   "name": "فرزاد فرخ",
+   "nameEn": "Farzad Farrokh",
+   "slug": "farzad-farrokh",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/farzad-farrokh/",
+   "songs": [
+    "gm-idx-12",
+    "gm46",
+    "gm1232",
+    "gmc244"
+   ]
+  },
+  {
+   "name": "مهرزاد امیرخانی",
+   "nameEn": "Mehrzad Amirkhani",
+   "slug": "mehrzad-amirkhani",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mehrzad-amirkhani/",
+   "songs": [
+    "gm-idx-14"
+   ]
+  },
+  {
+   "name": "بابک مافی",
+   "nameEn": "Babak Mafi",
+   "slug": "babak-mafi",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/babak-mafi/",
+   "songs": [
+    "gm-idx-17",
+    "gmc29",
+    "gmc93",
+    "gmc289"
+   ]
+  },
+  {
+   "name": "مسیح",
+   "nameEn": "Masih",
+   "slug": "masih",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/masih/",
+   "songs": [
+    "gm-idx-19"
+   ]
+  },
+  {
+   "name": "عارف علیزاده",
+   "nameEn": "Aref Alizadeh",
+   "slug": "aref-alizadeh",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/aref-alizadeh/",
+   "songs": [
+    "gm-yalda-alizadeh"
+   ]
+  },
+  {
+   "name": "İlyas Yalçıntaş",
+   "nameEn": "İlyas Yalçıntaş",
+   "slug": "ilyas-yalcintas",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ilyas-yalcintas/",
+   "songs": [
+    "gm-bilmece-yalcintas",
+    "gmc101",
+    "gmc102"
+   ]
+  },
+  {
+   "name": "سالار عقیلی",
+   "nameEn": "Salar Aghili",
+   "slug": "salar-aghili",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/salar-aghili/",
+   "songs": [
+    "gm-che-begooyam-salar"
+   ]
+  },
+  {
+   "name": "حمید هیراد",
+   "nameEn": "Hamid Hirad",
+   "slug": "hamid-hirad",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hamid-hirad/",
+   "songs": [
+    "gm30",
+    "gm1240",
+    "gm1214",
+    "gm1193"
+   ]
+  },
+  {
+   "name": "سارن",
+   "nameEn": "Saren",
+   "slug": "saren",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/saren/",
+   "songs": [
+    "gm31"
+   ]
+  },
+  {
+   "name": "هانی مجتهدی",
+   "nameEn": "Hani Mojtahedi",
+   "slug": "hani-mojtahedi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hani-mojtahedi/",
+   "songs": [
+    "gm34"
+   ]
+  },
+  {
+   "name": "امید افخم",
+   "nameEn": "Omid Afkham",
+   "slug": "omid-afkham",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/omid-afkham/",
+   "songs": [
+    "gm38"
+   ]
+  },
+  {
+   "name": "فریدون آسرایی",
+   "nameEn": "Fereydoun Asraei",
+   "slug": "fereydoun-asraei",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/fereydoun-asraei/",
+   "songs": [
+    "gm42",
+    "gm1146",
+    "gmc410"
+   ]
+  },
+  {
+   "name": "نیما مسیحا",
+   "nameEn": "Nima Masiha",
+   "slug": "nima-masiha",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/nima-masiha/",
+   "songs": [
+    "gm43"
+   ]
+  },
+  {
+   "name": "شهاب مظفری",
+   "nameEn": "Shahab Mozaffari",
+   "slug": "shahab-mozaffari",
+   "songCount": 15,
+   "url": "https://pvwvuow.github.io/guitarking/artist/shahab-mozaffari/",
+   "songs": [
+    "gm44",
+    "gm1211",
+    "gm1172",
+    "gm1148",
+    "gmc20",
+    "gmc50",
+    "gmc341",
+    "gmc365",
+    "gmc435",
+    "gmc455",
+    "gmc461",
+    "gmc481",
+    "gmc506",
+    "gmc507",
+    "gmc508"
+   ]
+  },
+  {
+   "name": "علی هایپر",
+   "nameEn": "Ali Hyper",
+   "slug": "ali-hyper",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ali-hyper/",
+   "songs": [
+    "gm45"
+   ]
+  },
+  {
+   "name": "محسن ابراهیم‌زاده",
+   "nameEn": "Mohsen Ebrahimzadeh",
+   "slug": "mohsen-ebrahimzadeh",
+   "songCount": 6,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohsen-ebrahimzadeh/",
+   "songs": [
+    "gm1268",
+    "gm1216",
+    "gm1127",
+    "gmc76",
+    "gmc203",
+    "gmc229"
+   ]
+  },
+  {
+   "name": "امیر عظیمی",
+   "nameEn": "Amir Azimi",
+   "slug": "amir-azimi",
+   "songCount": 6,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amir-azimi/",
+   "songs": [
+    "gm1264",
+    "gm1140",
+    "gmc313",
+    "gmc403",
+    "gmc433",
+    "gmc494"
+   ]
+  },
+  {
+   "name": "سیامک عباسی",
+   "nameEn": "Siamak Abbasi",
+   "slug": "siamak-abbasi",
+   "songCount": 7,
+   "url": "https://pvwvuow.github.io/guitarking/artist/siamak-abbasi/",
+   "songs": [
+    "gm1255",
+    "gm1229",
+    "gm1199",
+    "gmc75",
+    "gmc110",
+    "gmc401",
+    "gmc472"
+   ]
+  },
+  {
+   "name": "رضا یزدانی",
+   "nameEn": "Reza Yazdani",
+   "slug": "reza-yazdani",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/reza-yazdani/",
+   "songs": [
+    "gm1254"
+   ]
+  },
+  {
+   "name": "مرتضی اشرفی",
+   "nameEn": "Morteza Ashrafi",
+   "slug": "morteza-ashrafi",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/morteza-ashrafi/",
+   "songs": [
+    "gm1242",
+    "gm1197"
+   ]
+  },
+  {
+   "name": "افشین آذری",
+   "nameEn": "Afshin Azari",
+   "slug": "afshin-azari",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/afshin-azari/",
+   "songs": [
+    "gm1241",
+    "gmc84"
+   ]
+  },
+  {
+   "name": "سینا درخشنده",
+   "nameEn": "Sina Derakhshandeh",
+   "slug": "sina-derakhshandeh",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sina-derakhshandeh/",
+   "songs": [
+    "gm1237"
+   ]
+  },
+  {
+   "name": "حمید حامی",
+   "nameEn": "Hamid Hami",
+   "slug": "hamid-hami",
+   "songCount": 8,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hamid-hami/",
+   "songs": [
+    "gm1233",
+    "gm1157",
+    "gmc129",
+    "gmc206",
+    "gmc216",
+    "gmc239",
+    "gmc372",
+    "gmc505"
+   ]
+  },
+  {
+   "name": "عارف",
+   "nameEn": "Aref",
+   "slug": "aref",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/aref/",
+   "songs": [
+    "gm1222",
+    "gmc82",
+    "gmc457"
+   ]
+  },
+  {
+   "name": "سحر",
+   "nameEn": "Sahar",
+   "slug": "sahar",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sahar/",
+   "songs": [
+    "gm1221"
+   ]
+  },
+  {
+   "name": "پویا بیاتی",
+   "nameEn": "Pouya Bayati",
+   "slug": "pouya-bayati",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/pouya-bayati/",
+   "songs": [
+    "gm1220",
+    "gmc493",
+    "gmc497"
+   ]
+  },
+  {
+   "name": "سینا شعبانخانی",
+   "nameEn": "Sina Shabankhani",
+   "slug": "sina-shabankhani",
+   "songCount": 8,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sina-shabankhani/",
+   "songs": [
+    "gm1203",
+    "gm1143",
+    "gmc26",
+    "gmc106",
+    "gmc171",
+    "gmc330",
+    "gmc360",
+    "gmc363"
+   ]
+  },
+  {
+   "name": "منصور",
+   "nameEn": "Mansour",
+   "slug": "mansour",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mansour/",
+   "songs": [
+    "gm1189",
+    "gmc492"
+   ]
+  },
+  {
+   "name": "حسین توکلی",
+   "nameEn": "Hossein Tavakoli",
+   "slug": "hossein-tavakoli",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hossein-tavakoli/",
+   "songs": [
+    "gm1184"
+   ]
+  },
+  {
+   "name": "علی عبدالمالکی",
+   "nameEn": "Ali Abdolmaleki",
+   "slug": "ali-abdolmaleki",
+   "songCount": 5,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ali-abdolmaleki/",
+   "songs": [
+    "gm1183",
+    "gmc61",
+    "gmc466",
+    "gmc488",
+    "gmc513"
+   ]
+  },
+  {
+   "name": "ادی عطار",
+   "nameEn": "Edi Attar",
+   "slug": "edi-attar",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/edi-attar/",
+   "songs": [
+    "gm1181"
+   ]
+  },
+  {
+   "name": "معین راهبر",
+   "nameEn": "Moein Rahbar",
+   "slug": "moein-rahbar",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/moein-rahbar/",
+   "songs": [
+    "gm1175"
+   ]
+  },
+  {
+   "name": "امین بانی",
+   "nameEn": "Amin Bani",
+   "slug": "amin-bani",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amin-bani/",
+   "songs": [
+    "gm1169",
+    "gmc97",
+    "gmc98"
+   ]
+  },
+  {
+   "name": "مهدی بابادوست",
+   "nameEn": "Mehdi Babadoost",
+   "slug": "mehdi-babadoust",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mehdi-babadoust/",
+   "songs": [
+    "gm1156"
+   ]
+  },
+  {
+   "name": "حامد محضرنیا",
+   "nameEn": "Hamed Mahzarnia",
+   "slug": "hamed-mahzarnia",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hamed-mahzarnia/",
+   "songs": [
+    "gm1154",
+    "gmc212"
+   ]
+  },
+  {
+   "name": "بابک جهانبخش و رضا صادقی",
+   "nameEn": "Babak Jahanbakhsh & Reza Sadeghi",
+   "slug": "babak-jahanbakhsh-reza-sadeghi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh-reza-sadeghi/",
+   "songs": [
+    "gm1152"
+   ]
+  },
+  {
+   "name": "آرش آردفروشان",
+   "nameEn": "Arash Ardfroushan",
+   "slug": "arash-ardfroushan",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/arash-ardfroushan/",
+   "songs": [
+    "gm1150"
+   ]
+  },
+  {
+   "name": "رامین بی باک و کاروئل",
+   "nameEn": "Ramin Bibak & Karoel",
+   "slug": "ramin-bibak-karoel",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ramin-bibak-karoel/",
+   "songs": [
+    "gm1145"
+   ]
+  },
+  {
+   "name": "حمید امینی",
+   "nameEn": "Hamid Amini",
+   "slug": "hamid-amini",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hamid-amini/",
+   "songs": [
+    "gm1138",
+    "gm1128",
+    "gmc391"
+   ]
+  },
+  {
+   "name": "علیرضا مهدوی",
+   "nameEn": "Alireza Mahdavi",
+   "slug": "alireza-mahdavi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/alireza-mahdavi/",
+   "songs": [
+    "gm1134"
+   ]
+  },
+  {
+   "name": "سینا پارسیان",
+   "nameEn": "Sina Parsian",
+   "slug": "sina-parsian",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sina-parsian/",
+   "songs": [
+    "gmc0",
+    "gmc16",
+    "gmc18"
+   ]
+  },
+  {
+   "name": "رامین بی‌باک",
+   "nameEn": "Ramin Bibak",
+   "slug": "ramin-bibak-gmc2",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ramin-bibak-gmc2/",
+   "songs": [
+    "gmc2",
+    "gmc24"
+   ]
+  },
+  {
+   "name": "سارا نائینی",
+   "nameEn": "Sara Naeini",
+   "slug": "sara-naeini",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sara-naeini/",
+   "songs": [
+    "gmc27"
+   ]
+  },
+  {
+   "name": "محمد ستایش",
+   "nameEn": "Mohammad Setayesh",
+   "slug": "mohammad-setayesh",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohammad-setayesh/",
+   "songs": [
+    "gmc31"
+   ]
+  },
+  {
+   "name": "رضا عادلی",
+   "nameEn": "Reza Adeli",
+   "slug": "reza-adeli",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/reza-adeli/",
+   "songs": [
+    "gmc43",
+    "gmc78",
+    "gmc141"
+   ]
+  },
+  {
+   "name": "سجاد فلاحی",
+   "nameEn": "Sajjad Fallahi",
+   "slug": "sajjad-fallahi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sajjad-fallahi/",
+   "songs": [
+    "gmc48"
+   ]
+  },
+  {
+   "name": "علی منتظری",
+   "nameEn": "Ali Montazeri",
+   "slug": "ali-montazeri",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/ali-montazeri/",
+   "songs": [
+    "gmc49"
+   ]
+  },
+  {
+   "name": "محمد اسماعیلی و حسین تقی زاده",
+   "nameEn": "Mohammad Esmaeili & Hossein Taghizadeh",
+   "slug": "mohammad-esmaeili-hossein-taghizadeh",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohammad-esmaeili-hossein-taghizadeh/",
+   "songs": [
+    "gmc60"
+   ]
+  },
+  {
+   "name": "علیرضا ادیب",
+   "nameEn": "Alireza Adib",
+   "slug": "alireza-adib",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/alireza-adib/",
+   "songs": [
+    "gmc69"
+   ]
+  },
+  {
+   "name": "فرهان صادقی",
+   "nameEn": "Farhan Sadeghi",
+   "slug": "farhan-sadeghi",
+   "songCount": 3,
+   "url": "https://pvwvuow.github.io/guitarking/artist/farhan-sadeghi/",
+   "songs": [
+    "gmc70",
+    "gmc83",
+    "gmc86"
+   ]
+  },
+  {
+   "name": "Mahsun Kırmızıgül",
+   "nameEn": "Mahsun Kırmızıgül",
+   "slug": "mahsun-kirmizigul",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mahsun-kirmizigul/",
+   "songs": [
+    "gmc81"
+   ]
+  },
+  {
+   "name": "Koray Avcı",
+   "nameEn": "Koray Avcı",
+   "slug": "koray-avci",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/koray-avci/",
+   "songs": [
+    "gmc90"
+   ]
+  },
+  {
+   "name": "Mustafa Ceceli, Cinare Melikzade",
+   "nameEn": "Mustafa Ceceli & Cinare Melikzade",
+   "slug": "mustafa-ceceli-cinare-melikzade",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mustafa-ceceli-cinare-melikzade/",
+   "songs": [
+    "gmc99"
+   ]
+  },
+  {
+   "name": "Erol Evgin ft Sıla",
+   "nameEn": "Erol Evgin & Sıla",
+   "slug": "erol-evgin-sila",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/erol-evgin-sila/",
+   "songs": [
+    "gmc100"
+   ]
+  },
+  {
+   "name": "مانی رهنما",
+   "nameEn": "Mani Rahnama",
+   "slug": "mani-rahnama",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mani-rahnama/",
+   "songs": [
+    "gmc104"
+   ]
+  },
+  {
+   "name": "مسعود ابراهیم خانی",
+   "nameEn": "Masoud Ebrahimkhani",
+   "slug": "masoud-ebrahimkhani",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/masoud-ebrahimkhani/",
+   "songs": [
+    "gmc118"
+   ]
+  },
+  {
+   "name": "پیام شیاری",
+   "nameEn": "Payam Shiari",
+   "slug": "payam-shiari",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/payam-shiari/",
+   "songs": [
+    "gmc119",
+    "gmc120"
+   ]
+  },
+  {
+   "name": "صاحب اسماعیلی",
+   "nameEn": "Saheb Esmaeili",
+   "slug": "saheb-esmaeili",
+   "songCount": 6,
+   "url": "https://pvwvuow.github.io/guitarking/artist/saheb-esmaeili/",
+   "songs": [
+    "gmc126",
+    "gmc128",
+    "gmc131",
+    "gmc137",
+    "gmc140",
+    "gmc145"
+   ]
+  },
+  {
+   "name": "هوروش",
+   "nameEn": "Hoorosh Band",
+   "slug": "hoorosh-band-gmc127",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/hoorosh-band-gmc127/",
+   "songs": [
+    "gmc127"
+   ]
+  },
+  {
+   "name": "مجید حسینی",
+   "nameEn": "Majid Hosseini",
+   "slug": "majid-hosseini",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/majid-hosseini/",
+   "songs": [
+    "gmc130"
+   ]
+  },
+  {
+   "name": "میلاد معصومی",
+   "nameEn": "Milad Masoumi",
+   "slug": "milad-masoumi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/milad-masoumi/",
+   "songs": [
+    "gmc139"
+   ]
+  },
+  {
+   "name": "خسرو شکیبایی",
+   "nameEn": "Khosro Shakibai",
+   "slug": "khosro-shakibai",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/khosro-shakibai/",
+   "songs": [
+    "gmc158"
+   ]
+  },
+  {
+   "name": "مهیار فاضلی",
+   "nameEn": "Mahyar Fazeli",
+   "slug": "mahyar-fazeli",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mahyar-fazeli/",
+   "songs": [
+    "gmc159"
+   ]
+  },
+  {
+   "name": "فرهام",
+   "nameEn": "Farham",
+   "slug": "farham",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/farham/",
+   "songs": [
+    "gmc169"
+   ]
+  },
+  {
+   "name": "ساسی",
+   "nameEn": "Sasy",
+   "slug": "sasy",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sasy/",
+   "songs": [
+    "gmc174"
+   ]
+  },
+  {
+   "name": "پوریا ابراهیمی",
+   "nameEn": "Pouria Ebrahimi",
+   "slug": "pouria-ebrahimi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/pouria-ebrahimi/",
+   "songs": [
+    "gmc177"
+   ]
+  },
+  {
+   "name": "امین و امید",
+   "nameEn": "Amin & Omid",
+   "slug": "amin-va-omid",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amin-va-omid/",
+   "songs": [
+    "gmc201"
+   ]
+  },
+  {
+   "name": "اسفندیار",
+   "nameEn": "Esfandiar",
+   "slug": "esfandiar",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/esfandiar/",
+   "songs": [
+    "gmc210"
+   ]
+  },
+  {
+   "name": "محمد اصفهانی",
+   "nameEn": "Mohammad Esfahani",
+   "slug": "mohammad-esfahani",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohammad-esfahani/",
+   "songs": [
+    "gmc240",
+    "gmc259"
+   ]
+  },
+  {
+   "name": "مسعود صابری",
+   "nameEn": "Masoud Saberi",
+   "slug": "masoud-saberi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/masoud-saberi/",
+   "songs": [
+    "gmc252"
+   ]
+  },
+  {
+   "name": "ملانی",
+   "nameEn": "Melanie",
+   "slug": "melanie",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/melanie/",
+   "songs": [
+    "gmc278"
+   ]
+  },
+  {
+   "name": "امین حبیبی",
+   "nameEn": "Amin Habibi",
+   "slug": "amin-habibi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amin-habibi/",
+   "songs": [
+    "gmc279"
+   ]
+  },
+  {
+   "name": "ساسی مانکن",
+   "nameEn": "Sasy Mankan",
+   "slug": "sasy-gmc321",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sasy-gmc321/",
+   "songs": [
+    "gmc321"
+   ]
+  },
+  {
+   "name": "محسن چاوشی و سینا سرلک",
+   "nameEn": "Mohsen Chavoshi & Sina Sarlak",
+   "slug": "mohsen-chavoshi-sina-sarlak",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohsen-chavoshi-sina-sarlak/",
+   "songs": [
+    "gmc344"
+   ]
+  },
+  {
+   "name": "میلاد فرهودی",
+   "nameEn": "Milad Farhoudi",
+   "slug": "milad-farhoodi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/milad-farhoodi/",
+   "songs": [
+    "gmc345"
+   ]
+  },
+  {
+   "name": "کیان دارات",
+   "nameEn": "Kian Darat",
+   "slug": "kian-darat",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/kian-darat/",
+   "songs": [
+    "gmc348"
+   ]
+  },
+  {
+   "name": "مهران فهمی",
+   "nameEn": "Mehran Fahmi",
+   "slug": "mehran-fahmi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mehran-fahmi/",
+   "songs": [
+    "gmc349"
+   ]
+  },
+  {
+   "name": "محمد طاهر",
+   "nameEn": "Mohammad Taher",
+   "slug": "mohammad-taher",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohammad-taher/",
+   "songs": [
+    "gmc350",
+    "gmc388"
+   ]
+  },
+  {
+   "name": "علیشمس و میلاد کیانی",
+   "nameEn": "Alishams & Milad Kiani",
+   "slug": "alishams-milad-kiani",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/alishams-milad-kiani/",
+   "songs": [
+    "gmc352"
+   ]
+  },
+  {
+   "name": "مهرزاد امیرخانی و شهاب مظفری و آرمان امامی",
+   "nameEn": "Mehrzad Amirkhani, Shahab Mozaffari & Arman Emami",
+   "slug": "mehrzad-amirkhani-shahab-mozaffari-arman-emami",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mehrzad-amirkhani-shahab-mozaffari-arman-emami/",
+   "songs": [
+    "gmc354"
+   ]
+  },
+  {
+   "name": "سیروان خسروی",
+   "nameEn": "Sirvan Khosravi",
+   "slug": "sirvan-khosravi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sirvan-khosravi/",
+   "songs": [
+    "gmc355"
+   ]
+  },
+  {
+   "name": "محمدرضا هدایتی",
+   "nameEn": "Mohammadreza Hedayati",
+   "slug": "mohammadreza-hedayati",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohammadreza-hedayati/",
+   "songs": [
+    "gmc364"
+   ]
+  },
+  {
+   "name": "شهاب رمضان",
+   "nameEn": "Shahab Ramezan",
+   "slug": "shahab-ramezan",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/shahab-ramezan/",
+   "songs": [
+    "gmc368"
+   ]
+  },
+  {
+   "name": "محمدرضا مقدم و مهدی بابلوست",
+   "nameEn": "Mohammadreza Moghaddam & Mehdi Babloust",
+   "slug": "mohammadreza-moghaddam-mehdi-babloust",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohammadreza-moghaddam-mehdi-babloust/",
+   "songs": [
+    "gmc377"
+   ]
+  },
+  {
+   "name": "محسن ابطحی",
+   "nameEn": "Mohsen Abtahi",
+   "slug": "mohsen-abtahi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohsen-abtahi/",
+   "songs": [
+    "gmc382"
+   ]
+  },
+  {
+   "name": "مسیحا محسنی",
+   "nameEn": "Masiha Mohseni",
+   "slug": "masiha-mohseni",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/masiha-mohseni/",
+   "songs": [
+    "gmc393"
+   ]
+  },
+  {
+   "name": "آرش Ap",
+   "nameEn": "Arash Ap",
+   "slug": "arash-ap",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/arash-ap/",
+   "songs": [
+    "gmc395"
+   ]
+  },
+  {
+   "name": "مسیح و آرش Ap",
+   "nameEn": "Masih & Arash Ap",
+   "slug": "masih-arash-ap",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/masih-arash-ap/",
+   "songs": [
+    "gmc399"
+   ]
+  },
+  {
+   "name": "مجید خراطها",
+   "nameEn": "Majid Kharatha",
+   "slug": "majid-kharatha",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/majid-kharatha/",
+   "songs": [
+    "gmc408"
+   ]
+  },
+  {
+   "name": "مجتبی کبیری",
+   "nameEn": "Mojtaba Kabiri",
+   "slug": "mojtaba-kabiri",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mojtaba-kabiri/",
+   "songs": [
+    "gmc419"
+   ]
+  },
+  {
+   "name": "گروه آریان",
+   "nameEn": "Arian Band",
+   "slug": "arian-band",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/arian-band/",
+   "songs": [
+    "gmc439"
+   ]
+  },
+  {
+   "name": "فتانه",
+   "nameEn": "Fataneh",
+   "slug": "fataneh",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/fataneh/",
+   "songs": [
+    "gmc445"
+   ]
+  },
+  {
+   "name": "امیرعباس گلاب و سیامک عباسی",
+   "nameEn": "Amirabbas Golab & Siamak Abbasi",
+   "slug": "amirabbas-golab-siamak-abbasi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amirabbas-golab-siamak-abbasi/",
+   "songs": [
+    "gmc469"
+   ]
+  },
+  {
+   "name": "محمدرضا مقدم",
+   "nameEn": "Mohammadreza Moghadam",
+   "slug": "mohammadreza-moghaddam",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/mohammadreza-moghaddam/",
+   "songs": [
+    "gmc480"
+   ]
+  },
+  {
+   "name": "امیرعباس گلاب و امین قباد",
+   "nameEn": "Amirabbas Golab & Amin Ghobad",
+   "slug": "amirabbas-golab-amin-ghobad",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amirabbas-golab-amin-ghobad/",
+   "songs": [
+    "gmc485"
+   ]
+  },
+  {
+   "name": "مسعود سعیدی",
+   "nameEn": "Masoud Saeedi",
+   "slug": "masoud-saeedi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/masoud-saeedi/",
+   "songs": [
+    "gmc487"
+   ]
+  },
+  {
+   "name": "بهنام صفوی",
+   "nameEn": "Behnam Safavi",
+   "slug": "behnam-safavi",
+   "songCount": 2,
+   "url": "https://pvwvuow.github.io/guitarking/artist/behnam-safavi/",
+   "songs": [
+    "gmc489",
+    "gmc501"
+   ]
+  },
+  {
+   "name": "علیرضا بهلولی",
+   "nameEn": "Alireza Bohlouli",
+   "slug": "alireza-bohlouli",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/alireza-bohlouli/",
+   "songs": [
+    "gmc499"
+   ]
+  },
+  {
+   "name": "شاهرخ",
+   "nameEn": "Shahrokh",
+   "slug": "shahrokh",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/shahrokh/",
+   "songs": [
+    "gmc502"
+   ]
+  },
+  {
+   "name": "سامی بیگی",
+   "nameEn": "Sami Beigi",
+   "slug": "sami-beigi",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/sami-beigi/",
+   "songs": [
+    "gmc518"
+   ]
+  },
+  {
+   "name": "شهریار",
+   "nameEn": "Shahriar",
+   "slug": "shahriar",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/shahriar/",
+   "songs": [
+    "gmc529"
+   ]
+  },
+  {
+   "name": "امیر تاجیک",
+   "nameEn": "Amir Tajik",
+   "slug": "amir-tajik",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/amir-tajik/",
+   "songs": [
+    "gmc536"
+   ]
+  },
+  {
+   "name": "سعید شهروز",
+   "nameEn": "Saeed Shahrouz",
+   "slug": "saeed-shahrouz",
+   "songCount": 1,
+   "url": "https://pvwvuow.github.io/guitarking/artist/saeed-shahrouz/",
+   "songs": [
+    "gmc538"
+   ]
+  }
+ ]
+}

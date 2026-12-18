@@ -1,0 +1,232 @@
+{
+ "slug": "gm1125",
+ "title": "یه آدم جدید",
+ "artist": "رضا شیری",
+ "titleEn": "Ye Adam-e Jadid",
+ "artistEn": "Reza Shiri",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "F",
+  "Eb",
+  "Dm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1125/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1125",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-shiri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1125.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه آدم جدید اومد تو زندگیم ... قول داده بشه کل زندگیم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "یه آدم"
+      },
+      {
+       "chord": "F",
+       "text": "جدید اومد تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "زندگیم ... قول"
+      },
+      {
+       "chord": "F",
+       "text": "داده بشه کل زندگیم"
+      }
+     ]
+    },
+    {
+     "text": "یه آدم عجیب عوض کرده منو ... تو چشام نگاه کرد و گفت که نرو",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "یه آدم عجیب"
+      },
+      {
+       "chord": "Dm",
+       "text": "عوض کرده"
+      },
+      {
+       "chord": "Eb",
+       "text": "منو ... تو چشام"
+      },
+      {
+       "chord": "Dm",
+       "text": "نگاه کرد و گفت که نرو"
+      }
+     ]
+    },
+    {
+     "text": "یه آدم جدید اومد تو زندگیم ... رفته تو قلبمو شده زندگیم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "یه آدم"
+      },
+      {
+       "chord": "F",
+       "text": "جدید اومد تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "زندگیم ... رفته تو"
+      },
+      {
+       "chord": "F",
+       "text": "قلبمو شده زندگیم"
+      }
+     ]
+    },
+    {
+     "text": "یه آدم مثبت و خیلی مهربون ... بیا جوونم فقط بمون",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "یه آدم"
+      },
+      {
+       "chord": "Dm",
+       "text": "مثبت و خیلی"
+      },
+      {
+       "chord": "Eb",
+       "text": "مهربون ... بیا"
+      },
+      {
+       "chord": "F",
+       "text": "جوونم"
+      },
+      {
+       "chord": "Gm",
+       "text": "فقط بمون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "(یه آدم جذاب یه عشق تازه ... من اونو میخوام بی اندازه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "(یه آدم"
+      },
+      {
+       "chord": "Dm",
+       "text": "جذاب یه عشق"
+      },
+      {
+       "chord": "Eb",
+       "text": "تازه ... من اونو"
+      },
+      {
+       "chord": "Dm",
+       "text": "میخوام بی اندازه"
+      }
+     ]
+    },
+    {
+     "text": "یه عالمه عشق تو چشماشه ... من اونو میخوام هرجوری که باشه) (×۲)",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "یه عالمه"
+      },
+      {
+       "chord": "F",
+       "text": "عشق تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "چشماشه ... من اونو میخوام"
+      },
+      {
+       "chord": "Gm",
+       "text": "هرجوری که باشه) (×۲)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "من نمیرم آخه پاکه دلت ... تو رو ندیدن خیلی مشکله",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من"
+      },
+      {
+       "chord": "F",
+       "text": "نمیرم آخه پاکه"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلت ... تو رو"
+      },
+      {
+       "chord": "F",
+       "text": "ندیدن خیلی مشکله"
+      }
+     ]
+    },
+    {
+     "text": "بدون تو دیگه سخته برام ... با تو باشم حل مشکلام",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "بدون تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "دیگه سخته"
+      },
+      {
+       "chord": "Eb",
+       "text": "برام ... با تو"
+      },
+      {
+       "chord": "F",
+       "text": "باشم حل"
+      },
+      {
+       "chord": "Gm",
+       "text": "مشکلام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «یه آدم جذاب»",
+   "lines": [
+    {
+     "text": "یه آدم جذاب …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "یه آدم جذاب …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

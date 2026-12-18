@@ -1,0 +1,281 @@
+{
+ "slug": "gm-idx-16",
+ "title": "آره یا نه",
+ "artist": "رضا صادقی",
+ "titleEn": "Are Ya Na",
+ "artistEn": "Reza Sadeghi",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "G",
+  "F#",
+  "Em",
+  "F#m",
+  "A",
+  "D"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm-idx-16/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-idx-16",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm-idx-16.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "این انار دونه دونه رنگ دل خون منه ... حرم دستای تو آتیشه زمستون منه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "این انار دونه دونه"
+      },
+      {
+       "chord": "G",
+       "text": "رنگ دل"
+      },
+      {
+       "chord": "F#",
+       "text": "خون منه ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "حرم دستای تو"
+      },
+      {
+       "chord": "G",
+       "text": "آتیشه"
+      },
+      {
+       "chord": "F#",
+       "text": "زمستون منه"
+      }
+     ]
+    },
+    {
+     "text": "واسه یکبارم شده خودت رو جای من بذار ... تا ببینی که دلم واسه تو آتیشه یا نه —",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "واسه یکبارم شده خودت رو جای من بذار ... تا ببینی که دلم واسه تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "آتیشه"
+      },
+      {
+       "chord": "G",
+       "text": "یا نه"
+      },
+      {
+       "chord": "F#",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "میخوام امشب تو برام فال حافظ بگیری ... تا ببینی که دلت قسمت من میشه یا نه —",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "میخوام امشب تو برام فال حافظ بگیری ... تا ببینی که دلت قسمت من"
+      },
+      {
+       "chord": "Bm",
+       "text": "میشه"
+      },
+      {
+       "chord": "G",
+       "text": "یا نه"
+      },
+      {
+       "chord": "F#",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "آره یا نه آره یا نه",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "آره یا نه"
+      },
+      {
+       "chord": "Bm",
+       "text": "آره یا نه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "وقتی که تو نیستی کنارم پشت پلکام تورو دارم بی قرارم حتی خوابم قشنگه —",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "وقتی که تو نیستی کنارم"
+      },
+      {
+       "chord": "F#m",
+       "text": "پشت پلکام تورو دارم"
+      },
+      {
+       "chord": "G",
+       "text": "بی قرارم"
+      },
+      {
+       "chord": "Em",
+       "text": "حتی"
+      },
+      {
+       "chord": "G",
+       "text": "خوابم"
+      },
+      {
+       "chord": "A",
+       "text": "قشنگه"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "لحظه لحظه انتظارم گوشه‌ی دلم میذارم خنده‌هاتو دل من بدجوری تنگه — —",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "لحظه لحظه انتظارم"
+      },
+      {
+       "chord": "G",
+       "text": "گوشه‌ی دلم میذارم"
+      },
+      {
+       "chord": "A",
+       "text": "خنده‌هاتو"
+      },
+      {
+       "chord": "D",
+       "text": "دل من"
+      },
+      {
+       "chord": "Em",
+       "text": "بدجوری"
+      },
+      {
+       "chord": "G",
+       "text": "تنگه"
+      },
+      {
+       "chord": "A",
+       "text": "—"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "واسه من شبای یلدا حال خوش رنگ چشانه ... گوشه‌ی دلم بشینی دلی که سر به هواته — — —",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "واسه من شبای یلدا حال خوش رنگ چشانه ... گوشه‌ی دلم بشینی دلی که"
+      },
+      {
+       "chord": "G",
+       "text": "سر به هواته"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      },
+      {
+       "chord": "D",
+       "text": "—"
+      },
+      {
+       "chord": "F#",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "شب یلدا بوی بارون رو موهانه نفسانه — — —",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "شب یلدا بوی بارون رو موهانه نفسانه"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "F#",
+       "text": "—"
+      },
+      {
+       "chord": "D",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "شب یلدا بگو هستی پای حرفات آره یا نه آره یا نه آره یا نه — — — — — — —",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "شب یلدا بگو هستی پای حرفات آره یا نه آره یا نه آره یا نه"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      },
+      {
+       "chord": "F#",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "F#",
+       "text": "—"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

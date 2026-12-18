@@ -1,0 +1,195 @@
+{
+ "slug": "gm1128",
+ "title": "همخونه",
+ "artist": "حمید امینی",
+ "titleEn": "Hamkhoone",
+ "artistEn": "Hamid Amini",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "C",
+  "Am",
+  "B",
+  "Bm",
+  "G"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1128/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1128",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-amini/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1128.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "گفتی شب خوش از پشت زدی بهم خنجر آروم ... رفتم رد شد چند روزه مصرف داروم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "گفتی شب خوش از پشت زدی بهم خنجر آروم ..."
+      },
+      {
+       "chord": "D",
+       "text": "رفتم رد شد چند روزه مصرف داروم"
+      }
+     ]
+    },
+    {
+     "text": "تایپ کن بنویس چقدر براش میمیری ... همین روزاست که دیگه میری",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تایپ کن بنویس چقدر براش میمیری ..."
+      },
+      {
+       "chord": "Am",
+       "text": "همین روزاست"
+      },
+      {
+       "chord": "C",
+       "text": "که دیگه"
+      },
+      {
+       "chord": "B",
+       "text": "میری"
+      }
+     ]
+    },
+    {
+     "text": "گفتم اینجا هیچکی از دل من خبر داره ... عشقم امروز دورش پر از طرفداره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "گفتم اینجا هیچکی از دل من خبر داره ..."
+      },
+      {
+       "chord": "D",
+       "text": "عشقم امروز دورش پر از طرفداره"
+      }
+     ]
+    },
+    {
+     "text": "اینبار دیگه تو زندگیش هدف داره ... ولی دیگه منو نداره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "اینبار دیگه تو زندگیش هدف داره ..."
+      },
+      {
+       "chord": "Am",
+       "text": "ولی دیگه"
+      },
+      {
+       "chord": "C",
+       "text": "منو"
+      },
+      {
+       "chord": "B",
+       "text": "نداره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دل شکستن دیگه چقدر آسونه ... این روزا فقط شدیم همخونه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دل شکستن دیگه چقدر آسونه ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "این روزا"
+      },
+      {
+       "chord": "D",
+       "text": "فقط شدیم"
+      },
+      {
+       "chord": "Am",
+       "text": "همخونه"
+      }
+     ]
+    },
+    {
+     "text": "اعتماد ها مرده دلای آزرده دیگه ارزشی نداری",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "اعتماد ها مرده"
+      },
+      {
+       "chord": "D",
+       "text": "دلای آزرده"
+      },
+      {
+       "chord": "Am",
+       "text": "دیگه ارزشی"
+      },
+      {
+       "chord": "B",
+       "text": "نداری"
+      }
+     ]
+    },
+    {
+     "text": "هرکی با هر کی نشست عاشق شد ... قلبت رو آروم کسی صاحب شد",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "هرکی با هر کی نشست عاشق شد ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "قلبت رو"
+      },
+      {
+       "chord": "D",
+       "text": "آروم کسی"
+      },
+      {
+       "chord": "Am",
+       "text": "صاحب شد"
+      }
+     ]
+    },
+    {
+     "text": "که یه روز میفهمی دیگه تو این روزا راهی جز ترکش نداری نداررری",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "که یه روز میفهمی دیگه"
+      },
+      {
+       "chord": "D",
+       "text": "تو این روزا راهی"
+      },
+      {
+       "chord": "Am",
+       "text": "جز ترکش"
+      },
+      {
+       "chord": "B",
+       "text": "نداری"
+      },
+      {
+       "chord": "Em",
+       "text": "نداررری"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

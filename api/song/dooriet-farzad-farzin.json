@@ -1,0 +1,250 @@
+{
+ "slug": "dooriet-farzad-farzin",
+ "title": "دوریت",
+ "artist": "فرزاد فرزین",
+ "titleEn": "Dooriet",
+ "artistEn": "Farzad Farzin",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m",
+  "C#m",
+  "D",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/dooriet-farzad-farzin/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/dooriet-farzad-farzin",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farzad-farzin/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/dooriet-farzad-farzin.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "غصه نخور دل ساده‌ی من",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "غصه نخور دل ساده‌ی من"
+      }
+     ]
+    },
+    {
+     "text": "نمیذارم دیگه بازیچه شی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نمیذارم دیگه بازیچه شی"
+      }
+     ]
+    },
+    {
+     "text": "تویی که همیشه با دلمی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تویی که همیشه با دلمی"
+      }
+     ]
+    },
+    {
+     "text": "تنهاش گذاشتی به قیمت چی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تنهاش گذاشتی به قیمت چی"
+      }
+     ]
+    },
+    {
+     "text": "میدونی از تو نمیشه گذشت",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "میدونی از تو نمیشه گذشت"
+      }
+     ]
+    },
+    {
+     "text": "تو لحظه لحظه‌ی بی‌کسی‌هام",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "تو لحظه لحظه‌ی بی‌کسی‌هام"
+      }
+     ]
+    },
+    {
+     "text": "جز تو کی پناه  قلب منه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "جز تو کی پناه "
+      },
+      {
+       "chord": "D",
+       "text": "قلب منه"
+      }
+     ]
+    },
+    {
+     "text": "تنهام نذار با دلواپسی‌هام",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "تنهام نذار با دلواپسی‌هام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "دوریت این خونه رو  ویرونه‌تر کرد",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دوریت این خونه رو "
+      },
+      {
+       "chord": "F#m",
+       "text": "ویرونه‌تر کرد"
+      }
+     ]
+    },
+    {
+     "text": "تنهام نذار منو دیوونه برگرد",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تنهام نذار منو دیوونه برگرد"
+      }
+     ]
+    },
+    {
+     "text": "چطور دلت میاد یادم نباشی",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "چطور دلت میاد یادم نباشی"
+      }
+     ]
+    },
+    {
+     "text": "بی من کی قدرتو میدونه  برگرد",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "بی من کی قدرتو میدونه "
+      },
+      {
+       "chord": "F#m",
+       "text": "برگرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (سپس همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "باورم کن که به  یاد توام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "باورم کن که به "
+      },
+      {
+       "chord": "Bm",
+       "text": "یاد توام"
+      }
+     ]
+    },
+    {
+     "text": "هر کجا باشی تو  قلب منی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "هر کجا باشی تو "
+      },
+      {
+       "chord": "F#m",
+       "text": "قلب منی"
+      }
+     ]
+    },
+    {
+     "text": "از توی تموم خاطره‌هام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "از توی تموم خاطره‌هام"
+      }
+     ]
+    },
+    {
+     "text": "چه جوری تونستی دل بکنی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "چه جوری تونستی دل بکنی"
+      }
+     ]
+    },
+    {
+     "text": "بی تو برام یه  دنیا قفسه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "بی تو برام یه "
+      },
+      {
+       "chord": "Bm",
+       "text": "دنیا قفسه"
+      }
+     ]
+    },
+    {
+     "text": "پیشم که باشی همینا بسه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "پیشم که باشی همینا بسه"
+      }
+     ]
+    },
+    {
+     "text": "زنده‌ام با عطر نفسات",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "زنده‌ام با عطر نفسات"
+      }
+     ]
+    },
+    {
+     "text": "جز تو کی رفیق  و هم‌نفسه",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "جز تو کی رفیق "
+      },
+      {
+       "chord": "E",
+       "text": "و هم‌نفسه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

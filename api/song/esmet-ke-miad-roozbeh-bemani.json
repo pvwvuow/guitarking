@@ -1,0 +1,371 @@
+{
+ "slug": "esmet-ke-miad-roozbeh-bemani",
+ "title": "اسمت که میاد",
+ "artist": "روزبه بمانی",
+ "titleEn": "Esmet Ke Miad",
+ "artistEn": "Roozbeh Bemani",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": 92,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Em",
+  "G",
+  "Dm",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/esmet-ke-miad-roozbeh-bemani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/esmet-ke-miad-roozbeh-bemani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/roozbeh-bemani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/esmet-ke-miad-roozbeh-bemani.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "اسمت که میاد حالم  بد میشه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اسمت که میاد حالم "
+      },
+      {
+       "chord": "Am",
+       "text": "بد میشه"
+      }
+     ]
+    },
+    {
+     "text": "یه تریلی غم از روم  رد میشه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یه تریلی غم از روم "
+      },
+      {
+       "chord": "Em",
+       "text": "رد میشه"
+      }
+     ]
+    },
+    {
+     "text": "مادرم میگه چته  بیخودی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "مادرم میگه چته "
+      },
+      {
+       "chord": "Dm",
+       "text": "بیخودی"
+      }
+     ]
+    },
+    {
+     "text": "باز اسمش اومد  دیوونه شدی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "باز اسمش اومد "
+      },
+      {
+       "chord": "Dm",
+       "text": "دیوونه"
+      },
+      {
+       "chord": "F",
+       "text": "شدی"
+      }
+     ]
+    },
+    {
+     "text": "میگه چیه باز این  حالت شده",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میگه چیه باز این "
+      },
+      {
+       "chord": "Am",
+       "text": "حالت شده"
+      }
+     ]
+    },
+    {
+     "text": "خجالت بکش چهل  سالت شده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خجالت بکش چهل "
+      },
+      {
+       "chord": "Em",
+       "text": "سالت شده"
+      }
+     ]
+    },
+    {
+     "text": "میگه با خودش باز شد  عین روح",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "میگه با خودش باز شد "
+      },
+      {
+       "chord": "G",
+       "text": "عین"
+      },
+      {
+       "chord": "Dm",
+       "text": "روح"
+      }
+     ]
+    },
+    {
+     "text": "زیر لب میگه این شب  میره کوه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "زیر لب میگه این شب "
+      },
+      {
+       "chord": "Am",
+       "text": "میره کوه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پیش‌همخوان",
+   "lines": [
+    {
+     "text": "رفیقام میگن بسه  بیچاره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "رفیقام میگن بسه "
+      },
+      {
+       "chord": "F",
+       "text": "بیچاره"
+      }
+     ]
+    },
+    {
+     "text": "بعد پشتم میگن طفلی  حق داره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بعد پشتم میگن طفلی "
+      },
+      {
+       "chord": "Em",
+       "text": "حق داره"
+      }
+     ]
+    },
+    {
+     "text": "پشتم از تو تو مهمونی  میگن",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "پشتم از تو تو مهمونی "
+      },
+      {
+       "chord": "G",
+       "text": "میگن"
+      }
+     ]
+    },
+    {
+     "text": "برمیگردم از  گرونی میگن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "برمیگردم از "
+      },
+      {
+       "chord": "Dm",
+       "text": "گرونی میگن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (در پایان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "اسمت که میاد همه  باهام بدن",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "اسمت که میاد همه "
+      },
+      {
+       "chord": "Em",
+       "text": "باهام بدن"
+      }
+     ]
+    },
+    {
+     "text": "انگار سر صف  کتکم زدن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "انگار سر صف "
+      },
+      {
+       "chord": "Dm",
+       "text": "کتکم زدن"
+      }
+     ]
+    },
+    {
+     "text": "انگار نه انگار دیگه  بزرگم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "انگار نه انگار دیگه "
+      },
+      {
+       "chord": "F",
+       "text": "بزرگم"
+      }
+     ]
+    },
+    {
+     "text": "میرم بغل  مادر بزرگم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میرم بغل "
+      },
+      {
+       "chord": "F",
+       "text": "مادر"
+      },
+      {
+       "chord": "Dm",
+       "text": "بزرگم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "میرم بغلش میلرزه  چونم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "میرم بغلش میلرزه "
+      },
+      {
+       "chord": "Em",
+       "text": "چونم"
+      }
+     ]
+    },
+    {
+     "text": "میگه گریه کن دردت به  جونم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "میگه گریه کن دردت به "
+      },
+      {
+       "chord": "F",
+       "text": "جونم"
+      }
+     ]
+    },
+    {
+     "text": "گریه کن اگه غرق  آتیشی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "گریه کن اگه غرق "
+      },
+      {
+       "chord": "G",
+       "text": "آتیشی"
+      }
+     ]
+    },
+    {
+     "text": "اما با گریه‌ام خالی  نمیشی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اما با گریه‌ام خالی "
+      },
+      {
+       "chord": "Dm",
+       "text": "نمیشی"
+      }
+     ]
+    },
+    {
+     "text": "میدونم اونم دلش رو  هواست",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "میدونم اونم دلش رو "
+      },
+      {
+       "chord": "Dm",
+       "text": "هواست"
+      }
+     ]
+    },
+    {
+     "text": "اونم جوونیش یکیو  میخواست",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "اونم جوونیش یکیو "
+      },
+      {
+       "chord": "G",
+       "text": "میخواست"
+      }
+     ]
+    },
+    {
+     "text": "یکی که اسمش اونقدر  بزرگ نیست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یکی که اسمش اونقدر "
+      },
+      {
+       "chord": "Em",
+       "text": "بزرگ نیست"
+      }
+     ]
+    },
+    {
+     "text": "یکی که قطعاً  بابابزرگ نیست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "یکی که قطعاً "
+      },
+      {
+       "chord": "Am",
+       "text": "بابابزرگ نیست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

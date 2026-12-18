@@ -1,0 +1,230 @@
+{
+ "slug": "gm1137",
+ "title": "بریم دریا",
+ "artist": "امیرعباس گلاب",
+ "titleEn": "Berim Darya",
+ "artistEn": "Amirabbas Golab",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "C#m",
+  "F#m",
+  "E-F#m-C#m",
+  "B",
+  "G#m",
+  "C#m-B-A",
+  "G#m-B",
+  "G#",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1137/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1137",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amirabbas-golab/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1137.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "رویاهاتو جمع کن باید بریم دریا ... باید یه چند روزی دور شیم از این دنیا",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "رویاهاتو جمع کن"
+      },
+      {
+       "chord": "F#m",
+       "text": "باید بریم دریا ..."
+      },
+      {
+       "chord": "E-F#m-C#m",
+       "text": "باید یه چند روزی"
+      },
+      {
+       "chord": "F#m",
+       "text": "دور شیم از این"
+      },
+      {
+       "chord": "C#m",
+       "text": "دنیا"
+      }
+     ]
+    },
+    {
+     "text": "دوربینتو بردار بی کوله و تقویم ... چند وقته عکسای دوتایی ننداختیم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دوربینتو بردار"
+      },
+      {
+       "chord": "F#m",
+       "text": "بی کوله و تقویم ..."
+      },
+      {
+       "chord": "E-F#m-C#m",
+       "text": "چند وقته"
+      },
+      {
+       "chord": "F#m",
+       "text": "عکسای دوتایی"
+      },
+      {
+       "chord": "C#m",
+       "text": "ننداختیم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تا آخر جاده با رویات هم آغوشم ... این لحظه ها رو به دنیا نمیفروشم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تا آخر جاده با رویات"
+      },
+      {
+       "chord": "F#m",
+       "text": "هم آغوشم ..."
+      },
+      {
+       "chord": "B",
+       "text": "این لحظه ها رو"
+      },
+      {
+       "chord": "G#m",
+       "text": "به دنیا"
+      },
+      {
+       "chord": "C#m-B-A",
+       "text": "نمیفروشم"
+      }
+     ]
+    },
+    {
+     "text": "دستاتو میگیرم بارون شروع میشه ... موهاتو میبوسم شب زیر و رو میشه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دستاتو میگیرم"
+      },
+      {
+       "chord": "F#m",
+       "text": "بارون شروع میشه ..."
+      },
+      {
+       "chord": "B",
+       "text": "موهاتو میبوسم"
+      },
+      {
+       "chord": "G#m",
+       "text": "شب زیر و رو"
+      },
+      {
+       "chord": "C#m-B-A",
+       "text": "میشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "عطر تو آغاز شکوه جنگل هاست ... چشمای معصومت خود خود دریاست",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "عطر تو"
+      },
+      {
+       "chord": "B",
+       "text": "آغاز"
+      },
+      {
+       "chord": "G#m",
+       "text": "شکوه"
+      },
+      {
+       "chord": "C#m",
+       "text": "جنگل هاست ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "چشمای"
+      },
+      {
+       "chord": "G#m-B",
+       "text": "معصومت خود خود"
+      },
+      {
+       "chord": "C#m",
+       "text": "دریاست"
+      }
+     ]
+    },
+    {
+     "text": "با تو گمم توی یه شادی مبهم ... از زخم تقدیرم هیچی نمیفهمم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "با تو"
+      },
+      {
+       "chord": "B",
+       "text": "گمم"
+      },
+      {
+       "chord": "G#m",
+       "text": "توی یه"
+      },
+      {
+       "chord": "C#m",
+       "text": "شادی مبهم ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "از زخم"
+      },
+      {
+       "chord": "B",
+       "text": "تقدیرم"
+      },
+      {
+       "chord": "F#m",
+       "text": "هیچی"
+      },
+      {
+       "chord": "G#",
+       "text": "نمیفهمم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «تا آخر جاده با رویات»",
+   "lines": [
+    {
+     "text": "تا آخر جاده با رویات …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "تا آخر جاده با رویات …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

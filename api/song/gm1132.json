@@ -1,0 +1,155 @@
+{
+ "slug": "gm1132",
+ "title": "دلگیری",
+ "artist": "ماکان بند",
+ "titleEn": "Delgiri",
+ "artistEn": "Macan Band",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Dm",
+  "Cm",
+  "Bb",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1132/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1132",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/macan-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1132.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بد کاری دستم میدی از تو دستم میری ... میدونم آخرشم میمونه بام دلگیری",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بد کاری دستم میدی"
+      },
+      {
+       "chord": "Dm",
+       "text": "از تو دستم میری ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "میدونم آخرشم"
+      },
+      {
+       "chord": "Dm",
+       "text": "میمونه بام دلگیری"
+      }
+     ]
+    },
+    {
+     "text": "نمیذاره تاثیری رو دل تو اصلا ... اینکه من وابستم تو بری میترسم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نمیذاره تاثیری رو دل تو اصلا ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "اینکه من وابستم"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو بری"
+      },
+      {
+       "chord": "Dm",
+       "text": "میترسم"
+      }
+     ]
+    },
+    {
+     "text": "من واسه چشمات دل تنگم پره میترسم ... بد شده انگاری حال من نیست دستم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من واسه چشمات دل تنگم پره میترسم ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "بد شده انگاری"
+      },
+      {
+       "chord": "Cm",
+       "text": "حال من نیست"
+      },
+      {
+       "chord": "Dm",
+       "text": "دستم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دوباره این قلب بی قراره آروم نداره که طاقت بیاره، نگو که چشمات دوسم نداره دوسم نداره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دوباره"
+      },
+      {
+       "chord": "Dm",
+       "text": "این قلب"
+      },
+      {
+       "chord": "Cm",
+       "text": "بی قراره"
+      },
+      {
+       "chord": "Dm",
+       "text": "آروم"
+      },
+      {
+       "chord": "Gm",
+       "text": "نداره که"
+      },
+      {
+       "chord": "Bb",
+       "text": "طاقت بیاره،"
+      },
+      {
+       "chord": "Cm",
+       "text": "نگو که چشمات"
+      },
+      {
+       "chord": "Dm",
+       "text": "دوسم نداره"
+      },
+      {
+       "chord": "Gm",
+       "text": "دوسم نداره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «بد کاری دستم میدی»",
+   "lines": [
+    {
+     "text": "بد کاری دستم میدی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "بد کاری دستم میدی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "slug": "daman-keshan-ali-zand-vakili",
+ "title": "دامن‌کشان",
+ "artist": "علی زند وکیلی",
+ "titleEn": "Daman Keshan",
+ "artistEn": "Ali Zand Vakili",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": 92,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "A",
+  "Em"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/daman-keshan-ali-zand-vakili/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/daman-keshan-ali-zand-vakili",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-zand-vakili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/daman-keshan-ali-zand-vakili.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "دامن‌کشان ساقی  می‌خواران",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دامن‌کشان ساقی "
+      },
+      {
+       "chord": "A",
+       "text": "می‌خواران"
+      }
+     ]
+    },
+    {
+     "text": "از کنار یاران مست  و گیسوافشان می‌گریزد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "از کنار یاران مست "
+      },
+      {
+       "chord": "Em",
+       "text": "و گیسوافشان"
+      },
+      {
+       "chord": "Bm",
+       "text": "می‌گریزد"
+      }
+     ]
+    },
+    {
+     "text": "بر جام می از  شرنگ دوری وز غم مهجوری",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "بر جام می از "
+      },
+      {
+       "chord": "Bm",
+       "text": "شرنگ دوری وز غم"
+      },
+      {
+       "chord": "A",
+       "text": "مهجوری"
+      }
+     ]
+    },
+    {
+     "text": "چون شرابی جوشان  می‌بریزد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چون شرابی جوشان "
+      },
+      {
+       "chord": "Bm",
+       "text": "می‌بریزد"
+      }
+     ]
+    },
+    {
+     "text": "دارم قلبی لرزان به  رهش، دیده شد نگران",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دارم قلبی لرزان به "
+      },
+      {
+       "chord": "A",
+       "text": "رهش، دیده شد نگران"
+      }
+     ]
+    },
+    {
+     "text": "ساقی می‌خواران از کنار یاران  می‌گریزد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ساقی می‌خواران از کنار یاران "
+      },
+      {
+       "chord": "Bm",
+       "text": "می‌گریزد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "دارم چشمی گریان به  رهش",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دارم چشمی گریان به "
+      },
+      {
+       "chord": "A",
+       "text": "رهش"
+      }
+     ]
+    },
+    {
+     "text": "روز و شب بشمارم تا  بیاید",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "روز و شب بشمارم تا "
+      },
+      {
+       "chord": "Bm",
+       "text": "بیاید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "آزرده‌دل از جفای یاری بی‌وفا  دلداری",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "آزرده‌دل از جفای یاری بی‌وفا "
+      },
+      {
+       "chord": "A",
+       "text": "دلداری"
+      }
+     ]
+    },
+    {
+     "text": "ماه افسون‌کاری شب  نخفتم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ماه افسون‌کاری شب "
+      },
+      {
+       "chord": "Bm",
+       "text": "نخفتم"
+      }
+     ]
+    },
+    {
+     "text": "با یادش تا دامن  از کف دادم شد جهان از یادم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "با یادش تا دامن "
+      },
+      {
+       "chord": "Bm",
+       "text": "از کف دادم شد جهان از"
+      },
+      {
+       "chord": "A",
+       "text": "یادم"
+      }
+     ]
+    },
+    {
+     "text": "راز عشقش را بر دل  نهفتم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "راز عشقش را بر دل "
+      },
+      {
+       "chord": "Bm",
+       "text": "نهفتم"
+      }
+     ]
+    },
+    {
+     "text": "از چشمانش ریزد به  دلم شور عشق و امید",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "از چشمانش ریزد به "
+      },
+      {
+       "chord": "Bm",
+       "text": "دلم شور عشق و"
+      },
+      {
+       "chord": "A",
+       "text": "امید"
+      }
+     ]
+    },
+    {
+     "text": "دامن از کف دادم  شد جهان از یادم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دامن از کف دادم "
+      },
+      {
+       "chord": "Em",
+       "text": "شد جهان از"
+      },
+      {
+       "chord": "Bm",
+       "text": "یادم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

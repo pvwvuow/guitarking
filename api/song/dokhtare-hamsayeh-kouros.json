@@ -1,0 +1,272 @@
+{
+ "slug": "dokhtare-hamsayeh-kouros",
+ "title": "دختر همسایه",
+ "artist": "کوروس",
+ "titleEn": "Dokhtare Hamsayeh",
+ "artistEn": "Kouros",
+ "key": "Ebm",
+ "originalKey": "Ebm",
+ "transpose": 0,
+ "tempo": 118,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Ebm",
+  "Abm",
+  "Bb",
+  "Db",
+  "Ab"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/dokhtare-hamsayeh-kouros/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/dokhtare-hamsayeh-kouros",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/kouros/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/dokhtare-hamsayeh-kouros.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "دختر همسایه،  شبای تابستون  گاهی می‌اومد روی  بوم",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "دختر همسایه، "
+      },
+      {
+       "chord": "Ebm",
+       "text": "شبای تابستون"
+      },
+      {
+       "chord": "Abm",
+       "text": " گاهی می‌اومد روی "
+      },
+      {
+       "chord": "Ebm",
+       "text": "بوم"
+      }
+     ]
+    },
+    {
+     "text": "هر دفعه یک گلی  پرت می‌کرد میون  خونمون",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "هر دفعه یک گلی "
+      },
+      {
+       "chord": "Abm",
+       "text": "پرت می‌کرد میون "
+      },
+      {
+       "chord": "Ebm",
+       "text": "خونمون"
+      }
+     ]
+    },
+    {
+     "text": "یعنی زود بیا روی بوم،  دلش نمی‌گرفت  آروم",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "یعنی زود بیا روی بوم، "
+      },
+      {
+       "chord": "Bb",
+       "text": "دلش نمی‌گرفت "
+      },
+      {
+       "chord": "Ebm",
+       "text": "آروم"
+      }
+     ]
+    },
+    {
+     "text": "طی می‌کردم با چابکی  پله‌ها رو ده تا  یکی",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "طی می‌کردم با چابکی "
+      },
+      {
+       "chord": "Abm",
+       "text": "پله‌ها رو ده تا "
+      },
+      {
+       "chord": "Ebm",
+       "text": "یکی"
+      }
+     ]
+    },
+    {
+     "text": "تا می‌رسیدم اون بالا،  قائم می‌شد، می‌گفت  حالا",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "تا می‌رسیدم اون بالا، "
+      },
+      {
+       "chord": "Bb",
+       "text": "قائم می‌شد، می‌گفت "
+      },
+      {
+       "chord": "Ebm",
+       "text": "حالا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "اگه راستش مردی،  باید دنبالم  بگردی",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "اگه راستش مردی، "
+      },
+      {
+       "chord": "Ab",
+       "text": "باید دنبالم "
+      },
+      {
+       "chord": "Ebm",
+       "text": "بگردی"
+      }
+     ]
+    },
+    {
+     "text": "اگه راستش مردی،  باید دنبالم  بگردی",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "اگه راستش مردی، "
+      },
+      {
+       "chord": "Ab",
+       "text": "باید دنبالم "
+      },
+      {
+       "chord": "Ebm",
+       "text": "بگردی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (سپس بند ۱ و همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "بازی قایم‌موشک  حالی داره",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "بازی قایم‌موشک "
+      },
+      {
+       "chord": "Abm",
+       "text": "حالی داره"
+      }
+     ]
+    },
+    {
+     "text": "با یه دختر بانمک  حالی داره",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "با یه دختر بانمک "
+      },
+      {
+       "chord": "Abm",
+       "text": "حالی داره"
+      }
+     ]
+    },
+    {
+     "text": "موش‌موشک، آسه برو،  بازی کردی",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "موش‌موشک، آسه برو، "
+      },
+      {
+       "chord": "Bb",
+       "text": "بازی کردی"
+      }
+     ]
+    },
+    {
+     "text": "اگه پیداش بکنی،  خیلی  مردی",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "اگه پیداش بکنی، "
+      },
+      {
+       "chord": "Bb",
+       "text": "خیلی "
+      },
+      {
+       "chord": "Ebm",
+       "text": "مردی"
+      }
+     ]
+    },
+    {
+     "text": "خلاصه آخر پیداش می‌کردم،  تو می‌تونستم نگاش  می‌کردم",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "خلاصه آخر پیداش می‌کردم، "
+      },
+      {
+       "chord": "Abm",
+       "text": "تو می‌تونستم نگاش "
+      },
+      {
+       "chord": "Ebm",
+       "text": "می‌کردم"
+      }
+     ]
+    },
+    {
+     "text": "می‌گفت دوره بگردم،  منم دورش  می‌گشتم",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "می‌گفت دوره بگردم، "
+      },
+      {
+       "chord": "Bb",
+       "text": "منم دورش "
+      },
+      {
+       "chord": "Ebm",
+       "text": "می‌گشتم"
+      }
+     ]
+    },
+    {
+     "text": "می‌گفت دوره بگردم،  منم دورش  می‌گشتم",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "می‌گفت دوره بگردم، "
+      },
+      {
+       "chord": "Bb",
+       "text": "منم دورش "
+      },
+      {
+       "chord": "Ebm",
+       "text": "می‌گشتم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

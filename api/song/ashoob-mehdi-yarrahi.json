@@ -1,0 +1,215 @@
+{
+ "slug": "ashoob-mehdi-yarrahi",
+ "title": "آشوب",
+ "artist": "مهدی یراحی",
+ "titleEn": "Ashoob",
+ "artistEn": "Mehdi Yarrahi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": 104,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Ab",
+  "G",
+  "Fm",
+  "Gm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/ashoob-mehdi-yarrahi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/ashoob-mehdi-yarrahi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-yarrahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/ashoob-mehdi-yarrahi.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "هوای تو همجنس آرامشه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "هوای تو همجنس آرامشه"
+      }
+     ]
+    },
+    {
+     "text": "تو لبخند بزن تا  دلم وا بشه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تو لبخند بزن تا "
+      },
+      {
+       "chord": "Bb",
+       "text": "دلم وا بشه"
+      }
+     ]
+    },
+    {
+     "text": "تو تنهایی‌های خودم با خودم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "تو تنهایی‌های خودم با خودم"
+      }
+     ]
+    },
+    {
+     "text": "یه چیزی منو سمت  تو میکشه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "یه چیزی منو سمت "
+      },
+      {
+       "chord": "G",
+       "text": "تو میکشه"
+      }
+     ]
+    },
+    {
+     "text": "فاصله از تو منو  داغون میکنه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "فاصله از تو منو "
+      },
+      {
+       "chord": "Cm",
+       "text": "داغون میکنه"
+      }
+     ]
+    },
+    {
+     "text": "دلم آشوب میشه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دلم آشوب میشه"
+      }
+     ]
+    },
+    {
+     "text": "تا خبری از تو  به گوشم میرسه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "تا خبری از تو "
+      },
+      {
+       "chord": "Ab",
+       "text": "به گوشم میرسه"
+      }
+     ]
+    },
+    {
+     "text": "همه چی خوب میشه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "همه چی خوب میشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "خیالتم میتونه حالمو بهتر کنه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خیالتم میتونه حالمو بهتر کنه"
+      }
+     ]
+    },
+    {
+     "text": "فقط چشات میتونه حرفمو  باور کنه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "فقط چشات میتونه حرفمو "
+      },
+      {
+       "chord": "Gm",
+       "text": "باور کنه"
+      }
+     ]
+    },
+    {
+     "text": "خیالتم میتونه حالمو بهتر کنه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خیالتم میتونه حالمو بهتر کنه"
+      }
+     ]
+    },
+    {
+     "text": "کاش حرفمو باور کنه چشمات",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "کاش حرفمو باور کنه چشمات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند پایانی",
+   "lines": [
+    {
+     "text": "خیالتم راحت تا آخرش واست",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "خیالتم راحت تا آخرش واست"
+      }
+     ]
+    },
+    {
+     "text": "تو زندگیم جا هست عزیزم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تو زندگیم جا هست عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "تو از نگاه من  یه عشقی نه عادت",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "تو از نگاه من "
+      },
+      {
+       "chord": "Ab",
+       "text": "یه عشقی نه عادت"
+      }
+     ]
+    },
+    {
+     "text": "نمیدمت از دست  عزیزم، عزیزم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "نمیدمت از دست "
+      },
+      {
+       "chord": "Cm",
+       "text": "عزیزم، عزیزم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

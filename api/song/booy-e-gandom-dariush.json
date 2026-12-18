@@ -1,0 +1,334 @@
+{
+ "slug": "booy-e-gandom-dariush",
+ "title": "بوی گندم",
+ "artist": "داریوش",
+ "titleEn": "Booy E Gandom",
+ "artistEn": "Dariush",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 92,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Gm",
+  "F",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/booy-e-gandom-dariush/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/booy-e-gandom-dariush",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/dariush/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/booy-e-gandom-dariush.svg",
+ "sections": [
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "بوی گندم  مال من،  هر چی که دارم مال تو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بوی گندم "
+      },
+      {
+       "chord": "Gm",
+       "text": "مال من، "
+      },
+      {
+       "chord": "Dm",
+       "text": "هر چی که دارم"
+      },
+      {
+       "chord": "Dm",
+       "text": "مال تو"
+      }
+     ]
+    },
+    {
+     "text": "یه وجب خاک  مال من،  هر چی می‌کارم مال تو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یه وجب خاک "
+      },
+      {
+       "chord": "Gm",
+       "text": "مال من، "
+      },
+      {
+       "chord": "Dm",
+       "text": "هر چی می‌کارم مال تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "اهل طاعونی این  قبیله‌ی مشرقی‌ام",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اهل طاعونی این "
+      },
+      {
+       "chord": "Dm",
+       "text": "قبیله‌ی مشرقی‌ام"
+      }
+     ]
+    },
+    {
+     "text": "تویی این مسافر شیشه‌ای  شهر فرنگ",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تویی این مسافر شیشه‌ای "
+      },
+      {
+       "chord": "C",
+       "text": "شهر فرنگ"
+      }
+     ]
+    },
+    {
+     "text": "پوستم از جنس شبه،  پوست تو از مخمل سرخ",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "پوستم از جنس شبه، "
+      },
+      {
+       "chord": "Dm",
+       "text": "پوست تو از مخمل سرخ"
+      }
+     ]
+    },
+    {
+     "text": "رختم از تاوله،  تن‌پوش تو از پوست پلنگ",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "رختم از تاوله، "
+      },
+      {
+       "chord": "Dm",
+       "text": "تن‌پوش تو از پوست پلنگ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "تو به فکر جنگل آهن و آسمون‌خراش",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو به فکر جنگل"
+      },
+      {
+       "chord": "Gm",
+       "text": "آهن و"
+      },
+      {
+       "chord": "Dm",
+       "text": "آسمون‌خراش"
+      }
+     ]
+    },
+    {
+     "text": "من به فکر یه اتاق  اندازه‌ی تو واسه‌ی خواب",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "من به فکر یه اتاق "
+      },
+      {
+       "chord": "C",
+       "text": "اندازه‌ی تو واسه‌ی خواب"
+      }
+     ]
+    },
+    {
+     "text": "تن من خاک منه،  ساقه‌ی گندم تن تو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تن من خاک منه، "
+      },
+      {
+       "chord": "Dm",
+       "text": "ساقه‌ی گندم تن تو"
+      }
+     ]
+    },
+    {
+     "text": "تن ما تشنه‌ترین،  تشنه‌ی یک قطره‌ی آب",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تن ما تشنه‌ترین، "
+      },
+      {
+       "chord": "Dm",
+       "text": "تشنه‌ی یک قطره‌ی آب"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "شهر تو شهر فرنگ،  آدماش ترمه‌قبا",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "شهر تو شهر فرنگ، "
+      },
+      {
+       "chord": "Dm",
+       "text": "آدماش ترمه‌قبا"
+      }
+     ]
+    },
+    {
+     "text": "شهر من شهر دعا،  همه گنبداش طلا",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "شهر من شهر دعا، "
+      },
+      {
+       "chord": "C",
+       "text": "همه گنبداش طلا"
+      }
+     ]
+    },
+    {
+     "text": "تن تو مثل تبر،  تن من ریشه‌ی سخت",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تن تو مثل تبر، "
+      },
+      {
+       "chord": "Dm",
+       "text": "تن من ریشه‌ی سخت"
+      }
+     ]
+    },
+    {
+     "text": "طپش عکس یه قلب  مونده اما رو درخت",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "طپش عکس یه قلب "
+      },
+      {
+       "chord": "Dm",
+       "text": "مونده اما رو درخت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پایان",
+   "lines": [
+    {
+     "text": "نباید مرثیه‌گو باشم  واسه‌ی خاک تنم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نباید مرثیه‌گو باشم "
+      },
+      {
+       "chord": "Dm",
+       "text": "واسه‌ی خاک تنم"
+      }
+     ]
+    },
+    {
+     "text": "تو آخه مسافری،  خون رگ اینجا منم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تو آخه مسافری، "
+      },
+      {
+       "chord": "C",
+       "text": "خون رگ اینجا منم"
+      }
+     ]
+    },
+    {
+     "text": "حالا با هر کی که هست، هر کی که نیست داد می‌زنم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "حالا با هر کی"
+      },
+      {
+       "chord": "Gm",
+       "text": "که هست،"
+      },
+      {
+       "chord": "Dm",
+       "text": "هر کی که نیست"
+      },
+      {
+       "chord": "Dm",
+       "text": "داد می‌زنم"
+      }
+     ]
+    },
+    {
+     "text": "بوی گندم  مال من،  هر چی که دارم مال من",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بوی گندم "
+      },
+      {
+       "chord": "Gm",
+       "text": "مال من، "
+      },
+      {
+       "chord": "Dm",
+       "text": "هر چی که دارم"
+      },
+      {
+       "chord": "Dm",
+       "text": "مال من"
+      }
+     ]
+    },
+    {
+     "text": "یه وجب خاک  مال من،  هر چی می‌کارم مال من",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یه وجب خاک "
+      },
+      {
+       "chord": "Gm",
+       "text": "مال من، "
+      },
+      {
+       "chord": "Dm",
+       "text": "هر چی می‌کارم مال من"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

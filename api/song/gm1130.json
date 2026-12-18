@@ -1,0 +1,255 @@
+{
+ "slug": "gm1130",
+ "title": "عشق تو صدام",
+ "artist": "مازیار فلاحی",
+ "titleEn": "Eshgh-e To Sedam",
+ "artistEn": "Maziar Fallahi",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F-G-Am",
+  "Em-F-G",
+  "G-F-Em",
+  "Dm-F-G",
+  "F-G-Dm",
+  "G",
+  "Am",
+  "Dm",
+  "G-Am",
+  "Em",
+  "F",
+  "Am-G-F"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1130/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1130",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/maziar-fallahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1130.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "عشق تو صدام مث غم توی بارونه ... زندگیم شده شب و روزای وارونه",
+     "segments": [
+      {
+       "chord": "F-G-Am",
+       "text": "عشق تو صدام"
+      },
+      {
+       "chord": "Em-F-G",
+       "text": "مث غم توی بارونه ..."
+      },
+      {
+       "chord": "G-F-Em",
+       "text": "زندگیم شده شب و"
+      },
+      {
+       "chord": "Dm-F-G",
+       "text": "روزای وارونه"
+      }
+     ]
+    },
+    {
+     "text": "از حال من کسی چیزی نمیدونه",
+     "segments": [
+      {
+       "chord": "F-G-Dm",
+       "text": "از حال من"
+      },
+      {
+       "chord": "G",
+       "text": "کسی چیزی"
+      },
+      {
+       "chord": "Am",
+       "text": "نمیدونه"
+      }
+     ]
+    },
+    {
+     "text": "وقتی نیستی خونه خونه ساکت و آرومه ... شب تو خیالم سر تو روی زانومه",
+     "segments": [
+      {
+       "chord": "F-G-Am",
+       "text": "وقتی نیستی خونه"
+      },
+      {
+       "chord": "Em-F-G",
+       "text": "خونه ساکت و آرومه ..."
+      },
+      {
+       "chord": "G-F-Em",
+       "text": "شب تو خیالم سر تو"
+      },
+      {
+       "chord": "Dm-F-G",
+       "text": "روی زانومه"
+      }
+     ]
+    },
+    {
+     "text": "برگرد بیا به خونه ... خونه بی تو زندونه",
+     "segments": [
+      {
+       "chord": "F-G-Dm",
+       "text": "برگرد بیا به خونه ..."
+      },
+      {
+       "chord": "Am",
+       "text": "خونه"
+      },
+      {
+       "chord": "Dm",
+       "text": "بی تو"
+      },
+      {
+       "chord": "G-Am",
+       "text": "زندونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بیا بی بهونه برگرد پیش این دیوونه برگرد ... حتی یه شب دیگه به اون شبای خوب عاشقونه برگرد (×۲)",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بیا بی بهونه"
+      },
+      {
+       "chord": "Em",
+       "text": "برگرد پیش"
+      },
+      {
+       "chord": "G",
+       "text": "این دیوونه"
+      },
+      {
+       "chord": "Am",
+       "text": "برگرد ..."
+      },
+      {
+       "chord": "F",
+       "text": "حتی یه شب"
+      },
+      {
+       "chord": "G",
+       "text": "دیگه به اون شبای"
+      },
+      {
+       "chord": "Am-G-F",
+       "text": "خوب عاشقونه برگرد (×۲)"
+      }
+     ]
+    },
+    {
+     "text": "پیش این دیوونه برگرد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "پیش این دیوونه"
+      },
+      {
+       "chord": "Am",
+       "text": "برگرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "از تو چشام همه حرفامو میخونی ... غیر ممکنه بگی هیچی نمیدونی",
+     "segments": [
+      {
+       "chord": "F-G-Am",
+       "text": "از تو چشام"
+      },
+      {
+       "chord": "Em-F-G",
+       "text": "همه حرفامو میخونی ..."
+      },
+      {
+       "chord": "G-F-Em",
+       "text": "غیر ممکنه بگی"
+      },
+      {
+       "chord": "Dm-F-G",
+       "text": "هیچی نمیدونی"
+      }
+     ]
+    },
+    {
+     "text": "اما چشات میگه دیگه نمیمونی",
+     "segments": [
+      {
+       "chord": "F-G-Dm",
+       "text": "اما چشات میگه"
+      },
+      {
+       "chord": "G",
+       "text": "دیگه"
+      },
+      {
+       "chord": "Am",
+       "text": "نمیمونی"
+      }
+     ]
+    },
+    {
+     "text": "رفتی اما هر وقت اگه راهتو گم کردی ... هر شب تو خوابم میشینم تا تو برگردی",
+     "segments": [
+      {
+       "chord": "F-G-Am",
+       "text": "رفتی اما هر وقت"
+      },
+      {
+       "chord": "Em-F-G",
+       "text": "اگه راهتو گم کردی ..."
+      },
+      {
+       "chord": "G-F-Em",
+       "text": "هر شب تو خوابم میشینم"
+      },
+      {
+       "chord": "Dm-F-G",
+       "text": "تا تو برگردی"
+      }
+     ]
+    },
+    {
+     "text": "برگرد بیا به خونه ... خونه بی تو زندونه",
+     "segments": [
+      {
+       "chord": "F-G-Dm",
+       "text": "برگرد بیا به خونه ..."
+      },
+      {
+       "chord": "Am",
+       "text": "خونه"
+      },
+      {
+       "chord": "Dm",
+       "text": "بی تو"
+      },
+      {
+       "chord": "G-Am",
+       "text": "زندونه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "slug": "bi-to-boodan-roozbeh-bemani",
+ "title": "بی تو بودن",
+ "artist": "روزبه بمانی",
+ "titleEn": "Bi To Boodan",
+ "artistEn": "Roozbeh Bemani",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": 76,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Gm",
+  "Ab",
+  "Fm",
+  "Bb"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/bi-to-boodan-roozbeh-bemani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/bi-to-boodan-roozbeh-bemani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/roozbeh-bemani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/bi-to-boodan-roozbeh-bemani.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "مثل ابر بهار  می‌بارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "مثل ابر بهار "
+      },
+      {
+       "chord": "Cm",
+       "text": "می‌بارم"
+      }
+     ]
+    },
+    {
+     "text": "حال روزم شبیه  پاییزه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "حال روزم شبیه "
+      },
+      {
+       "chord": "Ab",
+       "text": "پاییزه"
+      }
+     ]
+    },
+    {
+     "text": "اونی که با تو بوده  می‌فهمه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "اونی که با تو بوده "
+      },
+      {
+       "chord": "Fm",
+       "text": "می‌فهمه"
+      }
+     ]
+    },
+    {
+     "text": "بی تو بودن چقدر  غم‌انگیزه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بی تو بودن چقدر "
+      },
+      {
+       "chord": "Bb",
+       "text": "غم‌انگیزه"
+      }
+     ]
+    },
+    {
+     "text": "ای همه دارو ندارم  کم نشو از روزگارم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "ای همه دارو ندارم "
+      },
+      {
+       "chord": "Ab",
+       "text": "کم نشو از"
+      },
+      {
+       "chord": "Fm",
+       "text": "روزگارم"
+      }
+     ]
+    },
+    {
+     "text": "جون اینکه بی تو باشمو  ندارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "جون اینکه بی تو باشمو "
+      },
+      {
+       "chord": "Gm",
+       "text": "ندارم"
+      }
+     ]
+    },
+    {
+     "text": "بعد تو حالم عوض  شد تازه قلبمو شناختم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "بعد تو حالم عوض "
+      },
+      {
+       "chord": "Ab",
+       "text": "شد تازه قلبمو"
+      },
+      {
+       "chord": "Fm",
+       "text": "شناختم"
+      }
+     ]
+    },
+    {
+     "text": "همه زندگیمو با فکر تو  ساختم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "همه زندگیمو با فکر تو "
+      },
+      {
+       "chord": "Gm",
+       "text": "ساختم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "با من باش تو تمام  آرزومی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "با من باش تو تمام "
+      },
+      {
+       "chord": "Ab",
+       "text": "آرزومی"
+      }
+     ]
+    },
+    {
+     "text": "دلتنگم حتی وقتی رو به  رومی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دلتنگم حتی وقتی رو به "
+      },
+      {
+       "chord": "Bb",
+       "text": "رومی"
+      }
+     ]
+    },
+    {
+     "text": "می‌جنگم واسه بوسیدن  رویات",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "می‌جنگم واسه بوسیدن "
+      },
+      {
+       "chord": "Ab",
+       "text": "رویات"
+      }
+     ]
+    },
+    {
+     "text": "می‌میرم هر جا دورم از  نفس‌هات",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "می‌میرم هر جا دورم از "
+      },
+      {
+       "chord": "Bb",
+       "text": "نفس‌هات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پل",
+   "lines": [
+    {
+     "text": "چشم تو فرصت  کشفه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چشم تو فرصت "
+      },
+      {
+       "chord": "Fm",
+       "text": "کشفه"
+      }
+     ]
+    },
+    {
+     "text": "بهترین منظره  هامه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بهترین منظره "
+      },
+      {
+       "chord": "Bb",
+       "text": "هامه"
+      }
+     ]
+    },
+    {
+     "text": "چشم تو پنجره‌ای رو به  تماشای",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "چشم تو پنجره‌ای رو به "
+      },
+      {
+       "chord": "Fm",
+       "text": "تماشای"
+      }
+     ]
+    },
+    {
+     "text": "خدامه، رو به  خدامه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "خدامه، رو به "
+      },
+      {
+       "chord": "Gm",
+       "text": "خدامه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

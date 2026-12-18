@@ -1,0 +1,186 @@
+{
+ "slug": "chera-rafti-homayoun-shajarian",
+ "title": "چرا رفتی",
+ "artist": "همایون شجریان",
+ "titleEn": "Chera Rafti",
+ "artistEn": "Homayoun Shajarian",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 72,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Gm",
+  "A"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/chera-rafti-homayoun-shajarian/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/chera-rafti-homayoun-shajarian",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/homayoun-shajarian/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/chera-rafti-homayoun-shajarian.svg",
+ "sections": [
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "چرا رفتی؟  چرا من بی‌قرارم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "چرا رفتی؟ "
+      },
+      {
+       "chord": "Gm",
+       "text": "چرا من بی‌قرارم"
+      }
+     ]
+    },
+    {
+     "text": "به سر سودای  آغوش تو  دارم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "به سر سودای "
+      },
+      {
+       "chord": "A",
+       "text": "آغوش تو "
+      },
+      {
+       "chord": "Dm",
+       "text": "دارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "نگفتی ماهتاب امشب  چه زیباست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نگفتی ماهتاب امشب "
+      },
+      {
+       "chord": "Gm",
+       "text": "چه زیباست"
+      }
+     ]
+    },
+    {
+     "text": "ندیدی جانم از غم  ناشکیباست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ندیدی جانم از غم "
+      },
+      {
+       "chord": "A",
+       "text": "ناشکیباست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "خیالت گرچه عمری  یار من بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "خیالت گرچه عمری "
+      },
+      {
+       "chord": "Gm",
+       "text": "یار من بود"
+      }
+     ]
+    },
+    {
+     "text": "امیدت گرچه در  پندار من  بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "امیدت گرچه در "
+      },
+      {
+       "chord": "A",
+       "text": "پندار من "
+      },
+      {
+       "chord": "Dm",
+       "text": "بود"
+      }
+     ]
+    },
+    {
+     "text": "بیا امشب شرابی  دیگرم ده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بیا امشب شرابی "
+      },
+      {
+       "chord": "Gm",
+       "text": "دیگرم ده"
+      }
+     ]
+    },
+    {
+     "text": "ز مینای حقیقت  ساغرم  ده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ز مینای حقیقت "
+      },
+      {
+       "chord": "A",
+       "text": "ساغرم "
+      },
+      {
+       "chord": "Dm",
+       "text": "ده"
+      }
+     ]
+    },
+    {
+     "text": "دل دیوانه را  دیوانه‌تر کن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دل دیوانه را "
+      },
+      {
+       "chord": "Gm",
+       "text": "دیوانه‌تر کن"
+      }
+     ]
+    },
+    {
+     "text": "مرا از هر دو عالم  بی‌خبر  کن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "مرا از هر دو عالم "
+      },
+      {
+       "chord": "A",
+       "text": "بی‌خبر "
+      },
+      {
+       "chord": "Dm",
+       "text": "کن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

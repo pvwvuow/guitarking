@@ -1,0 +1,315 @@
+{
+ "slug": "dooset-daram-babak-jahanbakhsh",
+ "title": "دوست دارم",
+ "artist": "بابک جهانبخش",
+ "titleEn": "Dooset Daram",
+ "artistEn": "Babak Jahanbakhsh",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 100,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "Am",
+  "D",
+  "C",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/dooset-daram-babak-jahanbakhsh/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/dooset-daram-babak-jahanbakhsh",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/dooset-daram-babak-jahanbakhsh.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "خیلی وقته دلم میخواد  بگم دوست دارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "خیلی وقته دلم میخواد "
+      },
+      {
+       "chord": "Em",
+       "text": "بگم دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "بگم دوست دارم  بگم دوست دارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بگم دوست دارم "
+      },
+      {
+       "chord": "Am",
+       "text": "بگم دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "از تو چشمای من  بخون که من تو رو دارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "از تو چشمای من "
+      },
+      {
+       "chord": "Bm",
+       "text": "بخون که"
+      },
+      {
+       "chord": "Em",
+       "text": "من تو رو دارم"
+      }
+     ]
+    },
+    {
+     "text": "فقط تو رو دارم بی  تو کم میارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "فقط تو رو دارم بی "
+      },
+      {
+       "chord": "Am",
+       "text": "تو کم میارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "نبینم غم و اشکو  تو چشمات",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "نبینم غم و اشکو "
+      },
+      {
+       "chord": "D",
+       "text": "تو چشمات"
+      }
+     ]
+    },
+    {
+     "text": "نبینم داره میلرزه دستات",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "نبینم داره میلرزه دستات"
+      }
+     ]
+    },
+    {
+     "text": "نبینم ترسو توی نفس‌هات",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نبینم ترسو توی نفس‌هات"
+      }
+     ]
+    },
+    {
+     "text": "ببین دوست دارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "ببین دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "منم مثل تو با  خودم تنهام",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "منم مثل تو با "
+      },
+      {
+       "chord": "D",
+       "text": "خودم تنهام"
+      }
+     ]
+    },
+    {
+     "text": "منم خسته از تموم دنیام",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "منم خسته از تموم دنیام"
+      }
+     ]
+    },
+    {
+     "text": "منم سخت میگذره همه شب‌هام",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "منم سخت میگذره همه شب‌هام"
+      }
+     ]
+    },
+    {
+     "text": "ببین دوست دارم  ببین دوست دارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ببین دوست دارم "
+      },
+      {
+       "chord": "C",
+       "text": "ببین"
+      },
+      {
+       "chord": "Em",
+       "text": "دوست دارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (سپس همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "دوست دارم  وقتی که چشماتو میبندی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دوست دارم "
+      },
+      {
+       "chord": "D",
+       "text": "وقتی که چشماتو"
+      },
+      {
+       "chord": "G",
+       "text": "میبندی"
+      }
+     ]
+    },
+    {
+     "text": "با من به  دردای این دنیا میخندی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "با من به "
+      },
+      {
+       "chord": "C",
+       "text": "دردای این دنیا"
+      },
+      {
+       "chord": "D",
+       "text": "میخندی"
+      }
+     ]
+    },
+    {
+     "text": "آروم میشم بگی از  غمات دل کندی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آروم میشم بگی از "
+      },
+      {
+       "chord": "C",
+       "text": "غمات دل کندی"
+      }
+     ]
+    },
+    {
+     "text": "بیا به هم بگیم  دوست دارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بیا به هم بگیم "
+      },
+      {
+       "chord": "C",
+       "text": "دوست"
+      },
+      {
+       "chord": "Bm",
+       "text": "دارم"
+      }
+     ]
+    },
+    {
+     "text": "دوست دارم  من اون چشمای قشنگتو",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دوست دارم "
+      },
+      {
+       "chord": "D",
+       "text": "من اون چشمای"
+      },
+      {
+       "chord": "G",
+       "text": "قشنگتو"
+      }
+     ]
+    },
+    {
+     "text": "دارم واست میخونم  این آهنگتو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دارم واست میخونم "
+      },
+      {
+       "chord": "C",
+       "text": "این"
+      },
+      {
+       "chord": "D",
+       "text": "آهنگتو"
+      }
+     ]
+    },
+    {
+     "text": "هر چی میخوای بگو از  دل تنگتو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "هر چی میخوای بگو از "
+      },
+      {
+       "chord": "C",
+       "text": "دل تنگتو"
+      }
+     ]
+    },
+    {
+     "text": "بیا به هم بگیم  دوست دارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بیا به هم بگیم "
+      },
+      {
+       "chord": "C",
+       "text": "دوست"
+      },
+      {
+       "chord": "Bm",
+       "text": "دارم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

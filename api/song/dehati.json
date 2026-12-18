@@ -1,0 +1,204 @@
+{
+ "slug": "dehati",
+ "title": "دهاتی",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Dehati",
+ "artistEn": "Shadmehr Aghili",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": 120,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "G#m",
+  "F#",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/dehati/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/dehati",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/dehati.svg",
+ "sections": [
+  {
+   "label": "ورس ۱",
+   "lines": [
+    {
+     "text": "ساده بگم ساده بگم، ساده بگم دهاتیم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "ساده بگم ساده بگم، ساده بگم دهاتیم"
+      }
+     ]
+    },
+    {
+     "text": "اهل همین نزدیکیا، همسایه‌ی روشنیا،  همخونه‌ی تاریکیا",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "اهل همین نزدیکیا، همسایه‌ی روشنیا، "
+      },
+      {
+       "chord": "G#m",
+       "text": "همخونه‌ی تاریکیا"
+      }
+     ]
+    },
+    {
+     "text": "ساده بگم ساده بگم، بوی علف می‌ده تنم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "ساده بگم ساده بگم، بوی علف می‌ده تنم"
+      }
+     ]
+    },
+    {
+     "text": "هنوز همون دهاتیم،  با همه شهری شدنم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "هنوز همون دهاتیم، "
+      },
+      {
+       "chord": "G#m",
+       "text": "با همه شهری شدنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ورس ۲",
+   "lines": [
+    {
+     "text": "باغ غریب ده من، گلای زینتی نداشت",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "باغ غریب ده من، گلای زینتی نداشت"
+      }
+     ]
+    },
+    {
+     "text": "اسب نجیب ده من، نعلای قیمتی نداشت",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "اسب نجیب ده من، نعلای قیمتی نداشت"
+      }
+     ]
+    },
+    {
+     "text": "اما همون چار تا دیوار،  با بوی خوب کاهگلش",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "اما همون چار تا دیوار، "
+      },
+      {
+       "chord": "G#m",
+       "text": "با بوی خوب کاهگلش"
+      }
+     ]
+    },
+    {
+     "text": "اما همون چند تا خونه،  با مردم ساده‌دلش",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "اما همون چند تا خونه، "
+      },
+      {
+       "chord": "D#m",
+       "text": "با مردم ساده‌دلش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "کراس",
+   "lines": [
+    {
+     "text": "برای من که عکسمو،  مدتیه تو آب چشمه ندیدم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "برای من که عکسمو، "
+      },
+      {
+       "chord": "F#",
+       "text": "مدتیه تو آب چشمه ندیدم"
+      }
+     ]
+    },
+    {
+     "text": "برای من که  شهریم، از اون هوا دل بریدم",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "برای من که "
+      },
+      {
+       "chord": "D#m",
+       "text": "شهریم، از اون هوا دل بریدم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بریج",
+   "lines": [
+    {
+     "text": "دنیایی که دیدن اون،  اگرچه مثل قدیما",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دنیایی که دیدن اون، "
+      },
+      {
+       "chord": "F#",
+       "text": "اگرچه مثل قدیما"
+      }
+     ]
+    },
+    {
+     "text": "راه درازی نداره",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "راه درازی نداره"
+      }
+     ]
+    },
+    {
+     "text": "اما می‌دونم که دیگه،  دنیای خوب سادگی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "اما می‌دونم که دیگه، "
+      },
+      {
+       "chord": "F#",
+       "text": "دنیای خوب سادگی"
+      }
+     ]
+    },
+    {
+     "text": "به من نیازی نداره",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "به من نیازی نداره"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

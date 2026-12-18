@@ -1,0 +1,230 @@
+{
+ "slug": "gm1154",
+ "title": "گریه نکن",
+ "artist": "حامد محضرنیا",
+ "titleEn": "Gerye Nakon",
+ "artistEn": "Hamed Mahzarnia",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Ab",
+  "Gm",
+  "Fm",
+  "C",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1154/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1154",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamed-mahzarnia/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1154.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "گریه نکن عزیزم کار دنیا همینه ... نمیتونست دستای مارو تو دست هم ببینه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "گریه نکن"
+      },
+      {
+       "chord": "Bb",
+       "text": "عزیزم کار"
+      },
+      {
+       "chord": "Ab",
+       "text": "دنیا"
+      },
+      {
+       "chord": "Gm",
+       "text": "همینه ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "نمیتونست"
+      },
+      {
+       "chord": "Bb",
+       "text": "دستای مارو"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو دست هم"
+      },
+      {
+       "chord": "Gm",
+       "text": "ببینه"
+      }
+     ]
+    },
+    {
+     "text": "غصه نخور عزیزم منو تو بی گناهیم ... باید جدا بشیم و دیگه آخر راهیم دیگه آخر راهیم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "غصه نخور"
+      },
+      {
+       "chord": "Bb",
+       "text": "عزیزم منو"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو بی"
+      },
+      {
+       "chord": "Gm",
+       "text": "گناهیم ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "باید جدا"
+      },
+      {
+       "chord": "Bb",
+       "text": "بشیم و دیگه"
+      },
+      {
+       "chord": "Ab",
+       "text": "آخر راهیم"
+      },
+      {
+       "chord": "Gm",
+       "text": "دیگه"
+      },
+      {
+       "chord": "Fm",
+       "text": "آخر"
+      },
+      {
+       "chord": "Gm",
+       "text": "راهیم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "ما که عشقمون مثل زلزله تو دنیا صدا کرد ... دیدی آخرش دنیا ماها رو از هم جدا کرد",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ما که"
+      },
+      {
+       "chord": "Bb",
+       "text": "عشقمون مثل"
+      },
+      {
+       "chord": "Ab",
+       "text": "زلزله تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "دنیا صدا"
+      },
+      {
+       "chord": "Bb",
+       "text": "کرد ... دیدی"
+      },
+      {
+       "chord": "C",
+       "text": "آخرش دنیا"
+      },
+      {
+       "chord": "Fm",
+       "text": "ماها رو از هم"
+      },
+      {
+       "chord": "Gm",
+       "text": "جدا کرد"
+      }
+     ]
+    },
+    {
+     "text": "هیشکی تونست یه لحظه مارو با هم ببینه ... حتی خدا هم با عشق منو تو بدجوری تا کرد",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "هیشکی تونست"
+      },
+      {
+       "chord": "Bb",
+       "text": "یه لحظه مارو"
+      },
+      {
+       "chord": "Ab",
+       "text": "با هم"
+      },
+      {
+       "chord": "Gm",
+       "text": "ببینه ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "حتی خدا هم"
+      },
+      {
+       "chord": "C",
+       "text": "با عشق منو"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو بدجوری تا"
+      },
+      {
+       "chord": "Gm",
+       "text": "کرد"
+      }
+     ]
+    },
+    {
+     "text": "مارو از هم جدا کرد مارو از هم جدا کرد",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "مارو از هم"
+      },
+      {
+       "chord": "Gm",
+       "text": "جدا کرد"
+      },
+      {
+       "chord": "Ab",
+       "text": "مارو از هم"
+      },
+      {
+       "chord": "Gm",
+       "text": "جدا کرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «گریه نکن عزیزم»",
+   "lines": [
+    {
+     "text": "گریه نکن عزیزم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "گریه نکن عزیزم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

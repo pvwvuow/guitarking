@@ -1,0 +1,165 @@
+{
+ "slug": "gm-yalda-alizadeh",
+ "title": "یلدا",
+ "artist": "عارف علیزاده",
+ "titleEn": "Yalda",
+ "artistEn": "Aref Alizadeh",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "D",
+  "Cm",
+  "Eb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm-yalda-alizadeh/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-yalda-alizadeh",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/aref-alizadeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm-yalda-alizadeh.svg",
+ "sections": [
+  {
+   "label": "برگه",
+   "lines": [
+    {
+     "text": "امشب بازم دور همیم گل میگیم و گل میشنویم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "امشب بازم دور همیم"
+      },
+      {
+       "chord": "D",
+       "text": "گل میگیم و گل میشنویم"
+      }
+     ]
+    },
+    {
+     "text": "سرده بیرون و گرم خونه چمدون دی رو ایوونه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "سرده بیرون و گرم خونه"
+      },
+      {
+       "chord": "D",
+       "text": "چمدون دی رو ایوونه"
+      }
+     ]
+    },
+    {
+     "text": "قرمزه انار دونه دونه عشقمون مثه یلدا میمونه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "قرمزه انار دونه دونه"
+      },
+      {
+       "chord": "Gm",
+       "text": "عشقمون"
+      },
+      {
+       "chord": "Cm",
+       "text": "مثه یلدا"
+      },
+      {
+       "chord": "Gm",
+       "text": "میمونه"
+      }
+     ]
+    },
+    {
+     "text": "لبخندت ی قاچ هندوونه شیرینه سر سفرمونه",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "لبخندت ی قاچ"
+      },
+      {
+       "chord": "Cm",
+       "text": "هندوونه"
+      },
+      {
+       "chord": "D",
+       "text": "شیرینه سر"
+      },
+      {
+       "chord": "Gm",
+       "text": "سفرمونه"
+      }
+     ]
+    },
+    {
+     "text": "یلدا توی نگاته توو چشمای سیاته ... توو خنده ی لباته توو مشکی موهاته",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "یلدا"
+      },
+      {
+       "chord": "Cm",
+       "text": "توی نگاته"
+      },
+      {
+       "chord": "Gm",
+       "text": "توو چشمای سیاته ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "توو خنده ی"
+      },
+      {
+       "chord": "D",
+       "text": "لباته"
+      },
+      {
+       "chord": "Cm",
+       "text": "توو مشکی"
+      },
+      {
+       "chord": "Gm",
+       "text": "موهاته"
+      }
+     ]
+    },
+    {
+     "text": "وای که دل از خداشه یلدا پیش تو باشه ... وقتیکه نیستی پیشش بهونه میتراشه —",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "وای که دل از خداشه"
+      },
+      {
+       "chord": "Cm",
+       "text": "یلدا پیش تو باشه ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "وقتیکه نیستی"
+      },
+      {
+       "chord": "Eb",
+       "text": "پیشش"
+      },
+      {
+       "chord": "D",
+       "text": "بهونه"
+      },
+      {
+       "chord": "Cm",
+       "text": "میتراشه"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
