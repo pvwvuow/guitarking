@@ -10024,7 +10024,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
      [
       {
        "chord": "G#",
-       "text": "شروعمت",
+       "text": "شروعت",
        "t": 9.0
       },
       {
@@ -10063,12 +10063,13 @@ export const TELEGRAM_SONGS: SongEntry[] = [
      [
       {
        "chord": "F#",
-       "text": "باور کن عشقم",
-       "t": 15.0
+       "text": "باور",
+       "t": 15.0,
+       "one": true
       },
       {
        "chord": "Bbm",
-       "text": "—",
+       "text": "کن عشقم",
        "t": 15.0
       },
       {
@@ -10120,7 +10121,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
       },
       {
        "chord": "D#m",
-       "text": "می‌میری من",
+       "text": "می‌میری",
        "t": 18.0
       },
       {
