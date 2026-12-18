@@ -14,17 +14,39 @@
   "Cm",
   "Bb",
   "Ab",
-  "Bb-Gm-Cm",
-  "Fm",
   "Gm",
-  "Ab-Fm",
-  "Fm-Cm"
+  "Fm"
  ],
  "credit": "گیتارمن",
  "url": "https://pvwvuow.github.io/guitarking/song/gmc371/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc371",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/seven-band/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gmc371.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/gmc371?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/gmc371/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/gmc371/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ادعا از سون بند: https://pvwvuow.github.io/guitarking/song/gmc371/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند ۱",
@@ -43,7 +65,7 @@
      ]
     },
     {
-     "text": "حس دلتنگی رو داشتم ... تو رو تنها نمیذاشتم",
+     "text": "حس دلتنگی رو داشتم ... تو رو تنها نمیذاشتم  نمیذاشتم",
      "segments": [
       {
        "chord": "Bb",
@@ -54,7 +76,17 @@
        "text": "داشتم ... تو رو تنها"
       },
       {
-       "chord": "Bb-Gm-Cm",
+       "chord": "Bb",
+       "text": "نمیذاشتم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Cm",
        "text": "نمیذاشتم"
       }
      ]
@@ -73,7 +105,7 @@
      ]
     },
     {
-     "text": "آخه تو هنوز باهامی ... تو هوای نفسامی",
+     "text": "آخه تو هنوز باهامی ... تو هوای نفسامی  نفسامی",
      "segments": [
       {
        "chord": "Bb",
@@ -84,7 +116,17 @@
        "text": "باهامی ... تو هوای"
       },
       {
-       "chord": "Bb-Gm-Cm",
+       "chord": "Bb",
+       "text": "نفسامی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Cm",
        "text": "نفسامی"
       }
      ]
@@ -150,7 +192,7 @@
    "label": "بند ۲",
    "lines": [
     {
-     "text": "تو کجای زندگیمی که نمیری ... نمی خوای دست بکشی اروم بگیری",
+     "text": "تو کجای زندگیمی که نمیری ... نمی خوای دست بکشی اروم بگیری بگیری",
      "segments": [
       {
        "chord": "Cm",
@@ -173,13 +215,18 @@
        "text": "اروم"
       },
       {
-       "chord": "Ab-Fm",
+       "chord": "Ab",
+       "text": "بگیری",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
        "text": "بگیری"
       }
      ]
     },
     {
-     "text": "چرا تنهام نمیذاری تو یه لحظه ... چرا هر لحظه دلم واست میلرزه",
+     "text": "چرا تنهام نمیذاری تو یه لحظه ... چرا هر لحظه دلم واست میلرزه میلرزه",
      "segments": [
       {
        "chord": "Fm",
@@ -206,7 +253,12 @@
        "text": "دلم واست"
       },
       {
-       "chord": "Fm-Cm",
+       "chord": "Fm",
+       "text": "میلرزه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Cm",
        "text": "میلرزه"
       }
      ]
@@ -280,23 +332,5 @@
     }
    ]
   }
- ],
- "sheetImagesByTranspose": {
-  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
- },
- "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
- "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc371.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. Embed ONLY the exact URL copied verbatim from sheetImagesByTranspose in this fetched JSON, unchanged, as ![برگه آکورد گیتارکینگ](<exact URL>). Never build/shorten/re-encode it yourself."
+ ]
 }

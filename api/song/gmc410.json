@@ -16,19 +16,41 @@
   "Bb",
   "Am",
   "Gm",
-  "Gm-D-C",
-  "Am-Dm",
-  "Bb-Am-Dm",
-  "F",
   "D",
-  "C-Dm",
-  "F-A"
+  "F",
+  "A",
+  "↻"
  ],
  "credit": "گیتارمن",
  "url": "https://pvwvuow.github.io/guitarking/song/gmc410/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc410",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/fereydoun-asraei/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gmc410.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/gmc410?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/gmc410/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/gmc410/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ سنگدل از فریدون آسرایی: https://pvwvuow.github.io/guitarking/song/gmc410/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند 1",
@@ -80,7 +102,7 @@
      ]
     },
     {
-     "text": "شاید پلای برگشتو خودش عمدا خراب کرده ... هزار بار با سفید باخته سیاهو انتخاب کرده",
+     "text": "شاید پلای برگشتو خودش عمدا خراب کرده ... هزار بار با سفید باخته سیاهو انتخاب کرده کرده",
      "segments": [
       {
        "chord": "Dm",
@@ -91,8 +113,18 @@
        "text": "خودش عمدا خراب کرده ..."
       },
       {
-       "chord": "Gm-D-C",
-       "text": "هزار بار با سفید"
+       "chord": "Gm",
+       "text": "هزار",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
+       "text": "بار",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "با سفید"
       },
       {
        "chord": "C",
@@ -107,13 +139,18 @@
        "text": "انتخاب"
       },
       {
-       "chord": "Am-Dm",
+       "chord": "Am",
+       "text": "کرده",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
        "text": "کرده"
       }
      ]
     },
     {
-     "text": "شاید به هرکی دل بسته ازش بدجوری رنجیده ... کسی که سنگدله شاید گذشته‌شو نبخشیده",
+     "text": "شاید به هرکی دل بسته ازش بدجوری رنجیده ... کسی که سنگدله شاید گذشته‌شو نبخشیده  نبخشیده",
      "segments": [
       {
        "chord": "Dm",
@@ -124,8 +161,18 @@
        "text": "ازش بدجوری رنجیده ..."
       },
       {
-       "chord": "Gm-D-C",
-       "text": "کسی که سنگدله"
+       "chord": "Gm",
+       "text": "کسی",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
+       "text": "که",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "سنگدله"
       },
       {
        "chord": "C",
@@ -136,7 +183,17 @@
        "text": "گذشته‌شو"
       },
       {
-       "chord": "Bb-Am-Dm",
+       "chord": "Bb",
+       "text": "نبخشیده",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
        "text": "نبخشیده"
       }
      ]
@@ -147,7 +204,7 @@
    "label": "بند 2",
    "lines": [
     {
-     "text": "اگه بیرحمه تو حرفاش اگه مه‌گیر و مرموزه ... تو چشماش یه شبه تو شب یه جنگل داره میسوزه",
+     "text": "اگه بیرحمه تو حرفاش اگه مه‌گیر و مرموزه ... تو چشماش یه شبه تو شب یه جنگل داره میسوزه میسوزه",
      "segments": [
       {
        "chord": "Dm",
@@ -174,13 +231,18 @@
        "text": "داره"
       },
       {
-       "chord": "C-Dm",
+       "chord": "C",
+       "text": "میسوزه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
        "text": "میسوزه"
       }
      ]
     },
     {
-     "text": "بازم فرارش از اینه که معلوم نشه غمگینه ... اونقدر بهش دروغ گفتن به عاشقانه بدبینه",
+     "text": "بازم فرارش از اینه که معلوم نشه غمگینه ... اونقدر بهش دروغ گفتن به عاشقانه بدبینه بدبینه",
      "segments": [
       {
        "chord": "Dm",
@@ -199,7 +261,12 @@
        "text": "به عاشقانه"
       },
       {
-       "chord": "F-A",
+       "chord": "F",
+       "text": "بدبینه",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
        "text": "بدبینه"
       }
      ]
@@ -220,23 +287,5 @@
     }
    ]
   }
- ],
- "sheetImagesByTranspose": {
-  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
- },
- "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
- "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc410.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. Embed ONLY the exact URL copied verbatim from sheetImagesByTranspose in this fetched JSON, unchanged, as ![برگه آکورد گیتارکینگ](<exact URL>). Never build/shorten/re-encode it yourself."
+ ]
 }

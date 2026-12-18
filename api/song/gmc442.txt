@@ -1,11 +1,11 @@
 آکورد آهنگ روز سرد از شادمهر عقیلی
 گام: D#m
-https://pvwvuow.github.io/guitarking/song/gmc442/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc442/
 
 [بند 1]
 Bbm  D#m  Bbm  D#m
 اون روزو می‌بینم، بگردی دنبالم ... بپرسی از همه هنوز دوست دارم
-Bbm  B  G#m  Bbm-F#
+Bbm  B  G#m  Bbm-  F#
 به این فکر کنم چی موند ازت برام ... به این فکر کنی بدون تو کجام
 D#m  C#  B  G#m  Bbm
 نگاه کنی برات چی مونده از شکست ... پل‌هایی که یه شب پشت سرت شکست
@@ -19,3 +19,5 @@ C#  B  C#  G#m  D#m
 [↻ تکرار «نگاه کنی برات»]
 ↻
 نگاه کنی برات …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc442/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -12,53 +12,94 @@
  "difficulty": "متوسط",
  "chords": [
   "Dm",
-  "F-Dm-Gm",
-  "Bb",
   "F",
-  "C",
-  "Dm-Gm",
-  "Dm-Bb-C",
-  "Gm-Bb-C",
   "Gm",
+  "Bb",
+  "C",
   "↻"
  ],
  "credit": "گیتارمن",
  "url": "https://pvwvuow.github.io/guitarking/song/gmc375/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc375",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/emo-band/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gmc375.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/gmc375?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/gmc375/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/gmc375/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حال دل من از امو بند: https://pvwvuow.github.io/guitarking/song/gmc375/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند ۱",
    "lines": [
     {
-     "text": "میشینم تنها تو خونه یهو قلبمو میسوزونه عشق تو",
+     "text": "میشینم تنها تو خونه یهو قلبمو میسوزونه عشق تو  تو",
      "segments": [
       {
        "chord": "Dm",
        "text": "میشینم تنها تو خونه یهو قلبمو میسوزونه عشق"
       },
       {
-       "chord": "F-Dm-Gm",
+       "chord": "F",
+       "text": "تو",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
        "text": "تو"
       }
      ]
     },
     {
-     "text": "یه احساسی به دلم میگه که شدم وابسته دیگه به عشق تو",
+     "text": "یه احساسی به دلم میگه که شدم وابسته دیگه به عشق تو  تو",
      "segments": [
       {
        "chord": "Dm",
        "text": "یه احساسی به دلم میگه که شدم وابسته دیگه به عشق"
       },
       {
-       "chord": "F-Dm-Gm",
+       "chord": "F",
+       "text": "تو",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
        "text": "تو"
       }
      ]
     },
     {
-     "text": "میدونم توام قلبت مثل من گیره آروم نمیگیره/ میدونی که نباشی دلم میشکنه میمیره",
+     "text": "میدونم توام قلبت مثل من گیره آروم نمیگیره/ میدونی که نباشی دلم میشکنه میمیره میمیره",
      "segments": [
       {
        "chord": "Bb",
@@ -77,13 +118,18 @@
        "text": "میدونی که نباشی دلم میشکنه"
       },
       {
-       "chord": "Dm-Gm",
+       "chord": "Dm",
+       "text": "میمیره",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
        "text": "میمیره"
       }
      ]
     },
     {
-     "text": "تو خیال حتی به تو دل میبازم با تو رویا میسازم/ به هوای دیدن تو منتظرم بازم",
+     "text": "تو خیال حتی به تو دل میبازم با تو رویا میسازم/ به هوای دیدن تو منتظرم بازم بازم",
      "segments": [
       {
        "chord": "Bb",
@@ -102,7 +148,12 @@
        "text": "به هوای دیدن تو منتظرم"
       },
       {
-       "chord": "Dm-Gm",
+       "chord": "Dm",
+       "text": "بازم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
        "text": "بازم"
       }
      ]
@@ -113,7 +164,7 @@
    "label": "همخوان",
    "lines": [
     {
-     "text": "حال دل من به احساس تو چشمات بستگی داره/آروم میشم روی پنجره وقتی که بارون میباره",
+     "text": "حال دل من به احساس تو چشمات بستگی داره/آروم میشم داره/آروم میشم روی پنجره وقتی که بارون میباره",
      "segments": [
       {
        "chord": "Dm",
@@ -124,7 +175,17 @@
        "text": "بستگی"
       },
       {
-       "chord": "Dm-Bb-C",
+       "chord": "Dm",
+       "text": "داره/آروم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bb",
+       "text": "میشم",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
        "text": "داره/آروم میشم"
       },
       {
@@ -132,13 +193,23 @@
        "text": "روی پنجره"
       },
       {
-       "chord": "Gm-Bb-C",
-       "text": "وقتی که بارون میباره"
+       "chord": "Gm",
+       "text": "وقتی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bb",
+       "text": "که",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "بارون میباره"
       }
      ]
     },
     {
-     "text": "زیر بارون میرم آخه میدونم بارونو دوست داری/ تو خیالاتم میبینم تو رو بازم اینجا کنارم",
+     "text": "زیر بارون میرم آخه میدونم بارونو دوست داری/ تو خیالاتم میبینم تو رو بازم اینجا کنارم اینجا کنارم",
      "segments": [
       {
        "chord": "C",
@@ -161,13 +232,23 @@
        "text": "تو خیالاتم میبینم تو رو بازم"
       },
       {
-       "chord": "Dm-Bb-C",
+       "chord": "Dm",
+       "text": "اینجا",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bb",
+       "text": "کنارم",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
        "text": "اینجا کنارم"
       }
      ]
     },
     {
-     "text": "تو نمیدونی منه دیوونه این روزا چه حالی دارم/آره عاشقتم بگو تا به ابد تنهام نمیذاری",
+     "text": "تو نمیدونی منه دیوونه این روزا چه حالی دارم/آره عاشقتم بگو عاشقتم بگو تا به ابد تنهام نمیذاری",
      "segments": [
       {
        "chord": "Dm",
@@ -178,7 +259,17 @@
        "text": "دارم/آره"
       },
       {
-       "chord": "Gm-Bb-C",
+       "chord": "Gm",
+       "text": "عاشقتم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bb",
+       "text": "بگو",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
        "text": "عاشقتم بگو"
       },
       {
@@ -205,27 +296,47 @@
    "label": "بند ۲",
    "lines": [
     {
-     "text": "همیشه و همه جا با منه به سکوتم سر میزنه یاد تو",
+     "text": "همیشه و همه جا با منه به سکوتم سر میزنه یاد تو  تو",
      "segments": [
       {
        "chord": "Dm",
        "text": "همیشه و همه جا با منه به سکوتم سر میزنه یاد"
       },
       {
-       "chord": "F-Dm-Gm",
+       "chord": "F",
+       "text": "تو",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
        "text": "تو"
       }
      ]
     },
     {
-     "text": "شبایی که بارون میباره دیگه چشمام خواب نداره به یاد تو",
+     "text": "شبایی که بارون میباره دیگه چشمام خواب نداره به یاد تو  تو",
      "segments": [
       {
        "chord": "Dm",
        "text": "شبایی که بارون میباره دیگه چشمام خواب نداره به یاد"
       },
       {
-       "chord": "F-Dm-Gm",
+       "chord": "F",
+       "text": "تو",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
        "text": "تو"
       }
      ]
@@ -241,23 +352,5 @@
     }
    ]
   }
- ],
- "sheetImagesByTranspose": {
-  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
- },
- "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
- "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc375.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. Embed ONLY the exact URL copied verbatim from sheetImagesByTranspose in this fetched JSON, unchanged, as ![برگه آکورد گیتارکینگ](<exact URL>). Never build/shorten/re-encode it yourself."
+ ]
 }

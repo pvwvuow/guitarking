@@ -1,6 +1,6 @@
 آکورد آهنگ پاییز از سیروان خسروی
 گام: F#m
-https://pvwvuow.github.io/guitarking/song/gmc355/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc355/
 
 [بند ۱]
 F#m  E  D  Db
@@ -25,3 +25,5 @@ D  E  D  Db
 [↻ تکرار «با خاطراتت»]
 ↻
 با خاطراتت…
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc355/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

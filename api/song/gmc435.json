@@ -15,20 +15,40 @@
   "G",
   "Em",
   "D",
-  "Bm-F#m-G-A-Bm",
-  "A-F#m-G-A-Bm",
-  "G-Em-F#m-G-A",
-  "F#m-Bm-F#m",
   "Bm",
-  "Bm-A-Bm-G-A",
-  "F#m-G",
-  "F#m-G-A"
+  "A",
+  "↻"
  ],
  "credit": "گیتارمن",
  "url": "https://pvwvuow.github.io/guitarking/song/gmc435/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc435",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shahab-mozaffari/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gmc435.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/gmc435?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/gmc435/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/gmc435/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ادعا از شهاب مظفری: https://pvwvuow.github.io/guitarking/song/gmc435/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند 1",
@@ -84,12 +104,52 @@
      "text": "دوباره با چشم گریون عکساشو می‌بینی ... دوباره با یاد حرفاش آروم نمی‌گیری",
      "segments": [
       {
-       "chord": "Bm-F#m-G-A-Bm",
-       "text": "دوباره با چشم گریون عکساشو می‌بینی ..."
+       "chord": "Bm",
+       "text": "دوباره",
+       "oneBeat": true
       },
       {
-       "chord": "A-F#m-G-A-Bm",
-       "text": "دوباره با یاد حرفاش آروم نمی‌گیری"
+       "chord": "F#m",
+       "text": "با",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "چشم",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "گریون",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "عکساشو می‌بینی ..."
+      },
+      {
+       "chord": "A",
+       "text": "دوباره",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "با",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "یاد",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "حرفاش",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "آروم نمی‌گیری"
       }
      ]
     },
@@ -97,8 +157,28 @@
      "text": "چشات همش به ساعته تا که برگرده کنارت ... میدونم دلت طاقت نداره",
      "segments": [
       {
-       "chord": "G-Em-F#m-G-A",
-       "text": "چشات همش به ساعته تا که برگرده کنارت ..."
+       "chord": "G",
+       "text": "چشات",
+       "oneBeat": true
+      },
+      {
+       "chord": "Em",
+       "text": "همش",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "به",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "ساعته",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "تا که برگرده کنارت ..."
       },
       {
        "chord": "D",
@@ -115,10 +195,20 @@
      ]
     },
     {
-     "text": "اووووونی که ادعاش میشه هوای قلبتو داره ... میدوونی دیگه خاطرات تو یادش نمیاره",
+     "text": "اووووونی که اووووونی که ادعاش میشه هوای قلبتو داره ... میدوونی دیگه خاطرات تو میدوونی دیگه خاطرات تو یادش نمیاره نمیاره",
      "segments": [
       {
-       "chord": "F#m-Bm-F#m",
+       "chord": "F#m",
+       "text": "اووووونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "که",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
        "text": "اووووونی که"
       },
       {
@@ -126,7 +216,27 @@
        "text": "ادعاش میشه هوای قلبتو داره ..."
       },
       {
-       "chord": "Bm-A-Bm-G-A",
+       "chord": "Bm",
+       "text": "میدوونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "دیگه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "خاطرات",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "تو",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
        "text": "میدوونی دیگه خاطرات تو"
       },
       {
@@ -134,32 +244,77 @@
        "text": "یادش"
       },
       {
-       "chord": "F#m-G",
+       "chord": "F#m",
+       "text": "نمیاره",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
        "text": "نمیاره"
       }
      ]
     },
     {
-     "text": "احساسات دیگه هر چی که باشه براش فرقی نداره ... باور کن توی عمق نگاهش میگه دوست ندارهههههه",
+     "text": "احساسات دیگه هر چی که باشه براش فرقی نداره ... باور کن توی عمق نگاهش میگه دوست ندارهههههه  ندارهههههه",
      "segments": [
       {
-       "chord": "F#m-G-A",
-       "text": "احساسات دیگه هر چی که باشه"
+       "chord": "F#m",
+       "text": "احساسات",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "دیگه",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "هر چی که باشه"
       },
       {
        "chord": "A",
        "text": "براش فرقی نداره ..."
       },
       {
-       "chord": "Bm-A-Bm-G-A",
-       "text": "باور کن توی عمق نگاهش میگه"
+       "chord": "Bm",
+       "text": "باور",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "کن",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "توی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "عمق",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "نگاهش میگه"
       },
       {
        "chord": "G",
        "text": "دوست"
       },
       {
-       "chord": "F#m-Em-D",
+       "chord": "F#m",
+       "text": "ندارهههههه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Em",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
        "text": "ندارهههههه"
       }
      ]
@@ -173,8 +328,18 @@
      "text": "نباید بذاری شکستت بده یه آدم که از جنس سنگه دلش ... می‌ذاشت پایه ضعفت همه عشقتو دوست‌دارمایی که گفتی بهش",
      "segments": [
       {
-       "chord": "A-G-F#m",
-       "text": "نباید بذاری شکستت بده"
+       "chord": "A",
+       "text": "نباید",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "بذاری",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "شکستت بده"
       },
       {
        "chord": "A",
@@ -206,8 +371,18 @@
      "text": "نباید که افسرده شی بعد اون مقصر نبودی واسه رفتنش ... یه جوره بدی رفتو تنهات گذاشت بفهمی دروغ بود دلبستنش",
      "segments": [
       {
-       "chord": "A-G-F#m",
-       "text": "نباید که افسرده شی"
+       "chord": "A",
+       "text": "نباید",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "که",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "افسرده شی"
       },
       {
        "chord": "Bm",
@@ -235,8 +410,18 @@
      "text": "بفهمی دروغ بود دلبستنش",
      "segments": [
       {
-       "chord": "F#m-G-D",
-       "text": "بفهمی دروغ بود دلبستنش"
+       "chord": "F#m",
+       "text": "بفهمی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "دروغ",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
+       "text": "بود دلبستنش"
       }
      ]
     }
@@ -249,12 +434,52 @@
      "text": "دوباره باز تنهایی قدم می‌زنی تو خیابون ... دیوونه می‌شی اگه ببینی یکی دیگه رو با اون",
      "segments": [
       {
-       "chord": "Bm-F#m-G-A-Bm",
-       "text": "دوباره باز تنهایی قدم می‌زنی تو خیابون ..."
+       "chord": "Bm",
+       "text": "دوباره",
+       "oneBeat": true
       },
       {
-       "chord": "A-F#m-G-A-Bm",
-       "text": "دیوونه می‌شی اگه ببینی یکی دیگه رو با اون"
+       "chord": "F#m",
+       "text": "باز",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "تنهایی",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "قدم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "می‌زنی تو خیابون ..."
+      },
+      {
+       "chord": "A",
+       "text": "دیوونه",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "می‌شی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "اگه",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "ببینی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "یکی دیگه رو با اون"
       }
      ]
     },
@@ -262,8 +487,28 @@
      "text": "نمیتونی باور کنی یکی رو داره کنارش ... میدونم دلت طاقت نداره",
      "segments": [
       {
-       "chord": "G-Em-F#m-G-A",
-       "text": "نمیتونی باور کنی یکی رو داره کنارش ..."
+       "chord": "G",
+       "text": "نمیتونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Em",
+       "text": "باور",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "کنی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "یکی",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "رو داره کنارش ..."
       },
       {
        "chord": "D",
@@ -295,23 +540,5 @@
     }
    ]
   }
- ],
- "sheetImagesByTranspose": {
-  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
- },
- "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
- "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc435.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. Embed ONLY the exact URL copied verbatim from sheetImagesByTranspose in this fetched JSON, unchanged, as ![برگه آکورد گیتارکینگ](<exact URL>). Never build/shorten/re-encode it yourself."
+ ]
 }

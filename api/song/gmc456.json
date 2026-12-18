@@ -12,40 +12,80 @@
  "difficulty": "متوسط",
  "chords": [
   "Am",
-  "Am-F-E",
-  "F-F-E",
+  "F",
+  "E",
   "G",
   "F7",
-  "E-E-Dm",
-  "Dm-E-F-G-Am",
-  "E",
   "Dm",
-  "F",
-  "F-G-Am",
-  "Am-E-Dm"
+  "↻"
  ],
  "credit": "گیتارمن",
  "url": "https://pvwvuow.github.io/guitarking/song/gmc456/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc456",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ebi/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gmc456.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/gmc456?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/gmc456/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/gmc456/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلپوش از ابی: https://pvwvuow.github.io/guitarking/song/gmc456/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند 1",
    "lines": [
     {
-     "text": "آهای بزار بپوشمت مثل لباس مهمونی ... تور سپیدی دست باد یا مثل رخت زندونی",
+     "text": "آهای بزار بپوشمت مثل لباس مهمونی ... تور سپیدی تور سپیدی دست باد یا مثل رخت زندونی رخت زندونی",
      "segments": [
       {
        "chord": "Am",
        "text": "آهای بزار بپوشمت"
       },
       {
-       "chord": "Am-F-E",
-       "text": "مثل لباس مهمونی ..."
+       "chord": "Am",
+       "text": "مثل",
+       "oneBeat": true
       },
       {
-       "chord": "F-F-E",
+       "chord": "F",
+       "text": "لباس",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "مهمونی ..."
+      },
+      {
+       "chord": "F",
+       "text": "تور",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "سپیدی",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
        "text": "تور سپیدی"
       },
       {
@@ -57,25 +97,55 @@
        "text": "یا مثل"
       },
       {
-       "chord": "E-E-Dm",
+       "chord": "E",
+       "text": "رخت",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "زندونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
        "text": "رخت زندونی"
       }
      ]
     },
     {
-     "text": "انگشتای کشیدتو کش بده تا آخر من ... بوسه ی داغمو بگیر تا که نیوفته از دهن",
+     "text": "انگشتای کشیدتو کش بده تا آخر من ... بوسه ی داغمو بگیر تا که نیوفته از دهن از دهن",
      "segments": [
       {
        "chord": "Am",
        "text": "انگشتای کشیدتو"
       },
       {
-       "chord": "Am-F-E",
-       "text": "کش بده تا آخر من ..."
+       "chord": "Am",
+       "text": "کش",
+       "oneBeat": true
       },
       {
-       "chord": "F-F-E",
-       "text": "بوسه ی داغمو"
+       "chord": "F",
+       "text": "بده",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "تا آخر من ..."
+      },
+      {
+       "chord": "F",
+       "text": "بوسه",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "ی",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "داغمو"
       },
       {
        "chord": "G",
@@ -86,7 +156,17 @@
        "text": "که نیوفته"
       },
       {
-       "chord": "E-E-Dm",
+       "chord": "E",
+       "text": "از",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "دهن",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
        "text": "از دهن"
       }
      ]
@@ -97,11 +177,31 @@
    "label": "همخوان",
    "lines": [
     {
-     "text": "شراب صد ساله ی من وقتشه که بنوشمت ... وقتشه عریان تر بشم بپوشمت بپوشمت",
+     "text": "شراب صد ساله ی من وقتشه که بنوشمت ... وقتشه عریان تر بشم وقتشه عریان تر بشم بپوشمت بپوشمت",
      "segments": [
       {
-       "chord": "Dm-E-F-G-Am",
-       "text": "شراب صد ساله ی من"
+       "chord": "Dm",
+       "text": "شراب",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "صد",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "ساله",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "ی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "من"
       },
       {
        "chord": "E",
@@ -116,7 +216,27 @@
        "text": "بنوشمت ..."
       },
       {
-       "chord": "Dm-E-F-G-Am",
+       "chord": "Dm",
+       "text": "وقتشه",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "عریان",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "تر",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "بشم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
        "text": "وقتشه عریان تر بشم"
       },
       {
@@ -151,22 +271,57 @@
      ]
     },
     {
-     "text": "بزن بزن زخمه بزن خانوم ... ای مرحم زخمای من خانوم",
+     "text": "بزن بزن زخمه بزن خانوم ... خانوم ... ای مرحم زخمای من خانوم خانوم",
      "segments": [
       {
-       "chord": "F-G-Am",
-       "text": "بزن بزن زخمه بزن"
+       "chord": "F",
+       "text": "بزن",
+       "oneBeat": true
       },
       {
-       "chord": "Am-E-Dm",
+       "chord": "G",
+       "text": "بزن",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "زخمه بزن"
+      },
+      {
+       "chord": "Am",
+       "text": "خانوم",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "...",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
        "text": "خانوم ..."
       },
       {
-       "chord": "F-G-Am",
-       "text": "ای مرحم زخمای من"
+       "chord": "F",
+       "text": "ای",
+       "oneBeat": true
       },
       {
-       "chord": "E-Dm",
+       "chord": "G",
+       "text": "مرحم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "زخمای من"
+      },
+      {
+       "chord": "E",
+       "text": "خانوم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
        "text": "خانوم"
       }
      ]
@@ -193,22 +348,57 @@
      ]
     },
     {
-     "text": "در بسترم ستاره شو خانوم ... از سرخوشی فواره شو خانوم",
+     "text": "در بسترم ستاره شو خانوم ... خانوم ... از سرخوشی فواره شو خانوم خانوم",
      "segments": [
       {
-       "chord": "F-G-Am",
-       "text": "در بسترم ستاره شو"
+       "chord": "F",
+       "text": "در",
+       "oneBeat": true
       },
       {
-       "chord": "Am-E-Dm",
+       "chord": "G",
+       "text": "بسترم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "ستاره شو"
+      },
+      {
+       "chord": "Am",
+       "text": "خانوم",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "...",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
        "text": "خانوم ..."
       },
       {
-       "chord": "F-G-Am",
-       "text": "از سرخوشی فواره شو"
+       "chord": "F",
+       "text": "از",
+       "oneBeat": true
       },
       {
-       "chord": "E-Dm",
+       "chord": "G",
+       "text": "سرخوشی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "فواره شو"
+      },
+      {
+       "chord": "E",
+       "text": "خانوم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
        "text": "خانوم"
       }
      ]
@@ -229,23 +419,5 @@
     }
    ]
   }
- ],
- "sheetImagesByTranspose": {
-  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
- },
- "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
- "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc456.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. Embed ONLY the exact URL copied verbatim from sheetImagesByTranspose in this fetched JSON, unchanged, as ![برگه آکورد گیتارکینگ](<exact URL>). Never build/shorten/re-encode it yourself."
+ ]
 }

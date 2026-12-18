@@ -1,6 +1,6 @@
 آکورد آهنگ همش یادت میفتم از میلاد فرهودی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc345/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc345/
 
 [بند 1]
 Gm  Ab  Gm  Ab
@@ -11,8 +11,8 @@ Gm  Cm  Ab  Gm  Fm
 [همخوان]
 Cm  Ab  Bb
 همش یادت میفتم یاد دستات تویه دستم زیر بارون
-Gm-Ab-Bb  Bb  Ab  Fm  Ab  Fm  Bb  Gm-Gm-Fm
-همش یادت میفتم یاد چشمات روز آخر تو خیابون ... همش یادت میفتم یاد اشکات زیر بارون
+Gm-  Ab-  Bb  Bb  Ab  Fm  Ab  Fm  Bb  Gm-  Gm-  Fm
+همش یادت میفتم یاد چشمات روز آخر تو خیابون ... همش یادت میفتم یاد اشکات زیر بارون  بارون
 
 [بند 2]
 Gm  Ab  Gm  Ab
@@ -23,3 +23,5 @@ Gm  Cm  Ab  Gm  Fm
 [↻ تکرار «همش یادت میفتم»]
 ↻
 همش یادت میفتم …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc345/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
