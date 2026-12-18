@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Guitar King | پادشاه اکوردها",
   description:
-    "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها؛ برگه‌ی اکورد را با تغییر گام و پخش همزمان بگیر.",
+    "آرشیو آماده‌ی آکورد ۷۹۷ آهنگ فارسی از ۱۹۲ خواننده؛ متن و آکورد هر آهنگ با تغییر گام و پخش همزمان، بدون نیاز به آپلود فایل.",
   keywords: [
     "گیتار",
     "اکورد",
     "آکورد",
     "guitar chords",
-    "chord detection",
+    "آکورد آهنگ فارسی",
     "guitar king",
     "گیتارکینگ",
   ],
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   manifest: "manifest.webmanifest",
   openGraph: {
     title: "Guitar King | پادشاه اکوردها",
-    description: "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها.",
+    description: "آرشیو آماده‌ی آکورد ۷۹۷ آهنگ فارسی از ۱۹۲ خواننده، با تغییر گام.",
     type: "website",
     locale: "fa_IR",
     siteName: "Guitar King",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
     title: "Guitar King | پادشاه اکوردها",
-    description: "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها.",
+    description: "آرشیو آماده‌ی آکورد ۷۹۷ آهنگ فارسی از ۱۹۲ خواننده، با تغییر گام.",
     images: ["emblem.png"],
   },
 };
@@ -73,7 +73,7 @@ const JSON_LD = {
   url: SITE_URL,
   inLanguage: "fa-IR",
   description:
-    "آرشیو اکورد آهنگ‌های فارسی برای گیتاریست‌ها با تغییر گام و پخش همزمان.",
+    "آرشیو آماده‌ی آکورد ۷۹۷ آهنگ فارسی از ۱۹۲ خواننده با تغییر گام و پخش همزمان؛ آپلودر فایل صوتی نیست.",
 };
 
 export default function RootLayout({
