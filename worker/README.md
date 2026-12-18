@@ -9,3 +9,9 @@ DEPLOYED 2026-12-18 on Mohammad's Cloudflare account.
    bundle resvg-wasm + Persian font); nothing is stored per song/transpose.
    REDEPLOY after editing index.js: Workers & Pages -> guitarking-sheet -> Edit code ->
    paste index.js -> Deploy.
+4. AI mirror (ChatGPT's fetcher cannot reach GitHub Pages): the same Worker
+   proxies /llms.txt, /llms-full.txt, /api/songs.json, /api/artists.json,
+   /api/song/<slug>.json|.txt|.md, /api/song/<slug>/transpose/<n>.json,
+   /song/<slug>/, /artist/<slug>/, /songs/, /artists/ from GitHub Pages,
+   rewriting API/llms links to workers.dev. Root / serves the mirror guide,
+   including: embed the sheet PNG markdown WITHOUT fetching it first.
