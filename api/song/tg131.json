@@ -1,0 +1,364 @@
+{
+ "slug": "tg131",
+ "title": "خوشبختی",
+ "artist": "احمد سعیدی",
+ "titleEn": "خوشبختی",
+ "artistEn": "Ahmad Saeedi",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Bb",
+  "Gm",
+  "F",
+  "Am"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg131/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg131",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ahmad-saeedi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg131.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "احساسی که داری تو قلبه منم هست تو فصله بهاری من عاشقه این فصل",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "احساسی که داری تو"
+      },
+      {
+       "chord": "C",
+       "text": "قلبه"
+      },
+      {
+       "chord": "Bb",
+       "text": "منم"
+      },
+      {
+       "chord": "Dm",
+       "text": "هست تو فصله"
+      },
+      {
+       "chord": "C",
+       "text": "بهاری من"
+      },
+      {
+       "chord": "Bb",
+       "text": "عاشقه"
+      },
+      {
+       "chord": "Dm",
+       "text": "این فصل"
+      }
+     ]
+    },
+    {
+     "text": "آهسته گذر کن قلبم زیر پاته یک معجزه انگار تو عمقه نگاهته",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آهسته گذر کن"
+      },
+      {
+       "chord": "C",
+       "text": "قلبم زیر"
+      },
+      {
+       "chord": "Bb",
+       "text": "پاته"
+      },
+      {
+       "chord": "Gm",
+       "text": "یک معجزه انگار"
+      },
+      {
+       "chord": "C",
+       "text": "تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "عمقه"
+      },
+      {
+       "chord": "Dm",
+       "text": "نگاهته"
+      }
+     ]
+    },
+    {
+     "text": "(با من بگو از عشق از قصه ی موندن تو اوجه ترانه من عاشقه خوندن)۲",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "(با من"
+      },
+      {
+       "chord": "C",
+       "text": "بگو از عشق از"
+      },
+      {
+       "chord": "Dm",
+       "text": "قصه ی"
+      },
+      {
+       "chord": "F",
+       "text": "موندن تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "اوجه"
+      },
+      {
+       "chord": "C",
+       "text": "ترانه"
+      },
+      {
+       "chord": "Bb",
+       "text": "من"
+      },
+      {
+       "chord": "Dm",
+       "text": "عاشقه خوندن)۲"
+      }
+     ]
+    },
+    {
+     "text": "یک لحظه نگاهت دنیا رو می ارزه این حسه منو تو خوشبختیه محضه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "یک لحظه"
+      },
+      {
+       "chord": "Dm",
+       "text": "نگاهت"
+      },
+      {
+       "chord": "Bb",
+       "text": "دنیا"
+      },
+      {
+       "chord": "Am",
+       "text": "رو می"
+      },
+      {
+       "chord": "C",
+       "text": "ارزه این"
+      },
+      {
+       "chord": "Bb",
+       "text": "حسه"
+      },
+      {
+       "chord": "Gm",
+       "text": "منو تو"
+      },
+      {
+       "chord": "Am",
+       "text": "خوشبختیه محضه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "با من بگو از عشق از حسی که دارم من با تو می مونم تنهات نمیذارم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "با من"
+      },
+      {
+       "chord": "Dm",
+       "text": "بگو از"
+      },
+      {
+       "chord": "Bb",
+       "text": "عشق از"
+      },
+      {
+       "chord": "Am",
+       "text": "حسی که"
+      },
+      {
+       "chord": "C",
+       "text": "دارم من با"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو"
+      },
+      {
+       "chord": "C",
+       "text": "می مونم"
+      },
+      {
+       "chord": "Bb",
+       "text": "تنهات"
+      },
+      {
+       "chord": "Dm",
+       "text": "نمیذارم"
+      }
+     ]
+    },
+    {
+     "text": "(با من بگو از عشق از قصه ی موندن تو اوجه ترانه من عاشقه خوندن)۲",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "(با من"
+      },
+      {
+       "chord": "C",
+       "text": "بگو از عشق از"
+      },
+      {
+       "chord": "Dm",
+       "text": "قصه ی"
+      },
+      {
+       "chord": "F",
+       "text": "موندن تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "اوجه"
+      },
+      {
+       "chord": "C",
+       "text": "ترانه"
+      },
+      {
+       "chord": "Bb",
+       "text": "من"
+      },
+      {
+       "chord": "Dm",
+       "text": "عاشقه خوندن)۲"
+      }
+     ]
+    },
+    {
+     "text": "احساسی که داری تو قلبه منم هست تو فصله بهاری من عاشقه این فصل",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "احساسی که داری تو"
+      },
+      {
+       "chord": "C",
+       "text": "قلبه"
+      },
+      {
+       "chord": "Bb",
+       "text": "منم"
+      },
+      {
+       "chord": "Dm",
+       "text": "هست تو فصله"
+      },
+      {
+       "chord": "C",
+       "text": "بهاری من"
+      },
+      {
+       "chord": "Bb",
+       "text": "عاشقه"
+      },
+      {
+       "chord": "Dm",
+       "text": "این فصل"
+      }
+     ]
+    },
+    {
+     "text": "آهسته گذر کن قلبم زیر پاته یک معجزه انگار تو عمقه نگاهته",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آهسته گذر کن"
+      },
+      {
+       "chord": "C",
+       "text": "قلبم زیر"
+      },
+      {
+       "chord": "Bb",
+       "text": "پاته"
+      },
+      {
+       "chord": "Gm",
+       "text": "یک معجزه انگار"
+      },
+      {
+       "chord": "C",
+       "text": "تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "عمقه"
+      },
+      {
+       "chord": "Dm",
+       "text": "نگاهته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "(با من بگو از عشق از قصه ی موندن تو اوجه ترانه من عاشقه خوندن)۲",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "(با من"
+      },
+      {
+       "chord": "C",
+       "text": "بگو از عشق از"
+      },
+      {
+       "chord": "Dm",
+       "text": "قصه ی"
+      },
+      {
+       "chord": "F",
+       "text": "موندن تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "اوجه"
+      },
+      {
+       "chord": "C",
+       "text": "ترانه"
+      },
+      {
+       "chord": "Bb",
+       "text": "من"
+      },
+      {
+       "chord": "Dm",
+       "text": "عاشقه خوندن)۲"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

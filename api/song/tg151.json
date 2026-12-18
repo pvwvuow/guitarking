@@ -1,0 +1,205 @@
+{
+ "slug": "tg151",
+ "title": "دنیامیا",
+ "artist": "پازل بند",
+ "titleEn": "دنیامیا",
+ "artistEn": "Puzzle Band",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G#m",
+  "D#m",
+  "F#",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg151/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg151",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/puzzle-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg151.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو بهترین رفیق — دنیاییا دنیامیا دنیا بیا",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "تو بهترین"
+      },
+      {
+       "chord": "G#m",
+       "text": "رفیق"
+      },
+      {
+       "chord": "D#m",
+       "text": "—"
+      },
+      {
+       "chord": "F#",
+       "text": "دنیاییا"
+      },
+      {
+       "chord": "E",
+       "text": "دنیامیا"
+      },
+      {
+       "chord": "D#m",
+       "text": "دنیا بیا"
+      }
+     ]
+    },
+    {
+     "text": "حالا که قلبمو تو مشتت داریا بهت سخت رسیده تنهاییا اخه دنیامیا",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "حالا که قلبمو"
+      },
+      {
+       "chord": "E",
+       "text": "تو مشتت داریا"
+      },
+      {
+       "chord": "F#",
+       "text": "بهت سخت رسیده"
+      },
+      {
+       "chord": "D#m",
+       "text": "تنهاییا اخه"
+      },
+      {
+       "chord": "G#m",
+       "text": "دنیامیا"
+      }
+     ]
+    },
+    {
+     "text": "(چقد شديدا خوبه حسامونا حال و هوای خوبه همراهمونو",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "(چقد شديدا خوبه حسامونا"
+      },
+      {
+       "chord": "F#",
+       "text": "حال و هوای خوبه همراهمونو"
+      }
+     ]
+    },
+    {
+     "text": "ادامه میدیم عاشقیامونو با هم دیگه میسازیم فردامونو)۲",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "ادامه میدیم عاشقیامونو"
+      },
+      {
+       "chord": "D#m",
+       "text": "با هم دیگه میسازیم"
+      },
+      {
+       "chord": "G#m",
+       "text": "فردامونو)۲"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "رفیق لحظه هامی دنیامی دنیامیا بمونو روزامو بهتر کن بهتر کن بیا دنیامیا",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "رفیق لحظه هامی"
+      },
+      {
+       "chord": "D#m",
+       "text": "دنیامی دنیامیا"
+      },
+      {
+       "chord": "G#m",
+       "text": "بمونو روزامو"
+      },
+      {
+       "chord": "E",
+       "text": "بهتر کن بهتر کن"
+      },
+      {
+       "chord": "F#",
+       "text": "بیا دنیامیا"
+      }
+     ]
+    },
+    {
+     "text": "کی به کیه وقتی عشقم — یکیه چشمات برام زندگیه بگو دنیات کیه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "کی به کیه"
+      },
+      {
+       "chord": "G#m",
+       "text": "وقتی عشقم"
+      },
+      {
+       "chord": "D#m",
+       "text": "—"
+      },
+      {
+       "chord": "F#",
+       "text": "یکیه چشمات"
+      },
+      {
+       "chord": "E",
+       "text": "برام زندگیه"
+      },
+      {
+       "chord": "D#m",
+       "text": "بگو دنیات کیه"
+      }
+     ]
+    },
+    {
+     "text": "ی جوری قلبامون زنجیره به هم نفهمیدی دیگه چی به چیه اصن کیه به کیه",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "ی جوری قلبامون"
+      },
+      {
+       "chord": "E",
+       "text": "زنجیره به هم"
+      },
+      {
+       "chord": "F#",
+       "text": "نفهمیدی دیگه چی به چیه"
+      },
+      {
+       "chord": "G#m",
+       "text": "اصن کیه به کیه"
+      }
+     ]
+    },
+    {
+     "text": "چقد شديدا خوبه حسامونا ...",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "چقد شديدا خوبه حسامونا ...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

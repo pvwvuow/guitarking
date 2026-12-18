@@ -1,0 +1,281 @@
+{
+ "slug": "tg145",
+ "title": "ماه عسل",
+ "artist": "امیرعلی بهادری",
+ "titleEn": "ماه عسل",
+ "artistEn": "Amirali Bahadori",
+ "key": "A",
+ "originalKey": "A",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "A",
+  "E",
+  "F#m",
+  "G#m",
+  "C#7",
+  "B",
+  "G#"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg145/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg145",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amirali-bahadori/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg145.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "از خودم به تو فراره چی بگم؟",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "از خودم"
+      },
+      {
+       "chord": "A",
+       "text": "به تو"
+      },
+      {
+       "chord": "E",
+       "text": "فراره چی بگم؟"
+      }
+     ]
+    },
+    {
+     "text": "تو هم اگه نخوای، باهام کنار بیای",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "تو هم اگه نخوای، باهام"
+      },
+      {
+       "chord": "A",
+       "text": "کنار بیای"
+      }
+     ]
+    },
+    {
+     "text": "من قراره دردمو به کی بگم؟!",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "من قراره"
+      },
+      {
+       "chord": "F#m",
+       "text": "دردمو"
+      },
+      {
+       "chord": "C#m",
+       "text": "به کی بگم؟!"
+      }
+     ]
+    },
+    {
+     "text": "کم رسیدم از خودم به حس تو",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "کم رسیدم"
+      },
+      {
+       "chord": "A",
+       "text": "از خودم"
+      },
+      {
+       "chord": "E",
+       "text": "به حس تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "هوای رفتن راه روشنه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "هوای رفتن"
+      },
+      {
+       "chord": "A",
+       "text": "راه روشنه"
+      }
+     ]
+    },
+    {
+     "text": "هیچکی پای من نمیشه مثل تو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "هیچکی"
+      },
+      {
+       "chord": "G#m",
+       "text": "پای من"
+      },
+      {
+       "chord": "A",
+       "text": "نمیشه مثل تو"
+      }
+     ]
+    },
+    {
+     "text": "یه جاده یه سفر، یه ماه عسل، یه سقف که از ستاره پره",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "یه جاده"
+      },
+      {
+       "chord": "G#m",
+       "text": "یه سفر،"
+      },
+      {
+       "chord": "A",
+       "text": "یه ماه"
+      },
+      {
+       "chord": "G#m",
+       "text": "عسل،"
+      },
+      {
+       "chord": "A",
+       "text": "یه سقف"
+      },
+      {
+       "chord": "C#7",
+       "text": "که از ستاره"
+      },
+      {
+       "chord": "F#m",
+       "text": "پره"
+      }
+     ]
+    },
+    {
+     "text": "هم مسیر بهشت، من و تو و عشق جدا شده از دلهره",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "هم مسیر"
+      },
+      {
+       "chord": "B",
+       "text": "بهشت،"
+      },
+      {
+       "chord": "E",
+       "text": "من و تو و"
+      },
+      {
+       "chord": "B",
+       "text": "عشق"
+      },
+      {
+       "chord": "A",
+       "text": "جدا"
+      },
+      {
+       "chord": "G#m",
+       "text": "شده از"
+      },
+      {
+       "chord": "C#m",
+       "text": "دلهره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "انگار، داره بارون میزنه، حس آروم شدنه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "انگار، داره بارون میزنه،"
+      },
+      {
+       "chord": "C#m",
+       "text": "حس آروم"
+      },
+      {
+       "chord": "A",
+       "text": "شدنه"
+      }
+     ]
+    },
+    {
+     "text": "تعبیر رسیدن به هوات، خود رویای منه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تعبیر رسیدن"
+      },
+      {
+       "chord": "A",
+       "text": "به هوات،"
+      },
+      {
+       "chord": "C#m",
+       "text": "خود رویای منه"
+      }
+     ]
+    },
+    {
+     "text": "سالی که طولانی گذشت، تا خستگیتو در کنی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "سالی که"
+      },
+      {
+       "chord": "A",
+       "text": "طولانی گذشت،"
+      },
+      {
+       "chord": "F#m",
+       "text": "تا خستگیتو"
+      },
+      {
+       "chord": "E",
+       "text": "در کنی"
+      }
+     ]
+    },
+    {
+     "text": "می فهمم اینو سخته، این لحظه رو باور کنی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "می فهمم"
+      },
+      {
+       "chord": "A",
+       "text": "اینو سخته،"
+      },
+      {
+       "chord": "F#m",
+       "text": "این لحظه رو"
+      },
+      {
+       "chord": "G#",
+       "text": "باور کنی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

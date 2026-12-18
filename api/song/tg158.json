@@ -1,0 +1,198 @@
+{
+ "slug": "tg158",
+ "title": "الو",
+ "artist": "امیر تتلو",
+ "titleEn": "الو",
+ "artistEn": "Amir Tataloo",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Bm",
+  "F#",
+  "G",
+  "A",
+  "F#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg158/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg158",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amir-tataloo/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg158.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "الو چرا قطع کردی چرا دوباره قهر کردی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "الو چرا قطع کردی"
+      },
+      {
+       "chord": "Bm",
+       "text": "چرا دوباره"
+      },
+      {
+       "chord": "Em",
+       "text": "قهر"
+      },
+      {
+       "chord": "Bm",
+       "text": "کردی"
+      }
+     ]
+    },
+    {
+     "text": "یه چیز می پرسم بعد دیگه کاریت ندارم الو میشه برگردی الو میشه برگردی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یه چیز می پرسم بعد دیگه کاریت ندارم الو میشه"
+      },
+      {
+       "chord": "Bm",
+       "text": "برگردی"
+      },
+      {
+       "chord": "F#",
+       "text": "الو میشه"
+      },
+      {
+       "chord": "Bm",
+       "text": "برگردی"
+      }
+     ]
+    },
+    {
+     "text": "الو خوب گوشاتو وا کن یه نگاه به قبلنا کن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "الو خوب گوشاتو وا کن"
+      },
+      {
+       "chord": "Bm",
+       "text": "یه نگاه به"
+      },
+      {
+       "chord": "Em",
+       "text": "قبلنا"
+      },
+      {
+       "chord": "G",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "حرفمو می زنم بعدشم گوشیو می ذارم خودت اگه خواستی صدام کن خودت اگه خواستی صدام کن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "حرفمو می زنم بعدشم گوشیو می ذارم خودت اگه خواستی صدام کن"
+      },
+      {
+       "chord": "Bm",
+       "text": "خودت اگه"
+      },
+      {
+       "chord": "F#",
+       "text": "خواستی"
+      },
+      {
+       "chord": "Bm",
+       "text": "صدام کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "الو سلام نمی تونم از فکرت درآم من هنوزم مثه قبلنام هنو مثه نفسی برام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "الو سلام نمی تونم از فکرت درآم من هنوزم مثه"
+      },
+      {
+       "chord": "A",
+       "text": "قبلنام هنو مثه"
+      },
+      {
+       "chord": "G",
+       "text": "نفسی"
+      },
+      {
+       "chord": "F#",
+       "text": "برام"
+      }
+     ]
+    },
+    {
+     "text": "الو سلام دیگه نمی تونم از فکرت درآم آره من هنوزم مثه قبلنام هنو مثه نفسی برام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "الو سلام دیگه نمی تونم از فکرت درآم آره من هنوزم مثه"
+      },
+      {
+       "chord": "A",
+       "text": "قبلنام هنو مثه"
+      },
+      {
+       "chord": "G",
+       "text": "نفسی"
+      },
+      {
+       "chord": "F#",
+       "text": "برام"
+      }
+     ]
+    },
+    {
+     "text": "الو ندیدی بی تو چه سرده خونه پاشو بیا این به نفع هر دومونه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "الو ندیدی بی تو چه سرده خونه"
+      },
+      {
+       "chord": "A",
+       "text": "پاشو بیا این به نفع"
+      },
+      {
+       "chord": "F#m",
+       "text": "هر دومونه"
+      }
+     ]
+    },
+    {
+     "text": "آخه دیوونه جز تو کی گرمه دستاش دیگه نرو یکم فکر منم باش",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "آخه دیوونه جز تو کی گرمه دستاش دیگه نرو یکم"
+      },
+      {
+       "chord": "A",
+       "text": "فکر منم"
+      },
+      {
+       "chord": "F#m",
+       "text": "باش"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

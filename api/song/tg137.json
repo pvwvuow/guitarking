@@ -1,0 +1,259 @@
+{
+ "slug": "tg137",
+ "title": "ارباب",
+ "artist": "امیرعباس گلاب",
+ "titleEn": "ارباب",
+ "artistEn": "Amirabbas Golab",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "F#",
+  "Fm",
+  "G#"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg137/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg137",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amirabbas-golab/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg137.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خون می چکید از لب های باباش که پیش چشماش رو نیزه — ها رفت",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "خون می چکید از لب های"
+      },
+      {
+       "chord": "F#",
+       "text": "باباش که پیش"
+      },
+      {
+       "chord": "Fm",
+       "text": "چشماش رو نیزه"
+      },
+      {
+       "chord": "G#",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm",
+       "text": "ها رفت"
+      }
+     ]
+    },
+    {
+     "text": "بدون حتی یه قطره ی آب شنیدم ارباب رو نیزه ها — رفت",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بدون حتی یه قطره ی آب"
+      },
+      {
+       "chord": "F#",
+       "text": "شنیدم ارباب رو"
+      },
+      {
+       "chord": "Fm",
+       "text": "نیزه ها"
+      },
+      {
+       "chord": "G#",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm",
+       "text": "رفت"
+      }
+     ]
+    },
+    {
+     "text": "چجوری بعد تو بابا بگو آروم بگیرم نمی خوام زنده باشم کاش منم با تو بمیرم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "چجوری بعد تو بابا بگو"
+      },
+      {
+       "chord": "F#",
+       "text": "آروم بگیرم"
+      },
+      {
+       "chord": "G#",
+       "text": "نمی"
+      },
+      {
+       "chord": "Fm",
+       "text": "خوام زنده باشم"
+      },
+      {
+       "chord": "F#",
+       "text": "کاش منم با تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بمیرم"
+      }
+     ]
+    },
+    {
+     "text": "چجور طاقت بیارم دیدنت رو نیزه ها رو نمی تونم چجور پنهون کنم این گریه هارو",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "چجور طاقت بیارم دیدنت رو"
+      },
+      {
+       "chord": "F#",
+       "text": "نیزه ها رو"
+      },
+      {
+       "chord": "G#",
+       "text": "نمی"
+      },
+      {
+       "chord": "Fm",
+       "text": "تونم چجور"
+      },
+      {
+       "chord": "F#",
+       "text": "پنهون کنم این گریه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "هارو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "قلب سیامو ببخش خودخواهیمو ببخش درسته بد بودم ولی قبولم کن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "قلب سیامو ببخش خودخواهیمو"
+      },
+      {
+       "chord": "G#",
+       "text": "ببخش درسته"
+      },
+      {
+       "chord": "F#",
+       "text": "بد بودم ولی"
+      },
+      {
+       "chord": "Fm",
+       "text": "قبولم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "من دیگه خسته شدم از بدیای خودم درسته بد بودم ولی قبولم کن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من دیگه خسته شدم از بدیای"
+      },
+      {
+       "chord": "G#",
+       "text": "خودم درسته"
+      },
+      {
+       "chord": "F#",
+       "text": "بد بودم ولی"
+      },
+      {
+       "chord": "Fm",
+       "text": "قبولم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "تو جان من هستی جانان من هستی من بی کس و کارم خودت — پناهم باش",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تو جان من هستی جانان من"
+      },
+      {
+       "chord": "F#",
+       "text": "هستی من بی"
+      },
+      {
+       "chord": "Fm",
+       "text": "کس و کارم خودت"
+      },
+      {
+       "chord": "G#",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm",
+       "text": "پناهم باش"
+      }
+     ]
+    },
+    {
+     "text": "تو شاه شاهانی تسکین این جانی محتاج دستانم خودت — پناهم باش",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تو شاه شاهانی تسکین این"
+      },
+      {
+       "chord": "F#",
+       "text": "جانی محتاج"
+      },
+      {
+       "chord": "Fm",
+       "text": "دستانم خودت"
+      },
+      {
+       "chord": "G#",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm",
+       "text": "پناهم باش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "چجوری بعد تو بابا..",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "چجوری بعد تو بابا..",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

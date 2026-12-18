@@ -1,0 +1,221 @@
+{
+ "slug": "tg146",
+ "title": "دلتنگم",
+ "artist": "امین رستمی",
+ "titleEn": "دلتنگم",
+ "artistEn": "Amin Rostami",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Bb",
+  "Ab",
+  "Fm",
+  "Cm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg146/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg146",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amin-rostami/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg146.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "به تو فکر کردم باز پُره حس پرواز کو بالم تو خودم گم میشم حرف مردم میشم بدحالم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "به تو فکر کردم"
+      },
+      {
+       "chord": "Bb",
+       "text": "باز پُره حس"
+      },
+      {
+       "chord": "Ab",
+       "text": "پرواز کو بالم"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو خودم گم میشم"
+      },
+      {
+       "chord": "Ab",
+       "text": "حرف مردم"
+      },
+      {
+       "chord": "Gm",
+       "text": "میشم بدحالم"
+      }
+     ]
+    },
+    {
+     "text": "پُره اشکه چشمام چه غریب و تنهام اینروزا بی خیاله فردا بدون تو دنیا بی دنیا",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "پُره اشکه چشمام"
+      },
+      {
+       "chord": "Bb",
+       "text": "چه غریب و"
+      },
+      {
+       "chord": "Ab",
+       "text": "تنهام اینروزا"
+      },
+      {
+       "chord": "Fm",
+       "text": "بی خیاله فردا"
+      },
+      {
+       "chord": "Ab",
+       "text": "بدون تو دنیا"
+      },
+      {
+       "chord": "Gm",
+       "text": "بی دنیا"
+      }
+     ]
+    },
+    {
+     "text": "دلتنگم حالا که بارونه رو گونه هام اشکو میرقصونه تو نباشی زندگیم زندونه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دلتنگم حالا که"
+      },
+      {
+       "chord": "Bb",
+       "text": "بارونه رو گونه هام"
+      },
+      {
+       "chord": "Gm",
+       "text": "اشکو میرقصونه"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو نباشی"
+      },
+      {
+       "chord": "Fm",
+       "text": "زندگیم"
+      },
+      {
+       "chord": "Gm",
+       "text": "زندونه"
+      }
+     ]
+    },
+    {
+     "text": "دلتنگم جوری که هیشکی نیست کاش برگردی دلتنگی شوخی نیست تو نباشی دنیام زمستونه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "دلتنگم جوری که"
+      },
+      {
+       "chord": "Bb",
+       "text": "هیشکی نیست"
+      },
+      {
+       "chord": "Gm",
+       "text": "کاش برگردی"
+      },
+      {
+       "chord": "Ab",
+       "text": "دلتنگی شوخی"
+      },
+      {
+       "chord": "Fm",
+       "text": "نیست تو نباشی"
+      },
+      {
+       "chord": "Gm",
+       "text": "دنیام زمستونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "گوش بده حرفامو فقط اون روزامو میخوامو نمیگم بی رحمی تو فقط میفهمی دردامو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "گوش بده حرفامو"
+      },
+      {
+       "chord": "Bb",
+       "text": "فقط اون روزامو"
+      },
+      {
+       "chord": "Ab",
+       "text": "میخوامو نمیگم"
+      },
+      {
+       "chord": "Fm",
+       "text": "بی رحمی تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "فقط میفهمی"
+      },
+      {
+       "chord": "Gm",
+       "text": "دردامو"
+      }
+     ]
+    },
+    {
+     "text": "با یه لبخند سرد دیدی آخر این درد پیرم کرد همه خوبن باهام اما خیلی تنهام زود برگرد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "با یه لبخند سرد"
+      },
+      {
+       "chord": "Bb",
+       "text": "دیدی آخر این درد"
+      },
+      {
+       "chord": "Ab",
+       "text": "پیرم کرد همه"
+      },
+      {
+       "chord": "Fm",
+       "text": "خوبن باهام اما"
+      },
+      {
+       "chord": "Ab",
+       "text": "خیلی تنهام"
+      },
+      {
+       "chord": "Gm",
+       "text": "زود برگرد"
+      }
+     ]
+    },
+    {
+     "text": "دلتنگم حالا که بارونه رو گونه هام...",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دلتنگم حالا که بارونه رو گونه هام...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

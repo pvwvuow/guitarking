@@ -1,0 +1,141 @@
+{
+ "slug": "tg153",
+ "title": "خدا به همرات",
+ "artist": "پازل بند",
+ "titleEn": "خدا به همرات",
+ "artistEn": "Puzzle Band",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Gm",
+  "Bb",
+  "Am",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg153/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg153",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/puzzle-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg153.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "صدات میکردم جوابمو دادی با نگات",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "صدات میکردم جوابمو دادی با نگات"
+      }
+     ]
+    },
+    {
+     "text": "صدات میکردم میگفتی جونم بشه فدات دورت بگردم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "صدات میکردم میگفتی"
+      },
+      {
+       "chord": "Dm",
+       "text": "جونم بشه فدات دورت بگردم"
+      }
+     ]
+    },
+    {
+     "text": "با بی کسی هام نگفتی باید چیکار کنم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "با بی کسی هام نگفتی باید چیکار کنم"
+      }
+     ]
+    },
+    {
+     "text": "خوابیدی آروم تو رو نباید بیدار کنم دورت بگردم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خوابیدی آروم تو رو"
+      },
+      {
+       "chord": "Dm",
+       "text": "نباید بیدار کنم دورت بگردم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خدا به همرات تنهایی رفتی رسیدی آخر به رویات",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "خدا به همرات تنهایی"
+      },
+      {
+       "chord": "Am",
+       "text": "رفتی رسیدی آخر به رویات"
+      }
+     ]
+    },
+    {
+     "text": "خدا به همرات یه بار دیگه خدا رو دیدم تو چشمات",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "خدا به همرات یه بار"
+      },
+      {
+       "chord": "Gm",
+       "text": "دیگه خدا رو دیدم تو چشمات"
+      }
+     ]
+    },
+    {
+     "text": "خدا به همرات نمیشه باشه دوباره دستام تو دستات",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "خدا به همرات نمیشه"
+      },
+      {
+       "chord": "Am",
+       "text": "باشه دوباره دستام تو دستات"
+      }
+     ]
+    },
+    {
+     "text": "میریزه اشکام بگو بیارم واسه یه لحظه کیو جات خدا به همرات",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "میریزه اشکام بگو"
+      },
+      {
+       "chord": "Gm",
+       "text": "بیارم واسه"
+      },
+      {
+       "chord": "Am",
+       "text": "یه لحظه کیو"
+      },
+      {
+       "chord": "Dm",
+       "text": "جات خدا به همرات"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

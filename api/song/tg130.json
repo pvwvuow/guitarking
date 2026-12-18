@@ -1,0 +1,165 @@
+{
+ "slug": "tg130",
+ "title": "کنارتم",
+ "artist": "احمد سعیدی",
+ "titleEn": "کنارتم",
+ "artistEn": "Ahmad Saeedi",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "G#",
+  "Fm",
+  "Bb",
+  "Gm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg130/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg130",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ahmad-saeedi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg130.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "کنارتم هر جای دنیا به یادتم وقتی که تنهام به یادتم کنارتم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "کنارتم هر جای"
+      },
+      {
+       "chord": "G#",
+       "text": "دنیا به یادتم"
+      },
+      {
+       "chord": "Fm",
+       "text": "وقتی که تنهام"
+      },
+      {
+       "chord": "Bb",
+       "text": "به یادتم کنارتم"
+      }
+     ]
+    },
+    {
+     "text": "نگرانتم منو نور به شهر تو آرامشم وقتی بیادتم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نگرانتم منو نور"
+      },
+      {
+       "chord": "G#",
+       "text": "به شهر تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "آرامشم وقتی"
+      },
+      {
+       "chord": "Bb",
+       "text": "بیادتم"
+      }
+     ]
+    },
+    {
+     "text": "(تنهاییمو دوست دارم وقتی با یاد تو میگذره به سختی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "(تنهاییمو دوست دارم"
+      },
+      {
+       "chord": "Bb",
+       "text": "وقتی با یاد تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "میگذره به سختی"
+      }
+     ]
+    },
+    {
+     "text": "با اینکه از من دور دوری نزدیکم به تو هر جا که هستی)۲",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "با اینکه از من دور"
+      },
+      {
+       "chord": "Gm",
+       "text": "دوری نزدیکم به تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "هر جا که هستی)۲"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "(گریه میکنم تو سکوت این شب ها کسی حالمو نمیدونه این روزا",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "(گریه میکنم تو سکوت"
+      },
+      {
+       "chord": "G#",
+       "text": "این شب ها کسی"
+      },
+      {
+       "chord": "Fm",
+       "text": "حالمو نمیدونه"
+      },
+      {
+       "chord": "Gm",
+       "text": "این روزا"
+      }
+     ]
+    },
+    {
+     "text": "با خاطراتمون خوبه حالم کنار تو هنوز تو این عکسام)۲",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "با خاطراتمون خوبه"
+      },
+      {
+       "chord": "Gm",
+       "text": "حالم کنار تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "هنوز تو این"
+      },
+      {
+       "chord": "G#",
+       "text": "عکسام)۲"
+      }
+     ]
+    },
+    {
+     "text": "تنهاییمو دوست دارم وقتی...",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "تنهاییمو دوست دارم وقتی...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

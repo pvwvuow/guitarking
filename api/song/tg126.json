@@ -1,0 +1,274 @@
+{
+ "slug": "tg126",
+ "title": "کجایی",
+ "artist": "احسان خواجه‌امیری",
+ "titleEn": "کجایی",
+ "artistEn": "احسان خواجه‌امیری",
+ "key": "E",
+ "originalKey": "E",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "E",
+  "Abm",
+  "A",
+  "Gbm",
+  "Dbm",
+  "B"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg126/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg126",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ehsan-khajeh-amiri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg126.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "باز یه بغضی گلومو گرفته",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "باز"
+      },
+      {
+       "chord": "Abm",
+       "text": "یه بغضی"
+      },
+      {
+       "chord": "A",
+       "text": "گلومو"
+      },
+      {
+       "chord": "E",
+       "text": "گرفته"
+      }
+     ]
+    },
+    {
+     "text": "باز همون حس درد جدایی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "باز"
+      },
+      {
+       "chord": "Abm",
+       "text": "همون حس"
+      },
+      {
+       "chord": "A",
+       "text": "درد"
+      },
+      {
+       "chord": "E",
+       "text": "جدایی"
+      }
+     ]
+    },
+    {
+     "text": "من امروز کجامو تو امروز کجایی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "من"
+      },
+      {
+       "chord": "A",
+       "text": "امروز"
+      },
+      {
+       "chord": "E",
+       "text": "کجامو تو"
+      },
+      {
+       "chord": "A",
+       "text": "امروز"
+      },
+      {
+       "chord": "E",
+       "text": "کجایی"
+      }
+     ]
+    },
+    {
+     "text": "حال تو بدتر از حال من نیست",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "حال تو"
+      },
+      {
+       "chord": "Abm",
+       "text": "بدتر از"
+      },
+      {
+       "chord": "A",
+       "text": "حال من"
+      },
+      {
+       "chord": "E",
+       "text": "نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "پشت این گریه خالی شدن نیست",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "پشت"
+      },
+      {
+       "chord": "Abm",
+       "text": "این گریه"
+      },
+      {
+       "chord": "A",
+       "text": "خالی شدن"
+      },
+      {
+       "chord": "E",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "همه درد دنیا یه شب درد من نیست",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "همه"
+      },
+      {
+       "chord": "A",
+       "text": "درد"
+      },
+      {
+       "chord": "E",
+       "text": "دنیا یه"
+      },
+      {
+       "chord": "A",
+       "text": "شب"
+      },
+      {
+       "chord": "E",
+       "text": "درد من نیست"
+      }
+     ]
+    },
+    {
+     "text": "تو از قبله ی من گرفتی خدا رو",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "تو"
+      },
+      {
+       "chord": "Gbm",
+       "text": "از قبله"
+      },
+      {
+       "chord": "Dbm",
+       "text": "ی من"
+      },
+      {
+       "chord": "Gbm",
+       "text": "گرفتی"
+      },
+      {
+       "chord": "Dbm",
+       "text": "خدا رو"
+      }
+     ]
+    },
+    {
+     "text": "کجایی ببینی یه شب حال ما رو",
+     "segments": [
+      {
+       "chord": "Gbm",
+       "text": "کجایی"
+      },
+      {
+       "chord": "E",
+       "text": "ببینی یه شب"
+      },
+      {
+       "chord": "A",
+       "text": "حال ما"
+      },
+      {
+       "chord": "E",
+       "text": "رو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "فقط حال من نیست که غرق عذابه",
+     "segments": [
+      {
+       "chord": "Gbm",
+       "text": "فقط حال"
+      },
+      {
+       "chord": "Dbm",
+       "text": "من نیست"
+      },
+      {
+       "chord": "Gbm",
+       "text": "که غرق"
+      },
+      {
+       "chord": "Dbm",
+       "text": "عذابه"
+      }
+     ]
+    },
+    {
+     "text": "ببین حال مردم مثل من خرابه",
+     "segments": [
+      {
+       "chord": "Gbm",
+       "text": "ببین حال"
+      },
+      {
+       "chord": "E",
+       "text": "مردم مثل"
+      },
+      {
+       "chord": "A",
+       "text": "من"
+      },
+      {
+       "chord": "B",
+       "text": "خرابه"
+      }
+     ]
+    },
+    {
+     "text": "کجایی ...",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "کجایی ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

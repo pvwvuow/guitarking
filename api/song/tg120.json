@@ -1,0 +1,181 @@
+{
+ "slug": "tg120",
+ "title": "فرصت",
+ "artist": "یوسف بهراد",
+ "titleEn": "فرصت",
+ "artistEn": "Yousef Behrad",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "D#m",
+  "Ab",
+  "F#",
+  "Fm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg120/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg120",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/yousef-behrad/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg120.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من میپرسم و جواب نمیدی به رفتنت فکر میکنی اما نمیگی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من میپرسم و"
+      },
+      {
+       "chord": "D#m",
+       "text": "جواب"
+      },
+      {
+       "chord": "Ab",
+       "text": "نمیدی به رفتنت فکر میکنی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "اما نمیگی"
+      }
+     ]
+    },
+    {
+     "text": "تو قدم قدم — دور میشی از من تو آخر این جاده رو میبینی اصلا؟",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تو قدم قدم"
+      },
+      {
+       "chord": "F#",
+       "text": "—"
+      },
+      {
+       "chord": "D#m",
+       "text": "دور میشی از من"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو آخر این جاده رو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میبینی اصلا؟"
+      }
+     ]
+    },
+    {
+     "text": "من وا گذاشتم این درو تو مطمئن نیستی نرو سختش نکن واسه دوتامون",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "من وا گذاشتم این درو تو مطمئن"
+      },
+      {
+       "chord": "D#m",
+       "text": "نیستی نرو سختش نکن"
+      },
+      {
+       "chord": "Ab",
+       "text": "واسه دوتامون"
+      }
+     ]
+    },
+    {
+     "text": "من پای حرفامم هنوز این تجربه شاید یه روز گرون تموم بشه برامون",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من پای حرفامم"
+      },
+      {
+       "chord": "Ab",
+       "text": "هنوز این تجربه"
+      },
+      {
+       "chord": "Fm",
+       "text": "شاید یه روز گرون"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تموم بشه برامون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "نه نگو به آخرش رسیدم دارم به ما یه فرصت دوباره میدم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نه نگو به"
+      },
+      {
+       "chord": "D#m",
+       "text": "آخرش رسیدم"
+      },
+      {
+       "chord": "Ab",
+       "text": "دارم به ما یه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "فرصت دوباره میدم"
+      }
+     ]
+    },
+    {
+     "text": "نه کنار من شک کن به — رفتن باید یه راهی غیر رفتن باشه حتما",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نه کنار من شک کن به"
+      },
+      {
+       "chord": "F#",
+       "text": "—"
+      },
+      {
+       "chord": "D#m",
+       "text": "رفتن باید"
+      },
+      {
+       "chord": "Ab",
+       "text": "یه راهی"
+      },
+      {
+       "chord": "F#",
+       "text": "غیر رفتن"
+      },
+      {
+       "chord": "Bbm",
+       "text": "باشه حتما"
+      }
+     ]
+    },
+    {
+     "text": "من وا گذاشتم این درو......",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من وا گذاشتم این درو......",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
