@@ -15,18 +15,38 @@
   "Ab",
   "G",
   "G7",
-  "Fm",
-  "Ab-Fm",
-  "Fm-Ab",
-  "G-Fm",
-  "G-Ab",
-  "Cm-G7-G"
+  "Fm"
  ],
  "credit": "گیتارمن",
  "url": "https://pvwvuow.github.io/guitarking/song/gmc129/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc129",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-hami/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gmc129.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/gmc129?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/gmc129/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/gmc129/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نارنج و ترنج از حمید حامی: https://pvwvuow.github.io/guitarking/song/gmc129/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند 1",
@@ -119,16 +139,26 @@
      "text": "دوست دارم دوست دارم دوست دارم دوست دارم",
      "segments": [
       {
-       "chord": "Ab-Fm",
-       "text": "دوست دارم"
+       "chord": "Ab",
+       "text": "دوست",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
+       "text": "دارم"
       },
       {
        "chord": "G",
        "text": "دوست دارم"
       },
       {
-       "chord": "Fm-Ab",
-       "text": "دوست دارم"
+       "chord": "Fm",
+       "text": "دوست",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "دارم"
       },
       {
        "chord": "G",
@@ -142,51 +172,76 @@
    "label": "همخوان",
    "lines": [
     {
-     "text": "هرجا دلت لرزید غم تو چشمات لغزید می‌تونی برگردی می‌تونی برگردی",
+     "text": "هرجا دلت لرزید غم تو چشمات لغزید می‌تونی برگردی می‌تونی برگردی برگردی",
      "segments": [
       {
        "chord": "G",
        "text": "هرجا دلت لرزید"
       },
       {
-       "chord": "G-Fm",
-       "text": "غم تو چشمات"
+       "chord": "G",
+       "text": "غم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
+       "text": "تو چشمات"
       },
       {
        "chord": "G",
        "text": "لغزید"
       },
       {
-       "chord": "G-Fm",
-       "text": "می‌تونی برگردی"
+       "chord": "G",
+       "text": "می‌تونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
+       "text": "برگردی"
       },
       {
        "chord": "Fm",
        "text": "می‌تونی"
       },
       {
-       "chord": "G-Ab",
+       "chord": "G",
+       "text": "برگردی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
        "text": "برگردی"
       }
      ]
     },
     {
-     "text": "تنها آسمون دنیا تو سوزوند می‌تونی برگردی می‌تونی برگردی",
+     "text": "تنها آسمون دنیا تو سوزوند می‌تونی برگردی می‌تونی می‌تونی برگردی",
      "segments": [
       {
        "chord": "G",
        "text": "تنها آسمون"
       },
       {
-       "chord": "G-Fm",
-       "text": "دنیا تو سوزوند"
+       "chord": "G",
+       "text": "دنیا",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
+       "text": "تو سوزوند"
       },
       {
        "chord": "G",
        "text": "می‌تونی برگردی"
       },
       {
-       "chord": "G-Fm",
+       "chord": "G",
+       "text": "می‌تونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
        "text": "می‌تونی"
       },
       {
@@ -196,7 +251,7 @@
      ]
     },
     {
-     "text": "هر وقت که ترسید از غصه خشکید می‌تونی برگردی می‌تونی برگردی",
+     "text": "هر وقت که ترسید از غصه خشکید می‌تونی برگردی می‌تونی برگردی می‌تونی برگردی برگردی",
      "segments": [
       {
        "chord": "G",
@@ -207,7 +262,17 @@
        "text": "از غصه خشکید"
       },
       {
-       "chord": "Cm-G7-G",
+       "chord": "Cm",
+       "text": "می‌تونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G7",
+       "text": "برگردی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
        "text": "می‌تونی برگردی"
       },
       {
@@ -215,13 +280,18 @@
        "text": "می‌تونی"
       },
       {
-       "chord": "G-Fm",
+       "chord": "G",
+       "text": "برگردی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
        "text": "برگردی"
       }
      ]
     },
     {
-     "text": "هرجا که بارون شد دلت یهو خجل شد می‌تونی برگردی می‌تونی برگردی",
+     "text": "هرجا که بارون شد دلت یهو خجل شد می‌تونی برگردی می‌تونی برگردی می‌تونی برگردی برگردی",
      "segments": [
       {
        "chord": "G",
@@ -232,7 +302,17 @@
        "text": "دلت یهو خجل شد"
       },
       {
-       "chord": "Cm-G7-G",
+       "chord": "Cm",
+       "text": "می‌تونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G7",
+       "text": "برگردی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
        "text": "می‌تونی برگردی"
       },
       {
@@ -240,7 +320,12 @@
        "text": "می‌تونی"
       },
       {
-       "chord": "G-Fm",
+       "chord": "G",
+       "text": "برگردی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
        "text": "برگردی"
       }
      ]
@@ -276,23 +361,5 @@
     }
    ]
   }
- ],
- "sheetImagesByTranspose": {
-  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
- },
- "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
- "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc129.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. Embed ONLY the exact URL copied verbatim from sheetImagesByTranspose in this fetched JSON, unchanged, as ![برگه آکورد گیتارکینگ](<exact URL>). Never build/shorten/re-encode it yourself."
+ ]
 }

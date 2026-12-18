@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، Bbm، C#، G#m، B، D#
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc24/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc24.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc24?transpose=0&sheet=1
 
 ```
 [بند ۱]

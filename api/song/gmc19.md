@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، D#m، B، C#، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc19/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc19.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc19?transpose=0&sheet=1
 
 ```
 [بند 1]

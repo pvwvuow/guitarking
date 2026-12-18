@@ -1,6 +1,6 @@
 آکورد آهنگ مینای دل از هایده
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc124/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc124/
 
 [بند 1]
 Cm  Fm  Cm  Fm
@@ -13,9 +13,11 @@ Cm  Fm  F  Cm  Eb
 به سنگ غم مشکن دگر چو شیشه مینا دلم چو شیشه مینا دلم
 
 [همخوان]
-Cm  Cm-Bbm  Cm-Db  Cm-Bbm  Cm-Db
-تو هم برو ای بی‌وفا مبر بر لب نام مرا دل تنگم بیگانه شد نمی‌خواهد دیگر تو را
+Cm  Cm-  Bbm  Cm-  Db  Cm-  Bbm  Cm-  Db
+تو هم برو ای بی‌وفا مبر بر لب نام مرا دل تنگم بیگانه شد نمی‌خواهد نمی‌خواهد دیگر تو را
 Cm  Fm  Cm  Fm  Cm
 نشان من دیگر مجو حدیث دل دیگر مگو دلم شکسته زیر پا
-F  Cm  Eb  Cm-Db
+F  Cm  Eb  Cm-  Db
 نمی‌خواهد دیگر تو را نمی‌خواهد دیگر تو را
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc124/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

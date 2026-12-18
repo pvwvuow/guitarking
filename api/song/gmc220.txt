@@ -1,19 +1,19 @@
 آکورد آهنگ سفر از علی لهراسبی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc220/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc220/
 
 [بند 1]
 Fm  Gm  Bbm  Fm  Cm  Gm  Fm  Cm
 سفر یعنی تو آهسته از آغوشم جدا میشی / دوباره تو هجوم شب شبیه سایه ها میشی
-Fm  Gm-Cm  Cm
-سفر یعنی جدا میشی جدا میشی
+Fm  Gm-  Cm  Cm
+سفر یعنی جدا میشی جدا جدا میشی
 Fm  Gm  Bbm  Fm  Cm  Gm  Fm  Cm
 سکوت لحظه ی رفتن برام تلخ و غم انگیزه / سفر یعنی نمیبینی چشام از گریه لبریزه
-Fm  Gm-Cm  Cm
-سکوت تو غم انگیزه غم انگیزه
+Fm  Gm-  Cm  Cm
+سکوت تو غم انگیزه غم غم انگیزه
 
 [همخوان]
-Gm  Ab  Bb  Gm  Ab-Bb
+Gm  Ab  Bb  Gm  Ab-  Bb
 فراموشم نکن وقتی پشیمونم / من این چشمای غمگینو
 Fm  Cm  Ab  Gm
 به آغوش تو مدیونم به آغوش تو مدیونم
@@ -21,9 +21,11 @@ Fm  Cm  Ab  Gm
 [بند 2]
 Fm  Gm  Bbm  Fm  Cm  Gm  Fm  Cm
 فراموشم نکن وقتی به دنیای تو وابستم / هنوزم میشه برگردی هنوزم عاشقت هستم
-Fm  Gm-Cm  Cm
-هنوزم عاشقت هستم عاشقت هستم
+Fm  Gm-  Cm  Cm
+هنوزم عاشقت هستم عاشقت عاشقت هستم
 Fm  Gm  Bbm  Fm  Cm  Gm  Fm  Cm
 جای دست های تو مونده هنوزم رو تن سردم / سفر یعنی من آشفته پی رد تو میگردم
-Fm  Gm-Cm  Cm
+Fm  Gm-  Cm  Cm
 پی رد تو میگردم رو تن سردم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc220/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

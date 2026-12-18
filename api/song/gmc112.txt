@@ -3,9 +3,9 @@
 منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc112/
 
 [بند 1]
-Fm  Bbm  Fm-Eb-Db  Db  Eb  Cm  Fm
-ابر می‌بارد و من می‌شوم از یار جدا چون کنم دل به چنین روز ز دلدار جدا
-Db  Eb  Cm  Eb  Fm-Eb-Db
+Fm  Bbm  Fm-  Eb-  Db  Db  Eb  Cm  Fm
+ابر می‌بارد و من می‌شوم از یار جدا یار جدا چون کنم دل به چنین روز ز دلدار جدا
+Db  Eb  Cm  Eb  Fm-  Eb-  Db
 ابر و باران و من و یار ستاده به وداع من جدا گریه‌کنان ابر جدا یار جدا
 
 [بند 2]
@@ -15,9 +15,9 @@ Eb  Db  Cm  Fm  Bbm  Fm
 چه کنی بند ز بندم همه یکبار جدا همه یکبار جدا
 
 [بند 3]
-Fm  Bbm  Eb  Fm  Bbm  Eb  Fm
+Fm  Bbm  Eb  Fm  Fm  Bbm  Eb  Fm
 دیده از بهر تو خونبار شد ای مردم چشم دیده از بهر تو خونبار شد ای مردم چشم
-Db  Bbm  Eb  Cm  Fm-Eb-Db
+Db  Bbm  Eb  Cm  Fm-  Eb-  Db
 مردمی کن، مشو از مردمی کن، مشو از دیده‌ی خونبار جدا
 
 — منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc112/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

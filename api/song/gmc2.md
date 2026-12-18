@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: F#m، G، Bm، A، ↻، D
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc2/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc2.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc2?transpose=0&sheet=1
 
 ```
 [بند 1]
