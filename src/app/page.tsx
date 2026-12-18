@@ -98,27 +98,42 @@ export default function Home() {
   const [theme, setTheme] = useState<"dark"|"light">("dark");
   useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);
   const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");return n;});},[]);
-  useEffect(()=>{/* shelves: smooth wheel + drag-to-scroll with inertia (Mohammad: نرم‌تر) */
-    let raf=0; const targets=new WeakMap<HTMLElement,number>();
-    const animate=(shelf:HTMLElement)=>{cancelAnimationFrame(raf);const step=()=>{const t=targets.get(shelf);if(t===undefined)return;const d=t-shelf.scrollLeft;if(Math.abs(d)<0.5){shelf.scrollLeft=t;targets.delete(shelf);return;}shelf.scrollLeft+=d*0.16;raf=requestAnimationFrame(step);};raf=requestAnimationFrame(step);};
+  useEffect(()=>{/* shelves: wheel + drag + buttons, logical position so RTL/LTR both work */
+    const rafs=new WeakMap<HTMLElement,number>(); const targets=new WeakMap<HTMLElement,number>();
+    const sign=(el:HTMLElement)=>getComputedStyle(el).direction==="rtl"?-1:1;
+    const maxPos=(el:HTMLElement)=>Math.max(0,el.scrollWidth-el.clientWidth);
+    const pos=(el:HTMLElement)=>el.scrollLeft*sign(el);
+    const setPos=(el:HTMLElement,v:number)=>{el.scrollLeft=Math.max(0,Math.min(maxPos(el),v))*sign(el);};
+    const stop=(el:HTMLElement)=>{const r=rafs.get(el);if(r)cancelAnimationFrame(r);rafs.delete(el);targets.delete(el);el.classList.remove("gk-shelf-animating");};
+    const animate=(el:HTMLElement)=>{if(rafs.has(el))return;el.classList.add("gk-shelf-animating");
+      const step=()=>{const t=targets.get(el);if(t===undefined){rafs.delete(el);el.classList.remove("gk-shelf-animating");return;}
+        const cur=pos(el),d=t-cur;
+        if(Math.abs(d)<0.6){setPos(el,t);targets.delete(el);rafs.delete(el);el.classList.remove("gk-shelf-animating");return;}
+        setPos(el,cur+d*0.24);rafs.set(el,requestAnimationFrame(step));};
+      rafs.set(el,requestAnimationFrame(step));};
+    const goTo=(el:HTMLElement,v:number)=>{targets.set(el,Math.max(0,Math.min(maxPos(el),v)));animate(el);};
+    const onGo=(e:Event)=>{const d=(e as CustomEvent).detail as {el:HTMLElement,delta:number};if(d?.el)goTo(d.el,(targets.get(d.el)??pos(d.el))+d.delta);};
+    document.addEventListener("gk-shelf-go",onGo);
     const onWheel=(e:WheelEvent)=>{const shelf=(e.target as HTMLElement).closest?.(".gk-shelf") as HTMLElement|null;
-      if(!shelf||shelf.scrollWidth<=shelf.clientWidth)return;
-      if(Math.abs(e.deltaY)<=Math.abs(e.deltaX))return;
-      const max=shelf.scrollWidth-shelf.clientWidth;
-      const cur=targets.get(shelf)??shelf.scrollLeft;
-      const next=Math.max(-max,Math.min(max,cur-e.deltaY));
-      if(next!==cur){targets.set(shelf,next);animate(shelf);e.preventDefault();}};
+      if(!shelf||maxPos(shelf)<=0)return;
+      const unit=e.deltaMode===1?33:e.deltaMode===2?shelf.clientWidth:1;
+      const dx=e.deltaX*unit, dy=e.deltaY*unit;
+      const delta=Math.abs(dx)>Math.abs(dy)?dx:dy;
+      if(!delta)return;
+      const cur=targets.get(shelf)??pos(shelf);
+      const next=Math.max(0,Math.min(maxPos(shelf),cur+delta));
+      if(next===cur)return; /* at an end: let the page scroll */
+      e.preventDefault();goTo(shelf,next);};
     document.addEventListener("wheel",onWheel,{passive:false});
-    /* mouse drag (touch keeps native momentum) */
-    let drag:{shelf:HTMLElement,x:number,left:number,moved:boolean,vel:number,lastX:number,lastT:number}|null=null;
-    const onDown=(e:PointerEvent)=>{if(e.pointerType!=="mouse"||e.button!==0)return;const shelf=(e.target as HTMLElement).closest?.(".gk-shelf") as HTMLElement|null;if(!shelf||shelf.scrollWidth<=shelf.clientWidth)return;targets.delete(shelf);drag={shelf,x:e.clientX,left:shelf.scrollLeft,moved:false,vel:0,lastX:e.clientX,lastT:performance.now()};};
-    const onMove=(e:PointerEvent)=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>6&&!drag.moved){drag.moved=true;drag.shelf.classList.add("gk-shelf-dragging");}if(!drag.moved)return;const now=performance.now();drag.vel=(e.clientX-drag.lastX)/Math.max(1,now-drag.lastT);drag.lastX=e.clientX;drag.lastT=now;drag.shelf.scrollLeft=drag.left-dx;e.preventDefault();};
+    let drag:{shelf:HTMLElement,x:number,start:number,moved:boolean,vel:number,lastX:number,lastT:number}|null=null;
+    const onDown=(e:PointerEvent)=>{if(e.pointerType!=="mouse"||e.button!==0)return;const shelf=(e.target as HTMLElement).closest?.(".gk-shelf") as HTMLElement|null;if(!shelf||maxPos(shelf)<=0)return;stop(shelf);drag={shelf,x:e.clientX,start:pos(shelf),moved:false,vel:0,lastX:e.clientX,lastT:performance.now()};};
+    const onMove=(e:PointerEvent)=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>6&&!drag.moved){drag.moved=true;drag.shelf.classList.add("gk-shelf-dragging");}if(!drag.moved)return;const now=performance.now();drag.vel=(e.clientX-drag.lastX)/Math.max(1,now-drag.lastT);drag.lastX=e.clientX;drag.lastT=now;setPos(drag.shelf,drag.start-dx*sign(drag.shelf));e.preventDefault();};
     const onUp=()=>{if(!drag)return;const d=drag;drag=null;d.shelf.classList.remove("gk-shelf-dragging");if(!d.moved)return;
       const suppress=(ev:Event)=>{ev.preventDefault();ev.stopPropagation();};document.addEventListener("click",suppress,{capture:true,once:true});setTimeout(()=>document.removeEventListener("click",suppress,true),50);
-      /* inertia */
-      let v=-d.vel*16;const glide=()=>{if(Math.abs(v)<0.4)return;d.shelf.scrollLeft+=v;v*=0.94;raf=requestAnimationFrame(glide);};cancelAnimationFrame(raf);raf=requestAnimationFrame(glide);};
+      let v=-d.vel*16*sign(d.shelf);const glide=()=>{if(Math.abs(v)<0.4){rafs.delete(d.shelf);return;}setPos(d.shelf,pos(d.shelf)+v);v*=0.94;rafs.set(d.shelf,requestAnimationFrame(glide));};
+      if(Math.abs(v)>=0.4)rafs.set(d.shelf,requestAnimationFrame(glide));};
     document.addEventListener("pointerdown",onDown);document.addEventListener("pointermove",onMove,{passive:false});document.addEventListener("pointerup",onUp);document.addEventListener("pointercancel",onUp);
-    return ()=>{document.removeEventListener("wheel",onWheel);document.removeEventListener("pointerdown",onDown);document.removeEventListener("pointermove",onMove);document.removeEventListener("pointerup",onUp);document.removeEventListener("pointercancel",onUp);cancelAnimationFrame(raf);};},[]);
+    return ()=>{document.removeEventListener("gk-shelf-go",onGo);document.removeEventListener("wheel",onWheel);document.removeEventListener("pointerdown",onDown);document.removeEventListener("pointermove",onMove);document.removeEventListener("pointerup",onUp);document.removeEventListener("pointercancel",onUp);};},[]);
   useEffect(()=>{const arr=(k:string)=>{try{const v=JSON.parse(localStorage.getItem(k)||"[]");return Array.isArray(v)?v.filter((x):x is string=>typeof x==="string"):[];}catch{return[];}};setLikes(arr("gk-likes"));setRecent(arr("gk-recent"));setFolders(loadFolders());setFollowedArtists(loadFollowedArtists());},[]);
   const createFolder=useCallback((name:string)=>{const f:GkFolder={id:newFolderId(),name,songs:[],createdAt:Date.now()};setFolders(prev=>{const n=[f,...prev];saveFolders(n);return n;});return f;},[]);
   const renameFolder=useCallback((id:string,name:string)=>{setFolders(prev=>{const n=prev.map(f=>f.id===id?{...f,name}:f);saveFolders(n);return n;});},[]);
@@ -879,11 +894,17 @@ function SongRow({song,liked,onLike,onOpen,onOpenArtist}:{song:SongEntry;liked:b
 function Shelf({title,songs,likes,onLike,onOpen,more,onMore,onOpenArtist}:{title:string;songs:SongEntry[];likes:string[];onLike:(s:string)=>void;onOpen:(s:string)=>void;more?:string;onMore?:()=>void;onOpenArtist?:(n:string)=>void}){
   const enMode=useEnNames();
   const ref=useRef<HTMLDivElement>(null);
+  const [ends,setEnds]=useState({back:true,fwd:false});
+  const sync=useCallback(()=>{const el=ref.current;if(!el)return;const max=el.scrollWidth-el.clientWidth;const cur=Math.abs(el.scrollLeft);setEnds({back:cur<=4,fwd:max<=4||cur>=max-4});},[]);
+  useEffect(()=>{sync();const el=ref.current;if(!el)return;el.addEventListener("scroll",sync,{passive:true});const ro=new ResizeObserver(sync);ro.observe(el);window.addEventListener("resize",sync);return ()=>{el.removeEventListener("scroll",sync);ro.disconnect();window.removeEventListener("resize",sync);};},[sync,songs.length,enMode]);
   if(!songs.length)return null;
-  const scroll=(dir:number)=>ref.current?.scrollBy({left:dir*ref.current.clientWidth*0.8,behavior:"smooth"});
-  return <section className="mx-auto max-w-6xl px-4 pt-9"><div className="flex items-end justify-between"><h2 className="text-2xl font-black">{onMore?<button type="button" onClick={onMore} className="transition hover:text-primary hover:underline">{title}</button>:more?<a href={more} className="transition hover:text-primary hover:underline">{title}</a>:title}</h2><span className="flex items-center gap-2">{(more||onMore)&&(more?<a href={more} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</a>:<button type="button" onClick={onMore} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</button>)}<button type="button" aria-label={tx(enMode,"اسکرول به راست","Scroll right")} onClick={()=>scroll(1)} className="flex h-9 w-9 items-center justify-center rounded-full bg-foreground/[0.07] text-lg transition hover:bg-foreground/15">›</button><button type="button" aria-label={tx(enMode,"اسکرول به چپ","Scroll left")} onClick={()=>scroll(-1)} className="flex h-9 w-9 items-center justify-center rounded-full bg-foreground/[0.07] text-lg transition hover:bg-foreground/15">‹</button></span></div>
-  <div ref={ref} className="gk-shelf -mx-4 mt-3 flex snap-x gap-2 overflow-x-auto px-4 pb-2">{songs.map(song=>(
-    <div key={song.slug} className="w-40 shrink-0 snap-start sm:w-44"><SongCard song={song} delay={0} liked={likes.includes(song.slug)} onLike={()=>onLike(song.slug)} onOpen={()=>onOpen(song.slug)} onOpenArtist={onOpenArtist}/></div>))}</div></section>;
+  const go=(forward:boolean)=>{const el=ref.current;if(!el)return;document.dispatchEvent(new CustomEvent("gk-shelf-go",{detail:{el,delta:(forward?1:-1)*Math.max(240,el.clientWidth*0.8)}}));};
+  const btn="flex h-9 w-9 items-center justify-center rounded-full bg-foreground/[0.07] text-lg transition hover:bg-foreground/15 disabled:opacity-30 disabled:pointer-events-none";
+  const backBtn=<button key="b" type="button" disabled={ends.back} aria-label={tx(enMode,"قبلی","Previous")} onClick={()=>go(false)} className={btn}>{enMode?"‹":"›"}</button>;
+  const fwdBtn=<button key="f" type="button" disabled={ends.fwd} aria-label={tx(enMode,"بعدی","Next")} onClick={()=>go(true)} className={btn}>{enMode?"›":"‹"}</button>;
+  return <section className="mx-auto max-w-6xl px-4 pt-9"><div className="flex items-end justify-between"><h2 className="text-2xl font-black">{onMore?<button type="button" onClick={onMore} className="transition hover:text-primary hover:underline">{title}</button>:more?<a href={more} className="transition hover:text-primary hover:underline">{title}</a>:title}</h2><span className="flex items-center gap-2">{(more||onMore)&&(more?<a href={more} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</a>:<button type="button" onClick={onMore} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</button>)}{backBtn}{fwdBtn}</span></div>
+  <div ref={ref} className="gk-shelf -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-2">{songs.map(song=>(
+    <div key={song.slug} className="w-40 shrink-0 sm:w-44"><SongCard song={song} delay={0} liked={likes.includes(song.slug)} onLike={()=>onLike(song.slug)} onOpen={()=>onOpen(song.slug)} onOpenArtist={onOpenArtist}/></div>))}</div></section>;
 }
 function NavLink({ href, children, onClick }: { href: string; children: React.ReactNode; onClick?: () => void }) {
   return (

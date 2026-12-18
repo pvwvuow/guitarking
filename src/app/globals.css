@@ -463,5 +463,5 @@ html.light .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.48),
 /* Search: only the outer pill lights up on focus, no inner outline */
 .gk-search-input:focus,.gk-search-input:focus-visible{outline:none!important;box-shadow:none!important}
 
-.gk-shelf-dragging{cursor:grabbing!important;scroll-snap-type:none!important}.gk-shelf-dragging *{pointer-events:none!important}
+.gk-shelf-animating{scroll-snap-type:none!important}.gk-shelf-dragging{cursor:grabbing!important;scroll-snap-type:none!important}.gk-shelf-dragging *{pointer-events:none!important}
 @media(max-width:1023px){.gk-shelf{scrollbar-width:none}.gk-shelf::-webkit-scrollbar{display:none}}
