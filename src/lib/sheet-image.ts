@@ -44,7 +44,7 @@ const F_BODY = 'Vazirmatn, "Segoe UI", Tahoma, sans-serif';
 const F_TITLE = 'Gulzar, Vazirmatn, serif'; // same as homepage .font-fantasy headings (Mohammad)
 const F_BRAND = '"Cinzel Decorative", Vazirmatn, serif';
 
-export const SHEET_CREDIT = "guitarking.ir";
+export const SHEET_CREDIT = "GuitarKing · pvwvuow.github.io/guitarking";
 
 type Ctx = CanvasRenderingContext2D;
 
