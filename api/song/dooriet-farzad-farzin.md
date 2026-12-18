@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: Bm، F#m، C#m، D، E
 - صفحه: https://pvwvuow.github.io/guitarking/song/dooriet-farzad-farzin/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/dooriet-farzad-farzin.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/dooriet-farzad-farzin?transpose=0&sheet=1
 
 ```
 [بند ۱]

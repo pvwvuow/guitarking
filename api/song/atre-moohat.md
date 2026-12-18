@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، E، C#m، B، A، F#m
 - صفحه: https://pvwvuow.github.io/guitarking/song/atre-moohat/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/atre-moohat.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/atre-moohat?transpose=0&sheet=1
 
 ```
 [اینترو]

@@ -23,7 +23,32 @@
  "url": "https://pvwvuow.github.io/guitarking/song/gm-idx-16/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm-idx-16",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gm-idx-16.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/gm-idx-16?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/gm-idx-16/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/gm-idx-16/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آره یا نه از رضا صادقی: https://pvwvuow.github.io/guitarking/song/gm-idx-16/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند 1",
@@ -58,7 +83,7 @@
      ]
     },
     {
-     "text": "واسه یکبارم شده خودت رو جای من بذار ... تا ببینی که دلم واسه تو آتیشه یا نه —",
+     "text": "واسه یکبارم شده خودت رو جای من بذار ... تا ببینی که دلم واسه تو آتیشه یا نه",
      "segments": [
       {
        "chord": "Em",
@@ -70,16 +95,16 @@
       },
       {
        "chord": "G",
-       "text": "یا نه"
+       "text": "یا"
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": "نه"
       }
      ]
     },
     {
-     "text": "میخوام امشب تو برام فال حافظ بگیری ... تا ببینی که دلت قسمت من میشه یا نه —",
+     "text": "میخوام امشب تو برام فال حافظ بگیری ... تا ببینی که دلت قسمت من میشه یا نه",
      "segments": [
       {
        "chord": "Em",
@@ -91,11 +116,11 @@
       },
       {
        "chord": "G",
-       "text": "یا نه"
+       "text": "یا"
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": "نه"
       }
      ]
     },
@@ -118,7 +143,7 @@
    "label": "بند 2",
    "lines": [
     {
-     "text": "وقتی که تو نیستی کنارم پشت پلکام تورو دارم بی قرارم حتی خوابم قشنگه —",
+     "text": "وقتی که تو نیستی کنارم پشت پلکام تورو دارم بی قرارم حتی خوابم قشنگه",
      "segments": [
       {
        "chord": "Bm",
@@ -146,12 +171,12 @@
       },
       {
        "chord": "Bm",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "لحظه لحظه انتظارم گوشه‌ی دلم میذارم خنده‌هاتو دل من بدجوری تنگه — —",
+     "text": "لحظه لحظه انتظارم گوشه‌ی دلم میذارم خنده‌هاتو دل من بدجوری تنگه",
      "segments": [
       {
        "chord": "Bm",
@@ -179,11 +204,11 @@
       },
       {
        "chord": "A",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bm",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -193,7 +218,7 @@
    "label": "بند 3",
    "lines": [
     {
-     "text": "واسه من شبای یلدا حال خوش رنگ چشانه ... گوشه‌ی دلم بشینی دلی که سر به هواته — — —",
+     "text": "واسه من شبای یلدا حال خوش رنگ چشانه ... گوشه‌ی دلم بشینی دلی که سر به هواته",
      "segments": [
       {
        "chord": "Em",
@@ -201,99 +226,81 @@
       },
       {
        "chord": "G",
-       "text": "سر به هواته"
+       "text": "سر به"
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": "هواته"
       },
       {
        "chord": "D",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "شب یلدا بوی بارون رو موهانه نفسانه — — —",
+     "text": "شب یلدا بوی بارون رو موهانه نفسانه",
      "segments": [
       {
        "chord": "Em",
-       "text": "شب یلدا بوی بارون رو موهانه نفسانه"
+       "text": "شب یلدا بوی بارون رو موهانه"
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": "نفسانه"
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "D",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "شب یلدا بگو هستی پای حرفات آره یا نه آره یا نه آره یا نه — — — — — — —",
+     "text": "شب یلدا بگو هستی پای حرفات آره یا نه آره یا نه آره یا نه",
      "segments": [
       {
        "chord": "Em",
-       "text": "شب یلدا بگو هستی پای حرفات آره یا نه آره یا نه آره یا نه"
+       "text": "شب یلدا بگو هستی پای حرفات آره یا نه آره یا نه آره یا"
       },
       {
        "chord": "Bm",
-       "text": "—"
+       "text": "نه"
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bm",
-       "text": "—"
+       "text": ""
       }
      ]
     }
    ]
   }
- ],
- "sheetImagesByTranspose": {
-  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
- },
- "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
- "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm-idx-16.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. Embed ONLY the exact URL copied verbatim from sheetImagesByTranspose in this fetched JSON, unchanged, as ![برگه آکورد گیتارکینگ](<exact URL>). Never build/shorten/re-encode it yourself."
+ ]
 }

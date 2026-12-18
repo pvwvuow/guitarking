@@ -3,7 +3,7 @@
 - گام: Ab
 - آکوردها: Ab، Fm، Bbm، Db، Ebm، Bb، 
 - صفحه: https://pvwvuow.github.io/guitarking/song/gm-che-shod-chavoshi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gm-che-shod-chavoshi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-che-shod-chavoshi?transpose=0&sheet=1
 
 ```
 [برگه]

@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، F، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/be-sooye-to-ali-zand-vakili/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/be-sooye-to-ali-zand-vakili.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/be-sooye-to-ali-zand-vakili?transpose=0&sheet=1
 
 ```
 [بند ۱]

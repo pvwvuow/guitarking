@@ -12,21 +12,42 @@
  "difficulty": "سخت",
  "chords": [
   "A#m",
-  "A#m-D#m",
-  "G#m-C#",
-  "B",
-  "C#",
   "D#m",
-  "B-C#",
   "G#m",
-  "D#m-A#m-C#",
+  "C#",
+  "B",
   "↻"
  ],
  "credit": "گیتارمن",
  "url": "https://pvwvuow.github.io/guitarking/song/gm1120/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1120",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/saman-jalili/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gm1120.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/gm1120?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/gm1120/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/gm1120/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حماقت از سامان جلیلی: https://pvwvuow.github.io/guitarking/song/gm1120/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند 1",
@@ -39,8 +60,13 @@
        "text": "هزار و یک قسم به پام"
       },
       {
-       "chord": "A#m-D#m",
-       "text": "میخورد میگفت بمون برام"
+       "chord": "A#m",
+       "text": "میخورد",
+       "oneBeat": true
+      },
+      {
+       "chord": "D#m",
+       "text": "میگفت بمون برام"
       }
      ]
     },
@@ -48,8 +74,13 @@
      "text": "میگفت که تا روز ابد نذار کسی بیاد به جام ... نذار کسی بیاد به جام",
      "segments": [
       {
-       "chord": "G#m-C#",
-       "text": "میگفت که"
+       "chord": "G#m",
+       "text": "میگفت",
+       "oneBeat": true
+      },
+      {
+       "chord": "C#",
+       "text": "که"
       },
       {
        "chord": "B",
@@ -85,8 +116,13 @@
        "text": "هزار و یک قسم به پاش"
       },
       {
-       "chord": "A#m-D#m",
-       "text": "بخور که چی تنهاش نذار"
+       "chord": "A#m",
+       "text": "بخور",
+       "oneBeat": true
+      },
+      {
+       "chord": "D#m",
+       "text": "که چی تنهاش نذار"
       }
      ]
     },
@@ -94,8 +130,13 @@
      "text": "حالا طرف بهت بگه کدوم قول و کدوم قرار ... کدوم قول و کدوم قرار",
      "segments": [
       {
-       "chord": "G#m-C#",
-       "text": "حالا طرف"
+       "chord": "G#m",
+       "text": "حالا",
+       "oneBeat": true
+      },
+      {
+       "chord": "C#",
+       "text": "طرف"
       },
       {
        "chord": "B",
@@ -129,14 +170,24 @@
    "label": "همخوان",
    "lines": [
     {
-     "text": "حماقت منو ببین که به کی دل داده بودم ... خدای من دیدی براش یه شوخی ساده بودم",
+     "text": "حماقت حماقت منو منو ببین که به کی دل دل داده بودم ... خدای من دیدی براش یه شوخی ساده بودم",
      "segments": [
       {
-       "chord": "A#m-D#m",
+       "chord": "A#m",
+       "text": "حماقت",
+       "oneBeat": true
+      },
+      {
+       "chord": "D#m",
        "text": "حماقت"
       },
       {
-       "chord": "A#m-D#m",
+       "chord": "A#m",
+       "text": "منو",
+       "oneBeat": true
+      },
+      {
+       "chord": "D#m",
        "text": "منو"
       },
       {
@@ -152,12 +203,22 @@
        "text": "کی"
       },
       {
-       "chord": "B-C#",
+       "chord": "B",
+       "text": "دل",
+       "oneBeat": true
+      },
+      {
+       "chord": "C#",
        "text": "دل"
       },
       {
-       "chord": "B-C#",
-       "text": "داده بودم ..."
+       "chord": "B",
+       "text": "داده",
+       "oneBeat": true
+      },
+      {
+       "chord": "C#",
+       "text": "بودم ..."
       },
       {
        "chord": "C#",
@@ -174,14 +235,24 @@
      ]
     },
     {
-     "text": "گفتم اینا توهمه که از نبودن تو میترسم ... تهش دیدم که اونی که میباره این بارو منم",
+     "text": "گفتم اینا توهمه توهمه که از نبودن تو میترسم ... تهش دیدم که اونی که میباره این بارو منم",
      "segments": [
       {
-       "chord": "A#m-D#m",
-       "text": "گفتم اینا"
+       "chord": "A#m",
+       "text": "گفتم",
+       "oneBeat": true
       },
       {
-       "chord": "A#m-D#m",
+       "chord": "D#m",
+       "text": "اینا"
+      },
+      {
+       "chord": "A#m",
+       "text": "توهمه",
+       "oneBeat": true
+      },
+      {
+       "chord": "D#m",
        "text": "توهمه"
       },
       {
@@ -197,12 +268,22 @@
        "text": "میترسم"
       },
       {
-       "chord": "B-C#",
-       "text": "... تهش"
+       "chord": "B",
+       "text": "...",
+       "oneBeat": true
       },
       {
-       "chord": "B-C#",
-       "text": "دیدم که"
+       "chord": "C#",
+       "text": "تهش"
+      },
+      {
+       "chord": "B",
+       "text": "دیدم",
+       "oneBeat": true
+      },
+      {
+       "chord": "C#",
+       "text": "که"
       },
       {
        "chord": "C#",
@@ -284,8 +365,18 @@
        "text": "میکنی ... بی معرفت بگو به من رو"
       },
       {
-       "chord": "D#m-A#m-C#",
-       "text": "قلب کی حساب میکنی"
+       "chord": "D#m",
+       "text": "قلب",
+       "oneBeat": true
+      },
+      {
+       "chord": "A#m",
+       "text": "کی",
+       "oneBeat": true
+      },
+      {
+       "chord": "C#",
+       "text": "حساب میکنی"
       }
      ]
     }
@@ -305,23 +396,5 @@
     }
    ]
   }
- ],
- "sheetImagesByTranspose": {
-  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
- },
- "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
- "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgm1120.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. Embed ONLY the exact URL copied verbatim from sheetImagesByTranspose in this fetched JSON, unchanged, as ![برگه آکورد گیتارکینگ](<exact URL>). Never build/shorten/re-encode it yourself."
+ ]
 }

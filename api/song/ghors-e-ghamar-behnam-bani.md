@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، F#، C#، G#، B
 - صفحه: https://pvwvuow.github.io/guitarking/song/ghors-e-ghamar-behnam-bani/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/ghors-e-ghamar-behnam-bani.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/ghors-e-ghamar-behnam-bani?transpose=0&sheet=1
 
 ```
 [بند ۱]

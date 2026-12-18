@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، F#m، G، A، F#، D، Em
 - صفحه: https://pvwvuow.github.io/guitarking/song/asheghaneh-farzad-farzin/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/asheghaneh-farzad-farzin.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/asheghaneh-farzad-farzin?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -1,6 +1,6 @@
 آکورد آهنگ عطر موهات از بابک جهانبخش
 گام: G#m
-https://pvwvuow.github.io/guitarking/song/atre-moohat/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/atre-moohat/
 
 [اینترو]
 G#m  E  G#m  E
@@ -53,3 +53,5 @@ B  C#m  B  A  E  F#m
 [اوترو]
 G#m
 —
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/atre-moohat/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

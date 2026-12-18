@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، B، A، G#
 - صفحه: https://pvwvuow.github.io/guitarking/song/behet-ghol-midam/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/behet-ghol-midam.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/behet-ghol-midam?transpose=0&sheet=1
 
 ```
 [ورس ۱]

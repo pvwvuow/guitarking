@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، G، Fm، Gm
 - صفحه: https://pvwvuow.github.io/guitarking/song/ashoob-mehdi-yarrahi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/ashoob-mehdi-yarrahi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/ashoob-mehdi-yarrahi?transpose=0&sheet=1
 
 ```
 [بند ۱]
