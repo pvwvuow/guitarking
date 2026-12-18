@@ -1,0 +1,289 @@
+{
+ "slug": "gmc100",
+ "title": "Ateşle Oynama",
+ "artist": "Erol Evgin ft Sıla",
+ "titleEn": "Atesle Oynama",
+ "artistEn": "Erol Evgin ft Sila",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "Em",
+  "A",
+  "Bm",
+  "G",
+  "F#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc100/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc100",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/erol-evgin-sila/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc100.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "Sevgilim sen ve ben bu sevgiden Çok ayrı şeyler anlı yoruz",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Sevgilim sen ve"
+      },
+      {
+       "chord": "Em",
+       "text": "ben bu sevgiden"
+      },
+      {
+       "chord": "F#m",
+       "text": "Çok ayrı"
+      },
+      {
+       "chord": "F#m",
+       "text": "şeyler"
+      },
+      {
+       "chord": "Em",
+       "text": "anlı"
+      },
+      {
+       "chord": "F#m",
+       "text": "yoruz"
+      }
+     ]
+    },
+    {
+     "text": "Sen güce bense aşka aşığız Bu yüzden anla şa mıyoruz",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "Sen güce bense aşka aşığız"
+      },
+      {
+       "chord": "Bm",
+       "text": "Bu yüzden"
+      },
+      {
+       "chord": "A",
+       "text": "anla"
+      },
+      {
+       "chord": "G",
+       "text": "şa"
+      },
+      {
+       "chord": "F#m",
+       "text": "mıyoruz"
+      }
+     ]
+    },
+    {
+     "text": "İçimden kos kocaman bir yer Sana da başkalarına da yeter",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "İçimden kos"
+      },
+      {
+       "chord": "Em",
+       "text": "kocaman"
+      },
+      {
+       "chord": "F#m",
+       "text": "bir yer"
+      },
+      {
+       "chord": "F#m",
+       "text": "Sana da"
+      },
+      {
+       "chord": "Em",
+       "text": "başkalarına da"
+      },
+      {
+       "chord": "F#m",
+       "text": "yeter"
+      }
+     ]
+    },
+    {
+     "text": "Bu yürek aşkla ölür bin defa Bin defa doğar aşkla yeniden",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "Bu yürek aşkla ölür bin defa"
+      },
+      {
+       "chord": "Bm",
+       "text": "Bin defa"
+      },
+      {
+       "chord": "A",
+       "text": "doğar"
+      },
+      {
+       "chord": "G",
+       "text": "aşkla"
+      },
+      {
+       "chord": "F#m",
+       "text": "yeniden"
+      }
+     ]
+    },
+    {
+     "text": "Gelir geçer ne sevdalar Değişir her şey değişir insan",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "Gelir geçer ne sevdalar"
+      },
+      {
+       "chord": "A",
+       "text": "Değişir"
+      },
+      {
+       "chord": "G",
+       "text": "her şey değişir"
+      },
+      {
+       "chord": "F#m",
+       "text": "insan"
+      }
+     ]
+    },
+    {
+     "text": "Seneler sonra utanır herkes Bu boş anlamsız küçük oyunlardan",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "Seneler sonra"
+      },
+      {
+       "chord": "Em",
+       "text": "utanır herkes"
+      },
+      {
+       "chord": "Bm",
+       "text": "Bu boş anlamsız küçük"
+      },
+      {
+       "chord": "F#",
+       "text": "oyunlardan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "Ateşle oynama, ateşle oynama Sonunda ellerin, dillerin yanacak",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "Ateşle oynama,"
+      },
+      {
+       "chord": "F#m",
+       "text": "ateşle oynama"
+      },
+      {
+       "chord": "Em",
+       "text": "Sonunda ellerin, dillerin"
+      },
+      {
+       "chord": "F#m",
+       "text": "yanacak"
+      }
+     ]
+    },
+    {
+     "text": "Dilersen gel beni bir kere daha vur Vurduğun yerlerde güller açacak",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "Dilersen gel beni"
+      },
+      {
+       "chord": "F#m",
+       "text": "bir kere daha vur"
+      },
+      {
+       "chord": "Em",
+       "text": "Vurduğun yerlerde güller"
+      },
+      {
+       "chord": "F#m",
+       "text": "açacak"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "Sevgilim anlamsız bu savaş Savaşlardan daha güçlüdür aşk",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Sevgilim anlamsız"
+      },
+      {
+       "chord": "Em",
+       "text": "bu savaş"
+      },
+      {
+       "chord": "F#m",
+       "text": "Savaşlardan"
+      },
+      {
+       "chord": "F#m",
+       "text": "daha"
+      },
+      {
+       "chord": "Em",
+       "text": "güçlüdür"
+      },
+      {
+       "chord": "F#m",
+       "text": "aşk"
+      }
+     ]
+    },
+    {
+     "text": "Bitecek kavgalar bitecek bu hayat Sevgilim bizi aşk kurtaracak",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "Bitecek kavgalar bitecek bu hayat"
+      },
+      {
+       "chord": "Bm",
+       "text": "Sevgilim"
+      },
+      {
+       "chord": "A",
+       "text": "bizi"
+      },
+      {
+       "chord": "G",
+       "text": "aşk"
+      },
+      {
+       "chord": "F#m",
+       "text": "kurtaracak"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

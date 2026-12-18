@@ -1,0 +1,232 @@
+{
+ "slug": "gm35",
+ "title": "دیوونه ی دوست داشتنی",
+ "artist": "علیرضا طلیسچی",
+ "titleEn": "Divoone-ye Doost Dashtani",
+ "artistEn": "Alireza Talischi",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "G",
+  "Bm",
+  "A",
+  "Em",
+  "D"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm35/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm35",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/alireza-talischi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm35.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "رفت قلبم ضعف کردم واسه خندت عشقم بس که شیرینی میخندم دل کندم از همه از قلبم کاشکی ببینی — — —",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "رفت قلبم"
+      },
+      {
+       "chord": "G",
+       "text": "ضعف کردم"
+      },
+      {
+       "chord": "F#m",
+       "text": "واسه خندت"
+      },
+      {
+       "chord": "G",
+       "text": "عشقم"
+      },
+      {
+       "chord": "Bm",
+       "text": "بس که"
+      },
+      {
+       "chord": "A",
+       "text": "شیرینی"
+      },
+      {
+       "chord": "G",
+       "text": "میخندم"
+      },
+      {
+       "chord": "F#m",
+       "text": "دل کندم"
+      },
+      {
+       "chord": "G",
+       "text": "از همه"
+      },
+      {
+       "chord": "F#m",
+       "text": "از قلبم"
+      },
+      {
+       "chord": "G",
+       "text": "کاشکی"
+      },
+      {
+       "chord": "Bm",
+       "text": "ببینی"
+      },
+      {
+       "chord": "A",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "F#m",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "آخه چشمات دیوونه خونس آخه دیوونه دور از تو که نداریم اصلا نمیشه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "آخه چشمات دیوونه خونس"
+      },
+      {
+       "chord": "F#m",
+       "text": "آخه دیوونه دور از تو"
+      },
+      {
+       "chord": "G",
+       "text": "که نداریم"
+      },
+      {
+       "chord": "F#m",
+       "text": "اصلا نمیشه"
+      }
+     ]
+    },
+    {
+     "text": "تو نمیخوای جدا شی تو که یه دونه باشی بمونی واسه قلبم همیشه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تو نمیخوای جدا شی"
+      },
+      {
+       "chord": "F#m",
+       "text": "تو که یه دونه باشی"
+      },
+      {
+       "chord": "G",
+       "text": "بمونی واسه"
+      },
+      {
+       "chord": "A",
+       "text": "قلبم"
+      },
+      {
+       "chord": "Bm",
+       "text": "همیشه"
+      }
+     ]
+    },
+    {
+     "text": "دیوونه ی دوست داشتنی از دلم کاش نری خواستی کم باش ولی باش",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دیوونه ی دوست داشتنی"
+      },
+      {
+       "chord": "G",
+       "text": "از دلم کاش نری"
+      },
+      {
+       "chord": "Em",
+       "text": "خواستی کم باش"
+      },
+      {
+       "chord": "F#m",
+       "text": "ولی باش"
+      }
+     ]
+    },
+    {
+     "text": "دیوونه میخوادت دلم میوفته کارت به من راضی نشی کاش برم کاش",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "دیوونه میخوادت دلم"
+      },
+      {
+       "chord": "F#m",
+       "text": "میوفته کارت به من"
+      },
+      {
+       "chord": "D",
+       "text": "راضی نشی"
+      },
+      {
+       "chord": "Em",
+       "text": "کاش برم کاش"
+      }
+     ]
+    },
+    {
+     "text": "از دنیا برام عشق تو بسه بس هر چیش موند دیگه مال تو شه نفس",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "از دنیا برام عشق تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "بسه بس هر چیش"
+      },
+      {
+       "chord": "G",
+       "text": "موند دیگه مال تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "شه نفس"
+      }
+     ]
+    },
+    {
+     "text": "میمیرم که تو دیوونگی کنی آخر این دلو دیوووونه میکنی —",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "میمیرم که تو دیوونگی"
+      },
+      {
+       "chord": "F#m",
+       "text": "کنی آخر این دلو"
+      },
+      {
+       "chord": "G",
+       "text": "دیوووونه"
+      },
+      {
+       "chord": "F#m",
+       "text": "میکنی"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

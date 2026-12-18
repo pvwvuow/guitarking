@@ -1,0 +1,133 @@
+{
+ "slug": "gmc161",
+ "title": "میتونی میبری دل منو",
+ "artist": "حمید عسکری",
+ "titleEn": "Mitooni Mibari Del-e Mano",
+ "artistEn": "Hamid Askari",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G#m",
+  "D#m",
+  "C#m",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc161/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc161",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-askari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc161.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نگات گیرایی داره دلم هی کم میاره یه جادوی عجیبی توی چشمات داری",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "نگات گیرایی داره دلم هی کم میاره"
+      },
+      {
+       "chord": "D#m",
+       "text": "یه جادوی عجیبی توی چشمات داری"
+      }
+     ]
+    },
+    {
+     "text": "شدی دلداره دلم باهات کار داره دلم ... یه کاری کن عزیزم به تو بیماره دلم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "شدی دلداره دلم باهات کار داره دلم ..."
+      },
+      {
+       "chord": "D#m",
+       "text": "یه کاری کن عزیزم به تو بیماره دلم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "میتونی میبری دل منو قلب عاقل منو ... ای به قربون اون چشمات که میکنه از جا دلمو",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "میتونی میبری دل منو قلب عاقل منو ..."
+      },
+      {
+       "chord": "D#m",
+       "text": "ای به قربون اون چشمات که میکنه از جا دلمو"
+      }
+     ]
+    },
+    {
+     "text": "آخه انقده خوشگلی که ندیدم آخه اینجوری که درست همونجوری که میخوام",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "آخه انقده خوشگلی که ندیدم"
+      },
+      {
+       "chord": "D#m",
+       "text": "آخه اینجوری که درست همونجوری که میخوام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "حتی فکرتم منو میکشه میگیره خوابو از چشمام",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "حتی فکرتم منو میکشه"
+      },
+      {
+       "chord": "D#m",
+       "text": "میگیره خوابو از چشمام"
+      }
+     ]
+    },
+    {
+     "text": "دست من نیست آخه بد خوشگلی لعنتی میخوامت قد دنیا",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "دست من نیست آخه بد خوشگلی"
+      },
+      {
+       "chord": "D#m",
+       "text": "لعنتی میخوامت قد دنیا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «میتونی میبری دل منو»",
+   "lines": [
+    {
+     "text": "میتونی میبری دل منو ....",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "میتونی میبری دل منو ...."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "gm44",
+ "title": "دلبر جان",
+ "artist": "شهاب مظفری",
+ "titleEn": "Delbar Jan",
+ "artistEn": "Shahab Mozaffari",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "G#m",
+  "F#m",
+  "A",
+  "B",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm44/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm44",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shahab-mozaffari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm44.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "به تو دلم خوشه دلبر جان چشات منو میکشه دلبر جان",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "به تو دلم خوشه دلبر"
+      },
+      {
+       "chord": "G#m",
+       "text": "جان چشات منو میکشه"
+      },
+      {
+       "chord": "C#m",
+       "text": "دلبر جان"
+      }
+     ]
+    },
+    {
+     "text": "یه کاری کن منو آروم شم آره همین حالا وقتشه دلبر جان",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "یه کاری کن منو آروم"
+      },
+      {
+       "chord": "F#m",
+       "text": "شم آره همین حالا وقتشه"
+      },
+      {
+       "chord": "C#m",
+       "text": "دلبر جان"
+      }
+     ]
+    },
+    {
+     "text": "مت به قصه شیرینی که داری نه نه دل من می‌شینی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "مت به قصه شیرینی"
+      },
+      {
+       "chord": "G#m",
+       "text": "که داری نه نه دل من می‌شینی"
+      }
+     ]
+    },
+    {
+     "text": "نگاتو برندار از چشمام آخه تو داری حالمو می‌بینی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نگاتو برندار از چشمام"
+      },
+      {
+       "chord": "F#m",
+       "text": "آخه تو داری حالمو می‌بینی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "ای دل تو مال خودم هی ای من میام فقط بگو کی دوس دارم ببینمت هی دلبر جان",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "ای دل تو مال خودم هی"
+      },
+      {
+       "chord": "A",
+       "text": "ای من میام فقط بگو کی"
+      },
+      {
+       "chord": "C#m",
+       "text": "دوس دارم ببینمت هی"
+      },
+      {
+       "chord": "A",
+       "text": "دلبر جان"
+      },
+      {
+       "chord": "B",
+       "text": ""
+      },
+      {
+       "chord": "C#m",
+       "text": ""
+      },
+      {
+       "chord": "G#m",
+       "text": ""
+      },
+      {
+       "chord": "C#m",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "لاقل بهتر از دو نفر آخری تو نفر آخری دلبر جان",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "لاقل بهتر از دو نفر آخری"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو نفر آخری دلبر جان"
+      }
+     ]
+    },
+    {
+     "text": "آروم جونمی تو یکی به دونمی اونی که میدونمی دلبر جان",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "آروم جونمی تو یکی"
+      },
+      {
+       "chord": "G#m",
+       "text": "به دونمی اونی که میدونمی دلبر جان"
+      }
+     ]
+    },
+    {
+     "text": "↻ تکرار «ای دل تو مال خودم هی...»",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «ای دل تو مال خودم هی...»"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

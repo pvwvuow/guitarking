@@ -1,0 +1,258 @@
+{
+ "slug": "gm1315",
+ "title": "نگار",
+ "artist": "رضا بهرام",
+ "titleEn": "Negar",
+ "artistEn": "Reza Bahram",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "G#m",
+  "B",
+  "A",
+  "C#",
+  "F#m",
+  "C#m",
+  "G#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1315/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1315",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-bahram/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1315.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "رخ مستش به خدا دلارو داغون میکنه نگاش چیکارا میکنه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "رخ مستش به خدا دلارو داغون میکنه"
+      },
+      {
+       "chord": "B",
+       "text": "نگاش"
+      },
+      {
+       "chord": "A",
+       "text": "چیکارا میکنه"
+      }
+     ]
+    },
+    {
+     "text": "یه قشون پشت سرش جنگ میکنه جون دلم نگاش چی کارا میکنه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "یه قشون پشت سرش جنگ میکنه جون دلم"
+      },
+      {
+       "chord": "B",
+       "text": "نگاش چی"
+      },
+      {
+       "chord": "A",
+       "text": "کارا میکنه"
+      }
+     ]
+    },
+    {
+     "text": "نگار دردت نبینم نگارم مه جبینم نگار جون دلم محرم بشی دستت بگیرم",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "نگار"
+      },
+      {
+       "chord": "G#m",
+       "text": "دردت نبینم"
+      },
+      {
+       "chord": "C#",
+       "text": "نگارم"
+      },
+      {
+       "chord": "G#m",
+       "text": "مه جبینم"
+      },
+      {
+       "chord": "C#",
+       "text": "نگار"
+      },
+      {
+       "chord": "G#m",
+       "text": "جون دلم"
+      },
+      {
+       "chord": "A",
+       "text": "محرم بشی"
+      },
+      {
+       "chord": "F#m",
+       "text": "دستت"
+      },
+      {
+       "chord": "G#m",
+       "text": "بگیرم"
+      }
+     ]
+    },
+    {
+     "text": "این یار دل نداره همش سر به سرم میذاره با اون ناز و اداهاش صدای پاهاش چی بر سرم میاره —",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "این یار"
+      },
+      {
+       "chord": "G#m",
+       "text": "دل نداره"
+      },
+      {
+       "chord": "C#m",
+       "text": "همش سر"
+      },
+      {
+       "chord": "G#m",
+       "text": "به سرم"
+      },
+      {
+       "chord": "C#m",
+       "text": "میذاره با اون"
+      },
+      {
+       "chord": "B",
+       "text": "ناز و اداهاش"
+      },
+      {
+       "chord": "A",
+       "text": "صدای پاهاش چی"
+      },
+      {
+       "chord": "C#m",
+       "text": "بر سرم"
+      },
+      {
+       "chord": "G#m",
+       "text": "میاره"
+      },
+      {
+       "chord": "F#m",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "دلتنگ یارم ولی یار نمیاد سراغم هر شب به یادشم و یار نمیاد سراغم — — —",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دلتنگ"
+      },
+      {
+       "chord": "G#m",
+       "text": "یارم ولی"
+      },
+      {
+       "chord": "C#m",
+       "text": "یار نمیاد"
+      },
+      {
+       "chord": "G#m",
+       "text": "سراغم هر"
+      },
+      {
+       "chord": "C#m",
+       "text": "شب به یادشم و"
+      },
+      {
+       "chord": "B",
+       "text": "یار نمیاد"
+      },
+      {
+       "chord": "A",
+       "text": "سراغم"
+      },
+      {
+       "chord": "C#m",
+       "text": "—"
+      },
+      {
+       "chord": "G#m",
+       "text": "—"
+      },
+      {
+       "chord": "F#m",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "با تاب مژگونش دل شده حیرونش منو میکشه دلبر میرم به دیدارش با ناز اطوارش دلو میکنه پرپر",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "با تاب"
+      },
+      {
+       "chord": "B",
+       "text": "مژگونش"
+      },
+      {
+       "chord": "C#m",
+       "text": "دل شده"
+      },
+      {
+       "chord": "A",
+       "text": "حیرونش"
+      },
+      {
+       "chord": "G#m",
+       "text": "منو میکشه دلبر"
+      },
+      {
+       "chord": "G#",
+       "text": "میرم به"
+      },
+      {
+       "chord": "B",
+       "text": "دیدارش با"
+      },
+      {
+       "chord": "C#m",
+       "text": "ناز اطوارش"
+      },
+      {
+       "chord": "A",
+       "text": "دلو میکنه"
+      },
+      {
+       "chord": "G#m",
+       "text": "پرپر"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «نگار دردت نبینم»",
+   "lines": [
+    {
+     "text": "نگار دردت نبینم …",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "نگار دردت نبینم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

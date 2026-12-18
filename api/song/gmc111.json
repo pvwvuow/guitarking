@@ -1,0 +1,279 @@
+{
+ "slug": "gmc111",
+ "title": "آهای خبردار",
+ "artist": "همایون شجریان",
+ "titleEn": "Ahay Khabardar",
+ "artistEn": "Homayoun Shajarian",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm-Eb-Cm",
+  "Cm",
+  "Eb",
+  "Ab",
+  "Bb",
+  "Cm-Fm",
+  "Cm-Eb",
+  "Fm",
+  "Cm-Bb",
+  "Gm",
+  "Cm-Ab",
+  "Bb-Ab"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc111/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc111",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/homayoun-shajarian/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc111.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آهای خبردار مستی یا هوشیار خوابی یا بیدار خوابی یا بیدار",
+     "segments": [
+      {
+       "chord": "Cm-Eb-Cm",
+       "text": "آهای خبردار"
+      },
+      {
+       "chord": "Cm-Eb-Cm",
+       "text": "مستی یا هوشیار"
+      },
+      {
+       "chord": "Cm-Eb-Cm",
+       "text": "خوابی یا بیدار"
+      },
+      {
+       "chord": "Cm-Eb-Cm",
+       "text": "خوابی یا بیدار"
+      }
+     ]
+    },
+    {
+     "text": "تو شب سیاه تو شب تاریک از چپ و از راست از دور و نزدیک",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو شب سیاه تو شب تاریک"
+      },
+      {
+       "chord": "Eb",
+       "text": "از چپ و از راست"
+      },
+      {
+       "chord": "Cm",
+       "text": "از دور و نزدیک"
+      }
+     ]
+    },
+    {
+     "text": "یه نفر داره جار میزنه جار آهای غمی که مثل یه بختک رو سینه‌ی من شده ای آوار",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "یه نفر داره جار میزنه جار"
+      },
+      {
+       "chord": "Ab",
+       "text": "آهای غمی که مثل یه بختک"
+      },
+      {
+       "chord": "Bb",
+       "text": "رو سینه‌ی من"
+      },
+      {
+       "chord": "Cm-Fm",
+       "text": "شده ای آوار"
+      }
+     ]
+    },
+    {
+     "text": "از گلوی من دستاتو بردار دستاتو بردار از گلوی من از گلوی من دستاتو بردار",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "از گلوی من"
+      },
+      {
+       "chord": "Bb",
+       "text": "دستاتو بردار"
+      },
+      {
+       "chord": "Ab",
+       "text": "دستاتو بردار"
+      },
+      {
+       "chord": "Cm",
+       "text": "از گلوی من"
+      },
+      {
+       "chord": "Eb",
+       "text": "از گلوی من"
+      },
+      {
+       "chord": "Cm",
+       "text": "دستاتو بردار"
+      }
+     ]
+    },
+    {
+     "text": "کوچه‌های شهر پر ولگرده دل پره درده شهر پره مردو پره نامرده",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "کوچه‌های شهر"
+      },
+      {
+       "chord": "Eb",
+       "text": "پر ولگرده"
+      },
+      {
+       "chord": "Bb",
+       "text": "دل پره درده"
+      },
+      {
+       "chord": "Ab",
+       "text": "شهر پره مردو"
+      },
+      {
+       "chord": "Cm-Fm",
+       "text": "پره نامرده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "آهای خبردار آهای خبردار باغ داریم تا باغ یکی غرق گل یکی پره خار",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "آهای خبردار"
+      },
+      {
+       "chord": "Eb",
+       "text": "آهای خبردار"
+      },
+      {
+       "chord": "Cm",
+       "text": "باغ داریم تا باغ"
+      },
+      {
+       "chord": "Cm-Eb",
+       "text": "یکی غرق گل یکی پره خار"
+      }
+     ]
+    },
+    {
+     "text": "مرد داریم تا مرد یکی سر کار یکی سر بار آهای خبردار یکی سر دار",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "مرد داریم تا مرد"
+      },
+      {
+       "chord": "Ab",
+       "text": "یکی سر کار"
+      },
+      {
+       "chord": "Fm",
+       "text": "یکی سر بار آهای خبردار"
+      },
+      {
+       "chord": "Cm-Bb",
+       "text": "یکی سر دار"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "توی کوچه‌ها یه نسیم رفته پی ولگردی توی باغچه‌ها پاییز اومده پی نامردی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "توی کوچه‌ها"
+      },
+      {
+       "chord": "Fm",
+       "text": "یه نسیم رفته"
+      },
+      {
+       "chord": "Cm-Ab",
+       "text": "پی ولگردی"
+      },
+      {
+       "chord": "Gm",
+       "text": "توی باغچه‌ها"
+      },
+      {
+       "chord": "Fm",
+       "text": "پاییز اومده"
+      },
+      {
+       "chord": "Cm-Ab",
+       "text": "پی نامردی"
+      }
+     ]
+    },
+    {
+     "text": "توی آسمون ماه و دق میده ماه و دق میده درد بی‌دردی",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "توی آسمون"
+      },
+      {
+       "chord": "Bb-Ab",
+       "text": "ماه و دق میده"
+      },
+      {
+       "chord": "Ab-Bb",
+       "text": "ماه و دق میده"
+      },
+      {
+       "chord": "Cm-Ab",
+       "text": "درد بی‌دردی"
+      }
+     ]
+    },
+    {
+     "text": "پاییز اومده پاییز اومده پی نامردی یه نسیم رفته پی ولگردی",
+     "segments": [
+      {
+       "chord": "Bb-Ab",
+       "text": "پاییز اومده"
+      },
+      {
+       "chord": "Ab-Bb",
+       "text": "پاییز اومده"
+      },
+      {
+       "chord": "Cm-Ab",
+       "text": "پی نامردی"
+      },
+      {
+       "chord": "Ab-Bb",
+       "text": "یه نسیم رفته"
+      },
+      {
+       "chord": "Gm-Ab",
+       "text": "پی ولگردی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

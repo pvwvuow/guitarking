@@ -1,0 +1,204 @@
+{
+ "slug": "gmc114",
+ "title": "گمونم",
+ "artist": "رضا صادقی",
+ "titleEn": "Gamoonam",
+ "artistEn": "Reza Sadeghi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Fm",
+  "G",
+  "Ab",
+  "Gm-Fm-Gm-Ab-Bb",
+  "Fm-Gm-Ab",
+  "Fm-G",
+  "Bb-Ab-Bb",
+  "Eb-Fm",
+  "Cm-Gm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc114/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc114",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc114.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "گمونم یه روزی دلم پای عشقت بمیره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "گمونم"
+      },
+      {
+       "chord": "Fm",
+       "text": "یه روزی دلم پای عشقت بمیره"
+      }
+     ]
+    },
+    {
+     "text": "میدونم جوونیم داره پای عشق تو میره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "میدونم"
+      },
+      {
+       "chord": "Ab",
+       "text": "جوونیم داره پای عشق تو میره"
+      }
+     ]
+    },
+    {
+     "text": "میترسم کنارم نباشی و بارون بگیره میترسم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "میترسم"
+      },
+      {
+       "chord": "Ab",
+       "text": "کنارم نباشی و"
+      },
+      {
+       "chord": "G",
+       "text": "بارون بگیره"
+      },
+      {
+       "chord": "Cm",
+       "text": "میترسم"
+      }
+     ]
+    },
+    {
+     "text": "نگفتی یه روزی میاد بی تو گریه‌ام بگیره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نگفتی"
+      },
+      {
+       "chord": "Fm",
+       "text": "یه روزی میاد بی تو گریه‌ام بگیره"
+      }
+     ]
+    },
+    {
+     "text": "نگفتی دیگه خاطرات تو یادم نمیره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "نگفتی"
+      },
+      {
+       "chord": "Ab",
+       "text": "دیگه خاطرات تو یادم نمیره"
+      }
+     ]
+    },
+    {
+     "text": "نگفتی دلم تویه تنهایی باید بمیره نگفتی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "نگفتی"
+      },
+      {
+       "chord": "Ab",
+       "text": "دلم تویه تنهایی"
+      },
+      {
+       "chord": "G",
+       "text": "باید بمیره"
+      },
+      {
+       "chord": "Cm",
+       "text": "نگفتی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "چی اومد سر من که قول داده بودم دیگه برنگردم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چی اومد"
+      },
+      {
+       "chord": "Gm-Fm-Gm-Ab-Bb",
+       "text": "سر من که قول داده بودم دیگه برنگردم"
+      }
+     ]
+    },
+    {
+     "text": "که امشب دوباره به یاد چشات گریه کردم که انگار تمومی نداره دیگه بی تو دردم",
+     "segments": [
+      {
+       "chord": "Fm-Gm-Ab",
+       "text": "که امشب دوباره به یاد چشات"
+      },
+      {
+       "chord": "Fm-G",
+       "text": "گریه کردم"
+      },
+      {
+       "chord": "Bb-Ab-Bb",
+       "text": "که انگار تمومی نداره"
+      },
+      {
+       "chord": "Eb-Fm",
+       "text": "دیگه بی تو دردم"
+      }
+     ]
+    },
+    {
+     "text": "یه امشب چی میشه سرم رو روی شونه‌ی تو بذارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "یه امشب"
+      },
+      {
+       "chord": "Gm-Fm-Gm-Ab-Bb",
+       "text": "چی میشه سرم رو روی شونه‌ی تو بذارم"
+      }
+     ]
+    },
+    {
+     "text": "سرم رو دیگه از روی شونه‌هات بر ندارم یجوری بخوابم که یادم بره روزگارم",
+     "segments": [
+      {
+       "chord": "Fm-Gm-Ab",
+       "text": "سرم رو دیگه از روی شونه‌هات"
+      },
+      {
+       "chord": "Fm-G",
+       "text": "بر ندارم"
+      },
+      {
+       "chord": "Bb-Ab-Bb",
+       "text": "یجوری بخوابم که یادم بره"
+      },
+      {
+       "chord": "Cm-Gm",
+       "text": "روزگارم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "slug": "gmc14",
+ "title": "بارون نم نم",
+ "artist": "محمد علیزاده",
+ "titleEn": "Baroon Nam Nam",
+ "artistEn": "Mohammad Alizadeh",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Em",
+  "Dm",
+  "G",
+  "A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc14/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc14",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-alizadeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc14.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "همه زندگیم رفت از زندگیم رو لب هام فقط آه و افسوس دارم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "همه"
+      },
+      {
+       "chord": "Em",
+       "text": "زندگیم"
+      },
+      {
+       "chord": "Am",
+       "text": "رفت از"
+      },
+      {
+       "chord": "Am",
+       "text": "زندگیم رو"
+      },
+      {
+       "chord": "Em",
+       "text": "لب هام فقط"
+      },
+      {
+       "chord": "Dm",
+       "text": "آه و افسوس دارم"
+      }
+     ]
+    },
+    {
+     "text": "اگه آخرین روزه پس واسه چی مثل روز اول تو رو دوست دارم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "اگه"
+      },
+      {
+       "chord": "A",
+       "text": "آخرین"
+      },
+      {
+       "chord": "Dm",
+       "text": "روزه پس واسه"
+      },
+      {
+       "chord": "Em",
+       "text": "چی مثل روز اول"
+      },
+      {
+       "chord": "Am",
+       "text": "تو رو دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "اگه آخرین روزه پس واسه چی مثل روز اول میمیرم برات",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اگه"
+      },
+      {
+       "chord": "Em",
+       "text": "آخرین"
+      },
+      {
+       "chord": "Am",
+       "text": "روزه"
+      },
+      {
+       "chord": "Am",
+       "text": "پس واسه"
+      },
+      {
+       "chord": "Em",
+       "text": "چی مثل روز اول"
+      },
+      {
+       "chord": "Dm",
+       "text": "میمیرم برات"
+      }
+     ]
+    },
+    {
+     "text": "تو حق منی از همه زندگی ولی حق ندارم بمونم باهات",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تو"
+      },
+      {
+       "chord": "A",
+       "text": "حق"
+      },
+      {
+       "chord": "Dm",
+       "text": "منی از همه"
+      },
+      {
+       "chord": "Em",
+       "text": "زندگی ولی حق ندارم"
+      },
+      {
+       "chord": "Am",
+       "text": "بمونم باهات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بارون نم نم اومد و رو قلب من غم اومد و من دیگه دخلم اومد و",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بارون نم نم"
+      },
+      {
+       "chord": "Em",
+       "text": "اومد و"
+      },
+      {
+       "chord": "Am",
+       "text": "رو قلب من"
+      },
+      {
+       "chord": "Em",
+       "text": "غم اومد و من دیگه"
+      },
+      {
+       "chord": "G",
+       "text": "دخلم"
+      },
+      {
+       "chord": "Dm",
+       "text": "اومد و"
+      }
+     ]
+    },
+    {
+     "text": "ازت خبر نیست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ازت خبر نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خیلی چیزا بود که بگم دردامو ریختم تو خودم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "خیلی"
+      },
+      {
+       "chord": "Em",
+       "text": "چیزا بود که"
+      },
+      {
+       "chord": "Am",
+       "text": "بگم دردامو"
+      },
+      {
+       "chord": "Em",
+       "text": "ریختم تو خودم"
+      }
+     ]
+    },
+    {
+     "text": "تنهام گذاشتی له شدم ازت خبر نیست که نیست",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تنهام"
+      },
+      {
+       "chord": "Dm",
+       "text": "گذاشتی له شدم"
+      },
+      {
+       "chord": "Am",
+       "text": "ازت خبر نیست که نیست"
+      }
+     ]
+    },
+    {
+     "text": "من عشقو فقط با تو میشناختم تو فکرم چه رویایی ساختم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من"
+      },
+      {
+       "chord": "Em",
+       "text": "عشقو"
+      },
+      {
+       "chord": "Am",
+       "text": "فقط با تو"
+      },
+      {
+       "chord": "Em",
+       "text": "میشناختم تو فکرم"
+      },
+      {
+       "chord": "Dm",
+       "text": "چه رویایی"
+      },
+      {
+       "chord": "Em",
+       "text": "ساختم"
+      }
+     ]
+    },
+    {
+     "text": "تا دستای تو خیلی راهی نبود ولی باختم عشقو بدم باختم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تا دستای تو خیلی راهی نبود ولی"
+      },
+      {
+       "chord": "G",
+       "text": "باختم عشقو"
+      },
+      {
+       "chord": "Am",
+       "text": "بدم باختم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

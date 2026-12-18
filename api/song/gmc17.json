@@ -1,0 +1,277 @@
+{
+ "slug": "gmc17",
+ "title": "عادلانه نیست",
+ "artist": "رضا بهرام",
+ "titleEn": "Adelaneh Nist",
+ "artistEn": "Reza Bahram",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "Bm",
+  "Em",
+  "A",
+  "G",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc17/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc17",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-bahram/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc17.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "عادلانه نیست بی تو سر کنم بی هوای تو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "عادلانه نیست"
+      },
+      {
+       "chord": "Bm",
+       "text": "بی تو"
+      },
+      {
+       "chord": "Em",
+       "text": "سر کنم بی"
+      },
+      {
+       "chord": "F#m",
+       "text": "هوای تو"
+      }
+     ]
+    },
+    {
+     "text": "عادلانه نیست دوریه من از دستای تو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "عادلانه نیست"
+      },
+      {
+       "chord": "A",
+       "text": "دوریه من"
+      },
+      {
+       "chord": "G",
+       "text": "از دستای"
+      },
+      {
+       "chord": "F#m",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "عادلانه نیست من بمانم و حسرت مدام",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "عادلانه نیست"
+      },
+      {
+       "chord": "Bm",
+       "text": "من بمانم"
+      },
+      {
+       "chord": "G",
+       "text": "و حسرت"
+      },
+      {
+       "chord": "F#m",
+       "text": "مدام"
+      }
+     ]
+    },
+    {
+     "text": "عادلانه نیست قسمتم از این عشق نا تمام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "عادلانه نیست"
+      },
+      {
+       "chord": "A",
+       "text": "قسمتم از این"
+      },
+      {
+       "chord": "G",
+       "text": "عشق نا"
+      },
+      {
+       "chord": "F#m",
+       "text": "تمام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "هم مسیر من حال زندگی رو به راه نیست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "هم مسیر من"
+      },
+      {
+       "chord": "A",
+       "text": "حال زندگی"
+      },
+      {
+       "chord": "G",
+       "text": "رو به راه"
+      },
+      {
+       "chord": "F#m",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "هم مسیر من حق ما دوتا درد و آه نیست",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "هم مسیر من"
+      },
+      {
+       "chord": "G",
+       "text": "حق ما دوتا"
+      },
+      {
+       "chord": "F#m",
+       "text": "درد و آه نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «هم مسیر من»",
+   "lines": [
+    {
+     "text": "هم مسیر من حال زندگی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "هم مسیر من حال زندگی …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "سهم ما از این زندگی چرا عادلانه نیست",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "سهم ما از این"
+      },
+      {
+       "chord": "Em",
+       "text": "زندگی"
+      },
+      {
+       "chord": "Bm",
+       "text": "چرا عادلانه"
+      },
+      {
+       "chord": "F#m",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "بی تو این شب ناتمام من عاشقانه نیست",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "بی تو این شب"
+      },
+      {
+       "chord": "Em",
+       "text": "ناتمام من"
+      },
+      {
+       "chord": "Bm",
+       "text": "عاشقانه"
+      },
+      {
+       "chord": "F#m",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "بی تو میروم جانم از سرم ای پناه من",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "بی تو میروم"
+      },
+      {
+       "chord": "Em",
+       "text": "جانم از"
+      },
+      {
+       "chord": "Bm",
+       "text": "سرم ای پناه"
+      },
+      {
+       "chord": "F#m",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "پای من بمان بی تو خسته ام تکیه گاه من",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "پای من بمان"
+      },
+      {
+       "chord": "Em",
+       "text": "بی تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "خسته ام تکیه"
+      },
+      {
+       "chord": "F#m",
+       "text": "گاه من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «هم مسیر من»",
+   "lines": [
+    {
+     "text": "هم مسیر من حال زندگی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "هم مسیر من حال زندگی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

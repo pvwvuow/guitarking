@@ -1,0 +1,251 @@
+{
+ "slug": "gmc15",
+ "title": "تنهاترین",
+ "artist": "رضا صادقی",
+ "titleEn": "Tanhaterin",
+ "artistEn": "Reza Sadeghi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Ab",
+  "Fm",
+  "Eb",
+  "Gm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc15/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc15",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc15.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نخواستم بفهمی چقدر بی قرارم نداشتم تو اون حال بمونی کنارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نخواستم بفهمی چقدر"
+      },
+      {
+       "chord": "Bb",
+       "text": "بی قرارم نداشتم تو اون حال بمونی کنارم"
+      }
+     ]
+    },
+    {
+     "text": "چجوری آخه باورت شد که دوست ندارم چرا دردمو تو نگاه ندیدی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "چجوری آخه"
+      },
+      {
+       "chord": "Bb",
+       "text": "باورت شد که دوست"
+      },
+      {
+       "chord": "Cm",
+       "text": "ندارم چرا"
+      },
+      {
+       "chord": "Bb",
+       "text": "دردمو تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "نگاه"
+      },
+      {
+       "chord": "Cm",
+       "text": "ندیدی"
+      }
+     ]
+    },
+    {
+     "text": "ندیدی که تو حسرت تو میسوزم یه روزی میفهمی چی اومد به روزم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ندیدی که تو حسرت تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "میسوزم یه روزی میفهمی چی اومد به روزم"
+      }
+     ]
+    },
+    {
+     "text": "نموندی ولی چشم به راه تو موندم هنوزم میتونم بفهمم بی من چی کشیدی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "نموندی ولی چشم"
+      },
+      {
+       "chord": "Bb",
+       "text": "به راه تو موندم"
+      },
+      {
+       "chord": "Cm",
+       "text": "هنوزم میتونم"
+      },
+      {
+       "chord": "Bb",
+       "text": "بفهمم"
+      },
+      {
+       "chord": "Ab",
+       "text": "بی من"
+      },
+      {
+       "chord": "Fm",
+       "text": "چی"
+      },
+      {
+       "chord": "Cm",
+       "text": "کشیدی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "نخواستم نخواستم که توی دلت غم بشینه نذاشتم نذاشتم کسی گریه هامو ببینه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نخواستم"
+      },
+      {
+       "chord": "Eb",
+       "text": "نخواستم که توی دلت"
+      },
+      {
+       "chord": "Gm",
+       "text": "غم بشینه"
+      },
+      {
+       "chord": "Bb",
+       "text": "نذاشتم"
+      },
+      {
+       "chord": "Fm",
+       "text": "نذاشتم کسی گریه"
+      },
+      {
+       "chord": "Ab",
+       "text": "هامو ببینه"
+      }
+     ]
+    },
+    {
+     "text": "کسی که ازت خواست بری بی تو تنهاترینه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "کسی که ازت"
+      },
+      {
+       "chord": "Cm",
+       "text": "خواست"
+      },
+      {
+       "chord": "Bb",
+       "text": "بری"
+      },
+      {
+       "chord": "Gm",
+       "text": "بی تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "تنهاترینه"
+      }
+     ]
+    },
+    {
+     "text": "چه جوری میذاشتم بمونی و پرپر شی پیشم یه جوری شکستم شکسته تر از این نمیشم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "چه جوری میذاشتم"
+      },
+      {
+       "chord": "Eb",
+       "text": "بمونی و پرپر"
+      },
+      {
+       "chord": "Gm",
+       "text": "شی پیشم یه جوری"
+      },
+      {
+       "chord": "Bb",
+       "text": "شکستم شکسته"
+      },
+      {
+       "chord": "Fm",
+       "text": "تر از این"
+      },
+      {
+       "chord": "Ab",
+       "text": "نمیشم"
+      }
+     ]
+    },
+    {
+     "text": "عزیزم دارم از نبود تو دیوونه میشم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "عزیزم"
+      },
+      {
+       "chord": "Cm",
+       "text": "دارم"
+      },
+      {
+       "chord": "Bb",
+       "text": "از نبود"
+      },
+      {
+       "chord": "Gm",
+       "text": "تو دیوونه"
+      },
+      {
+       "chord": "Fm",
+       "text": "میشم"
+      }
+     ]
+    },
+    {
+     "text": "دارم از نبود تو دیوونه میشم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "دارم از"
+      },
+      {
+       "chord": "Gm",
+       "text": "نبود تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "دیوونه میشم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

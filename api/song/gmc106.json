@@ -1,0 +1,132 @@
+{
+ "slug": "gmc106",
+ "title": "حس من",
+ "artist": "سینا شعبانخانی",
+ "titleEn": "Hesse Man",
+ "artistEn": "Sina Shabankhani",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "Em",
+  "F",
+  "E",
+  "Dm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc106/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc106",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-shabankhani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc106.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آتیشه تو قلبم گیجم هنوزم منو میخوای یا نه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آتیشه تو قلبم"
+      },
+      {
+       "chord": "G",
+       "text": "گیجم هنوزم"
+      },
+      {
+       "chord": "Em",
+       "text": "منو میخوای یا نه"
+      }
+     ]
+    },
+    {
+     "text": "آشوبه دل من قلبمو نشکن بگو میای یا نه یا نه یا نه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آشوبه دل من"
+      },
+      {
+       "chord": "G",
+       "text": "قلبمو نشکن"
+      },
+      {
+       "chord": "Em",
+       "text": "بگو میای یا نه"
+      },
+      {
+       "chord": "F",
+       "text": "یا نه"
+      },
+      {
+       "chord": "Em",
+       "text": "یا نه"
+      }
+     ]
+    },
+    {
+     "text": "رفتی ولی با رفتنت حس من کمتر نشد خواستم فراموشت کنم اما باز آخر نشد",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "رفتی ولی با رفتنت حس من کمتر نشد"
+      },
+      {
+       "chord": "G",
+       "text": "خواستم فراموشت کنم اما باز آخر نشد"
+      }
+     ]
+    },
+    {
+     "text": "گفتی که برمیگردی و قلب من باور نکرد اون خنده های آخرت حالمو بهتر نکرد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "گفتی که برمیگردی و قلب من باور نکرد"
+      },
+      {
+       "chord": "E",
+       "text": "اون خنده های آخرت حالمو بهتر نکرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "گفتم یه چند وقت بگذره که عشقت از یادم بره دیوونه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "گفتم یه چند وقت بگذره که عشقت از یادم بره"
+      },
+      {
+       "chord": "Dm",
+       "text": "دیوونه"
+      }
+     ]
+    },
+    {
+     "text": "رفتی ولی نیومدی زخمی که به قلبم زدی میمونه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "رفتی ولی نیومدی زخمی که به قلبم زدی"
+      },
+      {
+       "chord": "F",
+       "text": "میمونه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

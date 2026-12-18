@@ -1,0 +1,244 @@
+{
+ "slug": "gm1318",
+ "title": "رد پا",
+ "artist": "رضا صادقی",
+ "titleEn": "Rad-e Pa",
+ "artistEn": "Reza Sadeghi",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Em",
+  "F",
+  "G",
+  "Dm",
+  "C",
+  "E"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1318/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1318",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1318.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "کجای دلم بذارم این خاطره هاتو چجوری میشه پاک بکنم رد پاهاتو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "کجای دلم بذارم"
+      },
+      {
+       "chord": "Em",
+       "text": "این خاطره"
+      },
+      {
+       "chord": "F",
+       "text": "هاتو چجوری میشه"
+      },
+      {
+       "chord": "Em",
+       "text": "پاک بکنم رد پاهاتو"
+      }
+     ]
+    },
+    {
+     "text": "بگو به کجا برم که رو به روم نباشی کی آرزوم کنم که آرزوم نباشی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "بگو به کجا برم"
+      },
+      {
+       "chord": "F",
+       "text": "که رو به روم نباشی"
+      },
+      {
+       "chord": "Em",
+       "text": "کی آرزوم"
+      },
+      {
+       "chord": "F",
+       "text": "کنم که"
+      },
+      {
+       "chord": "Dm",
+       "text": "آرزوم"
+      },
+      {
+       "chord": "Am",
+       "text": "نباشی"
+      }
+     ]
+    },
+    {
+     "text": "کجای دلم بذارمت دلم آتیشه این دل دیوونه بی چشات آدم نمیشه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "کجای دلم بذارمت"
+      },
+      {
+       "chord": "G",
+       "text": "دلم"
+      },
+      {
+       "chord": "Am",
+       "text": "آتیشه این دل"
+      },
+      {
+       "chord": "C",
+       "text": "دیوونه بی چشات"
+      },
+      {
+       "chord": "Dm",
+       "text": "آدم نمیشه"
+      }
+     ]
+    },
+    {
+     "text": "بگو به کجا برم کجای این خیابون که بی قراری نکنم واسه دوتامون",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بگو به کجا برم"
+      },
+      {
+       "chord": "G",
+       "text": "کجای"
+      },
+      {
+       "chord": "C",
+       "text": "این خیابون"
+      },
+      {
+       "chord": "F",
+       "text": "که بی قراری نکنم"
+      },
+      {
+       "chord": "E",
+       "text": "واسه دوتامون"
+      }
+     ]
+    },
+    {
+     "text": "سلامتیت که غمت قشنگه سلامتی دلت که تیکه سنگه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سلامتیت که غمت"
+      },
+      {
+       "chord": "G",
+       "text": "قشنگه سلامتی"
+      },
+      {
+       "chord": "Em",
+       "text": "دلت که"
+      },
+      {
+       "chord": "F",
+       "text": "تیکه سنگه"
+      }
+     ]
+    },
+    {
+     "text": "خرابتم قشنگ ترین گناهم سلامتیت رفیق نیمه راهم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "خرابتم قشنگ"
+      },
+      {
+       "chord": "G",
+       "text": "ترین گناهم"
+      },
+      {
+       "chord": "Em",
+       "text": "سلامتیت"
+      },
+      {
+       "chord": "Dm",
+       "text": "رفیق"
+      },
+      {
+       "chord": "Am",
+       "text": "نیمه راهم"
+      }
+     ]
+    },
+    {
+     "text": "سلامتی دردی که از تو یادگاره درختی که شکسته تبر زدن نداره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سلامتی دردی که"
+      },
+      {
+       "chord": "F",
+       "text": "از تو یادگاره"
+      },
+      {
+       "chord": "Am",
+       "text": "درختی که"
+      },
+      {
+       "chord": "F",
+       "text": "شکسته تبر زدن نداره"
+      }
+     ]
+    },
+    {
+     "text": "همیشه یکی میره یکی میمونه تا تهش این عشق و عاشقی رو سخته بگیری سادش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "همیشه یکی میره"
+      },
+      {
+       "chord": "G",
+       "text": "یکی میمونه"
+      },
+      {
+       "chord": "Em",
+       "text": "تا تهش"
+      },
+      {
+       "chord": "F",
+       "text": "این عشق و عاشقی رو"
+      },
+      {
+       "chord": "G",
+       "text": "سخته بگیری"
+      },
+      {
+       "chord": "Em",
+       "text": "سادش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «سلامتیت که»",
+   "lines": [
+    {
+     "text": "سلامتیت که …",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سلامتیت که …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

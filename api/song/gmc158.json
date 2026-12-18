@@ -1,0 +1,147 @@
+{
+ "slug": "gmc158",
+ "title": "مادر من",
+ "artist": "خسرو شکیبایی",
+ "titleEn": "Madar-e Man",
+ "artistEn": "Khosro Shakibai",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "Dm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc158/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc158",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/khosro-shakibai/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc158.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "مادر من مادر من تو یاری و یاور من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مادر من مادر من تو"
+      },
+      {
+       "chord": "G",
+       "text": "یاری و"
+      },
+      {
+       "chord": "Dm",
+       "text": "یاور من"
+      }
+     ]
+    },
+    {
+     "text": "مادر چه مهربونه درد منو می‌دونه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مادر چه مهربونه"
+      },
+      {
+       "chord": "G",
+       "text": "درد منو"
+      },
+      {
+       "chord": "Am",
+       "text": "می‌دونه"
+      }
+     ]
+    },
+    {
+     "text": "بی عذر و بی‌بهونه قصه برام می‌خونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بی عذر و"
+      },
+      {
+       "chord": "Am",
+       "text": "بی‌بهونه"
+      },
+      {
+       "chord": "G",
+       "text": "قصه برام"
+      },
+      {
+       "chord": "Am",
+       "text": "می‌خونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "مادر مهربونم قدر تو رو می‌دونم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مادر"
+      },
+      {
+       "chord": "G",
+       "text": "مهربونم"
+      },
+      {
+       "chord": "Am",
+       "text": "قدر تو رو"
+      },
+      {
+       "chord": "G",
+       "text": "می‌دونم"
+      }
+     ]
+    },
+    {
+     "text": "تو با منی همیشه من برگم و تو ریشه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو با منی"
+      },
+      {
+       "chord": "Am",
+       "text": "همیشه من"
+      },
+      {
+       "chord": "Dm",
+       "text": "برگم و"
+      },
+      {
+       "chord": "Am",
+       "text": "تو ریشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «مادر من»",
+   "lines": [
+    {
+     "text": "مادر من مادر من تو یاری و یاور من …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "مادر من مادر من تو یاری و یاور من …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

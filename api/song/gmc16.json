@@ -1,0 +1,248 @@
+{
+ "slug": "gmc16",
+ "title": "ماه",
+ "artist": "سینا پارسیان",
+ "titleEn": "Mah",
+ "artistEn": "Sina Parsian",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Gm",
+  "Ab",
+  "Bb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc16/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc16",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-parsian/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc16.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بی آن که چیزی یادمان باشد بی آنکه حرفی در میان باشد",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بی آن که چیزی یادمان"
+      },
+      {
+       "chord": "Gm",
+       "text": "باشد بی آنکه حرفی در میان باشد"
+      }
+     ]
+    },
+    {
+     "text": "بگذر ز من بگذار تا تنها یک ماه در این آسمان باشد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "بگذر ز من"
+      },
+      {
+       "chord": "Bb",
+       "text": "بگذار تا"
+      },
+      {
+       "chord": "Cm",
+       "text": "تنها"
+      },
+      {
+       "chord": "Ab",
+       "text": "یک ماه در این"
+      },
+      {
+       "chord": "Gm",
+       "text": "آسمان باشد"
+      }
+     ]
+    },
+    {
+     "text": "تقدیر من این است راهی نیست عشقی که گاهی هست گاهی نیست",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تقدیر من این است راهی"
+      },
+      {
+       "chord": "Gm",
+       "text": "نیست عشقی که گاهی هست گاهی نیست"
+      }
+     ]
+    },
+    {
+     "text": "شکی در این که بی گناهی نیست اما ز من دوری کن و بگذر",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "شکی در این که"
+      },
+      {
+       "chord": "Bb",
+       "text": "بی گناهی"
+      },
+      {
+       "chord": "Cm",
+       "text": "نیست"
+      },
+      {
+       "chord": "Ab",
+       "text": "اما ز من دوری"
+      },
+      {
+       "chord": "Gm",
+       "text": "کن و بگذر"
+      }
+     ]
+    },
+    {
+     "text": "بی آنکه حرفی در میان باشد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بی آنکه حرفی"
+      },
+      {
+       "chord": "Cm",
+       "text": "در میان باشد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تو را میبوسم از دور ولی با نا امیدی تو حق داری از این عشق به جز دوری چه دیدی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو را میبوسم از دور ولی"
+      },
+      {
+       "chord": "Gm",
+       "text": "با نا امیدی"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو حق داری از این عشق"
+      },
+      {
+       "chord": "Ab",
+       "text": "به جز دوری چه دیدی"
+      }
+     ]
+    },
+    {
+     "text": "تو را از دست دادم تو پایم ایستادی نبودم آن که دیدی غلط تشخیص دادی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو را از دست دادم تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "پایم ایستادی"
+      },
+      {
+       "chord": "Bb",
+       "text": "نبودم آن که دیدی"
+      },
+      {
+       "chord": "Ab",
+       "text": "غلط تشخیص دادی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دوری کن از دیوانه ای چون من این بهترین راه است دیوانه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دوری کن از دیوانه ای"
+      },
+      {
+       "chord": "Ab",
+       "text": "چون من این بهترین"
+      },
+      {
+       "chord": "Gm",
+       "text": "راه است دیوانه"
+      }
+     ]
+    },
+    {
+     "text": "در آسمان من فقط جای مهتاب یک ماه است دیوانه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "در آسمان من فقط"
+      },
+      {
+       "chord": "Gm",
+       "text": "جای مهتاب"
+      },
+      {
+       "chord": "Bb",
+       "text": "یک ماه است"
+      },
+      {
+       "chord": "Cm",
+       "text": "دیوانه"
+      }
+     ]
+    },
+    {
+     "text": "از هر چه میگفتم پشیمانم مانند موهایت پریشانم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "از هر چه میگفتم"
+      },
+      {
+       "chord": "Ab",
+       "text": "پشیمانم مانند"
+      },
+      {
+       "chord": "Gm",
+       "text": "موهایت پریشانم"
+      }
+     ]
+    },
+    {
+     "text": "اما خودم هم خوب میدانم این آخرین راه است دیوانه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اما خودم هم خوب"
+      },
+      {
+       "chord": "Gm",
+       "text": "میدانم"
+      },
+      {
+       "chord": "Ab",
+       "text": "این آخرین راه است"
+      },
+      {
+       "chord": "Cm",
+       "text": "دیوانه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

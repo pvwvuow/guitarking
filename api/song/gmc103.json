@@ -1,0 +1,378 @@
+{
+ "slug": "gmc103",
+ "title": "قیصر",
+ "artist": "داریوش",
+ "titleEn": "Gheysar",
+ "artistEn": "Dariush",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Bb",
+  "Gm",
+  "C",
+  "A",
+  "Dm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc103/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc103",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/dariush/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc103.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "این روزا گوزنو سر نمی برن میشکنن شاخشو میفرستن تو باغ",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "این روزا"
+      },
+      {
+       "chord": "Bb",
+       "text": "گوزنو سر نمی"
+      },
+      {
+       "chord": "Gm",
+       "text": "برن میشکنن شاخشو میفرستن"
+      },
+      {
+       "chord": "Am",
+       "text": "تو باغ"
+      }
+     ]
+    },
+    {
+     "text": "این روزا طاقو نمیریزن سرش سر گلشونو میکوبن به طاق",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "این روزا طاقو"
+      },
+      {
+       "chord": "C",
+       "text": "نمیریزن"
+      },
+      {
+       "chord": "Bb",
+       "text": "سرش"
+      },
+      {
+       "chord": "Gm",
+       "text": "سر گلشونو"
+      },
+      {
+       "chord": "C",
+       "text": "میکوبن"
+      },
+      {
+       "chord": "Am",
+       "text": "به طاق"
+      }
+     ]
+    },
+    {
+     "text": "آخر نمایشا عوض شده همه نقش همو بازی می کنن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "آخر نمایشا"
+      },
+      {
+       "chord": "Bb",
+       "text": "عوض"
+      },
+      {
+       "chord": "Am",
+       "text": "شده"
+      },
+      {
+       "chord": "C",
+       "text": "همه نقش"
+      },
+      {
+       "chord": "A",
+       "text": "همو بازی"
+      },
+      {
+       "chord": "Dm",
+       "text": "می کنن"
+      }
+     ]
+    },
+    {
+     "text": "اونایی که چشمشون به قدرته هم پیاله هاشو راضی می کنن",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اونایی که"
+      },
+      {
+       "chord": "C",
+       "text": "چشمشون"
+      },
+      {
+       "chord": "Am",
+       "text": "به قدرته"
+      },
+      {
+       "chord": "Bb",
+       "text": "هم پیاله"
+      },
+      {
+       "chord": "C",
+       "text": "هاشو راضی"
+      },
+      {
+       "chord": "Dm",
+       "text": "می کنن"
+      }
+     ]
+    },
+    {
+     "text": "نمی دونم اگه برگردیم عقب دل طوقی واسه کی بر میزنه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نمی دونم اگه"
+      },
+      {
+       "chord": "C",
+       "text": "برگردیم"
+      },
+      {
+       "chord": "Am",
+       "text": "عقب"
+      },
+      {
+       "chord": "Bb",
+       "text": "دل طوقی"
+      },
+      {
+       "chord": "C",
+       "text": "واسه کی بر"
+      },
+      {
+       "chord": "Dm",
+       "text": "میزنه"
+      }
+     ]
+    },
+    {
+     "text": "اگه فرمونو یه شب دوره کنن چند تا چاقو پشت قیصر می زنه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اگه فرمونو یه"
+      },
+      {
+       "chord": "C",
+       "text": "شب دوره"
+      },
+      {
+       "chord": "Am",
+       "text": "کنن"
+      },
+      {
+       "chord": "Bb",
+       "text": "چند تا چاقو"
+      },
+      {
+       "chord": "C",
+       "text": "پشت قیصر"
+      },
+      {
+       "chord": "Dm",
+       "text": "می زنه"
+      }
+     ]
+    },
+    {
+     "text": "نمی دونم اگه برگردیم عقب داش آکل به عشق کی سر می کنه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نمی دونم اگه"
+      },
+      {
+       "chord": "C",
+       "text": "برگردیم"
+      },
+      {
+       "chord": "Am",
+       "text": "عقب"
+      },
+      {
+       "chord": "Bb",
+       "text": "داش آکل"
+      },
+      {
+       "chord": "C",
+       "text": "به عشق کی سر"
+      },
+      {
+       "chord": "Dm",
+       "text": "می کنه"
+      }
+     ]
+    },
+    {
+     "text": "اگه رستمو بینه روی خاک پشتشو بازم به خنجر می کنه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اگه رستمو"
+      },
+      {
+       "chord": "C",
+       "text": "بینه"
+      },
+      {
+       "chord": "Am",
+       "text": "روی خاک"
+      },
+      {
+       "chord": "Bb",
+       "text": "پشتشو"
+      },
+      {
+       "chord": "C",
+       "text": "بازم به خنجر"
+      },
+      {
+       "chord": "Dm",
+       "text": "می کنه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "پای روضه ی خودت گریه نکن وقتی گریه ننگ مردون گیه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "پای روضه ی"
+      },
+      {
+       "chord": "Bb",
+       "text": "خودت"
+      },
+      {
+       "chord": "Am",
+       "text": "گریه نکن"
+      },
+      {
+       "chord": "C",
+       "text": "وقتی گریه"
+      },
+      {
+       "chord": "A",
+       "text": "ننگ مردون"
+      },
+      {
+       "chord": "Dm",
+       "text": "گیه"
+      }
+     ]
+    },
+    {
+     "text": "دوره ای که عاقلاش زنجیرین سوته دل شدن یه دیوون گیه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دوره ای که"
+      },
+      {
+       "chord": "C",
+       "text": "عاقلاش"
+      },
+      {
+       "chord": "Am",
+       "text": "زنجیرین"
+      },
+      {
+       "chord": "Bb",
+       "text": "سوته دل"
+      },
+      {
+       "chord": "C",
+       "text": "شدن یه دیوون"
+      },
+      {
+       "chord": "Dm",
+       "text": "گیه"
+      }
+     ]
+    },
+    {
+     "text": "این روزا دوره ی غیرت کشیه کی می دونه قیصر این روزا کجاست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "این روزا دوره ی"
+      },
+      {
+       "chord": "Bb",
+       "text": "غیرت"
+      },
+      {
+       "chord": "Am",
+       "text": "کشیه"
+      },
+      {
+       "chord": "C",
+       "text": "کی می دونه"
+      },
+      {
+       "chord": "A",
+       "text": "قیصر این روزا"
+      },
+      {
+       "chord": "Dm",
+       "text": "کجاست"
+      }
+     ]
+    },
+    {
+     "text": "بکشی و نکشی می کشنت این جا بازارچه ی آب منگلی است",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بکشی و نکشی"
+      },
+      {
+       "chord": "C",
+       "text": "می کشنت"
+      },
+      {
+       "chord": "Am",
+       "text": "این جا"
+      },
+      {
+       "chord": "Bb",
+       "text": "بازارچه ی"
+      },
+      {
+       "chord": "C",
+       "text": "آب منگلی"
+      },
+      {
+       "chord": "Dm",
+       "text": "است"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

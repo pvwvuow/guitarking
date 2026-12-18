@@ -1,0 +1,314 @@
+{
+ "slug": "gmc137",
+ "title": "دلتنگی و بارون",
+ "artist": "صاحب اسماعیلی",
+ "titleEn": "Deltangi va Baroon",
+ "artistEn": "Saheb Esmaeili",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Ab",
+  "Fm",
+  "Eb",
+  "Gm",
+  "Bbm",
+  "Db",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc137/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc137",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/saheb-esmaeili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc137.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "امشب نگات مهمون دلتنگی بارونه ... دلتنگتم بیرون بیا با من از این خونه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "امشب نگات"
+      },
+      {
+       "chord": "Bb",
+       "text": "مهمون"
+      },
+      {
+       "chord": "Ab",
+       "text": "دلتنگی"
+      },
+      {
+       "chord": "Cm",
+       "text": "بارونه ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "دلتنگتم"
+      },
+      {
+       "chord": "Ab",
+       "text": "بیرون"
+      },
+      {
+       "chord": "Bb",
+       "text": "بیا با من از این"
+      },
+      {
+       "chord": "Cm",
+       "text": "خونه"
+      }
+     ]
+    },
+    {
+     "text": "دستای من حس کردن دستاتو کم داره ... بارون فقط به عشق موهای تو میباره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دستای من حس"
+      },
+      {
+       "chord": "Fm",
+       "text": "کردن"
+      },
+      {
+       "chord": "Bb",
+       "text": "دستاتو"
+      },
+      {
+       "chord": "Cm",
+       "text": "کم داره ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "بارون فقط"
+      },
+      {
+       "chord": "Ab",
+       "text": "به عشق"
+      },
+      {
+       "chord": "Bb",
+       "text": "موهای تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "میباره"
+      }
+     ]
+    },
+    {
+     "text": "دستای من گم میشه لای پیچک موهات ... میخندی و چشم بر نمیدارم (من از چشمات)",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دستای من گم"
+      },
+      {
+       "chord": "Fm",
+       "text": "میشه لای"
+      },
+      {
+       "chord": "Bb",
+       "text": "پیچک"
+      },
+      {
+       "chord": "Cm",
+       "text": "موهات ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "میخندی و"
+      },
+      {
+       "chord": "Ab",
+       "text": "چشم بر"
+      },
+      {
+       "chord": "Fm",
+       "text": "نمیدارم (من از"
+      },
+      {
+       "chord": "Cm",
+       "text": "چشمات)"
+      }
+     ]
+    },
+    {
+     "text": "ترکم نکن میخوام بمونم تو جنون تو ... بارون نشست رو گونه های مهربون تو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ترکم نکن"
+      },
+      {
+       "chord": "Bb",
+       "text": "میخوام"
+      },
+      {
+       "chord": "Ab",
+       "text": "بمونم"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو جنون تو ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "بارون نشست"
+      },
+      {
+       "chord": "Ab",
+       "text": "رو گونه"
+      },
+      {
+       "chord": "Bb",
+       "text": "های مهربون"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بیدارم و می بینمت هر شب مثل رویا ... دوست دارمت از هر کسی بیشتر تو این دنیا، تو این دنیا",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بیدارم و می"
+      },
+      {
+       "chord": "Ab",
+       "text": "بینمت"
+      },
+      {
+       "chord": "Fm",
+       "text": "هر شب"
+      },
+      {
+       "chord": "Cm",
+       "text": "مثل رویا ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "دوست دارمت از هر"
+      },
+      {
+       "chord": "Bb",
+       "text": "کسی بیشتر تو این"
+      },
+      {
+       "chord": "Eb",
+       "text": "دنیا،"
+      },
+      {
+       "chord": "Gm",
+       "text": "تو این"
+      },
+      {
+       "chord": "Cm",
+       "text": "دنیا"
+      }
+     ]
+    },
+    {
+     "text": "این کوچه ها بوی تو و بارونو کم دارن ... ابرای عشق نم نم تو قلب کوچه میبارن",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "این کوچه ها بوی"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو و"
+      },
+      {
+       "chord": "Bb",
+       "text": "بارونو"
+      },
+      {
+       "chord": "Cm",
+       "text": "کم دارن ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "ابرای عشق"
+      },
+      {
+       "chord": "Ab",
+       "text": "نم نم تو قلب"
+      },
+      {
+       "chord": "Bb",
+       "text": "کوچه"
+      },
+      {
+       "chord": "Cm",
+       "text": "میبارن"
+      }
+     ]
+    },
+    {
+     "text": "حس میکنم بارونو تنها با خودت عشقم ... کاش عطرتو بیرون نیاری با خودت عشقم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "حس میکنم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بارونو تنها با"
+      },
+      {
+       "chord": "Cm",
+       "text": "خودت عشقم ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "کاش عطرتو"
+      },
+      {
+       "chord": "Db",
+       "text": "بیرون"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نیاری با خودت"
+      },
+      {
+       "chord": "Cm",
+       "text": "عشقم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «دستای من حس کردن»",
+   "lines": [
+    {
+     "text": "دستای من حس کردن …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "دستای من حس کردن …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

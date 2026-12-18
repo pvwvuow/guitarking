@@ -1,0 +1,151 @@
+{
+ "slug": "gmc105",
+ "title": "یه اشتباه",
+ "artist": "هوروش بند",
+ "titleEn": "Ye Eshtebah",
+ "artistEn": "Hoorosh Band",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "F#m",
+  "A",
+  "G#m",
+  "B",
+  "C#m-G#m-A-B"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc105/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc105",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hoorosh-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc105.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ببین با یه اشتباه کشیدیم به ناکجا",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "ببین با یه اشتباه کشیدیم به ناکجا"
+      }
+     ]
+    },
+    {
+     "text": "راه من دور بود قدم تو شوم بود هر کدوم رفتیم یه جا",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "راه من دور بود قدم تو شوم بود"
+      },
+      {
+       "chord": "C#m",
+       "text": "هر کدوم رفتیم یه جا"
+      }
+     ]
+    },
+    {
+     "text": "تو رو از دست دادم یه شب منو دوریت دیوونه کرد",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو رو از دست دادم یه شب منو دوریت دیوونه کرد"
+      }
+     ]
+    },
+    {
+     "text": "انگاری کم بود هر چی شدم مجنون ندیدن باز اون چشات",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "انگاری کم بود هر چی شدم مجنون"
+      },
+      {
+       "chord": "C#m",
+       "text": "ندیدن باز اون چشات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "آخرش دنیای نامرد دست ما دوتا رو از هم دیگه وا کرد",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "آخرش دنیای نامرد"
+      },
+      {
+       "chord": "A",
+       "text": "دست ما دوتا رو"
+      },
+      {
+       "chord": "G#m",
+       "text": "از هم دیگه وا کرد"
+      }
+     ]
+    },
+    {
+     "text": "مثه خوابی بودی انگار یکی اومد منو از خوابت بیدار کرد",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "مثه خوابی"
+      },
+      {
+       "chord": "G#m",
+       "text": "بودی انگار"
+      },
+      {
+       "chord": "C#m-G#m-A-B",
+       "text": "یکی اومد منو از خوابت بیدار کرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "ازت عزیزم من دلم پره این عشقت امشب غصه میخوره",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "ازت عزیزم من دلم پره"
+      },
+      {
+       "chord": "A",
+       "text": "این عشقت امشب غصه میخوره"
+      }
+     ]
+    },
+    {
+     "text": "ما هر چی خواستیم زندگی نذاشت هی بد اومد فرصتی نداشت",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "ما هر چی خواستیم"
+      },
+      {
+       "chord": "A",
+       "text": "زندگی نذاشت هی بد اومد"
+      },
+      {
+       "chord": "G#m",
+       "text": "فرصتی نداشت"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

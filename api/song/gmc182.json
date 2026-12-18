@@ -1,0 +1,294 @@
+{
+ "slug": "gmc182",
+ "title": "ناردون",
+ "artist": "مازیار فلاحی",
+ "titleEn": "Nardoon",
+ "artistEn": "Maziar Fallahi",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "Ebm-Fm",
+  "Ebm",
+  "Fm",
+  "Db",
+  "Ab",
+  "Gb",
+  "Bbm-Ab-Bbm",
+  "Gb-Ab",
+  "Fm-Ab",
+  "Db-Gb-Ab"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc182/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc182",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/maziar-fallahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc182.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "هنوز دلتنگی قدم زدن با تو رو دارم / هنوز با نفسات تو باغچه شمعدونی میکارم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "هنوز دلتنگی قدم زدن"
+      },
+      {
+       "chord": "Ebm-Fm",
+       "text": "با تو رو دارم / هنوز"
+      },
+      {
+       "chord": "Bbm",
+       "text": "با نفسات تو"
+      },
+      {
+       "chord": "Ebm-Fm",
+       "text": "باغچه شمعدونی میکارم"
+      }
+     ]
+    },
+    {
+     "text": "هنوز عاشقتم ماهک من از دل و از جون / با اون گوشواره‌های رنگی دونه‌های ناردون",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "هنوز عاشقتم"
+      },
+      {
+       "chord": "Fm",
+       "text": "ماهک"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من از دل"
+      },
+      {
+       "chord": "Db",
+       "text": "و از جون / با اون"
+      },
+      {
+       "chord": "Ab",
+       "text": "گوشواره‌های"
+      },
+      {
+       "chord": "Gb",
+       "text": "رنگی"
+      },
+      {
+       "chord": "Ab",
+       "text": "دونه‌های ناردون"
+      }
+     ]
+    },
+    {
+     "text": "با کل غصه‌های زندگیم باز زیر بارون",
+     "segments": [
+      {
+       "chord": "Gb",
+       "text": "با کل غصه‌های"
+      },
+      {
+       "chord": "Fm",
+       "text": "زندگیم"
+      },
+      {
+       "chord": "Ebm",
+       "text": "باز زیر بارون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "باور میکنی یا نه / من عاشقم اما نه / من دیوونه‌تم",
+     "segments": [
+      {
+       "chord": "Bbm-Ab-Bbm",
+       "text": "باور میکنی یا نه /"
+      },
+      {
+       "chord": "Gb-Ab",
+       "text": "من عاشقم"
+      },
+      {
+       "chord": "Fm-Ab",
+       "text": "اما نه /"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من دیوونه‌تم"
+      }
+     ]
+    },
+    {
+     "text": "این قصه‌ی تکراری / این دوری اجباری / منو دیوونه کرد",
+     "segments": [
+      {
+       "chord": "Bbm-Ab-Bbm",
+       "text": "این قصه‌ی تکراری /"
+      },
+      {
+       "chord": "Gb-Ab",
+       "text": "این دوری"
+      },
+      {
+       "chord": "Ab",
+       "text": "اجباری /"
+      },
+      {
+       "chord": "Fm",
+       "text": "منو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دیوونه کرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "هنوز عاشقم و دلهره‌ی چشماتو دارم / هنوز دیوونم و عکستو رو چشام میذارم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "هنوز عاشقم و دلهره‌ی"
+      },
+      {
+       "chord": "Ebm-Fm",
+       "text": "چشماتو دارم / هنوز"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دیوونم و"
+      },
+      {
+       "chord": "Ebm-Fm",
+       "text": "عکستو رو چشام میذارم"
+      }
+     ]
+    },
+    {
+     "text": "هنوز عطر فضای خونه‌مون بارون و عوده / هنوز خاطره‌ها پاییز و برگ و عطر دوده",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "هنوز عطر فضای"
+      },
+      {
+       "chord": "Fm",
+       "text": "خونه‌مون"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بارون و عوده /"
+      },
+      {
+       "chord": "Db",
+       "text": "هنوز خاطره‌ها"
+      },
+      {
+       "chord": "Ab",
+       "text": "پاییز و"
+      },
+      {
+       "chord": "Gb",
+       "text": "برگ و عطر"
+      },
+      {
+       "chord": "Ab",
+       "text": "دوده"
+      }
+     ]
+    },
+    {
+     "text": "به غیر یاد تو کنج دلم هیچی نبوده",
+     "segments": [
+      {
+       "chord": "Gb",
+       "text": "به غیر یاد تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "کنج"
+      },
+      {
+       "chord": "Ebm",
+       "text": "دلم هیچی نبوده"
+      }
+     ]
+    },
+    {
+     "text": "قرار بود که برام یه آسمون هدیه بیاری / نه اینکه بری و هزار دفعه تنهام بذاری",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "قرار بود که برام"
+      },
+      {
+       "chord": "Ab",
+       "text": "یه آسمون"
+      },
+      {
+       "chord": "Gb",
+       "text": "هدیه"
+      },
+      {
+       "chord": "Ab",
+       "text": "بیاری / نه اینکه"
+      },
+      {
+       "chord": "Gb",
+       "text": "بری و هزار"
+      },
+      {
+       "chord": "Db-Gb-Ab",
+       "text": "دفعه تنهام بذاری"
+      }
+     ]
+    },
+    {
+     "text": "میدونستی بری میمیرم و دیوونه میشم / با کل غصه‌های آسمون همخونه میشم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "میدونستی بری"
+      },
+      {
+       "chord": "Ab",
+       "text": "میمیرم و"
+      },
+      {
+       "chord": "Gb",
+       "text": "دیوونه"
+      },
+      {
+       "chord": "Ab",
+       "text": "میشم / با کل"
+      },
+      {
+       "chord": "Gb",
+       "text": "غصه‌های آسمون"
+      },
+      {
+       "chord": "Db-Gb-Ab",
+       "text": "همخونه میشم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

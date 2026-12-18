@@ -1,0 +1,229 @@
+{
+ "slug": "gmc112",
+ "title": "ابر می‌بارد",
+ "artist": "همایون شجریان",
+ "titleEn": "Abr Mibarad",
+ "artistEn": "Homayoun Shajarian",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Bbm",
+  "Fm-Eb-Db",
+  "Db",
+  "Eb",
+  "Cm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc112/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc112",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/homayoun-shajarian/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc112.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ابر می‌بارد و من می‌شوم از یار جدا چون کنم دل به چنین روز ز دلدار جدا",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "ابر می‌بارد و من"
+      },
+      {
+       "chord": "Bbm",
+       "text": "می‌شوم از"
+      },
+      {
+       "chord": "Fm-Eb-Db",
+       "text": "یار جدا"
+      },
+      {
+       "chord": "Db",
+       "text": "چون کنم دل"
+      },
+      {
+       "chord": "Eb",
+       "text": "به چنین روز"
+      },
+      {
+       "chord": "Cm",
+       "text": "ز دلدار"
+      },
+      {
+       "chord": "Fm",
+       "text": "جدا"
+      }
+     ]
+    },
+    {
+     "text": "ابر و باران و من و یار ستاده به وداع من جدا گریه‌کنان ابر جدا یار جدا",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "ابر و باران و من و"
+      },
+      {
+       "chord": "Eb",
+       "text": "یار ستاده"
+      },
+      {
+       "chord": "Cm",
+       "text": "به وداع"
+      },
+      {
+       "chord": "Eb",
+       "text": "من جدا گریه‌کنان"
+      },
+      {
+       "chord": "Fm-Eb-Db",
+       "text": "ابر جدا یار جدا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "ای مرا در سر هر مویی به زلفت بندی ای مرا در سر هر مویی به زلفت بندی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "ای مرا در سر هر"
+      },
+      {
+       "chord": "Eb",
+       "text": "مویی به"
+      },
+      {
+       "chord": "Db",
+       "text": "زلفت"
+      },
+      {
+       "chord": "Fm",
+       "text": "بندی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "ای مرا در سر هر"
+      },
+      {
+       "chord": "Eb",
+       "text": "مویی به"
+      },
+      {
+       "chord": "Db",
+       "text": "زلفت"
+      },
+      {
+       "chord": "Fm",
+       "text": "بندی"
+      }
+     ]
+    },
+    {
+     "text": "چه کنی بند ز بندم همه یکبار جدا همه یکبار جدا",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "چه کنی بند"
+      },
+      {
+       "chord": "Db",
+       "text": "ز بندم همه"
+      },
+      {
+       "chord": "Cm",
+       "text": "یکبار"
+      },
+      {
+       "chord": "Fm",
+       "text": "جدا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "همه یکبار"
+      },
+      {
+       "chord": "Fm",
+       "text": "جدا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "دیده از بهر تو خونبار شد ای مردم چشم دیده از بهر تو خونبار شد ای مردم چشم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دیده از بهر تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خونبار"
+      },
+      {
+       "chord": "Eb",
+       "text": "شد ای مردم"
+      },
+      {
+       "chord": "Fm",
+       "text": "چشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "دیده از بهر تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خونبار"
+      },
+      {
+       "chord": "Eb",
+       "text": "شد ای مردم"
+      },
+      {
+       "chord": "Fm",
+       "text": "چشم"
+      }
+     ]
+    },
+    {
+     "text": "مردمی کن، مشو از مردمی کن، مشو از دیده‌ی خونبار جدا",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "مردمی کن،"
+      },
+      {
+       "chord": "Bbm",
+       "text": "مشو از"
+      },
+      {
+       "chord": "Eb",
+       "text": "مردمی کن،"
+      },
+      {
+       "chord": "Cm",
+       "text": "مشو از"
+      },
+      {
+       "chord": "Fm-Eb-Db",
+       "text": "دیده‌ی خونبار جدا"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

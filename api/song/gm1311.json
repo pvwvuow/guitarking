@@ -1,0 +1,232 @@
+{
+ "slug": "gm1311",
+ "title": "دل ندارم",
+ "artist": "گرشا رضایی",
+ "titleEn": "Del Nadaram",
+ "artistEn": "Garsha Rezaei",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "A",
+  "B",
+  "G#m",
+  "C#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1311/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1311",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/garsha-rezaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1311.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دل ندارم که بمونی دل ندارم که بری دل ندادم که ببینم واسه رفتن حاضری",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دل ندارم که"
+      },
+      {
+       "chord": "A",
+       "text": "بمونی دل ندارم"
+      },
+      {
+       "chord": "B",
+       "text": "که بری دل ندادم"
+      },
+      {
+       "chord": "A",
+       "text": "که ببینم واسه"
+      },
+      {
+       "chord": "G#m",
+       "text": "رفتن"
+      },
+      {
+       "chord": "A",
+       "text": "حاضری"
+      }
+     ]
+    },
+    {
+     "text": "چی عوض شد تو وجودم این نبودم قبل تو مطمئن باش هرچی بودم این نبودم قبل تو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "چی عوض شد تو وجودم"
+      },
+      {
+       "chord": "A",
+       "text": "این نبودم قبل تو"
+      },
+      {
+       "chord": "B",
+       "text": "مطمئن باش هرچی"
+      },
+      {
+       "chord": "A",
+       "text": "بودم این نبودم"
+      },
+      {
+       "chord": "G#m",
+       "text": "قبل"
+      },
+      {
+       "chord": "A",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "اینم از من اینم از تو اینم از این زندگی گاهی رازاتو نمیشه حتی به خودت بگی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "اینم از من اینم از"
+      },
+      {
+       "chord": "F#m",
+       "text": "تو اینم از"
+      },
+      {
+       "chord": "A",
+       "text": "این زندگی"
+      },
+      {
+       "chord": "B",
+       "text": "گاهی رازاتو نمیشه"
+      },
+      {
+       "chord": "A",
+       "text": "حتی به"
+      },
+      {
+       "chord": "G#m",
+       "text": "خودت"
+      },
+      {
+       "chord": "A",
+       "text": "بگی"
+      }
+     ]
+    },
+    {
+     "text": "اون دوتاییا تموم شد اما باز دوست دارم دوست دارم گوشه ی قلبت خودمو جا بزارم —",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "اون دوتاییا تموم شد"
+      },
+      {
+       "chord": "F#m",
+       "text": "اما باز دوست"
+      },
+      {
+       "chord": "A",
+       "text": "دارم دوست دارم"
+      },
+      {
+       "chord": "B",
+       "text": "گوشه ی قلبت خودمو"
+      },
+      {
+       "chord": "A",
+       "text": "جا"
+      },
+      {
+       "chord": "G#m",
+       "text": "بزارم"
+      },
+      {
+       "chord": "A",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "من بهونت کرده بودم تا نفس باشی برام میرم و میری و میدونی چقدر تورو میخوام",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "من بهونت کرده"
+      },
+      {
+       "chord": "A",
+       "text": "بودم تا نفس"
+      },
+      {
+       "chord": "B",
+       "text": "باشی برام میرم و"
+      },
+      {
+       "chord": "A",
+       "text": "میری و میدونی"
+      },
+      {
+       "chord": "G#m",
+       "text": "چقدر تورو"
+      },
+      {
+       "chord": "A",
+       "text": "میخوام"
+      }
+     ]
+    },
+    {
+     "text": "برمیگردم به گذشته از همیشه خسته تر چیزی از دلم نمونده که بگم منم ببر —",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "برمیگردم به گذشته"
+      },
+      {
+       "chord": "A",
+       "text": "از همیشه خسته تر"
+      },
+      {
+       "chord": "B",
+       "text": "چیزی از دلم نمونده"
+      },
+      {
+       "chord": "A",
+       "text": "که بگم"
+      },
+      {
+       "chord": "G#m",
+       "text": "منم"
+      },
+      {
+       "chord": "A",
+       "text": "ببر"
+      },
+      {
+       "chord": "C#m",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «اینم از من»",
+   "lines": [
+    {
+     "text": "اینم از من …",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "اینم از من …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

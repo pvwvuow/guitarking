@@ -1,0 +1,245 @@
+{
+ "slug": "gmc130",
+ "title": "خاطرات تو",
+ "artist": "مجید حسینی",
+ "titleEn": "Khaterate To",
+ "artistEn": "Majid Hosseini",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "Am",
+  "Gm",
+  "A",
+  "C",
+  "F",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc130/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc130",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/majid-hosseini/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc130.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "میدونی اینو که قلب من به چشمات وابسته شد . از این همه شکستگی خسته شد، باز خسته شد",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "میدونی اینو که قلب من به چشمات"
+      },
+      {
+       "chord": "Bb",
+       "text": "وابسته شد . از این همه"
+      },
+      {
+       "chord": "Am",
+       "text": "شکستگی خسته شد،"
+      },
+      {
+       "chord": "Gm",
+       "text": "باز"
+      },
+      {
+       "chord": "A",
+       "text": "خسته شد"
+      }
+     ]
+    },
+    {
+     "text": "تنهایی منو بدون تو تا مرز مرگ میکشوند، منو به خاطرات تلخ میرسوند، باز میرسوند",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تنهایی منو بدون تو تا"
+      },
+      {
+       "chord": "Gm",
+       "text": "مرز مرگ"
+      },
+      {
+       "chord": "C",
+       "text": "میکشوند،"
+      },
+      {
+       "chord": "F",
+       "text": "منو به خاطرات"
+      },
+      {
+       "chord": "Bb",
+       "text": "تلخ"
+      },
+      {
+       "chord": "Am",
+       "text": "میرسوند، باز"
+      },
+      {
+       "chord": "Dm",
+       "text": "میرسوند"
+      }
+     ]
+    },
+    {
+     "text": "کم آوردم بدون تو دیگه نمیتونم بیا به جون تو هر چی بخوای همونه تو فقط بیا به جون تو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "کم آوردم بدون"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو دیگه"
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیتونم بیا به جون تو هر"
+      },
+      {
+       "chord": "C",
+       "text": "چی"
+      },
+      {
+       "chord": "F",
+       "text": "بخوای همونه تو فقط"
+      },
+      {
+       "chord": "Bb",
+       "text": "بیا به"
+      },
+      {
+       "chord": "Am",
+       "text": "جون"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "نیستی باز خستم از همه تو مغز من یه عالم فکر مبهمه تموم زندگی من پر از غمه، پر از غمه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نیستی باز خستم از همه تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "مغز من یه عالم"
+      },
+      {
+       "chord": "C",
+       "text": "فکر"
+      },
+      {
+       "chord": "F",
+       "text": "مبهمه تموم زندگی"
+      },
+      {
+       "chord": "Bb",
+       "text": "من پر از"
+      },
+      {
+       "chord": "Am",
+       "text": "غمه، پر"
+      },
+      {
+       "chord": "Dm",
+       "text": "از غمه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "خاطرات تو هنوز میاد تو فکر بی قرار من ... میخوامت هنوز ولم نکن نرو قیدمو نزن",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خاطرات تو هنوز میاد تو فکر"
+      },
+      {
+       "chord": "Dm",
+       "text": "بی قرار من ... میخوامت هنوز"
+      },
+      {
+       "chord": "Gm",
+       "text": "ولم نکن نرو"
+      },
+      {
+       "chord": "Dm",
+       "text": "قیدمو نزن"
+      }
+     ]
+    },
+    {
+     "text": "فکر من ناله کن یه بار به خاطرت بیار تموم لحظه های خوبمون",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "فکر من ناله کن"
+      },
+      {
+       "chord": "Gm",
+       "text": "یه بار به خاطرت"
+      },
+      {
+       "chord": "Am",
+       "text": "بیار تموم لحظه های"
+      },
+      {
+       "chord": "Gm",
+       "text": "خوبمون"
+      }
+     ]
+    },
+    {
+     "text": "آخه دیگه بسه انتظار فقط همین یه بار به خاطر این عشقمون بمون",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "آخه دیگه بسه انتظار فقط"
+      },
+      {
+       "chord": "F",
+       "text": "همین یه بار به خاطر"
+      },
+      {
+       "chord": "Gm",
+       "text": "این عشقمون"
+      },
+      {
+       "chord": "Dm",
+       "text": "بمون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «کم آوردم بدون تو»",
+   "lines": [
+    {
+     "text": "کم آوردم بدون تو …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "کم آوردم بدون تو …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

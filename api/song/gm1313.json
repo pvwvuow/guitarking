@@ -1,0 +1,363 @@
+{
+ "slug": "gm1313",
+ "title": "صورت",
+ "artist": "علی لهراسبی",
+ "titleEn": "Soorat",
+ "artistEn": "Ali Lohrasbi",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Bbm",
+  "Gb",
+  "Fm",
+  "Ab",
+  "Bb",
+  "Ebm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1313/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1313",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-lohrasbi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1313.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چقد این صورت عزیزه عزیزه برام من میمیرم تو میخندی یه ریزه برام من نمیخوام از این حالت با هیچی درام",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "چقد این صورت"
+      },
+      {
+       "chord": "Gb",
+       "text": "عزیزه"
+      },
+      {
+       "chord": "Fm",
+       "text": "عزیزه برام"
+      },
+      {
+       "chord": "Ab",
+       "text": "من میمیرم"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو میخندی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "یه ریزه"
+      },
+      {
+       "chord": "Gb",
+       "text": "برام من"
+      },
+      {
+       "chord": "Fm",
+       "text": "نمیخوام از"
+      },
+      {
+       "chord": "Ebm",
+       "text": "این حالت با"
+      },
+      {
+       "chord": "Bbm",
+       "text": "هیچی درام"
+      }
+     ]
+    },
+    {
+     "text": "منو اینجوری ندیده ندیده کسی تو دقیقا تو همونجا که باید میرسی فرقش این میشه که میکشیم تو دلواپسی —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "منو اینجوری"
+      },
+      {
+       "chord": "Gb",
+       "text": "ندیده"
+      },
+      {
+       "chord": "Fm",
+       "text": "ندیده کسی"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو دقیقا"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو همونجا"
+      },
+      {
+       "chord": "Ebm",
+       "text": "که باید"
+      },
+      {
+       "chord": "Gb",
+       "text": "میرسی فرقش"
+      },
+      {
+       "chord": "Ab",
+       "text": "این میشه که"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میکشیم تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "دلواپسی"
+      },
+      {
+       "chord": "Gb",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "اگه دستم بهت برسه دیگه واسم هیشکی مث تو قشنگ نیست عشق منی دیوونه —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "اگه دستم بهت برسه"
+      },
+      {
+       "chord": "Gb",
+       "text": "دیگه واسم هیشکی"
+      },
+      {
+       "chord": "Ab",
+       "text": "مث تو قشنگ نیست"
+      },
+      {
+       "chord": "Bbm",
+       "text": "عشق منی"
+      },
+      {
+       "chord": "Ab",
+       "text": "دیوونه"
+      },
+      {
+       "chord": "Gb",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "چقد این چشمات عسله دیوونم کردن یه سره کسی از تو قلب تو چی می دوونه —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "چقد این چشمات عسله"
+      },
+      {
+       "chord": "Gb",
+       "text": "دیوونم کردن یه سره"
+      },
+      {
+       "chord": "Ab",
+       "text": "کسی از تو قلب تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چی می"
+      },
+      {
+       "chord": "Ab",
+       "text": "دوونه"
+      },
+      {
+       "chord": "Gb",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "ای وای چه چشمایى اسمم رو نوشت جایی جایی که توی قلبت همیشه آرزوم بود —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "ای وای چه چشمایى"
+      },
+      {
+       "chord": "Fm",
+       "text": "اسمم رو نوشت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "جایی"
+      },
+      {
+       "chord": "Fm",
+       "text": "جایی که"
+      },
+      {
+       "chord": "Bbm",
+       "text": "توی قلبت"
+      },
+      {
+       "chord": "Fm",
+       "text": "همیشه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "آرزوم"
+      },
+      {
+       "chord": "Ab",
+       "text": "بود"
+      },
+      {
+       "chord": "Gb",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "ای وای دلم خواستش دیوونه شدم راستش دیوونه ی آدمی که اون شب رو به روم بود —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "ای وای دلم خواستش"
+      },
+      {
+       "chord": "Fm",
+       "text": "دیوونه شدم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "راستش"
+      },
+      {
+       "chord": "Fm",
+       "text": "دیوونه ی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "آدمی که"
+      },
+      {
+       "chord": "Fm",
+       "text": "اون شب رو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "به روم"
+      },
+      {
+       "chord": "Ab",
+       "text": "بود"
+      },
+      {
+       "chord": "Gb",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "من که آدمش نبودم این عشق دیگه چی بود چشم بهم زدم دلم باهاش خیلی یکی بود من دیگه دیوونم بی تو نمیتونم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من که آدمش"
+      },
+      {
+       "chord": "Ebm",
+       "text": "نبودم این عشق"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دیگه چی بود چشم بهم زدم"
+      },
+      {
+       "chord": "Ebm",
+       "text": "دلم باهاش"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خیلی یکی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "بود من دیگه"
+      },
+      {
+       "chord": "Gb",
+       "text": "دیوونم"
+      },
+      {
+       "chord": "Ab",
+       "text": "بی تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نمیتونم"
+      }
+     ]
+    },
+    {
+     "text": "دیگه نمیشد بدون چشمای تو سر کرد من خیلی دوست دارم دیوونه آخه برگرد من دیگه دیوونم بی تو نمیتونم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دیگه نمیشد بدون"
+      },
+      {
+       "chord": "Ebm",
+       "text": "چشمای تو سر کرد"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من خیلی دوست دارم دیوونه آخه"
+      },
+      {
+       "chord": "Ebm",
+       "text": "برگرد من"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دیگه"
+      },
+      {
+       "chord": "Ebm",
+       "text": "دیوونم"
+      },
+      {
+       "chord": "Gb",
+       "text": "بی"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نمیتونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «ای وای چه چشمایى»",
+   "lines": [
+    {
+     "text": "ای وای چه چشمایى …",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "ای وای چه چشمایى …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

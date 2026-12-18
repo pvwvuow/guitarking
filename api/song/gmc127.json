@@ -1,0 +1,171 @@
+{
+ "slug": "gmc127",
+ "title": "این قرارمون نبود",
+ "artist": "هوروش",
+ "titleEn": "In Ghararemoun Naboud",
+ "artistEn": "Hoorosh",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Ab",
+  "Gm",
+  "Bb",
+  "Gm/Bb/Ab/Cm",
+  "Fm",
+  "Gm/Ab/Bb",
+  "Fm/Gm/Ab"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc127/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc127",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hoorosh-band-gmc127/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc127.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "این قرارمون نبود که عشقو تو دلم بیاری جا بزنی واسه قلبم جای خالیتو بذاری",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "این قرارمون نبود"
+      },
+      {
+       "chord": "Ab",
+       "text": "که عشقو تو دلم بیاری"
+      },
+      {
+       "chord": "Gm",
+       "text": "جا بزنی"
+      },
+      {
+       "chord": "Bb",
+       "text": "واسه قلبم"
+      },
+      {
+       "chord": "Ab",
+       "text": "جای خالیتو"
+      },
+      {
+       "chord": "Cm",
+       "text": "بذاری"
+      }
+     ]
+    },
+    {
+     "text": "عشق تو یه ماه زیباست عشق تو عزیز جونه قربون دلت برم که با دلم نامهربونه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "عشق تو یه ماه زیباست عشق تو عزیز جونه"
+      },
+      {
+       "chord": "Ab",
+       "text": "قربون دلت برم که"
+      },
+      {
+       "chord": "Gm",
+       "text": "با دلم"
+      },
+      {
+       "chord": "Bb",
+       "text": "نامهربونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "آخه چرا احساس منو تو به بازی گرفتی ندیدی که من عاشقمو",
+     "segments": [
+      {
+       "chord": "Gm/Bb/Ab/Cm",
+       "text": "آخه چرا احساس منو"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو به بازی گرفتی"
+      },
+      {
+       "chord": "Fm",
+       "text": "ندیدی که من عاشقمو"
+      }
+     ]
+    },
+    {
+     "text": "هر چی بود بینمون نابود شد این دلم واست آسون مرد",
+     "segments": [
+      {
+       "chord": "Gm/Ab/Bb",
+       "text": "هر چی بود بینمون"
+      },
+      {
+       "chord": "Gm/Ab/Bb",
+       "text": "نابود شد"
+      },
+      {
+       "chord": "Fm/Gm/Ab",
+       "text": "این دلم واست"
+      },
+      {
+       "chord": "Bb",
+       "text": "آسون"
+      },
+      {
+       "chord": "Ab",
+       "text": "مرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "چه سخته سر کنم با این اتاقو این شبا",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چه سخته سر کنم با این اتاقو این شبا"
+      }
+     ]
+    },
+    {
+     "text": "بگو بهم نیای گلم آخه برم کجا این حق من نبود ولم کنی تو بی‌هوا",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "بگو بهم نیای گلم"
+      },
+      {
+       "chord": "Bb",
+       "text": "آخه برم کجا"
+      },
+      {
+       "chord": "Ab",
+       "text": "این حق من نبود"
+      },
+      {
+       "chord": "Gm",
+       "text": "ولم کنی"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو بی‌هوا"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

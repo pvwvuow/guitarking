@@ -1,0 +1,189 @@
+{
+ "slug": "gmc102",
+ "title": "Şehrin Yolu",
+ "artist": "İlyas Yalçıntaş",
+ "titleEn": "Sehrin Yolu",
+ "artistEn": "Ilyas Yalcintas",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "F",
+  "Eb",
+  "Dm",
+  "Cm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc102/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc102",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ilyas-yalcintas/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc102.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "Bu aşkın tozlu yolunu Bulduğum yerden",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "Bu aşkın"
+      },
+      {
+       "chord": "F",
+       "text": "tozlu yolunu"
+      },
+      {
+       "chord": "Eb",
+       "text": "Bulduğum"
+      },
+      {
+       "chord": "Dm",
+       "text": "yerden"
+      }
+     ]
+    },
+    {
+     "text": "Gündüz gözü görmediğim Çaldın benden",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "Gündüz"
+      },
+      {
+       "chord": "F",
+       "text": "gözü görmediğim"
+      },
+      {
+       "chord": "Cm",
+       "text": "Çaldın"
+      },
+      {
+       "chord": "Dm",
+       "text": "benden"
+      }
+     ]
+    },
+    {
+     "text": "Sürgün gibi çekmediğim Kalmadı senden",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "Sürgün gibi"
+      },
+      {
+       "chord": "F",
+       "text": "çekmediğim"
+      },
+      {
+       "chord": "Eb",
+       "text": "Kalmadı"
+      },
+      {
+       "chord": "Dm",
+       "text": "senden"
+      }
+     ]
+    },
+    {
+     "text": "Ellerimle yazdım bu sonu Şimdi yerle bir şehrin yolu",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "Ellerimle"
+      },
+      {
+       "chord": "F",
+       "text": "yazdım"
+      },
+      {
+       "chord": "Gm",
+       "text": "bu sonu"
+      },
+      {
+       "chord": "Eb",
+       "text": "Şimdi"
+      },
+      {
+       "chord": "F",
+       "text": "yerle bir şehrin"
+      },
+      {
+       "chord": "Gm",
+       "text": "yolu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "Gönlüme girdin ama son oldu Yalancı gül sevemem",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "Gönlüme girdin ama son oldu"
+      },
+      {
+       "chord": "Cm",
+       "text": "Yalancı gül sevemem"
+      }
+     ]
+    },
+    {
+     "text": "Bin kere geldin ama hiç oldu Yürekle yol çizemem",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "Bin kere geldin ama hiç oldu"
+      },
+      {
+       "chord": "Cm",
+       "text": "Yürekle yol"
+      },
+      {
+       "chord": "Dm",
+       "text": "çizemem"
+      }
+     ]
+    },
+    {
+     "text": "Dertle bir oldu adım çok yandı Sonunda kal diyemem",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "Dertle bir oldu adım çok yandı"
+      },
+      {
+       "chord": "Cm",
+       "text": "Sonunda kal diyemem"
+      }
+     ]
+    },
+    {
+     "text": "Gözlerimin içine kar yağdı Soğukla baş edem",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "Gözlerimin içine kar yağdı"
+      },
+      {
+       "chord": "Cm",
+       "text": "Soğukla baş"
+      },
+      {
+       "chord": "F",
+       "text": "edem"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

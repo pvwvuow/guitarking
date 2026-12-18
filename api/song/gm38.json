@@ -1,0 +1,242 @@
+{
+ "slug": "gm38",
+ "title": "یه خونه",
+ "artist": "امید افخم",
+ "titleEn": "Ye Khooneh",
+ "artistEn": "Omid Afkham",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "Ab",
+  "Fm",
+  "C#",
+  "Bb",
+  "D#m",
+  "F#",
+  "F",
+  ""
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm38/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm38",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/omid-afkham/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm38.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "یه خونه یه مرد دیوونه اونی که تو دنیات میمونه ... خونمون سقفش آسمونه عشق تو تو دلم میمونه — —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "یه خونه یه مرد دیوونه"
+      },
+      {
+       "chord": "Ab",
+       "text": "اونی که تو دنیات"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میمونه ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "خونمون"
+      },
+      {
+       "chord": "Ab",
+       "text": "سقفش"
+      },
+      {
+       "chord": "C#",
+       "text": "آسمونه"
+      },
+      {
+       "chord": "Bb",
+       "text": "عشق تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو دلم"
+      },
+      {
+       "chord": "F#",
+       "text": "میمونه"
+      },
+      {
+       "chord": "Ab",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "میدونم که تو خوب میدونی واسه من نفسی همونی ... همونی که با مهربونی همیشه تو دلم میمونی — —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "میدونم که تو خوب میدونی"
+      },
+      {
+       "chord": "Ab",
+       "text": "واسه من نفسی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "همونی ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "همونی که"
+      },
+      {
+       "chord": "Ab",
+       "text": "با مهربونی"
+      },
+      {
+       "chord": "C#",
+       "text": "همیشه"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو دلم"
+      },
+      {
+       "chord": "D#m",
+       "text": "میمونی"
+      },
+      {
+       "chord": "F#",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "گذشتن از عشقت کار من نیست که مراقب حال دلم باش ... ببین کنار تو حال من خوبه تا آخرش مال دلم باش",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "گذشتن از عشقت کار من نیست"
+      },
+      {
+       "chord": "Fm",
+       "text": "که مراقب حال"
+      },
+      {
+       "chord": "D#m",
+       "text": "دلم باش ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "ببین کنار تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "حال من خوبه"
+      },
+      {
+       "chord": "Fm",
+       "text": "تا آخرش"
+      },
+      {
+       "chord": "F#",
+       "text": "مال دلم"
+      },
+      {
+       "chord": "Fm",
+       "text": "باش"
+      }
+     ]
+    },
+    {
+     "text": "کنار تو حالم حال مجنونه ... مجنون منم عشقم منه دیوونه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "کنار تو حالم حال"
+      },
+      {
+       "chord": "Ab",
+       "text": "مجنونه ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "مجنون منم"
+      },
+      {
+       "chord": "D#m",
+       "text": "عشقم"
+      },
+      {
+       "chord": "F#",
+       "text": "منه دیوونه"
+      }
+     ]
+    },
+    {
+     "text": "دل به تو دادن عشقم خیلی آسونه ... تو نفسات مثل نم بارونه، نم بارونه، نم بارونه — —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دل به تو دادن عشقم"
+      },
+      {
+       "chord": "Fm",
+       "text": "خیلی آسونه ..."
+      },
+      {
+       "chord": "C#",
+       "text": "تو نفسات"
+      },
+      {
+       "chord": "Bb",
+       "text": "مثل نم"
+      },
+      {
+       "chord": "F#",
+       "text": "بارونه،"
+      },
+      {
+       "chord": "Fm",
+       "text": "نم بارونه،"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نم بارونه"
+      },
+      {
+       "chord": "Fm",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "گذشتن از عشقت ...",
+     "segments": [
+      {
+       "chord": "",
+       "text": "گذشتن از عشقت ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

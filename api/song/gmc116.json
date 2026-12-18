@@ -1,0 +1,184 @@
+{
+ "slug": "gmc116",
+ "title": "ماه عسل",
+ "artist": "بهنام بانی",
+ "titleEn": "Mah-e Asal",
+ "artistEn": "Behnam Bani",
+ "key": "A#m",
+ "originalKey": "A#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "A#m",
+  "Fm",
+  "D#m",
+  "F#",
+  "G#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc116/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc116",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/behnam-bani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc116.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "مثه پرسه تو بارونی مثه حاله یه مهمونی مثه ماه عسل می‌مونی",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "مثه پرسه تو بارونی"
+      },
+      {
+       "chord": "Fm",
+       "text": "مثه حاله یه مهمونی"
+      },
+      {
+       "chord": "D#m",
+       "text": "مثه ماه عسل"
+      },
+      {
+       "chord": "Fm",
+       "text": "می‌مونی"
+      }
+     ]
+    },
+    {
+     "text": "چی بهت بگم از حالم از تو از خودم از خیالم تو که حاله منو میدونی",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "چی بهت بگم از حالم"
+      },
+      {
+       "chord": "Fm",
+       "text": "از تو از خودم از خیالم"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو که حاله"
+      },
+      {
+       "chord": "Fm",
+       "text": "منو میدونی"
+      }
+     ]
+    },
+    {
+     "text": "پای این همه خاطره با دل خون اگه میشه بمون بری جونمو میری پشت سرت نرو جون دوتامون",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "پای این همه خاطره"
+      },
+      {
+       "chord": "F#",
+       "text": "با دل خون"
+      },
+      {
+       "chord": "G#",
+       "text": "اگه میشه بمون"
+      },
+      {
+       "chord": "Fm",
+       "text": "بری جونمو میری پشت سرت نرو جون دوتامون"
+      }
+     ]
+    },
+    {
+     "text": "از خیال تو دل کندم از تصورشم میمیرم من باور کن",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "از خیال تو دل کندم"
+      },
+      {
+       "chord": "Fm",
+       "text": "از تصورشم میمیرم من"
+      },
+      {
+       "chord": "F#",
+       "text": "باور"
+      },
+      {
+       "chord": "Fm",
+       "text": "کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "نرو از همه خاطره‌هام ای رویام نرو ای همه دنیام من بدون تو تنهام تو که میدونی",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "نرو از همه خاطره‌هام ای رویام"
+      },
+      {
+       "chord": "G#",
+       "text": "نرو ای همه دنیام"
+      },
+      {
+       "chord": "F#",
+       "text": "من بدون تو تنهام"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو که میدونی"
+      }
+     ]
+    },
+    {
+     "text": "چه نباشی چه باشی من عاشقتم از من رد شی من عاشقتم حتی بد شی من عاشقتم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "چه نباشی چه باشی من عاشقتم"
+      },
+      {
+       "chord": "G#",
+       "text": "از من رد شی من عاشقتم"
+      },
+      {
+       "chord": "F#",
+       "text": "حتی بد شی من"
+      },
+      {
+       "chord": "Fm",
+       "text": "عاشقتم"
+      }
+     ]
+    },
+    {
+     "text": "چه نباشی چه باشی تو باورمی فکر هر شب تو سرمی عشق اول و آخرمی",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "چه نباشی چه باشی تو باورمی"
+      },
+      {
+       "chord": "G#",
+       "text": "فکر هر شب تو سرمی"
+      },
+      {
+       "chord": "F#",
+       "text": "عشق اول و"
+      },
+      {
+       "chord": "Fm",
+       "text": "آخرمی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

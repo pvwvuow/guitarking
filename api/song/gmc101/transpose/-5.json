@@ -1,0 +1,20 @@
+{
+ "slug": "gmc101",
+ "title": "Gül Bence",
+ "artist": "İlyas Yalçıntaş",
+ "key": "F#m",
+ "originalKey": "Bm",
+ "transpose": -5,
+ "chords": [
+  "F#m",
+  "C#m",
+  "D",
+  "Bm-F#m-G",
+  "Bm",
+  "A",
+  "C#m-G-A"
+ ],
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc101/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc101.svg",
+ "text": "[بند 1]\nF#m  C#m  D  C#m\nBu aralar durgunum Nedensiz yorgunum\nBm-F#m-G  C#m  Bm  A\nÜzgünüm adını unuttum O yüzden bu kadar mutsuzum\n\n[ترجیع‌بند]\nF#m  C#m\nBen giderken sen üzülme Hatalıydım ben sence\nBm  C#m-G-A\nAğlanacak şu haline Yana yana gül bence"
+}

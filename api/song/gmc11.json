@@ -1,0 +1,262 @@
+{
+ "slug": "gmc11",
+ "title": "آزادی",
+ "artist": "سامان جلیلی",
+ "titleEn": "Azadi",
+ "artistEn": "Saman Jalili",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "C#",
+  "Eb",
+  "Fm",
+  "Bbm",
+  "Ab",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc11/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc11",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/saman-jalili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc11.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نمیتونی بمونی خب برو صدای پای رفتن تورو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نمیتونی بمونی خب"
+      },
+      {
+       "chord": "C#",
+       "text": "برو"
+      },
+      {
+       "chord": "Cm",
+       "text": "صدای پای"
+      },
+      {
+       "chord": "C#",
+       "text": "رفتن تورو"
+      }
+     ]
+    },
+    {
+     "text": "هزار بار شنیدم اینم روش چه کاریه",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "هزار بار"
+      },
+      {
+       "chord": "C#",
+       "text": "شنیدم اینم"
+      },
+      {
+       "chord": "Cm",
+       "text": "روش چه کاریه"
+      }
+     ]
+    },
+    {
+     "text": "کی میدونه چه حالی دارمو دیگه نپرسه هیشکی حالمو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "کی میدونه چه"
+      },
+      {
+       "chord": "C#",
+       "text": "حالی دارمو"
+      },
+      {
+       "chord": "Cm",
+       "text": "دیگه نپرسه"
+      },
+      {
+       "chord": "C#",
+       "text": "هیشکی حالمو"
+      }
+     ]
+    },
+    {
+     "text": "کجاست عشق شیرین کی فرهاده چه کاریه",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "کجاست عشق"
+      },
+      {
+       "chord": "C#",
+       "text": "شیرین کی"
+      },
+      {
+       "chord": "Cm",
+       "text": "فرهاده چه کاریه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "آزادی من بهت حق میدم من تورو بخشیدم آزادی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "آزادی من"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بهت حق میدم"
+      },
+      {
+       "chord": "Cm",
+       "text": "من تورو"
+      },
+      {
+       "chord": "Ab",
+       "text": "بخشیدم آزادی"
+      }
+     ]
+    },
+    {
+     "text": "هر چی شه تقدیرم من خود تقصیرم آزادی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "هر چی شه"
+      },
+      {
+       "chord": "C#",
+       "text": "تقدیرم من"
+      },
+      {
+       "chord": "Cm",
+       "text": "خود تقصیرم آزادی"
+      }
+     ]
+    },
+    {
+     "text": "من بهت حق میدم من تورو بخشیدم آزادی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من بهت حق"
+      },
+      {
+       "chord": "Cm",
+       "text": "میدم من تورو"
+      },
+      {
+       "chord": "Ab",
+       "text": "بخشیدم آزادی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «هر چی شه تقدیرم»",
+   "lines": [
+    {
+     "text": "هر چی شه تقدیرم من …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "هر چی شه تقدیرم من …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "من عشقو یاد کی دادم تقاص این گناهو دادم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من عشقو یاد"
+      },
+      {
+       "chord": "C#",
+       "text": "کی دادم"
+      },
+      {
+       "chord": "Cm",
+       "text": "تقاص این"
+      },
+      {
+       "chord": "C#",
+       "text": "گناهو دادم"
+      }
+     ]
+    },
+    {
+     "text": "از اولم دل تو واسه من نبود",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "از اولم"
+      },
+      {
+       "chord": "C#",
+       "text": "دل تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "واسه من نبود"
+      }
+     ]
+    },
+    {
+     "text": "این آخرین قراره عشقم تو بودی عشق و نور چشمم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "این آخرین"
+      },
+      {
+       "chord": "C#",
+       "text": "قراره"
+      },
+      {
+       "chord": "Cm",
+       "text": "عشقم تو بودی"
+      },
+      {
+       "chord": "C#",
+       "text": "عشق و نور چشمم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «از اولم دل تو»",
+   "lines": [
+    {
+     "text": "از اولم دل تو واسه من نبود …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "از اولم دل تو واسه من نبود …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

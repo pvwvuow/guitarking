@@ -1,0 +1,239 @@
+{
+ "slug": "gmc115",
+ "title": "ماه عسل",
+ "artist": "مسیح و آرش",
+ "titleEn": "Mah-e Asal",
+ "artistEn": "Masih & Arash",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "F",
+  "Dm",
+  "Am",
+  "Dm-G-F",
+  "G",
+  "Em-F-G",
+  "Em-Dm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc115/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc115",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/masih-arash/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc115.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "حس میکنم عشق دردی که دنیامو بغل کرده حال و هوای من تا برنگردی بر نمیگرده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "حس میکنم عشق"
+      },
+      {
+       "chord": "F",
+       "text": "دردی که دنیامو"
+      },
+      {
+       "chord": "Dm",
+       "text": "بغل کرده"
+      },
+      {
+       "chord": "F",
+       "text": "حال و هوای من"
+      },
+      {
+       "chord": "Em",
+       "text": "تا برنگردی بر نمیگرده"
+      }
+     ]
+    },
+    {
+     "text": "وقتی ازم دوری دلتنگی رو قلب من آواره هر جا برم فکرت حتی یه شب تنهام نمیذاره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "وقتی ازم دوری"
+      },
+      {
+       "chord": "F",
+       "text": "دلتنگی رو قلب من"
+      },
+      {
+       "chord": "Dm",
+       "text": "آواره"
+      },
+      {
+       "chord": "F",
+       "text": "هر جا برم فکرت"
+      },
+      {
+       "chord": "Em",
+       "text": "حتی یه شب تنهام نمیذاره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "حال دلم با تو خوشه بغضت صدامو میکشه این عشقه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "حال دلم با تو خوشه"
+      },
+      {
+       "chord": "F",
+       "text": "بغضت صدامو میکشه"
+      },
+      {
+       "chord": "Dm-G-F",
+       "text": "این عشقه"
+      }
+     ]
+    },
+    {
+     "text": "هر جا که میرم مقصدی با من به دنیا اومدی این عشقه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "هر جا که میرم مقصدی با من به دنیا اومدی"
+      },
+      {
+       "chord": "Em-F-G",
+       "text": "این عشقه"
+      }
+     ]
+    },
+    {
+     "text": "وقتی بهت فکر میکنم حس میکنم عطر تو رو می‌گیرم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی بهت فکر میکنم"
+      },
+      {
+       "chord": "F",
+       "text": "حس میکنم عطر تو رو"
+      },
+      {
+       "chord": "Dm-G-F",
+       "text": "می‌گیرم"
+      }
+     ]
+    },
+    {
+     "text": "حتی من از تصور اینکه به من فکر میکنی می‌میرم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "حتی من از تصور اینکه به من فکر میکنی"
+      },
+      {
+       "chord": "Em-F-G",
+       "text": "می‌میرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "وقتی ازم دوری دنیام جهنمه حس میکنم هوا کمه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "وقتی ازم دوری"
+      },
+      {
+       "chord": "G",
+       "text": "دنیام جهنمه"
+      },
+      {
+       "chord": "F",
+       "text": "حس میکنم هوا"
+      },
+      {
+       "chord": "Dm",
+       "text": "کمه"
+      }
+     ]
+    },
+    {
+     "text": "هر جا برم دورم هرجا بری دوری غربت تمومه عالمه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "هر جا برم دورم"
+      },
+      {
+       "chord": "F",
+       "text": "هرجا بری دوری"
+      },
+      {
+       "chord": "G",
+       "text": "غربت تمومه"
+      },
+      {
+       "chord": "Em-Dm",
+       "text": "عالمه"
+      }
+     ]
+    },
+    {
+     "text": "وقتی ازت دورم قلبم نمیزنه این حال هر شب منه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "وقتی ازت دورم"
+      },
+      {
+       "chord": "G",
+       "text": "قلبم نمیزنه"
+      },
+      {
+       "chord": "F",
+       "text": "این حال هر شب"
+      },
+      {
+       "chord": "Dm",
+       "text": "منه"
+      }
+     ]
+    },
+    {
+     "text": "دنیا بدون تو زندون بی دره بغضه که گریه میشه بسره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دنیا بدون تو"
+      },
+      {
+       "chord": "F",
+       "text": "زندون بی دره"
+      },
+      {
+       "chord": "G",
+       "text": "بغضه که گریه میشه"
+      },
+      {
+       "chord": "Em-Dm",
+       "text": "بسره"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

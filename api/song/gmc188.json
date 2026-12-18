@@ -1,0 +1,351 @@
+{
+ "slug": "gmc188",
+ "title": "برف",
+ "artist": "بابک جهانبخش",
+ "titleEn": "Barf",
+ "artistEn": "Babak Jahanbakhsh",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "G",
+  "B7",
+  "C",
+  "Bm",
+  "D",
+  "E",
+  "G7",
+  "E7",
+  "F",
+  "Dm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc188/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc188",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc188.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "برف، برف، برف میباره، قلب من امشب بیقراره ... برف، برف، برف میباره، خاطره هاتو یادم میاره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "برف،"
+      },
+      {
+       "chord": "Am",
+       "text": "برف،"
+      },
+      {
+       "chord": "G",
+       "text": "برف میباره،"
+      },
+      {
+       "chord": "B7",
+       "text": "قلب من"
+      },
+      {
+       "chord": "Em",
+       "text": "امشب"
+      },
+      {
+       "chord": "Am",
+       "text": "بیقراره ..."
+      },
+      {
+       "chord": "G",
+       "text": "برف،"
+      },
+      {
+       "chord": "B7",
+       "text": "برف،"
+      },
+      {
+       "chord": "Em",
+       "text": "برف میباره،"
+      },
+      {
+       "chord": "Am",
+       "text": "خاطره"
+      },
+      {
+       "chord": "G",
+       "text": "هاتو"
+      },
+      {
+       "chord": "B7",
+       "text": "یادم"
+      },
+      {
+       "chord": "Em",
+       "text": "میاره"
+      }
+     ]
+    },
+    {
+     "text": "تا دوباره صدامو دراره ... برف، برف، برف، می باره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تا دوباره"
+      },
+      {
+       "chord": "Bm",
+       "text": "صدامو"
+      },
+      {
+       "chord": "Am",
+       "text": "دراره ..."
+      },
+      {
+       "chord": "B7",
+       "text": "برف،"
+      },
+      {
+       "chord": "Em",
+       "text": "برف،"
+      },
+      {
+       "chord": "Am",
+       "text": "برف،"
+      },
+      {
+       "chord": "G",
+       "text": "می"
+      },
+      {
+       "chord": "B7",
+       "text": "باره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آسمونم دلش غصه داره ... حق داره هر چی امشب بباره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "آسمونم دلش غصه داره ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "حق داره هر چی امشب"
+      },
+      {
+       "chord": "Am",
+       "text": "بباره"
+      }
+     ]
+    },
+    {
+     "text": "جای برف باز میشینی کنارم ... مطمئنم دیگه شک ندارم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "جای برف"
+      },
+      {
+       "chord": "C",
+       "text": "باز میشینی"
+      },
+      {
+       "chord": "D",
+       "text": "کنارم ... مطمئنم دیگه"
+      },
+      {
+       "chord": "B7",
+       "text": "شک ندارم"
+      }
+     ]
+    },
+    {
+     "text": "شک ندارم تو هم فکرم هستی ... تنهایی تو اتاقت نشستی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "شک ندارم تو هم"
+      },
+      {
+       "chord": "C",
+       "text": "فکرم"
+      },
+      {
+       "chord": "Bm",
+       "text": "هستی ..."
+      },
+      {
+       "chord": "D",
+       "text": "تنهایی تو"
+      },
+      {
+       "chord": "E",
+       "text": "اتاقت"
+      },
+      {
+       "chord": "Am",
+       "text": "نشستی"
+      }
+     ]
+    },
+    {
+     "text": "گفته بودی دلت تنگ نمیشه ... پس چرا هی میای پشت شی شه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "گفته بودی"
+      },
+      {
+       "chord": "C",
+       "text": "دلت تنگ"
+      },
+      {
+       "chord": "Bm",
+       "text": "نمیشه ..."
+      },
+      {
+       "chord": "Em",
+       "text": "پس چرا"
+      },
+      {
+       "chord": "G",
+       "text": "هی میای"
+      },
+      {
+       "chord": "Am",
+       "text": "پشت"
+      },
+      {
+       "chord": "Bm",
+       "text": "شی"
+      },
+      {
+       "chord": "Em",
+       "text": "شه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خنده ی آدمک روی برفا ... روزای خوبمو زنده کرده",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "خنده ی آدمک"
+      },
+      {
+       "chord": "G7",
+       "text": "روی برفا ..."
+      },
+      {
+       "chord": "E7",
+       "text": "روزای خوبمو"
+      },
+      {
+       "chord": "Am",
+       "text": "زنده کرده"
+      }
+     ]
+    },
+    {
+     "text": "من دلم گرم هیشکی نمیشه ... سردمه سردمه خیلی سرده",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "من دلم گرم"
+      },
+      {
+       "chord": "Am",
+       "text": "هیشکی نمیشه ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "سردمه سردمه"
+      },
+      {
+       "chord": "Em",
+       "text": "خیلی سرده"
+      }
+     ]
+    },
+    {
+     "text": "باز دوباره داره برف میباره ... باز چه ساکت چه کم حرف میباره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "باز دوباره"
+      },
+      {
+       "chord": "G7",
+       "text": "داره برف"
+      },
+      {
+       "chord": "E",
+       "text": "میباره ..."
+      },
+      {
+       "chord": "E7",
+       "text": "باز چه ساکت چه کم حرف"
+      },
+      {
+       "chord": "Am",
+       "text": "میباره"
+      }
+     ]
+    },
+    {
+     "text": "یخ زده دستای بی گناهم ... چشم به راهم فقط چشم به راهم، چشم به راهم، چشم به راهم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "یخ زده دستای"
+      },
+      {
+       "chord": "Am",
+       "text": "بی گناهم ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "چشم به راهم"
+      },
+      {
+       "chord": "Em",
+       "text": "فقط چشم به راهم،"
+      },
+      {
+       "chord": "F7",
+       "text": "چشم به"
+      },
+      {
+       "chord": "Em",
+       "text": "راهم،"
+      },
+      {
+       "chord": "F7",
+       "text": "چشم به"
+      },
+      {
+       "chord": "Em",
+       "text": "راهم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

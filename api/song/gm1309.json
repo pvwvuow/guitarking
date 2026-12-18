@@ -1,0 +1,345 @@
+{
+ "slug": "gm1309",
+ "title": "تسکین",
+ "artist": "فرشید ادهمی",
+ "titleEn": "Taskin",
+ "artistEn": "Farshid Adhami",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "D#m",
+  "F#",
+  "Bbm",
+  "Ab",
+  "C#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm1309/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm1309",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farshid-adhami/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm1309.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "باید عشقو ببازی تا بفهمی بدونه عشق نمیشه زندگی کرد",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "باید عشقو ببازی"
+      },
+      {
+       "chord": "D#m",
+       "text": "تا بفهمی"
+      },
+      {
+       "chord": "Fm",
+       "text": "بدونه عشق"
+      },
+      {
+       "chord": "F#",
+       "text": "نمیشه زندگی"
+      },
+      {
+       "chord": "D#m",
+       "text": "کرد"
+      }
+     ]
+    },
+    {
+     "text": "چشامو رو دلم میبستم اما نمیتونستم از فکرت جدا شم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "چشامو رو دلم میبستم اما"
+      },
+      {
+       "chord": "D#m",
+       "text": "نمیتونستم از"
+      },
+      {
+       "chord": "Fm",
+       "text": "فکرت جدا"
+      },
+      {
+       "chord": "D#m",
+       "text": "شم"
+      }
+     ]
+    },
+    {
+     "text": "چرا درد منو تسکین نمیدی مگه تو مثه من تنها نبودی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "چرا درد"
+      },
+      {
+       "chord": "Ab",
+       "text": "منو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تسکین نمیدی"
+      },
+      {
+       "chord": "F#",
+       "text": "مگه تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "مثه من تنها"
+      },
+      {
+       "chord": "Fm",
+       "text": "نبودی"
+      }
+     ]
+    },
+    {
+     "text": "هواک تو منو از پا در آورد چرا از فکر من بیرون نمیری",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "هواک تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "منو از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "پا در آورد"
+      },
+      {
+       "chord": "F#",
+       "text": "چرا از فکر من"
+      },
+      {
+       "chord": "Ab",
+       "text": "بیرون"
+      },
+      {
+       "chord": "Fm",
+       "text": "نمیری"
+      }
+     ]
+    },
+    {
+     "text": "دارم تاوان اون روزا رو میدم تمومه گریه هاتو مونده یادم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دارم تاوان اون روزا رو میدم"
+      },
+      {
+       "chord": "Fm",
+       "text": "تمومه گریه"
+      },
+      {
+       "chord": "D#m",
+       "text": "هاتو مونده"
+      },
+      {
+       "chord": "Bbm",
+       "text": "یادم"
+      }
+     ]
+    },
+    {
+     "text": "چقدر دیر باورم شد زندگیمی چقدر از بی تو بودن ضربه خوردم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "چقدر دیر باورم شد زندگیمی"
+      },
+      {
+       "chord": "Fm",
+       "text": "چقدر از بی تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "بودن ضربه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خوردم"
+      }
+     ]
+    },
+    {
+     "text": "من اونقدر بعد تو داغون شدم که کسی به عمق دردم شک نمیکرد",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من اونقدر بعد تو"
+      },
+      {
+       "chord": "F#",
+       "text": "داغون شدم که"
+      },
+      {
+       "chord": "Ab",
+       "text": "کسی به"
+      },
+      {
+       "chord": "C#",
+       "text": "عمق دردم"
+      },
+      {
+       "chord": "D#m",
+       "text": "شک"
+      },
+      {
+       "chord": "Fm",
+       "text": "نمیکرد"
+      }
+     ]
+    },
+    {
+     "text": "یه جایی از کنارم رد شدی که تمومه عمر تو فکر تو باشم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "یه جایی از کنارم"
+      },
+      {
+       "chord": "F#",
+       "text": "رد شدی که"
+      },
+      {
+       "chord": "Ab",
+       "text": "تمومه عمر تو"
+      },
+      {
+       "chord": "C#",
+       "text": "فکر"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "باشم"
+      }
+     ]
+    },
+    {
+     "text": "چرا تنها نشستم رو به دریا مگه تو عاشقه دریا نبودی —",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "چرا تنها نشستم"
+      },
+      {
+       "chord": "D#m",
+       "text": "رو به دریا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "مگه تو عاشقه"
+      },
+      {
+       "chord": "F#",
+       "text": "دریا نبودی"
+      },
+      {
+       "chord": "Fm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "بیا برگرد من ترسی ندارم تو باید حقتو از من بگیری —",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "بیا برگرد من ترسی ندارم"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو باید حقتو"
+      },
+      {
+       "chord": "Fm",
+       "text": "از من"
+      },
+      {
+       "chord": "D#m",
+       "text": "بگیری"
+      },
+      {
+       "chord": "C#",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "تا وقتی حالمو بی تو ندیدم نفهمیدم کیو از دست دادم —",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "تا وقتی حالمو بی تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "ندیدم نفهمیدم"
+      },
+      {
+       "chord": "Fm",
+       "text": "کیو از"
+      },
+      {
+       "chord": "C#",
+       "text": "دست"
+      },
+      {
+       "chord": "D#m",
+       "text": "دادم"
+      },
+      {
+       "chord": "Fm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "من انگار از تو و اون خونه و عشق به جز حسرت دیگه چیزی نبردم —",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "من انگار از تو و اون"
+      },
+      {
+       "chord": "Ab",
+       "text": "خونه و عشق به"
+      },
+      {
+       "chord": "Fm",
+       "text": "جز حسرت"
+      },
+      {
+       "chord": "F#",
+       "text": "دیگه چیزی"
+      },
+      {
+       "chord": "D#m",
+       "text": "نبردم"
+      },
+      {
+       "chord": "Fm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

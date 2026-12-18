@@ -1,0 +1,107 @@
+{
+ "slug": "gmc101",
+ "title": "Gül Bence",
+ "artist": "İlyas Yalçıntaş",
+ "titleEn": "Gul Bence",
+ "artistEn": "Ilyas Yalcintas",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m",
+  "G",
+  "Em-F#m-G",
+  "Em",
+  "D",
+  "F#m-G-A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc101/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc101",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ilyas-yalcintas/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc101.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "Bu aralar durgunum Nedensiz yorgunum",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "Bu aralar"
+      },
+      {
+       "chord": "F#m",
+       "text": "durgunum"
+      },
+      {
+       "chord": "G",
+       "text": "Nedensiz"
+      },
+      {
+       "chord": "F#m",
+       "text": "yorgunum"
+      }
+     ]
+    },
+    {
+     "text": "Üzgünüm adını unuttum O yüzden bu kadar mutsuzum",
+     "segments": [
+      {
+       "chord": "Em-F#m-G",
+       "text": "Üzgünüm adını"
+      },
+      {
+       "chord": "F#m",
+       "text": "unuttum"
+      },
+      {
+       "chord": "Em",
+       "text": "O yüzden bu kadar"
+      },
+      {
+       "chord": "D",
+       "text": "mutsuzum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "Ben giderken sen üzülme Hatalıydım ben sence",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "Ben giderken sen üzülme"
+      },
+      {
+       "chord": "F#m",
+       "text": "Hatalıydım ben sence"
+      }
+     ]
+    },
+    {
+     "text": "Ağlanacak şu haline Yana yana gül bence",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "Ağlanacak şu haline"
+      },
+      {
+       "chord": "F#m-G-A",
+       "text": "Yana yana gül bence"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

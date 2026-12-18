@@ -1,0 +1,184 @@
+{
+ "slug": "gmc177",
+ "title": "شبیه تو",
+ "artist": "پوریا ابراهیمی",
+ "titleEn": "Shabihe To",
+ "artistEn": "Pouria Ebrahimi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Fm",
+  "Ab",
+  "Gm",
+  "Cm-Ab-Bb",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc177/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc177",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/pouria-ebrahimi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc177.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من تو دنیام بی تو تنهای تنهام همیشه تورو میخوام تویی درمون دردام ترسم از اینه که نباشی چجوری خوب شه حالم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من تو دنیام بی تو تنهای تنهام همیشه"
+      },
+      {
+       "chord": "Bb",
+       "text": "تورو میخوام تویی"
+      },
+      {
+       "chord": "Fm",
+       "text": "درمون دردام ترسم"
+      },
+      {
+       "chord": "Ab",
+       "text": "از اینه که نباشی"
+      },
+      {
+       "chord": "Gm",
+       "text": "چجوری خوب شه حالم"
+      }
+     ]
+    },
+    {
+     "text": "باز بارونه هوای عاشقونه بی تو دل دیوونه بی‌قرار و داغونه می‌میره تا تو برگردی خونه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "باز بارونه هوای عاشقونه"
+      },
+      {
+       "chord": "Bb",
+       "text": "بی تو دل"
+      },
+      {
+       "chord": "Ab",
+       "text": "دیوونه بی‌قرار و داغونه"
+      },
+      {
+       "chord": "Cm-Ab-Bb",
+       "text": "می‌میره تا تو برگردی خونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "هر شب هر دم تو خواب و تو رویامی تو عشق تو کم نمیارم همه آرزو هامی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "هر شب هر دم تو خواب و تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "رویامی"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو عشق تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "کم نمیارم همه آرزو هامی"
+      }
+     ]
+    },
+    {
+     "text": "تو تنها یارم تویی دار و ندارم حسی که من به تو دارم به هیچ کس ندارم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تو تنها یارم تویی"
+      },
+      {
+       "chord": "Ab",
+       "text": "دار و ندارم"
+      },
+      {
+       "chord": "Bb",
+       "text": "حسی که من"
+      },
+      {
+       "chord": "Cm",
+       "text": "به تو دارم به هیچ کس ندارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "نمیشه از تو دست کشید عاشق شدم تا که چشام چشاتو دید",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نمیشه از تو دست کشید"
+      },
+      {
+       "chord": "Ab",
+       "text": "عاشق شدم"
+      },
+      {
+       "chord": "Bb",
+       "text": "تا که چشام چشاتو دید"
+      }
+     ]
+    },
+    {
+     "text": "تو دنیا نیست شبیه تو تموم قلب و جون من برای تو",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تو دنیا نیست شبیه تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "تموم"
+      },
+      {
+       "chord": "Bb",
+       "text": "قلب و جون"
+      },
+      {
+       "chord": "Ab",
+       "text": "من برای تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «هر شب هر دم»",
+   "lines": [
+    {
+     "text": "هر شب هر دم ...",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "هر شب هر دم ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

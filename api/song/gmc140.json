@@ -1,0 +1,376 @@
+{
+ "slug": "gmc140",
+ "title": "عشق پنهان",
+ "artist": "صاحب اسماعیلی",
+ "titleEn": "Eshghe Penhan",
+ "artistEn": "Saheb Esmaeili",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "C",
+  "Dm",
+  "Bb",
+  "Gm",
+  "D",
+  "F"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc140/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc140",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/saheb-esmaeili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc140.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ای خدا یار من کو نیمه ی جان من کو ... حاصل درد و عشق و شب و بیخوابی و عشق پنهان من کو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ای خدا"
+      },
+      {
+       "chord": "C",
+       "text": "یار من"
+      },
+      {
+       "chord": "Am",
+       "text": "کو"
+      },
+      {
+       "chord": "C",
+       "text": "نیمه ی"
+      },
+      {
+       "chord": "Am",
+       "text": "جان من کو ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "حاصل"
+      },
+      {
+       "chord": "C",
+       "text": "درد و عشق و شب و"
+      },
+      {
+       "chord": "Bb",
+       "text": "بیخوابی و عشق"
+      },
+      {
+       "chord": "Gm",
+       "text": "پنهان من"
+      },
+      {
+       "chord": "Am",
+       "text": "کو"
+      }
+     ]
+    },
+    {
+     "text": "او که خود بی خبر بود دل ز چشمان خود برد ... بعد چند شب و روز غریبه ی آشنا عشق و دلدار من شد",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "او که خود"
+      },
+      {
+       "chord": "C",
+       "text": "بی خبر"
+      },
+      {
+       "chord": "Am",
+       "text": "بود"
+      },
+      {
+       "chord": "C",
+       "text": "دل ز"
+      },
+      {
+       "chord": "Am",
+       "text": "چشمان خود برد ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "بعد"
+      },
+      {
+       "chord": "C",
+       "text": "چند شب و روز"
+      },
+      {
+       "chord": "Bb",
+       "text": "غریبه ی آشنا عشق و"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلدار من"
+      },
+      {
+       "chord": "Am",
+       "text": "شد"
+      }
+     ]
+    },
+    {
+     "text": "او که روز و شبم شد قصه ی فردای من شد ... آن که از عشق او تنها خواب و خیالش مال من شد",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "او که روز و"
+      },
+      {
+       "chord": "C",
+       "text": "شبم"
+      },
+      {
+       "chord": "Am",
+       "text": "شد"
+      },
+      {
+       "chord": "C",
+       "text": "قصه ی"
+      },
+      {
+       "chord": "Am",
+       "text": "فردای من شد ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "آن که از عشق او تنها"
+      },
+      {
+       "chord": "Dm",
+       "text": "خواب و خیالش مال من"
+      },
+      {
+       "chord": "Am",
+       "text": "شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "آسمان چشم او رسوا کند من که دیوانه ی چشمانشم وقت دیدارمان رو به چشمش بگم چه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آسمان"
+      },
+      {
+       "chord": "Bb",
+       "text": "چشم او"
+      },
+      {
+       "chord": "Am",
+       "text": "رسوا"
+      },
+      {
+       "chord": "C",
+       "text": "کند"
+      },
+      {
+       "chord": "Am",
+       "text": "من که دیوانه ی"
+      },
+      {
+       "chord": "D",
+       "text": "چشمانشم وقت"
+      },
+      {
+       "chord": "F",
+       "text": "دیدارمان رو به"
+      },
+      {
+       "chord": "Bb",
+       "text": "چشمش بگم"
+      },
+      {
+       "chord": "Am",
+       "text": "چه"
+      }
+     ]
+    },
+    {
+     "text": "عشق و در چشمم چطور پنهان کنم بعد گفتنش از تنهایی و عشق میزنه با لبخند آشوب بر دلم هی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "عشق و در"
+      },
+      {
+       "chord": "Bb",
+       "text": "چشمم"
+      },
+      {
+       "chord": "Am",
+       "text": "چطور"
+      },
+      {
+       "chord": "C",
+       "text": "پنهان"
+      },
+      {
+       "chord": "Am",
+       "text": "کنم بعد گفتنش از"
+      },
+      {
+       "chord": "Bb",
+       "text": "تنهایی و عشق"
+      },
+      {
+       "chord": "Gm",
+       "text": "میزنه با لبخند"
+      },
+      {
+       "chord": "Bb",
+       "text": "آشوب بر دلم"
+      },
+      {
+       "chord": "Am",
+       "text": "هی"
+      }
+     ]
+    },
+    {
+     "text": "پرسید از عشقم گفتم از تنهایی، باورش نشد گفت خورد قسم به جانی، او نمیدانست شده خود قسم های من حیف",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "پرسید از"
+      },
+      {
+       "chord": "Bb",
+       "text": "عشقم"
+      },
+      {
+       "chord": "Am",
+       "text": "گفتم"
+      },
+      {
+       "chord": "C",
+       "text": "از تنهایی،"
+      },
+      {
+       "chord": "Am",
+       "text": "باورش نشد گفت"
+      },
+      {
+       "chord": "Bb",
+       "text": "خورد قسم به"
+      },
+      {
+       "chord": "Gm",
+       "text": "جانی، او نمیدانست"
+      },
+      {
+       "chord": "Bb",
+       "text": "شده خود قسم های من"
+      },
+      {
+       "chord": "Am",
+       "text": "حیف"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من تورا بیخبر از خودت میخواهم کوچه ها از عشقم خبر دارند او که باید داند غافل و بیخبر وای",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من تورا"
+      },
+      {
+       "chord": "Bb",
+       "text": "بیخبر"
+      },
+      {
+       "chord": "Am",
+       "text": "از خودت"
+      },
+      {
+       "chord": "C",
+       "text": "میخواهم"
+      },
+      {
+       "chord": "Am",
+       "text": "کوچه ها از عشقم"
+      },
+      {
+       "chord": "F",
+       "text": "خبر دارند او که"
+      },
+      {
+       "chord": "Gm",
+       "text": "باید داند غافل و"
+      },
+      {
+       "chord": "Bb",
+       "text": "بیخبر"
+      },
+      {
+       "chord": "Am",
+       "text": "وای"
+      }
+     ]
+    },
+    {
+     "text": "ترسم از این که گویم چه حسی دارم آن نگاهش مرا کرده از دم لالم من به تا کی در این خواب و بیداری گرفتار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ترسم از"
+      },
+      {
+       "chord": "Bb",
+       "text": "این که"
+      },
+      {
+       "chord": "Am",
+       "text": "گویم"
+      },
+      {
+       "chord": "C",
+       "text": "چه حسی"
+      },
+      {
+       "chord": "Am",
+       "text": "دارم آن نگاهش مرا"
+      },
+      {
+       "chord": "Bb",
+       "text": "کرده از دم"
+      },
+      {
+       "chord": "Gm",
+       "text": "لالم من به تا کی در این"
+      },
+      {
+       "chord": "Bb",
+       "text": "خواب و بیداری"
+      },
+      {
+       "chord": "Am",
+       "text": "گرفتار"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

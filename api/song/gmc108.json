@@ -1,0 +1,192 @@
+{
+ "slug": "gmc108",
+ "title": "من یه دیوونم",
+ "artist": "بهنام بانی",
+ "titleEn": "Man Ye Divonam",
+ "artistEn": "Behnam Bani",
+ "key": "A#m",
+ "originalKey": "A#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "A#m",
+  "D#m",
+  "G#",
+  "F#",
+  "Fm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc108/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc108",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/behnam-bani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc108.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه جورایی دلم گیره یه جورایی حواسم نیست",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "یه جورایی دلم گیره"
+      },
+      {
+       "chord": "D#m",
+       "text": "یه جورایی حواسم نیست"
+      }
+     ]
+    },
+    {
+     "text": "کلافم من یه وقتایی که عطرت رو لباسم نیست",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "کلافم من یه وقتایی"
+      },
+      {
+       "chord": "F#",
+       "text": "که عطرت رو"
+      },
+      {
+       "chord": "Fm",
+       "text": "لباسم نیست"
+      }
+     ]
+    },
+    {
+     "text": "تو دنیامی نمیذارم یه مو حتی ازت کم شه",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "تو دنیامی نمیذارم"
+      },
+      {
+       "chord": "D#m",
+       "text": "یه مو حتی ازت کم شه"
+      }
+     ]
+    },
+    {
+     "text": "بمون پیشم نذار دنیام برای من جهنم شه",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "بمون پیشم نذار دنیام"
+      },
+      {
+       "chord": "F#",
+       "text": "برای من"
+      },
+      {
+       "chord": "Fm",
+       "text": "جهنم شه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "من یه دیوونم که باشی زنده می مونه عاشقی که چیزی از منطق نمیدونه",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "من یه دیوونم که باشی زنده می مونه"
+      },
+      {
+       "chord": "G#",
+       "text": "عاشقی که چیزی از منطق نمیدونه"
+      }
+     ]
+    },
+    {
+     "text": "من یه دیوونم که وقتی میری آشوبه قلبش از بس با توئه بی تو نمی کوبه",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "من یه دیوونم که وقتی میری آشوبه"
+      },
+      {
+       "chord": "G#",
+       "text": "قلبش از بس با توئه"
+      },
+      {
+       "chord": "A#m",
+       "text": "بی تو نمی کوبه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "فکرت میزنه باز به سرم وقتی خالیه دور و ورم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "فکرت میزنه باز به سرم"
+      },
+      {
+       "chord": "F#",
+       "text": "وقتی خالیه دور و ورم"
+      }
+     ]
+    },
+    {
+     "text": "انگار همه ی دنیای من شدی تو عزیزم",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "انگار همه ی دنیای من"
+      },
+      {
+       "chord": "F#",
+       "text": "شدی تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "از من نشدی دور یه قدم ساختی با همه خوب و بدم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "از من نشدی دور یه قدم"
+      },
+      {
+       "chord": "F#",
+       "text": "ساختی با همه خوب و بدم"
+      }
+     ]
+    },
+    {
+     "text": "حاله منو کی میدونه جز خوده تو عزیزم عزیزم",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "حاله منو کی میدونه"
+      },
+      {
+       "chord": "F#",
+       "text": "جز خوده تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "عزیزم عزیزم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

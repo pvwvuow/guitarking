@@ -1,0 +1,170 @@
+{
+ "slug": "gm36",
+ "title": "خاطره",
+ "artist": "مسعود صادقلو",
+ "titleEn": "Khatereh",
+ "artistEn": "Masoud Sadeghloo",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "F",
+  "Em",
+  "Dm",
+  "G"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm36/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm36",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/masoud-sadeghloo/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm36.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "دوباره خنده هات بی رنگ و رو شدن کی حالتو بد کرد ... برو ولی اگه دلت هوایی شد بدون فکر برگرد",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دوباره خنده هات بی رنگ و رو شدن"
+      },
+      {
+       "chord": "F",
+       "text": "کی حالتو بد کرد ..."
+      },
+      {
+       "chord": "Em",
+       "text": "برو ولی اگه دلت"
+      },
+      {
+       "chord": "Am",
+       "text": "هوایی شد"
+      },
+      {
+       "chord": "F",
+       "text": "بدون فکر"
+      },
+      {
+       "chord": "Em",
+       "text": "برگرد"
+      }
+     ]
+    },
+    {
+     "text": "برو ولی هیچوقت یادت نره که من چشم انتظارتم ... دیوونه حالیت نیست دلت باهام نیست اما بیمارتم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "برو ولی هیچوقت یادت نره که من"
+      },
+      {
+       "chord": "F",
+       "text": "چشم انتظارتم ... دیوونه"
+      },
+      {
+       "chord": "Em",
+       "text": "حالیت نیست"
+      },
+      {
+       "chord": "Am",
+       "text": "دلت باهام نیست"
+      },
+      {
+       "chord": "F",
+       "text": "اما"
+      },
+      {
+       "chord": "Em",
+       "text": "بیمارتم"
+      }
+     ]
+    },
+    {
+     "text": "(من که میدونم باز برمیگردی چه کاریه این همه نارو و نامردی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "(من که میدونم باز برمیگردی"
+      },
+      {
+       "chord": "F",
+       "text": "چه کاریه این همه نارو و نامردی"
+      }
+     ]
+    },
+    {
+     "text": "من که میدونم تو دووم نمیاری تو با من یه دنیا خاطره داری) ۲",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من که میدونم تو دووم نمیاری"
+      },
+      {
+       "chord": "G",
+       "text": "تو با من یه دنیا"
+      },
+      {
+       "chord": "Em",
+       "text": "خاطره"
+      },
+      {
+       "chord": "Am",
+       "text": "داری) ۲"
+      }
+     ]
+    },
+    {
+     "text": "میگن که اشتباهمی قشنگ ترین گناهمی چرا باهام سردی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میگن که اشتباهمی"
+      },
+      {
+       "chord": "F",
+       "text": "قشنگ ترین گناهمی"
+      },
+      {
+       "chord": "Em",
+       "text": "چرا باهام سردی"
+      }
+     ]
+    },
+    {
+     "text": "دلیل اشک و آهمی تو بغض هر نگاهمی ولی کاش زود برگردی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "دلیل اشک و آهمی"
+      },
+      {
+       "chord": "Em",
+       "text": "تو بغض هر نگاهمی"
+      },
+      {
+       "chord": "G",
+       "text": "ولی"
+      },
+      {
+       "chord": "Em",
+       "text": "کاش"
+      },
+      {
+       "chord": "F",
+       "text": "زود"
+      },
+      {
+       "chord": "Am",
+       "text": "برگردی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

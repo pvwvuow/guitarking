@@ -1,0 +1,302 @@
+{
+ "slug": "gmc123",
+ "title": "یار شیرین",
+ "artist": "لیلا فروهر",
+ "titleEn": "Yar-e Shirin",
+ "artistEn": "Leila Forouhar",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Dm",
+  "G",
+  "F",
+  "E"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc123/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc123",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/leila-forouhar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc123.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چه دلنواز اومدم اما با ناز اومدم شکوفه‌ریز اومدم اما عزیز اومدم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چه دلنواز اومدم اما"
+      },
+      {
+       "chord": "Dm",
+       "text": "با ناز اومدم"
+      },
+      {
+       "chord": "Am",
+       "text": "شکوفه‌ریز اومدم اما"
+      },
+      {
+       "chord": "Dm",
+       "text": "عزیز"
+      },
+      {
+       "chord": "Am",
+       "text": "اومدم"
+      }
+     ]
+    },
+    {
+     "text": "آخه گفته بودی دیر نکن عاشقو دلگیر نکن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آخه گفته بودی"
+      },
+      {
+       "chord": "Am",
+       "text": "دیر نکن"
+      },
+      {
+       "chord": "Dm",
+       "text": "عاشقو"
+      },
+      {
+       "chord": "Am",
+       "text": "دلگیر نکن"
+      }
+     ]
+    },
+    {
+     "text": "گفته بودی زود بیا لحظه‌ی موعود بیا",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "گفته بودی"
+      },
+      {
+       "chord": "Am",
+       "text": "زود بیا"
+      },
+      {
+       "chord": "Dm",
+       "text": "لحظه‌ی"
+      },
+      {
+       "chord": "Am",
+       "text": "موعود بیا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "منم اون یار شیرین منم اون یار با ناز واسه عاشق دلتنگ دلم خونه دلباز",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "منم اون یار"
+      },
+      {
+       "chord": "G",
+       "text": "شیرین منم"
+      },
+      {
+       "chord": "F",
+       "text": "اون یار"
+      },
+      {
+       "chord": "E",
+       "text": "با ناز"
+      },
+      {
+       "chord": "Am",
+       "text": "واسه عاشق"
+      },
+      {
+       "chord": "G",
+       "text": "دلتنگ"
+      },
+      {
+       "chord": "F",
+       "text": "دلم خونه"
+      },
+      {
+       "chord": "E",
+       "text": "دلباز"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "گفتی بیا بی‌قرار انگار که اومد بهار گفتی بیا سرزده انگار که عید اومده",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "گفتی بیا بی‌قرار انگار"
+      },
+      {
+       "chord": "Dm",
+       "text": "که اومد بهار"
+      },
+      {
+       "chord": "Am",
+       "text": "گفتی بیا سرزده انگار"
+      },
+      {
+       "chord": "Dm",
+       "text": "که عید"
+      },
+      {
+       "chord": "Am",
+       "text": "اومده"
+      }
+     ]
+    },
+    {
+     "text": "بذار مهتابو پیرهن کنم چشمتو روشن کنم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بذار مهتابو"
+      },
+      {
+       "chord": "Am",
+       "text": "پیرهن کنم"
+      },
+      {
+       "chord": "Dm",
+       "text": "چشمتو"
+      },
+      {
+       "chord": "Am",
+       "text": "روشن کنم"
+      }
+     ]
+    },
+    {
+     "text": "سکه‌ی دیدار بشم عیدی واسه یار بشم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "سکه‌ی دیدار"
+      },
+      {
+       "chord": "Am",
+       "text": "بشم"
+      },
+      {
+       "chord": "Dm",
+       "text": "عیدی واسه"
+      },
+      {
+       "chord": "Am",
+       "text": "یار بشم"
+      }
+     ]
+    },
+    {
+     "text": "دلم خونه دلباز دلم خونه دلباز دلم خونه دلباز",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دلم خونه دلباز"
+      },
+      {
+       "chord": "E",
+       "text": "دلم خونه دلباز"
+      },
+      {
+       "chord": "F",
+       "text": "دلم خونه"
+      },
+      {
+       "chord": "E",
+       "text": "دلباز"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "من خواب شیرینتم کنار بالینتم می‌خوام قصه خواهش بگم شعر نوازش بگم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من خواب شیرینتم"
+      },
+      {
+       "chord": "G",
+       "text": "کنار بالینتم"
+      },
+      {
+       "chord": "F",
+       "text": "می‌خوام قصه خواهش بگم"
+      },
+      {
+       "chord": "F",
+       "text": "شعر"
+      },
+      {
+       "chord": "E",
+       "text": "نوازش بگم"
+      }
+     ]
+    },
+    {
+     "text": "حالا زلفالمو در هم بریز خوابمو برهم بریز",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "حالا زلفالمو"
+      },
+      {
+       "chord": "G",
+       "text": "در هم بریز"
+      },
+      {
+       "chord": "F",
+       "text": "خوابمو برهم بریز"
+      }
+     ]
+    },
+    {
+     "text": "نگو دیر شد و شور و تاب رفت عاشق خسته خواب رفت",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "نگو دیر شد و"
+      },
+      {
+       "chord": "E",
+       "text": "شور و تاب رفت"
+      },
+      {
+       "chord": "F",
+       "text": "عاشق خسته"
+      },
+      {
+       "chord": "E",
+       "text": "خواب رفت"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

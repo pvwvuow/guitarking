@@ -1,0 +1,286 @@
+{
+ "slug": "gmc159",
+ "title": "میم مثل مادر",
+ "artist": "مهیار فاضلی",
+ "titleEn": "Mim Mesl-e Madar",
+ "artistEn": "Mahyar Fazeli",
+ "key": "Dbm",
+ "originalKey": "Dbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dbm",
+  "B",
+  "F#m",
+  "Abm",
+  "B-Dbm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc159/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc159",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mahyar-fazeli/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc159.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "کاشکی میشد بهت بگم چقدر صداتو دوست دارم",
+     "segments": [
+      {
+       "chord": "Dbm",
+       "text": "کاشکی میشد بهت"
+      },
+      {
+       "chord": "B",
+       "text": "بگم چقدر"
+      },
+      {
+       "chord": "F#m",
+       "text": "صداتو"
+      },
+      {
+       "chord": "Dbm",
+       "text": "دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "چقدر مثل بچگی هام لالایی هاتو دوست دارم",
+     "segments": [
+      {
+       "chord": "Dbm",
+       "text": "چقدر مثل بچگی"
+      },
+      {
+       "chord": "B",
+       "text": "هام"
+      },
+      {
+       "chord": "F#m",
+       "text": "لالایی هاتو"
+      },
+      {
+       "chord": "Dbm",
+       "text": "دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "سادگی‌ها تو دوست دارم، خستگی‌ها تو دوست دارم",
+     "segments": [
+      {
+       "chord": "Dbm",
+       "text": "سادگی‌ها تو"
+      },
+      {
+       "chord": "B",
+       "text": "دوست دارم،"
+      },
+      {
+       "chord": "F#m",
+       "text": "خستگی‌ها تو"
+      },
+      {
+       "chord": "Dbm",
+       "text": "دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "چادر نماز زیر لب خدا خدا تو دوست دارم",
+     "segments": [
+      {
+       "chord": "Dbm",
+       "text": "چادر نماز زیر"
+      },
+      {
+       "chord": "B",
+       "text": "لب"
+      },
+      {
+       "chord": "F#m",
+       "text": "خدا خدا تو"
+      },
+      {
+       "chord": "Dbm",
+       "text": "دوست دارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "کاشکی رو تاقچه‌ی دلت آینه و شمعدون میشدم",
+     "segments": [
+      {
+       "chord": "Dbm",
+       "text": "کاشکی رو تاقچه‌ی"
+      },
+      {
+       "chord": "B",
+       "text": "دلت"
+      },
+      {
+       "chord": "F#m",
+       "text": "آینه و شمعدون"
+      },
+      {
+       "chord": "Dbm",
+       "text": "میشدم"
+      }
+     ]
+    },
+    {
+     "text": "تو دشت ابری چشات یه قطره بارون میشدم",
+     "segments": [
+      {
+       "chord": "Dbm",
+       "text": "تو دشت ابری"
+      },
+      {
+       "chord": "B",
+       "text": "چشات"
+      },
+      {
+       "chord": "F#m",
+       "text": "یه قطره بارون"
+      },
+      {
+       "chord": "Dbm",
+       "text": "میشدم"
+      }
+     ]
+    },
+    {
+     "text": "کاشکی میشد یه دشت گل برات لالایی بخونم",
+     "segments": [
+      {
+       "chord": "Dbm",
+       "text": "کاشکی میشد یه"
+      },
+      {
+       "chord": "B",
+       "text": "دشت گل"
+      },
+      {
+       "chord": "F#m",
+       "text": "برات لالایی"
+      },
+      {
+       "chord": "Dbm",
+       "text": "بخونم"
+      }
+     ]
+    },
+    {
+     "text": "یه آسمون نرگس و یاس تو باغ دستات بشونم",
+     "segments": [
+      {
+       "chord": "Dbm",
+       "text": "یه آسمون نرگس و"
+      },
+      {
+       "chord": "B",
+       "text": "یاس تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "باغ دستات"
+      },
+      {
+       "chord": "Dbm",
+       "text": "بشونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بخواب که میخوام تو چشات ستاره‌هامو بشمارم",
+     "segments": [
+      {
+       "chord": "Dbm",
+       "text": "بخواب که میخوام تو"
+      },
+      {
+       "chord": "B",
+       "text": "چشات"
+      },
+      {
+       "chord": "F#m",
+       "text": "ستاره‌هامو"
+      },
+      {
+       "chord": "Dbm",
+       "text": "بشمارم"
+      }
+     ]
+    },
+    {
+     "text": "پیشم بمون که تا ابد دنیا رو با تو دوست دارم",
+     "segments": [
+      {
+       "chord": "Dbm",
+       "text": "پیشم بمون که تا"
+      },
+      {
+       "chord": "B",
+       "text": "ابد"
+      },
+      {
+       "chord": "F#m",
+       "text": "دنیا رو با تو"
+      },
+      {
+       "chord": "Dbm",
+       "text": "دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "دنیا اگه خوب ... اگه بد، با تو برام دیدنیه",
+     "segments": [
+      {
+       "chord": "Dbm",
+       "text": "دنیا اگه خوب ..."
+      },
+      {
+       "chord": "B",
+       "text": "اگه بد، با تو"
+      },
+      {
+       "chord": "Dbm",
+       "text": "برام دیدنیه"
+      }
+     ]
+    },
+    {
+     "text": "باغ گلای اطلسی، با تو برام چیدنیه... مادر ...",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "باغ گلای اطلسی،"
+      },
+      {
+       "chord": "Abm",
+       "text": "با تو برام چیدنیه..."
+      },
+      {
+       "chord": "B-Dbm",
+       "text": "مادر ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

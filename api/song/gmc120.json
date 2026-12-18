@@ -1,0 +1,240 @@
+{
+ "slug": "gmc120",
+ "title": "عاشقونه",
+ "artist": "پیام شیاری",
+ "titleEn": "Asheghoune",
+ "artistEn": "Payam Shiari",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Ab",
+  "G",
+  "Fm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc120/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc120",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/payam-shiari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc120.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "عشق می‌تونه ساده باشه مثل تو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "عشق می‌تونه ساده باشه مثل تو"
+      }
+     ]
+    },
+    {
+     "text": "عاشقونه اتفاق بیفته و",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "عاشقونه اتفاق بیفته و"
+      }
+     ]
+    },
+    {
+     "text": "مثل چشمات واسه من زندگی باشه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "مثل چشمات واسه من"
+      },
+      {
+       "chord": "G",
+       "text": "زندگی باشه"
+      }
+     ]
+    },
+    {
+     "text": "حس چشمات خود عشقه که منو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "حس چشمات خود عشقه که منو"
+      }
+     ]
+    },
+    {
+     "text": "می‌بره تا ته عاشق شدن و",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "می‌بره تا ته عاشق شدن و"
+      }
+     ]
+    },
+    {
+     "text": "از نگاهم همه حرفامو می‌خونه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "از نگاهم همه حرفامو"
+      },
+      {
+       "chord": "G",
+       "text": "می‌خونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دو تا دیوونه یکی مجنونه عاشقی سهم دوتامونه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دو تا دیوونه"
+      },
+      {
+       "chord": "Ab",
+       "text": "یکی مجنونه"
+      },
+      {
+       "chord": "Fm",
+       "text": "عاشقی"
+      },
+      {
+       "chord": "Bb",
+       "text": "سهم دوتامونه"
+      }
+     ]
+    },
+    {
+     "text": "دو تا وابسته دو تا دلبسته عشقا از هم نمی‌شن خسته",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دو تا وابسته"
+      },
+      {
+       "chord": "Ab",
+       "text": "دو تا دلبسته"
+      },
+      {
+       "chord": "Bb",
+       "text": "عشقا از هم"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمی‌شن خسته"
+      }
+     ]
+    },
+    {
+     "text": "دو تا دیوونه لیلی و مجنونه عاشقی سهم دوتامونه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دو تا دیوونه"
+      },
+      {
+       "chord": "Ab",
+       "text": "لیلی و مجنونه"
+      },
+      {
+       "chord": "Fm",
+       "text": "عاشقی"
+      },
+      {
+       "chord": "Bb",
+       "text": "سهم دوتامونه"
+      }
+     ]
+    },
+    {
+     "text": "دو تا وابسته یکی من دلبسته عشقا از هم نمی‌شن خسته",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دو تا وابسته"
+      },
+      {
+       "chord": "Ab",
+       "text": "یکی من دلبسته"
+      },
+      {
+       "chord": "Bb",
+       "text": "عشقا از هم"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمی‌شن خسته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "آره عشق یه حس سادست",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "آره عشق یه حس"
+      },
+      {
+       "chord": "Cm",
+       "text": "سادست"
+      }
+     ]
+    },
+    {
+     "text": "تب چشمات فوق‌العادست",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تب چشمات"
+      },
+      {
+       "chord": "Cm",
+       "text": "فوق‌العادست"
+      }
+     ]
+    },
+    {
+     "text": "وقتی نزدیکمی بدجور",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "وقتی نزدیکمی"
+      },
+      {
+       "chord": "Ab",
+       "text": "بدجور"
+      }
+     ]
+    },
+    {
+     "text": "ریتم قلبم بی‌ارادست",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "ریتم قلبم"
+      },
+      {
+       "chord": "Cm",
+       "text": "بی‌ارادست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

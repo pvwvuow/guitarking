@@ -1,0 +1,280 @@
+{
+ "slug": "gmc129",
+ "title": "نارنج و ترنج",
+ "artist": "حمید حامی",
+ "titleEn": "Narenj o Toranj",
+ "artistEn": "Hamid Hami",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Ab",
+  "G",
+  "G7",
+  "Fm",
+  "Ab-Fm",
+  "Fm-Ab",
+  "G-Fm",
+  "G-Ab",
+  "Cm-G7-G"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc129/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc129",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-hami/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc129.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ما قرار بود قلب دنیا رو بلرزونیم با چشم روزگار آتش بسوزونیم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ما قرار بود"
+      },
+      {
+       "chord": "Ab",
+       "text": "قلب دنیا رو"
+      },
+      {
+       "chord": "G",
+       "text": "بلرزونیم"
+      },
+      {
+       "chord": "G7",
+       "text": "با چشم روزگار"
+      },
+      {
+       "chord": "Ab",
+       "text": "آتش بسوزونیم"
+      }
+     ]
+    },
+    {
+     "text": "ما قرار بود هیچ تقدیرو نخوابونیم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "ما قرار بود هیچ"
+      },
+      {
+       "chord": "Ab",
+       "text": "تقدیرو"
+      },
+      {
+       "chord": "G",
+       "text": "نخوابونیم"
+      }
+     ]
+    },
+    {
+     "text": "عمره از جاده‌ها چشم برنمی‌دارم سرمو رو سینه‌ی دلی نمی‌ذارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "عمره از جاده‌ها چشم"
+      },
+      {
+       "chord": "Ab",
+       "text": "برنمی‌دارم"
+      },
+      {
+       "chord": "G",
+       "text": "سرمو رو سینه‌ی"
+      },
+      {
+       "chord": "G7",
+       "text": "دلی"
+      },
+      {
+       "chord": "Ab",
+       "text": "نمی‌ذارم"
+      }
+     ]
+    },
+    {
+     "text": "هنوز اندازه‌ی اول روزا دوست دارم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "هنوز اندازه‌ی"
+      },
+      {
+       "chord": "Ab",
+       "text": "اول روزا"
+      },
+      {
+       "chord": "G",
+       "text": "دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "دوست دارم دوست دارم دوست دارم دوست دارم",
+     "segments": [
+      {
+       "chord": "Ab-Fm",
+       "text": "دوست دارم"
+      },
+      {
+       "chord": "G",
+       "text": "دوست دارم"
+      },
+      {
+       "chord": "Fm-Ab",
+       "text": "دوست دارم"
+      },
+      {
+       "chord": "G",
+       "text": "دوست دارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "هرجا دلت لرزید غم تو چشمات لغزید می‌تونی برگردی می‌تونی برگردی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "هرجا دلت لرزید"
+      },
+      {
+       "chord": "G-Fm",
+       "text": "غم تو چشمات"
+      },
+      {
+       "chord": "G",
+       "text": "لغزید"
+      },
+      {
+       "chord": "G-Fm",
+       "text": "می‌تونی برگردی"
+      },
+      {
+       "chord": "Fm",
+       "text": "می‌تونی"
+      },
+      {
+       "chord": "G-Ab",
+       "text": "برگردی"
+      }
+     ]
+    },
+    {
+     "text": "تنها آسمون دنیا تو سوزوند می‌تونی برگردی می‌تونی برگردی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تنها آسمون"
+      },
+      {
+       "chord": "G-Fm",
+       "text": "دنیا تو سوزوند"
+      },
+      {
+       "chord": "G",
+       "text": "می‌تونی برگردی"
+      },
+      {
+       "chord": "G-Fm",
+       "text": "می‌تونی"
+      },
+      {
+       "chord": "Fm",
+       "text": "برگردی"
+      }
+     ]
+    },
+    {
+     "text": "هر وقت که ترسید از غصه خشکید می‌تونی برگردی می‌تونی برگردی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "هر وقت که ترسید"
+      },
+      {
+       "chord": "G",
+       "text": "از غصه خشکید"
+      },
+      {
+       "chord": "Cm-G7-G",
+       "text": "می‌تونی برگردی"
+      },
+      {
+       "chord": "Ab",
+       "text": "می‌تونی"
+      },
+      {
+       "chord": "G-Fm",
+       "text": "برگردی"
+      }
+     ]
+    },
+    {
+     "text": "هرجا که بارون شد دلت یهو خجل شد می‌تونی برگردی می‌تونی برگردی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "هرجا که بارون شد"
+      },
+      {
+       "chord": "G",
+       "text": "دلت یهو خجل شد"
+      },
+      {
+       "chord": "Cm-G7-G",
+       "text": "می‌تونی برگردی"
+      },
+      {
+       "chord": "Ab",
+       "text": "می‌تونی"
+      },
+      {
+       "chord": "G-Fm",
+       "text": "برگردی"
+      }
+     ]
+    },
+    {
+     "text": "گل نارنج و ترنجم من که از تو نمی‌رنجم گل نارنج و ترنجم من که از تو نمی‌ رنجم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "گل نارنج و ترنجم"
+      },
+      {
+       "chord": "Ab",
+       "text": "من که از تو نمی‌رنجم"
+      },
+      {
+       "chord": "G",
+       "text": "گل نارنج و ترنجم"
+      },
+      {
+       "chord": "Fm",
+       "text": "من که"
+      },
+      {
+       "chord": "Ab",
+       "text": "از تو نمی‌"
+      },
+      {
+       "chord": "G",
+       "text": "رنجم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

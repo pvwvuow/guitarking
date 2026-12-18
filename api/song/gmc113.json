@@ -1,0 +1,300 @@
+{
+ "slug": "gmc113",
+ "title": "خرقه",
+ "artist": "روزبه بمانی",
+ "titleEn": "Khergheh",
+ "artistEn": "Roozbeh Bemani",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Am",
+  "C",
+  "Bb",
+  "Gm",
+  "Dm-Am",
+  "Dm-C"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc113/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc113",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/roozbeh-bemani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc113.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بر تن مکن این خرقه را چون عشق در جان تو نیست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بر تن مکن"
+      },
+      {
+       "chord": "Am",
+       "text": "این خرقه را"
+      },
+      {
+       "chord": "Dm",
+       "text": "چون عشق در"
+      },
+      {
+       "chord": "Am",
+       "text": "جان تو نیست"
+      }
+     ]
+    },
+    {
+     "text": "این حجره داران را مبین این جامه دکان تو نیست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "این حجره داران را"
+      },
+      {
+       "chord": "Bb",
+       "text": "مبین"
+      },
+      {
+       "chord": "Gm",
+       "text": "این جامه دکان"
+      },
+      {
+       "chord": "Dm-Am",
+       "text": "تو نیست"
+      }
+     ]
+    },
+    {
+     "text": "از هر چه تزویرت کند این جامه یعنی دور شو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "از هر چه"
+      },
+      {
+       "chord": "Am",
+       "text": "تزویرت کند"
+      },
+      {
+       "chord": "Dm",
+       "text": "این جامه یعنی"
+      },
+      {
+       "chord": "Am",
+       "text": "دور شو"
+      }
+     ]
+    },
+    {
+     "text": "حتی سلیمانی اگر این جامه یعنی مور شو",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "حتی سلیمانی"
+      },
+      {
+       "chord": "Bb",
+       "text": "اگر"
+      },
+      {
+       "chord": "Gm",
+       "text": "این جامه یعنی"
+      },
+      {
+       "chord": "Dm-Am",
+       "text": "مور شو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "این خرقه بر تن می‌کنی تا عشق را لایق شوی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "این خرقه بر"
+      },
+      {
+       "chord": "Dm",
+       "text": "تن می‌کنی"
+      },
+      {
+       "chord": "Gm",
+       "text": "تا عشق را"
+      },
+      {
+       "chord": "Dm",
+       "text": "لایق شوی"
+      }
+     ]
+    },
+    {
+     "text": "در آسمان حل می‌شوی تا در زمین عاشق شوی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "در آسمان"
+      },
+      {
+       "chord": "Bb",
+       "text": "حل می‌شوی"
+      },
+      {
+       "chord": "Gm",
+       "text": "تا در زمین"
+      },
+      {
+       "chord": "Dm",
+       "text": "عاشق شوی"
+      }
+     ]
+    },
+    {
+     "text": "این خرقه بر این حکم نیست که تو خدای مردمی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "این خرقه بر"
+      },
+      {
+       "chord": "Dm",
+       "text": "این حکم نیست"
+      },
+      {
+       "chord": "Gm",
+       "text": "که تو خدای"
+      },
+      {
+       "chord": "Dm",
+       "text": "مردمی"
+      }
+     ]
+    },
+    {
+     "text": "پوشیده‌ای ثابت کنی که خاک پای مردمی که خاک پای مردمی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "پوشیده‌ای"
+      },
+      {
+       "chord": "Bb",
+       "text": "ثابت کنی"
+      },
+      {
+       "chord": "Gm",
+       "text": "که خاک"
+      },
+      {
+       "chord": "Am",
+       "text": "پای مردمی"
+      },
+      {
+       "chord": "Bb",
+       "text": "که خاک"
+      },
+      {
+       "chord": "C",
+       "text": "پای"
+      },
+      {
+       "chord": "Dm",
+       "text": "مردمی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تو هر دروغت قحطی است وقتی که باور می‌شود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو هر دروغت قحطی است"
+      },
+      {
+       "chord": "Am",
+       "text": "وقتی که باور می‌شود"
+      }
+     ]
+    },
+    {
+     "text": "واعظ به کفر افتاد اگر یه شهر کافر می‌شود یه شهر کافر می‌شود",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "واعظ به کفر"
+      },
+      {
+       "chord": "C",
+       "text": "افتاد اگر"
+      },
+      {
+       "chord": "Bb",
+       "text": "یه شهر کافر"
+      },
+      {
+       "chord": "Gm",
+       "text": "می‌شود"
+      },
+      {
+       "chord": "C",
+       "text": "یه شهر کافر"
+      },
+      {
+       "chord": "Dm-C",
+       "text": "می‌شود"
+      }
+     ]
+    },
+    {
+     "text": "عاشق زلیخا ماندن است چون قید دنیا را زده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "عاشق زلیخا ماندن است"
+      },
+      {
+       "chord": "Am",
+       "text": "چون قید دنیا را زده"
+      }
+     ]
+    },
+    {
+     "text": "تقصیر یوسف نیست که دلبر به دنیا آمده",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تقصیر یوسف"
+      },
+      {
+       "chord": "Bb",
+       "text": "نیست که"
+      },
+      {
+       "chord": "C",
+       "text": "دلبر به دنیا"
+      },
+      {
+       "chord": "Dm",
+       "text": "آمده"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "slug": "gm46",
+ "title": "گل قرمز",
+ "artist": "فرزاد فرخ",
+ "titleEn": "Gol-e Ghermez",
+ "artistEn": "Farzad Farrokh",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "Ab",
+  "Gb",
+  "Fm",
+  "F",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm46/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm46",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farzad-farrokh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm46.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چشمان مستت منو دیوانه کرد این دل عاشق شد منو ویرانه کرد",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "چشمان مستت منو دیوانه کرد"
+      },
+      {
+       "chord": "Ab",
+       "text": "این دل عاشق شد منو ویرانه کرد"
+      }
+     ]
+    },
+    {
+     "text": "آغوش گرمت بوی عطرت با قلب خستم دل به تو بستم",
+     "segments": [
+      {
+       "chord": "Gb",
+       "text": "آغوش گرمت بوی عطرت"
+      },
+      {
+       "chord": "Fm",
+       "text": "با قلب خستم دل به تو بستم"
+      },
+      {
+       "chord": "F",
+       "text": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "نم نم باران به دل آرام این قلب من با تو می‌شود آرام",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نم نم باران به دل آرام"
+      },
+      {
+       "chord": "Ab",
+       "text": "این قلب من با تو می‌شود آرام"
+      }
+     ]
+    },
+    {
+     "text": "موهاتو وا کن منو صدا کن این ترس دوریتو از من جدا کن (۲ بار)",
+     "segments": [
+      {
+       "chord": "Gb",
+       "text": "موهاتو وا کن منو صدا کن"
+      },
+      {
+       "chord": "F",
+       "text": "این ترس دوریتو از من جدا کن (۲ بار)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دست مرا تو بگیر و به من قول بده دیوانه و مجنون توام به همه یز بده",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دست مرا تو بگیر و به من قول بده"
+      },
+      {
+       "chord": "Ab",
+       "text": "دیوانه و مجنون توام به همه یز بده"
+      }
+     ]
+    },
+    {
+     "text": "من تورو خواهم هر طور به هر حالتی به من عاشق سرمست گل قرمز بده",
+     "segments": [
+      {
+       "chord": "Gb",
+       "text": "من تورو خواهم هر طور به هر حالتی"
+      },
+      {
+       "chord": "Fm",
+       "text": "به من عاشق سرمست گل قرمز بده"
+      },
+      {
+       "chord": "F",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "↻ تکرار «نم نم باران...»",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «نم نم باران...»"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "slug": "gmc128",
+ "title": "دلشوره",
+ "artist": "صاحب اسماعیلی",
+ "titleEn": "Delshoureh",
+ "artistEn": "Saheb Esmaeili",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Gm",
+  "Ab",
+  "Bb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc128/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc128",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/saheb-esmaeili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc128.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ازم رو برمی‌گردونی مثل یه شهر تاریکم بهم خیره بشی بازم به دنیای تو نزدیکم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ازم رو برمی‌گردونی مثل یه شهر تاریکم"
+      },
+      {
+       "chord": "Gm",
+       "text": "بهم خیره بشی بازم"
+      },
+      {
+       "chord": "Ab",
+       "text": "به دنیای تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "نزدیکم"
+      }
+     ]
+    },
+    {
+     "text": "کنارت شهر احساسم یه شهر امن و آرومه تو که دور می‌شی تو چشمام بازم دلتنگی معلومه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "کنارت شهر احساسم یه شهر امن و آرومه"
+      },
+      {
+       "chord": "Gm",
+       "text": "تو که دور می‌شی تو چشمام"
+      },
+      {
+       "chord": "Ab",
+       "text": "بازم دلتنگی"
+      },
+      {
+       "chord": "Bb",
+       "text": "معلومه"
+      }
+     ]
+    },
+    {
+     "text": "منو دلشوره می‌گیره می‌رم تا مرز بیتابی شبایی که تو نیستی و پرم از حس بی‌خوابی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "منو دلشوره می‌گیره می‌رم تا مرز بیتابی"
+      },
+      {
+       "chord": "Bb",
+       "text": "شبایی که تو نیستی و"
+      },
+      {
+       "chord": "Ab",
+       "text": "پرم از حس"
+      },
+      {
+       "chord": "Bb",
+       "text": "بی‌خوابی"
+      }
+     ]
+    },
+    {
+     "text": "چشام دریاچه‌ی اشک شد وقتی دیدم که دلگیری با چشمام از تو پرسیدم چرا از پیش من می‌ری",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چشام دریاچه‌ی اشک شد وقتی دیدم که دلگیری"
+      },
+      {
+       "chord": "Bb",
+       "text": "با چشمام از تو پرسیدم"
+      },
+      {
+       "chord": "Ab",
+       "text": "چرا از پیش"
+      },
+      {
+       "chord": "Bb",
+       "text": "من می‌ری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "چرا بهم می‌گفتی تورو می‌خوام چرا گفتی باهات تا ته دنیام",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چرا بهم می‌گفتی تورو می‌خوام"
+      },
+      {
+       "chord": "Gm",
+       "text": "چرا گفتی باهات"
+      },
+      {
+       "chord": "Cm",
+       "text": "تا ته دنیام"
+      }
+     ]
+    },
+    {
+     "text": "ولی حالا داری می‌ری و می‌گی تو و احساستو دیگه نمی‌خوام",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "ولی حالا داری می‌ری و می‌گی"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو و احساستو"
+      },
+      {
+       "chord": "Bb",
+       "text": "دیگه نمی‌خوام"
+      }
+     ]
+    },
+    {
+     "text": "منو دلشوره می‌گیره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "منو دلشوره می‌گیره"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

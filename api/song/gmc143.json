@@ -1,0 +1,546 @@
+{
+ "slug": "gmc143",
+ "title": "بوی عیدی",
+ "artist": "فرهاد مهراد",
+ "titleEn": "Booye Eydi",
+ "artistEn": "Farhad Mehrad",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "F",
+  "C",
+  "G",
+  "D",
+  "Dm",
+  "Em"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc143/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc143",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farhad-mehrad/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc143.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بوی عیدی بوی توپ بوی کاغذ رنگی بوی تند ماهی دودی وسط سفره ی نو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بوی عیدی"
+      },
+      {
+       "chord": "F",
+       "text": "بوی"
+      },
+      {
+       "chord": "C",
+       "text": "توپ"
+      },
+      {
+       "chord": "F",
+       "text": "بوی کاغذ"
+      },
+      {
+       "chord": "G",
+       "text": "رنگی"
+      },
+      {
+       "chord": "Am",
+       "text": "بوی"
+      },
+      {
+       "chord": "G",
+       "text": "تند"
+      },
+      {
+       "chord": "D",
+       "text": "ماهی"
+      },
+      {
+       "chord": "Dm",
+       "text": "دودی"
+      },
+      {
+       "chord": "F",
+       "text": "وسط"
+      },
+      {
+       "chord": "G",
+       "text": "سفره ی"
+      },
+      {
+       "chord": "Am",
+       "text": "نو"
+      }
+     ]
+    },
+    {
+     "text": "بوی یاس جانماز ترمه ی مادربزرگ با اینا زمستونو سر می کنم با اینا خستگی مو در می کنم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بوی یاس"
+      },
+      {
+       "chord": "G",
+       "text": "جانماز"
+      },
+      {
+       "chord": "D",
+       "text": "ترمه ی"
+      },
+      {
+       "chord": "Dm",
+       "text": "مادربزرگ"
+      },
+      {
+       "chord": "F",
+       "text": "با"
+      },
+      {
+       "chord": "G",
+       "text": "اینا"
+      },
+      {
+       "chord": "Am",
+       "text": "زمستونو سر می کنم"
+      },
+      {
+       "chord": "F",
+       "text": "با"
+      },
+      {
+       "chord": "G",
+       "text": "اینا"
+      },
+      {
+       "chord": "Am",
+       "text": "خستگی"
+      },
+      {
+       "chord": "C",
+       "text": "مو در"
+      },
+      {
+       "chord": "Dm",
+       "text": "می"
+      },
+      {
+       "chord": "Am",
+       "text": "کنم"
+      }
+     ]
+    },
+    {
+     "text": "شادی شکستن قلک پول وحشت گم شدن سکه ی عیدی از شمردن زیاد",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "شادی"
+      },
+      {
+       "chord": "G",
+       "text": "شکستن"
+      },
+      {
+       "chord": "D",
+       "text": "قلک"
+      },
+      {
+       "chord": "Am",
+       "text": "پول"
+      },
+      {
+       "chord": "G",
+       "text": "وحشت"
+      },
+      {
+       "chord": "F",
+       "text": "گم شدن"
+      },
+      {
+       "chord": "Em",
+       "text": "سکه ی عیدی"
+      },
+      {
+       "chord": "Dm",
+       "text": "از شمردن"
+      },
+      {
+       "chord": "Am",
+       "text": "زیاد"
+      }
+     ]
+    },
+    {
+     "text": "بوی اسکناس تا نخورده ی لای کتاب با اینا زمستون و سر می کنم با اینا خستگی مو در می کنم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بوی اسکناس"
+      },
+      {
+       "chord": "G",
+       "text": "تا نخورده ی"
+      },
+      {
+       "chord": "D",
+       "text": "لای"
+      },
+      {
+       "chord": "Dm",
+       "text": "کتاب"
+      },
+      {
+       "chord": "F",
+       "text": "با"
+      },
+      {
+       "chord": "G",
+       "text": "اینا"
+      },
+      {
+       "chord": "Am",
+       "text": "زمستون و سر می کنم"
+      },
+      {
+       "chord": "F",
+       "text": "با"
+      },
+      {
+       "chord": "G",
+       "text": "اینا"
+      },
+      {
+       "chord": "Am",
+       "text": "خستگی"
+      },
+      {
+       "chord": "C",
+       "text": "مو در"
+      },
+      {
+       "chord": "Dm",
+       "text": "می"
+      },
+      {
+       "chord": "Am",
+       "text": "کنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "فکر قاشق زدن یه دختر چادر سیاه شوق یک خیز بلند از روی بوته های نور",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "فکر"
+      },
+      {
+       "chord": "Em",
+       "text": "قاشق"
+      },
+      {
+       "chord": "Am",
+       "text": "زدن"
+      },
+      {
+       "chord": "G",
+       "text": "یه دختر"
+      },
+      {
+       "chord": "F",
+       "text": "چادر سیاه"
+      },
+      {
+       "chord": "C",
+       "text": "شوق"
+      },
+      {
+       "chord": "Am",
+       "text": "یک خیز"
+      },
+      {
+       "chord": "G",
+       "text": "بلند"
+      },
+      {
+       "chord": "F",
+       "text": "از روی بوته های نور"
+      }
+     ]
+    },
+    {
+     "text": "برق کفش جفت شده تو گنجه ها با اینا زمستون و سر می کنم با اینا خستگی مو در می کنم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "برق کفش"
+      },
+      {
+       "chord": "G",
+       "text": "جفت شده"
+      },
+      {
+       "chord": "F",
+       "text": "تو گنجه ها"
+      },
+      {
+       "chord": "Am",
+       "text": "با"
+      },
+      {
+       "chord": "F",
+       "text": "اینا"
+      },
+      {
+       "chord": "G",
+       "text": "زمستون و سر می کنم"
+      },
+      {
+       "chord": "Am",
+       "text": "با اینا خستگی"
+      },
+      {
+       "chord": "C",
+       "text": "مو در"
+      },
+      {
+       "chord": "Dm",
+       "text": "می"
+      },
+      {
+       "chord": "Am",
+       "text": "کنم"
+      }
+     ]
+    },
+    {
+     "text": "عشق یک ستاره ساختن با دولک ترس ناتموم گذاشتن جریمه های عید مدرسه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "عشق"
+      },
+      {
+       "chord": "G",
+       "text": "یک ستاره"
+      },
+      {
+       "chord": "D",
+       "text": "ساختن"
+      },
+      {
+       "chord": "Am",
+       "text": "با دولک"
+      },
+      {
+       "chord": "G",
+       "text": "ترس"
+      },
+      {
+       "chord": "F",
+       "text": "ناتموم"
+      },
+      {
+       "chord": "Em",
+       "text": "گذاشتن"
+      },
+      {
+       "chord": "Dm",
+       "text": "جریمه های عید"
+      },
+      {
+       "chord": "Am",
+       "text": "مدرسه"
+      }
+     ]
+    },
+    {
+     "text": "بوی گل محمدی که خشک شده لای کتاب با اینا زمستون و سر می کنم با اینا خستگی مو در می کنم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بوی گل محمدی"
+      },
+      {
+       "chord": "G",
+       "text": "که خشک شده"
+      },
+      {
+       "chord": "D",
+       "text": "لای"
+      },
+      {
+       "chord": "Dm",
+       "text": "کتاب"
+      },
+      {
+       "chord": "F",
+       "text": "با"
+      },
+      {
+       "chord": "G",
+       "text": "اینا"
+      },
+      {
+       "chord": "Am",
+       "text": "زمستون و سر می کنم"
+      },
+      {
+       "chord": "F",
+       "text": "با"
+      },
+      {
+       "chord": "G",
+       "text": "اینا"
+      },
+      {
+       "chord": "Am",
+       "text": "خستگی"
+      },
+      {
+       "chord": "C",
+       "text": "مو در"
+      },
+      {
+       "chord": "Dm",
+       "text": "می"
+      },
+      {
+       "chord": "Am",
+       "text": "کنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "بوی باغچه بوی حوض عطر خوب نذری شب جمعه پی فانوس توی کوچه گم شدن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بوی باغچه"
+      },
+      {
+       "chord": "F",
+       "text": "بوی"
+      },
+      {
+       "chord": "C",
+       "text": "حوض"
+      },
+      {
+       "chord": "F",
+       "text": "عطر خوب"
+      },
+      {
+       "chord": "G",
+       "text": "نذری"
+      },
+      {
+       "chord": "Am",
+       "text": "شب"
+      },
+      {
+       "chord": "G",
+       "text": "جمعه"
+      },
+      {
+       "chord": "D",
+       "text": "پی"
+      },
+      {
+       "chord": "Dm",
+       "text": "فانوس"
+      },
+      {
+       "chord": "F",
+       "text": "توی"
+      },
+      {
+       "chord": "G",
+       "text": "کوچه گم"
+      },
+      {
+       "chord": "Am",
+       "text": "شدن"
+      }
+     ]
+    },
+    {
+     "text": "توی جوی لاجوردی هوس یه آب تنی با اینا زمستون و سر می کنم با اینا خستگی مو در می کنم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "توی جوی"
+      },
+      {
+       "chord": "G",
+       "text": "لاجوردی"
+      },
+      {
+       "chord": "D",
+       "text": "هوس یه"
+      },
+      {
+       "chord": "Dm",
+       "text": "آب تنی"
+      },
+      {
+       "chord": "F",
+       "text": "با"
+      },
+      {
+       "chord": "G",
+       "text": "اینا"
+      },
+      {
+       "chord": "Am",
+       "text": "زمستون و سر می کنم"
+      },
+      {
+       "chord": "F",
+       "text": "با"
+      },
+      {
+       "chord": "G",
+       "text": "اینا"
+      },
+      {
+       "chord": "Am",
+       "text": "خستگی"
+      },
+      {
+       "chord": "C",
+       "text": "مو در"
+      },
+      {
+       "chord": "Dm",
+       "text": "می"
+      },
+      {
+       "chord": "Am",
+       "text": "کنم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

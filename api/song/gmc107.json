@@ -1,0 +1,202 @@
+{
+ "slug": "gmc107",
+ "title": "جون و دلم",
+ "artist": "میثم ابراهیمی",
+ "titleEn": "Joon o Delam",
+ "artistEn": "Meysam Ebrahimi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Ab",
+  "Bb",
+  "Gm",
+  "Fm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc107/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc107",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/meysam-ebrahimi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc107.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "وقتی تورو دارم همه چی ردیفه منو میکشه چشمات که همرو حریفه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "وقتی تورو"
+      },
+      {
+       "chord": "Ab",
+       "text": "دارم همه چی"
+      },
+      {
+       "chord": "Bb",
+       "text": "ردیفه"
+      },
+      {
+       "chord": "Gm",
+       "text": "منو میکشه چشمات که همرو حریفه"
+      }
+     ]
+    },
+    {
+     "text": "جز توئه دیوونه هیشکی نمیدونه وقتی پیش منی حالم چه میزونه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "جز توئه"
+      },
+      {
+       "chord": "Ab",
+       "text": "دیوونه هیشکی"
+      },
+      {
+       "chord": "Bb",
+       "text": "نمیدونه"
+      },
+      {
+       "chord": "Gm",
+       "text": "وقتی پیش منی حالم چه میزونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "جون و دلم میره برات مگه میشه دل تورو نخواد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "جون و"
+      },
+      {
+       "chord": "Cm",
+       "text": "دلم میره"
+      },
+      {
+       "chord": "Gm",
+       "text": "برات"
+      },
+      {
+       "chord": "Cm",
+       "text": "مگه میشه دل تورو نخواد"
+      }
+     ]
+    },
+    {
+     "text": "یه جوری میخوام تورو عزیزم چشم همه حسودامون دراد",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "یه جوری"
+      },
+      {
+       "chord": "Bb",
+       "text": "میخوام تورو عزیزم"
+      },
+      {
+       "chord": "Ab",
+       "text": "چشم همه"
+      },
+      {
+       "chord": "Cm",
+       "text": "حسودامون دراد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بوم بوم میزنه دلم وای نگو دیگه منو نمیخوای",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بوم بوم"
+      },
+      {
+       "chord": "Bb",
+       "text": "میزنه دلم"
+      },
+      {
+       "chord": "Ab",
+       "text": "وای نگو دیگه منو نمیخوای"
+      }
+     ]
+    },
+    {
+     "text": "منی که دل بهت دادمو حالا حالاها عاشقتم ای وای",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "منی که دل"
+      },
+      {
+       "chord": "Bb",
+       "text": "بهت دادمو"
+      },
+      {
+       "chord": "Ab",
+       "text": "حالا حالاها"
+      },
+      {
+       "chord": "Cm",
+       "text": "عاشقتم ای وای"
+      }
+     ]
+    },
+    {
+     "text": "بوم بوم ضربان قلبم داره میره بالا نم نم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بوم بوم"
+      },
+      {
+       "chord": "Bb",
+       "text": "ضربان قلبم"
+      },
+      {
+       "chord": "Ab",
+       "text": "داره میره بالا نم نم"
+      }
+     ]
+    },
+    {
+     "text": "بیا حواستو بده به من دیوونه دل بده تو کم کم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "بیا حواستو"
+      },
+      {
+       "chord": "Bb",
+       "text": "بده به من"
+      },
+      {
+       "chord": "Ab",
+       "text": "دیوونه دل بده"
+      },
+      {
+       "chord": "Gm",
+       "text": "تو کم کم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

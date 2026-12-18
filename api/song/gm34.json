@@ -1,0 +1,277 @@
+{
+ "slug": "gm34",
+ "title": "دلتنگی",
+ "artist": "هانی مجتهدی",
+ "titleEn": "Deltangi",
+ "artistEn": "Hani Mojtahedi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Fm",
+  "Bb",
+  "G",
+  "Ab"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gm34/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gm34",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hani-mojtahedi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gm34.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "Deşt û kêwî girtş temî henasem Girrî têy berbûş dilî pirr tasem",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "Deşt û kêwî girtş temî henasem"
+      },
+      {
+       "chord": "Fm",
+       "text": "Girrî"
+      },
+      {
+       "chord": "Cm",
+       "text": "têy berbûş"
+      },
+      {
+       "chord": "Bb",
+       "text": "dilî"
+      },
+      {
+       "chord": "G",
+       "text": "pirr"
+      },
+      {
+       "chord": "Cm",
+       "text": "tasem"
+      }
+     ]
+    },
+    {
+     "text": "Sewdaserî tumş bo tu exwênim Bo tu enalêş dilî pirr xwênim",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "Sewdaserî tumş bo tu"
+      },
+      {
+       "chord": "Fm",
+       "text": "exwênim"
+      },
+      {
+       "chord": "Cm",
+       "text": "Bo tu"
+      },
+      {
+       "chord": "Bb",
+       "text": "enalêş"
+      },
+      {
+       "chord": "G",
+       "text": "dilî pirr"
+      },
+      {
+       "chord": "Cm",
+       "text": "xwênim"
+      }
+     ]
+    },
+    {
+     "text": "لو لو لو لو لو لو لولولوی لولولوی — — —",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "لو لو لو"
+      },
+      {
+       "chord": "Fm",
+       "text": "لو لو لو"
+      },
+      {
+       "chord": "Cm",
+       "text": "لولولوی"
+      },
+      {
+       "chord": "Fm",
+       "text": "لولولوی"
+      },
+      {
+       "chord": "Bb",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "Ger çi asmanî xurbetim tare Mat û Berngeş weku êware",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "Ger çi asmanî xurbetim tare"
+      },
+      {
+       "chord": "Fm",
+       "text": "Mat û"
+      },
+      {
+       "chord": "G",
+       "text": "Berngeş weku êware"
+      }
+     ]
+    },
+    {
+     "text": "Melî ciwan peristş çûn malî debê Be jorî tarikş çûn razî debê",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "Melî ciwan peristş çûn"
+      },
+      {
+       "chord": "Cm",
+       "text": "malî debê"
+      },
+      {
+       "chord": "Bb",
+       "text": "Be jorî tarikş çûn razî"
+      },
+      {
+       "chord": "Cm",
+       "text": "debê"
+      }
+     ]
+    },
+    {
+     "text": "لو لو لو لو لو لو لولولوی لولولوی — — —",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "لو لو لو"
+      },
+      {
+       "chord": "Fm",
+       "text": "لو لو لو"
+      },
+      {
+       "chord": "Cm",
+       "text": "لولولوی"
+      },
+      {
+       "chord": "Fm",
+       "text": "لولولوی"
+      },
+      {
+       "chord": "Bb",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "Min bo ewînîş azadî efirim Rêgay jiyanîş tazetir ebirrim",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "Min bo ewînîş azadî"
+      },
+      {
+       "chord": "Fm",
+       "text": "efirim"
+      },
+      {
+       "chord": "G",
+       "text": "Rêgay jiyanîş"
+      },
+      {
+       "chord": "Ab",
+       "text": "tazetir"
+      },
+      {
+       "chord": "G",
+       "text": "ebirrim"
+      }
+     ]
+    },
+    {
+     "text": "لو لو لو لو لو لو لولولوی لولولوی — — —",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "لو لو لو"
+      },
+      {
+       "chord": "Cm",
+       "text": "لو لو لو"
+      },
+      {
+       "chord": "Fm",
+       "text": "لولولوی"
+      },
+      {
+       "chord": "Cm",
+       "text": "لولولوی"
+      },
+      {
+       "chord": "Fm",
+       "text": "—"
+      },
+      {
+       "chord": "Bb",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "Melêkim aşiqş efirrim şar û şar Heta wilatîş hemîşe behar",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "Melêkim aşiqş efirrim"
+      },
+      {
+       "chord": "Ab",
+       "text": "şar û şar"
+      },
+      {
+       "chord": "G",
+       "text": "Heta wilatîş"
+      },
+      {
+       "chord": "Cm",
+       "text": "hemîşe"
+      },
+      {
+       "chord": "G",
+       "text": "behar"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

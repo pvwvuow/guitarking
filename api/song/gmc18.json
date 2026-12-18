@@ -1,0 +1,224 @@
+{
+ "slug": "gmc18",
+ "title": "همسایه",
+ "artist": "سینا پارسیان",
+ "titleEn": "Hamsayeh",
+ "artistEn": "Sina Parsian",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Eb",
+  "Fm",
+  "C#",
+  "Bbm",
+  "Ab"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc18/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc18",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-parsian/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc18.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "همسایه ی دیوار به دیوارم خوابیدی و من هنوز بیدارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "همسایه ی دیوار به"
+      },
+      {
+       "chord": "Eb",
+       "text": "دیوارم خوابیدی و من"
+      },
+      {
+       "chord": "Fm",
+       "text": "هنوز بیدارم"
+      }
+     ]
+    },
+    {
+     "text": "تو ماه سپیدی که نمی تابی من ابر سیاهم که نمیبارم",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "تو ماه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "سپیدی که نمی"
+      },
+      {
+       "chord": "Eb",
+       "text": "تابی من ابر"
+      },
+      {
+       "chord": "Cm",
+       "text": "سیاهم که نمیبارم"
+      }
+     ]
+    },
+    {
+     "text": "بی رحم ترین آدم دنیامی مربوط ترین عاشق چشماتم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بی رحم ترین آدم"
+      },
+      {
+       "chord": "Eb",
+       "text": "دنیامی مربوط ترین"
+      },
+      {
+       "chord": "Fm",
+       "text": "عاشق چشماتم"
+      }
+     ]
+    },
+    {
+     "text": "من عاشقتم منی که معمولا از آدم بی عاطفه بیزارم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من عاشقتم منی که"
+      },
+      {
+       "chord": "C#",
+       "text": "معمولا از آدم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بی عاطفه بیزارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "از خونه ی من تا تو چقدر راهه دیواره من اینقدر کوتاهه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "از خونه ی من تا تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چقدر"
+      },
+      {
+       "chord": "Cm",
+       "text": "راهه دیواره من"
+      },
+      {
+       "chord": "Bbm",
+       "text": "اینقدر کوتاهه"
+      }
+     ]
+    },
+    {
+     "text": "اینقدر که وقتی که تو خوابیدی معلومه که من هنوز بیدارم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "اینقدر که وقتی که تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "خوابیدی"
+      },
+      {
+       "chord": "Ab",
+       "text": "معلومه که"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من هنوز"
+      },
+      {
+       "chord": "Cm",
+       "text": "بیدارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تو نقطه ی پیوند شب و روزی خوش میبری و خوب نمیدوزی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو نقطه ی پیوند شب و"
+      },
+      {
+       "chord": "Bbm",
+       "text": "روزی"
+      },
+      {
+       "chord": "Cm",
+       "text": "خوش میبری و"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خوب نمیدوزی"
+      }
+     ]
+    },
+    {
+     "text": "روزم به شبم دوخته شد با عشق تا صبح بهم پلک نمیذارم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "روزم به شبم دوخته شد با"
+      },
+      {
+       "chord": "Cm",
+       "text": "عشق تا صبح"
+      },
+      {
+       "chord": "Ab",
+       "text": "بهم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "پلک"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمیذارم"
+      }
+     ]
+    },
+    {
+     "text": "تا صبح بهم پلک نمیذارم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "تا صبح"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بهم پلک"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمیذارم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

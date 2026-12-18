@@ -1,0 +1,249 @@
+{
+ "slug": "gmc110",
+ "title": "ببین چقدر دوست دارم",
+ "artist": "سیامک عباسی",
+ "titleEn": "Bebin Cheghadr Doost Daram",
+ "artistEn": "Siamak Abbasi",
+ "key": "A#m",
+ "originalKey": "A#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "A#m",
+  "F#",
+  "G#",
+  "Fm",
+  "D#m",
+  "Bb",
+  "A#m-G#-F#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc110/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc110",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siamak-abbasi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc110.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "به جای من نفس بکش که زنده‌ام برای تو که قلب من میگیره بی هوای تو",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "به جای من"
+      },
+      {
+       "chord": "F#",
+       "text": "نفس بکش"
+      },
+      {
+       "chord": "G#",
+       "text": "که زنده‌ام"
+      },
+      {
+       "chord": "Fm",
+       "text": "برای تو"
+      },
+      {
+       "chord": "F#",
+       "text": "که قلب من"
+      },
+      {
+       "chord": "D#m",
+       "text": "میگیره بی هوای تو"
+      }
+     ]
+    },
+    {
+     "text": "بمون بمون به خاطر تموم خاطراتمون",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "بمون بمون"
+      },
+      {
+       "chord": "F#",
+       "text": "به خاطر"
+      },
+      {
+       "chord": "G#",
+       "text": "تموم خاطراتمون"
+      }
+     ]
+    },
+    {
+     "text": "قد یه پلک نبینمت دلتنگ میشم بمون دلتنگ میشم بمون",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "قد یه پلک"
+      },
+      {
+       "chord": "G#",
+       "text": "نبینمت"
+      },
+      {
+       "chord": "D#m",
+       "text": "دلتنگ میشم"
+      },
+      {
+       "chord": "F#",
+       "text": "بمون"
+      },
+      {
+       "chord": "D#m",
+       "text": "دلتنگ میشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "بمون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من عاشق همین نگاه عاشقونه تو میشمو",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "من عاشق همین نگاه عاشقونه"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو میشمو"
+      }
+     ]
+    },
+    {
+     "text": "فقط ببین چجوری واسه تو دیوونه میشمو ببین چقدر دوست دارم",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "فقط ببین چجوری واسه تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "دیوونه"
+      },
+      {
+       "chord": "F#",
+       "text": "میشمو"
+      },
+      {
+       "chord": "D#m",
+       "text": "ببین چقدر دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "برای عشق تو غرورمو شکستمو",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "برای عشق تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "غرورمو شکستمو"
+      }
+     ]
+    },
+    {
+     "text": "فقط برای عشق تو چشامو رو تموم دنیا بستمو ببین چقدر دوست دارم",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "فقط برای عشق تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "چشامو"
+      },
+      {
+       "chord": "F#",
+       "text": "رو تموم دنیا"
+      },
+      {
+       "chord": "D#m",
+       "text": "بستمو ببین چقدر دوست دارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "محاله که ازت بی‌خبر بشم به خاطر توئه نفس که میکشم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "محاله که ازت"
+      },
+      {
+       "chord": "F#",
+       "text": "بی‌خبر"
+      },
+      {
+       "chord": "G#",
+       "text": "بشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "به خاطر"
+      },
+      {
+       "chord": "Bb",
+       "text": "توئه"
+      },
+      {
+       "chord": "D#m",
+       "text": "نفس که میکشم"
+      }
+     ]
+    },
+    {
+     "text": "دوباره بی هوا منو صدا بزن به خاطر توئه صدای قلب من صدای قلب من",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "دوباره بی هوا"
+      },
+      {
+       "chord": "F#",
+       "text": "منو صدا"
+      },
+      {
+       "chord": "G#",
+       "text": "بزن"
+      },
+      {
+       "chord": "Fm",
+       "text": "به خاطر"
+      },
+      {
+       "chord": "Bb",
+       "text": "توئه"
+      },
+      {
+       "chord": "D#m",
+       "text": "صدای قلب من"
+      },
+      {
+       "chord": "A#m-G#-F#",
+       "text": "صدای قلب من"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

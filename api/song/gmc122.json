@@ -1,0 +1,210 @@
+{
+ "slug": "gmc122",
+ "title": "آخرین رؤیا",
+ "artist": "علی زند وکیلی",
+ "titleEn": "Akharin Roya",
+ "artistEn": "Ali Zand Vakili",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "F#",
+  "D#m",
+  "Bbm",
+  "Fm-Bbm",
+  "G#",
+  "Fm-F#-G#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc122/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc122",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-zand-vakili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc122.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "برگرد عاشق‌ترین هم‌درد آخر چگونه از خیالت بگذرم برگرد و غمگینم مکن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "برگرد"
+      },
+      {
+       "chord": "F#",
+       "text": "عاشق‌ترین"
+      },
+      {
+       "chord": "Fm",
+       "text": "هم‌درد"
+      },
+      {
+       "chord": "D#m",
+       "text": "آخر چگونه از خیالت بگذرم"
+      },
+      {
+       "chord": "F#",
+       "text": "برگرد و غمگینم مکن"
+      }
+     ]
+    },
+    {
+     "text": "شب‌ها ای آخرین رؤیا من بی تو از رویای خود تنهاترم تنهاتر از اینم مکن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "شب‌ها"
+      },
+      {
+       "chord": "Fm",
+       "text": "ای آخرین"
+      },
+      {
+       "chord": "Bbm",
+       "text": "رؤیا"
+      },
+      {
+       "chord": "Fm",
+       "text": "من بی تو از رویای خود تنهاترم"
+      },
+      {
+       "chord": "D#m",
+       "text": "تنهاتر از"
+      },
+      {
+       "chord": "F#",
+       "text": "اینم"
+      },
+      {
+       "chord": "Fm",
+       "text": "مکن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "مرا بگیر آتشم بزن و جان بده به من و در سپیده‌ی جان روشن باش",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "مرا بگیر"
+      },
+      {
+       "chord": "Fm-Bbm",
+       "text": "آتشم بزن و"
+      },
+      {
+       "chord": "G#",
+       "text": "جان بده به من و"
+      },
+      {
+       "chord": "F#",
+       "text": "در سپیده‌ی"
+      },
+      {
+       "chord": "Fm",
+       "text": "جان"
+      },
+      {
+       "chord": "Fm-F#-G#",
+       "text": "روشن باش"
+      }
+     ]
+    },
+    {
+     "text": "مرا ببین ای که بی تو منم بی تو می‌شکنم ای تمام جهان با من باش",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "مرا ببین"
+      },
+      {
+       "chord": "Fm-Bbm",
+       "text": "ای که بی تو منم"
+      },
+      {
+       "chord": "G#",
+       "text": "بی تو می‌شکنم"
+      },
+      {
+       "chord": "F#",
+       "text": "ای تمام جهان"
+      },
+      {
+       "chord": "Fm",
+       "text": "با من"
+      },
+      {
+       "chord": "Fm-F#-G#",
+       "text": "باش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "شمع توام تو ببین در اشک من بنشین ای روشنای جهان رو سوی سایه مکن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "شمع توام تو ببین"
+      },
+      {
+       "chord": "D#m",
+       "text": "در اشک من بنشین"
+      },
+      {
+       "chord": "F#",
+       "text": "ای روشنای جهان"
+      },
+      {
+       "chord": "D#m",
+       "text": "رو سوی"
+      },
+      {
+       "chord": "Fm",
+       "text": "سایه مکن"
+      }
+     ]
+    },
+    {
+     "text": "بی من مرو به سفر از گریه‌ام مگذر ای بی تو من نگران از من گلایه مکن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بی من مرو به سفر"
+      },
+      {
+       "chord": "D#m",
+       "text": "از گریه‌ام مگذر"
+      },
+      {
+       "chord": "F#",
+       "text": "ای بی تو من نگران"
+      },
+      {
+       "chord": "D#m",
+       "text": "از من"
+      },
+      {
+       "chord": "Fm",
+       "text": "گلایه مکن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

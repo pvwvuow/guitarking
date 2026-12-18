@@ -1,0 +1,247 @@
+{
+ "slug": "gmc118",
+ "title": "ماهی تنگ دلم",
+ "artist": "مسعود ابراهیم خانی",
+ "titleEn": "Mahi-ye Tang-e Delam",
+ "artistEn": "Masoud Ebrahimkhani",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "F",
+  "Dm",
+  "Em-Em",
+  "G",
+  "F-Am",
+  "C"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc118/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc118",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/masoud-ebrahimkhani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc118.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ماهی تنگ دلم دلش خونه خونه پریشونه گلم یک پرنده تو قفس نمیمونه نمیمونه نمیخونه گلم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ماهی تنگ"
+      },
+      {
+       "chord": "Am",
+       "text": "دلم دلش"
+      },
+      {
+       "chord": "Em",
+       "text": "خونه"
+      },
+      {
+       "chord": "Am",
+       "text": "خونه"
+      },
+      {
+       "chord": "F",
+       "text": "پریشونه"
+      },
+      {
+       "chord": "Dm",
+       "text": "گلم"
+      },
+      {
+       "chord": "Em-Em",
+       "text": "یک پرنده"
+      },
+      {
+       "chord": "Am",
+       "text": "تو"
+      },
+      {
+       "chord": "Em",
+       "text": "قفس"
+      },
+      {
+       "chord": "Am",
+       "text": "نمیمونه"
+      },
+      {
+       "chord": "F",
+       "text": "نمیمونه"
+      },
+      {
+       "chord": "Dm",
+       "text": "نمیخونه"
+      },
+      {
+       "chord": "Em",
+       "text": "گلم"
+      }
+     ]
+    },
+    {
+     "text": "آخه بیمارت شدم محوه تکرارت شدم تا تو بخشیدی مرا عاشق ایثارت شدم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آخه بیمارت شدم"
+      },
+      {
+       "chord": "F",
+       "text": "محوه تکرارت شدم"
+      },
+      {
+       "chord": "Dm",
+       "text": "تا تو بخشیدی مرا"
+      },
+      {
+       "chord": "Em",
+       "text": "عاشق ایثارت شدم"
+      }
+     ]
+    },
+    {
+     "text": "منکه تا دیدم تورا همچو گل چیدم تورا تو هوای صبحی و با عشق بوسیدم تورا",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "منکه تا دیدم تورا"
+      },
+      {
+       "chord": "F",
+       "text": "همچو گل چیدم تورا"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو هوای صبحی و"
+      },
+      {
+       "chord": "Em",
+       "text": "با عشق بوسیدم تورا"
+      }
+     ]
+    },
+    {
+     "text": "جان دل اشک از دو دیده میرود قطرهایش سیل جانم میشود",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "جان دل"
+      },
+      {
+       "chord": "Am",
+       "text": "اشک از"
+      },
+      {
+       "chord": "F",
+       "text": "دو دیده"
+      },
+      {
+       "chord": "Em",
+       "text": "میرود"
+      },
+      {
+       "chord": "G",
+       "text": "قطرهایش"
+      },
+      {
+       "chord": "F-Am",
+       "text": "سیل جانم"
+      },
+      {
+       "chord": "Em",
+       "text": "میشود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تو پناهی بی پناهم آرزویم زنده کن تو به چشمانو نگاهت چشم من را بنده کن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو پناهی"
+      },
+      {
+       "chord": "C",
+       "text": "بی پناهم"
+      },
+      {
+       "chord": "F",
+       "text": "آرزویم"
+      },
+      {
+       "chord": "Em",
+       "text": "زنده کن"
+      },
+      {
+       "chord": "Am",
+       "text": "تو به"
+      },
+      {
+       "chord": "C",
+       "text": "چشمانو"
+      },
+      {
+       "chord": "F",
+       "text": "نگاهت چشم من را"
+      },
+      {
+       "chord": "Em",
+       "text": "بنده کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خواب شبهای پیاپی شوق دیدار تو بود اشک من همچو طبیبی گرچه بیمار تو بود",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خواب شبهای"
+      },
+      {
+       "chord": "Dm",
+       "text": "پیاپی"
+      },
+      {
+       "chord": "Am",
+       "text": "شوق دیدار"
+      },
+      {
+       "chord": "Em",
+       "text": "تو بود"
+      },
+      {
+       "chord": "Dm",
+       "text": "اشک من"
+      },
+      {
+       "chord": "Am",
+       "text": "همچو طبیبی گرچه"
+      },
+      {
+       "chord": "Em",
+       "text": "بیمار تو بود"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

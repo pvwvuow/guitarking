@@ -1,0 +1,201 @@
+{
+ "slug": "gmc124",
+ "title": "مینای دل",
+ "artist": "هایده",
+ "titleEn": "Minay-e Del",
+ "artistEn": "Hayedeh",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Fm",
+  "F",
+  "Eb",
+  "Cm-Bbm",
+  "Cm-Db"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc124/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc124",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hayedeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc124.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خودم تنها تنها دلم چو شام بی‌فردا دلم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "خودم تنها"
+      },
+      {
+       "chord": "Fm",
+       "text": "تنها دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "چو شام بی‌فردا"
+      },
+      {
+       "chord": "Fm",
+       "text": "دلم"
+      }
+     ]
+    },
+    {
+     "text": "چو کشتی بی‌ناخدا به سینه‌ی دریا دلم به سینه‌ی دریا دلم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چو کشتی بی‌ناخدا"
+      },
+      {
+       "chord": "Fm",
+       "text": "به سینه‌ی دریا"
+      },
+      {
+       "chord": "F",
+       "text": "دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "به سینه‌ی دریا"
+      },
+      {
+       "chord": "Eb",
+       "text": "دلم"
+      }
+     ]
+    },
+    {
+     "text": "تو ای خدای مهربان تو ای پناه بی‌کسان",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو ای خدای"
+      },
+      {
+       "chord": "Fm",
+       "text": "مهربان"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو ای پناه"
+      },
+      {
+       "chord": "Fm",
+       "text": "بی‌کسان"
+      }
+     ]
+    },
+    {
+     "text": "به سنگ غم مشکن دگر چو شیشه مینا دلم چو شیشه مینا دلم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "به سنگ غم مشکن دگر"
+      },
+      {
+       "chord": "Fm",
+       "text": "چو شیشه مینا"
+      },
+      {
+       "chord": "F",
+       "text": "دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "چو شیشه مینا"
+      },
+      {
+       "chord": "Eb",
+       "text": "دلم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تو هم برو ای بی‌وفا مبر بر لب نام مرا دل تنگم بیگانه شد نمی‌خواهد دیگر تو را",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو هم برو ای بی‌وفا"
+      },
+      {
+       "chord": "Cm-Bbm",
+       "text": "مبر بر لب نام مرا"
+      },
+      {
+       "chord": "Cm-Db",
+       "text": "دل تنگم بیگانه شد"
+      },
+      {
+       "chord": "Cm-Bbm",
+       "text": "نمی‌خواهد"
+      },
+      {
+       "chord": "Cm-Db",
+       "text": "دیگر تو را"
+      }
+     ]
+    },
+    {
+     "text": "نشان من دیگر مجو حدیث دل دیگر مگو دلم شکسته زیر پا",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نشان من دیگر مجو"
+      },
+      {
+       "chord": "Fm",
+       "text": "حدیث دل"
+      },
+      {
+       "chord": "Cm",
+       "text": "دیگر مگو"
+      },
+      {
+       "chord": "Fm",
+       "text": "دلم شکسته"
+      },
+      {
+       "chord": "Cm",
+       "text": "زیر پا"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌خواهد دیگر تو را نمی‌خواهد دیگر تو را",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "نمی‌خواهد دیگر تو را"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمی‌خواهد"
+      },
+      {
+       "chord": "Eb",
+       "text": "دیگر"
+      },
+      {
+       "chord": "Cm-Db",
+       "text": "تو را"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
