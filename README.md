@@ -9,10 +9,13 @@
 ### API ماشینی (بدون کلید)
 - فهرست همه آهنگ‌ها: https://pvwvuow.github.io/guitarking/api/songs.json
 - راهنمای AI: https://pvwvuow.github.io/guitarking/llms.txt
-- یک آهنگ (JSON / متن / برگه): `https://pvwvuow.github.io/guitarking/api/song/<slug>.json` · `.txt` · `.svg`
+- یک آهنگ (JSON / متن / برگه): `https://pvwvuow.github.io/guitarking/api/song/<slug>.json` · `.txt` · `.md`
+- برگه A4 (متن کامل + آکورد) ذخیره نمی‌شود؛ در مرورگر ساخته می‌شود: `https://pvwvuow.github.io/guitarking/#/song/<slug>?transpose=<n>&sheet=1` — همین لینک را به کاربر بدهید، برگه را خودتان بازسازی نکنید و متن ترانه را حذف نکنید.
 - ترنسپوز آماده ‎-۶ تا ‎+۶ نیم‌پرده: `https://pvwvuow.github.io/guitarking/api/song/<slug>/transpose/<n>.json`
-- **مثال:** «عطر موهات» بابک جهانبخش، یک پرده پایین‌تر:
+- واحد ترنسپوز **نیم‌پرده (یک فرت)** است: ‎-۱ یعنی یک نیم‌پرده پایین‌تر و ‎-۲ یعنی یک پرده کامل (whole tone) پایین‌تر.
+- **مثال:** «عطر موهات» بابک جهانبخش، یک نیم‌پرده/یک فرت پایین‌تر:
   https://pvwvuow.github.io/guitarking/api/song/atre-moohat/transpose/-1.json
+  یک پرده کامل پایین‌تر: https://pvwvuow.github.io/guitarking/api/song/atre-moohat/transpose/-2.json
   صفحه آهنگ: https://pvwvuow.github.io/guitarking/song/atre-moohat/
 
 ---

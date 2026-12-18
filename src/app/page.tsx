@@ -221,7 +221,7 @@ export default function Home() {
       const h = window.location.hash;
       let v: string | null = null;
       let m: RegExpMatchArray | null;
-      if ((m = h.match(/^#\/song\/([\w-]+)$/))) {
+      if ((m = h.match(/^#\/song\/([\w-]+)(\?.*)?$/))) {
         v = getSong(m[1]) ? `song:${m[1]}` : "/notfound";
       } else if ((m = h.match(/^#\/post\/([\w-]+)$/))) {
         v = getPost(m[1]) ? `post:${m[1]}` : "/notfound";

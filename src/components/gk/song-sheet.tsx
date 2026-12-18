@@ -552,6 +552,27 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
     scrollToRow(activeRow);
   }, [activeRow, playing, follow]);
 
+  /* deep link from AI/static pages: #/song/<slug>?transpose=-2&sheet=1
+     sets the key and generates the A4 sheet on demand in the browser
+     (no stored sheet image per song/transpose) */
+  const autoSheetRef = useRef(false);
+  useEffect(() => {
+    const q = window.location.hash.split("?")[1];
+    if (!q) return;
+    const params = new URLSearchParams(q);
+    const tr = Number(params.get("transpose"));
+    const semi0 = Number.isFinite(tr) ? Math.max(-6, Math.min(6, Math.trunc(tr))) : 0;
+    if (params.has("transpose")) setSemi(semi0);
+    if (params.get("sheet") === "1" && !autoSheetRef.current) {
+      autoSheetRef.current = true;
+      setExporting(true);
+      downloadSongSheetImage(song, semi0)
+        .catch(() => setExportErr(true))
+        .finally(() => setExporting(false));
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [song.slug]);
+
   const handleExport = async () => {
     setExporting(true);
     setExportErr(false);
