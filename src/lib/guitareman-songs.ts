@@ -4,7 +4,7 @@
    Batches land here as gm<postId> slugs after OCR + editorial review
    (docs/EDITORIAL.md), deduped against the existing catalogue.
    Manifest: ~/workspace/guitarking-guitareman/MANIFEST.md
-   Batch 1 (2026-12-18): 46 songs. Batch 2 (2026-12-18): 40 songs (posts 1268-1219); excluded duplicates صدام بزن/تصویر/عبور/نقطه ضعف and 6 missing-sheet/melody posts. Excluded: gm40/gm48 (missing sheet
+   Batch 1 (2026-12-18): 46 songs. Batch 2 (2026-12-18): 40 songs (posts 1268-1219). Batch 3 (2026-12-18): 38 songs (posts 1218-1169); excluded duplicates گونه/پنجره/بعد تو یگانه, 5 melody/tablature and 4 paid posts; gm1176 no verified cover (emblem/avatar fallback). Excluded: gm40/gm48 (missing sheet
    image), gm-idx-11 گنجشکک اشی مشی (already in catalogue), and
    gm-hasrat-sarlak-pashaei حسرت (same song as tg106 مرتضی پاشایی).
    Songs without a verified real cover use poster "emblem.svg", which
@@ -236,7 +236,45 @@ export const GUITAREMAN_EN: Record<string, { title: string; artist: string }> = 
  "gm1222": {"title": "Nasihat", "artist": "Aref"},
  "gm1221": {"title": "Khastam", "artist": "Sahar"},
  "gm1220": {"title": "Begoo Ke Yadete", "artist": "Pouya Bayati"},
- "gm1219": {"title": "Khandehamo Doost Dasht", "artist": "Ali Yasini"}
+ "gm1219": {"title": "Khandehamo Doost Dasht", "artist": "Ali Yasini"},
+ "gm1218": {"title": "Doorit Adat Mishe", "artist": "Mehdi Jahani"},
+ "gm1216": {"title": "Dard-e Del", "artist": "Mohsen Ebrahimzadeh"},
+ "gm1215": {"title": "Paryzad", "artist": "Babak Jahanbakhsh"},
+ "gm1214": {"title": "Nime Jan", "artist": "Hamid Hiraad"},
+ "gm1213": {"title": "To Bi Man", "artist": "Shadmehr Aghili"},
+ "gm1211": {"title": "Delbarito Kamtaresh Kon", "artist": "Shahab Mozaffari"},
+ "gm1210": {"title": "Havvaye Man", "artist": "Babak Jahanbakhsh"},
+ "gm1208": {"title": "Sedaye Baroon", "artist": "Amirabbas Golab"},
+ "gm1207": {"title": "Baad Az To", "artist": "Masih & Arash"},
+ "gm1204": {"title": "Ghol", "artist": "Siavash Ghomayshi"},
+ "gm1203": {"title": "Nazdikaye Paeez", "artist": "Sina Shabankhani"},
+ "gm1202": {"title": "Monzavi", "artist": "Rastaak"},
+ "gm1200": {"title": "Ravani", "artist": "Amin Ghobad"},
+ "gm1199": {"title": "Eshgh", "artist": "Siamak Abbasi"},
+ "gm1198": {"title": "Ye Lahze Negam Kon", "artist": "Macan Band"},
+ "gm1197": {"title": "Daram Vasat", "artist": "Morteza Ashrafi"},
+ "gm1195": {"title": "Namoond o Raft", "artist": "Emo Band"},
+ "gm1194": {"title": "Baad-e To", "artist": "Ali Yasini"},
+ "gm1193": {"title": "Shookhiye Mage", "artist": "Hamid Hiraad"},
+ "gm1192": {"title": "Sarnevesht", "artist": "Shadmehr Aghili"},
+ "gm1191": {"title": "Etefaghi Didamet", "artist": "Alireza Talischi"},
+ "gm1190": {"title": "Aroome Del", "artist": "Masih & Arash"},
+ "gm1189": {"title": "Ay Eshgham", "artist": "Mansour"},
+ "gm1188": {"title": "Khalie Jaye To", "artist": "Hoorosh Band"},
+ "gm1187": {"title": "Agha Komak Kon", "artist": "Amir Tataloo"},
+ "gm1186": {"title": "In Khiaboona", "artist": "Macan Band"},
+ "gm1184": {"title": "Ye Fekri Kon Baram", "artist": "Hossein Tavakoli"},
+ "gm1183": {"title": "Nazar Beram", "artist": "Ali Abdolmaleki"},
+ "gm1182": {"title": "Chamedoon", "artist": "Rastaak"},
+ "gm1181": {"title": "Nago Barmigardi", "artist": "Edi Attar"},
+ "gm1179": {"title": "Cheshme To", "artist": "Mehdi Yarrahi"},
+ "gm1177": {"title": "Sadas", "artist": "Amirabbas Golab"},
+ "gm1176": {"title": "Behtarin Etefagh", "artist": "Emo Band"},
+ "gm1175": {"title": "Ghose Nakhor", "artist": "Moein Rahbar"},
+ "gm1174": {"title": "Shomal", "artist": "Amin Rostami"},
+ "gm1172": {"title": "Mazerat", "artist": "Shahab Mozaffari"},
+ "gm1171": {"title": "Vay Dele Bighararam", "artist": "Behnam Bani"},
+ "gm1169": {"title": "Paeez", "artist": "Amin Bani"}
 };
 
 export const GUITAREMAN_SONGS: SongEntry[] = [
@@ -19598,6 +19636,8935 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
        "chord": "F",
        "text": "نبخشیدمت",
        "t": 27.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1218",
+  "title": "دوریت عادت میشه",
+  "artist": "مهدی جهانی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Bm",
+  "difficulty": "سخت",
+  "poster": "posters/gm1218.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ دوریت عادت میشه از مهدی جهانی در گام Bm، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1218"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1218",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "یه روزی عشق من بودی",
+       "t": 0.0
+      },
+      {
+       "chord": "Em",
+       "text": "یه روزی زندگیت بودم ...",
+       "t": 0.0
+      },
+      {
+       "chord": "A",
+       "text": "آخرین آرزوم این بود",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "تو فقط بم بگی خوبم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "F#",
+       "text": "تو فقط بم بگی خوبم",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "الان تو این اتاق تنها",
+       "t": 6.0
+      },
+      {
+       "chord": "A",
+       "text": "دل من تنگ تر از قبیله یاد قولایی که دادی",
+       "t": 6.0
+      },
+      {
+       "chord": "G",
+       "text": "بدتر و بدترم کرده",
+       "t": 6.0
+      },
+      {
+       "chord": "F#",
+       "text": "دل من تنگ تر از قبیله",
+       "t": 6.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "دوریت عادت میشه برو",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "واقعا دیگه ... برو تا فراموش کنیم",
+       "t": 9.0
+      },
+      {
+       "chord": "G",
+       "text": "همو با هم دیگه",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "G",
+       "text": "دوریت عادت میشه برو",
+       "t": 12.0
+      },
+      {
+       "chord": "F#m",
+       "text": "واقعا دیگه (×۲)",
+       "t": 12.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "با اینکه دوری از چشمات",
+       "t": 15.0
+      },
+      {
+       "chord": "A",
+       "text": "واسه من آخر دنیاست ... تو که جدا بشی",
+       "t": 15.0
+      },
+      {
+       "chord": "G",
+       "text": "قلبم قد یه آسمون تنهاست",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "F#",
+       "text": "واسه من آخر دنیاست",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "نمیدونم چرا الان اینجوری",
+       "t": 21.0
+      },
+      {
+       "chord": "A",
+       "text": "بینمون دعواست ... دل من این طرف تنگه",
+       "t": 21.0
+      },
+      {
+       "chord": "G",
+       "text": "دل تو اونطرف تنهاست",
+       "t": 21.0
+      }
+     ],
+     [
+      {
+       "chord": "F#",
+       "text": "واسه من آخر دنیاست",
+       "t": 24.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "↻ تکرار «دوریت عادت میشه»",
+    "lines": [
+     [
+      {
+       "chord": "↻",
+       "text": "دوریت عادت میشه …",
+       "t": 27.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1216",
+  "title": "درد دل",
+  "artist": "محسن ابراهیم‌زاده",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "G#m",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1216.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ درد دل از محسن ابراهیم‌زاده در گام G#m، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1216"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1216",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "G#m",
+       "text": "یکی بیاد منو آروم کنه",
+       "t": 0.0
+      },
+      {
+       "chord": "E",
+       "text": "به این دلم مفهوم کنه ...",
+       "t": 0.0
+      },
+      {
+       "chord": "C#m",
+       "text": "تکلیف بی قراریمو",
+       "t": 0.0
+      },
+      {
+       "chord": "D#m",
+       "text": "واسه من معلوم کنه",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "G#m",
+       "text": "دلم میخواد جار بزنم",
+       "t": 3.0
+      },
+      {
+       "chord": "E",
+       "text": "اشکامو کنار بزنم ...",
+       "t": 3.0
+      },
+      {
+       "chord": "C#m",
+       "text": "آخه دیوونم کرده",
+       "t": 3.0
+      },
+      {
+       "chord": "D#m",
+       "text": "دله اینا درد دله",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "G#m",
+       "text": "هرکی تو دلم اومد",
+       "t": 6.0
+      },
+      {
+       "chord": "E",
+       "text": "فرداش با دلم بد شد ...",
+       "t": 6.0
+      },
+      {
+       "chord": "C#m",
+       "text": "از این دل بی قرار من",
+       "t": 6.0
+      },
+      {
+       "chord": "D#m",
+       "text": "راحت رد شد (×۲)",
+       "t": 6.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "G#m",
+       "text": "به خیالت شرایط عادی دارم",
+       "t": 9.0
+      },
+      {
+       "chord": "E",
+       "text": "نمیدونی چه حالت حادی دارم",
+       "t": 9.0
+      },
+      {
+       "chord": "C#m",
+       "text": "توی دلم یه داد",
+       "t": 9.0
+      },
+      {
+       "chord": "D#m",
+       "text": "بی دادی دارم",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "↻ تکرار «دلم میخواد جار بزنم»",
+    "lines": [
+     [
+      {
+       "chord": "↻",
+       "text": "دلم میخواد جار بزنم …",
+       "t": 12.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1215",
+  "title": "پریزاد",
+  "artist": "بابک جهانبخش",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "C#m",
+  "difficulty": "سخت",
+  "poster": "posters/gm1215.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ پریزاد از بابک جهانبخش در گام C#m، ریتم 6/8 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1215"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1215",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "C#m",
+       "text": "یک آن ای جان",
+       "t": 0.0
+      },
+      {
+       "chord": "G#m",
+       "text": "کم نشدی در یادم ...",
+       "t": 0.0
+      },
+      {
+       "chord": "B",
+       "text": "شادم زآن دم که",
+       "t": 0.0
+      },
+      {
+       "chord": "F#m",
+       "text": "بی هوا دل دادم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "A",
+       "text": "جان جانان",
+       "t": 3.0
+      },
+      {
+       "chord": "B",
+       "text": "آه ای پریزاد من ...",
+       "t": 3.0
+      },
+      {
+       "chord": "G#m",
+       "text": "عشقت عمریست رسیده",
+       "t": 3.0
+      },
+      {
+       "chord": "G#",
+       "text": "به داد من",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "A",
+       "text": "زیبای دلخواه",
+       "t": 6.0
+      },
+      {
+       "chord": "F#m",
+       "text": "ای خوب",
+       "t": 6.0
+      },
+      {
+       "chord": "A",
+       "text": "همراه غرق",
+       "t": 6.0
+      },
+      {
+       "chord": "F#m",
+       "text": "توست بود و",
+       "t": 6.0
+      },
+      {
+       "chord": "B",
+       "text": "نبود من ...",
+       "t": 6.0
+      },
+      {
+       "chord": "A",
+       "text": "جان به قربان",
+       "t": 6.0
+      },
+      {
+       "chord": "F#m",
+       "text": "آن دو چشمان",
+       "t": 6.0
+      },
+      {
+       "chord": "A",
+       "text": "مهربانت ای",
+       "t": 6.0
+      },
+      {
+       "chord": "F#m",
+       "text": "وجود",
+       "t": 6.0
+      },
+      {
+       "chord": "G#",
+       "text": "من",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "تو پریزادی و",
+       "t": 9.0
+      },
+      {
+       "chord": "G#m",
+       "text": "انگاری که",
+       "t": 9.0
+      },
+      {
+       "chord": "C#m",
+       "text": "رویایی و چشمات",
+       "t": 9.0
+      },
+      {
+       "chord": "G#m",
+       "text": "مینیاتوری ترین",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "تصویر",
+       "t": 9.0
+      },
+      {
+       "chord": "G#m",
+       "text": "دنیای منه",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "",
+       "t": 9.0
+      },
+      {
+       "chord": "B",
+       "text": "",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "B",
+       "text": "تو مثل",
+       "t": 12.0
+      },
+      {
+       "chord": "F#m",
+       "text": "خوابی و",
+       "t": 12.0
+      },
+      {
+       "chord": "B",
+       "text": "ای کاش منو",
+       "t": 12.0
+      },
+      {
+       "chord": "F#m",
+       "text": "دریابی",
+       "t": 12.0
+      },
+      {
+       "chord": "B",
+       "text": "ودریابی بسازی",
+       "t": 12.0
+      },
+      {
+       "chord": "C#m",
+       "text": "از شب",
+       "t": 12.0
+      },
+      {
+       "chord": "B",
+       "text": "و روزی که",
+       "t": 12.0
+      },
+      {
+       "chord": "A",
+       "text": "رویای منه",
+       "t": 12.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "C#m",
+       "text": "یک آن در جان",
+       "t": 15.0
+      },
+      {
+       "chord": "G#m",
+       "text": "غیر تورا ندیده ام",
+       "t": 15.0
+      },
+      {
+       "chord": "B",
+       "text": "افتان خیزان به",
+       "t": 15.0
+      },
+      {
+       "chord": "F#m",
+       "text": "دام تو رسیده ام",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "A",
+       "text": "جان جانان",
+       "t": 18.0
+      },
+      {
+       "chord": "B",
+       "text": "غرور خود شکسته ام",
+       "t": 18.0
+      },
+      {
+       "chord": "G#m",
+       "text": "هر روز هر شب به",
+       "t": 18.0
+      },
+      {
+       "chord": "G#",
+       "text": "پای تو نشسته ام",
+       "t": 18.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "↻ تکرار «زیبای دلخواه»",
+    "lines": [
+     [
+      {
+       "chord": "↻",
+       "text": "زیبای دلخواه …",
+       "t": 21.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1214",
+  "title": "نیمه جان",
+  "artist": "حمید هیراد",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Fm",
+  "difficulty": "سخت",
+  "poster": "posters/gm1214.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ نیمه جان از حمید هیراد در گام Fm — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1214"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1214",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Fm",
+       "text": "می نشینم با تو و دورت حصار میکشم /",
+       "t": 0.0
+      },
+      {
+       "chord": "Eb",
+       "text": "ناز چشمان تو را بی اختیار میکشم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Db",
+       "text": "مینشینی پیش مهتاب و",
+       "t": 3.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "تو ناز میکنی /",
+       "t": 3.0
+      },
+      {
+       "chord": "Eb",
+       "text": "کام این دیوانه را هر شب تو باز میکنی",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "نیمه ی جانم ای نیمه ی جانم / چه حالی دارم امشب",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "روح و روانم آرام",
+       "t": 9.0
+      },
+      {
+       "chord": "Ab",
+       "text": "جهانم / هواتو دارم",
+       "t": 9.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "امشب",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "یارم ای یار یار",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "",
+       "text": "یارم یار ای یار یار",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "جانم ای جان جان ای",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Ab",
+       "text": "یارم یار",
+       "t": 21.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "ای یار یار",
+       "t": 21.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "Fm",
+       "text": "از عشقت بند بند این دل",
+       "t": 24.0
+      },
+      {
+       "chord": "Db",
+       "text": "دیوانه میلرزد /",
+       "t": 24.0
+      },
+      {
+       "chord": "Eb",
+       "text": "خرابم میکنی",
+       "t": 24.0
+      },
+      {
+       "chord": "Cm",
+       "text": "هر دم خرابی",
+       "t": 24.0
+      },
+      {
+       "chord": "Fm",
+       "text": "با تو می ارزد",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "ندارم طاقت دل کندن",
+       "t": 27.0
+      },
+      {
+       "chord": "Db",
+       "text": "از تو /",
+       "t": 27.0
+      },
+      {
+       "chord": "Eb",
+       "text": "که هم جان",
+       "t": 27.0
+      },
+      {
+       "chord": "Cm",
+       "text": "از تو دارم",
+       "t": 27.0
+      },
+      {
+       "chord": "Fm",
+       "text": "هم تن از تو",
+       "t": 27.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "آخه عاشق شده",
+       "t": 30.0
+      },
+      {
+       "chord": "Fm",
+       "text": "این دل /",
+       "t": 30.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "پریشون شده",
+       "t": 30.0
+      },
+      {
+       "chord": "Fm",
+       "text": "این دل",
+       "t": 30.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "عاشق شده این دل /",
+       "t": 33.0
+      },
+      {
+       "chord": "Db",
+       "text": "مست و",
+       "t": 33.0
+      },
+      {
+       "chord": "Eb",
+       "text": "مجنون شده",
+       "t": 33.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "این دل",
+       "t": 33.0
+      },
+      {
+       "chord": "Cm",
+       "text": "",
+       "t": 33.0
+      },
+      {
+       "chord": "Db",
+       "text": "",
+       "t": 33.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1213",
+  "title": "تو بی من",
+  "artist": "شادمهر عقیلی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Am",
+  "difficulty": "سخت",
+  "poster": "posters/gm1213.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ تو بی من از شادمهر عقیلی در گام Am، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1213"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1213",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Am",
+       "text": "من از آینده ی بی تو من از هر ثانیه",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "بی تو میترسم ...",
+       "t": 0.0
+      },
+      {
+       "chord": "Am",
+       "text": "هنوز خیلی دوست دارم از اینکه",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "اینو ندونی میترسم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Am",
+       "text": "داری بی من کجا میری از اینکه تنها بمونی میترسم ...",
+       "t": 3.0
+      },
+      {
+       "chord": "F",
+       "text": "میترسم",
+       "t": 3.0
+      },
+      {
+       "chord": "G",
+       "text": "میترسم",
+       "t": 3.0
+      },
+      {
+       "chord": "Dm",
+       "text": "میترسم",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Am",
+       "text": "برگرد عشقم تو بی من نمیتونی بمونی ...",
+       "t": 6.0
+      },
+      {
+       "chord": "F",
+       "text": "هنوز اونقد تو رو میخوام",
+       "t": 6.0
+      },
+      {
+       "chord": "G",
+       "text": "که ندارم دور",
+       "t": 6.0
+      },
+      {
+       "chord": "C",
+       "text": "بمونی",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "F",
+       "text": "برگرد عشقم تو بی من نمیتونی بمونی ...",
+       "t": 9.0
+      },
+      {
+       "chord": "Dm",
+       "text": "هنوز اونقد تو رو میخوام",
+       "t": 9.0
+      },
+      {
+       "chord": "G",
+       "text": "که ندارم دور",
+       "t": 9.0
+      },
+      {
+       "chord": "Em",
+       "text": "بمونی",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "F",
+       "text": "برگرد عشقم ...",
+       "t": 12.0
+      },
+      {
+       "chord": "G",
+       "text": "برگرد",
+       "t": 12.0
+      },
+      {
+       "chord": "Am",
+       "text": "عشقم",
+       "t": 12.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "Am",
+       "text": "من از فردای این خونه از هرچی که",
+       "t": 15.0
+      },
+      {
+       "chord": "G",
+       "text": "بینمونه میترسم ...",
+       "t": 15.0
+      },
+      {
+       "chord": "Am",
+       "text": "یه نشونه ست جای خالیت",
+       "t": 15.0
+      },
+      {
+       "chord": "G",
+       "text": "از این نشونه میترسم",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Am",
+       "text": "من از این جای خالی که نباشی خالی میمونه میترسم ...",
+       "t": 18.0
+      },
+      {
+       "chord": "F",
+       "text": "میترسم",
+       "t": 18.0
+      },
+      {
+       "chord": "G",
+       "text": "میترسم",
+       "t": 18.0
+      },
+      {
+       "chord": "Dm",
+       "text": "میترسم",
+       "t": 18.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "↻ تکرار «برگرد عشقم»",
+    "lines": [
+     [
+      {
+       "chord": "↻",
+       "text": "برگرد عشقم …",
+       "t": 21.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1211",
+  "title": "دلبریتو کمترش کن",
+  "artist": "شهاب مظفری",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "G#m",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1211.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ دلبریتو کمترش کن از شهاب مظفری در گام G#m، ریتم 6/8 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1211"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1211",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "D#m",
+       "text": "چیکار میکنی اینجوری که",
+       "t": 0.0
+      },
+      {
+       "chord": "G#m",
+       "text": "دیوونه میشم بیا",
+       "t": 0.0
+      },
+      {
+       "chord": "F#",
+       "text": "دلبریتو یکم کمترش",
+       "t": 0.0
+      },
+      {
+       "chord": "E",
+       "text": "کن",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "D#m",
+       "text": "دلم عاشقه بیشتر از این نذار",
+       "t": 3.0
+      },
+      {
+       "chord": "G#m",
+       "text": "عاشقت شم داره میره قلبم",
+       "t": 3.0
+      },
+      {
+       "chord": "F#",
+       "text": "بیا باورش",
+       "t": 3.0
+      },
+      {
+       "chord": "E",
+       "text": "کن",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "G#m",
+       "text": "حدی داره دل بردن واسه تو",
+       "t": 6.0
+      },
+      {
+       "chord": "F#",
+       "text": "مردن همه ی",
+       "t": 6.0
+      },
+      {
+       "chord": "E",
+       "text": "عالم ای وای",
+       "t": 6.0
+      },
+      {
+       "chord": "C#m",
+       "text": "چه بده",
+       "t": 6.0
+      },
+      {
+       "chord": "D#m",
+       "text": "حالم",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "G#m",
+       "text": "دلم دیگه طاقت نداره",
+       "t": 9.0
+      },
+      {
+       "chord": "F#",
+       "text": "دلم بی قراره",
+       "t": 9.0
+      },
+      {
+       "chord": "E",
+       "text": "داره کم میاره ...",
+       "t": 9.0
+      },
+      {
+       "chord": "D#m",
+       "text": "دیگه خستم از",
+       "t": 9.0
+      },
+      {
+       "chord": "F#",
+       "text": "حالت چشم تو و",
+       "t": 9.0
+      },
+      {
+       "chord": "E",
+       "text": "حالای باحال",
+       "t": 9.0
+      },
+      {
+       "chord": "C#m",
+       "text": "نصف کاره (×۲)",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "D#m",
+       "text": "میلرزونه این زلزله",
+       "t": 12.0
+      },
+      {
+       "chord": "G#m",
+       "text": "قلبمو دین و",
+       "t": 12.0
+      },
+      {
+       "chord": "F#",
+       "text": "ایمونمو زندگیمو بهم",
+       "t": 12.0
+      },
+      {
+       "chord": "E",
+       "text": "ریخته چشات",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "D#m",
+       "text": "یه آدم توی زندگی",
+       "t": 15.0
+      },
+      {
+       "chord": "G#m",
+       "text": "غیر اینکه کسی",
+       "t": 15.0
+      },
+      {
+       "chord": "F#",
+       "text": "مثل تو داشته باشه",
+       "t": 15.0
+      },
+      {
+       "chord": "E",
+       "text": "مگه چیزی میخواد",
+       "t": 15.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "↻ تکرار «حدی داره دل بردن»",
+    "lines": [
+     [
+      {
+       "chord": "↻",
+       "text": "حدی داره دل بردن …",
+       "t": 18.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1210",
+  "title": "حوای من",
+  "artist": "بابک جهانبخش",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "A#m",
+  "difficulty": "سخت",
+  "poster": "posters/gm1210.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ حوای من از بابک جهانبخش در گام A#m — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1210"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1210",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "D#m",
+       "text": "از عطر",
+       "t": 0.0
+      },
+      {
+       "chord": "A#m",
+       "text": "تو",
+       "t": 0.0
+      },
+      {
+       "chord": "G#m",
+       "text": "حوای من",
+       "t": 0.0
+      },
+      {
+       "chord": "B",
+       "text": "تموم زندگیم",
+       "t": 0.0
+      },
+      {
+       "chord": "A#m",
+       "text": "بره /",
+       "t": 0.0
+      },
+      {
+       "chord": "D#m",
+       "text": "حسم",
+       "t": 0.0
+      },
+      {
+       "chord": "A#m",
+       "text": "بهت",
+       "t": 0.0
+      },
+      {
+       "chord": "G#m",
+       "text": "فراتر از",
+       "t": 0.0
+      },
+      {
+       "chord": "B",
+       "text": "تصوره",
+       "t": 0.0
+      },
+      {
+       "chord": "A#m",
+       "text": "تصوره",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "D#m",
+       "text": "جنگیدم با دنیا",
+       "t": 3.0
+      },
+      {
+       "chord": "C#",
+       "text": "جنگیدم سر کسی که",
+       "t": 3.0
+      },
+      {
+       "chord": "G#m",
+       "text": "حقمه",
+       "t": 3.0
+      },
+      {
+       "chord": "B",
+       "text": "که",
+       "t": 3.0
+      },
+      {
+       "chord": "C#",
+       "text": "حقمه",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "D#m",
+       "text": "حقمه به عشق تو",
+       "t": 6.0
+      },
+      {
+       "chord": "C#",
+       "text": "به عشق تو",
+       "t": 6.0
+      },
+      {
+       "chord": "G#m",
+       "text": "بریدم از",
+       "t": 6.0
+      },
+      {
+       "chord": "B",
+       "text": "بریدم از",
+       "t": 6.0
+      },
+      {
+       "chord": "A#m",
+       "text": "همه",
+       "t": 6.0
+      },
+      {
+       "chord": "B",
+       "text": "",
+       "t": 6.0
+      },
+      {
+       "chord": "C#",
+       "text": "",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "D#m",
+       "text": "دنیا",
+       "t": 9.0
+      },
+      {
+       "chord": "A#m",
+       "text": "",
+       "t": 9.0
+      },
+      {
+       "chord": "G#m",
+       "text": "عوض شده برام",
+       "t": 9.0
+      },
+      {
+       "chord": "A#m",
+       "text": "از",
+       "t": 9.0
+      },
+      {
+       "chord": "C#",
+       "text": "اون",
+       "t": 9.0
+      },
+      {
+       "chord": "F#",
+       "text": "شبی که دیدمت",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "G#m",
+       "text": "بی خستگی یه عمره که",
+       "t": 12.0
+      },
+      {
+       "chord": "B",
+       "text": "دارم",
+       "t": 12.0
+      },
+      {
+       "chord": "C#",
+       "text": "با عشق",
+       "t": 12.0
+      },
+      {
+       "chord": "B",
+       "text": "ادامه",
+       "t": 12.0
+      },
+      {
+       "chord": "A#m",
+       "text": "میدمت",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "D#m",
+       "text": "تنها",
+       "t": 15.0
+      },
+      {
+       "chord": "A#m",
+       "text": "",
+       "t": 15.0
+      },
+      {
+       "chord": "G#m",
+       "text": "برای تو بسم",
+       "t": 15.0
+      },
+      {
+       "chord": "A#m",
+       "text": "با عشق",
+       "t": 15.0
+      },
+      {
+       "chord": "C#",
+       "text": "شدی",
+       "t": 15.0
+      },
+      {
+       "chord": "F#",
+       "text": "همه کسم",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "G#m",
+       "text": "خوبم با تو خوبم به",
+       "t": 18.0
+      },
+      {
+       "chord": "C#",
+       "text": "خنده های",
+       "t": 18.0
+      },
+      {
+       "chord": "G#m",
+       "text": "تو",
+       "t": 18.0
+      },
+      {
+       "chord": "A#m",
+       "text": "قسم",
+       "t": 18.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "A#m",
+       "text": "برای هم شدیم دنیا چیکاره بوده که",
+       "t": 21.0
+      },
+      {
+       "chord": "D#m",
+       "text": "دلش نخواد",
+       "t": 21.0
+      },
+      {
+       "chord": "B",
+       "text": "دلش نخواد",
+       "t": 21.0
+      }
+     ],
+     [
+      {
+       "chord": "A#m",
+       "text": "خدا کنه تا جون دارم اون روزی که تو",
+       "t": 24.0
+      },
+      {
+       "chord": "D#m",
+       "text": "نیستی نیاد",
+       "t": 24.0
+      },
+      {
+       "chord": "B",
+       "text": "نیستی نیاد",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "D#m",
+       "text": "چه حال خوبیه حال هردومون /",
+       "t": 27.0
+      },
+      {
+       "chord": "B",
+       "text": "فقط تا آخرش",
+       "t": 27.0
+      },
+      {
+       "chord": "D#m",
+       "text": "همینجوری",
+       "t": 27.0
+      },
+      {
+       "chord": "B",
+       "text": "بمون",
+       "t": 27.0
+      }
+     ],
+     [
+      {
+       "chord": "D#m",
+       "text": "چه حال خوبیه این که کنارمی /",
+       "t": 30.0
+      },
+      {
+       "chord": "B",
+       "text": "دار و ندارتم",
+       "t": 30.0
+      },
+      {
+       "chord": "C#",
+       "text": "دار و",
+       "t": 30.0
+      },
+      {
+       "chord": "G#m",
+       "text": "ندارمی",
+       "t": 30.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1208",
+  "title": "صدای بارون",
+  "artist": "امیرعباس گلاب",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Em",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1208.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ صدای بارون از امیرعباس گلاب در گام Em — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1208"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1208",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Em",
+       "text": "صدای بارون",
+       "t": 0.0
+      },
+      {
+       "chord": "D",
+       "text": "من",
+       "t": 0.0
+      },
+      {
+       "chord": "Em",
+       "text": "سرگردون",
+       "t": 0.0
+      },
+      {
+       "chord": "D",
+       "text": "هنوز",
+       "t": 0.0
+      },
+      {
+       "chord": "Em",
+       "text": "تو",
+       "t": 0.0
+      },
+      {
+       "chord": "D",
+       "text": "فکرم تو",
+       "t": 0.0
+      },
+      {
+       "chord": "Em",
+       "text": "فکرت",
+       "t": 0.0
+      },
+      {
+       "chord": "D",
+       "text": "خانوم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "صدای بارون",
+       "t": 3.0
+      },
+      {
+       "chord": "D",
+       "text": "من",
+       "t": 3.0
+      },
+      {
+       "chord": "Em",
+       "text": "سرگردون",
+       "t": 3.0
+      },
+      {
+       "chord": "D",
+       "text": "(دارم",
+       "t": 3.0
+      },
+      {
+       "chord": "Em",
+       "text": "میمیرم",
+       "t": 3.0
+      },
+      {
+       "chord": "D",
+       "text": "ولی",
+       "t": 3.0
+      },
+      {
+       "chord": "C",
+       "text": "آروم",
+       "t": 3.0
+      },
+      {
+       "chord": "D",
+       "text": "آروم) (×۲)",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "هوا سرده",
+       "t": 6.0
+      },
+      {
+       "chord": "D",
+       "text": "جلو",
+       "t": 6.0
+      },
+      {
+       "chord": "Em",
+       "text": "سرابه",
+       "t": 6.0
+      },
+      {
+       "chord": "D",
+       "text": "نرو تنها",
+       "t": 6.0
+      },
+      {
+       "chord": "Em",
+       "text": "نرو",
+       "t": 6.0
+      },
+      {
+       "chord": "D",
+       "text": "نفس بی تو",
+       "t": 6.0
+      },
+      {
+       "chord": "Em",
+       "text": "برام عذابه نرو تنها نرو",
+       "t": 6.0
+      },
+      {
+       "chord": "D",
+       "text": "خانوم",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "در این دنیا",
+       "t": 9.0
+      },
+      {
+       "chord": "D",
+       "text": "تک و",
+       "t": 9.0
+      },
+      {
+       "chord": "C",
+       "text": "تنها شدم",
+       "t": 9.0
+      },
+      {
+       "chord": "D",
+       "text": "گیاهی",
+       "t": 9.0
+      },
+      {
+       "chord": "Em",
+       "text": "در دل صحرا",
+       "t": 9.0
+      },
+      {
+       "chord": "D",
+       "text": "دل صحرا",
+       "t": 9.0
+      },
+      {
+       "chord": "C",
+       "text": "شدم",
+       "t": 9.0
+      },
+      {
+       "chord": "D",
+       "text": "من",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "چو مجنونی که از مردم",
+       "t": 12.0
+      },
+      {
+       "chord": "D",
+       "text": "گریزد",
+       "t": 12.0
+      },
+      {
+       "chord": "C",
+       "text": "شتابان",
+       "t": 12.0
+      },
+      {
+       "chord": "Am",
+       "text": "در پی",
+       "t": 12.0
+      },
+      {
+       "chord": "Bm",
+       "text": "لیلا شدم",
+       "t": 12.0
+      },
+      {
+       "chord": "Em",
+       "text": "من",
+       "t": 12.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1207",
+  "title": "بعد از تو",
+  "artist": "مسیح و آرش",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Bbm",
+  "difficulty": "سخت",
+  "poster": "posters/gm1207.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ بعد از تو از مسیح و آرش در گام Bbm — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1207"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1207",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "کنار هرکی میشینم تورو میبینم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "به کجای آسمون تو پر کشیدی من رو زمینم",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Gb",
+       "text": "تو چه رنگی رو دلم زدی که",
+       "t": 6.0
+      },
+      {
+       "chord": "Ebm",
+       "text": "هرجا میرم",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Gb",
+       "text": "یه گوشه کز میکنم",
+       "t": 9.0
+      },
+      {
+       "chord": "Ab",
+       "text": "زل میزنم رو درو دیوار",
+       "t": 9.0
+      },
+      {
+       "chord": "Fm",
+       "text": "عکس تو",
+       "t": 9.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "میبینم",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Gb",
+       "text": "بعد",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "از",
+       "t": 12.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "تو",
+       "t": 12.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "هرکی اومد دو سه روزی",
+       "t": 15.0
+      },
+      {
+       "chord": "Gb",
+       "text": "تو دلم مهمون شد و",
+       "t": 15.0
+      },
+      {
+       "chord": "Fm",
+       "text": "رفت",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Ab",
+       "text": "هوس برد",
+       "t": 18.0
+      },
+      {
+       "chord": "Fm",
+       "text": "تورو",
+       "t": 18.0
+      },
+      {
+       "chord": "Gb",
+       "text": "آخرم",
+       "t": 18.0
+      },
+      {
+       "chord": "Fm",
+       "text": "منو دوباره",
+       "t": 18.0
+      },
+      {
+       "chord": "Gb",
+       "text": "باز از پا",
+       "t": 18.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "در آورد",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "بعد تو این دلم نشد دیگه مثل قبلنا",
+       "t": 21.0
+      }
+     ],
+     [
+      {
+       "chord": "Ebm",
+       "text": "رفتن تو خیلی ساده کرده",
+       "t": 24.0
+      },
+      {
+       "chord": "Gb",
+       "text": "بد عوض منو",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "آخه مگه این دل من این حرفا حالیشه",
+       "t": 27.0
+      }
+     ],
+     [
+      {
+       "chord": "Ebm",
+       "text": "بعد از تو دیگه نتونست با",
+       "t": 30.0
+      },
+      {
+       "chord": "Gb",
+       "text": "هیشکی قاطی شه",
+       "t": 30.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1204",
+  "title": "قول",
+  "artist": "سیاوش قمیشی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Bbm",
+  "difficulty": "سخت",
+  "poster": "posters/gm1204.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ قول از سیاوش قمیشی در گام Bbm، ریتم 6/8 سنگین — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1204"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1204",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "بهت قول میدم نبینی منو،",
+       "t": 0.0
+      },
+      {
+       "chord": "Ab",
+       "text": "بهت قول میدم",
+       "t": 0.0
+      },
+      {
+       "chord": "F#",
+       "text": "سراغت نیام",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "F#",
+       "text": "بهت قول میدم عزیز دلم،",
+       "t": 3.0
+      },
+      {
+       "chord": "Ab",
+       "text": "که چشمت نیوفته",
+       "t": 3.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "دیگه توو چشام",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "که انقد اشکام عذابت نده،",
+       "t": 6.0
+      },
+      {
+       "chord": "Ab",
+       "text": "دیگه قسمت",
+       "t": 6.0
+      },
+      {
+       "chord": "F#",
+       "text": "روزگارت نشم",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "F#",
+       "text": "بهت قول میدم نمونم برم،",
+       "t": 9.0
+      },
+      {
+       "chord": "Ab",
+       "text": "که یک لحظه هم",
+       "t": 9.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "بی‌قرارت نشم",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "یه بارم نیارم دیگه اسمتو،",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "با این بغضی که",
+       "t": 12.0
+      },
+      {
+       "chord": "F#",
+       "text": "توی گلوی منه",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "F#",
+       "text": "قراره که خوشبخت باشی برو،",
+       "t": 15.0
+      },
+      {
+       "chord": "Ab",
+       "text": "بهت قول میدم",
+       "t": 15.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "دلم نشکنه",
+       "t": 15.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "F",
+       "text": "بذار نامه هاتو",
+       "t": 18.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "بهت پس بدم که",
+       "t": 18.0
+      },
+      {
+       "chord": "F",
+       "text": "فکرت نمونه",
+       "t": 18.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "دیگه پیش من",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "که با نامه هات",
+       "t": 21.0
+      },
+      {
+       "chord": "F",
+       "text": "خاطراتت رو هم بسوزونیشون",
+       "t": 21.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "توی آتیش من",
+       "t": 21.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "به چشمای من اعتنایی نکن،",
+       "t": 24.0
+      },
+      {
+       "chord": "Ab",
+       "text": "به آهی که",
+       "t": 24.0
+      },
+      {
+       "chord": "F#",
+       "text": "توی صدای منه",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "F#",
+       "text": "خداحافظی کن خداحافظی،",
+       "t": 27.0
+      },
+      {
+       "chord": "Ab",
+       "text": "بهت قول میدم",
+       "t": 27.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "دلم نشکنه",
+       "t": 27.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1203",
+  "title": "نزدیکای پاییز",
+  "artist": "سینا شعبانخانی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Gm",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1203.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ نزدیکای پاییز از سینا شعبانخانی در گام Gm — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1203"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1203",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Gm",
+       "text": "هیچ وقت با جای خالیت",
+       "t": 0.0
+      },
+      {
+       "chord": "Dm",
+       "text": "سر نکردم ...",
+       "t": 0.0
+      },
+      {
+       "chord": "F",
+       "text": "باور کن من هرگز",
+       "t": 0.0
+      },
+      {
+       "chord": "Eb",
+       "text": "باور نکردم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "F",
+       "text": "ای وای از این",
+       "t": 3.0
+      },
+      {
+       "chord": "Bb",
+       "text": "عشقای طولانی",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Gm",
+       "text": "تو گفتی رفتی اما من",
+       "t": 6.0
+      },
+      {
+       "chord": "Dm",
+       "text": "ندیدم ... من هیچ",
+       "t": 6.0
+      },
+      {
+       "chord": "F",
+       "text": "نشونی از رفتن",
+       "t": 6.0
+      },
+      {
+       "chord": "Eb",
+       "text": "ندیدم",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "F",
+       "text": "تو هستی اصلا",
+       "t": 9.0
+      },
+      {
+       "chord": "Bb",
+       "text": "این حرفا نیست",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Gm",
+       "text": "وابستگی یه درد بی",
+       "t": 12.0
+      },
+      {
+       "chord": "Eb",
+       "text": "درمونه ... من",
+       "t": 12.0
+      },
+      {
+       "chord": "F",
+       "text": "درد دارم غیر از",
+       "t": 12.0
+      },
+      {
+       "chord": "Dm",
+       "text": "تو کی میدونه",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "Eb",
+       "text": "درمونم کن آخه",
+       "t": 15.0
+      },
+      {
+       "chord": "Cm",
+       "text": "فقط تو",
+       "t": 15.0
+      },
+      {
+       "chord": "Dm",
+       "text": "میتونی",
+       "t": 15.0
+      },
+      {
+       "chord": "Gm",
+       "text": "عزیز",
+       "t": 15.0
+      },
+      {
+       "chord": "Dm",
+       "text": "دلم",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Gm",
+       "text": "دل دل نکن دل دادم",
+       "t": 18.0
+      },
+      {
+       "chord": "Eb",
+       "text": "به احساست ...",
+       "t": 18.0
+      },
+      {
+       "chord": "F",
+       "text": "قربون اون قلب",
+       "t": 18.0
+      },
+      {
+       "chord": "Dm",
+       "text": "پاک حساست",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Eb",
+       "text": "یک کلمه",
+       "t": 21.0
+      },
+      {
+       "chord": "Cm",
+       "text": "بگو با من",
+       "t": 21.0
+      },
+      {
+       "chord": "Dm",
+       "text": "میمونی",
+       "t": 21.0
+      },
+      {
+       "chord": "Gm",
+       "text": "عزیز دلم",
+       "t": 21.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "Gm",
+       "text": "هوای تو که",
+       "t": 24.0
+      },
+      {
+       "chord": "Eb",
+       "text": "ابریه",
+       "t": 24.0
+      },
+      {
+       "chord": "F",
+       "text": "میفهمم نزدیکای",
+       "t": 24.0
+      },
+      {
+       "chord": "Dm",
+       "text": "پاییزه ...",
+       "t": 24.0
+      },
+      {
+       "chord": "Bb",
+       "text": "کنارمی",
+       "t": 24.0
+      },
+      {
+       "chord": "Gm",
+       "text": "کنارتم",
+       "t": 24.0
+      },
+      {
+       "chord": "Eb",
+       "text": "دست خودم",
+       "t": 24.0
+      },
+      {
+       "chord": "F",
+       "text": "نیست",
+       "t": 24.0
+      },
+      {
+       "chord": "Dm",
+       "text": "قلبم",
+       "t": 24.0
+      },
+      {
+       "chord": "Bb",
+       "text": "میریزه",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "Cm",
+       "text": "تو تنهایی",
+       "t": 27.0
+      },
+      {
+       "chord": "Gm",
+       "text": "منم تنها",
+       "t": 27.0
+      },
+      {
+       "chord": "Cm",
+       "text": "یه فکری کن",
+       "t": 27.0
+      },
+      {
+       "chord": "Gm",
+       "text": "به حال ما",
+       "t": 27.0
+      },
+      {
+       "chord": "Dm",
+       "text": "فقط تو موندی",
+       "t": 27.0
+      },
+      {
+       "chord": "Gm",
+       "text": "واسم از همه دنیا",
+       "t": 27.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1202",
+  "title": "منزوی",
+  "artist": "رستاک",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Am",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1202.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ منزوی از رستاک در گام Am — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1202"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1202",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Em",
+       "text": "خودمو دور کردم از چشمات",
+       "t": 0.0
+      },
+      {
+       "chord": "Bm",
+       "text": "که بیوفته تبت از آغوشم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "G",
+       "text": "از همون شب موهام سفید شد",
+       "t": 3.0
+      },
+      {
+       "chord": "Am",
+       "text": "و از همون شب سیاه می پوشم",
+       "t": 3.0
+      },
+      {
+       "chord": "B",
+       "text": "از همون شب",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "ترک کردم هوای دختریو",
+       "t": 6.0
+      },
+      {
+       "chord": "Bm",
+       "text": "که هواییم کرده بود چشاش",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "G",
+       "text": "توی تب سوختم نفهمیدی",
+       "t": 9.0
+      },
+      {
+       "chord": "Am",
+       "text": "تب واگیر من مراقب باش",
+       "t": 9.0
+      },
+      {
+       "chord": "B",
+       "text": "مراقب باش",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Am",
+       "text": "فک",
+       "t": 12.0
+      },
+      {
+       "chord": "D",
+       "text": "کردی تمام",
+       "t": 12.0
+      },
+      {
+       "chord": "Em",
+       "text": "مشکل",
+       "t": 12.0
+      },
+      {
+       "chord": "D",
+       "text": "تو توی",
+       "t": 12.0
+      },
+      {
+       "chord": "G",
+       "text": "آغوش گرم حل",
+       "t": 12.0
+      },
+      {
+       "chord": "C",
+       "text": "کردی",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "Am",
+       "text": "نه عزیزم کدوم",
+       "t": 15.0
+      },
+      {
+       "chord": "B",
+       "text": "آرامش منه",
+       "t": 15.0
+      },
+      {
+       "chord": "C",
+       "text": "دیوونه رو بغل کردی",
+       "t": 15.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "C",
+       "text": "همه میگن که مردا",
+       "t": 18.0
+      },
+      {
+       "chord": "D",
+       "text": "معمولا",
+       "t": 18.0
+      },
+      {
+       "chord": "G",
+       "text": "زیر آواره غم",
+       "t": 18.0
+      },
+      {
+       "chord": "C",
+       "text": "قوی میشن",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Am",
+       "text": "بعضی از مردا",
+       "t": 21.0
+      },
+      {
+       "chord": "B",
+       "text": "اما میشکنن",
+       "t": 21.0
+      },
+      {
+       "chord": "Am",
+       "text": "شکل شعرای",
+       "t": 21.0
+      },
+      {
+       "chord": "B",
+       "text": "منزوی میشن",
+       "t": 21.0
+      }
+     ],
+     [
+      {
+       "chord": "C",
+       "text": "تو دل خونه نه",
+       "t": 24.0
+      },
+      {
+       "chord": "D",
+       "text": "عزیز دلم",
+       "t": 24.0
+      },
+      {
+       "chord": "G",
+       "text": "مردا تو راه",
+       "t": 24.0
+      },
+      {
+       "chord": "C",
+       "text": "خونه میبارن",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "Am",
+       "text": "مثل ابرای سرد و",
+       "t": 27.0
+      },
+      {
+       "chord": "B",
+       "text": "سنگینن که",
+       "t": 27.0
+      },
+      {
+       "chord": "Am",
+       "text": "همیشه شبونه",
+       "t": 27.0
+      },
+      {
+       "chord": "B",
+       "text": "میبارن",
+       "t": 27.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1200",
+  "title": "روانی",
+  "artist": "امین قباد",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Bbm",
+  "difficulty": "سخت",
+  "poster": "posters/gm1200.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ روانی از امین قباد در گام Bbm — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1200"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1200",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "یه شب خواب دیدم",
+       "t": 0.0
+      },
+      {
+       "chord": "Ebm",
+       "text": "کنارم نبودی",
+       "t": 0.0
+      },
+      {
+       "chord": "Gb",
+       "text": "...",
+       "t": 0.0
+      },
+      {
+       "chord": "Ab",
+       "text": "تا از خواب پریدم",
+       "t": 0.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "کنارم",
+       "t": 0.0
+      },
+      {
+       "chord": "Gb",
+       "text": "نبودی",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "میگفتی تا آخر",
+       "t": 3.0
+      },
+      {
+       "chord": "Ebm",
+       "text": "با همدیگه",
+       "t": 3.0
+      },
+      {
+       "chord": "Gb",
+       "text": "باشیم ...",
+       "t": 3.0
+      },
+      {
+       "chord": "Ab",
+       "text": "به آخر رسیدم",
+       "t": 3.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "کنارم",
+       "t": 3.0
+      },
+      {
+       "chord": "Gb",
+       "text": "نبودی",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "به",
+       "t": 6.0
+      },
+      {
+       "chord": "Ab",
+       "text": "تو فکر",
+       "t": 6.0
+      },
+      {
+       "chord": "Fm",
+       "text": "کردن",
+       "t": 6.0
+      },
+      {
+       "chord": "Gb",
+       "text": "به کار کشنده",
+       "t": 6.0
+      },
+      {
+       "chord": "Gb",
+       "text": "ست ...",
+       "t": 6.0
+      },
+      {
+       "chord": "Ab",
+       "text": "به تو",
+       "t": 6.0
+      },
+      {
+       "chord": "D#m",
+       "text": "فکر کردن",
+       "t": 6.0
+      },
+      {
+       "chord": "Ab",
+       "text": "روانی کننده ست",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "به تو",
+       "t": 9.0
+      },
+      {
+       "chord": "Gb",
+       "text": "فکر کردن",
+       "t": 9.0
+      },
+      {
+       "chord": "D#m",
+       "text": "به کار",
+       "t": 9.0
+      },
+      {
+       "chord": "Ab",
+       "text": "کشنده",
+       "t": 9.0
+      },
+      {
+       "chord": "D#m",
+       "text": "ست",
+       "t": 9.0
+      },
+      {
+       "chord": "Gb",
+       "text": "روانی",
+       "t": 9.0
+      },
+      {
+       "chord": "Ab",
+       "text": "به تو فکر",
+       "t": 9.0
+      },
+      {
+       "chord": "Gb",
+       "text": "کردن روانی",
+       "t": 9.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "کننده ست",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "دیگه زیر",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "بارون",
+       "t": 12.0
+      },
+      {
+       "chord": "Gb",
+       "text": "به یادم",
+       "t": 12.0
+      },
+      {
+       "chord": "Fm",
+       "text": "نیا ...",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "توی هر",
+       "t": 12.0
+      },
+      {
+       "chord": "Gb",
+       "text": "خیابون",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "به یادم",
+       "t": 12.0
+      },
+      {
+       "chord": "Gb",
+       "text": "نیا",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "Gb",
+       "text": "حالم",
+       "t": 15.0
+      },
+      {
+       "chord": "Ab",
+       "text": "خوب نیست",
+       "t": 15.0
+      },
+      {
+       "chord": "D#m",
+       "text": "قسم",
+       "t": 15.0
+      },
+      {
+       "chord": "Gb",
+       "text": "میدمت ...",
+       "t": 15.0
+      },
+      {
+       "chord": "Gb",
+       "text": "واسه",
+       "t": 15.0
+      },
+      {
+       "chord": "Ab",
+       "text": "خوبیامون به یادم",
+       "t": 15.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "نیا",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "به تو فکر",
+       "t": 18.0
+      },
+      {
+       "chord": "Ab",
+       "text": "کردم که",
+       "t": 18.0
+      },
+      {
+       "chord": "Gb",
+       "text": "پاییز",
+       "t": 18.0
+      },
+      {
+       "chord": "Fm",
+       "text": "شد ...",
+       "t": 18.0
+      },
+      {
+       "chord": "Ab",
+       "text": "چشام با",
+       "t": 18.0
+      },
+      {
+       "chord": "Gb",
+       "text": "یه دریا",
+       "t": 18.0
+      },
+      {
+       "chord": "Ab",
+       "text": "گلاویز",
+       "t": 18.0
+      },
+      {
+       "chord": "Gb",
+       "text": "شد",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Gb",
+       "text": "به تو فکر",
+       "t": 21.0
+      },
+      {
+       "chord": "Ab",
+       "text": "کردم که",
+       "t": 21.0
+      },
+      {
+       "chord": "D#m",
+       "text": "بارون",
+       "t": 21.0
+      },
+      {
+       "chord": "Gb",
+       "text": "گرفت ...",
+       "t": 21.0
+      },
+      {
+       "chord": "Gb",
+       "text": "ازت پر",
+       "t": 21.0
+      },
+      {
+       "chord": "Ab",
+       "text": "شدم گریه سر ریز",
+       "t": 21.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "شد",
+       "t": 21.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1199",
+  "title": "عشق",
+  "artist": "سیامک عباسی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Fm",
+  "difficulty": "سخت",
+  "poster": "posters/gm1199.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ عشق از سیامک عباسی در گام Fm — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1199"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1199",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Fm",
+       "text": "با تو از تمومه جاده ها",
+       "t": 0.0
+      },
+      {
+       "chord": "A#m",
+       "text": "میگذرم ...",
+       "t": 0.0
+      },
+      {
+       "chord": "Cm",
+       "text": "با خودم",
+       "t": 0.0
+      },
+      {
+       "chord": "D#",
+       "text": "تو رو به قصه ها",
+       "t": 0.0
+      },
+      {
+       "chord": "G#",
+       "text": "میبرم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "C#",
+       "text": "زندگیه آدما همش",
+       "t": 3.0
+      },
+      {
+       "chord": "A#m",
+       "text": "یه خاطرست ... تو",
+       "t": 3.0
+      },
+      {
+       "chord": "C",
+       "text": "تمومه خاطراته من",
+       "t": 3.0
+      },
+      {
+       "chord": "Fm",
+       "text": "تویی و بس",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "وقتی میشه با تو لحظه رو",
+       "t": 6.0
+      },
+      {
+       "chord": "A#m",
+       "text": "نفس کشید",
+       "t": 6.0
+      },
+      {
+       "chord": "G#",
+       "text": "... باید از",
+       "t": 6.0
+      },
+      {
+       "chord": "D#",
+       "text": "گذشته های دور",
+       "t": 6.0
+      },
+      {
+       "chord": "G#",
+       "text": "دست کشید",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "C#",
+       "text": "سرنوشتو با یه پاک من",
+       "t": 9.0
+      },
+      {
+       "chord": "A#m",
+       "text": "رقم بزن ... من یه",
+       "t": 9.0
+      },
+      {
+       "chord": "C",
+       "text": "جای تو",
+       "t": 9.0
+      },
+      {
+       "chord": "Fm",
+       "text": "تو یه جای من قدم بزن",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "A#m",
+       "text": "عشق ما دو تا رو",
+       "t": 12.0
+      },
+      {
+       "chord": "D#",
+       "text": "هم سفر کرده",
+       "t": 12.0
+      },
+      {
+       "chord": "G#",
+       "text": "زندگی رو",
+       "t": 12.0
+      },
+      {
+       "chord": "C#",
+       "text": "ساده تر کرده",
+       "t": 12.0
+      },
+      {
+       "chord": "A#m",
+       "text": "هم یه درده",
+       "t": 12.0
+      },
+      {
+       "chord": "C",
+       "text": "هم یه",
+       "t": 12.0
+      },
+      {
+       "chord": "Fm",
+       "text": "همدرده",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "A#m",
+       "text": "عشق هم یه زخمه",
+       "t": 15.0
+      },
+      {
+       "chord": "D#",
+       "text": "هم یه تسکینه",
+       "t": 15.0
+      },
+      {
+       "chord": "G#",
+       "text": "گاهی شاده",
+       "t": 15.0
+      },
+      {
+       "chord": "C#",
+       "text": "گاهی غمگینه",
+       "t": 15.0
+      },
+      {
+       "chord": "A#m",
+       "text": "تلخیاشم",
+       "t": 15.0
+      },
+      {
+       "chord": "C",
+       "text": "حتی",
+       "t": 15.0
+      },
+      {
+       "chord": "A#m",
+       "text": "شیرینه",
+       "t": 15.0
+      },
+      {
+       "chord": "C",
+       "text": "",
+       "t": 15.0
+      },
+      {
+       "chord": "C#",
+       "text": "",
+       "t": 15.0
+      },
+      {
+       "chord": "Fm",
+       "text": "",
+       "t": 15.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "Fm",
+       "text": "من تو شبای گریه کردن",
+       "t": 18.0
+      },
+      {
+       "chord": "G#",
+       "text": "قبل از این روزای روشن",
+       "t": 18.0
+      },
+      {
+       "chord": "Cm",
+       "text": "خواب عشقو",
+       "t": 18.0
+      },
+      {
+       "chord": "A#m",
+       "text": "دیده بودم",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "تو دستمو محکم بگیر و",
+       "t": 21.0
+      },
+      {
+       "chord": "Cm",
+       "text": "زنده کن این زندگی رو",
+       "t": 21.0
+      },
+      {
+       "chord": "A#m",
+       "text": "تا بسازیم عشقو",
+       "t": 21.0
+      },
+      {
+       "chord": "D#",
+       "text": "کم کم",
+       "t": 21.0
+      },
+      {
+       "chord": "C#",
+       "text": "",
+       "t": 21.0
+      },
+      {
+       "chord": "D#",
+       "text": "",
+       "t": 21.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "قطره ها",
+       "t": 24.0
+      },
+      {
+       "chord": "D#",
+       "text": "وقتی به هم",
+       "t": 24.0
+      },
+      {
+       "chord": "C#",
+       "text": "دل میبندن",
+       "t": 24.0
+      },
+      {
+       "chord": "Cm",
+       "text": "دریا میشن",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "آدما",
+       "t": 27.0
+      },
+      {
+       "chord": "D#",
+       "text": "وقتایی که",
+       "t": 27.0
+      },
+      {
+       "chord": "C#",
+       "text": "عاشق میشن",
+       "t": 27.0
+      },
+      {
+       "chord": "Cm",
+       "text": "زیبا میشن",
+       "t": 27.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1198",
+  "title": "یه لحظه نگام کن",
+  "artist": "ماکان بند",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Bbm",
+  "difficulty": "سخت",
+  "poster": "posters/gm1198.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ یه لحظه نگام کن از ماکان بند در گام Bbm — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1198"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1198",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "جالب اینجاست",
+       "t": 0.0
+      },
+      {
+       "chord": "Ab",
+       "text": "میگفتی تو",
+       "t": 0.0
+      },
+      {
+       "chord": "Gb",
+       "text": "پیشم بمون",
+       "t": 0.0
+      },
+      {
+       "chord": "Ab",
+       "text": "هیچ وقت نرو",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "برگشت ورق",
+       "t": 3.0
+      },
+      {
+       "chord": "Ab",
+       "text": "دل کندی و",
+       "t": 3.0
+      },
+      {
+       "chord": "Gb",
+       "text": "نفهمیدم پس چرا",
+       "t": 3.0
+      },
+      {
+       "chord": "Fm",
+       "text": "خواستی منو",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "یه لحظه نگام کن",
+       "t": 6.0
+      },
+      {
+       "chord": "Fm",
+       "text": "دل بده به این دیوونه یه خسته صدام کن",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Gb",
+       "text": "بگو رفتنت شوخیه",
+       "t": 9.0
+      },
+      {
+       "chord": "Ab",
+       "text": "یه دروغ محضه دروغ محضه",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "نمیخواستم بری",
+       "t": 12.0
+      },
+      {
+       "chord": "Fm",
+       "text": "وایسادم نگاهت کردمو سوختمو ساختم",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "Gb",
+       "text": "ولی بازم من بدون تو",
+       "t": 15.0
+      },
+      {
+       "chord": "Ab",
+       "text": "آیندمو تکی ساختم",
+       "t": 15.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "↻ تکرار «یه لحظه نگام کن»",
+    "lines": [
+     [
+      {
+       "chord": "↻",
+       "text": "یه لحظه نگام کن …",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Gb",
+       "text": "ولی بازم من بدونه تو",
+       "t": 21.0
+      },
+      {
+       "chord": "Ab",
+       "text": "به این زندگی باختم",
+       "t": 21.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "همیشه حرفت هست",
+       "t": 24.0
+      },
+      {
+       "chord": "Ab",
+       "text": "همش تو این خونه",
+       "t": 24.0
+      },
+      {
+       "chord": "Gb",
+       "text": "دل من از دوریت",
+       "t": 24.0
+      },
+      {
+       "chord": "Ab",
+       "text": "میگیره هی بهونه",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "نمیشه پرتش کرد",
+       "t": 27.0
+      },
+      {
+       "chord": "Ab",
+       "text": "ذهنمو دور از فکرت",
+       "t": 27.0
+      },
+      {
+       "chord": "Gb",
+       "text": "نمیشه ردش کرد",
+       "t": 27.0
+      },
+      {
+       "chord": "Ab",
+       "text": "که درگیرم با عشقت",
+       "t": 27.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1197",
+  "title": "دارم واست",
+  "artist": "مرتضی اشرفی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Gm",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1197.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ دارم واست از مرتضی اشرفی در گام Gm — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1197"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1197",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Gm",
+       "text": "یه شبه شدم بد",
+       "t": 0.0
+      },
+      {
+       "chord": "F",
+       "text": "عالم واست",
+       "t": 0.0
+      },
+      {
+       "chord": "Gm",
+       "text": "اینجوری که",
+       "t": 0.0
+      },
+      {
+       "chord": "F",
+       "text": "نمی مونه دارم واست",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Gm",
+       "text": "یه شبه داری میری و",
+       "t": 3.0
+      },
+      {
+       "chord": "Dm",
+       "text": "تنها میشم",
+       "t": 3.0
+      },
+      {
+       "chord": "Bb",
+       "text": "تو که منو",
+       "t": 3.0
+      },
+      {
+       "chord": "A",
+       "text": "دوسم داشتی تا دیشب",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Gm",
+       "text": "عشق یکی دیگه شدی",
+       "t": 6.0
+      },
+      {
+       "chord": "F",
+       "text": "من دق کردم",
+       "t": 6.0
+      },
+      {
+       "chord": "Gm",
+       "text": "تو خیالم دیگه",
+       "t": 6.0
+      },
+      {
+       "chord": "F",
+       "text": "تو رو عاشق کردم",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Gm",
+       "text": "ولی حالا رفتی و",
+       "t": 9.0
+      },
+      {
+       "chord": "Dm",
+       "text": "تنها موندم",
+       "t": 9.0
+      },
+      {
+       "chord": "Bb",
+       "text": "چی میکشم از",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "این دله واموندم",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند 2",
+    "lines": [
+     [
+      {
+       "chord": "Dm",
+       "text": "دلت از هر کی پر بود",
+       "t": 12.0
+      },
+      {
+       "chord": "Bb",
+       "text": "سر",
+       "t": 12.0
+      },
+      {
+       "chord": "C",
+       "text": "من خالی",
+       "t": 12.0
+      },
+      {
+       "chord": "Dm",
+       "text": "کردی",
+       "t": 12.0
+      },
+      {
+       "chord": "Gm",
+       "text": "خبردار شدی باختم",
+       "t": 12.0
+      },
+      {
+       "chord": "C",
+       "text": "خوشحالی کردی",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "Am",
+       "text": "باهات بد نبودم",
+       "t": 15.0
+      },
+      {
+       "chord": "F",
+       "text": "دروغ بلد نبودم ببین",
+       "t": 15.0
+      },
+      {
+       "chord": "Am",
+       "text": "مشکله من اینه",
+       "t": 15.0
+      },
+      {
+       "chord": "Gm",
+       "text": "که تو برنمیگردی",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Gm",
+       "text": "یکی نبود یکی هست",
+       "t": 18.0
+      },
+      {
+       "chord": "Bb",
+       "text": "دلمو بردی",
+       "t": 18.0
+      },
+      {
+       "chord": "Am",
+       "text": "از",
+       "t": 18.0
+      },
+      {
+       "chord": "C",
+       "text": "قصد",
+       "t": 18.0
+      },
+      {
+       "chord": "F",
+       "text": "نیستی",
+       "t": 18.0
+      },
+      {
+       "chord": "Bb",
+       "text": "ببینی دلم",
+       "t": 18.0
+      },
+      {
+       "chord": "Am",
+       "text": "بعد تو از زندگی خستست",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Bb",
+       "text": "کاری از این دله",
+       "t": 21.0
+      },
+      {
+       "chord": "Am",
+       "text": "تنگ بر نمیاد",
+       "t": 21.0
+      },
+      {
+       "chord": "Gm",
+       "text": "وقتی",
+       "t": 21.0
+      },
+      {
+       "chord": "Am",
+       "text": "شکستست",
+       "t": 21.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1195",
+  "title": "نموند و رفت",
+  "artist": "امو بند",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "F#m",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1195.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ نموند و رفت از امو بند در گام F#m — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1195"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1195",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "F#m",
+       "text": "نموند و رفت تو روزای",
+       "t": 0.0
+      },
+      {
+       "chord": "A",
+       "text": "سخت منو تنهام گذاشت",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "با خیال تخت",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "چند روزه که حال من بده",
+       "t": 3.0
+      },
+      {
+       "chord": "G",
+       "text": "به قلب عاشقم",
+       "t": 3.0
+      },
+      {
+       "chord": "F#m",
+       "text": "خوشی نیومده",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "F#m",
+       "text": "شکسته بازم بغض تو گلوم",
+       "t": 6.0
+      },
+      {
+       "chord": "A",
+       "text": "آخه یه چندتا عکسش",
+       "t": 6.0
+      },
+      {
+       "chord": "G",
+       "text": "افتاده پهلوم",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "رفت اونی که میگفت دوسم داره",
+       "t": 9.0
+      },
+      {
+       "chord": "G",
+       "text": "همون که میگفت تنهام",
+       "t": 9.0
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیذاره",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "G",
+       "text": "تنهام نمیذاره",
+       "t": 12.0
+      },
+      {
+       "chord": "F#m",
+       "text": "تنهام نمیذاره..",
+       "t": 12.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "G",
+       "text": "یه گوشه",
+       "t": 15.0
+      },
+      {
+       "chord": "F#m",
+       "text": "از",
+       "t": 15.0
+      },
+      {
+       "chord": "Em",
+       "text": "اتاق میشینمو",
+       "t": 15.0
+      },
+      {
+       "chord": "Em",
+       "text": "همش یه خاطره میاد تو",
+       "t": 15.0
+      },
+      {
+       "chord": "F#m",
+       "text": "ذهنم ازش",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "A",
+       "text": "اون روز",
+       "t": 18.0
+      },
+      {
+       "chord": "G",
+       "text": "",
+       "t": 18.0
+      },
+      {
+       "chord": "F#m",
+       "text": "",
+       "t": 18.0
+      },
+      {
+       "chord": "G",
+       "text": "آخرو",
+       "t": 18.0
+      },
+      {
+       "chord": "F#m",
+       "text": "میاد به خاطرم",
+       "t": 18.0
+      },
+      {
+       "chord": "D",
+       "text": "که داد",
+       "t": 18.0
+      },
+      {
+       "chord": "A",
+       "text": "زدم نرو",
+       "t": 18.0
+      },
+      {
+       "chord": "Em",
+       "text": "بمون به خاطرم",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "F#m",
+       "text": "بمون به خاطرم..",
+       "t": 21.0
+      }
+     ],
+     [
+      {
+       "chord": "G",
+       "text": "با اینکه",
+       "t": 24.0
+      },
+      {
+       "chord": "Em",
+       "text": "رفت با اینکه",
+       "t": 24.0
+      },
+      {
+       "chord": "F#m",
+       "text": "تنهام گذاشت",
+       "t": 24.0
+      },
+      {
+       "chord": "A",
+       "text": "تو",
+       "t": 24.0
+      },
+      {
+       "chord": "G",
+       "text": "سختیا",
+       "t": 24.0
+      },
+      {
+       "chord": "F#m",
+       "text": "دلم",
+       "t": 24.0
+      },
+      {
+       "chord": "D",
+       "text": "میخواد دوباره",
+       "t": 24.0
+      },
+      {
+       "chord": "A",
+       "text": "بهش بگم که",
+       "t": 24.0
+      },
+      {
+       "chord": "Em",
+       "text": "برگرد بیا",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "F#m",
+       "text": "برگرد بیا..",
+       "t": 27.0
+      }
+     ],
+     [
+      {
+       "chord": "F#m",
+       "text": "یادش میوفتمو",
+       "t": 30.0
+      },
+      {
+       "chord": "A",
+       "text": "یه بغضی میگیره",
+       "t": 30.0
+      },
+      {
+       "chord": "Em",
+       "text": "گلومو",
+       "t": 30.0
+      },
+      {
+       "chord": "F#m",
+       "text": "خود به",
+       "t": 30.0
+      },
+      {
+       "chord": "G",
+       "text": "خود",
+       "t": 30.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "از یه جا به بعد میخواستم",
+       "t": 33.0
+      },
+      {
+       "chord": "F#m",
+       "text": "هی فراموشش کنم نشد",
+       "t": 33.0
+      }
+     ],
+     [
+      {
+       "chord": "F#m",
+       "text": "همه بهم میگن",
+       "t": 36.0
+      },
+      {
+       "chord": "A",
+       "text": "اون دیگه",
+       "t": 36.0
+      },
+      {
+       "chord": "G",
+       "text": "رفته دل",
+       "t": 36.0
+      },
+      {
+       "chord": "Em",
+       "text": "زده شده",
+       "t": 36.0
+      },
+      {
+       "chord": "F#m",
+       "text": "ازت گریه",
+       "t": 36.0
+      },
+      {
+       "chord": "G",
+       "text": "کن ولی",
+       "t": 36.0
+      },
+      {
+       "chord": "F#m",
+       "text": "به فکر برگشتنش نباش فقط",
+       "t": 36.0
+      }
+     ],
+     [
+      {
+       "chord": "F#m",
+       "text": "به فکر",
+       "t": 39.0
+      },
+      {
+       "chord": "Bm",
+       "text": "برگشتنش",
+       "t": 39.0
+      },
+      {
+       "chord": "Em",
+       "text": "نباش فقط..",
+       "t": 39.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1194",
+  "title": "بعد تو",
+  "artist": "علی یاسینی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Bbm",
+  "difficulty": "سخت",
+  "poster": "posters/gm1194.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ بعد تو از علی یاسینی در گام Bbm، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1194"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1194",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "پشت سر ما دارن",
+       "t": 0.0
+      },
+      {
+       "chord": "Ab",
+       "text": "هر چی دلشون خواست میگن ...",
+       "t": 0.0
+      },
+      {
+       "chord": "Gb",
+       "text": "یعنی بر نمیگردی این آدما",
+       "t": 0.0
+      },
+      {
+       "chord": "Fm",
+       "text": "راست میگن",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "نمیدونم کجام",
+       "t": 3.0
+      },
+      {
+       "chord": "Ab",
+       "text": "دنباله چی میرم",
+       "t": 3.0
+      },
+      {
+       "chord": "Gb",
+       "text": "بگو از کی باید",
+       "t": 3.0
+      },
+      {
+       "chord": "Fm",
+       "text": "سراغتو بگیرم",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "منه ولگرد رو جمع کن از این کوچه ها",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Ab",
+       "text": "دارم له میشم تو فکر کن رو به رام ...",
+       "t": 9.0
+      },
+      {
+       "chord": "Gb",
+       "text": "نذار این اشکا بمونه",
+       "t": 9.0
+      },
+      {
+       "chord": "Fm",
+       "text": "روی گونه هام نذار",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «منه ولگرد رو...»",
+       "t": 12.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "Bbm",
+       "text": "بعد تو این شهر منو نمیخواد",
+       "t": 15.0
+      },
+      {
+       "chord": "Ab",
+       "text": "هر چی میپوشم بهم نمیاد",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Ebm",
+       "text": "من که پای همه چیه تو بودم",
+       "t": 18.0
+      },
+      {
+       "chord": "Fm",
+       "text": "پای تمومه بچگیات",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Bbm",
+       "text": "دیگه بسه بیا",
+       "t": 21.0
+      },
+      {
+       "chord": "Fm",
+       "text": "طاقت ندارم بگو چی",
+       "t": 21.0
+      },
+      {
+       "chord": "Gb",
+       "text": "خواستی واست نذاشتم",
+       "t": 21.0
+      },
+      {
+       "chord": "Fm",
+       "text": "بسه اینقد نامرد نباش",
+       "t": 21.0
+      }
+     ],
+     [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «منه ولگرد رو...»",
+       "t": 24.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1193",
+  "title": "شوخیه مگه",
+  "artist": "حمید هیراد",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Am",
+  "difficulty": "آسان",
+  "poster": "posters/gm1193.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ شوخیه مگه از حمید هیراد در گام Am، ریتم 6/8 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1193"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1193",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Am",
+       "text": "گر جان به جان من",
+       "t": 0.0
+      },
+      {
+       "chord": "F",
+       "text": "کنی جان و جهان من تویی ...",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "سیر نمیشوم ز تو",
+       "t": 0.0
+      },
+      {
+       "chord": "Em",
+       "text": "تاب و توان من تویی",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Am",
+       "text": "نظری به حال ما کن",
+       "t": 3.0
+      },
+      {
+       "chord": "F",
+       "text": "تا روم به سمت کویت ...",
+       "t": 3.0
+      },
+      {
+       "chord": "G",
+       "text": "دیوانه تر از دلم",
+       "t": 3.0
+      },
+      {
+       "chord": "Em",
+       "text": "نیست تا شود اسیر رویت",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Am",
+       "text": "شوخی مگه",
+       "t": 6.0
+      },
+      {
+       "chord": "G",
+       "text": "بذاری",
+       "t": 6.0
+      },
+      {
+       "chord": "F",
+       "text": "بری",
+       "t": 6.0
+      },
+      {
+       "chord": "G",
+       "text": "نمونی ...",
+       "t": 6.0
+      },
+      {
+       "chord": "F",
+       "text": "تو یار منی",
+       "t": 6.0
+      },
+      {
+       "chord": "Dm",
+       "text": "نشون به اون نشونی",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Am",
+       "text": "شوخی مگه",
+       "t": 9.0
+      },
+      {
+       "chord": "G",
+       "text": "دلو",
+       "t": 9.0
+      },
+      {
+       "chord": "F",
+       "text": "بزنی",
+       "t": 9.0
+      },
+      {
+       "chord": "G",
+       "text": "به دریا ...",
+       "t": 9.0
+      },
+      {
+       "chord": "F",
+       "text": "عاشقی",
+       "t": 9.0
+      },
+      {
+       "chord": "Dm",
+       "text": "کنی پرسه",
+       "t": 9.0
+      },
+      {
+       "chord": "Em",
+       "text": "نزنی تو شب ها",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "Am",
+       "text": "چه کنم وجود من",
+       "t": 12.0
+      },
+      {
+       "chord": "F",
+       "text": "با دل تو ساز شد ...",
+       "t": 12.0
+      },
+      {
+       "chord": "G",
+       "text": "همه دنیای من",
+       "t": 12.0
+      },
+      {
+       "chord": "Em",
+       "text": "آن دلبر طناز شد",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "Am",
+       "text": "تو که بی وفا نبودی",
+       "t": 15.0
+      },
+      {
+       "chord": "F",
+       "text": "پر جور و جفا نبودی ...",
+       "t": 15.0
+      },
+      {
+       "chord": "G",
+       "text": "تو همه وجود مایی",
+       "t": 15.0
+      },
+      {
+       "chord": "Em",
+       "text": "تو ز ما جدا نبودی",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «شوخی مگه...»",
+       "t": 18.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1192",
+  "title": "سرنوشت",
+  "artist": "شادمهر عقیلی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Em",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1192.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ سرنوشت از شادمهر عقیلی در گام Em، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1192"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1192",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Em",
+       "text": "خونه مون",
+       "t": 0.0
+      },
+      {
+       "chord": "D",
+       "text": "میدون جنگ",
+       "t": 0.0
+      },
+      {
+       "chord": "Em",
+       "text": "نیست من به",
+       "t": 0.0
+      },
+      {
+       "chord": "C",
+       "text": "خاطر تو",
+       "t": 0.0
+      },
+      {
+       "chord": "D",
+       "text": "اینجام ... سر",
+       "t": 0.0
+      },
+      {
+       "chord": "Am",
+       "text": "چی باید",
+       "t": 0.0
+      },
+      {
+       "chord": "C",
+       "text": "بجنگیم من",
+       "t": 0.0
+      },
+      {
+       "chord": "Em",
+       "text": "ازت چیزی نمیخوام",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "جز",
+       "t": 3.0
+      },
+      {
+       "chord": "D",
+       "text": "یه عشق",
+       "t": 3.0
+      },
+      {
+       "chord": "Em",
+       "text": "که بین",
+       "t": 3.0
+      },
+      {
+       "chord": "C",
+       "text": "ما هست هر",
+       "t": 3.0
+      },
+      {
+       "chord": "Am",
+       "text": "چی دوست",
+       "t": 3.0
+      },
+      {
+       "chord": "D",
+       "text": "داری خراب",
+       "t": 3.0
+      },
+      {
+       "chord": "C",
+       "text": "کن ... مثل",
+       "t": 3.0
+      },
+      {
+       "chord": "D",
+       "text": "هرشب سرنوشت",
+       "t": 3.0
+      },
+      {
+       "chord": "Bm",
+       "text": "هردوموننننن",
+       "t": 3.0
+      },
+      {
+       "chord": "Em",
+       "text": "انتخاب کن",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "Am",
+       "text": "من ،",
+       "t": 6.0
+      },
+      {
+       "chord": "Em",
+       "text": "من که تسلیم",
+       "t": 6.0
+      },
+      {
+       "chord": "Am",
+       "text": "تو بودم از",
+       "t": 6.0
+      },
+      {
+       "chord": "Em",
+       "text": "چه جنگی زخم خوردی ...",
+       "t": 6.0
+      },
+      {
+       "chord": "D",
+       "text": "با کی",
+       "t": 6.0
+      },
+      {
+       "chord": "C",
+       "text": "میجنگی",
+       "t": 6.0
+      },
+      {
+       "chord": "D",
+       "text": "عزیزم من",
+       "t": 6.0
+      },
+      {
+       "chord": "C",
+       "text": "ببازم تو نبردی",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Am",
+       "text": "دستمو ،",
+       "t": 9.0
+      },
+      {
+       "chord": "Em",
+       "text": "دستمو بالا",
+       "t": 9.0
+      },
+      {
+       "chord": "Am",
+       "text": "گرفتم نه",
+       "t": 9.0
+      },
+      {
+       "chord": "Em",
+       "text": "واسه عقب نشینی ...",
+       "t": 9.0
+      },
+      {
+       "chord": "D",
+       "text": "روبروت",
+       "t": 9.0
+      },
+      {
+       "chord": "C",
+       "text": "آینه",
+       "t": 9.0
+      },
+      {
+       "chord": "D",
+       "text": "گذاشتم",
+       "t": 9.0
+      },
+      {
+       "chord": "C",
+       "text": "زندگیمون",
+       "t": 9.0
+      },
+      {
+       "chord": "Adim7",
+       "text": "ببینی",
+       "t": 9.0
+      },
+      {
+       "chord": "Em",
+       "text": "ببینی",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "نه غریبه م",
+       "t": 12.0
+      },
+      {
+       "chord": "D",
+       "text": "نه یه دشمن",
+       "t": 12.0
+      },
+      {
+       "chord": "Em",
+       "text": "نه تو",
+       "t": 12.0
+      },
+      {
+       "chord": "C",
+       "text": "این خونه",
+       "t": 12.0
+      },
+      {
+       "chord": "Am",
+       "text": "اسیری ...",
+       "t": 12.0
+      },
+      {
+       "chord": "D",
+       "text": "نمیخوام",
+       "t": 12.0
+      },
+      {
+       "chord": "C",
+       "text": "کسی فدا شه",
+       "t": 12.0
+      },
+      {
+       "chord": "D",
+       "text": "نمیخواد",
+       "t": 12.0
+      },
+      {
+       "chord": "Bm",
+       "text": "سنگر",
+       "t": 12.0
+      },
+      {
+       "chord": "Em",
+       "text": "بگیری",
+       "t": 12.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1191",
+  "title": "اتفاقی دیدمت",
+  "artist": "علیرضا طلیسچی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Cm",
+  "difficulty": "سخت",
+  "poster": "posters/gm1191.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ اتفاقی دیدمت از علیرضا طلیسچی در گام Cm، ریتم 2/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1191"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1191",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Cm",
+       "text": "تو خلوتم پا",
+       "t": 0.0
+      },
+      {
+       "chord": "Gm",
+       "text": "بذار بشکنم بذار با",
+       "t": 0.0
+      },
+      {
+       "chord": "Gm",
+       "text": "فکرت",
+       "t": 0.0
+      },
+      {
+       "chord": "Ab",
+       "text": "حس عاشقی",
+       "t": 0.0
+      },
+      {
+       "chord": "Cm",
+       "text": "بمیره",
+       "t": 0.0
+      },
+      {
+       "chord": "Fm",
+       "text": "توم تا دل بکنم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Bb",
+       "text": "باید",
+       "t": 3.0
+      },
+      {
+       "chord": "Ab",
+       "text": "بگذره تا",
+       "t": 3.0
+      },
+      {
+       "chord": "Eb",
+       "text": "یادم",
+       "t": 3.0
+      },
+      {
+       "chord": "Bb",
+       "text": "بره مقصر",
+       "t": 3.0
+      },
+      {
+       "chord": "Ab",
+       "text": "تموم لحظه های",
+       "t": 3.0
+      },
+      {
+       "chord": "Fm",
+       "text": "بی کسیم",
+       "t": 3.0
+      },
+      {
+       "chord": "Cm",
+       "text": "خود منم",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Cm",
+       "text": "ببین زخممو هنوز",
+       "t": 6.0
+      },
+      {
+       "chord": "Gm",
+       "text": "مونده جاش هنوز روی قلبم",
+       "t": 6.0
+      },
+      {
+       "chord": "Ab",
+       "text": "از تو",
+       "t": 6.0
+      },
+      {
+       "chord": "Cm",
+       "text": "یادگاریه",
+       "t": 6.0
+      },
+      {
+       "chord": "Fm",
+       "text": "هوامو داشته باش",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Bb",
+       "text": "دلم",
+       "t": 9.0
+      },
+      {
+       "chord": "Fm",
+       "text": "پیشته خوب",
+       "t": 9.0
+      },
+      {
+       "chord": "Ab",
+       "text": "این نمیشه که",
+       "t": 9.0
+      },
+      {
+       "chord": "Fm",
+       "text": "تو غرق زندگیتو",
+       "t": 9.0
+      },
+      {
+       "chord": "Bb",
+       "text": "دلم هنوز تو",
+       "t": 9.0
+      },
+      {
+       "chord": "Gm",
+       "text": "اشک و گریه",
+       "t": 9.0
+      },
+      {
+       "chord": "Cm",
+       "text": "هاش",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Cm",
+       "text": "بعد",
+       "t": 12.0
+      },
+      {
+       "chord": "Bb",
+       "text": "چند",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "سال اتفاقی",
+       "t": 12.0
+      },
+      {
+       "chord": "Gm",
+       "text": "دیدمت",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "انگار یکی",
+       "t": 12.0
+      },
+      {
+       "chord": "Bb",
+       "text": "پاهامو",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "پابند",
+       "t": 12.0
+      },
+      {
+       "chord": "Gm",
+       "text": "زد",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "Bb",
+       "text": "با یه بچه رد شدی",
+       "t": 15.0
+      },
+      {
+       "chord": "Ab",
+       "text": "که خیریه شد به من",
+       "t": 15.0
+      },
+      {
+       "chord": "Gm",
+       "text": "یه لبخند",
+       "t": 15.0
+      },
+      {
+       "chord": "Cm",
+       "text": "زد",
+       "t": 15.0
+      },
+      {
+       "chord": "Gm",
+       "text": "",
+       "t": 15.0
+      },
+      {
+       "chord": "Fm",
+       "text": "",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Cm",
+       "text": "اتفاقی دیدمش",
+       "t": 18.0
+      },
+      {
+       "chord": "Ab",
+       "text": "چقدر شبیه تو",
+       "t": 18.0
+      },
+      {
+       "chord": "Bb",
+       "text": "مثه ماهه",
+       "t": 18.0
+      },
+      {
+       "chord": "Ab",
+       "text": "",
+       "t": 18.0
+      },
+      {
+       "chord": "Gm",
+       "text": "",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Bb",
+       "text": "سهم من",
+       "t": 21.0
+      },
+      {
+       "chord": "Ab",
+       "text": "سکوته و (ادامه",
+       "t": 21.0
+      },
+      {
+       "chord": "Gm",
+       "text": "مسیر و این",
+       "t": 21.0
+      },
+      {
+       "chord": "Cm",
+       "text": "راهه)",
+       "t": 21.0
+      },
+      {
+       "chord": "Gm",
+       "text": "(۲",
+       "t": 21.0
+      },
+      {
+       "chord": "Fm",
+       "text": "مرتبه)",
+       "t": 21.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "Cm",
+       "text": "بی تو لحظه های من",
+       "t": 24.0
+      },
+      {
+       "chord": "Cm",
+       "text": "نمیگذرن",
+       "t": 24.0
+      },
+      {
+       "chord": "Gm",
+       "text": "ازم عطر",
+       "t": 24.0
+      },
+      {
+       "chord": "Ab",
+       "text": "تو هنوز",
+       "t": 24.0
+      },
+      {
+       "chord": "Gm",
+       "text": "مونده روی",
+       "t": 24.0
+      },
+      {
+       "chord": "Ab",
+       "text": "پیرهنم",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "خوب",
+       "t": 27.0
+      },
+      {
+       "chord": "Ab",
+       "text": "ببین منو",
+       "t": 27.0
+      },
+      {
+       "chord": "Cm",
+       "text": "وقتی",
+       "t": 27.0
+      },
+      {
+       "chord": "Fm",
+       "text": "میشکنم",
+       "t": 27.0
+      },
+      {
+       "chord": "Ab",
+       "text": "میشکنم ولی",
+       "t": 27.0
+      },
+      {
+       "chord": "Gm",
+       "text": "یه لحظه دل",
+       "t": 27.0
+      },
+      {
+       "chord": "Cm",
+       "text": "نمیکنم",
+       "t": 27.0
+      }
+     ],
+     [
+      {
+       "chord": "Cm",
+       "text": "بعد تو",
+       "t": 30.0
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیدونی",
+       "t": 30.0
+      },
+      {
+       "chord": "Ab",
+       "text": "دلم",
+       "t": 30.0
+      },
+      {
+       "chord": "Cm",
+       "text": "چه حالیه بارون",
+       "t": 30.0
+      },
+      {
+       "chord": "Ab",
+       "text": "میاد و عطرش",
+       "t": 30.0
+      },
+      {
+       "chord": "Fm",
+       "text": "",
+       "t": 30.0
+      },
+      {
+       "chord": "Gm",
+       "text": "",
+       "t": 30.0
+      },
+      {
+       "chord": "Ab",
+       "text": "",
+       "t": 30.0
+      },
+      {
+       "chord": "Gm",
+       "text": "این حوالیه هوا",
+       "t": 30.0
+      },
+      {
+       "chord": "Cm",
+       "text": "عالیه جات خالیه",
+       "t": 30.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "تو چه",
+       "t": 33.0
+      },
+      {
+       "chord": "Ab",
+       "text": "میدونی دلم",
+       "t": 33.0
+      },
+      {
+       "chord": "Gm",
+       "text": "الان چه",
+       "t": 33.0
+      },
+      {
+       "chord": "Cm",
+       "text": "حالیه",
+       "t": 33.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1190",
+  "title": "آروم دل",
+  "artist": "مسیح و آرش",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Gm",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1190.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ آروم دل از آرش و مسیح در گام Gm، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1190"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1190",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Gm",
+       "text": "خیلی دلم تنگه گلای باغچه رو چیدم من",
+       "t": 0.0
+      },
+      {
+       "chord": "F",
+       "text": "ببین چه قشنگه",
+       "t": 0.0
+      },
+      {
+       "chord": "Eb",
+       "text": "لباس تو پوشیدم واست",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Eb",
+       "text": "ببین چه خوش رنگه",
+       "t": 3.0
+      },
+      {
+       "chord": "Cm",
+       "text": "بهم میاد با نه",
+       "t": 3.0
+      },
+      {
+       "chord": "Dm",
+       "text": "بد نشدم من که",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Gm",
+       "text": "ببین چقدر آروم",
+       "t": 6.0
+      },
+      {
+       "chord": "F",
+       "text": "بغضمو قورت میدم نمیاد از این چشا اشک که",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "F",
+       "text": "آروم بغل کردم",
+       "t": 9.0
+      },
+      {
+       "chord": "Eb",
+       "text": "عکسامونو بد نبودم من که",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Eb",
+       "text": "دلمو گم کردم اما باز خیلی دلم تنگه",
+       "t": 12.0
+      },
+      {
+       "chord": "Dm",
+       "text": "آروم شدم سنگدل",
+       "t": 12.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Gm",
+       "text": "آروم به گل چه آسون نشست دلم ببین",
+       "t": 15.0
+      },
+      {
+       "chord": "F",
+       "text": "آروم دل دیگه بی تو من لیم؟ به کی",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Eb",
+       "text": "خانوم بگه",
+       "t": 18.0
+      },
+      {
+       "chord": "Dm",
+       "text": "کی میتونه این دلو سر و سامون بده",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "",
+       "text": "(بار دوم: آسمون توهم یکم به من بارون بده)",
+       "t": 21.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "Gm",
+       "text": "آروم کشیدی اون ورو اسم تو مونده رو منو",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "F",
+       "text": "خوب یادمه تو میرفتی",
+       "t": 27.0
+      },
+      {
+       "chord": "Eb",
+       "text": "چشمام با گریه گفت نرو",
+       "t": 27.0
+      }
+     ],
+     [
+      {
+       "chord": "Eb",
+       "text": "اما میخوام بیای بازم خیلی دلم تنگه واست",
+       "t": 30.0
+      }
+     ],
+     [
+      {
+       "chord": "Dm",
+       "text": "آروم به گل نشست قلبم هنو کلی حرف دارم واست",
+       "t": 33.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1189",
+  "title": "آی عشقم",
+  "artist": "منصور",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Dm",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1189.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ آی عشقم از منصور در گام Dm، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1189"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1189",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Dm",
+       "text": "آی عشقم مگه",
+       "t": 0.0
+      },
+      {
+       "chord": "C",
+       "text": "نمیدونی که تو همونی",
+       "t": 0.0
+      },
+      {
+       "chord": "Bb",
+       "text": "که واسه قلبم آروم جونی",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "C",
+       "text": "آی عشقم",
+       "t": 3.0
+      },
+      {
+       "chord": "Bb",
+       "text": "کاشکی بدونی که تو",
+       "t": 3.0
+      },
+      {
+       "chord": "Gm",
+       "text": "میتونی به آرزوهام",
+       "t": 3.0
+      },
+      {
+       "chord": "Dm",
+       "text": "منو برسونی",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Dm",
+       "text": "آی",
+       "t": 6.0
+      },
+      {
+       "chord": "C",
+       "text": "عشقم تو بیا",
+       "t": 6.0
+      },
+      {
+       "chord": "Bb",
+       "text": "کنارم که بیقرارم",
+       "t": 6.0
+      },
+      {
+       "chord": "C",
+       "text": "آروم ندارم ...",
+       "t": 6.0
+      },
+      {
+       "chord": "Gm",
+       "text": "آی عشقم تنها",
+       "t": 6.0
+      },
+      {
+       "chord": "Am",
+       "text": "نذارم با تو",
+       "t": 6.0
+      },
+      {
+       "chord": "Dm",
+       "text": "همیشه فصل بهارم",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Dm",
+       "text": "خاطرت",
+       "t": 9.0
+      },
+      {
+       "chord": "Gm",
+       "text": "جمع عزیزم خودم",
+       "t": 9.0
+      },
+      {
+       "chord": "C",
+       "text": "هواتو دارم ... اگه",
+       "t": 9.0
+      },
+      {
+       "chord": "Bb",
+       "text": "باشی تو پیشم",
+       "t": 9.0
+      },
+      {
+       "chord": "Am",
+       "text": "من دیگه هیچ غمی ندارم",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Dm",
+       "text": "بودنت",
+       "t": 12.0
+      },
+      {
+       "chord": "Gm",
+       "text": "در کنارم برام",
+       "t": 12.0
+      },
+      {
+       "chord": "C",
+       "text": "مثل یه خوابه ... بذار",
+       "t": 12.0
+      },
+      {
+       "chord": "Bb",
+       "text": "واضح تر بگم عشق",
+       "t": 12.0
+      },
+      {
+       "chord": "Am",
+       "text": "تو یک عشق نابه",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «آی عشقم...»",
+       "t": 15.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "Dm",
+       "text": "مگه میشه مگه داریم",
+       "t": 18.0
+      },
+      {
+       "chord": "C",
+       "text": "تو کل دنیا کسی بتونه مثل تو باشه",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "C",
+       "text": "مگه میشه یه آدم",
+       "t": 21.0
+      },
+      {
+       "chord": "Bb",
+       "text": "از عشق گاهی",
+       "t": 21.0
+      },
+      {
+       "chord": "Dm",
+       "text": "شبیه دیوونه ها شه",
+       "t": 21.0
+      }
+     ],
+     [
+      {
+       "chord": "Dm",
+       "text": "تورو من از همین",
+       "t": 24.0
+      },
+      {
+       "chord": "C",
+       "text": "دقیقه محاله دیگه تنها بذارم",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "C",
+       "text": "توی دنیا هیچ",
+       "t": 27.0
+      },
+      {
+       "chord": "Bb",
+       "text": "آرزویی به جز",
+       "t": 27.0
+      },
+      {
+       "chord": "Dm",
+       "text": "رسیدن به تو ندارم",
+       "t": 27.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1188",
+  "title": "خالیه جای تو",
+  "artist": "هوروش بند",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Cm",
+  "difficulty": "سخت",
+  "poster": "posters/gm1188.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ خالیه جای تو از هوروش بند در گام Cm، ریتم 2/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1188"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1188",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Cm",
+       "text": "خالیه",
+       "t": 0.0
+      },
+      {
+       "chord": "Ab",
+       "text": "جای تو بستم پر و",
+       "t": 0.0
+      },
+      {
+       "chord": "Bb",
+       "text": "بال تو که نری",
+       "t": 0.0
+      },
+      {
+       "chord": "Cm",
+       "text": "من دورت باشم بگردم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Cm",
+       "text": "تو دلت میخواست",
+       "t": 3.0
+      },
+      {
+       "chord": "Ab",
+       "text": "بری گم شدی تو",
+       "t": 3.0
+      },
+      {
+       "chord": "Bb",
+       "text": "این شبا از کجا",
+       "t": 3.0
+      },
+      {
+       "chord": "Cm",
+       "text": "پیدات کنم کجا دنبالت بگردم",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Cm",
+       "text": "(دیوونم کردی تو آخه چیو آتیش میزنی",
+       "t": 6.0
+      },
+      {
+       "chord": "Bb",
+       "text": "هر چقدر دور میشی بازم تو بهم نزدیک تری",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "با تو آخه دیگه عقلم از توی این سر پرید",
+       "t": 9.0
+      },
+      {
+       "chord": "Ab",
+       "text": "مثل باد و مثل بارون رفتی سریع) (۲ مرتبه)",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "Cm",
+       "text": "خالیه",
+       "t": 12.0
+      },
+      {
+       "chord": "Bb",
+       "text": "جای تو پیشم من",
+       "t": 12.0
+      },
+      {
+       "chord": "Fm",
+       "text": "میترسم تا ابد",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "طاقت نیارم",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "Cm",
+       "text": "عالیه اگه",
+       "t": 15.0
+      },
+      {
+       "chord": "Bb",
+       "text": "تو باشی من",
+       "t": 15.0
+      },
+      {
+       "chord": "Fm",
+       "text": "به این دوری",
+       "t": 15.0
+      },
+      {
+       "chord": "Ab",
+       "text": "دیگه اصلا",
+       "t": 15.0
+      },
+      {
+       "chord": "Cm",
+       "text": "عادت ندارم",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «دیوونم کردی...»",
+       "t": 18.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1187",
+  "title": "آقا کمک کن",
+  "artist": "امیر تتلو",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Gm",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1187.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ آقا کمک کن از امیر تتلو در گام Gm، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1187"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1187",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Cm",
+       "text": "صدای تبل و",
+       "t": 0.0
+      },
+      {
+       "chord": "Ab",
+       "text": "سنج و بوی",
+       "t": 0.0
+      },
+      {
+       "chord": "Gm",
+       "text": "اسپند ...",
+       "t": 0.0
+      },
+      {
+       "chord": "Cm",
+       "text": "همه یک",
+       "t": 0.0
+      },
+      {
+       "chord": "Ab",
+       "text": "رنگن و چه",
+       "t": 0.0
+      },
+      {
+       "chord": "Gm",
+       "text": "خوبه حسم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Bb",
+       "text": "همه چشم",
+       "t": 3.0
+      },
+      {
+       "chord": "Ab",
+       "text": "انتظارن یه",
+       "t": 3.0
+      },
+      {
+       "chord": "Fm",
+       "text": "نگاه کن ...",
+       "t": 3.0
+      },
+      {
+       "chord": "Ab",
+       "text": "ببین با بوی هیئت",
+       "t": 3.0
+      },
+      {
+       "chord": "Gm",
+       "text": "خو گرفتن",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Gm",
+       "text": "هنوزم کوچه",
+       "t": 6.0
+      },
+      {
+       "chord": "Bb",
+       "text": "هامون تکیه",
+       "t": 6.0
+      },
+      {
+       "chord": "Gm",
+       "text": "داره ...",
+       "t": 6.0
+      },
+      {
+       "chord": "Gm",
+       "text": "تو نذری",
+       "t": 6.0
+      },
+      {
+       "chord": "Bb",
+       "text": "هامونم هرکی",
+       "t": 6.0
+      },
+      {
+       "chord": "Gm",
+       "text": "فکر کاره",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Cm",
+       "text": "هنوزم عاشقت",
+       "t": 9.0
+      },
+      {
+       "chord": "Ab",
+       "text": "خیلی",
+       "t": 9.0
+      },
+      {
+       "chord": "Bb",
+       "text": "زیاده ...",
+       "t": 9.0
+      },
+      {
+       "chord": "Fm",
+       "text": "فدات",
+       "t": 9.0
+      },
+      {
+       "chord": "Ab",
+       "text": "زندگیم با یک",
+       "t": 9.0
+      },
+      {
+       "chord": "Gm",
+       "text": "اشاره",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Cm",
+       "text": "منم اشک چشام",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "خون دلم",
+       "t": 12.0
+      },
+      {
+       "chord": "Gm",
+       "text": "آقا کمک کن ...",
+       "t": 12.0
+      },
+      {
+       "chord": "Cm",
+       "text": "میخوام دردا از",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "این خونه برن",
+       "t": 12.0
+      },
+      {
+       "chord": "Gm",
+       "text": "آقا کمک کن",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "Cm",
+       "text": "منم محتاجم",
+       "t": 15.0
+      },
+      {
+       "chord": "Ab",
+       "text": "و غرق",
+       "t": 15.0
+      },
+      {
+       "chord": "Fm",
+       "text": "گناهم ...",
+       "t": 15.0
+      },
+      {
+       "chord": "Ab",
+       "text": "میخوام به قول",
+       "t": 15.0
+      },
+      {
+       "chord": "Fm",
+       "text": "مردونه بدم",
+       "t": 15.0
+      },
+      {
+       "chord": "Gm",
+       "text": "آقا کمک",
+       "t": 15.0
+      },
+      {
+       "chord": "Ab",
+       "text": "کن",
+       "t": 15.0
+      },
+      {
+       "chord": "Gm",
+       "text": "آقا کمک کن",
+       "t": 15.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "Gm",
+       "text": "من از این",
+       "t": 18.0
+      },
+      {
+       "chord": "Ab",
+       "text": "زمزمه",
+       "t": 18.0
+      },
+      {
+       "chord": "Fm",
+       "text": "غافل نمیشم ...",
+       "t": 18.0
+      },
+      {
+       "chord": "Ab",
+       "text": "همون دیوونم و عاقل",
+       "t": 18.0
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیشم",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Gm",
+       "text": "منم خب این",
+       "t": 21.0
+      },
+      {
+       "chord": "Ab",
+       "text": "دلم",
+       "t": 21.0
+      },
+      {
+       "chord": "Fm",
+       "text": "آروم نداره ...",
+       "t": 21.0
+      },
+      {
+       "chord": "Ab",
+       "text": "مگه آدم بدا عاشق",
+       "t": 21.0
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیشن",
+       "t": 21.0
+      }
+     ],
+     [
+      {
+       "chord": "Gm",
+       "text": "منم دل",
+       "t": 24.0
+      },
+      {
+       "chord": "Ab",
+       "text": "دارم و",
+       "t": 24.0
+      },
+      {
+       "chord": "Fm",
+       "text": "دلشوره دارم ...",
+       "t": 24.0
+      },
+      {
+       "chord": "Ab",
+       "text": "میدونم رو سیاهم دوره",
+       "t": 24.0
+      },
+      {
+       "chord": "Gm",
+       "text": "راهم",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "Gm",
+       "text": "مگه بعد",
+       "t": 27.0
+      },
+      {
+       "chord": "Ab",
+       "text": "خدا جز",
+       "t": 27.0
+      },
+      {
+       "chord": "Fm",
+       "text": "تو کسی هست ...",
+       "t": 27.0
+      },
+      {
+       "chord": "Ab",
+       "text": "به دستش باشه گره ی کور",
+       "t": 27.0
+      },
+      {
+       "chord": "Gm",
+       "text": "کارم",
+       "t": 27.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1186",
+  "title": "این خیابونا",
+  "artist": "ماکان بند",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "F#m",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1186.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ این خیابونا از ماکان بند در گام F#m، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1186"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1186",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "F#m",
+       "text": "راه میوفتم تو",
+       "t": 0.0
+      },
+      {
+       "chord": "B",
+       "text": "خیابون",
+       "t": 0.0
+      },
+      {
+       "chord": "C#m",
+       "text": "هر جارو",
+       "t": 0.0
+      },
+      {
+       "chord": "F#m",
+       "text": "میبینم ... یاد تو",
+       "t": 0.0
+      },
+      {
+       "chord": "G#m",
+       "text": "میوفتم یاد قدم هات",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "F#m",
+       "text": "راه میوفتم تو",
+       "t": 3.0
+      },
+      {
+       "chord": "B",
+       "text": "خیابون",
+       "t": 3.0
+      },
+      {
+       "chord": "C#m",
+       "text": "پر بغض",
+       "t": 3.0
+      },
+      {
+       "chord": "F#m",
+       "text": "تو سینم ... یادته",
+       "t": 3.0
+      },
+      {
+       "chord": "G#m",
+       "text": "میگفتم مال من غمات مال من",
+       "t": 3.0
+      },
+      {
+       "chord": "A",
+       "text": "غمات",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "C#m",
+       "text": "این خیابونا",
+       "t": 6.0
+      },
+      {
+       "chord": "G#m",
+       "text": "عطرتو دارن همیشه",
+       "t": 6.0
+      },
+      {
+       "chord": "F#m",
+       "text": "عطرتو که کم نمیشه",
+       "t": 6.0
+      },
+      {
+       "chord": "G#m",
+       "text": "عطرتو که کم نمیشه",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "A",
+       "text": "این خیابونا",
+       "t": 9.0
+      },
+      {
+       "chord": "B",
+       "text": "منو که بی تو",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "میبینن",
+       "t": 9.0
+      },
+      {
+       "chord": "G#m",
+       "text": "زیرپای من میشینن",
+       "t": 9.0
+      },
+      {
+       "chord": "C#m",
+       "text": "تا رسیدن",
+       "t": 9.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1184",
+  "title": "یه فکری کن برام",
+  "artist": "حسین توکلی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Cm",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1184.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ یه فکری کن برام از حسین توکلی در گام Cm، ریتم 6/8 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1184"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1184",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Fm",
+       "text": "نیستی دنیای من یه جورایی شده مثله قفس ...",
+       "t": 0.0
+      },
+      {
+       "chord": "Cm",
+       "text": "نمونده بی تو واسه من نفس نه راه پیش دارم نه پس",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "ناخوش احوالمو بی تو بریده دلم از همه ...",
+       "t": 3.0
+      },
+      {
+       "chord": "Cm",
+       "text": "ماله منه هر چی انگار غمه هر چی بگم بازم کمه",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Cm",
+       "text": "یه فکری کن برام یه کاری کن از فکرت درام ...",
+       "t": 6.0
+      },
+      {
+       "chord": "C#",
+       "text": "نه تو رو نمیتونم نخوام",
+       "t": 6.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "میبینی چیکار کردی باهام",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Cm",
+       "text": "این درد سینه سوز",
+       "t": 9.0
+      },
+      {
+       "chord": "Ab",
+       "text": "بدتر داره میشه",
+       "t": 9.0
+      },
+      {
+       "chord": "C#",
+       "text": "روز به روز ... ولی",
+       "t": 9.0
+      },
+      {
+       "chord": "Bbm",
+       "text": "عاشقتم هنوز بگو که میای پیشم",
+       "t": 9.0
+      },
+      {
+       "chord": "Cm",
+       "text": "یه روز",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "Fm",
+       "text": "خم شده قامتم کم شده طاقتم از",
+       "t": 12.0
+      },
+      {
+       "chord": "Cm",
+       "text": "وقتی تو نیستی ...",
+       "t": 12.0
+      },
+      {
+       "chord": "Eb",
+       "text": "مگه نمیگفتی از پا هم بیفتی",
+       "t": 12.0
+      },
+      {
+       "chord": "C#",
+       "text": "پشتم وایمیستی",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "Fm",
+       "text": "نیستی بیقرارم شبا رو بیدارم حتی",
+       "t": 15.0
+      },
+      {
+       "chord": "Cm",
+       "text": "به زور قرص ...",
+       "t": 15.0
+      },
+      {
+       "chord": "Eb",
+       "text": "من همین الانم جوری نگرانم",
+       "t": 15.0
+      },
+      {
+       "chord": "C#",
+       "text": "که نگو و نپرس",
+       "t": 15.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "↻ تکرار «یه فکری کن برام»",
+    "lines": [
+     [
+      {
+       "chord": "",
+       "text": "یه فکری کن برام …",
+       "t": 18.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1183",
+  "title": "نذار برم",
+  "artist": "علی عبدالمالکی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Bm",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1183.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ نذار برم از علی عبدالمالکی در گام Bm، ریتم 6/8 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1183"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1183",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "تا دیر نشده",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "جلوی رامو",
+       "t": 0.0
+      },
+      {
+       "chord": "A",
+       "text": "بگیر نذار",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "برم نذار",
+       "t": 0.0
+      },
+      {
+       "chord": "F#m",
+       "text": "برم ...",
+       "t": 0.0
+      },
+      {
+       "chord": "A",
+       "text": "من عاشقتم",
+       "t": 0.0
+      },
+      {
+       "chord": "F#m",
+       "text": "دستامو بگیر",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "نذار برم",
+       "t": 0.0
+      },
+      {
+       "chord": "F#m",
+       "text": "نذار",
+       "t": 0.0
+      },
+      {
+       "chord": "Em",
+       "text": "برم",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "هرجا بری",
+       "t": 3.0
+      },
+      {
+       "chord": "A",
+       "text": "اسمم روته",
+       "t": 3.0
+      },
+      {
+       "chord": "G",
+       "text": "دیوونه ...",
+       "t": 3.0
+      },
+      {
+       "chord": "A",
+       "text": "خودت هیچی",
+       "t": 3.0
+      },
+      {
+       "chord": "G",
+       "text": "دلت چطور",
+       "t": 3.0
+      },
+      {
+       "chord": "F#m",
+       "text": "میتونه",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "یکی دوتا",
+       "t": 6.0
+      },
+      {
+       "chord": "A",
+       "text": "که نیست",
+       "t": 6.0
+      },
+      {
+       "chord": "G",
+       "text": "خاطراتمون ...",
+       "t": 6.0
+      },
+      {
+       "chord": "A",
+       "text": "یه روز میای",
+       "t": 6.0
+      },
+      {
+       "chord": "G",
+       "text": "سراغم اینو",
+       "t": 6.0
+      },
+      {
+       "chord": "F#m",
+       "text": "بدون",
+       "t": 6.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "منو از دست",
+       "t": 9.0
+      },
+      {
+       "chord": "F#m",
+       "text": "نده",
+       "t": 9.0
+      },
+      {
+       "chord": "Bm",
+       "text": "دلمو پس",
+       "t": 9.0
+      },
+      {
+       "chord": "F#m",
+       "text": "نده ...",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "به خدا اگه",
+       "t": 9.0
+      },
+      {
+       "chord": "Em",
+       "text": "برم واسه",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "دوتاییمون",
+       "t": 9.0
+      },
+      {
+       "chord": "G",
+       "text": "بده",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "منو دیوونه",
+       "t": 12.0
+      },
+      {
+       "chord": "F#m",
+       "text": "نکن",
+       "t": 12.0
+      },
+      {
+       "chord": "Bm",
+       "text": "بی کس و بی",
+       "t": 12.0
+      },
+      {
+       "chord": "F#m",
+       "text": "خونه نکن ...",
+       "t": 12.0
+      },
+      {
+       "chord": "A",
+       "text": "دنیایی که",
+       "t": 12.0
+      },
+      {
+       "chord": "Em",
+       "text": "با تو ساختمو",
+       "t": 12.0
+      },
+      {
+       "chord": "A",
+       "text": "دیگه",
+       "t": 12.0
+      },
+      {
+       "chord": "G",
+       "text": "ویرونه",
+       "t": 12.0
+      },
+      {
+       "chord": "Bm",
+       "text": "نکن",
+       "t": 12.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "توی قلب من جاته پس",
+       "t": 15.0
+      },
+      {
+       "chord": "Em",
+       "text": "بگیر بشین سر جات ...",
+       "t": 15.0
+      },
+      {
+       "chord": "A",
+       "text": "میدونی که قلبم جدیه آخه مگه",
+       "t": 15.0
+      },
+      {
+       "chord": "F#m",
+       "text": "شوخی داره بات",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "پیش خودت نمیگی برم دلو",
+       "t": 18.0
+      },
+      {
+       "chord": "Em",
+       "text": "چطور جمعش کنم ...",
+       "t": 18.0
+      },
+      {
+       "chord": "A",
+       "text": "غمی که توی دلمه آخه",
+       "t": 18.0
+      },
+      {
+       "chord": "F#m",
+       "text": "چطور کمش",
+       "t": 18.0
+      },
+      {
+       "chord": "Bm",
+       "text": "کنم",
+       "t": 18.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "↻ تکرار «هرجا بری»",
+    "lines": [
+     [
+      {
+       "chord": "",
+       "text": "هرجا بری اسمم روته دیوونه …",
+       "t": 21.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1182",
+  "title": "چمدون",
+  "artist": "رستاک",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Bm",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1182.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ چمدون از رستاک در گام Bm، ریتم 6/8 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1182"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1182",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "دست بردار ایندفعه نمیتونی",
+       "t": 0.0
+      },
+      {
+       "chord": "Em",
+       "text": "برگردی تو، ببین با زندگیم",
+       "t": 0.0
+      },
+      {
+       "chord": "Bm",
+       "text": "چیکار کردی تو،",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "چجوری یادم بره",
+       "t": 0.0
+      },
+      {
+       "chord": "F#",
+       "text": "نامردی تو",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "دست بردار همه ی پلا رو",
+       "t": 3.0
+      },
+      {
+       "chord": "Em",
+       "text": "خراب کردی باز، تو که رفتنو",
+       "t": 3.0
+      },
+      {
+       "chord": "Bm",
+       "text": "انتخاب کردی باز،",
+       "t": 3.0
+      },
+      {
+       "chord": "G",
+       "text": "چجوری دلمو جواب",
+       "t": 3.0
+      },
+      {
+       "chord": "F#",
+       "text": "کردی باز",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "چمدونتو که بازم",
+       "t": 6.0
+      },
+      {
+       "chord": "Em",
+       "text": "جمع کردی، دوباره اینجوری",
+       "t": 6.0
+      },
+      {
+       "chord": "Bm",
+       "text": "نگاهم کردی،",
+       "t": 6.0
+      },
+      {
+       "chord": "G",
+       "text": "به خدا بری نباید",
+       "t": 6.0
+      },
+      {
+       "chord": "F#",
+       "text": "برگردی",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "وای همه ی پلارو",
+       "t": 9.0
+      },
+      {
+       "chord": "Bm",
+       "text": "خراب کردی باز،",
+       "t": 9.0
+      },
+      {
+       "chord": "Em",
+       "text": "رو دلت زیادی",
+       "t": 9.0
+      },
+      {
+       "chord": "Bm",
+       "text": "حساب کردی باز،",
+       "t": 9.0
+      },
+      {
+       "chord": "G",
+       "text": "من دارم میمیرم و",
+       "t": 9.0
+      },
+      {
+       "chord": "F#",
+       "text": "خونسردی باز",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "↻ تکرار «دست بردار»",
+    "lines": [
+     [
+      {
+       "chord": "",
+       "text": "دست بردار …",
+       "t": 12.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1181",
+  "title": "نگو بر میگردی",
+  "artist": "ادی عطار",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "G#m",
+  "difficulty": "سخت",
+  "poster": "posters/gm1181.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ نگو بر میگردی از ادی عطار در گام G#m، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1181"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1181",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "G#m",
+       "text": "تو آسون زدی شکستی قلبی که یه روز",
+       "t": 0.0
+      },
+      {
+       "chord": "D#m",
+       "text": "مرهمی بوده واست چقدر راحت",
+       "t": 0.0
+      },
+      {
+       "chord": "C#m",
+       "text": "سریع گذاشتی رفتی تو",
+       "t": 0.0
+      },
+      {
+       "chord": "D#m",
+       "text": "ندیدی بدی",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "G#m",
+       "text": "از منی که واسه تو حتی کمی",
+       "t": 3.0
+      },
+      {
+       "chord": "D#m",
+       "text": "نذاشتم که تو دلت راه بد بری",
+       "t": 3.0
+      },
+      {
+       "chord": "C#m",
+       "text": "میگی به همه تو که دورم زدی",
+       "t": 3.0
+      },
+      {
+       "chord": "D#m",
+       "text": "فکر کن که تو دورم زدی",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "G#m",
+       "text": "نگو برمیگردی نه دیگه نیست واسه من",
+       "t": 6.0
+      },
+      {
+       "chord": "D#m",
+       "text": "دردی فراموش شدی تو با هر",
+       "t": 6.0
+      },
+      {
+       "chord": "C#m",
+       "text": "حرفی که زدی خراب شد همه چی",
+       "t": 6.0
+      },
+      {
+       "chord": "D#m",
+       "text": "وقتی رفتی",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "G#m",
+       "text": "دیگه برنگرد که فرصتی",
+       "t": 9.0
+      },
+      {
+       "chord": "D#m",
+       "text": "نداری واست بسه چرا",
+       "t": 9.0
+      },
+      {
+       "chord": "C#m",
+       "text": "باید شب تر شه چشای من",
+       "t": 9.0
+      },
+      {
+       "chord": "D#m",
+       "text": "به خاطرت",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "G#m",
+       "text": "وقتی که رفت دلم شکست چشاشو",
+       "t": 12.0
+      },
+      {
+       "chord": "D#m",
+       "text": "بست رو حسمو دست به هیچی",
+       "t": 12.0
+      },
+      {
+       "chord": "C#m",
+       "text": "نزد خیلی ساده درد داد به",
+       "t": 12.0
+      },
+      {
+       "chord": "B",
+       "text": "دنیای من",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "G#m",
+       "text": "فکر نمیکردم که روز دور شه از من اون",
+       "t": 15.0
+      },
+      {
+       "chord": "D#m",
+       "text": "زندگیم بود و تنها شدم یه چند وقت",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "الان نیستم تو فکرش بگید دور شه از من",
+       "t": 18.0
+      },
+      {
+       "chord": "D#",
+       "text": "دور شه از من",
+       "t": 18.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1179",
+  "title": "چشم تو",
+  "artist": "مهدی یراحی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "C#m",
+  "difficulty": "سخت",
+  "poster": "posters/gm1179.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ چشم تو از مهدی یراحی در گام C#m، ریتم 6/8 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1179"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1179",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "C#m",
+       "text": "چقد موج موهات به دریا میاد",
+       "t": 0.0
+      },
+      {
+       "chord": "B",
+       "text": "چقد با تو ساحل تماشاییه",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "A",
+       "text": "سرت رو گذاشتی روی شونمو",
+       "t": 3.0
+      },
+      {
+       "chord": "E",
+       "text": "چقد حس این لحظه",
+       "t": 3.0
+      },
+      {
+       "chord": "G#",
+       "text": "رویاییه",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "موهاتو نبند و رها کن تو باد",
+       "t": 6.0
+      },
+      {
+       "chord": "B",
+       "text": "موهات وقتی که بازه زیباتره",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "A",
+       "text": "کنارت پر از حس خوشبختیم",
+       "t": 9.0
+      },
+      {
+       "chord": "E",
+       "text": "تو که باشی این زندگی",
+       "t": 9.0
+      },
+      {
+       "chord": "G#",
+       "text": "بهتره",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "G#m",
+       "text": "چشم تو انگیزه ی",
+       "t": 12.0
+      },
+      {
+       "chord": "C#m",
+       "text": "عاشق شدنو",
+       "t": 12.0
+      },
+      {
+       "chord": "B",
+       "text": "به وجودم",
+       "t": 12.0
+      },
+      {
+       "chord": "F#m",
+       "text": "داده ...",
+       "t": 12.0
+      },
+      {
+       "chord": "B",
+       "text": "قلب من از",
+       "t": 12.0
+      },
+      {
+       "chord": "A",
+       "text": "دیدن زیباییات",
+       "t": 12.0
+      },
+      {
+       "chord": "F#m",
+       "text": "به تپش",
+       "t": 12.0
+      },
+      {
+       "chord": "G#m",
+       "text": "افتاده",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "E",
+       "text": "مث خواب میمونه",
+       "t": 15.0
+      },
+      {
+       "chord": "B",
+       "text": "این لحظه ها که",
+       "t": 15.0
+      },
+      {
+       "chord": "A",
+       "text": "دستای تو توی",
+       "t": 15.0
+      },
+      {
+       "chord": "E",
+       "text": "دست منه ...",
+       "t": 15.0
+      },
+      {
+       "chord": "B",
+       "text": "چه احساس",
+       "t": 15.0
+      },
+      {
+       "chord": "A",
+       "text": "نابی چه",
+       "t": 15.0
+      },
+      {
+       "chord": "E",
+       "text": "آرامشی الان",
+       "t": 15.0
+      },
+      {
+       "chord": "G#m",
+       "text": "وقت",
+       "t": 15.0
+      },
+      {
+       "chord": "A",
+       "text": "دلبستنه",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "E",
+       "text": "غروب و",
+       "t": 18.0
+      },
+      {
+       "chord": "B",
+       "text": "نگاه تو و",
+       "t": 18.0
+      },
+      {
+       "chord": "A",
+       "text": "خنده هات منو",
+       "t": 18.0
+      },
+      {
+       "chord": "E",
+       "text": "حال خوبی که دارم",
+       "t": 18.0
+      },
+      {
+       "chord": "B",
+       "text": "باهات",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "G#m",
+       "text": "تو گوشم بگو",
+       "t": 21.0
+      },
+      {
+       "chord": "A",
+       "text": "هستی تا آخرش",
+       "t": 21.0
+      },
+      {
+       "chord": "B",
+       "text": "تا من زندگیمو",
+       "t": 21.0
+      },
+      {
+       "chord": "F#m",
+       "text": "بریزم به",
+       "t": 21.0
+      },
+      {
+       "chord": "G#",
+       "text": "پات",
+       "t": 21.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "↻ تکرار «چشم تو»",
+    "lines": [
+     [
+      {
+       "chord": "",
+       "text": "چشم تو …",
+       "t": 24.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1177",
+  "title": "سادس",
+  "artist": "امیرعباس گلاب",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Bm",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1177.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ سادس از امیرعباس گلاب در گام Bm، ریتم 2/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1177"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1177",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند ۱",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "سادست",
+       "t": 0.0
+      },
+      {
+       "chord": "F#m",
+       "text": "عشق یه اتفاق",
+       "t": 0.0
+      },
+      {
+       "chord": "Bm",
+       "text": "افتادست که",
+       "t": 0.0
+      },
+      {
+       "chord": "F#m",
+       "text": "دلم کم بابتش",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "نشکست اما",
+       "t": 0.0
+      },
+      {
+       "chord": "F#m",
+       "text": "پیش اون بی",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "ارادست",
+       "t": 0.0
+      },
+      {
+       "chord": "A",
+       "text": "سادست",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "دیدمت ای وای عقل از",
+       "t": 3.0
+      },
+      {
+       "chord": "F#m",
+       "text": "سرم افتاد تب",
+       "t": 3.0
+      },
+      {
+       "chord": "G",
+       "text": "تند نفسات آخر",
+       "t": 3.0
+      },
+      {
+       "chord": "F#m",
+       "text": "شکستم داد",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "بودنم انگار رفتنو",
+       "t": 6.0
+      },
+      {
+       "chord": "F#m",
+       "text": "یادت داد میریم",
+       "t": 6.0
+      },
+      {
+       "chord": "G",
+       "text": "برو عزیزم هر چه",
+       "t": 6.0
+      },
+      {
+       "chord": "A",
+       "text": "بادا باد",
+       "t": 6.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "حالا هی برو",
+       "t": 9.0
+      },
+      {
+       "chord": "F#m",
+       "text": "حالا هی بگرد",
+       "t": 9.0
+      },
+      {
+       "chord": "G",
+       "text": "تا یه جایی که",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "نشه کاری کرد ...",
+       "t": 9.0
+      },
+      {
+       "chord": "Bm",
+       "text": "شاید دوریمون",
+       "t": 9.0
+      },
+      {
+       "chord": "F#m",
+       "text": "راه چاره شد",
+       "t": 9.0
+      },
+      {
+       "chord": "G",
+       "text": "شاید عاشقت یه",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "ستاره شد",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "درد ندیدنت",
+       "t": 12.0
+      },
+      {
+       "chord": "F#m",
+       "text": "برام کم نبود",
+       "t": 12.0
+      },
+      {
+       "chord": "G",
+       "text": "چه حیف عشق من",
+       "t": 12.0
+      },
+      {
+       "chord": "A",
+       "text": "عاشقم نبود ...",
+       "t": 12.0
+      },
+      {
+       "chord": "Bm",
+       "text": "تو تنهاییات",
+       "t": 12.0
+      },
+      {
+       "chord": "F#m",
+       "text": "تو تنهاییام",
+       "t": 12.0
+      },
+      {
+       "chord": "G",
+       "text": "خودت با خودت",
+       "t": 12.0
+      },
+      {
+       "chord": "A",
+       "text": "منم با",
+       "t": 12.0
+      },
+      {
+       "chord": "G",
+       "text": "خداااااا",
+       "t": 12.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "بند ۲",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "سادست که بفهمی",
+       "t": 15.0
+      },
+      {
+       "chord": "F#m",
+       "text": "من حواسم هست",
+       "t": 15.0
+      },
+      {
+       "chord": "Bm",
+       "text": "که تهش میرسی",
+       "t": 15.0
+      },
+      {
+       "chord": "F#m",
+       "text": "به بن بست که",
+       "t": 15.0
+      },
+      {
+       "chord": "G",
+       "text": "منو ساده",
+       "t": 15.0
+      },
+      {
+       "chord": "F#m",
+       "text": "بدی از",
+       "t": 15.0
+      },
+      {
+       "chord": "Em",
+       "text": "دست",
+       "t": 15.0
+      },
+      {
+       "chord": "A",
+       "text": "سادست",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "گفتی دنیاتم اما",
+       "t": 18.0
+      },
+      {
+       "chord": "F#m",
+       "text": "چه دنیایی من تو",
+       "t": 18.0
+      },
+      {
+       "chord": "G",
+       "text": "تنهایی اسیرم تو",
+       "t": 18.0
+      },
+      {
+       "chord": "F#m",
+       "text": "کجاهایی",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "واسه تو وقتی آخر",
+       "t": 21.0
+      },
+      {
+       "chord": "F#m",
+       "text": "این دنیاست که",
+       "t": 21.0
+      },
+      {
+       "chord": "G",
+       "text": "بفهمی یکی دنیاشو",
+       "t": 21.0
+      },
+      {
+       "chord": "A",
+       "text": "برات میخواست",
+       "t": 21.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "↻ تکرار «حالا هی برو»",
+    "lines": [
+     [
+      {
+       "chord": "",
+       "text": "حالا هی برو حالا هی بگرد …",
+       "t": 24.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1176",
+  "title": "بهترین اتفاق",
+  "artist": "امو بند",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "C#m",
+  "difficulty": "متوسط",
+  "poster": "emblem.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ بهترین اتفاق از امو بند در گام C#m، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1176"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1176",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "C#m",
+       "text": "نه مگه میشه که چشم از رو تو برداشت",
+       "t": 0.0
+      },
+      {
+       "chord": "G#m",
+       "text": "بی تو زندگیم یه چیزی کم داشت",
+       "t": 0.0
+      },
+      {
+       "chord": "A",
+       "text": "تورو میخوام فقط مال خودم",
+       "t": 0.0
+      },
+      {
+       "chord": "G#m",
+       "text": "باش",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "نه نمیتونم ازت جداشم",
+       "t": 3.0
+      },
+      {
+       "chord": "G#m",
+       "text": "مگه میشه دوست نداشته باشم",
+       "t": 3.0
+      },
+      {
+       "chord": "F#m",
+       "text": "تویه فکر منی",
+       "t": 3.0
+      },
+      {
+       "chord": "B",
+       "text": "هر جا که",
+       "t": 3.0
+      },
+      {
+       "chord": "G#m",
+       "text": "باشم",
+       "t": 3.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "C#m",
+       "text": "تویی بهترین اتفاق زندگی من",
+       "t": 6.0
+      },
+      {
+       "chord": "G#m",
+       "text": "دوست دارم تورو بیشتر از خودم",
+       "t": 6.0
+      },
+      {
+       "chord": "A",
+       "text": "چه حس خوبی داره عاشقت",
+       "t": 6.0
+      },
+      {
+       "chord": "G#m",
+       "text": "شدن",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "صدبار اگه بمیرمو زنده بشم",
+       "t": 9.0
+      },
+      {
+       "chord": "G#m",
+       "text": "بازم میشی اونی که من عاشقشم",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "عشقم محاله که ازت دست بکشم",
+       "t": 9.0
+      },
+      {
+       "chord": "G#m",
+       "text": "من",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "چشمات اخه تمومه زندگیم شده",
+       "t": 12.0
+      },
+      {
+       "chord": "G#m",
+       "text": "از تو حسی تو دلم کم نشده",
+       "t": 12.0
+      },
+      {
+       "chord": "A",
+       "text": "باید تو بمونی فقط مال خود",
+       "t": 12.0
+      },
+      {
+       "chord": "G#m",
+       "text": "من",
+       "t": 12.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1175",
+  "title": "غصه نخور",
+  "artist": "معین راهبر",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Cm",
+  "difficulty": "سخت",
+  "poster": "posters/gm1175.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ غصه نخور از معین راهبر در گام Cm، ریتم 2/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1175"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1175",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Gm",
+       "text": "واسه ی اونکه رفته دیگه",
+       "t": 0.0
+      },
+      {
+       "chord": "Ab",
+       "text": "غصه نخور با خودت",
+       "t": 0.0
+      },
+      {
+       "chord": "Gm",
+       "text": "اینجوری نکن",
+       "t": 0.0
+      },
+      {
+       "chord": "Ab",
+       "text": "از همه نبر",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Cm",
+       "text": "اون اگه دوست داشت",
+       "t": 3.0
+      },
+      {
+       "chord": "Gm",
+       "text": "به پات می موند",
+       "t": 3.0
+      },
+      {
+       "chord": "Ab",
+       "text": "کارو به اینجا نمیکشوند",
+       "t": 3.0
+      },
+      {
+       "chord": "Fm",
+       "text": "تو رو ته خط نمیرسوند",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Eb",
+       "text": "شب تا صبح بیدار",
+       "t": 6.0
+      },
+      {
+       "chord": "Fm",
+       "text": "که چی",
+       "t": 6.0
+      },
+      {
+       "chord": "Ab",
+       "text": "پشت هم سیگار",
+       "t": 6.0
+      },
+      {
+       "chord": "Gm",
+       "text": "که چی",
+       "t": 6.0
+      },
+      {
+       "chord": "Bb",
+       "text": "گریه واسه",
+       "t": 6.0
+      },
+      {
+       "chord": "Ab",
+       "text": "اونی که گفت",
+       "t": 6.0
+      },
+      {
+       "chord": "Fm",
+       "text": "تنهام بذار",
+       "t": 6.0
+      },
+      {
+       "chord": "Gm",
+       "text": "که چی",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Eb",
+       "text": "هر چی میگفت",
+       "t": 9.0
+      },
+      {
+       "chord": "Fm",
+       "text": "نمی مونه باورت نشد",
+       "t": 9.0
+      },
+      {
+       "chord": "Eb",
+       "text": "هر چی میخواست",
+       "t": 9.0
+      },
+      {
+       "chord": "Fm",
+       "text": "بفهمی اما سرت نشد",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Cm",
+       "text": "تو سرش یه رویای دیگه بود",
+       "t": 12.0
+      },
+      {
+       "chord": "Gm",
+       "text": "تویه یه دنیای دیگه بود",
+       "t": 12.0
+      },
+      {
+       "chord": "Ab",
+       "text": "دلش اصلا جای",
+       "t": 12.0
+      },
+      {
+       "chord": "Fm",
+       "text": "دیگه بود",
+       "t": 12.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1174",
+  "title": "شمال",
+  "artist": "امین رستمی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Em",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1174.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ شمال از امین رستمی در گام Em، ریتم 2/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1174"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1174",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Em",
+       "text": "هنوز زنگ میزنم",
+       "t": 0.0
+      },
+      {
+       "chord": "Am",
+       "text": "به تلفن خاموش",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "بعد یه سال",
+       "t": 0.0
+      },
+      {
+       "chord": "F",
+       "text": "... جات خالی من",
+       "t": 0.0
+      },
+      {
+       "chord": "G",
+       "text": "بازم دارم",
+       "t": 0.0
+      },
+      {
+       "chord": "F",
+       "text": "تنها میرم",
+       "t": 0.0
+      },
+      {
+       "chord": "Em",
+       "text": "شمال",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "جاده ها دلشون تنگه",
+       "t": 3.0
+      },
+      {
+       "chord": "Am",
+       "text": "واسه ی ما دوتا",
+       "t": 3.0
+      },
+      {
+       "chord": "G",
+       "text": "... عشق من",
+       "t": 3.0
+      },
+      {
+       "chord": "F",
+       "text": "برگرد من",
+       "t": 3.0
+      },
+      {
+       "chord": "G",
+       "text": "نیستم",
+       "t": 3.0
+      },
+      {
+       "chord": "F",
+       "text": "مال این",
+       "t": 3.0
+      },
+      {
+       "chord": "Em",
+       "text": "بازیا",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "F",
+       "text": "بهت وابستم",
+       "t": 6.0
+      },
+      {
+       "chord": "G",
+       "text": "هنوز",
+       "t": 6.0
+      },
+      {
+       "chord": "Em",
+       "text": "به تو دل",
+       "t": 6.0
+      },
+      {
+       "chord": "F",
+       "text": "بستم",
+       "t": 6.0
+      },
+      {
+       "chord": "Dm",
+       "text": "هنوز",
+       "t": 6.0
+      },
+      {
+       "chord": "F",
+       "text": "... کاش",
+       "t": 6.0
+      },
+      {
+       "chord": "Em",
+       "text": "برگردی یه روز",
+       "t": 6.0
+      },
+      {
+       "chord": "F",
+       "text": "دل ساده",
+       "t": 6.0
+      },
+      {
+       "chord": "F",
+       "text": "بسوز",
+       "t": 6.0
+      },
+      {
+       "chord": "G",
+       "text": "",
+       "t": 6.0
+      },
+      {
+       "chord": "Am",
+       "text": "",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "یه لحظش یه سال",
+       "t": 9.0
+      },
+      {
+       "chord": "Am",
+       "text": "یه سال و چجور",
+       "t": 9.0
+      },
+      {
+       "chord": "G",
+       "text": "طاقت آورد",
+       "t": 9.0
+      },
+      {
+       "chord": "F",
+       "text": "دلت",
+       "t": 9.0
+      },
+      {
+       "chord": "G",
+       "text": "... عشق من خوب",
+       "t": 9.0
+      },
+      {
+       "chord": "F",
+       "text": "بیا بگو چی بوده",
+       "t": 9.0
+      },
+      {
+       "chord": "Em",
+       "text": "مشکلت",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "Em",
+       "text": "چی شده مگه میشه",
+       "t": 12.0
+      },
+      {
+       "chord": "Am",
+       "text": "تموم بشه",
+       "t": 12.0
+      },
+      {
+       "chord": "G",
+       "text": "اونقد عشق",
+       "t": 12.0
+      },
+      {
+       "chord": "F",
+       "text": "... از دلت",
+       "t": 12.0
+      },
+      {
+       "chord": "G",
+       "text": "چجوری",
+       "t": 12.0
+      },
+      {
+       "chord": "F",
+       "text": "یه دفعه یهو پر",
+       "t": 12.0
+      },
+      {
+       "chord": "Em",
+       "text": "زدش",
+       "t": 12.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1172",
+  "title": "معذرت",
+  "artist": "شهاب مظفری",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "C#m",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1172.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ معذرت از شهاب مظفری در گام C#m، ریتم 4/4 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1172"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1172",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "C#m",
+       "text": "معذرت اگه کمم واسه دلت نگفتم حرفامو",
+       "t": 0.0
+      },
+      {
+       "chord": "B7",
+       "text": "بهت گذاشتم عاشقم بشی",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "G#",
+       "text": "شدم تمام عامل سرگیجه های دائمت",
+       "t": 3.0
+      },
+      {
+       "chord": "A",
+       "text": "نفهمیدی که عشق",
+       "t": 3.0
+      },
+      {
+       "chord": "G#m",
+       "text": "من تو زندگیت",
+       "t": 3.0
+      },
+      {
+       "chord": "A",
+       "text": "مزاحمه",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "معذرت اگه داد میزدم سرت اگه چشمات همش تره",
+       "t": 6.0
+      },
+      {
+       "chord": "F#m",
+       "text": "اگه بعد از این بازیات میگفتم بار آخره",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "B7",
+       "text": "شکستنت جلو چشام",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "منو از رو",
+       "t": 9.0
+      },
+      {
+       "chord": "G#m",
+       "text": "نمیبره",
+       "t": 9.0
+      },
+      {
+       "chord": "A",
+       "text": "دروغام میشد",
+       "t": 9.0
+      },
+      {
+       "chord": "C#m",
+       "text": "باورت منو ببخش",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "معذرت",
+       "t": 12.0
+      },
+      {
+       "chord": "C#m",
+       "text": "اگه مجبور شدی",
+       "t": 12.0
+      },
+      {
+       "chord": "B",
+       "text": "بری",
+       "t": 12.0
+      },
+      {
+       "chord": "A",
+       "text": "حق داری",
+       "t": 12.0
+      },
+      {
+       "chord": "A",
+       "text": "هرچی که بگی",
+       "t": 12.0
+      },
+      {
+       "chord": "G#m",
+       "text": "کاری کردم که",
+       "t": 12.0
+      },
+      {
+       "chord": "F#m",
+       "text": "دائما بگی",
+       "t": 12.0
+      },
+      {
+       "chord": "B",
+       "text": "لعنت به",
+       "t": 12.0
+      },
+      {
+       "chord": "G#m",
+       "text": "زندگی",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "A",
+       "text": "ترسیدم خیانت کنم",
+       "t": 15.0
+      },
+      {
+       "chord": "G#m",
+       "text": "بهت از روی",
+       "t": 15.0
+      },
+      {
+       "chord": "C#m",
+       "text": "بچگی",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "معذرت",
+       "t": 18.0
+      },
+      {
+       "chord": "C#m",
+       "text": "واسه قرصای",
+       "t": 18.0
+      },
+      {
+       "chord": "B",
+       "text": "هر شبت",
+       "t": 18.0
+      },
+      {
+       "chord": "A",
+       "text": "که",
+       "t": 18.0
+      },
+      {
+       "chord": "A",
+       "text": "هرکدومشم",
+       "t": 18.0
+      },
+      {
+       "chord": "G#m",
+       "text": "کمه واسه",
+       "t": 18.0
+      },
+      {
+       "chord": "F#m",
+       "text": "آروم",
+       "t": 18.0
+      },
+      {
+       "chord": "B",
+       "text": "گرفتنت",
+       "t": 18.0
+      }
+     ],
+     [
+      {
+       "chord": "E",
+       "text": "میدونم هرچی",
+       "t": 21.0
+      },
+      {
+       "chord": "E",
+       "text": "میکشی",
+       "t": 21.0
+      },
+      {
+       "chord": "G#m",
+       "text": "همش به",
+       "t": 21.0
+      },
+      {
+       "chord": "A",
+       "text": "خاطر منه",
+       "t": 21.0
+      },
+      {
+       "chord": "G#m",
+       "text": "پشیمونم",
+       "t": 21.0
+      },
+      {
+       "chord": "F#m",
+       "text": "ببین منو",
+       "t": 21.0
+      },
+      {
+       "chord": "G#m",
+       "text": "معذرت",
+       "t": 21.0
+      },
+      {
+       "chord": "C#m",
+       "text": "تنها",
+       "t": 21.0
+      },
+      {
+       "chord": "B",
+       "text": "حرفمه",
+       "t": 21.0
+      },
+      {
+       "chord": "A",
+       "text": "",
+       "t": 21.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "معذرت واسه اون همه خاطره",
+       "t": 24.0
+      },
+      {
+       "chord": "A",
+       "text": "که کرده بازی",
+       "t": 24.0
+      },
+      {
+       "chord": "E",
+       "text": "با دلت",
+       "t": 24.0
+      }
+     ],
+     [
+      {
+       "chord": "B",
+       "text": "معذرت اگه همش مرددم",
+       "t": 27.0
+      },
+      {
+       "chord": "E",
+       "text": "گفته بودم که",
+       "t": 27.0
+      },
+      {
+       "chord": "G#",
+       "text": "قید احساسمو",
+       "t": 27.0
+      },
+      {
+       "chord": "C#m",
+       "text": "دیگه زدم",
+       "t": 27.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "تو لیاقتت این نبود",
+       "t": 30.0
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیدونستی",
+       "t": 30.0
+      },
+      {
+       "chord": "A",
+       "text": "من بدم هی",
+       "t": 30.0
+      },
+      {
+       "chord": "G#m",
+       "text": "بهونه کردم",
+       "t": 30.0
+      },
+      {
+       "chord": "F#m",
+       "text": "چطور دیگه",
+       "t": 30.0
+      },
+      {
+       "chord": "E",
+       "text": "جوابتو ندم",
+       "t": 30.0
+      },
+      {
+       "chord": "C#m",
+       "text": "منو ببخش",
+       "t": 30.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1171",
+  "title": "وای دل بی قرارم",
+  "artist": "بهنام بانی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "Bm",
+  "difficulty": "متوسط",
+  "poster": "posters/gm1171.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ وای دل بی قرارم از بهنام بانی در گام Bm، ریتم 6/8 — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1171"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1171",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "دو سه روزه دلم یه حال خوبی داره",
+       "t": 0.0
+      },
+      {
+       "chord": "A",
+       "text": "... تورو دیدن چقد رو من اثر میذاره",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "G",
+       "text": "دو سه روزه عجیب چشام",
+       "t": 3.0
+      },
+      {
+       "chord": "F#m",
+       "text": "همش دنبال توئه کاره توئه",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "دو سه روزه بهت حواسم هرجا پرته",
+       "t": 6.0
+      },
+      {
+       "chord": "A",
+       "text": "... دو سه روزه عجیبه دلم هواتو کرده",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "G",
+       "text": "داره تو قلب من چی میشه",
+       "t": 9.0
+      },
+      {
+       "chord": "F#m",
+       "text": "اینا کاره توئه کاره توئه",
+       "t": 9.0
+      }
+     ]
+    ]
+   },
+   {
+    "label": "همخوان",
+    "lines": [
+     [
+      {
+       "chord": "Bm",
+       "text": "وای دل بی قرارم",
+       "t": 12.0
+      },
+      {
+       "chord": "Em",
+       "text": "دیگه دل ندارم",
+       "t": 12.0
+      },
+      {
+       "chord": "G",
+       "text": "... دیگه تا کی باید",
+       "t": 12.0
+      },
+      {
+       "chord": "A",
+       "text": "این عشقو به روم نیارم",
+       "t": 12.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "وای دل بی قرارم",
+       "t": 15.0
+      },
+      {
+       "chord": "Em",
+       "text": "کیو جز تو دارم",
+       "t": 15.0
+      },
+      {
+       "chord": "G",
+       "text": "... توی آسمون",
+       "t": 15.0
+      },
+      {
+       "chord": "A",
+       "text": "دنیام تویی",
+       "t": 15.0
+      },
+      {
+       "chord": "Bm",
+       "text": "تک ستارم",
+       "t": 15.0
+      }
+     ],
+     [
+      {
+       "chord": "Bm",
+       "text": "دل و دلدار تویی",
+       "t": 18.0
+      },
+      {
+       "chord": "Em",
+       "text": "غم و غمخوار منم",
+       "t": 18.0
+      },
+      {
+       "chord": "G",
+       "text": "... به خدا یار تویی",
+       "t": 18.0
+      },
+      {
+       "chord": "A",
+       "text": "دل بیمار منم",
+       "t": 18.0
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gm1169",
+  "title": "پاییز",
+  "artist": "امین بانی",
+  "genre": "پاپ",
+  "dateFa": "۲۸ آذر ۱۴۰۵",
+  "isNew": false,
+  "key": "D#m",
+  "difficulty": "سخت",
+  "poster": "posters/gm1169.svg",
+  "source": "editorial",
+  "description": "آکورد گیتار آهنگ پاییز از امین بانی در گام D#m، ریتم 6/8 سنگین — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "sourceRef": {
+   "name": "گیتارمن (guitareman.rzb.ir)",
+   "url": "https://guitareman.rzb.ir/post/1169"
+  },
+  "credit": {
+   "name": "گیتارمن",
+   "url": "https://guitareman.rzb.ir/post/1169",
+   "profile": "#/post/guitareman"
+  },
+  "sections": [
+   {
+    "label": "بند 1",
+    "lines": [
+     [
+      {
+       "chord": "D#m",
+       "text": "پاییز یعنی",
+       "t": 0.0
+      },
+      {
+       "chord": "G#m",
+       "text": "یک غمه دیگه",
+       "t": 0.0
+      },
+      {
+       "chord": "E",
+       "text": "یعنی یه سال",
+       "t": 0.0
+      },
+      {
+       "chord": "F#",
+       "text": "مبهمه دیگه",
+       "t": 0.0
+      },
+      {
+       "chord": "D#m",
+       "text": "... من از همون",
+       "t": 0.0
+      },
+      {
+       "chord": "C#m",
+       "text": "پاییز که رفتی",
+       "t": 0.0
+      },
+      {
+       "chord": "G#m",
+       "text": "کلا شدم یک",
+       "t": 0.0
+      },
+      {
+       "chord": "D#m",
+       "text": "آدمه دیگه",
+       "t": 0.0
+      }
+     ],
+     [
+      {
+       "chord": "D#m",
+       "text": "با اولین برگی",
+       "t": 3.0
+      },
+      {
+       "chord": "G#m",
+       "text": "که میریزه",
+       "t": 3.0
+      },
+      {
+       "chord": "E",
+       "text": "دلتنگی های من",
+       "t": 3.0
+      },
+      {
+       "chord": "F#",
+       "text": "شروع میشه",
+       "t": 3.0
+      },
+      {
+       "chord": "D#m",
+       "text": "... جوری تنم",
+       "t": 3.0
+      },
+      {
+       "chord": "C#m",
+       "text": "می لرزه که",
+       "t": 3.0
+      },
+      {
+       "chord": "G#m",
+       "text": "یک شب با موج سرما",
+       "t": 3.0
+      },
+      {
+       "chord": "D#m",
+       "text": "روبرو میشه",
+       "t": 3.0
+      }
+     ],
+     [
+      {
+       "chord": "G#m",
+       "text": "منو زخمی",
+       "t": 6.0
+      },
+      {
+       "chord": "D#m",
+       "text": "رها کردی",
+       "t": 6.0
+      },
+      {
+       "chord": "E",
+       "text": "ببین با من",
+       "t": 6.0
+      },
+      {
+       "chord": "D#m",
+       "text": "چه کردی",
+       "t": 6.0
+      },
+      {
+       "chord": "C#m",
+       "text": "... خلاصم کن",
+       "t": 6.0
+      },
+      {
+       "chord": "G#m",
+       "text": "همین حالا",
+       "t": 6.0
+      },
+      {
+       "chord": "F#",
+       "text": "اگه",
+       "t": 6.0
+      },
+      {
+       "chord": "E",
+       "text": "قراره",
+       "t": 6.0
+      },
+      {
+       "chord": "D#m",
+       "text": "برگردی",
+       "t": 6.0
+      }
+     ],
+     [
+      {
+       "chord": "C#m",
+       "text": "با اولین برگی",
+       "t": 9.0
+      },
+      {
+       "chord": "G#m",
+       "text": "که میریزه",
+       "t": 9.0
+      },
+      {
+       "chord": "E",
+       "text": "انگار که تو",
+       "t": 9.0
+      },
+      {
+       "chord": "D#m",
+       "text": "قطبه این خونه",
+       "t": 9.0
+      },
+      {
+       "chord": "C#m",
+       "text": "... از بعد اون",
+       "t": 9.0
+      },
+      {
+       "chord": "F#",
+       "text": "پاییز یک عمره",
+       "t": 9.0
+      },
+      {
+       "chord": "D#m",
+       "text": "هر روز این خونه",
+       "t": 9.0
+      },
+      {
+       "chord": "G#m",
+       "text": "زمستونه",
+       "t": 9.0
+      }
+     ],
+     [
+      {
+       "chord": "D#m",
+       "text": "راحت نمیتونم",
+       "t": 12.0
+      },
+      {
+       "chord": "G#m",
+       "text": "بفهمونم حس",
+       "t": 12.0
+      },
+      {
+       "chord": "F#",
+       "text": "کردن این درد",
+       "t": 12.0
+      },
+      {
+       "chord": "C#m",
+       "text": "یعنی چی",
+       "t": 12.0
+      },
+      {
+       "chord": "F#",
+       "text": "... یک روز تنها شی",
+       "t": 12.0
+      },
+      {
+       "chord": "E",
+       "text": "بهت میگم تنهایی یک مرد",
+       "t": 12.0
+      },
+      {
+       "chord": "D#m",
+       "text": "یعنی چی",
+       "t": 12.0
       }
      ]
     ]

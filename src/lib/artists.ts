@@ -126,6 +126,13 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "نیما مسیحا": p("nima-masiha", "Nima Masiha"),
   "شهاب مظفری": p("shahab-mozaffari", "Shahab Mozaffari"),
   "علی هایپر": p("ali-hyper", "Ali Hyper"),
+  "سینا شعبانخانی": p("sina-shabankhani", "Sina Shabankhani"),
+  "منصور": p("mansour", "Mansour"),
+  "حسین توکلی": p("hossein-tavakoli", "Hossein Tavakoli"),
+  "علی عبدالمالکی": p("ali-abdolmaleki", "Ali Abdolmaleki"),
+  "ادی عطار": p("edi-attar", "Edi Attar"),
+  "معین راهبر": p("moein-rahbar", "Moein Rahbar"),
+  "امین بانی": p("amin-bani", "Amin Bani"),
 };
 
 export const artistProfile = (name: string): ArtistProfile | undefined =>
