@@ -95,6 +95,27 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "فاطمه": p("fatemeh", "Fatemeh"),
   "ماکان بند": p("macan-band", "Macan Band"),
   "امیرعلی": p("amirali", "Amirali"),
+  /* GuitareMan batch 1 (2026-12-18) */
+  "فرشید ادهمی": p("farshid-adhami", "Farshid Adhami"),
+  "علی لهراسبی": p("ali-lohrasbi", "Ali Lohrasbi"),
+  "رضا بهرام": p("reza-bahram", "Reza Bahram"),
+  "رضا شیری": p("reza-shiri", "Reza Shiri"),
+  "گرشا رضایی": p("garsha-rezaei", "Garsha Rezaei"),
+  "فرزاد فرخ": p("farzad-farrokh", "Farzad Farrokh"),
+  "مهرزاد امیرخانی": p("mehrzad-amirkhani", "Mehrzad Amirkhani"),
+  "بابک مافی": p("babak-mafi", "Babak Mafi"),
+  "مسیح": p("masih", "Masih"),
+  "عارف علیزاده": p("aref-alizadeh", "Aref Alizadeh"),
+  "İlyas Yalçıntaş": p("ilyas-yalcintas", "İlyas Yalçıntaş"),
+  "سالار عقیلی": p("salar-aghili", "Salar Aghili"),
+  "حمید هیراد": p("hamid-hirad", "Hamid Hirad"),
+  "سارن": p("saren", "Saren"),
+  "هانی مجتهدی": p("hani-mojtahedi", "Hani Mojtahedi"),
+  "امید افخم": p("omid-afkham", "Omid Afkham"),
+  "فریدون آسرایی": p("fereydoun-asraei", "Fereydoun Asraei"),
+  "نیما مسیحا": p("nima-masiha", "Nima Masiha"),
+  "شهاب مظفری": p("shahab-mozaffari", "Shahab Mozaffari"),
+  "علی هایپر": p("ali-hyper", "Ali Hyper"),
 };
 
 export const artistProfile = (name: string): ArtistProfile | undefined =>
