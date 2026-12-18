@@ -1,0 +1,250 @@
+{
+ "slug": "tg67",
+ "title": "اگه بارون بباره",
+ "artist": "مهدی احمدوند",
+ "titleEn": "اگه بارون بباره",
+ "artistEn": "Mehdi Ahmadvand",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m",
+  "Em",
+  "A",
+  "G",
+  "D"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg67/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg67",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-ahmadvand/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg67.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چشات اوج آرامشه، نباشی قلب من نفس نمیکشه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "چشات اوج"
+      },
+      {
+       "chord": "F#m",
+       "text": "آرامشه، نباشی"
+      },
+      {
+       "chord": "Em",
+       "text": "قلب من"
+      },
+      {
+       "chord": "F#m",
+       "text": "نفس نمیکشه"
+      }
+     ]
+    },
+    {
+     "text": "صدات برام نوازشه صدات که میزنم، برای خواهشه برای خواهشه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "صدات برام"
+      },
+      {
+       "chord": "G",
+       "text": "نوازشه صدات که"
+      },
+      {
+       "chord": "D",
+       "text": "میزنم، برای خواهشه"
+      },
+      {
+       "chord": "Em",
+       "text": "برای"
+      },
+      {
+       "chord": "F#m",
+       "text": "خواهشه"
+      }
+     ]
+    },
+    {
+     "text": "میخوام خواهش کنم ازت همه حواستو، به من بدی فقط",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "میخوام خواهش کنم ازت"
+      },
+      {
+       "chord": "F#m",
+       "text": "همه حواستو،"
+      },
+      {
+       "chord": "Em",
+       "text": "به من بدی"
+      },
+      {
+       "chord": "F#m",
+       "text": "فقط"
+      }
+     ]
+    },
+    {
+     "text": "میخوام تصدقت بشم، فرهاد تیشه زن تصورت بشم، تصورت بشم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "میخوام"
+      },
+      {
+       "chord": "G",
+       "text": "تصدقت بشم،"
+      },
+      {
+       "chord": "D",
+       "text": "فرهاد تیشه"
+      },
+      {
+       "chord": "G",
+       "text": "زن تصورت بشم،"
+      },
+      {
+       "chord": "F#m",
+       "text": "تصورت بشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اگه بارون بباره، به چند تا دونه چه حالی میشم، خدا میدونه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اگه"
+      },
+      {
+       "chord": "F#m",
+       "text": "بارون"
+      },
+      {
+       "chord": "Bm",
+       "text": "بباره،"
+      },
+      {
+       "chord": "F#m",
+       "text": "به چند"
+      },
+      {
+       "chord": "Bm",
+       "text": "تا دونه"
+      },
+      {
+       "chord": "F#m",
+       "text": "چه حالی"
+      },
+      {
+       "chord": "Bm",
+       "text": "میشم، خدا"
+      },
+      {
+       "chord": "F#m",
+       "text": "میدونه"
+      }
+     ]
+    },
+    {
+     "text": "چه حال خوبی، توو قلبامونه چقد میخوامت، خدا میدونه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "چه"
+      },
+      {
+       "chord": "F#m",
+       "text": "حال"
+      },
+      {
+       "chord": "G",
+       "text": "خوبی،"
+      },
+      {
+       "chord": "F#m",
+       "text": "توو"
+      },
+      {
+       "chord": "G",
+       "text": "قلبامونه"
+      },
+      {
+       "chord": "F#m",
+       "text": "چقد"
+      },
+      {
+       "chord": "G",
+       "text": "میخوامت، خدا"
+      },
+      {
+       "chord": "F#m",
+       "text": "میدونه"
+      }
+     ]
+    },
+    {
+     "text": "چشات نقاشی خداست، میخواستمت ببین خدا همین رو خواست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "چشات نقاشی خداست،"
+      },
+      {
+       "chord": "F#m",
+       "text": "میخواستمت ببین"
+      },
+      {
+       "chord": "Em",
+       "text": "خدا همین"
+      },
+      {
+       "chord": "F#m",
+       "text": "رو خواست"
+      }
+     ]
+    },
+    {
+     "text": "هوا هوای عاشقاست زمین از این به بعد، بهشت ما دوتاست بهشت ما دوتاست",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "هوا هوای"
+      },
+      {
+       "chord": "G",
+       "text": "عاشقاست زمین از این به"
+      },
+      {
+       "chord": "D",
+       "text": "بعد، بهشت ما"
+      },
+      {
+       "chord": "Em",
+       "text": "دوتاست بهشت ما"
+      },
+      {
+       "chord": "F#m",
+       "text": "دوتاست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "slug": "tg64",
+ "title": "عشق اول",
+ "artist": "مهدی احمدوند",
+ "titleEn": "عشق اول",
+ "artistEn": "Mehdi Ahmadvand",
+ "key": "B",
+ "originalKey": "B",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "B",
+  "A",
+  "G#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg64/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg64",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-ahmadvand/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg64.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "میگن هیچ عشقی تو دنیا مثل عشق اولی نیست میگذره یه عمری اما از خیالت رفتنی نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "میگن"
+      },
+      {
+       "chord": "B",
+       "text": "هیچ"
+      },
+      {
+       "chord": "A",
+       "text": "عشقی"
+      },
+      {
+       "chord": "C#m",
+       "text": "تو دنیا"
+      },
+      {
+       "chord": "B",
+       "text": "مثل"
+      },
+      {
+       "chord": "A",
+       "text": "عشق"
+      },
+      {
+       "chord": "B",
+       "text": "اولی"
+      },
+      {
+       "chord": "A",
+       "text": "نیست"
+      },
+      {
+       "chord": "G#m",
+       "text": "میگذره"
+      },
+      {
+       "chord": "B",
+       "text": "یه عمری"
+      },
+      {
+       "chord": "A",
+       "text": "اما از خیالت"
+      },
+      {
+       "chord": "G#m",
+       "text": "رفتنی نیست"
+      }
+     ]
+    },
+    {
+     "text": "داغ عشق هیشکی مثل اونکه پس میزنتت نیست چه بده تنها شی وقتی هیچکسی هم قدمت نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "داغ"
+      },
+      {
+       "chord": "B",
+       "text": "عشق"
+      },
+      {
+       "chord": "C#m",
+       "text": "هیشکی"
+      },
+      {
+       "chord": "C#m",
+       "text": "مثل"
+      },
+      {
+       "chord": "B",
+       "text": "اونکه"
+      },
+      {
+       "chord": "C#m",
+       "text": "پس میزنتت"
+      },
+      {
+       "chord": "B",
+       "text": "نیست"
+      },
+      {
+       "chord": "A",
+       "text": "چه بده"
+      },
+      {
+       "chord": "G#m",
+       "text": "تنها شی"
+      },
+      {
+       "chord": "B",
+       "text": "وقتی"
+      },
+      {
+       "chord": "A",
+       "text": "هیچکسی هم"
+      },
+      {
+       "chord": "G#m",
+       "text": "قدمت نیست"
+      }
+     ]
+    },
+    {
+     "text": "میگن هیچ عشقی تو دنیا مثل عشق اولی نیست میگذره یه عمری اما از خیالت رفتنی نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "میگن"
+      },
+      {
+       "chord": "B",
+       "text": "هیچ"
+      },
+      {
+       "chord": "A",
+       "text": "عشقی"
+      },
+      {
+       "chord": "C#m",
+       "text": "تو دنیا"
+      },
+      {
+       "chord": "B",
+       "text": "مثل"
+      },
+      {
+       "chord": "A",
+       "text": "عشق"
+      },
+      {
+       "chord": "B",
+       "text": "اولی"
+      },
+      {
+       "chord": "A",
+       "text": "نیست"
+      },
+      {
+       "chord": "G#m",
+       "text": "میگذره"
+      },
+      {
+       "chord": "B",
+       "text": "یه عمری"
+      },
+      {
+       "chord": "A",
+       "text": "اما از خیالت"
+      },
+      {
+       "chord": "G#m",
+       "text": "رفتنی نیست"
+      }
+     ]
+    },
+    {
+     "text": "داغ عشق هیشکی مثل اونکه پس میزنتت نیست چه بده تنها شی وقتی هیچکسی هم قدمت نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "داغ"
+      },
+      {
+       "chord": "B",
+       "text": "عشق"
+      },
+      {
+       "chord": "A",
+       "text": "هیشکی"
+      },
+      {
+       "chord": "C#m",
+       "text": "مثل اونکه"
+      },
+      {
+       "chord": "B",
+       "text": "پس"
+      },
+      {
+       "chord": "A",
+       "text": "میزنتت نیست"
+      },
+      {
+       "chord": "B",
+       "text": "چه"
+      },
+      {
+       "chord": "A",
+       "text": "بده"
+      },
+      {
+       "chord": "G#m",
+       "text": "تنها شی"
+      },
+      {
+       "chord": "B",
+       "text": "وقتی"
+      },
+      {
+       "chord": "A",
+       "text": "هیچکسی هم"
+      },
+      {
+       "chord": "G#m",
+       "text": "قدمت نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "چقده سخته بدونی اونکه میخوایش نمیمونه که دلش یه جای دیگستو همه وجودش مال اونه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "چقده"
+      },
+      {
+       "chord": "B",
+       "text": "سخته"
+      },
+      {
+       "chord": "A",
+       "text": "بدونی"
+      },
+      {
+       "chord": "C#m",
+       "text": "اونکه"
+      },
+      {
+       "chord": "B",
+       "text": "میخوایش"
+      },
+      {
+       "chord": "A",
+       "text": "نمیمونه"
+      },
+      {
+       "chord": "B",
+       "text": "که دلش"
+      },
+      {
+       "chord": "A",
+       "text": "یه جای"
+      },
+      {
+       "chord": "G#m",
+       "text": "دیگستو"
+      },
+      {
+       "chord": "B",
+       "text": "همه"
+      },
+      {
+       "chord": "A",
+       "text": "وجودش"
+      },
+      {
+       "chord": "G#m",
+       "text": "مال اونه"
+      }
+     ]
+    },
+    {
+     "text": "چه بده برای اونکه جون میدی غریبه باشی بگی میخوام با تو باشم بگه میخوام که نباشی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "چه"
+      },
+      {
+       "chord": "B",
+       "text": "بده"
+      },
+      {
+       "chord": "A",
+       "text": "برای"
+      },
+      {
+       "chord": "C#m",
+       "text": "اونکه"
+      },
+      {
+       "chord": "B",
+       "text": "جون"
+      },
+      {
+       "chord": "A",
+       "text": "میدی"
+      },
+      {
+       "chord": "B",
+       "text": "غریبه"
+      },
+      {
+       "chord": "A",
+       "text": "باشی"
+      },
+      {
+       "chord": "G#m",
+       "text": "بگی میخوام"
+      },
+      {
+       "chord": "B",
+       "text": "با تو"
+      },
+      {
+       "chord": "A",
+       "text": "باشم بگه میخوام"
+      },
+      {
+       "chord": "G#m",
+       "text": "که نباشی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

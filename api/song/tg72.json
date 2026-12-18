@@ -1,0 +1,282 @@
+{
+ "slug": "tg72",
+ "title": "دلخور",
+ "artist": "مهدی جهانی",
+ "titleEn": "دلخور",
+ "artistEn": "Mehdi Jahani",
+ "key": "F",
+ "originalKey": "F",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F",
+  "Gm",
+  "Eb"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg72/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg72",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-jahani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg72.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دلخور بود ازم که خدافظی هم نکرد تنها ولم کردبا رنگ و روی زد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دلخور بود ازم"
+      },
+      {
+       "chord": "Gm",
+       "text": "که"
+      },
+      {
+       "chord": "F",
+       "text": "خدافظی هم"
+      },
+      {
+       "chord": "Gm",
+       "text": "نکرد"
+      },
+      {
+       "chord": "F",
+       "text": "تنها ولم"
+      },
+      {
+       "chord": "Gm",
+       "text": "کردبا رنگ و"
+      },
+      {
+       "chord": "F",
+       "text": "روی زد"
+      }
+     ]
+    },
+    {
+     "text": "(چقدر دلتنگش میشم خیلی خوب بود دوتاییییییی)",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "(چقدر"
+      },
+      {
+       "chord": "F",
+       "text": "دلتنگش میشم"
+      },
+      {
+       "chord": "Eb",
+       "text": "خیلی"
+      },
+      {
+       "chord": "F",
+       "text": "خوب بود"
+      },
+      {
+       "chord": "Gm",
+       "text": "دوتاییییییی)"
+      }
+     ]
+    },
+    {
+     "text": "پشت پنجره میشینم غروبا تنهایی)۲",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "پشت پنجره"
+      },
+      {
+       "chord": "F",
+       "text": "میشینم"
+      },
+      {
+       "chord": "Eb",
+       "text": "غروبا"
+      },
+      {
+       "chord": "F",
+       "text": "تنهایی)۲"
+      }
+     ]
+    },
+    {
+     "text": "گفتی خودم مواظبم عزیزم قول میدم سراغتو نگیرم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "گفتی خودم مواظبم عزیزم قول میدم سراغتو"
+      },
+      {
+       "chord": "F",
+       "text": "نگیرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "کجا انقدر سریع رفتی بگو حتی یه خداحافظم نگی نه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "کجا انقدر سریع رفتی بگو حتی یه خداحافظم نگی"
+      },
+      {
+       "chord": "F",
+       "text": "نه"
+      }
+     ]
+    },
+    {
+     "text": "راستی با اون الان همه چی خوبه مهم نی دعواتون سر چی بوده",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "راستی با اون الان",
+       "carry": true
+      },
+      {
+       "chord": "F",
+       "text": "همه چی خوبه مهم نی دعواتون سر چی بوده"
+      }
+     ]
+    },
+    {
+     "text": "شبا دیر نرسی خونه کسی جاتو پر کنه نه نمیتونه بسازه با من دیوونه همه تقصیرا گردن من",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "شبا دیر نرسی خونه کسی جاتو پر کنه نه"
+      },
+      {
+       "chord": "F",
+       "text": "نمیتونه بسازه با من دیوونه همه"
+      },
+      {
+       "chord": "Gm",
+       "text": "تقصیرا گردن من"
+      }
+     ]
+    },
+    {
+     "text": "راستی کادوم هنوز گردنت هست؟",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "راستی کادوم",
+       "carry": true
+      },
+      {
+       "chord": "Gm",
+       "text": "هنوز گردنت هست؟"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "اصن به من چه رفت حتی نزده زنگ هر چقد پول بدی رفتن سخت تر",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "اصن به من چه رفت حتی نزده زنگ هر"
+      },
+      {
+       "chord": "Gm",
+       "text": "چقد پول بدی رفتن سخت تر"
+      }
+     ]
+    },
+    {
+     "text": "میگی حقمه ن؟ من دوس دارم خوبی از ته قلبم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "میگی حقمه ن؟",
+       "carry": true
+      },
+      {
+       "chord": "F",
+       "text": "من دوس دارم خوبی از ته قلبم"
+      }
+     ]
+    },
+    {
+     "text": "ر ته قلبم ر ته قلبم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ر ته قلبم"
+      },
+      {
+       "chord": "F",
+       "text": "ر ته قلبم"
+      }
+     ]
+    },
+    {
+     "text": "شده تنها ارزوم بشینه رو به روم فقط نگاش کنم همینه ارزوم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "شده"
+      },
+      {
+       "chord": "F",
+       "text": "تنها"
+      },
+      {
+       "chord": "Gm",
+       "text": "ارزوم"
+      },
+      {
+       "chord": "F",
+       "text": "بشینه رو"
+      },
+      {
+       "chord": "Gm",
+       "text": "به روم فقط"
+      },
+      {
+       "chord": "F",
+       "text": "نگاش"
+      },
+      {
+       "chord": "Gm",
+       "text": "کنم همینه"
+      },
+      {
+       "chord": "F",
+       "text": "ارزوم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "چقدر دلتنگش میشم...",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "چقدر دلتنگش میشم...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

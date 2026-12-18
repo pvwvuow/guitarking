@@ -1,0 +1,114 @@
+{
+ "slug": "tg65",
+ "title": "خونه‌ی غرور",
+ "artist": "مهدی احمدوند",
+ "titleEn": "خونه‌ی غرور",
+ "artistEn": "Mehdi Ahmadvand",
+ "key": "A#m",
+ "originalKey": "A#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "A#m",
+  "B",
+  "G#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg65/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg65",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-ahmadvand/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg65.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من کوله بار دردم کی قد من بد آورد دوباره خنجر از پشت دوباره دل کم آورد",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "من کوله بار دردم کی قد من"
+      },
+      {
+       "chord": "B",
+       "text": "بد آورد دوباره"
+      },
+      {
+       "chord": "G#m",
+       "text": "خنجر از پشت دوباره دل"
+      },
+      {
+       "chord": "A#m",
+       "text": "کم آورد"
+      }
+     ]
+    },
+    {
+     "text": "من بی ستارگیمو به آسمون نمیگم احساس من غریبس کی می‌دونه چی میگم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "من بی ستارگیمو به آسمون نمیگم"
+      },
+      {
+       "chord": "B",
+       "text": "احساس من غریبس کی"
+      },
+      {
+       "chord": "G#m",
+       "text": "می‌دونه چی"
+      },
+      {
+       "chord": "A#m",
+       "text": "میگم"
+      }
+     ]
+    },
+    {
+     "text": "اصلا زمونه می‌خواد کسی نمونه باهام اونقد قدم می‌زنم که درد بگیره پاهام",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "اصلا زمونه می‌خواد کسی"
+      },
+      {
+       "chord": "A#m",
+       "text": "نمونه باهام اونقد"
+      },
+      {
+       "chord": "G#m",
+       "text": "قدم می‌زنم که درد"
+      },
+      {
+       "chord": "A#m",
+       "text": "بگیره پاهام"
+      }
+     ]
+    },
+    {
+     "text": "من خونه‌ی غرورم کسی نمیشه حالیش خراب شه سقف خونه روی سر اهالیش",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "من خونه‌ی غرورم کسی"
+      },
+      {
+       "chord": "A#m",
+       "text": "نمیشه حالیش خراب"
+      },
+      {
+       "chord": "G#m",
+       "text": "شه سقف خونه"
+      },
+      {
+       "chord": "A#m",
+       "text": "روی سر اهالیش"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

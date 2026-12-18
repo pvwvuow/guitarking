@@ -1,0 +1,208 @@
+{
+ "slug": "tg99",
+ "title": "بی قرارم",
+ "artist": "میثم ابراهیمی",
+ "titleEn": "بی قرارم",
+ "artistEn": "Meysam Ebrahimi",
+ "key": "Bb",
+ "originalKey": "Bb",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Bb",
+  "Eb",
+  "F",
+  "Am",
+  "Cm",
+  "Dm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg99/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg99",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/meysam-ebrahimi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg99.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "عاشق شدم رفت تو کردی بی قرارم از تو یه دلتنگی فقط برا من",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "عاشق شدم رفت تو کردی بی قرارم"
+      },
+      {
+       "chord": "Bb",
+       "text": "از تو یه دلتنگی فقط برا من"
+      }
+     ]
+    },
+    {
+     "text": "آخه کی میخواد بیاد جاتو بگیره دنیا میخواد هرجا منو با تو ببینه",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "آخه کی میخواد بیاد جاتو"
+      },
+      {
+       "chord": "Bb",
+       "text": "بگیره دنیا میخواد"
+      },
+      {
+       "chord": "F",
+       "text": "هرجا منو با تو ببینه"
+      }
+     ]
+    },
+    {
+     "text": "ببین بی تو دلم یخ کرد همه حرفاتو از بر کرد بیا حال دلم خوبه بیا دوباره باز برگرد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ببین بی تو دلم"
+      },
+      {
+       "chord": "F",
+       "text": "یخ کرد همه حرفاتو"
+      },
+      {
+       "chord": "Am",
+       "text": "از بر کرد بیا"
+      },
+      {
+       "chord": "F",
+       "text": "حال دلم خوبه بیا دوباره باز"
+      },
+      {
+       "chord": "Bb",
+       "text": "برگرد"
+      }
+     ]
+    },
+    {
+     "text": "شدم پریشون تو کجایی برگرد حیرون کوچه ها شدم دوباره تب کرد",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "شدم پریشون"
+      },
+      {
+       "chord": "Gm",
+       "text": "تو کجایی"
+      },
+      {
+       "chord": "Bb",
+       "text": "برگرد حیرون کوچه ها"
+      },
+      {
+       "chord": "F",
+       "text": "شدم دوباره تب کرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "قلب مریضم این روزا هواتو کرده بی معرفت تو نیستی این خونه چه سرده",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "قلب مریضم این روزا"
+      },
+      {
+       "chord": "Gm",
+       "text": "هواتو"
+      },
+      {
+       "chord": "Cm",
+       "text": "کرده"
+      },
+      {
+       "chord": "Bb",
+       "text": "بی معرفت تو"
+      },
+      {
+       "chord": "F",
+       "text": "نیستی این خونه چه سرده"
+      }
+     ]
+    },
+    {
+     "text": "پرید پرید دلت از بوم من ندید ندید چشات داغوتم من این دلتنگیو مدیونتم همین دل مونده رو زمین",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "پرید پرید"
+      },
+      {
+       "chord": "Cm",
+       "text": "دلت از بوم من"
+      },
+      {
+       "chord": "Dm",
+       "text": "ندید ندید"
+      },
+      {
+       "chord": "Cm",
+       "text": "چشات داغوتم من این"
+      },
+      {
+       "chord": "Bb",
+       "text": "دلتنگیو مدیونتم"
+      },
+      {
+       "chord": "Am",
+       "text": "همین دل مونده رو زمین"
+      }
+     ]
+    },
+    {
+     "text": "ببین بی طاقتمو بی قرار ببین اشکم میخواد بی تو درآد به این چشمام قسم دلواپسم فقط منو ببین",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ببین بی"
+      },
+      {
+       "chord": "Cm",
+       "text": "طاقتمو بی"
+      },
+      {
+       "chord": "Dm",
+       "text": "قرار ببین اشکم"
+      },
+      {
+       "chord": "Cm",
+       "text": "میخواد بی تو درآد به"
+      },
+      {
+       "chord": "Bb",
+       "text": "این چشمام قسم دلواپسم"
+      },
+      {
+       "chord": "Am",
+       "text": "فقط منو ببین"
+      }
+     ]
+    },
+    {
+     "text": "شدم پریشون ..........",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "شدم پریشون ..........",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

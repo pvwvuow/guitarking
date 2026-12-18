@@ -1,0 +1,233 @@
+{
+ "slug": "tg86",
+ "title": "حس تو",
+ "artist": "میثم ابراهیمی",
+ "titleEn": "حس تو",
+ "artistEn": "Meysam Ebrahimi",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "F#m",
+  "G",
+  "C",
+  "Bm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg86/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg86",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/meysam-ebrahimi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg86.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من همه چیزم قبل تو انگار یخ زده سرده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من همه چیزم قبل تو انگار یخ زده سرده"
+      }
+     ]
+    },
+    {
+     "text": "حس تو توی این دل تنهام معجزه کرده",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "حس تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "توی این دل"
+      },
+      {
+       "chord": "G",
+       "text": "تنهام معجزه کرده"
+      }
+     ]
+    },
+    {
+     "text": "من تو رو خواستم، تو رو دارم، نمیخوام دیگه اون روزا برگرده",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "من تو رو خواستم، تو رو دارم،"
+      },
+      {
+       "chord": "Am",
+       "text": "نمیخوام"
+      },
+      {
+       "chord": "C",
+       "text": "دیگه اون روزا برگرده"
+      }
+     ]
+    },
+    {
+     "text": "سخته بتونم بی تو بمونم حالا میدونم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "سخته بتونم"
+      },
+      {
+       "chord": "Em",
+       "text": "بی تو بمونم"
+      },
+      {
+       "chord": "G",
+       "text": "حالا میدونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "گم شدی تو دنیای منو خیلی پریشونم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "گم شدی تو دنیای"
+      },
+      {
+       "chord": "Am",
+       "text": "منو خیلی پریشونم"
+      }
+     ]
+    },
+    {
+     "text": "سخته بمونم تو غریبی، تو که میدونی بی تو نمیتونم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "سخته بمونم تو غریبی،"
+      },
+      {
+       "chord": "Am",
+       "text": "تو که میدونی"
+      },
+      {
+       "chord": "C",
+       "text": "بی تو نمیتونم"
+      }
+     ]
+    },
+    {
+     "text": "من حسی جز تو ندارم نه این بار نمیزام",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من حسی جز"
+      },
+      {
+       "chord": "Am",
+       "text": "تو ندارم نه"
+      },
+      {
+       "chord": "Em",
+       "text": "این بار نمیزام"
+      }
+     ]
+    },
+    {
+     "text": "هیشکی جای تو باشه دنیام داره میپاشه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "هیشکی جای تو باشه دنیام داره میپاشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "آرامم کن از این درد، تنهایی بغلم کرد دور از دستات",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "آرامم کن"
+      },
+      {
+       "chord": "Am",
+       "text": "از این درد، تنهایی"
+      },
+      {
+       "chord": "Bm",
+       "text": "بغلم کرد دور از دستات"
+      }
+     ]
+    },
+    {
+     "text": "تو این دنیای دو روزه حیفه قلبی بسوزه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو این"
+      },
+      {
+       "chord": "F#m",
+       "text": "دنیای دو روزه"
+      },
+      {
+       "chord": "Em",
+       "text": "حیفه قلبی بسوزه"
+      }
+     ]
+    },
+    {
+     "text": "آتیش تو نفسامه درده خاطره هامه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "آتیش تو نفسامه درده خاطره هامه"
+      }
+     ]
+    },
+    {
+     "text": "عادت کردم عزیزم اشکامو اینجا بریزم پیش چشمات",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "عادت کردم عزیزم"
+      },
+      {
+       "chord": "Am",
+       "text": "اشکامو اینجا"
+      },
+      {
+       "chord": "Bm",
+       "text": "بریزم پیش چشمات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "پیش چشمات",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "پیش چشمات"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

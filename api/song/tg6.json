@@ -1,0 +1,349 @@
+{
+ "slug": "tg6",
+ "title": "مال تو",
+ "artist": "کامران و هومن",
+ "titleEn": "مال تو",
+ "artistEn": "Kamran & Hooman",
+ "key": "E",
+ "originalKey": "E",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Dm",
+  "F",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg6/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg6",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/kamran-hooman/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg6.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "کجایی که داره بی تو نفسم میگیره تورو میخوام کنارم بی تو آروم ندارم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "کجایی که داره بی تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "نفسم"
+      },
+      {
+       "chord": "Am",
+       "text": "میگیره"
+      },
+      {
+       "chord": "F",
+       "text": "تورو میخوام"
+      },
+      {
+       "chord": "E",
+       "text": "کنارم بی تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "آروم"
+      },
+      {
+       "chord": "E",
+       "text": "ندارم"
+      }
+     ]
+    },
+    {
+     "text": "نمیتونه جاتو کسی تو دلم بگیره فقط تورو میخوام من بی تو آروم ندارم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نمیتونه جاتو کسی تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "دلم بگیره فقط"
+      },
+      {
+       "chord": "Am",
+       "text": "تورو"
+      },
+      {
+       "chord": "F",
+       "text": "میخوام"
+      },
+      {
+       "chord": "E",
+       "text": "من بی تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "آروم"
+      },
+      {
+       "chord": "E",
+       "text": "ندارم"
+      }
+     ]
+    },
+    {
+     "text": "بی تو زندگی محاله بی تو یه روز یه ساله دلم چه تنگه دنیا باتو قشنگه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بی تو"
+      },
+      {
+       "chord": "E",
+       "text": "زندگی"
+      },
+      {
+       "chord": "Am",
+       "text": "محاله"
+      },
+      {
+       "chord": "E",
+       "text": "بی تو یه"
+      },
+      {
+       "chord": "Dm",
+       "text": "روز یه ساله"
+      },
+      {
+       "chord": "E",
+       "text": "دلم"
+      },
+      {
+       "chord": "F",
+       "text": "چه تنگه"
+      },
+      {
+       "chord": "E",
+       "text": "دنیا باتو قشنگه"
+      }
+     ]
+    },
+    {
+     "text": "میبوسمت یه عالم آروم میشه خیالم با تو همش رو ابرام نباشی خیلی تنهام",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میبوسمت"
+      },
+      {
+       "chord": "E",
+       "text": "یه عالم"
+      },
+      {
+       "chord": "Am",
+       "text": "آروم میشه"
+      },
+      {
+       "chord": "E",
+       "text": "خیالم با تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "همش رو ابرام"
+      },
+      {
+       "chord": "E",
+       "text": "نباشی"
+      },
+      {
+       "chord": "F",
+       "text": "خیلی"
+      },
+      {
+       "chord": "E",
+       "text": "تنهام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تو دنیا هیچ کسو از تو بهتر ندیدم یه تار موتو عزیزم به صدتا دنیا نمیدم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو دنیا هیچ کسو از تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "بهتر ندیدم"
+      },
+      {
+       "chord": "E",
+       "text": "یه تار موتو"
+      },
+      {
+       "chord": "F",
+       "text": "عزیزم به صدتا"
+      },
+      {
+       "chord": "Am",
+       "text": "دنیا نمیدم"
+      }
+     ]
+    },
+    {
+     "text": "به آرزوم میرسم با تو من خوشبختم تمام عمرم شب و روز دنبالت میگشتم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "به آرزوم میرسم با تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "من خوشبختم"
+      },
+      {
+       "chord": "E",
+       "text": "تمام عمرم"
+      },
+      {
+       "chord": "F",
+       "text": "شب و روز دنبالت"
+      },
+      {
+       "chord": "Am",
+       "text": "میگشتم"
+      }
+     ]
+    },
+    {
+     "text": "قلبم مال تو جونم مال تو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "قلبم مال تو جونم مال تو"
+      }
+     ]
+    },
+    {
+     "text": "عشقم من به تو می‌نازم نفسم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "عشقم من به"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو می‌نازم"
+      },
+      {
+       "chord": "E",
+       "text": "نفسم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "قلبم مال تو جونم مال تو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "قلبم مال تو جونم مال تو"
+      }
+     ]
+    },
+    {
+     "text": "عشقم من تو رو دوست دار عزیزم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "عشقم من تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "رو دوست دار"
+      },
+      {
+       "chord": "E",
+       "text": "عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "عشق همیشگیمی تمام زندگیمی همش تورو باهامیو مثل نفس باهامی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عشق"
+      },
+      {
+       "chord": "E",
+       "text": "همیشگیمی"
+      },
+      {
+       "chord": "Am",
+       "text": "تمام"
+      },
+      {
+       "chord": "E",
+       "text": "زندگیمی همش"
+      },
+      {
+       "chord": "F",
+       "text": "تورو باهامیو"
+      },
+      {
+       "chord": "Dm",
+       "text": "مثل نفس"
+      },
+      {
+       "chord": "E",
+       "text": "باهامی"
+      }
+     ]
+    },
+    {
+     "text": "تو خوبیو خواستنی پاکی و دوست داشتنی هر جای دنیا باشی الهی زنده باشی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو خوبیو"
+      },
+      {
+       "chord": "E",
+       "text": "خواستنی"
+      },
+      {
+       "chord": "Am",
+       "text": "پاکی و دوست"
+      },
+      {
+       "chord": "E",
+       "text": "داشتنی هر جای"
+      },
+      {
+       "chord": "F",
+       "text": "دنیا باشی"
+      },
+      {
+       "chord": "Dm",
+       "text": "الهی زنده"
+      },
+      {
+       "chord": "E",
+       "text": "باشی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

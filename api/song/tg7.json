@@ -1,0 +1,382 @@
+{
+ "slug": "tg7",
+ "title": "دیره",
+ "artist": "سون بند",
+ "titleEn": "دیره",
+ "artistEn": "Seven Band",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "C#",
+  "Bbm",
+  "Fm",
+  "Eb",
+  "Ab"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg7/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg7",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/seven-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg7.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "حسی که دارم اصلاً دوست ندارم همین احساس دوست نداشتنت رو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "حسی که دارم"
+      },
+      {
+       "chord": "C#",
+       "text": "اصلاً دوست"
+      },
+      {
+       "chord": "Cm",
+       "text": "ندارم همین"
+      },
+      {
+       "chord": "C#",
+       "text": "احساس دوست"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نداشتنت رو"
+      }
+     ]
+    },
+    {
+     "text": "هر کاری میکنم ببخشمت نمیشه نگو میشه بیا باز عاشقم شو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "هر کاری میکنم"
+      },
+      {
+       "chord": "C#",
+       "text": "ببخشمت نمیشه"
+      },
+      {
+       "chord": "Cm",
+       "text": "نگو میشه"
+      },
+      {
+       "chord": "C#",
+       "text": "بیا باز"
+      },
+      {
+       "chord": "Bbm",
+       "text": "عاشقم شو"
+      }
+     ]
+    },
+    {
+     "text": "من که خاطرات تو خودم کشتم آخه چاری ای جز این دیگه نداشتم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من که خاطرات"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو خودم"
+      },
+      {
+       "chord": "Fm",
+       "text": "کشتم آخه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چاری ای جز"
+      },
+      {
+       "chord": "C#",
+       "text": "این دیگه"
+      },
+      {
+       "chord": "Eb",
+       "text": "نداشتم"
+      }
+     ]
+    },
+    {
+     "text": "عاشق کسی نشدم اما جای خالی تو دلم واست نزاشتم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "عاشق کسی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نشدم اما"
+      },
+      {
+       "chord": "Eb",
+       "text": "جای خالی"
+      },
+      {
+       "chord": "C#",
+       "text": "تو دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "واست"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نزاشتم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "گفتی زندگیم با تو دلگیره با هوای عشق کی ازم گذشتی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "گفتی زندگیم"
+      },
+      {
+       "chord": "Cm",
+       "text": "با تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "دلگیره با"
+      },
+      {
+       "chord": "Bbm",
+       "text": "هوای عشق"
+      },
+      {
+       "chord": "C#",
+       "text": "کی ازم"
+      },
+      {
+       "chord": "Eb",
+       "text": "گذشتی"
+      }
+     ]
+    },
+    {
+     "text": "بردی با خودت همه دنیاتو چیو جا گذاشتی که واسش برگشتی چیو جا گذاشتی که واسش برگشتی —",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "بردی با خودت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "همه دنیاتو"
+      },
+      {
+       "chord": "Eb",
+       "text": "چیو جا گذاشتی"
+      },
+      {
+       "chord": "C#",
+       "text": "که واسش"
+      },
+      {
+       "chord": "Cm",
+       "text": "برگشتی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چیو جا گذاشتی"
+      },
+      {
+       "chord": "Eb",
+       "text": "که واسش"
+      },
+      {
+       "chord": "Cm",
+       "text": "برگشتی"
+      },
+      {
+       "chord": "Fm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "دیره واسه برگشتنت دیره دیره برای داشتنت دیره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دیره واسه"
+      },
+      {
+       "chord": "Eb",
+       "text": "برگشتنت دیره"
+      },
+      {
+       "chord": "C#",
+       "text": "دیره برای داشتنت دیره"
+      }
+     ]
+    },
+    {
+     "text": "تو دنیام صدایی — — از تو نمیاد این عشق از یاد هر دومون میره",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "تو دنیام"
+      },
+      {
+       "chord": "Bbm",
+       "text": "صدایی"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      },
+      {
+       "chord": "C#",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm",
+       "text": "از تو نمیاد"
+      },
+      {
+       "chord": "Cm",
+       "text": "این عشق"
+      },
+      {
+       "chord": "Eb",
+       "text": "از یاد هر"
+      },
+      {
+       "chord": "Fm",
+       "text": "دومون میره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "اونی که هر بار سر راهت رو میبست و میگفت نرو دوباره دل به تو میبست و میگفت نرو",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اونی که هر بار"
+      },
+      {
+       "chord": "Eb",
+       "text": "سر راهت رو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میبست و میگفت"
+      },
+      {
+       "chord": "C#",
+       "text": "نرو دوباره دل"
+      },
+      {
+       "chord": "Bbm",
+       "text": "به تو میبست و میگفت نرو"
+      }
+     ]
+    },
+    {
+     "text": "داره خاک میکنه یاد گذشته رو از زندگیش برو",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "داره خاک میکنه"
+      },
+      {
+       "chord": "Cm",
+       "text": "یاد گذشته"
+      },
+      {
+       "chord": "Bbm",
+       "text": "رو از"
+      },
+      {
+       "chord": "Cm",
+       "text": "زندگیش برو"
+      }
+     ]
+    },
+    {
+     "text": "اونی که حتی بی تو یه لحظه هم نفس نمیکشید تا دم مرگشم از تو دست نمیکشید",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اونی که حتی بی"
+      },
+      {
+       "chord": "Eb",
+       "text": "تو یه لحظه هم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نفس نمیکشید تا"
+      },
+      {
+       "chord": "C#",
+       "text": "دم مرگشم از تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دست نمیکشید"
+      }
+     ]
+    },
+    {
+     "text": "حالا خسته شد و از همه چی برید ببین کجا رسید",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "حالا خسته شد و"
+      },
+      {
+       "chord": "Cm",
+       "text": "از همه چی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "برید ببین"
+      },
+      {
+       "chord": "Cm",
+       "text": "کجا رسید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "دیره واسه برگشتنت دیره دیره...",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دیره واسه برگشتنت دیره دیره...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

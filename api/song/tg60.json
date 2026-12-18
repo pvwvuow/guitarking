@@ -1,0 +1,275 @@
+{
+ "slug": "tg60",
+ "title": "حالم بده",
+ "artist": "مهدی احمدوند",
+ "titleEn": "حالم بده",
+ "artistEn": "Mehdi Ahmadvand",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "Am",
+  "Gm",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg60/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg60",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-ahmadvand/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg60.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "حالم بده خونه شد بی تو ماتم‌کده به جای خالیت ماتم زده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "حالم بده خونه شد بی"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو ماتم‌کده به جای خالیت"
+      },
+      {
+       "chord": "Dm",
+       "text": "ماتم زده"
+      }
+     ]
+    },
+    {
+     "text": "با رفتنت منو عذابم نده هرکی میرسه میگه خدا بد نده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "با رفتنت",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "منو عذابم نده"
+      },
+      {
+       "chord": "Gm",
+       "text": "هرکی میرسه میگه"
+      },
+      {
+       "chord": "Dm",
+       "text": "خدا بد نده"
+      }
+     ]
+    },
+    {
+     "text": "به شیشه بارون زده دوباره حالم بده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "به",
+       "carry": true
+      },
+      {
+       "chord": "Dm",
+       "text": "شیشه بارون زده"
+      },
+      {
+       "chord": "Bb",
+       "text": "دوباره حالم بده"
+      }
+     ]
+    },
+    {
+     "text": "نرو با رفتنت به من غم نده خدا به کاری کن نره خدا بد نده",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "نرو با"
+      },
+      {
+       "chord": "Am",
+       "text": "رفتنت به من غم نده"
+      },
+      {
+       "chord": "Bb",
+       "text": "خدا به کاری کن"
+      },
+      {
+       "chord": "Dm",
+       "text": "نره خدا بد نده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "حالم بده تنهایی رو یادم نده به این جدایی عادتم نده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "حالم"
+      },
+      {
+       "chord": "C",
+       "text": "بده"
+      },
+      {
+       "chord": "Bb",
+       "text": "تنهایی رو"
+      },
+      {
+       "chord": "Dm",
+       "text": "یادم نده"
+      },
+      {
+       "chord": "C",
+       "text": "به این"
+      },
+      {
+       "chord": "Bb",
+       "text": "جدایی"
+      },
+      {
+       "chord": "Dm",
+       "text": "عادتم نده"
+      }
+     ]
+    },
+    {
+     "text": "برات می‌میرم کارمم بده هی بد میارم این روزا",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "برات"
+      },
+      {
+       "chord": "Bb",
+       "text": "می‌میرم"
+      },
+      {
+       "chord": "Dm",
+       "text": "کارمم"
+      },
+      {
+       "chord": "C",
+       "text": "بده هی"
+      },
+      {
+       "chord": "Bb",
+       "text": "بد میارم این روزا"
+      }
+     ]
+    },
+    {
+     "text": "خدا تو بد نده قبول، من آدم بده تو کوچه نم زده",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "خدا"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو بد"
+      },
+      {
+       "chord": "Dm",
+       "text": "نده قبول، من"
+      },
+      {
+       "chord": "Gm",
+       "text": "آدم بده تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "کوچه نم زده"
+      }
+     ]
+    },
+    {
+     "text": "در این خونه رو دوباره غم زده",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "در این"
+      },
+      {
+       "chord": "Bb",
+       "text": "خونه رو"
+      },
+      {
+       "chord": "Dm",
+       "text": "دوباره غم زده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "چشمامو ببین انگار بارون به صورتم زده خدا بد نده",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چشمامو"
+      },
+      {
+       "chord": "Bb",
+       "text": "ببین"
+      },
+      {
+       "chord": "C",
+       "text": "انگار"
+      },
+      {
+       "chord": "Bb",
+       "text": "بارون"
+      },
+      {
+       "chord": "Am",
+       "text": "به صورتم زده"
+      },
+      {
+       "chord": "Gm",
+       "text": "خدا"
+      },
+      {
+       "chord": "Dm",
+       "text": "بد نده"
+      }
+     ]
+    },
+    {
+     "text": "خدا بد نده",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "خدا"
+      },
+      {
+       "chord": "Gm",
+       "text": "بد نده"
+      }
+     ]
+    },
+    {
+     "text": "خدا بد نده...",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "خدا بد نده..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

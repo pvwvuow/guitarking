@@ -1,0 +1,182 @@
+{
+ "slug": "tg91",
+ "title": "نبض",
+ "artist": "میثم ابراهیمی",
+ "titleEn": "نبض",
+ "artistEn": "Meysam Ebrahimi",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "F#m",
+  "A",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg91/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg91",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/meysam-ebrahimi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg91.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "قطره ها صف کشیدن توی چشام ، دونه دونه پایین میان ، میریزنو بند نمیان",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "قطره ها صف کشیدن"
+      },
+      {
+       "chord": "Em",
+       "text": "توی چشام ، دونه"
+      },
+      {
+       "chord": "F#m",
+       "text": "دونه پایین میان ،"
+      },
+      {
+       "chord": "Bm",
+       "text": "میریزنو بند نمیان"
+      }
+     ]
+    },
+    {
+     "text": "بدجوری غصم — میگیره ، آخ چقده سرده دلم ، به کی بگم درد دلم هوو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "بدجوری غصم"
+      },
+      {
+       "chord": "A",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "میگیره ، آخ"
+      },
+      {
+       "chord": "G",
+       "text": "چقده سرده"
+      },
+      {
+       "chord": "F#m",
+       "text": "دلم ، به کی بگم"
+      },
+      {
+       "chord": "Bm",
+       "text": "درد دلم هوو"
+      }
+     ]
+    },
+    {
+     "text": "(اخه تند میزنه نبضمو این حرف — — منه که تو رو میخوام ... دل تو دلم نیست اگه تو بگی برم — — تمومه دنیام) ۲",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "(اخه تند میزنه"
+      },
+      {
+       "chord": "G",
+       "text": "نبضمو این حرف"
+      },
+      {
+       "chord": "A",
+       "text": "—"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      },
+      {
+       "chord": "F#m",
+       "text": "منه که تو"
+      },
+      {
+       "chord": "A",
+       "text": "رو میخوام ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "دل تو دلم نیست اگه تو بگی برم"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "A",
+       "text": "—"
+      },
+      {
+       "chord": "Bm",
+       "text": "تمومه دنیام) ۲"
+      }
+     ]
+    },
+    {
+     "text": "چشماتو ببند ، دستامو بگیر ... با تو بودنو ، از دلم نگیر — —",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "چشماتو ببند ،"
+      },
+      {
+       "chord": "F#m",
+       "text": "دستامو بگیر ... با تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "بودنو ، از دلم نگیر"
+      },
+      {
+       "chord": "F#m",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "عشقمو ببین تو این لحظه ها ... آخه تو زندگیم هستی تکیه گاه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "عشقمو ببین"
+      },
+      {
+       "chord": "F#m",
+       "text": "تو این لحظه"
+      },
+      {
+       "chord": "G",
+       "text": "ها ... آخه تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "زندگیم هستی"
+      },
+      {
+       "chord": "Bm",
+       "text": "تکیه گاه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "slug": "tg76",
+ "title": "زیباتر از تو",
+ "artist": "مهدی جهانی",
+ "titleEn": "زیباتر از تو",
+ "artistEn": "Mehdi Jahani",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Eb",
+  "C#",
+  "Cm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg76/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg76",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-jahani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg76.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "زیباتر از تو پیدا نمیشه من بی قرارم بی قرارم تا همیشه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "زیباتر از تو"
+      },
+      {
+       "chord": "Eb",
+       "text": "پیدا نمیشه"
+      },
+      {
+       "chord": "C#",
+       "text": "من بی"
+      },
+      {
+       "chord": "Cm",
+       "text": "قرارم بی"
+      },
+      {
+       "chord": "Fm",
+       "text": "قرارم تا همیشه"
+      }
+     ]
+    },
+    {
+     "text": "وقتی می خندی قلبم میلرزه عشق بیشتر از کل دنیا برام می ارزه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "وقتی می خندی"
+      },
+      {
+       "chord": "Eb",
+       "text": "قلبم میلرزه"
+      },
+      {
+       "chord": "C#",
+       "text": "عشق بیشتر"
+      },
+      {
+       "chord": "Cm",
+       "text": "از کل دنیا"
+      },
+      {
+       "chord": "Fm",
+       "text": "برام می ارزه"
+      }
+     ]
+    },
+    {
+     "text": "(موندن تو آرزوم وقتی چشمات روبه روم زندگیم و دست تو میدم نری",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "(موندن تو آرزوم وقتی چشمات روبه"
+      },
+      {
+       "chord": "Eb",
+       "text": "روم زندگیم و دست تو میدم نری"
+      }
+     ]
+    },
+    {
+     "text": "ای دیوونه عشق من یه آسمون دستای تو مهربون از همه زیباتری)۲",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "ای دیوونه عشق من یه آسمون دستای تو مهربون از"
+      },
+      {
+       "chord": "Cm",
+       "text": "همه زیباتری)۲"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "این عاشقی رو مدیونت هستم با تو که باشم هر جایی میام نباشی خستم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "این عاشقی رو"
+      },
+      {
+       "chord": "Eb",
+       "text": "مدیونت هستم"
+      },
+      {
+       "chord": "C#",
+       "text": "با تو که"
+      },
+      {
+       "chord": "Cm",
+       "text": "باشم هر جایی"
+      },
+      {
+       "chord": "Fm",
+       "text": "میام نباشی خستم"
+      }
+     ]
+    },
+    {
+     "text": "روزای هفته با قشنگه وقتی نباشی حتی یه ساعت دلم چه تنگه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "روزای هفته با"
+      },
+      {
+       "chord": "Eb",
+       "text": "قشنگه وقتی"
+      },
+      {
+       "chord": "C#",
+       "text": "نباشی حتی"
+      },
+      {
+       "chord": "Cm",
+       "text": "یه ساعت"
+      },
+      {
+       "chord": "Fm",
+       "text": "دلم چه تنگه"
+      }
+     ]
+    },
+    {
+     "text": "موندن تو آرزوم ...",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "موندن تو آرزوم ...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

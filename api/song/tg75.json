@@ -1,0 +1,134 @@
+{
+ "slug": "tg75",
+ "title": "کوه درد",
+ "artist": "مهدی جهانی",
+ "titleEn": "کوه درد",
+ "artistEn": "Mehdi Jahani",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Cm",
+  "C#",
+  "Eb"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg75/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg75",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-jahani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg75.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بی تو انگار ، کُل این شهر قهر با من وقتی نیستی نفسهام اشتباهن ، — اشتباهن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بی تو انگار ،"
+      },
+      {
+       "chord": "Cm",
+       "text": "کُل این شهر"
+      },
+      {
+       "chord": "Fm",
+       "text": "قهر با من"
+      },
+      {
+       "chord": "C#",
+       "text": "وقتی نیستی"
+      },
+      {
+       "chord": "Fm",
+       "text": "نفسهام اشتباهن ،"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "اشتباهن"
+      }
+     ]
+    },
+    {
+     "text": "بی تو رو شونه هام کوه درده همه میگن اون دیوونه بَر نمیگرده",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بی تو رو شونه هام کوه درده",
+       "carry": true
+      },
+      {
+       "chord": "Fm",
+       "text": "همه میگن اون دیوونه بَر نمیگرده"
+      }
+     ]
+    },
+    {
+     "text": "آخ که وقتی نیست خونمون سرده دنیای من رو پُر از غُصه کرده",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "آخ که وقتی نیست"
+      },
+      {
+       "chord": "C#",
+       "text": "خونمون سرده دنیای من رو"
+      },
+      {
+       "chord": "Cm",
+       "text": "پُر از غُصه کرده"
+      }
+     ]
+    },
+    {
+     "text": "من خودم رو سمت چشمات هی کشیدم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من خودم رو"
+      },
+      {
+       "chord": "Eb",
+       "text": "سمت"
+      },
+      {
+       "chord": "Cm",
+       "text": "چشمات هی کشیدم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "کاش یه لحظه من به دستات میرسیدم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "کاش یه لحظه"
+      },
+      {
+       "chord": "Eb",
+       "text": "من به"
+      },
+      {
+       "chord": "Fm",
+       "text": "دستات میرسیدم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

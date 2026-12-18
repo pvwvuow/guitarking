@@ -1,0 +1,244 @@
+{
+ "slug": "tg79",
+ "title": "بی سرزمین",
+ "artist": "مهدی یراحی",
+ "titleEn": "بی سرزمین",
+ "artistEn": "مهدی یراحی",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Am",
+  "Bb",
+  "Gm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg79/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg79",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-yarrahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg79.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "از فال من تا خواب چشمات ابری و رعد کابوس من گرداب چشمات از این به بعد",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "از فال من تا"
+      },
+      {
+       "chord": "Am",
+       "text": "خواب چشمات ابری و"
+      },
+      {
+       "chord": "Dm",
+       "text": "رعد کابوس من"
+      },
+      {
+       "chord": "Am",
+       "text": "گرداب چشمات از"
+      },
+      {
+       "chord": "Dm",
+       "text": "این به بعد"
+      }
+     ]
+    },
+    {
+     "text": "دیوار درد بی پرده هر شب همخوابمه حسی که برمیگرده هر شب تنها غمه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دیوار درد بی"
+      },
+      {
+       "chord": "Am",
+       "text": "پرده هر شب"
+      },
+      {
+       "chord": "Bb",
+       "text": "همخوابمه حسی"
+      },
+      {
+       "chord": "Am",
+       "text": "که برمیگرده"
+      },
+      {
+       "chord": "Gm",
+       "text": "هر شب"
+      },
+      {
+       "chord": "Dm",
+       "text": "تنها غمه"
+      }
+     ]
+    },
+    {
+     "text": "اون خاطرات تقویم ما شد از روزگار هیچ وقت نگفتم اشتباه شد حتی بیار",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اون خاطرات تقویم"
+      },
+      {
+       "chord": "Am",
+       "text": "ما شد از روزگار"
+      },
+      {
+       "chord": "Dm",
+       "text": "هیچ وقت نگفتم"
+      },
+      {
+       "chord": "Am",
+       "text": "اشتباه شد حتی"
+      },
+      {
+       "chord": "Dm",
+       "text": "بیار"
+      }
+     ]
+    },
+    {
+     "text": "میلاد ما تو جشن بارون کی یادشه کی باورش میشد برامون عادی بشه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میلاد ما تو جشن"
+      },
+      {
+       "chord": "Am",
+       "text": "بارون کی یادشه"
+      },
+      {
+       "chord": "Bb",
+       "text": "کی باورش میشد"
+      },
+      {
+       "chord": "Am",
+       "text": "برامون عادی"
+      },
+      {
+       "chord": "Gm",
+       "text": "بشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "من آرزو نکرده شمع ها رو فوت کردم نگفته هام کم نیست اگه سکوت کردم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "من آرزو"
+      },
+      {
+       "chord": "Am",
+       "text": "نکرده شمع ها"
+      },
+      {
+       "chord": "Gm",
+       "text": "رو فوت کردم"
+      },
+      {
+       "chord": "Am",
+       "text": "نگفته هام کم"
+      },
+      {
+       "chord": "Gm",
+       "text": "نیست اگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "سکوت کردم"
+      }
+     ]
+    },
+    {
+     "text": "من موج عشقم اما پایان موج خاکه وقتی سیاهه قالم خرابه حال و آینده ندیده ترسناکه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "من موج عشقم اما"
+      },
+      {
+       "chord": "Am",
+       "text": "پایان موج خاکه وقتی"
+      },
+      {
+       "chord": "Gm",
+       "text": "سیاهه قالم خرابه"
+      },
+      {
+       "chord": "Am",
+       "text": "حال و آینده ندیده"
+      },
+      {
+       "chord": "Bb",
+       "text": "ترسناکه"
+      }
+     ]
+    },
+    {
+     "text": "می سوزمو نیمسوزه پاییز میسازتم هم جنسمه هر روز پاییز پرطاقتم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "می سوزمو نیمسوزه"
+      },
+      {
+       "chord": "Am",
+       "text": "پاییز میسازتم هم"
+      },
+      {
+       "chord": "Dm",
+       "text": "جنسمه هر روز"
+      },
+      {
+       "chord": "Am",
+       "text": "پاییز"
+      },
+      {
+       "chord": "Dm",
+       "text": "پرطاقتم"
+      }
+     ]
+    },
+    {
+     "text": "میرم ولی پای پیاده تنهاترین تقدیر من تعریف باده بی سرزمین",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میرم ولی پای پیاده"
+      },
+      {
+       "chord": "Am",
+       "text": "تنهاترین تقدیر"
+      },
+      {
+       "chord": "Bb",
+       "text": "من تعریف"
+      },
+      {
+       "chord": "Am",
+       "text": "باده بی"
+      },
+      {
+       "chord": "Gm",
+       "text": "سرزمین"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

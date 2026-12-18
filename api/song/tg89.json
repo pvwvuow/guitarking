@@ -1,0 +1,255 @@
+{
+ "slug": "tg89",
+ "title": "غم",
+ "artist": "میثم ابراهیمی",
+ "titleEn": "غم",
+ "artistEn": "Meysam Ebrahimi",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m",
+  "A",
+  "Em",
+  "A7",
+  "D",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg89/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg89",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/meysam-ebrahimi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg89.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "غمو تو چشمام دید به حال دلم خندید گفت داره میره واسه موندن دیگه دیره از عاشقی ترسید",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "غمو تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "چشمام دید"
+      },
+      {
+       "chord": "Bm",
+       "text": "به حال دلم"
+      },
+      {
+       "chord": "F#m",
+       "text": "خندید گفت"
+      },
+      {
+       "chord": "Bm",
+       "text": "داره میره واسه"
+      },
+      {
+       "chord": "A",
+       "text": "موندن دیگه"
+      },
+      {
+       "chord": "Em",
+       "text": "دیره از عاشقی"
+      },
+      {
+       "chord": "Bm",
+       "text": "ترسید"
+      }
+     ]
+    },
+    {
+     "text": "منم و بغض و یه آه هوا ابری و سرد و سیاه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "منم و"
+      },
+      {
+       "chord": "A7",
+       "text": "بغض و یه"
+      },
+      {
+       "chord": "Bm",
+       "text": "آه هوا ابری"
+      },
+      {
+       "chord": "F#m",
+       "text": "و سرد و سیاه"
+      }
+     ]
+    },
+    {
+     "text": "دونه دونه دونه اشکام روی عکساش گرمی دستاش اون کیه باهاش",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دونه دونه"
+      },
+      {
+       "chord": "F#m",
+       "text": "دونه اشکام"
+      },
+      {
+       "chord": "Em",
+       "text": "روی عکساش"
+      },
+      {
+       "chord": "A",
+       "text": "گرمی دستاش"
+      },
+      {
+       "chord": "Bm",
+       "text": "اون کیه باهاش"
+      }
+     ]
+    },
+    {
+     "text": "به هر خواهشی بود نموند کنارم یه عمره دیگه دلخوشی ندارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "به هر خواهشی"
+      },
+      {
+       "chord": "A",
+       "text": "بود نموند"
+      },
+      {
+       "chord": "D",
+       "text": "کنارم یه عمره"
+      },
+      {
+       "chord": "G",
+       "text": "دیگه دلخوشی ندارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "منه ستاره بود تو آسمونم تا آخرین نفس تنها می مونم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "منه ستاره"
+      },
+      {
+       "chord": "A",
+       "text": "بود تو آسمونم"
+      },
+      {
+       "chord": "D",
+       "text": "تا آخرین نفس"
+      },
+      {
+       "chord": "Bm",
+       "text": "تنها می مونم"
+      }
+     ]
+    },
+    {
+     "text": "یادش نموند میگفت شونه به شونه زندگیمونو میسازیم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "یادش نموند میگفت"
+      },
+      {
+       "chord": "A",
+       "text": "شونه به شونه"
+      },
+      {
+       "chord": "Bm",
+       "text": "زندگیمونو میسازیم"
+      }
+     ]
+    },
+    {
+     "text": "میگفت تا آخرین نفس نفس هامونو پای هم میبازیم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "میگفت تا آخرین"
+      },
+      {
+       "chord": "A",
+       "text": "نفس نفس هامونو"
+      },
+      {
+       "chord": "Bm",
+       "text": "پای هم میبازیم"
+      }
+     ]
+    },
+    {
+     "text": "منم و حال و هواش دور شدم از دستاش",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "منم و حال"
+      },
+      {
+       "chord": "F#m",
+       "text": "و هواش"
+      },
+      {
+       "chord": "Bm",
+       "text": "دور شدم"
+      },
+      {
+       "chord": "A",
+       "text": "از دستاش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "دیگه میسوزه دل دیوونم حالا من موندم و حسرت خاطره هاش",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دیگه میسوزه"
+      },
+      {
+       "chord": "A",
+       "text": "دل دیوونم حالا"
+      },
+      {
+       "chord": "Em",
+       "text": "من موندم و حسرت"
+      },
+      {
+       "chord": "Bm",
+       "text": "خاطره هاش"
+      }
+     ]
+    },
+    {
+     "text": "منم و بغض و یه آه...",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "منم و بغض و یه آه...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "slug": "tg78",
+ "title": "آینه ی قدی",
+ "artist": "مهدی یراحی",
+ "titleEn": "آینه ی قدی",
+ "artistEn": "مهدی یراحی",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Dm",
+  "Am",
+  "Bb"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg78/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg78",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-yarrahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg78.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نپرس ازم چه مرگمه نمیتونم بفهممت ، دیگه تو رو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نپرس ازم چه مرگمه نمیتونم"
+      },
+      {
+       "chord": "Dm",
+       "text": "بفهممت ، دیگه تو رو"
+      }
+     ]
+    },
+    {
+     "text": "گذشته سیلش از سرم فقط شکستم از همه ، تو هم برو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "گذشته سیلش از سرم فقط"
+      },
+      {
+       "chord": "Dm",
+       "text": "شکستم از همه ، تو هم برو"
+      }
+     ]
+    },
+    {
+     "text": "آینه ی قدی ، توش یه مرد پاشیده ی زخمی که زندگیشو قاب کرد و بخشید",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آینه ی قدی ، توش یه مرد پاشیده ی",
+       "carry": true
+      },
+      {
+       "chord": "Gm",
+       "text": "زخمی که زندگیشو قاب کرد و بخشید"
+      }
+     ]
+    },
+    {
+     "text": "تا باشه نزدیکتر به اون ، کسی که عاشقش نموند",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تا باشه"
+      },
+      {
+       "chord": "Dm",
+       "text": "نزدیکتر به اون ،"
+      },
+      {
+       "chord": "Am",
+       "text": "کسی که عاشقش نموند"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "(آسمون ، بذار برات بیارمو ببین چه فصلی دارم و ، خاموش بکن ستارمو)۲",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "(آسمون ، بذار برات"
+      },
+      {
+       "chord": "Am",
+       "text": "بیارمو ببین چه فصلی"
+      },
+      {
+       "chord": "Bb",
+       "text": "دارم و ، خاموش بکن"
+      },
+      {
+       "chord": "Am",
+       "text": "ستارمو)۲"
+      }
+     ]
+    },
+    {
+     "text": "نقاب میزنم ، که حتماً منو گم کنی برو دور دور ، تا راه برگشتنو گم کنی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نقاب میزنم ، که"
+      },
+      {
+       "chord": "Dm",
+       "text": "حتماً منو گم"
+      },
+      {
+       "chord": "Gm",
+       "text": "کنی برو دور"
+      },
+      {
+       "chord": "Dm",
+       "text": "دور ، تا راه برگشتنو گم کنی"
+      }
+     ]
+    },
+    {
+     "text": "کوچه های بن بست، مسیر خاطرات مُردست ببین که جمعه سست بینمون ، کسی نموند جز آسمون",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "کوچه های بن بست، مسیر خاطرات"
+      },
+      {
+       "chord": "Am",
+       "text": "مُردست ببین که"
+      },
+      {
+       "chord": "Gm",
+       "text": "جمعه سست"
+      },
+      {
+       "chord": "Am",
+       "text": "بینمون ، کسی نموند جز آسمون"
+      }
+     ]
+    },
+    {
+     "text": "آسمون ، بذار برات بیارم ...",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آسمون ، بذار برات بیارم ...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "slug": "tg63",
+ "title": "دل نشکن",
+ "artist": "مهدی احمدوند",
+ "titleEn": "دل نشکن",
+ "artistEn": "Mehdi Ahmadvand",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Eb",
+  "F",
+  "Cm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg63/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg63",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-ahmadvand/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg63.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "(دلتنگم — — دل نکن — — غمگینم — — دل نشکن — —",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "(دلتنگم"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "دل نکن"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Eb",
+       "text": "غمگینم"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "دل نشکن"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "دلدارت — — دل گیره — — نباشی — — میمیره ۲) — —",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلدارت"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "دل گیره"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Eb",
+       "text": "نباشی"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "میمیره ۲)"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "(دلگیرم — — یادم باش — — نزدیکم — — باشی کاش — —",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "(دلگیرم"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "یادم باش"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Eb",
+       "text": "نزدیکم"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "باشی کاش"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "غمگینم — — میدونم — — از قلبت — — بیرونم ۲) — —",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "غمگینم"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "میدونم"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Eb",
+       "text": "از قلبت"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "بیرونم ۲)"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

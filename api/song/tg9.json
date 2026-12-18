@@ -1,0 +1,268 @@
+{
+ "slug": "tg9",
+ "title": "حواسم به توئه",
+ "artist": "سون بند",
+ "titleEn": "حواسم به توئه",
+ "artistEn": "Seven Band",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "F",
+  "Dm",
+  "Em",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg9/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg9",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/seven-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg9.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو رو می‌بینم و عشق منو سمتت میکشه بودنت برای من باعث آرامشه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو رو می‌بینم و"
+      },
+      {
+       "chord": "G",
+       "text": "عشق منو"
+      },
+      {
+       "chord": "F",
+       "text": "سمتت میکشه"
+      },
+      {
+       "chord": "Dm",
+       "text": "بودنت برای"
+      },
+      {
+       "chord": "Em",
+       "text": "من باعث"
+      },
+      {
+       "chord": "F",
+       "text": "آرامشه"
+      }
+     ]
+    },
+    {
+     "text": "تو بخندی همه چی با خوشی حل میشه بین ما خوشبختی حرف اول میشه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو بخندی همه چی"
+      },
+      {
+       "chord": "G",
+       "text": "با خوشی"
+      },
+      {
+       "chord": "F",
+       "text": "حل میشه بین"
+      },
+      {
+       "chord": "Dm",
+       "text": "ما خوشبختی"
+      },
+      {
+       "chord": "Em",
+       "text": "حرف اول میشه"
+      }
+     ]
+    },
+    {
+     "text": "من حواسم به توئه دلخوشی‌هام با توئه توی فکرم این روزا فکر فردام با توئه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من حواسم به"
+      },
+      {
+       "chord": "E",
+       "text": "توئه دلخوشی‌هام"
+      },
+      {
+       "chord": "F",
+       "text": "با توئه توی"
+      },
+      {
+       "chord": "Em",
+       "text": "فکرم این"
+      },
+      {
+       "chord": "Dm",
+       "text": "روزا فکر"
+      },
+      {
+       "chord": "E",
+       "text": "فردام با"
+      },
+      {
+       "chord": "Am",
+       "text": "توئه"
+      }
+     ]
+    },
+    {
+     "text": "فکر آرامش تو فکر دنیای توئم وقتی که حرف میزنی محو چشمای توئم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "فکر آرامش تو"
+      },
+      {
+       "chord": "E",
+       "text": "فکر دنیای"
+      },
+      {
+       "chord": "F",
+       "text": "توئم وقتی که"
+      },
+      {
+       "chord": "Dm",
+       "text": "حرف میزنی"
+      },
+      {
+       "chord": "G",
+       "text": "محو چشمای"
+      },
+      {
+       "chord": "Am",
+       "text": "توئم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تو یه حس تازه به شروعی واسم اومدی تا با عشق خودمو بشناسم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو یه حس تازه"
+      },
+      {
+       "chord": "G",
+       "text": "به شروعی"
+      },
+      {
+       "chord": "Dm",
+       "text": "واسم اومدی"
+      },
+      {
+       "chord": "F",
+       "text": "تا با عشق"
+      },
+      {
+       "chord": "Em",
+       "text": "خودمو"
+      },
+      {
+       "chord": "Am",
+       "text": "بشناسم"
+      }
+     ]
+    },
+    {
+     "text": "خنده‌هات تصویر خوبی از هر فصله یه جهان آرامش به نگاهت وصله",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "خنده‌هات تصویر"
+      },
+      {
+       "chord": "G",
+       "text": "خوبی از هر"
+      },
+      {
+       "chord": "Dm",
+       "text": "فصله یه جهان"
+      },
+      {
+       "chord": "F",
+       "text": "آرامش به"
+      },
+      {
+       "chord": "Em",
+       "text": "نگاهت"
+      },
+      {
+       "chord": "E",
+       "text": "وصله"
+      }
+     ]
+    },
+    {
+     "text": "من حواسم به توئه دلخوشی‌هام با توئه توی فکرم این روزا فکر فردام با توئه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من حواسم به توئه"
+      },
+      {
+       "chord": "Am",
+       "text": "دلخوشی‌هام"
+      },
+      {
+       "chord": "G",
+       "text": "با توئه توی فکرم این روزا فکر فردام"
+      },
+      {
+       "chord": "F",
+       "text": "با توئه"
+      }
+     ]
+    },
+    {
+     "text": "فکر آرامش تو فکر دنیای توئم وقتی که حرف میزنی محو چشمای توئم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "فکر آرامش تو فکر"
+      },
+      {
+       "chord": "Am",
+       "text": "دنیای توئم وقتی"
+      },
+      {
+       "chord": "G",
+       "text": "که حرف میزنی محو"
+      },
+      {
+       "chord": "F",
+       "text": "چشمای توئم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "محو چشمای توئم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "محو چشمای توئم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
