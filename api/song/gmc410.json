@@ -1,0 +1,224 @@
+{
+ "slug": "gmc410",
+ "title": "سنگدل",
+ "artist": "فریدون آسرایی",
+ "titleEn": "Sangdel",
+ "artistEn": "Fereydoun Asraei",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Bb",
+  "Am",
+  "Gm",
+  "Gm-D-C",
+  "Am-Dm",
+  "Bb-Am-Dm",
+  "F",
+  "D",
+  "C-Dm",
+  "F-A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc410/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc410",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/fereydoun-asraei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc410.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "کسی که سنگدله شاید یه روزی مهربون بوده ... شکستن اعتمادشو وقتی خیلی جوون بوده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "کسی که سنگدله"
+      },
+      {
+       "chord": "C",
+       "text": "شاید یه روزی مهربون بوده ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "شکستن اعتمادشو"
+      },
+      {
+       "chord": "Am",
+       "text": "وقتی خیلی جوون بوده"
+      }
+     ]
+    },
+    {
+     "text": "هر اندازه که میجنگه بازم حس میکنه بس نیست ... مثل تبعید تنهایی‌ش که منتظره هیچکس نیست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "هر اندازه که میجنگه"
+      },
+      {
+       "chord": "C",
+       "text": "بازم حس میکنه بس نیست ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "مثل تبعید تنهایی‌ش"
+      },
+      {
+       "chord": "Am",
+       "text": "که منتظره"
+      },
+      {
+       "chord": "Dm",
+       "text": "هیچکس نیست"
+      }
+     ]
+    },
+    {
+     "text": "شاید پلای برگشتو خودش عمدا خراب کرده ... هزار بار با سفید باخته سیاهو انتخاب کرده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "شاید پلای برگشتو"
+      },
+      {
+       "chord": "Am",
+       "text": "خودش عمدا خراب کرده ..."
+      },
+      {
+       "chord": "Gm-D-C",
+       "text": "هزار بار با سفید"
+      },
+      {
+       "chord": "C",
+       "text": "باخته"
+      },
+      {
+       "chord": "Am",
+       "text": "سیاهو"
+      },
+      {
+       "chord": "Bb",
+       "text": "انتخاب"
+      },
+      {
+       "chord": "Am-Dm",
+       "text": "کرده"
+      }
+     ]
+    },
+    {
+     "text": "شاید به هرکی دل بسته ازش بدجوری رنجیده ... کسی که سنگدله شاید گذشته‌شو نبخشیده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "شاید به هرکی دل بسته"
+      },
+      {
+       "chord": "Am",
+       "text": "ازش بدجوری رنجیده ..."
+      },
+      {
+       "chord": "Gm-D-C",
+       "text": "کسی که سنگدله"
+      },
+      {
+       "chord": "C",
+       "text": "شاید"
+      },
+      {
+       "chord": "Am",
+       "text": "گذشته‌شو"
+      },
+      {
+       "chord": "Bb-Am-Dm",
+       "text": "نبخشیده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اگه بیرحمه تو حرفاش اگه مه‌گیر و مرموزه ... تو چشماش یه شبه تو شب یه جنگل داره میسوزه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اگه بیرحمه تو حرفاش"
+      },
+      {
+       "chord": "Gm",
+       "text": "اگه مه‌گیر و مرموزه ..."
+      },
+      {
+       "chord": "C",
+       "text": "تو چشماش یه شبه"
+      },
+      {
+       "chord": "F",
+       "text": "تو شب یه"
+      },
+      {
+       "chord": "D",
+       "text": "جنگل"
+      },
+      {
+       "chord": "Gm",
+       "text": "داره"
+      },
+      {
+       "chord": "C-Dm",
+       "text": "میسوزه"
+      }
+     ]
+    },
+    {
+     "text": "بازم فرارش از اینه که معلوم نشه غمگینه ... اونقدر بهش دروغ گفتن به عاشقانه بدبینه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بازم فرارش از اینه"
+      },
+      {
+       "chord": "Am",
+       "text": "که معلوم نشه غمگینه ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "اونقدر بهش دروغ گفتن"
+      },
+      {
+       "chord": "C",
+       "text": "به عاشقانه"
+      },
+      {
+       "chord": "F-A",
+       "text": "بدبینه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «شاید پلای برگشتو»",
+   "lines": [
+    {
+     "text": "شاید پلای برگشتو …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "شاید پلای برگشتو …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

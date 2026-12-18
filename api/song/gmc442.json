@@ -1,0 +1,186 @@
+{
+ "slug": "gmc442",
+ "title": "روز سرد",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Rooze Sard",
+ "artistEn": "Shadmehr Aghili",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "D#m",
+  "B",
+  "G#m",
+  "Bbm-F#",
+  "C#",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc442/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc442",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc442.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "اون روزو می‌بینم، بگردی دنبالم ... بپرسی از همه هنوز دوست دارم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "اون روزو می‌بینم،"
+      },
+      {
+       "chord": "D#m",
+       "text": "بگردی دنبالم ..."
+      },
+      {
+       "chord": "Bbm",
+       "text": "بپرسی از همه"
+      },
+      {
+       "chord": "D#m",
+       "text": "هنوز دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "به این فکر کنم چی موند ازت برام ... به این فکر کنی بدون تو کجام",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "به این فکر کنم"
+      },
+      {
+       "chord": "B",
+       "text": "چی موند ازت برام ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "به این فکر کنی"
+      },
+      {
+       "chord": "Bbm-F#",
+       "text": "بدون تو کجام"
+      }
+     ]
+    },
+    {
+     "text": "نگاه کنی برات چی مونده از شکست ... پل‌هایی که یه شب پشت سرت شکست",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "نگاه کنی برات"
+      },
+      {
+       "chord": "C#",
+       "text": "چی مونده از شکست ..."
+      },
+      {
+       "chord": "B",
+       "text": "پل‌هایی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "یه شب پشت سرت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "شکست"
+      }
+     ]
+    },
+    {
+     "text": "ندونی از خودت کجا فرار کنی ... ندونی با دلت باید چیکار کنی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "ندونی از خودت"
+      },
+      {
+       "chord": "C#",
+       "text": "کجا فرار کنی ..."
+      },
+      {
+       "chord": "B",
+       "text": "ندونی با"
+      },
+      {
+       "chord": "G#m",
+       "text": "دلت باید چیکار"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کنی"
+      }
+     ]
+    },
+    {
+     "text": "به این فکر کنی چجوری برگردی ... بپرسی از خودت کجا گمم کردی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "به این فکر کنی"
+      },
+      {
+       "chord": "B",
+       "text": "چجوری برگردی ..."
+      },
+      {
+       "chord": "C#",
+       "text": "بپرسی از خودت"
+      },
+      {
+       "chord": "G#m",
+       "text": "کجا گمم کردی"
+      }
+     ]
+    },
+    {
+     "text": "شاید یه روز سرد شاید یه نیمه‌شب ... دلت بخواد بشه برگردی به عقب",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "شاید یه روز سرد"
+      },
+      {
+       "chord": "B",
+       "text": "شاید یه نیمه‌شب ..."
+      },
+      {
+       "chord": "C#",
+       "text": "دلت بخواد بشه"
+      },
+      {
+       "chord": "G#m",
+       "text": "برگردی به"
+      },
+      {
+       "chord": "D#m",
+       "text": "عقب"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «نگاه کنی برات»",
+   "lines": [
+    {
+     "text": "نگاه کنی برات …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "نگاه کنی برات …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

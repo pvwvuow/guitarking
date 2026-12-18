@@ -1,0 +1,279 @@
+{
+ "slug": "gmc459",
+ "title": "خسته شدم",
+ "artist": "روزبه بمانی",
+ "titleEn": "Khaste Shodam",
+ "artistEn": "Roozbeh Bemani",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "G#m",
+  "D#m",
+  "D#",
+  "D#m-Bb-G#m",
+  "B",
+  "Bbm-Bbm",
+  "C#",
+  "G#m-G#m",
+  "G#m-Bbm",
+  "Bb",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc459/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc459",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/roozbeh-bemani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc459.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "موندم زخم خوردم از قلبم ... چون نمیشد از عشق برگردم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "موندم زخم خوردم از قلبم ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "چون"
+      },
+      {
+       "chord": "D#m",
+       "text": "نمیشد از"
+      },
+      {
+       "chord": "G#m",
+       "text": "عشق"
+      },
+      {
+       "chord": "D#m",
+       "text": "برگردم"
+      }
+     ]
+    },
+    {
+     "text": "با غرورم یه شهر همدرده ... بس که شعرامو زندگی کردم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "با غرورم یه شهر همدرده ..."
+      },
+      {
+       "chord": "D#m",
+       "text": "بس که"
+      },
+      {
+       "chord": "Bbm",
+       "text": "شعرامو"
+      },
+      {
+       "chord": "D#",
+       "text": "زندگی"
+      },
+      {
+       "chord": "G#m",
+       "text": "کردم"
+      }
+     ]
+    },
+    {
+     "text": "من یه عمره تمام دردامو ... قصه کردم برای یک دنیا",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من یه عمره تمام دردامو ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "قصه"
+      },
+      {
+       "chord": "D#m",
+       "text": "کردم برای"
+      },
+      {
+       "chord": "D#m-Bb-G#m",
+       "text": "یک دنیا"
+      }
+     ]
+    },
+    {
+     "text": "شعر گفتم برای این مردم ... که تو حرفامو بشنوی تنها ، بشنوی تنها",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "شعر گفتم برای این مردم ..."
+      },
+      {
+       "chord": "D#m",
+       "text": "که تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "حرفامو بشنوی"
+      },
+      {
+       "chord": "D#",
+       "text": "تنها ،"
+      },
+      {
+       "chord": "G#m",
+       "text": "بشنوی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تنها"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من از این درد خسته شدم از جنگیدن با قلب خودم ... من با این زخما چه کنم خسته شدم از حال خودم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "من از این درد خسته شدم"
+      },
+      {
+       "chord": "B",
+       "text": "از جنگیدن"
+      },
+      {
+       "chord": "Bbm-Bbm",
+       "text": "با قلب خودم ..."
+      },
+      {
+       "chord": "C#",
+       "text": "من با این"
+      },
+      {
+       "chord": "G#m-G#m",
+       "text": "زخما چه کنم"
+      },
+      {
+       "chord": "C#",
+       "text": "خسته شدم"
+      },
+      {
+       "chord": "B",
+       "text": "از حال"
+      },
+      {
+       "chord": "G#m-Bbm",
+       "text": "خودم"
+      }
+     ]
+    },
+    {
+     "text": "من از این درد خسته شدم از جنگیدن با حس خودم ... من با این رویا چه کنم خسته شدم از دست خودم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "من از این درد خسته شدم"
+      },
+      {
+       "chord": "B",
+       "text": "از جنگیدن"
+      },
+      {
+       "chord": "Bbm-Bbm",
+       "text": "با حس خودم ..."
+      },
+      {
+       "chord": "C#",
+       "text": "من با این"
+      },
+      {
+       "chord": "G#m-G#m",
+       "text": "رویا چه کنم"
+      },
+      {
+       "chord": "C#",
+       "text": "خسته شدم"
+      },
+      {
+       "chord": "B",
+       "text": "از دست"
+      },
+      {
+       "chord": "G#m-Bbm",
+       "text": "خودم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "وقتی چیزی نمیگم از حالم ... میشه حرفام نقطه چین باشه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "وقتی چیزی نمیگم از حالم ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "میشه"
+      },
+      {
+       "chord": "G#m",
+       "text": "حرفام نقطه"
+      },
+      {
+       "chord": "D#m",
+       "text": "چین باشه"
+      }
+     ]
+    },
+    {
+     "text": "گاهی وقتا سکوت میتونه ... بهترین شعر رو زمین باشه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "گاهی وقتا سکوت میتونه ..."
+      },
+      {
+       "chord": "C#",
+       "text": "بهترین"
+      },
+      {
+       "chord": "G#m",
+       "text": "شعر رو"
+      },
+      {
+       "chord": "Bb",
+       "text": "زمین باشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «من از این درد خسته شدم»",
+   "lines": [
+    {
+     "text": "من از این درد خسته شدم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "من از این درد خسته شدم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

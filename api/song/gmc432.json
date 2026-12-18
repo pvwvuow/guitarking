@@ -1,0 +1,233 @@
+{
+ "slug": "gmc432",
+ "title": "بگو ای یار بگو",
+ "artist": "ابی",
+ "titleEn": "Bego Ey Yar Bego",
+ "artistEn": "Ebi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Ab",
+  "Fm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc432/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc432",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ebi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc432.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بگو ای یار بگو ای وفادار بگو ... از سر بلند عشق بر سر دار بگو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بگو ای"
+      },
+      {
+       "chord": "Bb",
+       "text": "یار"
+      },
+      {
+       "chord": "Cm",
+       "text": "بگو ای"
+      },
+      {
+       "chord": "Bb",
+       "text": "وفادار"
+      },
+      {
+       "chord": "Cm",
+       "text": "بگو ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "از سر"
+      },
+      {
+       "chord": "Ab",
+       "text": "بلند عشق"
+      },
+      {
+       "chord": "Bb",
+       "text": "بر سر دار"
+      },
+      {
+       "chord": "Cm",
+       "text": "بگو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بگو از خونه بگو، از گل پونه بگو ... از شب شب‌زده‌ها که نمی‌مونه بگو",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بگو از خونه بگو،"
+      },
+      {
+       "chord": "Fm",
+       "text": "از گل پونه بگو ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "از شب"
+      },
+      {
+       "chord": "Ab",
+       "text": "شب‌زده‌ها که"
+      },
+      {
+       "chord": "Bb",
+       "text": "نمی‌مونه"
+      },
+      {
+       "chord": "Cm",
+       "text": "بگو"
+      }
+     ]
+    },
+    {
+     "text": "بگو از محبوبه‌ها، نسترن‌های بنفش ... سفره‌های بی‌ریا، روی سبزه‌زار فرش",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بگو از محبوبه‌ها،"
+      },
+      {
+       "chord": "Fm",
+       "text": "نسترن‌های بنفش ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "سفره‌های"
+      },
+      {
+       "chord": "Ab",
+       "text": "بی‌ریا،"
+      },
+      {
+       "chord": "Bb",
+       "text": "روی سبزه‌زار"
+      },
+      {
+       "chord": "Cm",
+       "text": "فرش"
+      }
+     ]
+    },
+    {
+     "text": "بگو ای یار بگو، که دلم تنگ شده ... رو زمین جا ندارم، آسمون سنگ شده",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بگو ای یار بگو،"
+      },
+      {
+       "chord": "Bb",
+       "text": "که دلم تنگ شده ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "رو زمین جا ندارم،"
+      },
+      {
+       "chord": "Bb",
+       "text": "آسمون سنگ"
+      },
+      {
+       "chord": "Cm",
+       "text": "شده"
+      }
+     ]
+    },
+    {
+     "text": "بگو از شب کوچه‌ها پرسه‌های بی‌هدف ... کوچه‌باغ انتظار بوی بارون و علف",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بگو از شب کوچه‌ها"
+      },
+      {
+       "chord": "Bb",
+       "text": "پرسه‌های بی‌هدف ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "کوچه‌باغ انتظار"
+      },
+      {
+       "chord": "Bb",
+       "text": "بوی"
+      },
+      {
+       "chord": "Ab",
+       "text": "بارون و"
+      },
+      {
+       "chord": "Cm",
+       "text": "علف"
+      }
+     ]
+    },
+    {
+     "text": "بگو از کلاغ پیر که به خونه نرسید ... از بهار قصه‌ها که سر شاخه تکید",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بگو از کلاغ پیر"
+      },
+      {
+       "chord": "Bb",
+       "text": "که به خونه نرسید ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "از بهار قصه‌ها"
+      },
+      {
+       "chord": "Bb",
+       "text": "که سر"
+      },
+      {
+       "chord": "Ab",
+       "text": "شاخه"
+      },
+      {
+       "chord": "Cm",
+       "text": "تکید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «بگو از خونه بگو»",
+   "lines": [
+    {
+     "text": "بگو از خونه بگو …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "بگو از خونه بگو …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

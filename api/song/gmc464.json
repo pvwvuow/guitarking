@@ -1,0 +1,261 @@
+{
+ "slug": "gmc464",
+ "title": "وارث",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Vares",
+ "artistEn": "Shadmehr Aghili",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Eb",
+  "Bbm",
+  "Db",
+  "Ab",
+  "Cm",
+  "Db-Eb",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc464/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc464",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc464.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "با اینکه تو تقویم من و تو جز زمستون نیست با اینکه زندگی کردن تو این شرایط آسون نیست تو این شرایط آسون نیست",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "با اینکه تو تقویم"
+      },
+      {
+       "chord": "Eb",
+       "text": "من و تو جز زمستون نیست"
+      },
+      {
+       "chord": "Bbm",
+       "text": "با اینکه"
+      },
+      {
+       "chord": "Db",
+       "text": "زندگی کردن"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو این شرایط آسون"
+      },
+      {
+       "chord": "Cm",
+       "text": "نیست"
+      },
+      {
+       "chord": "Eb",
+       "text": "تو این شرایط آسون"
+      },
+      {
+       "chord": "Fm",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "با اینکه آرزوهامون به خواب و رویا محدوده تا میتونی تحمل کن که تا بوده همین بوده که تا بوده همین بوده",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "با اینکه"
+      },
+      {
+       "chord": "Eb",
+       "text": "آرزوهامون"
+      },
+      {
+       "chord": "Db",
+       "text": "به خواب و رویا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "محدوده"
+      },
+      {
+       "chord": "Eb",
+       "text": "تا میتونی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تحمل کن"
+      },
+      {
+       "chord": "Ab",
+       "text": "که تا بوده همین"
+      },
+      {
+       "chord": "Cm",
+       "text": "بوده"
+      },
+      {
+       "chord": "Eb",
+       "text": "که تا بوده همین"
+      },
+      {
+       "chord": "Fm",
+       "text": "بوده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من و تو زنده موندیم و به سختی زندگی کردیم گذشته حال و آینده من و تو وارث دردیم من و تو وارث دردیم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من و تو زنده موندیم و"
+      },
+      {
+       "chord": "Cm",
+       "text": "به سختی زندگی کردیم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "گذشته حال و آینده"
+      },
+      {
+       "chord": "Eb",
+       "text": "من و تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "وارث دردیم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من و تو وارث"
+      },
+      {
+       "chord": "Fm",
+       "text": "دردیم"
+      }
+     ]
+    },
+    {
+     "text": "من و تو زنده موندیم و به سختی زندگی کردیم واسه یه لحظه آرامش ما هر کاری کردیم ما هر کاری کردیم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من و تو زنده موندیم و"
+      },
+      {
+       "chord": "Cm",
+       "text": "به سختی زندگی کردیم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "واسه یه لحظه آرامش"
+      },
+      {
+       "chord": "Eb",
+       "text": "ما هر کاری"
+      },
+      {
+       "chord": "Ab",
+       "text": "کردیم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "ما هر کاری"
+      },
+      {
+       "chord": "Fm",
+       "text": "کردیم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "با اینکه بغضمون کهنه‌ست با اینکه سفرمون پر نیست با اینکه خستگی‌هامون قابل تصور نیست",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "با اینکه بغضمون کهنه‌ست"
+      },
+      {
+       "chord": "Fm",
+       "text": "با اینکه سفرمون پر نیست"
+      },
+      {
+       "chord": "Bbm",
+       "text": "با اینکه خستگی‌هامون"
+      },
+      {
+       "chord": "Db",
+       "text": "قابل تصور"
+      },
+      {
+       "chord": "Fm",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "با اینکه تو شبامون نشونی از جوانی نیست تا میتونی تحمل کن که خورشید اتفاقی نیست",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "با اینکه تو شبامون"
+      },
+      {
+       "chord": "Fm",
+       "text": "نشونی از جوانی نیست"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تا میتونی"
+      },
+      {
+       "chord": "Db",
+       "text": "تحمل کن"
+      },
+      {
+       "chord": "Db-Eb",
+       "text": "که خورشید"
+      },
+      {
+       "chord": "Fm",
+       "text": "اتفاقی نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «من و تو زنده موندیم»",
+   "lines": [
+    {
+     "text": "من و تو زنده موندیم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "من و تو زنده موندیم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

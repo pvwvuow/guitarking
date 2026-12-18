@@ -1,0 +1,204 @@
+{
+ "slug": "gmc477",
+ "title": "معما",
+ "artist": "معین",
+ "titleEn": "Moamma",
+ "artistEn": "Moein",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "G#m",
+  "C#",
+  "F#",
+  "B",
+  "A#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc477/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc477",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/moein/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc477.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تن رود همهمه‌ی آب من پر از وسوسه‌ی خواب واسه رویای رسیدن منه بی‌حوصله بی‌تاب",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تن رود همهمه‌ی آب من پر از وسوسه‌ی"
+      },
+      {
+       "chord": "G#m",
+       "text": "خواب"
+      },
+      {
+       "chord": "C#",
+       "text": "واسه رویای رسیدن منه"
+      },
+      {
+       "chord": "F#",
+       "text": "بی‌حوصله"
+      },
+      {
+       "chord": "D#m",
+       "text": "بی‌تاب"
+      }
+     ]
+    },
+    {
+     "text": "میونه باور و تردید میونه عشق و معما با تو هر نفس غنیمت با تو هر لحظه یه دنیا",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "میونه باور و تردید میونه عشق و"
+      },
+      {
+       "chord": "G#m",
+       "text": "معما"
+      },
+      {
+       "chord": "C#",
+       "text": "با تو هر نفس غنیمت با تو هر لحظه"
+      },
+      {
+       "chord": "F#",
+       "text": "یه"
+      },
+      {
+       "chord": "D#m",
+       "text": "دنیا"
+      }
+     ]
+    },
+    {
+     "text": "با تو پر شور و نشاطم تو هیاهوی نگاتم تو یه آوازه قشنگی من تو آهنگه صداتم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "با تو پر شور و نشاطم تو"
+      },
+      {
+       "chord": "B",
+       "text": "هیاهوی"
+      },
+      {
+       "chord": "G#m",
+       "text": "نگاتم"
+      },
+      {
+       "chord": "C#",
+       "text": "تو یه آوازه قشنگی من تو"
+      },
+      {
+       "chord": "F#",
+       "text": "آهنگه"
+      },
+      {
+       "chord": "D#m",
+       "text": "صداتم"
+      }
+     ]
+    },
+    {
+     "text": "مثله خنده رو لباتم مثله اشک رو گونه هاتم تو رو می‌بوسم و انگار شاعره شعره چشاتم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "مثله خنده رو لباتم مثله اشک رو"
+      },
+      {
+       "chord": "B",
+       "text": "گونه"
+      },
+      {
+       "chord": "G#m",
+       "text": "هاتم"
+      },
+      {
+       "chord": "C#",
+       "text": "تو رو می‌بوسم و انگار شاعره"
+      },
+      {
+       "chord": "F#",
+       "text": "شعره"
+      },
+      {
+       "chord": "D#m",
+       "text": "چشاتم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دشت پونه‌های وحشی رنگ التماس و خواهش موج خاکستری باد شعله‌ی گرم نوازش",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دشت پونه‌های وحشی رنگ"
+      },
+      {
+       "chord": "B",
+       "text": "التماس و"
+      },
+      {
+       "chord": "C#",
+       "text": "خواهش موج خاکستری باد"
+      },
+      {
+       "chord": "A#m",
+       "text": "شعله‌ی"
+      },
+      {
+       "chord": "B",
+       "text": "گرم"
+      },
+      {
+       "chord": "D#m",
+       "text": "نوازش"
+      }
+     ]
+    },
+    {
+     "text": "بیا گلواژه‌ی عشقو با تو همصدا بخونم تو رو دوس دارم و ای کاش تا ابد با تو بمونم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "بیا گلواژه‌ی عشقو با تو"
+      },
+      {
+       "chord": "B",
+       "text": "همصدا"
+      },
+      {
+       "chord": "C#",
+       "text": "بخونم تو رو دوس دارم و ای"
+      },
+      {
+       "chord": "A#m",
+       "text": "کاش"
+      },
+      {
+       "chord": "B",
+       "text": "تا ابد با تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "بمونم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

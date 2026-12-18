@@ -1,0 +1,206 @@
+{
+ "slug": "gmc475",
+ "title": "بعد تو",
+ "artist": "احسان خواجه‌امیری",
+ "titleEn": "Baad To",
+ "artistEn": "Ehsan Khajeh Amiri",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "E",
+  "G#m",
+  "Bm",
+  "Am",
+  "C#m",
+  "A",
+  "B",
+  "A-G#m-C#m",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc475/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc475",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ehsan-khajeh-amiri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc475.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بعد تو هوای هر روز من غریبه حال پاییزو داره",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "بعد تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "هوای هر روز من"
+      },
+      {
+       "chord": "Bm",
+       "text": "غریبه"
+      },
+      {
+       "chord": "Am",
+       "text": "حال پاییزو"
+      },
+      {
+       "chord": "E",
+       "text": "داره"
+      }
+     ]
+    },
+    {
+     "text": "بعد تو محاله بارون یه ریز تمام شب توو اتاقم نباره",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "بعد تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "محاله بارون یه ریز"
+      },
+      {
+       "chord": "Bm",
+       "text": "تمام شب"
+      },
+      {
+       "chord": "Am",
+       "text": "توو اتاقم"
+      },
+      {
+       "chord": "E",
+       "text": "نباره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "گریه‌ی هر شب من بی تو دیوونگی نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "گریه‌ی هر"
+      },
+      {
+       "chord": "G#m",
+       "text": "شب من"
+      },
+      {
+       "chord": "A",
+       "text": "بی تو"
+      },
+      {
+       "chord": "B",
+       "text": "دیوونگی"
+      },
+      {
+       "chord": "A-G#m-C#m",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "باشه بد کردم اما حقم این زندگی نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "باشه بد"
+      },
+      {
+       "chord": "G#m",
+       "text": "کردم اما"
+      },
+      {
+       "chord": "A",
+       "text": "حقم این"
+      },
+      {
+       "chord": "B",
+       "text": "زندگی"
+      },
+      {
+       "chord": "A-G#m-C#m",
+       "text": "نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "درد روزای بی تو درد احساس عشقه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "درد روزای بی تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "درد"
+      },
+      {
+       "chord": "B",
+       "text": "احساس"
+      },
+      {
+       "chord": "C#m",
+       "text": "عشقه"
+      }
+     ]
+    },
+    {
+     "text": "بشکن این بغض سختو گریه میراث عشقه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "بشکن این"
+      },
+      {
+       "chord": "A",
+       "text": "بغض سختو"
+      },
+      {
+       "chord": "G#m",
+       "text": "گریه"
+      },
+      {
+       "chord": "B",
+       "text": "میراث"
+      },
+      {
+       "chord": "C#m",
+       "text": "عشقه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «گریه‌ی هر شب من»",
+   "lines": [
+    {
+     "text": "گریه‌ی هر شب من …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "گریه‌ی هر شب من …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "slug": "gmc486",
+ "title": "کجایی",
+ "artist": "بابک جهانبخش",
+ "titleEn": "Kojaei",
+ "artistEn": "Babak Jahanbakhsh",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bb",
+  "Ab",
+  "Gm",
+  "Fm",
+  "Cm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc486/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc486",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc486.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "از این سخت‌تر نمیشه دوریه ما ... شکسته‌تر نمیشه قلب خستم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "از این سخت‌تر"
+      },
+      {
+       "chord": "Ab",
+       "text": "نمیشه دوریه"
+      },
+      {
+       "chord": "Gm",
+       "text": "ما ... شکسته‌تر"
+      },
+      {
+       "chord": "Bb",
+       "text": "نمیشه"
+      },
+      {
+       "chord": "Ab",
+       "text": "قلب"
+      },
+      {
+       "chord": "Gm",
+       "text": "خستم"
+      }
+     ]
+    },
+    {
+     "text": "نذار باور کنم توی نگاهت ... مثل بازیچه‌ای ساده شکستم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نذار باور"
+      },
+      {
+       "chord": "Ab",
+       "text": "کنم توی"
+      },
+      {
+       "chord": "Bb",
+       "text": "نگاهت ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "مثل بازیچه‌ای"
+      },
+      {
+       "chord": "Fm",
+       "text": "ساده"
+      },
+      {
+       "chord": "Gm",
+       "text": "شکستم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "کجایی کجایی کجایی ... نزار تنها بمونم نزار تنها بمونم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "کجایی"
+      },
+      {
+       "chord": "Gm",
+       "text": "کجایی"
+      },
+      {
+       "chord": "Bb",
+       "text": "کجایی ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "نزار"
+      },
+      {
+       "chord": "Cm",
+       "text": "تنها"
+      },
+      {
+       "chord": "Gm",
+       "text": "بمونم نزار"
+      },
+      {
+       "chord": "Cm",
+       "text": "تنها"
+      },
+      {
+       "chord": "Gm",
+       "text": "بمونم"
+      }
+     ]
+    },
+    {
+     "text": "نمیخوام نمیخوام نمیخوام ... از این دوری بخونم از این دوری بخونم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نمیخوام"
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیخوام"
+      },
+      {
+       "chord": "Bb",
+       "text": "نمیخوام ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "از این"
+      },
+      {
+       "chord": "Cm",
+       "text": "دوری"
+      },
+      {
+       "chord": "Gm",
+       "text": "بخونم از این"
+      },
+      {
+       "chord": "Cm",
+       "text": "دوری"
+      },
+      {
+       "chord": "Gm",
+       "text": "بخونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "چرا چشماتو بستی بریدی دل بریدی ... چرا اشکهای سردم رو ندیدی ندیدی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "چرا"
+      },
+      {
+       "chord": "Gm",
+       "text": "چشماتو بستی"
+      },
+      {
+       "chord": "Fm",
+       "text": "بریدی دل"
+      },
+      {
+       "chord": "Gm",
+       "text": "بریدی ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "چرا اشکهای"
+      },
+      {
+       "chord": "Ab",
+       "text": "سردم رو"
+      },
+      {
+       "chord": "Fm",
+       "text": "ندیدی"
+      },
+      {
+       "chord": "Gm",
+       "text": "ندیدی"
+      }
+     ]
+    },
+    {
+     "text": "چرا ساده گذشتی گذشتی از من و ما ... چرا به این همه تلخی رسیدی رسیدی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "چرا ساده"
+      },
+      {
+       "chord": "Gm",
+       "text": "گذشتی گذشتی"
+      },
+      {
+       "chord": "Fm",
+       "text": "از من و"
+      },
+      {
+       "chord": "Gm",
+       "text": "ما ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "چرا به این"
+      },
+      {
+       "chord": "Ab",
+       "text": "همه تلخی"
+      },
+      {
+       "chord": "Fm",
+       "text": "رسیدی"
+      },
+      {
+       "chord": "Gm",
+       "text": "رسیدی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

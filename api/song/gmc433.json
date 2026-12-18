@@ -1,0 +1,248 @@
+{
+ "slug": "gmc433",
+ "title": "زمستون",
+ "artist": "امیر عظیمی",
+ "titleEn": "Zemestoon",
+ "artistEn": "Amir Azimi",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "C",
+  "F",
+  "Am",
+  "Gm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc433/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc433",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amir-azimi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc433.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "پاییزم انگار از موندن پشیمونه ... یلدا شروع قصه خوب زمستونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "پاییزم انگار از موندن پشیمونه ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "یلدا شروع"
+      },
+      {
+       "chord": "C",
+       "text": "قصه خوب"
+      },
+      {
+       "chord": "F",
+       "text": "زمستونه"
+      }
+     ]
+    },
+    {
+     "text": "قلبی که عاشق شد تو فصل سرد عشق ... از رفتن بارون پاییزی هراسونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "قلبی که عاشق شد تو فصل سرد عشق ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "از رفتن"
+      },
+      {
+       "chord": "C",
+       "text": "بارون پاییزی"
+      },
+      {
+       "chord": "Am",
+       "text": "هراسونه"
+      }
+     ]
+    },
+    {
+     "text": "باید یه حس تازه‌ای ما بین ما باشه ... روزای خوبی بعد از این‌ها پیش رومونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "باید یه حس"
+      },
+      {
+       "chord": "C",
+       "text": "تازه‌ای"
+      },
+      {
+       "chord": "Bb",
+       "text": "ما بین ما"
+      },
+      {
+       "chord": "Am",
+       "text": "باشه ..."
+      },
+      {
+       "chord": "C",
+       "text": "روزای خوبی"
+      },
+      {
+       "chord": "Bb",
+       "text": "بعد از"
+      },
+      {
+       "chord": "Am",
+       "text": "این‌ها پیش"
+      },
+      {
+       "chord": "Gm",
+       "text": "رومونه"
+      }
+     ]
+    },
+    {
+     "text": "آسون نبود اما من بغضم و خوردم ... این سختی‌ها حالا با تو چه آسونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آسون نبود"
+      },
+      {
+       "chord": "C",
+       "text": "اما من"
+      },
+      {
+       "chord": "Bb",
+       "text": "بغضم و"
+      },
+      {
+       "chord": "Am",
+       "text": "خوردم ..."
+      },
+      {
+       "chord": "C",
+       "text": "این سختی‌ها"
+      },
+      {
+       "chord": "Bb",
+       "text": "حالا"
+      },
+      {
+       "chord": "Am",
+       "text": "با تو چه"
+      },
+      {
+       "chord": "Gm",
+       "text": "آسونه"
+      }
+     ]
+    },
+    {
+     "text": "این سختی‌ها حالا با تو چه آسونه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "این سختی‌ها حالا با تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "چه"
+      },
+      {
+       "chord": "Dm",
+       "text": "آسونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "پاییزم انگار از موندن پشیمونه ... یلدا شروع قصه‌ی خوب زمستونه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "پاییزم انگار از"
+      },
+      {
+       "chord": "Bb",
+       "text": "موندن پشیمونه ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "یلدا"
+      },
+      {
+       "chord": "Gm",
+       "text": "شروع"
+      },
+      {
+       "chord": "Bb",
+       "text": "قصه‌ی خوب"
+      },
+      {
+       "chord": "Dm",
+       "text": "زمستونه"
+      }
+     ]
+    },
+    {
+     "text": "پاییز فصل عاشقی بود و نفهمیدی ... این راز پشت تیرگی ابر می مونه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "پاییز فصل عاشقی"
+      },
+      {
+       "chord": "F",
+       "text": "بود و نفهمیدی ..."
+      },
+      {
+       "chord": "Am",
+       "text": "این راز"
+      },
+      {
+       "chord": "Dm",
+       "text": "پشت تیرگی"
+      },
+      {
+       "chord": "Bb",
+       "text": "ابر"
+      },
+      {
+       "chord": "Am",
+       "text": "می"
+      },
+      {
+       "chord": "Dm",
+       "text": "مونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «باید یه حس تازه‌ای»",
+   "lines": [
+    {
+     "text": "باید یه حس تازه‌ای …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "باید یه حس تازه‌ای …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "slug": "gmc436",
+ "title": "غرور",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Ghoroor",
+ "artistEn": "Shadmehr Aghili",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "C",
+  "C-Bm-C",
+  "Am",
+  "Em-C-D"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc436/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc436",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc436.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من دلم با موندنه که ادامه میدمت... تو به چی شک داری اینجوری نبینمت",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من دلم با موندنه"
+      },
+      {
+       "chord": "D",
+       "text": "که ادامه میدمت..."
+      },
+      {
+       "chord": "C",
+       "text": "تو به چی شک داری اینجوری"
+      },
+      {
+       "chord": "D",
+       "text": "نبینمت"
+      }
+     ]
+    },
+    {
+     "text": "میتونیم برگردیم اگه این راه بده... اگه نه تا پیشمی به دلت بد راه ندم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "میتونیم برگردیم"
+      },
+      {
+       "chord": "D",
+       "text": "اگه این راه بده..."
+      },
+      {
+       "chord": "C",
+       "text": "اگه نه تا پیشمی به دلت بد راه"
+      },
+      {
+       "chord": "D",
+       "text": "ندم"
+      }
+     ]
+    },
+    {
+     "text": "مثل هر رابطه‌ای نه سیاه بود نه سفید ... اما این علاقه رو چجوری میشه ندید",
+     "segments": [
+      {
+       "chord": "C-Bm-C",
+       "text": "مثل هر رابطه‌ای"
+      },
+      {
+       "chord": "Em",
+       "text": "نه سیاه بود نه سفید ..."
+      },
+      {
+       "chord": "C",
+       "text": "اما این علاقه رو"
+      },
+      {
+       "chord": "Am",
+       "text": "چجوری میشه"
+      },
+      {
+       "chord": "D",
+       "text": "ندید"
+      }
+     ]
+    },
+    {
+     "text": "روی احساسم بهت مگه میشه پا گذاشت ... هیچکی اندازه من موندنو باور نداشت",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "روی احساسم بهت"
+      },
+      {
+       "chord": "C",
+       "text": "مگه میشه پا گذاشت ..."
+      },
+      {
+       "chord": "Am",
+       "text": "هیچکی اندازه من موندنو"
+      },
+      {
+       "chord": "Em-C-D",
+       "text": "باور نداشت"
+      }
+     ]
+    },
+    {
+     "text": "من هنوز کنارتم از دوراهی بگذری ... به تو ثابت میکنم از همه مهم تری",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من هنوز کنارتم"
+      },
+      {
+       "chord": "D",
+       "text": "از دوراهی بگذری ..."
+      },
+      {
+       "chord": "C",
+       "text": "به تو ثابت میکنم از همه مهم"
+      },
+      {
+       "chord": "D",
+       "text": "تری"
+      }
+     ]
+    },
+    {
+     "text": "اگه هر جا بعد از این مطمئن نبینمت ... تو به هر راهی بری من ادامه میدمت",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "اگه هر جا بعد از این"
+      },
+      {
+       "chord": "D",
+       "text": "مطمئن نبینمت ..."
+      },
+      {
+       "chord": "C",
+       "text": "تو به هر راهی بری من ادامه"
+      },
+      {
+       "chord": "D",
+       "text": "میدمت"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

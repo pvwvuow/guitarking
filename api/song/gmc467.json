@@ -1,0 +1,118 @@
+{
+ "slug": "gmc467",
+ "title": "کویر",
+ "artist": "محسن یگانه",
+ "titleEn": "Kavir",
+ "artistEn": "Mohsen Yeganeh",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "A",
+  "Em",
+  "F#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc467/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc467",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohsen-yeganeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc467.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو رویای یه دریا تو سرت بود، دلم دریا شد و رفتی ندیدی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو رویای یه دریا تو سرت بود، دلم دریا شد و رفتی ندیدی"
+      }
+     ]
+    },
+    {
+     "text": "تو رفتی مرد بارونو بگیر، تو رفتی و به دریا نرسیدی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "تو رفتی مرد بارونو بگیر،"
+      },
+      {
+       "chord": "Em",
+       "text": "تو رفتی و به دریا"
+      },
+      {
+       "chord": "A",
+       "text": "نرسیدی"
+      }
+     ]
+    },
+    {
+     "text": "کسی از خلوتم چیزی ندیده، کویر از خلوتش بیرون نمیره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "کسی از خلوتم چیزی ندیده،"
+      },
+      {
+       "chord": "F#m",
+       "text": "کویر از خلوتش بیرون نمیره"
+      }
+     ]
+    },
+    {
+     "text": "کویر رویای دریا تو سرش نیست، کویر تا آخر قصه کویره",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "کویر رویای دریا تو سرش نیست،"
+      },
+      {
+       "chord": "Em",
+       "text": "کویر تا آخر قصه"
+      },
+      {
+       "chord": "Bm",
+       "text": "کویره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "نه کوهی دورمه تا کم بیام، بهش تکیه کنم آروم بگیرم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "نه کوهی دورمه تا کم بیام، بهش تکیه کنم آروم بگیرم"
+      }
+     ]
+    },
+    {
+     "text": "نه دریا دورمه تا غرق من شه، نه ساحل می‌شم اون‌جور نمی‌میرم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نه دریا دورمه تا غرق من شه،"
+      },
+      {
+       "chord": "Em",
+       "text": "نه ساحل می‌شم اون‌جور"
+      },
+      {
+       "chord": "A",
+       "text": "نمی‌میرم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

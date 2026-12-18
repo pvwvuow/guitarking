@@ -1,0 +1,124 @@
+{
+ "slug": "gmc481",
+ "title": "دیگه دیره",
+ "artist": "شهاب مظفری",
+ "titleEn": "Dige Dire",
+ "artistEn": "Shahab Mozaffari",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Dm",
+  "F",
+  "Eb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc481/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc481",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shahab-mozaffari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc481.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "همه میگن تو بدی نمیدونی قدرمو ... اگه بخورم زمین نمیگیری دستمو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "همه میگن تو بدی نمیدونی"
+      },
+      {
+       "chord": "Dm",
+       "text": "قدرمو ... اگه بخورم"
+      },
+      {
+       "chord": "Gm",
+       "text": "زمین نمیگیری"
+      },
+      {
+       "chord": "Dm",
+       "text": "دستمو"
+      }
+     ]
+    },
+    {
+     "text": "همه میگن که چشات خیلی بی‌معرفته ... میگن که خواستن تو آخر حماقته",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "همه میگن که چشات خیلی"
+      },
+      {
+       "chord": "Eb",
+       "text": "بی‌معرفته ... میگن"
+      },
+      {
+       "chord": "F",
+       "text": "که خواستن تو آخر"
+      },
+      {
+       "chord": "Eb",
+       "text": "حماقته"
+      }
+     ]
+    },
+    {
+     "text": "نمیدونی تو شدی پاک ثابت دلم ... برا این حرفا دیگه نه نمیتونم برم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نمیدونی تو شدی پاک"
+      },
+      {
+       "chord": "Dm",
+       "text": "ثابت دلم ... برا این حرفا"
+      },
+      {
+       "chord": "Gm",
+       "text": "دیگه نه نمیتونم"
+      },
+      {
+       "chord": "Dm",
+       "text": "برم"
+      }
+     ]
+    },
+    {
+     "text": "نداره حرف اونا دیگه تاثیری رو من ... بذار خیس باشه چشام تو فقط برام بخند",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "نداره حرف اونا دیگه"
+      },
+      {
+       "chord": "Eb",
+       "text": "تاثیری رو من ... بذار"
+      },
+      {
+       "chord": "F",
+       "text": "خیس باشه چشام تو فقط برام"
+      },
+      {
+       "chord": "Eb",
+       "text": "بخند"
+      }
+     ]
+    },
+    {
+     "text": "تو فقط برام بخند",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو فقط برام بخند"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

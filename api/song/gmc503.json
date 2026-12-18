@@ -1,0 +1,172 @@
+{
+ "slug": "gmc503",
+ "title": "فقط با تو عشقم",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Faghat Ba To Eshgham",
+ "artistEn": "Shadmehr Aghili",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "F#",
+  "D#m",
+  "Ab",
+  "C#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc503/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc503",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc503.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دست منه توی دستاتو سهم منه همه دنیاتو جون منی می مونم با تو",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دست منه توی"
+      },
+      {
+       "chord": "F#",
+       "text": "دستاتو سهم منه"
+      },
+      {
+       "chord": "D#m",
+       "text": "همه دنیاتو جون منی می"
+      },
+      {
+       "chord": "Ab",
+       "text": "مونم با تو"
+      }
+     ]
+    },
+    {
+     "text": "هرشب تو خوابمی رویاتو بگو به خود من حرفاتو می دونی نمی گیرن جاتو",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "هرشب تو خوابمی"
+      },
+      {
+       "chord": "F#",
+       "text": "رویاتو بگو به خود من"
+      },
+      {
+       "chord": "D#m",
+       "text": "حرفاتو می دونی نمی"
+      },
+      {
+       "chord": "Ab",
+       "text": "گیرن جاتو"
+      }
+     ]
+    },
+    {
+     "text": "فقط باتو عشقم ، می تونم آروم شم ... بازم مثل هرشب ، بیا تو آغوشم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "فقط باتو"
+      },
+      {
+       "chord": "D#m",
+       "text": "عشقم ، می تونم"
+      },
+      {
+       "chord": "Ab",
+       "text": "آروم شم ... بازم مثل"
+      },
+      {
+       "chord": "C#",
+       "text": "هرشب ، بیا تو آغوشم"
+      }
+     ]
+    },
+    {
+     "text": "رو هرکی به جز تو ، چشامو می بندم ... (تورو میبینم تو آیندم)",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "رو هرکی به جز"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو ، چشامو می"
+      },
+      {
+       "chord": "Ab",
+       "text": "بندم ... (تورو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میبینم تو آیندم)"
+      }
+     ]
+    },
+    {
+     "text": "وقتی که پیشمی خوشحالم ، عشق اومده با تو دنبالم ، چه سال خوبیه امسالم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "وقتی که پیشمی"
+      },
+      {
+       "chord": "F#",
+       "text": "خوشحالم ، عشق"
+      },
+      {
+       "chord": "D#m",
+       "text": "اومده با تو دنبالم ، چه"
+      },
+      {
+       "chord": "Ab",
+       "text": "سال خوبیه امسالم"
+      }
+     ]
+    },
+    {
+     "text": "عشق تو رو تا دلم فهمید زندگی واسه ی من خندید خوشبختی بارون شد و بارید",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "عشق تو رو تا دلم"
+      },
+      {
+       "chord": "F#",
+       "text": "فهمید زندگی واسه ی من"
+      },
+      {
+       "chord": "D#m",
+       "text": "خندید خوشبختی"
+      },
+      {
+       "chord": "Ab",
+       "text": "بارون شد و بارید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «فقط باتو عشقم»",
+   "lines": [
+    {
+     "text": "فقط باتو عشقم ...",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "فقط باتو عشقم ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

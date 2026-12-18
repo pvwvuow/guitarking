@@ -1,0 +1,226 @@
+{
+ "slug": "gmc419",
+ "title": "یکی شبیه تو",
+ "artist": "مجتبی کبیری",
+ "titleEn": "Yeki Shabihe To",
+ "artistEn": "Mojtaba Kabiri",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "E",
+  "B",
+  "G#m",
+  "F#m",
+  "A",
+  "B-C#m",
+  "G#",
+  "A-F#m-G#",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc419/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc419",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mojtaba-kabiri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc419.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یکی به جای تو کنارمه یکی که وابسته شدم بهش ... نمیدونه چقدر دوسش دارم امروز و فرداست که بگم بهش",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "یکی به جای تو کنارمه"
+      },
+      {
+       "chord": "E",
+       "text": "یکی که"
+      },
+      {
+       "chord": "B",
+       "text": "وابسته شدم بهش ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "نمیدونه"
+      },
+      {
+       "chord": "C#m",
+       "text": "چقدر دوسش دارم"
+      },
+      {
+       "chord": "E",
+       "text": "امروز و"
+      },
+      {
+       "chord": "B",
+       "text": "فرداست که"
+      },
+      {
+       "chord": "G#m",
+       "text": "بگم"
+      },
+      {
+       "chord": "C#m",
+       "text": "بهش"
+      }
+     ]
+    },
+    {
+     "text": "یه کم شبیهته صدای پاش حتی مثل تو حرف میزنه ... شاید نخوای باور کنی ولی انگاری همزاد تو با منه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "یه کم شبیهته"
+      },
+      {
+       "chord": "E",
+       "text": "صدای پاش"
+      },
+      {
+       "chord": "B",
+       "text": "حتی مثل تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "حرف میزنه ..."
+      },
+      {
+       "chord": "C#m",
+       "text": "شاید نخوای باور"
+      },
+      {
+       "chord": "E",
+       "text": "کنی ولی"
+      },
+      {
+       "chord": "B",
+       "text": "انگاری همزاد"
+      },
+      {
+       "chord": "F#m",
+       "text": "تو با"
+      },
+      {
+       "chord": "C#m",
+       "text": "منه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "اگه هواشو دارم و سر به سرش میذارم ... فقط به خاطر توئه بهش علاقه دارم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "اگه هواشو دارم و"
+      },
+      {
+       "chord": "B",
+       "text": "سر به سرش میذارم ..."
+      },
+      {
+       "chord": "A",
+       "text": "فقط به خاطر توئه"
+      },
+      {
+       "chord": "E",
+       "text": "بهش علاقه"
+      },
+      {
+       "chord": "B-C#m",
+       "text": "دارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بهم علاقه داره مثل تو مراقب منه تو زندگی ... مثل تو کم حرف و خجالتی مثل تو همراه همیشگی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "بهم علاقه داره"
+      },
+      {
+       "chord": "G#",
+       "text": "مثل تو مراقب"
+      },
+      {
+       "chord": "A",
+       "text": "منه تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "زندگی ..."
+      },
+      {
+       "chord": "G#",
+       "text": "مثل تو کم"
+      },
+      {
+       "chord": "C#m",
+       "text": "حرف و خجالتی"
+      },
+      {
+       "chord": "G#",
+       "text": "مثل تو همراه"
+      },
+      {
+       "chord": "A-F#m-G#",
+       "text": "همیشگی"
+      }
+     ]
+    },
+    {
+     "text": "اگه دلم میخوادش دنیام شده نگاهش ... فقط به خاطر توئه موندم هنوز کنارش",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "اگه دلم میخوادش دنیام شده نگاهش ..."
+      },
+      {
+       "chord": "C#m",
+       "text": "فقط به خاطر توئه"
+      },
+      {
+       "chord": "E",
+       "text": "موندم هنوز"
+      },
+      {
+       "chord": "B-C#m",
+       "text": "کنارش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «اگه هواشو دارم»",
+   "lines": [
+    {
+     "text": "اگه هواشو دارم و سر به سرش میذارم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "اگه هواشو دارم و سر به سرش میذارم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

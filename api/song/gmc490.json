@@ -1,0 +1,299 @@
+{
+ "slug": "gmc490",
+ "title": "تنهایی بی‌رحمه",
+ "artist": "مهدی یغمایی",
+ "titleEn": "Tanhaei Birahme",
+ "artistEn": "Mehdi Yaghmaei",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Eb",
+  "F",
+  "Dm",
+  "Cm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc490/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc490",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-yaghmaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc490.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "با گریه می خوابم بدجوری بی تابم تنهایی بی رحمه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "با گریه می"
+      },
+      {
+       "chord": "Eb",
+       "text": "خوابم بدجوری"
+      },
+      {
+       "chord": "F",
+       "text": "بی تابم"
+      },
+      {
+       "chord": "Dm",
+       "text": "تنهایی"
+      },
+      {
+       "chord": "Gm",
+       "text": "بی رحمه"
+      }
+     ]
+    },
+    {
+     "text": "دلتنگ بارونم حال منو تنها اونه کی می فهمه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دلتنگ"
+      },
+      {
+       "chord": "Eb",
+       "text": "بارونم حال"
+      },
+      {
+       "chord": "F",
+       "text": "منو تنها"
+      },
+      {
+       "chord": "Dm",
+       "text": "اونه"
+      },
+      {
+       "chord": "Gm",
+       "text": "کی می فهمه"
+      }
+     ]
+    },
+    {
+     "text": "تو این شب برفی این خونه با یک شمع روشن نمی مونه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو این شب"
+      },
+      {
+       "chord": "Eb",
+       "text": "برفی این خونه"
+      },
+      {
+       "chord": "F",
+       "text": "با یک شمع"
+      },
+      {
+       "chord": "Dm",
+       "text": "روشن نمی"
+      },
+      {
+       "chord": "Eb",
+       "text": "مونه"
+      }
+     ]
+    },
+    {
+     "text": "از شاخه ی تنها چیزی نمی مونه حق با زمستونه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "از شاخه ی تنها"
+      },
+      {
+       "chord": "Eb",
+       "text": "چیزی نمی مونه"
+      },
+      {
+       "chord": "Dm",
+       "text": "حق با"
+      },
+      {
+       "chord": "Gm",
+       "text": "زمستونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تنهایی ام با من بدجوری درگیره اونه که واسه من تصمیم می گیره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تنهایی ام با من"
+      },
+      {
+       "chord": "Cm",
+       "text": "بدجوری درگیره"
+      },
+      {
+       "chord": "Gm",
+       "text": "اونه که واسه من"
+      },
+      {
+       "chord": "F",
+       "text": "تصمیم می"
+      },
+      {
+       "chord": "Dm",
+       "text": "گیره"
+      }
+     ]
+    },
+    {
+     "text": "بی تو روی لبهام لبخند سردباره این خونه عطرت رو از من طلب داره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بی تو روی لبهام"
+      },
+      {
+       "chord": "F",
+       "text": "لبخند سردباره"
+      },
+      {
+       "chord": "Eb",
+       "text": "این خونه"
+      },
+      {
+       "chord": "F",
+       "text": "عطرت رو از من طلب"
+      },
+      {
+       "chord": "Gm",
+       "text": "داره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اینجا یکی هر شب با اشک هم بغضه با گریه مانوسه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اینجا یکی"
+      },
+      {
+       "chord": "Eb",
+       "text": "هر شب با اشک"
+      },
+      {
+       "chord": "F",
+       "text": "هم بغضه"
+      },
+      {
+       "chord": "Dm",
+       "text": "با گریه"
+      },
+      {
+       "chord": "Gm",
+       "text": "مانوسه"
+      }
+     ]
+    },
+    {
+     "text": "بیداره اما اون هی خواب می بینه درگیره کابوسه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بیداره"
+      },
+      {
+       "chord": "Eb",
+       "text": "اما اون هی"
+      },
+      {
+       "chord": "F",
+       "text": "خواب می بینه"
+      },
+      {
+       "chord": "Dm",
+       "text": "درگیره"
+      },
+      {
+       "chord": "Gm",
+       "text": "کابوسه"
+      }
+     ]
+    },
+    {
+     "text": "دلگیرم از دنیا دنیایی که با من بی پرده صحبت کرد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دلگیرم از دنیا"
+      },
+      {
+       "chord": "Eb",
+       "text": "دنیایی که با من"
+      },
+      {
+       "chord": "F",
+       "text": "بی پرده"
+      },
+      {
+       "chord": "Dm",
+       "text": "صحبت"
+      },
+      {
+       "chord": "Eb",
+       "text": "کرد"
+      }
+     ]
+    },
+    {
+     "text": "قلبم به تنهایی عادت نداشت اما آروم عادت کرد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "قلبم به تنهایی"
+      },
+      {
+       "chord": "Eb",
+       "text": "عادت نداشت اما"
+      },
+      {
+       "chord": "Dm",
+       "text": "آروم عادت"
+      },
+      {
+       "chord": "Gm",
+       "text": "کرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «تنهایی ام با من»",
+   "lines": [
+    {
+     "text": "تنهایی ام با من …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "تنهایی ام با من …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

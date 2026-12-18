@@ -1,0 +1,274 @@
+{
+ "slug": "gmc49",
+ "title": "حق میدم",
+ "artist": "علی منتظری",
+ "titleEn": "Hagh Midam",
+ "artistEn": "Ali Montazeri",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "G#m",
+  "B",
+  "A",
+  "F#m",
+  "E",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc49/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc49",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-montazeri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc49.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "حق میدم من بهت حق میدم تو یه عمری عاشقم بودی بهت بد کردم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "حق میدم من بهت"
+      },
+      {
+       "chord": "G#m",
+       "text": "حق میدم"
+      },
+      {
+       "chord": "B",
+       "text": "تو یه عمری"
+      },
+      {
+       "chord": "A",
+       "text": "عاشقم بودی"
+      },
+      {
+       "chord": "F#m",
+       "text": "بهت بد کردم"
+      }
+     ]
+    },
+    {
+     "text": "تو میخواستی بری اما راهت و سد کردم اما حالا که تو رفتی بهت عادت کردم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو میخواستی"
+      },
+      {
+       "chord": "B",
+       "text": "بری اما"
+      },
+      {
+       "chord": "A",
+       "text": "راهت و"
+      },
+      {
+       "chord": "G#m",
+       "text": "سد کردم"
+      },
+      {
+       "chord": "E",
+       "text": "اما حالا که"
+      },
+      {
+       "chord": "F#m",
+       "text": "تو رفتی بهت"
+      },
+      {
+       "chord": "C#m",
+       "text": "عادت کردم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تو رو... به هرکی میپرستی قسم یه کاری کن فراموشت کنم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "تو رو..."
+      },
+      {
+       "chord": "F#m",
+       "text": "به هرکی"
+      },
+      {
+       "chord": "B",
+       "text": "میپرستی"
+      },
+      {
+       "chord": "E",
+       "text": "قسم"
+      },
+      {
+       "chord": "A",
+       "text": "یه کاری کن"
+      },
+      {
+       "chord": "G#m",
+       "text": "فراموشت"
+      },
+      {
+       "chord": "F#m",
+       "text": "کنم"
+      }
+     ]
+    },
+    {
+     "text": "باید که ترک آغوشت کنم",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "باید که"
+      },
+      {
+       "chord": "F#m",
+       "text": "ترک آغوشت"
+      },
+      {
+       "chord": "G#m",
+       "text": "کنم"
+      }
+     ]
+    },
+    {
+     "text": "تو رو... به خاطرات تلخمون قسم یه کاری کن فراموشت کنم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "تو رو..."
+      },
+      {
+       "chord": "F#m",
+       "text": "به خاطرات"
+      },
+      {
+       "chord": "B",
+       "text": "تلخمون"
+      },
+      {
+       "chord": "E",
+       "text": "قسم"
+      },
+      {
+       "chord": "A",
+       "text": "یه کاری کن"
+      },
+      {
+       "chord": "G#m",
+       "text": "فراموشت"
+      },
+      {
+       "chord": "F#m",
+       "text": "کنم"
+      }
+     ]
+    },
+    {
+     "text": "باید که ترک آغوشت کنم",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "باید که"
+      },
+      {
+       "chord": "F#m",
+       "text": "ترک آغوشت"
+      },
+      {
+       "chord": "G#m",
+       "text": "کنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "حق میدم من بهت حق میدم تو یه عمری پای حرفای دروغم موندی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "حق میدم من بهت"
+      },
+      {
+       "chord": "G#m",
+       "text": "حق میدم"
+      },
+      {
+       "chord": "B",
+       "text": "تو یه عمری"
+      },
+      {
+       "chord": "A",
+       "text": "پای حرفای"
+      },
+      {
+       "chord": "F#m",
+       "text": "دروغم موندی"
+      }
+     ]
+    },
+    {
+     "text": "تو که حتی یه دفعه قلب منو نشکوندی تو که توی خاطرات لعنتیم جا موندی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو که حتی"
+      },
+      {
+       "chord": "B",
+       "text": "یه دفعه"
+      },
+      {
+       "chord": "A",
+       "text": "قلب منو"
+      },
+      {
+       "chord": "G#m",
+       "text": "نشکوندی"
+      },
+      {
+       "chord": "E",
+       "text": "تو که توی"
+      },
+      {
+       "chord": "F#m",
+       "text": "خاطرات لعنتیم"
+      },
+      {
+       "chord": "C#m",
+       "text": "جا موندی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار همخوان",
+   "lines": [
+    {
+     "text": "تو رو... به هرکی میپرستی قسم...",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "تو رو... به هرکی میپرستی قسم..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

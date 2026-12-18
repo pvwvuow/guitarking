@@ -1,0 +1,250 @@
+{
+ "slug": "gmc493",
+ "title": "عمر لعنتی",
+ "artist": "پویا بیاتی",
+ "titleEn": "Omre Lanati",
+ "artistEn": "Pouya Bayati",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "A",
+  "Bm",
+  "E",
+  "D",
+  "C#m",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc493/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc493",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/pouya-bayati/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc493.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دردی که تو قلبمه گریه هم براش کمه ... به کی بگم که تو دلم یه عالمه غمه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دردی که تو قلبمه"
+      },
+      {
+       "chord": "A",
+       "text": "گریه هم براش کمه ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "به کی بگم که تو دلم"
+      },
+      {
+       "chord": "E",
+       "text": "یه عالمه غمه"
+      }
+     ]
+    },
+    {
+     "text": "کی بگیره دستمو وقتی خیلی خستمو ... نمی شنوه صدای این دل شکستمو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "کی بگیره"
+      },
+      {
+       "chord": "E",
+       "text": "دستمو وقتی"
+      },
+      {
+       "chord": "A",
+       "text": "خیلی خستمو ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "نمی شنوه"
+      },
+      {
+       "chord": "D",
+       "text": "صدای این دل"
+      },
+      {
+       "chord": "F#m",
+       "text": "شکستمو"
+      }
+     ]
+    },
+    {
+     "text": "سوت و کور و بی چراغ هر شبو این اتاق ... تو تاریکی چه نزدیکی به من به این اتاق",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "سوت و کور و بی چراغ"
+      },
+      {
+       "chord": "A",
+       "text": "هر شبو این اتاق ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "تو تاریکی چه نزدیکی"
+      },
+      {
+       "chord": "E",
+       "text": "به من به این اتاق"
+      }
+     ]
+    },
+    {
+     "text": "از همیشه بدترم هی میگم برم نرم ... پریشونم نمی دونم چی اومده سرم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "از همیشه"
+      },
+      {
+       "chord": "E",
+       "text": "بدترم هی"
+      },
+      {
+       "chord": "A",
+       "text": "میگم برم نرم ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "پریشونم"
+      },
+      {
+       "chord": "D",
+       "text": "نمی دونم چی"
+      },
+      {
+       "chord": "F#m",
+       "text": "اومده سرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "مگه عمر لعنتی میگذره به راحتی گرفته جونمو بدون تو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "مگه عمر لعنتی"
+      },
+      {
+       "chord": "C#m",
+       "text": "میگذره به راحتی"
+      },
+      {
+       "chord": "Bm",
+       "text": "گرفته جونمو"
+      },
+      {
+       "chord": "E",
+       "text": "بدون تو"
+      }
+     ]
+    },
+    {
+     "text": "من دیگه نمی کشم بیشتر عاشقت بشم نمی تونم دیگه به جون تو",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "من دیگه نمی کشم"
+      },
+      {
+       "chord": "Bm",
+       "text": "بیشتر عاشقت بشم"
+      },
+      {
+       "chord": "F#m",
+       "text": "نمی تونم"
+      },
+      {
+       "chord": "Bm",
+       "text": "دیگه به جون"
+      },
+      {
+       "chord": "D",
+       "text": "تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "آخ چه حس سردیه این دیگه چه دردیه فقط بیار بهم بگو گناه من چیه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "آخ چه حس سردیه این دیگه چه"
+      },
+      {
+       "chord": "F#m",
+       "text": "دردیه فقط"
+      },
+      {
+       "chord": "Bm",
+       "text": "بیار بهم بگو گناه من"
+      },
+      {
+       "chord": "F#m",
+       "text": "چیه"
+      }
+     ]
+    },
+    {
+     "text": "لحظه لحظه شب به شب گریه های بی سبب راضی نشو که زندگیم بسوزه توی تب",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "لحظه لحظه شب به شب"
+      },
+      {
+       "chord": "F#m",
+       "text": "گریه های بی سبب"
+      },
+      {
+       "chord": "Bm",
+       "text": "راضی نشو که"
+      },
+      {
+       "chord": "D",
+       "text": "زندگیم بسوزه"
+      },
+      {
+       "chord": "F#m",
+       "text": "توی تب"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «دردی که تو قلبمه»",
+   "lines": [
+    {
+     "text": "دردی که تو قلبمه …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "دردی که تو قلبمه …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

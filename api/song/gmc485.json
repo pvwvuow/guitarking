@@ -1,0 +1,275 @@
+{
+ "slug": "gmc485",
+ "title": "لعنت",
+ "artist": "امیرعباس گلاب و امین قباد",
+ "titleEn": "Lanat",
+ "artistEn": "Amir Abbas Golab & Amin Ghobad",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F",
+  "G",
+  "Em",
+  "Dm",
+  "Am",
+  "A",
+  "A7",
+  "Am-G-F"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc485/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc485",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amirabbas-golab-amin-ghobad/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc485.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "سفیدی و چشمات سیاه سیاه ... چشام توی شطرنج تو مات شد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "سفیدی و چشمات سیاه"
+      },
+      {
+       "chord": "G",
+       "text": "سیاه ..."
+      },
+      {
+       "chord": "Em",
+       "text": "چشام توی شطرنج تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "مات شد"
+      }
+     ]
+    },
+    {
+     "text": "روزی که موهاتو شرابی زدی ... یکی دائم الخمر موهات شد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "روزی که موهاتو شرابی"
+      },
+      {
+       "chord": "G",
+       "text": "زدی ... یکی"
+      },
+      {
+       "chord": "Em",
+       "text": "دائم الخمر موهات"
+      },
+      {
+       "chord": "Am",
+       "text": "شد"
+      }
+     ]
+    },
+    {
+     "text": "ازت ضربه خوردم هلاکم نکن ... چقد پشت پاتو محکم زدی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "ازت ضربه خوردم هلاکم"
+      },
+      {
+       "chord": "G",
+       "text": "نکن ... چقد"
+      },
+      {
+       "chord": "Em",
+       "text": "پشت پاتو محکم"
+      },
+      {
+       "chord": "Dm",
+       "text": "زدی"
+      }
+     ]
+    },
+    {
+     "text": "هنوز فکر سرگیجه‌های توام ... همون لحظه‌هایی که دورم زدی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "هنوز فکر سرگیجه‌های"
+      },
+      {
+       "chord": "G",
+       "text": "توام ... همون"
+      },
+      {
+       "chord": "Em",
+       "text": "لحظه‌هایی که دورم"
+      },
+      {
+       "chord": "F",
+       "text": "زدی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "لعنت به تنهایی و تنهایی و تنهایی ... لعنت به این سیگار های کنت نعنایی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "لعنت به"
+      },
+      {
+       "chord": "A",
+       "text": "تنهایی و"
+      },
+      {
+       "chord": "A7",
+       "text": "تنهایی و"
+      },
+      {
+       "chord": "Dm",
+       "text": "تنهایی ..."
+      },
+      {
+       "chord": "Am",
+       "text": "لعنت به"
+      },
+      {
+       "chord": "A",
+       "text": "این سیگار"
+      },
+      {
+       "chord": "A7",
+       "text": "های کنت"
+      },
+      {
+       "chord": "Dm",
+       "text": "نعنایی"
+      }
+     ]
+    },
+    {
+     "text": "لعنت به هرکی غیر من باب دل تو بود ... به فندکی که کادوی نا قابل تو بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "لعنت به هرکی غیر من باب دل تو"
+      },
+      {
+       "chord": "Am-G-F",
+       "text": "بود ... به فندکی که"
+      },
+      {
+       "chord": "F",
+       "text": "کادوی نا"
+      },
+      {
+       "chord": "G",
+       "text": "قابل تو"
+      },
+      {
+       "chord": "Am-G-F",
+       "text": "بود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تورو تو کدوم کوچه گم کردم ... بیا بی‌قراریمو سرکوب کن",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تورو تو کدوم کوچه"
+      },
+      {
+       "chord": "G",
+       "text": "گم کردم ... بیا"
+      },
+      {
+       "chord": "Em",
+       "text": "بی‌قراریمو سرکوب"
+      },
+      {
+       "chord": "Dm",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "به سمتم به فکر عقب گرد باش ... من بخت برگشته رو خوب کن",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "به سمتم به فکر عقب"
+      },
+      {
+       "chord": "G",
+       "text": "گرد باش ... من"
+      },
+      {
+       "chord": "Em",
+       "text": "بخت برگشته رو خوب"
+      },
+      {
+       "chord": "Am",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "به دادم برس اعتیادم به تو ... ریه هامو خاکستری میکنه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "به دادم برس اعتیادم"
+      },
+      {
+       "chord": "G",
+       "text": "به تو ... ریه"
+      },
+      {
+       "chord": "Em",
+       "text": "هامو خاکستری"
+      },
+      {
+       "chord": "Dm",
+       "text": "میکنه"
+      }
+     ]
+    },
+    {
+     "text": "کدوم خونه دیوونگیه منو ... یه شب پیش تو بستری میکنه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "کدوم خونه دیوونگیه"
+      },
+      {
+       "chord": "G",
+       "text": "منو ... یه"
+      },
+      {
+       "chord": "Em",
+       "text": "شب پیش تو بستری"
+      },
+      {
+       "chord": "F",
+       "text": "میکنه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

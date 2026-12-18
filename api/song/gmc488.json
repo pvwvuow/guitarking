@@ -1,0 +1,216 @@
+{
+ "slug": "gmc488",
+ "title": "سخته",
+ "artist": "علی عبدالمالکی",
+ "titleEn": "Sakhte",
+ "artistEn": "Ali Abdolmaleki",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "Bm",
+  "D",
+  "Bm-D-E-F#m-C#m",
+  "C#m-Bm-A-D-E",
+  "E"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc488/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc488",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-abdolmaleki/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc488.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "سخته دلتنگه کسی باشی و اون نه... وقتی که میره تو تنها شی و اون نه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "سخته دلتنگه کسی باشی و اون"
+      },
+      {
+       "chord": "Bm",
+       "text": "نه... وقتی که"
+      },
+      {
+       "chord": "D",
+       "text": "میره تو تنها شی و"
+      },
+      {
+       "chord": "C#m",
+       "text": "اون نه"
+      }
+     ]
+    },
+    {
+     "text": "سخته وقتی که نبودنش عذابه... تو پر از غم‌های دنیا شی و اون نه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "سخته وقتی که نبودنش عذابه..."
+      },
+      {
+       "chord": "Bm",
+       "text": "تو پر از غم‌های"
+      },
+      {
+       "chord": "D",
+       "text": "دنیا شی و"
+      },
+      {
+       "chord": "C#m",
+       "text": "اون نه"
+      }
+     ]
+    },
+    {
+     "text": "سخته سخته سخته",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "سخته"
+      },
+      {
+       "chord": "Bm",
+       "text": "سخته"
+      },
+      {
+       "chord": "C#m",
+       "text": "سخته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "آرزوهای زیادی داشتیم اما ... تو به فکر آرزوهاشی و اون نه",
+     "segments": [
+      {
+       "chord": "Bm-D-E-F#m-C#m",
+       "text": "آرزوهای زیادی داشتیم اما ..."
+      },
+      {
+       "chord": "C#m-Bm-A-D-E",
+       "text": "تو به فکر آرزوهاشی و اون نه"
+      }
+     ]
+    },
+    {
+     "text": "سخته که قدم‌زنون گم بشی و باز ... اطراف اون خونه پیدا شی و اون نه",
+     "segments": [
+      {
+       "chord": "Bm-D-E-F#m-C#m",
+       "text": "سخته که قدم‌زنون گم بشی و باز ..."
+      },
+      {
+       "chord": "C#m-Bm-A-D-E",
+       "text": "اطراف اون خونه پیدا شی و اون نه"
+      }
+     ]
+    },
+    {
+     "text": "سخته آیندتو پاش ببازی اما ... فکر خوشبختیه فرداشی و اون نه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "سخته آیندتو پاش ببازی اما ... فکر"
+      },
+      {
+       "chord": "E",
+       "text": "خوشبختیه فرداشی و"
+      },
+      {
+       "chord": "D",
+       "text": "اون"
+      },
+      {
+       "chord": "Bm",
+       "text": "نه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "یاد لحظه‌های رفتنش بیوفتی ... ببینی خیره به عکساشی و اون نه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "یاد لحظه‌های"
+      },
+      {
+       "chord": "D",
+       "text": "رفتنش بیوفتی ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "ببینی خیره به عکساشی و اون"
+      },
+      {
+       "chord": "E",
+       "text": "نه"
+      }
+     ]
+    },
+    {
+     "text": "سخته وقتی که دلت گیره تو فکری ... تو هنوز منتظرش باشی و اون نه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "سخته وقتی که دلت گیره تو فکری ..."
+      },
+      {
+       "chord": "E",
+       "text": "تو هنوز منتظرش باشی و"
+      },
+      {
+       "chord": "D",
+       "text": "اون"
+      },
+      {
+       "chord": "Bm",
+       "text": "نه"
+      }
+     ]
+    },
+    {
+     "text": "سخته وقتی که باهاش روبرو میشی ... تو فقط محو تماشاشی و اون نه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "سخته وقتی که"
+      },
+      {
+       "chord": "D",
+       "text": "باهاش روبرو میشی ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "تو فقط محو"
+      },
+      {
+       "chord": "E",
+       "text": "تماشاشی و اون"
+      },
+      {
+       "chord": "C#m",
+       "text": "نه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

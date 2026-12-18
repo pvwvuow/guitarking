@@ -1,0 +1,244 @@
+{
+ "slug": "gmc431",
+ "title": "تکرارم نکن",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Tekraram Nakon",
+ "artistEn": "Shadmehr Aghili",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "D",
+  "B7",
+  "B",
+  "C",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc431/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc431",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc431.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "هر بار رفتنی شدی راهو بستم تا نری",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "هر بار رفتنی شدی"
+      },
+      {
+       "chord": "Am",
+       "text": "راهو بستم تا نری"
+      }
+     ]
+    },
+    {
+     "text": "هر بار برگشتی به من حس کردم از قبل دور تری",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "هر بار برگشتی به"
+      },
+      {
+       "chord": "B7",
+       "text": "من حس کردم از"
+      },
+      {
+       "chord": "B",
+       "text": "قبل دور"
+      },
+      {
+       "chord": "Em",
+       "text": "تری"
+      }
+     ]
+    },
+    {
+     "text": "هر بار برگشتی به من به زخم تازه‌تر زدی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "هر بار برگشتی به من"
+      },
+      {
+       "chord": "Am",
+       "text": "به زخم تازه‌تر زدی"
+      }
+     ]
+    },
+    {
+     "text": "هر بار برگشتی ولی برای رفتن اومدی",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "هر بار برگشتی ولی"
+      },
+      {
+       "chord": "B7",
+       "text": "برای رفتن"
+      },
+      {
+       "chord": "B",
+       "text": "اومدی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "این قدر تکرارم نکن نزار برات عادت بشم ... اگه نمیمونی نیا نزار آلودت بشم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "این قدر تکرارم نکن"
+      },
+      {
+       "chord": "C",
+       "text": "نزار برات عادت بشم ..."
+      },
+      {
+       "chord": "Am",
+       "text": "اگه نمیمونی نیا"
+      },
+      {
+       "chord": "C",
+       "text": "نزار"
+      },
+      {
+       "chord": "B",
+       "text": "آلودت"
+      },
+      {
+       "chord": "Em",
+       "text": "بشم"
+      }
+     ]
+    },
+    {
+     "text": "اگه نمیمونی نیا عاشق‌تر از اینم نکن ... درگیر موندن نیستی درگیر موندنم نکن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "اگه نمیمونی نیا"
+      },
+      {
+       "chord": "C",
+       "text": "عاشق‌تر از اینم نکن ..."
+      },
+      {
+       "chord": "Am",
+       "text": "درگیر موندن"
+      },
+      {
+       "chord": "C",
+       "text": "نیستی"
+      },
+      {
+       "chord": "B7",
+       "text": "درگیر موندنم"
+      },
+      {
+       "chord": "Em",
+       "text": "نکن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "باید منو به تلخی نبودنت عادت بدی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "باید منو به تلخی"
+      },
+      {
+       "chord": "Am",
+       "text": "نبودنت عادت بدی"
+      }
+     ]
+    },
+    {
+     "text": "شاید فراموشت کنم باید بهم فرصت بدی",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "شاید فراموشت کنم"
+      },
+      {
+       "chord": "B7",
+       "text": "باید بهم"
+      },
+      {
+       "chord": "B",
+       "text": "فرصت"
+      },
+      {
+       "chord": "Em",
+       "text": "بدی"
+      }
+     ]
+    },
+    {
+     "text": "شعله نکش سوسو نزن بزار خاموشت کنم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "شعله نکش سوسو نزن"
+      },
+      {
+       "chord": "Am",
+       "text": "بزار خاموشت کنم"
+      }
+     ]
+    },
+    {
+     "text": "این دردو تازه‌تر نکن شاید فراموشت کنم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "این دردو تازه‌تر نکن"
+      },
+      {
+       "chord": "B7",
+       "text": "شاید فراموشت"
+      },
+      {
+       "chord": "B",
+       "text": "کنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «این قدر تکرارم نکن»",
+   "lines": [
+    {
+     "text": "این قدر تکرارم نکن …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "این قدر تکرارم نکن …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

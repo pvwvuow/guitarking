@@ -1,0 +1,258 @@
+{
+ "slug": "gmc504",
+ "title": "پاییز",
+ "artist": "بابک جهانبخش",
+ "titleEn": "Paeez",
+ "artistEn": "Babak Jahanbakhsh",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Ab",
+  "Bb",
+  "Fm",
+  "Cm",
+  "Ab-Gm-Fm",
+  "Cm-Gm-Fm",
+  "Eb-Ab-Bb",
+  "Gm-Fm-Eb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc504/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc504",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc504.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بازم امشب دوباره ،دل من بی قراره ... دردای کهنه ی لحظه ، منو آروم نمی زاره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بازم امشب دوباره ،دل"
+      },
+      {
+       "chord": "Ab",
+       "text": "من بی قراره ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "دردای کهنه ی لحظه ، منو"
+      },
+      {
+       "chord": "Fm",
+       "text": "آروم نمی زاره"
+      }
+     ]
+    },
+    {
+     "text": "کابوس و فکر و غم هرشب ، هم آغوشم شد ... من خودم رو بعد تو کلا فراموشم شد",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "کابوس و فکر و غم هرشب ،"
+      },
+      {
+       "chord": "Bb",
+       "text": "هم آغوشم شد ... من"
+      },
+      {
+       "chord": "Gm",
+       "text": "خودم رو بعد تو کلا"
+      },
+      {
+       "chord": "Cm",
+       "text": "فراموشم شد"
+      }
+     ]
+    },
+    {
+     "text": "هنوزم توو چرا های زندگیم ، می گردم ... کجای راهو غلط رفتم تورو گم کردم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "هنوزم توو چرا"
+      },
+      {
+       "chord": "Ab",
+       "text": "های زندگیم ،"
+      },
+      {
+       "chord": "Gm",
+       "text": "می گردم ... کجای"
+      },
+      {
+       "chord": "Bb",
+       "text": "راهو"
+      },
+      {
+       "chord": "Ab",
+       "text": "غلط رفتم تورو"
+      },
+      {
+       "chord": "Cm",
+       "text": "گم کردم"
+      }
+     ]
+    },
+    {
+     "text": "توو دلم پاییزه ، حالم غم انگیزه ... هر نفس که می کشم از هوات لبریزه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "توو دلم پاییزه ،"
+      },
+      {
+       "chord": "Gm",
+       "text": "حالم غم"
+      },
+      {
+       "chord": "Cm",
+       "text": "انگیزه ... هر نفس"
+      },
+      {
+       "chord": "Bb",
+       "text": "که می کشم از هوات"
+      },
+      {
+       "chord": "Ab-Gm-Fm",
+       "text": "لبریزه"
+      }
+     ]
+    },
+    {
+     "text": "سوالای بی جواب ، همیشه همراهمه ... خدا قلبم درد داره ، اونکه رفت دنیامه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "سوالای بی جواب ،"
+      },
+      {
+       "chord": "Gm",
+       "text": "همیشه همراهمه ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "خدا قلبم"
+      },
+      {
+       "chord": "Bb",
+       "text": "درد داره ، اونکه رفت"
+      },
+      {
+       "chord": "Cm-Gm-Fm",
+       "text": "دنیامه"
+      }
+     ]
+    },
+    {
+     "text": "درو دیوارای خونه ، که زندونم شد ... درد این فاصله انگار بلای جونم شد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "درو دیوارای"
+      },
+      {
+       "chord": "Cm",
+       "text": "خونه ، که"
+      },
+      {
+       "chord": "Fm",
+       "text": "زندونم"
+      },
+      {
+       "chord": "Cm",
+       "text": "شد ... درد"
+      },
+      {
+       "chord": "Eb-Ab-Bb",
+       "text": "این فاصله انگار بلای"
+      },
+      {
+       "chord": "Gm",
+       "text": "جونم شد"
+      }
+     ]
+    },
+    {
+     "text": "من و جاده زیر بارون ، باز تو و خاطره هامون ... هردو میرسیم به دریا ، هر دومون خیسه چشامون",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من و جاده"
+      },
+      {
+       "chord": "Gm",
+       "text": "زیر بارون ، باز"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو و خاطره هامون ... هردو"
+      },
+      {
+       "chord": "Bb",
+       "text": "میرسیم به دریا ، هر"
+      },
+      {
+       "chord": "Ab",
+       "text": "دومون خیسه"
+      },
+      {
+       "chord": "Gm-Fm-Eb",
+       "text": "چشامون"
+      }
+     ]
+    },
+    {
+     "text": "من و جاده من و بارون ، باز تو و خاطره هامون ... کاش بشینه باز دوباره ، روی ساحل رد پامون",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من و جاده من"
+      },
+      {
+       "chord": "Gm",
+       "text": "و بارون ، باز"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو و خاطره هامون ... کاش"
+      },
+      {
+       "chord": "Bb",
+       "text": "بشینه باز دوباره ، روی"
+      },
+      {
+       "chord": "Ab",
+       "text": "ساحل رد"
+      },
+      {
+       "chord": "Gm-Fm-Eb",
+       "text": "پامون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «توو دلم پاییزه»",
+   "lines": [
+    {
+     "text": "توو دلم پاییزه ، من بی انگیزه ...",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "توو دلم پاییزه ، من بی انگیزه ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

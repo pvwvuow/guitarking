@@ -1,0 +1,208 @@
+{
+ "slug": "gmc513",
+ "title": "بی احساس",
+ "artist": "علی عبدالمالکی",
+ "titleEn": "Bi Ehsas",
+ "artistEn": "Ali Abdolmaleki",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "G#m",
+  "A",
+  "F#m",
+  "E",
+  "E-B",
+  "A-B-C#m",
+  "G#m-A-B",
+  "F#m-G#m-A",
+  "G#m-F#m-E",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc513/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc513",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-abdolmaleki/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc513.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "منو نمیشناسی بس که بی احساسی ... تو رفتی من مردم همین و می خواستی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "منو نمیشناسی بس که بی احساسی ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "تو رفتی من"
+      },
+      {
+       "chord": "A",
+       "text": "مردم"
+      },
+      {
+       "chord": "F#m",
+       "text": "همین و می"
+      },
+      {
+       "chord": "E",
+       "text": "خواستی"
+      }
+     ]
+    },
+    {
+     "text": "دیگه کم آوردم تنها و افسردم ... تو اشتباه کردی من جوش و خورد مممممم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "دیگه کم آوردم تنها و افسردم ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "تو اشتباه کردی"
+      },
+      {
+       "chord": "F#m",
+       "text": "من جوش و"
+      },
+      {
+       "chord": "G#m",
+       "text": "خورد"
+      },
+      {
+       "chord": "E-B",
+       "text": "مممممم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بی احساس همه دار و ندارم و پای تو دادم ... بی احساس همه خاطره هامون مونده یادم",
+     "segments": [
+      {
+       "chord": "A-B-C#m",
+       "text": "بی احساس همه دار و ندارم و"
+      },
+      {
+       "chord": "C#m",
+       "text": "پای تو دادم ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "بی احساس همه"
+      },
+      {
+       "chord": "G#m-A-B",
+       "text": "خاطره هامون"
+      },
+      {
+       "chord": "E",
+       "text": "مونده"
+      },
+      {
+       "chord": "A",
+       "text": "یادم"
+      }
+     ]
+    },
+    {
+     "text": "بی احساس حالا تنها شدیم من و این دل سادم بی احساس (۲ بار)",
+     "segments": [
+      {
+       "chord": "F#m-G#m-A",
+       "text": "بی احساس حالا"
+      },
+      {
+       "chord": "A",
+       "text": "تنها شدیم من و"
+      },
+      {
+       "chord": "G#m",
+       "text": "این دل سادم"
+      },
+      {
+       "chord": "G#m-F#m-E",
+       "text": "بی احساس (۲ بار)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "حرفات یادت رفت سرد شد رفتارت ... بگو که بعد من کی شد هوادارت",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "حرفات یادت رفت سرد شد رفتارت ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "بگو که بعد من"
+      },
+      {
+       "chord": "F#m",
+       "text": "کی شد"
+      },
+      {
+       "chord": "E",
+       "text": "هوادارت"
+      }
+     ]
+    },
+    {
+     "text": "داغون داغونم بی تو نمی تونم ... ابری شده چشمام بارون بارونم ممم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "داغون داغونم بی تو نمی تونم ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "ابری شده چشمام"
+      },
+      {
+       "chord": "F#m",
+       "text": "بارون"
+      },
+      {
+       "chord": "G#m",
+       "text": "بارونم"
+      },
+      {
+       "chord": "E-B",
+       "text": "ممم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «بی احساس»",
+   "lines": [
+    {
+     "text": "بی احساس …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "بی احساس …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

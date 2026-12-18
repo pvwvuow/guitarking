@@ -1,0 +1,257 @@
+{
+ "slug": "gmc441",
+ "title": "عقل و عشق",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Aghl o Eshgh",
+ "artistEn": "Shadmehr Aghili",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "G",
+  "F#m",
+  "A",
+  "G-Em",
+  "Em",
+  "Bm-G-Em-Bm",
+  "F#",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc441/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc441",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc441.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چه حرفی چه حرفی تو نگاهت هست که چشمات زندگی داره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "چه حرفی"
+      },
+      {
+       "chord": "G",
+       "text": "چه حرفی تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "نگاهت هست"
+      },
+      {
+       "chord": "A",
+       "text": "که چشمات"
+      },
+      {
+       "chord": "F#m",
+       "text": "زندگی"
+      },
+      {
+       "chord": "Bm",
+       "text": "داره"
+      }
+     ]
+    },
+    {
+     "text": "که این دنیای تکراری کنارت تازگی داره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "که این دنیای تکراری"
+      },
+      {
+       "chord": "G-Em",
+       "text": "کنارت تازگی"
+      },
+      {
+       "chord": "A",
+       "text": "داره"
+      }
+     ]
+    },
+    {
+     "text": "همیشه همیشه بین عقل و عشق یکی همدست آدم نیست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "همیشه"
+      },
+      {
+       "chord": "G",
+       "text": "همیشه بین"
+      },
+      {
+       "chord": "F#m",
+       "text": "عقل و عشق"
+      },
+      {
+       "chord": "G",
+       "text": "یکی"
+      },
+      {
+       "chord": "F#m",
+       "text": "همدست آدم"
+      },
+      {
+       "chord": "Bm",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "از عشقی همسو میدونم که هیچوقت دست آدم نیست",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "از عشقی همسو میدونم که"
+      },
+      {
+       "chord": "G-Em",
+       "text": "هیچوقت دست آدم"
+      },
+      {
+       "chord": "A",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "یه جا تسلیم عشق بودن همه دیوونگیت میشه ... کسی که فکر نمی‌کردی تموم زندگیت میشه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یه جا تسلیم عشق بودن"
+      },
+      {
+       "chord": "Bm",
+       "text": "همه دیوونگیت میشه ..."
+      },
+      {
+       "chord": "G",
+       "text": "کسی که فکر نمی‌کردی"
+      },
+      {
+       "chord": "A",
+       "text": "تموم زندگیت میشه"
+      }
+     ]
+    },
+    {
+     "text": "چه دنیایی به من دادی به من که دل نمی‌دادم ... چه عشقی تو دلم گم بود که با تو یادش افتادم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چه دنیایی به من دادی"
+      },
+      {
+       "chord": "Bm",
+       "text": "به من که دل نمی‌دادم ..."
+      },
+      {
+       "chord": "G",
+       "text": "چه عشقی تو دلم گم بود"
+      },
+      {
+       "chord": "A",
+       "text": "که با تو یادش افتادم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "موسیقی",
+   "lines": [
+    {
+     "text": "♪ ♪ ♪ ♪",
+     "segments": [
+      {
+       "chord": "Bm-G-Em-Bm",
+       "text": "♪ ♪ ♪ ♪"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "کجا مارو رسوندیمون که راضی‌ام به تقدیرم ... خودم دارم از اون راهی که می‌ترسوندمت میرم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "کجا مارو رسوندیمون که"
+      },
+      {
+       "chord": "G",
+       "text": "راضی‌ام به"
+      },
+      {
+       "chord": "Em",
+       "text": "تقدیرم ..."
+      },
+      {
+       "chord": "G",
+       "text": "خودم دارم از اون"
+      },
+      {
+       "chord": "A",
+       "text": "راهی که"
+      },
+      {
+       "chord": "Em",
+       "text": "می‌ترسوندمت"
+      },
+      {
+       "chord": "Bm",
+       "text": "میرم"
+      }
+     ]
+    },
+    {
+     "text": "کجا مارو رسوندیمون که واسم باورش سخته ... کنار تو کسی میشم که انگار تازه خوشبخته",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "کجا مارو رسوندیمون که واسم باورش سخته ..."
+      },
+      {
+       "chord": "F#",
+       "text": "کنار تو کسی میشم"
+      },
+      {
+       "chord": "G",
+       "text": "که انگار تازه"
+      },
+      {
+       "chord": "A",
+       "text": "خوشبخته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «یه جا تسلیم عشق بودن»",
+   "lines": [
+    {
+     "text": "یه جا تسلیم عشق بودن …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "یه جا تسلیم عشق بودن …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

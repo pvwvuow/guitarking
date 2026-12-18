@@ -1,0 +1,259 @@
+{
+ "slug": "gmc393",
+ "title": "خاطره یعنی",
+ "artist": "مسیحا محسنی",
+ "titleEn": "Khatereh Yani",
+ "artistEn": "Masiha Mohseni",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Bm",
+  "Am",
+  "D",
+  "C",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc393/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc393",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/masiha-mohseni/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc393.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خاطره یعنی من و تو بارون نم نم ... یعنی نمیشه دور بشیم ما دیگه از هم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خاطره یعنی"
+      },
+      {
+       "chord": "Bm",
+       "text": "من و تو"
+      },
+      {
+       "chord": "Am",
+       "text": "بارون نم نم ..."
+      },
+      {
+       "chord": "Em",
+       "text": "یعنی نمیشه"
+      },
+      {
+       "chord": "Bm",
+       "text": "دور بشیم ما"
+      },
+      {
+       "chord": "Am",
+       "text": "دیگه از هم"
+      }
+     ]
+    },
+    {
+     "text": "خاطره یعنی لب دریا توی ساحل ما دوتایی ... یعنی تموم لحظه هایی که نشستم تا بیایی",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "خاطره یعنی"
+      },
+      {
+       "chord": "C",
+       "text": "لب دریا"
+      },
+      {
+       "chord": "Bm",
+       "text": "توی ساحل"
+      },
+      {
+       "chord": "Em",
+       "text": "ما دوتایی ..."
+      },
+      {
+       "chord": "D",
+       "text": "یعنی تموم"
+      },
+      {
+       "chord": "C",
+       "text": "لحظه هایی"
+      },
+      {
+       "chord": "Bm",
+       "text": "که نشستم"
+      },
+      {
+       "chord": "Em",
+       "text": "تا بیایی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خاطره یعنی من و تو این لحظه این جا ... یعنی که دوریم از غم و حسرت دنیا",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خاطره یعنی"
+      },
+      {
+       "chord": "C",
+       "text": "من و تو"
+      },
+      {
+       "chord": "D",
+       "text": "این لحظه"
+      },
+      {
+       "chord": "Bm",
+       "text": "این جا ..."
+      },
+      {
+       "chord": "Em",
+       "text": "یعنی که"
+      },
+      {
+       "chord": "C",
+       "text": "دوریم از"
+      },
+      {
+       "chord": "D",
+       "text": "غم و حسرت"
+      },
+      {
+       "chord": "Bm",
+       "text": "دنیا"
+      }
+     ]
+    },
+    {
+     "text": "خاطره یعنی یه نفس ما زیره بارون ... دیروز که باهم ما می رفتیم تو خیابون",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "خاطره یعنی"
+      },
+      {
+       "chord": "Bm",
+       "text": "یه نفس"
+      },
+      {
+       "chord": "D",
+       "text": "ما زیره"
+      },
+      {
+       "chord": "C",
+       "text": "بارون ..."
+      },
+      {
+       "chord": "Am",
+       "text": "دیروز که"
+      },
+      {
+       "chord": "C",
+       "text": "باهم ما"
+      },
+      {
+       "chord": "D",
+       "text": "می رفتیم"
+      },
+      {
+       "chord": "Bm",
+       "text": "تو"
+      },
+      {
+       "chord": "Em",
+       "text": "خیابون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "کنارتم ثانیه ها خاطره میشن ... وقتی نگاهامون به هم راستشو میگن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "کنارتم"
+      },
+      {
+       "chord": "Bm",
+       "text": "ثانیه ها"
+      },
+      {
+       "chord": "Am",
+       "text": "خاطره میشن ..."
+      },
+      {
+       "chord": "D",
+       "text": "وقتی"
+      },
+      {
+       "chord": "Am",
+       "text": "نگاهامون به هم"
+      },
+      {
+       "chord": "Em",
+       "text": "راستشو میگن"
+      }
+     ]
+    },
+    {
+     "text": "خاطره میشن که یه روز یادم می افتن ... خاطره هایی که برام از تو میگفتن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خاطره میشن که"
+      },
+      {
+       "chord": "Bm",
+       "text": "یه روز"
+      },
+      {
+       "chord": "Am",
+       "text": "یادم می افتن ..."
+      },
+      {
+       "chord": "C",
+       "text": "خاطره هایی"
+      },
+      {
+       "chord": "Bm",
+       "text": "که برام از تو"
+      },
+      {
+       "chord": "Em",
+       "text": "میگفتن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «خاطره یعنی»",
+   "lines": [
+    {
+     "text": "خاطره یعنی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "خاطره یعنی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

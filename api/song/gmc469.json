@@ -1,0 +1,235 @@
+{
+ "slug": "gmc469",
+ "title": "دل غریب",
+ "artist": "امیرعباس گلاب و سیامک عباسی",
+ "titleEn": "Dele Gharib",
+ "artistEn": "Amirabbas Golab va Siamak Abbasi",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G#m",
+  "C#m",
+  "F#",
+  "Eb-E-Eb",
+  "D#m",
+  "E",
+  "Eb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc469/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc469",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amirabbas-golab-siamak-abbasi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc469.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دارم پیر میشم ولی عاشقم جهانم پر از حس و حال توئه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "دارم پیر میشم ولی"
+      },
+      {
+       "chord": "C#m",
+       "text": "عاشقم جهانم"
+      },
+      {
+       "chord": "F#",
+       "text": "پر از حس و"
+      },
+      {
+       "chord": "Eb-E-Eb",
+       "text": "حال توئه"
+      }
+     ]
+    },
+    {
+     "text": "همه خنده‌ها دلنشین ولی فقط بهترین خنده مال توئه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "همه خنده‌ها دلنشین ولی"
+      },
+      {
+       "chord": "D#m",
+       "text": "فقط"
+      },
+      {
+       "chord": "F#",
+       "text": "بهترین خنده"
+      },
+      {
+       "chord": "E",
+       "text": "مال"
+      },
+      {
+       "chord": "G#m",
+       "text": "توئه"
+      }
+     ]
+    },
+    {
+     "text": "دارم پیر میشم ولی عاشقم تو این حال و روزو برام ساختی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "دارم پیر میشم ولی"
+      },
+      {
+       "chord": "C#m",
+       "text": "عاشقم تو این"
+      },
+      {
+       "chord": "F#",
+       "text": "حال و روزو برام"
+      },
+      {
+       "chord": "Eb-E-Eb",
+       "text": "ساختی"
+      }
+     ]
+    },
+    {
+     "text": "با اون خنده دل‌فریبت ببین دلم رو به چه روزی انداختی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "با اون خنده دل‌فریبت"
+      },
+      {
+       "chord": "D#m",
+       "text": "ببین دلم رو به"
+      },
+      {
+       "chord": "Eb",
+       "text": "چه روزی انداختی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "کنارم بمون و بهم تکیه کن، به جز عشق چیزی نمی‌خوام ازت",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "کنارم بمون و بهم تکیه کن، به جز عشق چیزی نمی‌خوام ازت"
+      }
+     ]
+    },
+    {
+     "text": "کمک کن دلم قرص باشه همین کمک کن عزیزم کمک کن فقط",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "کمک کن"
+      },
+      {
+       "chord": "F#",
+       "text": "دلم قرص باشه"
+      },
+      {
+       "chord": "C#m",
+       "text": "همین"
+      },
+      {
+       "chord": "E",
+       "text": "کمک کن"
+      },
+      {
+       "chord": "F#",
+       "text": "عزیزم"
+      },
+      {
+       "chord": "C#m",
+       "text": "کمک کن فقط"
+      }
+     ]
+    },
+    {
+     "text": "کمک کن کمک کن کمک کن فقط",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "کمک کن"
+      },
+      {
+       "chord": "F#",
+       "text": "کمک کن"
+      },
+      {
+       "chord": "G#m",
+       "text": "کمک کن فقط"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "می‌خوام دل بدم خوب شم بشکنم چشمام مثل ابرا بباره بشکنم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "می‌خوام دل بدم خوب شم بشکنم"
+      },
+      {
+       "chord": "F#",
+       "text": "چشمام مثل ابرا بباره بشکنم"
+      }
+     ]
+    },
+    {
+     "text": "می‌خوام زیر بارون بی‌خیس شم ولی روحم از عشق لبریز شه",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "می‌خوام زیر بارون بی‌خیس شم"
+      },
+      {
+       "chord": "Eb",
+       "text": "ولی روحم از عشق لبریز شه"
+      }
+     ]
+    },
+    {
+     "text": "می‌خوام تازه شم سبز شم گل کنم بدون زمین خوردن و باختن",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "می‌خوام تازه شم سبز شم گل کنم"
+      },
+      {
+       "chord": "F#",
+       "text": "بدون زمین خوردن و باختن"
+      }
+     ]
+    },
+    {
+     "text": "از این خاطرات بد رد شم و برم سمت آینده رو ساختن",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "از این خاطرات بد رد شم و"
+      },
+      {
+       "chord": "Eb",
+       "text": "برم سمت آینده رو ساختن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

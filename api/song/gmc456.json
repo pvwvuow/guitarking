@@ -1,0 +1,233 @@
+{
+ "slug": "gmc456",
+ "title": "دلپوش",
+ "artist": "ابی",
+ "titleEn": "Delpoosh",
+ "artistEn": "Ebi",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Am-F-E",
+  "F-F-E",
+  "G",
+  "F7",
+  "E-E-Dm",
+  "Dm-E-F-G-Am",
+  "E",
+  "Dm",
+  "F",
+  "F-G-Am",
+  "Am-E-Dm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc456/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc456",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ebi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc456.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آهای بزار بپوشمت مثل لباس مهمونی ... تور سپیدی دست باد یا مثل رخت زندونی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آهای بزار بپوشمت"
+      },
+      {
+       "chord": "Am-F-E",
+       "text": "مثل لباس مهمونی ..."
+      },
+      {
+       "chord": "F-F-E",
+       "text": "تور سپیدی"
+      },
+      {
+       "chord": "G",
+       "text": "دست باد"
+      },
+      {
+       "chord": "F7",
+       "text": "یا مثل"
+      },
+      {
+       "chord": "E-E-Dm",
+       "text": "رخت زندونی"
+      }
+     ]
+    },
+    {
+     "text": "انگشتای کشیدتو کش بده تا آخر من ... بوسه ی داغمو بگیر تا که نیوفته از دهن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "انگشتای کشیدتو"
+      },
+      {
+       "chord": "Am-F-E",
+       "text": "کش بده تا آخر من ..."
+      },
+      {
+       "chord": "F-F-E",
+       "text": "بوسه ی داغمو"
+      },
+      {
+       "chord": "G",
+       "text": "بگیر تا"
+      },
+      {
+       "chord": "F7",
+       "text": "که نیوفته"
+      },
+      {
+       "chord": "E-E-Dm",
+       "text": "از دهن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "شراب صد ساله ی من وقتشه که بنوشمت ... وقتشه عریان تر بشم بپوشمت بپوشمت",
+     "segments": [
+      {
+       "chord": "Dm-E-F-G-Am",
+       "text": "شراب صد ساله ی من"
+      },
+      {
+       "chord": "E",
+       "text": "وقتشه"
+      },
+      {
+       "chord": "Dm",
+       "text": "که"
+      },
+      {
+       "chord": "E",
+       "text": "بنوشمت ..."
+      },
+      {
+       "chord": "Dm-E-F-G-Am",
+       "text": "وقتشه عریان تر بشم"
+      },
+      {
+       "chord": "F",
+       "text": "بپوشمت"
+      },
+      {
+       "chord": "E",
+       "text": "بپوشمت"
+      }
+     ]
+    },
+    {
+     "text": "مزمزه کن زمزممو خانوم ... یک سره کن هر تکم خانوم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مزمزه کن زمزممو خانوم ..."
+      },
+      {
+       "chord": "E",
+       "text": "یک سره کن"
+      },
+      {
+       "chord": "Am",
+       "text": "هر تکم"
+      },
+      {
+       "chord": "E",
+       "text": "خانوم"
+      }
+     ]
+    },
+    {
+     "text": "بزن بزن زخمه بزن خانوم ... ای مرحم زخمای من خانوم",
+     "segments": [
+      {
+       "chord": "F-G-Am",
+       "text": "بزن بزن زخمه بزن"
+      },
+      {
+       "chord": "Am-E-Dm",
+       "text": "خانوم ..."
+      },
+      {
+       "chord": "F-G-Am",
+       "text": "ای مرحم زخمای من"
+      },
+      {
+       "chord": "E-Dm",
+       "text": "خانوم"
+      }
+     ]
+    },
+    {
+     "text": "گیتار دل ساز خوشگل خانوم ... ای همه ام ای زن زن خانوم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "گیتار دل ساز خوشگل خانوم ..."
+      },
+      {
+       "chord": "E",
+       "text": "ای همه ام"
+      },
+      {
+       "chord": "Am",
+       "text": "ای زن زن"
+      },
+      {
+       "chord": "E",
+       "text": "خانوم"
+      }
+     ]
+    },
+    {
+     "text": "در بسترم ستاره شو خانوم ... از سرخوشی فواره شو خانوم",
+     "segments": [
+      {
+       "chord": "F-G-Am",
+       "text": "در بسترم ستاره شو"
+      },
+      {
+       "chord": "Am-E-Dm",
+       "text": "خانوم ..."
+      },
+      {
+       "chord": "F-G-Am",
+       "text": "از سرخوشی فواره شو"
+      },
+      {
+       "chord": "E-Dm",
+       "text": "خانوم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «آهای بزار بپوشمت»",
+   "lines": [
+    {
+     "text": "آهای بزار بپوشمت …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "آهای بزار بپوشمت …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

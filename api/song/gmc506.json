@@ -1,0 +1,233 @@
+{
+ "slug": "gmc506",
+ "title": "برگرد خونه",
+ "artist": "شهاب مظفری",
+ "titleEn": "Bargard Khooneh",
+ "artistEn": "Shahab Mozaffari",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D",
+  "Bm",
+  "G",
+  "A",
+  "G7",
+  "F#",
+  "Em"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc506/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc506",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shahab-mozaffari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc506.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یعنی الان جای من کی رو به روت نشسته و می خونه یعنی بعد من کسی تونست با اخلاقای تو بمونه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "یعنی الان جای من کی رو به روت نشسته و می"
+      },
+      {
+       "chord": "Bm",
+       "text": "خونه"
+      },
+      {
+       "chord": "D",
+       "text": "یعنی بعد من کسی تونست با اخلاقای تو"
+      },
+      {
+       "chord": "G",
+       "text": "بمونه"
+      }
+     ]
+    },
+    {
+     "text": "که یه روز عاشقم منو تو مال هم روز بعد نیستی پیشم چرا تو نیستی پیشم دیگه نیستی پیشم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "که یه روز عاشقم منو تو مال"
+      },
+      {
+       "chord": "A",
+       "text": "هم روز بعد نیستی"
+      },
+      {
+       "chord": "G",
+       "text": "پیشم"
+      },
+      {
+       "chord": "A",
+       "text": "چرا تو نیستی پیشم دیگه"
+      },
+      {
+       "chord": "Bm",
+       "text": "نیستی پیشم"
+      }
+     ]
+    },
+    {
+     "text": "کی برات می تونه جای منو بگیره کیه که تا تب کنی برات بمیره کی عشق اینو داره که هرجا هست از تو و از چشمات بخونه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "کی برات می تونه جای منو بگیره"
+      },
+      {
+       "chord": "A",
+       "text": "کیه که تا تب کنی برات بمیره"
+      },
+      {
+       "chord": "G",
+       "text": "کی عشق اینو داره که هرجا هست از تو و از"
+      },
+      {
+       "chord": "G7",
+       "text": "چشمات"
+      },
+      {
+       "chord": "F#",
+       "text": "بخونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "برگرد برگرد خونه برگرد بی تو خونه بی روحه تو دارو ندارم فقط برگرد خونه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "برگرد"
+      },
+      {
+       "chord": "G",
+       "text": "برگرد"
+      },
+      {
+       "chord": "A",
+       "text": "خونه"
+      },
+      {
+       "chord": "G",
+       "text": "برگرد"
+      },
+      {
+       "chord": "A",
+       "text": "بی تو خونه بی روحه"
+      },
+      {
+       "chord": "G",
+       "text": "تو دارو"
+      },
+      {
+       "chord": "A",
+       "text": "ندارم فقط"
+      },
+      {
+       "chord": "Bm",
+       "text": "برگرد خونه"
+      }
+     ]
+    },
+    {
+     "text": "صدات کردم تو صدام و نشنیدی بی تو داغونم هرشب نگات کردم تو نگام و ندیدی بی تو دیوونه میشم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "صدات"
+      },
+      {
+       "chord": "F#",
+       "text": "کردم"
+      },
+      {
+       "chord": "G",
+       "text": "تو صدام و"
+      },
+      {
+       "chord": "F#",
+       "text": "نشنیدی"
+      },
+      {
+       "chord": "Em",
+       "text": "بی تو"
+      },
+      {
+       "chord": "A",
+       "text": "داغونم"
+      },
+      {
+       "chord": "Bm",
+       "text": "هرشب"
+      },
+      {
+       "chord": "G",
+       "text": "نگات"
+      },
+      {
+       "chord": "F#",
+       "text": "کردم"
+      },
+      {
+       "chord": "G",
+       "text": "تو نگام و"
+      },
+      {
+       "chord": "F#",
+       "text": "ندیدی"
+      },
+      {
+       "chord": "Em",
+       "text": "بی تو"
+      },
+      {
+       "chord": "A",
+       "text": "دیوونه"
+      },
+      {
+       "chord": "Bm",
+       "text": "میشم"
+      }
+     ]
+    },
+    {
+     "text": "بس پیشم برگرد که خیلی خستم تورو می خوام امشب برگرد همین امشب",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بس پیشم برگرد"
+      },
+      {
+       "chord": "A",
+       "text": "که خیلی خستم"
+      },
+      {
+       "chord": "Bm",
+       "text": "تورو می خوام"
+      },
+      {
+       "chord": "G",
+       "text": "امشب"
+      },
+      {
+       "chord": "Bm",
+       "text": "برگرد همین امشب"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

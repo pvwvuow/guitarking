@@ -1,0 +1,290 @@
+{
+ "slug": "gmc472",
+ "title": "عشق دور",
+ "artist": "سیامک عباسی",
+ "titleEn": "Eshghe Door",
+ "artistEn": "Siamak Abbasi",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "A7",
+  "Dm",
+  "F",
+  "Bb",
+  "G",
+  "Em",
+  "E",
+  "Am-F",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc472/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc472",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siamak-abbasi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc472.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "عشق دورم تا تو هستی من صبورم ... کوهم اما پیش چشمات بی غرورم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عشق دورم تا تو هستی من صبورم ..."
+      },
+      {
+       "chord": "A7",
+       "text": "کوهم"
+      },
+      {
+       "chord": "Dm",
+       "text": "اما پیش"
+      },
+      {
+       "chord": "F",
+       "text": "چشمات"
+      },
+      {
+       "chord": "Bb",
+       "text": "بی"
+      },
+      {
+       "chord": "Am",
+       "text": "غرورم"
+      }
+     ]
+    },
+    {
+     "text": "عشق دورم من یه راهه بی عبورم ... سوت و کورم با تو اما غرق نورم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عشق دورم من یه راهه بی عبورم ..."
+      },
+      {
+       "chord": "A7",
+       "text": "سوت و"
+      },
+      {
+       "chord": "Dm",
+       "text": "کورم با تو"
+      },
+      {
+       "chord": "F",
+       "text": "اما"
+      },
+      {
+       "chord": "Bb",
+       "text": "غرق"
+      },
+      {
+       "chord": "Am",
+       "text": "نورم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "عشق دورم هرجا باشی من خودم رو می رسونم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عشق دورم هرجا باشی"
+      },
+      {
+       "chord": "Dm",
+       "text": "من خودم رو"
+      },
+      {
+       "chord": "G",
+       "text": "می"
+      },
+      {
+       "chord": "Em",
+       "text": "رسونم"
+      }
+     ]
+    },
+    {
+     "text": "تا کنارت زندگیمو بگذرونم با تو باشم با تو ای نامهربونم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تا کنارت زندگیمو"
+      },
+      {
+       "chord": "Dm",
+       "text": "بگذرونم با تو"
+      },
+      {
+       "chord": "F",
+       "text": "باشم"
+      },
+      {
+       "chord": "Dm",
+       "text": "با تو"
+      },
+      {
+       "chord": "F",
+       "text": "ای"
+      },
+      {
+       "chord": "E",
+       "text": "نامهربونم"
+      }
+     ]
+    },
+    {
+     "text": "ای قراره بی قراری های نابم ماه من باش تا به این شبها بتابم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ای قراره بی قراری های نابم"
+      },
+      {
+       "chord": "Dm",
+       "text": "ماه من باش"
+      },
+      {
+       "chord": "G",
+       "text": "تا به"
+      },
+      {
+       "chord": "Em",
+       "text": "این"
+      },
+      {
+       "chord": "G",
+       "text": "شبها"
+      },
+      {
+       "chord": "F",
+       "text": "بتابم"
+      }
+     ]
+    },
+    {
+     "text": "من کویری تشنه‌ی یک قطره آبم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من کویری تشنه‌ی"
+      },
+      {
+       "chord": "E",
+       "text": "یک قطره"
+      },
+      {
+       "chord": "F",
+       "text": "آبم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دوری اما تو قلبم مهمونی حرفای ناگفته‌مو می دونی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دوری اما تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "قلبم"
+      },
+      {
+       "chord": "Am-F",
+       "text": "مهمونی حرفای"
+      },
+      {
+       "chord": "Dm",
+       "text": "ناگفته‌مو"
+      },
+      {
+       "chord": "G",
+       "text": "می"
+      },
+      {
+       "chord": "Am-F",
+       "text": "دونی"
+      }
+     ]
+    },
+    {
+     "text": "این روزای تلخ از یادم میره تنها تویی که یادم می مونی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "این روزای تلخ"
+      },
+      {
+       "chord": "G",
+       "text": "از یادم میره"
+      },
+      {
+       "chord": "Dm",
+       "text": "تنها تویی"
+      },
+      {
+       "chord": "G",
+       "text": "که یادم"
+      },
+      {
+       "chord": "F",
+       "text": "می"
+      },
+      {
+       "chord": "Am",
+       "text": "مونی"
+      }
+     ]
+    },
+    {
+     "text": "تو میای و کنارم میمونی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تو میای و"
+      },
+      {
+       "chord": "F",
+       "text": "کنارم"
+      },
+      {
+       "chord": "Am",
+       "text": "میمونی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «عشق دورم»",
+   "lines": [
+    {
+     "text": "عشق دورم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "عشق دورم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

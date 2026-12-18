@@ -1,0 +1,281 @@
+{
+ "slug": "gmc394",
+ "title": "یواشکی",
+ "artist": "سامان جلیلی",
+ "titleEn": "Yavashaki",
+ "artistEn": "Saman Jalili",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Eb",
+  "Cm",
+  "Gm",
+  "F",
+  "Dm-F"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc394/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc394",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/saman-jalili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc394.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خیلی دیونه ی من بود عوض شد اما خیلی زود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "خیلی دیونه ی"
+      },
+      {
+       "chord": "Eb",
+       "text": "من بود"
+      },
+      {
+       "chord": "Dm",
+       "text": "عوض شد اما"
+      },
+      {
+       "chord": "Cm",
+       "text": "خیلی زود"
+      }
+     ]
+    },
+    {
+     "text": "یه روز دلش یه جا جا موند شاید اون بهتر از من بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یه روز دلش"
+      },
+      {
+       "chord": "Eb",
+       "text": "یه جا جا موند"
+      },
+      {
+       "chord": "Dm",
+       "text": "شاید اون بهتر"
+      },
+      {
+       "chord": "Cm",
+       "text": "از من بود"
+      }
+     ]
+    },
+    {
+     "text": "برای آخرین باره چشات بهم می گن آره ... می خوای بری برو عشقم دلم هواتو باز داره",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "برای آخرین"
+      },
+      {
+       "chord": "Dm",
+       "text": "باره چشات"
+      },
+      {
+       "chord": "Gm",
+       "text": "بهم می گن"
+      },
+      {
+       "chord": "Dm",
+       "text": "آره ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "می خوای بری"
+      },
+      {
+       "chord": "Dm",
+       "text": "برو عشقم"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلم هواتو باز"
+      },
+      {
+       "chord": "Dm",
+       "text": "داره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "داره این عشق و کی به کی داره ... هواتو هر کجا باشی دلم یواشکی داره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "داره این عشق"
+      },
+      {
+       "chord": "Eb",
+       "text": "و کی به کی"
+      },
+      {
+       "chord": "Dm",
+       "text": "داره ..."
+      },
+      {
+       "chord": "F",
+       "text": "هواتو هر"
+      },
+      {
+       "chord": "Eb",
+       "text": "کجا باشی"
+      },
+      {
+       "chord": "Cm",
+       "text": "دلم یواشکی"
+      },
+      {
+       "chord": "Dm-F",
+       "text": "داره"
+      }
+     ]
+    },
+    {
+     "text": "کارت برام عجیبه این کارت ... کی جای من میشه یارت",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "کارت برام"
+      },
+      {
+       "chord": "Cm",
+       "text": "عجیبه این"
+      },
+      {
+       "chord": "F",
+       "text": "کارت ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "کی جای من میشه"
+      },
+      {
+       "chord": "Eb",
+       "text": "یارت"
+      }
+     ]
+    },
+    {
+     "text": "برو خدا نگهدارت",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "برو"
+      },
+      {
+       "chord": "F",
+       "text": "خدا"
+      },
+      {
+       "chord": "Dm",
+       "text": "نگهدارت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "برای دیدن حالت ... چشات نشونه ی من بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "برای دیدن"
+      },
+      {
+       "chord": "Eb",
+       "text": "حالت ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "چشات نشونه ی"
+      },
+      {
+       "chord": "Cm",
+       "text": "من بود"
+      }
+     ]
+    },
+    {
+     "text": "تا پاک شه اشک اون چشمات ... سرت رو شونه ی من بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تا پاک شه اشک"
+      },
+      {
+       "chord": "Eb",
+       "text": "اون چشمات ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "سرت رو شونه ی"
+      },
+      {
+       "chord": "Cm",
+       "text": "من بود"
+      }
+     ]
+    },
+    {
+     "text": "چی دیدی تو چشاش رفتی ... که من ندارم اون داره",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "چی دیدی تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "چشاش رفتی ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "که من ندارم"
+      },
+      {
+       "chord": "Dm",
+       "text": "اون داره"
+      }
+     ]
+    },
+    {
+     "text": "یه حسی مث دلسوزی ... دلم به هردومون داره",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "یه حسی مث"
+      },
+      {
+       "chord": "Dm",
+       "text": "دلسوزی ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "دلم به هردومون"
+      },
+      {
+       "chord": "Dm-F",
+       "text": "داره"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

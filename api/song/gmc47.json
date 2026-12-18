@@ -1,0 +1,228 @@
+{
+ "slug": "gmc47",
+ "title": "تمرین تنهایی",
+ "artist": "روزبه بمانی",
+ "titleEn": "Tamrin-e Tanhaei",
+ "artistEn": "Roozbeh Bemani",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Eb",
+  "Fm",
+  "Ab",
+  "Gm",
+  "Bb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc47/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc47",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/roozbeh-bemani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc47.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "تو از من چی رو میگیری همین حسی که بخشیدی چه فردایی توو رویاته که امروز اونو فهمیدی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو از من چی رو"
+      },
+      {
+       "chord": "Eb",
+       "text": "میگیری"
+      },
+      {
+       "chord": "Cm",
+       "text": "همین حسی که"
+      },
+      {
+       "chord": "Fm",
+       "text": "بخشیدی"
+      },
+      {
+       "chord": "Ab",
+       "text": "چه فردایی"
+      },
+      {
+       "chord": "Gm",
+       "text": "توو رویاته"
+      },
+      {
+       "chord": "Fm",
+       "text": "که امروز"
+      },
+      {
+       "chord": "Cm",
+       "text": "اونو فهمیدی"
+      }
+     ]
+    },
+    {
+     "text": "من از تو چی رو میگیرم که تن میدی به تبعیدم نرو دنبال آرامش من این حسو بهت میدم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من از تو چی رو"
+      },
+      {
+       "chord": "Eb",
+       "text": "میگیرم"
+      },
+      {
+       "chord": "Cm",
+       "text": "که تن میدی"
+      },
+      {
+       "chord": "Fm",
+       "text": "به تبعیدم"
+      },
+      {
+       "chord": "Bb",
+       "text": "نرو دنبال"
+      },
+      {
+       "chord": "Ab",
+       "text": "آرامش من"
+      },
+      {
+       "chord": "Gm",
+       "text": "این حسو"
+      },
+      {
+       "chord": "Fm",
+       "text": "بهت"
+      },
+      {
+       "chord": "Cm",
+       "text": "میدم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "شریک سقف هم بودن دلیل موندگاری نیست تو دنیای منی اما به دنیا اعتباری نیست",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "شریک سقف"
+      },
+      {
+       "chord": "Gm",
+       "text": "هم بودن"
+      },
+      {
+       "chord": "Eb",
+       "text": "دلیل"
+      },
+      {
+       "chord": "Ab",
+       "text": "موندگاری نیست"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو دنیای منی"
+      },
+      {
+       "chord": "Bb",
+       "text": "اما به"
+      },
+      {
+       "chord": "Ab",
+       "text": "دنیا"
+      },
+      {
+       "chord": "Gm",
+       "text": "اعتباری"
+      },
+      {
+       "chord": "Cm",
+       "text": "نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "سراب پیش چشماتو یه اقیانوس میبینی منو که ماه تو بودم داری فانوس میبینی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "سراب پیش چشماتو"
+      },
+      {
+       "chord": "Fm",
+       "text": "یه اقیانوس"
+      },
+      {
+       "chord": "Bb",
+       "text": "میبینی"
+      },
+      {
+       "chord": "Bb",
+       "text": "منو که ماه تو بودم"
+      },
+      {
+       "chord": "Ab",
+       "text": "داری"
+      },
+      {
+       "chord": "Gm",
+       "text": "فانوس"
+      },
+      {
+       "chord": "Cm",
+       "text": "میبینی"
+      }
+     ]
+    },
+    {
+     "text": "نمیدونم تو چی میخوای از این تمرین تنهایی از اینکه نیستی با من ولی با من همینجایی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نمیدونم تو چی میخوای"
+      },
+      {
+       "chord": "Fm",
+       "text": "از این تمرین"
+      },
+      {
+       "chord": "Bb",
+       "text": "تنهایی"
+      },
+      {
+       "chord": "Bb",
+       "text": "از اینکه نیستی با من"
+      },
+      {
+       "chord": "Ab",
+       "text": "ولی"
+      },
+      {
+       "chord": "Fm",
+       "text": "با من"
+      },
+      {
+       "chord": "Gm",
+       "text": "همینجایی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

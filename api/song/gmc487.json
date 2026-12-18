@@ -1,0 +1,303 @@
+{
+ "slug": "gmc487",
+ "title": "مجازات",
+ "artist": "مسعود سعیدی",
+ "titleEn": "Mojazat",
+ "artistEn": "Masoud Saeedi",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "F#m",
+  "B",
+  "A",
+  "G#m",
+  "E",
+  "A-F#m",
+  "A-G#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc487/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc487",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/masoud-saeedi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc487.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو هر قدر می‌خوای عذابم بده ... محاله از این عشق دلسرد شم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو هر قدر"
+      },
+      {
+       "chord": "F#m",
+       "text": "می‌خوای عذابم"
+      },
+      {
+       "chord": "C#m",
+       "text": "بده ... محاله از"
+      },
+      {
+       "chord": "B",
+       "text": "این عشق"
+      },
+      {
+       "chord": "A",
+       "text": "دلسرد"
+      },
+      {
+       "chord": "G#m",
+       "text": "شم"
+      }
+     ]
+    },
+    {
+     "text": "من این دردو با جون و دل می‌خرم ... زمین می‌خورم تا یه روز مرد شم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "من این دردو با جون و"
+      },
+      {
+       "chord": "A",
+       "text": "دل می‌خرم ..."
+      },
+      {
+       "chord": "B",
+       "text": "زمین می‌خورم تا یه"
+      },
+      {
+       "chord": "G#m",
+       "text": "روز مرد"
+      },
+      {
+       "chord": "C#m",
+       "text": "شم"
+      }
+     ]
+    },
+    {
+     "text": "عذابم بده تا که آروم شی ... من هر دردی باشه به جون می خرم",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "عذابم بده تا که"
+      },
+      {
+       "chord": "F#m",
+       "text": "آروم شی ... من هر"
+      },
+      {
+       "chord": "B",
+       "text": "دردی باشه به"
+      },
+      {
+       "chord": "A",
+       "text": "جون می"
+      },
+      {
+       "chord": "G#m",
+       "text": "خرم"
+      }
+     ]
+    },
+    {
+     "text": "واسه اینکه این عشقو ممکن کنم ... ببین حاضرم از خودم بگذرم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "واسه اینکه این"
+      },
+      {
+       "chord": "G#m",
+       "text": "عشقو ممکن کنم ... ببین حاضرم"
+      },
+      {
+       "chord": "B",
+       "text": "از"
+      },
+      {
+       "chord": "G#m",
+       "text": "خودم"
+      },
+      {
+       "chord": "C#m",
+       "text": "بگذرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "به حکمی که صادر کنی راضیم ... نمی خواد مجازاتمو کم کنی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "به حکمی"
+      },
+      {
+       "chord": "B",
+       "text": "که صادر"
+      },
+      {
+       "chord": "C#m",
+       "text": "کنی راضیم ... نمی"
+      },
+      {
+       "chord": "B",
+       "text": "خواد مجازاتمو"
+      },
+      {
+       "chord": "A",
+       "text": "کم"
+      },
+      {
+       "chord": "G#m",
+       "text": "کنی"
+      }
+     ]
+    },
+    {
+     "text": "اگه عاشقی کار دیوونه‌هاست ... نمی خواد منو هرگز آدم کنی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "اگه عاشقی کار"
+      },
+      {
+       "chord": "A",
+       "text": "دیوونه‌هاست ... نمی"
+      },
+      {
+       "chord": "B",
+       "text": "خواد منو هرگز"
+      },
+      {
+       "chord": "A",
+       "text": "آدم"
+      },
+      {
+       "chord": "G#m",
+       "text": "کنی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "شکنجم کن اما کنارم بمون ... همین که تو باشی برام کافیه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "شکنجم کن"
+      },
+      {
+       "chord": "F#m",
+       "text": "اما کنارم"
+      },
+      {
+       "chord": "C#m",
+       "text": "بمون ... همین که"
+      },
+      {
+       "chord": "B",
+       "text": "تو باشی"
+      },
+      {
+       "chord": "A",
+       "text": "برام"
+      },
+      {
+       "chord": "A-F#m",
+       "text": "کافیه"
+      }
+     ]
+    },
+    {
+     "text": "چه جوری تصور کنم بی‌توام ... نبودت یه کابوسه طولانیه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "چه جوری تصور"
+      },
+      {
+       "chord": "A",
+       "text": "کنم بی‌توام ..."
+      },
+      {
+       "chord": "B",
+       "text": "نبودت یه"
+      },
+      {
+       "chord": "G#m",
+       "text": "کابوسه"
+      },
+      {
+       "chord": "C#m",
+       "text": "طولانیه"
+      }
+     ]
+    },
+    {
+     "text": "تو با اینکه میدونی دیوونتم ... ولی باز دستامو پس میزنی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو با اینکه"
+      },
+      {
+       "chord": "B",
+       "text": "میدونی"
+      },
+      {
+       "chord": "C#m",
+       "text": "دیوونتم ... ولی باز"
+      },
+      {
+       "chord": "B",
+       "text": "دستامو پس"
+      },
+      {
+       "chord": "A-G#m",
+       "text": "میزنی"
+      }
+     ]
+    },
+    {
+     "text": "منو تو جهان خودت غرق کن ... تویی که تموم جهان منی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "منو تو جهان"
+      },
+      {
+       "chord": "G#m",
+       "text": "خودت غرق کن ..."
+      },
+      {
+       "chord": "B",
+       "text": "تویی که"
+      },
+      {
+       "chord": "A",
+       "text": "تموم جهان منی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "slug": "gmc439",
+ "title": "هنوز برام همونی",
+ "artist": "گروه آریان",
+ "titleEn": "Hanooz Baram Hamooni",
+ "artistEn": "Arian Band",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "A",
+  "G",
+  "F#m",
+  "Em",
+  "Bm-G",
+  "F#",
+  "D",
+  "G-Bm",
+  "↻",
+  "F#7-F#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc439/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc439",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/arian-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc439.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "هنوز برام همونی همون نفس تو سینم ... بگو تو بهترینی یا من عاشق ترینم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "هنوز برام همونی"
+      },
+      {
+       "chord": "A",
+       "text": "همون نفس"
+      },
+      {
+       "chord": "G",
+       "text": "تو سینم ..."
+      },
+      {
+       "chord": "A",
+       "text": "بگو تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "بهترینی"
+      },
+      {
+       "chord": "G",
+       "text": "یا من"
+      },
+      {
+       "chord": "A",
+       "text": "عاشق"
+      },
+      {
+       "chord": "Bm",
+       "text": "ترینم"
+      }
+     ]
+    },
+    {
+     "text": "به طنین آشنا به عطر دل‌ربا ... دوباره چشمایی به رنگ کهربا",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "به طنین آشنا"
+      },
+      {
+       "chord": "A",
+       "text": "به عطر"
+      },
+      {
+       "chord": "Em",
+       "text": "دل‌ربا ..."
+      },
+      {
+       "chord": "Bm-G",
+       "text": "دوباره"
+      },
+      {
+       "chord": "Em",
+       "text": "چشمایی"
+      },
+      {
+       "chord": "G",
+       "text": "به رنگ"
+      },
+      {
+       "chord": "F#",
+       "text": "کهربا"
+      }
+     ]
+    },
+    {
+     "text": "باز تپشای دل بی‌پناه ... باز تو و من بازم همون نگاه ... باز تو باز من بازم اون نگاه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "باز تپشای دل"
+      },
+      {
+       "chord": "A",
+       "text": "بی‌پناه ..."
+      },
+      {
+       "chord": "Em",
+       "text": "باز تو و من"
+      },
+      {
+       "chord": "A",
+       "text": "بازم"
+      },
+      {
+       "chord": "D",
+       "text": "همون نگاه ..."
+      },
+      {
+       "chord": "G",
+       "text": "باز تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "باز من"
+      },
+      {
+       "chord": "A",
+       "text": "بازم"
+      },
+      {
+       "chord": "F#m",
+       "text": "اون"
+      },
+      {
+       "chord": "G-Bm",
+       "text": "نگاه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «هنوز برام همونی»",
+   "lines": [
+    {
+     "text": "هنوز برام همونی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "هنوز برام همونی …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نبودی ببینی دلی که می‌گفتی سنگ شده ... حتی واسه بهونه گرفتنات تنگ شده",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نبودی ببینی"
+      },
+      {
+       "chord": "G",
+       "text": "دلی که می‌گفتی سنگ"
+      },
+      {
+       "chord": "A",
+       "text": "شده ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "حتی"
+      },
+      {
+       "chord": "Bm",
+       "text": "واسه"
+      },
+      {
+       "chord": "Em",
+       "text": "بهونه"
+      },
+      {
+       "chord": "A",
+       "text": "گرفتنات"
+      },
+      {
+       "chord": "G",
+       "text": "تنگ"
+      },
+      {
+       "chord": "Bm",
+       "text": "شده"
+      }
+     ]
+    },
+    {
+     "text": "منی که می‌گفتم بی تو شبم پر ستارست ... پس چرا دلم بی یه فرصت دوباره‌ست؟",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "منی که می‌گفتم"
+      },
+      {
+       "chord": "G",
+       "text": "بی تو شبم"
+      },
+      {
+       "chord": "A",
+       "text": "پر ستارست ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "پس"
+      },
+      {
+       "chord": "Bm",
+       "text": "چرا دلم"
+      },
+      {
+       "chord": "Em",
+       "text": "بی یه"
+      },
+      {
+       "chord": "A",
+       "text": "فرصت"
+      },
+      {
+       "chord": "G-Bm",
+       "text": "دوباره‌ست؟"
+      }
+     ]
+    },
+    {
+     "text": "وقتی عطرت تو هوامه ... نفسات تو لحظه‌هامه ... چه جوری آروم بگیرم؟",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "وقتی عطرت تو هوامه ..."
+      },
+      {
+       "chord": "G",
+       "text": "نفسات تو لحظه‌هامه ..."
+      },
+      {
+       "chord": "A",
+       "text": "چه جوری"
+      },
+      {
+       "chord": "Em",
+       "text": "آروم"
+      },
+      {
+       "chord": "F#7-F#",
+       "text": "بگیرم؟"
+      }
+     ]
+    },
+    {
+     "text": "وقتی هیشکی تو نمی‌شه ... تو نگات عشقه همیشه ... چرا تو حسرت بمیرم؟",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "وقتی هیشکی تو نمی‌شه ..."
+      },
+      {
+       "chord": "A",
+       "text": "تو نگات عشقه همیشه ..."
+      },
+      {
+       "chord": "G",
+       "text": "چرا تو حسرت"
+      },
+      {
+       "chord": "F#7-F#",
+       "text": "بمیرم؟"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «هنوز برام همونی»",
+   "lines": [
+    {
+     "text": "هنوز برام همونی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "هنوز برام همونی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

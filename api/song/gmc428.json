@@ -1,0 +1,221 @@
+{
+ "slug": "gmc428",
+ "title": "به چشمات قسم",
+ "artist": "حامد همایون",
+ "titleEn": "Be Cheshmat Ghasam",
+ "artistEn": "Hamed Homayoun",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "G#m",
+  "F#m",
+  "A",
+  "B",
+  "C#m-G#m-A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc428/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc428",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamed-homayoun/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc428.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "صدا کن اسممو عشقم صداتم واسه من خوبه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "صدا کن اسممو"
+      },
+      {
+       "chord": "G#m",
+       "text": "عشقم"
+      },
+      {
+       "chord": "C#m",
+       "text": "صداتم واسه من خوبه"
+      }
+     ]
+    },
+    {
+     "text": "نگاه کن توی چشم من نگاتم واسه من خوبه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "نگاه کن توی"
+      },
+      {
+       "chord": "F#m",
+       "text": "چشم من"
+      },
+      {
+       "chord": "A",
+       "text": "نگاتم واسه"
+      },
+      {
+       "chord": "C#m",
+       "text": "من خوبه"
+      }
+     ]
+    },
+    {
+     "text": "بازم موهاتو وا کردی عجب موجی تو موهاته",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "بازم موهاتو وا کردی"
+      },
+      {
+       "chord": "G#m",
+       "text": "عجب موجی تو موهاته"
+      }
+     ]
+    },
+    {
+     "text": "یه دریا زیر سر داری یه دریا پشت پلکاته یه دریا پشت پلکاته",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "یه دریا زیر سر داری"
+      },
+      {
+       "chord": "A",
+       "text": "یه دریا پشت پلکاته"
+      },
+      {
+       "chord": "G#m",
+       "text": "یه دریا پشت پلکاته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "به چشمات قسم آروم نمیشم تا نیای با من زیر بارون",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "به چشمات قسم"
+      },
+      {
+       "chord": "G#m",
+       "text": "آروم"
+      },
+      {
+       "chord": "A",
+       "text": "نمیشم تا نیای"
+      },
+      {
+       "chord": "G#m",
+       "text": "با من زیر بارون"
+      }
+     ]
+    },
+    {
+     "text": "به این احساس دلبستن دارم وابسته میشم ساده و آسون",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "به این احساس دلبستن"
+      },
+      {
+       "chord": "A",
+       "text": "دارم وابسته"
+      },
+      {
+       "chord": "G#m",
+       "text": "میشم"
+      },
+      {
+       "chord": "C#m",
+       "text": "ساده و آسون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "نفس پشت نفس دارم هوامو از تو میگیرم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نفس پشت نفس دارم"
+      },
+      {
+       "chord": "G#m",
+       "text": "هوامو از"
+      },
+      {
+       "chord": "C#m",
+       "text": "تو میگیرم"
+      }
+     ]
+    },
+    {
+     "text": "تو باشی با خودم خوبم نباشی از خودم سیرم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "تو باشی با خودم"
+      },
+      {
+       "chord": "F#m",
+       "text": "خوبم"
+      },
+      {
+       "chord": "A",
+       "text": "نباشی از"
+      },
+      {
+       "chord": "C#m",
+       "text": "خودم سیرم"
+      }
+     ]
+    },
+    {
+     "text": "هوای شهر بارونه چه حالی داره شبگردی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "هوای شهر بارونه"
+      },
+      {
+       "chord": "F#m",
+       "text": "چه حالی داره"
+      },
+      {
+       "chord": "C#m",
+       "text": "شبگردی"
+      }
+     ]
+    },
+    {
+     "text": "نمیدونم هوا ابره یا تو موهاتو وا کردی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "نمیدونم هوا ابره"
+      },
+      {
+       "chord": "C#m-G#m-A",
+       "text": "یا تو موهاتو وا کردی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

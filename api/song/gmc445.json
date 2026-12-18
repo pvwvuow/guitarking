@@ -1,0 +1,261 @@
+{
+ "slug": "gmc445",
+ "title": "عزیزترین",
+ "artist": "فتانه",
+ "titleEn": "Aziztarin",
+ "artistEn": "Fataneh",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "B",
+  "C#",
+  "Bbm",
+  "G#m",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc445/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc445",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/fataneh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc445.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه حس عاشقونه، میون هر دومونه ... خدا خودش می دونه، که من برات می میرم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "یه حس عاشقونه،"
+      },
+      {
+       "chord": "B",
+       "text": "میون"
+      },
+      {
+       "chord": "C#",
+       "text": "هر دومونه ..."
+      },
+      {
+       "chord": "Bbm",
+       "text": "خدا"
+      },
+      {
+       "chord": "B",
+       "text": "خودش می دونه،"
+      },
+      {
+       "chord": "C#",
+       "text": "که من"
+      },
+      {
+       "chord": "D#m",
+       "text": "برات می میرم"
+      }
+     ]
+    },
+    {
+     "text": "کاشکی نگام دوباره، رو تو اثر بذاره ... با چشات بگی آره ، تا من برات بمیرم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "کاشکی نگام"
+      },
+      {
+       "chord": "C#",
+       "text": "دوباره،"
+      },
+      {
+       "chord": "Bbm",
+       "text": "رو تو"
+      },
+      {
+       "chord": "B",
+       "text": "اثر بذاره ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "با چشات"
+      },
+      {
+       "chord": "C#",
+       "text": "بگی آره ،"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تا من برات"
+      },
+      {
+       "chord": "D#m",
+       "text": "بمیرم"
+      }
+     ]
+    },
+    {
+     "text": "تا من برات بمیرم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تا من"
+      },
+      {
+       "chord": "C#",
+       "text": "برات"
+      },
+      {
+       "chord": "D#m",
+       "text": "بمیرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "جون منو بگیر بردار برو ... کی قد من آخه می خوادش تو رو",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "جون منو بگیر بردار برو ..."
+      },
+      {
+       "chord": "Bbm",
+       "text": "کی قد من آخه می خوادش تو رو"
+      }
+     ]
+    },
+    {
+     "text": "همین که دارمت برام عزیزه ... چه خوبه با نگات دلم می ریزه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "همین که دارمت برام عزیزه ..."
+      },
+      {
+       "chord": "C#",
+       "text": "چه خوبه"
+      },
+      {
+       "chord": "B",
+       "text": "با نگات"
+      },
+      {
+       "chord": "C#",
+       "text": "دلم"
+      },
+      {
+       "chord": "D#m",
+       "text": "می ریزه"
+      }
+     ]
+    },
+    {
+     "text": "عزیز، عزیز، عزیزترین من باش ... تا ته دنیا، همنشین من باش",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "عزیز، عزیز، عزیزترین من باش ..."
+      },
+      {
+       "chord": "C#",
+       "text": "تا ته دنیا،"
+      },
+      {
+       "chord": "Bbm",
+       "text": "همنشین"
+      },
+      {
+       "chord": "G#m",
+       "text": "من باش"
+      }
+     ]
+    },
+    {
+     "text": "کسی رو جز تو، توی دلم نمی خوام ... از اینجا عشق آخرین من باش",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "کسی رو جز تو، توی دلم نمی خوام ..."
+      },
+      {
+       "chord": "C#",
+       "text": "از اینجا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "عشق آخرین"
+      },
+      {
+       "chord": "D#m",
+       "text": "من باش"
+      }
+     ]
+    },
+    {
+     "text": "نفس، نفس، نفس، کنار من باش ... ای عشق من، دار و ندار من باش",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "نفس، نفس، نفس، کنار من باش ..."
+      },
+      {
+       "chord": "C#",
+       "text": "ای عشق من،"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دار و ندار"
+      },
+      {
+       "chord": "G#m",
+       "text": "من باش"
+      }
+     ]
+    },
+    {
+     "text": "بذار که یادم بره هر کی جز تو ... (بمون و عشق موندگار من باش)",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "بذار که یادم بره هر کی جز تو ..."
+      },
+      {
+       "chord": "C#",
+       "text": "(بمون و"
+      },
+      {
+       "chord": "Bbm",
+       "text": "عشق موندگار"
+      },
+      {
+       "chord": "D#m",
+       "text": "من باش)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «جون منو بگیر بردار برو»",
+   "lines": [
+    {
+     "text": "جون منو بگیر بردار برو …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "جون منو بگیر بردار برو …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

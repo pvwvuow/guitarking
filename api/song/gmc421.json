@@ -1,0 +1,164 @@
+{
+ "slug": "gmc421",
+ "title": "هنوز",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Hanooz",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G",
+  "Ab",
+  "Fm",
+  "Cm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc421/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc421",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siavash-ghomayshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc421.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من اگه هنوز میخونم واسه خاطره دل توست ... شعر من صدای غم نیست هم صدای حسرت توست",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من اگه هنوز میخونم واسه خاطره دل توست ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "شعر من صدای غم"
+      },
+      {
+       "chord": "Fm",
+       "text": "نیست هم صدای"
+      },
+      {
+       "chord": "G",
+       "text": "حسرت توست"
+      }
+     ]
+    },
+    {
+     "text": "عزیزم اگه خزونم واست از بهار میخونم ... تو رو تنها نمیذارم گرچه تنها جا میمونم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "عزیزم اگه خزونم واست از بهار میخونم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "تو رو تنها نمیذارم"
+      },
+      {
+       "chord": "Fm",
+       "text": "گرچه تنها"
+      },
+      {
+       "chord": "G",
+       "text": "جا میمونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اگه تو شبای سردت با خودت تنها میشینی ... من برات میخونم از عشق تا که فردا رو ببینی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "اگه تو شبای سردت با خودت"
+      },
+      {
+       "chord": "G",
+       "text": "تنها میشینی ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "من برات میخونم از عشق"
+      },
+      {
+       "chord": "G",
+       "text": "تا که فردا رو ببینی"
+      }
+     ]
+    },
+    {
+     "text": "اگه هم صدای اشکی واسه آرزوی بر باد ... من برات میخونم ای گل نو بهارو نبر از یاد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اگه هم صدای اشکی"
+      },
+      {
+       "chord": "G",
+       "text": "واسه آرزوی بر باد ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "من برات میخونم"
+      },
+      {
+       "chord": "Fm",
+       "text": "ای گل نو بهارو"
+      },
+      {
+       "chord": "G",
+       "text": "نبر از یاد"
+      }
+     ]
+    },
+    {
+     "text": "همه دلخوشیم به اینه که تو یادت موندگارم ... گر چه عمریه تو این دشت یه خزونه بی بهارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "همه دلخوشیم به اینه"
+      },
+      {
+       "chord": "Ab",
+       "text": "که تو یادت موندگارم ..."
+      },
+      {
+       "chord": "G",
+       "text": "گر چه عمریه تو این دشت"
+      },
+      {
+       "chord": "Fm",
+       "text": "یه خزونه"
+      },
+      {
+       "chord": "G",
+       "text": "بی بهارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «من اگه هنوز میخونم»",
+   "lines": [
+    {
+     "text": "من اگه هنوز میخونم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "من اگه هنوز میخونم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

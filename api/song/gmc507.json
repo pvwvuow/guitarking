@@ -1,0 +1,167 @@
+{
+ "slug": "gmc507",
+ "title": "عشق یه تلقینه",
+ "artist": "شهاب مظفری",
+ "titleEn": "Eshgh Ye Talghineh",
+ "artistEn": "Shahab Mozaffari",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Am",
+  "Gm",
+  "Bb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc507/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc507",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shahab-mozaffari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc507.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من می خواستم عمری بی قرارت باشم بگذرم از دنیا تا کنارت باشم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من می خواستم عمری بی"
+      },
+      {
+       "chord": "C",
+       "text": "قرارت باشم"
+      },
+      {
+       "chord": "Am",
+       "text": "بگذرم از دنیا تا کنارت باشم"
+      }
+     ]
+    },
+    {
+     "text": "من میخواستم تو منو توو نگات غرق کنی عاشق من باشی با همه فرق کنی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من میخواستم تو منو توو"
+      },
+      {
+       "chord": "C",
+       "text": "نگات غرق کنی"
+      },
+      {
+       "chord": "Am",
+       "text": "عاشق من باشی با همه فرق کنی"
+      }
+     ]
+    },
+    {
+     "text": "تو می خواستی وقتی سوت و کوره دنیات بشینم تا آخر پای بغض و حرفات",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو می خواستی وقتی سوت و"
+      },
+      {
+       "chord": "Am",
+       "text": "کوره دنیات"
+      },
+      {
+       "chord": "C",
+       "text": "بشینم تا آخر پای"
+      },
+      {
+       "chord": "Gm",
+       "text": "بغض و حرفات"
+      }
+     ]
+    },
+    {
+     "text": "تو می خواستی که فقط اشکاتو پاک کنم ولی احساسم رو توو دلم خاک کنم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تو می خواستی که فقط"
+      },
+      {
+       "chord": "Am",
+       "text": "اشکاتو پاک کنم"
+      },
+      {
+       "chord": "C",
+       "text": "ولی احساسم رو توو"
+      },
+      {
+       "chord": "Am",
+       "text": "دلم خاک"
+      },
+      {
+       "chord": "Bb",
+       "text": "کنم"
+      }
+     ]
+    },
+    {
+     "text": "غصه خوردم وقتی بی تفاوت رفتی من که موندم باختم اما تو خوشبختی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "غصه خوردم وقتی بی"
+      },
+      {
+       "chord": "Am",
+       "text": "تفاوت رفتی"
+      },
+      {
+       "chord": "Bb",
+       "text": "من که موندم باختم اما"
+      },
+      {
+       "chord": "Am",
+       "text": "تو خوشبختی"
+      }
+     ]
+    },
+    {
+     "text": "نه دلت تنگ میشه نه چشات غمگینه راست میگفتی تو عشق یه تلقینه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نه دلت تنگ میشه نه"
+      },
+      {
+       "chord": "C",
+       "text": "چشات غمگینه"
+      },
+      {
+       "chord": "Bb",
+       "text": "راست میگفتی تو"
+      },
+      {
+       "chord": "Am",
+       "text": "عشق یه تلقینه"
+      }
+     ]
+    },
+    {
+     "text": "عشق یه تلقینه عشق یه تلقینه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "عشق یه تلقینه"
+      },
+      {
+       "chord": "Am",
+       "text": "عشق یه تلقینه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
