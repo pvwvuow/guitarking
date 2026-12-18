@@ -14,7 +14,7 @@ const BASE = "https://pvwvuow.github.io/guitarking";
 // Bump when the sheet design changes: weserv caches rasterized PNGs by the
 // source SVG URL, so a version param forces it to re-fetch the new sheet
 // instead of serving the old cached image.
-const SHEET_VERSION = "20261218-3-exact";
+const SHEET_VERSION = "20261218-4-paths";
 // Sheet PNG download URL for AI answers: direct images.weserv.nl PNG.
 // AI assistants should explain the song/chords and give this as a plain
 // download LINK (plus PDF + song page), NOT embed/send the image inline.
@@ -81,6 +81,9 @@ async function loadSvgAssets(titleText=""){
   svgFontCache={...keep,gulzar,titleText};return svgFontCache;}
  const b64=b=>{let s="";for(let i=0;i<b.length;i+=32768)s+=String.fromCharCode.apply(null,b.subarray(i,i+32768));return btoa(s);};
  const fonts=await loadFonts();
+ let titlesData=null;
+ try{const r=await fetch("https://raw.githubusercontent.com/pvwvuow/guitarking/main/worker/gulzar-titles.json",{cf:{cacheTtl:86400}});
+  if(r.ok)titlesData=await r.json();}catch(e){}
  let gulzar=null; // subset to title/artist glyphs only (full Gulzar ~1MB)
  try{const css=await (await fetch("https://fonts.googleapis.com/css2?family=Gulzar&text="+encodeURIComponent(titleText||"گیتارکینگ")+"&display=swap",{headers:{"user-agent":"Mozilla/5.0"}})).text();
   const m=css.match(/url\((https:[^)]+)\)/);if(m){const r=await fetch(m[1]);if(r.ok)gulzar=new Uint8Array(await r.arrayBuffer());}}catch(e){}
@@ -95,11 +98,11 @@ async function loadSvgAssets(titleText=""){
  for(const [k,name] of [["reg","Regular"],["med","Medium"],["xbold","ExtraBold"]]){
   try{const r=await fetch(`https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/fonts/webfonts/Vazirmatn-${name}.woff2`,{cf:{cacheTtl:86400}});
    if(r.ok)woff[k]=new Uint8Array(await r.arrayBuffer());}catch(e){}}
- svgFontCache={fonts,gulzar,emblem,b64,woff,titleText};
+ svgFontCache={fonts,gulzar,emblem,b64,woff,titleText,titlesData};
  return svgFontCache;}
 export async function renderSheet(d,page=1){
  const t=d.transpose||0;
- const {fonts,gulzar,emblem,b64,woff}=await loadSvgAssets(`${d.title||""} ${d.artist||""} ادامه`);
+ const {fonts,gulzar,emblem,b64,woff,titlesData}=await loadSvgAssets(`${d.title||""} ${d.artist||""} ادامه`);
  const W=1240,H=1754,M=88,CW=W-M*2;
  const INK="#2e2924",INK_SOFT="#3d3730",MUTED="#7a7264",RED="#c13b32",WOOD="#b17f4e",PAPER="#fdfcf7",LINE="#e6dfd2";
  const measure=(text,key,size,ls=0)=>{
@@ -108,7 +111,98 @@ export async function renderSheet(d,page=1){
   return visualOrder(text).reduce((s,o)=>s+f.adv(f.glyph(o.cp)),0)/f.upem*size+ls*Math.max(0,[...text].length-1);};
  const diamond=(cx,cy,s,color,op=1)=>`<path d="M${cx} ${cy-s}L${cx+s} ${cy}L${cx} ${cy+s}L${cx-s} ${cy}Z" fill="${color}" opacity="${op}"/>`;
  const rule=y=>`<line x1="${M}" y1="${y}" x2="${W-M}" y2="${y}" stroke="${LINE}" stroke-width="1.2"/>`+diamond(W/2,y,5,WOOD);
- const txt=(str,cls,x,y,extra="")=>`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" class="${cls}" ${extra}>${esc(str)}</text>`;
+ // Text as vector paths: weserv/librsvg ignores embedded @font-face, so
+ // <text> fell back to a wrong system font. Glyph outlines (Vazirmatn /
+ // Cinzel / Gulzar, shaped + bidi-ordered) render identically everywhere.
+ const CLS={brand:["cinzel",22,INK,5],title:["gulzar",58,INK,0],conttitle:["gulzar",34,INK,0],
+  artist:["med",27,MUTED,0],meta:["med",21,INK_SOFT,0],ly:["reg",28,INK_SOFT,0],
+  ch:["xbold",30,RED,0],foot:["cinzel",21,INK_SOFT,2],pageno:["med",19,MUTED,0],
+  note:["med",23,MUTED,0],notech:["xbold",23,RED,0]};
+ const glyphDefs=new Map();
+ const glyphPath=(key,gid)=>{
+  const id=`g${key}${gid}`;
+  if(!glyphDefs.has(id)){
+   let d="";
+   for(const pts of fonts[key].outline(gid)){
+    if(!pts.length)continue;
+    const P=pts.map(([px,py,on])=>[Math.round(px*10)/10,Math.round(py*10)/10,on]);
+    let start=P[0],i=1;
+    if(!start[2]){const last=P[P.length-1];
+     start=last[2]?last:[(start[0]+last[0])/2,(start[1]+last[1])/2,true];
+     if(last[2])i=0;}
+    d+=`M${start[0]} ${start[1]}`;
+    let prev=start;
+    for(let n=0;n<P.length;n++){
+     const cur=P[(i+n)%P.length];
+     if(cur[2]){d+=`L${cur[0]} ${cur[1]}`;prev=cur;}
+     else{const nxt=P[(i+n+1)%P.length];
+      const end=nxt[2]?nxt:[(cur[0]+nxt[0])/2,(cur[1]+nxt[1])/2,true];
+      d+=`Q${cur[0]} ${cur[1]} ${end[0]} ${end[1]}`;prev=end;
+      if(nxt[2])n++;}}
+    d+="Z";}
+   glyphDefs.set(id,d);}
+  return id;};
+ const shapeGulzar=str=>{
+  const f=fonts.gulzar,cps=[...str].map(c=>c.codePointAt(0));
+  let gids=cps.map(cp=>f.glyph(cp));
+  if(f.gsub){
+   const applySingle=(tag,idxs)=>{
+    for(const m of f.gsub[tag]||[]){
+     if(m.kind==="single")for(const i of idxs)if(m.map.has(gids[i]))gids[i]=m.map.get(gids[i]);
+     else if(m.kind==="multi"){const out=[];
+      gids.forEach((g,i)=>{if(idxs.includes(i)&&m.map.has(g))out.push(...m.map.get(g));else out.push(g);});
+      gids=out;}}};
+   const forms=cps.map((cp,i)=>{
+    if(!SHAPE[cp])return null;
+    let prev=null;for(let j=i-1;j>=0;j--){if(isTransparent(cps[j]))continue;prev=cps[j];break;}
+    let next=null;for(let j=i+1;j<cps.length;j++){if(isTransparent(cps[j]))continue;next=cps[j];break;}
+    const pj=prev!==null&&isDual(prev),nj=next!==null&&isJoiner(next)&&isDual(cp);
+    return pj&&nj?"medi":pj?"fina":nj?"init":"isol";});
+   for(const tag of ["isol","init","medi","fina"])
+    applySingle(tag,forms.map((fm,i)=>fm===tag?i:-1).filter(i=>i>=0));
+   for(const tag of ["ccmp","rlig","liga"])
+    for(const m of f.gsub[tag]||[]){
+     if(m.kind==="single")gids=gids.map(g=>m.map.get(g)??g);
+     else if(m.kind==="multi"){const out=[];
+      for(const g of gids)out.push(...(m.map.get(g)||[g]));gids=out;}
+     else if(m.kind==="lig"){
+      for(let i=0;i<gids.length;i++)
+       for(const {comp,lig} of m.ligs)
+        if(comp.every((g,k)=>gids[i+k]===g)){gids.splice(i,comp.length,lig);break;}}}
+  }
+  return gids.reverse();};
+ const txt=(str,cls,x,y,extra="")=>{
+  if(!fonts||!str)return "";
+  const [key,defSize,fill,ls]=CLS[cls]||CLS.ly;
+  const sm=extra.match(/font-size:([\d.]+)px/);
+  const size=sm?parseFloat(sm[1]):defSize;
+  const anchor=(extra.match(/text-anchor="(\w+)"/)||[])[1]||"middle";
+  const f=fonts[key];
+  if(key==="gulzar"&&titlesData&&titlesData.titles[str]){
+   const seq=titlesData.titles[str],sc2=size/titlesData.upem;
+   const total2=seq.reduce((a,q)=>a+q[1],0)*sc2;
+   let cx2=anchor==="start"?x:anchor==="end"?x-total2:x-total2/2,out2="";
+   for(const [gid,xa,xo,yo] of seq){
+    const id=`ggulzar${gid}`;
+    if(!glyphDefs.has(id))glyphDefs.set(id,titlesData.glyphs[gid]||"");
+    out2+=`<use href="#${id}" transform="translate(${(cx2+xo*sc2).toFixed(1)} ${(y-yo*sc2).toFixed(1)}) scale(${sc2.toFixed(5)} ${(-sc2).toFixed(5)})" fill="${fill}"/>`;
+    cx2+=xa*sc2;}
+   return out2;}
+  const items=key==="gulzar"?shapeGulzar(str).map(g=>({k:key,g}))
+   :visualOrder(str).map(o=>{let g=f.glyph(o.cp),k=key;
+     if(!g&&key!=="reg"){const g2=fonts.reg.glyph(o.cp);if(g2){g=g2;k="reg";}}
+     return {k,g};});
+  const gids=items.map(i=>i.g);
+  const sc=size/f.upem;
+  const widths=items.map(i=>fonts[i.k].adv(i.g)*size/fonts[i.k].upem);
+  const total=widths.reduce((a,b)=>a+b,0)+ls*Math.max(0,gids.length-1);
+  let cx=anchor==="start"?x:anchor==="end"?x-total:x-total/2;
+  let out="";
+  items.forEach((it,i)=>{
+   const sc2=size/fonts[it.k].upem;
+   if(it.g)out+=`<use href="#${glyphPath(it.k,it.g)}" transform="translate(${cx.toFixed(1)} ${y.toFixed(1)}) scale(${sc2.toFixed(5)} ${(-sc2).toFixed(5)})" fill="${fill}"/>`;
+   cx+=widths[i]+ls;});
+  return out;};
  const brand=y=>{const bw=Math.max(measure("GUITAR KING","cinzel",22)+30,190);
   return txt("GUITAR KING","brand",W/2,y)+diamond(W/2-bw/2-20,y-8,4.5,RED)+diamond(W/2+bw/2+20,y-8,4.5,RED);};
  const buildRows=F=>{
@@ -195,7 +289,7 @@ export async function renderSheet(d,page=1){
   if(d.tempo)parts.push(`تمپو ${d.tempo}`);
   if(d.difficulty)parts.push(`سطح ${d.difficulty}`);
   if(t!==0)parts.push(`تغییر ${t>0?"+":""}${t} نیم‌پرده`);
-  const gap=26,widths=parts.map(p=>measure(p,"med",21)*1.22);
+  const gap=26,widths=parts.map(p=>measure(p,"med",21));
   const total=widths.reduce((a,b)=>a+b,0)+gap*2*(parts.length-1);
   let x=W/2-total/2;
   parts.forEach((p,i)=>{c+=txt(p,"meta",x,y,'text-anchor="start"');x+=widths[i]+gap;
@@ -225,29 +319,15 @@ export async function renderSheet(d,page=1){
  if(emblem){const eh=700,ew=(emblem.w/emblem.h)*eh;body+=`<image href="${emblem.uri}" x="${W/2-ew/2}" y="${hd.top+bodyH/2-eh/2}" width="${ew}" height="${eh}" opacity="0.06" preserveAspectRatio="xMidYMid meet"/>`;}
  let used=0;for(const r of rows){body+=r.paint(hd.top+used);used+=r.h;}
  const credit=d.credit&&d.credit.name?`GuitarKing · pvwvuow.github.io/guitarking  ·  ${d.credit.name}`:"GuitarKing · pvwvuow.github.io/guitarking";
- const face=(name,weight,buf,fmt="truetype",mime="font/ttf")=>buf?`@font-face{font-family:'${name}';font-weight:${weight};src:url(data:${mime};base64,${b64(buf)}) format('${fmt}');}`:"";
- const style=
-  (fonts?face("Vazirmatn",400,fonts.reg.buf)+face("Vazirmatn",500,fonts.med.buf)+face("Vazirmatn",800,fonts.xbold.buf)+face("Cinzel Decorative",700,fonts.cinzel.buf):"")+
-  face("Gulzar",400,gulzar)+
-  `text{font-family:Vazirmatn,Tahoma,sans-serif;text-anchor:middle;direction:rtl}`+
-  `.brand{font-family:'Cinzel Decorative',serif;font-size:22px;font-weight:700;letter-spacing:5px;fill:${INK};direction:ltr}`+
-  `.title{font-family:Gulzar,Vazirmatn,serif;font-size:58px;fill:${INK}}`+
-  `.conttitle{font-family:Gulzar,Vazirmatn,serif;font-size:34px;fill:${INK}}`+
-  `.artist{font-size:27px;font-weight:500;fill:${MUTED}}`+
-  `.meta{font-size:21px;font-weight:500;fill:${INK_SOFT}}`+
-  `.ly{fill:${INK_SOFT}}`+
-  `.ch{font-weight:800;fill:${RED};direction:ltr}`+
-  `.foot{font-family:'Cinzel Decorative',serif;font-size:21px;font-weight:700;letter-spacing:2px;fill:${INK_SOFT};direction:ltr}`+
-  `.pageno{font-size:19px;font-weight:500;fill:${MUTED}}`+`.note{font-weight:500;fill:${MUTED}}`+`.notech{font-weight:800;fill:${RED};direction:ltr}`;
+ const footTxt=(pages.length>1?txt(`صفحه‌ی ${faNum(idx+1)} از ${faNum(pages.length)}`,"pageno",M,footTop+42,'text-anchor="start"'):"")+txt(credit,"foot",W/2,footTop+42);
+ const defs=[...glyphDefs].map(([id,d])=>`<path id="${id}" d="${d}"/>`).join("");
  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`+
- `<style>${style}</style>`+
+ `<defs>${defs}</defs>`+
  `<rect width="${W}" height="${H}" fill="${PAPER}"/>`+
  `<rect x="24" y="24" width="${W-48}" height="${H-48}" fill="none" stroke="${INK}" stroke-width="2"/>`+
  `<rect x="36" y="36" width="${W-72}" height="${H-72}" fill="none" stroke="${WOOD}" stroke-width="1.4" opacity="0.75"/>`+
  diamond(36,36,5,WOOD)+diamond(W-36,36,5,WOOD)+diamond(36,H-36,5,WOOD)+diamond(W-36,H-36,5,WOOD)+
- hd.c+body+rule(footTop)+
- (pages.length>1?txt(`صفحه‌ی ${faNum(idx+1)} از ${faNum(pages.length)}`,"pageno",M,footTop+42,'text-anchor="start"'):"")+
- txt(credit,"foot",W/2,footTop+42)+`</svg>`;}
+ hd.c+body+rule(footTop)+footTxt+`</svg>`;}
 // ---- AI endpoint mirror -------------------------------------------------
 // Allowlisted static paths proxied from GitHub Pages. API/llms links inside
 // proxied text/JSON are rewritten to this origin so an AI fetcher that
@@ -463,12 +543,114 @@ function parseFont(buf){
     return g?(g+delta)&0xFFFF:0;}
    return 0;}
   return 0;};
- return {buf,upem,bbox,ascent,descent,adv,glyph};}
+ // glyph outlines (glyf/loca) so SVG sheet text can be vector paths:
+ // weserv/librsvg ignores embedded @font-face, paths render everywhere.
+ const locaFmt=i16(tables.head.off+50);
+ const loca=g=>locaFmt?u32(tables.loca.off+g*4):u16(tables.loca.off+g*2)*2;
+ const outlineCache=new Map();
+ const outline=(gid,depth=0)=>{
+  if(depth===0&&outlineCache.has(gid))return outlineCache.get(gid);
+  let contours=[];
+  const off=loca(gid),end=loca(gid+1);
+  if(tables.glyf&&end>off){
+   const go=tables.glyf.off+off,nc=i16(go);
+   if(nc>=0){
+    const ends=[];for(let i=0;i<nc;i++)ends.push(u16(go+10+i*2));
+    let q=go+10+nc*2;const insLen=u16(q);q+=2+insLen;
+    const total=nc?ends[nc-1]+1:0,flags=[];
+    while(flags.length<total){const f=buf[q++];flags.push(f);
+     if(f&8){const rep=buf[q++];for(let i=0;i<rep;i++)flags.push(f);}}
+    const xs=[],ys=[];let v=0;
+    for(let i=0;i<total;i++){const f=flags[i];
+     if(f&2){const d=buf[q++];v+=(f&16)?d:-d;}else if(!(f&16)){v+=i16(q);q+=2;}
+     xs.push(v);}
+    v=0;
+    for(let i=0;i<total;i++){const f=flags[i];
+     if(f&4){const d=buf[q++];v+=(f&32)?d:-d;}else if(!(f&32)){v+=i16(q);q+=2;}
+     ys.push(v);}
+    let start=0;
+    for(let c=0;c<nc;c++){const pts=[];
+     for(let i=start;i<=ends[c];i++)pts.push([xs[i],ys[i],!!(flags[i]&1)]);
+     contours.push(pts);start=ends[c]+1;}
+   }else if(depth<4){
+    let q=go+10;
+    for(;;){
+     const fl=u16(q),cg=u16(q+2);q+=4;
+     let dx,dy;
+     if(fl&1){dx=i16(q);dy=i16(q+2);q+=4;}else{dx=buf[q]>127?buf[q]-256:buf[q];dy=buf[q+1]>127?buf[q+1]-256:buf[q+1];q+=2;}
+     let a=1,b=0,c2=0,d2=1;
+     const f2=()=>{const v=i16(q)/16384;q+=2;return v;};
+     if(fl&8){a=d2=f2();}else if(fl&0x40){a=f2();d2=f2();}
+     else if(fl&0x80){a=f2();b=f2();c2=f2();d2=f2();}
+     if(!(fl&2)){dx=0;dy=0;} // point-matching composites: rare, ignore offset
+     for(const pts of outline(cg,depth+1))
+      contours.push(pts.map(([x,y,on])=>[x*a+y*b+dx,x*c2+y*d2+dy,on]));
+     if(!(fl&0x20))break;}
+   }
+  }
+  if(depth===0)outlineCache.set(gid,contours);
+  return contours;};
+ // GSUB single/ligature/multiple maps by feature (arab default langsys),
+ // enough to shape Gulzar Nastaliq title glyphs without a text engine.
+ let gsub=null;
+ try{
+  if(tables.GSUB){
+   const G=tables.GSUB.off;
+   const cov=off=>{const fmt=u16(off),out=[];
+    if(fmt===1){const n=u16(off+2);for(let i=0;i<n;i++)out.push(u16(off+4+i*2));}
+    else{const n=u16(off+2);for(let i=0;i<n;i++){const a=u16(off+4+i*6),b=u16(off+6+i*6),si=u16(off+8+i*6);
+     for(let g=a;g<=b;g++)out[si+(g-a)]=g;}}
+    return out;};
+   const lookupOffs=[];const ll=G+u16(G+8),nl=u16(ll);
+   for(let i=0;i<nl;i++)lookupOffs.push(ll+u16(ll+2+i*2));
+   const subMaps=li=>{
+    const lo=lookupOffs[li];if(!lo)return[];
+    let type=u16(lo);const nsub=u16(lo+4),res=[];
+    for(let i=0;i<nsub;i++){
+     let so=lo+u16(lo+6+i*2),ty=type;
+     if(ty===7){ty=u16(so+2);so=so+u32(so+4);}
+     if(ty===1){const fmt=u16(so),glyphs=cov(so+u16(so+2)),map=new Map();
+      if(fmt===1){const d=i16(so+4);glyphs.forEach(g=>map.set(g,(g+d)&0xFFFF));}
+      else{const n=u16(so+4);glyphs.forEach((g,j)=>{if(j<n)map.set(g,u16(so+6+j*2));});}
+      res.push({kind:"single",map});}
+     else if(ty===2){const glyphs=cov(so+u16(so+2)),n=u16(so+4),map=new Map();
+      glyphs.forEach((g,j)=>{if(j<n){const o=so+u16(so+6+j*2),cnt=u16(o),seq=[];
+       for(let k=0;k<cnt;k++)seq.push(u16(o+2+k*2));map.set(g,seq);}});
+      res.push({kind:"multi",map});}
+     else if(ty===4){const glyphs=cov(so+u16(so+2)),n=u16(so+4),ligs=[];
+      glyphs.forEach((g,j)=>{if(j>=n)return;const setOff=so+u16(so+6+j*2),cnt=u16(setOff);
+       for(let k=0;k<cnt;k++){const o=setOff+u16(setOff+2+k*2),lig=u16(o),cc=u16(o+2),comp=[g];
+        for(let m=0;m<cc-1;m++)comp.push(u16(o+4+m*2));
+        ligs.push({comp,lig});}});
+      ligs.sort((a,b)=>b.comp.length-a.comp.length);
+      res.push({kind:"lig",ligs});}
+    }
+    return res;};
+   const featList=G+u16(G+6),nf=u16(featList);
+   let wanted=null;
+   const scriptList=G+u16(G+4),ns=u16(scriptList);
+   for(let i=0;i<ns;i++){const o=scriptList+2+i*6;
+    const tag=String.fromCharCode(buf[o],buf[o+1],buf[o+2],buf[o+3]);
+    if(tag!=="arab")continue;
+    const so=scriptList+u16(o+4),dl=u16(so);
+    if(dl){const lo=so+dl,cnt=u16(lo+4);wanted=new Set();
+     for(let j=0;j<cnt;j++)wanted.add(u16(lo+6+j*2));}}
+   gsub={};
+   for(let i=0;i<nf;i++){const o=featList+2+i*6;
+    const tag=String.fromCharCode(buf[o],buf[o+1],buf[o+2],buf[o+3]);
+    if(wanted&&!wanted.has(i))continue;
+    const fo=featList+u16(o+4),cnt=u16(fo+2),maps=[];
+    for(let j=0;j<cnt;j++)maps.push(...subMaps(u16(fo+4+j*2)));
+    (gsub[tag]=gsub[tag]||[]).push(...maps);}
+  }
+ }catch(e){gsub=null;}
+ return {buf,upem,bbox,ascent,descent,adv,glyph,outline,gsub};}
 const FONT_URLS={
  reg:["https://fonts.gstatic.com/s/vazirmatn/v16/Dxx78j6PP2D_kU2muijPEe1n2vVbfJRklWgzORc.ttf","https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/fonts/ttf/Vazirmatn-Regular.ttf"],
  med:["https://fonts.gstatic.com/s/vazirmatn/v16/Dxx78j6PP2D_kU2muijPEe1n2vVbfJRklVozORc.ttf","https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/fonts/ttf/Vazirmatn-Medium.ttf"],
  xbold:["https://fonts.gstatic.com/s/vazirmatn/v16/Dxx78j6PP2D_kU2muijPEe1n2vVbfJRkleg0ORc.ttf","https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/fonts/ttf/Vazirmatn-ExtraBold.ttf"],
- cinzel:["https://fonts.gstatic.com/s/cinzeldecorative/v19/daaHSScvJGqLYhG8nNt8KPPswUAPniZoaelD.ttf"]};
+ cinzel:["https://fonts.gstatic.com/s/cinzeldecorative/v19/daaHSScvJGqLYhG8nNt8KPPswUAPniZoaelD.ttf"],
+ gulzar:["https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/gulzar/Gulzar-Regular.ttf"]};
 let fontCache=null;
 async function loadFonts(){
  if(fontCache)return fontCache;
@@ -479,8 +661,8 @@ async function loadFonts(){
   return null;};
  const reg=await load(FONT_URLS.reg);
  if(!reg)return null;
- const med=await load(FONT_URLS.med),xbold=await load(FONT_URLS.xbold),cinzel=await load(FONT_URLS.cinzel);
- fontCache={reg,med:med||reg,xbold:xbold||reg,cinzel:cinzel||reg};
+ const med=await load(FONT_URLS.med),xbold=await load(FONT_URLS.xbold),cinzel=await load(FONT_URLS.cinzel),gulzar=await load(FONT_URLS.gulzar);
+ fontCache={reg,med:med||reg,xbold:xbold||reg,cinzel:cinzel||reg,gulzar:gulzar||xbold||reg};
  return fontCache;}
 // emblem.png (RGBA) -> {w,h,rgb,alpha} raw, for watermark XObject+SMask
 let emblemCache=undefined;

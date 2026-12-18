@@ -54,7 +54,7 @@ const SHEET_WORKER = "https://guitarking-sheet.pvwvuow.workers.dev";
 /* Sheet PNG download URL: direct images.weserv.nl PNG (2026-12-18).
    Owner's rule: AI explains briefly and gives plain download links
    (PNG + PDF + song page); it must NOT embed/send the image inline. */
-const SHEET_VERSION = "20261218-3-exact";
+const SHEET_VERSION = "20261218-4-paths";
 const sheetImageUrl = (slug: string, semi = 0, page = 1) =>
   `https://images.weserv.nl/?url=${encodeURIComponent(`${SHEET_WORKER}/sheet/${slug}.svg?transpose=${semi}&page=${page}&v=${SHEET_VERSION}`)}&output=png&w=2480`;
 const SHEET_DOWNLOAD_TEMPLATE =
