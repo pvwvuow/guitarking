@@ -12,32 +12,151 @@
 // Renders/proxies at request time; nothing stored per song.
 const BASE = "https://pvwvuow.github.io/guitarking";
 const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-export function renderSheet(d, page = 1) {
-  const W = 1240, H = 1754, lines = [];
-  for (const block of d.text.split("\n")) lines.push(block);
-  const per = 28, pages = Math.max(1, Math.ceil(lines.length / per));
-  const slice = lines.slice((page-1)*per, page*per);
-  let y = 210, body = "";
-  for (const ln of slice) {
-    if (!ln.trim()) { y += 26; continue; }
-    if (ln.startsWith("[")) { body += `<text x="${W/2}" y="${y}" class="sec">${esc(ln.replace(/[\[\]]/g,""))}</text>`; y += 52; continue; }
-    const isChord = /^[A-G][#b]?m?[- ]/.test(ln) || /^[A-G][#b]?m?-?$/.test(ln.trim()) || ln.includes("—");
-    body += `<text x="${W/2}" y="${y}" class="${isChord ? "ch" : "ly"}">${esc(ln)}</text>`;
-    y += isChord ? 40 : 58;
-  }
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
-<style>@import url('https://fonts.googleapis.com/css2?family=Gulzar&amp;family=Vazirmatn:wght@400;700&amp;display=swap');
-text{font-family:Vazirmatn,Tahoma,sans-serif;text-anchor:middle;direction:rtl}
-.title{font-family:Gulzar,serif;font-size:64px;fill:#111}.sub{font-size:30px;fill:#b3001b}
-.sec{font-size:28px;font-weight:700;fill:#b3001b}.ch{font-size:30px;font-weight:700;fill:#b3001b;direction:ltr}
-.ly{font-size:34px;fill:#111}.wm{font-size:26px;fill:#999}</style>
-<rect width="100%" height="100%" fill="#fff"/>
-<text x="${W/2}" y="880" class="wm" opacity=".35" font-size="90" transform="rotate(-24 ${W/2} 880)">GuitarKing</text>
-<text x="${W/2}" y="110" class="title">${esc(d.title)}</text>
-<text x="${W/2}" y="160" class="sub">${esc(d.artist)} · گام ${esc(d.key)}${d.transpose ? ` · ترنسپوز ${d.transpose} نیم‌پرده` : ""} · صفحه ${page}/${pages}</text>
-${body}
-<text x="${W/2}" y="${H-40}" class="wm">GuitarKing · گیتارکینگ · ${BASE}/song/${d.slug}/</text></svg>`;
-}
+// ---- SVG sheet: exact site A4 design (port of sheet-image.ts) -----------
+// Same layout as PDF/site: cream paper, ink+wood double frame, corner
+// diamonds, Cinzel GUITAR KING brand, ornament rules, Gulzar title,
+// artist, meta line with red diamonds, بیت rows, red chords above anchor
+// word, emblem watermark, Cinzel footer. Fonts embedded base64 (weserv
+// librsvg does not fetch @import); emblem embedded as data URI.
+let svgFontCache=null;
+async function loadSvgAssets(titleText=""){
+ if(svgFontCache&&svgFontCache.titleText===titleText)return svgFontCache;
+ if(svgFontCache){const keep=svgFontCache;let gulzar=null;
+  try{const css=await (await fetch("https://fonts.googleapis.com/css2?family=Gulzar&text="+encodeURIComponent(titleText||"گیتارکینگ")+"&display=swap",{headers:{"user-agent":"Mozilla/5.0"}})).text();
+   const m=css.match(/url\((https:[^)]+)\)/);if(m){const r=await fetch(m[1]);if(r.ok)gulzar=new Uint8Array(await r.arrayBuffer());}}catch(e){}
+  svgFontCache={...keep,gulzar,titleText};return svgFontCache;}
+ const b64=b=>{let s="";for(let i=0;i<b.length;i+=32768)s+=String.fromCharCode.apply(null,b.subarray(i,i+32768));return btoa(s);};
+ const fonts=await loadFonts();
+ let gulzar=null; // subset to title/artist glyphs only (full Gulzar ~1MB)
+ try{const css=await (await fetch("https://fonts.googleapis.com/css2?family=Gulzar&text="+encodeURIComponent(titleText||"گیتارکینگ")+"&display=swap",{headers:{"user-agent":"Mozilla/5.0"}})).text();
+  const m=css.match(/url\((https:[^)]+)\)/);if(m){const r=await fetch(m[1]);if(r.ok)gulzar=new Uint8Array(await r.arrayBuffer());}}catch(e){}
+ let emblem=null;
+ try{const r=await fetch(`${BASE}/emblem.svg`,{cf:{cacheTtl:86400}});
+  if(r.ok)emblem="data:image/svg+xml;base64,"+b64(new Uint8Array(await r.arrayBuffer()));}catch(e){}
+ const woff={};
+ for(const [k,name] of [["reg","Regular"],["med","Medium"],["xbold","ExtraBold"]]){
+  try{const r=await fetch(`https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/fonts/webfonts/Vazirmatn-${name}.woff2`,{cf:{cacheTtl:86400}});
+   if(r.ok)woff[k]=new Uint8Array(await r.arrayBuffer());}catch(e){}}
+ svgFontCache={fonts,gulzar,emblem,b64,woff,titleText};
+ return svgFontCache;}
+export async function renderSheet(d,page=1){
+ const t=d.transpose||0;
+ const {fonts,gulzar,emblem,b64,woff}=await loadSvgAssets(`${d.title||""} ${d.artist||""} ادامه`);
+ const W=1240,H=1754,M=88,CW=W-M*2;
+ const INK="#2e2924",INK_SOFT="#3d3730",MUTED="#7a7264",RED="#c13b32",WOOD="#b17f4e",PAPER="#fdfcf7",LINE="#e6dfd2";
+ const measure=(text,key,size,ls=0)=>{
+  if(!fonts)return text.length*size*0.55;
+  const f=fonts[key];
+  return visualOrder(text).reduce((s,o)=>s+f.adv(f.glyph(o.cp)),0)/f.upem*size+ls*Math.max(0,[...text].length-1);};
+ const diamond=(cx,cy,s,color,op=1)=>`<path d="M${cx} ${cy-s}L${cx+s} ${cy}L${cx} ${cy+s}L${cx-s} ${cy}Z" fill="${color}" opacity="${op}"/>`;
+ const rule=y=>`<line x1="${M}" y1="${y}" x2="${W-M}" y2="${y}" stroke="${LINE}" stroke-width="1.2"/>`+diamond(W/2,y,5,WOOD);
+ const txt=(str,cls,x,y,extra="")=>`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" class="${cls}" ${extra}>${esc(str)}</text>`;
+ const brand=y=>{const bw=Math.max(measure("GUITAR KING","cinzel",22,5)+30,190);
+  return txt("GUITAR KING","brand",W/2,y)+diamond(W/2-bw/2-20,y-8,4.5,RED)+diamond(W/2+bw/2+20,y-8,4.5,RED);};
+ const buildRows=F=>{
+  const chordOff=F*0.88,lyricOff=chordOff+F,rowH=lyricOff+F*0.28,rowGap=F*0.72;
+  const segPad=4,segGap=Math.max(8,F*0.32),dividerW=F*0.9;
+  const textW=s=>measure(s,"reg",F)*1.22,chordW=s=>measure(s,"xbold",F+2)*1.05;
+  const rows=[];
+  const segOf=sg=>({chord:sg.carry?"":(sg.chord?(transposeChord(sg.chord,t)+(sg.one?"-":"")):""),text:(sg.text||"").trim()});
+  const sections=d.sections&&d.sections.length?d.sections:null;
+  if(!sections){ // fallback: plain text lines as lyric rows
+   for(const ln of (d.text||"").split("\n")){if(!ln.trim()||ln.startsWith("["))continue;
+    rows.push({h:rowH+rowGap,paint:y=>txt(ln,"ly",W/2,y+lyricOff,`style="font-size:${F}px"`)});}
+   return rows;}
+  for(const sec of sections){
+   if(rows.length)rows.push({h:F*0.5,spacer:true,paint:()=>""});
+   const lines=(sec.lines||[]).map(ln=>(ln.segments||[]).map(segOf));
+   const lineWidth=segs=>segs.reduce((w,sg)=>w+Math.max(textW(sg.text),sg.chord?chordW(sg.chord):0)+segPad*2+segGap,-segGap);
+   const groups=[];
+   for(let i=0;i<lines.length;i+=2){
+    if(i+1<lines.length&&lineWidth(lines[i])+dividerW+segGap+lineWidth(lines[i+1])<=CW)groups.push([i,i+1]);
+    else{groups.push([i]);if(i+1<lines.length)groups.push([i+1]);}}
+   for(const grp of groups){
+    const line=[];grp.forEach((i,n)=>{if(n>0)line.push(null);line.push(...lines[i]);});
+    let cur=[],curW=0;
+    const flush=()=>{if(!cur.length)return;const segs=cur;
+     rows.push({h:rowH+rowGap,paint:y=>{
+      const totalW=segs.reduce((a,sg)=>a+sg.w,0)+segGap*Math.max(0,segs.length-1);
+      let x=W-M-Math.max(0,(CW-totalW)/2),c="";
+      for(const sg of segs){const cx=x-sg.w/2;
+       if(sg.spacer)c+=diamond(cx,y+lyricOff-F*0.35,Math.max(2.5,F*0.12),WOOD);
+       else{
+        if(sg.chord)c+=txt(sg.chord,"ch",cx+sg.tw/2-sg.fw/2,y+chordOff,`style="font-size:${F+2}px"`);
+        if(sg.text)c+=txt(sg.text,"ly",cx,y+lyricOff,`style="font-size:${F}px"`);}
+       x-=sg.w+segGap;}
+      return c;}});
+     cur=[];curW=0;};
+    for(const seg of line){
+     if(!seg){if(cur.length&&curW+dividerW<=CW){cur.push({spacer:true,w:dividerW});curW+=dividerW+segGap;}continue;}
+     const tw=textW(seg.text),chw=seg.chord?chordW(seg.chord):0;
+     const w=Math.min(CW,Math.max(tw,chw)+segPad*2);
+     if(curW+w>CW&&cur.length)flush();
+     cur.push({...seg,w,tw:Math.min(tw,w),fw:textW(seg.text.split(/\s+/)[0]||seg.text)});
+     curW+=w+segGap;}
+    flush();}}
+  return rows;};
+ const header=()=>{
+  let c=brand(88),y=112;c+=rule(y);y+=78;
+  c+=txt(d.title||"","title",W/2,y);y+=66;
+  c+=txt(d.artist||"","artist",W/2,y);y+=46;
+  const parts=[d.genre,`گام ${d.key||""}`].filter(Boolean);
+  if(d.tempo)parts.push(`تمپو ${d.tempo}`);
+  if(d.difficulty)parts.push(`سطح ${d.difficulty}`);
+  if(t!==0)parts.push(`تغییر ${t>0?"+":""}${t} نیم‌پرده`);
+  const gap=26,widths=parts.map(p=>measure(p,"med",21)*1.22);
+  const total=widths.reduce((a,b)=>a+b,0)+gap*2*(parts.length-1);
+  let x=W/2+total/2;
+  parts.forEach((p,i)=>{c+=txt(p,"meta",x,y,'text-anchor="end"');x-=widths[i]+gap;
+   if(i<parts.length-1){c+=diamond(x,y-7,4,RED);x-=gap;}});
+  y+=28;c+=rule(y);y+=56;return {c,top:y};};
+ const contHeader=()=>{
+  let c=brand(88),y=112;c+=rule(y);y+=52;
+  c+=txt(`${d.title||""} — ${d.artist||""} (ادامه)`,"conttitle",W/2,y);y+=34;
+  c+=rule(y);return {c,top:y+48};};
+ const footTop=H-118,firstTop=header().top,restTop=contHeader().top;
+ const paginate=rows=>{
+  const pages=[[]];let cap=footTop-firstTop-20,used=0;
+  for(const r of rows){
+   if(r.spacer&&used===0)continue;
+   if(used+r.h>cap&&used>0){pages.push([]);cap=footTop-restTop-20;used=0;if(r.spacer)continue;}
+   pages[pages.length-1].push(r);used+=r.h;}
+  return pages.filter(pg=>pg.length);};
+ let pages=null;
+ for(const F of [28,27,26,25,24,23,22]){
+  const packed=paginate(buildRows(F));
+  if(packed.length===1||F===22){pages=packed;break;}}
+ if(!pages||!pages.length)pages=[[]];
+ const idx=Math.min(Math.max(1,page),pages.length)-1;
+ const rows=pages[idx],hd=idx===0?header():contHeader();
+ const bodyH=rows.reduce((a,r)=>a+r.h,0);
+ let body="";
+ if(emblem){const eh=700,ew=eh;body+=`<image href="${emblem}" x="${W/2-ew/2}" y="${hd.top+bodyH/2-eh/2}" width="${ew}" height="${eh}" opacity="0.06" preserveAspectRatio="xMidYMid meet"/>`;}
+ let used=0;for(const r of rows){body+=r.paint(hd.top+used);used+=r.h;}
+ const credit=d.credit&&d.credit.name?`GuitarKing · pvwvuow.github.io/guitarking  ·  ${d.credit.name}`:"GuitarKing · pvwvuow.github.io/guitarking";
+ const face=(name,weight,buf,fmt="truetype",mime="font/ttf")=>buf?`@font-face{font-family:'${name}';font-weight:${weight};src:url(data:${mime};base64,${b64(buf)}) format('${fmt}');}`:"";
+ const style=
+  (fonts?(woff.reg?face("Vazirmatn",400,woff.reg,"woff2","font/woff2"):face("Vazirmatn",400,fonts.reg.buf))+(woff.med?face("Vazirmatn",500,woff.med,"woff2","font/woff2"):face("Vazirmatn",500,fonts.med.buf))+(woff.xbold?face("Vazirmatn",800,woff.xbold,"woff2","font/woff2"):face("Vazirmatn",800,fonts.xbold.buf))+face("Cinzel Decorative",700,fonts.cinzel.buf):"")+
+  face("Gulzar",400,gulzar)+
+  `text{font-family:Vazirmatn,Tahoma,sans-serif;text-anchor:middle;direction:rtl}`+
+  `.brand{font-family:'Cinzel Decorative',serif;font-size:22px;font-weight:700;letter-spacing:5px;fill:${INK};direction:ltr}`+
+  `.title{font-family:Gulzar,Vazirmatn,serif;font-size:58px;fill:${INK}}`+
+  `.conttitle{font-family:Gulzar,Vazirmatn,serif;font-size:34px;fill:${INK}}`+
+  `.artist{font-size:27px;font-weight:500;fill:${MUTED}}`+
+  `.meta{font-size:21px;font-weight:500;fill:${INK_SOFT}}`+
+  `.ly{fill:${INK_SOFT}}`+
+  `.ch{font-weight:800;fill:${RED};direction:ltr}`+
+  `.foot{font-family:'Cinzel Decorative',serif;font-size:21px;font-weight:700;letter-spacing:2px;fill:${INK_SOFT};direction:ltr}`+
+  `.pageno{font-size:19px;font-weight:500;fill:${MUTED}}`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`+
+ `<style>${style}</style>`+
+ `<rect width="${W}" height="${H}" fill="${PAPER}"/>`+
+ `<rect x="24" y="24" width="${W-48}" height="${H-48}" fill="none" stroke="${INK}" stroke-width="2"/>`+
+ `<rect x="36" y="36" width="${W-72}" height="${H-72}" fill="none" stroke="${WOOD}" stroke-width="1.4" opacity="0.75"/>`+
+ diamond(36,36,5,WOOD)+diamond(W-36,36,5,WOOD)+diamond(36,H-36,5,WOOD)+diamond(W-36,H-36,5,WOOD)+
+ hd.c+body+rule(footTop)+
+ (pages.length>1?txt(`صفحه‌ی ${faNum(idx+1)} از ${faNum(pages.length)}`,"pageno",M,footTop+42,'text-anchor="start"'):"")+
+ txt(credit,"foot",W/2,footTop+42)+`</svg>`;}
 // ---- AI endpoint mirror -------------------------------------------------
 // Allowlisted static paths proxied from GitHub Pages. API/llms links inside
 // proxied text/JSON are rewritten to this origin so an AI fetcher that
@@ -478,6 +597,8 @@ export default {
     const r = await fetch(api, {cf:{cacheTtl:3600}});
     if (!r.ok) return new Response("song not found", {status:404});
     const d = await r.json(); d.transpose = t;
+    if (t !== 0 && !d.sections) { const b = await fetchSong(m[1], 0);
+      if (b) { d.sections = b.sections; d.genre = b.genre; d.tempo = b.tempo; d.difficulty = b.difficulty; d.credit = b.credit; } }
     if (m[2] === "png") {
       // ChatGPT will not embed SVG, and a paste-deployed Worker cannot bundle
       // resvg-wasm + a Persian font. Fetching weserv from inside Cloudflare
@@ -491,7 +612,7 @@ export default {
         "cache-control":"public, max-age=3600",
         "access-control-allow-origin":"*"}});
     }
-    const svg = renderSheet(d, page);
+    const svg = await renderSheet(d, page);
     return new Response(svg, {headers:{"content-type":"image/svg+xml; charset=utf-8","cache-control":"public, max-age=86400","access-control-allow-origin":"*"}});
   }
 };
