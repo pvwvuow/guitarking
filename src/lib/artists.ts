@@ -205,6 +205,8 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "امیرعباس گلاب و امین قباد": p("amirabbas-golab-amin-ghobad", "Amirabbas Golab & Amin Ghobad"),
   "مسعود سعیدی": p("masoud-saeedi", "Masoud Saeedi"),
   "بهنام صفوی": p("behnam-safavi", "Behnam Safavi"),
+  /* new songs 2026-12-18 */
+  "سوگند": p("sogand", "Sogand"),
 };
 
 export const artistProfile = (name: string): ArtistProfile | undefined =>
