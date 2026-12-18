@@ -627,8 +627,8 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
           stretches up behind the header/mini-player area, playing or
           idle, so no black strip ever sits above it (Mohammad
           2026-12-18) */}
-      <img src={artistProfile(song.artist)?.background ?? songPoster(song)} alt="" aria-hidden className={"pointer-events-none absolute inset-x-0 -z-10 w-full object-cover object-top opacity-90 [mask-image:linear-gradient(to_bottom,black_42%,transparent_100%)] -top-16 h-[calc(54vh+4rem)] min-h-[494px]"} />
-      <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(54vh+4rem)] min-h-[494px]"} />
+      <img src={artistProfile(song.artist)?.background ?? songPoster(song)} alt="" aria-hidden className={"pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] opacity-90 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
+      <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
       <div className="mx-auto w-full max-w-5xl px-4">
       {/* back */}
       <nav aria-label={tx(enMode, "مسیر", "Breadcrumb")} className="mt-4 flex flex-wrap items-center gap-2 text-sm text-white/80">

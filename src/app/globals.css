@@ -457,9 +457,11 @@ html.light .gk-quick:hover{background:#fff}
 html.light .gk-hero .gk-hero-sub{color:var(--muted-foreground)}
 html.light .gk-rule{background:linear-gradient(to left,oklch(0.545 0.212 26/.6),oklch(0.617 0.093 62/.35) 34%,oklch(0.22 0.012 55/.14) 78%,transparent)}
 
-/* song-page wallpaper scrim: readable sheet in both themes */
-.gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.35),transparent 45%,var(--background))}
-html.light .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.48),oklch(0 0 0/.28) 42%,oklch(1 0 0/.35) 62%,var(--background) 82%)}
+/* singer wallpaper: eased multi-stop matte fade, no crop seam/hard edge
+   where the photo ends (Mohammad 2026-12-18, Babak Jahanbakhsh) */
+.gk-wall-img{-webkit-mask-image:linear-gradient(to bottom,black 0%,black 34%,rgba(0,0,0,.92) 48%,rgba(0,0,0,.72) 62%,rgba(0,0,0,.44) 76%,rgba(0,0,0,.18) 88%,rgba(0,0,0,.05) 96%,transparent 100%);mask-image:linear-gradient(to bottom,black 0%,black 34%,rgba(0,0,0,.92) 48%,rgba(0,0,0,.72) 62%,rgba(0,0,0,.44) 76%,rgba(0,0,0,.18) 88%,rgba(0,0,0,.05) 96%,transparent 100%)}
+.gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.32),transparent 34%,color-mix(in oklab,var(--background) 18%,transparent) 58%,color-mix(in oklab,var(--background) 55%,transparent) 76%,color-mix(in oklab,var(--background) 88%,transparent) 90%,var(--background) 100%)}
+html.light .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.44),oklch(0 0 0/.24) 36%,oklch(1 0 0/.18) 54%,color-mix(in oklab,var(--background) 52%,transparent) 72%,color-mix(in oklab,var(--background) 88%,transparent) 88%,var(--background) 100%)}
 
 /* accessibility */
 .gk-skip{position:fixed;top:-100px;right:1rem;z-index:100;background:color-mix(in oklab,var(--background) 72%,transparent);border:1px solid color-mix(in oklab,var(--primary) 50%,transparent);color:var(--foreground);backdrop-filter:blur(14px);padding:.6rem 1rem;border-radius:999px;font-weight:800}

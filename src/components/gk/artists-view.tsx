@@ -57,8 +57,8 @@ export function ArtistView({
           {/* wallpaper always stretches up behind the header/
               mini-player area, playing or idle, so no black strip
               ever sits above it (Mohammad 2026-12-18) */}
-          <img src={profile.background} alt="" aria-hidden className={"pointer-events-none absolute inset-x-0 -z-10 w-full object-cover object-top opacity-95 [mask-image:linear-gradient(to_bottom,black_60%,transparent_100%)] -top-16 h-[calc(88vh+4rem)] min-h-[684px]"} />
-          <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(88vh+4rem)] min-h-[684px]"} />
+          <img src={profile.background} alt="" aria-hidden className={"pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] opacity-95 -top-16 h-[calc(96vh+4rem)] min-h-[740px]"} />
+          <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(96vh+4rem)] min-h-[740px]"} />
         </>
       )}
       <div className="mx-auto w-full max-w-6xl px-4">
