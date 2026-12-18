@@ -1,0 +1,256 @@
+{
+ "slug": "gmc591",
+ "title": "کمک کن",
+ "artist": "فریدون آسرایی و فرزاد فرزین",
+ "titleEn": "Komak Kon",
+ "artistEn": "Fereydoun Asraei & Farzad Farzin",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Dm",
+  "D",
+  "C",
+  "Bb",
+  "Gm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc591/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc591",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/fereydoun-asraei-farzad-farzin/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc591.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "واسه سفرایی که دیگه نمی‌ریم /// عکسایی که قسمت نمیشه بگیریم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "واسه سفرایی"
+      },
+      {
+       "chord": "Dm",
+       "text": "که دیگه نمی‌ریم ///"
+      },
+      {
+       "chord": "Am",
+       "text": "عکسایی که"
+      },
+      {
+       "chord": "Dm",
+       "text": "قسمت نمیشه بگیریم"
+      }
+     ]
+    },
+    {
+     "text": "واسه هر یقینی که تاوانش شک نیست /// واسه خاطره‌هایی که مشترک نیست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "واسه هر یقینی"
+      },
+      {
+       "chord": "D",
+       "text": "که تاوانش"
+      },
+      {
+       "chord": "C",
+       "text": "شک نیست ///"
+      },
+      {
+       "chord": "Bb",
+       "text": "واسه خاطره‌هایی"
+      },
+      {
+       "chord": "Am",
+       "text": "که مشترک نیست"
+      }
+     ]
+    },
+    {
+     "text": "واسه وقتی که هر دو بی‌اعتباریم /// تماشاچی غیر از خودمون نداریم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "واسه وقتی که"
+      },
+      {
+       "chord": "Dm",
+       "text": "هر دو بی‌اعتباریم ///"
+      },
+      {
+       "chord": "Am",
+       "text": "تماشاچی"
+      },
+      {
+       "chord": "Dm",
+       "text": "غیر از خودمون نداریم"
+      }
+     ]
+    },
+    {
+     "text": "وقتی التماسم نخورده به دردم /// واسه انتقامی که جبران نکردم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی التماسم"
+      },
+      {
+       "chord": "D",
+       "text": "نخورده به"
+      },
+      {
+       "chord": "C",
+       "text": "دردم ///"
+      },
+      {
+       "chord": "Bb",
+       "text": "واسه انتقامی"
+      },
+      {
+       "chord": "Am",
+       "text": "که جبران نکردم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "{میخوای باز بسوزم، میخوای کوه یخ شم /// کمک کن کمک کن، خودمو ببخشم} ×۲",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "{میخوای باز"
+      },
+      {
+       "chord": "C",
+       "text": "بسوزم، میخوای"
+      },
+      {
+       "chord": "Am",
+       "text": "کوه یخ شم ///"
+      },
+      {
+       "chord": "Bb",
+       "text": "کمک کن کمک"
+      },
+      {
+       "chord": "C",
+       "text": "کن، خودمو"
+      },
+      {
+       "chord": "Am",
+       "text": "ببخشم} ×۲"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "واسه باوری که از این زندگی رفت /// واسه عشقی که بی‌خداحافظی رفت",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "واسه باوری که از"
+      },
+      {
+       "chord": "C",
+       "text": "این زندگی رفت ///"
+      },
+      {
+       "chord": "Gm",
+       "text": "واسه عشقی که"
+      },
+      {
+       "chord": "Bb",
+       "text": "بی‌خداحافظی رفت"
+      }
+     ]
+    },
+    {
+     "text": "پشیمونی و این غم بی‌سر و تهش /// واسه حرفایی که نرسیده موقعش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "پشیمونی و این"
+      },
+      {
+       "chord": "Am",
+       "text": "غم بی‌سر و تهش ///"
+      },
+      {
+       "chord": "Gm",
+       "text": "واسه حرفایی که"
+      },
+      {
+       "chord": "C",
+       "text": "نرسیده"
+      },
+      {
+       "chord": "Am",
+       "text": "موقعش"
+      }
+     ]
+    },
+    {
+     "text": "واسه روزایی که تو قهرت اسیرم /// تو رو قد بوسیدنت قرض میگیرم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "واسه روزایی که تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "قهرت اسیرم /// تو رو"
+      },
+      {
+       "chord": "Bb",
+       "text": "قد بوسیدنت"
+      },
+      {
+       "chord": "C",
+       "text": "قرض میگیرم"
+      }
+     ]
+    },
+    {
+     "text": "تمومش کن این سال‌هاس از تو دورم /// بدهکارم این رفتنو به غرورم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تمومش کن این"
+      },
+      {
+       "chord": "Bb",
+       "text": "سال‌هاس از تو دورم ///"
+      },
+      {
+       "chord": "Gm",
+       "text": "بدهکارم این"
+      },
+      {
+       "chord": "C",
+       "text": "رفتنو"
+      },
+      {
+       "chord": "Am",
+       "text": "به غرورم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
