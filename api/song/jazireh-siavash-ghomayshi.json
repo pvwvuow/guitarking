@@ -91,7 +91,8 @@
       },
       {
        "chord": "Gb",
-       "text": "تو رسیدی"
+       "text": "تو رسیدی",
+       "carry": true
       },
       {
        "chord": "F",
@@ -125,7 +126,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "رو شد"
+       "text": "رو شد",
+       "carry": true
       }
      ]
     },
@@ -169,7 +171,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "دریا گفتن"
+       "text": "دریا گفتن",
+       "carry": true
       },
       {
        "chord": "Gb",

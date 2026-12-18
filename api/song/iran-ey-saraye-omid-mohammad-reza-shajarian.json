@@ -256,7 +256,8 @@
       },
       {
        "chord": "C",
-       "text": "در این"
+       "text": "در این",
+       "carry": true
       },
       {
        "chord": "A",

@@ -100,7 +100,8 @@
       },
       {
        "chord": "Am",
-       "text": "با تو"
+       "text": "با تو",
+       "carry": true
       },
       {
        "chord": "D",
@@ -183,7 +184,8 @@
       },
       {
        "chord": "Em",
-       "text": "واسم از"
+       "text": "واسم از",
+       "carry": true
       },
       {
        "chord": "C",
@@ -204,7 +206,8 @@
       },
       {
        "chord": "D",
-       "text": "شده بود"
+       "text": "شده بود",
+       "carry": true
       }
      ]
     },

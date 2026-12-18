@@ -76,7 +76,8 @@
       },
       {
        "chord": "Dm",
-       "text": "تو گفتن،"
+       "text": "تو گفتن،",
+       "carry": true
       },
       {
        "chord": "E",
@@ -102,7 +103,8 @@
       },
       {
        "chord": "Dm",
-       "text": "اگه باشم،"
+       "text": "اگه باشم،",
+       "carry": true
       },
       {
        "chord": "Am",
@@ -175,7 +177,8 @@
       },
       {
        "chord": "Am",
-       "text": "و حسرت"
+       "text": "و حسرت",
+       "carry": true
       }
      ]
     },
@@ -245,7 +248,8 @@
       },
       {
        "chord": "Dm",
-       "text": "سفر به"
+       "text": "سفر به",
+       "carry": true
       },
       {
        "chord": "E",

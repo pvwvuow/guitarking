@@ -90,7 +90,8 @@
       },
       {
        "chord": "F#m",
-       "text": "دور و ورا"
+       "text": "دور و ورا",
+       "carry": true
       }
      ]
     },
@@ -217,7 +218,8 @@
       },
       {
        "chord": "Bm",
-       "text": "شهرو به"
+       "text": "شهرو به",
+       "carry": true
       },
       {
        "chord": "E",
@@ -247,7 +249,8 @@
       },
       {
        "chord": "Bm",
-       "text": "می‌گم که"
+       "text": "می‌گم که",
+       "carry": true
       },
       {
        "chord": "E",

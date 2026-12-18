@@ -311,11 +311,13 @@
       },
       {
        "chord": "F#",
-       "text": "بیشتر کن، "
+       "text": "بیشتر کن، ",
+       "carry": true
       },
       {
        "chord": "F#",
-       "text": "بیشتر کن"
+       "text": "بیشتر کن",
+       "carry": true
       }
      ]
     },

@@ -132,7 +132,8 @@
       },
       {
        "chord": "C#m",
-       "text": "کوچش رو"
+       "text": "کوچش رو",
+       "carry": true
       },
       {
        "chord": "Bm",
@@ -154,7 +155,8 @@
       },
       {
        "chord": "A",
-       "text": "یه کنج"
+       "text": "یه کنج",
+       "carry": true
       },
       {
        "chord": "E",
@@ -210,7 +212,8 @@
       },
       {
        "chord": "C#m",
-       "text": "اون خواب"
+       "text": "اون خواب",
+       "carry": true
       },
       {
        "chord": "D",
@@ -284,7 +287,8 @@
       },
       {
        "chord": "Bm",
-       "text": "هیچ آوازه‌ای"
+       "text": "هیچ آوازه‌ای",
+       "carry": true
       },
       {
        "chord": "E",

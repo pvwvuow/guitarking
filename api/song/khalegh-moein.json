@@ -62,7 +62,8 @@
       },
       {
        "chord": "Cm",
-       "text": "تو برام"
+       "text": "تو برام",
+       "carry": true
       },
       {
        "chord": "G",
@@ -106,7 +107,8 @@
       },
       {
        "chord": "Bb",
-       "text": "همه بریدن"
+       "text": "همه بریدن",
+       "carry": true
       },
       {
        "chord": "Cm",
@@ -150,7 +152,8 @@
       },
       {
        "chord": "Fm",
-       "text": "که دستات"
+       "text": "که دستات",
+       "carry": true
       },
       {
        "chord": "Eb",
@@ -167,7 +170,8 @@
       },
       {
        "chord": "Fm",
-       "text": "که هر موج به"
+       "text": "که هر موج به",
+       "carry": true
       },
       {
        "chord": "Bb",
@@ -184,7 +188,8 @@
       },
       {
        "chord": "Cm",
-       "text": "که هر گل"
+       "text": "که هر گل",
+       "carry": true
       },
       {
        "chord": "G",
@@ -232,7 +237,8 @@
       },
       {
        "chord": "Fm",
-       "text": "تو شعراش"
+       "text": "تو شعراش",
+       "carry": true
       },
       {
        "chord": "Cm",
@@ -249,7 +255,8 @@
       },
       {
        "chord": "Bb",
-       "text": "بمونه که"
+       "text": "بمونه که",
+       "carry": true
       },
       {
        "chord": "Cm",

@@ -58,7 +58,8 @@
       },
       {
        "chord": "Abm",
-       "text": "تو را در"
+       "text": "تو را در",
+       "carry": true
       },
       {
        "chord": "Cm",
@@ -75,7 +76,8 @@
       },
       {
        "chord": "Abm",
-       "text": "تو را با"
+       "text": "تو را با",
+       "carry": true
       },
       {
        "chord": "Cm",
@@ -101,7 +103,8 @@
       },
       {
        "chord": "Cm",
-       "text": "و نه دلی"
+       "text": "و نه دلی",
+       "carry": true
       }
      ]
     },
@@ -127,7 +130,8 @@
       },
       {
        "chord": "Abm",
-       "text": "این عاشق شدن،"
+       "text": "این عاشق شدن،",
+       "carry": true
       },
       {
        "chord": "Cm",
@@ -144,7 +148,8 @@
       },
       {
        "chord": "Abm",
-       "text": "چشمانت مرا از"
+       "text": "چشمانت مرا از",
+       "carry": true
       },
       {
        "chord": "Cm",

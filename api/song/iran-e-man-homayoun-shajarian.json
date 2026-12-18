@@ -47,7 +47,8 @@
       },
       {
        "chord": "Em",
-       "text": "و عشق تو،"
+       "text": "و عشق تو،",
+       "carry": true
       },
       {
        "chord": "B7",

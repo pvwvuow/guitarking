@@ -159,7 +159,8 @@
       },
       {
        "chord": "B",
-       "text": "غیر از تو"
+       "text": "غیر از تو",
+       "carry": true
       },
       {
        "chord": "E",
@@ -176,7 +177,8 @@
       },
       {
        "chord": "A",
-       "text": "مست تو و"
+       "text": "مست تو و",
+       "carry": true
       },
       {
        "chord": "C#m",
