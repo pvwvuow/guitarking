@@ -1,0 +1,237 @@
+{
+ "slug": "tg185",
+ "title": "سلول بی مرز",
+ "artist": "داریوش",
+ "titleEn": "سلول بی مرز",
+ "artistEn": "داریوش",
+ "key": "C",
+ "originalKey": "C",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C",
+  "Fm",
+  "D#",
+  "A#m",
+  "C#"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg185/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg185",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/dariush/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg185.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "غربت یه دیواره بین تو و دستام ... یک فاجعست وقتی تنها تو رو میخوام",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "غربت یه دیواره"
+      },
+      {
+       "chord": "Fm",
+       "text": "بین تو و دستام ... یک فاجعست وقتی"
+      },
+      {
+       "chord": "D#",
+       "text": "تنها تو رو میخوام"
+      }
+     ]
+    },
+    {
+     "text": "غربت یه تعبیره از خواب یک غفلت ... تصویری از یک کوچ در آخرین قسمت",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "غربت یه تعبیره"
+      },
+      {
+       "chord": "C#",
+       "text": "از خواب یک"
+      },
+      {
+       "chord": "D#",
+       "text": "غفلت ..."
+      },
+      {
+       "chord": "C#",
+       "text": "تصویری از یک کوچ در"
+      },
+      {
+       "chord": "C",
+       "text": "آخرین قسمت"
+      }
+     ]
+    },
+    {
+     "text": "وقتی ازم دوری از سایه میترسم ... حتی من اینجا از همسایه میترسم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "وقتی ازم"
+      },
+      {
+       "chord": "C#",
+       "text": "دوری از"
+      },
+      {
+       "chord": "C",
+       "text": "سایه میترسم ... حتی من اینجا از"
+      },
+      {
+       "chord": "Fm",
+       "text": "همسایه"
+      },
+      {
+       "chord": "D#",
+       "text": "میترسم"
+      }
+     ]
+    },
+    {
+     "text": "غربت برای ما مثل یه تعلیقه ... یک راه طولانی روی لب تیغه",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "غربت برای ما"
+      },
+      {
+       "chord": "C#",
+       "text": "مثل یه"
+      },
+      {
+       "chord": "D#",
+       "text": "تعلیقه ..."
+      },
+      {
+       "chord": "C#",
+       "text": "یک راه طولانی روی"
+      },
+      {
+       "chord": "C",
+       "text": "لب تیغه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "(این حس آزادی اینجا نمیارزه ... زندون بی دیوار سلول بی مرزه) ۲",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "(این حس"
+      },
+      {
+       "chord": "Fm",
+       "text": "آزادی اینجا"
+      },
+      {
+       "chord": "D#",
+       "text": "نمیارزه ..."
+      },
+      {
+       "chord": "C#",
+       "text": "زندون بی"
+      },
+      {
+       "chord": "A#m",
+       "text": "دیوار سلول بی"
+      },
+      {
+       "chord": "C",
+       "text": "مرزه) ۲"
+      }
+     ]
+    },
+    {
+     "text": "— — — — — —",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Fm",
+       "text": "—"
+      },
+      {
+       "chord": "D#",
+       "text": "—"
+      },
+      {
+       "chord": "C#",
+       "text": "—"
+      },
+      {
+       "chord": "A#m",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "وقتی ازم دوری شب نقطه چین میشه ... دیوار این خونه دیوار چین میشه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "وقتی ازم دوری"
+      },
+      {
+       "chord": "C#",
+       "text": "شب نقطه چین میشه ... دیوار این خونه"
+      },
+      {
+       "chord": "D#",
+       "text": "دیوار"
+      },
+      {
+       "chord": "A#m",
+       "text": "چین"
+      },
+      {
+       "chord": "C",
+       "text": "میشه"
+      }
+     ]
+    },
+    {
+     "text": "وقتی ازم دوری از زندگی سیرم ... دنیا رو با قلبت اندازه میگیرم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "وقتی ازم دوری"
+      },
+      {
+       "chord": "C#",
+       "text": "از زندگی سیرم ... دنیا رو با"
+      },
+      {
+       "chord": "D#",
+       "text": "قلبت"
+      },
+      {
+       "chord": "A#m",
+       "text": "اندازه"
+      },
+      {
+       "chord": "C",
+       "text": "میگیرم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

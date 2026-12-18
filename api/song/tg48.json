@@ -1,0 +1,329 @@
+{
+ "slug": "tg48",
+ "title": "غیر ممکن",
+ "artist": "مرتضی پاشایی",
+ "titleEn": "غیر ممکن",
+ "artistEn": "Morteza Pashaei",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Gm",
+  "Am",
+  "Bb",
+  "D",
+  "C",
+  "F",
+  "A"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg48/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg48",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/morteza-pashaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg48.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من هنوز وقتی که با غمت درگیرم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من هنوز"
+      },
+      {
+       "chord": "Gm",
+       "text": "وقتی که"
+      },
+      {
+       "chord": "Dm",
+       "text": "با"
+      },
+      {
+       "chord": "Am",
+       "text": "غمت"
+      },
+      {
+       "chord": "Dm",
+       "text": "درگیرم"
+      }
+     ]
+    },
+    {
+     "text": "چشام و می‌بندم سمت دریا میرم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "چشام و"
+      },
+      {
+       "chord": "Bb",
+       "text": "می‌بندم"
+      },
+      {
+       "chord": "D",
+       "text": "سمت"
+      },
+      {
+       "chord": "Am",
+       "text": "دریا میرم"
+      }
+     ]
+    },
+    {
+     "text": "مثل آوارم که رو خودم میریزم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "مثل"
+      },
+      {
+       "chord": "Gm",
+       "text": "آوارم"
+      },
+      {
+       "chord": "C",
+       "text": "که رو"
+      },
+      {
+       "chord": "Dm",
+       "text": "خودم میریزم"
+      }
+     ]
+    },
+    {
+     "text": "تا ته این تقویم من فقط پاییزم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "تا ته"
+      },
+      {
+       "chord": "Gm",
+       "text": "این تقویم"
+      },
+      {
+       "chord": "C",
+       "text": "من فقط"
+      },
+      {
+       "chord": "Dm",
+       "text": "پاییزم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "غیر ممکن یعنی من و تو تو ساحل",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "غیر"
+      },
+      {
+       "chord": "C",
+       "text": "ممکن"
+      },
+      {
+       "chord": "Bb",
+       "text": "یعنی"
+      },
+      {
+       "chord": "Am",
+       "text": "من و"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو"
+      },
+      {
+       "chord": "C",
+       "text": "تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "ساحل"
+      }
+     ]
+    },
+    {
+     "text": "عاشق هم بودن زیر ماه کامل",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "عاشق"
+      },
+      {
+       "chord": "C",
+       "text": "هم"
+      },
+      {
+       "chord": "Am",
+       "text": "بودن"
+      },
+      {
+       "chord": "Dm",
+       "text": "زیر ماه"
+      },
+      {
+       "chord": "Am",
+       "text": "کامل"
+      }
+     ]
+    },
+    {
+     "text": "غیر ممکن یعنی تو برام دلتنگی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "غیر"
+      },
+      {
+       "chord": "Dm",
+       "text": "ممکن"
+      },
+      {
+       "chord": "Am",
+       "text": "یعنی"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو برام"
+      },
+      {
+       "chord": "Am",
+       "text": "دلتنگی"
+      }
+     ]
+    },
+    {
+     "text": "یعنی می‌فهمی که تو همین آهنگی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "یعنی"
+      },
+      {
+       "chord": "Bb",
+       "text": "می‌فهمی"
+      },
+      {
+       "chord": "Gm",
+       "text": "که تو"
+      },
+      {
+       "chord": "F",
+       "text": "همین"
+      },
+      {
+       "chord": "A",
+       "text": "آهنگی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "توی ساحل تنها غرق میشم با تو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "توی"
+      },
+      {
+       "chord": "Gm",
+       "text": "ساحل"
+      },
+      {
+       "chord": "Dm",
+       "text": "تنها"
+      },
+      {
+       "chord": "Am",
+       "text": "غرق میشم"
+      },
+      {
+       "chord": "Dm",
+       "text": "با تو"
+      }
+     ]
+    },
+    {
+     "text": "به چشام برگردوون چشمای دریاتو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "به چشام"
+      },
+      {
+       "chord": "Bb",
+       "text": "برگردوون"
+      },
+      {
+       "chord": "D",
+       "text": "چشمای"
+      },
+      {
+       "chord": "Am",
+       "text": "دریاتو"
+      }
+     ]
+    },
+    {
+     "text": "خیلی دوست دارم تو باید برگردی",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "خیلی"
+      },
+      {
+       "chord": "Gm",
+       "text": "دوست دارم"
+      },
+      {
+       "chord": "C",
+       "text": "تو باید"
+      },
+      {
+       "chord": "Dm",
+       "text": "برگردی"
+      }
+     ]
+    },
+    {
+     "text": "تو که رویاهام و غیرممکن کردی",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "تو که"
+      },
+      {
+       "chord": "Gm",
+       "text": "رویاهام و"
+      },
+      {
+       "chord": "C",
+       "text": "غیرممکن"
+      },
+      {
+       "chord": "Dm",
+       "text": "کردی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

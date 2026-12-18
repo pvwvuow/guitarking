@@ -1,0 +1,198 @@
+{
+ "slug": "tg213",
+ "title": "صدام بزن",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "صدام بزن",
+ "artistEn": "شادمهر عقیلی",
+ "key": "E",
+ "originalKey": "E",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G#m",
+  "E",
+  "F#",
+  "Eb"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg213/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg213",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg213.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "فاصله میگیری ازم اما نمیتونی بری چشمات میگن عاشقی چرا نمیتونی بگی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "فاصله میگیری ازم اما"
+      },
+      {
+       "chord": "E",
+       "text": "نمیتونی بری چشمات"
+      },
+      {
+       "chord": "G#m",
+       "text": "میگن عاشقی چرا"
+      },
+      {
+       "chord": "E",
+       "text": "نمیتونی بگی"
+      }
+     ]
+    },
+    {
+     "text": "از چی فرار میکنی با من نمیخندی چرا کمتر نگاهم میکنی موهاتو میبندی چرا",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "از چی فرار میکنی با من"
+      },
+      {
+       "chord": "E",
+       "text": "نمیخندی چرا"
+      },
+      {
+       "chord": "Eb",
+       "text": "کمتر نگاهم"
+      },
+      {
+       "chord": "F#",
+       "text": "میکنی موهاتو"
+      },
+      {
+       "chord": "E",
+       "text": "میبندی"
+      },
+      {
+       "chord": "Eb",
+       "text": "چرا"
+      }
+     ]
+    },
+    {
+     "text": "نگاهتو ازم نگیر صدام بزن پیش همه پیش همه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "نگاهتو ازم نگیر صدام"
+      },
+      {
+       "chord": "F#",
+       "text": "بزن پیش همه"
+      },
+      {
+       "chord": "E",
+       "text": "پیش همه"
+      }
+     ]
+    },
+    {
+     "text": "کیه ندونه ما دوتا حواسمون پیش همه پیش همه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "کیه ندونه ما دوتا حواسمون"
+      },
+      {
+       "chord": "F#",
+       "text": "پیش همه"
+      },
+      {
+       "chord": "E",
+       "text": "پیش همه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بذار بفهمن با منی دیوونگی هات، پس کجاست ؟ —",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "بذار بفهمن با منی دیوونگی"
+      },
+      {
+       "chord": "E",
+       "text": "هات، پس کجاست ؟"
+      },
+      {
+       "chord": "F#",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "این عشق، فقط مال تو نیست این عشق، مال ما دو تاست",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "این عشق، فقط مال تو نیست"
+      },
+      {
+       "chord": "E",
+       "text": "این عشق، مال ما دو تاست"
+      }
+     ]
+    },
+    {
+     "text": "نترس، من کنارتم هیچ مرزی میون ما نذار",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "نترس، من کنارتم هیچ"
+      },
+      {
+       "chord": "E",
+       "text": "مرزی میون ما"
+      },
+      {
+       "chord": "Eb",
+       "text": "نذار"
+      }
+     ]
+    },
+    {
+     "text": "هیچکی رو غیر من نبین موهاتو واسم وا بذار",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "هیچکی رو غیر من نبین"
+      },
+      {
+       "chord": "E",
+       "text": "موهاتو واسم وا"
+      },
+      {
+       "chord": "Eb",
+       "text": "بذار"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "نگاهتو ازم نگیر صدام بزن...",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "نگاهتو ازم نگیر صدام بزن..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

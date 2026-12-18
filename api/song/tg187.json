@@ -1,0 +1,358 @@
+{
+ "slug": "tg187",
+ "title": "یعنی درد",
+ "artist": "رضا صادقی",
+ "titleEn": "یعنی درد",
+ "artistEn": "رضا صادقی",
+ "key": "G",
+ "originalKey": "G",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "G",
+  "F",
+  "Dm",
+  "C",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg187/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg187",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg187.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "درد یعنی غم داری بخندی به روت نیاری درد یعنی دورت شلوغه و کسی نداری درد یعنی تو خاک خودت غریب دیاری درد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "درد"
+      },
+      {
+       "chord": "Am",
+       "text": "یعنی"
+      },
+      {
+       "chord": "G",
+       "text": "غم داری"
+      },
+      {
+       "chord": "F",
+       "text": "بخندی"
+      },
+      {
+       "chord": "Dm",
+       "text": "به روت"
+      },
+      {
+       "chord": "Em",
+       "text": "نیاری"
+      },
+      {
+       "chord": "Am",
+       "text": "درد یعنی"
+      },
+      {
+       "chord": "G",
+       "text": "دورت"
+      },
+      {
+       "chord": "F",
+       "text": "شلوغه"
+      },
+      {
+       "chord": "G",
+       "text": "و کسی"
+      },
+      {
+       "chord": "Am",
+       "text": "نداری"
+      },
+      {
+       "chord": "G",
+       "text": "درد یعنی"
+      },
+      {
+       "chord": "F",
+       "text": "تو خاک"
+      },
+      {
+       "chord": "Em",
+       "text": "خودت غریب"
+      },
+      {
+       "chord": "Dm",
+       "text": "دیاری"
+      },
+      {
+       "chord": "G",
+       "text": "درد"
+      }
+     ]
+    },
+    {
+     "text": "درد یعنی شرمنده سفره بچه هاتی درد یعنی بدهکار عمر و لحظه هاتی درد یعنی دلتنگ دلیل خنده هاتی درد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "درد"
+      },
+      {
+       "chord": "Am",
+       "text": "یعنی"
+      },
+      {
+       "chord": "G",
+       "text": "شرمنده"
+      },
+      {
+       "chord": "F",
+       "text": "سفره"
+      },
+      {
+       "chord": "Dm",
+       "text": "بچه"
+      },
+      {
+       "chord": "Em",
+       "text": "هاتی"
+      },
+      {
+       "chord": "Am",
+       "text": "درد یعنی"
+      },
+      {
+       "chord": "G",
+       "text": "بدهکار"
+      },
+      {
+       "chord": "F",
+       "text": "عمر و"
+      },
+      {
+       "chord": "Dm",
+       "text": "لحظه"
+      },
+      {
+       "chord": "Am",
+       "text": "هاتی"
+      },
+      {
+       "chord": "G",
+       "text": "درد یعنی"
+      },
+      {
+       "chord": "F",
+       "text": "دلتنگ دلیل"
+      },
+      {
+       "chord": "Em",
+       "text": "خنده"
+      },
+      {
+       "chord": "Dm",
+       "text": "هاتی"
+      },
+      {
+       "chord": "G",
+       "text": "درد"
+      }
+     ]
+    },
+    {
+     "text": "من درد مشترکم منو فریاد کن هم درد اگه نیستی گاهی ازم یاد کن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من درد"
+      },
+      {
+       "chord": "F",
+       "text": "مشترکم"
+      },
+      {
+       "chord": "G",
+       "text": "منو فریاد"
+      },
+      {
+       "chord": "Em",
+       "text": "کن هم درد اگه"
+      },
+      {
+       "chord": "G",
+       "text": "نیستی گاهی ازم"
+      },
+      {
+       "chord": "Dm",
+       "text": "یاد کن"
+      }
+     ]
+    },
+    {
+     "text": "من از خودم بریدمو به انتها رسیدمو از هر غریب و آشنا پرم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من از"
+      },
+      {
+       "chord": "F",
+       "text": "خودم"
+      },
+      {
+       "chord": "G",
+       "text": "بریدمو"
+      },
+      {
+       "chord": "C",
+       "text": "به انتها رسیدمو"
+      },
+      {
+       "chord": "F",
+       "text": "از هر"
+      },
+      {
+       "chord": "G",
+       "text": "غریب و آشنا"
+      },
+      {
+       "chord": "E",
+       "text": "پرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "درد نون و درد بی یاری دردی که از آشنا داری درد بیخوابی و بیداری واسه فردا...",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "درد نون و"
+      },
+      {
+       "chord": "F",
+       "text": "درد بی"
+      },
+      {
+       "chord": "Em",
+       "text": "یاری دردی که از آشنا داری درد بیخوابی و"
+      },
+      {
+       "chord": "Dm",
+       "text": "بیداری واسه"
+      },
+      {
+       "chord": "Em",
+       "text": "فردا..."
+      }
+     ]
+    },
+    {
+     "text": "باور اینکه خیلی تنهایی وصله ناجور دنیایی عمر به بیخودی تو رویایی خالیه دستات",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "باور اینکه"
+      },
+      {
+       "chord": "F",
+       "text": "خیلی"
+      },
+      {
+       "chord": "Em",
+       "text": "تنهایی وصله ناجور دنیایی عمر به"
+      },
+      {
+       "chord": "Dm",
+       "text": "بیخودی تو رویایی خالیه"
+      },
+      {
+       "chord": "E",
+       "text": "دستات"
+      }
+     ]
+    },
+    {
+     "text": "وقتی که دست بسته نشستی و خسته ای",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی که"
+      },
+      {
+       "chord": "G",
+       "text": "دست بسته"
+      },
+      {
+       "chord": "F",
+       "text": "نشستی و"
+      },
+      {
+       "chord": "Em",
+       "text": "خسته ای"
+      }
+     ]
+    },
+    {
+     "text": "حتی به غصه هات وابسته ای",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "حتی به"
+      },
+      {
+       "chord": "F",
+       "text": "غصه هات"
+      },
+      {
+       "chord": "Dm",
+       "text": "وابسته ای"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "زندگی تو این شرایط یعنی درد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "زندگی تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "این شرایط یعنی"
+      },
+      {
+       "chord": "E",
+       "text": "درد"
+      }
+     ]
+    },
+    {
+     "text": "من درد مشترکم منو فریاد کن...",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "من درد مشترکم منو فریاد کن..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

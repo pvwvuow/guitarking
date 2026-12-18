@@ -1,0 +1,260 @@
+{
+ "slug": "tg20",
+ "title": "من",
+ "artist": "محسن یگانه",
+ "titleEn": "من",
+ "artistEn": "محسن یگانه",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "Gm",
+  "C",
+  "Am"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg20/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg20",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohsen-yeganeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg20.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من تو نبودت جز اشک و حسرت جز گریه کردن کاری ندارم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من تو نبودت جز اشک و حسرت"
+      },
+      {
+       "chord": "Bb",
+       "text": "جز گریه کردن"
+      },
+      {
+       "chord": "Gm",
+       "text": "کاری"
+      },
+      {
+       "chord": "C",
+       "text": "ندارم"
+      }
+     ]
+    },
+    {
+     "text": "بی تو نمیشه بی تو نمیخوام حتی یه روزم دوم بیارم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بی تو نمیشه"
+      },
+      {
+       "chord": "C",
+       "text": "بی تو نمیخوام"
+      },
+      {
+       "chord": "Am",
+       "text": "حتی یه روزم"
+      },
+      {
+       "chord": "Dm",
+       "text": "دوم بیارم"
+      }
+     ]
+    },
+    {
+     "text": "بی تو چجوری با خاطراتت روزا و شبا رو بگذرونم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بی تو چجوری"
+      },
+      {
+       "chord": "Bb",
+       "text": "با خاطراتت"
+      },
+      {
+       "chord": "Gm",
+       "text": "روزا و شبا رو"
+      },
+      {
+       "chord": "C",
+       "text": "بگذرونم"
+      }
+     ]
+    },
+    {
+     "text": "خاطره‌هامون از خاطرت رفت اما هنوزم دلتنگشونم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "خاطره‌هامون"
+      },
+      {
+       "chord": "C",
+       "text": "از خاطرت رفت"
+      },
+      {
+       "chord": "Am",
+       "text": "اما هنوزم"
+      },
+      {
+       "chord": "Dm",
+       "text": "دلتنگشونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "من بی تو نابودم ببین زندم ولی دنیای من مرده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من بی تو نابودم"
+      },
+      {
+       "chord": "Bb",
+       "text": "ببین زندم"
+      },
+      {
+       "chord": "C",
+       "text": "ولی دنیای"
+      },
+      {
+       "chord": "Gm",
+       "text": "من"
+      },
+      {
+       "chord": "Dm",
+       "text": "مرده"
+      }
+     ]
+    },
+    {
+     "text": "تو دنیای من بودی ولی دوریت منو از پا درآورده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو دنیای"
+      },
+      {
+       "chord": "Bb",
+       "text": "من بودی ولی"
+      },
+      {
+       "chord": "C",
+       "text": "دوریت منو"
+      },
+      {
+       "chord": "Gm",
+       "text": "از پا"
+      },
+      {
+       "chord": "Dm",
+       "text": "درآورده"
+      }
+     ]
+    },
+    {
+     "text": "میترسم از این فکری که پر شد از این سکوت و تنهایی و درد",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "میترسم از این فکری که پر شد"
+      },
+      {
+       "chord": "Bb",
+       "text": "از این سکوت"
+      },
+      {
+       "chord": "Gm",
+       "text": "و تنهایی"
+      },
+      {
+       "chord": "C",
+       "text": "و درد"
+      }
+     ]
+    },
+    {
+     "text": "کاش بعد یک عمر عادت به این درد این زخم کهنه سر وا نمی‌کرد",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "کاش بعد یک عمر عادت به این درد"
+      },
+      {
+       "chord": "C",
+       "text": "این زخم کهنه"
+      },
+      {
+       "chord": "Am",
+       "text": "سر وا"
+      },
+      {
+       "chord": "Dm",
+       "text": "نمی‌کرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "این کوله‌بار تنهایی‌ها که سنگینی کرده باز روی شونم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "این کوله‌بار"
+      },
+      {
+       "chord": "Bb",
+       "text": "تنهایی‌ها که"
+      },
+      {
+       "chord": "Gm",
+       "text": "سنگینی کرده باز"
+      },
+      {
+       "chord": "C",
+       "text": "روی شونم"
+      }
+     ]
+    },
+    {
+     "text": "باز با خیالت تا وقتی زندم رو دوش خستم هی می‌کشونم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "باز با خیالت"
+      },
+      {
+       "chord": "C",
+       "text": "تا وقتی زندم"
+      },
+      {
+       "chord": "Am",
+       "text": "رو دوش خستم"
+      },
+      {
+       "chord": "Dm",
+       "text": "هی می‌کشونم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

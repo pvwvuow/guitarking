@@ -1,0 +1,126 @@
+{
+ "slug": "tg168",
+ "title": "چتر خیس",
+ "artist": "حامد همایون",
+ "titleEn": "چتر خیس",
+ "artistEn": "Hamed Homayoun",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Em",
+  "Dm",
+  "G",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg168/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg168",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamed-homayoun/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg168.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دستم تو دست یاره ، قلبم چه بی قراره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دستم تو دست"
+      },
+      {
+       "chord": "Em",
+       "text": "یاره ،"
+      },
+      {
+       "chord": "Dm",
+       "text": "قلبم چه"
+      },
+      {
+       "chord": "Am",
+       "text": "بی قراره"
+      }
+     ]
+    },
+    {
+     "text": "به به چی میشه امشب بارون اگر بباره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "به به چی میشه"
+      },
+      {
+       "chord": "Em",
+       "text": "امشب"
+      },
+      {
+       "chord": "Dm",
+       "text": "بارون اگر"
+      },
+      {
+       "chord": "Am",
+       "text": "بباره"
+      }
+     ]
+    },
+    {
+     "text": "چه شاعرانه به چتر خیس دریا کنار و پرسه های عاشقانه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چه شاعرانه به چتر خیس دریا کنار و پرسه های"
+      },
+      {
+       "chord": "G",
+       "text": "عاشقانه"
+      }
+     ]
+    },
+    {
+     "text": "زل میزنم به چشمای مستت سر روی شونت میگذارم بی بهانه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "زل میزنم به چشمای مستت سر روی شونت"
+      },
+      {
+       "chord": "Am",
+       "text": "میگذارم بی بهانه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "میخوامت خانومم با عشقت آرومم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میخوامت"
+      },
+      {
+       "chord": "G",
+       "text": "خانومم با"
+      },
+      {
+       "chord": "F",
+       "text": "عشقت"
+      },
+      {
+       "chord": "Am",
+       "text": "آرومم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

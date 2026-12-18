@@ -1,0 +1,459 @@
+{
+ "slug": "tg44",
+ "title": "بارون",
+ "artist": "مرتضی پاشایی",
+ "titleEn": "بارون",
+ "artistEn": "Morteza Pashaei",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "C",
+  "G",
+  "Bm",
+  "Am",
+  "B"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg44/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg44",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/morteza-pashaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg44.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من به تو حق میدم از من دلخوری",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من به تو حق"
+      },
+      {
+       "chord": "D",
+       "text": "میدم از من"
+      },
+      {
+       "chord": "C",
+       "text": "دلخوری"
+      }
+     ]
+    },
+    {
+     "text": "مسئولی پیش اونکه بودی دنیاش",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مسئولی پیش اونکه"
+      },
+      {
+       "chord": "D",
+       "text": "بودی"
+      },
+      {
+       "chord": "Em",
+       "text": "دنیاش"
+      }
+     ]
+    },
+    {
+     "text": "من به تو حق میدم اینجوری بری",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من به تو حق"
+      },
+      {
+       "chord": "Bm",
+       "text": "میدم اینجوری"
+      },
+      {
+       "chord": "Am",
+       "text": "بری"
+      }
+     ]
+    },
+    {
+     "text": "اونکه نمیخواد زیر بارون باشی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "اونکه نمیخواد زیر"
+      },
+      {
+       "chord": "D",
+       "text": "بارون"
+      },
+      {
+       "chord": "Am",
+       "text": "باشی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "امشب و پیشم بمون طاقت بیار",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "امشب و پیشم بمون"
+      },
+      {
+       "chord": "D",
+       "text": "طاقت"
+      },
+      {
+       "chord": "Am",
+       "text": "بیار"
+      }
+     ]
+    },
+    {
+     "text": "بارون گرفته تو هوای چشماش",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "بارون گرفته تو"
+      },
+      {
+       "chord": "Am",
+       "text": "هوای"
+      },
+      {
+       "chord": "B",
+       "text": "چشماش"
+      }
+     ]
+    },
+    {
+     "text": "زیر این بارون که سرما میخوری",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "زیر این بارون که"
+      },
+      {
+       "chord": "Em",
+       "text": "سرما میخوری"
+      }
+     ]
+    },
+    {
+     "text": "حق داری ترکم کنی اما بمون",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "حق داری ترکم کنی"
+      },
+      {
+       "chord": "D",
+       "text": "اما"
+      },
+      {
+       "chord": "C",
+       "text": "بمون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "از تمام آدمای روزگار",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "از تمام"
+      },
+      {
+       "chord": "D",
+       "text": "آدمای"
+      },
+      {
+       "chord": "C",
+       "text": "روزگار"
+      }
+     ]
+    },
+    {
+     "text": "تو نباید توی این ساعت بری",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تو نباید توی این"
+      },
+      {
+       "chord": "Bm",
+       "text": "ساعت"
+      },
+      {
+       "chord": "Am",
+       "text": "بری"
+      }
+     ]
+    },
+    {
+     "text": "من پناه آورده بودم سمت تو",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من پناه آورده بودم"
+      },
+      {
+       "chord": "Bm",
+       "text": "سمت"
+      },
+      {
+       "chord": "Am",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "من زیادی عاشقت بودم همین",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "من زیادی عاشقت"
+      },
+      {
+       "chord": "D",
+       "text": "بودم"
+      },
+      {
+       "chord": "Am",
+       "text": "همین"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "من تورو از دست دادم عشق من",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "من تورو از دست دادم"
+      },
+      {
+       "chord": "D",
+       "text": "عشق"
+      },
+      {
+       "chord": "Am",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "شد دلیل اینکه تو راحت بری",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "شد دلیل اینکه"
+      },
+      {
+       "chord": "Em",
+       "text": "تو راحت بری"
+      }
+     ]
+    },
+    {
+     "text": "جا نداره واسه من قلب تو",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "جا نداره واسه من"
+      },
+      {
+       "chord": "Em",
+       "text": "قلب تو"
+      }
+     ]
+    },
+    {
+     "text": "دل سپردم تا بمونی پیش من",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دل سپردم تا بمونی"
+      },
+      {
+       "chord": "D",
+       "text": "پیش"
+      },
+      {
+       "chord": "C",
+       "text": "من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 5",
+   "lines": [
+    {
+     "text": "دل تو زدم و دل بریدی از من",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دل تو زدم"
+      },
+      {
+       "chord": "D",
+       "text": "و دل بریدی"
+      },
+      {
+       "chord": "C",
+       "text": "از"
+      },
+      {
+       "chord": "Em",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "واسه هرچی غیر من دل زدی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "واسه هرچی غیر من"
+      },
+      {
+       "chord": "Bm",
+       "text": "دل"
+      },
+      {
+       "chord": "Am",
+       "text": "زدی"
+      }
+     ]
+    },
+    {
+     "text": "اشکامو دیدی دست کشیدی از من",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "اشکامو دیدی دست"
+      },
+      {
+       "chord": "D",
+       "text": "کشیدی"
+      },
+      {
+       "chord": "Em",
+       "text": "از من"
+      }
+     ]
+    },
+    {
+     "text": "مشکلت من بودم انگار عشق من",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "مشکلت من بودم انگار"
+      },
+      {
+       "chord": "D",
+       "text": "عشق"
+      },
+      {
+       "chord": "Am",
+       "text": "من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 6",
+   "lines": [
+    {
+     "text": "این آخرین حرف منو قانع کن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "این آخرین حرف منو"
+      },
+      {
+       "chord": "D",
+       "text": "قانع"
+      },
+      {
+       "chord": "Am",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "یک تنه تو قلب این مشکل زدی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "یک تنه تو قلب این"
+      },
+      {
+       "chord": "Em",
+       "text": "مشکل زدی"
+      }
+     ]
+    },
+    {
+     "text": "غیر از علاقه تو چی دیدی از من",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "غیر از علاقه تو چی"
+      },
+      {
+       "chord": "Am",
+       "text": "دیدی از"
+      },
+      {
+       "chord": "B",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "نمیشه بری من حرف دارم آروم باش",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "نمیشه بری من"
+      },
+      {
+       "chord": "D",
+       "text": "حرف دارم"
+      },
+      {
+       "chord": "C",
+       "text": "آروم"
+      },
+      {
+       "chord": "Em",
+       "text": "باش"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

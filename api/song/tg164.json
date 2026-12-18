@@ -1,0 +1,163 @@
+{
+ "slug": "tg164",
+ "title": "دوباره عشق",
+ "artist": "حامد همایون",
+ "titleEn": "دوباره عشق",
+ "artistEn": "Hamed Homayoun",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "C",
+  "Am",
+  "Gm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg164/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg164",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamed-homayoun/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg164.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دوباره ماه و ستاره ها و دلی که دادم به یک نگاه و",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دوباره ماه و ستاره ها و دلی"
+      },
+      {
+       "chord": "Bb",
+       "text": "که دادم به یک"
+      },
+      {
+       "chord": "Dm",
+       "text": "نگاه و"
+      }
+     ]
+    },
+    {
+     "text": "دوباره عشقی به این بزرگی قدم زدن زیر نور ماه و",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دوباره عشقی به این بزرگی"
+      },
+      {
+       "chord": "Bb",
+       "text": "قدم زدن زیر"
+      },
+      {
+       "chord": "C",
+       "text": "نور ماه"
+      },
+      {
+       "chord": "Am",
+       "text": "و"
+      }
+     ]
+    },
+    {
+     "text": "دوباره هستی دوباره هستم دوباره دستات گرفته دستم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دوباره هستی دوباره هستم دوباره دستات گرفته دستم"
+      }
+     ]
+    },
+    {
+     "text": "چشات و قربون عجب خماره شراب ناب که کرده مستم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "چشات و قربون عجب خماره"
+      },
+      {
+       "chord": "Bb",
+       "text": "شراب ناب که کرده مستم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بخند عشقم که درگیر همین لبخند زیباتم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بخند عشقم که درگیر همین"
+      },
+      {
+       "chord": "Gm",
+       "text": "لبخند زیباتم"
+      }
+     ]
+    },
+    {
+     "text": "اسیر برق چشماتو نگاه گرم و گیراتم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اسیر برق چشماتو نگاه"
+      },
+      {
+       "chord": "C",
+       "text": "گرم و"
+      },
+      {
+       "chord": "Am",
+       "text": "گیراتم"
+      }
+     ]
+    },
+    {
+     "text": "بذار دستاتو تو دستام بگو تنهات نمیذارم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بذار دستاتو تو دستام بگو تنهات نمیذارم"
+      }
+     ]
+    },
+    {
+     "text": "نگاهت را نگیر از من که با آن عالمی دارم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "نگاهت را نگیر از من که با"
+      },
+      {
+       "chord": "Am",
+       "text": "آن عالمی دارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "دوباره ماه و...",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دوباره ماه و..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

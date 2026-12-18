@@ -1,0 +1,256 @@
+{
+ "slug": "tg19",
+ "title": "هر چی تو بخوای",
+ "artist": "محسن یگانه",
+ "titleEn": "هر چی تو بخوای",
+ "artistEn": "محسن یگانه",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Ab",
+  "Gm",
+  "Fm",
+  "Bb",
+  "Cm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg19/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg19",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohsen-yeganeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg19.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تب تو از لحظه‌های من نگیر ... این همون داغی که می‌پرستمه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "تب تو از لحظه‌های من نگیر ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "این همون داغی"
+      },
+      {
+       "chord": "Ab",
+       "text": "که"
+      },
+      {
+       "chord": "Gm",
+       "text": "می‌پرستمه"
+      }
+     ]
+    },
+    {
+     "text": "وقتی که دستاتو میگیرم ببین ... اختیار کل دنیا دستمه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "وقتی که دستاتو میگیرم ببین ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "اختیار کل"
+      },
+      {
+       "chord": "Fm",
+       "text": "دنیا"
+      },
+      {
+       "chord": "Gm",
+       "text": "دستمه"
+      }
+     ]
+    },
+    {
+     "text": "من که به عمره پر از بغضم ببین ... واسه‌ی لبخند تو چه میکنم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "من که به عمره پر از بغضم ببین ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "واسه‌ی لبخند"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو چه"
+      },
+      {
+       "chord": "Gm",
+       "text": "میکنم"
+      }
+     ]
+    },
+    {
+     "text": "زندگی دلیل بغض من نبود ... تو نمیخندی .. تو نمیخندی که گریه میکنم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "زندگی"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلیل بغض من نبود ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "تو نمیخندی .."
+      },
+      {
+       "chord": "Bb",
+       "text": "تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "نمیخندی"
+      },
+      {
+       "chord": "Gm",
+       "text": "که گریه"
+      },
+      {
+       "chord": "Cm",
+       "text": "میکنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "(دیگه بعد از این سمت من نیای ... هرچی تو بگی هرچی تو بخوای)۲",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "(دیگه بعد از این سمت من نیای ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "هرچی تو بگی"
+      },
+      {
+       "chord": "Ab",
+       "text": "هرچی تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "بخوای)۲"
+      }
+     ]
+    },
+    {
+     "text": "خودتو پایین میاری پای من ... که تو رو پیدا کنم فقط همین",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "خودتو پایین میاری"
+      },
+      {
+       "chord": "Gm",
+       "text": "پای من ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "که تو رو پیدا کنم"
+      },
+      {
+       "chord": "Gm",
+       "text": "فقط همین"
+      }
+     ]
+    },
+    {
+     "text": "چیزی جز افتادن از چشمای تو ... منو از بالا نمیزنه زمین",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "چیزی جز افتادن"
+      },
+      {
+       "chord": "Gm",
+       "text": "از چشمای تو ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "منو از بالا"
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیزنه زمین"
+      }
+     ]
+    },
+    {
+     "text": "از خودم خیلی خجالت میکشم ... وقتی حتی از منم دلت پره",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "از خودم خیلی"
+      },
+      {
+       "chord": "Gm",
+       "text": "خجالت میکشم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "وقتی حتی از منم"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلت پره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "وقتی حالتو عوض نمیکنم ... بودن من به چه دردی میخوره",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "وقتی حالتو"
+      },
+      {
+       "chord": "Gm",
+       "text": "عوض نمیکنم ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "بودن من به چه دردی"
+      },
+      {
+       "chord": "Gm",
+       "text": "میخوره"
+      }
+     ]
+    },
+    {
+     "text": "دیگه بعد از این سمت من نیای ...",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "دیگه بعد از این"
+      },
+      {
+       "chord": "Gm",
+       "text": "سمت من نیای ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "slug": "tg175",
+ "title": "آخه تو عزیز قصه هامی",
+ "artist": "حمید عسکری",
+ "titleEn": "آخه تو عزیز قصه هامی",
+ "artistEn": "حمید عسکری",
+ "key": "G",
+ "originalKey": "G",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg175/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg175",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-askari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg175.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آخه تو عزیز قصه هامی آخه تو شعر روی لبامی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آخه تو عزیز قصه هامی"
+      },
+      {
+       "chord": "G",
+       "text": "آخه تو شعر روی لبامی"
+      }
+     ]
+    },
+    {
+     "text": "آخه جونه تو بسته به جونم اگه بری دیگه نمی تونم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "آخه جونه تو بسته به جونم"
+      },
+      {
+       "chord": "G",
+       "text": "اگه بری دیگه نمی تونم"
+      }
+     ]
+    },
+    {
+     "text": "آخه اسم تو رو که میارم می شی همه دار و ندارم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آخه اسم تو رو که میارم"
+      },
+      {
+       "chord": "G",
+       "text": "می شی همه دار و ندارم"
+      }
+     ]
+    },
+    {
+     "text": "از چی میترسی تو مهربونم من که رو عشق تو موندگارم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "از چی میترسی تو مهربونم"
+      },
+      {
+       "chord": "G",
+       "text": "من که رو عشق تو موندگارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "یه شب میونه بارون غرورمو شکستم کاشکی بهت می گفتم چقدر تو رو می خواستم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "یه شب میونه بارون غرورمو"
+      },
+      {
+       "chord": "G",
+       "text": "شکستم"
+      },
+      {
+       "chord": "F",
+       "text": "کاشکی بهت می گفتم"
+      },
+      {
+       "chord": "G",
+       "text": "چقدر تو رو می خواستم"
+      }
+     ]
+    },
+    {
+     "text": "می خوام بازم بخونم تو بارون از نگاهت با اینکه خیلی خسته ام بگذرم از گناهت",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "می خوام بازم بخونم"
+      },
+      {
+       "chord": "G",
+       "text": "تو بارون از نگاهت"
+      },
+      {
+       "chord": "F",
+       "text": "با اینکه خیلی خسته ام"
+      },
+      {
+       "chord": "G",
+       "text": "بگذرم از گناهت"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

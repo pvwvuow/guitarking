@@ -1,0 +1,271 @@
+{
+ "slug": "tg46",
+ "title": "گریه کن",
+ "artist": "مرتضی پاشایی",
+ "titleEn": "گریه کن",
+ "artistEn": "Morteza Pashaei",
+ "key": "C#",
+ "originalKey": "C#",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "B",
+  "C#",
+  "A#m",
+  "G#m",
+  "F#",
+  "D#7"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg46/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg46",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/morteza-pashaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg46.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "گریه کن، تو میتونی، پیش اون نمیمونی اون دیگه رفته، بسه تمومش کن",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "گریه کن، تو میتونی،"
+      },
+      {
+       "chord": "B",
+       "text": "پیش اون نمیمونی اون"
+      },
+      {
+       "chord": "C#",
+       "text": "دیگه رفته، بسه"
+      },
+      {
+       "chord": "A#m",
+       "text": "تمومش کن"
+      }
+     ]
+    },
+    {
+     "text": "گریه کن، ته خطه، عشق تو، دیگه رفته",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "گریه کن، ته خطه،"
+      },
+      {
+       "chord": "C#",
+       "text": "عشق تو، دیگه رفته"
+      }
+     ]
+    },
+    {
+     "text": "تو دلش یکی دیگه نشسته، تمومش کن",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "تو دلش یکی دیگه"
+      },
+      {
+       "chord": "C#",
+       "text": "نشسته،"
+      },
+      {
+       "chord": "B",
+       "text": "تمومش"
+      },
+      {
+       "chord": "D#m",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "چشم به راه نشین اینجا، میمونی دیگه تنها گریه نکن دیگه اون نمیاد خونه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "چشم به راه نشین اینجا، میمونی"
+      },
+      {
+       "chord": "B",
+       "text": "دیگه تنها گریه نکن"
+      },
+      {
+       "chord": "C#",
+       "text": "دیگه اون نمیاد"
+      },
+      {
+       "chord": "A#m",
+       "text": "خونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دست بکش، دیگه از اون، طفلکی، دل داغون",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "دست بکش، دیگه از اون، طفلکی،"
+      },
+      {
+       "chord": "C#",
+       "text": "دل داغون"
+      }
+     ]
+    },
+    {
+     "text": "اون دیگه خوشه، فکر نکن، حالتو میدونه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "اون دیگه خوشه، فکر"
+      },
+      {
+       "chord": "C#",
+       "text": "نکن،"
+      },
+      {
+       "chord": "B",
+       "text": "حالتو"
+      },
+      {
+       "chord": "D#m",
+       "text": "میدونه"
+      }
+     ]
+    },
+    {
+     "text": "تنها میمونی، آخه اینو میدونی،",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تنها میمونی، آخه اینو"
+      },
+      {
+       "chord": "F#",
+       "text": "میدونی،"
+      }
+     ]
+    },
+    {
+     "text": "مثل اون پیدا نمیشه",
+     "segments": [
+      {
+       "chord": "D#7",
+       "text": "مثل اون"
+      },
+      {
+       "chord": "G#m",
+       "text": "پیدا نمیشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "اشکات میریزه، آخه اون واست عزیزه",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "اشکات میریزه، آخه اون واست"
+      },
+      {
+       "chord": "G#m",
+       "text": "عزیزه"
+      }
+     ]
+    },
+    {
+     "text": "توی قلبته همیشه",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "توی"
+      },
+      {
+       "chord": "B",
+       "text": "قلبته"
+      },
+      {
+       "chord": "D#m",
+       "text": "همیشه"
+      }
+     ]
+    },
+    {
+     "text": "یادش میوفتی، دلت آتیش میگیره",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "یادش میوفتی، دلت آتیش"
+      },
+      {
+       "chord": "F#",
+       "text": "میگیره"
+      }
+     ]
+    },
+    {
+     "text": "میگی کاش برگرده پیشم",
+     "segments": [
+      {
+       "chord": "D#7",
+       "text": "میگی کاش برگرده"
+      },
+      {
+       "chord": "G#m",
+       "text": "پیشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "راهی نداری، تو باید طاقت بیاری",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "راهی نداری، تو باید طاقت"
+      },
+      {
+       "chord": "G#m",
+       "text": "بیاری"
+      }
+     ]
+    },
+    {
+     "text": "آخه میدونی نمیشه",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "آخه"
+      },
+      {
+       "chord": "B",
+       "text": "میدونی"
+      },
+      {
+       "chord": "D#m",
+       "text": "نمیشه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

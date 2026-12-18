@@ -1,0 +1,276 @@
+{
+ "slug": "tg17",
+ "title": "فندک تب دار",
+ "artist": "محسن چاوشی",
+ "titleEn": "فندک تب دار",
+ "artistEn": "Mohsen Chavoshi",
+ "key": "Bb",
+ "originalKey": "Bb",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "G#m",
+  "Bb",
+  "B"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg17/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg17",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohsen-chavoshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg17.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خط رو پیشونیم چشمای بارونیم دستای لرزونم پاهای بی‌جونم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "خط رو پیشونیم"
+      },
+      {
+       "chord": "G#m",
+       "text": "چشمای بارونیم"
+      },
+      {
+       "chord": "Bb",
+       "text": "دستای لرزونم"
+      },
+      {
+       "chord": "B",
+       "text": "پاهای بی‌جونم"
+      }
+     ]
+    },
+    {
+     "text": "روح سرگردونم گلای ایوونم حتی چوب سیگارم فندک تب‌دارم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "روح سرگردونم"
+      },
+      {
+       "chord": "G#m",
+       "text": "گلای ایوونم"
+      },
+      {
+       "chord": "Bb",
+       "text": "حتی چوب سیگارم"
+      },
+      {
+       "chord": "B",
+       "text": "فندک تب‌دارم"
+      }
+     ]
+    },
+    {
+     "text": "دوست دارن برگردی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "دوست دارن"
+      },
+      {
+       "chord": "Bb",
+       "text": "برگردی"
+      }
+     ]
+    },
+    {
+     "text": "خنده‌ی غمگینم پلاکای سنگینم الکل توو خونم خونه‌ی زندونم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "خنده‌ی غمگینم"
+      },
+      {
+       "chord": "G#m",
+       "text": "پلاکای سنگینم"
+      },
+      {
+       "chord": "Bb",
+       "text": "الکل توو خونم"
+      },
+      {
+       "chord": "B",
+       "text": "خونه‌ی زندونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خونه‌ی متروکم گلای گلدونم بار روی دوشم شونه‌ی داغونم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "خونه‌ی متروکم"
+      },
+      {
+       "chord": "G#m",
+       "text": "گلای گلدونم"
+      },
+      {
+       "chord": "Bb",
+       "text": "بار روی دوشم"
+      },
+      {
+       "chord": "B",
+       "text": "شونه‌ی داغونم"
+      }
+     ]
+    },
+    {
+     "text": "دوس دارن برگردی دوست دارن برگردی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "دوس دارن"
+      },
+      {
+       "chord": "Bb",
+       "text": "برگردی"
+      },
+      {
+       "chord": "G#m",
+       "text": "دوست دارن"
+      },
+      {
+       "chord": "Bb",
+       "text": "برگردی"
+      }
+     ]
+    },
+    {
+     "text": "تو آن عهدی که با من بسته بودی مگر بهر شکستن بسته بودی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تو آن عهدی"
+      },
+      {
+       "chord": "G#m",
+       "text": "که با من بسته بودی"
+      },
+      {
+       "chord": "Bb",
+       "text": "مگر بهر"
+      },
+      {
+       "chord": "B",
+       "text": "شکستن"
+      },
+      {
+       "chord": "Bb",
+       "text": "بسته بودی"
+      }
+     ]
+    },
+    {
+     "text": "تو سنگین‌دل چرا از روز اول نگفتی دل به رفتن بسته بودی نگفتی دل به رفتن بسته بودی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تو سنگین‌دل چرا"
+      },
+      {
+       "chord": "G#m",
+       "text": "از روز اول نگفتی"
+      },
+      {
+       "chord": "Bb",
+       "text": "دل به رفتن بسته بودی"
+      },
+      {
+       "chord": "B",
+       "text": "نگفتی"
+      },
+      {
+       "chord": "G#m",
+       "text": "دل به رفتن"
+      },
+      {
+       "chord": "Bb",
+       "text": "بسته بودی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "بغضای پنهونم چشمای گریونم حال خوب و بدم و به چشات مدیونم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "بغضای پنهونم"
+      },
+      {
+       "chord": "G#m",
+       "text": "چشمای گریونم"
+      },
+      {
+       "chord": "Bb",
+       "text": "حال خوب و بدم و"
+      },
+      {
+       "chord": "B",
+       "text": "به چشات مدیونم"
+      }
+     ]
+    },
+    {
+     "text": "بغضای پنهونم چشمای گریونم حال خوب و بدم و به چشات مدیونم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "بغضای پنهونم"
+      },
+      {
+       "chord": "G#m",
+       "text": "چشمای گریونم"
+      },
+      {
+       "chord": "Bb",
+       "text": "حال خوب و بدم و"
+      },
+      {
+       "chord": "B",
+       "text": "به چشات مدیونم"
+      }
+     ]
+    },
+    {
+     "text": "خیلی دلتنگ توام نمی‌خوای برگردی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "خیلی"
+      },
+      {
+       "chord": "Bb",
+       "text": "دلتنگ توام"
+      },
+      {
+       "chord": "G#m",
+       "text": "نمی‌خوای"
+      },
+      {
+       "chord": "Bb",
+       "text": "برگردی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

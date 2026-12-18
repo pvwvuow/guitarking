@@ -1,0 +1,266 @@
+{
+ "slug": "tg5",
+ "title": "منطق ندارم",
+ "artist": "کامران و هومن",
+ "titleEn": "منطق ندارم",
+ "artistEn": "Kamran & Hooman",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Fm",
+  "Ab"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg5/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg5",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/kamran-hooman/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg5.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من با تو از زندگی پرم من با تو دور از تصورم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من با"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو از"
+      },
+      {
+       "chord": "Fm",
+       "text": "زندگی"
+      },
+      {
+       "chord": "Ab",
+       "text": "پرم"
+      },
+      {
+       "chord": "Cm",
+       "text": "من با"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "دور"
+      },
+      {
+       "chord": "Ab",
+       "text": "از"
+      },
+      {
+       "chord": "Cm",
+       "text": "تصورم"
+      }
+     ]
+    },
+    {
+     "text": "ما با هم حسمون عالیه دنیامون غرق خوشحالیه — —",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ما"
+      },
+      {
+       "chord": "Bb",
+       "text": "با هم"
+      },
+      {
+       "chord": "Fm",
+       "text": "حسمون"
+      },
+      {
+       "chord": "Ab",
+       "text": "عالیه"
+      },
+      {
+       "chord": "Cm",
+       "text": "دنیامون"
+      },
+      {
+       "chord": "Bb",
+       "text": "غرق"
+      },
+      {
+       "chord": "Fm",
+       "text": "خوشحالیه"
+      },
+      {
+       "chord": "Ab",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "من بی نگاهت بی اعتبارم عشقت نباشه چیزی ندارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من بی نگاهت"
+      },
+      {
+       "chord": "Bb",
+       "text": "بی اعتبارم"
+      },
+      {
+       "chord": "Ab",
+       "text": "عشقت نباشه"
+      },
+      {
+       "chord": "Bb",
+       "text": "چیزی"
+      },
+      {
+       "chord": "Cm",
+       "text": "ندارم"
+      }
+     ]
+    },
+    {
+     "text": "تو انتخاب دیوونگیمی هم زندگیتم هم زندگیمی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو انتخاب"
+      },
+      {
+       "chord": "Bb",
+       "text": "دیوونگیمی"
+      },
+      {
+       "chord": "Ab",
+       "text": "هم زندگیتم"
+      },
+      {
+       "chord": "Bb",
+       "text": "هم"
+      },
+      {
+       "chord": "Cm",
+       "text": "زندگیمی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "(من به تو و احساسات جونمو بدهکارم پای تو وسط باشه منطق ندارم)۲",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "(من به تو و"
+      },
+      {
+       "chord": "Bb",
+       "text": "احساسات جونمو"
+      },
+      {
+       "chord": "Cm",
+       "text": "بدهکارم پای تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "وسط باشه منطق"
+      },
+      {
+       "chord": "Cm",
+       "text": "ندارم)۲"
+      }
+     ]
+    },
+    {
+     "text": "عشقت شده همه‌ی جونم این حالو به تو مدیونم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "عشقت شده"
+      },
+      {
+       "chord": "Ab",
+       "text": "همه‌ی جونم"
+      },
+      {
+       "chord": "Bb",
+       "text": "این حالو به"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو مدیونم"
+      }
+     ]
+    },
+    {
+     "text": "دور از تو من یه آواره‌ام دست از تو برنمیدارم دست از تو برنمیدارم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دور از تو من"
+      },
+      {
+       "chord": "Ab",
+       "text": "یه آواره‌ام"
+      },
+      {
+       "chord": "Bb",
+       "text": "دست از تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "برنمیدارم دست"
+      },
+      {
+       "chord": "Bb",
+       "text": "از تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "برنمیدارم"
+      }
+     ]
+    },
+    {
+     "text": "من به تو و احساسات ...",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من به تو و احساسات ..."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "من با تو از زندگی پرم...",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من با تو از زندگی پرم..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

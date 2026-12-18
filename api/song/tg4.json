@@ -1,0 +1,322 @@
+{
+ "slug": "tg4",
+ "title": "فرشته نجات",
+ "artist": "کامران و هومن",
+ "titleEn": "فرشته نجات",
+ "artistEn": "Kamran & Hooman",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "F",
+  "C",
+  "Dm",
+  "Em"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg4/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg4",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/kamran-hooman/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg4.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "وقتی رسیدی که شکسته بودم از همه‌ی آدما خسته بودم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی رسیدی که شکسته"
+      },
+      {
+       "chord": "G",
+       "text": "بودم از همه‌ی آدما"
+      },
+      {
+       "chord": "F",
+       "text": "خسته بودم"
+      }
+     ]
+    },
+    {
+     "text": "وقتی رسیدی که نبود امیدی اما تو مثل معجزه رسیدی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "وقتی رسیدی که"
+      },
+      {
+       "chord": "C",
+       "text": "نبود امیدی"
+      },
+      {
+       "chord": "Dm",
+       "text": "اما تو"
+      },
+      {
+       "chord": "Am",
+       "text": "مثل"
+      },
+      {
+       "chord": "G",
+       "text": "معجزه"
+      },
+      {
+       "chord": "Am",
+       "text": "رسیدی"
+      }
+     ]
+    },
+    {
+     "text": "وقتی رسیدی که شکسته بودم از همه‌ی آدما خسته بودم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی رسیدی که شکسته"
+      },
+      {
+       "chord": "G",
+       "text": "بودم از همه‌ی آدما"
+      },
+      {
+       "chord": "F",
+       "text": "خسته بودم"
+      }
+     ]
+    },
+    {
+     "text": "بعد یه عالم اشک و بغض و فریاد خدا تو رو برای من فرستاد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "بعد یه عالم"
+      },
+      {
+       "chord": "Dm",
+       "text": "اشک و بغض و"
+      },
+      {
+       "chord": "G",
+       "text": "فریاد خدا"
+      },
+      {
+       "chord": "Em",
+       "text": "تو رو برای"
+      },
+      {
+       "chord": "Am",
+       "text": "من فرستاد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خوب می‌دونم جای تو رو زمین نیست خیلیه فرق تو فقط همین نیست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "خوب می‌دونم"
+      },
+      {
+       "chord": "F",
+       "text": "جای تو رو"
+      },
+      {
+       "chord": "G",
+       "text": "زمین نیست"
+      },
+      {
+       "chord": "Am",
+       "text": "خیلیه فرق"
+      },
+      {
+       "chord": "F",
+       "text": "تو فقط"
+      },
+      {
+       "chord": "G",
+       "text": "همین نیست"
+      }
+     ]
+    },
+    {
+     "text": "آدمای قصه‌های گذشته به کسی مثل تو میگن فرشته",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "آدمای قصه‌های"
+      },
+      {
+       "chord": "F",
+       "text": "گذشته به"
+      },
+      {
+       "chord": "G",
+       "text": "کسی مثل تو"
+      },
+      {
+       "chord": "Em",
+       "text": "میگن"
+      },
+      {
+       "chord": "Am",
+       "text": "فرشته"
+      }
+     ]
+    },
+    {
+     "text": "فرشته‌ی نجات، فرشته‌ی نجات تو جون ازم بخواه، اونم کمه برات... ۲",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "فرشته‌ی"
+      },
+      {
+       "chord": "Dm",
+       "text": "نجات، فرشته‌ی"
+      },
+      {
+       "chord": "G",
+       "text": "نجات تو"
+      },
+      {
+       "chord": "Am",
+       "text": "جون ازم"
+      },
+      {
+       "chord": "F",
+       "text": "بخواه، اونم"
+      },
+      {
+       "chord": "G",
+       "text": "کمه"
+      },
+      {
+       "chord": "Em",
+       "text": "برات..."
+      },
+      {
+       "chord": "Am",
+       "text": "۲"
+      }
+     ]
+    },
+    {
+     "text": "رسیدی از یه جا که آشنا بود شبیه تو فقط تو قصه‌ها بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "رسیدی از یه جا"
+      },
+      {
+       "chord": "Am",
+       "text": "که آشنا بود"
+      },
+      {
+       "chord": "Dm",
+       "text": "شبیه تو فقط"
+      },
+      {
+       "chord": "Am",
+       "text": "تو قصه‌ها بود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "تو از یه جای خیلی دور اومدی قفلو شکستی مثل نور اومدی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تو از یه جای"
+      },
+      {
+       "chord": "G",
+       "text": "خیلی دور"
+      },
+      {
+       "chord": "Am",
+       "text": "اومدی قفلو"
+      },
+      {
+       "chord": "F",
+       "text": "شکستی مثل"
+      },
+      {
+       "chord": "G",
+       "text": "نور"
+      },
+      {
+       "chord": "Am",
+       "text": "اومدی"
+      }
+     ]
+    },
+    {
+     "text": "تو همونی که آرزوی من بود همیشه هرجا روبروی من بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو همونی که"
+      },
+      {
+       "chord": "Am",
+       "text": "آرزوی من بود"
+      },
+      {
+       "chord": "Dm",
+       "text": "همیشه هرجا"
+      },
+      {
+       "chord": "Am",
+       "text": "روبروی من بود"
+      }
+     ]
+    },
+    {
+     "text": "شبا تو خوابم تو رو دیده بودم خیلی شبا بهت رسیده بودم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "شبا تو خوابم"
+      },
+      {
+       "chord": "G",
+       "text": "تو رو دیده"
+      },
+      {
+       "chord": "Am",
+       "text": "بودم خیلی"
+      },
+      {
+       "chord": "F",
+       "text": "شبا بهت"
+      },
+      {
+       "chord": "G",
+       "text": "رسیده"
+      },
+      {
+       "chord": "Am",
+       "text": "بودم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

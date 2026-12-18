@@ -1,0 +1,191 @@
+{
+ "slug": "tg24",
+ "title": "بعد تو",
+ "artist": "محسن یگانه",
+ "titleEn": "بعد تو",
+ "artistEn": "محسن یگانه",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "B",
+  "A",
+  "G#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg24/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg24",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohsen-yeganeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg24.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تمومه آدما رو بعد تو بخشیدم همه رو بخشیدم اما تو رو نه — —",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تمومه آدما رو"
+      },
+      {
+       "chord": "B",
+       "text": "بعد تو"
+      },
+      {
+       "chord": "A",
+       "text": "بخشیدم همه رو بخشیدم"
+      },
+      {
+       "chord": "C#m",
+       "text": "اما تو رو نه"
+      },
+      {
+       "chord": "A",
+       "text": "—"
+      },
+      {
+       "chord": "G#m",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "دلیله دردامو بعد تو فهمیدم همه رو فهمیدم اما تو رو نه — —",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دلیله دردامو"
+      },
+      {
+       "chord": "B",
+       "text": "بعد تو"
+      },
+      {
+       "chord": "A",
+       "text": "فهمیدم همه رو فهمیدم"
+      },
+      {
+       "chord": "C#m",
+       "text": "اما تو رو نه"
+      },
+      {
+       "chord": "A",
+       "text": "—"
+      },
+      {
+       "chord": "G#m",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "چه زخمی جا مونده رو دله وامونده داره دیوونه میکنه منو یه عالم خاطره",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "چه زخمی جا"
+      },
+      {
+       "chord": "B",
+       "text": "مونده رو دله"
+      },
+      {
+       "chord": "A",
+       "text": "وامونده داره دیوونه میکنه"
+      },
+      {
+       "chord": "G#m",
+       "text": "منو یه عالم خاطره"
+      }
+     ]
+    },
+    {
+     "text": "میگم نمیدونست میگم نمیتونست خدا که میتونست چرا گذاشت بره",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "میگم نمیدونست"
+      },
+      {
+       "chord": "B",
+       "text": "میگم نمیتونست"
+      },
+      {
+       "chord": "A",
+       "text": "خدا که"
+      },
+      {
+       "chord": "G#m",
+       "text": "میتونست"
+      },
+      {
+       "chord": "C#m",
+       "text": "چرا گذاشت بره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دلیله دردامو بعد تو فهمیدم , بعد تو فهمیدم غمه عالم چیه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دلیله دردامو"
+      },
+      {
+       "chord": "B",
+       "text": "بعد تو فهمیدم ,"
+      },
+      {
+       "chord": "A",
+       "text": "بعد تو فهمیدم"
+      },
+      {
+       "chord": "B",
+       "text": "غمه عالم چیه"
+      }
+     ]
+    },
+    {
+     "text": "کسی نمیدونه کسی چه میدونه شبایه دلتنگی تو خیالم کیه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "کسی نمیدونه"
+      },
+      {
+       "chord": "B",
+       "text": "کسی چه"
+      },
+      {
+       "chord": "A",
+       "text": "میدونه شبایه دلتنگی"
+      },
+      {
+       "chord": "B",
+       "text": "تو خیالم کیه"
+      }
+     ]
+    },
+    {
+     "text": "چه زخمی جا مونده رو دله وامونده ...",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "چه زخمی جا مونده رو دله وامونده ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

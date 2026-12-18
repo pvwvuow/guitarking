@@ -1,0 +1,159 @@
+{
+ "slug": "tg166",
+ "title": "حاکم احساس",
+ "artist": "حامد همایون",
+ "titleEn": "حاکم احساس",
+ "artistEn": "Hamed Homayoun",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "Bm",
+  "Am",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg166/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg166",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamed-homayoun/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg166.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو همانی که توانی بکشانی دل ما را به جهانی که دلم میخواهد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو همانی که توانی بکشانی دل ما"
+      },
+      {
+       "chord": "D",
+       "text": "را به جهانی که"
+      },
+      {
+       "chord": "Bm",
+       "text": "دلم"
+      },
+      {
+       "chord": "Em",
+       "text": "میخواهد"
+      }
+     ]
+    },
+    {
+     "text": "من همانم که بجز عشق ندانم نتوانم بسپارم به کسی دل چون دلم میخواهد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من همانم که بجز عشق ندانم نتوانم"
+      },
+      {
+       "chord": "D",
+       "text": "بسپارم به کسی دل"
+      },
+      {
+       "chord": "Bm",
+       "text": "چون دلم"
+      },
+      {
+       "chord": "Em",
+       "text": "میخواهد"
+      }
+     ]
+    },
+    {
+     "text": "که تو هم دردی و درمان و من این درد به جان میخرمو تاب ندارم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "که تو هم دردی و درمان و من"
+      },
+      {
+       "chord": "Em",
+       "text": "این درد به جان میخرمو تاب ندارم"
+      }
+     ]
+    },
+    {
+     "text": "که سپارم به نگارم دل بی صبر و قرارم بیقرارم من چه عشقی به تو دارم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "که سپارم به نگارم دل بی صبر و قرارم"
+      },
+      {
+       "chord": "C",
+       "text": "بیقرارم من"
+      },
+      {
+       "chord": "D",
+       "text": "چه عشقی"
+      },
+      {
+       "chord": "Bm",
+       "text": "به تو"
+      },
+      {
+       "chord": "Em",
+       "text": "دارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "(تاخیر نکن حکم بده حاکم احساس تا موی و تو و دست منو شانه مهیاست",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "(تاخیر نکن حکم بده حاکم احساس تا موی"
+      },
+      {
+       "chord": "C",
+       "text": "و تو و دست"
+      },
+      {
+       "chord": "D",
+       "text": "منو شانه"
+      },
+      {
+       "chord": "Em",
+       "text": "مهیاست"
+      }
+     ]
+    },
+    {
+     "text": "سازی بزنو سوز دل خسته دوا کن گیسوی تو پیچیده ترین معضل دنیاست)۲",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سازی بزنو سوز دل خسته دوا کن"
+      },
+      {
+       "chord": "D",
+       "text": "گیسوی تو پیچیده"
+      },
+      {
+       "chord": "Bm",
+       "text": "ترین معضل"
+      },
+      {
+       "chord": "D",
+       "text": "دنیاست)۲"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

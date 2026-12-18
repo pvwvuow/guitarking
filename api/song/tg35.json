@@ -1,0 +1,212 @@
+{
+ "slug": "tg35",
+ "title": "عشقم این روزا",
+ "artist": "محمد علیزاده",
+ "titleEn": "عشقم این روزا",
+ "artistEn": "Mohammad Alizadeh",
+ "key": "F#",
+ "originalKey": "F#",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "Fm",
+  "F#",
+  "G#",
+  "D#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg35/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg35",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-alizadeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg35.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دلی رو زیر پا گذاشتی که قبل تو شکستگی داشت حال منه عاشق به کی به جز تو بستگی داشت",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دلی رو زیر"
+      },
+      {
+       "chord": "Fm",
+       "text": "پا گذاشتی که"
+      },
+      {
+       "chord": "F#",
+       "text": "قبل تو"
+      },
+      {
+       "chord": "G#",
+       "text": "شکستگی داشت"
+      },
+      {
+       "chord": "F#",
+       "text": "حال منه عاشق به"
+      },
+      {
+       "chord": "G#",
+       "text": "کی به جز تو بستگی داشت"
+      }
+     ]
+    },
+    {
+     "text": "تهش واسه من و تو چی داشت",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "تهش"
+      },
+      {
+       "chord": "F#",
+       "text": "واسه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من و تو چی داشت"
+      }
+     ]
+    },
+    {
+     "text": "یه گوشه از تمام دنیا تو قلب تو برای من بود کفره ولی میگم چشای تو خدای من بود",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "یه گوشه از"
+      },
+      {
+       "chord": "Fm",
+       "text": "تمام دنیا تو"
+      },
+      {
+       "chord": "F#",
+       "text": "قلب تو"
+      },
+      {
+       "chord": "G#",
+       "text": "برای من"
+      },
+      {
+       "chord": "F#",
+       "text": "بود کفره ولی"
+      },
+      {
+       "chord": "G#",
+       "text": "میگم چشای تو خدای من بود"
+      }
+     ]
+    },
+    {
+     "text": "شروعمت انتهای من بود",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "شروعمت"
+      },
+      {
+       "chord": "F#",
+       "text": "انتهای"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من بود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "عشقم این روزا هوای تو هوام و بد کرده یکی برات دوباره تب کرده",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "عشقم این روزا"
+      },
+      {
+       "chord": "G#",
+       "text": "هوای تو هوام و بد کرده"
+      },
+      {
+       "chord": "F#",
+       "text": "یکی برات دوباره تب کرده"
+      }
+     ]
+    },
+    {
+     "text": "باور کن عشقم — باور کن که باورم نمیشه تنهایی می‌بینمت هنوزم اینجایی باور کن",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "باور کن عشقم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      },
+      {
+       "chord": "G#",
+       "text": "باور کن که باورم"
+      },
+      {
+       "chord": "F#",
+       "text": "نمیشه تنهایی"
+      },
+      {
+       "chord": "G#",
+       "text": "می‌بینمت هنوزم"
+      },
+      {
+       "chord": "F#",
+       "text": "اینجایی باور"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "دلتنگی یعنی تو دلشوره یعنی تو تو بی من می‌میری من می‌میرم من بی توووووو",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دلتنگی"
+      },
+      {
+       "chord": "F#",
+       "text": "یعنی تو"
+      },
+      {
+       "chord": "G#",
+       "text": "دلشوره یعنی"
+      },
+      {
+       "chord": "F#",
+       "text": "تو تو بی من"
+      },
+      {
+       "chord": "D#m",
+       "text": "می‌میری من"
+      },
+      {
+       "chord": "G#",
+       "text": "می‌میرم من بی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "توووووو"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "slug": "tg167",
+ "title": "میروم",
+ "artist": "حامد همایون",
+ "titleEn": "میروم",
+ "artistEn": "Hamed Homayoun",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Gm",
+  "Ab",
+  "Fm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg167/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg167",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamed-homayoun/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg167.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "میروم از پس این قصه بجایی برسم یا به هر آدمک بی سر و پایی برسم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "میروم از پس این قصه بجایی برسم یا"
+      },
+      {
+       "chord": "Bb",
+       "text": "به هر آدمک"
+      },
+      {
+       "chord": "Cm",
+       "text": "بی سر و"
+      },
+      {
+       "chord": "Bb",
+       "text": "پایی"
+      },
+      {
+       "chord": "Cm",
+       "text": "برسم"
+      }
+     ]
+    },
+    {
+     "text": "میروم بلکه مرا این سفر آرام کند غم دل کندن من قلب تورا رام کند",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میروم بلکه مرا این سفر آرام کند"
+      },
+      {
+       "chord": "Gm",
+       "text": "غم دل کندن من"
+      },
+      {
+       "chord": "Ab",
+       "text": "قلب تورا رام کند"
+      }
+     ]
+    },
+    {
+     "text": "رفتنم مصلحتی نیست بدان مجبورم اینهمه حادثه کافیست بدان مجبورم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "رفتنم مصلحتی نیست بدان مجبورم"
+      },
+      {
+       "chord": "Bb",
+       "text": "اینهمه حادثه"
+      },
+      {
+       "chord": "Cm",
+       "text": "کافیست"
+      },
+      {
+       "chord": "Bb",
+       "text": "بدان"
+      },
+      {
+       "chord": "Cm",
+       "text": "مجبورم"
+      }
+     ]
+    },
+    {
+     "text": "خوب من با دگران زمزمه کردن غلط است بی وفایی غلط و همهمه کردن غلط است",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "خوب من با دگران زمزمه کردن غلط است"
+      },
+      {
+       "chord": "Gm",
+       "text": "بی وفایی غلط و"
+      },
+      {
+       "chord": "Bb",
+       "text": "همهمه کردن"
+      },
+      {
+       "chord": "Gm",
+       "text": "غلط"
+      },
+      {
+       "chord": "Bb",
+       "text": "است"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بعد من یار زیادست مبارک بادت یار نه ، بار زیادست مبارک بادت",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بعد من یار زیادست مبارک بادت یار نه ،"
+      },
+      {
+       "chord": "Cm",
+       "text": "بار زیادست"
+      },
+      {
+       "chord": "Fm",
+       "text": "مبارک"
+      },
+      {
+       "chord": "Cm",
+       "text": "بادت"
+      }
+     ]
+    },
+    {
+     "text": "میروم از دلت اما عقب سر نگران تو بمان و دگران وای بحال دگران !",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میروم از دلت اما عقب سر نگران"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو بمان و"
+      },
+      {
+       "chord": "Bb",
+       "text": "دگران وای"
+      },
+      {
+       "chord": "Cm",
+       "text": "بحال دگران !"
+      }
+     ]
+    },
+    {
+     "text": "میروم از پس این قصه به جایی برسم..",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "میروم از پس این قصه به جایی برسم.."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

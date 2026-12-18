@@ -1,0 +1,301 @@
+{
+ "slug": "tg189",
+ "title": "چشمای رویایی",
+ "artist": "زانیار",
+ "titleEn": "چشمای رویایی",
+ "artistEn": "Zaniar",
+ "key": "C",
+ "originalKey": "C",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bb",
+  "Dm",
+  "C",
+  "Am"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg189/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg189",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/zaniar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg189.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "اونکه حواسشو میده به تو اونکه دیوونه ی توئه منم —",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اونکه حواسشو میده به تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "اونکه دیوونه ی"
+      },
+      {
+       "chord": "C",
+       "text": "توئه منم"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "حتی جونمو بگیری ازم خوشحالمو حرفی نمیزنم —",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "حتی جونمو بگیری ازم"
+      },
+      {
+       "chord": "Dm",
+       "text": "خوشحالمو حرفی"
+      },
+      {
+       "chord": "C",
+       "text": "نمیزنم"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "یه جور حس نابی تو یه رویا و خوابی تو نیبم تو تابی تو بخند.. —",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "یه جور حس نابی تو یه"
+      },
+      {
+       "chord": "C",
+       "text": "رویا و خوابی تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "نیبم تو تابی"
+      },
+      {
+       "chord": "C",
+       "text": "تو بخند.."
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "نمیشه دنیا بی تو همه ی دنیامی تو چشمای رویایی تو نبند... —",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نمیشه دنیا بی تو همه ی"
+      },
+      {
+       "chord": "C",
+       "text": "دنیامی تو چشمای"
+      },
+      {
+       "chord": "Dm",
+       "text": "رویایی تو"
+      },
+      {
+       "chord": "C",
+       "text": "نبند..."
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اونی که عاشقته همیشه از عشق تو نمیشه خسته منم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اونی که عاشقته همیشه"
+      },
+      {
+       "chord": "C",
+       "text": "از عشق تو نمیشه"
+      },
+      {
+       "chord": "Am",
+       "text": "خسته"
+      },
+      {
+       "chord": "Dm",
+       "text": "منم"
+      }
+     ]
+    },
+    {
+     "text": "خودشو رسونده به دل تو به دل تو دلشو بسته منم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "خودشو رسونده به دل تو"
+      },
+      {
+       "chord": "C",
+       "text": "به دل تو دلشو"
+      },
+      {
+       "chord": "Am",
+       "text": "بسته"
+      },
+      {
+       "chord": "Dm",
+       "text": "منم"
+      }
+     ]
+    },
+    {
+     "text": "منم اونکه میمیره بی تو",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "منم اونکه"
+      },
+      {
+       "chord": "C",
+       "text": "میمیره بی"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "تحمل نداره دوری تو",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تحمل نداره"
+      },
+      {
+       "chord": "C",
+       "text": "دوری"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "وقتی منتظر نگاهتم هر ثانیه اش واسم یه ساعته —",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "وقتی منتظر نگاهتم هر"
+      },
+      {
+       "chord": "Dm",
+       "text": "ثانیه اش واسم یه"
+      },
+      {
+       "chord": "C",
+       "text": "ساعته"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "نیستی دنیا واسم جهنمه باشی همه چی خوبو راحته —",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نیستی دنیا واسم جهنمه"
+      },
+      {
+       "chord": "Dm",
+       "text": "باشی همه چی خوبو"
+      },
+      {
+       "chord": "C",
+       "text": "راحته"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "میخندی میشم فدات آره میمیرم برات همه دنیارو به پات می ریزم.. —",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میخندی میشم فدات آره"
+      },
+      {
+       "chord": "C",
+       "text": "میمیرم برات همه"
+      },
+      {
+       "chord": "Dm",
+       "text": "دنیارو به پات"
+      },
+      {
+       "chord": "C",
+       "text": "می ریزم.."
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "ندارم توقعی تا وقتی عشقم تویی هنوز یه حس نوعی عزیزم —",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "ندارم توقعی تا وقتی"
+      },
+      {
+       "chord": "C",
+       "text": "عشقم تویی هنوز یه"
+      },
+      {
+       "chord": "Dm",
+       "text": "حس نوعی"
+      },
+      {
+       "chord": "C",
+       "text": "عزیزم"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "slug": "tg198",
+ "title": "بگو نه",
+ "artist": "علیرضا طلیسچی",
+ "titleEn": "بگو نه",
+ "artistEn": "Alireza Talischi",
+ "key": "Bb",
+ "originalKey": "Bb",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "Am",
+  "C",
+  "Gm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg198/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg198",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/alireza-talischi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg198.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ترس از چی من کنارتم پس من چی نمی تونیم واسه کسی عوض شیم عوض شی عوض شی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ترس از چی"
+      },
+      {
+       "chord": "Bb",
+       "text": "من کنارتم"
+      },
+      {
+       "chord": "Am",
+       "text": "پس من چی"
+      },
+      {
+       "chord": "C",
+       "text": "نمی تونیم واسه"
+      },
+      {
+       "chord": "Bb",
+       "text": "کسی عوض شیم"
+      },
+      {
+       "chord": "Dm",
+       "text": "عوض شی عوض شی"
+      }
+     ]
+    },
+    {
+     "text": "یه نشون منو به هوای تو میکشوند بگو مال منی بگو بهشون بهشون بهشون",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یه نشون منو"
+      },
+      {
+       "chord": "Bb",
+       "text": "به هوای تو"
+      },
+      {
+       "chord": "Am",
+       "text": "میکشوند بگو"
+      },
+      {
+       "chord": "C",
+       "text": "مال منی بگو"
+      },
+      {
+       "chord": "Bb",
+       "text": "بهشون بهشون"
+      },
+      {
+       "chord": "Dm",
+       "text": "بهشون"
+      }
+     ]
+    },
+    {
+     "text": "بگو نه هواتو دارم بگو نه تنهات نمیزارم بگو نه بگو من دوستش دارم بگو نه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بگو نه"
+      },
+      {
+       "chord": "Bb",
+       "text": "هواتو دارم"
+      },
+      {
+       "chord": "Am",
+       "text": "بگو نه"
+      },
+      {
+       "chord": "C",
+       "text": "تنهات نمیزارم"
+      },
+      {
+       "chord": "Bb",
+       "text": "بگو نه بگو"
+      },
+      {
+       "chord": "Am",
+       "text": "من دوستش دارم"
+      },
+      {
+       "chord": "C",
+       "text": "بگو نه"
+      }
+     ]
+    },
+    {
+     "text": "بگو نه چرا چشمات بی روحه بگو نه پشتت به کوهه بگو نه آینده با شکوهه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بگو نه چرا"
+      },
+      {
+       "chord": "Bb",
+       "text": "چشمات بی"
+      },
+      {
+       "chord": "Am",
+       "text": "روحه بگو نه"
+      },
+      {
+       "chord": "C",
+       "text": "پشتت به"
+      },
+      {
+       "chord": "Bb",
+       "text": "کوهه بگو نه"
+      },
+      {
+       "chord": "Gm",
+       "text": "آینده با"
+      },
+      {
+       "chord": "C",
+       "text": "شکوهه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تو رو دارم یعنی حالم با هوای تو جوره یعنی قلبم واس تو بی غروره یعنی دل وابسی از دنیام دوره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو رو دارم یعنی"
+      },
+      {
+       "chord": "Bb",
+       "text": "حالم با هوای"
+      },
+      {
+       "chord": "Am",
+       "text": "تو جوره یعنی"
+      },
+      {
+       "chord": "C",
+       "text": "قلبم واس تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "بی غروره یعنی دل"
+      },
+      {
+       "chord": "Am",
+       "text": "وابسی از دنیام دوره"
+      }
+     ]
+    },
+    {
+     "text": "منو داری توی قلبم همیشگی من باش بمونو معنی زندگی من باش با تو بودن داره حس میشه فرقاش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "منو داری توی"
+      },
+      {
+       "chord": "Bb",
+       "text": "قلبم همیشگی من"
+      },
+      {
+       "chord": "Am",
+       "text": "باش بمونو معنی"
+      },
+      {
+       "chord": "C",
+       "text": "زندگی من باش"
+      },
+      {
+       "chord": "Bb",
+       "text": "با تو بودن داره"
+      },
+      {
+       "chord": "Am",
+       "text": "حس میشه فرقاش"
+      }
+     ]
+    },
+    {
+     "text": "بگو نه هواتو دارم بگو نه...",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بگو نه هواتو دارم بگو نه..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

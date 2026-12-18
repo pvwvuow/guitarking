@@ -1,0 +1,256 @@
+{
+ "slug": "tg203",
+ "title": "دلم پیش تونه",
+ "artist": "علیرضا طلیسچی",
+ "titleEn": "دلم پیش تونه",
+ "artistEn": "Alireza Talischi",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "F#m",
+  "B",
+  "G#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg203/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg203",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/alireza-talischi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg203.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "هر چقدر به خاطر تو عاشقی کم کمه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "هر چقدر به خاطر تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "عاشقی کم کمه"
+      }
+     ]
+    },
+    {
+     "text": "تا چشمام به چشمت افتاد دل بریدم از همه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "تا چشمام به چشمت"
+      },
+      {
+       "chord": "C#m",
+       "text": "افتاد دل بریدم از همه"
+      }
+     ]
+    },
+    {
+     "text": "وقته ابراز علاقس وقت از تو گفتنه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "وقته ابراز علاقس"
+      },
+      {
+       "chord": "F#m",
+       "text": "وقت از تو گفتنه"
+      }
+     ]
+    },
+    {
+     "text": "خیلی خوشحالم از این ک قلب تو ماله منه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "خیلی خوشحالم از این ک"
+      },
+      {
+       "chord": "C#m",
+       "text": "قلب تو ماله منه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "جونمو برات تو میزارم خب تو دنیای منی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "جونمو برات تو میزارم"
+      },
+      {
+       "chord": "B",
+       "text": "خب تو دنیای منی"
+      }
+     ]
+    },
+    {
+     "text": "عطر گل میپیچه وقتی با من حرف میزنی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "عطر گل میپیچه"
+      },
+      {
+       "chord": "F#m",
+       "text": "وقتی با من"
+      },
+      {
+       "chord": "G#m",
+       "text": "حرف میزنی"
+      }
+     ]
+    },
+    {
+     "text": "همیشه هواتو خوب دلم پیش توعه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "همیشه هواتو"
+      },
+      {
+       "chord": "G#m",
+       "text": "خوب دلم"
+      },
+      {
+       "chord": "C#m",
+       "text": "پیش توعه"
+      }
+     ]
+    },
+    {
+     "text": "همیشه بمون کنارم خب دلم پیش توعه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "همیشه بمون"
+      },
+      {
+       "chord": "G#m",
+       "text": "کنارم خب"
+      },
+      {
+       "chord": "C#m",
+       "text": "دلم پیش توعه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "تو باید بخندی تا من قصه رو دور بریزم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو باید بخندی تا من"
+      },
+      {
+       "chord": "B",
+       "text": "قصه رو دور بریزم"
+      }
+     ]
+    },
+    {
+     "text": "همه دلخوشیامو از تو دارم عزیزم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "همه دلخوشیامو از"
+      },
+      {
+       "chord": "C#m",
+       "text": "تو دارم عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "منو به حال و هوای بی قراری برسون",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "منو به حال و هوای"
+      },
+      {
+       "chord": "G#m",
+       "text": "بی قراری برسون"
+      }
+     ]
+    },
+    {
+     "text": "همیشه مال خودم باش همیشه ساده بمون —",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "همیشه مال خودم"
+      },
+      {
+       "chord": "B",
+       "text": "باش همیشه"
+      },
+      {
+       "chord": "C#m",
+       "text": "ساده بمون"
+      },
+      {
+       "chord": "G#m",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "همیشه هواتو خوب دلم پیش توعه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "همیشه هواتو"
+      },
+      {
+       "chord": "G#m",
+       "text": "خوب دلم"
+      },
+      {
+       "chord": "C#m",
+       "text": "پیش توعه"
+      }
+     ]
+    },
+    {
+     "text": "همیشه بمون کنارم خب دلم پیش توعه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "همیشه بمون"
+      },
+      {
+       "chord": "G#m",
+       "text": "کنارم خب"
+      },
+      {
+       "chord": "C#m",
+       "text": "دلم پیش توعه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

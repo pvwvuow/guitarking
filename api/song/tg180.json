@@ -1,0 +1,294 @@
+{
+ "slug": "tg180",
+ "title": "ایده آل",
+ "artist": "حمید عسکری",
+ "titleEn": "ایده آل",
+ "artistEn": "حمید عسکری",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Am",
+  "Bb",
+  "Gm",
+  "C",
+  "D7"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg180/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg180",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-askari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg180.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دنیا رو اگه زیر رو کنم محاله به جز تو آرزو کنم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دنیا رو اگه زیر رو کنم محاله به جز"
+      },
+      {
+       "chord": "Am",
+       "text": "تو آرزو کنم"
+      }
+     ]
+    },
+    {
+     "text": "بهترین حس دنیا اینه که تو قلب تو زندگی کنم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بهترین حس دنیا اینه که تو قلب تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "زندگی"
+      },
+      {
+       "chord": "Am",
+       "text": "کنم"
+      }
+     ]
+    },
+    {
+     "text": "تو عشق ایده آل منی دارم گرفتار تو میشم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو عشق ایده آل منی دارم"
+      },
+      {
+       "chord": "Am",
+       "text": "گرفتار تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "میشم"
+      }
+     ]
+    },
+    {
+     "text": "اگه دنیا تو رو تنها بزاره خودم طرفدار تو میشم — — —",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اگه دنیا تو رو تنها بزاره خودم"
+      },
+      {
+       "chord": "Dm",
+       "text": "طرفدار تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "میشم"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Bb",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خوشبختی اینه که با تو زندگی کنم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "خوشبختی اینه که با تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "زندگی کنم"
+      }
+     ]
+    },
+    {
+     "text": "هر چی برگردم عقب باز انتخابت میکنم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "هر چی برگردم عقب باز"
+      },
+      {
+       "chord": "Am",
+       "text": "انتخابت"
+      },
+      {
+       "chord": "D7",
+       "text": "میکنم"
+      }
+     ]
+    },
+    {
+     "text": "به تو و این آدما عشقمو ثابت می کنم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "به تو و این آدما"
+      },
+      {
+       "chord": "Am",
+       "text": "عشقمو"
+      },
+      {
+       "chord": "Dm",
+       "text": "ثابت می کنم"
+      }
+     ]
+    },
+    {
+     "text": "خوشبختی اینه که با تو زندگی کنم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "خوشبختی اینه که با تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "زندگی کنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "هر چی برگردم عقب باز انتخابت میکنم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "هر چی برگردم عقب باز"
+      },
+      {
+       "chord": "Am",
+       "text": "انتخابت"
+      },
+      {
+       "chord": "D7",
+       "text": "میکنم"
+      }
+     ]
+    },
+    {
+     "text": "همیشه عاشقتم حرفمو ثابت میکنم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "همیشه عاشقتم"
+      },
+      {
+       "chord": "Am",
+       "text": "حرفمو"
+      },
+      {
+       "chord": "Dm",
+       "text": "ثابت میکنم"
+      }
+     ]
+    },
+    {
+     "text": "هر چی که میخواستم و نمیشد با تو داره پیش میاد برای من",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "هر چی که میخواستم و نمیشد با تو داره پیش میاد"
+      },
+      {
+       "chord": "Am",
+       "text": "برای من"
+      }
+     ]
+    },
+    {
+     "text": "خیلیا دوست دارم همین الان پیش تو باشن به جای من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "خیلیا دوست دارم همین الان پیش تو باشن"
+      },
+      {
+       "chord": "Gm",
+       "text": "به جای"
+      },
+      {
+       "chord": "Am",
+       "text": "من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "تو عشق ایده آل منی دارم گرفتار تو میشم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو عشق ایده آل منی دارم"
+      },
+      {
+       "chord": "Am",
+       "text": "گرفتار تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "میشم"
+      }
+     ]
+    },
+    {
+     "text": "اگه دنیا تو رو تنها بزاره خودم طرفدار تو میشم — — —",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اگه دنیا تو رو تنها بزاره خودم"
+      },
+      {
+       "chord": "Dm",
+       "text": "طرفدار تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "میشم"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Bb",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

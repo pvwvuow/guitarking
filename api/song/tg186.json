@@ -1,0 +1,276 @@
+{
+ "slug": "tg186",
+ "title": "طاقت",
+ "artist": "داریوش",
+ "titleEn": "طاقت",
+ "artistEn": "داریوش",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D",
+  "Gm",
+  "F",
+  "Eb",
+  "Bb",
+  "Cm",
+  "D7",
+  "G",
+  "Bb7"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg186/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg186",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/dariush/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg186.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "طاقت من طاقت دل طاقت سنگ غزل ، پریده رنگ است دل ترانه تنگ است",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "طاقت من"
+      },
+      {
+       "chord": "Gm",
+       "text": "طاقت دل"
+      },
+      {
+       "chord": "F",
+       "text": "طاقت سنگ"
+      },
+      {
+       "chord": "Gm",
+       "text": "غزل ، پریده"
+      },
+      {
+       "chord": "F",
+       "text": "رنگ است دل"
+      },
+      {
+       "chord": "Gm",
+       "text": "ترانه تنگ است"
+      }
+     ]
+    },
+    {
+     "text": "نه در زمین نه در زمان جای درنگ است بیا ، که وقت تنگ است (مرا حوصله تنگ است) ۲",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "نه در زمین"
+      },
+      {
+       "chord": "Gm",
+       "text": "نه در زمان"
+      },
+      {
+       "chord": "F",
+       "text": "جای درنگ است"
+      },
+      {
+       "chord": "Gm",
+       "text": "بیا ، که وقت"
+      },
+      {
+       "chord": "F",
+       "text": "تنگ است"
+      },
+      {
+       "chord": "F",
+       "text": "(مرا حوصله"
+      },
+      {
+       "chord": "Gm",
+       "text": "تنگ است) ۲"
+      }
+     ]
+    },
+    {
+     "text": "— — — — — — —",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "—"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Bb",
+       "text": "—"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      },
+      {
+       "chord": "D",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "هرکسی هم نفسم شد دست آخر قفسم شد ... من ساده به خیالم که — — همه کارو کسم شد",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "هرکسی"
+      },
+      {
+       "chord": "Gm",
+       "text": "هم نفسم"
+      },
+      {
+       "chord": "D7",
+       "text": "شد دست آخر قفسم شد ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "من ساده به خیالم که"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "Bb7",
+       "text": "—"
+      },
+      {
+       "chord": "D7",
+       "text": "همه کارو"
+      },
+      {
+       "chord": "F",
+       "text": "کسم"
+      },
+      {
+       "chord": "D",
+       "text": "شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اون که عاشقانه خندید خنده های منو دزدید ... پشت پلک مهربونی — — خواب یک توطئه میدید",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اون که عاشقانه"
+      },
+      {
+       "chord": "D7",
+       "text": "خندید خنده های منو دزدید ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "پشت پلک مهربونی"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "Bb7",
+       "text": "—"
+      },
+      {
+       "chord": "D7",
+       "text": "خواب یک"
+      },
+      {
+       "chord": "F",
+       "text": "توطئه"
+      },
+      {
+       "chord": "D",
+       "text": "میدید"
+      }
+     ]
+    },
+    {
+     "text": "رسیده ام به ناکجا خسته از این حالو هوا ... حدیث تن نیست مرا طاقت من نیست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "رسیده ام"
+      },
+      {
+       "chord": "D",
+       "text": "به ناکجا"
+      },
+      {
+       "chord": "Gm",
+       "text": "خسته از این"
+      },
+      {
+       "chord": "D",
+       "text": "حالو هوا ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "حدیث تن"
+      },
+      {
+       "chord": "D",
+       "text": "نیست مرا"
+      },
+      {
+       "chord": "Gm",
+       "text": "طاقت من نیست"
+      }
+     ]
+    },
+    {
+     "text": "مرا طاقت من نیست ، مرا طاقت من — — نیست",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "مرا طاقت"
+      },
+      {
+       "chord": "Gm",
+       "text": "من نیست ،"
+      },
+      {
+       "chord": "D",
+       "text": "مرا طاقت من"
+      },
+      {
+       "chord": "D7",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Gm",
+       "text": "نیست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

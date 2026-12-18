@@ -1,0 +1,162 @@
+{
+ "slug": "tg40",
+ "title": "شهر باران",
+ "artist": "محمد علیزاده",
+ "titleEn": "شهر باران",
+ "artistEn": "Mohammad Alizadeh",
+ "key": "C",
+ "originalKey": "C",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Gm",
+  "Am",
+  "F",
+  "Bb"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg40/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg40",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-alizadeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg40.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "منم مثل تو مات این قصه ام تو هم مثل من امشبو دعوتی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "منم مثل تو مات این"
+      },
+      {
+       "chord": "C",
+       "text": "قصه ام تو هم مثل من امشبو دعوتی"
+      }
+     ]
+    },
+    {
+     "text": "درست تو همین ساعت و ثانیه سزاوار زیباترین رحمتی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "درست تو همین ساعت و"
+      },
+      {
+       "chord": "Am",
+       "text": "ثانیه سزاوار زیباترین رحمتی"
+      }
+     ]
+    },
+    {
+     "text": "تو این حس و حال عجیب و غریب دو تا بال میخوای که رو شونته",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تو این حس و حال عجیب و"
+      },
+      {
+       "chord": "C",
+       "text": "غریب دو تا بال میخوای که رو شونته"
+      }
+     ]
+    },
+    {
+     "text": "تو از هر مسیری بری میرسی تو از هر دری بگذری خونته",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو از هر مسیری بری میرسی"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو از هر دری بگذری خونته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "از این سفره ها معجزه دور نیست ببین دست دنیا تو دست منه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "از این سفره ها معجزه دور نیست"
+      },
+      {
+       "chord": "C",
+       "text": "ببین دست دنیا تو دست منه"
+      }
+     ]
+    },
+    {
+     "text": "دعا میکنم تا اجابت بشه دعا میکنم چون دلم روشنه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دعا میکنم تا اجابت"
+      },
+      {
+       "chord": "C",
+       "text": "بشه دعا میکنم چون"
+      },
+      {
+       "chord": "Am",
+       "text": "دلم روشنه"
+      }
+     ]
+    },
+    {
+     "text": "من از عشق بارون به دریا زدم به بارونو به آسمون دعوتیم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "من از عشق بارون به"
+      },
+      {
+       "chord": "Gm",
+       "text": "دریا زدم به بارونو"
+      },
+      {
+       "chord": "C",
+       "text": "به آسمون"
+      },
+      {
+       "chord": "Am",
+       "text": "دعوتیم"
+      }
+     ]
+    },
+    {
+     "text": "چه مهمونی باشکوهی شده تو این لحظه هایی که هم صحبتیم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "چه مهمونی باشکوهی شده"
+      },
+      {
+       "chord": "C",
+       "text": "تو این لحظه"
+      },
+      {
+       "chord": "Am",
+       "text": "هایی که هم"
+      },
+      {
+       "chord": "Bb",
+       "text": "صحبتیم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

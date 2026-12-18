@@ -1,0 +1,200 @@
+{
+ "slug": "tg173",
+ "title": "بزن بارون",
+ "artist": "حمید عسکری",
+ "titleEn": "بزن بارون",
+ "artistEn": "حمید عسکری",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "D",
+  "F#m6",
+  "Bm",
+  "C",
+  "F#"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg173/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg173",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-askari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg173.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بزن بارون ببار آروم به روی پلکای خستم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "بزن بارون"
+      },
+      {
+       "chord": "D",
+       "text": "ببار"
+      },
+      {
+       "chord": "F#m",
+       "text": "آروم به روی"
+      },
+      {
+       "chord": "F#m6",
+       "text": "پلکای"
+      },
+      {
+       "chord": "F#m",
+       "text": "خستم"
+      }
+     ]
+    },
+    {
+     "text": "بزن بارون ، تو میدونی ، هنوزم یاد اون هستم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "بزن بارون ،"
+      },
+      {
+       "chord": "F#m",
+       "text": "تو میدونی ،"
+      },
+      {
+       "chord": "F#m6",
+       "text": "هنوزم یاد اون"
+      },
+      {
+       "chord": "F#m",
+       "text": "هستم"
+      }
+     ]
+    },
+    {
+     "text": "با اینکه رفت و پژمردم هزار بار از غمش مردم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "با اینکه رفت و"
+      },
+      {
+       "chord": "F#m",
+       "text": "پژمردم"
+      },
+      {
+       "chord": "Bm",
+       "text": "هزار بار از غمش"
+      },
+      {
+       "chord": "F#m",
+       "text": "مردم"
+      }
+     ]
+    },
+    {
+     "text": "ولی بازم دوستش دارم فکرش تنهام نمی ذارم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "ولی بازم دوستش دارم"
+      },
+      {
+       "chord": "F#m",
+       "text": "فکرش تنهام نمی ذارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بزن بارون ، ببار آروم ، به روی پلکای خستم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "بزن بارون ،"
+      },
+      {
+       "chord": "D",
+       "text": "ببار آروم ،"
+      },
+      {
+       "chord": "F#m",
+       "text": "به روی پلکای"
+      },
+      {
+       "chord": "F#m6",
+       "text": "خستم"
+      }
+     ]
+    },
+    {
+     "text": "دارم هرشب میام از خونه بیرون ، هوای خونه سنگینه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دارم هرشب میام از خونه بیرون ،"
+      },
+      {
+       "chord": "Bm",
+       "text": "هوای خونه سنگینه"
+      }
+     ]
+    },
+    {
+     "text": "من هر شعری که این روزا نوشتم از تو غمگینه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "من هر شعری که این روزا نوشتم"
+      },
+      {
+       "chord": "F#m",
+       "text": "از تو غمگینه"
+      }
+     ]
+    },
+    {
+     "text": "بازم با گریه خوابم برد بازم خواب تورو دیدم دوباره",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "بازم با گریه خوابم برد"
+      },
+      {
+       "chord": "F#",
+       "text": "بازم خواب تورو"
+      },
+      {
+       "chord": "Bm",
+       "text": "دیدم دوباره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "چقد غمگینم و تنهام چقد میخوام که باز بارون بباره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "چقد غمگینم و تنهام چقد میخوام"
+      },
+      {
+       "chord": "F#m",
+       "text": "که باز بارون بباره"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

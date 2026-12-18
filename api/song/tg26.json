@@ -1,0 +1,237 @@
+{
+ "slug": "tg26",
+ "title": "اشتباه",
+ "artist": "محمد علیزاده",
+ "titleEn": "اشتباه",
+ "artistEn": "Mohammad Alizadeh",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Gm",
+  "C",
+  "Am",
+  "Bb"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg26/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg26",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-alizadeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg26.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دلم حال تو که دوباره همونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلم حال تو که دوباره همونه"
+      }
+     ]
+    },
+    {
+     "text": "قدر منو تو رو آخه کی می‌دونه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "قدر منو تو رو آخه کی می‌دونه"
+      }
+     ]
+    },
+    {
+     "text": "درست وقتی باید بمونه اون میره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "درست وقتی باید بمونه اون میره"
+      }
+     ]
+    },
+    {
+     "text": "غیر من کی می‌تونه دستتو بگیره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "غیر من"
+      },
+      {
+       "chord": "Gm",
+       "text": "کی"
+      },
+      {
+       "chord": "Am",
+       "text": "می‌تونه دستتو بگیره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دلم آدما رو چجوری شناختی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلم آدما رو چجوری شناختی"
+      }
+     ]
+    },
+    {
+     "text": "خسته نباشی دلم این همه باختی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خسته نباشی دلم این همه باختی"
+      }
+     ]
+    },
+    {
+     "text": "بیا بغلم حالا دل دیونه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بیا بغلم حالا دل دیونه"
+      }
+     ]
+    },
+    {
+     "text": "اونم که مثل همه باهات نمی‌مونه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "اونم که"
+      },
+      {
+       "chord": "Gm",
+       "text": "مثل همه"
+      },
+      {
+       "chord": "Am",
+       "text": "باهات نمی‌مونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "چی سرمون اومده باز درد من و تو اشتباست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "چی سرمون"
+      },
+      {
+       "chord": "Bb",
+       "text": "اومده باز"
+      },
+      {
+       "chord": "Gm",
+       "text": "درد من و"
+      },
+      {
+       "chord": "Am",
+       "text": "تو اشتباست"
+      }
+     ]
+    },
+    {
+     "text": "یکی دیگه تو دلشه دلم درست همونی که دل من می‌خواست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "یکی دیگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو دلشه دلم"
+      },
+      {
+       "chord": "Gm",
+       "text": "درست همونی که"
+      },
+      {
+       "chord": "Am",
+       "text": "دل من می‌خواست"
+      }
+     ]
+    },
+    {
+     "text": "دلم الان وقت عاشق شدن نیست که این عاشقی واسه هر دوی ما ریسکه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلم الان وقت عاشق شدن نیست که این عاشقی واسه"
+      },
+      {
+       "chord": "Gm",
+       "text": "هر دوی ما ریسکه"
+      }
+     ]
+    },
+    {
+     "text": "همه باهم خودیم تو یکی غریبه این که از رو نمیری واسم عجیبه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "همه باهم خودیم تو یکی"
+      },
+      {
+       "chord": "Gm",
+       "text": "غریبه این که از"
+      },
+      {
+       "chord": "Am",
+       "text": "رو نمیری واسم عجیبه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "تیکه تیکه می‌شی نگی که نگفتی میری می‌شکنی میای به پام می‌افتی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تیکه تیکه می‌شی نگی که نگفتی میری می‌شکنی"
+      },
+      {
+       "chord": "Gm",
+       "text": "میای به پام می‌افتی"
+      }
+     ]
+    },
+    {
+     "text": "پر ترک تن من و تو بسه می‌مونم من و غم به دل شکسته",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "پر ترک تن من و تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "بسه می‌مونم"
+      },
+      {
+       "chord": "Am",
+       "text": "من و غم به دل شکسته"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

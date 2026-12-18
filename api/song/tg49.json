@@ -1,0 +1,236 @@
+{
+ "slug": "tg49",
+ "title": "هم نفس",
+ "artist": "مرتضی پاشایی",
+ "titleEn": "هم نفس",
+ "artistEn": "Morteza Pashaei",
+ "key": "Ebm",
+ "originalKey": "Ebm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Ebm",
+  "Abm",
+  "Bb7",
+  "B",
+  "C#",
+  "Bbm",
+  "F#",
+  "Bb"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg49/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg49",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/morteza-pashaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg49.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بگو بگو همنفسم تو بگو چرا دیگه با دلم راه نمیای",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "بگو بگو همنفسم تو بگو چرا"
+      },
+      {
+       "chord": "Abm",
+       "text": "دیگه با دلم راه نمیای"
+      }
+     ]
+    },
+    {
+     "text": "قهر می‌کنی میری تنها میشم هیچجوری هم که کوتاه نمیای",
+     "segments": [
+      {
+       "chord": "Bb7",
+       "text": "قهر می‌کنی میری تنها میشم"
+      },
+      {
+       "chord": "B",
+       "text": "هیچجوری هم که کوتاه نمیای"
+      }
+     ]
+    },
+    {
+     "text": "بهونه میگیری میگیره دلم تا میبینی که پیش تو گیره دلم",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "بهونه میگیری میگیره دلم تا"
+      },
+      {
+       "chord": "Abm",
+       "text": "میبینی که پیش تو گیره دلم"
+      }
+     ]
+    },
+    {
+     "text": "میری که بگو نو عاشقتم میری که بدونی اسیره دلم",
+     "segments": [
+      {
+       "chord": "Bb7",
+       "text": "میری که بگو نو"
+      },
+      {
+       "chord": "B",
+       "text": "عاشقتم میری"
+      },
+      {
+       "chord": "C#",
+       "text": "که بدونی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "اسیره دلم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "مگه نمی‌دونی درگیر عاشقتم ام نمی‌دونی که یادم رفته کیم",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "مگه نمی‌دونی"
+      },
+      {
+       "chord": "B",
+       "text": "درگیر"
+      },
+      {
+       "chord": "C#",
+       "text": "عاشقتم ام"
+      },
+      {
+       "chord": "Abm",
+       "text": "نمی‌دونی که یادم"
+      },
+      {
+       "chord": "Ebm",
+       "text": "رفته کیم"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌دونی تکه کلام منی تونی از من دل بکنی",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "نمی‌دونی"
+      },
+      {
+       "chord": "B",
+       "text": "تکه کلام"
+      },
+      {
+       "chord": "C#",
+       "text": "منی تونی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "از من دل بکنی"
+      }
+     ]
+    },
+    {
+     "text": "بیا که هوا پسه تو دل من بیا که شده جادو دل من",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "بیا که"
+      },
+      {
+       "chord": "C#",
+       "text": "هوا پسه"
+      },
+      {
+       "chord": "Abm",
+       "text": "تو دل من"
+      },
+      {
+       "chord": "F#",
+       "text": "بیا که شده"
+      },
+      {
+       "chord": "Bb",
+       "text": "جادو دل من"
+      }
+     ]
+    },
+    {
+     "text": "دوست دارمت نمی‌گم که نری خوب بلدی دلمو ببری",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "دوست دارمت نمی‌گم که نری"
+      },
+      {
+       "chord": "Abm",
+       "text": "خوب بلدی دلمو ببری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "حیفه نگاه نکنی تو چشام خنده نمی‌مونه روی لبام",
+     "segments": [
+      {
+       "chord": "Bb7",
+       "text": "حیفه نگاه نکنی تو چشام"
+      },
+      {
+       "chord": "B",
+       "text": "خنده نمی‌مونه روی لبام"
+      }
+     ]
+    },
+    {
+     "text": "هرچیو دیگه بهونه نکن این دل پاکو دیوونه نکن",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "هرچیو دیگه بهونه نکن"
+      },
+      {
+       "chord": "Abm",
+       "text": "این دل پاکو دیوونه نکن"
+      }
+     ]
+    },
+    {
+     "text": "از تو به من اشاره بسه تا دل من به جنون برسه",
+     "segments": [
+      {
+       "chord": "Bb7",
+       "text": "از تو به من"
+      },
+      {
+       "chord": "B",
+       "text": "اشاره بسه"
+      },
+      {
+       "chord": "C#",
+       "text": "تا دل من"
+      },
+      {
+       "chord": "Ebm",
+       "text": "به جنون برسه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

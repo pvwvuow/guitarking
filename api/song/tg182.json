@@ -1,0 +1,273 @@
+{
+ "slug": "tg182",
+ "title": "آواز پری ها",
+ "artist": "داریوش",
+ "titleEn": "آواز پری ها",
+ "artistEn": "داریوش",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Fm",
+  "Bb",
+  "G",
+  "C",
+  "Gm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg182/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg182",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/dariush/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg182.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "شعله زد عشقو من از تو ، تو شدم ... پر شدم از عشق تو مملو شدم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "شعله زد"
+      },
+      {
+       "chord": "Fm",
+       "text": "عشقو من"
+      },
+      {
+       "chord": "Bb",
+       "text": "از تو ، تو شدم ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "پر شدم"
+      },
+      {
+       "chord": "Cm",
+       "text": "از عشق تو"
+      },
+      {
+       "chord": "G",
+       "text": "مملو شدم"
+      }
+     ]
+    },
+    {
+     "text": "شوق شیدایی مرا از من گرفت ... من به خود برگشتم از تو ، تو شدم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "شوق شیدایی"
+      },
+      {
+       "chord": "Fm",
+       "text": "مرا از من"
+      },
+      {
+       "chord": "Bb",
+       "text": "گرفت ... من به خود"
+      },
+      {
+       "chord": "Fm",
+       "text": "برگشتم از تو ،"
+      },
+      {
+       "chord": "G",
+       "text": "تو شدم"
+      }
+     ]
+    },
+    {
+     "text": "آه ، با تو من چه رعنا میشوم ... آه ، از تو — من چه زیبا میشوم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "آه ، با تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "من چه رعنا"
+      },
+      {
+       "chord": "Fm",
+       "text": "میشوم ... آه ، از تو"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "من چه زیبا"
+      },
+      {
+       "chord": "G",
+       "text": "میشوم"
+      }
+     ]
+    },
+    {
+     "text": "عطر لبخند خدا میگیرمو ... شکل آواز — پری ها میشوم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "عطر لبخند"
+      },
+      {
+       "chord": "Bb",
+       "text": "خدا میگیرمو ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "شکل آواز"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "پری ها"
+      },
+      {
+       "chord": "G",
+       "text": "میشوم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "با تو من هم جامه ی شب میشوم ... هم طپش با گرگره تب میشوم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "با تو من هم"
+      },
+      {
+       "chord": "Fm",
+       "text": "جامه ی شب میشوم ... هم طپش با"
+      },
+      {
+       "chord": "Cm",
+       "text": "گرگره تب"
+      },
+      {
+       "chord": "Fm",
+       "text": "میشوم"
+      }
+     ]
+    },
+    {
+     "text": "با تو من هم بستر گلبرگها ... از — — شکفتنها لبالب میشوم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "با تو من هم"
+      },
+      {
+       "chord": "Fm",
+       "text": "بستر گلبرگها ... از"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "شکفتنها لبالب"
+      },
+      {
+       "chord": "G",
+       "text": "میشوم"
+      }
+     ]
+    },
+    {
+     "text": "شعله زد عشقو...",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "شعله زد عشقو..."
+      }
+     ]
+    },
+    {
+     "text": "آه ، هستی جز تمنای تو نیست ... آه ، لذت جز تماشای تو نیست",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "آه ، هستی جز"
+      },
+      {
+       "chord": "Fm",
+       "text": "تمنای تو نیست ... آه ، لذت جز"
+      },
+      {
+       "chord": "Cm",
+       "text": "تماشای تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "یک نفس دور از تو باشم ، مرده ام ... — — زندگی جز مرگ در پای تو نیست",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "یک نفس دور"
+      },
+      {
+       "chord": "Fm",
+       "text": "از تو باشم ، مرده ام ..."
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "زندگی جز مرگ در پای تو"
+      },
+      {
+       "chord": "G",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "شعله زد عشقو...",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "شعله زد عشقو..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "slug": "tg210",
+ "title": "فرصت",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "فرصت",
+ "artistEn": "شادمهر عقیلی",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "Ab",
+  "F#",
+  "D#m",
+  "Fm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg210/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg210",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg210.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه فرصت داره میمیره همین الانشم دیره یه لحظهست فرق باختن تا نباختن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "یه فرصت داره میمیره همین"
+      },
+      {
+       "chord": "Ab",
+       "text": "الانشم دیره یه لحظهست"
+      },
+      {
+       "chord": "F#",
+       "text": "فرق باختن تا نباختن"
+      }
+     ]
+    },
+    {
+     "text": "نمی دونی چرا اینجام بازم از تو تورو میخوام تو میشی فرق باختن با نباختن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نمی دونی چرا اینجام بازم از تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "تورو میخوام تو میشی"
+      },
+      {
+       "chord": "F#",
+       "text": "فرق باختن با نباختن"
+      }
+     ]
+    },
+    {
+     "text": "همینه فرق باختن تا نباختن",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "همینه"
+      },
+      {
+       "chord": "Ab",
+       "text": "فرق باختن"
+      },
+      {
+       "chord": "F#",
+       "text": "تا نباختن"
+      }
+     ]
+    },
+    {
+     "text": "میخوام با تو یکی باشم میخوای واسه تو کی باشم میخوای واسه تو کی باشم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "میخوام"
+      },
+      {
+       "chord": "D#m",
+       "text": "با تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "یکی باشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "میخوای واسه"
+      },
+      {
+       "chord": "F#",
+       "text": "تو کی باشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "میخوای واسه تو کی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "باشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اگه تا اخر باشی میخوام تا اخرش باشم میخوام تا اخرش باشم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "اگه"
+      },
+      {
+       "chord": "D#m",
+       "text": "تا اخر"
+      },
+      {
+       "chord": "Bbm",
+       "text": "باشی"
+      },
+      {
+       "chord": "Fm",
+       "text": "میخوام تا"
+      },
+      {
+       "chord": "F#",
+       "text": "اخرش باشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "میخوام تا اخرش"
+      },
+      {
+       "chord": "Bbm",
+       "text": "باشم"
+      }
+     ]
+    },
+    {
+     "text": "یا من یا هیشکسه دیگه تو قلبت چی بهت میگه همینه فرق موندن با نموندن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "یا من یا هیشکسه دیگه تو"
+      },
+      {
+       "chord": "F#",
+       "text": "قلبت چی بهت"
+      },
+      {
+       "chord": "Ab",
+       "text": "میگه همینه فرق"
+      },
+      {
+       "chord": "F#",
+       "text": "موندن با نموندن"
+      }
+     ]
+    },
+    {
+     "text": "نگا کن من کمم یا تو به من باشه فقط با تو تو میشی فرق موندن یا نموندن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نگا کن من کمم یا تو به من"
+      },
+      {
+       "chord": "F#",
+       "text": "باشه فقط با تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو میشی فرق"
+      },
+      {
+       "chord": "F#",
+       "text": "موندن یا نموندن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

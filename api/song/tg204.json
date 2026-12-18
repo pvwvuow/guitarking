@@ -1,0 +1,244 @@
+{
+ "slug": "tg204",
+ "title": "همه دردامو میدونه",
+ "artist": "فاطمه",
+ "titleEn": "همه دردامو میدونه",
+ "artistEn": "Fatemeh",
+ "key": "D",
+ "originalKey": "D",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "G",
+  "D",
+  "C",
+  "Bm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg204/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg204",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/fatemeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg204.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه نفر هست که میدونم میشنوه درده دلامو",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یه نفر هست که میدونم میشنوه"
+      },
+      {
+       "chord": "G",
+       "text": "درده"
+      },
+      {
+       "chord": "D",
+       "text": "دلامو"
+      }
+     ]
+    },
+    {
+     "text": "میگیره دستمو آروم همیشه داره هوامو",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "میگیره دستمو آروم"
+      },
+      {
+       "chord": "C",
+       "text": "همیشه داره"
+      },
+      {
+       "chord": "Bm",
+       "text": "هوامو"
+      }
+     ]
+    },
+    {
+     "text": "یه نفر هست ک امیدم رو نمیذاره بمیره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یه نفر هست ک امیدم رو"
+      },
+      {
+       "chord": "G",
+       "text": "نمیذاره"
+      },
+      {
+       "chord": "D",
+       "text": "بمیره"
+      }
+     ]
+    },
+    {
+     "text": "شب و روزش بشم اینجا توی این سینه اسیره",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "شب و روزش بشم اینجا"
+      },
+      {
+       "chord": "C",
+       "text": "توی این سینه"
+      },
+      {
+       "chord": "Bm",
+       "text": "اسیره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "وقتی دل دادی میفهمی عاشقی دردی قشنگه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "وقتی دل دادی میفهمی عاشقی"
+      },
+      {
+       "chord": "Bm",
+       "text": "دردی قشنگه"
+      }
+     ]
+    },
+    {
+     "text": "دور خونه ی عزیزت وقتی میگردی قشنگه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "دور خونه ی عزیزت وقتی میگردی"
+      },
+      {
+       "chord": "C",
+       "text": "قشنگه"
+      }
+     ]
+    },
+    {
+     "text": "نمیذاره پا بذاره توی چشمای تو بارون",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "نمیذاره پا بذاره توی چشمای تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "بارون"
+      }
+     ]
+    },
+    {
+     "text": "پشت تو کوهه نمیری وقتی پرمیکشی با اون",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "پشت تو کوهه نمیری وقتی"
+      },
+      {
+       "chord": "C",
+       "text": "پرمیکشی با اون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "پر میکشی با اون",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "پر میکشی با اون"
+      }
+     ]
+    },
+    {
+     "text": "یه نفر هست که محاله منو جایی جا بذاره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یه نفر هست که محاله منو جایی"
+      },
+      {
+       "chord": "G",
+       "text": "جا"
+      },
+      {
+       "chord": "D",
+       "text": "بذاره"
+      }
+     ]
+    },
+    {
+     "text": "تا ببینه بی قرارم می بینم اون بی قراره",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "تا ببینه بی قرارم"
+      },
+      {
+       "chord": "C",
+       "text": "می بینم اون بی"
+      },
+      {
+       "chord": "Bm",
+       "text": "قراره"
+      }
+     ]
+    },
+    {
+     "text": "من هنوز چیزی نگفتم همه حرفامو میدونه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من هنوز چیزی نگفتم همه"
+      },
+      {
+       "chord": "G",
+       "text": "حرفامو"
+      },
+      {
+       "chord": "D",
+       "text": "میدونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "تا میاد از توی چشمام خودشو زود میرسونه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "تا میاد از توی چشمام"
+      },
+      {
+       "chord": "C",
+       "text": "خودشو زود"
+      },
+      {
+       "chord": "Bm",
+       "text": "میرسونه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

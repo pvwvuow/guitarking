@@ -1,0 +1,194 @@
+{
+ "slug": "tg211",
+ "title": "یه قفس",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "یه قفس",
+ "artistEn": "شادمهر عقیلی",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "B",
+  "G#m",
+  "F#",
+  "Bb",
+  "C#"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg211/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg211",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shadmehr-aghili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg211.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه قفس اینوره در یه قفس پشت دره بی تو هر تجربه ای یا بده یا بدتره",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "یه قفس اینوره در یه"
+      },
+      {
+       "chord": "B",
+       "text": "قفس پشت دره بی"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو هر تجربه ای یا"
+      },
+      {
+       "chord": "D#m",
+       "text": "بده یا بدتره"
+      }
+     ]
+    },
+    {
+     "text": "بی تو هر تجربه ای یه تلاشه بیخوده روتو کردی اون طرف تا نبینی چی شده",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "بی تو هر تجربه ای یه"
+      },
+      {
+       "chord": "B",
+       "text": "تلاشه بیخوده روتو"
+      },
+      {
+       "chord": "F#",
+       "text": "کردی اون طرف تا"
+      },
+      {
+       "chord": "Bb",
+       "text": "نبینی چی شده"
+      }
+     ]
+    },
+    {
+     "text": "فرق نمیکنه کجام هر کجا نیستی بده وقتی بات حرف میزنم با سکوت جواب نده",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "فرق نمیکنه کجام هر کجا"
+      },
+      {
+       "chord": "D#m",
+       "text": "نیستی بده وقتی"
+      },
+      {
+       "chord": "G#m",
+       "text": "بات حرف میزنم"
+      },
+      {
+       "chord": "B",
+       "text": "با سکوت"
+      },
+      {
+       "chord": "Bb",
+       "text": "جواب نده"
+      }
+     ]
+    },
+    {
+     "text": "(هرکدوم از ما یجور نگران بعدشه — —",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "(هرکدوم از ما یجور"
+      },
+      {
+       "chord": "D#m",
+       "text": "نگران بعدشه"
+      },
+      {
+       "chord": "B",
+       "text": "—"
+      },
+      {
+       "chord": "C#",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "چجوری صدات کنم تا غمم شنیده شه )۲",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "چجوری صدات کنم تا"
+      },
+      {
+       "chord": "Bb",
+       "text": "غمم شنیده شه )۲"
+      }
+     ]
+    },
+    {
+     "text": "یه قفس اینوره در یه قفس پشت دره بی تو هر تجربه ای یا بده یا بدتره",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "یه قفس اینوره در یه"
+      },
+      {
+       "chord": "B",
+       "text": "قفس پشت دره بی"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو هر تجربه ای یا"
+      },
+      {
+       "chord": "D#m",
+       "text": "بده یا بدتره"
+      }
+     ]
+    },
+    {
+     "text": "از جایی شروع نکن که تهش نبودنه یه قدم دورتر از این خط قرمز منه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "از جایی شروع نکن که تهش"
+      },
+      {
+       "chord": "D#m",
+       "text": "نبودنه یه قدم"
+      },
+      {
+       "chord": "G#m",
+       "text": "دورتر از این"
+      },
+      {
+       "chord": "B",
+       "text": "خط قرمز"
+      },
+      {
+       "chord": "Bb",
+       "text": "منه"
+      }
+     ]
+    },
+    {
+     "text": "هر کدوم از ما ی جور...",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "هر کدوم از ما ی جور..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

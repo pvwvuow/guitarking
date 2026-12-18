@@ -1,0 +1,179 @@
+{
+ "slug": "tg39",
+ "title": "تصمیمتو بگیر",
+ "artist": "محمد علیزاده",
+ "titleEn": "تصمیمتو بگیر",
+ "artistEn": "Mohammad Alizadeh",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "A",
+  "Em",
+  "G",
+  "Bm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg39/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg39",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-alizadeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg39.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تصمیمتو بگیر من عاشقت شدم تصمیم تو چیه تو سرتری ولی عاشق اگر بشی بازی مساویه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "تصمیمتو بگیر من عاشقت"
+      },
+      {
+       "chord": "A",
+       "text": "شدم تصمیم تو"
+      },
+      {
+       "chord": "Em",
+       "text": "چیه تو سرتری"
+      },
+      {
+       "chord": "G",
+       "text": "ولی عاشق"
+      },
+      {
+       "chord": "Em",
+       "text": "اگر بشی"
+      },
+      {
+       "chord": "F#m",
+       "text": "بازی مساویه"
+      }
+     ]
+    },
+    {
+     "text": "تصمیمتو بگیر تا آخر مسیر همراه من بمون از هیچی نترس من پای عشقمون هستم تا پای جون",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "تصمیمتو بگیر تا آخر مسیر"
+      },
+      {
+       "chord": "A",
+       "text": "همراه من بمون"
+      },
+      {
+       "chord": "Em",
+       "text": "از هیچی نترس"
+      },
+      {
+       "chord": "G",
+       "text": "من پای عشقمون"
+      },
+      {
+       "chord": "Em",
+       "text": "هستم تا پای"
+      },
+      {
+       "chord": "F#m",
+       "text": "جون"
+      }
+     ]
+    },
+    {
+     "text": "روی من حساب کن منو انتخاب کن غیر من رابطه هاتو با همه خراب کن",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "روی من حساب کن منو"
+      },
+      {
+       "chord": "Em",
+       "text": "انتخاب کن غیر من"
+      },
+      {
+       "chord": "G",
+       "text": "رابطه هاتو با همه"
+      },
+      {
+       "chord": "A",
+       "text": "خراب"
+      },
+      {
+       "chord": "Bm",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "با همه بهم بزن دستتو بده به من حریصم واسه بیشتر به تو نزدیک شدن",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "با همه بهم بزن دستتو"
+      },
+      {
+       "chord": "Em",
+       "text": "بده به من حریصم"
+      },
+      {
+       "chord": "G",
+       "text": "واسه بیشتر به تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "نزدیک شدن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دلم پر از غمه تو اینو از چشام احساس میکنی تو با همین چشات این موقعیتو حساس میکنی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دلم پر از غمه تو اینو از"
+      },
+      {
+       "chord": "F#m",
+       "text": "چشام احساس میکنی تو"
+      },
+      {
+       "chord": "Em",
+       "text": "با همین چشات این"
+      },
+      {
+       "chord": "A",
+       "text": "موقعیتو"
+      },
+      {
+       "chord": "G",
+       "text": "حساس"
+      },
+      {
+       "chord": "F#m",
+       "text": "میکنی"
+      }
+     ]
+    },
+    {
+     "text": "روی من حساب کن منو انتخاب کن ....",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "روی من حساب کن منو انتخاب کن ...."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

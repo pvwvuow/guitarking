@@ -1,0 +1,191 @@
+{
+ "slug": "tg42",
+ "title": "دلم شکست",
+ "artist": "محمدرضا گلزار",
+ "titleEn": "دلم شکست",
+ "artistEn": "Mohammadreza Golzar",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "Ab",
+  "F#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg42/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg42",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammadreza-golzar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg42.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "پیشم که نیستی وقت نمیگذره",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "پیشم که نیستی وقت نمیگذره"
+      }
+     ]
+    },
+    {
+     "text": "غم و غصه تو قلبم از همیشه بیشتره",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "غم و غصه تو قلبم از همیشه بیشتره"
+      }
+     ]
+    },
+    {
+     "text": "زل میزنم به چشمات وقتی که باشی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "زل میزنم به چشمات وقتی که باشی"
+      }
+     ]
+    },
+    {
+     "text": "حتی پلک نمیزنم که بیشتر ببینمت",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "حتی پلک نمیزنم که بیشتر ببینمت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "(دلم شکست از این همه، بی تفاوتی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "(دلم شکست از این همه، بی تفاوتی"
+      }
+     ]
+    },
+    {
+     "text": "جات تو قلب خستمه با اینکه بی وفا شدی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "جات تو قلب خستمه با اینکه بی وفا شدی"
+      }
+     ]
+    },
+    {
+     "text": "چرا تو هم مثل همه آدم بدا شدی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "چرا تو هم مثل همه آدم بدا شدی"
+      }
+     ]
+    },
+    {
+     "text": "حالا که رفتنی شدی برو جا بزار منو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "حالا که رفتنی شدی برو جا بزار منو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "وقتی ترکم میکنی فقط وا بذار درو",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "وقتی ترکم میکنی فقط وا بذار درو"
+      }
+     ]
+    },
+    {
+     "text": "شاید یه روزی رد شدی از اینجا دیدی حالمو)۲",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "شاید یه روزی رد شدی از اینجا"
+      },
+      {
+       "chord": "C#m",
+       "text": "دیدی حالمو)۲"
+      }
+     ]
+    },
+    {
+     "text": "دلی که دچار‌ت می شه، زیر پات مچاله میشه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دلی که دچار‌ت می شه، زیر"
+      },
+      {
+       "chord": "C#m",
+       "text": "پات مچاله میشه"
+      }
+     ]
+    },
+    {
+     "text": "نمیخواد عاشقت بمونه ولی دیگه راه چاره نیست",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نمیخواد عاشقت بمونه ولی دیگه"
+      },
+      {
+       "chord": "Ab",
+       "text": "راه چاره نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "چرا یه بار تا همیشه دلت گرفتار ما نمیشه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "چرا یه بار تا همیشه دلت"
+      },
+      {
+       "chord": "C#m",
+       "text": "گرفتار ما نمیشه"
+      }
+     ]
+    },
+    {
+     "text": "من تو فکر تو فکر تو یه کس دیگه آخه اینکه عادلانه نیست",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "من تو فکر تو فکر تو یه کس"
+      },
+      {
+       "chord": "C#m",
+       "text": "دیگه آخه اینکه عادلانه نیست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

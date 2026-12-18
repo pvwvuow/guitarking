@@ -1,0 +1,391 @@
+{
+ "slug": "tg201",
+ "title": "دلگیرم",
+ "artist": "علیرضا طلیسچی",
+ "titleEn": "دلگیرم",
+ "artistEn": "Alireza Talischi",
+ "key": "A#",
+ "originalKey": "A#",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "F",
+  "Gm",
+  "C",
+  "A#",
+  "Am"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg201/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg201",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/alireza-talischi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg201.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آدم از یه روز بعد خودش خبر نداره، وقتی سایه ی خودش تنهاش میزاره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آدم از یه"
+      },
+      {
+       "chord": "F",
+       "text": "روز بعد"
+      },
+      {
+       "chord": "Gm",
+       "text": "خودش خبر نداره،"
+      },
+      {
+       "chord": "Dm",
+       "text": "وقتی سایه ی"
+      },
+      {
+       "chord": "F",
+       "text": "خودش تنهاش"
+      },
+      {
+       "chord": "Gm",
+       "text": "میزاره"
+      }
+     ]
+    },
+    {
+     "text": "به تو که امیدی نیست، امیدوارم تو نبودت توی غصه کم نیاره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "به تو که"
+      },
+      {
+       "chord": "F",
+       "text": "امیدی نیست،"
+      },
+      {
+       "chord": "C",
+       "text": "امیدوارم تو"
+      },
+      {
+       "chord": "A#",
+       "text": "نبودت توی"
+      },
+      {
+       "chord": "C",
+       "text": "غصه کم"
+      },
+      {
+       "chord": "Dm",
+       "text": "نیاره"
+      }
+     ]
+    },
+    {
+     "text": "ابری میشه چشمام ی روزی که اون روز دور نیس —",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ابری میشه چشمام"
+      },
+      {
+       "chord": "A#",
+       "text": "ی روزی که"
+      },
+      {
+       "chord": "C",
+       "text": "اون روز دور نیس"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "من التماست می کنم برگرد ولی، مقدور نیست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من التماست می کنم"
+      },
+      {
+       "chord": "A#",
+       "text": "برگرد ولی،"
+      },
+      {
+       "chord": "Am",
+       "text": "مقدور"
+      },
+      {
+       "chord": "C",
+       "text": "نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "باید بزارم سرنوشت سمت غصه پیش بره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "باید بزارم"
+      },
+      {
+       "chord": "A#",
+       "text": "سرنوشت سمت"
+      },
+      {
+       "chord": "Gm",
+       "text": "غصه پیش بره"
+      }
+     ]
+    },
+    {
+     "text": "یکی از ما دو تا باید پیه زندگیش بره",
+     "segments": [
+      {
+       "chord": "A#",
+       "text": "یکی از ما"
+      },
+      {
+       "chord": "C",
+       "text": "دو تا باید"
+      },
+      {
+       "chord": "A#",
+       "text": "پیه زندگیش"
+      },
+      {
+       "chord": "Dm",
+       "text": "بره"
+      }
+     ]
+    },
+    {
+     "text": "دل گیر م — — از دست خیلیا، از دست این روزا",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دل گیر م"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "از دست خیلیا،"
+      },
+      {
+       "chord": "A#",
+       "text": "از دست این روزا"
+      }
+     ]
+    },
+    {
+     "text": "از این که بد شدی از این که بد شدم از حس بین ما",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "از این که بد شدی"
+      },
+      {
+       "chord": "A#",
+       "text": "از این که بد شدم"
+      },
+      {
+       "chord": "Am",
+       "text": "از حس بین ما"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "دلگیرم — — بمون یکم پهلوم این بغض تو گلوم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلگیرم"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "بمون یکم پهلوم"
+      },
+      {
+       "chord": "A#",
+       "text": "این بغض تو گلوم"
+      }
+     ]
+    },
+    {
+     "text": "میکشتم نزار دوباره باز بشه دیدنت آرزوم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میکشتم نزار دوباره"
+      },
+      {
+       "chord": "A#",
+       "text": "باز بشه دیدنت"
+      },
+      {
+       "chord": "Am",
+       "text": "آرزوم"
+      }
+     ]
+    },
+    {
+     "text": "من به دستای کسی محتاج بودم که خودش محتاج یکی مثل من بود — —",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من به دستای کسی"
+      },
+      {
+       "chord": "C",
+       "text": "محتاج بودم که"
+      },
+      {
+       "chord": "Am",
+       "text": "خودش محتاج یکی"
+      },
+      {
+       "chord": "A#",
+       "text": "مثل من بود"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "A#",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "خیلیا تو زندگیش بودن یه روزی اما تو زندگیش کی مثل من بود",
+     "segments": [
+      {
+       "chord": "A#",
+       "text": "خیلیا تو زندگیش"
+      },
+      {
+       "chord": "C",
+       "text": "بودن یه روزی"
+      },
+      {
+       "chord": "A#",
+       "text": "اما تو زندگیش"
+      },
+      {
+       "chord": "Am",
+       "text": "کی مثل من"
+      },
+      {
+       "chord": "Dm",
+       "text": "بود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "منو قلبمو فقط دیوار می دید اما بازم منو مردم دار می دید — —",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "منو قلبمو فقط"
+      },
+      {
+       "chord": "C",
+       "text": "دیوار می دید اما"
+      },
+      {
+       "chord": "Am",
+       "text": "بازم منو مردم"
+      },
+      {
+       "chord": "A#",
+       "text": "دار می دید"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "A#",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "من باهاش با این که بد بود گرم بودم",
+     "segments": [
+      {
+       "chord": "A#",
+       "text": "من باهاش با"
+      },
+      {
+       "chord": "C",
+       "text": "این که بد بود"
+      },
+      {
+       "chord": "Am",
+       "text": "گرم بودم"
+      }
+     ]
+    },
+    {
+     "text": "سرد تر میشد منو هر بار می دید",
+     "segments": [
+      {
+       "chord": "A#",
+       "text": "سرد تر میشد"
+      },
+      {
+       "chord": "C",
+       "text": "منو هر"
+      },
+      {
+       "chord": "A#",
+       "text": "بار می"
+      },
+      {
+       "chord": "Dm",
+       "text": "دید"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

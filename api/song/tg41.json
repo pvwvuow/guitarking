@@ -1,0 +1,312 @@
+{
+ "slug": "tg41",
+ "title": "زخم",
+ "artist": "محمد علیزاده",
+ "titleEn": "زخم",
+ "artistEn": "Mohammad Alizadeh",
+ "key": "A#m",
+ "originalKey": "A#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "B",
+  "C#",
+  "A#m",
+  "F#",
+  "A#",
+  "D#7",
+  "G#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/tg41/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg41",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-alizadeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/tg41.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "مرد که گریه میکنه کوه که غصه میخوره",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "مرد که گریه"
+      },
+      {
+       "chord": "B",
+       "text": "میکنه کوه که غصه میخوره"
+      }
+     ]
+    },
+    {
+     "text": "یعنی هنوزم عاشقه یعنی دلش خیلی پره",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "یعنی هنوزم"
+      },
+      {
+       "chord": "A#m",
+       "text": "عاشقه یعنی"
+      },
+      {
+       "chord": "B",
+       "text": "دلش"
+      },
+      {
+       "chord": "A#m",
+       "text": "خیلی"
+      },
+      {
+       "chord": "D#m",
+       "text": "پره"
+      }
+     ]
+    },
+    {
+     "text": "آدم که زخمه قلبو با نمک دوا نمیکنه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "آدم که زخمه"
+      },
+      {
+       "chord": "B",
+       "text": "قلبو با نمک دوا نمیکنه"
+      }
+     ]
+    },
+    {
+     "text": "عشقشو توی خلوتش شما صدا نمی کنه",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "عشقشو توی"
+      },
+      {
+       "chord": "A#m",
+       "text": "خلوتش شما"
+      },
+      {
+       "chord": "B",
+       "text": "صدا"
+      },
+      {
+       "chord": "A#m",
+       "text": "نمی"
+      },
+      {
+       "chord": "D#m",
+       "text": "کنه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "وقتی تو غمگینی خیلی غم انگیزم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "وقتی تو"
+      },
+      {
+       "chord": "A#m",
+       "text": "غمگینی خیلی غم انگیزم"
+      }
+     ]
+    },
+    {
+     "text": "همدرد پاییزم همراه این برگا اشکامو میریزم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "همدرد پاییزم همراه"
+      },
+      {
+       "chord": "C#",
+       "text": "این برگا"
+      },
+      {
+       "chord": "A#m",
+       "text": "اشکامو میریزم"
+      }
+     ]
+    },
+    {
+     "text": "اشکامو میریزم......",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "اشکامو"
+      },
+      {
+       "chord": "A#",
+       "text": "میریزم......"
+      }
+     ]
+    },
+    {
+     "text": "شبیهته هر کی که زیر باروونه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "شبیهته هر کی که زیر"
+      },
+      {
+       "chord": "A#m",
+       "text": "باروونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "شدم یه دیوونه که از تو میخونه دلم زمستونه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "شدم یه دیوونه که"
+      },
+      {
+       "chord": "C#",
+       "text": "از تو میخونه"
+      },
+      {
+       "chord": "A#m",
+       "text": "دلم زمستونه"
+      }
+     ]
+    },
+    {
+     "text": "دلم زمستونه.....",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "دلم"
+      },
+      {
+       "chord": "A#",
+       "text": "زمستونه....."
+      }
+     ]
+    },
+    {
+     "text": "بگو به هردوتای ما یه فرصته دیگه برای زندگی میدی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "بگو به هردوتای"
+      },
+      {
+       "chord": "C#",
+       "text": "ما یه فرصته"
+      },
+      {
+       "chord": "B",
+       "text": "دیگه برای"
+      },
+      {
+       "chord": "A#m",
+       "text": "زندگی"
+      },
+      {
+       "chord": "C#",
+       "text": "میدی"
+      }
+     ]
+    },
+    {
+     "text": "بگو که حال و روز این صدای خسته ی گرفتمو تو فهمیدی",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "بگو که حال و روز این"
+      },
+      {
+       "chord": "B",
+       "text": "صدای خسته ی"
+      },
+      {
+       "chord": "D#7",
+       "text": "گرفتمو"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "فهمیدی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "تورو خدا نگو دلت یه عالمه از اینکه عاشقه پشیمونه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تورو خدا نگو دلت"
+      },
+      {
+       "chord": "C#",
+       "text": "یه عالمه از"
+      },
+      {
+       "chord": "B",
+       "text": "اینکه"
+      },
+      {
+       "chord": "A#m",
+       "text": "عاشقه"
+      },
+      {
+       "chord": "C#",
+       "text": "پشیمونه"
+      }
+     ]
+    },
+    {
+     "text": "بگو که زخم رو دلم کنار تو همیشه تا ابد نمیمونه",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "بگو که زخم رو دلم"
+      },
+      {
+       "chord": "B",
+       "text": "کنار تو"
+      },
+      {
+       "chord": "D#7",
+       "text": "همیشه تا"
+      },
+      {
+       "chord": "G#m",
+       "text": "ابد"
+      },
+      {
+       "chord": "D#m",
+       "text": "نمیمونه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
