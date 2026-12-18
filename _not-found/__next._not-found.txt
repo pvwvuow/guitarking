@@ -1,4 +1,4 @@
 1:"$Sreact.fragment"
 2:I[39756,["/guitarking/_next/static/chunks/195c216f52dae3f8.js","/guitarking/_next/static/chunks/2f236954d6a65e12.js","/guitarking/_next/static/chunks/feba1a8cf7117824.js"],"default"]
 3:I[37457,["/guitarking/_next/static/chunks/195c216f52dae3f8.js","/guitarking/_next/static/chunks/2f236954d6a65e12.js","/guitarking/_next/static/chunks/feba1a8cf7117824.js"],"default"]
-0:{"buildId":"ZZIRlWDz-Si4PjLbwdTi1","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"bxXgMch-AAkO2k67-3boV","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
