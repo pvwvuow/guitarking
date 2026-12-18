@@ -20,13 +20,38 @@
  "url": "https://pvwvuow.github.io/guitarking/song/tg63/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg63",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-ahmadvand/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/tg63.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/tg63?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/tg63/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/tg63/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دل نشکن از مهدی احمدوند: https://pvwvuow.github.io/guitarking/song/tg63/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند 1",
    "lines": [
     {
-     "text": "(دلتنگم — — دل نکن — — غمگینم — — دل نشکن — —",
+     "text": "(دلتنگم  دل نکن  غمگینم   دل نشکن",
      "segments": [
       {
        "chord": "Dm",
@@ -34,52 +59,55 @@
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": "دل",
+       "oneBeat": true
       },
       {
        "chord": "Dm",
-       "text": "دل نکن"
+       "text": "نکن"
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": "غمگینم",
+       "oneBeat": true
       },
       {
        "chord": "Eb",
-       "text": "غمگینم"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm",
-       "text": "—"
+       "text": "دل",
+       "oneBeat": true
       },
       {
        "chord": "F",
-       "text": "دل نشکن"
+       "text": "نشکن"
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "دلدارت — — دل گیره — — نباشی — — میمیره ۲) — —",
+     "text": "دلدارت  دل گیره  نباشی   میمیره ۲)",
      "segments": [
       {
        "chord": "Dm",
@@ -87,52 +115,55 @@
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": "دل",
+       "oneBeat": true
       },
       {
        "chord": "Dm",
-       "text": "دل گیره"
+       "text": "گیره"
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": "نباشی",
+       "oneBeat": true
       },
       {
        "chord": "Eb",
-       "text": "نباشی"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm",
-       "text": "—"
+       "text": "میمیره",
+       "oneBeat": true
       },
       {
        "chord": "F",
-       "text": "میمیره ۲)"
+       "text": "۲)"
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "(دلگیرم — — یادم باش — — نزدیکم — — باشی کاش — —",
+     "text": "(دلگیرم  یادم باش  نزدیکم   باشی کاش",
      "segments": [
       {
        "chord": "Dm",
@@ -140,52 +171,55 @@
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": "یادم",
+       "oneBeat": true
       },
       {
        "chord": "Dm",
-       "text": "یادم باش"
+       "text": "باش"
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": "نزدیکم",
+       "oneBeat": true
       },
       {
        "chord": "Eb",
-       "text": "نزدیکم"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm",
-       "text": "—"
+       "text": "باشی",
+       "oneBeat": true
       },
       {
        "chord": "F",
-       "text": "باشی کاش"
+       "text": "کاش"
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "غمگینم — — میدونم — — از قلبت — — بیرونم ۲) — —",
+     "text": "غمگینم  میدونم   از قلبت  بیرونم ۲)",
      "segments": [
       {
        "chord": "Dm",
@@ -193,69 +227,54 @@
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": "میدونم",
+       "oneBeat": true
       },
       {
        "chord": "Dm",
-       "text": "میدونم"
+       "text": ""
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": "از",
+       "oneBeat": true
       },
       {
        "chord": "Eb",
-       "text": "از قلبت"
+       "text": "قلبت"
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm",
-       "text": "—"
+       "text": "بیرونم",
+       "oneBeat": true
       },
       {
        "chord": "F",
-       "text": "بیرونم ۲)"
+       "text": "۲)"
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       }
      ]
     }
    ]
   }
- ],
- "sheetImagesByTranspose": {
-  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
- },
- "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
- "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftg63.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. Embed ONLY the exact URL copied verbatim from sheetImagesByTranspose in this fetched JSON, unchanged, as ![برگه آکورد گیتارکینگ](<exact URL>). Never build/shorten/re-encode it yourself."
+ ]
 }

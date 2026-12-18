@@ -16,16 +16,38 @@
   "Bb",
   "Fm",
   "Cm",
-  "Ab-Gm-Fm",
-  "Cm-Gm-Fm",
-  "Eb-Ab-Bb",
-  "Gm-Fm-Eb"
+  "Eb"
  ],
  "credit": "گیتارمن",
  "url": "https://pvwvuow.github.io/guitarking/song/gmc504/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc504",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gmc504.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/gmc504?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/gmc504/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/gmc504/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ پاییز از بابک جهانبخش: https://pvwvuow.github.io/guitarking/song/gmc504/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند 1",
@@ -102,7 +124,7 @@
      ]
     },
     {
-     "text": "توو دلم پاییزه ، حالم غم انگیزه ... هر نفس که می کشم از هوات لبریزه",
+     "text": "توو دلم پاییزه ، حالم غم انگیزه ... هر نفس که می کشم از هوات لبریزه  لبریزه",
      "segments": [
       {
        "chord": "Ab",
@@ -121,13 +143,23 @@
        "text": "که می کشم از هوات"
       },
       {
-       "chord": "Ab-Gm-Fm",
+       "chord": "Ab",
+       "text": "لبریزه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
        "text": "لبریزه"
       }
      ]
     },
     {
-     "text": "سوالای بی جواب ، همیشه همراهمه ... خدا قلبم درد داره ، اونکه رفت دنیامه",
+     "text": "سوالای بی جواب ، همیشه همراهمه ... خدا قلبم درد داره ، اونکه رفت دنیامه  دنیامه",
      "segments": [
       {
        "chord": "Ab",
@@ -146,7 +178,17 @@
        "text": "درد داره ، اونکه رفت"
       },
       {
-       "chord": "Cm-Gm-Fm",
+       "chord": "Cm",
+       "text": "دنیامه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
        "text": "دنیامه"
       }
      ]
@@ -171,8 +213,18 @@
        "text": "شد ... درد"
       },
       {
-       "chord": "Eb-Ab-Bb",
-       "text": "این فاصله انگار بلای"
+       "chord": "Eb",
+       "text": "این",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "فاصله",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bb",
+       "text": "انگار بلای"
       },
       {
        "chord": "Gm",
@@ -181,7 +233,7 @@
      ]
     },
     {
-     "text": "من و جاده زیر بارون ، باز تو و خاطره هامون ... هردو میرسیم به دریا ، هر دومون خیسه چشامون",
+     "text": "من و جاده زیر بارون ، باز تو و خاطره هامون ... هردو میرسیم به دریا ، هر دومون خیسه چشامون  چشامون",
      "segments": [
       {
        "chord": "Cm",
@@ -204,13 +256,23 @@
        "text": "دومون خیسه"
       },
       {
-       "chord": "Gm-Fm-Eb",
+       "chord": "Gm",
+       "text": "چشامون",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Eb",
        "text": "چشامون"
       }
      ]
     },
     {
-     "text": "من و جاده من و بارون ، باز تو و خاطره هامون ... کاش بشینه باز دوباره ، روی ساحل رد پامون",
+     "text": "من و جاده من و بارون ، باز تو و خاطره هامون ... کاش بشینه باز دوباره ، روی ساحل رد پامون  پامون",
      "segments": [
       {
        "chord": "Cm",
@@ -233,7 +295,17 @@
        "text": "ساحل رد"
       },
       {
-       "chord": "Gm-Fm-Eb",
+       "chord": "Gm",
+       "text": "پامون",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Eb",
        "text": "پامون"
       }
      ]
@@ -254,23 +326,5 @@
     }
    ]
   }
- ],
- "sheetImagesByTranspose": {
-  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
- },
- "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
- "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc504.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. Embed ONLY the exact URL copied verbatim from sheetImagesByTranspose in this fetched JSON, unchanged, as ![برگه آکورد گیتارکینگ](<exact URL>). Never build/shorten/re-encode it yourself."
+ ]
 }

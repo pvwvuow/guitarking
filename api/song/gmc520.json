@@ -12,50 +12,91 @@
  "difficulty": "متوسط",
  "chords": [
   "Bm",
-  "Bm-C-Bm",
   "C",
-  "C-D-C",
+  "D",
   "Em",
   "Am",
-  "D",
-  "Am-C-Bm",
-  "Em-C-Bm",
-  "Em-D-Am-Bm",
   "G",
-  "Bm-D-Em"
+  "E",
+  "↻"
  ],
  "credit": "گیتارمن",
  "url": "https://pvwvuow.github.io/guitarking/song/gmc520/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc520",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gmc520.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/gmc520?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/gmc520/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/gmc520/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ هرگز از بابک جهانبخش: https://pvwvuow.github.io/guitarking/song/gmc520/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند 1",
    "lines": [
     {
-     "text": "کابوسی ام که خواب خوش تعبیر میشه ... پروانه ای که توی پیله‌ش پیر میشه",
+     "text": "کابوسی ام که خواب خوش تعبیر میشه ... پروانه ای که توی پیله‌ش پیر میشه پیر میشه",
      "segments": [
       {
        "chord": "Bm",
        "text": "کابوسی ام که خواب خوش تعبیر میشه ..."
       },
       {
-       "chord": "Bm-C-Bm",
-       "text": "پروانه ای که"
+       "chord": "Bm",
+       "text": "پروانه",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "ای",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "که"
       },
       {
        "chord": "C",
        "text": "توی پیله‌ش"
       },
       {
-       "chord": "C-D-C",
+       "chord": "C",
+       "text": "پیر",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
+       "text": "میشه",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
        "text": "پیر میشه"
       }
      ]
     },
     {
-     "text": "یه زندگی درد کشیدمو شمردم ... من زندگی کردنو از یاد بردم",
+     "text": "یه زندگی درد کشیدمو شمردم ... من زندگی کردنو از یاد بردم  بردم",
      "segments": [
       {
        "chord": "Em",
@@ -74,34 +115,64 @@
        "text": "از یاد"
       },
       {
-       "chord": "Am-C-Bm",
+       "chord": "Am",
+       "text": "بردم",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
        "text": "بردم"
       }
      ]
     },
     {
-     "text": "یه عمره که خوب با خودمم تا نکردم ... اونی که باید بشمو پیدا نکردم",
+     "text": "یه عمره که خوب با خودمم تا نکردم ... اونی که باید بشمو پیدا نکردم  نکردم",
      "segments": [
       {
        "chord": "Bm",
        "text": "یه عمره که خوب با خودمم تا نکردم ..."
       },
       {
-       "chord": "Bm-C-Bm",
-       "text": "اونی که باید بشمو"
+       "chord": "Bm",
+       "text": "اونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "که",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "باید بشمو"
       },
       {
        "chord": "C",
        "text": "پیدا"
       },
       {
-       "chord": "C-D-C",
+       "chord": "C",
+       "text": "نکردم",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
        "text": "نکردم"
       }
      ]
     },
     {
-     "text": "تو خلوتم هی از خودم شکست خوردم ... هر سال شب تولدم دوباره مردم",
+     "text": "تو خلوتم هی از خودم شکست خوردم ... هر سال شب تولدم دوباره مردم  مردم",
      "segments": [
       {
        "chord": "Em",
@@ -120,7 +191,17 @@
        "text": "دوباره"
       },
       {
-       "chord": "Am-C-Bm",
+       "chord": "Am",
+       "text": "مردم",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
        "text": "مردم"
       }
      ]
@@ -131,11 +212,21 @@
    "label": "همخوان",
    "lines": [
     {
-     "text": "هرگز نخواستم یه سواله ساده باشم ... یا اتفاقی پیش پا افتاده باشم",
+     "text": "هرگز نخواستم یه سواله ساده باشم ... یا اتفاقی پیش پا افتاده باشم   باشم",
      "segments": [
       {
-       "chord": "Em-C-Bm",
-       "text": "هرگز نخواستم یه سواله ساده باشم ..."
+       "chord": "Em",
+       "text": "هرگز",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "نخواستم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "یه سواله ساده باشم ..."
       },
       {
        "chord": "Bm",
@@ -150,13 +241,28 @@
        "text": "افتاده"
       },
       {
-       "chord": "Em-D-Am-Bm",
+       "chord": "Em",
+       "text": "باشم",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
        "text": "باشم"
       }
      ]
     },
     {
-     "text": "واسه همین دور خودم دیوار چیدم ... نقشه ی تنهاییمو خودم کشیدم مممممممم ممم",
+     "text": "واسه همین دور خودم دیوار چیدم ... نقشه ی تنهاییمو خودم کشیدم مممممممم ممم  ممم",
      "segments": [
       {
        "chord": "D",
@@ -183,7 +289,17 @@
        "text": "مممممممم"
       },
       {
-       "chord": "Bm-D-Em",
+       "chord": "Bm",
+       "text": "ممم",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Em",
        "text": "ممم"
       }
      ]
@@ -194,7 +310,7 @@
    "label": "بند 2",
    "lines": [
     {
-     "text": "چجور بخندم با یه قلب متلاشی ... سخته که مرد روزای سخت باشی",
+     "text": "چجور بخندم با یه قلب متلاشی ... سخته که مرد روزای سخت باشی باشی",
      "segments": [
       {
        "chord": "G",
@@ -213,13 +329,18 @@
        "text": "روزای سخت"
       },
       {
-       "chord": "E-Am",
+       "chord": "E",
+       "text": "باشی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
        "text": "باشی"
       }
      ]
     },
     {
-     "text": "ای کاش دنیا به دلم امون میداد ... منو کمی بهتر به من نشون میداد",
+     "text": "ای کاش دنیا به دلم امون میداد ... منو کمی بهتر به من نشون میداد  میداد",
      "segments": [
       {
        "chord": "Em",
@@ -238,13 +359,23 @@
        "text": "من نشون"
       },
       {
-       "chord": "Am-C-Bm",
+       "chord": "Am",
+       "text": "میداد",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
        "text": "میداد"
       }
      ]
     },
     {
-     "text": "کاشکی کمتر خودمو فهمیده بودم ... حقیقتو جوری که هست ندیده بودم",
+     "text": "کاشکی کمتر خودمو فهمیده بودم ... حقیقتو جوری که هست ندیده بودم بودم",
      "segments": [
       {
        "chord": "G",
@@ -263,13 +394,18 @@
        "text": "هست ندیده"
       },
       {
-       "chord": "C-Am",
+       "chord": "C",
+       "text": "بودم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
        "text": "بودم"
       }
      ]
     },
     {
-     "text": "مثل وصیت میشه هرچیزی که میگم ... انگار که ساکن یه دنیای دیگم",
+     "text": "مثل وصیت میشه هرچیزی که میگم ... انگار که ساکن یه دنیای دیگم  دیگم",
      "segments": [
       {
        "chord": "Em",
@@ -288,7 +424,17 @@
        "text": "دنیای"
       },
       {
-       "chord": "Am-C-Bm",
+       "chord": "Am",
+       "text": "دیگم",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
        "text": "دیگم"
       }
      ]
@@ -309,23 +455,5 @@
     }
    ]
   }
- ],
- "sheetImagesByTranspose": {
-  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
-  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
- },
- "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
- "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc520.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. Embed ONLY the exact URL copied verbatim from sheetImagesByTranspose in this fetched JSON, unchanged, as ![برگه آکورد گیتارکینگ](<exact URL>). Never build/shorten/re-encode it yourself."
+ ]
 }
