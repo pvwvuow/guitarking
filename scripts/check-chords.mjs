@@ -24,7 +24,7 @@ const end = ends.length ? Math.min(...ends) : -1;
 const block = end > 0 ? rest.slice(0, end) : rest;
 
 const segRe = /\{\s*"?chord"?:\s*"([^"]+)",\s*"?text"?:\s*"([^"]*)"([^}]*)\}/g;
-const lines = block.split(/\n\s*\],\n\s*(?:\[|\},)/).map((chunk) =>
+const lines = block.split(/\n\s*\],?\n\s*(?:\[|\]|\},)/).map((chunk) =>
   [...chunk.matchAll(segRe)].map((m) => ({
     chord: m[1], text: m[2], carry: /"carry":\s*true/.test(m[3]),
   }))
@@ -45,6 +45,11 @@ for (const line of lines) {
     const firstWord = g.text.split(/\s+/).filter(Boolean)[0];
     const allowlisted =
       (slug === "bazi" && g.text === "با" && label.includes("دنیارو")) ||
+      // beat-precision anchors (2026-12-18): «از تو دلت رفتم» is a new
+      // mesra whose change lands on its first word; in «عطر موهات» the
+      // one-beat return A in the A–G#m–A–F#m walk sounds on «که» itself
+      (slug === "farari" && g.text.startsWith("از تو")) ||
+      (slug === "atre-moohat" && g.text === "که") ||
       /^تا (ورود|آخر)/.test(g.text); // section markers, not sung lyrics
     if (i > 0 && !g.carry && FUNCTION_WORDS.includes(firstWord) && !allowlisted) {
       console.log(`FUNCTION-WORD anchor ${g.chord} on «${firstWord}» (move it to previous segment, anchor on content word) — in: ${label}`); problems++;
