@@ -1,6 +1,8 @@
 "use client";
 
-/** Sticky mini-player: appears under the header once a song is playing
+/** Sticky mini-player: in-flow under the header (pushes page content
+    down, no black band behind it — wallpaper pages extend their photo
+    up behind the glass pill), appears once a song is playing
     and stays there while scrolling and across pages (the audio lives in
     the global player store, above routing). Poster carries play/pause;
     clicking the bar anywhere else opens that song's chord page. */
@@ -31,7 +33,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   };
 
   return (
-    <div className="sticky top-16 z-30 px-3 pt-2 sm:px-4" dir={enMode ? "ltr" : "rtl"}>
+    <div className="sticky top-16 z-30 bg-transparent px-3 pt-2 sm:px-4" dir={enMode ? "ltr" : "rtl"}>
       <div
         role={onThisSong ? undefined : "button"}
         tabIndex={onThisSong ? undefined : 0}

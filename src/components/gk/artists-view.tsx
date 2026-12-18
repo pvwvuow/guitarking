@@ -8,6 +8,7 @@ import { artistProfile } from "@/lib/artists";
 import { homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
+import { usePlayer } from "@/lib/player-store";
 
 export interface ArtistGroup {
   name: string;
@@ -47,15 +48,18 @@ export function ArtistView({
 }) {
   const profile = artistProfile(group.name);
   const enMode = useEnNames();
+  const miniOpen = !!usePlayer().song;
   return (
-    <div className="relative isolate overflow-hidden pb-16">
+    <div className="relative isolate overflow-x-clip pb-16">
       {/* singer wallpaper covers the whole profile page, like the chord
           page — but taller and fading lower, since there is little text
           here and the photo should show more (Mohammad 2026-12-17) */}
       {profile && (
         <>
-          <img src={profile.background} alt="" aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[88vh] min-h-[620px] w-full object-cover object-top opacity-95 [mask-image:linear-gradient(to_bottom,black_60%,transparent_100%)]" />
-          <div aria-hidden className="gk-wall-scrim pointer-events-none absolute inset-x-0 top-0 -z-10 h-[88vh] min-h-[620px]" />
+          {/* wallpaper stretches up behind the mini-player pill
+              while it is open, so no black band sits behind it */}
+          <img src={profile.background} alt="" aria-hidden className={"pointer-events-none absolute inset-x-0 -z-10 w-full object-cover object-top opacity-95 [mask-image:linear-gradient(to_bottom,black_60%,transparent_100%)] " + (miniOpen ? "-top-16 h-[calc(88vh+4rem)] min-h-[684px]" : "top-0 h-[88vh] min-h-[620px]")} />
+          <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 " + (miniOpen ? "-top-16 h-[calc(88vh+4rem)] min-h-[684px]" : "top-0 h-[88vh] min-h-[620px]")} />
         </>
       )}
       <div className="mx-auto w-full max-w-6xl px-4">
