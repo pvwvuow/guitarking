@@ -171,7 +171,7 @@ export function LibrarySidebar(p: {
     setMenu(null);
     if (it.kind === "folder") { p.onOpenFolder(it.folder.id); window.location.hash = "#/library"; }
     else if (SONGS.some((s) => s.artist === it.name)) p.onOpenArtist(it.name);
-    else window.location.hash = "#/library";
+    else { p.onFilter("خواننده‌ها"); window.location.hash = "#/library"; }
   };
   const submitAdd = () => {
     const v = draft.trim(); if (!v) return;
@@ -196,9 +196,9 @@ export function LibrarySidebar(p: {
       onDrop={(e)=>{const d=getGkDrag(e);setDragId(null);setOverId(null);setOverEnd(false);if(!d)return;e.preventDefault();if(d.kind==="song")p.onDropSong?.(d.slug);else p.onDropArtist?.(d.name);}}>
       <div className="gk-drop-hint pointer-events-none absolute inset-x-3 top-14 z-40 rounded-full bg-primary/15 px-3 py-1.5 text-center text-xs font-bold text-foreground ring-1 ring-primary/40 backdrop-blur">{tx(enMode,"بنداز اینجا تو کتابخانه ↓","Drop here into your library ↓")}</div>
       <div className="flex items-center justify-between px-2">
-        <p className="font-bold text-muted-foreground flex items-center gap-2">
+        <a href="#/library" onClick={() => p.onFilter("همه")} className="font-bold text-muted-foreground flex items-center gap-2 transition hover:text-foreground">
           <Library className="w-5 h-5" />{tx(enMode,"کتابخانه‌ی تو","Your library")}
-        </p>
+        </a>
         <span className="flex items-center gap-1">
           <button type="button" aria-label={tx(enMode,"مرتب‌سازی کتابخانه","Sort library")} title={tx(enMode,"مرتب‌سازی","Sort")}
             onClick={(e) => { e.stopPropagation(); setSortOpen((v) => !v); setMenu(null); }}
@@ -226,7 +226,7 @@ export function LibrarySidebar(p: {
 
       <div className="mt-2 flex gap-2 px-1">
         {(["همه", "پلی‌لیست‌ها", "خواننده‌ها"] as const).map((f) => (
-          <button key={f} type="button" onClick={() => p.onFilter(f)}
+          <button key={f} type="button" onClick={() => { p.onFilter(f); window.location.hash = "#/library"; }}
             className={cn("gk-chip !px-3 !py-1.5 text-xs", p.libFilter === f && "gk-chip-on")}>{tx(enMode,f,f==="همه"?"All":f==="پلی‌لیست‌ها"?"Playlists":"Artists")}</button>
         ))}
       </div>

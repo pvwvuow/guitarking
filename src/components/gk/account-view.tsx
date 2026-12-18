@@ -6,7 +6,7 @@ import { loadProfile, saveProfile, exportUserData, importUserData, wipeUserData,
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 
-export function AccountView(p: { likes: number; recent: number; folders: number; artists: number; folderSongs: number }) {
+export function AccountView(p: { likes: number; recent: number; folders: number; artists: number; folderSongs: number; onOpenLibrary?: (filter: string) => void }) {
   const enMode = useEnNames();
   const [name, setName] = useState(""); const [email, setEmail] = useState("");
   const [msg, setMsg] = useState(""); const [bytes, setBytes] = useState(0);
@@ -24,10 +24,10 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
     else setMsg(tx(enMode, "این فایل پشتیبان گیتارکینگ نیست.", "This is not a GuitarKing backup file."));
   };
   const stats = [
-    { icon: Heart, label: tx(enMode, "پسندیده‌ها", "Liked"), value: p.likes },
-    { icon: FolderOpen, label: tx(enMode, "پوشه‌ها", "Folders"), value: p.folders },
-    { icon: Users, label: tx(enMode, "خواننده‌های کتابخانه", "Library singers"), value: p.artists },
-    { icon: History, label: tx(enMode, "اخیراً دیده‌شده", "Recently viewed"), value: p.recent },
+    { icon: Heart, label: tx(enMode, "پسندیده‌ها", "Liked"), value: p.likes, filter: "پسندیده‌ها-detail" },
+    { icon: FolderOpen, label: tx(enMode, "پوشه‌ها", "Folders"), value: p.folders, filter: "پلی‌لیست‌ها" },
+    { icon: Users, label: tx(enMode, "خواننده‌های کتابخانه", "Library singers"), value: p.artists, filter: "خواننده‌ها" },
+    { icon: History, label: tx(enMode, "اخیراً دیده‌شده", "Recently viewed"), value: p.recent, filter: "اخیرا دیده‌شده" },
   ];
   const input = "w-full rounded-xl bg-foreground/[0.07] px-4 py-3 outline-none ring-1 ring-foreground/10 focus:ring-primary/60";
   return (
@@ -43,7 +43,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
 
       <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-4">
         {stats.map(s => (
-          <a key={s.label} href="#/library" className="rounded-2xl bg-foreground/[0.05] p-4 ring-1 ring-foreground/[0.07] transition hover:-translate-y-0.5 hover:bg-foreground/[0.09] hover:ring-primary/40">
+          <a key={s.label} href="#/library" onClick={() => p.onOpenLibrary?.(s.filter)} className="rounded-2xl bg-foreground/[0.05] p-4 ring-1 ring-foreground/[0.07] transition hover:-translate-y-0.5 hover:bg-foreground/[0.09] hover:ring-primary/40">
             <s.icon className="h-5 w-5 text-primary" /><p className="mt-2 text-2xl font-black">{s.value}</p>
             <p className="text-xs text-muted-foreground">{s.label}</p>
           </a>))}

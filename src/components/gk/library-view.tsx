@@ -438,6 +438,7 @@ function FolderDetail(
               liked={p.likes.includes(song.slug)}
               onLike={() => p.onToggleLike(song.slug)}
               onOpen={() => p.onOpenSong(song.slug)}
+              onOpenArtist={p.onOpenArtist}
               folders={p.folders}
               onToggleInFolder={(fid) => {
                 p.onToggleSongInFolder(fid, song.slug);
@@ -481,10 +482,10 @@ function FolderDetail(
               const inside = p.folder!.songs.includes(song.slug);
               return (
                 <div key={song.slug} className="flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
-                  <img src={songPoster(song)} alt="" loading="lazy" className="h-11 w-11 shrink-0 rounded object-cover" />
+                  <button type="button" onClick={() => p.onOpenSong(song.slug)} aria-label={enMode ? `Open ${homeEn(song).title}` : `باز کردن ${song.title}`} className="shrink-0"><img src={songPoster(song)} alt="" loading="lazy" className="h-11 w-11 rounded object-cover" /></button>
                   <span className="min-w-0 flex-1">
-                    <span className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block truncate text-muted-foreground"}>{enMode?homeEn(song).artist:song.artist}</span>
-                    <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeEn(song).title:song.title}</span>
+                    <button type="button" onClick={() => p.onOpenArtist(song.artist)} className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</button>
+                    <button type="button" onClick={() => p.onOpenSong(song.slug)} className={(enMode?"font-magazine ":"")+"block max-w-full truncate text-start font-bold transition hover:text-primary"}>{enMode?homeEn(song).title:song.title}</button>
                   </span>
                   <button
                     type="button"
@@ -530,6 +531,7 @@ function SongList(
           liked={p.likes.includes(song.slug)}
           onLike={() => p.onToggleLike(song.slug)}
           onOpen={() => p.onOpenSong(song.slug)}
+          onOpenArtist={p.onOpenArtist}
           folders={p.folders}
           onToggleInFolder={(fid) => {
             const folder = p.folders.find((f) => f.id === fid);
@@ -556,6 +558,7 @@ function LibSongRow({
   liked,
   onLike,
   onOpen,
+  onOpenArtist,
   folders,
   onToggleInFolder,
   onRemove,
@@ -564,6 +567,7 @@ function LibSongRow({
   liked: boolean;
   onLike: () => void;
   onOpen: () => void;
+  onOpenArtist?: (name: string) => void;
   folders: GkFolder[];
   onToggleInFolder: (folderId: string) => void;
   onRemove?: () => void;
@@ -574,14 +578,11 @@ function LibSongRow({
     <div className="group relative flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
       <button onClick={onOpen} aria-label={enMode ? `Open the ${homeEn(song).title} chord sheet` : `باز کردن آکورد ${song.title}`} className="relative shrink-0">
         <img src={songPoster(song)} alt="" loading="lazy" className="h-12 w-12 rounded object-cover" />
-        <span className="absolute inset-0 hidden items-center justify-center bg-black/50 group-hover:flex">
-          <Play className="h-5 w-5 fill-white text-white" aria-hidden />
-        </span>
       </button>
-      <button onClick={onOpen} className="min-w-0 flex-1 text-start">
-        <span className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block truncate text-muted-foreground"}>{enMode?homeEn(song).artist:song.artist}</span>
-                    <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeEn(song).title:song.title}</span>
-      </button>
+      <span className="min-w-0 flex-1 text-start">
+        <button type="button" onClick={() => onOpenArtist ? onOpenArtist(song.artist) : (window.location.hash = `#/artist/${encodeURIComponent(song.artist)}`)} className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</button>
+        <button type="button" onClick={onOpen} className={(enMode?"font-magazine ":"")+"block max-w-full truncate text-start font-bold transition hover:text-primary"}>{enMode?homeEn(song).title:song.title}</button>
+      </span>
       <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">
         {song.key}
       </span>

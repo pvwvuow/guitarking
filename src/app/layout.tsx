@@ -5,7 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 export const metadata: Metadata = {
   title: "Guitar King | پادشاه اکوردها",
   description:
-    "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها + اکوردنویس آنلاین گیتارکینگ: آهنگت را آپلود کن، برگه‌ی اکورد را با تغییر گام و پخش همزمان بگیر.",
+    "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها؛ برگه‌ی اکورد را با تغییر گام و پخش همزمان بگیر.",
   keywords: [
     "گیتار",
     "اکورد",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Guitar King | پادشاه اکوردها",
     description:
-      "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها + اکوردنویس آنلاین گیتارکینگ.",
+      "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها.",
     type: "website",
     locale: "fa_IR",
     siteName: "Guitar King",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Guitar King | پادشاه اکوردها",
     description:
-      "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها + اکوردنویس آنلاین گیتارکینگ.",
+      "آرشیو اکورد آهنگ‌های تازه برای گیتاریست‌ها.",
   },
 };
 

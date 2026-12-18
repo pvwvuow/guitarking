@@ -166,12 +166,11 @@ export function SongPostRow({
 }) {
   const enMode = useEnNames();
   return (
-    <button
-      type="button"
+    <article
       onClick={onOpen}
-      className="group w-full text-start rounded-2xl border border-border/70 bg-card p-5 sm:p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-foreground/10 hover:border-primary/40"
+      className="group w-full cursor-pointer text-start rounded-2xl border border-border/70 bg-card p-5 sm:p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-foreground/10 hover:border-primary/40"
     >
-      <article className="flex gap-4 sm:gap-5">
+      <div className="flex gap-4 sm:gap-5">
         {typeof index === "number" && (
           <span
             className="chord-latin shrink-0 w-10 h-10 rounded-xl bg-primary/10 text-primary group-hover:bg-foreground/15 font-black text-sm flex items-center justify-center transition-colors duration-300"
@@ -195,7 +194,7 @@ export function SongPostRow({
             </span>
           </p>
           <h2 className="font-extrabold text-xl sm:text-[22px] leading-8 mt-2 group-hover:text-primary transition-colors">
-            {enMode ? `"${homeEn(song).title}" Chords` : `اکورد «${song.title}»`}
+            <button type="button" onClick={(e)=>{e.stopPropagation();onOpen();}} className="text-start">{enMode ? `"${homeEn(song).title}" Chords` : `اکورد «${song.title}»`}</button>
           </h2>
           <p className="text-sm text-muted-foreground leading-7 mt-1 line-clamp-2">
             {song.description}
@@ -208,8 +207,8 @@ export function SongPostRow({
             />
           </span>
         </div>
-      </article>
-    </button>
+      </div>
+    </article>
   );
 }
 
@@ -344,20 +343,14 @@ export function PostView({
       <footer className="mt-12 rounded-3xl bg-secondary/60 border border-border/60 p-7 text-center">
         <p className="font-fantasy text-2xl">{tx(enMode, "آماده‌ای آهنگ بعدی را بزنی؟", "Ready to play your next song?")}</p>
         <p className="text-sm text-muted-foreground mt-2 leading-7">
-          {tx(enMode, "از آرشیو اکوردها یک آهنگ بردار، یا آهنگ خودت را به گیتارکینگ بده تا برگه‌اش را بنویسد.", "Pick a song from the chord archive, or give your own song to GuitarKing and it will write its chord sheet.")}
+          {tx(enMode, "از آرشیو اکوردها یک آهنگ بردار و بزن.", "Pick a song from the chord archive and play it.")}
         </p>
         <div className="flex flex-wrap gap-3 justify-center mt-5">
           <a
-            href="#archive"
+            href="#/chords"
             className="gk-btn gk-btn-red text-sm px-6 py-2.5"
           >
             {tx(enMode, "آرشیو اکوردها", "Chord archive")}
-          </a>
-          <a
-            href="#bot"
-            className="gk-btn gk-btn-royal text-sm px-6 py-2.5"
-          >
-            {tx(enMode, "گیتارکینگ", "GuitarKing")}
           </a>
         </div>
       </footer>

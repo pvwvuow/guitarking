@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Bot, BookOpen, Heart, Play } from "lucide-react";
+import { Bot, BookOpen, Heart } from "lucide-react";
 import type { SongEntry } from "@/lib/songs";
 import { songPoster } from "@/lib/artists";
 import { cn } from "@/lib/utils";
@@ -86,17 +86,13 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
             </span>
           )}
 
-          {/* glass play button */}
-          <span className="gk-play absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/3 items-center justify-center rounded-full opacity-0 transition-all duration-300 group-hover:-translate-y-1/2 group-hover:opacity-100">
-            <Play className="h-6 w-6 fill-current" aria-hidden />
-          </span>
         </div>
 
       </div>
     </button>
     <p className="flex justify-center px-1 pt-3 text-center" dir={en ? "ltr" : "rtl"}>
       <button type="button" draggable title={tx(enMode, "بکش و بنداز تو کتابخانه", "Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})}
-        onClick={()=>onOpenArtist?onOpenArtist(song.artist):onOpen()}
+        onClick={()=>onOpenArtist?onOpenArtist(song.artist):(window.location.hash=`#/artist/${encodeURIComponent(song.artist)}`)}
         className={(en ? "font-magazine-artist text-[10px] font-bold" : "text-xs") + " w-full text-center text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline"}>{en ? en.artist : song.artist}</button>
     </p>
     <button type="button" onClick={onOpen} dir={en ? "ltr" : "rtl"} className="px-1 text-center"><h3 className={(en ? "font-magazine font-extrabold text-[19px]" : "font-extrabold text-[17px]") + " w-full text-center leading-7 line-clamp-1 group-hover:text-primary transition-colors"}>{en ? en.title : song.title}</h3></button>

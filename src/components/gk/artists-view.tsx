@@ -38,10 +38,12 @@ export function ArtistView({
   group,
   onOpenSong,
   onBack,
+  onOpenKey,
 }: {
   group: ArtistGroup;
   onOpenSong: (slug: string) => void;
   onBack: () => void;
+  onOpenKey?: (key: string) => void;
 }) {
   const profile = artistProfile(group.name);
   const enMode = useEnNames();
@@ -85,13 +87,12 @@ export function ArtistView({
             <span className="chord-latin rounded-full border border-white/25 bg-black/30 px-3 py-1 text-white/90 backdrop-blur-md">
               {enMode ? `${group.songs.length} chord sheet${group.songs.length === 1 ? "" : "s"}` : `${group.songs.length} برگه‌ی اکورد`}
             </span>
-            {group.keys.map((k) => (
-              <span
-                key={k}
-                className="chord-latin rounded-full bg-black/35 text-red-300 backdrop-blur-md font-bold px-3 py-1"
-              >
+            {group.keys.map((k) => onOpenKey ? (
+              <button key={k} type="button" onClick={() => onOpenKey(k)} title={tx(enMode, `آکوردهای گام ${k}`, `Chords in key ${k}`)} className="chord-latin rounded-full bg-black/35 text-red-300 backdrop-blur-md font-bold px-3 py-1 transition hover:bg-black/55 hover:text-white">
                 {k}
-              </span>
+              </button>
+            ) : (
+              <span key={k} className="chord-latin rounded-full bg-black/35 text-red-300 backdrop-blur-md font-bold px-3 py-1">{k}</span>
             ))}
           </div>
         </div>
@@ -107,6 +108,7 @@ export function ArtistView({
             song={song}
             delay={i * 0.05}
             onOpen={() => onOpenSong(song.slug)}
+            onOpenArtist={(name) => { window.location.hash = `#/artist/${encodeURIComponent(name)}`; }}
           />
         ))}
       </div>

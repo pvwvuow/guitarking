@@ -55,6 +55,7 @@ import { tx, genreEn } from "@/lib/ui-text";
 interface Props {
   song: SongEntry;
   onBack: () => void;
+  onOpenGenre?: (genre: string) => void;
   onPlayDemo?: () => void;
   liked?: boolean;
   onLike?: () => void;
@@ -192,7 +193,7 @@ function cardLabel(label: string) {
   return label.replace(/^تکرار\s+/, "").trim() || label;
 }
 
-export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
+export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike }: Props) {
   const enMode = useEnNames(); const en = homeEn(song);
   const num = (n: number) => (enMode ? String(n) : faNum(n));
   const [semi, setSemi] = useState(0);
@@ -555,14 +556,14 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
       <div aria-hidden className="gk-wall-scrim pointer-events-none absolute inset-x-0 top-0 -z-10 h-[54vh] min-h-[430px]" />
       <div className="mx-auto w-full max-w-5xl px-4">
       {/* back */}
-      <button
-        type="button"
-        onClick={onBack}
-        className="mt-4 inline-flex text-white/80 hover:text-white items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
-      >
-        <ArrowRight className="w-4 h-4" aria-hidden />
-        {tx(enMode, "آکوردها", "Chords")} <span aria-hidden className="opacity-50">/</span> <span className={enMode?"font-magazine-artist text-[10px]":""}>{enMode?en.artist:song.artist}</span> <span aria-hidden className="opacity-50">/</span> <span className="font-bold text-white">{enMode?en.title:song.title}</span>
-      </button>
+      <nav aria-label={tx(enMode, "مسیر", "Breadcrumb")} className="mt-4 flex flex-wrap items-center gap-2 text-sm text-white/80">
+        <ArrowRight className="w-4 h-4 shrink-0" aria-hidden />
+        <button type="button" onClick={onBack} className="transition-colors hover:text-white hover:underline">{tx(enMode, "آکوردها", "Chords")}</button>
+        <span aria-hidden className="opacity-50">/</span>
+        <a href={`#/artist/${encodeURIComponent(song.artist)}`} className={(enMode?"font-magazine-artist text-[10px] ":"")+"transition-colors hover:text-white hover:underline"}>{enMode?en.artist:song.artist}</a>
+        <span aria-hidden className="opacity-50">/</span>
+        <span aria-current="page" className="font-bold text-white">{enMode?en.title:song.title}</span>
+      </nav>
 
       <header className="relative mt-6 text-white">
         {/* corner header (Mohammad 2026-12-17): poster at the side,
@@ -577,7 +578,7 @@ export function SongSheet({ song, onBack, onPlayDemo, liked, onLike }: Props) {
             <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] text-white/70">
               <span>{tx(enMode,"کلید","Key")} <b className="chord-latin text-sm normal-case tracking-normal text-white">{currentKey}</b></span>
               {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className="chord-latin text-sm tracking-normal text-white">{song.tempo}</b> BPM</span></> : null}
-              {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span>{enMode ? genreEn(song.genre) : song.genre}</span></> : null}
+              {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" />{onOpenGenre ? <button type="button" onClick={() => onOpenGenre(song.genre!)} className="transition hover:text-white hover:underline">{enMode ? genreEn(song.genre) : song.genre}</button> : <span>{enMode ? genreEn(song.genre) : song.genre}</span>}</> : null}
             </p>
             {exportErr && <p className="mt-2 text-xs font-bold text-red-300">{tx(enMode, "ساخت عکس ناموفق بود، دوباره امتحان کن", "Image export failed, try again")}</p>}
             {audioErr && <p className="mt-2 text-xs font-bold text-red-300">{tx(enMode, "فایل صوتی لود نشد؛ اتصال اینترنت را چک کن و دوباره پخش را بزن", "The audio file did not load; check your connection and press play again")}</p>}
