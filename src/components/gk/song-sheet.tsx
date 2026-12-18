@@ -17,6 +17,9 @@ import {
   Heart,
   Check,
   Sparkles,
+  Volume2,
+  Volume1,
+  VolumeX,
 } from "lucide-react";
 import type { SheetSeg, SongEntry } from "@/lib/songs";
 import { EN_NAMES, songChords } from "@/lib/songs";
@@ -46,6 +49,9 @@ import {
 } from "@/lib/sheet-fold";
 import { ChordDiagram } from "./chord-diagram";
 import { PlayerCard } from "./player-card";
+import { Slider } from "@/components/ui/slider";
+import { SeekBar } from "./seek-bar";
+import { fmtTime } from "@/lib/format";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { homeEn } from "@/lib/home-en";
@@ -121,6 +127,7 @@ function sectionLabelEn(label: string): string {
 
 const SUNG = "text-[oklch(0.545_0.212_26)]";
 const OFFSET_KEY = "gk-sync-offset";
+const VOLUME_KEY = "gk-volume";
 const FOLLOW_PAUSE_MS = 4000;
 
 interface TimedSeg {
@@ -204,6 +211,11 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
   const [folded, setFolded] = useState(true);
   const [follow, setFollow] = useState(true);
   const [syncOffset, setSyncOffset] = useState(0);
+  // transport strip (seek + volume) pops open under the action pill
+  // the first time Play is pressed and stays for the visit
+  const [transportOpen, setTransportOpen] = useState(false);
+  const [volume, setVolume] = useState(1);
+  const [muted, setMuted] = useState(false);
   const t = useMemo(() => (c: string) => transposeChord(c, semi), [semi]);
   const currentKey = t(song.key);
   const diagrams = useMemo(() => songChords(song).map(t), [song, t]);
@@ -232,6 +244,34 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
     setSyncOffset(c);
     try {
       window.localStorage.setItem(OFFSET_KEY, String(c));
+    } catch {
+      /* private mode */
+    }
+  };
+
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(VOLUME_KEY);
+      const v = raw === null ? NaN : Number(raw);
+      if (Number.isFinite(v) && v >= 0 && v <= 1) setVolume(v);
+    } catch {
+      /* private mode */
+    }
+  }, []);
+  // keep the element in step (it mounts with the sync player or alone)
+  useEffect(() => {
+    const a = audioRef.current;
+    if (a) {
+      a.volume = volume;
+      a.muted = muted;
+    }
+  }, [volume, muted, playing]);
+  const changeVolume = (v: number) => {
+    const c = Math.max(0, Math.min(1, v));
+    setVolume(c);
+    if (c > 0) setMuted(false);
+    try {
+      window.localStorage.setItem(VOLUME_KEY, String(c));
     } catch {
       /* private mode */
     }
@@ -280,6 +320,7 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
   const toggle = () => {
     const a = audioRef.current;
     if (!a) return;
+    setTransportOpen(true);
     if (a.paused) a.play().then(() => setAudioErr(false)).catch(() => setAudioErr(true));
     else a.pause();
   };
@@ -304,9 +345,9 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
       else if (e.key === "ArrowLeft") { e.preventDefault(); seek(clock - 5); }
       else if (e.key.toLowerCase() === "l") seek(clock + 10);
       else if (e.key.toLowerCase() === "j") seek(clock - 10);
-      else if (e.key === "ArrowUp" && a) { e.preventDefault(); a.volume = Math.min(1, a.volume + 0.1); }
-      else if (e.key === "ArrowDown" && a) { e.preventDefault(); a.volume = Math.max(0, a.volume - 0.1); }
-      else if (e.key.toLowerCase() === "m" && a) a.muted = !a.muted;
+      else if (e.key === "ArrowUp" && a) { e.preventDefault(); changeVolume(volume + 0.1); }
+      else if (e.key === "ArrowDown" && a) { e.preventDefault(); changeVolume(volume - 0.1); }
+      else if (e.key.toLowerCase() === "m" && a) setMuted((m) => !m);
       else if (e.key === "+" || e.key === "=") setSemi(v => Math.min(v + 1, 6));
       else if (e.key === "-" || e.key === "_") setSemi(v => Math.max(v - 1, -6));
       else if (e.key === "0") setSemi(0);
@@ -606,6 +647,67 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
                 <button type="button" aria-label={tx(enMode, "نیم‌پرده بالا", "Half step up")} onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Plus className="h-4 w-4" /></button>
               </div>
             </div>
+            {/* transport strip: pops open under the action pill on Play —
+                seek/scrub + volume, same glass pill, no boxy panel */}
+            {song.audio && (
+              <div
+                dir={enMode ? "ltr" : "rtl"}
+                aria-hidden={!transportOpen}
+                className={
+                  "grid transition-all duration-500 ease-out " +
+                  (enMode ? "ml-3 mr-auto sm:ml-8 " : "mr-3 ml-auto sm:mr-8 ") +
+                  (transportOpen
+                    ? "mt-2 grid-rows-[1fr] opacity-100"
+                    : "pointer-events-none mt-0 grid-rows-[0fr] opacity-0")
+                }
+              >
+                <div className="min-h-0 overflow-hidden">
+                  <div className="flex w-[min(92vw,34rem)] max-w-full items-center gap-2 rounded-full bg-black/25 py-1.5 pe-3 ps-4 ring-1 ring-white/20 backdrop-blur-md sm:gap-3">
+                    <span className="chord-latin shrink-0 text-[11px] tabular-nums text-white/75" dir="ltr">
+                      {fmtTime(clock)} / {fmtTime(duration)}
+                    </span>
+                    <div className="min-w-0 flex-1" dir="ltr">
+                      <SeekBar
+                        time={clock}
+                        duration={duration}
+                        onSeek={seek}
+                        label={tx(enMode, "جلو و عقب بردن آهنگ", "Seek through the song")}
+                        trackClassName="bg-white/20"
+                        tabIndex={transportOpen ? undefined : -1}
+                      />
+                    </div>
+                    <div className="flex shrink-0 items-center gap-1.5 border-s border-white/15 ps-2">
+                      <button
+                        type="button"
+                        onClick={() => setMuted((m) => !m)}
+                        aria-label={muted || volume === 0 ? tx(enMode, "صدا را روشن کن", "Unmute") : tx(enMode, "صدا را قطع کن", "Mute")}
+                        title={tx(enMode, "صدا (M)", "Volume (M)")}
+                        tabIndex={transportOpen ? undefined : -1}
+                        className="flex h-8 w-8 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"
+                      >
+                        {muted || volume === 0 ? (
+                          <VolumeX className="h-4.5 w-4.5" />
+                        ) : volume < 0.5 ? (
+                          <Volume1 className="h-4.5 w-4.5" />
+                        ) : (
+                          <Volume2 className="h-4.5 w-4.5" />
+                        )}
+                      </button>
+                      <div className="w-16 sm:w-24" dir="ltr">
+                        <Slider
+                          value={[muted ? 0 : volume]}
+                          max={1}
+                          step={0.01}
+                          onValueChange={(v) => changeVolume(v[0])}
+                          aria-label={tx(enMode, "کم و زیاد کردن صدا", "Volume")}
+                          tabIndex={transportOpen ? undefined : -1}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
       </header>
 
       <section id="chord-sheet" className="relative mt-16 scroll-mt-24 sm:mt-20">

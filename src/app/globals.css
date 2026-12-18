@@ -465,3 +465,8 @@ html.light .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.48),
 
 .gk-shelf-animating{scroll-snap-type:none!important}.gk-shelf-dragging{cursor:grabbing!important;scroll-snap-type:none!important}.gk-shelf-dragging *{pointer-events:none!important}
 @media(max-width:1023px){.gk-shelf{scrollbar-width:none}.gk-shelf::-webkit-scrollbar{display:none}}
+
+/* seek bar thumb (native range, see seek-bar.tsx) */
+.gk-seek::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:16px;height:16px;border-radius:999px;background:var(--background);border:2px solid var(--primary);box-shadow:0 1px 6px oklch(0 0 0/.45);cursor:pointer}
+.gk-seek::-moz-range-thumb{width:12px;height:12px;border-radius:999px;background:var(--background);border:2px solid var(--primary);box-shadow:0 1px 6px oklch(0 0 0/.45);cursor:pointer}
+.gk-seek:focus-visible{outline:2px solid var(--ring);outline-offset:4px}

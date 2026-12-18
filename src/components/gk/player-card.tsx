@@ -3,7 +3,7 @@
 import type { RefObject } from "react";
 import { Play, Pause } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Slider } from "@/components/ui/slider";
+import { SeekBar } from "./seek-bar";
 import { fmtTime, chordDisplay, chordRoot, chordRootFa, chordQuality } from "@/lib/format";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
@@ -143,12 +143,11 @@ export function PlayerCard({
               )}
             </Button>
             <div className="flex-1" dir="ltr">
-              <Slider
-                value={[Math.min(time, duration || 0)]}
-                max={duration || 1}
-                step={0.1}
-                onValueChange={(v) => onSeek(v[0])}
-                aria-label={tx(en, "جلو و عقب بردن آهنگ", "Seek through the song")}
+              <SeekBar
+                time={time}
+                duration={duration}
+                onSeek={onSeek}
+                label={tx(en, "جلو و عقب بردن آهنگ", "Seek through the song")}
               />
             </div>
             <span className="chord-latin text-xs text-muted-foreground tabular-nums shrink-0" dir="ltr">
