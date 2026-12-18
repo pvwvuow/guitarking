@@ -1,0 +1,298 @@
+{
+ "slug": "naz-nakon-kouros",
+ "title": "ناز نکن",
+ "artist": "کوروس",
+ "titleEn": "Naz Nakon",
+ "artistEn": "Kouros",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 124,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "C",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/naz-nakon-kouros/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/naz-nakon-kouros",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/kouros/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/naz-nakon-kouros.svg",
+ "sections": [
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "ناز نکن، ناز نکن،  ناز نکن، ناز نکن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ناز نکن، ناز نکن، "
+      },
+      {
+       "chord": "Dm",
+       "text": "ناز نکن، ناز نکن"
+      }
+     ]
+    },
+    {
+     "text": "با دل عاشقوم  قهرو آغاز  نکن",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "با دل عاشقوم "
+      },
+      {
+       "chord": "C",
+       "text": "قهرو آغاز "
+      },
+      {
+       "chord": "Dm",
+       "text": "نکن"
+      }
+     ]
+    },
+    {
+     "text": "تا ببوسم لبات  وقتی خوابه  چشات",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تا ببوسم لبات "
+      },
+      {
+       "chord": "Dm",
+       "text": "وقتی خوابه"
+      },
+      {
+       "chord": "C",
+       "text": " چشات"
+      }
+     ]
+    },
+    {
+     "text": "تا کشوم شانه‌ای  سر زلف  سیات",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تا کشوم شانه‌ای "
+      },
+      {
+       "chord": "C",
+       "text": "سر زلف "
+      },
+      {
+       "chord": "Dm",
+       "text": "سیات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "دختر بندری،  خوشگل و دلبری",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دختر بندری، "
+      },
+      {
+       "chord": "F",
+       "text": "خوشگل و دلبری"
+      }
+     ]
+    },
+    {
+     "text": "تو با ناز و ادات  دلمو  می‌بری",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تو با ناز و ادات "
+      },
+      {
+       "chord": "C",
+       "text": "دلمو "
+      },
+      {
+       "chord": "Dm",
+       "text": "می‌بری"
+      }
+     ]
+    },
+    {
+     "text": "زیر نخل‌های شوق،  لب رود کارون",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "زیر نخل‌های شوق، "
+      },
+      {
+       "chord": "F",
+       "text": "لب رود کارون"
+      }
+     ]
+    },
+    {
+     "text": "با دل عاشقوم  بستی عهد و  پیمون",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "با دل عاشقوم "
+      },
+      {
+       "chord": "C",
+       "text": "بستی عهد و "
+      },
+      {
+       "chord": "Dm",
+       "text": "پیمون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "ابروکمون، بالا بلندی،  ای یار بندر، خیلی قشنگی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ابروکمون، بالا بلندی، "
+      },
+      {
+       "chord": "F",
+       "text": "ای یار بندر، خیلی قشنگی"
+      }
+     ]
+    },
+    {
+     "text": "کاشکی بیای با  ما بمونی، با دل زارم عهدی  ببندی",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "کاشکی بیای با "
+      },
+      {
+       "chord": "Bb",
+       "text": "ما بمونی، با"
+      },
+      {
+       "chord": "C",
+       "text": "دل زارم عهدی "
+      },
+      {
+       "chord": "Dm",
+       "text": "ببندی"
+      }
+     ]
+    },
+    {
+     "text": "چشمات به دل آتیش کشیده،  سیدم رویت، رنگم پریده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "چشمات به دل آتیش کشیده، "
+      },
+      {
+       "chord": "F",
+       "text": "سیدم رویت، رنگم پریده"
+      }
+     ]
+    },
+    {
+     "text": "بیا بزن آتیش به جانم،  جون ز فراغت بر لب  رسیده",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بیا بزن آتیش به جانم، "
+      },
+      {
+       "chord": "C",
+       "text": "جون ز فراغت بر لب "
+      },
+      {
+       "chord": "Dm",
+       "text": "رسیده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳ (سپس همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "ای دلبرم، قدت بلنده،  چشمات سیاه و موهات کمنده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ای دلبرم، قدت بلنده، "
+      },
+      {
+       "chord": "F",
+       "text": "چشمات سیاه و موهات کمنده"
+      }
+     ]
+    },
+    {
+     "text": "وقتی میای با صد کرشمه،  ناز و اداتو دل  می‌پسنده",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "وقتی میای با صد کرشمه، "
+      },
+      {
+       "chord": "C",
+       "text": "ناز و اداتو دل "
+      },
+      {
+       "chord": "Dm",
+       "text": "می‌پسنده"
+      }
+     ]
+    },
+    {
+     "text": "ای یار دل،  بنشین کنارم تا روی سینت مو سر بزارم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ای یار دل، "
+      },
+      {
+       "chord": "Dm",
+       "text": "بنشین کنارم تا"
+      },
+      {
+       "chord": "F",
+       "text": "روی سینت مو سر بزارم"
+      }
+     ]
+    },
+    {
+     "text": "از سر نگیر نامهربونی،  دختر بندر، باز  بی‌قرارم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "از سر نگیر نامهربونی، "
+      },
+      {
+       "chord": "C",
+       "text": "دختر بندر، باز "
+      },
+      {
+       "chord": "Dm",
+       "text": "بی‌قرارم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

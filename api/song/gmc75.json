@@ -1,0 +1,337 @@
+{
+ "slug": "gmc75",
+ "title": "من دیوانه نیستم",
+ "artist": "سیامک عباسی",
+ "titleEn": "Man Divane Nistam",
+ "artistEn": "Siamak Abbasi",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m",
+  "Em",
+  "G",
+  "A",
+  "Bm-Em"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc75/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc75",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siamak-abbasi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc75.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "درسته که درگیر روزای سختم / برای تو که وقت دارم عزیزم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "درسته که"
+      },
+      {
+       "chord": "F#m",
+       "text": "درگیر"
+      },
+      {
+       "chord": "Em",
+       "text": "روزای"
+      },
+      {
+       "chord": "Bm",
+       "text": "سختم /"
+      },
+      {
+       "chord": "Bm",
+       "text": "برای تو که"
+      },
+      {
+       "chord": "F#m",
+       "text": "وقت"
+      },
+      {
+       "chord": "G",
+       "text": "دارم"
+      },
+      {
+       "chord": "Em",
+       "text": "عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "واسه این همه نا امیدی دعا کن / دعا کنی فقط کم نیارم عزیزم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "واسه این"
+      },
+      {
+       "chord": "F#m",
+       "text": "همه"
+      },
+      {
+       "chord": "G",
+       "text": "نا امیدی"
+      },
+      {
+       "chord": "Em",
+       "text": "دعا کن /"
+      },
+      {
+       "chord": "A",
+       "text": "دعا کنی"
+      },
+      {
+       "chord": "G",
+       "text": "فقط کم"
+      },
+      {
+       "chord": "Bm",
+       "text": "نیارم عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "جوونم جوونم جوونم جوونم / نه اونقد که از عشق چیزی ندونم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "جوونم"
+      },
+      {
+       "chord": "F#m",
+       "text": "جوونم"
+      },
+      {
+       "chord": "Em",
+       "text": "جوونم"
+      },
+      {
+       "chord": "Bm",
+       "text": "جوونم /"
+      },
+      {
+       "chord": "Bm",
+       "text": "نه اونقد که"
+      },
+      {
+       "chord": "F#m",
+       "text": "از عشق"
+      },
+      {
+       "chord": "G",
+       "text": "چیزی"
+      },
+      {
+       "chord": "Em",
+       "text": "ندونم"
+      }
+     ]
+    },
+    {
+     "text": "نه اونقد که عین خیالم نباشه / نه اونقد که بی تو بخوام و بتونم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "نه اونقد"
+      },
+      {
+       "chord": "F#m",
+       "text": "که عین"
+      },
+      {
+       "chord": "G",
+       "text": "خیالم"
+      },
+      {
+       "chord": "Em",
+       "text": "نباشه /"
+      },
+      {
+       "chord": "A",
+       "text": "نه اونقد که"
+      },
+      {
+       "chord": "G",
+       "text": "بی تو"
+      },
+      {
+       "chord": "Em",
+       "text": "بخوام و"
+      },
+      {
+       "chord": "Bm",
+       "text": "بتونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "ای عشق ببین دلم شکسته از این شبای خسته از این همه جدایی (بار دوم: B)",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "ای عشق ببین دلم شکسته"
+      },
+      {
+       "chord": "A",
+       "text": "از این شبای خسته"
+      },
+      {
+       "chord": "G",
+       "text": "از این همه"
+      },
+      {
+       "chord": "Em",
+       "text": "جدایی (بار دوم: B)"
+      }
+     ]
+    },
+    {
+     "text": "ای عشق خراب حال و روزم میسازمو میسوزم تو تنهایی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "ای عشق خراب"
+      },
+      {
+       "chord": "G",
+       "text": "حال و روزم"
+      },
+      {
+       "chord": "A",
+       "text": "میسازمو میسوزم"
+      },
+      {
+       "chord": "Bm-Em",
+       "text": "تو تنهایی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "از این زخم کهنه ابایی ندارم / که زخم عمیقا نمک گیر عشقه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "از این زخم کهنه"
+      },
+      {
+       "chord": "A",
+       "text": "ابایی ندارم /"
+      },
+      {
+       "chord": "Em",
+       "text": "که زخم عمیقا"
+      },
+      {
+       "chord": "Bm",
+       "text": "نمک گیر عشقه"
+      }
+     ]
+    },
+    {
+     "text": "چشای سیاه تو تقصیر من نیست / چشای سیاه تو تقصیر عشقه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "چشای سیاه تو"
+      },
+      {
+       "chord": "A",
+       "text": "تقصیر من نیست /"
+      },
+      {
+       "chord": "Em",
+       "text": "چشای سیاه تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "تقصیر عشقه"
+      }
+     ]
+    },
+    {
+     "text": "ببین اسم این عشقه دیوونگی نیست / که این عشق راه نجاتی نداره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ببین اسم"
+      },
+      {
+       "chord": "G",
+       "text": "این عشقه"
+      },
+      {
+       "chord": "F#m",
+       "text": "دیوونگی"
+      },
+      {
+       "chord": "Bm",
+       "text": "نیست /"
+      },
+      {
+       "chord": "G",
+       "text": "که این عشق"
+      },
+      {
+       "chord": "F#m",
+       "text": "راه نجاتی"
+      },
+      {
+       "chord": "Em",
+       "text": "نداره"
+      }
+     ]
+    },
+    {
+     "text": "تا روزی که زندم تو دوست دارم / چرا عشقم به تو ارتباطی نداره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تا روزی که"
+      },
+      {
+       "chord": "F#m",
+       "text": "زندم تو"
+      },
+      {
+       "chord": "A",
+       "text": "دوست دارم /"
+      },
+      {
+       "chord": "Em",
+       "text": "چرا عشقم"
+      },
+      {
+       "chord": "F#m",
+       "text": "به تو"
+      },
+      {
+       "chord": "G",
+       "text": "ارتباطی"
+      },
+      {
+       "chord": "Bm",
+       "text": "نداره"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "slug": "nabordeh-ranj-ehsan-khajeh-amiri",
+ "title": "نابرده رنج",
+ "artist": "احسان خواجه‌امیری",
+ "titleEn": "Nabordeh Ranj",
+ "artistEn": "Ehsan Khajeh Amiri",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": 76,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Cm",
+  "Eb",
+  "Db",
+  "F",
+  "Bbm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/nabordeh-ranj-ehsan-khajeh-amiri/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/nabordeh-ranj-ehsan-khajeh-amiri",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ehsan-khajeh-amiri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/nabordeh-ranj-ehsan-khajeh-amiri.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "برام هیچ حسی  شبیه تو نیست",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "برام هیچ حسی "
+      },
+      {
+       "chord": "Cm",
+       "text": "شبیه تو نیست"
+      }
+     ]
+    },
+    {
+     "text": "کنار تو درگیر  آرامشم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "کنار تو درگیر "
+      },
+      {
+       "chord": "Db",
+       "text": "آرامشم"
+      }
+     ]
+    },
+    {
+     "text": "همین از تمام  جهان کافیه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "همین از تمام "
+      },
+      {
+       "chord": "Cm",
+       "text": "جهان کافیه"
+      }
+     ]
+    },
+    {
+     "text": "همین که کنارت  نفس  می‌کشم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "همین که کنارت "
+      },
+      {
+       "chord": "Db",
+       "text": "نفس "
+      },
+      {
+       "chord": "Eb",
+       "text": "می‌کشم"
+      }
+     ]
+    },
+    {
+     "text": "برام هیچ حسی  شبیه تو نیست",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "برام هیچ حسی "
+      },
+      {
+       "chord": "Fm",
+       "text": "شبیه تو نیست"
+      }
+     ]
+    },
+    {
+     "text": "تو پایان هر  جستجوی منی",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "تو پایان هر "
+      },
+      {
+       "chord": "Db",
+       "text": "جستجوی منی"
+      }
+     ]
+    },
+    {
+     "text": "تماشای تو  عین آرامشه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تماشای تو "
+      },
+      {
+       "chord": "Cm",
+       "text": "عین آرامشه"
+      }
+     ]
+    },
+    {
+     "text": "تو زیباترین  آرزوی  منی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو زیباترین "
+      },
+      {
+       "chord": "Db",
+       "text": "آرزوی "
+      },
+      {
+       "chord": "Eb",
+       "text": "منی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "منو از  این عذاب  رها  نمی‌کنی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "منو از "
+      },
+      {
+       "chord": "Fm",
+       "text": "این عذاب "
+      },
+      {
+       "chord": "Bbm",
+       "text": "رها "
+      },
+      {
+       "chord": "Fm",
+       "text": "نمی‌کنی"
+      }
+     ]
+    },
+    {
+     "text": "کنارمی، به  من نگاه  نمی‌کنی",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "کنارمی، به "
+      },
+      {
+       "chord": "Db",
+       "text": "من"
+      },
+      {
+       "chord": "Fm",
+       "text": "نگاه "
+      },
+      {
+       "chord": "Bbm",
+       "text": "نمی‌کنی"
+      }
+     ]
+    },
+    {
+     "text": "تمام قلب تو  به من نمی‌رسه",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "تمام قلب تو "
+      },
+      {
+       "chord": "Db",
+       "text": "به من نمی‌رسه"
+      }
+     ]
+    },
+    {
+     "text": "همین که فکرمی  برای من بسه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "همین که فکرمی "
+      },
+      {
+       "chord": "Bbm",
+       "text": "برای من بسه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "از این عادت  با تو بودن هنوز",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "از این عادت "
+      },
+      {
+       "chord": "Bbm",
+       "text": "با تو بودن هنوز"
+      }
+     ]
+    },
+    {
+     "text": "ببین لحظه‌لحظه‌م کنارت خوشه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "ببین لحظه‌لحظه‌م کنارت خوشه"
+      }
+     ]
+    },
+    {
+     "text": "همین عادت با  تو بودن یه روز",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "همین عادت با "
+      },
+      {
+       "chord": "Eb",
+       "text": "تو بودن یه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "روز"
+      }
+     ]
+    },
+    {
+     "text": "اگه بی‌تو باشم  منو می‌کشه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "اگه بی‌تو باشم "
+      },
+      {
+       "chord": "Cm",
+       "text": "منو می‌کشه"
+      }
+     ]
+    },
+    {
+     "text": "یه وقتایی انقدر حالم بده",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "یه وقتایی انقدر حالم بده"
+      }
+     ]
+    },
+    {
+     "text": "که می‌پرسم از  هر کسی حالتو",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "که می‌پرسم از "
+      },
+      {
+       "chord": "Bbm",
+       "text": "هر کسی حالتو"
+      }
+     ]
+    },
+    {
+     "text": "یه روزایی حس  می‌کنم پشت من",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "یه روزایی حس "
+      },
+      {
+       "chord": "Eb",
+       "text": "می‌کنم پشت من"
+      }
+     ]
+    },
+    {
+     "text": "همه‌ی شهر می‌گرده  دنبال  تو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "همه‌ی شهر می‌گرده "
+      },
+      {
+       "chord": "Db",
+       "text": "دنبال "
+      },
+      {
+       "chord": "Eb",
+       "text": "تو"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

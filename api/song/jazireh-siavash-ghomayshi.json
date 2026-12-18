@@ -1,0 +1,323 @@
+{
+ "slug": "jazireh-siavash-ghomayshi",
+ "title": "جزیره",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Jazireh",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Ab",
+  "Bbm",
+  "Gb",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/jazireh-siavash-ghomayshi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/jazireh-siavash-ghomayshi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siavash-ghomayshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/jazireh-siavash-ghomayshi.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "من همون جزیره بودم  خاکی و صمیمی و گرم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "من همون جزیره بودم "
+      },
+      {
+       "chord": "Bbm",
+       "text": "خاکی و صمیمی و گرم"
+      }
+     ]
+    },
+    {
+     "text": "واسه عشق‌بازی موجا  قامتم یه بستر نرم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "واسه عشق‌بازی موجا "
+      },
+      {
+       "chord": "Gb",
+       "text": "قامتم یه بستر نرم"
+      }
+     ]
+    },
+    {
+     "text": "یه عزیز دردونه بودم  پیش چشم خیس موجا",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "یه عزیز دردونه بودم "
+      },
+      {
+       "chord": "Bbm",
+       "text": "پیش چشم خیس موجا"
+      }
+     ]
+    },
+    {
+     "text": "یه نگین سبز خالص  روی انگشتر دریا",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "یه نگین سبز خالص "
+      },
+      {
+       "chord": "Gb",
+       "text": "روی انگشتر دریا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "تا که یک روز تو رسیدی توی قلبم پا گذاشتی",
+     "segments": [
+      {
+       "chord": "Gb",
+       "text": "تا که یک روز"
+      },
+      {
+       "chord": "Gb",
+       "text": "تو رسیدی"
+      },
+      {
+       "chord": "F",
+       "text": "توی قلبم پا گذاشتی"
+      }
+     ]
+    },
+    {
+     "text": "غصه‌های عاشقی رو  تو وجودم جا گذاشتی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "غصه‌های عاشقی رو "
+      },
+      {
+       "chord": "Ab",
+       "text": "تو وجودم جا گذاشتی"
+      }
+     ]
+    },
+    {
+     "text": "زیر رگبار نگاهت  دلم انگار زیر و رو شد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "زیر رگبار نگاهت "
+      },
+      {
+       "chord": "Bbm",
+       "text": "دلم انگار زیر و"
+      },
+      {
+       "chord": "Bbm",
+       "text": "رو شد"
+      }
+     ]
+    },
+    {
+     "text": "برای داشتن عشقت  همه جونم آرزو شد",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "برای داشتن عشقت "
+      },
+      {
+       "chord": "Gb",
+       "text": "همه جونم آرزو شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "تا نفس کشیدی انگار  نفسم برید تو سینه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "تا نفس کشیدی انگار "
+      },
+      {
+       "chord": "Bbm",
+       "text": "نفسم برید تو سینه"
+      }
+     ]
+    },
+    {
+     "text": "ابر و باد و دریا گفتن حس عاشقی همینه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "ابر و باد و"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دریا گفتن"
+      },
+      {
+       "chord": "Gb",
+       "text": "حس عاشقی همینه"
+      }
+     ]
+    },
+    {
+     "text": "اومدی تو سرنوشتم  بی‌بهونه پا گذاشتی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اومدی تو سرنوشتم "
+      },
+      {
+       "chord": "Bbm",
+       "text": "بی‌بهونه پا گذاشتی"
+      }
+     ]
+    },
+    {
+     "text": "اما تا قایقی اومد از  من و دلم گذشتی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "اما تا قایقی اومد از "
+      },
+      {
+       "chord": "Gb",
+       "text": "من و دلم گذشتی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۴",
+   "lines": [
+    {
+     "text": "رفتی با قایق عشقت  سوی روشنی فردا",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "رفتی با قایق عشقت "
+      },
+      {
+       "chord": "Gb",
+       "text": "سوی روشنی فردا"
+      }
+     ]
+    },
+    {
+     "text": "من و دل اما نشستیم  چشم به راهت لب دریا",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من و دل اما نشستیم "
+      },
+      {
+       "chord": "Ab",
+       "text": "چشم به راهت لب دریا"
+      }
+     ]
+    },
+    {
+     "text": "دیگه رو خاک وجودم  نه گلی هست نه درختی",
+     "segments": [
+      {
+       "chord": "Gb",
+       "text": "دیگه رو خاک وجودم "
+      },
+      {
+       "chord": "F",
+       "text": "نه گلی هست نه درختی"
+      }
+     ]
+    },
+    {
+     "text": "لحظه‌های بی‌تو بودن  می‌گذره اما به سختی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "لحظه‌های بی‌تو بودن "
+      },
+      {
+       "chord": "Ab",
+       "text": "می‌گذره اما به سختی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۵",
+   "lines": [
+    {
+     "text": "دل تنها و غریبم  داره این گوشه می‌میره",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "دل تنها و غریبم "
+      },
+      {
+       "chord": "Bbm",
+       "text": "داره این گوشه می‌میره"
+      }
+     ]
+    },
+    {
+     "text": "ولی حتی وقت مردن  باز سراغتو می‌گیره",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "ولی حتی وقت مردن "
+      },
+      {
+       "chord": "Gb",
+       "text": "باز سراغتو می‌گیره"
+      }
+     ]
+    },
+    {
+     "text": "می‌رسه روزی که دیگه  قعر دریا می‌شه خونم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "می‌رسه روزی که دیگه "
+      },
+      {
+       "chord": "Bbm",
+       "text": "قعر دریا می‌شه خونم"
+      }
+     ]
+    },
+    {
+     "text": "اما تو دریای عشقت  باز یه گوشه‌ای می‌مونم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "اما تو دریای عشقت "
+      },
+      {
+       "chord": "Gb",
+       "text": "باز یه گوشه‌ای می‌مونم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

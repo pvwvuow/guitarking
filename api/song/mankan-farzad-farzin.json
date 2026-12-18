@@ -1,0 +1,313 @@
+{
+ "slug": "mankan-farzad-farzin",
+ "title": "مانکن",
+ "artist": "فرزاد فرزین",
+ "titleEn": "Mankan",
+ "artistEn": "Farzad Farzin",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 100,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Am",
+  "Bb",
+  "Gm",
+  "A",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/mankan-farzad-farzin/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/mankan-farzad-farzin",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farzad-farzin/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/mankan-farzad-farzin.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "اون مثل مانکن بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اون مثل مانکن بود"
+      }
+     ]
+    },
+    {
+     "text": "همش تو زاویه با  من بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "همش تو زاویه با "
+      },
+      {
+       "chord": "Dm",
+       "text": "من بود"
+      }
+     ]
+    },
+    {
+     "text": "حالتاش تغییر نمیکرد",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "حالتاش تغییر نمیکرد"
+      }
+     ]
+    },
+    {
+     "text": "تکلیف عشقمون روشن بود",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تکلیف عشقمون روشن بود"
+      }
+     ]
+    },
+    {
+     "text": "هر قدر طلبکار  عشقش شدم دورتر میشد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "هر قدر طلبکار "
+      },
+      {
+       "chord": "Gm",
+       "text": "عشقش شدم دورتر میشد"
+      }
+     ]
+    },
+    {
+     "text": "انگار واسه مرگ این عشق",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "انگار واسه مرگ این عشق"
+      }
+     ]
+    },
+    {
+     "text": "همه چی جورتر میشد",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "همه چی جورتر میشد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "همیشه نمیشه جنگید با  این همه سردی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "همیشه نمیشه جنگید با "
+      },
+      {
+       "chord": "Dm",
+       "text": "این همه سردی"
+      }
+     ]
+    },
+    {
+     "text": "نمیشه بری و هر  وقت بخوای برگردی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نمیشه بری و هر "
+      },
+      {
+       "chord": "Am",
+       "text": "وقت بخوای برگردی"
+      }
+     ]
+    },
+    {
+     "text": "یه روزی میفهمی  چقدر به من بد کردی",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "یه روزی میفهمی "
+      },
+      {
+       "chord": "Gm",
+       "text": "چقدر به من بد کردی"
+      }
+     ]
+    },
+    {
+     "text": "میدونم،  میدونم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "میدونم، "
+      },
+      {
+       "chord": "Am",
+       "text": "میدونم"
+      }
+     ]
+    },
+    {
+     "text": "نمیخوام بباره بارونی که دلگیره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نمیخوام بباره بارونی که دلگیره"
+      }
+     ]
+    },
+    {
+     "text": "از روزی که رفتی  بهونتو میگیره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "از روزی که رفتی "
+      },
+      {
+       "chord": "Am",
+       "text": "بهونتو میگیره"
+      }
+     ]
+    },
+    {
+     "text": "این قلب وامونده هنوز رو  عشق تو گیره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "این قلب وامونده هنوز رو "
+      },
+      {
+       "chord": "Bb",
+       "text": "عشق تو گیره"
+      }
+     ]
+    },
+    {
+     "text": "میدونم،  میدونم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "میدونم، "
+      },
+      {
+       "chord": "Am",
+       "text": "میدونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (سپس همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "مگه بهت نگفته بودم  پای تو میمونم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "مگه بهت نگفته بودم "
+      },
+      {
+       "chord": "Dm",
+       "text": "پای تو میمونم"
+      }
+     ]
+    },
+    {
+     "text": "غمت تمام زندگیمه  آره من دیوونم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "غمت تمام زندگیمه "
+      },
+      {
+       "chord": "C",
+       "text": "آره من دیوونم"
+      }
+     ]
+    },
+    {
+     "text": "عشقت باهامه تو  همه خاطره‌هامه عزیزم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عشقت باهامه تو "
+      },
+      {
+       "chord": "Gm",
+       "text": "همه خاطره‌هامه"
+      },
+      {
+       "chord": "Bb",
+       "text": "عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "با من که کل  زندگیمی واسه چی بی‌رحمی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "با من که کل "
+      },
+      {
+       "chord": "Dm",
+       "text": "زندگیمی واسه چی بی‌رحمی"
+      }
+     ]
+    },
+    {
+     "text": "هیشکی برات شبیه من  نیست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "هیشکی برات شبیه من "
+      },
+      {
+       "chord": "Am",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "یه روزی میفهمی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "یه روزی میفهمی"
+      }
+     ]
+    },
+    {
+     "text": "روزی که دیره تو  منو یادت نمیره عزیزم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "روزی که دیره تو "
+      },
+      {
+       "chord": "Am",
+       "text": "منو"
+      },
+      {
+       "chord": "Gm",
+       "text": "یادت نمیره"
+      },
+      {
+       "chord": "Bb",
+       "text": "عزیزم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

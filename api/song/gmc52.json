@@ -1,0 +1,176 @@
+{
+ "slug": "gmc52",
+ "title": "مرا دیوانه کردی",
+ "artist": "هوروش بند",
+ "titleEn": "Mara Divaneh Kardi",
+ "artistEn": "Hoorosh Band",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "Gm",
+  "A",
+  "Am",
+  "C",
+  "D",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc52/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc52",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hoorosh-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc52.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "رفتم از قلب تو انگار فکرتم هر شبو هر جا میره این دل واست هر بار تو مرا دیوانه کردی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "رفتم از قلب تو انگار"
+      },
+      {
+       "chord": "Bb",
+       "text": "فکرتم هر شبو"
+      },
+      {
+       "chord": "Gm",
+       "text": "هر جا میره این دل"
+      },
+      {
+       "chord": "A",
+       "text": "واست هر بار تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "مرا دیوانه کردی"
+      }
+     ]
+    },
+    {
+     "text": "کاشکی نداشتم تو رو از اولشم نبودی تو کاشکی که پیدات نمیشد بد دلمو شکوندی تو نموندی تو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "کاشکی نداشتم تو رو از"
+      },
+      {
+       "chord": "Bb",
+       "text": "اولشم"
+      },
+      {
+       "chord": "Am",
+       "text": "نبودی تو"
+      },
+      {
+       "chord": "C",
+       "text": "کاشکی که پیدات نمیشد"
+      },
+      {
+       "chord": "D",
+       "text": "بد"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلمو شکوندی"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو نموندی تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «رفتم از قلب تو»",
+   "lines": [
+    {
+     "text": "رفتم از قلب تو انگار …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "رفتم از قلب تو انگار …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند",
+   "lines": [
+    {
+     "text": "ماهی برکه برقص کام دنیام شده تلخ بیخیاله هر چی غصه ست دل به دریا بزن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ماهی برکه برقص"
+      },
+      {
+       "chord": "Bb",
+       "text": "کام دنیام شده"
+      },
+      {
+       "chord": "Gm",
+       "text": "تلخ بیخیاله هر چی"
+      },
+      {
+       "chord": "A",
+       "text": "غصه ست دل به"
+      },
+      {
+       "chord": "Dm",
+       "text": "دریا بزن"
+      }
+     ]
+    },
+    {
+     "text": "اون همه خاطره رو میبرم غرق کنم به چه درد میخوره دریا با کی خلوت کنم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اون همه خاطره رو میبرم"
+      },
+      {
+       "chord": "Bb",
+       "text": "غرق کنم به چه درد"
+      },
+      {
+       "chord": "Gm",
+       "text": "میخوره دریا"
+      },
+      {
+       "chord": "A",
+       "text": "با کی"
+      },
+      {
+       "chord": "Dm",
+       "text": "خلوت کنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «کاشکی نداشتم»",
+   "lines": [
+    {
+     "text": "کاشکی نداشتم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "کاشکی نداشتم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

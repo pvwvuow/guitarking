@@ -1,0 +1,234 @@
+{
+ "slug": "mesl-e-mojasameh-mehdi-yarrahi",
+ "title": "مثل مجسمه",
+ "artist": "مهدی یراحی",
+ "titleEn": "Mesl-e Mojasameh",
+ "artistEn": "Mehdi Yarrahi",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 82,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "Gm",
+  "Am",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/mesl-e-mojasameh-mehdi-yarrahi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/mesl-e-mojasameh-mehdi-yarrahi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-yarrahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/mesl-e-mojasameh-mehdi-yarrahi.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "وقتی که لبخندت فقط  یه تصویره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "وقتی که لبخندت فقط "
+      },
+      {
+       "chord": "Dm",
+       "text": "یه تصویره"
+      }
+     ]
+    },
+    {
+     "text": "چیزی نمیبینی چیزی نمیفهمی  گریت نمیگیره",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "چیزی نمیبینی چیزی نمیفهمی "
+      },
+      {
+       "chord": "Bb",
+       "text": "گریت نمیگیره"
+      }
+     ]
+    },
+    {
+     "text": "دیگه نمیشناسی هوای بیرونو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دیگه نمیشناسی هوای بیرونو"
+      }
+     ]
+    },
+    {
+     "text": "خیس میشی اما اصلا نمیفهمی  معنی بارونو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "خیس میشی اما اصلا نمیفهمی "
+      },
+      {
+       "chord": "Am",
+       "text": "معنی بارونو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "جنس نگاه تو غریب  و مبهمه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "جنس نگاه تو غریب "
+      },
+      {
+       "chord": "Dm",
+       "text": "و مبهمه"
+      }
+     ]
+    },
+    {
+     "text": "ترس جدا شدن میون  ما کمه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "ترس جدا شدن میون "
+      },
+      {
+       "chord": "Bb",
+       "text": "ما کمه"
+      }
+     ]
+    },
+    {
+     "text": "کنارمی ولی دوری یه عالمه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "کنارمی ولی دوری یه عالمه"
+      }
+     ]
+    },
+    {
+     "text": "بی‌حرکت شدی، مثل  مجسمه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بی‌حرکت شدی، مثل "
+      },
+      {
+       "chord": "Dm",
+       "text": "مجسمه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (سپس همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "خودتو یه لحظه هم  بذار جای من",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "خودتو یه لحظه هم "
+      },
+      {
+       "chord": "F",
+       "text": "بذار جای من"
+      }
+     ]
+    },
+    {
+     "text": "بشین گوش کن یکم  به حرفای من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بشین گوش کن یکم "
+      },
+      {
+       "chord": "Bb",
+       "text": "به حرفای من"
+      }
+     ]
+    },
+    {
+     "text": "همین کافیه که بفهمی اینو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "همین کافیه که بفهمی اینو"
+      }
+     ]
+    },
+    {
+     "text": "عمق تنهایی من غمگینو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عمق تنهایی من غمگینو"
+      }
+     ]
+    },
+    {
+     "text": "خودتو یه لحظه هم  بذار جای من",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "خودتو یه لحظه هم "
+      },
+      {
+       "chord": "F",
+       "text": "بذار جای من"
+      }
+     ]
+    },
+    {
+     "text": "ببین چی اومده سر  رویاهای من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "ببین چی اومده سر "
+      },
+      {
+       "chord": "Bb",
+       "text": "رویاهای من"
+      }
+     ]
+    },
+    {
+     "text": "از این زندگی مونده  یه نقاشی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "از این زندگی مونده "
+      },
+      {
+       "chord": "Gm",
+       "text": "یه نقاشی"
+      }
+     ]
+    },
+    {
+     "text": "سخته با یه مجسمه  تنها شی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سخته با یه مجسمه "
+      },
+      {
+       "chord": "Dm",
+       "text": "تنها شی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

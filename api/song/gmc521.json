@@ -1,0 +1,225 @@
+{
+ "slug": "gmc521",
+ "title": "خاص",
+ "artist": "بابک جهانبخش",
+ "titleEn": "Khas",
+ "artistEn": "Babak Jahanbakhsh",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "C#",
+  "G#m",
+  "F#",
+  "B",
+  "G#m-Bbm",
+  "B-G#m-Bbm",
+  "D#m",
+  "Bbm-G#m-Bbm",
+  "D#",
+  "D#-G#m-Bbm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc521/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc521",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc521.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "از چشمای تو تا خنده های من ... دنیا برای تو چشمات برای من",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "از چشمای تو"
+      },
+      {
+       "chord": "C#",
+       "text": "تا خنده های من ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "دنیا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "برای تو"
+      },
+      {
+       "chord": "F#",
+       "text": "چشمات"
+      },
+      {
+       "chord": "B",
+       "text": "برای"
+      },
+      {
+       "chord": "G#m-Bbm",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "چشمای رویایت دستامو میبنده ... من هم سفر میشم با تو به آینده",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "چشمای رویایت دستامو میبنده ..."
+      },
+      {
+       "chord": "B",
+       "text": "من هم سفر"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میشم با تو"
+      },
+      {
+       "chord": "C#",
+       "text": "به"
+      },
+      {
+       "chord": "B-G#m-Bbm",
+       "text": "آینده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "این ماجرا خاصه این عشق حساسه ... دستت که رو میشه بازی شروع میشه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "این ماجرا خاصه"
+      },
+      {
+       "chord": "C#",
+       "text": "این عشق حساسه ..."
+      },
+      {
+       "chord": "D#m",
+       "text": "دستت که رو میشه"
+      },
+      {
+       "chord": "C#",
+       "text": "بازی شروع"
+      },
+      {
+       "chord": "G#m-Bbm",
+       "text": "میشه"
+      }
+     ]
+    },
+    {
+     "text": "قلبی که تنها بود تنهای دنیا بود ... میلرزه از ریشه عاشق تو میشه، عاشق تو میشه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "قلبی که تنها بود"
+      },
+      {
+       "chord": "C#",
+       "text": "تنهای دنیا بود ..."
+      },
+      {
+       "chord": "D#m",
+       "text": "میلرزه از ریشه"
+      },
+      {
+       "chord": "C#",
+       "text": "عاشق تو میشه،"
+      },
+      {
+       "chord": "G#m",
+       "text": "عاشق تو"
+      },
+      {
+       "chord": "Bbm-G#m-Bbm",
+       "text": "میشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "وقتی که عاشق شی قلبت گرفتاره ... اما گرفتاریش جذابیت داره",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "وقتی که عاشق شی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "قلبت گرفتاره ..."
+      },
+      {
+       "chord": "D#",
+       "text": "اما گرفتاریش"
+      },
+      {
+       "chord": "B",
+       "text": "جذابیت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "داره"
+      }
+     ]
+    },
+    {
+     "text": "باید بدونی که چی قسمتت میشه ... باید بدونی کی بی طاقتت میشه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "باید بدونی که"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چی قسمتت میشه ..."
+      },
+      {
+       "chord": "D#m",
+       "text": "باید بدونی کی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بی طاقتت"
+      },
+      {
+       "chord": "D#-G#m-Bbm",
+       "text": "میشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «این ماجرا خاصه»",
+   "lines": [
+    {
+     "text": "این ماجرا خاصه …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "این ماجرا خاصه …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

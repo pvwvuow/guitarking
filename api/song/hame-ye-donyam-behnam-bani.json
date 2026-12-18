@@ -1,0 +1,137 @@
+{
+ "slug": "hame-ye-donyam-behnam-bani",
+ "title": "همه دنیام",
+ "artist": "بهنام بانی",
+ "titleEn": "Hame-ye Donyam",
+ "artistEn": "Behnam Bani",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": 103,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Dm",
+  "G",
+  "F",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/hame-ye-donyam-behnam-bani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/hame-ye-donyam-behnam-bani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/behnam-bani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/hame-ye-donyam-behnam-bani.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "همه چیم واسه تو،  ولی دل تو برام",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "همه چیم واسه تو، "
+      },
+      {
+       "chord": "Dm",
+       "text": "ولی دل تو برام"
+      }
+     ]
+    },
+    {
+     "text": "چیزی به غیر تو  نمی‌خوام، نه نمی‌خوام",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "چیزی به غیر تو "
+      },
+      {
+       "chord": "Am",
+       "text": "نمی‌خوام، نه نمی‌خوام"
+      }
+     ]
+    },
+    {
+     "text": "اونی که نفسم بنده به  نفساش تویی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "اونی که نفسم بنده به "
+      },
+      {
+       "chord": "Dm",
+       "text": "نفساش تویی"
+      }
+     ]
+    },
+    {
+     "text": "فقط که می‌مونه پاش،  بدونی کاش",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "فقط که می‌مونه پاش، "
+      },
+      {
+       "chord": "Am",
+       "text": "بدونی کاش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "دنیام، اومدی تو دنیام،  دل بده بمون باهام",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دنیام، اومدی تو دنیام، "
+      },
+      {
+       "chord": "Dm",
+       "text": "دل بده بمون باهام"
+      }
+     ]
+    },
+    {
+     "text": "عاشق توام",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "عاشق توام"
+      }
+     ]
+    },
+    {
+     "text": "تو شدی همه دنیام،  هر جا بری اونجام",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو شدی همه دنیام، "
+      },
+      {
+       "chord": "Dm",
+       "text": "هر جا بری اونجام"
+      }
+     ]
+    },
+    {
+     "text": "دست تو توو دستام،  عاشق توام",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "دست تو توو دستام، "
+      },
+      {
+       "chord": "Am",
+       "text": "عاشق توام"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

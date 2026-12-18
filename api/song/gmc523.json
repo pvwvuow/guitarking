@@ -1,0 +1,217 @@
+{
+ "slug": "gmc523",
+ "title": "شاید",
+ "artist": "بابک جهانبخش",
+ "titleEn": "Shayad",
+ "artistEn": "Babak Jahanbakhsh",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "F",
+  "Am",
+  "G-Am-Dm",
+  "Dm",
+  "G",
+  "C",
+  "Dm-Em",
+  "C-Dm-Em",
+  "E",
+  "Am-Dm-F-Am-Em",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc523/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc523",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc523.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "رفت تو نگاش حسی نداشت دلمو تنها گذاشت جای هیچ حرفی نداشت",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "رفت تو نگاش"
+      },
+      {
+       "chord": "F",
+       "text": "حسی نداشت"
+      },
+      {
+       "chord": "Em",
+       "text": "دلمو تنها گذاشت"
+      },
+      {
+       "chord": "F",
+       "text": "جای هیچ"
+      },
+      {
+       "chord": "Am",
+       "text": "حرفی"
+      },
+      {
+       "chord": "G-Am-Dm",
+       "text": "نداشت"
+      }
+     ]
+    },
+    {
+     "text": "رفت به هوام عادت نکرد دیگه دنبالش نگرد دله من دنیای درد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "رفت به هوام"
+      },
+      {
+       "chord": "F",
+       "text": "عادت نکرد"
+      },
+      {
+       "chord": "Em",
+       "text": "دیگه دنبالش نگرد"
+      },
+      {
+       "chord": "F",
+       "text": "دله من"
+      },
+      {
+       "chord": "Am",
+       "text": "دنیای"
+      },
+      {
+       "chord": "G-Am-Dm",
+       "text": "درد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "شاید اون یکی دیگرو دوست داره ... که نشد بهم بگه آره نتونست به روم بیاره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "شاید اون یکی دیگرو"
+      },
+      {
+       "chord": "Am",
+       "text": "دوست داره ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "که نشد بهم بگه"
+      },
+      {
+       "chord": "G",
+       "text": "آره نتونست"
+      },
+      {
+       "chord": "C",
+       "text": "به روم"
+      },
+      {
+       "chord": "Dm-Em",
+       "text": "بیاره"
+      }
+     ]
+    },
+    {
+     "text": "شاید تب عشق من زیادی بود ... واسه اون یه حس عادی بود که تونست تنهام بذاره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "شاید تب عشق من زیادی بود ..."
+      },
+      {
+       "chord": "Am",
+       "text": "واسه اون یه حس"
+      },
+      {
+       "chord": "Dm",
+       "text": "عادی بود که"
+      },
+      {
+       "chord": "G",
+       "text": "تونست تنهام"
+      },
+      {
+       "chord": "C-Dm-Em",
+       "text": "بذاره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "شاید التماس و تو چشمام میدید ... شاید از یه عشق تازه میترسید",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "شاید التماس و تو چشمام میدید ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "شاید از یه"
+      },
+      {
+       "chord": "E",
+       "text": "عشق تازه"
+      },
+      {
+       "chord": "Am-Dm-F-Am-Em",
+       "text": "میترسید"
+      }
+     ]
+    },
+    {
+     "text": "کارم شده گریه پای عکسامون ... کاشکی پل نمیذاشت روی قولامون",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "کارم شده گریه پای عکسامون ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "کاشکی پل"
+      },
+      {
+       "chord": "E",
+       "text": "نمیذاشت روی"
+      },
+      {
+       "chord": "Am-Dm-F-Am-Em",
+       "text": "قولامون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «شاید اون یکی دیگرو دوست داره»",
+   "lines": [
+    {
+     "text": "شاید اون یکی دیگرو دوست داره …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "شاید اون یکی دیگرو دوست داره …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "slug": "gmc86",
+ "title": "رسم مجنونی",
+ "artist": "فرهان صادقی",
+ "titleEn": "Rasme Majnooni",
+ "artistEn": "Farhan Sadeghi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Ab",
+  "Eb",
+  "Gm",
+  "Fm",
+  "G"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc86/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc86",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farhan-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc86.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه دنیا اگه آرزو تو دله همه آرزوم چتر دستانه و",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "یه دنیا اگه آرزو تو دله همه آرزوم چتر"
+      },
+      {
+       "chord": "Bb",
+       "text": "دستانه و"
+      }
+     ]
+    },
+    {
+     "text": "تو این شهر بارون دلم تنگته میدونم تو میفهمی حال منو",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "تو"
+      },
+      {
+       "chord": "Eb",
+       "text": "این شهر"
+      },
+      {
+       "chord": "Ab",
+       "text": "بارون"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلم تنگته"
+      },
+      {
+       "chord": "Ab",
+       "text": "میدونم"
+      },
+      {
+       "chord": "Gm",
+       "text": "تو میفهمی حال منو"
+      }
+     ]
+    },
+    {
+     "text": "چقدر حال من فرق داره ببین تو این لحظه هایی که سمتت میام",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چقدر حال من فرق داره ببین تو این لحظه هایی که"
+      },
+      {
+       "chord": "Bb",
+       "text": "سمتت"
+      },
+      {
+       "chord": "Fm",
+       "text": "میام"
+      }
+     ]
+    },
+    {
+     "text": "همینکه تو باور کنی کافیه من از دنیا جز تو چی آخه بخوام",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "همینکه"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو باور کنی"
+      },
+      {
+       "chord": "Fm",
+       "text": "کافیه من از دنیا جز تو چی آخه"
+      },
+      {
+       "chord": "G",
+       "text": "بخوام"
+      }
+     ]
+    },
+    {
+     "text": "اگه دعوتم کردی به شهر عشق ... اجابت کن این دل پریشونیو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه دعوتم کردی به"
+      },
+      {
+       "chord": "Gm",
+       "text": "شهر عشق ... اجابت"
+      },
+      {
+       "chord": "Bb",
+       "text": "کن این دل"
+      },
+      {
+       "chord": "Fm",
+       "text": "پریشونیو"
+      }
+     ]
+    },
+    {
+     "text": "حواسم تو این روزا پرت توئه ... تو یادم بده رسم مجنونیو",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "حواسم تو این روزا"
+      },
+      {
+       "chord": "Fm",
+       "text": "پرت توئه ... تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "یادم بده رسم"
+      },
+      {
+       "chord": "Cm",
+       "text": "مجنونیو"
+      }
+     ]
+    },
+    {
+     "text": "شکستم تو این لحظه ها تو خودم من از من به سمت تو راهی شدم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "شکستم تو این لحظه ها تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "خودم من از من به"
+      },
+      {
+       "chord": "Bb",
+       "text": "سمت تو راهی"
+      },
+      {
+       "chord": "Fm",
+       "text": "شدم"
+      }
+     ]
+    },
+    {
+     "text": "شاید سخته جبرانش اما ببخش اگه بنده ی رو سیاهی شدم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "شاید سخته جبرانش"
+      },
+      {
+       "chord": "Fm",
+       "text": "اما ببخش اگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "بنده ی رو سیاهی"
+      },
+      {
+       "chord": "Cm",
+       "text": "شدم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

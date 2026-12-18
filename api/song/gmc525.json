@@ -1,0 +1,200 @@
+{
+ "slug": "gmc525",
+ "title": "نفرین",
+ "artist": "حمید عسکری",
+ "titleEn": "Nefrin",
+ "artistEn": "Hamid Askari",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "A",
+  "E",
+  "D",
+  "Bm-E",
+  "A-E",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc525/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc525",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-askari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc525.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "انقده که عشقه ما بی اندازه بی حد بود انقد که خوب بودی حاله هردومون بد بود",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "انقده که عشقه ما بی اندازه"
+      },
+      {
+       "chord": "A",
+       "text": "بی حد"
+      },
+      {
+       "chord": "E",
+       "text": "بود"
+      },
+      {
+       "chord": "A",
+       "text": "انقد که خوب بودی حاله هردومون"
+      },
+      {
+       "chord": "D",
+       "text": "بد بود"
+      }
+     ]
+    },
+    {
+     "text": "من مثل کفه دستم دسته تورو میشناختم هر جوره دیگه بودم اینجوری نمی باختم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "من مثل کفه دستم دسته تورو"
+      },
+      {
+       "chord": "Bm-E",
+       "text": "میشناختم"
+      },
+      {
+       "chord": "A",
+       "text": "هر جوره دیگه بودم اینجوری نمی"
+      },
+      {
+       "chord": "F#m",
+       "text": "باختم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "نفرین به روزایی که بی تو شب میشه واسم نفرین به کسایی که من بعد تو میشناسم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نفرین به روزایی که بی تو"
+      },
+      {
+       "chord": "A",
+       "text": "شب میشه"
+      },
+      {
+       "chord": "E",
+       "text": "واسم"
+      },
+      {
+       "chord": "A",
+       "text": "نفرین به کسایی که من بعد تو"
+      },
+      {
+       "chord": "D",
+       "text": "میشناسم"
+      }
+     ]
+    },
+    {
+     "text": "نفرین به اون حس عاشقونه ی بی تو بیچاره توی بی من لعنت بی منه بی بی تو",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "نفرین به اون حس عاشقونه ی بی"
+      },
+      {
+       "chord": "E",
+       "text": "تو"
+      },
+      {
+       "chord": "D",
+       "text": "بیچاره توی بی من لعنت بی منه"
+      },
+      {
+       "chord": "A",
+       "text": "بی"
+      },
+      {
+       "chord": "F#m",
+       "text": "بی"
+      },
+      {
+       "chord": "D",
+       "text": "تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "ماه منی و دیگه دور من نمیگردی زمین میخورم هر روز از بس که باهام سردی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "ماه منی و دیگه دور من"
+      },
+      {
+       "chord": "A-E",
+       "text": "نمیگردی"
+      },
+      {
+       "chord": "A",
+       "text": "زمین میخورم هر روز از بس که باهام"
+      },
+      {
+       "chord": "D",
+       "text": "سردی"
+      }
+     ]
+    },
+    {
+     "text": "من مثل کفه دستم دسته تورو میشناختم هر جور دیگه بودم اینجوری نمی باختم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "من مثل کفه دستم دسته تورو"
+      },
+      {
+       "chord": "Bm-E",
+       "text": "میشناختم"
+      },
+      {
+       "chord": "A",
+       "text": "هر جور دیگه بودم اینجوری نمی"
+      },
+      {
+       "chord": "F#m",
+       "text": "باختم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «نفرین به روزایی»",
+   "lines": [
+    {
+     "text": "نفرین به روزایی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "نفرین به روزایی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

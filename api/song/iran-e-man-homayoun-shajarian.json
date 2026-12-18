@@ -1,0 +1,165 @@
+{
+ "slug": "iran-e-man-homayoun-shajarian",
+ "title": "ایران من",
+ "artist": "همایون شجریان",
+ "titleEn": "Iran E Man",
+ "artistEn": "Homayoun Shajarian",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 84,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "B7",
+  "D"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/iran-e-man-homayoun-shajarian/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/iran-e-man-homayoun-shajarian",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/homayoun-shajarian/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/iran-e-man-homayoun-shajarian.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "آوازخوانی در شبم،  سرچشمه‌ی خورشید تو",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "آوازخوانی در شبم، "
+      },
+      {
+       "chord": "Am",
+       "text": "سرچشمه‌ی خورشید تو"
+      }
+     ]
+    },
+    {
+     "text": "یار و دیار  و عشق تو، سرچشمه‌ی امید  تو",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یار و دیار "
+      },
+      {
+       "chord": "Em",
+       "text": "و عشق تو،"
+      },
+      {
+       "chord": "B7",
+       "text": "سرچشمه‌ی امید "
+      },
+      {
+       "chord": "Em",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "ای صبح فروردین من،  ای تکیه‌گاه آخرین",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ای صبح فروردین من، "
+      },
+      {
+       "chord": "Am",
+       "text": "ای تکیه‌گاه آخرین"
+      }
+     ]
+    },
+    {
+     "text": "ای کهنه‌سرباز زمین،  جان جهان،  ایران زمین",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ای کهنه‌سرباز زمین، "
+      },
+      {
+       "chord": "B7",
+       "text": "جان جهان، "
+      },
+      {
+       "chord": "Em",
+       "text": "ایران زمین"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "ای در رگانم خون وطن،  ای پرچمت ما را کفن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ای در رگانم خون وطن، "
+      },
+      {
+       "chord": "Em",
+       "text": "ای پرچمت ما را کفن"
+      }
+     ]
+    },
+    {
+     "text": "دور از تو بادا اهرمن،  ایران من،  ایران من",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "دور از تو بادا اهرمن، "
+      },
+      {
+       "chord": "B7",
+       "text": "ایران من، "
+      },
+      {
+       "chord": "Em",
+       "text": "ایران من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "در ظلمت تاریک شب،  مرغ سحرخوان منی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "در ظلمت تاریک شب، "
+      },
+      {
+       "chord": "Am",
+       "text": "مرغ سحرخوان منی"
+      }
+     ]
+    },
+    {
+     "text": "آوازخوان شب‌شکن،  بار دگر  فریاد کن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "آوازخوان شب‌شکن، "
+      },
+      {
+       "chord": "B7",
+       "text": "بار دگر "
+      },
+      {
+       "chord": "Em",
+       "text": "فریاد کن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

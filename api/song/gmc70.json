@@ -1,0 +1,235 @@
+{
+ "slug": "gmc70",
+ "title": "پرواز",
+ "artist": "فرهان صادقی",
+ "titleEn": "Parvaz",
+ "artistEn": "Farhan Sadeghi",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Bbm",
+  "C#",
+  "Cm",
+  "Eb",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc70/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc70",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farhan-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc70.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "پرواز کن پرواز کن تا آسمان ... تا رویایی ترین رویای عاشقان، پرواز کن پرواز کن پرواز کن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "پرواز کن"
+      },
+      {
+       "chord": "Bbm",
+       "text": "پرواز کن تا آسمان ... تا رویایی ترین"
+      },
+      {
+       "chord": "Fm",
+       "text": "رویای"
+      },
+      {
+       "chord": "C#",
+       "text": "عاشقان،"
+      },
+      {
+       "chord": "Cm",
+       "text": "پرواز کن"
+      },
+      {
+       "chord": "Bbm",
+       "text": "پرواز کن"
+      },
+      {
+       "chord": "Fm",
+       "text": "پرواز کن"
+      }
+     ]
+    },
+    {
+     "text": "پرواز کن تا اوج رسیدن ها دیدن ها ... احساس خوبه از همه چیز رهیدن ها، پرواز کن پرواز کن پرواز کن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "پرواز کن"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تا اوج رسیدن ها دیدن ها ... احساس خوبه از همه چیز"
+      },
+      {
+       "chord": "Fm",
+       "text": "رهیدن"
+      },
+      {
+       "chord": "C#",
+       "text": "ها،"
+      },
+      {
+       "chord": "Cm",
+       "text": "پرواز کن"
+      },
+      {
+       "chord": "Bbm",
+       "text": "پرواز کن"
+      },
+      {
+       "chord": "Fm",
+       "text": "پرواز کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "رها شو رها شو رها شو ... به عشق آشنا آشنا شو",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "رها"
+      },
+      {
+       "chord": "Fm",
+       "text": "شو رها"
+      },
+      {
+       "chord": "C#",
+       "text": "شو"
+      },
+      {
+       "chord": "Cm",
+       "text": "رها شو ..."
+      },
+      {
+       "chord": "Bbm",
+       "text": "به عشق"
+      },
+      {
+       "chord": "C#",
+       "text": "آشنا"
+      },
+      {
+       "chord": "Cm",
+       "text": "آشنا"
+      },
+      {
+       "chord": "Fm",
+       "text": "شو"
+      }
+     ]
+    },
+    {
+     "text": "رها شو رها شو رها شو ... تو فارغ ز رنگ فنا شو",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "رها شو"
+      },
+      {
+       "chord": "Eb",
+       "text": "رها شو"
+      },
+      {
+       "chord": "C#",
+       "text": "رها شو ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "تو"
+      },
+      {
+       "chord": "C#",
+       "text": "فارغ ز رنگ"
+      },
+      {
+       "chord": "Cm",
+       "text": "فنا شو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "به آبی ترین بزم پرواز ... تو کوک کن ساز دل هم آواز",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "به آبی ترین"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بزم پرواز ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "تو کوک کن"
+      },
+      {
+       "chord": "C#",
+       "text": "ساز دل"
+      },
+      {
+       "chord": "Cm",
+       "text": "هم آواز"
+      }
+     ]
+    },
+    {
+     "text": "تو بال و پر عشق باش و ... دل انگیز ترین نبض هر نوا شو",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "تو بال و پر عشق"
+      },
+      {
+       "chord": "Bbm",
+       "text": "باش و ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "دل انگیز ترین نبض"
+      },
+      {
+       "chord": "C#",
+       "text": "هر نوا شو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «رها شو رها شو»",
+   "lines": [
+    {
+     "text": "رها شو رها شو …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "رها شو رها شو …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

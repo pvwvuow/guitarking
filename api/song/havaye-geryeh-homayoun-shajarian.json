@@ -1,0 +1,178 @@
+{
+ "slug": "havaye-geryeh-homayoun-shajarian",
+ "title": "هوای گریه",
+ "artist": "همایون شجریان",
+ "titleEn": "Havaye Geryeh",
+ "artistEn": "Homayoun Shajarian",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": 80,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "G#",
+  "A",
+  "F#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/havaye-geryeh-homayoun-shajarian/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/havaye-geryeh-homayoun-shajarian",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/homayoun-shajarian/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/havaye-geryeh-homayoun-shajarian.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "نه بسته‌ام به کس دل،  نه بسته کس  به من دل",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نه بسته‌ام به کس دل، "
+      },
+      {
+       "chord": "G#",
+       "text": "نه بسته کس "
+      },
+      {
+       "chord": "G#",
+       "text": "به من دل"
+      }
+     ]
+    },
+    {
+     "text": "چو تخته‌پاره بر موج،  رها، رها،  رها من",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "چو تخته‌پاره بر موج، "
+      },
+      {
+       "chord": "G#",
+       "text": "رها، رها، "
+      },
+      {
+       "chord": "F#m",
+       "text": "رها من"
+      }
+     ]
+    },
+    {
+     "text": "ز من هر  آن که او دور، چو دل به سینه نزدیک",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "ز من هر "
+      },
+      {
+       "chord": "C#m",
+       "text": "آن که او دور،"
+      },
+      {
+       "chord": "G#",
+       "text": "چو دل به سینه نزدیک"
+      }
+     ]
+    },
+    {
+     "text": "به من هر  آن که نزدیک، از او جدا، جدا من",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "به من هر "
+      },
+      {
+       "chord": "A",
+       "text": "آن که نزدیک، از"
+      },
+      {
+       "chord": "G#",
+       "text": "او جدا،"
+      },
+      {
+       "chord": "F#m",
+       "text": "جدا من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "نه چشم دل به  سویی، نه باده در سبویی",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "نه چشم دل به "
+      },
+      {
+       "chord": "G#",
+       "text": "سویی، نه باده در سبویی"
+      }
+     ]
+    },
+    {
+     "text": "که تر کنم گلویی، به  یاد آشنا من",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "که تر کنم گلویی، به "
+      },
+      {
+       "chord": "F#m",
+       "text": "یاد"
+      },
+      {
+       "chord": "A",
+       "text": "آشنا من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "ستاره‌ها نهفته در آسمان ابری",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "ستاره‌ها نهفته در آسمان ابری"
+      }
+     ]
+    },
+    {
+     "text": "دلم گرفته ای دوست،  هوای گریه با من",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دلم گرفته ای دوست، "
+      },
+      {
+       "chord": "F#m",
+       "text": "هوای گریه با من"
+      }
+     ]
+    },
+    {
+     "text": "هوای گریه با  من",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "هوای گریه با "
+      },
+      {
+       "chord": "A",
+       "text": "من"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

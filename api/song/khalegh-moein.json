@@ -1,0 +1,276 @@
+{
+ "slug": "khalegh-moein",
+ "title": "خالق",
+ "artist": "معین",
+ "titleEn": "Khalegh",
+ "artistEn": "Moein",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "G",
+  "Fm",
+  "Bb",
+  "Eb",
+  "Ab"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/khalegh-moein/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/khalegh-moein",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/moein/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/khalegh-moein.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "ای خالق هر قصه‌ی من  این من و این تو",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ای خالق هر قصه‌ی من "
+      },
+      {
+       "chord": "G",
+       "text": "این من و این تو"
+      }
+     ]
+    },
+    {
+     "text": "بر ساز دلم زخمه بزن  این من و این تو",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بر ساز دلم زخمه بزن "
+      },
+      {
+       "chord": "Cm",
+       "text": "این من و این تو"
+      }
+     ]
+    },
+    {
+     "text": "هر لحظه جدا از تو برام ماهی و سالی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "هر لحظه جدا از"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو برام"
+      },
+      {
+       "chord": "G",
+       "text": "ماهی و سالی"
+      }
+     ]
+    },
+    {
+     "text": "با هر نفسم داد می‌زنم  جای تو خالی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "با هر نفسم داد می‌زنم "
+      },
+      {
+       "chord": "Cm",
+       "text": "جای تو خالی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "منم عاشق ناز تو کشیدن",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "منم عاشق ناز تو کشیدن"
+      }
+     ]
+    },
+    {
+     "text": "به خاطر تو از همه بریدن تنها تو رو دیدن",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "به خاطر تو از"
+      },
+      {
+       "chord": "Bb",
+       "text": "همه بریدن"
+      },
+      {
+       "chord": "Cm",
+       "text": "تنها تو رو دیدن"
+      }
+     ]
+    },
+    {
+     "text": "منم عاشق انتظار کشیدن",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "منم عاشق انتظار کشیدن"
+      }
+     ]
+    },
+    {
+     "text": "صدای پاتو از کوچه شنیدن  تنها تو رو دیدن",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "صدای پاتو از کوچه شنیدن "
+      },
+      {
+       "chord": "Cm",
+       "text": "تنها تو رو دیدن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "تو اون ابر بلندی که دستات شفای شوره‌زاره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو اون ابر بلندی"
+      },
+      {
+       "chord": "Fm",
+       "text": "که دستات"
+      },
+      {
+       "chord": "Eb",
+       "text": "شفای شوره‌زاره"
+      }
+     ]
+    },
+    {
+     "text": "تو اون ساحل نوری که هر موج به تو سجده میاره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو اون ساحل نوری"
+      },
+      {
+       "chord": "Fm",
+       "text": "که هر موج به"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو سجده میاره"
+      }
+     ]
+    },
+    {
+     "text": "تو فصل سبز عشقی که هر گل بهارو از تو داره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو فصل سبز عشقی"
+      },
+      {
+       "chord": "Cm",
+       "text": "که هر گل"
+      },
+      {
+       "chord": "G",
+       "text": "بهارو از تو داره"
+      }
+     ]
+    },
+    {
+     "text": "اگه نوازش تو نباشه  گل گلخونه خاره",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اگه نوازش تو نباشه "
+      },
+      {
+       "chord": "Cm",
+       "text": "گل گلخونه خاره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "تو آخرین کلامی که شاعر  تو هر غزل میاره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو آخرین کلامی که شاعر "
+      },
+      {
+       "chord": "Eb",
+       "text": "تو هر غزل میاره"
+      }
+     ]
+    },
+    {
+     "text": "بدون تو خدا هم تو شعراش دیگه غزل نداره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بدون تو خدا هم"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو شعراش"
+      },
+      {
+       "chord": "Cm",
+       "text": "دیگه غزل نداره"
+      }
+     ]
+    },
+    {
+     "text": "بمون که شوکت عشق بمونه که قصه‌گوی عشقی",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بمون که شوکت عشق"
+      },
+      {
+       "chord": "Bb",
+       "text": "بمونه که"
+      },
+      {
+       "chord": "Cm",
+       "text": "قصه‌گوی عشقی"
+      }
+     ]
+    },
+    {
+     "text": "نگو که حرمت عشق شکسته  تو آبروی عشقی",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نگو که حرمت عشق شکسته "
+      },
+      {
+       "chord": "Cm",
+       "text": "تو آبروی عشقی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "slug": "iran-ey-saraye-omid-mohammad-reza-shajarian",
+ "title": "ایران ای سرای امید",
+ "artist": "محمدرضا شجریان",
+ "titleEn": "Iran Ey Saraye Omid",
+ "artistEn": "Mohammad Reza Shajarian",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 96,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "C",
+  "A"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/iran-ey-saraye-omid-mohammad-reza-shajarian/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/iran-ey-saraye-omid-mohammad-reza-shajarian",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammadreza-shajarian/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/iran-ey-saraye-omid-mohammad-reza-shajarian.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "ایران، ای  سرای امید",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ایران، ای "
+      },
+      {
+       "chord": "Bb",
+       "text": "سرای امید"
+      }
+     ]
+    },
+    {
+     "text": "بر بامت  سپیده دمید",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بر بامت "
+      },
+      {
+       "chord": "Dm",
+       "text": "سپیده دمید"
+      }
+     ]
+    },
+    {
+     "text": "بنگر کزین  ره پرخون",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بنگر کزین "
+      },
+      {
+       "chord": "Bb",
+       "text": "ره پرخون"
+      }
+     ]
+    },
+    {
+     "text": "خورشیدی  خجسته رسید",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "خورشیدی "
+      },
+      {
+       "chord": "A",
+       "text": "خجسته"
+      },
+      {
+       "chord": "Dm",
+       "text": "رسید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "اگرچه دل‌ها  پرخون است",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اگرچه دل‌ها "
+      },
+      {
+       "chord": "Bb",
+       "text": "پرخون است"
+      }
+     ]
+    },
+    {
+     "text": "شکوه شادی  افزون است",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "شکوه شادی "
+      },
+      {
+       "chord": "Dm",
+       "text": "افزون است"
+      }
+     ]
+    },
+    {
+     "text": "سپیده‌ی ما  گلگون است، وای گلگون است",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "سپیده‌ی ما "
+      },
+      {
+       "chord": "Dm",
+       "text": "گلگون است، وای گلگون است"
+      }
+     ]
+    },
+    {
+     "text": "که دست دشمن در  خون است",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "که دست دشمن در "
+      },
+      {
+       "chord": "A",
+       "text": "خون"
+      },
+      {
+       "chord": "Dm",
+       "text": "است"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "ای ایران،  غمت مرساد",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ای ایران، "
+      },
+      {
+       "chord": "Bb",
+       "text": "غمت مرساد"
+      }
+     ]
+    },
+    {
+     "text": "جاویدان  شکوه تو باد",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "جاویدان "
+      },
+      {
+       "chord": "Dm",
+       "text": "شکوه تو باد"
+      }
+     ]
+    },
+    {
+     "text": "راه ما، راه حق،  راه بهروزی است",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "راه ما، راه حق، "
+      },
+      {
+       "chord": "Bb",
+       "text": "راه بهروزی است"
+      }
+     ]
+    },
+    {
+     "text": "اتحاد، اتحاد،  رمز پیروزی است",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "اتحاد، اتحاد، "
+      },
+      {
+       "chord": "A",
+       "text": "رمز پیروزی"
+      },
+      {
+       "chord": "Dm",
+       "text": "است"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "صلح و آزادی  جاودانه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "صلح و آزادی "
+      },
+      {
+       "chord": "Bb",
+       "text": "جاودانه"
+      }
+     ]
+    },
+    {
+     "text": "در همه جهان  خوش باد",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "در همه جهان "
+      },
+      {
+       "chord": "Dm",
+       "text": "خوش باد"
+      }
+     ]
+    },
+    {
+     "text": "یادگار خون عاشقان،  ای بهار",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "یادگار خون عاشقان، "
+      },
+      {
+       "chord": "Dm",
+       "text": "ای بهار"
+      }
+     ]
+    },
+    {
+     "text": "ای بهار تازه جاودان  در این چمن شکفته باد",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "ای بهار تازه جاودان "
+      },
+      {
+       "chord": "C",
+       "text": "در این"
+      },
+      {
+       "chord": "A",
+       "text": "چمن شکفته"
+      },
+      {
+       "chord": "Dm",
+       "text": "باد"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

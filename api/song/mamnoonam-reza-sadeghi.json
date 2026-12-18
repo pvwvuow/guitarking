@@ -1,0 +1,270 @@
+{
+ "slug": "mamnoonam-reza-sadeghi",
+ "title": "ممنونم",
+ "artist": "رضا صادقی",
+ "titleEn": "Mamnoonam",
+ "artistEn": "Reza Sadeghi",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": 84,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Dm",
+  "E",
+  "F",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/mamnoonam-reza-sadeghi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/mamnoonam-reza-sadeghi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/mamnoonam-reza-sadeghi.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "بده دستاتو به  من تا باورم شه پیشمی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بده دستاتو به "
+      },
+      {
+       "chord": "Am",
+       "text": "من تا باورم شه پیشمی"
+      }
+     ]
+    },
+    {
+     "text": "می‌دونم خوب می‌دونی  تو تاروپود و ریشمی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "می‌دونم خوب می‌دونی "
+      },
+      {
+       "chord": "Dm",
+       "text": "تو تاروپود و"
+      },
+      {
+       "chord": "E",
+       "text": "ریشمی"
+      }
+     ]
+    },
+    {
+     "text": "تو که از  دنیا گذشتی واسه  یک خنده‌ی من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو که از "
+      },
+      {
+       "chord": "Am",
+       "text": "دنیا گذشتی واسه "
+      },
+      {
+       "chord": "Am",
+       "text": "یک خنده‌ی من"
+      }
+     ]
+    },
+    {
+     "text": "چرا من نگذرم  از یه پوست  و خون به اسم تن",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "چرا من نگذرم "
+      },
+      {
+       "chord": "F",
+       "text": "از یه پوست "
+      },
+      {
+       "chord": "F",
+       "text": "و خون به"
+      },
+      {
+       "chord": "E",
+       "text": "اسم تن"
+      }
+     ]
+    },
+    {
+     "text": "تو خیالمم نبود  دوباره عاشقی کنم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو خیالمم نبود "
+      },
+      {
+       "chord": "Dm",
+       "text": "دوباره عاشقی کنم"
+      }
+     ]
+    },
+    {
+     "text": "ممنونم اجازه دادی با  تو زندگی کنم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ممنونم اجازه دادی با "
+      },
+      {
+       "chord": "E",
+       "text": "تو زندگی کنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "می‌دونی با تو  پرم از شعر و ستاره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "می‌دونی با تو "
+      },
+      {
+       "chord": "Am",
+       "text": "پرم از شعر و ستاره"
+      }
+     ]
+    },
+    {
+     "text": "می‌دونی بی‌تو لحظه  حرمتی نداره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "می‌دونی بی‌تو لحظه "
+      },
+      {
+       "chord": "E",
+       "text": "حرمتی نداره"
+      }
+     ]
+    },
+    {
+     "text": "می‌دونی در تو  این خدا بوده",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "می‌دونی در تو "
+      },
+      {
+       "chord": "F",
+       "text": "این خدا بوده"
+      }
+     ]
+    },
+    {
+     "text": "که تونسته گل عشقو  بکاره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "که تونسته گل عشقو "
+      },
+      {
+       "chord": "Am",
+       "text": "بکاره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "وقتی حتی پیشمی  دلم برات تنگ می‌شه باز",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی حتی پیشمی "
+      },
+      {
+       "chord": "Am",
+       "text": "دلم برات تنگ می‌شه باز"
+      }
+     ]
+    },
+    {
+     "text": "عشق تو تو  لحظه‌ها حادثه‌ساز و قصه‌ساز",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "عشق تو تو "
+      },
+      {
+       "chord": "Dm",
+       "text": "لحظه‌ها حادثه‌ساز و"
+      },
+      {
+       "chord": "E",
+       "text": "قصه‌ساز"
+      }
+     ]
+    },
+    {
+     "text": "به جون خودت  که بی‌تو از  نفس هم سیر می‌شم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "به جون خودت "
+      },
+      {
+       "chord": "Am",
+       "text": "که بی‌تو از "
+      },
+      {
+       "chord": "Am",
+       "text": "نفس هم سیر می‌شم"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌دونم چی می‌شه، بدجوری  گوشه‌گیر می‌شم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "نمی‌دونم چی می‌شه، بدجوری "
+      },
+      {
+       "chord": "E",
+       "text": "گوشه‌گیر می‌شم"
+      }
+     ]
+    },
+    {
+     "text": "ممنونم که بچه‌بازی‌هامو طاقت می‌کنی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ممنونم که بچه‌بازی‌هامو طاقت می‌کنی"
+      }
+     ]
+    },
+    {
+     "text": "هرچقدر بد می‌شم اما تو  نجابت می‌کنی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "هرچقدر بد می‌شم اما تو "
+      },
+      {
+       "chord": "E",
+       "text": "نجابت می‌کنی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

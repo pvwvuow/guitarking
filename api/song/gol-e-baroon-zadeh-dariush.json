@@ -1,0 +1,380 @@
+{
+ "slug": "gol-e-baroon-zadeh-dariush",
+ "title": "گل بارون‌زده",
+ "artist": "داریوش",
+ "titleEn": "Gol E Baroon Zadeh",
+ "artistEn": "Dariush",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": 72,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "E",
+  "Dm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/gol-e-baroon-zadeh-dariush/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gol-e-baroon-zadeh-dariush",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/dariush/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gol-e-baroon-zadeh-dariush.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "گل بارون‌زده‌ی من،  گل یاس نازنینم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "گل بارون‌زده‌ی من، "
+      },
+      {
+       "chord": "E",
+       "text": "گل یاس نازنینم"
+      }
+     ]
+    },
+    {
+     "text": "می‌شکنم، پژمرده می‌شم،  نذار اشکاتو  ببینم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "می‌شکنم، پژمرده می‌شم، "
+      },
+      {
+       "chord": "E",
+       "text": "نذار اشکاتو "
+      },
+      {
+       "chord": "Am",
+       "text": "ببینم"
+      }
+     ]
+    },
+    {
+     "text": "تا همیشه تو رو داشتن،  داشتنت تمام دنیاست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تا همیشه تو رو داشتن، "
+      },
+      {
+       "chord": "Am",
+       "text": "داشتنت تمام دنیاست"
+      }
+     ]
+    },
+    {
+     "text": "از تو و اسم تو گفتن، بهترین همه‌ی  حرفاست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "از تو و اسم"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو گفتن،"
+      },
+      {
+       "chord": "E",
+       "text": "بهترین همه‌ی "
+      },
+      {
+       "chord": "Am",
+       "text": "حرفاست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "با تو، با تو اگه باشم، وحشت از مردن ندارم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "با تو، با تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "اگه باشم،"
+      },
+      {
+       "chord": "Am",
+       "text": "وحشت از مردن ندارم"
+      }
+     ]
+    },
+    {
+     "text": "لحظه‌هام پر می‌شه از تو،  وقت غم خوردن  ندارم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "لحظه‌هام پر می‌شه از تو، "
+      },
+      {
+       "chord": "E",
+       "text": "وقت غم خوردن "
+      },
+      {
+       "chord": "Am",
+       "text": "ندارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "ای غزلواره‌ی دلتنگ، که  همه تنت کلامه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ای غزلواره‌ی دلتنگ، که "
+      },
+      {
+       "chord": "E",
+       "text": "همه تنت کلامه"
+      }
+     ]
+    },
+    {
+     "text": "هنوزم با گل گونه‌ت،  شرم اولین  سلامه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "هنوزم با گل گونه‌ت، "
+      },
+      {
+       "chord": "E",
+       "text": "شرم اولین "
+      },
+      {
+       "chord": "Am",
+       "text": "سلامه"
+      }
+     ]
+    },
+    {
+     "text": "ای تو جاری توی شعرم،  مثل عشق و خون و حسرت",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "ای تو جاری توی شعرم، "
+      },
+      {
+       "chord": "Am",
+       "text": "مثل عشق و خون"
+      },
+      {
+       "chord": "Am",
+       "text": "و حسرت"
+      }
+     ]
+    },
+    {
+     "text": "دفتر شعر من از تو،  سبد خاطره‌هامه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دفتر شعر من از تو، "
+      },
+      {
+       "chord": "E",
+       "text": "سبد خاطره‌هامه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پل",
+   "lines": [
+    {
+     "text": "ای گل شکسته‌ساقه،  گل پرپر",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ای گل شکسته‌ساقه، "
+      },
+      {
+       "chord": "E",
+       "text": "گل پرپر"
+      }
+     ]
+    },
+    {
+     "text": "که به یاد هجرت  پرنده‌هایی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "که به یاد هجرت "
+      },
+      {
+       "chord": "E",
+       "text": "پرنده‌هایی"
+      }
+     ]
+    },
+    {
+     "text": "توی یأس مبهم چشمات  می‌بینم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "توی یأس مبهم چشمات "
+      },
+      {
+       "chord": "Am",
+       "text": "می‌بینم"
+      }
+     ]
+    },
+    {
+     "text": "که به فکر یه سفر به انتهایی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "که به فکر یه"
+      },
+      {
+       "chord": "Dm",
+       "text": "سفر به"
+      },
+      {
+       "chord": "E",
+       "text": "انتهایی"
+      }
+     ]
+    },
+    {
+     "text": "سر به زیر، دل‌شکسته،  نازنینم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سر به زیر، دل‌شکسته، "
+      },
+      {
+       "chord": "E",
+       "text": "نازنینم"
+      }
+     ]
+    },
+    {
+     "text": "اگه ساده‌ست واسه‌ی تو  گذشتن از من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اگه ساده‌ست واسه‌ی تو "
+      },
+      {
+       "chord": "E",
+       "text": "گذشتن از من"
+      }
+     ]
+    },
+    {
+     "text": "مرثیه سر کن  برای رفتن من",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "مرثیه سر کن "
+      },
+      {
+       "chord": "Am",
+       "text": "برای رفتن من"
+      }
+     ]
+    },
+    {
+     "text": "آخه مرگه واسه‌ی من از  تو گذشتن",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آخه مرگه واسه‌ی من از "
+      },
+      {
+       "chord": "E",
+       "text": "تو"
+      },
+      {
+       "chord": "Am",
+       "text": "گذشتن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند پایانی",
+   "lines": [
+    {
+     "text": "گل بارون‌زده‌ی من،  اگه دلتنگم و خسته",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "گل بارون‌زده‌ی من، "
+      },
+      {
+       "chord": "E",
+       "text": "اگه دلتنگم و خسته"
+      }
+     ]
+    },
+    {
+     "text": "اگه کوچیدن طوفان،  ساقه‌ی منم  شکسته",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اگه کوچیدن طوفان، "
+      },
+      {
+       "chord": "E",
+       "text": "ساقه‌ی منم "
+      },
+      {
+       "chord": "Am",
+       "text": "شکسته"
+      }
+     ]
+    },
+    {
+     "text": "می‌تونم خستگیاتو از  تن پاکت بگیرم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "می‌تونم خستگیاتو از "
+      },
+      {
+       "chord": "Am",
+       "text": "تن پاکت بگیرم"
+      }
+     ]
+    },
+    {
+     "text": "می‌تونم برای خوبیت،  واسه‌ی سادگیت  بمیرم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "می‌تونم برای خوبیت، "
+      },
+      {
+       "chord": "E",
+       "text": "واسه‌ی سادگیت "
+      },
+      {
+       "chord": "Am",
+       "text": "بمیرم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

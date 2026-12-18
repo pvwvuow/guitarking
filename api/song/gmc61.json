@@ -1,0 +1,208 @@
+{
+ "slug": "gmc61",
+ "title": "کور بودم",
+ "artist": "علی عبدالمالکی",
+ "titleEn": "Koor Boodam",
+ "artistEn": "Ali Abdolmaleki",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "C",
+  "G",
+  "Bm",
+  "Am"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc61/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc61",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-abdolmaleki/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc61.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو رو داشتم ولی تو خواب بودم کنارم بودی اما دور بودم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو رو داشتم"
+      },
+      {
+       "chord": "D",
+       "text": "ولی تو"
+      },
+      {
+       "chord": "C",
+       "text": "خواب بودم"
+      },
+      {
+       "chord": "D",
+       "text": "کنارم بودی"
+      },
+      {
+       "chord": "C",
+       "text": "اما دور"
+      },
+      {
+       "chord": "G",
+       "text": "بودم"
+      }
+     ]
+    },
+    {
+     "text": "نفهمیدم داری از دست میری تو رو میدیدم اما کور بودم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "نفهمیدم داری"
+      },
+      {
+       "chord": "Bm",
+       "text": "از دست"
+      },
+      {
+       "chord": "Am",
+       "text": "میری"
+      },
+      {
+       "chord": "G",
+       "text": "تو رو میدیدم"
+      },
+      {
+       "chord": "Am",
+       "text": "اما کور"
+      },
+      {
+       "chord": "Em",
+       "text": "بودم"
+      }
+     ]
+    },
+    {
+     "text": "نمیذاشتی بفهمم گریه هاتو نمیخواستی دلم آشوب باشه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "نمیذاشتی بفهمم"
+      },
+      {
+       "chord": "D",
+       "text": "گریه"
+      },
+      {
+       "chord": "C",
+       "text": "هاتو"
+      },
+      {
+       "chord": "D",
+       "text": "نمیخواستی دلم"
+      },
+      {
+       "chord": "C",
+       "text": "آشوب"
+      },
+      {
+       "chord": "G",
+       "text": "باشه"
+      }
+     ]
+    },
+    {
+     "text": "همه چیو خراب کردم میدونم تو میخواستی همه چی خوب باشه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "همه چیو خراب"
+      },
+      {
+       "chord": "Bm",
+       "text": "کردم"
+      },
+      {
+       "chord": "Am",
+       "text": "میدونم"
+      },
+      {
+       "chord": "G",
+       "text": "تو میخواستی همه چی"
+      },
+      {
+       "chord": "Am",
+       "text": "خوب"
+      },
+      {
+       "chord": "Em",
+       "text": "باشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "حواسم پرت دنیای خودم بود نمی دیدم چقدر بی تاب بودی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "حواسم پرت"
+      },
+      {
+       "chord": "Am",
+       "text": "دنیای خودم"
+      },
+      {
+       "chord": "Em",
+       "text": "بود"
+      },
+      {
+       "chord": "Am",
+       "text": "نمی دیدم چقدر"
+      },
+      {
+       "chord": "Em",
+       "text": "بی تاب بودی"
+      }
+     ]
+    },
+    {
+     "text": "تو رو داشتم ولی تو خواب بودم نفهمیدم چرا بی خواب بودی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو رو داشتم"
+      },
+      {
+       "chord": "D",
+       "text": "ولی تو"
+      },
+      {
+       "chord": "Am",
+       "text": "خواب بودم"
+      },
+      {
+       "chord": "G",
+       "text": "نفهمیدم چرا"
+      },
+      {
+       "chord": "Am",
+       "text": "بی خواب"
+      },
+      {
+       "chord": "Em",
+       "text": "بودی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

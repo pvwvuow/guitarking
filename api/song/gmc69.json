@@ -1,0 +1,224 @@
+{
+ "slug": "gmc69",
+ "title": "لبخندت",
+ "artist": "علیرضا ادیب",
+ "titleEn": "Labkhandat",
+ "artistEn": "Alireza Adib",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "D",
+  "A",
+  "G",
+  "Bm-A-G",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc69/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc69",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/alireza-adib/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc69.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چشمای تو دیدنی ترین حالت عشقه ... لبخند تو دلفریب ترین عادت عشقه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "چشمای تو دیدنی"
+      },
+      {
+       "chord": "Em",
+       "text": "ترین حالت عشقه ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "لبخند تو دلفریب"
+      },
+      {
+       "chord": "Em",
+       "text": "ترین عادت"
+      },
+      {
+       "chord": "Bm",
+       "text": "عشقه"
+      }
+     ]
+    },
+    {
+     "text": "تو پیچ و تاب موهای تو میرسم به دریا ... میرقصی و میرقصه به سازت همه دنیا",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو پیچ و تاب موهای تو"
+      },
+      {
+       "chord": "Em",
+       "text": "میرسم"
+      },
+      {
+       "chord": "D",
+       "text": "به"
+      },
+      {
+       "chord": "A",
+       "text": "دریا ..."
+      },
+      {
+       "chord": "G",
+       "text": "میرقصی و میرقصه"
+      },
+      {
+       "chord": "A",
+       "text": "به سازت"
+      },
+      {
+       "chord": "Bm",
+       "text": "همه دنیا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "عشق یعنی لبخندت دل منی که میره ... آرامش چشمات یه حس بی نظیره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "عشق یعنی"
+      },
+      {
+       "chord": "G",
+       "text": "لبخندت"
+      },
+      {
+       "chord": "Bm-A-G",
+       "text": "دل منی که میره ... آرامش"
+      },
+      {
+       "chord": "A",
+       "text": "چشمات"
+      },
+      {
+       "chord": "Bm-A-G",
+       "text": "یه حس بی نظیره"
+      }
+     ]
+    },
+    {
+     "text": "عشق یعنی همین حال خوش دلت کنارم ... یعنی دستتو بگیرم و تنهات نذارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "عشق یعنی"
+      },
+      {
+       "chord": "G",
+       "text": "همین حال خوش"
+      },
+      {
+       "chord": "Bm-A-G",
+       "text": "دلت کنارم ... یعنی"
+      },
+      {
+       "chord": "A",
+       "text": "دستتو"
+      },
+      {
+       "chord": "Bm-A-G",
+       "text": "بگیرم و تنهات نذارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "رگ خواب دلم دست توئه بمون کنارش ... میخندی غم و غصه میره رد کارش",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "رگ خواب دلم"
+      },
+      {
+       "chord": "Em",
+       "text": "دست توئه بمون کنارش ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "میخندی"
+      },
+      {
+       "chord": "Em",
+       "text": "غم و غصه"
+      },
+      {
+       "chord": "Bm",
+       "text": "میره رد کارش"
+      }
+     ]
+    },
+    {
+     "text": "وقتی که میخندی دلمو میکنی از جاش ... تورو دوس دارم تا ابد کنار من باش",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "وقتی که میخندی دلمو"
+      },
+      {
+       "chord": "Em",
+       "text": "میکنی"
+      },
+      {
+       "chord": "D",
+       "text": "از"
+      },
+      {
+       "chord": "A",
+       "text": "جاش ..."
+      },
+      {
+       "chord": "G",
+       "text": "تورو دوس دارم"
+      },
+      {
+       "chord": "A",
+       "text": "تا ابد کنار"
+      },
+      {
+       "chord": "Bm",
+       "text": "من باش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «عشق یعنی»",
+   "lines": [
+    {
+     "text": "عشق یعنی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "عشق یعنی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

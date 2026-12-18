@@ -1,0 +1,283 @@
+{
+ "slug": "khalij-e-fars-ebi",
+ "title": "خلیج فارس",
+ "artist": "ابی",
+ "titleEn": "Khalij E Fars",
+ "artistEn": "Ebi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": 84,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Ab",
+  "Bb",
+  "Fm",
+  "Gm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/khalij-e-fars-ebi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/khalij-e-fars-ebi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ebi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/khalij-e-fars-ebi.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "با هر نگاه  بر آسمان این خاک",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "با هر نگاه "
+      },
+      {
+       "chord": "Ab",
+       "text": "بر آسمان این خاک"
+      }
+     ]
+    },
+    {
+     "text": "هزار بوسه  می‌زنم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "هزار بوسه "
+      },
+      {
+       "chord": "Cm",
+       "text": "می‌زنم"
+      }
+     ]
+    },
+    {
+     "text": "نفسم را از رود سپید و آسمان خزر و",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نفسم را از رود"
+      },
+      {
+       "chord": "Cm",
+       "text": "سپید و"
+      },
+      {
+       "chord": "Ab",
+       "text": "آسمان خزر و "
+      }
+     ]
+    },
+    {
+     "text": "خلیج همیشگی فارس  می‌گیرم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "خلیج همیشگی فارس "
+      },
+      {
+       "chord": "Cm",
+       "text": "می‌گیرم"
+      }
+     ]
+    },
+    {
+     "text": "من نگاهم از تنب کوچک و بزرگ و",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من نگاهم از تنب"
+      },
+      {
+       "chord": "Fm",
+       "text": "کوچک و"
+      },
+      {
+       "chord": "Cm",
+       "text": "بزرگ و "
+      }
+     ]
+    },
+    {
+     "text": "ابوموسی  نور  می‌گیرد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "ابوموسی "
+      },
+      {
+       "chord": "Bb",
+       "text": "نور "
+      },
+      {
+       "chord": "Cm",
+       "text": "می‌گیرد"
+      }
+     ]
+    },
+    {
+     "text": "من عشقم را در  کوه گواتر",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من عشقم را در "
+      },
+      {
+       "chord": "Cm",
+       "text": "کوه گواتر"
+      }
+     ]
+    },
+    {
+     "text": "در سرخس و  خرمشهر",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "در سرخس و "
+      },
+      {
+       "chord": "Bb",
+       "text": "خرمشهر"
+      }
+     ]
+    },
+    {
+     "text": "به زبان مادری  فریاد خواهم  زد",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "به زبان مادری "
+      },
+      {
+       "chord": "Gm",
+       "text": "فریاد خواهم "
+      },
+      {
+       "chord": "Cm",
+       "text": "زد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (مصرع پایانی بند ۱ در اجرا تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "تفنگم در دست،  سرودم بر لب",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تفنگم در دست، "
+      },
+      {
+       "chord": "Ab",
+       "text": "سرودم بر لب"
+      }
+     ]
+    },
+    {
+     "text": "همه‌ی ایران را  می‌بوسم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "همه‌ی ایران را "
+      },
+      {
+       "chord": "Cm",
+       "text": "می‌بوسم"
+      }
+     ]
+    },
+    {
+     "text": "من خورشید هزارپاره‌ی  عشق را",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من خورشید هزارپاره‌ی "
+      },
+      {
+       "chord": "Cm",
+       "text": "عشق را"
+      }
+     ]
+    },
+    {
+     "text": "بر خاک وطن  می‌آویزم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "بر خاک وطن "
+      },
+      {
+       "chord": "Bb",
+       "text": "می‌آویزم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پایان",
+   "lines": [
+    {
+     "text": "ای وارثان پاکی من،  آخرین نگاهم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "ای وارثان پاکی من، "
+      },
+      {
+       "chord": "Cm",
+       "text": "آخرین نگاهم"
+      }
+     ]
+    },
+    {
+     "text": "بر آسمان آبی  این خاک و",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "بر آسمان آبی "
+      },
+      {
+       "chord": "Bb",
+       "text": "این خاک و "
+      }
+     ]
+    },
+    {
+     "text": "خلیج همیشگی  فارس",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "خلیج همیشگی "
+      },
+      {
+       "chord": "Gm",
+       "text": "فارس"
+      }
+     ]
+    },
+    {
+     "text": "فارس، فارس  خواهد  بود",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "فارس، فارس "
+      },
+      {
+       "chord": "Bb",
+       "text": "خواهد "
+      },
+      {
+       "chord": "Cm",
+       "text": "بود"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

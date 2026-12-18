@@ -1,0 +1,46 @@
+{
+ "slug": "gmc532",
+ "title": "اتاق خواب",
+ "artist": "حمید عسکری",
+ "titleEn": "Otaghe Khab",
+ "artistEn": "Hamid Askari",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "♪"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc532/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc532",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-askari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc532.svg",
+ "sections": [
+  {
+   "label": "نت و تب",
+   "lines": [
+    {
+     "text": "تب (سیم ۱): 2-4-4-4-4-2-4-2-0 | 4-4-0-2-6-4 | 2-4-4-4-4-2-4-2-0",
+     "segments": [
+      {
+       "chord": "♪",
+       "text": "تب (سیم ۱): 2-4-4-4-4-2-4-2-0 | 4-4-0-2-6-4 | 2-4-4-4-4-2-4-2-0"
+      }
+     ]
+    },
+    {
+     "text": "تب: 4-4-0-2-4 | 2 | 0-2-0-2-4 | 2-4-6-4",
+     "segments": [
+      {
+       "chord": "♪",
+       "text": "تب: 4-4-0-2-4 | 2 | 0-2-0-2-4 | 2-4-6-4"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

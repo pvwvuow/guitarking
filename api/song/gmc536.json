@@ -1,0 +1,307 @@
+{
+ "slug": "gmc536",
+ "title": "دلم از راه پره",
+ "artist": "امیر تاجیک",
+ "titleEn": "Delam Az Rah Pare",
+ "artistEn": "Amir Tajik",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "A#m",
+  "B",
+  "G#m",
+  "C#",
+  "D#m-C#",
+  "B-C#",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc536/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc536",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amir-tajik/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc536.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو دلت برای من هنوزم جا داری فکره دریاچه نباش تو که دریا داری",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تو دلت برای من"
+      },
+      {
+       "chord": "A#m",
+       "text": "هنوزم جا داری"
+      },
+      {
+       "chord": "D#m",
+       "text": "فکره دریاچه نباش"
+      },
+      {
+       "chord": "A#m",
+       "text": "تو که دریا داری"
+      }
+     ]
+    },
+    {
+     "text": "دستاتو ازم نگیر قصه رو به سر نیار من که همراه توام منو پشت سر نذار",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "دستاتو ازم نگیر"
+      },
+      {
+       "chord": "G#m",
+       "text": "قصه رو"
+      },
+      {
+       "chord": "C#",
+       "text": "به سر"
+      },
+      {
+       "chord": "G#m",
+       "text": "نیار"
+      },
+      {
+       "chord": "B",
+       "text": "من که همراه"
+      },
+      {
+       "chord": "G#m",
+       "text": "توام منو"
+      },
+      {
+       "chord": "B",
+       "text": "پشت سر"
+      },
+      {
+       "chord": "D#m-C#",
+       "text": "نذار"
+      }
+     ]
+    },
+    {
+     "text": "منو از خودت بدون گریه و زاری نکن دیگه آتیشم نزن مردم آزاری نکن",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "منو از خودت"
+      },
+      {
+       "chord": "B",
+       "text": "بدون گریه"
+      },
+      {
+       "chord": "D#m",
+       "text": "و زاری نکن"
+      },
+      {
+       "chord": "G#m",
+       "text": "دیگه"
+      },
+      {
+       "chord": "B",
+       "text": "آتیشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "نزن"
+      },
+      {
+       "chord": "C#",
+       "text": "مردم"
+      },
+      {
+       "chord": "A#m",
+       "text": "آزاری"
+      },
+      {
+       "chord": "D#m",
+       "text": "نکن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دلم از راه پره دلم از خونه پره",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دلم از راه پره"
+      },
+      {
+       "chord": "A#m",
+       "text": "دلم از خونه پره"
+      }
+     ]
+    },
+    {
+     "text": "دلم از مردم شهر دلم از هرکسی که جاتو می‌دونه پره",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "دلم از مردم شهر"
+      },
+      {
+       "chord": "G#m",
+       "text": "دلم از هرکسی"
+      },
+      {
+       "chord": "B",
+       "text": "که جاتو"
+      },
+      {
+       "chord": "C#",
+       "text": "می‌دونه"
+      },
+      {
+       "chord": "D#m",
+       "text": "پره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دارم از دست میرم دوریه طاقت سوز چشمامو بیشتر از این به در خونه ندوز",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "دارم از دست میرم"
+      },
+      {
+       "chord": "B",
+       "text": "دوریه طاقت"
+      },
+      {
+       "chord": "D#m",
+       "text": "سوز"
+      },
+      {
+       "chord": "G#m",
+       "text": "چشمامو بیشتر از این"
+      },
+      {
+       "chord": "C#",
+       "text": "به در"
+      },
+      {
+       "chord": "A#m",
+       "text": "خونه"
+      },
+      {
+       "chord": "D#m",
+       "text": "ندوز"
+      }
+     ]
+    },
+    {
+     "text": "قد تنهایی من کسی تنها نیست به پریشونی من توی این دنیا نیست",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "قد تنهایی"
+      },
+      {
+       "chord": "C#",
+       "text": "من کسی"
+      },
+      {
+       "chord": "A#m",
+       "text": "تنها"
+      },
+      {
+       "chord": "D#m",
+       "text": "نیست"
+      },
+      {
+       "chord": "G#m",
+       "text": "به پریشونی من"
+      },
+      {
+       "chord": "B",
+       "text": "توی این"
+      },
+      {
+       "chord": "B-C#",
+       "text": "دنیا"
+      },
+      {
+       "chord": "D#m",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "خط خطی کن عشق من رد پای رفتنو بیا یادم بره باز غم پرپر زدنو",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "خط خطی کن عشق من"
+      },
+      {
+       "chord": "B",
+       "text": "رد پای"
+      },
+      {
+       "chord": "D#m",
+       "text": "رفتنو"
+      },
+      {
+       "chord": "G#m",
+       "text": "بیا"
+      },
+      {
+       "chord": "B",
+       "text": "یادم بره"
+      },
+      {
+       "chord": "G#m",
+       "text": "باز"
+      },
+      {
+       "chord": "C#",
+       "text": "غم"
+      },
+      {
+       "chord": "A#m",
+       "text": "پرپر"
+      },
+      {
+       "chord": "D#m",
+       "text": "زدنو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «دلم از راه پره»",
+   "lines": [
+    {
+     "text": "دلم از راه پره …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "دلم از راه پره …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

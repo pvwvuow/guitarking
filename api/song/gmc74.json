@@ -1,0 +1,214 @@
+{
+ "slug": "gmc74",
+ "title": "از عشق بگو",
+ "artist": "رضا بهرام",
+ "titleEn": "Az Eshgh Begoo",
+ "artistEn": "Reza Bahram",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "D",
+  "E",
+  "Db-D",
+  "Bm",
+  "Db"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc74/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc74",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-bahram/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc74.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دلداده ی توام رویای هر شبی عاشق نمیشدم عاشق شدم ببین",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دلداده ی"
+      },
+      {
+       "chord": "D",
+       "text": "توام"
+      },
+      {
+       "chord": "F#m",
+       "text": "رویای"
+      },
+      {
+       "chord": "D",
+       "text": "هر شبی"
+      },
+      {
+       "chord": "E",
+       "text": "عاشق نمیشدم"
+      },
+      {
+       "chord": "D",
+       "text": "عاشق شدم ببین"
+      }
+     ]
+    },
+    {
+     "text": "رفتی از کنارم اما رفتنت پر از معما حیف گفتمت از عشق و باور گفتی از نگاه آخر حیف",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "رفتی از کنارم"
+      },
+      {
+       "chord": "E",
+       "text": "اما رفتنت پر از معما"
+      },
+      {
+       "chord": "D",
+       "text": "حیف"
+      },
+      {
+       "chord": "F#m",
+       "text": "گفتمت از عشق و باور"
+      },
+      {
+       "chord": "E",
+       "text": "گفتی از نگاه آخر"
+      },
+      {
+       "chord": "Db-D",
+       "text": "حیف"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "راحت از این دل مرو که جانم میرود هر کجا روانه شوم صدایت میزنم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "راحت از این دل مرو که"
+      },
+      {
+       "chord": "F#m",
+       "text": "جانم میرود"
+      },
+      {
+       "chord": "Bm",
+       "text": "هر کجا روانه شوم"
+      },
+      {
+       "chord": "F#m",
+       "text": "صدایت میزنم"
+      }
+     ]
+    },
+    {
+     "text": "جان من رها به سوی تو شد نگاه من اسیر موی تو شد",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "جان من"
+      },
+      {
+       "chord": "D",
+       "text": "رها به"
+      },
+      {
+       "chord": "Db",
+       "text": "سوی تو شد"
+      },
+      {
+       "chord": "Bm",
+       "text": "نگاه من"
+      },
+      {
+       "chord": "D",
+       "text": "اسیر"
+      },
+      {
+       "chord": "Db",
+       "text": "موی تو شد"
+      }
+     ]
+    },
+    {
+     "text": "دل به دریاها بزن از عشق بگو زیبای من به هر کجا روی کنار توام",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دل به دریاها بزن از عشق بگو"
+      },
+      {
+       "chord": "E",
+       "text": "زیبای من به هر کجا روی"
+      },
+      {
+       "chord": "F#m",
+       "text": "کنار توام"
+      }
+     ]
+    },
+    {
+     "text": "جان جانانم تویی زیبا تویی رویا تویی قسم به جان من قسم نرو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "جان جانانم تویی زیبا تویی رویا تویی"
+      },
+      {
+       "chord": "E",
+       "text": "قسم به جان من"
+      },
+      {
+       "chord": "F#m",
+       "text": "قسم نرو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "چشمات دار و ندارم بود دار و ندارم گو من دل بستم به آنکه دلدارم بود دلبر نازم گووووو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "چشمات دار و ندارم"
+      },
+      {
+       "chord": "E",
+       "text": "بود دار و ندارم"
+      },
+      {
+       "chord": "D",
+       "text": "گو"
+      },
+      {
+       "chord": "F#m",
+       "text": "من دل بستم به آنکه"
+      },
+      {
+       "chord": "E",
+       "text": "دلدارم بود دلبر نازم"
+      },
+      {
+       "chord": "Db-D",
+       "text": "گووووو"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

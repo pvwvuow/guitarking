@@ -1,0 +1,267 @@
+{
+ "slug": "mosafer-shahram-shabpareh",
+ "title": "مسافر",
+ "artist": "شهرام شب‌پره",
+ "titleEn": "Mosafer",
+ "artistEn": "Shahram Shabpareh",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Bb",
+  "Gm",
+  "A",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/mosafer-shahram-shabpareh/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/mosafer-shahram-shabpareh",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shahram-shabpareh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/mosafer-shahram-shabpareh.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "آهای آهای خبر خبر",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آهای آهای خبر خبر"
+      }
+     ]
+    },
+    {
+     "text": "داره میادش از سفر",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "داره میادش از سفر"
+      }
+     ]
+    },
+    {
+     "text": "اون که هزار هزار نفر",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اون که هزار هزار نفر"
+      }
+     ]
+    },
+    {
+     "text": "براش نشستن شب تا سحر",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "براش نشستن شب تا سحر"
+      }
+     ]
+    },
+    {
+     "text": "اون که تو جاده‌های عشق",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اون که تو جاده‌های عشق"
+      }
+     ]
+    },
+    {
+     "text": "هیچکی نداشت ازش خبر",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "هیچکی نداشت ازش خبر"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "اون که یه روزی بی‌خبر",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اون که یه روزی بی‌خبر"
+      }
+     ]
+    },
+    {
+     "text": "از پیش من رفته سفر",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "از پیش من رفته سفر"
+      }
+     ]
+    },
+    {
+     "text": "اون که تو جاده‌های عشق",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اون که تو جاده‌های عشق"
+      }
+     ]
+    },
+    {
+     "text": "هیچکی نداشت ازش خبر",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "هیچکی نداشت ازش خبر"
+      }
+     ]
+    },
+    {
+     "text": "خدا کنه دیر نکنه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "خدا کنه دیر نکنه"
+      }
+     ]
+    },
+    {
+     "text": "تو جاده‌ها گیر نکنه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تو جاده‌ها گیر نکنه"
+      }
+     ]
+    },
+    {
+     "text": "خدا کنه که زود بیاد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "خدا کنه که زود بیاد"
+      }
+     ]
+    },
+    {
+     "text": "از هر جا که هست و بود بیاد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "از هر جا که"
+      },
+      {
+       "chord": "Bb",
+       "text": "هست و بود بیاد"
+      }
+     ]
+    },
+    {
+     "text": "از راه مهر و عاطفه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "از راه مهر و عاطفه"
+      }
+     ]
+    },
+    {
+     "text": "با همه‌ی وجود بیاد",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "با همه‌ی وجود بیاد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "وقتی که می‌خنده اون لباش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "وقتی که می‌خنده اون لباش"
+      }
+     ]
+    },
+    {
+     "text": "وقتی می‌فته چشام تو چشاش",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "وقتی می‌فته چشام تو چشاش"
+      }
+     ]
+    },
+    {
+     "text": "صدای تاپ‌تاپ قلب من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "صدای تاپ‌تاپ قلب من"
+      }
+     ]
+    },
+    {
+     "text": "تند تند می‌شه هی یواش یواش",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "تند تند می‌شه هی"
+      },
+      {
+       "chord": "A",
+       "text": "یواش یواش"
+      }
+     ]
+    },
+    {
+     "text": "وقتی می‌فته نگام تو نگاش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "وقتی می‌فته نگام تو نگاش"
+      }
+     ]
+    },
+    {
+     "text": "وقتی می‌خوام باشم باهاش",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "وقتی می‌خوام باشم باهاش"
+      }
+     ]
+    },
+    {
+     "text": "می‌میرم و زنده می‌شم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "می‌میرم و زنده می‌شم"
+      }
+     ]
+    },
+    {
+     "text": "روزی هزار دفه براش",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "روزی هزار دفه براش"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

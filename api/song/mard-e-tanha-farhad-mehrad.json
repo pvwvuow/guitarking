@@ -1,0 +1,199 @@
+{
+ "slug": "mard-e-tanha-farhad-mehrad",
+ "title": "مرد تنها",
+ "artist": "فرهاد مهراد",
+ "titleEn": "Mard E Tanha",
+ "artistEn": "Farhad Mehrad",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 84,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "Gm",
+  "F",
+  "C",
+  "A7"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/mard-e-tanha-farhad-mehrad/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/mard-e-tanha-farhad-mehrad",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farhad-mehrad/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/mard-e-tanha-farhad-mehrad.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "با صدای بی‌صدا،  مثل یک کوه بلند",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "با صدای بی‌صدا، "
+      },
+      {
+       "chord": "Bb",
+       "text": "مثل یک کوه بلند"
+      }
+     ]
+    },
+    {
+     "text": "مثل یک خواب کوتاه، یه  مرد بود، یه مرد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "مثل یک خواب کوتاه، یه "
+      },
+      {
+       "chord": "Dm",
+       "text": "مرد بود، یه مرد"
+      }
+     ]
+    },
+    {
+     "text": "با دستای فقیر، با  چشمای محروم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "با دستای فقیر، با "
+      },
+      {
+       "chord": "Bb",
+       "text": "چشمای محروم"
+      }
+     ]
+    },
+    {
+     "text": "با پاهای خسته، یه  مرد بود، یه مرد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "با پاهای خسته، یه "
+      },
+      {
+       "chord": "Dm",
+       "text": "مرد بود، یه مرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "شب با تابوت سیاه  نشست توی چشماش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "شب با تابوت سیاه "
+      },
+      {
+       "chord": "Bb",
+       "text": "نشست توی چشماش"
+      }
+     ]
+    },
+    {
+     "text": "خاموش شد ستاره،  افتاد روی خاک",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خاموش شد ستاره، "
+      },
+      {
+       "chord": "Dm",
+       "text": "افتاد روی خاک"
+      }
+     ]
+    },
+    {
+     "text": "سایه‌اش هم نمی‌موند  هرگز پشت سرش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "سایه‌اش هم نمی‌موند "
+      },
+      {
+       "chord": "Bb",
+       "text": "هرگز پشت سرش"
+      }
+     ]
+    },
+    {
+     "text": "غمگین بود و خسته،  تنهای تنها",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "غمگین بود و خسته، "
+      },
+      {
+       "chord": "Dm",
+       "text": "تنهای تنها"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پل",
+   "lines": [
+    {
+     "text": "با لب‌های تشنه به  عکس یه چشمه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "با لب‌های تشنه به "
+      },
+      {
+       "chord": "C",
+       "text": "عکس یه چشمه"
+      }
+     ]
+    },
+    {
+     "text": "نرسید تا ببینه  قطره، قطره، قطره آب",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نرسید تا ببینه "
+      },
+      {
+       "chord": "A7",
+       "text": "قطره، قطره، قطره آب"
+      }
+     ]
+    },
+    {
+     "text": "در شب بی‌تپش،  این طرف، اون طرف",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "در شب بی‌تپش، "
+      },
+      {
+       "chord": "Bb",
+       "text": "این طرف، اون طرف"
+      }
+     ]
+    },
+    {
+     "text": "می‌افتاد تا بشنفه  صدا، صدای پا",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "می‌افتاد تا بشنفه "
+      },
+      {
+       "chord": "Dm",
+       "text": "صدا، صدای پا"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

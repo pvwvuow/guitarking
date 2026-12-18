@@ -1,0 +1,325 @@
+{
+ "slug": "khodahafez-andy",
+ "title": "خداحافظ",
+ "artist": "اندی",
+ "titleEn": "Khodahafez",
+ "artistEn": "Andy",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": 84,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "F#",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/khodahafez-andy/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/khodahafez-andy",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/andy/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/khodahafez-andy.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "اگر زندگیم شد  سراپا حدیثت",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اگر زندگیم شد "
+      },
+      {
+       "chord": "Em",
+       "text": "سراپا حدیثت"
+      }
+     ]
+    },
+    {
+     "text": "ترحم نمی‌خوام  تو چشمای خیست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "ترحم نمی‌خوام "
+      },
+      {
+       "chord": "F#",
+       "text": "تو چشمای خیست"
+      }
+     ]
+    },
+    {
+     "text": "تو و عشق خوبت  اگر قسمتم نیست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو و عشق خوبت "
+      },
+      {
+       "chord": "Em",
+       "text": "اگر قسمتم نیست"
+      }
+     ]
+    },
+    {
+     "text": "به زانو نیفتم که  این خصلتم  نیست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "به زانو نیفتم که "
+      },
+      {
+       "chord": "F#",
+       "text": "این خصلتم "
+      },
+      {
+       "chord": "Bm",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌خوام تو چشمام  بخونی احساسم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "نمی‌خوام تو چشمام "
+      },
+      {
+       "chord": "Em",
+       "text": "بخونی احساسم"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌خوام ببینی که در  التماسم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "نمی‌خوام ببینی که در "
+      },
+      {
+       "chord": "F#",
+       "text": "التماسم"
+      }
+     ]
+    },
+    {
+     "text": "اگر عاشق هستم  هنوز که هنوزه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اگر عاشق هستم "
+      },
+      {
+       "chord": "Em",
+       "text": "هنوز که هنوزه"
+      }
+     ]
+    },
+    {
+     "text": "می‌خوام دل تو  واسه‌ی من  بسوزه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "می‌خوام دل تو "
+      },
+      {
+       "chord": "F#",
+       "text": "واسه‌ی من "
+      },
+      {
+       "chord": "Bm",
+       "text": "بسوزه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "خداحافظ ای عشق،  خداحافظ ای گل",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خداحافظ ای عشق، "
+      },
+      {
+       "chord": "Bm",
+       "text": "خداحافظ ای گل"
+      }
+     ]
+    },
+    {
+     "text": "واسه‌ی دل شکستن  نداری  تحمل",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "واسه‌ی دل شکستن "
+      },
+      {
+       "chord": "F#",
+       "text": "نداری "
+      },
+      {
+       "chord": "Bm",
+       "text": "تحمل"
+      }
+     ]
+    },
+    {
+     "text": "خداحافظ ای عشق،  برو به سلامت",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خداحافظ ای عشق، "
+      },
+      {
+       "chord": "Bm",
+       "text": "برو به سلامت"
+      }
+     ]
+    },
+    {
+     "text": "مثل من به غصه  نداری تو  عادت",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "مثل من به غصه "
+      },
+      {
+       "chord": "F#",
+       "text": "نداری تو "
+      },
+      {
+       "chord": "Bm",
+       "text": "عادت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "من از تو نمی‌خوام  دلیل و بهونه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "من از تو نمی‌خوام "
+      },
+      {
+       "chord": "Em",
+       "text": "دلیل و بهونه"
+      }
+     ]
+    },
+    {
+     "text": "گناهی نداری،  همینه زمونه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "گناهی نداری، "
+      },
+      {
+       "chord": "F#",
+       "text": "همینه زمونه"
+      }
+     ]
+    },
+    {
+     "text": "تو نیستی به قلبم  جوابی بدهکار",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو نیستی به قلبم "
+      },
+      {
+       "chord": "Em",
+       "text": "جوابی بدهکار"
+      }
+     ]
+    },
+    {
+     "text": "منم که اسیرم،  تو نیستی  گرفتار",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "منم که اسیرم، "
+      },
+      {
+       "chord": "F#",
+       "text": "تو نیستی "
+      },
+      {
+       "chord": "Bm",
+       "text": "گرفتار"
+      }
+     ]
+    },
+    {
+     "text": "برو، موندنت رو به  اصرار نمی‌خوام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "برو، موندنت رو به "
+      },
+      {
+       "chord": "Em",
+       "text": "اصرار نمی‌خوام"
+      }
+     ]
+    },
+    {
+     "text": "نه هرگز من عشقو به  اجبار نمی‌خوام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "نه هرگز من عشقو به "
+      },
+      {
+       "chord": "F#",
+       "text": "اجبار نمی‌خوام"
+      }
+     ]
+    },
+    {
+     "text": "هنوزم عزیزم  دلت نازنینه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "هنوزم عزیزم "
+      },
+      {
+       "chord": "Em",
+       "text": "دلت نازنینه"
+      }
+     ]
+    },
+    {
+     "text": "دیگه نیستی عاشق،  حقیقت  همینه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دیگه نیستی عاشق، "
+      },
+      {
+       "chord": "F#",
+       "text": "حقیقت "
+      },
+      {
+       "chord": "Bm",
+       "text": "همینه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

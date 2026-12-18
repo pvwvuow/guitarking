@@ -1,0 +1,317 @@
+{
+ "slug": "gmc60",
+ "title": "باور من",
+ "artist": "محمد اسماعیلی و حسین تقی زاده",
+ "titleEn": "Bavar-e Man",
+ "artistEn": "Mohammad Esmaeili & Hossein Taghizadeh",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "C#",
+  "B",
+  "Bb",
+  "G#m",
+  "Bbm",
+  "B-Bbm-G#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc60/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc60",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-esmaeili-hossein-taghizadeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc60.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "اشکامو نمیبینی دردامو نمیگیری دستامو از گذشته پرم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "اشکامو نمیبینی"
+      },
+      {
+       "chord": "C#",
+       "text": "دردامو نمیگیری"
+      },
+      {
+       "chord": "B",
+       "text": "دستامو از"
+      },
+      {
+       "chord": "Bb",
+       "text": "گذشته پرم"
+      }
+     ]
+    },
+    {
+     "text": "تنهامو آسمونم قهر بامو نمیبینم فردامو تو نباشی گلم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "تنهامو آسمونم"
+      },
+      {
+       "chord": "C#",
+       "text": "قهر بامو"
+      },
+      {
+       "chord": "B",
+       "text": "نمیبینم فردامو"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو نباشی گلم"
+      }
+     ]
+    },
+    {
+     "text": "آرومم کن هنوزم داغونم بی تو زیر بارونم چرا خالیه جات",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "آرومم کن هنوزم"
+      },
+      {
+       "chord": "C#",
+       "text": "داغونم بی تو"
+      },
+      {
+       "chord": "B",
+       "text": "زیر بارونم چرا"
+      },
+      {
+       "chord": "Bb",
+       "text": "خالیه جات"
+      }
+     ]
+    },
+    {
+     "text": "آشوبم تویی دور اما خوبم نباشی مغلوبم پیش خاطره هام",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "آشوبم تویی دور"
+      },
+      {
+       "chord": "C#",
+       "text": "اما خوبم نباشی"
+      },
+      {
+       "chord": "B",
+       "text": "مغلوبم پیش"
+      },
+      {
+       "chord": "Bb",
+       "text": "خاطره هام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من به هوای چشات همه خاطراتو دنبال تو میگردم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "من به هوای"
+      },
+      {
+       "chord": "G#m",
+       "text": "چشات همه"
+      },
+      {
+       "chord": "C#",
+       "text": "خاطراتو دنبال"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تو میگردم"
+      }
+     ]
+    },
+    {
+     "text": "نفسامو بعد از نگاه تو گم کردم تویی مرهم زخم شبای پر از دردم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "نفسامو بعد از"
+      },
+      {
+       "chord": "B-Bbm-G#m",
+       "text": "نگاه تو"
+      },
+      {
+       "chord": "C#",
+       "text": "گم کردم"
+      },
+      {
+       "chord": "G#m",
+       "text": "تویی مرهم"
+      },
+      {
+       "chord": "D#m",
+       "text": "زخم شبای پر از دردم"
+      }
+     ]
+    },
+    {
+     "text": "تو باور من بیا آرزوی هر لحظه و ثانیه هام",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تو باور من"
+      },
+      {
+       "chord": "G#m",
+       "text": "بیا آرزوی"
+      },
+      {
+       "chord": "C#",
+       "text": "هر لحظه و"
+      },
+      {
+       "chord": "Bbm",
+       "text": "ثانیه هام"
+      }
+     ]
+    },
+    {
+     "text": "بیا معنی هر نفس از همه خاطره هام",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "بیا معنی هر"
+      },
+      {
+       "chord": "B",
+       "text": "نفس از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "همه"
+      },
+      {
+       "chord": "G#m",
+       "text": "خاطره هام"
+      }
+     ]
+    },
+    {
+     "text": "بیا واسه همیشه توو تک تک قافیه هام",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "بیا واسه همیشه"
+      },
+      {
+       "chord": "G#m",
+       "text": "توو تک تک"
+      },
+      {
+       "chord": "D#m",
+       "text": "قافیه هام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دیوونتم نرو دیگه نمیتونم بگو واسه تو میمونم تا همیشه برام",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دیوونتم نرو دیگه"
+      },
+      {
+       "chord": "C#",
+       "text": "نمیتونم بگو"
+      },
+      {
+       "chord": "B",
+       "text": "واسه تو میمونم"
+      },
+      {
+       "chord": "Bb",
+       "text": "تا همیشه برام"
+      }
+     ]
+    },
+    {
+     "text": "میخونم این ترانه رو میدونم میری تنها میمونم پای قول و قرار",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "میخونم این ترانه رو"
+      },
+      {
+       "chord": "C#",
+       "text": "میدونم میری"
+      },
+      {
+       "chord": "B",
+       "text": "تنها میمونم"
+      },
+      {
+       "chord": "Bb",
+       "text": "پای قول و قرار"
+      }
+     ]
+    },
+    {
+     "text": "ممنونتم من عذابمو مدیونم به نگاه تو ممنوعم به ی جرعه نگاه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "ممنونتم من عذابمو"
+      },
+      {
+       "chord": "C#",
+       "text": "مدیونم به نگاه تو"
+      },
+      {
+       "chord": "B",
+       "text": "ممنوعم به ی"
+      },
+      {
+       "chord": "Bb",
+       "text": "جرعه نگاه"
+      }
+     ]
+    },
+    {
+     "text": "این خونه تو نباشی ی زندونه که میگیره همش بهونه دل من به فدات",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "این خونه تو نباشی ی زندونه"
+      },
+      {
+       "chord": "C#",
+       "text": "که میگیره همش"
+      },
+      {
+       "chord": "B",
+       "text": "بهونه دل من"
+      },
+      {
+       "chord": "Bb",
+       "text": "به فدات"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

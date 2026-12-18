@@ -1,0 +1,203 @@
+{
+ "slug": "janam-bash-aron-afshar",
+ "title": "جانم باش",
+ "artist": "آرون افشار",
+ "titleEn": "Janam Bash",
+ "artistEn": "Aron Afshar",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": 110,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "C#m",
+  "B",
+  "A",
+  "E",
+  "G#"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/janam-bash-aron-afshar/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/janam-bash-aron-afshar",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/aron-afshar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/janam-bash-aron-afshar.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "جانم باش،  نوش‌دارو بعد مرگ",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "جانم باش، "
+      },
+      {
+       "chord": "C#m",
+       "text": "نوش‌دارو بعد مرگ"
+      }
+     ]
+    },
+    {
+     "text": "فایده نداره،  جانم باش",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "فایده نداره، "
+      },
+      {
+       "chord": "F#m",
+       "text": "جانم باش"
+      }
+     ]
+    },
+    {
+     "text": "رخ نمایان کن و  این ماه شب",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "رخ نمایان کن و "
+      },
+      {
+       "chord": "E",
+       "text": "این ماه شب"
+      }
+     ]
+    },
+    {
+     "text": "تابانم باش،  جانم باش",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "تابانم باش، "
+      },
+      {
+       "chord": "F#m",
+       "text": "جانم باش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "داد از دل،  بی‌قرارت شدم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "داد از دل، "
+      },
+      {
+       "chord": "C#m",
+       "text": "بی‌قرارت شدم"
+      }
+     ]
+    },
+    {
+     "text": "ای فریاد از دل",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "ای فریاد از دل"
+      }
+     ]
+    },
+    {
+     "text": "صبر من رفته دگر  بر باد از دل",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "صبر من رفته دگر "
+      },
+      {
+       "chord": "C#m",
+       "text": "بر باد از دل"
+      }
+     ]
+    },
+    {
+     "text": "داد از دل،  داد از دل",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "داد از دل، "
+      },
+      {
+       "chord": "F#m",
+       "text": "داد از دل"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "دیوانه و دیوانه و  دیوانه و مستم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دیوانه و دیوانه و "
+      },
+      {
+       "chord": "F#m",
+       "text": "دیوانه و مستم"
+      }
+     ]
+    },
+    {
+     "text": "غیر از تو و  غیر از تو کسی را نپرستم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "غیر از تو و "
+      },
+      {
+       "chord": "B",
+       "text": "غیر از تو"
+      },
+      {
+       "chord": "E",
+       "text": "کسی را نپرستم"
+      }
+     ]
+    },
+    {
+     "text": "دل دست تو و  مست تو و بسته به جانم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "دل دست تو و "
+      },
+      {
+       "chord": "A",
+       "text": "مست تو و"
+      },
+      {
+       "chord": "C#m",
+       "text": "بسته به جانم"
+      }
+     ]
+    },
+    {
+     "text": "از عشقت  حیرانم",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "از عشقت "
+      },
+      {
+       "chord": "F#m",
+       "text": "حیرانم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

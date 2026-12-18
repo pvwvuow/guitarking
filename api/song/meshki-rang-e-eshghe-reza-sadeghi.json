@@ -1,0 +1,239 @@
+{
+ "slug": "meshki-rang-e-eshghe-reza-sadeghi",
+ "title": "مشکی رنگ عشقه",
+ "artist": "رضا صادقی",
+ "titleEn": "Meshki Rang E Eshghe",
+ "artistEn": "Reza Sadeghi",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 92,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "C",
+  "B7",
+  "D"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/meshki-rang-e-eshghe-reza-sadeghi/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/meshki-rang-e-eshghe-reza-sadeghi",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/meshki-rang-e-eshghe-reza-sadeghi.svg",
+ "sections": [
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "مشکی رنگ عشقه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "مشکی رنگ عشقه"
+      }
+     ]
+    },
+    {
+     "text": "مثل رنگ چشای مهربونه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مثل رنگ چشای مهربونه"
+      }
+     ]
+    },
+    {
+     "text": "مشکی رنگ عشقه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "مشکی رنگ عشقه"
+      }
+     ]
+    },
+    {
+     "text": "مثل شبای قلب  آسمونه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مثل شبای قلب "
+      },
+      {
+       "chord": "B7",
+       "text": "آسمونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "کی می‌گه رنگ  غم سیاهه، رنگ خوش سپیدی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "کی می‌گه رنگ "
+      },
+      {
+       "chord": "Em",
+       "text": "غم سیاهه، رنگ خوش سپیدی"
+      }
+     ]
+    },
+    {
+     "text": "کی می‌گه آبیه رنگ صداقت،  مشکیه رنگ پلیدی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "کی می‌گه آبیه رنگ صداقت، "
+      },
+      {
+       "chord": "Em",
+       "text": "مشکیه رنگ پلیدی"
+      }
+     ]
+    },
+    {
+     "text": "چرا یه عده‌ای مشکی رو  رنگ غم می‌دونن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "چرا یه عده‌ای مشکی رو "
+      },
+      {
+       "chord": "D",
+       "text": "رنگ غم می‌دونن"
+      }
+     ]
+    },
+    {
+     "text": "مگه رنگ پر پرستوی عشقو  ندیدن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مگه رنگ پر پرستوی عشقو "
+      },
+      {
+       "chord": "B7",
+       "text": "ندیدن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "ستاره با قشنگیاش  تو رنگ شب قشنگه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ستاره با قشنگیاش "
+      },
+      {
+       "chord": "Em",
+       "text": "تو رنگ شب قشنگه"
+      }
+     ]
+    },
+    {
+     "text": "تموم رنگای دنیا دو رنگن،  مشکی تا ابد یه رنگه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تموم رنگای دنیا دو رنگن، "
+      },
+      {
+       "chord": "Em",
+       "text": "مشکی تا ابد یه رنگه"
+      }
+     ]
+    },
+    {
+     "text": "واسه نوشتن یه‌رنگی دفتر عاشق",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "واسه نوشتن یه‌رنگی دفتر عاشق"
+      }
+     ]
+    },
+    {
+     "text": "خط یه‌رنگ و بی‌دغدغه‌ی  مشکی قشنگه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "خط یه‌رنگ و بی‌دغدغه‌ی "
+      },
+      {
+       "chord": "Em",
+       "text": "مشکی قشنگه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "من تو رنگ  موهای سیاه نازنینم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من تو رنگ "
+      },
+      {
+       "chord": "Em",
+       "text": "موهای سیاه نازنینم"
+      }
+     ]
+    },
+    {
+     "text": "چیزی به جز  یه‌رنگی و صفای دل ندیدم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چیزی به جز "
+      },
+      {
+       "chord": "Am",
+       "text": "یه‌رنگی و صفای دل"
+      },
+      {
+       "chord": "Em",
+       "text": "ندیدم"
+      }
+     ]
+    },
+    {
+     "text": "از زبون عاشقای بیدار شبونه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "از زبون عاشقای بیدار شبونه"
+      }
+     ]
+    },
+    {
+     "text": "هیچ پلیدی از سیاهی شب  نشنیدم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "هیچ پلیدی از سیاهی شب "
+      },
+      {
+       "chord": "B7",
+       "text": "نشنیدم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

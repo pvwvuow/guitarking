@@ -1,0 +1,277 @@
+{
+ "slug": "gol-e-pooneh-sattar",
+ "title": "گل پونه",
+ "artist": "ستار",
+ "titleEn": "Gol E Pooneh",
+ "artistEn": "Sattar",
+ "key": "Db",
+ "originalKey": "Db",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "Ab",
+  "Db",
+  "Ebm",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/gol-e-pooneh-sattar/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gol-e-pooneh-sattar",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sattar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gol-e-pooneh-sattar.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "گل پونه گل پونه دلم از زندگی خونه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "گل پونه گل پونه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دلم از زندگی خونه"
+      }
+     ]
+    },
+    {
+     "text": "تو این دنیای وارونه  برام هر گوشه زندونه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "تو این دنیای وارونه "
+      },
+      {
+       "chord": "Db",
+       "text": "برام هر گوشه زندونه"
+      }
+     ]
+    },
+    {
+     "text": "برای هستی و ساقی نمونده حرمتی باقی",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "برای هستی و ساقی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "نمونده حرمتی باقی"
+      }
+     ]
+    },
+    {
+     "text": "تو هر کوچه برای عشق  مهیا مونده شلاقی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تو هر کوچه برای عشق "
+      },
+      {
+       "chord": "F",
+       "text": "مهیا مونده شلاقی"
+      }
+     ]
+    },
+    {
+     "text": "افسوس افسوس افسوس",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "افسوس افسوس افسوس"
+      }
+     ]
+    },
+    {
+     "text": "کسی جز تو نمی‌دونه چقدر خوابم پریشونه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "کسی جز تو نمی‌دونه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چقدر خوابم پریشونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "صفوف عاشقان پیوسته پیوسته",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "صفوف عاشقان پیوسته پیوسته"
+      }
+     ]
+    },
+    {
+     "text": "ز مسلخ می‌روند  آهسته آهسته",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "ز مسلخ می‌روند "
+      },
+      {
+       "chord": "F",
+       "text": "آهسته آهسته"
+      }
+     ]
+    },
+    {
+     "text": "همش اعدام گل‌ها پای گلدسته",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "همش اعدام گل‌ها پای گلدسته"
+      }
+     ]
+    },
+    {
+     "text": "کبوترها همه از  گنبدها خسته",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "کبوترها همه از "
+      },
+      {
+       "chord": "F",
+       "text": "گنبدها خسته"
+      }
+     ]
+    },
+    {
+     "text": "تو این دنیای ویرونه نه گل مونده نه گلخونه",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "تو این دنیای ویرونه"
+      },
+      {
+       "chord": "Db",
+       "text": "نه گل مونده نه"
+      },
+      {
+       "chord": "Db",
+       "text": "گلخونه"
+      }
+     ]
+    },
+    {
+     "text": "سر دیوار هر خونه  فقط جغده که می‌خونه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "سر دیوار هر خونه "
+      },
+      {
+       "chord": "Bbm",
+       "text": "فقط جغده که می‌خونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "گل پونه مگه دنیای ما خوابه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "گل پونه مگه دنیای"
+      },
+      {
+       "chord": "Bbm",
+       "text": "ما خوابه"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌بینی مگه  چشم خدا خوابه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "نمی‌بینی مگه "
+      },
+      {
+       "chord": "Db",
+       "text": "چشم خدا خوابه"
+      }
+     ]
+    },
+    {
+     "text": "که با اسمش یکی از گرد راه اومد",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "که با اسمش یکی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "از گرد راه اومد"
+      }
+     ]
+    },
+    {
+     "text": "خدا رو یاد کرد و  عشقو گردن زد",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "خدا رو یاد کرد و "
+      },
+      {
+       "chord": "F",
+       "text": "عشقو گردن زد"
+      }
+     ]
+    },
+    {
+     "text": "گل پونه گل پونه اگه امروز دلم خونه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "گل پونه گل پونه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "اگه امروز دلم خونه"
+      }
+     ]
+    },
+    {
+     "text": "امیدم زنده می‌مونه که  دنیا رو بلرزونه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "امیدم زنده می‌مونه که "
+      },
+      {
+       "chord": "Db",
+       "text": "دنیا رو بلرزونه"
+      }
+     ]
+    },
+    {
+     "text": "فردا فردا فردا",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "فردا فردا فردا"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

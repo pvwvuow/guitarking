@@ -1,0 +1,158 @@
+{
+ "slug": "mard-e-tanha-ye-shab-habib",
+ "title": "مرد تنهای شب",
+ "artist": "حبیب",
+ "titleEn": "Mard E Tanha Ye Shab",
+ "artistEn": "Habib",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 82,
+ "genre": "راک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "C",
+  "G"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/mard-e-tanha-ye-shab-habib/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/mard-e-tanha-ye-shab-habib",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/habib/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/mard-e-tanha-ye-shab-habib.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "من مرد تنهای شبم،  مهر خموشی بر لبم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من مرد تنهای شبم، "
+      },
+      {
+       "chord": "D",
+       "text": "مهر خموشی بر لبم"
+      }
+     ]
+    },
+    {
+     "text": "تنها و غمگین رفته‌ام،  دل از همه گسسته‌ام",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تنها و غمگین رفته‌ام، "
+      },
+      {
+       "chord": "G",
+       "text": "دل از همه گسسته‌ام"
+      }
+     ]
+    },
+    {
+     "text": "تنهای تنها،  غمگین و رسوا",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تنهای تنها، "
+      },
+      {
+       "chord": "D",
+       "text": "غمگین و رسوا"
+      }
+     ]
+    },
+    {
+     "text": "تنها و بی‌فردا  منم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تنها و بی‌فردا "
+      },
+      {
+       "chord": "Em",
+       "text": "منم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "من مرد تنهای شبم،  صد قصه مانده بر لبم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من مرد تنهای شبم، "
+      },
+      {
+       "chord": "D",
+       "text": "صد قصه مانده بر لبم"
+      }
+     ]
+    },
+    {
+     "text": "از شهر تو من رفته‌ام،  کوله‌بارم را بسته‌ام",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "از شهر تو من رفته‌ام، "
+      },
+      {
+       "chord": "G",
+       "text": "کوله‌بارم را بسته‌ام"
+      }
+     ]
+    },
+    {
+     "text": "بی‌فکر فردا، با  خود و تنها",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بی‌فکر فردا، با "
+      },
+      {
+       "chord": "D",
+       "text": "خود و تنها"
+      }
+     ]
+    },
+    {
+     "text": "عابر این شب‌ها  منم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "عابر این شب‌ها "
+      },
+      {
+       "chord": "Em",
+       "text": "منم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار بندها",
+   "lines": [
+    {
+     "text": "من مرد تنهای شبم،  مهر خموشی بر لبم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من مرد تنهای شبم، "
+      },
+      {
+       "chord": "D",
+       "text": "مهر خموشی بر لبم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

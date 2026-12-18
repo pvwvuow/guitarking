@@ -1,0 +1,178 @@
+{
+ "slug": "gonjeshkak-e-ashi-mashi-farhad-mehrad",
+ "title": "گنجشکک اشی‌مشی",
+ "artist": "فرهاد مهراد",
+ "titleEn": "Gonjeshkak E Ashi Mashi",
+ "artistEn": "Farhad Mehrad",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": 96,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G",
+  "A",
+  "Bm",
+  "F#"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/gonjeshkak-e-ashi-mashi-farhad-mehrad/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gonjeshkak-e-ashi-mashi-farhad-mehrad",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/farhad-mehrad/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gonjeshkak-e-ashi-mashi-farhad-mehrad.svg",
+ "sections": [
+  {
+   "label": "بند (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "گنجشکک اشی‌مشی،  لب بوم ما  مشین",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "گنجشکک اشی‌مشی، "
+      },
+      {
+       "chord": "A",
+       "text": "لب بوم ما "
+      },
+      {
+       "chord": "Bm",
+       "text": "مشین"
+      }
+     ]
+    },
+    {
+     "text": "بارون میاد خیس می‌شی،  برف میاد  گوله می‌شی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "بارون میاد خیس می‌شی، "
+      },
+      {
+       "chord": "A",
+       "text": "برف میاد "
+      },
+      {
+       "chord": "G",
+       "text": "گوله می‌شی"
+      }
+     ]
+    },
+    {
+     "text": "می‌افتی تو حوض  نقاشی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "می‌افتی تو حوض "
+      },
+      {
+       "chord": "F#",
+       "text": "نقاشی"
+      }
+     ]
+    },
+    {
+     "text": "خیس می‌شی، گوله می‌شی،  می‌افتی تو  حوض  نقاشی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "خیس می‌شی، گوله می‌شی، "
+      },
+      {
+       "chord": "G",
+       "text": "می‌افتی تو "
+      },
+      {
+       "chord": "A",
+       "text": "حوض "
+      },
+      {
+       "chord": "Bm",
+       "text": "نقاشی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پرسش و پاسخ",
+   "lines": [
+    {
+     "text": "کی می‌گیره؟  فراش‌باشی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "کی می‌گیره؟ "
+      },
+      {
+       "chord": "Bm",
+       "text": "فراش‌باشی"
+      }
+     ]
+    },
+    {
+     "text": "کی می‌کشه؟  قصاب‌باشی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "کی می‌کشه؟ "
+      },
+      {
+       "chord": "Bm",
+       "text": "قصاب‌باشی"
+      }
+     ]
+    },
+    {
+     "text": "کی می‌پزه؟  آشپزباشی",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "کی می‌پزه؟ "
+      },
+      {
+       "chord": "G",
+       "text": "آشپزباشی"
+      }
+     ]
+    },
+    {
+     "text": "کی می‌خوره؟  حاکم‌باشی",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "کی می‌خوره؟ "
+      },
+      {
+       "chord": "G",
+       "text": "حاکم‌باشی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار بند",
+   "lines": [
+    {
+     "text": "گنجشکک اشی‌مشی،  لب بوم ما  مشین",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "گنجشکک اشی‌مشی، "
+      },
+      {
+       "chord": "A",
+       "text": "لب بوم ما "
+      },
+      {
+       "chord": "Bm",
+       "text": "مشین"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

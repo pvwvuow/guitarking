@@ -1,0 +1,151 @@
+{
+ "slug": "gmc81",
+ "title": "Belalım",
+ "artist": "Mahsun Kırmızıgül",
+ "titleEn": "Belalım",
+ "artistEn": "Mahsun Kırmızıgül",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "C",
+  "",
+  "D",
+  "Bm",
+  "C-D"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc81/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc81",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mahsun-kirmizigul/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc81.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "Yine hasretle bir güne / Giriyorum hayalinle",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "Yine hasretle bir güne /"
+      },
+      {
+       "chord": "C",
+       "text": "Giriyorum hayalinle"
+      }
+     ]
+    },
+    {
+     "text": "Aklımdan çıkmıyorsun / Belalım",
+     "segments": [
+      {
+       "chord": "",
+       "text": "Aklımdan çıkmıyorsun /"
+      },
+      {
+       "chord": "D",
+       "text": "Belalım"
+      }
+     ]
+    },
+    {
+     "text": "Sensiz geçen akşamlarda / Mutlu musun oralarda",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "Sensiz geçen akşamlarda /"
+      },
+      {
+       "chord": "C",
+       "text": "Mutlu musun oralarda"
+      }
+     ]
+    },
+    {
+     "text": "Yine başım belalarda / Belalım",
+     "segments": [
+      {
+       "chord": "",
+       "text": "Yine başım belalarda /"
+      },
+      {
+       "chord": "Bm",
+       "text": "Belalım"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "Belalım yaban çiçeğim / Belalım aşkım gerçeğim",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "Belalım yaban çiçeğim /"
+      },
+      {
+       "chord": "D",
+       "text": "Belalım aşkım gerçeğim"
+      }
+     ]
+    },
+    {
+     "text": "Belalım tek sevdiceğim / Belalım ah yaralım",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "Belalım tek sevdiceğim /"
+      },
+      {
+       "chord": "Bm",
+       "text": "Belalım ah"
+      },
+      {
+       "chord": "C-D",
+       "text": "yaralım"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "Sevdiğim dert ortağımsın / Hazanımsın baharımsın",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "Sevdiğim dert ortağımsın /"
+      },
+      {
+       "chord": "C",
+       "text": "Hazanımsın baharımsın"
+      }
+     ]
+    },
+    {
+     "text": "Sen benim tek varlığımsın",
+     "segments": [
+      {
+       "chord": "",
+       "text": "Sen benim tek"
+      },
+      {
+       "chord": "D",
+       "text": "varlığımsın"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

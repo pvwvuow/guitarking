@@ -1,0 +1,198 @@
+{
+ "slug": "hamsafar-sattar",
+ "title": "همسفر",
+ "artist": "ستار",
+ "titleEn": "Hamsafar",
+ "artistEn": "Sattar",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Dm",
+  "Bb",
+  "C",
+  "A"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/hamsafar-sattar/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/hamsafar-sattar",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sattar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/hamsafar-sattar.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "همسفر تنها نرو بذار تا با هم بریم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "همسفر تنها نرو بذار"
+      },
+      {
+       "chord": "Gm",
+       "text": "تا با هم بریم"
+      }
+     ]
+    },
+    {
+     "text": "سرنوشتمون یکی  هر دومون مسافریم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "سرنوشتمون یکی "
+      },
+      {
+       "chord": "Gm",
+       "text": "هر دومون مسافریم"
+      }
+     ]
+    },
+    {
+     "text": "تازه از راه رسیدم هنوزم خسته‌ی راهم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تازه از راه رسیدم"
+      },
+      {
+       "chord": "Bb",
+       "text": "هنوزم خسته‌ی راهم"
+      }
+     ]
+    },
+    {
+     "text": "همسفر تنها نرو  بذار تا منم بیام",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "همسفر تنها نرو "
+      },
+      {
+       "chord": "Dm",
+       "text": "بذار تا منم بیام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "سخته دل کندن از این شهر و دلبستگی‌ها",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "سخته دل کندن از"
+      },
+      {
+       "chord": "Gm",
+       "text": "این شهر و دلبستگی‌ها"
+      }
+     ]
+    },
+    {
+     "text": "موندن از خونه جدا با  همه خستگی‌ها",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "موندن از خونه جدا با "
+      },
+      {
+       "chord": "Gm",
+       "text": "همه خستگی‌ها"
+      }
+     ]
+    },
+    {
+     "text": "جون به لب‌هام رسیده تا به کی دربدری",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "جون به لب‌هام رسیده"
+      },
+      {
+       "chord": "Bb",
+       "text": "تا به کی دربدری"
+      }
+     ]
+    },
+    {
+     "text": "گرد غربت رو تنم که  بازم باید بری",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "گرد غربت رو تنم که "
+      },
+      {
+       "chord": "Dm",
+       "text": "بازم باید بری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "بذار تا خستگی از این تن خسته بره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بذار تا خستگی از"
+      },
+      {
+       "chord": "Gm",
+       "text": "این تن خسته بره"
+      }
+     ]
+    },
+    {
+     "text": "سخته دلبستگی از  شهر دلبسته بره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "سخته دلبستگی از "
+      },
+      {
+       "chord": "Gm",
+       "text": "شهر دلبسته بره"
+      }
+     ]
+    },
+    {
+     "text": "اگه بذاری بیام من می‌شم سنگ صبور",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اگه بذاری بیام من"
+      },
+      {
+       "chord": "Bb",
+       "text": "می‌شم سنگ صبور"
+      }
+     ]
+    },
+    {
+     "text": "گوش به قصه‌هات می‌دم  شهر غربت راه دور",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "گوش به قصه‌هات می‌دم "
+      },
+      {
+       "chord": "Dm",
+       "text": "شهر غربت راه دور"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

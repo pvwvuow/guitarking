@@ -1,0 +1,338 @@
+{
+ "slug": "mikham-bebakhsham-khodamo-roozbeh-bemani",
+ "title": "می‌خوام ببخشم خودمو",
+ "artist": "روزبه بمانی",
+ "titleEn": "Mikham Bebakhsham Khodamo",
+ "artistEn": "Roozbeh Bemani",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": 84,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "G#m",
+  "F#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/mikham-bebakhsham-khodamo-roozbeh-bemani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/mikham-bebakhsham-khodamo-roozbeh-bemani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/roozbeh-bemani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/mikham-bebakhsham-khodamo-roozbeh-bemani.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "می‌خوام ببخشم خودمو  واسه تمام خوبیام",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "می‌خوام ببخشم خودمو "
+      },
+      {
+       "chord": "C#m",
+       "text": "واسه تمام خوبیام"
+      }
+     ]
+    },
+    {
+     "text": "برای ترک خودمو  برای وابستگیام",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "برای ترک خودمو "
+      },
+      {
+       "chord": "G#m",
+       "text": "برای وابستگیام"
+      }
+     ]
+    },
+    {
+     "text": "می‌خوام ببخشم خودمو  واسه تحمل زیاد",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "می‌خوام ببخشم خودمو "
+      },
+      {
+       "chord": "F#m",
+       "text": "واسه تحمل زیاد"
+      }
+     ]
+    },
+    {
+     "text": "واسه چیزایی که اداشم  به غرورم نمیاد",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "واسه چیزایی که اداشم "
+      },
+      {
+       "chord": "G#m",
+       "text": "به غرورم نمیاد"
+      }
+     ]
+    },
+    {
+     "text": "می‌خوام ببخشم خودمو  برای هر چی نشدم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "می‌خوام ببخشم خودمو "
+      },
+      {
+       "chord": "C#m",
+       "text": "برای هر چی نشدم"
+      }
+     ]
+    },
+    {
+     "text": "برای هر چی که  یه عمر گردن گرفتم تو خودم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "برای هر چی که "
+      },
+      {
+       "chord": "G#m",
+       "text": "یه عمر"
+      },
+      {
+       "chord": "G#m",
+       "text": "گردن گرفتم تو خودم"
+      }
+     ]
+    },
+    {
+     "text": "می‌خوام واسه هر چی شدم  بالا بگیرم سرمو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "می‌خوام واسه هر چی شدم "
+      },
+      {
+       "chord": "F#m",
+       "text": "بالا بگیرم سرمو"
+      }
+     ]
+    },
+    {
+     "text": "می‌خوام ببخشم یه دفعه  نسل پدر مادرمو",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "می‌خوام ببخشم یه دفعه "
+      },
+      {
+       "chord": "G#m",
+       "text": "نسل پدر مادرمو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "می‌خوام هر چی که ندارمو  ببخشم به خودم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "می‌خوام هر چی که ندارمو "
+      },
+      {
+       "chord": "C#m",
+       "text": "ببخشم به خودم"
+      }
+     ]
+    },
+    {
+     "text": "من از این همه  نبخشیده شدن خسته شدم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "من از این همه "
+      },
+      {
+       "chord": "G#m",
+       "text": "نبخشیده شدن"
+      },
+      {
+       "chord": "G#m",
+       "text": "خسته شدم"
+      }
+     ]
+    },
+    {
+     "text": "من دلم می‌خواد یکم  دوباره بچگی کنم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "من دلم می‌خواد یکم "
+      },
+      {
+       "chord": "F#m",
+       "text": "دوباره بچگی کنم"
+      }
+     ]
+    },
+    {
+     "text": "شاید اینجوری بشه یه ذره  زندگی کنم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "شاید اینجوری بشه یه ذره "
+      },
+      {
+       "chord": "G#m",
+       "text": "زندگی کنم"
+      }
+     ]
+    },
+    {
+     "text": "می‌خوام برم یه جایی که  تا حد مرگ بازی کنم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "می‌خوام برم یه جایی که "
+      },
+      {
+       "chord": "C#m",
+       "text": "تا حد مرگ بازی کنم"
+      }
+     ]
+    },
+    {
+     "text": "واسه رفیقای قدیمم یه جوری  طنازی کنم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "واسه رفیقای قدیمم یه جوری "
+      },
+      {
+       "chord": "G#m",
+       "text": "طنازی کنم"
+      }
+     ]
+    },
+    {
+     "text": "که تازه بشناسن منو،  منو که معروفم تو غم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "که تازه بشناسن منو، "
+      },
+      {
+       "chord": "F#m",
+       "text": "منو که"
+      },
+      {
+       "chord": "F#m",
+       "text": "معروفم تو غم"
+      }
+     ]
+    },
+    {
+     "text": "یه جوری که تو  این جنون یکم بخندیم دور هم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "یه جوری که تو "
+      },
+      {
+       "chord": "G#m",
+       "text": "این جنون"
+      },
+      {
+       "chord": "G#m",
+       "text": "یکم بخندیم دور هم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "می‌خوام ببخشم خودمو  واسه هر انتخاب بد",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "می‌خوام ببخشم خودمو "
+      },
+      {
+       "chord": "C#m",
+       "text": "واسه هر انتخاب بد"
+      }
+     ]
+    },
+    {
+     "text": "برای درسایی که خوندمو  به کارم نیومد",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "برای درسایی که خوندمو "
+      },
+      {
+       "chord": "G#m",
+       "text": "به کارم نیومد"
+      }
+     ]
+    },
+    {
+     "text": "می‌خوام ببخشم خودمو  واسه یه دنیا خستگیم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "می‌خوام ببخشم خودمو "
+      },
+      {
+       "chord": "F#m",
+       "text": "واسه یه دنیا خستگیم"
+      }
+     ]
+    },
+    {
+     "text": "برای هر کی نباید  راه می‌دادم تو زندگیم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "برای هر کی نباید "
+      },
+      {
+       "chord": "G#m",
+       "text": "راه می‌دادم"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو زندگیم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "آسمونو یاد من نیار، از  زمین به آسمون ببار",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "آسمونو یاد من نیار، از "
+      },
+      {
+       "chord": "F#m",
+       "text": "زمین به آسمون ببار"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

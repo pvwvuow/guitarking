@@ -1,0 +1,157 @@
+{
+ "slug": "gmc519",
+ "title": "رویا",
+ "artist": "حمید عسکری",
+ "titleEn": "Roya",
+ "artistEn": "Hamid Askari",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m",
+  "A",
+  "G",
+  "A-G"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc519/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc519",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-askari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc519.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "از وقتی دیدمت فهمیدم به جز تو هر عشقی عادت بود از وقتی دیدمت فهمیدم به جز تو هر حسی حسادت بود",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "از وقتی دیدمت فهمیدم"
+      },
+      {
+       "chord": "F#m",
+       "text": "به جز تو هر"
+      },
+      {
+       "chord": "A",
+       "text": "عشقی عادت"
+      },
+      {
+       "chord": "G",
+       "text": "بود"
+      },
+      {
+       "chord": "Bm",
+       "text": "از وقتی دیدمت فهمیدم"
+      },
+      {
+       "chord": "F#m",
+       "text": "به جز تو هر"
+      },
+      {
+       "chord": "A",
+       "text": "حسی حسادت"
+      },
+      {
+       "chord": "G",
+       "text": "بود"
+      }
+     ]
+    },
+    {
+     "text": "میخوامت قد یه دنیا زیبایی مثله یه رویا، رویا رویا رویا رویا",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "میخوامت قد یه دنیا زیبایی"
+      },
+      {
+       "chord": "Bm",
+       "text": "مثله یه"
+      },
+      {
+       "chord": "A",
+       "text": "رویا،"
+      },
+      {
+       "chord": "Bm",
+       "text": "رویا"
+      },
+      {
+       "chord": "A",
+       "text": "رویا"
+      },
+      {
+       "chord": "G",
+       "text": "رویا"
+      },
+      {
+       "chord": "A",
+       "text": "رویا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "عشقه تو حالمو بهتر میکنه دردامو کمتر میکنه عشقم عشقه تو یعنی چقد تو رو میخوام یعنی چقد بهت میام عشقم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "عشقه تو حالمو بهتر میکنه"
+      },
+      {
+       "chord": "G",
+       "text": "دردامو کمتر میکنه عشقم"
+      },
+      {
+       "chord": "F#m",
+       "text": "عشقه تو یعنی چقد تو رو میخوام"
+      },
+      {
+       "chord": "A",
+       "text": "یعنی چقد بهت میام"
+      },
+      {
+       "chord": "F#m",
+       "text": "عشقم"
+      }
+     ]
+    },
+    {
+     "text": "چشم تو اینقده جاذبه داره منو به سمتت بیاره عشقم چشم تو کلید قفل قلبمه فرق داره با چشم همه عشقم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "چشم تو اینقده جاذبه داره"
+      },
+      {
+       "chord": "Bm",
+       "text": "منو به سمتت بیاره عشقم"
+      },
+      {
+       "chord": "G",
+       "text": "چشم تو کلید قفل قلبمه"
+      },
+      {
+       "chord": "F#m",
+       "text": "فرق داره با چشم همه"
+      },
+      {
+       "chord": "A-G",
+       "text": "عشقم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

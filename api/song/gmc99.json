@@ -1,0 +1,290 @@
+{
+ "slug": "gmc99",
+ "title": "Vurulmuşum",
+ "artist": "Mustafa Ceceli, Cinare Melikzade",
+ "titleEn": "Vurulmusum",
+ "artistEn": "Mustafa Ceceli, Cinare Melikzade",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#",
+  "F#m",
+  "B",
+  "E",
+  "Bm",
+  "C#m",
+  "D",
+  "A",
+  "G#m",
+  "F#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc99/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc99",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mustafa-ceceli-cinare-melikzade/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc99.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "O yangının kalbimde benim, ebedi yanar bir türlü sönmedi",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "O yangının kalbimde benim,"
+      },
+      {
+       "chord": "F#m",
+       "text": "ebedi yanar"
+      },
+      {
+       "chord": "B",
+       "text": "bir türlü"
+      },
+      {
+       "chord": "E",
+       "text": "sönmedi"
+      }
+     ]
+    },
+    {
+     "text": "O sevmeyip terketti diye, deli diyorlar bana inan onsuz deliyim",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "O sevmeyip terketti diye,"
+      },
+      {
+       "chord": "F#m",
+       "text": "deli diyorlar"
+      },
+      {
+       "chord": "B",
+       "text": "bana inan onsuz"
+      },
+      {
+       "chord": "E",
+       "text": "deliyim"
+      }
+     ]
+    },
+    {
+     "text": "Gözlerim onu görür, yüreğim ona ölür, ona ölür",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "Gözlerim onu"
+      },
+      {
+       "chord": "C#m",
+       "text": "görür,"
+      },
+      {
+       "chord": "D",
+       "text": "yüreğim"
+      },
+      {
+       "chord": "C#m",
+       "text": "ona ölür,"
+      },
+      {
+       "chord": "Bm",
+       "text": "ona ölür"
+      }
+     ]
+    },
+    {
+     "text": "Onu ne zaman unutur, unutursa yok olur",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "Onu ne zaman"
+      },
+      {
+       "chord": "A",
+       "text": "unutur,"
+      },
+      {
+       "chord": "G#m",
+       "text": "unutursa"
+      },
+      {
+       "chord": "C#",
+       "text": "yok olur"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "Vurulmuşum bir yara, gözü kaşı kapkara",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Vurulmuşum"
+      },
+      {
+       "chord": "C#m",
+       "text": "bir yara,"
+      },
+      {
+       "chord": "D",
+       "text": "gözü kaşı"
+      },
+      {
+       "chord": "C#m",
+       "text": "kapkara"
+      }
+     ]
+    },
+    {
+     "text": "Son kez görsem bir defa, ben ölürüm onu yaşatırım ben",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "Son kez görsem"
+      },
+      {
+       "chord": "A",
+       "text": "bir defa, ben ölürüm"
+      },
+      {
+       "chord": "Bm",
+       "text": "onu yaşatırım"
+      },
+      {
+       "chord": "C#m",
+       "text": "ben"
+      }
+     ]
+    },
+    {
+     "text": "Sarılmışım boş yere, tutunurdum sevgiye",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Sarılmışım"
+      },
+      {
+       "chord": "C#m",
+       "text": "boş yere,"
+      },
+      {
+       "chord": "D",
+       "text": "tutunurdum"
+      },
+      {
+       "chord": "C#m",
+       "text": "sevgiye"
+      }
+     ]
+    },
+    {
+     "text": "Çok az kaldı düşmeme, ben kime bir daha inanırım",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "Çok az kaldı"
+      },
+      {
+       "chord": "A",
+       "text": "düşmeme, ben kime"
+      },
+      {
+       "chord": "Bm",
+       "text": "bir daha"
+      },
+      {
+       "chord": "C#m",
+       "text": "inanırım"
+      }
+     ]
+    },
+    {
+     "text": "Çok az kaldı düşmeme, bu acıya nasıl dayanırım",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "Çok az kaldı"
+      },
+      {
+       "chord": "A",
+       "text": "düşmeme,"
+      },
+      {
+       "chord": "F#",
+       "text": "bu acıya"
+      },
+      {
+       "chord": "Bm",
+       "text": "nasıl"
+      },
+      {
+       "chord": "C#m",
+       "text": "dayanırım"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "Sarılmışım boş yere, tutunurdum sevgiye",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "Sarılmışım"
+      },
+      {
+       "chord": "C#m",
+       "text": "boş yere,"
+      },
+      {
+       "chord": "D",
+       "text": "tutunurdum"
+      },
+      {
+       "chord": "C#m",
+       "text": "sevgiye"
+      }
+     ]
+    },
+    {
+     "text": "Başka şarkı dinleme, şarkıları bile kıskanırım",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "Başka şarkı"
+      },
+      {
+       "chord": "A",
+       "text": "dinleme,"
+      },
+      {
+       "chord": "F#",
+       "text": "şarkıları"
+      },
+      {
+       "chord": "Bm",
+       "text": "bile"
+      },
+      {
+       "chord": "C#m",
+       "text": "kıskanırım"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

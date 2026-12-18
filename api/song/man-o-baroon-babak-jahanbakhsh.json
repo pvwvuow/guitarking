@@ -1,0 +1,240 @@
+{
+ "slug": "man-o-baroon-babak-jahanbakhsh",
+ "title": "من و بارون",
+ "artist": "بابک جهانبخش",
+ "titleEn": "Man o Baroon",
+ "artistEn": "Babak Jahanbakhsh",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 78,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "C",
+  "Am",
+  "D",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/man-o-baroon-babak-jahanbakhsh/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/man-o-baroon-babak-jahanbakhsh",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/babak-jahanbakhsh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/man-o-baroon-babak-jahanbakhsh.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "سراغی از ما نگیری  نپرسی که چه حالیم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "سراغی از ما نگیری "
+      },
+      {
+       "chord": "C",
+       "text": "نپرسی که چه حالیم"
+      }
+     ]
+    },
+    {
+     "text": "عیبی نداره میدونم  باعث این جدایی‌ام",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عیبی نداره میدونم "
+      },
+      {
+       "chord": "D",
+       "text": "باعث این جدایی‌ام"
+      }
+     ]
+    },
+    {
+     "text": "رفتم شاید که رفتنم  فکرتو کمتر بکنه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "رفتم شاید که رفتنم "
+      },
+      {
+       "chord": "C",
+       "text": "فکرتو کمتر بکنه"
+      }
+     ]
+    },
+    {
+     "text": "نبودنم کنار تو  حالتو بهتر بکنه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نبودنم کنار تو "
+      },
+      {
+       "chord": "D",
+       "text": "حالتو بهتر بکنه"
+      }
+     ]
+    },
+    {
+     "text": "لج کردم با خودم آخه  حست به من عالی نبود",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "لج کردم با خودم آخه "
+      },
+      {
+       "chord": "C",
+       "text": "حست به من عالی نبود"
+      }
+     ]
+    },
+    {
+     "text": "احساس من فرق داشت  با تو دوست داشتن خالی نبود",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "احساس من فرق داشت "
+      },
+      {
+       "chord": "Am",
+       "text": "با تو"
+      },
+      {
+       "chord": "D",
+       "text": "دوست داشتن خالی نبود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "بازم دلم گرفته تو  این نم‌نم بارون",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بازم دلم گرفته تو "
+      },
+      {
+       "chord": "C",
+       "text": "این نم‌نم بارون"
+      }
+     ]
+    },
+    {
+     "text": "چشام خیره به نور  چراغ تو خیابون",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چشام خیره به نور "
+      },
+      {
+       "chord": "D",
+       "text": "چراغ تو خیابون"
+      }
+     ]
+    },
+    {
+     "text": "خاطرات گذشته  منو میکشه آروم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خاطرات گذشته "
+      },
+      {
+       "chord": "C",
+       "text": "منو میکشه آروم"
+      }
+     ]
+    },
+    {
+     "text": "چه حالی دارم امشب به  یاد تو زیر بارون",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چه حالی دارم امشب به "
+      },
+      {
+       "chord": "D",
+       "text": "یاد تو"
+      },
+      {
+       "chord": "E",
+       "text": "زیر بارون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲ (سپس همخوان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "باختن تو این بازی  واسم از قبل مسلم شده بود",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "باختن تو این بازی "
+      },
+      {
+       "chord": "Em",
+       "text": "واسم از"
+      },
+      {
+       "chord": "C",
+       "text": "قبل مسلم شده بود"
+      }
+     ]
+    },
+    {
+     "text": "سخت شده بود تحملش  عشقت به من کم  شده بود",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سخت شده بود تحملش "
+      },
+      {
+       "chord": "D",
+       "text": "عشقت به من کم "
+      },
+      {
+       "chord": "D",
+       "text": "شده بود"
+      }
+     ]
+    },
+    {
+     "text": "رفتم ولی قلبم هنوز  هواتو داره شب و روز",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "رفتم ولی قلبم هنوز "
+      },
+      {
+       "chord": "C",
+       "text": "هواتو داره شب و روز"
+      }
+     ]
+    },
+    {
+     "text": "من هنوزم عاشقتم به  دل میگم بساز بسوز",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من هنوزم عاشقتم به "
+      },
+      {
+       "chord": "D",
+       "text": "دل میگم بساز بسوز"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

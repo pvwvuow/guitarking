@@ -1,0 +1,312 @@
+{
+ "slug": "golab-shahram-shabpareh",
+ "title": "گلاب",
+ "artist": "شهرام شب‌پره",
+ "titleEn": "Golab",
+ "artistEn": "Shahram Shabpareh",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "F",
+  "B",
+  "D",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/golab-shahram-shabpareh/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/golab-shahram-shabpareh",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shahram-shabpareh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/golab-shahram-shabpareh.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "تو که بی‌وفا نبودی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو که بی‌وفا نبودی"
+      }
+     ]
+    },
+    {
+     "text": "رفیق نیمه‌راه نبودی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "رفیق نیمه‌راه نبودی"
+      }
+     ]
+    },
+    {
+     "text": "منو دنبالت کشوندی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "منو دنبالت کشوندی"
+      }
+     ]
+    },
+    {
+     "text": "دلمو کلی سوزوندی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "دلمو کلی سوزوندی"
+      }
+     ]
+    },
+    {
+     "text": "منو به چه روزی نشوندی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "منو به چه روزی نشوندی"
+      }
+     ]
+    },
+    {
+     "text": "بس که غصه‌ی تو رو خوردم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بس که غصه‌ی تو"
+      },
+      {
+       "chord": "Am",
+       "text": "رو خوردم"
+      }
+     ]
+    },
+    {
+     "text": "بس که هی اسمتو بردم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "بس که هی اسمتو بردم"
+      }
+     ]
+    },
+    {
+     "text": "به هر جایی که رسیدم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "به هر جایی که رسیدم"
+      }
+     ]
+    },
+    {
+     "text": "یادگاری از تو دیدم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یادگاری از تو دیدم"
+      }
+     ]
+    },
+    {
+     "text": "دیگه راستی‌راستی بریدم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "دیگه راستی‌راستی بریدم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تویی همه دار و ندارم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "تویی همه دار و ندارم"
+      }
+     ]
+    },
+    {
+     "text": "مونس و یاور و یارم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مونس و یاور و یارم"
+      }
+     ]
+    },
+    {
+     "text": "همه دلخوشیم همینه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "همه دلخوشیم همینه"
+      }
+     ]
+    },
+    {
+     "text": "که تو برگردی کنارم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "که تو برگردی کنارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "تا که تنهاییمو دیدی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تا که تنهاییمو دیدی"
+      }
+     ]
+    },
+    {
+     "text": "تا که قصه‌مو شنیدی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تا که قصه‌مو شنیدی"
+      }
+     ]
+    },
+    {
+     "text": "نذاشتی برم از دست",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "نذاشتی برم از دست"
+      }
+     ]
+    },
+    {
+     "text": "تو به داد من رسیدی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "تو به داد من رسیدی"
+      }
+     ]
+    },
+    {
+     "text": "تو که هر جا هستم هستی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو که هر جا"
+      },
+      {
+       "chord": "Em",
+       "text": "هستم هستی"
+      }
+     ]
+    },
+    {
+     "text": "من تو، تو تو دلم هستی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من تو، تو تو"
+      },
+      {
+       "chord": "Am",
+       "text": "دلم هستی"
+      }
+     ]
+    },
+    {
+     "text": "جون هر کی که عزیزه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "جون هر کی که عزیزه"
+      }
+     ]
+    },
+    {
+     "text": "ذره‌ذره، ریزه‌ریزه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "ذره‌ذره، ریزه‌ریزه"
+      }
+     ]
+    },
+    {
+     "text": "نذار آبروم بریزه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "نذار آبروم بریزه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "عکستو رو طاقچه می‌ذارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "عکستو رو طاقچه می‌ذارم"
+      }
+     ]
+    },
+    {
+     "text": "از تو چشم برنمی‌دارم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "از تو چشم برنمی‌دارم"
+      }
+     ]
+    },
+    {
+     "text": "تو همه برگم و بارم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تو همه برگم و بارم"
+      }
+     ]
+    },
+    {
+     "text": "تویی گل یاس بهارم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "تویی گل یاس بهارم"
+      }
+     ]
+    },
+    {
+     "text": "اسم تو رو گلاب می‌ذارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "اسم تو رو گلاب می‌ذارم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

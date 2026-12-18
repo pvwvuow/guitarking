@@ -1,0 +1,252 @@
+{
+ "slug": "neshooni-leila-forouhar",
+ "title": "نشونی",
+ "artist": "لیلا فروهر",
+ "titleEn": "Neshooni",
+ "artistEn": "Leila Forouhar",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Bb",
+  "Gm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/neshooni-leila-forouhar/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/neshooni-leila-forouhar",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/leila-forouhar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/neshooni-leila-forouhar.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "نمی‌دونم کدوم حس",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نمی‌دونم کدوم حس"
+      }
+     ]
+    },
+    {
+     "text": "نشونیتو به من داد",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "نشونیتو به من داد"
+      }
+     ]
+    },
+    {
+     "text": "گذار من عاشق",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "گذار من عاشق"
+      }
+     ]
+    },
+    {
+     "text": "به خونه‌ی تو افتاد",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "به خونه‌ی تو افتاد"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌دونم کدوم یاد",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نمی‌دونم کدوم یاد"
+      }
+     ]
+    },
+    {
+     "text": "عطر تن کدوم باد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "عطر تن کدوم باد"
+      }
+     ]
+    },
+    {
+     "text": "عکس تو رو تو قاب",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "عکس تو رو تو قاب"
+      }
+     ]
+    },
+    {
+     "text": "خاطره‌هام نشون داد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "خاطره‌هام نشون داد"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌دونم کدوم دست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نمی‌دونم کدوم دست"
+      }
+     ]
+    },
+    {
+     "text": "کتاب غصه رو بست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "کتاب غصه رو بست"
+      }
+     ]
+    },
+    {
+     "text": "نگاه من عاشق",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "نگاه من عاشق"
+      }
+     ]
+    },
+    {
+     "text": "به چشمای تو دل بست",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "به چشمای تو دل بست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "نمی‌دونم کدوم شوق",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نمی‌دونم کدوم شوق"
+      }
+     ]
+    },
+    {
+     "text": "راه گلومو بسته",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "راه گلومو بسته"
+      }
+     ]
+    },
+    {
+     "text": "خنده به جای گریه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "خنده به جای گریه"
+      }
+     ]
+    },
+    {
+     "text": "روی لبام نشسته",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "روی لبام نشسته"
+      }
+     ]
+    },
+    {
+     "text": "نیاز هر نگاهم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نیاز هر نگاهم"
+      }
+     ]
+    },
+    {
+     "text": "سایه و تکیه‌گاهم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "سایه و تکیه‌گاهم"
+      }
+     ]
+    },
+    {
+     "text": "برای با تو بودن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "برای با تو بودن"
+      }
+     ]
+    },
+    {
+     "text": "همیشه چشم به راهم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "همیشه چشم به راهم"
+      }
+     ]
+    },
+    {
+     "text": "بیا تو فصل گلریز",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بیا تو فصل گلریز"
+      }
+     ]
+    },
+    {
+     "text": "از عشق من نپرهیز",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "از عشق من نپرهیز"
+      }
+     ]
+    },
+    {
+     "text": "بیا با من بهار شو",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بیا با من بهار شو"
+      }
+     ]
+    },
+    {
+     "text": "بزن به قلب پاییز",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بزن به قلب پاییز"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

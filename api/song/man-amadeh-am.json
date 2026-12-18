@@ -1,0 +1,236 @@
+{
+ "slug": "man-amadeh-am",
+ "title": "من آمده‌ام",
+ "artist": "گوگوش",
+ "titleEn": "Man Amadeh Am",
+ "artistEn": "Googoosh",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "F#m",
+  "C#m6",
+  "D",
+  "E",
+  "B"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/man-amadeh-am/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/man-amadeh-am",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/googoosh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/man-amadeh-am.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من آمده‌ام وای وای،  من آمده‌ام،  عشق فریاد کند",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "من آمده‌ام وای وای، "
+      },
+      {
+       "chord": "F#m",
+       "text": "من آمده‌ام، "
+      },
+      {
+       "chord": "C#m6",
+       "text": "عشق فریاد کند"
+      }
+     ]
+    },
+    {
+     "text": "من آمده‌ام که ناز  بنیاد  کند،  من آمده‌ام وای",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "من آمده‌ام که ناز "
+      },
+      {
+       "chord": "D",
+       "text": "بنیاد "
+      },
+      {
+       "chord": "C#m",
+       "text": "کند، "
+      },
+      {
+       "chord": "F#m",
+       "text": "من آمده‌ام وای"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "ای دلبر من الهی  صد ساله  شوی، در پهلوی ما نشسته  همسایه  شوی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "ای دلبر من الهی "
+      },
+      {
+       "chord": "B",
+       "text": "صد ساله "
+      },
+      {
+       "chord": "E",
+       "text": "شوی، در پهلوی ما نشسته "
+      },
+      {
+       "chord": "B",
+       "text": "همسایه "
+      },
+      {
+       "chord": "E",
+       "text": "شوی"
+      }
+     ]
+    },
+    {
+     "text": "همسایه شوی که دست به ما  سایه  کنی، شاید که نصیب من  بیچاره  شوی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "همسایه شوی که دست به ما "
+      },
+      {
+       "chord": "B",
+       "text": "سایه "
+      },
+      {
+       "chord": "E",
+       "text": "کنی، شاید که نصیب من "
+      },
+      {
+       "chord": "B",
+       "text": "بیچاره "
+      },
+      {
+       "chord": "E",
+       "text": "شوی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "عشق آمد و خیمه زد به  صحرای  دلم، زنجیر وفا فکنده در  پای  دلم",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "عشق آمد و خیمه زد به "
+      },
+      {
+       "chord": "B",
+       "text": "صحرای "
+      },
+      {
+       "chord": "E",
+       "text": "دلم، زنجیر وفا فکنده در "
+      },
+      {
+       "chord": "B",
+       "text": "پای "
+      },
+      {
+       "chord": "E",
+       "text": "دلم"
+      }
+     ]
+    },
+    {
+     "text": "عشق اگر به فریاد دل ما  نرسد،  ای وای دلم وای دلم  وای  دلم",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "عشق اگر به فریاد دل ما "
+      },
+      {
+       "chord": "B",
+       "text": "نرسد، "
+      },
+      {
+       "chord": "E",
+       "text": "ای وای دلم وای دلم "
+      },
+      {
+       "chord": "B",
+       "text": "وای "
+      },
+      {
+       "chord": "E",
+       "text": "دلم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "بیا که برویم از این  ولایت  من و تو، تو دست منو بگیر و  من دامن  تو",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "بیا که برویم از این "
+      },
+      {
+       "chord": "B",
+       "text": "ولایت "
+      },
+      {
+       "chord": "E",
+       "text": "من و تو، تو دست منو بگیر و "
+      },
+      {
+       "chord": "B",
+       "text": "من دامن "
+      },
+      {
+       "chord": "E",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "جایی برسیم که هر دو  بیمار  شویم، تو از غم بی‌کسی و  من از غم  تو",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "جایی برسیم که هر دو "
+      },
+      {
+       "chord": "B",
+       "text": "بیمار "
+      },
+      {
+       "chord": "E",
+       "text": "شویم، تو از غم بی‌کسی و "
+      },
+      {
+       "chord": "B",
+       "text": "من از غم "
+      },
+      {
+       "chord": "E",
+       "text": "تو"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

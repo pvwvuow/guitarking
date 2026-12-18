@@ -1,0 +1,153 @@
+{
+ "slug": "gmc88",
+ "title": "عوض کردی",
+ "artist": "هوروش بند",
+ "titleEn": "Avaz Kardi",
+ "artistEn": "Hoorosh Band",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m",
+  "A",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc88/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc88",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hoorosh-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc88.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "کافیه اخم کنی تا جونم بره عمرمو بدجوری مدیونم بهت",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "کافیه اخم کنی تا جونم بره عمرمو بدجوری مدیونم"
+      },
+      {
+       "chord": "F#m",
+       "text": "بهت"
+      }
+     ]
+    },
+    {
+     "text": "تو بخند جای تو گریه میکنم تا نخندی مگه من ول میکنم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو بخند جای تو گریه میکنم تا نخندی مگه من ول"
+      },
+      {
+       "chord": "F#m",
+       "text": "میکنم"
+      }
+     ]
+    },
+    {
+     "text": "تو بگی به من برات جون میدمو تا دنیا دنیاست من برات میمیرمو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو بگی به من برات جون میدمو تا دنیا دنیاست من برات"
+      },
+      {
+       "chord": "F#m",
+       "text": "میمیرمو"
+      }
+     ]
+    },
+    {
+     "text": "کافیه لب تر کنی پشتت درام دنیا با تو توی این مشته برام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "کافیه لب تر کنی پشتت درام دنیا با تو توی این مشته"
+      },
+      {
+       "chord": "F#m",
+       "text": "برام"
+      }
+     ]
+    },
+    {
+     "text": "عوض کردی طعم زندگیمو از کجا اومدی حیفه بیخود",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "عوض کردی طعم زندگیمو از کجا اومدی حیفه"
+      },
+      {
+       "chord": "F#m",
+       "text": "بیخود"
+      }
+     ]
+    },
+    {
+     "text": "دورشی از من بی تو قلبم میگیره میزنه بی تو پر پر",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "دورشی از من بی تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "قلبم میگیره میزنه بی تو پر"
+      },
+      {
+       "chord": "Bm",
+       "text": "پر"
+      }
+     ]
+    },
+    {
+     "text": "من کنارت تا ابد میمونمو تو بری بدجوری من داغونمو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "من کنارت تا ابد میمونمو تو بری بدجوری من"
+      },
+      {
+       "chord": "F#m",
+       "text": "داغونمو"
+      }
+     ]
+    },
+    {
+     "text": "تو بمون طاقت ندارم بعد تو نمیشه باور کنم نبودتو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو بمون طاقت ندارم بعد تو نمیشه باور کنم"
+      },
+      {
+       "chord": "F#m",
+       "text": "نبودتو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «کافیه لب تر کنی»",
+   "lines": [
+    {
+     "text": "کافیه لب تر کنی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "کافیه لب تر کنی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

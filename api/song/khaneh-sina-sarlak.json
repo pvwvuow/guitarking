@@ -1,0 +1,338 @@
+{
+ "slug": "khaneh-sina-sarlak",
+ "title": "خانه",
+ "artist": "سینا سرلک",
+ "titleEn": "Khaneh",
+ "artistEn": "Sina Sarlak",
+ "key": "D",
+ "originalKey": "D",
+ "transpose": 0,
+ "tempo": 84,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D",
+  "Bm",
+  "G",
+  "A"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/khaneh-sina-sarlak/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/khaneh-sina-sarlak",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-sarlak/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/khaneh-sina-sarlak.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "هر عبورت مثل یک  پایان شد",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "هر عبورت مثل یک "
+      },
+      {
+       "chord": "Bm",
+       "text": "پایان شد"
+      }
+     ]
+    },
+    {
+     "text": "هر قدم که دور شدی  طوفان شد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "هر قدم که دور شدی "
+      },
+      {
+       "chord": "A",
+       "text": "طوفان شد"
+      }
+     ]
+    },
+    {
+     "text": "عاقبت بین من و  احساسم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "عاقبت بین من و "
+      },
+      {
+       "chord": "Bm",
+       "text": "احساسم"
+      }
+     ]
+    },
+    {
+     "text": "قصه‌ی این گوی و این  میدان شد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "قصه‌ی این گوی و این "
+      },
+      {
+       "chord": "A",
+       "text": "میدان شد"
+      }
+     ]
+    },
+    {
+     "text": "هر مسیری با تو بود  ویران شد",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "هر مسیری با تو بود "
+      },
+      {
+       "chord": "Bm",
+       "text": "ویران شد"
+      }
+     ]
+    },
+    {
+     "text": "قطره‌های اشک این  چشمان شد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "قطره‌های اشک این "
+      },
+      {
+       "chord": "A",
+       "text": "چشمان شد"
+      }
+     ]
+    },
+    {
+     "text": "آن فرشته که همه  دنیام بود",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "آن فرشته که همه "
+      },
+      {
+       "chord": "Bm",
+       "text": "دنیام بود"
+      }
+     ]
+    },
+    {
+     "text": "عاقبت در قالب  انسان شد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "عاقبت در قالب "
+      },
+      {
+       "chord": "A",
+       "text": "انسان شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پیش‌همخوان",
+   "lines": [
+    {
+     "text": "در دلت چه‌ها نبود  که بر زبانت رسید",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "در دلت چه‌ها نبود "
+      },
+      {
+       "chord": "Bm",
+       "text": "که بر"
+      },
+      {
+       "chord": "G",
+       "text": "زبانت رسید"
+      }
+     ]
+    },
+    {
+     "text": "چه کرده بودمت به  جانت رسید",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "چه کرده بودمت به "
+      },
+      {
+       "chord": "A",
+       "text": "جانت رسید"
+      }
+     ]
+    },
+    {
+     "text": "که از من عاشق  بی‌قید و شرط",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "که از من عاشق "
+      },
+      {
+       "chord": "Bm",
+       "text": "بی‌قید و"
+      },
+      {
+       "chord": "G",
+       "text": "شرط"
+      }
+     ]
+    },
+    {
+     "text": "به تو فقط یه بغض  امانت رسید",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "به تو فقط یه بغض "
+      },
+      {
+       "chord": "A",
+       "text": "امانت رسید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "هنوزم مو به موی  من فدای تار موی تو",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "هنوزم مو به موی "
+      },
+      {
+       "chord": "D",
+       "text": "من فدای تار"
+      },
+      {
+       "chord": "Bm",
+       "text": "موی تو"
+      }
+     ]
+    },
+    {
+     "text": "فرشته یا که آدمی  عزیز است هر دو روی تو",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "فرشته یا که آدمی "
+      },
+      {
+       "chord": "G",
+       "text": "عزیز است هر دو"
+      },
+      {
+       "chord": "A",
+       "text": "روی تو"
+      }
+     ]
+    },
+    {
+     "text": "گرفته کل خانه را  هوای عطر و بوی تو",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "گرفته کل خانه را "
+      },
+      {
+       "chord": "D",
+       "text": "هوای عطر و"
+      },
+      {
+       "chord": "Bm",
+       "text": "بوی تو"
+      }
+     ]
+    },
+    {
+     "text": "من هر چه از  تو دور شدم رسیدم باز به سوی تو",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من هر چه از "
+      },
+      {
+       "chord": "G",
+       "text": "تو دور شدم رسیدم باز به"
+      },
+      {
+       "chord": "A",
+       "text": "سوی تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "هر مسیر زندگی رد پای  تو بود",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "هر مسیر زندگی رد پای "
+      },
+      {
+       "chord": "Bm",
+       "text": "تو بود"
+      }
+     ]
+    },
+    {
+     "text": "هر صدای قلب من هم‌صدای  تو بود",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "هر صدای قلب من هم‌صدای "
+      },
+      {
+       "chord": "A",
+       "text": "تو بود"
+      }
+     ]
+    },
+    {
+     "text": "هر قدم به تو  رسید هر تپش ز تو تپید",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "هر قدم به تو "
+      },
+      {
+       "chord": "D",
+       "text": "رسید هر تپش ز تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "تپید"
+      }
+     ]
+    },
+    {
+     "text": "هر ادامه‌ای که بود  بهر راه تو بود",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "هر ادامه‌ای که بود "
+      },
+      {
+       "chord": "G",
+       "text": "بهر راه"
+      },
+      {
+       "chord": "A",
+       "text": "تو بود"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

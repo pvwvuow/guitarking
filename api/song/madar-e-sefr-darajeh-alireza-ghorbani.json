@@ -1,0 +1,272 @@
+{
+ "slug": "madar-e-sefr-darajeh-alireza-ghorbani",
+ "title": "مدار صفر درجه",
+ "artist": "علیرضا قربانی",
+ "titleEn": "Madar E Sefr Darajeh",
+ "artistEn": "Alireza Ghorbani",
+ "key": "Abm",
+ "originalKey": "Abm",
+ "transpose": 0,
+ "tempo": 66,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Abm",
+  "Cm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/madar-e-sefr-darajeh-alireza-ghorbani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/madar-e-sefr-darajeh-alireza-ghorbani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/alireza-ghorbani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/madar-e-sefr-darajeh-alireza-ghorbani.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "وقتی گریبان عدم با  دست خلقت می‌درید",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "وقتی گریبان عدم با "
+      },
+      {
+       "chord": "Cm",
+       "text": "دست خلقت می‌درید"
+      }
+     ]
+    },
+    {
+     "text": "وقتی ابد چشم تو را  پیش از ازل می‌آفرید",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "وقتی ابد چشم تو را "
+      },
+      {
+       "chord": "Cm",
+       "text": "پیش از ازل می‌آفرید"
+      }
+     ]
+    },
+    {
+     "text": "وقتی زمین ناز  تو را در آسمان‌ها می‌کشید",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "وقتی زمین ناز "
+      },
+      {
+       "chord": "Abm",
+       "text": "تو را در"
+      },
+      {
+       "chord": "Cm",
+       "text": "آسمان‌ها می‌کشید"
+      }
+     ]
+    },
+    {
+     "text": "وقتی عطش طعم  تو را با اشک‌هایم می‌چشید",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "وقتی عطش طعم "
+      },
+      {
+       "chord": "Abm",
+       "text": "تو را با"
+      },
+      {
+       "chord": "Cm",
+       "text": "اشک‌هایم می‌چشید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من عاشق چشمت شدم،  نه عقل بود  و نه دلی",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "من عاشق چشمت شدم، "
+      },
+      {
+       "chord": "Cm",
+       "text": "نه عقل بود "
+      },
+      {
+       "chord": "Cm",
+       "text": "و نه دلی"
+      }
+     ]
+    },
+    {
+     "text": "چیزی نمی‌دانم از این  دیوانگی و عاقلی",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "چیزی نمی‌دانم از این "
+      },
+      {
+       "chord": "Cm",
+       "text": "دیوانگی و عاقلی"
+      }
+     ]
+    },
+    {
+     "text": "یک آن شد  این عاشق شدن، دنیا همان یک لحظه بود",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "یک آن شد "
+      },
+      {
+       "chord": "Abm",
+       "text": "این عاشق شدن،"
+      },
+      {
+       "chord": "Cm",
+       "text": "دنیا همان یک لحظه بود"
+      }
+     ]
+    },
+    {
+     "text": "آن دم که  چشمانت مرا از عمق چشمانم ربود",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "آن دم که "
+      },
+      {
+       "chord": "Abm",
+       "text": "چشمانت مرا از"
+      },
+      {
+       "chord": "Cm",
+       "text": "عمق چشمانم ربود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "وقتی که من عاشق شدم  شیطان به نامم سجده کرد",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "وقتی که من عاشق شدم "
+      },
+      {
+       "chord": "Cm",
+       "text": "شیطان به نامم سجده کرد"
+      }
+     ]
+    },
+    {
+     "text": "آدم زمینی‌تر شد و  عالم به آدم سجده کرد",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "آدم زمینی‌تر شد و "
+      },
+      {
+       "chord": "Cm",
+       "text": "عالم به آدم سجده کرد"
+      }
+     ]
+    },
+    {
+     "text": "من بودم و چشمان تو،  نه آتشی و نه گلی",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "من بودم و چشمان تو، "
+      },
+      {
+       "chord": "Cm",
+       "text": "نه آتشی و نه گلی"
+      }
+     ]
+    },
+    {
+     "text": "چیزی نمی‌دانم از این  دیوانگی و عاقلی",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "چیزی نمی‌دانم از این "
+      },
+      {
+       "chord": "Cm",
+       "text": "دیوانگی و عاقلی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پایان",
+   "lines": [
+    {
+     "text": "من عاشق چشمت شدم،  شاید کمی هم بیشتر",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "من عاشق چشمت شدم، "
+      },
+      {
+       "chord": "Cm",
+       "text": "شاید کمی هم بیشتر"
+      }
+     ]
+    },
+    {
+     "text": "چیزی در آن سوی یقین،  شاید کمی هم کیش‌تر",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "چیزی در آن سوی یقین، "
+      },
+      {
+       "chord": "Cm",
+       "text": "شاید کمی هم کیش‌تر"
+      }
+     ]
+    },
+    {
+     "text": "آغاز و ختم ماجرا  لمس تماشای تو بود",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "آغاز و ختم ماجرا "
+      },
+      {
+       "chord": "Cm",
+       "text": "لمس تماشای تو بود"
+      }
+     ]
+    },
+    {
+     "text": "دیگر فقط تصویر من در  مردمک‌های تو بود",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "دیگر فقط تصویر من در "
+      },
+      {
+       "chord": "Cm",
+       "text": "مردمک‌های تو بود"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "slug": "gmc58",
+ "title": "امیر کائنات",
+ "artist": "رضا صادقی",
+ "titleEn": "Amir-e Kaenat",
+ "artistEn": "Reza Sadeghi",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Dm",
+  "Eb",
+  "F",
+  "Cm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc58/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc58",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc58.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ای امیر بی نظیر کائنات ... ای زلال اشک تو آب حیات",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ای امیر بی نظیر"
+      },
+      {
+       "chord": "Dm",
+       "text": "کائنات ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "ای زلال"
+      },
+      {
+       "chord": "Dm",
+       "text": "اشک تو آب حیات"
+      }
+     ]
+    },
+    {
+     "text": "مادرت گفته به تو الماس من ... جان تو جان حسین عباس من",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "مادرت گفته به تو"
+      },
+      {
+       "chord": "F",
+       "text": "الماس من ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "جان تو جان"
+      },
+      {
+       "chord": "Cm",
+       "text": "حسین"
+      },
+      {
+       "chord": "Eb",
+       "text": "عباس"
+      },
+      {
+       "chord": "Gm",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "من تمام عمر نامت برده ام ... روزی از خانه کرامت خورده ام",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من تمام عمر"
+      },
+      {
+       "chord": "Dm",
+       "text": "نامت برده ام ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "روزی از"
+      },
+      {
+       "chord": "Dm",
+       "text": "خانه کرامت خورده ام"
+      }
+     ]
+    },
+    {
+     "text": "معرفت پیش تو قد خم میکند ... سجده بر سالار عالم میکند",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "معرفت پیش تو"
+      },
+      {
+       "chord": "F",
+       "text": "قد خم میکند ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "سجده بر"
+      },
+      {
+       "chord": "Cm",
+       "text": "سالار"
+      },
+      {
+       "chord": "Eb",
+       "text": "عالم"
+      },
+      {
+       "chord": "Gm",
+       "text": "میکند"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "سرو والا قامت ام البنین ... در میان نیزه های آتشین",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "سرو والا قامت"
+      },
+      {
+       "chord": "F",
+       "text": "ام البنین ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "در میان"
+      },
+      {
+       "chord": "Cm",
+       "text": "نیزه های"
+      },
+      {
+       "chord": "Gm",
+       "text": "آتشین"
+      }
+     ]
+    },
+    {
+     "text": "ماه زیبای بنی هاشم ببین ... گشته ام آواره ای خلوت نشین",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ماه زیبای بنی هاشم ببین ..."
+      },
+      {
+       "chord": "F",
+       "text": "گشته ام"
+      },
+      {
+       "chord": "Eb",
+       "text": "آواره ای"
+      },
+      {
+       "chord": "Cm",
+       "text": "خلوت"
+      },
+      {
+       "chord": "Gm",
+       "text": "نشین"
+      }
+     ]
+    },
+    {
+     "text": "ای امید لحظه های ناگذیر ... ساقی بی دست دستم را بگیر",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ای امید لحظه های ناگذیر ..."
+      },
+      {
+       "chord": "F",
+       "text": "ساقی بی دست"
+      },
+      {
+       "chord": "Eb",
+       "text": "دستم را"
+      },
+      {
+       "chord": "Dm",
+       "text": "بگیر"
+      }
+     ]
+    },
+    {
+     "text": "دست بی دستان گرفتن کار توست ... دست گیرم بودی از روز نخست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دست بی دستان گرفتن کار توست ..."
+      },
+      {
+       "chord": "F",
+       "text": "دست گیرم"
+      },
+      {
+       "chord": "Cm",
+       "text": "بودی از روز"
+      },
+      {
+       "chord": "Gm",
+       "text": "نخست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "با که گویم شوق و شور من تویی ... مهربان سنگ صبور من تویی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "با که گویم شوق و شور"
+      },
+      {
+       "chord": "F",
+       "text": "من تویی ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "مهربان سنگ"
+      },
+      {
+       "chord": "F",
+       "text": "صبور من تویی"
+      }
+     ]
+    },
+    {
+     "text": "ساقی لب تشنه تا روز ابد ... آب از رویت خجالت میکشد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ساقی لب تشنه تا روز ابد ..."
+      },
+      {
+       "chord": "F",
+       "text": "آب از رویت"
+      },
+      {
+       "chord": "Cm",
+       "text": "خجالت"
+      },
+      {
+       "chord": "Gm",
+       "text": "میکشد"
+      }
+     ]
+    },
+    {
+     "text": "ای که دل در دام عشقت شد اسیر ... ساقی بی دست دستم را بگیر",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ای که دل در دام عشقت شد اسیر ..."
+      },
+      {
+       "chord": "F",
+       "text": "ساقی بی دست"
+      },
+      {
+       "chord": "Eb",
+       "text": "دستم را"
+      },
+      {
+       "chord": "F",
+       "text": "بگیر"
+      }
+     ]
+    },
+    {
+     "text": "دستم را بگیر ... دستم را بگیر ... دستم را بگیر",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "دستم را بگیر ..."
+      },
+      {
+       "chord": "F",
+       "text": "دستم را بگیر ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "دستم را بگیر"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

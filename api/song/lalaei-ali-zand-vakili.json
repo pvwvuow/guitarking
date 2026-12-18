@@ -1,0 +1,376 @@
+{
+ "slug": "lalaei-ali-zand-vakili",
+ "title": "لالایی",
+ "artist": "علی زند وکیلی",
+ "titleEn": "Lalaei",
+ "artistEn": "Ali Zand Vakili",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": 72,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "Bm",
+  "A",
+  "E",
+  "D",
+  "F#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/lalaei-ali-zand-vakili/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/lalaei-ali-zand-vakili",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-zand-vakili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/lalaei-ali-zand-vakili.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "لالا کن دختر زیبای  شبنم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "لالا کن دختر زیبای "
+      },
+      {
+       "chord": "Bm",
+       "text": "شبنم"
+      }
+     ]
+    },
+    {
+     "text": "لالا کن روی زانوی  شقایق",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "لالا کن روی زانوی "
+      },
+      {
+       "chord": "Bm",
+       "text": "شقایق"
+      }
+     ]
+    },
+    {
+     "text": "بخواب تا رنگ بی‌مهری  نبینی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "بخواب تا رنگ بی‌مهری "
+      },
+      {
+       "chord": "E",
+       "text": "نبینی"
+      }
+     ]
+    },
+    {
+     "text": "تو بیداریه که تلخه  حقایق",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو بیداریه که تلخه "
+      },
+      {
+       "chord": "Bm",
+       "text": "حقایق"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (در پایان تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "تو مثل التماس من  می‌مونی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو مثل التماس من "
+      },
+      {
+       "chord": "D",
+       "text": "می‌مونی"
+      }
+     ]
+    },
+    {
+     "text": "که یک شب روی شونه‌هاش  چکیدم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "که یک شب روی شونه‌هاش "
+      },
+      {
+       "chord": "E",
+       "text": "چکیدم"
+      }
+     ]
+    },
+    {
+     "text": "سرم گرم نوازش‌های  اون بود",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "سرم گرم نوازش‌های "
+      },
+      {
+       "chord": "Bm",
+       "text": "اون بود"
+      }
+     ]
+    },
+    {
+     "text": "که خوابم برد و  کوچش رو ندیدم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "که خوابم برد و "
+      },
+      {
+       "chord": "C#m",
+       "text": "کوچش رو"
+      },
+      {
+       "chord": "Bm",
+       "text": "ندیدم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "حالا من موندم و  یه کنج خلوت",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "حالا من موندم و "
+      },
+      {
+       "chord": "A",
+       "text": "یه کنج"
+      },
+      {
+       "chord": "E",
+       "text": "خلوت"
+      }
+     ]
+    },
+    {
+     "text": "که از سقفش غریبی چکه  کرده",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "که از سقفش غریبی چکه "
+      },
+      {
+       "chord": "Bm",
+       "text": "کرده"
+      }
+     ]
+    },
+    {
+     "text": "تلاطم‌های امواج  جدایی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "تلاطم‌های امواج "
+      },
+      {
+       "chord": "E",
+       "text": "جدایی"
+      }
+     ]
+    },
+    {
+     "text": "زده کاشونمو صد تکه  کرده",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "زده کاشونمو صد تکه "
+      },
+      {
+       "chord": "Bm",
+       "text": "کرده"
+      }
+     ]
+    },
+    {
+     "text": "دلم می‌خواست پس از  اون خواب شیرین",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دلم می‌خواست پس از "
+      },
+      {
+       "chord": "C#m",
+       "text": "اون خواب"
+      },
+      {
+       "chord": "D",
+       "text": "شیرین"
+      }
+     ]
+    },
+    {
+     "text": "دیگه چشمم به دنیا وا  نمی‌شد",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دیگه چشمم به دنیا وا "
+      },
+      {
+       "chord": "E",
+       "text": "نمی‌شد"
+      }
+     ]
+    },
+    {
+     "text": "میون قلب متروکم  نشونی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "میون قلب متروکم "
+      },
+      {
+       "chord": "Bm",
+       "text": "نشونی"
+      }
+     ]
+    },
+    {
+     "text": "دیگه از خاطره پیدا  نمی‌شد",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دیگه از خاطره پیدا "
+      },
+      {
+       "chord": "Bm",
+       "text": "نمی‌شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "صدام غمگینه از بس گریه  کردم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "صدام غمگینه از بس گریه "
+      },
+      {
+       "chord": "D",
+       "text": "کردم"
+      }
+     ]
+    },
+    {
+     "text": "ازم هیچ اسم و  هیچ آوازه‌ای نیست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "ازم هیچ اسم و "
+      },
+      {
+       "chord": "Bm",
+       "text": "هیچ آوازه‌ای"
+      },
+      {
+       "chord": "E",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌پرسه کسی هی در چه  حالی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نمی‌پرسه کسی هی در چه "
+      },
+      {
+       "chord": "Bm",
+       "text": "حالی"
+      }
+     ]
+    },
+    {
+     "text": "خبر از آشنای تازه‌ای  نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "خبر از آشنای تازه‌ای "
+      },
+      {
+       "chord": "D",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "به پروانه‌صفت‌ها گفته  بودم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "به پروانه‌صفت‌ها گفته "
+      },
+      {
+       "chord": "D",
+       "text": "بودم"
+      }
+     ]
+    },
+    {
+     "text": "که شمعم میل خاموشی من  نیست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "که شمعم میل خاموشی من "
+      },
+      {
+       "chord": "E",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "پرنده رو درختم آشیون  کن",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "پرنده رو درختم آشیون "
+      },
+      {
+       "chord": "Bm",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "حالا وقت فراموشی من  نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "حالا وقت فراموشی من "
+      },
+      {
+       "chord": "D",
+       "text": "نیست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "slug": "goldoon-e-atlasi-mahasti",
+ "title": "گلدون اطلسی",
+ "artist": "مهستی",
+ "titleEn": "Goldoon E Atlasi",
+ "artistEn": "Mahasti",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "Am",
+  "D",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/goldoon-e-atlasi-mahasti/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/goldoon-e-atlasi-mahasti",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mahasti/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/goldoon-e-atlasi-mahasti.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "شاید اگر دائم بودی کنارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "شاید اگر دائم بودی کنارم"
+      }
+     ]
+    },
+    {
+     "text": "یه روز می‌دیدم که  دوست ندارم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یه روز می‌دیدم که "
+      },
+      {
+       "chord": "Bm",
+       "text": "دوست ندارم"
+      }
+     ]
+    },
+    {
+     "text": "می‌خوام برم که تا ابد بمونم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "می‌خوام برم که تا"
+      },
+      {
+       "chord": "Am",
+       "text": "ابد بمونم"
+      }
+     ]
+    },
+    {
+     "text": "سخته برای هر دومون می‌دونم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "سخته برای هر دومون می‌دونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "فکر نکنی دوری و اینجا نیستی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "فکر نکنی دوری و"
+      },
+      {
+       "chord": "Bm",
+       "text": "اینجا نیستی"
+      }
+     ]
+    },
+    {
+     "text": "قلب من اونجاست  تو تنها نیستی",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "قلب من اونجاست "
+      },
+      {
+       "chord": "Bm",
+       "text": "تو تنها نیستی"
+      }
+     ]
+    },
+    {
+     "text": "خودم می‌رم عکسم ولی تو قابه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خودم می‌رم عکسم ولی"
+      },
+      {
+       "chord": "Em",
+       "text": "تو قابه"
+      }
+     ]
+    },
+    {
+     "text": "می‌شنوه حرفو ولی  بی‌جوابه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "می‌شنوه حرفو ولی "
+      },
+      {
+       "chord": "Bm",
+       "text": "بی‌جوابه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "رفتن من شاید یه امتحانه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "رفتن من شاید یه امتحانه"
+      }
+     ]
+    },
+    {
+     "text": "واسه شناخت تو  تو این زمونه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "واسه شناخت تو "
+      },
+      {
+       "chord": "Bm",
+       "text": "تو این زمونه"
+      }
+     ]
+    },
+    {
+     "text": "غصه نخور زندگی رنگارنگه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "غصه نخور زندگی رنگارنگه"
+      }
+     ]
+    },
+    {
+     "text": "یه وقتایی دور شدنم  قشنگه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "یه وقتایی دور شدنم "
+      },
+      {
+       "chord": "Bm",
+       "text": "قشنگه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "مراقب گلدون اطلسی باش",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "مراقب گلدون اطلسی باش"
+      }
+     ]
+    },
+    {
+     "text": "یه وقتایی منتظر  کسی باش",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "یه وقتایی منتظر "
+      },
+      {
+       "chord": "Bm",
+       "text": "کسی باش"
+      }
+     ]
+    },
+    {
+     "text": "کسی که چشماش یه کمی روشنه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "کسی که چشماش یه"
+      },
+      {
+       "chord": "C",
+       "text": "کمی روشنه"
+      }
+     ]
+    },
+    {
+     "text": "شاید یه قدری هم  شبیه منه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "شاید یه قدری هم "
+      },
+      {
+       "chord": "Bm",
+       "text": "شبیه منه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

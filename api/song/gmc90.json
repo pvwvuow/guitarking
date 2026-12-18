@@ -1,0 +1,163 @@
+{
+ "slug": "gmc90",
+ "title": "Senin İçin Değer",
+ "artist": "Koray Avcı",
+ "titleEn": "Senin İçin Değer",
+ "artistEn": "Koray Avcı",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Em",
+  "Dm",
+  "F",
+  "G",
+  "G-F-Em"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc90/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc90",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/koray-avci/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc90.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "Görür görmez yeşerdi tüm umutlarım",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "Görür görmez"
+      },
+      {
+       "chord": "Em",
+       "text": "yeşerdi tüm umutlarım"
+      }
+     ]
+    },
+    {
+     "text": "Henüz hazır değilse kalbin anlarım",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "Henüz hazır"
+      },
+      {
+       "chord": "Em",
+       "text": "değilse kalbin anlarım"
+      }
+     ]
+    },
+    {
+     "text": "Yetim bir yalnızlık içinde kor gibi geçer zaman",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "Yetim bir yalnızlık"
+      },
+      {
+       "chord": "F",
+       "text": "içinde kor gibi geçer zaman"
+      }
+     ]
+    },
+    {
+     "text": "Senin olmadığın her an",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "Senin olmadığın"
+      },
+      {
+       "chord": "Em",
+       "text": "her an"
+      }
+     ]
+    },
+    {
+     "text": "Rüyalarımda özlemin, hayallerimde nefesin",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "Rüyalarımda"
+      },
+      {
+       "chord": "Dm",
+       "text": "özlemin, hayallerimde nefesin"
+      }
+     ]
+    },
+    {
+     "text": "Bekliyor kalbim, inan",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "Bekliyor"
+      },
+      {
+       "chord": "Em",
+       "text": "kalbim, inan"
+      }
+     ]
+    },
+    {
+     "text": "Her mevsim bu hasretin hazin hikayesi",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "Her mevsim bu hasretin"
+      },
+      {
+       "chord": "F",
+       "text": "hazin hikayesi"
+      }
+     ]
+    },
+    {
+     "text": "Yalansız gönlümle sabır taşı, içi keder",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "Yalansız gönlümle sabır"
+      },
+      {
+       "chord": "G-F-Em",
+       "text": "taşı, içi keder"
+      }
+     ]
+    },
+    {
+     "text": "Masal değil vadettiğim bir aşk efsanesi",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "Masal değil vadettiğim bir"
+      },
+      {
+       "chord": "F",
+       "text": "aşk efsanesi"
+      }
+     ]
+    },
+    {
+     "text": "Neyim varsa al götür, senin için değer",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "Neyim varsa al götür,"
+      },
+      {
+       "chord": "G-F-Em",
+       "text": "senin için değer"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

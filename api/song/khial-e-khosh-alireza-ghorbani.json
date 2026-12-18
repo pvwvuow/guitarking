@@ -1,0 +1,339 @@
+{
+ "slug": "khial-e-khosh-alireza-ghorbani",
+ "title": "خیال خوش",
+ "artist": "علیرضا قربانی",
+ "titleEn": "Khial E Khosh",
+ "artistEn": "Alireza Ghorbani",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": 74,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "A",
+  "Gm",
+  "Bb",
+  "C",
+  "Am"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/khial-e-khosh-alireza-ghorbani/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/khial-e-khosh-alireza-ghorbani",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/alireza-ghorbani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/khial-e-khosh-alireza-ghorbani.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "تو آه منی،  اشتباه منی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو آه منی، "
+      },
+      {
+       "chord": "A",
+       "text": "اشتباه منی"
+      }
+     ]
+    },
+    {
+     "text": "چگونه هنوز از  تو می‌گویم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "چگونه هنوز از "
+      },
+      {
+       "chord": "Bb",
+       "text": "تو"
+      },
+      {
+       "chord": "A",
+       "text": "می‌گویم"
+      }
+     ]
+    },
+    {
+     "text": "تو همسفر  نیمه‌راه منی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو همسفر "
+      },
+      {
+       "chord": "A",
+       "text": "نیمه‌راه منی"
+      }
+     ]
+    },
+    {
+     "text": "چگونه هنوز از  تو می‌گویم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "چگونه هنوز از "
+      },
+      {
+       "chord": "Bb",
+       "text": "تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "می‌گویم"
+      }
+     ]
+    },
+    {
+     "text": "پناه منی،  تکیه‌گاه منی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "پناه منی، "
+      },
+      {
+       "chord": "A",
+       "text": "تکیه‌گاه منی"
+      }
+     ]
+    },
+    {
+     "text": "که زمزمه‌ات  مانده در  گوشم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "که زمزمه‌ات "
+      },
+      {
+       "chord": "C",
+       "text": "مانده در "
+      },
+      {
+       "chord": "Dm",
+       "text": "گوشم"
+      }
+     ]
+    },
+    {
+     "text": "گناه منی،  بی‌گناه منی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "گناه منی، "
+      },
+      {
+       "chord": "A",
+       "text": "بی‌گناه منی"
+      }
+     ]
+    },
+    {
+     "text": "که بار غمت  مانده بر  دوشم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "که بار غمت "
+      },
+      {
+       "chord": "Bb",
+       "text": "مانده بر "
+      },
+      {
+       "chord": "A",
+       "text": "دوشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بین بندها تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "بهانه‌ی من،  بغض خانه‌ی من",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بهانه‌ی من، "
+      },
+      {
+       "chord": "Dm",
+       "text": "بغض خانه‌ی من"
+      }
+     ]
+    },
+    {
+     "text": "گرفته دلم،  گریه می‌خواهم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "گرفته دلم، "
+      },
+      {
+       "chord": "A",
+       "text": "گریه می‌خواهم"
+      }
+     ]
+    },
+    {
+     "text": "خیال خوش  عاشقانه‌ی من",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خیال خوش "
+      },
+      {
+       "chord": "Dm",
+       "text": "عاشقانه‌ی من"
+      }
+     ]
+    },
+    {
+     "text": "همیشه تویی  آخرین  راهم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "همیشه تویی "
+      },
+      {
+       "chord": "A",
+       "text": "آخرین "
+      },
+      {
+       "chord": "Dm",
+       "text": "راهم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "صدای توام،  پا به پای توام",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "صدای توام، "
+      },
+      {
+       "chord": "A",
+       "text": "پا به پای توام"
+      }
+     ]
+    },
+    {
+     "text": "تو می‌بری‌ام رو  به خاموشی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو می‌بری‌ام رو "
+      },
+      {
+       "chord": "Am",
+       "text": "به"
+      },
+      {
+       "chord": "Dm",
+       "text": "خاموشی"
+      }
+     ]
+    },
+    {
+     "text": "غریبه‌ترین  آشنای توام",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "غریبه‌ترین "
+      },
+      {
+       "chord": "A",
+       "text": "آشنای توام"
+      }
+     ]
+    },
+    {
+     "text": "که می‌شکندم  این  فراموشی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "که می‌شکندم "
+      },
+      {
+       "chord": "Am",
+       "text": "این "
+      },
+      {
+       "chord": "Dm",
+       "text": "فراموشی"
+      }
+     ]
+    },
+    {
+     "text": "تمام منی،  ناتمام منی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تمام منی، "
+      },
+      {
+       "chord": "A",
+       "text": "ناتمام منی"
+      }
+     ]
+    },
+    {
+     "text": "چه بغض بدی در  گلو دارم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "چه بغض بدی در "
+      },
+      {
+       "chord": "C",
+       "text": "گلو"
+      },
+      {
+       "chord": "Dm",
+       "text": "دارم"
+      }
+     ]
+    },
+    {
+     "text": "بیا و بگو  فکر حال منی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بیا و بگو "
+      },
+      {
+       "chord": "A",
+       "text": "فکر حال منی"
+      }
+     ]
+    },
+    {
+     "text": "ببین که هنوز  آرزو  دارم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ببین که هنوز "
+      },
+      {
+       "chord": "Bb",
+       "text": "آرزو "
+      },
+      {
+       "chord": "A",
+       "text": "دارم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "slug": "kaftar-e-kakol-besar-moein",
+ "title": "کفتر کاکل به سر",
+ "artist": "معین",
+ "titleEn": "Kaftar E Kakol Besar",
+ "artistEn": "Moein",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Cm",
+  "Bb"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/kaftar-e-kakol-besar-moein/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/kaftar-e-kakol-besar-moein",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/moein/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/kaftar-e-kakol-besar-moein.svg",
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "کفتر کاکل به سر های های",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "کفتر کاکل به سر"
+      },
+      {
+       "chord": "Gm",
+       "text": "های های"
+      }
+     ]
+    },
+    {
+     "text": "این خبر از من ببر وای وای",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "این خبر از من"
+      },
+      {
+       "chord": "Gm",
+       "text": "ببر وای وای"
+      }
+     ]
+    },
+    {
+     "text": "بگو به یارم نکن آزارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بگو به یارم نکن آزارم"
+      }
+     ]
+    },
+    {
+     "text": "بگو برگرده  چشم به راشم من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بگو برگرده "
+      },
+      {
+       "chord": "Gm",
+       "text": "چشم به راشم من"
+      }
+     ]
+    },
+    {
+     "text": "خاطرخواشم من",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خاطرخواشم من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "من برات هر چی می‌گفتم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من برات هر چی می‌گفتم"
+      }
+     ]
+    },
+    {
+     "text": "همه از دل بود",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "همه از دل بود"
+      }
+     ]
+    },
+    {
+     "text": "تو برام هر چی می‌گفتی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو برام هر چی می‌گفتی"
+      }
+     ]
+    },
+    {
+     "text": "همه باطل بود",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "همه باطل بود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "بگو به یارم که دوسش دارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بگو به یارم که"
+      },
+      {
+       "chord": "Cm",
+       "text": "دوسش دارم"
+      }
+     ]
+    },
+    {
+     "text": "بگو برگرده  چشم به راشم من",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بگو برگرده "
+      },
+      {
+       "chord": "Gm",
+       "text": "چشم به راشم من"
+      }
+     ]
+    },
+    {
+     "text": "خاطرخواشم من",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خاطرخواشم من"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

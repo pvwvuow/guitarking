@@ -1,0 +1,210 @@
+{
+ "slug": "har-ja-ye-shahr-ali-yasini",
+ "title": "هر جای شهر",
+ "artist": "علی یاسینی",
+ "titleEn": "Har Ja-ye Shahr",
+ "artistEn": "Ali Yasini",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": 86,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Bb",
+  "Cm",
+  "Dm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/har-ja-ye-shahr-ali-yasini/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/har-ja-ye-shahr-ali-yasini",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-yasini/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/har-ja-ye-shahr-ali-yasini.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "هر جای شهرو  می‌گردم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "هر جای شهرو "
+      },
+      {
+       "chord": "Bb",
+       "text": "می‌گردم"
+      }
+     ]
+    },
+    {
+     "text": "ما با هم  خاطره داریم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ما با هم "
+      },
+      {
+       "chord": "Dm",
+       "text": "خاطره داریم"
+      }
+     ]
+    },
+    {
+     "text": "آخر عمرمه اون  روز",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "آخر عمرمه اون "
+      },
+      {
+       "chord": "Bb",
+       "text": "روز"
+      }
+     ]
+    },
+    {
+     "text": "که ازم  چشم برداری",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "که ازم "
+      },
+      {
+       "chord": "Dm",
+       "text": "چشم برداری"
+      }
+     ]
+    },
+    {
+     "text": "الان تو همون  خیابونم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "الان تو همون "
+      },
+      {
+       "chord": "Bb",
+       "text": "خیابونم"
+      }
+     ]
+    },
+    {
+     "text": "که با هم  راه می‌رفتیم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "که با هم "
+      },
+      {
+       "chord": "Dm",
+       "text": "راه می‌رفتیم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "منو هیشکی نمی‌فهمه  جز تو یه نفر",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "منو هیشکی نمی‌فهمه "
+      },
+      {
+       "chord": "Bb",
+       "text": "جز تو یه نفر"
+      }
+     ]
+    },
+    {
+     "text": "دلو بردار هر جایی ببر،  نگهش دار پیش خودت",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دلو بردار هر جایی ببر، "
+      },
+      {
+       "chord": "Dm",
+       "text": "نگهش دار پیش خودت"
+      }
+     ]
+    },
+    {
+     "text": "می‌دونی من فقط  دلم می‌خواست خودتو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "می‌دونی من فقط "
+      },
+      {
+       "chord": "Bb",
+       "text": "دلم می‌خواست خودتو"
+      }
+     ]
+    },
+    {
+     "text": "نبینم هیچ‌کسیو  دورت",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نبینم هیچ‌کسیو "
+      },
+      {
+       "chord": "Dm",
+       "text": "دورت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "نباشی خوابم  نمی‌بره شب",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نباشی خوابم "
+      },
+      {
+       "chord": "Bb",
+       "text": "نمی‌بره شب"
+      }
+     ]
+    },
+    {
+     "text": "چشم باز بیا تو  دستات بچه شم باز",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چشم باز بیا تو "
+      },
+      {
+       "chord": "Dm",
+       "text": "دستات بچه شم باز"
+      }
+     ]
+    },
+    {
+     "text": "همه بهم می‌گن  دستت انداخت",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "همه بهم می‌گن "
+      },
+      {
+       "chord": "Bb",
+       "text": "دستت انداخت"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

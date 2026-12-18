@@ -1,0 +1,208 @@
+{
+ "slug": "madar-habib",
+ "title": "مادر",
+ "artist": "حبیب",
+ "titleEn": "Madar",
+ "artistEn": "Habib",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 76,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "G",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/madar-habib/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/madar-habib",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/habib/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/madar-habib.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "مادر، بی‌تو تنها و غریبم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "مادر، بی‌تو تنها و غریبم"
+      }
+     ]
+    },
+    {
+     "text": "اتاق خالی‌ام بی‌تو چه سرده",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "اتاق خالی‌ام بی‌تو چه سرده"
+      }
+     ]
+    },
+    {
+     "text": "مادر، مادر خوب و قشنگم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "مادر، مادر خوب و قشنگم"
+      }
+     ]
+    },
+    {
+     "text": "بدون تو دل من  پر درده",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بدون تو دل من "
+      },
+      {
+       "chord": "Em",
+       "text": "پر درده"
+      }
+     ]
+    },
+    {
+     "text": "فضای خونه بی‌بوی تو هیچه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "فضای خونه بی‌بوی تو هیچه"
+      }
+     ]
+    },
+    {
+     "text": "صدای تو هنوز اینجا می‌پیچه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "صدای تو هنوز اینجا می‌پیچه"
+      }
+     ]
+    },
+    {
+     "text": "مادر،  مادر",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مادر، "
+      },
+      {
+       "chord": "Em",
+       "text": "مادر"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "هنوزم تو دلم  تموم قصه‌هات جوونه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "هنوزم تو دلم "
+      },
+      {
+       "chord": "Em",
+       "text": "تموم قصه‌هات جوونه"
+      }
+     ]
+    },
+    {
+     "text": "خاله سوسکه دیگه شعر آشتی  مثه قدیما نمی‌خونه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "خاله سوسکه دیگه شعر آشتی"
+      },
+      {
+       "chord": "D",
+       "text": " مثه قدیما نمی‌خونه"
+      }
+     ]
+    },
+    {
+     "text": "مادر،  مادر",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مادر، "
+      },
+      {
+       "chord": "Em",
+       "text": "مادر"
+      }
+     ]
+    },
+    {
+     "text": "شبا با صدای  لالایی‌های تو خوابیدم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "شبا با صدای "
+      },
+      {
+       "chord": "Em",
+       "text": "لالایی‌های تو خوابیدم"
+      }
+     ]
+    },
+    {
+     "text": "لالایی مادرم، حالا نوبت توست",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "لالایی مادرم، حالا نوبت توست"
+      }
+     ]
+    },
+    {
+     "text": "تو بخواب  امیدم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تو بخواب "
+      },
+      {
+       "chord": "Em",
+       "text": "امیدم"
+      }
+     ]
+    },
+    {
+     "text": "مادر،  مادر",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مادر، "
+      },
+      {
+       "chord": "Em",
+       "text": "مادر"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار بند ۱ و ۲",
+   "lines": [
+    {
+     "text": "مادر، بی‌تو تنها و غریبم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "مادر، بی‌تو تنها و غریبم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

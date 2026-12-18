@@ -1,0 +1,300 @@
+{
+ "slug": "gmc539",
+ "title": "تو رسیدی",
+ "artist": "مهدی یغمایی",
+ "titleEn": "To Residi",
+ "artistEn": "Mehdi Yaghmaei",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "F",
+  "Dm",
+  "Em",
+  "Em-G",
+  "F-C",
+  "Am-F",
+  "C",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc539/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc539",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-yaghmaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc539.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو رسیدی درست اون لحظه که باید میرسیدی / بین مردم تو فقط بودی که انگار منو دیدی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو رسیدی درست"
+      },
+      {
+       "chord": "G",
+       "text": "اون لحظه که"
+      },
+      {
+       "chord": "F",
+       "text": "باید میرسیدی /"
+      },
+      {
+       "chord": "Dm",
+       "text": "بین مردم"
+      },
+      {
+       "chord": "G",
+       "text": "تو فقط بودی"
+      },
+      {
+       "chord": "F",
+       "text": "که انگار"
+      },
+      {
+       "chord": "Dm",
+       "text": "منو"
+      },
+      {
+       "chord": "Am",
+       "text": "دیدی"
+      }
+     ]
+    },
+    {
+     "text": "تو رسیدی که نذاری منو ویرون کنه این درد / حسو حالی که باهاته حاله دنیامو عوض کرد",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو رسیدی که نذاری"
+      },
+      {
+       "chord": "G",
+       "text": "منو ویرون کنه"
+      },
+      {
+       "chord": "F",
+       "text": "این درد /"
+      },
+      {
+       "chord": "Dm",
+       "text": "حسو حالی که"
+      },
+      {
+       "chord": "G",
+       "text": "باهاته حاله"
+      },
+      {
+       "chord": "F",
+       "text": "دنیامو"
+      },
+      {
+       "chord": "Dm",
+       "text": "عوض"
+      },
+      {
+       "chord": "Am",
+       "text": "کرد"
+      }
+     ]
+    },
+    {
+     "text": "واسه هر کی یه نفر هست که همیشه چشم به راشی / به خطر افتاده بودم که نجاته من تو باشی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "واسه"
+      },
+      {
+       "chord": "Em",
+       "text": "هر کی یه نفر"
+      },
+      {
+       "chord": "Em-G",
+       "text": "هست که همیشه"
+      },
+      {
+       "chord": "F-C",
+       "text": "چشم به راشی /"
+      },
+      {
+       "chord": "G",
+       "text": "به خطر"
+      },
+      {
+       "chord": "F",
+       "text": "افتاده بودم"
+      },
+      {
+       "chord": "Dm",
+       "text": "که نجاته"
+      },
+      {
+       "chord": "G",
+       "text": "من تو"
+      },
+      {
+       "chord": "Am-F",
+       "text": "باشی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دو تا دستامو گرفتی درست اونجا که بریدم / تو منو ادامه دادی من تو رو ادامه میدم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دو تا دستامو"
+      },
+      {
+       "chord": "C",
+       "text": "گرفتی"
+      },
+      {
+       "chord": "Am",
+       "text": "درست"
+      },
+      {
+       "chord": "C",
+       "text": "اونجا که"
+      },
+      {
+       "chord": "F",
+       "text": "بریدم /"
+      },
+      {
+       "chord": "G",
+       "text": "تو منو"
+      },
+      {
+       "chord": "F",
+       "text": "ادامه دادی"
+      },
+      {
+       "chord": "G",
+       "text": "من تو رو"
+      },
+      {
+       "chord": "Em",
+       "text": "ادامه"
+      },
+      {
+       "chord": "Am",
+       "text": "میدم"
+      }
+     ]
+    },
+    {
+     "text": "ادامه میدم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "ادامه"
+      },
+      {
+       "chord": "Am-F",
+       "text": "میدم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "حق بده وقت دیدنت از زور گریه سست شم / کی فکر اینجاشو میکرد با دست تو درست شم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "حق بده وقت دیدنت"
+      },
+      {
+       "chord": "Dm",
+       "text": "از زور گریه"
+      },
+      {
+       "chord": "Em",
+       "text": "سست شم /"
+      },
+      {
+       "chord": "Dm",
+       "text": "کی فکر اینجاشو"
+      },
+      {
+       "chord": "G",
+       "text": "میکرد با دست"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو درست"
+      },
+      {
+       "chord": "Am-F",
+       "text": "شم"
+      }
+     ]
+    },
+    {
+     "text": "واسه تمومه حسرتام رو تو حساب میکنم / صد بار دیگه من تو رو باز انتخاب میکنم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "واسه تمومه"
+      },
+      {
+       "chord": "Dm",
+       "text": "حسرتام رو تو"
+      },
+      {
+       "chord": "Em",
+       "text": "حساب میکنم /"
+      },
+      {
+       "chord": "F",
+       "text": "صد بار دیگه"
+      },
+      {
+       "chord": "G",
+       "text": "من تو رو باز"
+      },
+      {
+       "chord": "F",
+       "text": "انتخاب"
+      },
+      {
+       "chord": "Am",
+       "text": "میکنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «تو رسیدی»",
+   "lines": [
+    {
+     "text": "تو رسیدی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "تو رسیدی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

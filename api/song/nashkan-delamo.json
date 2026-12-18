@@ -1,0 +1,111 @@
+{
+ "slug": "nashkan-delamo",
+ "title": "نشکن دلمو",
+ "artist": "محسن یگانه",
+ "titleEn": "Nashkan Delamo",
+ "artistEn": "Mohsen Yeganeh",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "G",
+  "A",
+  "Bm"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/nashkan-delamo/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/nashkan-delamo",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohsen-yeganeh/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/nashkan-delamo.svg",
+ "sections": [
+  {
+   "label": "ورس",
+   "lines": [
+    {
+     "text": "سرگرمی تو شده بازی با این دل غمگین و خستم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "سرگرمی تو شده بازی با این دل غمگین و خستم"
+      }
+     ]
+    },
+    {
+     "text": "یادت نمیاد اون همه قول و قرارایی که با تو بستم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "یادت نمیاد اون همه قول و قرارایی که با تو بستم"
+      }
+     ]
+    },
+    {
+     "text": "با این همه ظلم تو ببین باز چجوری پای این همه قول و قرار من نشستم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "با این همه ظلم تو ببین باز چجوری"
+      },
+      {
+       "chord": "G",
+       "text": "پای این همه قول و قرار من نشستم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "نشکن دلمو به خدا آهم میگیره دامنتو عاقبت یه روز",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "نشکن دلمو به خدا آهم میگیره دامنتو عاقبت یه روز"
+      }
+     ]
+    },
+    {
+     "text": "نگو بی خبری نگو نمیدونی دلم پر از یه نفرین سینه سوز",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نگو بی خبری نگو نمیدونی دلم پر از یه نفرین سینه سوز"
+      }
+     ]
+    },
+    {
+     "text": "نگو بی خبری نگو نمیدونی وقتی که نیستی گریه شده کار این دل عاشق شب و روز",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "نگو بی خبری نگو"
+      },
+      {
+       "chord": "A",
+       "text": "نمیدونی وقتی که نیستی گریه شده کار"
+      },
+      {
+       "chord": "F#m",
+       "text": "این دل عاشق شب و روز"
+      }
+     ]
+    },
+    {
+     "text": "دیوونه نکن دلمو آهم میگیره دامنتو عاقبت یه روز",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دیوونه نکن دلمو آهم میگیره دامنتو عاقبت یه روز"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "slug": "jang-ali-yasini",
+ "title": "جنگ",
+ "artist": "علی یاسینی",
+ "titleEn": "Jang",
+ "artistEn": "Ali Yasini",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": 90,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "F#m",
+  "Bm",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/jang-ali-yasini/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/jang-ali-yasini",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-yasini/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/jang-ali-yasini.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "کاش بشه وقتی که داری  ور میری با گوشیت",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "کاش بشه وقتی که داری "
+      },
+      {
+       "chord": "F#m",
+       "text": "ور میری با گوشیت"
+      }
+     ]
+    },
+    {
+     "text": "دستت بره رو  اسمم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دستت بره رو "
+      },
+      {
+       "chord": "E",
+       "text": "اسمم"
+      }
+     ]
+    },
+    {
+     "text": "کاش بشه آخر قصه  برسم یه جایی که",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "کاش بشه آخر قصه "
+      },
+      {
+       "chord": "F#m",
+       "text": "برسم یه جایی که"
+      }
+     ]
+    },
+    {
+     "text": "بگم دیدی  تونستم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "بگم دیدی "
+      },
+      {
+       "chord": "E",
+       "text": "تونستم"
+      }
+     ]
+    },
+    {
+     "text": "کاش بشه راهت بخوره  رد شی از این  دور و ورا",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "کاش بشه راهت بخوره "
+      },
+      {
+       "chord": "F#m",
+       "text": "رد شی از این "
+      },
+      {
+       "chord": "F#m",
+       "text": "دور و ورا"
+      }
+     ]
+    },
+    {
+     "text": "یه سری  بهم بزنی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "یه سری "
+      },
+      {
+       "chord": "E",
+       "text": "بهم بزنی"
+      }
+     ]
+    },
+    {
+     "text": "با اینکه خورد شدم  دوست ندارم بشکنی تو",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "با اینکه خورد شدم "
+      },
+      {
+       "chord": "F#m",
+       "text": "دوست ندارم بشکنی تو"
+      }
+     ]
+    },
+    {
+     "text": "می‌دونی گرده  زمین",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "می‌دونی گرده "
+      },
+      {
+       "chord": "E",
+       "text": "زمین"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "نذار زندگی برام  بیشتر از این سخت بشه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نذار زندگی برام "
+      },
+      {
+       "chord": "F#m",
+       "text": "بیشتر از این سخت بشه"
+      }
+     ]
+    },
+    {
+     "text": "یکم به خودت بیا،  فکر کنم وقتشه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "یکم به خودت بیا، "
+      },
+      {
+       "chord": "E",
+       "text": "فکر کنم وقتشه"
+      }
+     ]
+    },
+    {
+     "text": "از آسمون سنگ بیاد،  حتی اگه جنگ بشه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "از آسمون سنگ بیاد، "
+      },
+      {
+       "chord": "F#m",
+       "text": "حتی اگه جنگ بشه"
+      }
+     ]
+    },
+    {
+     "text": "دل من تو رو می‌خواد،  می‌دونی حقشه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دل من تو رو می‌خواد، "
+      },
+      {
+       "chord": "E",
+       "text": "می‌دونی حقشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "نمی‌دونی از دست  خیابونا چی می‌کشم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نمی‌دونی از دست "
+      },
+      {
+       "chord": "F#m",
+       "text": "خیابونا چی می‌کشم"
+      }
+     ]
+    },
+    {
+     "text": "اگه نیای کل این  شهرو به آتیش می‌کشم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اگه نیای کل این "
+      },
+      {
+       "chord": "Bm",
+       "text": "شهرو به"
+      },
+      {
+       "chord": "E",
+       "text": "آتیش می‌کشم"
+      }
+     ]
+    },
+    {
+     "text": "تو کل این دنیا  زورت به من رسید فقط",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو کل این دنیا "
+      },
+      {
+       "chord": "F#m",
+       "text": "زورت به من رسید فقط"
+      }
+     ]
+    },
+    {
+     "text": "اگه نیای به خدا  می‌گم که نگذره ازت",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اگه نیای به خدا "
+      },
+      {
+       "chord": "Bm",
+       "text": "می‌گم که"
+      },
+      {
+       "chord": "E",
+       "text": "نگذره ازت"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

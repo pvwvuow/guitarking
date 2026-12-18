@@ -1,0 +1,205 @@
+{
+ "slug": "kharchangha-ye-mordabi-habib",
+ "title": "خرچنگ‌های مردابی",
+ "artist": "حبیب",
+ "titleEn": "Kharchangha Ye Mordabi",
+ "artistEn": "Habib",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": 88,
+ "genre": "راک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "C",
+  "D"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/kharchangha-ye-mordabi-habib/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/kharchangha-ye-mordabi-habib",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/habib/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/kharchangha-ye-mordabi-habib.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "در این زمانه‌ی بی‌های‌وهوی  لال‌پرست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "در این زمانه‌ی بی‌های‌وهوی "
+      },
+      {
+       "chord": "Em",
+       "text": "لال‌پرست"
+      }
+     ]
+    },
+    {
+     "text": "خوشا به حال کلاغان  قیل‌وقال‌پرست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "خوشا به حال کلاغان "
+      },
+      {
+       "chord": "Bm",
+       "text": "قیل‌وقال‌پرست"
+      }
+     ]
+    },
+    {
+     "text": "چگونه شرح دهم لحظه‌لحظه‌ی  خود را",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "چگونه شرح دهم لحظه‌لحظه‌ی "
+      },
+      {
+       "chord": "Em",
+       "text": "خود را"
+      }
+     ]
+    },
+    {
+     "text": "برای این همه  ناباور  خیال‌پرست",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "برای این همه "
+      },
+      {
+       "chord": "D",
+       "text": "ناباور "
+      },
+      {
+       "chord": "C",
+       "text": "خیال‌پرست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (بعد از هر بند تکرار می‌شود)",
+   "lines": [
+    {
+     "text": "به شب‌نشینی خرچنگ‌های  مردابی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "به شب‌نشینی خرچنگ‌های "
+      },
+      {
+       "chord": "C",
+       "text": "مردابی"
+      }
+     ]
+    },
+    {
+     "text": "چگونه رقص کند ماهی  زلال‌پرست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "چگونه رقص کند ماهی "
+      },
+      {
+       "chord": "D",
+       "text": "زلال‌پرست"
+      }
+     ]
+    },
+    {
+     "text": "رسیده‌ها چه غریب و نچیده  می‌افتند",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "رسیده‌ها چه غریب و نچیده "
+      },
+      {
+       "chord": "Em",
+       "text": "می‌افتند"
+      }
+     ]
+    },
+    {
+     "text": "به پای هرزه‌علف‌های  باغ  کال‌پرست",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "به پای هرزه‌علف‌های "
+      },
+      {
+       "chord": "C",
+       "text": "باغ "
+      },
+      {
+       "chord": "Bm",
+       "text": "کال‌پرست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "رسیده‌ام به کمالی که جز  انالحق نیست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "رسیده‌ام به کمالی که جز "
+      },
+      {
+       "chord": "C",
+       "text": "انالحق نیست"
+      }
+     ]
+    },
+    {
+     "text": "کمال دار برای منِ  کمال‌پرست",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "کمال دار برای منِ "
+      },
+      {
+       "chord": "Bm",
+       "text": "کمال‌پرست"
+      }
+     ]
+    },
+    {
+     "text": "هنوز زنده‌ام و زنده بودنم  خاری‌ست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "هنوز زنده‌ام و زنده بودنم "
+      },
+      {
+       "chord": "Em",
+       "text": "خاری‌ست"
+      }
+     ]
+    },
+    {
+     "text": "به تنگ‌چشمی نامردم  زوال‌پرست",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "به تنگ‌چشمی نامردم "
+      },
+      {
+       "chord": "C",
+       "text": "زوال‌پرست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "slug": "morgh-e-sahar-mohammad-reza-shajarian",
+ "title": "مرغ سحر",
+ "artist": "محمدرضا شجریان",
+ "titleEn": "Morgh-e Sahar",
+ "artistEn": "Mohammad Reza Shajarian",
+ "key": "F#",
+ "originalKey": "F#",
+ "transpose": 0,
+ "tempo": 80,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#",
+  "B",
+  "C#",
+  "G#m"
+ ],
+ "credit": null,
+ "url": "https://pvwvuow.github.io/guitarking/song/morgh-e-sahar-mohammad-reza-shajarian/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/morgh-e-sahar-mohammad-reza-shajarian",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammadreza-shajarian/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/morgh-e-sahar-mohammad-reza-shajarian.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "مرغ سحر  ناله سر کن",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "مرغ سحر "
+      },
+      {
+       "chord": "B",
+       "text": "ناله"
+      },
+      {
+       "chord": "C#",
+       "text": "سر کن"
+      }
+     ]
+    },
+    {
+     "text": "داغ مرا  تازه‌تر کن",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "داغ مرا "
+      },
+      {
+       "chord": "G#m",
+       "text": "تازه‌تر"
+      },
+      {
+       "chord": "F#",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "ز آه شرربار این  قفس را",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "ز آه شرربار این "
+      },
+      {
+       "chord": "B",
+       "text": "قفس را"
+      }
+     ]
+    },
+    {
+     "text": "برشکن و  زیر و زبر کن",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "برشکن و "
+      },
+      {
+       "chord": "G#m",
+       "text": "زیر و زبر"
+      },
+      {
+       "chord": "F#",
+       "text": "کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "بلبل پربسته ز  کنج قفس درآ",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "بلبل پربسته ز "
+      },
+      {
+       "chord": "B",
+       "text": "کنج قفس"
+      },
+      {
+       "chord": "F#",
+       "text": "درآ"
+      }
+     ]
+    },
+    {
+     "text": "نغمه‌ی آزادی  نوع بشر سرا",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "نغمه‌ی آزادی "
+      },
+      {
+       "chord": "G#m",
+       "text": "نوع بشر"
+      },
+      {
+       "chord": "F#",
+       "text": "سرا"
+      }
+     ]
+    },
+    {
+     "text": "وز نفسی عرصه‌ی این  خاک توده را",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "وز نفسی عرصه‌ی این "
+      },
+      {
+       "chord": "F#",
+       "text": "خاک توده را"
+      }
+     ]
+    },
+    {
+     "text": "پرشرر کن،  ناله سر کن",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "پرشرر کن، "
+      },
+      {
+       "chord": "F#",
+       "text": "ناله سر کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۳",
+   "lines": [
+    {
+     "text": "ظلم ظالم،  جور صیاد",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "ظلم ظالم، "
+      },
+      {
+       "chord": "C#",
+       "text": "جور صیاد"
+      }
+     ]
+    },
+    {
+     "text": "آشیانم  داده بر باد",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "آشیانم "
+      },
+      {
+       "chord": "F#",
+       "text": "داده بر باد"
+      }
+     ]
+    },
+    {
+     "text": "ای خدا، ای فلک،  ای طبیعت",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "ای خدا، ای فلک، "
+      },
+      {
+       "chord": "F#",
+       "text": "ای طبیعت"
+      }
+     ]
+    },
+    {
+     "text": "شام تاریک ما را  سحر کن",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "شام تاریک ما را "
+      },
+      {
+       "chord": "F#",
+       "text": "سحر کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۴",
+   "lines": [
+    {
+     "text": "نوبه‌هار است،  گل به بار است",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "نوبه‌هار است، "
+      },
+      {
+       "chord": "C#",
+       "text": "گل به بار است"
+      }
+     ]
+    },
+    {
+     "text": "ابر چشمم  ژاله‌بار است",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "ابر چشمم "
+      },
+      {
+       "chord": "F#",
+       "text": "ژاله‌بار است"
+      }
+     ]
+    },
+    {
+     "text": "این قفس چون دلم  تنگ و تار است",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "این قفس چون دلم "
+      },
+      {
+       "chord": "F#",
+       "text": "تنگ و تار است"
+      }
+     ]
+    },
+    {
+     "text": "شعله فکن در قفس،  ای آه آتشین",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "شعله فکن در قفس، "
+      },
+      {
+       "chord": "G#m",
+       "text": "ای آه"
+      },
+      {
+       "chord": "F#",
+       "text": "آتشین"
+      }
+     ]
+    },
+    {
+     "text": "دست طبیعت گل عمر مرا  مچین",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "دست طبیعت گل عمر مرا "
+      },
+      {
+       "chord": "B",
+       "text": "مچین"
+      }
+     ]
+    },
+    {
+     "text": "جانب عاشق نگه،  ای تازه گل، از  این",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "جانب عاشق نگه، "
+      },
+      {
+       "chord": "G#m",
+       "text": "ای تازه گل، از "
+      },
+      {
+       "chord": "F#",
+       "text": "این"
+      }
+     ]
+    },
+    {
+     "text": "بیشتر کن،  بیشتر کن،  بیشتر کن",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "بیشتر کن، "
+      },
+      {
+       "chord": "F#",
+       "text": "بیشتر کن، "
+      },
+      {
+       "chord": "F#",
+       "text": "بیشتر کن"
+      }
+     ]
+    },
+    {
+     "text": "مرغ بی‌دل شرح هجران  مختصر، مختصر کن",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "مرغ بی‌دل شرح هجران "
+      },
+      {
+       "chord": "C#",
+       "text": "مختصر،"
+      },
+      {
+       "chord": "G#m",
+       "text": "مختصر"
+      },
+      {
+       "chord": "F#",
+       "text": "کن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
