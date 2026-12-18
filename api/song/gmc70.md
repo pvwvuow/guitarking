@@ -3,19 +3,19 @@
 - گام: Fm
 - آکوردها: Fm، Bbm، C#، Cm، Eb، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc70/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc70.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc70?transpose=0&sheet=1
 
 ```
 [بند 1]
 Fm  Bbm  Fm  C#  Cm  Bbm  Fm
 پرواز کن پرواز کن تا آسمان ... تا رویایی ترین رویای عاشقان، پرواز کن پرواز کن پرواز کن
-Bbm  Fm  C#  Cm  Bbm  Fm
+Fm  Bbm  Fm  C#  Cm  Bbm  Fm
 پرواز کن تا اوج رسیدن ها دیدن ها ... احساس خوبه از همه چیز رهیدن ها، پرواز کن پرواز کن پرواز کن
 
 [همخوان]
 Bbm  Fm  C#  Cm  Bbm  C#  Cm  Fm
 رها شو رها شو رها شو ... به عشق آشنا آشنا شو
-Eb  C#  Eb  C#  Cm
+Fm  Eb  C#  Eb  C#  Cm
 رها شو رها شو رها شو ... تو فارغ ز رنگ فنا شو
 
 [بند 2]

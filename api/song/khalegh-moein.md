@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، G، Fm، Bb، Eb، Ab
 - صفحه: https://pvwvuow.github.io/guitarking/song/khalegh-moein/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/khalegh-moein.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/khalegh-moein?transpose=0&sheet=1
 
 ```
 [همخوان]
@@ -11,15 +11,17 @@ Cm  G
 ای خالق هر قصه‌ی من  این من و این تو
 Fm  Cm
 بر ساز دلم زخمه بزن  این من و این تو
-G
+Cm  G
 هر لحظه جدا از تو برام ماهی و سالی
 Fm  Cm
 با هر نفسم داد می‌زنم  جای تو خالی
 
 [بند ۱]
+Cm
 منم عاشق ناز تو کشیدن
 Bb  Cm
 به خاطر تو از همه بریدن تنها تو رو دیدن
+Cm
 منم عاشق انتظار کشیدن
 Bb  Cm
 صدای پاتو از کوچه شنیدن  تنها تو رو دیدن
@@ -35,7 +37,7 @@ Ab  Cm
 اگه نوازش تو نباشه  گل گلخونه خاره
 
 [بند ۳]
-Eb
+Cm  Eb
 تو آخرین کلامی که شاعر  تو هر غزل میاره
 Fm  Cm
 بدون تو خدا هم تو شعراش دیگه غزل نداره

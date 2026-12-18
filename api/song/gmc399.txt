@@ -1,6 +1,6 @@
 آکورد آهنگ تو که نیستی پیشم از مسیح و آرش Ap
 گام: Gm
-https://pvwvuow.github.io/guitarking/song/gmc399/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc399/
 
 [بند 1]
 Gm  Eb  Gm  F  Eb  Dm
@@ -19,9 +19,11 @@ F  Dm  Eb  F  Dm  Gm
 قول بده بمونی قلبمو بسازش فقط تو میتونی منو آروم کنی نرو بسه دیگه این قهر (۲ بار)
 
 [بند 2]
-F  Eb  F  Gm  F  Eb  Dm  F  Gm
+Gm  F  Eb  F  Gm  F  Eb  Dm  F  Gm
 پیش من تو بمون پا به پام تو بیا بذار هرچی میگن بگن نمیدونن اونا که من عاشق شدم
 
 [↻ تکرار «تو میتونی بمونی»]
 ↻
 تو میتونی بمونی …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc399/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

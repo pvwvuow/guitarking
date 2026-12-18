@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، D#m، F#، F، Ab، C#
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc27/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc27.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc27?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,17 +11,17 @@ Bbm  D#m  F#  D#m  F
 آمده از خیالی دور رو برویم نشسته
 F#  F  Bbm
 آمده گر چه خیلی دیر با غروری شکسته
-D#m  F#  D#m  F
+Bbm  D#m  F#  D#m  F
 روزگار از منو از او خنده ها برده بسیار
 F#  F  Bbm
 روبروی همو این بار هر دو در حال انکار
-D#m  Ab  C#  F
+Bbm  D#m  Ab  C#  F
 بازی چرخ بازیگر چرخش شوخ ایام
 F#  D#m  F  Bbm
 روبروی همو این بار مثل یک خواب آرام
 
 [بند ۲]
-D#m  Ab  C#  F
+Bbm  D#m  Ab  C#  F
 گفتنی ها چه آسان ست با رفیق قدیمی
 F#  D#m  Ab  C#  F
 سخته گفتن ولی از آن خاطرات صمیمی

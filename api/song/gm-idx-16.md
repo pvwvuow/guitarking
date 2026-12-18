@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، G، F#، Em، F#m، A، D
 - صفحه: https://pvwvuow.github.io/guitarking/song/gm-idx-16/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gm-idx-16.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-idx-16?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -13,13 +13,13 @@ Em  Bm  G  F#
 واسه یکبارم شده خودت رو جای من بذار ... تا ببینی که دلم واسه تو آتیشه یا نه —
 Em  Bm  G  F#
 میخوام امشب تو برام فال حافظ بگیری ... تا ببینی که دلت قسمت من میشه یا نه —
-Bm
+F#  Bm
 آره یا نه آره یا نه
 
 [بند 2]
-F#m  G  Em  G  A  Bm
+Bm  F#m  G  Em  G  A  Bm
 وقتی که تو نیستی کنارم پشت پلکام تورو دارم بی قرارم حتی خوابم قشنگه —
-G  A  D  Em  G  A  Bm
+Bm  G  A  D  Em  G  A  Bm
 لحظه لحظه انتظارم گوشه‌ی دلم میذارم خنده‌هاتو دل من بدجوری تنگه — —
 
 [بند 3]

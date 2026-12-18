@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Am، B7، Em، F
 - صفحه: https://pvwvuow.github.io/guitarking/song/salam-e-asheghooneh-andy/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/salam-e-asheghooneh-andy.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/salam-e-asheghooneh-andy?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -17,11 +17,11 @@ Am  B7  Em
 تا بگم چه نازنینی،  ای شکوفه‌ی  قشنگم
 
 [همخوان (بین بندها تکرار می‌شود)]
-Am
+Em  Am
 ای سلام  عاشقونه، ای  عزیز آشیونه
 F  B7  Em
 عشقمون کاشکی  همین‌جوری  بمونه
-Am
+Em  Am
 عشق تو برای  قلبم، اولین و  آخرینه
 F  B7  Em
 تویی تنها هم‌زبونم که  همیشه  نازنینه

@@ -1,6 +1,6 @@
 آکورد آهنگ یار شیرین از لیلا فروهر
 گام: Am
-https://pvwvuow.github.io/guitarking/song/gmc123/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc123/
 
 [بند 1]
 Am  Dm  Am  Dm  Am
@@ -11,7 +11,7 @@ Dm  Am  Dm  Am
 گفته بودی زود بیا لحظه‌ی موعود بیا
 
 [همخوان]
-G  F  E  Am  G  F  E
+Am  G  F  E  Am  G  F  E
 منم اون یار شیرین منم اون یار با ناز واسه عاشق دلتنگ دلم خونه دلباز
 
 [بند 2]
@@ -29,5 +29,7 @@ Am  G  F  E
 من خواب شیرینتم کنار بالینتم می‌خوام قصه خواهش بگم شعر نوازش بگم
 Am  G  F
 حالا زلفالمو در هم بریز خوابمو برهم بریز
-E  F  E
+F  E  F  E
 نگو دیر شد و شور و تاب رفت عاشق خسته خواب رفت
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc123/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، ، Eb، Cm، Ab، Bb، Fm
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc53/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc53.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc53?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -17,17 +17,17 @@ Eb  Gm
 در جوخه اعدام من بی همه چیزش می آمد و پا میشد و شلیک نمیکرد
 
 [همخوان]
-Cm  Gm  Cm  Ab  Bb
+Gm  Cm  Gm  Cm  Ab  Bb
 دیوونتم با اینکه فهمیدم یه عمره این رابطه از سمت تو عاشق نداره
 Fm  Bb  Ab  Fm  Bb  Gm
 انقدر نگو احساست از دیوونگیته احساس اسمش روشه چون منطق نداره
-Cm  Gm  Cm  Ab  Bb
+Gm  Cm  Gm  Cm  Ab  Bb
 من آرزویی غیر احساست ندارم از بس که رویامو بهت نزدیک کردم
 Fm  Bb  Fm  Bb  Ab  Fm  Cm
 یکبار که دنبال ردت رفته بودم من به خودم از پشت سر شلیک کردم
 
 [بند 2]
-Bb  Ab
+Cm  Bb  Ab
 حال من حال اون آدم زخمیه که خودش دیده زخمش چقدر کاریه
 Fm  Gm  Ab  Gm
 اما جایی نمیره خوش نشسته بمیره
@@ -35,7 +35,7 @@ Cm  Bb  Ab
 من بمیرم بمونم تهش عاشقم بی تو این حسم این عشقم این منطقم
 Fm  Gm  Ab  Gm
 تا تو باشی همینم تا تو باشی همینم
-Cm  Gm  Cm  Ab  Bb
+Gm  Cm  Gm  Cm  Ab  Bb
 میری ببینی جات و با کی میشه پر کرد با اینکه این دوری تحمل کردنی نیست
 Fm  Bb  Fm  Bb  Ab  Fm  Cm
 تو انقدر بودی کنار من بفهمی جای کسی با هیچ کس پر کردنی نیست

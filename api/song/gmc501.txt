@@ -1,6 +1,6 @@
 آکورد آهنگ چه حال خوبیه از بهنام صفوی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc501/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc501/
 
 [بند 1]
 Cm  Gm  Fm  Bb  Eb
@@ -9,13 +9,13 @@ Cm  Gm  Fm  Bb  Cm
 خیال من ازت همیشه راحته تو با منی این شبیه خوابه ولی حقیقته
 
 [همخوان]
-Gm  Bb  C  Fm  Bb  Cm
+Cm  Gm  Bb  C  Fm  Bb  Cm
 تو این خیابون بگو به بارون که با هم هستیم بگو قراره بازم بباره بگو که این عشق ادامه داره
-Gm  Bb  C  Fm  Bb  Cm
+Cm  Gm  Bb  C  Fm  Bb  Cm
 غما رو گم کن تو موج موهات بگو دوباره از آرزوهات با یک اشاره ببر دوباره منو به رویات
 
 [بند 2]
-Gm  Fm  Bb  Eb
+Cm  Gm  Fm  Bb  Eb
 چه حال خوبیه همین که با توام تو این هیاهو منو صدا کن ببین که با توام
 Cm  Gm  Fm  Bb  Cm
 به اعتماد من گذشتی از همه همیشگی باش که شونه ی من همیشه محکمه
@@ -23,3 +23,5 @@ Cm  Gm  Fm  Bb  Cm
 [↻ تکرار «تو این خیابون»]
 ↻
 تو این خیابون …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc501/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

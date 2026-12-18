@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، Em، A، Bm، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/gm-bilmece-yalcintas/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gm-bilmece-yalcintas.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-bilmece-yalcintas?transpose=0&sheet=1
 
 ```
 [برگه]
@@ -21,6 +21,7 @@ A  G
 Yüzümden oldu ayrılık
 Em  A  G  F#m
 Bağışla kalbi tertemiz saflık —
+F#m
 Ben Ağlarım Seninle Ağlarım
 Bm  G  Bm
 Yazarız derdi tüm şehirlere Cennet Yanım

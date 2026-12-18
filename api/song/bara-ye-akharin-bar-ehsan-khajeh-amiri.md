@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، F، G، Dm، A7
 - صفحه: https://pvwvuow.github.io/guitarking/song/bara-ye-akharin-bar-ehsan-khajeh-amiri/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/bara-ye-akharin-bar-ehsan-khajeh-amiri.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/bara-ye-akharin-bar-ehsan-khajeh-amiri?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,7 +11,7 @@ Am  F
 برای آخرین بار،  خدا کنه بباره
 G  Am
 تو این شب کویری، یه  قطره از ستاره
-F
+Am  F
 همیشه بودی و من  تو رو ندیدم انگار
 G  Am
 بگو، بگو که هستی،  برای آخرین بار

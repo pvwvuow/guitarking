@@ -1,6 +1,6 @@
 آکورد آهنگ سوغاتی از هایده
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/soghati-hayedeh/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/soghati-hayedeh/
 
 [بند ۱ (در پایان تکرار می‌شود)]
 C#m  E
@@ -11,7 +11,7 @@ F#m  G#
 انگار نه از یه  شهر دور
 F#m  C#m
 که از همه‌ی  دنیا میاد
-E
+C#m  E
 تا وقتی که در  وا می‌شه
 F#m  G#  C#m
 لحظه‌ی  دیدن  می‌رسه
@@ -53,7 +53,7 @@ D  F#m
 عمر دوباره‌ی  منه
 C#m  E
 دیدن و  بوییدن تو
-C#
+E  C#
 نه من تو رو  واسه‌ی خودم
 F#m  C#m
 نه از سر  هوس می‌خوام
@@ -61,3 +61,5 @@ D  F#m
 عمر دوباره‌ی  منی
 C#m  G#  F#m
 تو رو واسه‌ی  نفس  می‌خوام
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/soghati-hayedeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

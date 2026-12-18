@@ -3,7 +3,7 @@
 - گام: Db
 - آکوردها: Bbm، Ab، Db، Ebm، F
 - صفحه: https://pvwvuow.github.io/guitarking/song/gol-e-pooneh-sattar/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gol-e-pooneh-sattar.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gol-e-pooneh-sattar?transpose=0&sheet=1
 
 ```
 [همخوان]
@@ -35,6 +35,7 @@ Ab  Bbm
 سر دیوار هر خونه  فقط جغده که می‌خونه
 
 [بند ۲]
+Bbm
 گل پونه مگه دنیای ما خوابه
 Ab  Db
 نمی‌بینی مگه  چشم خدا خوابه

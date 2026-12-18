@@ -1,11 +1,11 @@
 آکورد آهنگ شاید اونم از بابک مافی
 گام: F#m
-https://pvwvuow.github.io/guitarking/song/gm-idx-17/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm-idx-17/
 
 [بند 1]
 F#m  A  Bm  F#m  Bm  F#m  Bm  F#m
 بگو میدونی چه حسی دارم ... چجوری میشه به روت نیارم
-A  Bm  F#m  Bm  F#m  Bm  F#m  Em  F#m
+F#m  A  Bm  F#m  Bm  F#m  Bm  F#m  Em  F#m
 چرا از عشقت من خسته نمیشم ... به هیچکی جز تو دلبسته نمیشم نمیشم —
 
 [همخوان]
@@ -19,3 +19,5 @@ Em  Bm  Em  Bm  F#m  G  F#m  A  D  F#m  Bm
 حالا که عشق تو رفته توی جونم مثل ریشه مینویسم با نفس هام روی شیشه من همونم که کنار تو میمونم تا همیشه
 F#m
 شاید اونم که برات ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm-idx-17/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

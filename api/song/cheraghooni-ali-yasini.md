@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، F، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/cheraghooni-ali-yasini/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/cheraghooni-ali-yasini.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/cheraghooni-ali-yasini?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -23,6 +23,6 @@ Am  F
 ببین دنبال تو  چجوری می‌گردم
 Em  G
 بودی شهرو  چراغونی می‌کردم
-Am  F
+G  Am  F
 من تو رو  زندونی می‌کردم که  نری فقط
 ```

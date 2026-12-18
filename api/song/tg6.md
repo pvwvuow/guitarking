@@ -3,7 +3,7 @@
 - گام: E
 - آکوردها: Am، Dm، F، E
 - صفحه: https://pvwvuow.github.io/guitarking/song/tg6/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/tg6.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/tg6?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -19,8 +19,9 @@ Am  E  Am  E  Dm  E  F  E
 [بند 2]
 Am  Dm  E  F  Am
 تو دنیا هیچ کسو از تو بهتر ندیدم یه تار موتو عزیزم به صدتا دنیا نمیدم
-Dm  E  F  Am
+Am  Dm  E  F  Am
 به آرزوم میرسم با تو من خوشبختم تمام عمرم شب و روز دنبالت میگشتم
+Am
 قلبم مال تو جونم مال تو
 F  Dm  E
 عشقم من به تو می‌نازم نفسم

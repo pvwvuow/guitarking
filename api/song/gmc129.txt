@@ -1,6 +1,6 @@
 آکورد آهنگ نارنج و ترنج از حمید حامی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc129/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc129/
 
 [بند 1]
 Cm  Ab  G  G7  Ab
@@ -15,7 +15,7 @@ Ab-Fm  G  Fm-Ab  G
 دوست دارم دوست دارم دوست دارم دوست دارم
 
 [همخوان]
-G-Fm  G  G-Fm  Fm  G-Ab
+G  G-Fm  G  G-Fm  Fm  G-Ab
 هرجا دلت لرزید غم تو چشمات لغزید می‌تونی برگردی می‌تونی برگردی
 G  G-Fm  G  G-Fm  Fm
 تنها آسمون دنیا تو سوزوند می‌تونی برگردی می‌تونی برگردی
@@ -25,3 +25,5 @@ G  Cm-G7-G  Ab  G-Fm
 هرجا که بارون شد دلت یهو خجل شد می‌تونی برگردی می‌تونی برگردی
 Fm  Ab  G  Fm  Ab  G
 گل نارنج و ترنجم من که از تو نمی‌رنجم گل نارنج و ترنجم من که از تو نمی‌ رنجم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc129/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

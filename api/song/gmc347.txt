@@ -1,11 +1,11 @@
 آکورد آهنگ ولم کرد از حمید عسکری
 گام: F#m
-https://pvwvuow.github.io/guitarking/song/gmc347/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc347/
 
 [بند 1]
 F#m  Bm  C#m  E
 ولم کرد اون بی وفا بین زمین و آسمون ولم کرد میدونست چقد میخوام خاطرشو
-C#m  D  C#m  D  C#m
+E  C#m  D  C#m  D  C#m
 حالا باید چیکار کنم اون همه خاطرشو عشق من عشق من عشق من
 
 [همخوان]
@@ -23,3 +23,5 @@ Bm  C#m  D
 [↻ تکرار «حالم بده»]
 ↻
 حالم بده …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc347/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

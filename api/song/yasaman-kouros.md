@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Gm، Bb، C، A، F
 - صفحه: https://pvwvuow.github.io/guitarking/song/yasaman-kouros/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/yasaman-kouros.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/yasaman-kouros?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,17 +11,17 @@ Dm  Gm  Dm
 ای یاسمن، ای یاس من،  ای دونه‌ی الماس  من
 Bb  C  Dm
 کاشکی می‌دونستی چیه  عشق من و  احساس من
-Gm  Dm
+Dm  Gm  Dm
 شکوفه‌ی بهار من،  آخر انتظار  من
 Bb  A  Dm
 تو اومدی که تا ابد  بمونی در کنار  من
 
 [همخوان (بین بندها تکرار می‌شود)]
-Gm
+Dm  Gm
 یاسی‌جون، وقتی میاد  صدای تو
 Bb  C  Dm
 یاسی‌جون، قربون اون  قد و  بالات
-Gm
+Dm  Gm
 یاسی‌جون، فدای اون  ناز و ادات
 Bb  A  Dm
 غم و غصه‌هامو از  من  می‌گیره
@@ -29,10 +29,11 @@ F  C  Dm
 وقتی که خنده  می‌شینه رو  لبات
 
 [بند ۲ (سپس همخوان تکرار می‌شود)]
-Gm  Dm
+Dm  Gm  Dm
 دوست دارم ای یاسمن،  تویی تو تنها عشق  من
 Bb  A  Dm
 دیوونتم، عاشقتم،  باید که باشی مال  من
+Dm
 ای یاسمن،  هزار ساله
 Bb  A  Dm
 یاسی‌جون، فدای اون  ناز و  ادات

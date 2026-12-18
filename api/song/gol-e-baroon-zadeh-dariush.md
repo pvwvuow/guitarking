@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، E، Dm
 - صفحه: https://pvwvuow.github.io/guitarking/song/gol-e-baroon-zadeh-dariush/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gol-e-baroon-zadeh-dariush.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gol-e-baroon-zadeh-dariush?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -23,7 +23,7 @@ Dm  E  Am
 لحظه‌هام پر می‌شه از تو،  وقت غم خوردن  ندارم
 
 [بند ۲]
-E
+Am  E
 ای غزلواره‌ی دلتنگ، که  همه تنت کلامه
 Am  E  Am
 هنوزم با گل گونه‌ت،  شرم اولین  سلامه
@@ -51,7 +51,7 @@ Dm  E  Am
 آخه مرگه واسه‌ی من از  تو گذشتن
 
 [بند پایانی]
-E
+Am  E
 گل بارون‌زده‌ی من،  اگه دلتنگم و خسته
 Am  E  Am
 اگه کوچیدن طوفان،  ساقه‌ی منم  شکسته

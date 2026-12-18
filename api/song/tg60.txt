@@ -1,6 +1,6 @@
 آکورد آهنگ حالم بده از مهدی احمدوند
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/tg60/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg60/
 
 [بند 1]
 Dm  Bb  Dm
@@ -13,7 +13,7 @@ C  Am  Bb  Dm
 نرو با رفتنت به من غم نده خدا به کاری کن نره خدا بد نده
 
 [بند 2]
-C  Bb  Dm  C  Bb  Dm
+Dm  C  Bb  Dm  C  Bb  Dm
 حالم بده تنهایی رو یادم نده به این جدایی عادتم نده
 C  Bb  Dm  C  Bb
 برات می‌میرم کارمم بده هی بد میارم این روزا
@@ -29,3 +29,5 @@ Am  Gm
 خدا بد نده
 Dm
 خدا بد نده...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg60/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

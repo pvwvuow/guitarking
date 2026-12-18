@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Em، G، Dm، F
 - صفحه: https://pvwvuow.github.io/guitarking/song/esmet-ke-miad-roozbeh-bemani/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/esmet-ke-miad-roozbeh-bemani.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/esmet-ke-miad-roozbeh-bemani?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -49,7 +49,7 @@ Em
 میرم بغلش میلرزه  چونم
 F
 میگه گریه کن دردت به  جونم
-G
+F  G
 گریه کن اگه غرق  آتیشی
 Am  Dm
 اما با گریه‌ام خالی  نمیشی

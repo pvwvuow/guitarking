@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Ab، Bb، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/setareha-ye-sorbi-ebi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/setareha-ye-sorbi-ebi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/setareha-ye-sorbi-ebi?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,7 +11,7 @@ Cm  Ab
 ستاره‌های سربی،  فانوسکای خاموش
 Bb  Cm
 من و هجوم گریه، از  یاد تو فراموش
-Ab
+Cm  Ab
 تو بال و پر گرفتی به چیدن ستاره
 Bb  Cm
 دادی منو به خاک  این غربت دوباره
@@ -31,11 +31,11 @@ Ab  G  Cm
 پرنده پر نمی‌سوخت،  آیینه چین  نمی‌خورد
 
 [بند ۲]
-Ab
+Cm  Ab
 شبانه‌های بی‌تو،  یعنی حضور گریه
 Bb  Cm
 با من نبودن تو،  یعنی وفور گریه
-Ab
+Cm  Ab
 از تو به آیینه گفتم، از تو به شب رسیدم
 Bb  Cm
 نوشتمت رو گلبرگ،  تو رو نفس کشیدم

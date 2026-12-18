@@ -3,13 +3,13 @@
 - گام: Dm
 - آکوردها: Dm، Gm، F، C
 - صفحه: https://pvwvuow.github.io/guitarking/song/booy-e-gandom-dariush/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/booy-e-gandom-dariush.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/booy-e-gandom-dariush?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]
 Dm  Gm  Dm
 بوی گندم  مال من،  هر چی که دارم مال تو
-Gm  Dm
+Dm  Gm  Dm
 یه وجب خاک  مال من،  هر چی می‌کارم مال تو
 
 [بند ۱]
@@ -49,8 +49,8 @@ F  C
 تو آخه مسافری،  خون رگ اینجا منم
 Gm  Dm
 حالا با هر کی که هست، هر کی که نیست داد می‌زنم
-Gm  Dm
+Dm  Gm  Dm
 بوی گندم  مال من،  هر چی که دارم مال من
-Gm  Dm
+Dm  Gm  Dm
 یه وجب خاک  مال من،  هر چی می‌کارم مال من
 ```

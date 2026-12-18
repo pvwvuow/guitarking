@@ -1,25 +1,25 @@
 آکورد آهنگ یار قدیمی از سینا سرلک
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/yar-e-ghadimi-sina-sarlak/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/yar-e-ghadimi-sina-sarlak/
 
 [بند ۱]
 C#m
 از آن کوچه که  نگذشتیم با هم
 G#m
 از آن باران نم‌نم که  نبارید
-B
+G#m  B
 از آن چتر دوتایی که  نداریم
 A  B
 از آن مهتاب که  بر ما نتابید
 C#m  G#m
 گذشتم بی تو ای یار  قدیمی
-C#m
+G#m  C#m
 از آن کافه‌ی دنج  عاشقانه
 F#m
 که هرگز روبه‌رویم  ننشستی
 G#m  A
 از آن قهوه‌ی یخ‌کرده‌ی  چشمم
-B
+A  B
 که با نوشیدنش بیگانه  هستی
 C#m  G#m
 گذشتم بی تو ای یار  قدیمی
@@ -45,3 +45,5 @@ A
 که راضی نیستی با من  بسازی
 C#m
 با من  بسازی
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/yar-e-ghadimi-sina-sarlak/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

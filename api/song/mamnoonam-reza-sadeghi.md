@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Dm، E، F، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/mamnoonam-reza-sadeghi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/mamnoonam-reza-sadeghi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/mamnoonam-reza-sadeghi?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -31,6 +31,7 @@ G  Am
 که تونسته گل عشقو  بکاره
 
 [بند ۲]
+Am
 وقتی حتی پیشمی  دلم برات تنگ می‌شه باز
 Dm  E
 عشق تو تو  لحظه‌ها حادثه‌ساز و قصه‌ساز

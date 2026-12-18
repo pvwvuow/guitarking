@@ -3,13 +3,13 @@
 - گام: Ab
 - آکوردها: Cm، Fm، Gm، Bb، Ab، Eb، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/tg0/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/tg0.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/tg0?transpose=0&sheet=1
 
 ```
 [بند 1]
 Cm  Fm  Cm  Fm
 میخندی و خندت مثه اون اولا نیست اینجایی اما فکرت اصلاً اینجاها نیست
-Gm  Fm  Bb  Gm  Ab  Gm
+Fm  Gm  Fm  Bb  Gm  Ab  Gm
 جوری غریبی میکنی با من که انگار حتی قیافم واسه‌ی تو آشنا نیست حتی قیافم واسه‌ی تو آشنا نیست
 Cm  Ab  Fm  Ab  Bb  Cm
 اینکه تورو از دست بدم کابوس من بود آغوش آروم تو اقیانوس من بود — —
@@ -21,9 +21,9 @@ Cm  Ab  Fm  Ab  Bb  Cm
 اینکه تورو از دست بدم کابوس من بود آغوش آروم تو اقیانوس من بود — —
 Ab  Gm  Fm  Ab  Gm  Cm
 تموم لحظه‌های بی تو ناتمومه تصویر خنده هات همیشه رو به رومه
-Gm  Fm  Cm
+Cm  Gm  Fm  Cm
 غیر از کسی که بین ماها رو بهم زد حالا دیگه هیشکی میون ما دوتا نیست
-Gm  Fm  Cm
+Cm  Gm  Fm  Cm
 من دستوپامو توی عشقت بستمو اون حتماً مثه من توی عشق بی دست و پا نیست
 
 [بند 3]

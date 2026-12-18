@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، D، E، Db-D، Bm، Db
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc74/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc74.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc74?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -19,10 +19,10 @@ Bm  D  Db  Bm  D  Db
 جان من رها به سوی تو شد نگاه من اسیر موی تو شد
 F#m  E  F#m
 دل به دریاها بزن از عشق بگو زیبای من به هر کجا روی کنار توام
-E  F#m
+F#m  E  F#m
 جان جانانم تویی زیبا تویی رویا تویی قسم به جان من قسم نرو
 
 [بند 2]
-E  D  F#m  E  Db-D
+F#m  E  D  F#m  E  Db-D
 چشمات دار و ندارم بود دار و ندارم گو من دل بستم به آنکه دلدارم بود دلبر نازم گووووو
 ```

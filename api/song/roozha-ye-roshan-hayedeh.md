@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Gm، Bb، C، F
 - صفحه: https://pvwvuow.github.io/guitarking/song/roozha-ye-roshan-hayedeh/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/roozha-ye-roshan-hayedeh.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/roozha-ye-roshan-hayedeh?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]
@@ -13,11 +13,11 @@ Bb  C  Dm
 سرزمین من  خداحافظ،  خداحافظ
 
 [بند ۱]
-Gm
+Dm  Gm
 روزای خوبت  بگو کجا رفت
 Bb  C  Dm
 تو قصه‌ها رفت  یا از اینجا  رفت
-Gm
+Dm  Gm
 انگار که اینجا  هیچکی زنده نیست
 Bb  C  Dm
 گریه فراوون،  وقت خنده  نیست
@@ -31,11 +31,11 @@ Bb  C  Dm
 روزا مثل شب،  شبا سوت و  کور
 
 [بند ۲]
-Gm
+Dm  Gm
 همه عزادار،  سر به گریبون
 Bb  C  Dm
 مردا سر دار،  زنا تو  زندون
-Gm
+Dm  Gm
 نه تو آسمون،  نه رو زمینیم
 Bb  C  Dm
 انگار که خوابیم،  کابوس  می‌بینیم
@@ -49,11 +49,11 @@ Bb  C  Dm
 هرجا که می‌خوان،  ما رو  می‌برن
 
 [بند ۳ (در پایان، «همه عزادار» و «پاشو کاری کن» تکرار می‌شود)]
-Gm
+Dm  Gm
 آخه تا به کی  آروم بشینیم
 Bb  C  Dm
 حسرت بکشیم،  گریه  ببینیم
-Gm
+Dm  Gm
 ای زن تنها،  مرد آواره
 Bb  C  Dm
 وطن دل توست،  شده  صدپاره

@@ -1,6 +1,6 @@
 آکورد آهنگ گیسو از فریدون آسرایی
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/gm1146/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1146/
 
 [بند 1]
 Dm  Bb  Am  Dm  Bb  Am
@@ -9,7 +9,7 @@ Dm  Bb  Gm  Am  Dm  Bb  Gm  Am
 مثال قاصدک تو باد نکنه بی دفاس یارم ... نمیومد به چشماش خب یعنی الان کجاس یارم
 
 [بند 2]
-C  Gm  Am  C  Gm  Am
+Am  C  Gm  Am  C  Gm  Am
 نصیبم از رخ ماهش به جز بغض غروبی نیست ... دریغا بخت ما انگار امانت دار خوبی نیست
 Gm  Am  Gm  Am  Dm  Bb  Am
 حسود به ما شبیخون دل بی کس دل تنها ... دیگه این یادگاری رو نمیشه پس گرفت از ما
@@ -21,3 +21,5 @@ Dm  Bb  Gm  Am  Dm  Bb  Gm  Am
 [↻ تکرار «به دست امن یار من»]
 ↻
 به دست امن یار من …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1146/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

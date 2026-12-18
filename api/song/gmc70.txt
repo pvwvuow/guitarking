@@ -1,17 +1,17 @@
 آکورد آهنگ پرواز از فرهان صادقی
 گام: Fm
-https://pvwvuow.github.io/guitarking/song/gmc70/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc70/
 
 [بند 1]
 Fm  Bbm  Fm  C#  Cm  Bbm  Fm
 پرواز کن پرواز کن تا آسمان ... تا رویایی ترین رویای عاشقان، پرواز کن پرواز کن پرواز کن
-Bbm  Fm  C#  Cm  Bbm  Fm
+Fm  Bbm  Fm  C#  Cm  Bbm  Fm
 پرواز کن تا اوج رسیدن ها دیدن ها ... احساس خوبه از همه چیز رهیدن ها، پرواز کن پرواز کن پرواز کن
 
 [همخوان]
 Bbm  Fm  C#  Cm  Bbm  C#  Cm  Fm
 رها شو رها شو رها شو ... به عشق آشنا آشنا شو
-Eb  C#  Eb  C#  Cm
+Fm  Eb  C#  Eb  C#  Cm
 رها شو رها شو رها شو ... تو فارغ ز رنگ فنا شو
 
 [بند 2]
@@ -23,3 +23,5 @@ C#  Bbm  Eb  C#
 [↻ تکرار «رها شو رها شو»]
 ↻
 رها شو رها شو …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc70/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

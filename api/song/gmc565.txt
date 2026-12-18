@@ -1,6 +1,6 @@
 آکورد آهنگ یه حالی دارم این روزا از علیرضا قرایی‌منش
 گام: A#m
-https://pvwvuow.github.io/guitarking/song/gmc565/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc565/
 
 [بند 1]
 A#m  Ab  F#  Fm  A#m  Ab  F#  Fm
@@ -15,12 +15,15 @@ Ab  A#m
 تو که خوبی منم خوبم
 
 [بند 2]
-Ab  F#  Fm  Ab  F#  Fm  A#m
+A#m  Ab  F#  Fm  Ab  F#  Fm  A#m
 بگو با من چیکار کردی که اینجور درب و داغونم ... نه گریونم نه خندونم مثل موهات پریشونم
-Ab  F#  Fm  Ab  F#  Fm  A#m
+A#m  Ab  F#  Fm  Ab  F#  Fm  A#m
 من از فکر و خیال تو همش سر درد میگیرم ... سر تو با خودم با تو با یه دنیا درگیرم
+A#m
 یه حالی دارم این روزا...
 
 [↻ تکرار بند 1]
 ↻
 چه جوری شد نمیدونم که عشق افتاده به جونم …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc565/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

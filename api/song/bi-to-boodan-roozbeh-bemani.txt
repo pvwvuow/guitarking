@@ -1,6 +1,6 @@
 آکورد آهنگ بی تو بودن از روزبه بمانی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/bi-to-boodan-roozbeh-bemani/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/bi-to-boodan-roozbeh-bemani/
 
 [بند ۱]
 Cm
@@ -21,7 +21,7 @@ Cm  Gm
 همه زندگیمو با فکر تو  ساختم
 
 [همخوان (تکرار می‌شود)]
-Ab
+Gm  Ab
 با من باش تو تمام  آرزومی
 Cm  Bb
 دلتنگم حتی وقتی رو به  رومی
@@ -35,7 +35,9 @@ Cm  Fm
 چشم تو فرصت  کشفه
 Cm  Bb
 بهترین منظره  هامه
-Fm
+Bb  Fm
 چشم تو پنجره‌ای رو به  تماشای
 Ab  Gm
 خدامه، رو به  خدامه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/bi-to-boodan-roozbeh-bemani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

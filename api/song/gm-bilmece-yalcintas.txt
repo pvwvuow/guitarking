@@ -1,6 +1,6 @@
 آکورد آهنگ Bilmece از İlyas Yalçıntaş
 گام: F#m
-https://pvwvuow.github.io/guitarking/song/gm-bilmece-yalcintas/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm-bilmece-yalcintas/
 
 [برگه]
 F#m  Em
@@ -17,8 +17,11 @@ A  G
 Yüzümden oldu ayrılık
 Em  A  G  F#m
 Bağışla kalbi tertemiz saflık —
+F#m
 Ben Ağlarım Seninle Ağlarım
 Bm  G  Bm
 Yazarız derdi tüm şehirlere Cennet Yanım
 G  A  G  F#m
 Yolunla bağlıyım Gideriz belki tüm şehirlere
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm-bilmece-yalcintas/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

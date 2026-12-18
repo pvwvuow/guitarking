@@ -1,15 +1,15 @@
 آکورد آهنگ دوست دارم از بابک جهانبخش
 گام: Em
-https://pvwvuow.github.io/guitarking/song/dooset-daram-babak-jahanbakhsh/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/dooset-daram-babak-jahanbakhsh/
 
 [بند ۱]
 Bm  Em
 خیلی وقته دلم میخواد  بگم دوست دارم
-Am
+Em  Am
 بگم دوست دارم  بگم دوست دارم
 Bm  Em
 از تو چشمای من  بخون که من تو رو دارم
-Am
+Em  Am
 فقط تو رو دارم بی  تو کم میارم
 
 [همخوان (بین بندها تکرار می‌شود)]
@@ -47,3 +47,5 @@ Am  C
 هر چی میخوای بگو از  دل تنگتو
 Em  C  Bm
 بیا به هم بگیم  دوست دارم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/dooset-daram-babak-jahanbakhsh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

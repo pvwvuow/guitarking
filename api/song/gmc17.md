@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: F#m، Bm، Em، A، G، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc17/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc17.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc17?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -11,7 +11,7 @@ F#m  Bm  Em  F#m
 عادلانه نیست بی تو سر کنم بی هوای تو
 Bm  A  G  F#m
 عادلانه نیست دوریه من از دستای تو
-Bm  G  F#m
+F#m  Bm  G  F#m
 عادلانه نیست من بمانم و حسرت مدام
 Bm  A  G  F#m
 عادلانه نیست قسمتم از این عشق نا تمام
@@ -29,11 +29,11 @@ A  G  F#m
 [بند 2]
 F#m  Em  Bm  F#m
 سهم ما از این زندگی چرا عادلانه نیست
-Em  Bm  F#m
+F#m  Em  Bm  F#m
 بی تو این شب ناتمام من عاشقانه نیست
-Em  Bm  F#m
+F#m  Em  Bm  F#m
 بی تو میروم جانم از سرم ای پناه من
-Em  Bm  F#m
+F#m  Em  Bm  F#m
 پای من بمان بی تو خسته ام تکیه گاه من
 
 [↻ تکرار «هم مسیر من»]

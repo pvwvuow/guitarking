@@ -1,15 +1,15 @@
 آکورد آهنگ بی‌دفاع از مهدی یراحی
 گام: F#m
-https://pvwvuow.github.io/guitarking/song/gmc411/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc411/
 
 [بند 1]
 F#m  D  F#m  F#m-D-Bm  E  Bm  F#m
 این آخرین دفاعمه راضیم از جرم خودم از این لحظه فرار عاشق زندان‌بان شدم
-D  F#m  F#m-D-Bm  E  Bm  F#m
+F#m  D  F#m  F#m-D-Bm  E  Bm  F#m
 این آخرین دفاعمه پیش تو اقرار می‌کنم اگه گناه عشق من دوباره تکرار می‌کنم
 C#m  D  E  F#m  C#m  D  E  D  Bm
 با خبرم از آخر هر ضربه‌ی نگاه تو من پاک میشم تو تن آغوش بی‌گناه تو
-D  Bm-D  D  Bm  C#m
+Bm  D  Bm-D  D  Bm  C#m
 دری که بستم رو خودم دوباره وا نمی‌کنم برای بخشیده شدن هرگز دعا نمی‌کنم
 
 [بند 2]
@@ -25,3 +25,5 @@ C#m  D  Bm  F#m  C#m  D  Bm-F#m
 [↻ تکرار «دری که بستم رو خودم»]
 ↻
 دری که بستم رو خودم …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc411/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

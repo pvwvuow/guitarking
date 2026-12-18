@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Dm، G، F، E
 - صفحه: https://pvwvuow.github.io/guitarking/song/hame-ye-donyam-behnam-bani/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/hame-ye-donyam-behnam-bani.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/hame-ye-donyam-behnam-bani?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -17,7 +17,7 @@ E  Am
 فقط که می‌مونه پاش،  بدونی کاش
 
 [همخوان (تکرار می‌شود)]
-Dm
+Am  Dm
 دنیام، اومدی تو دنیام،  دل بده بمون باهام
 G
 عاشق توام

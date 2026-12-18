@@ -3,13 +3,13 @@
 - گام: F#m
 - آکوردها: F#m، A، Bm، Em، D، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/gm-idx-17/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gm-idx-17.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-idx-17?transpose=0&sheet=1
 
 ```
 [بند 1]
 F#m  A  Bm  F#m  Bm  F#m  Bm  F#m
 بگو میدونی چه حسی دارم ... چجوری میشه به روت نیارم
-A  Bm  F#m  Bm  F#m  Bm  F#m  Em  F#m
+F#m  A  Bm  F#m  Bm  F#m  Bm  F#m  Em  F#m
 چرا از عشقت من خسته نمیشم ... به هیچکی جز تو دلبسته نمیشم نمیشم —
 
 [همخوان]

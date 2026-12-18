@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، Em، F#، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/khodahafez-andy/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/khodahafez-andy.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/khodahafez-andy?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -15,7 +15,7 @@ Bm  Em
 تو و عشق خوبت  اگر قسمتم نیست
 Bm  F#  Bm
 به زانو نیفتم که  این خصلتم  نیست
-Em
+Bm  Em
 نمی‌خوام تو چشمام  بخونی احساسم
 Bm  F#
 نمی‌خوام ببینی که در  التماسم
@@ -35,7 +35,7 @@ G  F#  Bm
 مثل من به غصه  نداری تو  عادت
 
 [بند ۲]
-Em
+Bm  Em
 من از تو نمی‌خوام  دلیل و بهونه
 Bm  F#
 گناهی نداری،  همینه زمونه
@@ -43,7 +43,7 @@ Bm  Em
 تو نیستی به قلبم  جوابی بدهکار
 Bm  F#  Bm
 منم که اسیرم،  تو نیستی  گرفتار
-Em
+Bm  Em
 برو، موندنت رو به  اصرار نمی‌خوام
 Bm  F#
 نه هرگز من عشقو به  اجبار نمی‌خوام

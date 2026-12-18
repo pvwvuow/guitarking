@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، F، G، Dm
 - صفحه: https://pvwvuow.github.io/guitarking/song/bazi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/bazi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/bazi?transpose=0&sheet=1
 
 ```
 [اینترو]
@@ -13,42 +13,42 @@ Em  F  G  Dm  F  G  F  Em
 [بند اول]
 Em  F  G
 از خواب برگشتم به تنهایی پل میزنم از تو به زیبایی
-F  Dm  G  F  Em
+G  F  Dm  G  F  Em
 چشمامو میبندمو میبینم دنیارو با چشم تو میبینم
-F  G
+Em  F  G
 دنیای من با عشق درگیره عشقی که تو نباشی میمیره
-F  Dm  G  F  Em
+G  F  Dm  G  F  Em
 عشقی که تو دست تو گل داده عشقی که به دست من افتاده
-F  Dm  Em
+Em  F  Dm  Em
 تو مثل من رویاتو میبافی با دست من موهاتو میبافی
-F  Dm  Em
+Em  F  Dm  Em
 خورشید و با چشمات روشن کن یکبار ماهو قسمت من کن
 
 [تکرار بند اول]
-F  Dm  Em
+Em  F  Dm  Em
 تو مثل من رویاتو میبافی با دست من موهاتو میبافی
-F  Dm  Em
+Em  F  Dm  Em
 خورشید و با چشمات روشن کن یکبار ماهو قسمت من کن
 
 [بند دوم]
-F  G
+Em  F  G
 من پشت این پنجره میشینم بارونو تو چشم تو میبینم
-F  Dm  G  F  Em
+G  F  Dm  G  F  Em
 عیبی نداره چشمتو وا کن عیبی نداره باز غمگینم
-F  G
+Em  F  G
 بازی نکن با قلب داغونم من آخر بازی رو میدونم
-F  Dm  G  F  Em
+G  F  Dm  G  F  Em
 حیفه بخوایم از هم جدا باشیم من خیلی وقته با تو هم‌خونم
 
 [سلو]
-F  G  Dm  F  G  F  Em  F  G  Dm  F  G  F  Em
+Em  F  G  Dm  F  G  F  Em  F  G  Dm  F  G  F  Em
 بداهه‌ی گیتار — — — — — — — — — — — — — — —
 
 [پایان]
 G  F  Dm  G  F  Em
 عیبی نداره چشمتو وا کن عیبی نداره باز غمگینم
-F  G
+Em  F  G
 بازی نکن با قلب داغونم من آخر بازی رو میدونم
-F  Dm  G  F  Em
+G  F  Dm  G  F  Em
 حیفه بخوایم از هم جدا باشیم من خیلی وقته با تو هم‌خونم
 ```

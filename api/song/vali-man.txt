@@ -1,6 +1,6 @@
 آکورد آهنگ ولی من از شروین حاجی‌پور
 گام: G#m
-https://pvwvuow.github.io/guitarking/song/vali-man/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/vali-man/
 
 [اینترو]
 G#m  D#m  C#m/E
@@ -42,7 +42,7 @@ E
 هر کاری می‌کنم من ولی تو رو یادم نره
 
 [پل]
-C#m
+E  C#m
 از اینکه دوست دارم متنفرم
 G#m  F#  E
 منی که هنوز واست تنگ میشه دلم
@@ -84,9 +84,11 @@ E
 هر کاری می‌کنم من ولی تو رو یادم نره
 
 [پایان]
-C#m
+E  C#m
 از اینکه دوست دارم متنفرم
 G#m  F#  E
 منی که هنوز واست تنگ میشه دلم
 D#  G#m  F#  E  D#  B
 متنفرم از اینکه هنوز واست تنگ میشه دلم — —
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/vali-man/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

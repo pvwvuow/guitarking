@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، C#، B، Bb، G#m، Bbm، B-Bbm-G#m
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc60/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc60.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc60?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -21,7 +21,7 @@ D#m  G#m  C#  Bbm
 من به هوای چشات همه خاطراتو دنبال تو میگردم
 B  B-Bbm-G#m  C#  G#m  D#m
 نفسامو بعد از نگاه تو گم کردم تویی مرهم زخم شبای پر از دردم
-G#m  C#  Bbm
+D#m  G#m  C#  Bbm
 تو باور من بیا آرزوی هر لحظه و ثانیه هام
 B  Bbm  G#m
 بیا معنی هر نفس از همه خاطره هام
@@ -29,7 +29,7 @@ C#  G#m  D#m
 بیا واسه همیشه توو تک تک قافیه هام
 
 [بند 2]
-C#  B  Bb
+D#m  C#  B  Bb
 دیوونتم نرو دیگه نمیتونم بگو واسه تو میمونم تا همیشه برام
 G#m  C#  B  Bb
 میخونم این ترانه رو میدونم میری تنها میمونم پای قول و قرار

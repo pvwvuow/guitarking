@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Gm، Ab، Fm، Bb
 - صفحه: https://pvwvuow.github.io/guitarking/song/bi-to-boodan-roozbeh-bemani/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/bi-to-boodan-roozbeh-bemani.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/bi-to-boodan-roozbeh-bemani?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -25,7 +25,7 @@ Cm  Gm
 همه زندگیمو با فکر تو  ساختم
 
 [همخوان (تکرار می‌شود)]
-Ab
+Gm  Ab
 با من باش تو تمام  آرزومی
 Cm  Bb
 دلتنگم حتی وقتی رو به  رومی
@@ -39,7 +39,7 @@ Cm  Fm
 چشم تو فرصت  کشفه
 Cm  Bb
 بهترین منظره  هامه
-Fm
+Bb  Fm
 چشم تو پنجره‌ای رو به  تماشای
 Ab  Gm
 خدامه، رو به  خدامه

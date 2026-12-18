@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، A، Em
 - صفحه: https://pvwvuow.github.io/guitarking/song/daman-keshan-ali-zand-vakili/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/daman-keshan-ali-zand-vakili.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/daman-keshan-ali-zand-vakili?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,31 +11,31 @@ Bm  A
 دامن‌کشان ساقی  می‌خواران
 Em  Bm
 از کنار یاران مست  و گیسوافشان می‌گریزد
-A
+Bm  A
 بر جام می از  شرنگ دوری وز غم مهجوری
 Em  Bm
 چون شرابی جوشان  می‌بریزد
-A
+Bm  A
 دارم قلبی لرزان به  رهش، دیده شد نگران
 Em  Bm
 ساقی می‌خواران از کنار یاران  می‌گریزد
 
 [همخوان (تکرار می‌شود)]
-A
+Bm  A
 دارم چشمی گریان به  رهش
 Em  Bm
 روز و شب بشمارم تا  بیاید
 
 [بند ۲]
-A
+Bm  A
 آزرده‌دل از جفای یاری بی‌وفا  دلداری
 Em  Bm
 ماه افسون‌کاری شب  نخفتم
-A
+Bm  A
 با یادش تا دامن  از کف دادم شد جهان از یادم
 Em  Bm
 راز عشقش را بر دل  نهفتم
-A
+Bm  A
 از چشمانش ریزد به  دلم شور عشق و امید
 Em  Bm
 دامن از کف دادم  شد جهان از یادم

@@ -1,6 +1,6 @@
 آکورد آهنگ Historia De Un Amor از فرامرز اصلانی
 گام: Em
-https://pvwvuow.github.io/guitarking/song/gm33/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm33/
 
 [بند ۱]
 Em  Am  B7  Em
@@ -23,7 +23,7 @@ D  Am  B7  Em
 que le dio luz a mi vida apagándola después
 Am  B7  Em
 hay que vida tan obscura sin tu amor no viviré.
-Am  B7  Em
+Em  Am  B7  Em
 آرزو دارم چون باد بهاری پر کشم از گلستان ها به سویت
 D  Am  C  B7
 عطر خواب آور گلها نسترن های زیبا را سازم افشان به رویت
@@ -37,3 +37,5 @@ Em  D  Em  B7
 به راهت در انتظارم که باز آیی به سویم با لبخند شیرینت گشایی در به رویم
 Em  B7
 c'est l'histoire d'un amour
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm33/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

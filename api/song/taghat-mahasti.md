@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Fm، Cm، Bb، Ab
 - صفحه: https://pvwvuow.github.io/guitarking/song/taghat-mahasti/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/taghat-mahasti.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/taghat-mahasti?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -15,6 +15,7 @@ Cm
 باقیشو بگم می‌بینی
 Bb  Gm
 گریه‌هات کلی  حروم شد
+Gm
 من که آسمون نبودم
 Fm  Gm
 اما عشق تو یه  ماهه
@@ -42,6 +43,7 @@ Cm  Gm
 تو چشام عشقو  ببینی
 
 [بند ۳]
+Gm
 بدجوری دیوونتم من
 Fm  Gm
 فکر نکن این  اعتراضه
@@ -49,6 +51,7 @@ Cm
 همیشه نبودن تو
 Bb  Gm
 کرده این دلو  کلافه
+Gm
 می‌دونم فرقی نداره
 Fm  Gm
 واسه‌ت عاشق  بودن من
@@ -58,6 +61,7 @@ Bb  Gm
 بودن و نبودن  من
 
 [بند ۴]
+Gm
 اولش گفتم یه حسه
 Fm  Gm
 یا یه احترام  ساده

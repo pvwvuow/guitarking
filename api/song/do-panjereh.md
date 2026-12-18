@@ -3,13 +3,13 @@
 - گام: Gm
 - آکوردها: Gm، F، Eb، Cm، D
 - صفحه: https://pvwvuow.github.io/guitarking/song/do-panjereh/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/do-panjereh.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/do-panjereh?transpose=0&sheet=1
 
 ```
 [بند ۱]
 Gm  F  Eb  Cm  F  Gm
 توی یک دیوار سنگی،  دو تا پنجره  اسیرن، دو تا خسته دو تا تنها،  یکیشون تو  یکیشون  من
-F  Eb  Cm  Gm
+Gm  F  Eb  Cm  Gm
 دیوار از سنگ سیاهه،  سنگ سرد و سخت  خارا، زده قفل بی‌صدایی  به لبای خسته‌ی  ما
 Cm  Gm  Cm  Gm  Eb  D
 نمی‌تونیم  که بجنبیم، زیر سنگینی  دیوار، همه‌ی عشق من و  تو، قصه هست  قصه‌ی  دیوار
@@ -17,7 +17,7 @@ Cm  Gm  Cm  Gm  Eb  D
 [بند ۲]
 Gm  Eb  F  Eb  Cm  F  Gm
 همیشه فاصله بوده،  بین دستای من و  تو، با همین تلخی گذشته،  شب و  روزای  من و  تو
-Eb  F  Eb  Cm  Gm
+Gm  Eb  F  Eb  Cm  Gm
 راه دوری بین ما نیست،  اما باز اینم  زیاده، تنها پیوند من و  تو، دست  مهربون  باده
 Cm  Gm  Cm  Gm  Eb  D
 ما باید  اسیر بمونیم، زنده هستیم تا  اسیریم، واسه ما رهایی  مرگه، تا رها  بشیم  می‌میریم

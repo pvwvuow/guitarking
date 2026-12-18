@@ -1,6 +1,6 @@
 آکورد آهنگ نشونی از لیلا فروهر
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/neshooni-leila-forouhar/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/neshooni-leila-forouhar/
 
 [بند ۱]
 Dm
@@ -11,6 +11,7 @@ Bb
 گذار من عاشق
 Dm
 به خونه‌ی تو افتاد
+Dm
 نمی‌دونم کدوم یاد
 Gm
 عطر تن کدوم باد
@@ -36,6 +37,7 @@ Bb
 خنده به جای گریه
 Dm
 روی لبام نشسته
+Dm
 نیاز هر نگاهم
 Gm
 سایه و تکیه‌گاهم
@@ -43,6 +45,7 @@ C
 برای با تو بودن
 Dm
 همیشه چشم به راهم
+Dm
 بیا تو فصل گلریز
 Gm
 از عشق من نپرهیز
@@ -50,3 +53,5 @@ C
 بیا با من بهار شو
 Gm
 بزن به قلب پاییز
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/neshooni-leila-forouhar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

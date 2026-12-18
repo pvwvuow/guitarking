@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Dm، G، F، E، C
 - صفحه: https://pvwvuow.github.io/guitarking/song/del-asireh-faramarz-aslani/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/del-asireh-faramarz-aslani.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/del-asireh-faramarz-aslani?transpose=0&sheet=1
 
 ```
 [بند ۱ (در پایان تکرار می‌شود)]
@@ -11,7 +11,7 @@ Am  Dm  G
 می‌دونی دل اسیره،  اسیره تا  بمیره
 F  Dm  E  Am
 می‌دونی بدون تو  دلم  آروم  نگیره
-Dm  G
+Am  Dm  G
 می‌دونی دل تنگ تو،  نموده آهنگ  تو
 F  Dm  E  Am
 ولی بیهوده جوید،  بسی  بیهوده  پوید

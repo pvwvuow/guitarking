@@ -1,6 +1,6 @@
 آکورد آهنگ کویر از محسن یگانه
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/gmc467/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc467/
 
 [بند 1]
 Bm
@@ -13,6 +13,9 @@ A  Em  Bm
 کویر رویای دریا تو سرش نیست، کویر تا آخر قصه کویره
 
 [بند 2]
+Bm
 نه کوهی دورمه تا کم بیام، بهش تکیه کنم آروم بگیرم
 F#m  Em  A
 نه دریا دورمه تا غرق من شه، نه ساحل می‌شم اون‌جور نمی‌میرم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc467/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

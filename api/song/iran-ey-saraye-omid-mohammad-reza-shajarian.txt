@@ -1,19 +1,19 @@
 آکورد آهنگ ایران ای سرای امید از محمدرضا شجریان
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/iran-ey-saraye-omid-mohammad-reza-shajarian/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/iran-ey-saraye-omid-mohammad-reza-shajarian/
 
 [بند ۱]
 Dm  Bb
 ایران، ای  سرای امید
 C  Dm
 بر بامت  سپیده دمید
-Bb
+Dm  Bb
 بنگر کزین  ره پرخون
 C  A  Dm
 خورشیدی  خجسته رسید
 
 [بند ۲]
-Bb
+Dm  Bb
 اگرچه دل‌ها  پرخون است
 C  Dm
 شکوه شادی  افزون است
@@ -23,17 +23,17 @@ C  A  Dm
 که دست دشمن در  خون است
 
 [همخوان]
-Bb
+Dm  Bb
 ای ایران،  غمت مرساد
 C  Dm
 جاویدان  شکوه تو باد
-Bb
+Dm  Bb
 راه ما، راه حق،  راه بهروزی است
 C  A  Dm
 اتحاد، اتحاد،  رمز پیروزی است
 
 [بند ۳]
-Bb
+Dm  Bb
 صلح و آزادی  جاودانه
 C  Dm
 در همه جهان  خوش باد
@@ -41,3 +41,5 @@ Bb  Dm
 یادگار خون عاشقان،  ای بهار
 C  A  Dm
 ای بهار تازه جاودان  در این چمن شکفته باد
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/iran-ey-saraye-omid-mohammad-reza-shajarian/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

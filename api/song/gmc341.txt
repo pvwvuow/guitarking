@@ -1,6 +1,6 @@
 آکورد آهنگ منو ترکم نکن از شهاب مظفری
 گام: F#m
-https://pvwvuow.github.io/guitarking/song/gmc341/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc341/
 
 [بند 1]
 F#m  D  E  C#m
@@ -15,7 +15,9 @@ D  E  C#m  D  F#m
 تو دیوونه منم عاشق و پرنده روی ابرا میرسیم ما ته دنیا نگیر از من چشاتو
 
 [بند 2]
-E  C#m  D
+F#m  E  C#m  D
 برام سخت شده نمیتونم از فکر تو درام حواسم به توئه سمت اون چشات که پیچیده به پام
 E  C#m  E  C#m  F#m
 نفس حبس شده کارم سخت شده دلم تنگه هی همش من تورو میخوام
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc341/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

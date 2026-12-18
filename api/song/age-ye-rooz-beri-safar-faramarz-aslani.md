@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، A، G، F#
 - صفحه: https://pvwvuow.github.io/guitarking/song/age-ye-rooz-beri-safar-faramarz-aslani/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/age-ye-rooz-beri-safar-faramarz-aslani.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/age-ye-rooz-beri-safar-faramarz-aslani?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -17,7 +17,7 @@ Bm  F#  Bm
 بخونه از دیار یاری،  چرا می‌ری  تنهام می‌ذاری
 
 [بند ۲]
-A
+Bm  A
 اگه فراموشم کنی،  ترک آغوشم کنی
 G  F#
 پرنده‌ی دریا می‌شم،  تو چنگ موج رها می‌شم
@@ -27,7 +27,7 @@ Bm  F#  Bm
 می‌رم به سوی  اون دیاری که توش منو تنها  نذاری
 
 [همخوان (بین بندها تکرار می‌شود)]
-A
+Bm  A
 اگه یه روزی نوم تو  تو گوش من صدا کنه
 G  F#
 دوباره باز غمت میاد،  منو ز غم رها کنه

@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: C، Db، Eb، Fm، Ab
 - صفحه: https://pvwvuow.github.io/guitarking/song/ghame-paeez/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/ghame-paeez.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/ghame-paeez?transpose=0&sheet=1
 
 ```
 [اینترو]
@@ -11,6 +11,7 @@ C
 بداهه‌ی گیتار
 
 [بند]
+C
 بعد از تو گذشته همه عمر و هنوزم
 Db
 از حافظه من غم پاییز نرفته
@@ -40,6 +41,7 @@ Eb
 من موندم و این چشمای خیس رفتی که رفتی
 Db
 دور منو یه عالمه تنهایی گرفته
+Db
 من موندم و آغوشی که نیست رفتی که رفتی
 Eb
 —
@@ -51,6 +53,7 @@ Eb
 من موندم و این چشمای خیس رفتی که رفتی
 Db
 دور منو یه عالمه تنهایی گرفته
+Db
 من موندم و آغوشی که نیست رفتی که رفتی
 
 [اوترو]

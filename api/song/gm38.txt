@@ -1,11 +1,11 @@
 آکورد آهنگ یه خونه از امید افخم
 گام: Bbm
-https://pvwvuow.github.io/guitarking/song/gm38/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm38/
 
 [بند ۱]
 Bbm  Ab  Bbm  Fm  Ab  C#  Bb  D#m  F#  Ab  Bbm
 یه خونه یه مرد دیوونه اونی که تو دنیات میمونه ... خونمون سقفش آسمونه عشق تو تو دلم میمونه — —
-Ab  Bbm  Fm  Ab  C#  Bb  D#m  F#  F
+Bbm  Ab  Bbm  Fm  Ab  C#  Bb  D#m  F#  F
 میدونم که تو خوب میدونی واسه من نفسی همونی ... همونی که با مهربونی همیشه تو دلم میمونی — —
 Bbm  Fm  D#m  Fm  Bbm  Fm  F#  Fm
 گذشتن از عشقت کار من نیست که مراقب حال دلم باش ... ببین کنار تو حال من خوبه تا آخرش مال دلم باش
@@ -14,3 +14,5 @@ Bbm  Ab  Fm  D#m  F#
 Bbm  Fm  C#  Bb  F#  Fm  Bbm  Fm  Bbm
 دل به تو دادن عشقم خیلی آسونه ... تو نفسات مثل نم بارونه، نم بارونه، نم بارونه — —
 گذشتن از عشقت ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm38/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

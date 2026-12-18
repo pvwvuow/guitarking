@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، Eb، Gm، Fm، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc86/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc86.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc86?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -19,7 +19,7 @@ Cm  Gm  Bb  Fm
 اگه دعوتم کردی به شهر عشق ... اجابت کن این دل پریشونیو
 Ab  Fm  Bb  Cm
 حواسم تو این روزا پرت توئه ... تو یادم بده رسم مجنونیو
-Gm  Bb  Fm
+Cm  Gm  Bb  Fm
 شکستم تو این لحظه ها تو خودم من از من به سمت تو راهی شدم
 Ab  Fm  Bb  Cm
 شاید سخته جبرانش اما ببخش اگه بنده ی رو سیاهی شدم

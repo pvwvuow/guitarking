@@ -3,7 +3,7 @@
 - گام: A#m
 - آکوردها: A#m، B، G#m، G#، D#m، F
 - صفحه: https://pvwvuow.github.io/guitarking/song/sokoot/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/sokoot.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/sokoot?transpose=0&sheet=1
 
 ```
 [ورس ۱]
@@ -13,7 +13,7 @@ A#m  G#m
 داغ دلم که بی تو تازه میشد همنفسم شد سایه سردم
 B  A#m
 تورو میدیدم از اونور ابرا که میخوای سرسری از من رد شی
-G#
+A#m  G#
 آسمونو بی تو خط خطی کردم چه جوری میتونی اینقده بد شی
 
 [ترجیع‌بند]

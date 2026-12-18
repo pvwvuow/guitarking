@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Bb، Gm، F، C، A7
 - صفحه: https://pvwvuow.github.io/guitarking/song/mard-e-tanha-farhad-mehrad/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/mard-e-tanha-farhad-mehrad.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/mard-e-tanha-farhad-mehrad?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,17 +11,17 @@ Dm  Bb
 با صدای بی‌صدا،  مثل یک کوه بلند
 Gm  Dm
 مثل یک خواب کوتاه، یه  مرد بود، یه مرد
-Bb
+Dm  Bb
 با دستای فقیر، با  چشمای محروم
 Gm  Dm
 با پاهای خسته، یه  مرد بود، یه مرد
 
 [بند ۲]
-Bb
+Dm  Bb
 شب با تابوت سیاه  نشست توی چشماش
 Gm  Dm
 خاموش شد ستاره،  افتاد روی خاک
-Bb
+Dm  Bb
 سایه‌اش هم نمی‌موند  هرگز پشت سرش
 Gm  Dm
 غمگین بود و خسته،  تنهای تنها

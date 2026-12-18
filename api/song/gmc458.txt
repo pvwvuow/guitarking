@@ -1,6 +1,6 @@
 آکورد آهنگ با توام از احسان خواجه‌امیری
 گام: Bbm
-https://pvwvuow.github.io/guitarking/song/gmc458/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc458/
 
 [بند 1]
 Bbm  Ab  Gb  Ab  Gb  Fm
@@ -19,13 +19,15 @@ Bb  Bb7  Ebm  Fm-Gb-Ebm  Fm-Gb-Ab
 [بند 2]
 Ebm  Ab  Gb
 دلخوشی هایم مرده بعد از تو ... ای شب غمگین مرا آزرده بعد از تو
-Ab  Fm
+Gb  Ab  Fm
 آنچه با من بود بی تو ماندن بود ... در خیابان های بارانخورده بعد از تو
 Ebm  Ab  Gb
 خواب و رویا تو شوق فردا تو ... از جهان تنها تو را میخواهم اما تو
-Ab  Fm
+Gb  Ab  Fm
 جای دل کندن جان بخواه از من ... من که میمیرم برای زندگی با تو
 
 [↻ تکرار «با توام ای رفته از دست»]
 ↻
 با توام ای رفته از دست …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc458/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,6 +1,6 @@
 آکورد آهنگ دلم از راه پره از امیر تاجیک
 گام: D#m
-https://pvwvuow.github.io/guitarking/song/gmc536/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc536/
 
 [بند 1]
 D#m  A#m  D#m  A#m
@@ -11,7 +11,7 @@ G#m  B  D#m  G#m  B  G#m  C#  A#m  D#m
 منو از خودت بدون گریه و زاری نکن دیگه آتیشم نزن مردم آزاری نکن
 
 [همخوان]
-A#m
+D#m  A#m
 دلم از راه پره دلم از خونه پره
 C#  G#m  B  C#  D#m
 دلم از مردم شهر دلم از هرکسی که جاتو می‌دونه پره
@@ -27,3 +27,5 @@ G#m  B  D#m  G#m  B  G#m  C#  A#m  D#m
 [↻ تکرار «دلم از راه پره»]
 ↻
 دلم از راه پره …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc536/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

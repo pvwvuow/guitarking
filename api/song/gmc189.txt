@@ -1,6 +1,6 @@
 آکورد آهنگ کینه ای از مهدی جهانی
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/gmc189/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc189/
 
 [بند 1]
 Bm  F#m
@@ -19,9 +19,11 @@ Bm
 ارتباطمونو نکنی تو قطع و وصل ... شدیم هر دو پست
 
 [بند 2]
-F#m
+Bm  F#m
 رفتنت برام ساده نیست اصلا ... عاشق نمیشی دیگه بعد من
 Em  F#
 دیگه بعد من فکر من نباش ... نه تو نمیشی برام مثل اولاش
 Bm
 من کینه ایم ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc189/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

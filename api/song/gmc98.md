@@ -3,7 +3,7 @@
 - گام: A#m
 - آکوردها: D#m، C#، A#m، B، G#m، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc98/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc98.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc98?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -11,11 +11,11 @@ D#m  C#  A#m  D#m  C#  A#m
 تو با قلب ویرانه من چه کردی ببین عشق دیوانه من چه کردی
 B  C#  D#m  C#  A#m  B  A#m
 در ابریشم عادت آسوده بودم تو با حال پروانه من چه کردیییی چه کردی
-D#m  A#m  C#  B  G#m  A#m
+A#m  D#m  A#m  C#  B  G#m  A#m
 ننوشیده از جام چشم تو مستم خمارست میخانه من چه کردی چه کردی
 D#m  B  C#  D#m  C#  A#m  B  A#m
 مگر لایق تکیه دادن نبودم تو با حسرت شانه من چه کردیییی چه کردی
-D#m  A#m  C#  B  G#m  A#m
+A#m  D#m  A#m  C#  B  G#m  A#m
 مرا خسته کردی و خود خسته رفتی سفر کرده با خانه من چه کردی چه کردی
 D#m  B  C#  D#m  C#  A#m  B  A#m
 جهان من از گریه ات خیس باران تو با سقف کاشانه من چه کردیییی چه کردی

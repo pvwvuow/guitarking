@@ -1,13 +1,13 @@
 آکورد آهنگ خلیج فارس از ابی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/khalij-e-fars-ebi/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/khalij-e-fars-ebi/
 
 [بند ۱]
 Cm  Ab
 با هر نگاه  بر آسمان این خاک
 Bb  Cm
 هزار بوسه  می‌زنم
-Ab
+Cm  Ab
 نفسم را از رود سپید و آسمان خزر و
 Bb  Cm
 خلیج همیشگی فارس  می‌گیرم
@@ -23,7 +23,7 @@ Fm  Gm  Cm
 به زبان مادری  فریاد خواهم  زد
 
 [بند ۲ (مصرع پایانی بند ۱ در اجرا تکرار می‌شود)]
-Ab
+Cm  Ab
 تفنگم در دست،  سرودم بر لب
 Bb  Cm
 همه‌ی ایران را  می‌بوسم
@@ -41,3 +41,5 @@ Cm  Gm
 خلیج همیشگی  فارس
 Ab  Bb  Cm
 فارس، فارس  خواهد  بود
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/khalij-e-fars-ebi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

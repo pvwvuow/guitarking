@@ -1,19 +1,19 @@
 آکورد آهنگ اتفاقی دیدمت از علیرضا طلیسچی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gm1191/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1191/
 
 [بند ۱]
 Cm  Gm  Ab  Cm  Fm
 تو خلوتم پا بذار بشکنم بذار با فکرت حس عاشقی بمیره توم تا دل بکنم
 Bb  Ab  Eb  Bb  Ab  Fm  Cm
 باید بگذره تا یادم بره مقصر تموم لحظه های بی کسیم خود منم
-Gm  Ab  Cm  Fm
+Cm  Gm  Ab  Cm  Fm
 ببین زخممو هنوز مونده جاش هنوز روی قلبم از تو یادگاریه هوامو داشته باش
 Bb  Fm  Ab  Fm  Bb  Gm  Cm
 دلم پیشته خوب این نمیشه که تو غرق زندگیتو دلم هنوز تو اشک و گریه هاش
 
 [همخوان]
-Bb  Ab  Gm  Ab  Bb  Ab  Gm
+Cm  Bb  Ab  Gm  Ab  Bb  Ab  Gm
 بعد چند سال اتفاقی دیدمت انگار یکی پاهامو پابند زد
 Bb  Ab  Gm  Cm  Gm  Fm
 با یه بچه رد شدی که خیریه شد به من یه لبخند زد
@@ -27,7 +27,9 @@ Cm  Gm  Ab  Gm  Ab
 بی تو لحظه های من نمیگذرن ازم عطر تو هنوز مونده روی پیرهنم
 Fm  Ab  Cm  Fm  Ab  Gm  Cm
 خوب ببین منو وقتی میشکنم میشکنم ولی یه لحظه دل نمیکنم
-Gm  Ab  Cm  Ab  Fm  Gm  Ab  Gm  Cm
+Cm  Gm  Ab  Cm  Ab  Fm  Gm  Ab  Gm  Cm
 بعد تو نمیدونی دلم چه حالیه بارون میاد و عطرش    این حوالیه هوا عالیه جات خالیه
 Fm  Ab  Gm  Cm
 تو چه میدونی دلم الان چه حالیه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1191/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: G، A، Bm، F#
 - صفحه: https://pvwvuow.github.io/guitarking/song/gonjeshkak-e-ashi-mashi-farhad-mehrad/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gonjeshkak-e-ashi-mashi-farhad-mehrad.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gonjeshkak-e-ashi-mashi-farhad-mehrad?transpose=0&sheet=1
 
 ```
 [بند (تکرار می‌شود)]
@@ -27,6 +27,6 @@ F#  G
 کی می‌خوره؟  حاکم‌باشی
 
 [↻ تکرار بند]
-A  Bm
+G  A  Bm
 گنجشکک اشی‌مشی،  لب بوم ما  مشین
 ```

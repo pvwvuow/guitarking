@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، Bb7، D#m، Ab، F#، Fm، 
 - صفحه: https://pvwvuow.github.io/guitarking/song/gm-khooneh-arezoo-moein/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gm-khooneh-arezoo-moein.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-khooneh-arezoo-moein?transpose=0&sheet=1
 
 ```
 [برگه]
@@ -23,7 +23,7 @@ F#  D#m  Ab  Fm
 به امید رویای بوسیدنت به عشق تو چشمام رو خواب میکنم
 F#  D#m  Ab  Fm
 اگه صد دفعه باز به دنیا بیام میدونم تو رو انتخاب میکنم
-Bbm
+Fm  Bbm
 اگه بعضی وقتا دلت تنگ شد یه گوشه مثل من فقط گریه کن
 D#m  Ab  F#  Fm
 رو اون نامه که تشنه ی حرفته به جای نوشتن فقط گریه کن

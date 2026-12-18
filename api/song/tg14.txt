@@ -1,6 +1,6 @@
 آکورد آهنگ حواست به منه از مازیار فلاحی
 گام: Bbm
-https://pvwvuow.github.io/guitarking/song/tg14/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg14/
 
 [بند 1]
 A#m  F#  Ab  A#m  F#  Ab  Fm
@@ -16,7 +16,7 @@ Fm  Bbm  Fm  Bbm  F#  Ab  Fm  Bbm
 F#  Ab  D#m  Bbm  F#  Ab  D#m  Bbm
 چیزی نمونده که دست دل تو رو بشه چیزی نمونده ماجرای ما شروع بشه
 این بوی همون عطره ازش خاطره داری..
-Fm  Ab  Bbm  D#m
+Bbm  Fm  Ab  Bbm  D#m
 از حس تو معلومه هوای منو داری معلومه که تنهایی و تنهام نمیذاری
 F#  Ab  Fm  Bbm  F#  Ab
 دلتنگی و دوست داری فقط مال تو باشم میمیرم اگه ثانیه‌ای از تو جداشم — —
@@ -27,3 +27,5 @@ Fm  Bbm  Fm  Bbm  F#  Ab  Fm  Bbm
 Fm  Bbm  Fm  Bbm  F#  Ab  Fm  Bbm
 دلم تا تو رو دید دوباره جون گرفت همین که اومدی کنار من بارون گرفت
 این بوی همون عطره ازش خاطره داری..
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg14/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,6 +1,6 @@
 آکورد آهنگ شبیه تو از پوریا ابراهیمی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc177/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc177/
 
 [بند 1]
 Cm  Bb  Fm  Ab  Gm
@@ -11,15 +11,17 @@ Cm  Bb  Ab  Cm-Ab-Bb
 [همخوان]
 Cm  Bb  Ab  Bb
 هر شب هر دم تو خواب و تو رویامی تو عشق تو کم نمیارم همه آرزو هامی
-Ab  Bb  Cm
+Bb  Ab  Bb  Cm
 تو تنها یارم تویی دار و ندارم حسی که من به تو دارم به هیچ کس ندارم
 
 [بند 2]
-Ab  Bb
+Cm  Ab  Bb
 نمیشه از تو دست کشید عاشق شدم تا که چشام چشاتو دید
-Gm  Bb  Ab
+Bb  Gm  Bb  Ab
 تو دنیا نیست شبیه تو تموم قلب و جون من برای تو
 
 [↻ تکرار «هر شب هر دم»]
 ↻
 هر شب هر دم ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc177/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

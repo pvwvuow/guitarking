@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Bb، A، Gm
 - صفحه: https://pvwvuow.github.io/guitarking/song/bia-benevisim-mahasti/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/bia-benevisim-mahasti.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/bia-benevisim-mahasti?transpose=0&sheet=1
 
 ```
 [همخوان]
@@ -15,6 +15,7 @@ Dm
 بیا بنویسیم روی برگ روی آب
 Bb  Dm
 توی دفتر موج رو  دریا
+Dm
 بیا بنویسیم که خدا ته قلب آینه‌ست
 Gm  A
 مثل شور فریاد یا نفس  تو حصار سینه‌ست
@@ -34,6 +35,7 @@ Gm  Dm
 ریشه‌ی صدا نبض عشق  زیر پوست خاکه
 
 [بند ۲]
+Dm
 توی خواب خاک ریشه‌ها موسم شکفتن
 Bb  A
 همصدای من می‌خونن  وقت از تو گفتن
@@ -43,6 +45,7 @@ Gm  Dm
 با ترانه‌ی نفسات  باغچه رو صدا کن
 
 [بند ۳]
+Dm
 با ترانه‌ی نفسات من ترانه می‌گم
 Bb  A
 اسمتو مثل یه غزل  عاشقانه می‌گم

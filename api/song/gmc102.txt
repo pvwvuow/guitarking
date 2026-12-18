@@ -1,6 +1,6 @@
 آکورد آهنگ Şehrin Yolu از İlyas Yalçıntaş
 گام: Gm
-https://pvwvuow.github.io/guitarking/song/gmc102/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc102/
 
 [بند 1]
 Gm  F  Eb  Dm
@@ -13,7 +13,7 @@ Eb  F  Gm  Eb  F  Gm
 Ellerimle yazdım bu sonu Şimdi yerle bir şehrin yolu
 
 [ترجیع‌بند]
-Cm
+Gm  Cm
 Gönlüme girdin ama son oldu Yalancı gül sevemem
 F  Cm  Dm
 Bin kere geldin ama hiç oldu Yürekle yol çizemem
@@ -21,3 +21,5 @@ Gm  Cm
 Dertle bir oldu adım çok yandı Sonunda kal diyemem
 F  Cm  F
 Gözlerimin içine kar yağdı Soğukla baş edem
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc102/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

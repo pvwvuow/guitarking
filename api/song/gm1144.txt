@@ -1,19 +1,19 @@
 آکورد آهنگ نوش دارو از احسان خواجه‌امیری
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/gm1144/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1144/
 
 [بند 1]
 Dm  F  Bb  Dm  F  C  Dm  Bb  Dm
 مست و بی جان ای دیوانه ... خوابت برده در میخانه ای دیوانه
 
 [همخوان]
-Bb  Am
+Dm  Bb  Am
 بزن و برقص و بنوش دل من بی عقل و هوش غم تو مگر کم شود از دوش
 Dm  Bb  Am  Bb  Dm
 نفس من و جان من غم خوش پنهان من تو همه ی درمان من ای من ای یار ای عشق
 
 [بند 2]
-Am  Dm  Am  C  Bb  Am
+Dm  Am  Dm  Am  C  Bb  Am
 آن دم خوش سحر آن که میزند به در کاش خود خود تو باشی
 Dm  Am  Dm  Am  C  Bb  Am
 از شراب در بدن آنچه میرسد به من کاش خود خود تو باشی
@@ -23,3 +23,5 @@ Bb  C  Dm  Gm  C  Dm
 [↻ تکرار «بزن و برقص و بنوش»]
 ↻
 بزن و برقص و بنوش …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1144/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

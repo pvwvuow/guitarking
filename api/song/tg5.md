@@ -3,21 +3,21 @@
 - گام: Cm
 - آکوردها: Cm، Bb، Fm، Ab
 - صفحه: https://pvwvuow.github.io/guitarking/song/tg5/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/tg5.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/tg5?transpose=0&sheet=1
 
 ```
 [بند 1]
 Cm  Bb  Fm  Ab  Cm  Bb  Fm  Ab  Cm
 من با تو از زندگی پرم من با تو دور از تصورم
-Bb  Fm  Ab  Cm  Bb  Fm  Ab  Cm
+Cm  Bb  Fm  Ab  Cm  Bb  Fm  Ab  Cm
 ما با هم حسمون عالیه دنیامون غرق خوشحالیه — —
-Bb  Ab  Bb  Cm
+Cm  Bb  Ab  Bb  Cm
 من بی نگاهت بی اعتبارم عشقت نباشه چیزی ندارم
-Bb  Ab  Bb  Cm
+Cm  Bb  Ab  Bb  Cm
 تو انتخاب دیوونگیمی هم زندگیتم هم زندگیمی
 
 [بند 2]
-Bb  Cm  Bb  Cm
+Cm  Bb  Cm  Bb  Cm
 (من به تو و احساسات جونمو بدهکارم پای تو وسط باشه منطق ندارم)۲
 Bb  Ab  Bb  Cm
 عشقت شده همه‌ی جونم این حالو به تو مدیونم

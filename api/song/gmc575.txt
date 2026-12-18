@@ -1,19 +1,19 @@
 آکورد آهنگ مادر از گرشا رضایی
 گام: Bbm
-https://pvwvuow.github.io/guitarking/song/gmc575/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc575/
 
 [بند 1]
 Bbm  C#  D#m
 دل هواتو کرده خونه بی تو سرده قلبم کوهه درده مادر
 B  G#m  Bbm  G#m  Bbm  G#m  Bbm
 وقتی نیستی پیشم دل میگیره بونه سرد و تاره خونه مادر، مادر، مادر
-C#  D#m
+Bbm  C#  D#m
 قلب دنیا سنگه روز و شب دلتنگه زندگیم بی رنگه مادر
 B  G#m  Bbm  G#m  Bbm  G#m  Bbm
 ای چراغ خونم باز برات میخونم خسته و ویرونم مادر، مادر، مادر
 
 [همخوان]
-G#m  B  Bbm  G#m  B  Bbm
+Bbm  G#m  B  Bbm  G#m  B  Bbm
 بی قرارم امشب گریه دارم امشب ... آغوشتو وا کن باز منو صدا کن
 D#m  Bbm  B  G#m  Bbm  D#m  Bbm  B  G#m  Bbm
 بگو جونم مهربونم بگو لالایی عشقو ... تا دوباره جون بگیرم تا دیگه بونه نگیرم
@@ -21,3 +21,5 @@ D#m  Bbm  B  G#m  Bbm  D#m  Bbm  B  G#m  Bbm
 [↻ تکرار «دل هواتو کرده»]
 ↻
 دل هواتو کرده …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc575/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

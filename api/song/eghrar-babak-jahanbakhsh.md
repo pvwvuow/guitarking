@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، F، Bb، C، Am
 - صفحه: https://pvwvuow.github.io/guitarking/song/eghrar-babak-jahanbakhsh/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/eghrar-babak-jahanbakhsh.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/eghrar-babak-jahanbakhsh?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -27,7 +27,7 @@ Am  Gm
 دارم پاک میرم از یادت  داری پاک میری از دستم
 
 [پل (سپس همخوان تکرار می‌شود)]
-F
+Gm  F
 نباید رو میشد دستم  نباید وا میشد مشتم
 Bb  C
 با اقرارم به عشق تو  خودم رو تو دلت کشتم

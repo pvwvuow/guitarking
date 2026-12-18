@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، C، Bb، Gm
 - صفحه: https://pvwvuow.github.io/guitarking/song/neshooni-leila-forouhar/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/neshooni-leila-forouhar.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/neshooni-leila-forouhar?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -15,6 +15,7 @@ Bb
 گذار من عاشق
 Dm
 به خونه‌ی تو افتاد
+Dm
 نمی‌دونم کدوم یاد
 Gm
 عطر تن کدوم باد
@@ -40,6 +41,7 @@ Bb
 خنده به جای گریه
 Dm
 روی لبام نشسته
+Dm
 نیاز هر نگاهم
 Gm
 سایه و تکیه‌گاهم
@@ -47,6 +49,7 @@ C
 برای با تو بودن
 Dm
 همیشه چشم به راهم
+Dm
 بیا تو فصل گلریز
 Gm
 از عشق من نپرهیز

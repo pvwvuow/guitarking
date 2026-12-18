@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: C#m، F#m، C#m6، D، E، B
 - صفحه: https://pvwvuow.github.io/guitarking/song/man-amadeh-am/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/man-amadeh-am.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/man-amadeh-am?transpose=0&sheet=1
 
 ```
 [همخوان]
@@ -15,18 +15,18 @@ F#m  D  C#m  F#m
 [بند ۱]
 E  B  E  B  E
 ای دلبر من الهی  صد ساله  شوی، در پهلوی ما نشسته  همسایه  شوی
-B  E  B  E
+E  B  E  B  E
 همسایه شوی که دست به ما  سایه  کنی، شاید که نصیب من  بیچاره  شوی
 
 [بند ۲]
-B  E  B  E
+E  B  E  B  E
 عشق آمد و خیمه زد به  صحرای  دلم، زنجیر وفا فکنده در  پای  دلم
-B  E  B  E
+E  B  E  B  E
 عشق اگر به فریاد دل ما  نرسد،  ای وای دلم وای دلم  وای  دلم
 
 [بند ۳]
-B  E  B  E
+E  B  E  B  E
 بیا که برویم از این  ولایت  من و تو، تو دست منو بگیر و  من دامن  تو
-B  E  B  E
+E  B  E  B  E
 جایی برسیم که هر دو  بیمار  شویم، تو از غم بی‌کسی و  من از غم  تو
 ```

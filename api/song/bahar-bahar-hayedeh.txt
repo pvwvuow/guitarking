@@ -1,6 +1,6 @@
 آکورد آهنگ بهار بهار از هایده
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/bahar-bahar-hayedeh/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/bahar-bahar-hayedeh/
 
 [همخوان (بین بندها تکرار می‌شود)]
 Dm  C
@@ -13,7 +13,7 @@ Bb  Am  Dm
 بهارا هم مثل  خزون  می‌مونه
 
 [بند ۱]
-C
+Dm  C
 بهار خونه  بوی دیگه داره
 Bb  Am
 هوای خونه  همیشه بهاره
@@ -31,3 +31,5 @@ G  Dm
 گلدون یاس رازقی،  بنفشه‌های باغچه
 C  Bb  Dm
 آیینه و شمعدون جهاز مادرو  تو  طاقچه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/bahar-bahar-hayedeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، C، Bm
 - صفحه: https://pvwvuow.github.io/guitarking/song/emperatoor-mehdi-yarrahi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/emperatoor-mehdi-yarrahi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/emperatoor-mehdi-yarrahi?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -35,6 +35,7 @@ Bm  Em
 خواهش نکردم، این یه  دستوره
 
 [بند ۲ (سپس همخوان تکرار می‌شود)]
+Em
 نفرین به این وجدان بیهودم
 Am
 ای کاش من خودخواه‌تر بودم

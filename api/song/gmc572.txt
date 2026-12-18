@@ -1,6 +1,6 @@
 آکورد آهنگ همخونه از سینا شعبانخانی
 گام: F#m
-https://pvwvuow.github.io/guitarking/song/gmc572/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc572/
 
 [بند 1]
 F#m  C#m  Bm  C#m
@@ -11,11 +11,13 @@ F#m  Bm  D  C#m  E  D  C#m  F#m
 روزگار من و تو دنیای پاییزه ... آدمای خوب شهر برگه که میریزه (×۲)
 
 [همخوان]
-A  Bm  E  F#m
+F#m  A  Bm  E  F#m
 تو تنهام نذار تو غم هام نذار می میرم اگه نباشی
-A  Bm  E  C#m
+F#m  A  Bm  E  C#m
 دنیای منی فردای منی می میرم اگه نباشی
 E  Bm  E  D  C#m  D  E  Bm
 بی تو تو دلم آتیشی به پاست دنیای منی دنیامو از هم نباشی
 F#m
 نباشی
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc572/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,6 +1,6 @@
 آکورد آهنگ ندیدنت از رضا صادقی
 گام: F#m
-https://pvwvuow.github.io/guitarking/song/gmc409/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc409/
 
 [بند 1]
 F#m  E  C#m  F#-C#m  D  E  A
@@ -11,7 +11,7 @@ D  E  C#m  F#-C#m  D  E  A
 [همخوان]
 F#m  E  D  E  F#m-F#m-E  D  E  F#m
 ندیدن و نشنیدنت عشقت رو از دلم نبرد ... فقط دونستم بی تو دل پر پر شد و گم شد و مرد
-E  D  F#m-F#m-E  E  D  C#m  C#  D
+F#m  E  D  F#m-F#m-E  E  D  C#m  C#  D
 ندیدن و نشنیدنت عشقت رو از دلم نبرد ... فقط دونستم بی تو دل پر پر شد و گم شد و مرد، گم شد و مرد
 
 [بند 2]
@@ -23,3 +23,5 @@ A  F#  Bm  E  D  C#  C#m
 [↻ تکرار «ندیدن و نشنیدنت»]
 ↻
 ندیدن و نشنیدنت …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc409/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

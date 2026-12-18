@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، F#m، A، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc88/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc88.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc88?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -19,7 +19,7 @@ Bm  F#m
 عوض کردی طعم زندگیمو از کجا اومدی حیفه بیخود
 A  F#m  Bm
 دورشی از من بی تو قلبم میگیره میزنه بی تو پر پر
-F#m
+Bm  F#m
 من کنارت تا ابد میمونمو تو بری بدجوری من داغونمو
 Bm  F#m
 تو بمون طاقت ندارم بعد تو نمیشه باور کنم نبودتو

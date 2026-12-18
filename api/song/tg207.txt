@@ -1,6 +1,6 @@
 آکورد آهنگ پیشم بخند از ماکان بند
 گام: Fm
-https://pvwvuow.github.io/guitarking/song/tg207/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg207/
 
 [بند 1]
 Fm  Eb
@@ -17,7 +17,7 @@ Fm  Eb
 حال منو همیشه میفهمیو از خودمم بهتر میدونی تو
 C#  Cm  C  Fm
 پیشم بخند که آرومم میکنی خشکی بشم تو بارونم میکنی
-Cm  Eb  Bbm
+Fm  Cm  Eb  Bbm
 حالا حال من بهتره با تو زندگیم عالیه که بگذره با تو
 Fm  Cm  Eb  Bbm
 عشق تو شده دلیل غرورم لحظه ای نبوده که عاشق تو نبودم
@@ -28,3 +28,5 @@ Fm  Cm  Eb  Bbm
 Fm  Cm  C#  C
 بی حواس میشم با یه نگاهت قلبم با همه ی وجودش میخوادت
 حال منو همیشه میفهمیو ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg207/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

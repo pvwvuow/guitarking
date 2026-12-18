@@ -1,6 +1,6 @@
 آکورد آهنگ شیرین از منصور
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/gmc548/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc548/
 
 [بند 1]
 Dm  Am  Dm  Gm  Dm
@@ -11,7 +11,7 @@ Am  Dm  C  Dm  Am  Dm  C  Dm
 شیرین شیرینه یار... شیرین شیرینه یار... شیرین شیرینه یار... شیرین شیرینه یار
 
 [بند 2]
-C
+Dm  C
 من عاشقمو تو از خداته... این عاشقی از خیر چشاته
 Dm  C  Am  Bb  Dm  C  Am  Dm
 تا دل دادمو دور تو گشتم... از خیر همه دنیا گذشتم... از خیر همه دنیا گذشتم از خیر همه دنیا گذشتم
@@ -29,3 +29,5 @@ Gm  Dm  Gm  Dm  C  Am  Bb  Dm
 [↻ تکرار «شیرین تر از این نیست»]
 ↻
 شیرین تر از این نیست …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc548/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

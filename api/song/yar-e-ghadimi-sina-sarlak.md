@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، G#m، B، A، F#m
 - صفحه: https://pvwvuow.github.io/guitarking/song/yar-e-ghadimi-sina-sarlak/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/yar-e-ghadimi-sina-sarlak.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/yar-e-ghadimi-sina-sarlak?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,19 +11,19 @@ C#m
 از آن کوچه که  نگذشتیم با هم
 G#m
 از آن باران نم‌نم که  نبارید
-B
+G#m  B
 از آن چتر دوتایی که  نداریم
 A  B
 از آن مهتاب که  بر ما نتابید
 C#m  G#m
 گذشتم بی تو ای یار  قدیمی
-C#m
+G#m  C#m
 از آن کافه‌ی دنج  عاشقانه
 F#m
 که هرگز روبه‌رویم  ننشستی
 G#m  A
 از آن قهوه‌ی یخ‌کرده‌ی  چشمم
-B
+A  B
 که با نوشیدنش بیگانه  هستی
 C#m  G#m
 گذشتم بی تو ای یار  قدیمی

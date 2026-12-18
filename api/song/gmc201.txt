@@ -1,6 +1,6 @@
 آکورد آهنگ قسم از امین و امید
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/gmc201/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc201/
 
 [بند 1]
 Dm  Am  F  Bb  Gm
@@ -17,7 +17,7 @@ F  Gm  Dm
 باید که ترک آغوشت کنم
 
 [بند 2]
-Am  F  Bb  Gm
+Dm  Am  F  Bb  Gm
 میدونم خودم میدونم نه نمیتونی مثل قبل عاشق من باشی
 Dm  Am  C
 شاید این حق تو باشه که بخوای تنهاشی
@@ -29,3 +29,5 @@ Bb  Am  Gm
 که بغضشو شکسته گریه کرد
 F  Gm  Dm
 بزار تموم شه این عذاب و درد
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc201/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

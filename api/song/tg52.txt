@@ -1,11 +1,11 @@
 آکورد آهنگ سرت رو برنگردوندی از مرتضی پاشایی
 گام: C#
-https://pvwvuow.github.io/guitarking/song/tg52/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg52/
 
 [بند 1]
 D#m  C#  G#m  C#  A#m  D#m
 سرت رو برنگردوندی ببینی داره دنیا سرم آوار میشه
-C#  G#m  C#  A#m  D#m
+D#m  C#  G#m  C#  A#m  D#m
 چقدر این صحنه‌ی تاریک رفتن داره تو زندگیم تکرار میشه
 C  A#m  G#m  A#  G#m  A#
 سرت رو برنگردوندی ببینی چقدر خواهش توی چشمام دارم
@@ -15,3 +15,5 @@ B  G#m  C#
 [بند 2]
 A#m  B  C#  D#m
 به جز اینکه ازت چشم برندارم..
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg52/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

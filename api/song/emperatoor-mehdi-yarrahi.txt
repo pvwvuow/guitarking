@@ -1,6 +1,6 @@
 آکورد آهنگ امپراطور از مهدی یراحی
 گام: Em
-https://pvwvuow.github.io/guitarking/song/emperatoor-mehdi-yarrahi/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/emperatoor-mehdi-yarrahi/
 
 [بند ۱]
 Em
@@ -31,6 +31,7 @@ Bm  Em
 خواهش نکردم، این یه  دستوره
 
 [بند ۲ (سپس همخوان تکرار می‌شود)]
+Em
 نفرین به این وجدان بیهودم
 Am
 ای کاش من خودخواه‌تر بودم
@@ -46,3 +47,5 @@ C
 از من به تو  پنجره‌ای وا نیست
 Bm
 وقتی که خوشبختیت اینجا نیست
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/emperatoor-mehdi-yarrahi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

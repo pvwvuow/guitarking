@@ -1,21 +1,21 @@
 آکورد آهنگ یاد من باش از حمید حامی
 گام: Gm
-https://pvwvuow.github.io/guitarking/song/gmc239/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc239/
 
 [بند 1]
 Gm  Dm  Gm  Dm
 وقتی شب از کوچه رد شد حکم خنده تا ابد شد
 F  Eb  F  Dm  Gm
 وقتی گل صد تا سبد شد یاد من باش یاد من باش
-Dm  Gm  Dm
+Gm  Dm  Gm  Dm
 وقتی غم خونه نشین شد وقتی سایه نقطه چین شد
 F  Eb  F  Dm  Gm
 روزگار بهتر از این شد یاد من باش یاد من باش
-Cm  Eb  Gm-F
+Gm  Cm  Eb  Gm-F
 هرجا راه بسته دیدی آینه ی شکسته دیدی
 Eb  F  Dm  Eb  Gm
 یا یه مرد خسته دیدی یاد من باش یاد من باش
-Cm  Eb  Gm
+Gm  Cm  Eb  Gm
 سر پیچ هر ترانه پشت هر حرف و بهانه
 Bb  Cm  F  Eb  Dm  F  Gm
 تا همیشه عاشقانه یاد من باش یاد من باش یاد من باش یاد من باش
@@ -25,5 +25,7 @@ Bb  Cm  Eb  Dm-F  Eb  F  Dm  Gm
 جای من رو خالی کن اگه غصه سر اومد اگه قاصدک دوباره خوش خبر شد یاد من باش
 F  Eb  Dm  F  Gm
 یاد من باش یاد من باش یاد من باش یاد من باش
-Dm  Gm  Dm
+Gm  Dm  Gm  Dm
 وقتی شب از کوچه رد شد یاد من باش یاد من باش
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc239/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

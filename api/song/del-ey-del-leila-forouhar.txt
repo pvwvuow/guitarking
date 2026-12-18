@@ -1,10 +1,11 @@
 آکورد آهنگ دل ای دل از لیلا فروهر
 گام: D#m
-https://pvwvuow.github.io/guitarking/song/del-ey-del-leila-forouhar/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/del-ey-del-leila-forouhar/
 
 [همخوان]
 D#m
 دل ای دل، دل ای دل
+D#m
 ای دل تو خریداری نداری
 G#m  D#m
 افسون شدی و  یاری نداری
@@ -14,17 +15,17 @@ G#m  D#m
 تو که گرمی بازاری  نداری
 
 [بند ۱]
-F#
+D#m  F#
 عشق مثل کبوتر  میاد یه روز رو بامت
 G#m  D#m
 تن می‌ده به دامت،  می‌شه اسیر و رامت
-F#
+D#m  F#
 روزی صد هزار بار  زنده می‌شی، می‌میری
 G#m  D#m
 با گوشه‌ی چشمی  دوباره جون می‌گیری
 
 [بند ۲]
-F#
+D#m  F#
 تو که از عاشقی  خیری ندیدی
 G#m  D#m
 یه عمری در پی عشقی  دویدی
@@ -32,3 +33,5 @@ E  F#
 ندیدی، ندیدی، یه  روز خوش ندیدی
 G#m  D#m
 به حرفم رسیدی، به  عشقت نرسیدی
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/del-ey-del-leila-forouhar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

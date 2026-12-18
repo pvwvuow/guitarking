@@ -3,12 +3,13 @@
 - گام: D#m
 - آکوردها: D#m، G#m، F#، C#m، E
 - صفحه: https://pvwvuow.github.io/guitarking/song/del-ey-del-leila-forouhar/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/del-ey-del-leila-forouhar.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/del-ey-del-leila-forouhar?transpose=0&sheet=1
 
 ```
 [همخوان]
 D#m
 دل ای دل، دل ای دل
+D#m
 ای دل تو خریداری نداری
 G#m  D#m
 افسون شدی و  یاری نداری
@@ -18,17 +19,17 @@ G#m  D#m
 تو که گرمی بازاری  نداری
 
 [بند ۱]
-F#
+D#m  F#
 عشق مثل کبوتر  میاد یه روز رو بامت
 G#m  D#m
 تن می‌ده به دامت،  می‌شه اسیر و رامت
-F#
+D#m  F#
 روزی صد هزار بار  زنده می‌شی، می‌میری
 G#m  D#m
 با گوشه‌ی چشمی  دوباره جون می‌گیری
 
 [بند ۲]
-F#
+D#m  F#
 تو که از عاشقی  خیری ندیدی
 G#m  D#m
 یه عمری در پی عشقی  دویدی

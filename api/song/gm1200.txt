@@ -1,6 +1,6 @@
 آکورد آهنگ روانی از امین قباد
 گام: Bbm
-https://pvwvuow.github.io/guitarking/song/gm1200/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1200/
 
 [بند 1]
 Bbm  Ebm  Gb  Ab  Bbm  Gb
@@ -15,11 +15,13 @@ Bbm  Gb  D#m  Ab  D#m  Gb  Ab  Gb  Bbm
 به تو فکر کردن به کار کشنده ست روانی به تو فکر کردن روانی کننده ست
 
 [بند 2]
-Ab  Gb  Fm  Ab  Gb  Ab  Gb
+Bbm  Ab  Gb  Fm  Ab  Gb  Ab  Gb
 دیگه زیر بارون به یادم نیا ... توی هر خیابون به یادم نیا
-Ab  D#m  Gb  Ab  Bbm
+Gb  Ab  D#m  Gb  Ab  Bbm
 حالم خوب نیست قسم میدمت ... واسه خوبیامون به یادم نیا
-Ab  Gb  Fm  Ab  Gb  Ab  Gb
+Bbm  Ab  Gb  Fm  Ab  Gb  Ab  Gb
 به تو فکر کردم که پاییز شد ... چشام با یه دریا گلاویز شد
-Ab  D#m  Gb  Ab  Bbm
+Gb  Ab  D#m  Gb  Ab  Bbm
 به تو فکر کردم که بارون گرفت ... ازت پر شدم گریه سر ریز شد
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1200/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

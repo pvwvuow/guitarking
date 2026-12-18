@@ -3,17 +3,17 @@
 - گام: Bm
 - آکوردها: Bm، Em، G، F#، A، D، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc56/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc56.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc56?transpose=0&sheet=1
 
 ```
 [بند 1]
 Bm  Em  G  F#
 دارم از سرزمینه داغ دیدم از این خاکه بر از پرواز میگم ... هنوزم زیر بارونه گلولست دارم از غربته اهواز میگم
-Bm  G  A  Em  Bm  A  Bm
+F#  Bm  G  A  Em  Bm  A  Bm
 هوا هر روز بدتر آب کمتر تمامه کار مردم انتظاره مگه میشه نشه کاری واسش کرد واسه خاکی که اینقد درد داره
 
 [همخوان]
-G  Em  A  Em  Bm  D  A
+Bm  G  Em  A  Em  Bm  D  A
 آخه تا کی واسه حاله هوامون قراره رد بارونو بگیریم ... واسه آبادیه یک جایه دیگه نباید جون کارونو بگیریم
 Em  Bm
 نباید جون کارونو بگیریم

@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، B، C، B7، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc59/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc59.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc59?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -11,7 +11,7 @@ Em  Am  B  Em
 وقتی که شب حکم شبیخون داد ... صحرا پر از خون کبوتر شد
 C  Am  B  Em
 توی چشام دریای بارونو ... توی گلوم بارون خنجر شد
-Am  B  Em
+Em  Am  B  Em
 از آب یاد مبهمی دارم ... چون تشنه ام سیراب میمیرم
 C  Am  B  B7
 از مردم بزدل دلم خونه ... از کوفه دلگیر دلگیرم

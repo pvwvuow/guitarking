@@ -3,7 +3,7 @@
 - گام: F#
 - آکوردها: F#، B، C#، G#m
 - صفحه: https://pvwvuow.github.io/guitarking/song/morgh-e-sahar-mohammad-reza-shajarian/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/morgh-e-sahar-mohammad-reza-shajarian.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/morgh-e-sahar-mohammad-reza-shajarian?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,15 +11,15 @@ F#  B  C#
 مرغ سحر  ناله سر کن
 F#  G#m  F#
 داغ مرا  تازه‌تر کن
-B
+F#  B
 ز آه شرربار این  قفس را
 C#  G#m  F#
 برشکن و  زیر و زبر کن
 
 [بند ۲]
-B  F#
+F#  B  F#
 بلبل پربسته ز  کنج قفس درآ
-G#m  F#
+F#  G#m  F#
 نغمه‌ی آزادی  نوع بشر سرا
 B  F#
 وز نفسی عرصه‌ی این  خاک توده را
@@ -27,7 +27,7 @@ G#m  F#
 پرشرر کن،  ناله سر کن
 
 [بند ۳]
-C#
+F#  C#
 ظلم ظالم،  جور صیاد
 G#m  F#
 آشیانم  داده بر باد
@@ -37,7 +37,7 @@ C#  F#
 شام تاریک ما را  سحر کن
 
 [بند ۴]
-C#
+F#  C#
 نوبه‌هار است،  گل به بار است
 G#m  F#
 ابر چشمم  ژاله‌بار است
@@ -45,10 +45,11 @@ B  F#
 این قفس چون دلم  تنگ و تار است
 C#  G#m  F#
 شعله فکن در قفس،  ای آه آتشین
-B
+F#  B
 دست طبیعت گل عمر مرا  مچین
 C#  G#m  F#
 جانب عاشق نگه،  ای تازه گل، از  این
+F#
 بیشتر کن،  بیشتر کن،  بیشتر کن
 B  C#  G#m  F#
 مرغ بی‌دل شرح هجران  مختصر، مختصر کن

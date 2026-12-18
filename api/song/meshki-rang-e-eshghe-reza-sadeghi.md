@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، C، B7، D
 - صفحه: https://pvwvuow.github.io/guitarking/song/meshki-rang-e-eshghe-reza-sadeghi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/meshki-rang-e-eshghe-reza-sadeghi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/meshki-rang-e-eshghe-reza-sadeghi?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]
@@ -37,6 +37,7 @@ D  Em
 خط یه‌رنگ و بی‌دغدغه‌ی  مشکی قشنگه
 
 [بند ۳]
+Em
 من تو رنگ  موهای سیاه نازنینم
 Am  Em
 چیزی به جز  یه‌رنگی و صفای دل ندیدم

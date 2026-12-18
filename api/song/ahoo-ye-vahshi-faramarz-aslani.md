@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، C، B7
 - صفحه: https://pvwvuow.github.io/guitarking/song/ahoo-ye-vahshi-faramarz-aslani/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/ahoo-ye-vahshi-faramarz-aslani.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/ahoo-ye-vahshi-faramarz-aslani?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,31 +11,31 @@ Em  Am
 الا ای آهوی  وحشی،  کجایی
 C  B7  Em
 مرا با توست  چندین  آشنایی
-Am
+Em  Am
 دو تنها و دو  سرگردان، دو  بی‌کس
 C  B7  Em
 دد و دامت کمین از  پیش و از  پس
-Am
+Em  Am
 بیا تا حال  یکدیگر  بدانیم
 C  B7  Em
 مراد هم بجوییم  ار  توانیم
 
 [بند ۲]
-Am
+Em  Am
 که می‌بینم که  این دشت  مشوش
 C  B7  Em
 چراگاهی ندارد  خرم و  خوش
-Am
+Em  Am
 که خواهد شد،  بگویید ای  رفیقان
 C  B7  Em
 رفیق بی‌کسان،  یار  غریبان
-Am
+Em  Am
 مگر خضر مبارک‌پی  درآید
 C  B7  Em
 ز یمن همتش  کاری  گشاید
 
 [بند ۳]
-Am
+Em  Am
 چو آن سرو روان  شد کاروانی
 C  B7
 ز شاخ سرو می‌کن  سایبانی
@@ -49,11 +49,11 @@ C  B7  Em
 موافق گرد با  ابر  بهاران
 
 [بند ۴]
-Am
+Em  Am
 چو نالان آمدت  آب روان پیش
 C  B7  Em
 مدد بخشش ز آب  دیده‌ی  خویش
-Am
+Em  Am
 نکرد آن همدم  دیرین مدارا
 C  B7
 مسلمانان، مسلمانان،  خدا را

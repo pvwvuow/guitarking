@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Ab، Bb، Fm، Gm
 - صفحه: https://pvwvuow.github.io/guitarking/song/khalij-e-fars-ebi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/khalij-e-fars-ebi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/khalij-e-fars-ebi?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,7 +11,7 @@ Cm  Ab
 با هر نگاه  بر آسمان این خاک
 Bb  Cm
 هزار بوسه  می‌زنم
-Ab
+Cm  Ab
 نفسم را از رود سپید و آسمان خزر و
 Bb  Cm
 خلیج همیشگی فارس  می‌گیرم
@@ -27,7 +27,7 @@ Fm  Gm  Cm
 به زبان مادری  فریاد خواهم  زد
 
 [بند ۲ (مصرع پایانی بند ۱ در اجرا تکرار می‌شود)]
-Ab
+Cm  Ab
 تفنگم در دست،  سرودم بر لب
 Bb  Cm
 همه‌ی ایران را  می‌بوسم

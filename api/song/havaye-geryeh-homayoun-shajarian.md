@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، G#، A، F#m
 - صفحه: https://pvwvuow.github.io/guitarking/song/havaye-geryeh-homayoun-shajarian/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/havaye-geryeh-homayoun-shajarian.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/havaye-geryeh-homayoun-shajarian?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -19,7 +19,7 @@ A  G#  F#m
 [بند ۲]
 G#
 نه چشم دل به  سویی، نه باده در سبویی
-F#m  A
+G#  F#m  A
 که تر کنم گلویی، به  یاد آشنا من
 
 [همخوان (تکرار می‌شود)]

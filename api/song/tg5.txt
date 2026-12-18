@@ -1,19 +1,19 @@
 آکورد آهنگ منطق ندارم از کامران و هومن
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/tg5/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg5/
 
 [بند 1]
 Cm  Bb  Fm  Ab  Cm  Bb  Fm  Ab  Cm
 من با تو از زندگی پرم من با تو دور از تصورم
-Bb  Fm  Ab  Cm  Bb  Fm  Ab  Cm
+Cm  Bb  Fm  Ab  Cm  Bb  Fm  Ab  Cm
 ما با هم حسمون عالیه دنیامون غرق خوشحالیه — —
-Bb  Ab  Bb  Cm
+Cm  Bb  Ab  Bb  Cm
 من بی نگاهت بی اعتبارم عشقت نباشه چیزی ندارم
-Bb  Ab  Bb  Cm
+Cm  Bb  Ab  Bb  Cm
 تو انتخاب دیوونگیمی هم زندگیتم هم زندگیمی
 
 [بند 2]
-Bb  Cm  Bb  Cm
+Cm  Bb  Cm  Bb  Cm
 (من به تو و احساسات جونمو بدهکارم پای تو وسط باشه منطق ندارم)۲
 Bb  Ab  Bb  Cm
 عشقت شده همه‌ی جونم این حالو به تو مدیونم
@@ -23,3 +23,5 @@ Bb  Ab  Bb  Cm  Bb  Cm
 
 [بند 3]
 من با تو از زندگی پرم...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg5/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

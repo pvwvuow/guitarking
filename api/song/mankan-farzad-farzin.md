@@ -3,15 +3,17 @@
 - گام: Dm
 - آکوردها: Dm، Am، Bb، Gm، A، C
 - صفحه: https://pvwvuow.github.io/guitarking/song/mankan-farzad-farzin/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/mankan-farzad-farzin.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/mankan-farzad-farzin?transpose=0&sheet=1
 
 ```
 [بند ۱]
 Dm
 اون مثل مانکن بود
+Dm
 همش تو زاویه با  من بود
 Am
 حالتاش تغییر نمیکرد
+Am
 تکلیف عشقمون روشن بود
 Bb  Gm
 هر قدر طلبکار  عشقش شدم دورتر میشد

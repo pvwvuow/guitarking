@@ -1,13 +1,13 @@
 آکورد آهنگ تو رسیدی از مهدی یغمایی
 گام: Am
-https://pvwvuow.github.io/guitarking/song/gmc539/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc539/
 
 [بند 1]
 Am  G  F  Dm  G  F  Dm  Am
 تو رسیدی درست اون لحظه که باید میرسیدی / بین مردم تو فقط بودی که انگار منو دیدی
-G  F  Dm  G  F  Dm  Am
+Am  G  F  Dm  G  F  Dm  Am
 تو رسیدی که نذاری منو ویرون کنه این درد / حسو حالی که باهاته حاله دنیامو عوض کرد
-Em  Em-G  F-C  G  F  Dm  G  Am-F
+Am  Em  Em-G  F-C  G  F  Dm  G  Am-F
 واسه هر کی یه نفر هست که همیشه چشم به راشی / به خطر افتاده بودم که نجاته من تو باشی
 
 [همخوان]
@@ -25,3 +25,5 @@ C  Dm  Em  F  G  F  Am
 [↻ تکرار «تو رسیدی»]
 ↻
 تو رسیدی …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc539/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

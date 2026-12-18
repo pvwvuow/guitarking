@@ -1,6 +1,6 @@
 آکورد آهنگ حریق سبز از ابی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc300/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc300/
 
 [بند 1]
 Cm  Ab  Bb  Ab
@@ -27,7 +27,9 @@ Cm  Fm  G  Cm
 اگه بدونن ابر و باد و بارون چه دل نوازِ این شب مهربون
 Fm  Bb  Cm
 هجوم میارن روی چرت کوچه صدای شهرو میبرن آسمون
-Ab  Bb  Ab
+Cm  Ab  Bb  Ab
 غروب گذشت و شب رسید به نیمه، تب تو میخواد گل سرخ هیمه
 Bb  Ab  G
 بگو بخوابن همه اهل دنیا هنوز یه نیمه مونده از شب ما
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc300/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

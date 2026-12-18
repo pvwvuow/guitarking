@@ -1,6 +1,6 @@
 آکورد آهنگ خون بس از روزبه بمانی
 گام: D#m
-https://pvwvuow.github.io/guitarking/song/gmc230/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc230/
 
 [بند 1]
 D#m  D#m-G#m  D#m  D#m-G#m
@@ -11,7 +11,7 @@ B  C#  D#m  B  C#  D#m
 خدانگهدار دنیا خدانگهدار / مبارکت باد لیلا خدانگهدار
 
 [بند 2]
-D#m-G#m  D#m  D#m-G#m
+D#m  D#m-G#m  D#m  D#m-G#m
 رو سرش نقل میریزه دیوونه / دست خودش نیست آخه مجنونه
 B  D#m-C#  B  D#m-C#
 اون سر کوچه جهاز میخرن / این سر مجنونو رو دست میبرن
@@ -23,3 +23,5 @@ D#m  D#m-G#m  D#m  D#m-G#m
 [↻ تکرار همخوان]
 ↻
 خدانگهدار دنیا خدانگهدار …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc230/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

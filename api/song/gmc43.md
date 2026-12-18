@@ -3,13 +3,13 @@
 - گام: Dm
 - آکوردها: Dm، Eb، Gm، F، Cm، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc43/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc43.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc43?transpose=0&sheet=1
 
 ```
 [بند ۱]
 Dm  Eb  Gm  Dm  F  Eb  Cm  Dm
 اگه نمیخواستی بمونی چرا تو خلوت من پاگذاشتی ... آخه چرا بی ابروم کردی اگه تو دلت کسی رو داشتی
-Eb  Gm  Dm  F  Eb  Cm  Dm
+Dm  Eb  Gm  Dm  F  Eb  Cm  Dm
 میخواستی انتقامتو بگیری مگه شکستنت گناه من بود ... تقاصشو چرا من پس میدم تو که لالایی شبات صدای من بود
 
 [همخوان]
@@ -23,9 +23,9 @@ F  Eb  Cm  Eb  Dm
 حال و هوام طوفانیه و نفس ندارم و کاشکی دلم به دست تو نمی شکست
 
 [بند ۲]
-Eb  Cm  Dm  F  Eb  Cm  Dm
+Dm  Eb  Cm  Dm  F  Eb  Cm  Dm
 دلتنگم این حس و حالو دوس ندارم بعیده بتونم بعد تو دووم بیارم
-Eb  Cm  Dm  F  Eb  Cm  Dm
+Dm  Eb  Cm  Dm  F  Eb  Cm  Dm
 دلگیرم ازون نگاه سرد و سنگین عجیبه منو میبینی اما نمیخندی
 
 [↻ تکرار «تو این تنهایی با خودم»]

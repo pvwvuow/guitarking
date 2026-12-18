@@ -1,6 +1,6 @@
 آکورد آهنگ Senin İçin Değer از Koray Avcı
 گام: Em
-https://pvwvuow.github.io/guitarking/song/gmc90/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc90/
 
 [بند 1]
 Am  Em
@@ -15,7 +15,7 @@ F  Dm
 Rüyalarımda özlemin, hayallerimde nefesin
 G  Em
 Bekliyor kalbim, inan
-F
+Em  F
 Her mevsim bu hasretin hazin hikayesi
 Dm  G-F-Em
 Yalansız gönlümle sabır taşı, içi keder
@@ -23,3 +23,5 @@ Em  F
 Masal değil vadettiğim bir aşk efsanesi
 Dm  G-F-Em
 Neyim varsa al götür, senin için değer
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc90/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

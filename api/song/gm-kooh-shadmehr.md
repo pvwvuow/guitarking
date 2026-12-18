@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Fm، Eb، Cm، Ab، Bb، 
 - صفحه: https://pvwvuow.github.io/guitarking/song/gm-kooh-shadmehr/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gm-kooh-shadmehr.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-kooh-shadmehr?transpose=0&sheet=1
 
 ```
 [برگه]
@@ -27,7 +27,7 @@ Ab  Fm  Bb  Gm
 من بودم آی دیوونه حیف یادت نمی مونه —
 Ab  Fm  Bb  Ab  Gm
 یادت رفته این آدم یه روز دیوونه ت بود —
-Fm
+Gm  Fm
 آروم آروم مرد میشد با خودش همدرد میشد
 Eb  Cm  Gm
 ... یخ میزد خونسرد میشد قصه این بود قصه این بود

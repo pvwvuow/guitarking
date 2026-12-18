@@ -1,18 +1,20 @@
 آکورد آهنگ حست میکنم از احمد سعیدی
 گام: G#m
-https://pvwvuow.github.io/guitarking/song/tg129/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg129/
 
 [بند 1]
 C#m  F#m  C#m  G#m  F#m
 حرفات از صبح تا شب همش تو گوشم فنجون قهومو می نوشم
-C#m  G#m  F#m
+F#m  C#m  G#m  F#m
 هدفون زدم سکوت و شب ..شب ها دلم تنگ تو میشه امشب بازم مثه همیشه
-B  A  G#m
+F#m  B  A  G#m
 دلتنگتم پس تو کجایی کجایییی کجایی
 C#m  G#m  B  A  B  C#m
 (حست میکنم تو خیالم تو پیشمی منو اون اهنگ همیشگی)۲
 
 [بند 2]
-G#m  A  F#m  G#m  F#m  G#m
+C#m  G#m  A  F#m  G#m  F#m  G#m
 بزار برات ترسیم کنم یه قلب یه حس یه دم تو فکرتم ببینمت ببینمت ببینمت
 حست میکنم تو خیالم تو پیشمی ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg129/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

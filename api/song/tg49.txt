@@ -1,6 +1,6 @@
 آکورد آهنگ هم نفس از مرتضی پاشایی
 گام: Ebm
-https://pvwvuow.github.io/guitarking/song/tg49/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg49/
 
 [بند 1]
 Ebm  Abm
@@ -13,9 +13,9 @@ Bb7  B  C#  Ebm
 میری که بگو نو عاشقتم میری که بدونی اسیره دلم
 
 [بند 2]
-B  C#  Abm  Ebm
+Ebm  B  C#  Abm  Ebm
 مگه نمی‌دونی درگیر عاشقتم ام نمی‌دونی که یادم رفته کیم
-B  C#  Bbm
+Ebm  B  C#  Bbm
 نمی‌دونی تکه کلام منی تونی از من دل بکنی
 B  C#  Abm  F#  Bb
 بیا که هوا پسه تو دل من بیا که شده جادو دل من
@@ -29,3 +29,5 @@ Ebm  Abm
 هرچیو دیگه بهونه نکن این دل پاکو دیوونه نکن
 Bb7  B  C#  Ebm
 از تو به من اشاره بسه تا دل من به جنون برسه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg49/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

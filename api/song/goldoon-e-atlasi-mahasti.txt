@@ -1,6 +1,6 @@
 آکورد آهنگ گلدون اطلسی از مهستی
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/goldoon-e-atlasi-mahasti/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/goldoon-e-atlasi-mahasti/
 
 [بند ۱]
 Bm
@@ -13,6 +13,7 @@ Bm
 سخته برای هر دومون می‌دونم
 
 [بند ۲]
+Bm
 فکر نکنی دوری و اینجا نیستی
 D  Bm
 قلب من اونجاست  تو تنها نیستی
@@ -22,6 +23,7 @@ C  Bm
 می‌شنوه حرفو ولی  بی‌جوابه
 
 [بند ۳]
+Bm
 رفتن من شاید یه امتحانه
 D  Bm
 واسه شناخت تو  تو این زمونه
@@ -39,3 +41,5 @@ C
 کسی که چشماش یه کمی روشنه
 D  Bm
 شاید یه قدری هم  شبیه منه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/goldoon-e-atlasi-mahasti/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

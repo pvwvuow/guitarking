@@ -1,6 +1,6 @@
 آکورد آهنگ غیر ممکن از مرتضی پاشایی
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/tg48/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg48/
 
 [بند 1]
 Dm  Gm  Dm  Am  Dm
@@ -13,13 +13,13 @@ D  Gm  C  Dm
 تا ته این تقویم من فقط پاییزم
 
 [بند 2]
-C  Bb  Am  Dm  C  Bb
+Dm  C  Bb  Am  Dm  C  Bb
 غیر ممکن یعنی من و تو تو ساحل
-C  Am  Dm  Am
+Bb  C  Am  Dm  Am
 عاشق هم بودن زیر ماه کامل
-Dm  Am  Dm  Am
+Am  Dm  Am  Dm  Am
 غیر ممکن یعنی تو برام دلتنگی
-Bb  Gm  F  A
+Am  Bb  Gm  F  A
 یعنی می‌فهمی که تو همین آهنگی
 
 [بند 3]
@@ -31,3 +31,5 @@ D  Gm  C  Dm
 خیلی دوست دارم تو باید برگردی
 D  Gm  C  Dm
 تو که رویاهام و غیرممکن کردی
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg48/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,13 +1,13 @@
 آکورد آهنگ دلخون از محسن چاوشی
 گام: Em
-https://pvwvuow.github.io/guitarking/song/gmc59/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc59/
 
 [بند 1]
 Em  Am  B  Em
 وقتی که شب حکم شبیخون داد ... صحرا پر از خون کبوتر شد
 C  Am  B  Em
 توی چشام دریای بارونو ... توی گلوم بارون خنجر شد
-Am  B  Em
+Em  Am  B  Em
 از آب یاد مبهمی دارم ... چون تشنه ام سیراب میمیرم
 C  Am  B  B7
 از مردم بزدل دلم خونه ... از کوفه دلگیر دلگیرم
@@ -35,3 +35,5 @@ C  Am  B  B7
 [↻ تکرار همخوان]
 ↻
 ای کاش پیش خواهرم …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc59/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

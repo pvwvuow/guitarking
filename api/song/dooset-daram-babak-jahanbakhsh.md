@@ -3,17 +3,17 @@
 - گام: Em
 - آکوردها: Bm، Em، Am، D، C، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/dooset-daram-babak-jahanbakhsh/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/dooset-daram-babak-jahanbakhsh.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/dooset-daram-babak-jahanbakhsh?transpose=0&sheet=1
 
 ```
 [بند ۱]
 Bm  Em
 خیلی وقته دلم میخواد  بگم دوست دارم
-Am
+Em  Am
 بگم دوست دارم  بگم دوست دارم
 Bm  Em
 از تو چشمای من  بخون که من تو رو دارم
-Am
+Em  Am
 فقط تو رو دارم بی  تو کم میارم
 
 [همخوان (بین بندها تکرار می‌شود)]

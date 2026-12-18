@@ -1,6 +1,6 @@
 آکورد آهنگ همه دنیام از بهنام بانی
 گام: Am
-https://pvwvuow.github.io/guitarking/song/hame-ye-donyam-behnam-bani/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/hame-ye-donyam-behnam-bani/
 
 [بند ۱]
 Am  Dm
@@ -13,7 +13,7 @@ E  Am
 فقط که می‌مونه پاش،  بدونی کاش
 
 [همخوان (تکرار می‌شود)]
-Dm
+Am  Dm
 دنیام، اومدی تو دنیام،  دل بده بمون باهام
 G
 عاشق توام
@@ -21,3 +21,5 @@ Am  Dm
 تو شدی همه دنیام،  هر جا بری اونجام
 E  Am
 دست تو توو دستام،  عاشق توام
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/hame-ye-donyam-behnam-bani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

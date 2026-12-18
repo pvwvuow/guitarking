@@ -1,6 +1,6 @@
 آکورد آهنگ قصه‌ی عشق از ابی
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/ghesse-ye-eshgh-ebi/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/ghesse-ye-eshgh-ebi/
 
 [بند ۱]
 A  Dm
@@ -9,7 +9,7 @@ A  Dm
 به تو می‌خوام  مهتاب نرسه
 A
 بریم اونجا، اونجا که دیگه
-Dm
+A  Dm
 به تو دست  آفتاب نرسه
 A  Dm
 عاشقت بودن  عشق منه
@@ -23,9 +23,9 @@ A  Dm
 [همخوان]
 A  Bb  Dm
 قصه‌ی عشقت  باز تو  صدامه
-A
+Dm  A
 یه شب مستی  باز سر رامه
-Bb
+A  Bb
 یه نفس بیشتر  فاصله‌مون نیست
 Dm  A
 چه تب و تابی  باز تو شبامه
@@ -39,3 +39,5 @@ Gm  D  Dm
 اومدی موندی  شکل  دعا
 Bb  C
 توی هر یارب،  یارب من
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/ghesse-ye-eshgh-ebi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,6 +1,6 @@
 آکورد آهنگ شب دهم از علیرضا قربانی
 گام: Em
-https://pvwvuow.github.io/guitarking/song/shab-e-dahom-alireza-ghorbani/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/shab-e-dahom-alireza-ghorbani/
 
 [بند ۱]
 Em  Am
@@ -11,7 +11,7 @@ Em  Am
 عشق هم در دل ما  سردرگم
 Dm  F  Em
 مثل ویرانی و  بهت  مردم
-Am
+Em  Am
 گیسویت تعزیتی از  رؤیا
 Dm  G
 شب طولانی خون تا  فردا
@@ -35,7 +35,7 @@ Em  Am
 من و رسوایی و  این بار گناه
 Dm  F  Em
 تو و تنهایی و  آن چشم  سیاه
-Am
+Em  Am
 از من تازه‌مسلمان  بگذر
 Dm  F  G
 بگذر از سر  پیمان  بگذر
@@ -43,3 +43,5 @@ Em  Am
 دین دیوانه به  دین عشق تو شد
 Dm  F  Em
 جاده‌ی شک به  یقین عشق تو شد
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/shab-e-dahom-alireza-ghorbani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,23 +1,25 @@
 آکورد آهنگ توسل از امیرعباس گلاب
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/tg139/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg139/
 
 [بند 1]
 Cm  A#
 ای که به خشکی لبات دریا توسل میکنه
-Cm
+A#  Cm
 موندم چجوری داغتو دنیا تحمل میکنه
 A#  Cm
 دنیا تحمل میکنه
-A#  Fm
+Cm  A#  Fm
 گرمه طوافم تا غروب سر نیزه ها دور سرت
 
 [بند 2]
-A#  Fm  Cm
+Fm  A#  Fm  Cm
 وقت نمازت تیرها سجاده میشه پیکرت
 Fm  Cm
 این موج که رویه تنت
 Fm  A#
 با گریه میریزه منم
-Fm  Cm
+A#  Fm  Cm
 زخمات لب وا میکنه هر بار بوسه میزنم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg139/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

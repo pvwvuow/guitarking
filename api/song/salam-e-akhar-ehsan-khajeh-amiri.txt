@@ -1,6 +1,6 @@
 آکورد آهنگ سلام آخر از احسان خواجه‌امیری
 گام: Fm
-https://pvwvuow.github.io/guitarking/song/salam-e-akhar-ehsan-khajeh-amiri/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/salam-e-akhar-ehsan-khajeh-amiri/
 
 [بند ۱]
 Fm  Bbm  Fm
@@ -21,17 +21,19 @@ Fm  Eb  Bbm
 خداحافظ ای  عطر  شعر شبانه
 F  Db
 خداحافظ ای  همنشین همیشه
-Eb
+Db  Eb
 خداحافظ ای  داغ بر دل نشسته
 
 [پل]
+Eb
 تو تنها نمی‌مانی  ای مانده بی‌من
 Fm  Db
 تو را می‌سپارم به  دل‌های خسته
 Fm  Db
 تو را می‌سپارم به  مینای مهتاب
-Eb
+Db  Eb
 تو را می‌سپارم به  دامان دریا
+Eb
 اگر شب‌نشینم، اگر شب‌شکسته
 Db  Eb
 تو را می‌سپارم به  رؤیای فردا
@@ -53,3 +55,5 @@ Db  Ab
 اگر سبز رفتی،  اگر زرد ماندم
 Fm  Eb  Bbm
 خداحافظ ای  نوبهار  همیشه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/salam-e-akhar-ehsan-khajeh-amiri/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

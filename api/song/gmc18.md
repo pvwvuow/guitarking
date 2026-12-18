@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Eb، Fm، C#، Bbm، Ab
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc18/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc18.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc18?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -11,7 +11,7 @@ Cm  Eb  Fm
 همسایه ی دیوار به دیوارم خوابیدی و من هنوز بیدارم
 C#  Bbm  Eb  Cm
 تو ماه سپیدی که نمی تابی من ابر سیاهم که نمیبارم
-Eb  Fm
+Cm  Eb  Fm
 بی رحم ترین آدم دنیامی مربوط ترین عاشق چشماتم
 Bbm  C#  Bbm
 من عاشقتم منی که معمولا از آدم بی عاطفه بیزارم
@@ -23,7 +23,7 @@ Fm  Cm  Ab  Bbm  Cm
 اینقدر که وقتی که تو خوابیدی معلومه که من هنوز بیدارم
 
 [بند 2]
-Bbm  Cm  Bbm
+Cm  Bbm  Cm  Bbm
 تو نقطه ی پیوند شب و روزی خوش میبری و خوب نمیدوزی
 Fm  Cm  Ab  Bbm  Cm
 روزم به شبم دوخته شد با عشق تا صبح بهم پلک نمیذارم

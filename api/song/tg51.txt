@@ -1,6 +1,6 @@
 آکورد آهنگ سه شنبه سرد از مرتضی پاشایی
 گام: Am
-https://pvwvuow.github.io/guitarking/song/tg51/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg51/
 
 [بند 1]
 Dm  Bb
@@ -15,7 +15,7 @@ F  Am
 [بند 2]
 Dm  Bb
 (کاش تورو ندیده بودم، توی اون سه شنبه سرد
-Am  Bb  Am
+Bb  Am  Bb  Am
 کاش میشد شبا با گریه، بگم هر جوریه برگرد)۲
 Gm  C  Gm  C
 روی شن‌های تو ساحل دو تا رد پا می‌بینم
@@ -28,3 +28,5 @@ Gm  C  Gm  C
 Gm  Am  Bb  Am
 خوش به حال شب و اشکام خوش به حال منو این دل
 کاش تو رو ندیده..
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg51/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

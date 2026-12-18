@@ -1,6 +1,6 @@
 آکورد آهنگ ببار ای بارون از محمدرضا شجریان
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/bebaar-ey-baaroon-mohammad-reza-shajarian/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/bebaar-ey-baaroon-mohammad-reza-shajarian/
 
 [همخوان (تکرار می‌شود)]
 Dm  Gm
@@ -13,13 +13,13 @@ Dm  A  Dm
 بهر لیلی چو مجنون  ببار، ای بارون
 
 [بند ۱]
-Gm
+Dm  Gm
 دلا خون شو،  خون ببار
 Dm  A
 بر کوه و دشت و  هامون ببار
 Gm  Dm
 به سرخی لب‌های  سرخ یار
-A
+Dm  A
 به یاد عاشقای این  دیار
 Gm  Dm  A
 به کام عاشقای  بی‌مزار، ای بارون
@@ -31,5 +31,7 @@ Dm  A
 با دلم به هوای  زلف یار
 Gm  Dm
 داد و بیداد از این  روزگار
-A  Dm
+Dm  A  Dm
 ماهو دادن به شب‌های  تار، ای بارون
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/bebaar-ey-baaroon-mohammad-reza-shajarian/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

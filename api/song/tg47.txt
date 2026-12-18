@@ -1,6 +1,6 @@
 آکورد آهنگ قلبم رو تکراره از مرتضی پاشایی
 گام: Gm
-https://pvwvuow.github.io/guitarking/song/tg47/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg47/
 
 [بند 1]
 Gm  F
@@ -19,7 +19,7 @@ Cm  Gm  Eb  F
 حالا که میگی آره انگاری هوا تب داره
 Cm  Gm
 بی قراره
-F
+Gm  F
 دست من نیست هر بار میگم دوست دارم —
 
 [بند 3]
@@ -47,3 +47,5 @@ Cm  Gm  Cm  Gm
 داره قلبت راست میگه هرچی دلش خواست میگه
 Cm  Gm  D  Gm
 منو تو باهم باشیم دنیا مال ماست دیگه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg47/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

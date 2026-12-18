@@ -1,6 +1,6 @@
 آکورد آهنگ حال دل من از امو بند
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/gmc375/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc375/
 
 [بند ۱]
 Dm  F-Dm-Gm
@@ -21,9 +21,11 @@ Dm  Bb  Gm-Bb-C  C  F  Gm  Dm
 تو نمیدونی منه دیوونه این روزا چه حالی دارم/آره عاشقتم بگو تا به ابد تنهام نمیذاری
 
 [بند ۲]
-F-Dm-Gm
+Dm  F-Dm-Gm
 همیشه و همه جا با منه به سکوتم سر میزنه یاد تو
 Dm  F-Dm-Gm
 شبایی که بارون میباره دیگه چشمام خواب نداره به یاد تو
 ↻
 میدونم تو ام قلبت مثل من گیره..
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc375/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

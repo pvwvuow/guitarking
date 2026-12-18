@@ -1,6 +1,6 @@
 آکورد آهنگ جون و دلم از میثم ابراهیمی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc107/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc107/
 
 [بند 1]
 Cm  Ab  Bb  Gm
@@ -9,17 +9,19 @@ Cm  Ab  Bb  Gm
 جز توئه دیوونه هیشکی نمیدونه وقتی پیش منی حالم چه میزونه
 
 [ترجیع‌بند]
-Cm  Gm  Cm
+Gm  Cm  Gm  Cm
 جون و دلم میره برات مگه میشه دل تورو نخواد
 Fm  Bb  Ab  Cm
 یه جوری میخوام تورو عزیزم چشم همه حسودامون دراد
 
 [بند 2]
-Bb  Ab
+Cm  Bb  Ab
 بوم بوم میزنه دلم وای نگو دیگه منو نمیخوای
-Bb  Ab  Cm
+Ab  Bb  Ab  Cm
 منی که دل بهت دادمو حالا حالاها عاشقتم ای وای
-Bb  Ab
+Cm  Bb  Ab
 بوم بوم ضربان قلبم داره میره بالا نم نم
-Bb  Ab  Gm
+Ab  Bb  Ab  Gm
 بیا حواستو بده به من دیوونه دل بده تو کم کم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc107/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

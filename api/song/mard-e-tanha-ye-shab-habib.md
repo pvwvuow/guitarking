@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، D، C، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/mard-e-tanha-ye-shab-habib/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/mard-e-tanha-ye-shab-habib.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/mard-e-tanha-ye-shab-habib?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -17,7 +17,7 @@ C  Em
 تنها و بی‌فردا  منم
 
 [بند ۲]
-D
+Em  D
 من مرد تنهای شبم،  صد قصه مانده بر لبم
 C  G
 از شهر تو من رفته‌ام،  کوله‌بارم را بسته‌ام
@@ -27,6 +27,6 @@ C  Em
 عابر این شب‌ها  منم
 
 [↻ تکرار بندها]
-D
+Em  D
 من مرد تنهای شبم،  مهر خموشی بر لبم
 ```

@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Am، G، F، Dm، Em، E
 - صفحه: https://pvwvuow.github.io/guitarking/song/tg9/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/tg9.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/tg9?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -17,9 +17,9 @@ Dm  E  F  Dm  G  Am
 فکر آرامش تو فکر دنیای توئم وقتی که حرف میزنی محو چشمای توئم
 
 [بند 2]
-G  Dm  F  Em  Am
+Am  G  Dm  F  Em  Am
 تو یه حس تازه به شروعی واسم اومدی تا با عشق خودمو بشناسم
-G  Dm  F  Em  E
+Am  G  Dm  F  Em  E
 خنده‌هات تصویر خوبی از هر فصله یه جهان آرامش به نگاهت وصله
 Dm  Am  G  F
 من حواسم به توئه دلخوشی‌هام با توئه توی فکرم این روزا فکر فردام با توئه

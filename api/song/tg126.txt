@@ -1,23 +1,23 @@
 آکورد آهنگ کجایی از احسان خواجه‌امیری
 گام: E
-https://pvwvuow.github.io/guitarking/song/tg126/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg126/
 
 [بند 1]
 E  Abm  A  E
 باز یه بغضی گلومو گرفته
-Abm  A  E
+E  Abm  A  E
 باز همون حس درد جدایی
-A  E  A  E
+E  A  E  A  E
 من امروز کجامو تو امروز کجایی
-Abm  A  E
+E  Abm  A  E
 حال تو بدتر از حال من نیست
 
 [بند 2]
-Abm  A  E
+E  Abm  A  E
 پشت این گریه خالی شدن نیست
-A  E  A  E
+E  A  E  A  E
 همه درد دنیا یه شب درد من نیست
-Gbm  Dbm  Gbm  Dbm
+E  Gbm  Dbm  Gbm  Dbm
 تو از قبله ی من گرفتی خدا رو
 Gbm  E  A  E
 کجایی ببینی یه شب حال ما رو
@@ -29,3 +29,5 @@ Gbm  E  A  B
 ببین حال مردم مثل من خرابه
 E
 کجایی ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg126/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

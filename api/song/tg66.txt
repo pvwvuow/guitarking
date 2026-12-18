@@ -1,6 +1,6 @@
 آکورد آهنگ بغض از مهدی احمدوند
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/tg66/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg66/
 
 [بند 1]
 Cm  Fm
@@ -13,17 +13,17 @@ Cm  Bbm  Fm  Cm
 غم غربت به دنیا روی شونه‌ی منه
 
 [بند 2]
-Bbm
+Cm  Bbm
 اونقدر از تو دور شدم
 Fm  Cm
 که این روزا حس میکنم
-C#  Cm
+Cm  C#  Cm
 همه‌ی جهان فقط قد یه زندونه برام
 Fm  Cm
 من که عمر به هواییه یه بار دیدنتم
 
 [بند 3]
-Bbm  Cm  Bbm
+Cm  Bbm  Cm  Bbm
 بگو پس کی نوبت من میشه پابوست بیام
 Cm  Eb  C#
 میدونم پاتوق هرچی دل شکستس حرمه
@@ -35,3 +35,5 @@ Cm  Eb  C#
 [بند 4]
 C  Bbm  C#  C#m
 هرکی هرچی که دره به روش بستس حرمه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg66/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

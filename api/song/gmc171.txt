@@ -1,6 +1,6 @@
 آکورد آهنگ هست و نیست از سینا شعبانخانی
 گام: Em
-https://pvwvuow.github.io/guitarking/song/gmc171/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc171/
 
 [بند 1]
 Em  Bm  Am  Bm
@@ -11,7 +11,7 @@ C  Em  D  C  Em
 ثانیه‌ها دقیقه‌ها میگذررررن ... من و تورو با خودشون میبرن
 
 [همخوان]
-Bm  C  Bm
+Em  Bm  C  Bm
 تو این خونه یه رازیه ... یه رازی که شبیه یه بازیه
 Em  Bm  C  Bm  Em
 میون ما چقدر کینه ... چه قهرا که نداریم توی سینه
@@ -23,3 +23,5 @@ Em  Bm  Am  B
 [↻ تکرار «تو این خونه»]
 ↻
 تو این خونه ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc171/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Em، F، Am، G، Dm، A، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc93/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc93.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc93?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -15,9 +15,9 @@ Am  F  G
 حواسم نیست شدی همه کس من
 Em  A  Dm  Em  Am
 حواسم نیست تویی دلواپس من حواسم نیست
-G  F  Em  G  F  Em  Am
+Am  G  F  Em  G  F  Em  Am
 همه دیدن که میخندم وقتی اینجایی / همه دیدن که میمیرم وقتی تنهایی
-G  F  Em  G  F  Em  Am
+Am  G  F  Em  G  F  Em  Am
 واقعی بود ته چشمام هرچی میدیدی / هرچی خوندم هرچی گفتم هرچی میشنیدی
 
 [↻ تکرار «حواسم نیست»]

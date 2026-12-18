@@ -1,6 +1,6 @@
 آکورد آهنگ گاهی وقتا از محسن ابطحی
 گام: Am
-https://pvwvuow.github.io/guitarking/song/gmc382/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc382/
 
 [بند ۱]
 Am  Em  F  Em  F  Em  Am  Em  F  Em  F  Em
@@ -11,15 +11,17 @@ F  G  Am
 کم مونده که دیوونه شم
 
 [همخوان]
-Em  Am  Em  G  F  G  F  Am
+Am  Em  Am  Em  G  F  G  F  Am
 بگو کی آخه از من عاشق تره که قلبت حاضر ازم بگذره ... شب هزارمه که یاد تو ام دوباره میگم این شب آخره
-Em  Am  Em  G
+Am  Em  Am  Em  G
 بودی کنارم جون دادم واسه تو ... رفتی نموندی کشته شد این نفس
-F  G  F  Am
+G  F  G  F  Am
 باشی نباشی مردنم حتمیه ... این رابطه واست دوسر برده پس
-Em  F  Em  G  F  G  Am
+Am  Em  F  Em  G  F  G  Am
 تنهای تنهام چیزی نمیخوام تو پای حرفام بشین ... اینجا یه عالم حتی یه آدم نکرده یادم ببین
 
 [بند ۲]
-Em  F  Em  F  Em  Am  Em  F  Em  F-Em
+Am  Em  F  Em  F  Em  Am  Em  F  Em  F-Em
 گاهی وقتا یه منظره گاهی وقتا یه پنجره ... گاهی وقتا یه خاطره گاهی وقتا یه دلهره
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc382/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

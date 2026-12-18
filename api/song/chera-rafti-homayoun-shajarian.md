@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Gm، A
 - صفحه: https://pvwvuow.github.io/guitarking/song/chera-rafti-homayoun-shajarian/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/chera-rafti-homayoun-shajarian.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/chera-rafti-homayoun-shajarian?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]
@@ -13,7 +13,7 @@ Dm  A  Dm
 به سر سودای  آغوش تو  دارم
 
 [بند ۱]
-Gm
+Dm  Gm
 نگفتی ماهتاب امشب  چه زیباست
 Dm  A
 ندیدی جانم از غم  ناشکیباست
@@ -23,11 +23,11 @@ Dm  Gm
 خیالت گرچه عمری  یار من بود
 Dm  A  Dm
 امیدت گرچه در  پندار من  بود
-Gm
+Dm  Gm
 بیا امشب شرابی  دیگرم ده
 Dm  A  Dm
 ز مینای حقیقت  ساغرم  ده
-Gm
+Dm  Gm
 دل دیوانه را  دیوانه‌تر کن
 Dm  A  Dm
 مرا از هر دو عالم  بی‌خبر  کن

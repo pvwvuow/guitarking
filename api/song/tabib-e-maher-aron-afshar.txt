@@ -1,6 +1,6 @@
 آکورد آهنگ طبیب ماهر از آرون افشار
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/tabib-e-maher-aron-afshar/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tabib-e-maher-aron-afshar/
 
 [بند ۱]
 C#m  F#m
@@ -13,11 +13,11 @@ B  C#m
 مبتلای توام و  باخته‌ام دل به نگاهت
 
 [همخوان (تکرار می‌شود)]
-F#m
+C#m  F#m
 ای وای، هوایی شده  این دل، چه حالی شده
 B  C#m
 از حال دلت  باخبرم کن
-F#m
+C#m  F#m
 ای وای، هوایی شده  این دل، چه حالی شده
 B  C#m
 تو مرا  عاشق‌ترم کن
@@ -31,7 +31,9 @@ A  F#m
 ای وای، ببین برق نگاهت،  آن صورت ماهت
 B  C#m
 چه بلایی  سرم آورد
-F#m
+C#m  F#m
 دل به دریا زده‌ام  سمت نگاه تو عزیزم
 B  C#m
 دل من یوسف افتاده به  چاه تو عزیزم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tabib-e-maher-aron-afshar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

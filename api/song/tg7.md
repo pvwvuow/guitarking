@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، C#، Bbm، Fm، Eb، Ab
 - صفحه: https://pvwvuow.github.io/guitarking/song/tg7/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/tg7.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/tg7?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -13,17 +13,17 @@ Cm  C#  Cm  C#  Bbm
 هر کاری میکنم ببخشمت نمیشه نگو میشه بیا باز عاشقم شو
 Fm  Cm  Fm  Bbm  C#  Eb
 من که خاطرات تو خودم کشتم آخه چاری ای جز این دیگه نداشتم
-Bbm  Eb  C#  Cm  Bbm
+Eb  Bbm  Eb  C#  Cm  Bbm
 عاشق کسی نشدم اما جای خالی تو دلم واست نزاشتم
 
 [بند 2]
 Fm  Cm  Fm  Bbm  C#  Eb
 گفتی زندگیم با تو دلگیره با هوای عشق کی ازم گذشتی
-Bbm  Eb  C#  Cm  Bbm  Eb  Cm  Fm
+Eb  Bbm  Eb  C#  Cm  Bbm  Eb  Cm  Fm
 بردی با خودت همه دنیاتو چیو جا گذاشتی که واسش برگشتی چیو جا گذاشتی که واسش برگشتی —
 Cm  Eb  C#
 دیره واسه برگشتنت دیره دیره برای داشتنت دیره
-Bbm  Cm  C#  Bbm  Cm  Eb  Fm
+C#  Bbm  Cm  C#  Bbm  Cm  Eb  Fm
 تو دنیام صدایی — — از تو نمیاد این عشق از یاد هر دومون میره
 
 [بند 3]

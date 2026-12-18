@@ -1,11 +1,11 @@
 آکورد آهنگ قیصر از داریوش
 گام: Am
-https://pvwvuow.github.io/guitarking/song/gmc103/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc103/
 
 [بند 1]
 Am  Bb  Gm  Am
 این روزا گوزنو سر نمی برن میشکنن شاخشو میفرستن تو باغ
-C  Bb  Gm  C  Am
+Am  C  Bb  Gm  C  Am
 این روزا طاقو نمیریزن سرش سر گلشونو میکوبن به طاق
 C  Bb  Am  C  A  Dm
 آخر نمایشا عوض شده همه نقش همو بازی می کنن
@@ -29,3 +29,5 @@ C  Bb  Am  C  A  Dm
 این روزا دوره ی غیرت کشیه کی می دونه قیصر این روزا کجاست
 Gm  C  Am  Bb  C  Dm
 بکشی و نکشی می کشنت این جا بازارچه ی آب منگلی است
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc103/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

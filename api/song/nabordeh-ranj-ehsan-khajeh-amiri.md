@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، Cm، Eb، Db، F، Bbm
 - صفحه: https://pvwvuow.github.io/guitarking/song/nabordeh-ranj-ehsan-khajeh-amiri/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/nabordeh-ranj-ehsan-khajeh-amiri.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/nabordeh-ranj-ehsan-khajeh-amiri?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -13,7 +13,7 @@ Eb  Db
 کنار تو درگیر  آرامشم
 F  Cm
 همین از تمام  جهان کافیه
-Db  Eb
+Cm  Db  Eb
 همین که کنارت  نفس  می‌کشم
 Fm
 برام هیچ حسی  شبیه تو نیست
@@ -21,7 +21,7 @@ Eb  Db
 تو پایان هر  جستجوی منی
 Fm  Cm
 تماشای تو  عین آرامشه
-Db  Eb
+Cm  Db  Eb
 تو زیباترین  آرزوی  منی
 
 [همخوان (بین بندها تکرار می‌شود)]
@@ -35,6 +35,7 @@ Cm  Bbm
 همین که فکرمی  برای من بسه
 
 [بند ۲]
+Bbm
 از این عادت  با تو بودن هنوز
 Fm
 ببین لحظه‌لحظه‌م کنارت خوشه
@@ -42,6 +43,7 @@ Eb  Bbm
 همین عادت با  تو بودن یه روز
 Fm  Cm
 اگه بی‌تو باشم  منو می‌کشه
+Cm
 یه وقتایی انقدر حالم بده
 Bbm
 که می‌پرسم از  هر کسی حالتو

@@ -1,6 +1,6 @@
 آکورد آهنگ خونه ی آرزو از معین
 گام: Bbm
-https://pvwvuow.github.io/guitarking/song/gm-khooneh-arezoo-moein/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm-khooneh-arezoo-moein/
 
 [برگه]
 Bbm  Bb7  D#m
@@ -19,7 +19,7 @@ F#  D#m  Ab  Fm
 به امید رویای بوسیدنت به عشق تو چشمام رو خواب میکنم
 F#  D#m  Ab  Fm
 اگه صد دفعه باز به دنیا بیام میدونم تو رو انتخاب میکنم
-Bbm
+Fm  Bbm
 اگه بعضی وقتا دلت تنگ شد یه گوشه مثل من فقط گریه کن
 D#m  Ab  F#  Fm
 رو اون نامه که تشنه ی حرفته به جای نوشتن فقط گریه کن
@@ -28,3 +28,5 @@ Ab  F#  Fm  Ab  F#  Fm
 D#m  Bbm  F#  Fm
 من آلودم اما نجاتم نده که آلوده بودن به تو باکیه
 واست بهترین ها میخوام جون ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm-khooneh-arezoo-moein/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

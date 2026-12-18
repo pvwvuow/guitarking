@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، B7، D
 - صفحه: https://pvwvuow.github.io/guitarking/song/iran-e-man-homayoun-shajarian/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/iran-e-man-homayoun-shajarian.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/iran-e-man-homayoun-shajarian?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,7 +11,7 @@ Em  Am
 آوازخوانی در شبم،  سرچشمه‌ی خورشید تو
 Em  B7  Em
 یار و دیار  و عشق تو، سرچشمه‌ی امید  تو
-Am
+Em  Am
 ای صبح فروردین من،  ای تکیه‌گاه آخرین
 Em  B7  Em
 ای کهنه‌سرباز زمین،  جان جهان،  ایران زمین
@@ -23,7 +23,7 @@ D  B7  Em
 دور از تو بادا اهرمن،  ایران من،  ایران من
 
 [بند ۲]
-Am
+Em  Am
 در ظلمت تاریک شب،  مرغ سحرخوان منی
 Em  B7  Em
 آوازخوان شب‌شکن،  بار دگر  فریاد کن

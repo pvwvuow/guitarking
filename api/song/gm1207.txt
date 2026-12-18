@@ -1,6 +1,6 @@
 آکورد آهنگ بعد از تو از مسیح و آرش
 گام: Bbm
-https://pvwvuow.github.io/guitarking/song/gm1207/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1207/
 
 [بند 1]
 Bbm
@@ -15,7 +15,7 @@ Gb  Ab  Bbm
 بعد از تو
 
 [بند 2]
-Gb  Fm
+Bbm  Gb  Fm
 هرکی اومد دو سه روزی تو دلم مهمون شد و رفت
 Ab  Fm  Gb  Fm  Gb  Bbm
 هوس برد تورو آخرم منو دوباره باز از پا در آورد
@@ -27,3 +27,5 @@ Fm
 آخه مگه این دل من این حرفا حالیشه
 Ebm  Gb
 بعد از تو دیگه نتونست با هیشکی قاطی شه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1207/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

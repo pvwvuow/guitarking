@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Eb، Gm، F، Cm
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc31/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc31.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc31?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -23,7 +23,7 @@ Eb  Cm  Dm  Eb  F  Gm
 تو گفتی که اصلا ندارم به تو حس ... نگو دیگه چیزی خداحافظ خداحافظ
 
 [بند ۲]
-F
+Gm  F
 از این قلب عاشق بریدی چه فوری ... بهت گفتم آخه دلتو چطوری
 Eb  Cm  Dm
 شده راضی که من چشاتو نبینم ... تو گفتی ندارم دلی توی سینم

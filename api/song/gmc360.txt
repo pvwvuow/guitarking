@@ -1,6 +1,6 @@
 آکورد آهنگ ماه عسل از سینا شعبانخانی
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/gmc360/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc360/
 
 [بند ۱]
 Bm  F#m  Em  F#m
@@ -19,7 +19,9 @@ G  A  Bm  G  A  Bm
 خنده‌های تو همه فرصت زندگیم بود … بغض تو گریه‌ترین جای صدای من شد
 
 [بند ۲]
-A  G  F#m
+Bm  A  G  F#m
 مدیونتم تا آخر دنیا … تا زخم‌های تو تو این تن هست
 Bm  A  G  F#m
 تا نشکنم من زیر پای تو … این دین روی گردن من هست
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc360/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

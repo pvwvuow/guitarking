@@ -1,6 +1,6 @@
 آکورد آهنگ هوای گریه از همایون شجریان
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/havaye-geryeh-homayoun-shajarian/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/havaye-geryeh-homayoun-shajarian/
 
 [بند ۱]
 C#m  G#
@@ -15,7 +15,7 @@ A  G#  F#m
 [بند ۲]
 G#
 نه چشم دل به  سویی، نه باده در سبویی
-F#m  A
+G#  F#m  A
 که تر کنم گلویی، به  یاد آشنا من
 
 [همخوان (تکرار می‌شود)]
@@ -25,3 +25,5 @@ C#m  F#m
 دلم گرفته ای دوست،  هوای گریه با من
 G#  A
 هوای گریه با  من
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/havaye-geryeh-homayoun-shajarian/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

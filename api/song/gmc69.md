@@ -3,17 +3,17 @@
 - گام: Bm
 - آکوردها: Bm، Em، D، A، G، Bm-A-G، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc69/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc69.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc69?transpose=0&sheet=1
 
 ```
 [بند 1]
 Bm  Em  Bm  Em  Bm
 چشمای تو دیدنی ترین حالت عشقه ... لبخند تو دلفریب ترین عادت عشقه
-Em  D  A  G  A  Bm
+Bm  Em  D  A  G  A  Bm
 تو پیچ و تاب موهای تو میرسم به دریا ... میرقصی و میرقصه به سازت همه دنیا
 
 [همخوان]
-G  Bm-A-G  A  Bm-A-G
+Bm  G  Bm-A-G  A  Bm-A-G
 عشق یعنی لبخندت دل منی که میره ... آرامش چشمات یه حس بی نظیره
 Bm  G  Bm-A-G  A  Bm-A-G
 عشق یعنی همین حال خوش دلت کنارم ... یعنی دستتو بگیرم و تنهات نذارم
@@ -21,7 +21,7 @@ Bm  G  Bm-A-G  A  Bm-A-G
 [بند 2]
 Bm  Em  Bm  Em  Bm
 رگ خواب دلم دست توئه بمون کنارش ... میخندی غم و غصه میره رد کارش
-Em  D  A  G  A  Bm
+Bm  Em  D  A  G  A  Bm
 وقتی که میخندی دلمو میکنی از جاش ... تورو دوس دارم تا ابد کنار من باش
 
 [↻ تکرار «عشق یعنی»]

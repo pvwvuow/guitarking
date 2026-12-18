@@ -1,6 +1,6 @@
 آکورد آهنگ کوه از شادمهر عقیلی
 گام: Gm
-https://pvwvuow.github.io/guitarking/song/gm-kooh-shadmehr/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm-kooh-shadmehr/
 
 [برگه]
 Gm  Fm
@@ -23,7 +23,7 @@ Ab  Fm  Bb  Gm
 من بودم آی دیوونه حیف یادت نمی مونه —
 Ab  Fm  Bb  Ab  Gm
 یادت رفته این آدم یه روز دیوونه ت بود —
-Fm
+Gm  Fm
 آروم آروم مرد میشد با خودش همدرد میشد
 Eb  Cm  Gm
 ... یخ میزد خونسرد میشد قصه این بود قصه این بود
@@ -36,3 +36,5 @@ Ab  Cm
 Bb  Ab  Gm
 حالش مثل قبل نشد از وقتی با تو روبرو شد
 من بودم اون کوهی که ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm-kooh-shadmehr/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

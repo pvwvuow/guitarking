@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، Em، C، D
 - صفحه: https://pvwvuow.github.io/guitarking/song/kharchangha-ye-mordabi-habib/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/kharchangha-ye-mordabi-habib.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/kharchangha-ye-mordabi-habib?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,27 +11,27 @@ Bm  Em
 در این زمانه‌ی بی‌های‌وهوی  لال‌پرست
 C  Bm
 خوشا به حال کلاغان  قیل‌وقال‌پرست
-Em
+Bm  Em
 چگونه شرح دهم لحظه‌لحظه‌ی  خود را
-D  C
+Em  D  C
 برای این همه  ناباور  خیال‌پرست
 
 [همخوان (بعد از هر بند تکرار می‌شود)]
 Bm  C
 به شب‌نشینی خرچنگ‌های  مردابی
-D
+C  D
 چگونه رقص کند ماهی  زلال‌پرست
-Em
+D  Em
 رسیده‌ها چه غریب و نچیده  می‌افتند
 D  C  Bm
 به پای هرزه‌علف‌های  باغ  کال‌پرست
 
 [بند ۲]
-C
+Bm  C
 رسیده‌ام به کمالی که جز  انالحق نیست
 Em  Bm
 کمال دار برای منِ  کمال‌پرست
-Em
+Bm  Em
 هنوز زنده‌ام و زنده بودنم  خاری‌ست
 D  C
 به تنگ‌چشمی نامردم  زوال‌پرست

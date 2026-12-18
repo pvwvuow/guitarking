@@ -3,15 +3,15 @@
 - گام: Fm
 - آکوردها: Fm، F#، Ab، D#m، C#، Bbm
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc29/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc29.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc29?transpose=0&sheet=1
 
 ```
 [بند ۱]
 Fm  F#  Ab  F#  Fm
 همین که مهربونه دلت پام میمونه دلت خود عاشقیه عزیزم
-F#  Ab  F#  Fm
+Fm  F#  Ab  F#  Fm
 ساده میگی عشق منی بهم زل میزنی خود عاشقیه عزیزم
-F#  D#m  Ab  D#m
+Fm  F#  D#m  Ab  D#m
 میره قلبم با صدای تو خودمو میبینم تو چشمای تو
 C#  D#m  C#
 نفسم میره دیگه برای تو نفسم
@@ -23,11 +23,11 @@ F#  D#m  Ab  C#  F#  D#m  Fm
 عزیزم مگه این دل دست برداره تورو خیلی دوست داره کاش بمونی تو برام
 
 [بند ۲]
-F#  Ab  F#  Fm
+Fm  F#  Ab  F#  Fm
 هر دفعه حرف تو که میشه تو دلم آتیشه خاطرت چه عزیزه برام
-F#  Ab  F#  Fm
+Fm  F#  Ab  F#  Fm
 عشقم منو کشته چشات نگم اینو برات خاطرت که عزیزه برام
-F#  D#m  Ab  D#m
+Fm  F#  D#m  Ab  D#m
 مگه میشه به تو دل ندم واست حتی قید دنیارو زدم
 C#  D#m  C#
 میبینی با قلبم سمتت اومدم نفسم

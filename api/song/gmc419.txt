@@ -1,11 +1,11 @@
 آکورد آهنگ یکی شبیه تو از مجتبی کبیری
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/gmc419/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc419/
 
 [بند 1]
 C#m  E  B  G#m  C#m  E  B  G#m  C#m
 یکی به جای تو کنارمه یکی که وابسته شدم بهش ... نمیدونه چقدر دوسش دارم امروز و فرداست که بگم بهش
-E  B  G#m  C#m  E  B  F#m  C#m
+C#m  E  B  G#m  C#m  E  B  F#m  C#m
 یه کم شبیهته صدای پاش حتی مثل تو حرف میزنه ... شاید نخوای باور کنی ولی انگاری همزاد تو با منه
 
 [همخوان]
@@ -21,3 +21,5 @@ F#m  C#m  E  B-C#m
 [↻ تکرار «اگه هواشو دارم»]
 ↻
 اگه هواشو دارم و سر به سرش میذارم …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc419/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

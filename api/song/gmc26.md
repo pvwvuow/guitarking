@@ -3,13 +3,13 @@
 - گام: G#m
 - آکوردها: G#m، C#m، F#m، B، A
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc26/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc26.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc26?transpose=0&sheet=1
 
 ```
 [بند ۱]
 G#m  C#m  G#m  F#m  G#m
 دلی که رو هوا زدی دادی دست باد ببره دلت و گوش مالی میدم که عشق و از یاد ببره
-C#m  G#m  F#m  G#m
+G#m  C#m  G#m  F#m  G#m
 با این همه هزاریم که تو بخوای بد شی باهام یه حرفی رو دلم نشست هولم نکن میگم الان
 
 [همخوان]

@@ -1,6 +1,6 @@
 آکورد آهنگ لیلی و فرهاد از صاحب اسماعیلی
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/gmc145/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc145/
 
 [بند 1]
 Dm  C  Bb  C
@@ -21,9 +21,11 @@ Dm  C  Bb  Gm  C
 خدایا ببین زور بازوی این مردات روی تخت شب تنها تو بیداری هیچن
 Dm  C  Bb  Gm  C
 اما لیلا مجنون رو بوسیدو فرداش رفت پی فرهاد و دستاش تو دستای شیرین
-Bb  C  Dm
+C  Bb  C  Dm
 رفت پی فرهاد و دستاش تو دستای شیرین
 
 [↻ تکرار «خدایا باز»]
 ↻
 خدایا باز …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc145/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

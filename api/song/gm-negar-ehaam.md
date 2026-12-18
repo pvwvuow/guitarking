@@ -3,13 +3,13 @@
 - گام: Bbm
 - آکوردها: Bbm، C#، B، D#m، F#، G#m، 
 - صفحه: https://pvwvuow.github.io/guitarking/song/gm-negar-ehaam/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gm-negar-ehaam.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-negar-ehaam?transpose=0&sheet=1
 
 ```
 [برگه]
 Bbm  C#  B  D#m  Bbm
 هی تو پروانه من همچو شمعم که هست رفتن تو بسوزم —
-C#  B  D#m  Bbm
+Bbm  C#  B  D#m  Bbm
 رفته ای بی من ای بی وفا تو چه آورده ای به روزم —
 D#m  C#  B  Bbm
 بی خبر رفته ای و خبر از دل بی قرارم نداری

@@ -1,13 +1,13 @@
 آکورد آهنگ عشق پنهان از صاحب اسماعیلی
 گام: Am
-https://pvwvuow.github.io/guitarking/song/gmc140/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc140/
 
 [بند 1]
 Am  C  Am  C  Am  Dm  C  Bb  Gm  Am
 ای خدا یار من کو نیمه ی جان من کو ... حاصل درد و عشق و شب و بیخوابی و عشق پنهان من کو
-C  Am  C  Am  Dm  C  Bb  Gm  Am
+Am  C  Am  C  Am  Dm  C  Bb  Gm  Am
 او که خود بی خبر بود دل ز چشمان خود برد ... بعد چند شب و روز غریبه ی آشنا عشق و دلدار من شد
-C  Am  C  Am  Gm  Dm  Am
+Am  C  Am  C  Am  Gm  Dm  Am
 او که روز و شبم شد قصه ی فردای من شد ... آن که از عشق او تنها خواب و خیالش مال من شد
 
 [بند 2]
@@ -23,3 +23,5 @@ Dm  Bb  Am  C  Am  F  Gm  Bb  Am
 من تورا بیخبر از خودت میخواهم کوچه ها از عشقم خبر دارند او که باید داند غافل و بیخبر وای
 Dm  Bb  Am  C  Am  Bb  Gm  Bb  Am
 ترسم از این که گویم چه حسی دارم آن نگاهش مرا کرده از دم لالم من به تا کی در این خواب و بیداری گرفتار
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc140/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

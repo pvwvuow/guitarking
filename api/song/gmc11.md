@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، C#، Eb، Fm، Bbm، Ab، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc11/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc11.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc11?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -11,7 +11,7 @@ Cm  C#  Cm  C#
 نمیتونی بمونی خب برو صدای پای رفتن تورو
 Eb  C#  Cm
 هزار بار شنیدم اینم روش چه کاریه
-C#  Cm  C#
+Cm  C#  Cm  C#
 کی میدونه چه حالی دارمو دیگه نپرسه هیشکی حالمو
 Eb  C#  Cm
 کجاست عشق شیرین کی فرهاده چه کاریه
@@ -33,7 +33,7 @@ Cm  C#  Cm  C#
 من عشقو یاد کی دادم تقاص این گناهو دادم
 Eb  C#  Cm
 از اولم دل تو واسه من نبود
-C#  Cm  C#
+Cm  C#  Cm  C#
 این آخرین قراره عشقم تو بودی عشق و نور چشمم
 
 [↻ تکرار «از اولم دل تو»]

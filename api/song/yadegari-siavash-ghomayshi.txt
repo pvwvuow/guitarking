@@ -1,6 +1,6 @@
 آکورد آهنگ یادگاری از سیاوش قمیشی
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/yadegari-siavash-ghomayshi/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/yadegari-siavash-ghomayshi/
 
 [بند ۱]
 Bm  Em
@@ -25,9 +25,11 @@ G  F#
 [بند ۲]
 A  Bm
 چشمای مونده به راه و  شب تنهایی و ماه و
-G
+Bm  G
 یه دل بی‌سرپناه و  من و خونه
 A  Bm
 ساعتای غرق خواب و  این منه بی‌تو خراب و
-G
+Bm  G
 یادت هرگز نمی‌مونه،  نمی‌مونه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/yadegari-siavash-ghomayshi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

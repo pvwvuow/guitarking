@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، D#m، C#m/E، G#m/A#، E، F#، C#m، D#، B
 - صفحه: https://pvwvuow.github.io/guitarking/song/vali-man/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/vali-man.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/vali-man?transpose=0&sheet=1
 
 ```
 [اینترو]
@@ -46,7 +46,7 @@ E
 هر کاری می‌کنم من ولی تو رو یادم نره
 
 [پل]
-C#m
+E  C#m
 از اینکه دوست دارم متنفرم
 G#m  F#  E
 منی که هنوز واست تنگ میشه دلم
@@ -88,7 +88,7 @@ E
 هر کاری می‌کنم من ولی تو رو یادم نره
 
 [پایان]
-C#m
+E  C#m
 از اینکه دوست دارم متنفرم
 G#m  F#  E
 منی که هنوز واست تنگ میشه دلم

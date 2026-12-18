@@ -5,6 +5,7 @@
  "key": "C#",
  "originalKey": "F#",
  "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Fm",
   "Cm",
@@ -13,6 +14,14 @@
   "A#m"
  ],
  "url": "https://pvwvuow.github.io/guitarking/song/tg35/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/tg35.svg",
- "text": "[بند 1]\nFm  Cm  C#  D#  C#  D#\nدلی رو زیر پا گذاشتی که قبل تو شکستگی داشت حال منه عاشق به کی به جز تو بستگی داشت\nC#  Fm\nتهش واسه من و تو چی داشت\nCm  C#  D#  C#  D#\nیه گوشه از تمام دنیا تو قلب تو برای من بود کفره ولی میگم چشای تو خدای من بود\nC#  Fm\nشروعمت انتهای من بود\n\n[بند 2]\nD#  C#\nعشقم این روزا هوای تو هوام و بد کرده یکی برات دوباره تب کرده\nFm  D#  C#  D#  C#  Fm\nباور کن عشقم — باور کن که باورم نمیشه تنهایی می‌بینمت هنوزم اینجایی باور کن\nC#  D#  C#  A#m  D#  Fm\nدلتنگی یعنی تو دلشوره یعنی تو تو بی من می‌میری من می‌میرم من بی توووووو"
+ "canonical": "https://pvwvuow.github.io/guitarking/song/tg35/",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/tg35?transpose=-5&sheet=1",
+ "sheetImage": "https://guitarking-sheet.pvwvuow.workers.dev/sheet/tg35.png?transpose=-5",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/tg35/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عشقم این روزا از محمد علیزاده: https://pvwvuow.github.io/guitarking/song/tg35/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
+ "text": "[بند 1]\nFm  Cm  C#  D#  C#  D#\nدلی رو زیر پا گذاشتی که قبل تو شکستگی داشت حال منه عاشق به کی به جز تو بستگی داشت\nD#  C#  Fm\nتهش واسه من و تو چی داشت\nFm  Cm  C#  D#  C#  D#\nیه گوشه از تمام دنیا تو قلب تو برای من بود کفره ولی میگم چشای تو خدای من بود\nD#  C#  Fm\nشروعت انتهای من بود\n\n[بند 2]\nFm  D#  C#\nعشقم این روزا هوای تو هوام و بد کرده یکی برات دوباره تب کرده\nC#-  Fm  D#  C#  D#  C#  Fm\nباور کن عشقم باور کن که باورم نمیشه تنهایی می‌بینمت هنوزم اینجایی باور کن\nFm  C#  D#  C#  A#m  D#  Fm\nدلتنگی یعنی تو دلشوره یعنی تو تو بی من می‌میری می‌میرم من بی توووووو"
 }

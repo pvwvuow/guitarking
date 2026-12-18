@@ -1,6 +1,6 @@
 آکورد آهنگ از من نگذر از محمدرضا مقدم و مهدی بابلوست
 گام: Am
-https://pvwvuow.github.io/guitarking/song/gmc377/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc377/
 
 [بند ۱]
 Am  Bb  C  Bb
@@ -19,7 +19,7 @@ C  Gm-Dm  C  Am  Dm
 برگرد به من مثل گذشته تو مهربون باش بمون کنارم
 
 [بند ۲]
-C  Dm  C  Dm
+Dm  C  Dm  C  Dm
 من، با این قلب دیوونه، که آروم نمیمونه
 Bb  C  Am
 تو سینه باز هوای تو رو کرده و خوب میدونه
@@ -33,3 +33,5 @@ C  Bb  Am-Gm
 تو اونقدر مهربونی نمیذاری تنها بمونم ، عشق دیوونم
 ↻
 از من نگذر...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc377/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -3,33 +3,33 @@
 - گام: Bbm
 - آکوردها: Ab، Bbm، Gb، F
 - صفحه: https://pvwvuow.github.io/guitarking/song/jazireh-siavash-ghomayshi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/jazireh-siavash-ghomayshi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/jazireh-siavash-ghomayshi?transpose=0&sheet=1
 
 ```
 [بند ۱]
 Ab  Bbm
 من همون جزیره بودم  خاکی و صمیمی و گرم
-Gb
+Bbm  Gb
 واسه عشق‌بازی موجا  قامتم یه بستر نرم
 Ab  Bbm
 یه عزیز دردونه بودم  پیش چشم خیس موجا
-Gb
+Bbm  Gb
 یه نگین سبز خالص  روی انگشتر دریا
 
 [بند ۲]
-F
+Gb  F
 تا که یک روز تو رسیدی توی قلبم پا گذاشتی
 Bbm  Ab
 غصه‌های عاشقی رو  تو وجودم جا گذاشتی
-Bbm
+Ab  Bbm
 زیر رگبار نگاهت  دلم انگار زیر و رو شد
-Gb
+Bbm  Gb
 برای داشتن عشقت  همه جونم آرزو شد
 
 [بند ۳]
 Ab  Bbm
 تا نفس کشیدی انگار  نفسم برید تو سینه
-Gb
+Bbm  Gb
 ابر و باد و دریا گفتن حس عاشقی همینه
 Ab  Bbm
 اومدی تو سرنوشتم  بی‌بهونه پا گذاشتی
@@ -47,12 +47,12 @@ Bbm  Ab
 لحظه‌های بی‌تو بودن  می‌گذره اما به سختی
 
 [بند ۵]
-Bbm
+Ab  Bbm
 دل تنها و غریبم  داره این گوشه می‌میره
-Gb
+Bbm  Gb
 ولی حتی وقت مردن  باز سراغتو می‌گیره
 Ab  Bbm
 می‌رسه روزی که دیگه  قعر دریا می‌شه خونم
-Gb
+Bbm  Gb
 اما تو دریای عشقت  باز یه گوشه‌ای می‌مونم
 ```

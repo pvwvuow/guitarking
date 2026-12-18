@@ -1,13 +1,13 @@
 آکورد آهنگ دل اسیره از فرامرز اصلانی
 گام: Am
-https://pvwvuow.github.io/guitarking/song/del-asireh-faramarz-aslani/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/del-asireh-faramarz-aslani/
 
 [بند ۱ (در پایان تکرار می‌شود)]
 Am  Dm  G
 می‌دونی دل اسیره،  اسیره تا  بمیره
 F  Dm  E  Am
 می‌دونی بدون تو  دلم  آروم  نگیره
-Dm  G
+Am  Dm  G
 می‌دونی دل تنگ تو،  نموده آهنگ  تو
 F  Dm  E  Am
 ولی بیهوده جوید،  بسی  بیهوده  پوید
@@ -21,3 +21,5 @@ G  Am
 می‌خوام برم دور دورا،  دلم طاقت  نداره
 F  E  Am
 دست غم تو داره  روزامو  می‌شماره
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/del-asireh-faramarz-aslani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

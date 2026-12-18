@@ -1,6 +1,6 @@
 آکورد آهنگ سلام عاشقونه از اندی
 گام: Em
-https://pvwvuow.github.io/guitarking/song/salam-e-asheghooneh-andy/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/salam-e-asheghooneh-andy/
 
 [بند ۱]
 Am  B7  Em
@@ -13,11 +13,11 @@ Am  B7  Em
 تا بگم چه نازنینی،  ای شکوفه‌ی  قشنگم
 
 [همخوان (بین بندها تکرار می‌شود)]
-Am
+Em  Am
 ای سلام  عاشقونه، ای  عزیز آشیونه
 F  B7  Em
 عشقمون کاشکی  همین‌جوری  بمونه
-Am
+Em  Am
 عشق تو برای  قلبم، اولین و  آخرینه
 F  B7  Em
 تویی تنها هم‌زبونم که  همیشه  نازنینه
@@ -27,3 +27,5 @@ Am  B7  Em
 اگه ده سال،  اگه صد سال شب و روز با تو  باشم
 Am  B7
 تو واسم هنوز  همونی که برام عزیزترینی
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/salam-e-asheghooneh-andy/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

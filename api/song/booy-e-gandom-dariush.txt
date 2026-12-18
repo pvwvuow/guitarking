@@ -1,11 +1,11 @@
 آکورد آهنگ بوی گندم از داریوش
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/booy-e-gandom-dariush/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/booy-e-gandom-dariush/
 
 [همخوان (بین بندها تکرار می‌شود)]
 Dm  Gm  Dm
 بوی گندم  مال من،  هر چی که دارم مال تو
-Gm  Dm
+Dm  Gm  Dm
 یه وجب خاک  مال من،  هر چی می‌کارم مال تو
 
 [بند ۱]
@@ -45,7 +45,9 @@ F  C
 تو آخه مسافری،  خون رگ اینجا منم
 Gm  Dm
 حالا با هر کی که هست، هر کی که نیست داد می‌زنم
-Gm  Dm
+Dm  Gm  Dm
 بوی گندم  مال من،  هر چی که دارم مال من
-Gm  Dm
+Dm  Gm  Dm
 یه وجب خاک  مال من،  هر چی می‌کارم مال من
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/booy-e-gandom-dariush/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

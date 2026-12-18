@@ -1,6 +1,6 @@
 آکورد آهنگ گلاب از شهرام شب‌پره
 گام: Em
-https://pvwvuow.github.io/guitarking/song/golab-shahram-shabpareh/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/golab-shahram-shabpareh/
 
 [بند ۱]
 Em
@@ -55,6 +55,7 @@ Em
 نذار آبروم بریزه
 
 [بند ۳]
+Em
 عکستو رو طاقچه می‌ذارم
 Am
 از تو چشم برنمی‌دارم
@@ -64,3 +65,5 @@ B
 تویی گل یاس بهارم
 Em
 اسم تو رو گلاب می‌ذارم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/golab-shahram-shabpareh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

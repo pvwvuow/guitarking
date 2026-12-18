@@ -1,6 +1,6 @@
 آکورد آهنگ وایسا دنیا از رضا صادقی
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/vaysa-donya-reza-sadeghi/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/vaysa-donya-reza-sadeghi/
 
 [بند ۱]
 C#m
@@ -33,6 +33,7 @@ A  C#m
 وایسا دنیا، وایسا دنیا،  من می‌خوام پیاده شم
 
 [بند ۲]
+C#m
 همه حرف خوب  می‌زنن اما کی  خوبه این وسط
 B  A
 بد و خوبش  به شما، ما که رسیدیم ته خط
@@ -50,3 +51,5 @@ F#m
 همه درویش، همه  عارف، جای عاشق پس کجاست
 A  B
 این همه طلسم  و ورد، جای خوش‌دعا کجاست
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/vaysa-donya-reza-sadeghi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

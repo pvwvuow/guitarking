@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، Bbm، Eb، Db، Ab، F
 - صفحه: https://pvwvuow.github.io/guitarking/song/salam-e-akhar-ehsan-khajeh-amiri/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/salam-e-akhar-ehsan-khajeh-amiri.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/salam-e-akhar-ehsan-khajeh-amiri?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -25,17 +25,19 @@ Fm  Eb  Bbm
 خداحافظ ای  عطر  شعر شبانه
 F  Db
 خداحافظ ای  همنشین همیشه
-Eb
+Db  Eb
 خداحافظ ای  داغ بر دل نشسته
 
 [پل]
+Eb
 تو تنها نمی‌مانی  ای مانده بی‌من
 Fm  Db
 تو را می‌سپارم به  دل‌های خسته
 Fm  Db
 تو را می‌سپارم به  مینای مهتاب
-Eb
+Db  Eb
 تو را می‌سپارم به  دامان دریا
+Eb
 اگر شب‌نشینم، اگر شب‌شکسته
 Db  Eb
 تو را می‌سپارم به  رؤیای فردا

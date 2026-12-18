@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، E، F#m، G#، A، C#، D
 - صفحه: https://pvwvuow.github.io/guitarking/song/soghati-hayedeh/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/soghati-hayedeh.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/soghati-hayedeh?transpose=0&sheet=1
 
 ```
 [بند ۱ (در پایان تکرار می‌شود)]
@@ -15,7 +15,7 @@ F#m  G#
 انگار نه از یه  شهر دور
 F#m  C#m
 که از همه‌ی  دنیا میاد
-E
+C#m  E
 تا وقتی که در  وا می‌شه
 F#m  G#  C#m
 لحظه‌ی  دیدن  می‌رسه
@@ -57,7 +57,7 @@ D  F#m
 عمر دوباره‌ی  منه
 C#m  E
 دیدن و  بوییدن تو
-C#
+E  C#
 نه من تو رو  واسه‌ی خودم
 F#m  C#m
 نه از سر  هوس می‌خوام

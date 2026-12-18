@@ -1,6 +1,6 @@
 آکورد آهنگ خاطره از امیرعلی بهادری
 گام: Fm
-https://pvwvuow.github.io/guitarking/song/tg144/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg144/
 
 [بند 1]
 A#m  Fm
@@ -37,7 +37,7 @@ Fm  G#
 منو تنهایی و خلوت نمیذاره راحت
 F  G#  A#m
 از هر راهی شده برگرد
-Fm
+A#m  Fm
 یادگاریات منو اذیت میکنه
 F  F#m
 دلتنگی زیاد حال منو بد میکنه
@@ -49,3 +49,5 @@ F  F#m
 کاش بشه باز باهات روبرو شم
 F#
 روبرو شم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg144/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

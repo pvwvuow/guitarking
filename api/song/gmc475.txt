@@ -1,11 +1,11 @@
 آکورد آهنگ بعد تو از احسان خواجه‌امیری
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/gmc475/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc475/
 
 [بند 1]
 E  G#m  Bm  Am  E
 بعد تو هوای هر روز من غریبه حال پاییزو داره
-G#m  Bm  Am  E
+E  G#m  Bm  Am  E
 بعد تو محاله بارون یه ریز تمام شب توو اتاقم نباره
 
 [همخوان]
@@ -17,9 +17,11 @@ C#m  G#m  A  B  A-G#m-C#m
 [بند 2]
 C#m  G#m  B  C#m
 درد روزای بی تو درد احساس عشقه
-A  G#m  B  C#m
+C#m  A  G#m  B  C#m
 بشکن این بغض سختو گریه میراث عشقه
 
 [↻ تکرار «گریه‌ی هر شب من»]
 ↻
 گریه‌ی هر شب من …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc475/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

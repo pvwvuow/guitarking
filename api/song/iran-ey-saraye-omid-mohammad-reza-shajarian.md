@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Bb، C، A
 - صفحه: https://pvwvuow.github.io/guitarking/song/iran-ey-saraye-omid-mohammad-reza-shajarian/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/iran-ey-saraye-omid-mohammad-reza-shajarian.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/iran-ey-saraye-omid-mohammad-reza-shajarian?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,13 +11,13 @@ Dm  Bb
 ایران، ای  سرای امید
 C  Dm
 بر بامت  سپیده دمید
-Bb
+Dm  Bb
 بنگر کزین  ره پرخون
 C  A  Dm
 خورشیدی  خجسته رسید
 
 [بند ۲]
-Bb
+Dm  Bb
 اگرچه دل‌ها  پرخون است
 C  Dm
 شکوه شادی  افزون است
@@ -27,17 +27,17 @@ C  A  Dm
 که دست دشمن در  خون است
 
 [همخوان]
-Bb
+Dm  Bb
 ای ایران،  غمت مرساد
 C  Dm
 جاویدان  شکوه تو باد
-Bb
+Dm  Bb
 راه ما، راه حق،  راه بهروزی است
 C  A  Dm
 اتحاد، اتحاد،  رمز پیروزی است
 
 [بند ۳]
-Bb
+Dm  Bb
 صلح و آزادی  جاودانه
 C  Dm
 در همه جهان  خوش باد

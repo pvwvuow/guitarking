@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Am، Em، Dm، F، G، G-F-Em
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc90/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc90.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc90?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -19,7 +19,7 @@ F  Dm
 Rüyalarımda özlemin, hayallerimde nefesin
 G  Em
 Bekliyor kalbim, inan
-F
+Em  F
 Her mevsim bu hasretin hazin hikayesi
 Dm  G-F-Em
 Yalansız gönlümle sabır taşı, içi keder

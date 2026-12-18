@@ -1,6 +1,6 @@
 آکورد آهنگ وای دل بی قرارم از بهنام بانی
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/gm1171/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1171/
 
 [بند 1]
 Bm  A
@@ -17,5 +17,7 @@ Bm  Em  G  A
 وای دل بی قرارم دیگه دل ندارم ... دیگه تا کی باید این عشقو به روم نیارم
 Bm  Em  G  A  Bm
 وای دل بی قرارم کیو جز تو دارم ... توی آسمون دنیام تویی تک ستارم
-Em  G  A
+Bm  Em  G  A
 دل و دلدار تویی غم و غمخوار منم ... به خدا یار تویی دل بیمار منم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1171/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

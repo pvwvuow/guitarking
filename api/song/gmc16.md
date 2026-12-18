@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Gm، Ab، Bb
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc16/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc16.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc16?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -19,7 +19,7 @@ Bb  Cm
 بی آنکه حرفی در میان باشد
 
 [بند 2]
-Gm  Bb  Ab
+Cm  Gm  Bb  Ab
 تو را میبوسم از دور ولی با نا امیدی تو حق داری از این عشق به جز دوری چه دیدی
 Cm  Gm  Bb  Ab
 تو را از دست دادم تو پایم ایستادی نبودم آن که دیدی غلط تشخیص دادی
@@ -29,7 +29,7 @@ Cm  Ab  Gm
 دوری کن از دیوانه ای چون من این بهترین راه است دیوانه
 Bb  Gm  Bb  Cm
 در آسمان من فقط جای مهتاب یک ماه است دیوانه
-Ab  Gm
+Cm  Ab  Gm
 از هر چه میگفتم پشیمانم مانند موهایت پریشانم
 Bb  Gm  Ab  Cm
 اما خودم هم خوب میدانم این آخرین راه است دیوانه

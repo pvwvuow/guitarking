@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Dm، Em، Fmaj7، G، C/E، F
 - صفحه: https://pvwvuow.github.io/guitarking/song/koo-beheshtemoon/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/koo-beheshtemoon.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/koo-beheshtemoon?transpose=0&sheet=1
 
 ```
 [اینترو]
@@ -35,13 +35,13 @@ Am  Dm  F  G  Em  Am  Dm  F  G  Am
 سولو — — — — — — — — تا ورود بند دوم
 
 [بند دوم]
-G  Em
+Am  G  Em
 چه تفاهمی داریم دروغ میگیم دوتاییمون — من به خودم تو به دوتاییمون
 F  Am  G
 چه تفاهمی هنوز که عاشقیم دوتاییمون — من کجا برم تا چشات میگه بمون
 
 [پیش‌همخوان]
-Am
+G  Am
 یادته پیش هم هر شب خیره به آسمون میگفتی
 
 [همخوان پایانی]

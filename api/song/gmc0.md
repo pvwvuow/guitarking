@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Bb، F، C، Dm، Gm، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc0/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc0.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc0?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -17,7 +17,7 @@ Bb  Gm  Am
 من قطارم تو مسافر برو من میبایست تا دم مرگ به روی ریل آهن باشم
 
 [همخوان]
-Bb  F  Bb
+Am  Bb  F  Bb
 یک عمر به عشقت غم بسیار کشیدم بر طعنه ی مردم خط انکار کشیدم
 C  Bb  C  Bb  Gm  Am
 هی سوت کشیدم ز سرم دود بلند شد هی رفتم و هی رفتم و سیگار کشیدم

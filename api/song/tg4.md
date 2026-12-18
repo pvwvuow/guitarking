@@ -3,23 +3,23 @@
 - گام: Am
 - آکوردها: Am، G، F، C، Dm، Em
 - صفحه: https://pvwvuow.github.io/guitarking/song/tg4/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/tg4.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/tg4?transpose=0&sheet=1
 
 ```
 [بند 1]
 Am  G  F
 وقتی رسیدی که شکسته بودم از همه‌ی آدما خسته بودم
-C  Dm  Am  G  Am
+F  C  Dm  Am  G  Am
 وقتی رسیدی که نبود امیدی اما تو مثل معجزه رسیدی
-G  F
+Am  G  F
 وقتی رسیدی که شکسته بودم از همه‌ی آدما خسته بودم
-Dm  G  Em  Am
+F  Dm  G  Em  Am
 بعد یه عالم اشک و بغض و فریاد خدا تو رو برای من فرستاد
 
 [بند 2]
-F  G  Am  F  G
+Am  F  G  Am  F  G
 خوب می‌دونم جای تو رو زمین نیست خیلیه فرق تو فقط همین نیست
-F  G  Em  Am
+G  F  G  Em  Am
 آدمای قصه‌های گذشته به کسی مثل تو میگن فرشته
 C  Dm  G  Am  F  G  Em  Am
 فرشته‌ی نجات، فرشته‌ی نجات تو جون ازم بخواه، اونم کمه برات... ۲

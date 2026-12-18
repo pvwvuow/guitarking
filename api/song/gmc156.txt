@@ -1,23 +1,25 @@
 آکورد آهنگ محشر از پازل بند
 گام: D#m
-https://pvwvuow.github.io/guitarking/song/gmc156/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc156/
 
 [بند 1]
 D#m  G#m  D#m
 آمدی و آمدنت محشر به پا کرد
-G#m  D#m
+D#m  G#m  D#m
 ای جان جانم جانم ای جان جانم جانم
-G#m  D#m
+D#m  G#m  D#m
 به چه شور و شرری یک دم به پا کرد
-G#m  D#m
+D#m  G#m  D#m
 ای جان جانم جانم ای جان جانم جانم
-C#  B  A#m  D#m
+D#m  C#  B  A#m  D#m
 نور دیده آرمیده به برت عاشق تو ای
-C#  B  A#m  D#m
+D#m  C#  B  A#m  D#m
 کم شود سایه من کم نشود سایه تو ای
 
 [همخوان]
-A#m  D#m  A#m  D#m  C#  B  A#m
+D#m  A#m  D#m  A#m  D#m  C#  B  A#m
 عاشق کش زیبارو کز عشق سر و پایی / ای شرقی چشم تو شد معنی زیبایی
 D#m  G#m  D#m
 ثروتم تو تویی عاقبتم تو تویی دین من تو تویی آخرتم تو تویی
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc156/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

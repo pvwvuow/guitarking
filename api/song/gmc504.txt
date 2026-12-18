@@ -1,13 +1,13 @@
 آکورد آهنگ پاییز از بابک جهانبخش
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc504/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc504/
 
 [بند 1]
 Gm  Ab  Bb  Fm
 بازم امشب دوباره ،دل من بی قراره ... دردای کهنه ی لحظه ، منو آروم نمی زاره
 Cm  Bb  Gm  Cm
 کابوس و فکر و غم هرشب ، هم آغوشم شد ... من خودم رو بعد تو کلا فراموشم شد
-Ab  Gm  Bb  Ab  Cm
+Cm  Ab  Gm  Bb  Ab  Cm
 هنوزم توو چرا های زندگیم ، می گردم ... کجای راهو غلط رفتم تورو گم کردم
 Ab  Gm  Cm  Bb  Ab-Gm-Fm
 توو دلم پاییزه ، حالم غم انگیزه ... هر نفس که می کشم از هوات لبریزه
@@ -23,3 +23,5 @@ Cm  Gm  Fm  Bb  Ab  Gm-Fm-Eb
 [↻ تکرار «توو دلم پاییزه»]
 Ab
 توو دلم پاییزه ، من بی انگیزه ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc504/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

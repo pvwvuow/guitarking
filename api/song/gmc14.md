@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Em، Dm، G، A
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc14/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc14.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc14?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -11,23 +11,23 @@ Am  Em  Am  Em  Dm
 همه زندگیم رفت از زندگیم رو لب هام فقط آه و افسوس دارم
 G  A  Dm  Em  Am
 اگه آخرین روزه پس واسه چی مثل روز اول تو رو دوست دارم
-Em  Am  Em  Dm
+Am  Em  Am  Em  Dm
 اگه آخرین روزه پس واسه چی مثل روز اول میمیرم برات
 G  A  Dm  Em  Am
 تو حق منی از همه زندگی ولی حق ندارم بمونم باهات
 
 [همخوان]
-Em  Am  Em  G  Dm
+Am  Em  Am  Em  G  Dm
 بارون نم نم اومد و رو قلب من غم اومد و من دیگه دخلم اومد و
 Am
 ازت خبر نیست
 
 [بند 2]
-Em  Am  Em
+Am  Em  Am  Em
 خیلی چیزا بود که بگم دردامو ریختم تو خودم
 G  Dm  Am
 تنهام گذاشتی له شدم ازت خبر نیست که نیست
-Em  Am  Em  Dm  Em
+Am  Em  Am  Em  Dm  Em
 من عشقو فقط با تو میشناختم تو فکرم چه رویایی ساختم
 Dm  G  Am
 تا دستای تو خیلی راهی نبود ولی باختم عشقو بدم باختم

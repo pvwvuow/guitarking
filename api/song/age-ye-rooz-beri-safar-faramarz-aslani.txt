@@ -1,6 +1,6 @@
 آکورد آهنگ اگه یه روز بری سفر از فرامرز اصلانی
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/age-ye-rooz-beri-safar-faramarz-aslani/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/age-ye-rooz-beri-safar-faramarz-aslani/
 
 [بند ۱]
 Bm  A
@@ -13,7 +13,7 @@ Bm  F#  Bm
 بخونه از دیار یاری،  چرا می‌ری  تنهام می‌ذاری
 
 [بند ۲]
-A
+Bm  A
 اگه فراموشم کنی،  ترک آغوشم کنی
 G  F#
 پرنده‌ی دریا می‌شم،  تو چنگ موج رها می‌شم
@@ -23,7 +23,7 @@ Bm  F#  Bm
 می‌رم به سوی  اون دیاری که توش منو تنها  نذاری
 
 [همخوان (بین بندها تکرار می‌شود)]
-A
+Bm  A
 اگه یه روزی نوم تو  تو گوش من صدا کنه
 G  F#
 دوباره باز غمت میاد،  منو ز غم رها کنه
@@ -31,3 +31,5 @@ Bm  A
 اگه بازم دلت می‌خواد  یار یکدگر باشیم
 G  F#  Bm
 تموم جونم که باز  تو رو  صدا کنه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/age-ye-rooz-beri-safar-faramarz-aslani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

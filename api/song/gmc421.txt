@@ -1,11 +1,11 @@
 آکورد آهنگ هنوز از سیاوش قمیشی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc421/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc421/
 
 [بند 1]
 G  Ab  Fm  G
 من اگه هنوز میخونم واسه خاطره دل توست ... شعر من صدای غم نیست هم صدای حسرت توست
-Ab  Fm  G
+G  Ab  Fm  G
 عزیزم اگه خزونم واست از بهار میخونم ... تو رو تنها نمیذارم گرچه تنها جا میمونم
 
 [بند 2]
@@ -19,3 +19,5 @@ Cm  Ab  G  Fm  G
 [↻ تکرار «من اگه هنوز میخونم»]
 ↻
 من اگه هنوز میخونم …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc421/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

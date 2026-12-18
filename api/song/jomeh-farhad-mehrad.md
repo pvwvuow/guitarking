@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، C، D، B7
 - صفحه: https://pvwvuow.github.io/guitarking/song/jomeh-farhad-mehrad/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/jomeh-farhad-mehrad.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/jomeh-farhad-mehrad?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,6 +11,7 @@ Em
 توی قاب خیس این پنجره‌ها
 Am  Em
 عکسی از جمعه‌ی غمگین  می‌بینم
+Em
 چه سیاهه به  تنش رخت عزا
 Am  Em
 تو چشاش ابرای سنگین  می‌بینم
@@ -26,14 +27,17 @@ B7  Em
 کاش می‌بستم چشامو،  این ازم برنمیاد
 
 [بند ۲]
+Em
 عمر جمعه به  هزار سال می‌رسه
 Am  Em
 جمعه‌ها غم دیگه بیداد  می‌کنه
+Em
 آدم از دست  خودش خسته می‌شه
 Am  Em
 با لبای بسته فریاد  می‌کنه
 
 [بند پایانی]
+Em
 جمعه وقت رفتنه، موسم دل‌کندنه
 Am  B7  Em
 خنجر از پشت می‌زنه  اون که همراه  منه

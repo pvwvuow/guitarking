@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، C، Bb، Am، Gm، F
 - صفحه: https://pvwvuow.github.io/guitarking/song/adat/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/adat.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/adat?transpose=0&sheet=1
 
 ```
 [ورس ۱]
@@ -23,7 +23,7 @@ Dm  Gm
 بوسیدنت برای من،  تولد یک نفسه
 Bb  Am
 چشمای مهربون تو،  منو به آتیش می‌کشه
-Gm
+Am  Gm
 نوازش دستای تو،  عادت ترکم نمی‌شه
 
 [ورس ۲]

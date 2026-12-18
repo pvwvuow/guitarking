@@ -1,13 +1,13 @@
 آکورد آهنگ عجب جایی از گوگوش
 گام: Fm
-https://pvwvuow.github.io/guitarking/song/gmc89/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc89/
 
 [بند 1]
 Fm  Eb  Fm  Bbm  Eb
 عجب جایی به داد من رسیدی تا من دنیارو زیباتر ببینم
 Bbm  Eb-C#  Fm
 تا من اونقد بخوام زنده بمونم، باهات رویامو تا آخر ببینم
-Eb  Fm  Bbm  Eb
+Fm  Eb  Fm  Bbm  Eb
 عجب جایی به داد من رسیدی تا من دنیارو تنهایی نگردم
 Bbm  Eb-C#  Fm
 تو تنها آدمی هستی که هیچ وقت باهاش احساس تنهایی نکردم
@@ -31,3 +31,5 @@ Bbm  Fm
 [↻ تکرار «عجب جایی»]
 ↻
 عجب جایی …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc89/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

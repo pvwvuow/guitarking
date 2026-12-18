@@ -3,17 +3,17 @@
 - گام: Cm
 - آکوردها: Cm، Fm، Bb، Eb، Gm
 - صفحه: https://pvwvuow.github.io/guitarking/song/gm-idx-19/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gm-idx-19.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-idx-19?transpose=0&sheet=1
 
 ```
 [Verse]
 Cm  Fm  Bb  Eb  Cm
 Tonight can't come too soon, tomorrow can't be late Just because
-Fm  Gm  Fm  Cm
+Cm  Fm  Gm  Fm  Cm
 lately I've been high on you, and it'll never fade cause every time
 
 [Chorus]
-Fm
+Cm  Fm
 You're comin', comin', comin' in that door
 Bb  Eb
 I'm fallin' fallin' fallin' like never before
@@ -27,7 +27,8 @@ again again again again
 [Verse 2]
 Cm  Fm  Bb  Eb  Cm
 And ooh baby you strike my heart coming in, and you leave with a parting shot
-Fm  Gm  Fm  Cm
+Cm  Fm  Gm  Fm  Cm
 I love you just like that, what we have is a love and a half
+Cm
 You're comin' ...
 ```

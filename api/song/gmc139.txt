@@ -1,6 +1,6 @@
 آکورد آهنگ عشق قدیمی از میلاد معصومی
 گام: Gm
-https://pvwvuow.github.io/guitarking/song/gmc139/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc139/
 
 [بند 1]
 F  C  F  C  Dm
@@ -19,7 +19,7 @@ Gm  F  Bb  D
 [بند 2]
 Gm  D  Bb
 حال این روزای من حال خوبیه تو کنارمی قلبم میکوبه
-F
+Bb  F
 اومدی پیشم میبینی منو مثه همیشه‌م
 Gm  D  Gm
 وقتی باتو چش تو چش میشم به همه از عشق تو میگم
@@ -27,3 +27,5 @@ Gm  D  Gm
 [↻ تکرار «پس باش که بشیم مثه قبلنا»]
 ↻
 پس باش که بشیم مثه قبلنا …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc139/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

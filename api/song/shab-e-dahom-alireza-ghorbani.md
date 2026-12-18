@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، Dm، F، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/shab-e-dahom-alireza-ghorbani/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/shab-e-dahom-alireza-ghorbani.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/shab-e-dahom-alireza-ghorbani?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -15,7 +15,7 @@ Em  Am
 عشق هم در دل ما  سردرگم
 Dm  F  Em
 مثل ویرانی و  بهت  مردم
-Am
+Em  Am
 گیسویت تعزیتی از  رؤیا
 Dm  G
 شب طولانی خون تا  فردا
@@ -39,7 +39,7 @@ Em  Am
 من و رسوایی و  این بار گناه
 Dm  F  Em
 تو و تنهایی و  آن چشم  سیاه
-Am
+Em  Am
 از من تازه‌مسلمان  بگذر
 Dm  F  G
 بگذر از سر  پیمان  بگذر

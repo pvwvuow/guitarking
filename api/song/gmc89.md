@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، Eb، Bbm، Eb-C#، C#، C#7، F7، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc89/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc89.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc89?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -11,7 +11,7 @@ Fm  Eb  Fm  Bbm  Eb
 عجب جایی به داد من رسیدی تا من دنیارو زیباتر ببینم
 Bbm  Eb-C#  Fm
 تا من اونقد بخوام زنده بمونم، باهات رویامو تا آخر ببینم
-Eb  Fm  Bbm  Eb
+Fm  Eb  Fm  Bbm  Eb
 عجب جایی به داد من رسیدی تا من دنیارو تنهایی نگردم
 Bbm  Eb-C#  Fm
 تو تنها آدمی هستی که هیچ وقت باهاش احساس تنهایی نکردم

@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، C، Bb، Am، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/bahar-bahar-hayedeh/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/bahar-bahar-hayedeh.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/bahar-bahar-hayedeh?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]
@@ -17,7 +17,7 @@ Bb  Am  Dm
 بهارا هم مثل  خزون  می‌مونه
 
 [بند ۱]
-C
+Dm  C
 بهار خونه  بوی دیگه داره
 Bb  Am
 هوای خونه  همیشه بهاره

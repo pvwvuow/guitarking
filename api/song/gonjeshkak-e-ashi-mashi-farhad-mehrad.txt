@@ -1,6 +1,6 @@
 آکورد آهنگ گنجشکک اشی‌مشی از فرهاد مهراد
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/gonjeshkak-e-ashi-mashi-farhad-mehrad/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gonjeshkak-e-ashi-mashi-farhad-mehrad/
 
 [بند (تکرار می‌شود)]
 G  A  Bm
@@ -23,5 +23,7 @@ F#  G
 کی می‌خوره؟  حاکم‌باشی
 
 [↻ تکرار بند]
-A  Bm
+G  A  Bm
 گنجشکک اشی‌مشی،  لب بوم ما  مشین
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gonjeshkak-e-ashi-mashi-farhad-mehrad/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

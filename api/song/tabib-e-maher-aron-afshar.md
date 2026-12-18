@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، F#m، B، A
 - صفحه: https://pvwvuow.github.io/guitarking/song/tabib-e-maher-aron-afshar/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/tabib-e-maher-aron-afshar.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/tabib-e-maher-aron-afshar?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -17,11 +17,11 @@ B  C#m
 مبتلای توام و  باخته‌ام دل به نگاهت
 
 [همخوان (تکرار می‌شود)]
-F#m
+C#m  F#m
 ای وای، هوایی شده  این دل، چه حالی شده
 B  C#m
 از حال دلت  باخبرم کن
-F#m
+C#m  F#m
 ای وای، هوایی شده  این دل، چه حالی شده
 B  C#m
 تو مرا  عاشق‌ترم کن
@@ -35,7 +35,7 @@ A  F#m
 ای وای، ببین برق نگاهت،  آن صورت ماهت
 B  C#m
 چه بلایی  سرم آورد
-F#m
+C#m  F#m
 دل به دریا زده‌ام  سمت نگاه تو عزیزم
 B  C#m
 دل من یوسف افتاده به  چاه تو عزیزم

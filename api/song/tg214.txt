@@ -1,6 +1,6 @@
 آکورد آهنگ اعتراف از شادمهر عقیلی
 گام: C#
-https://pvwvuow.github.io/guitarking/song/tg214/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg214/
 
 [بند 1]
 D#m  G#m  B  C#
@@ -23,6 +23,8 @@ G#m  D#m
 کنار تو به جز عشق ، چیزی ازت نخواستم
 
 [بند 3]
-C#  B  C#  B  D#m
+D#m  C#  B  C#  B  D#m
 به این امید که هیچوقت ، تموم نمیشی واسم تموم نمیشی واسم
 این لحظه از سکوت ، من و تو...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg214/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

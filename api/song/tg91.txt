@@ -1,17 +1,19 @@
 آکورد آهنگ نبض از میثم ابراهیمی
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/tg91/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg91/
 
 [بند 1]
 Bm  Em  F#m  Bm
 قطره ها صف کشیدن توی چشام ، دونه دونه پایین میان ، میریزنو بند نمیان
-A  Em  G  F#m  Bm
+Bm  A  Em  G  F#m  Bm
 بدجوری غصم — میگیره ، آخ چقده سرده دلم ، به کی بگم درد دلم هوو
-G  A  Bm  F#m  A  F#m  G  A  Bm
+Bm  G  A  Bm  F#m  A  F#m  G  A  Bm
 (اخه تند میزنه نبضمو این حرف — — منه که تو رو میخوام ... دل تو دلم نیست اگه تو بگی برم — — تمومه دنیام) ۲
-F#m  Bm  F#m  Em
+Bm  F#m  Bm  F#m  Em
 چشماتو ببند ، دستامو بگیر ... با تو بودنو ، از دلم نگیر — —
 
 [بند 2]
 Bm  F#m  G  F#m  Bm
 عشقمو ببین تو این لحظه ها ... آخه تو زندگیم هستی تکیه گاه
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg91/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

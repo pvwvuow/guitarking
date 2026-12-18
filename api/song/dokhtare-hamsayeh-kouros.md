@@ -3,17 +3,17 @@
 - گام: Ebm
 - آکوردها: Ebm، Abm، Bb، Db، Ab
 - صفحه: https://pvwvuow.github.io/guitarking/song/dokhtare-hamsayeh-kouros/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/dokhtare-hamsayeh-kouros.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/dokhtare-hamsayeh-kouros?transpose=0&sheet=1
 
 ```
 [بند ۱]
 Ebm  Abm  Ebm
 دختر همسایه،  شبای تابستون  گاهی می‌اومد روی  بوم
-Abm  Ebm
+Ebm  Abm  Ebm
 هر دفعه یک گلی  پرت می‌کرد میون  خونمون
 Abm  Bb  Ebm
 یعنی زود بیا روی بوم،  دلش نمی‌گرفت  آروم
-Abm  Ebm
+Ebm  Abm  Ebm
 طی می‌کردم با چابکی  پله‌ها رو ده تا  یکی
 Abm  Bb  Ebm
 تا می‌رسیدم اون بالا،  قائم می‌شد، می‌گفت  حالا
@@ -25,15 +25,15 @@ Db  Ab  Ebm
 اگه راستش مردی،  باید دنبالم  بگردی
 
 [بند ۲ (سپس بند ۱ و همخوان تکرار می‌شود)]
-Abm
+Ebm  Abm
 بازی قایم‌موشک  حالی داره
 Ebm  Abm
 با یه دختر بانمک  حالی داره
-Bb
+Abm  Bb
 موش‌موشک، آسه برو،  بازی کردی
 Abm  Bb  Ebm
 اگه پیداش بکنی،  خیلی  مردی
-Abm  Ebm
+Ebm  Abm  Ebm
 خلاصه آخر پیداش می‌کردم،  تو می‌تونستم نگاش  می‌کردم
 Abm  Bb  Ebm
 می‌گفت دوره بگردم،  منم دورش  می‌گشتم

@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، Em، A، D، F#، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/cheshm-e-man-dariush/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/cheshm-e-man-dariush.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/cheshm-e-man-dariush?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -23,7 +23,7 @@ Em  A  Bm
 تا قیامت  دل من  گریه می‌خواد
 
 [بند ۲]
-Em
+Bm  Em
 هر چی دریا رو زمین  داره خدا
 A  D  F#
 با تموم  ابرای  آسمونا

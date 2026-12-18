@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، Fm، Eb، Gm
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc15/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc15.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc15?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -11,13 +11,13 @@ Cm  Bb
 نخواستم بفهمی چقدر بی قرارم نداشتم تو اون حال بمونی کنارم
 Ab  Bb  Cm  Bb  Ab  Cm
 چجوری آخه باورت شد که دوست ندارم چرا دردمو تو نگاه ندیدی
-Bb
+Cm  Bb
 ندیدی که تو حسرت تو میسوزم یه روزی میفهمی چی اومد به روزم
 Ab  Bb  Cm  Bb  Ab  Fm  Cm
 نموندی ولی چشم به راه تو موندم هنوزم میتونم بفهمم بی من چی کشیدی
 
 [همخوان]
-Eb  Gm  Bb  Fm  Ab
+Cm  Eb  Gm  Bb  Fm  Ab
 نخواستم نخواستم که توی دلت غم بشینه نذاشتم نذاشتم کسی گریه هامو ببینه
 Gm  Cm  Bb  Gm  Fm
 کسی که ازت خواست بری بی تو تنهاترینه

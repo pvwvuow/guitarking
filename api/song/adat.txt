@@ -1,6 +1,6 @@
 آکورد آهنگ عادت از شادمهر عقیلی
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/adat/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/adat/
 
 [ورس ۱]
 Dm  C  Bb
@@ -19,7 +19,7 @@ Dm  Gm
 بوسیدنت برای من،  تولد یک نفسه
 Bb  Am
 چشمای مهربون تو،  منو به آتیش می‌کشه
-Gm
+Am  Gm
 نوازش دستای تو،  عادت ترکم نمی‌شه
 
 [ورس ۲]
@@ -31,3 +31,5 @@ Am  Gm
 مهر لباتو رو تن و،  روی لب کسی نزن
 Am  Gm
 فقط به من بوسه بزن،  به روح و جسم و تن من
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/adat/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

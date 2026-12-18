@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، F، G، Dm، C، A، 
 - صفحه: https://pvwvuow.github.io/guitarking/song/gm-padshah-ghalbam-lohrasbi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gm-padshah-ghalbam-lohrasbi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-padshah-ghalbam-lohrasbi?transpose=0&sheet=1
 
 ```
 [برگه]
@@ -11,15 +11,15 @@ Em  F  G  F  Dm  Em
 من نمیخواستم که واست عادی شم ... شاید عاشق شی بمونی پیشم —
 Dm  G  F  Dm  Em
 هی مگه میتونم بی خیالت شم ... یه قدم دور شی نگرانت شم
-F  G  F  G  Em
+Em  F  G  F  G  Em
 نه بگو به همه بگو یکی عاشقمه ... تا ته دنیا با منه اون پادشاه قلبمه
-F  G  F  G  Em
+Em  F  G  F  G  Em
 نه بگو به همه بگو یکی عاشقمه ... تا ته دنیا با منه اون پادشاه قلبمه
-F  Dm  G
+Em  F  Dm  G
 من نمیخواستم که بلرزه قلبت ... یه حرفایی و هر دفعه نشد بگم بهت
 C  F  Dm  Em
 دلت اگه که رنجید ببخش عزیزم ... ازم یروزی بد دید ببخش عزیزم
-F  Dm  G
+Em  F  Dm  G
 دیگه میمونم کنارت هر عشقم ... خودم فدای قلب بی قرارت عشقم
 C  A  Dm  Em
 دلم به تو خوشه فقط بمون کنارم ... بمون غمت نباشه من هواتو دارم

@@ -1,15 +1,15 @@
 آکورد آهنگ طاقت از داریوش
 گام: Gm
-https://pvwvuow.github.io/guitarking/song/tg186/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg186/
 
 [بند 1]
 D  Gm  F  Gm  F  Gm
 طاقت من طاقت دل طاقت سنگ غزل ، پریده رنگ است دل ترانه تنگ است
 D  Gm  F  Gm  F  Gm
 نه در زمین نه در زمان جای درنگ است بیا ، که وقت تنگ است (مرا حوصله تنگ است) ۲
-Eb  F  Bb  Eb  Cm  D
+Gm  Eb  F  Bb  Eb  Cm  D
 — — — — — — —
-Gm  D7  Cm  G  Bb7  D7  F  D
+D  Gm  D7  Cm  G  Bb7  D7  F  D
 هرکسی هم نفسم شد دست آخر قفسم شد ... من ساده به خیالم که — — همه کارو کسم شد
 
 [بند 2]
@@ -19,3 +19,5 @@ Gm  D  Gm  D  Gm  D  Gm
 رسیده ام به ناکجا خسته از این حالو هوا ... حدیث تن نیست مرا طاقت من نیست
 F  Gm  D  D7  F  Gm
 مرا طاقت من نیست ، مرا طاقت من — — نیست
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg186/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

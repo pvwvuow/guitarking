@@ -1,6 +1,6 @@
 آکورد آهنگ گرداب از احسان خواجه‌امیری
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gm1238/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1238/
 
 [بند 1]
 Cm  Fm  C#  Cm  C#  Fm  Cm
@@ -21,9 +21,11 @@ Fm  Bbm  Eb  Fm  C#  Cm
 [بند 2]
 Fm  C#  Eb  Cm  C#  Fm
 تو دورترین ساحل قلب من بی‌دل در غربت پارو زدن کشتی در گل
-C#  Eb  C#  Bbm  Cm
+Fm  C#  Eb  C#  Bbm  Cm
 از داغ بزرگی که نگاهت به دلم دوخت یک شهر به حال من دیوانه دلش سوخت (×۲)
 
 [↻ تکرار «از آن نفسی که»]
 ↻
 ↻ تکرار «از آن نفسی که...»
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1238/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,6 +1,6 @@
 آکورد آهنگ نگار از رضا بهرام
 گام: G#m
-https://pvwvuow.github.io/guitarking/song/gm1315/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1315/
 
 [بند 1]
 G#m  B  A
@@ -17,4 +17,7 @@ G#m  B  C#m  A  G#m  G#  B  C#m  A  G#m
 با تاب مژگونش دل شده حیرونش منو میکشه دلبر میرم به دیدارش با ناز اطوارش دلو میکنه پرپر
 
 [↻ تکرار «نگار دردت نبینم»]
+G#m
 نگار دردت نبینم …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1315/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

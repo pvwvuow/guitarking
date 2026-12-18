@@ -1,6 +1,6 @@
 آکورد آهنگ بعد تو از محسن یگانه
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/tg24/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg24/
 
 [بند 1]
 C#m  B  A  C#m  A  G#m
@@ -13,8 +13,10 @@ C#m  B  A  G#m  C#m
 میگم نمیدونست میگم نمیتونست خدا که میتونست چرا گذاشت بره
 
 [بند 2]
-B  A  B
+C#m  B  A  B
 دلیله دردامو بعد تو فهمیدم , بعد تو فهمیدم غمه عالم چیه
 C#m  B  A  B
 کسی نمیدونه کسی چه میدونه شبایه دلتنگی تو خیالم کیه
 چه زخمی جا مونده رو دله وامونده ...
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg24/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

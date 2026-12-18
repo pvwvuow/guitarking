@@ -1,6 +1,6 @@
 آکورد آهنگ برداشت رفت از محسن ابراهیم‌زاده
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/gm1127/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1127/
 
 [بند 1]
 C#m  B  A  C#m  B  A  G#m
@@ -15,9 +15,11 @@ B  G#m  A  G#m
 [همخوان]
 C#m  B  C#m  B  A
 (بد کردی به دلم چیزی نمونده توی دلم هرچی دیدم بعد خندیدم هی به روت نیاوردم که نگی وسواسه
-G#m
+A  G#m
 نپرسیدی از خودت دلم رو کی به جز تو حساسه) (×۲)
 
 [↻ تکرار «امشب یه غم تو دلمه»]
 ↻
 امشب یه غم تو دلمه …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1127/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

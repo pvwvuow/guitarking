@@ -1,6 +1,6 @@
 آکورد آهنگ فرصت از شادمهر عقیلی
 گام: Bbm
-https://pvwvuow.github.io/guitarking/song/tg210/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg210/
 
 [بند 1]
 Bbm  Ab  F#
@@ -13,9 +13,11 @@ Bbm  D#m  Bbm  Fm  F#  Fm  Bbm
 میخوام با تو یکی باشم میخوای واسه تو کی باشم میخوای واسه تو کی باشم
 
 [بند 2]
-D#m  Bbm  Fm  F#  Fm  Bbm
+Bbm  D#m  Bbm  Fm  F#  Fm  Bbm
 اگه تا اخر باشی میخوام تا اخرش باشم میخوام تا اخرش باشم
-F#  Ab  F#
+Bbm  F#  Ab  F#
 یا من یا هیشکسه دیگه تو قلبت چی بهت میگه همینه فرق موندن با نموندن
 Bbm  F#  Ab  F#
 نگا کن من کمم یا تو به من باشه فقط با تو تو میشی فرق موندن یا نموندن
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg210/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

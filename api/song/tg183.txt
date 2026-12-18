@@ -1,6 +1,6 @@
 آکورد آهنگ چکاوک از داریوش
 گام: D
-https://pvwvuow.github.io/guitarking/song/tg183/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg183/
 
 [بند 1]
 Em  D  Em  Am  D  Bm  Em
@@ -9,11 +9,11 @@ D  Em  D  Em  Am  D  Bm  Em
 چرا به من شک میکنی من که منم برای تو ... لبریزم از عشق تو و سرشارم از هوای تو
 Am  D  Bm  Em
 لبریزم از عشق تو و سرشارم از هوای تو
-Am  C  Am  D  Em
+Em  Am  C  Am  D  Em
 دست کدوم غزل بدم نبض دل عاشقمو ... پشت کدوم بهانه باز پنهون کنم هق هقمو
 
 [بند 2]
-Am  Gbm6  G  C  Am  Gbm6  B7  B
+Em  Am  Gbm6  G  C  Am  Gbm6  B7  B
 گریه نمیکنم نرو آه نمیکشم بشین ... حرف نمیزنم بمون بغض نمیکنم ببین
 Em  Am  C  Bm  Am  Bm  B7  Em
 — — — — — — — —
@@ -31,3 +31,5 @@ D  Am  D  Bm  Em
 نوازشم کنو ببین عشق میریزه از صدام ... صدام کنو ببین که باز غنچه میدن ترانه هام
 D  C  D  Bm  Em
 اگرچه من به چشم تو کمم ، قدیمیم ، کمم ... آتشفشان عشقمو دریای پر تلاطمم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg183/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

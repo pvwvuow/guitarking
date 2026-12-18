@@ -1,6 +1,6 @@
 آکورد آهنگ وای از عشق از حمید عسکری
 گام: A
-https://pvwvuow.github.io/guitarking/song/tg181/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg181/
 
 [بند 1]
 Bm  F#m  A  D  A  D
@@ -13,10 +13,12 @@ Bm  F#m  G  A  Em  A  G
 دو تا آدم که بی دلیل عاشق هم دیگه بشن... یه روز میاد که بی دلیل رو عشقشون خط بکشن
 
 [بند 2]
-F#m  Em  D  A  Bm
+G  F#m  Em  D  A  Bm
 آدم همیشه به چیزی که دوست داره نمیرسه... آخر بعضی قصه ها از اولش مشخصه
-F#m  G  A  Em  A  G
+Bm  F#m  G  A  Em  A  G
 رو نقط ضعف من همش غرور تو پا میزاره... بهم میریزم ولی خب چون تویی عیب نداره
-F#m  Em  D  A  Bm
+G  F#m  Em  D  A  Bm
 آدم همیشه به چیزی که دوست داره نمیرسه.... آخر بعضی قصه ها از اولش مشخصه
 (وای از عشق....
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg181/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

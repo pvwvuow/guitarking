@@ -1,6 +1,6 @@
 آکورد آهنگ دریا از پازل بند
 گام: G#m
-https://pvwvuow.github.io/guitarking/song/tg150/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg150/
 
 [بند 1]
 D#m  G#m  F#  Bb
@@ -23,7 +23,7 @@ B  Bbm
 دریا دریا اشک تویه ساحل نگاهم
 
 [بند 3]
-G#m
+Bbm  G#m
 بعد تو هنوز تو اشتباهم چیه نگاهم
 C  B
 ساحل ساحل موج میریزه توی گلوی بغضم
@@ -36,3 +36,5 @@ D#m  G#m  F#  Bb
 D#m  G#m  F#  Bb
 رفیق شدم دیگه با ساحل دلم برام دیگه نشد دل
 دم غروبه و..
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg150/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

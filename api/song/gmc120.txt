@@ -1,6 +1,6 @@
 آکورد آهنگ عاشقونه از پیام شیاری
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc120/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc120/
 
 [بند 1]
 Cm
@@ -19,11 +19,11 @@ Ab  G
 [همخوان]
 Cm  Ab  Fm  Bb
 دو تا دیوونه یکی مجنونه عاشقی سهم دوتامونه
-Ab  Bb  Cm
+Bb  Ab  Bb  Cm
 دو تا وابسته دو تا دلبسته عشقا از هم نمی‌شن خسته
-Ab  Fm  Bb
+Cm  Ab  Fm  Bb
 دو تا دیوونه لیلی و مجنونه عاشقی سهم دوتامونه
-Ab  Bb  Cm
+Bb  Ab  Bb  Cm
 دو تا وابسته یکی من دلبسته عشقا از هم نمی‌شن خسته
 
 [بند 2]
@@ -35,3 +35,5 @@ Bb  Ab
 وقتی نزدیکمی بدجور
 Bb  Cm
 ریتم قلبم بی‌ارادست
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc120/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

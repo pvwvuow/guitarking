@@ -21,7 +21,15 @@
  "url": "https://pvwvuow.github.io/guitarking/song/tg35/",
  "appUrl": "https://pvwvuow.github.io/guitarking/#/song/tg35",
  "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-alizadeh/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/tg35.svg",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/tg35?transpose=0&sheet=1",
+ "sheetImage": "https://guitarking-sheet.pvwvuow.workers.dev/sheet/tg35.png?transpose=0",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/tg35/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/tg35/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عشقم این روزا از محمد علیزاده: https://pvwvuow.github.io/guitarking/song/tg35/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
  "sections": [
   {
    "label": "بند 1",
@@ -102,11 +110,11 @@
      ]
     },
     {
-     "text": "شروعمت انتهای من بود",
+     "text": "شروعت انتهای من بود",
      "segments": [
       {
        "chord": "G#",
-       "text": "شروعمت"
+       "text": "شروعت"
       },
       {
        "chord": "F#",
@@ -141,15 +149,16 @@
      ]
     },
     {
-     "text": "باور کن عشقم — باور کن که باورم نمیشه تنهایی می‌بینمت هنوزم اینجایی باور کن",
+     "text": "باور کن عشقم باور کن که باورم نمیشه تنهایی می‌بینمت هنوزم اینجایی باور کن",
      "segments": [
       {
        "chord": "F#",
-       "text": "باور کن عشقم"
+       "text": "باور",
+       "oneBeat": true
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": "کن عشقم"
       },
       {
        "chord": "G#",
@@ -174,7 +183,7 @@
      ]
     },
     {
-     "text": "دلتنگی یعنی تو دلشوره یعنی تو تو بی من می‌میری من می‌میرم من بی توووووو",
+     "text": "دلتنگی یعنی تو دلشوره یعنی تو تو بی من می‌میری می‌میرم من بی توووووو",
      "segments": [
       {
        "chord": "Bbm",
@@ -194,7 +203,7 @@
       },
       {
        "chord": "D#m",
-       "text": "می‌میری من"
+       "text": "می‌میری"
       },
       {
        "chord": "G#",

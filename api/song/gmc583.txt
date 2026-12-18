@@ -1,6 +1,6 @@
 آکورد آهنگ آروم آروم از علیشمس و مهدی جهانی
 گام: Gm
-https://pvwvuow.github.io/guitarking/song/gmc583/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc583/
 
 [بند 1]
 Gm  F  Gm  F  Gm
@@ -13,7 +13,7 @@ Gm  F  Eb  Gm  F  Eb  Dm  Gm
 آروم آروم اومد بارون شدیم عاشق زدیم بیرون ... اومد نم نم نشست شبنم رو موهامون رو موهامون
 
 [بند 2]
-F  Gm  F  Gm
+Gm  F  Gm  F  Gm
 اشک من مثل بارون بر احساسه اشک من ... دستای تو رو می‌شناسه آرومم
 F  Eb  Gm  F  Dm
 انگار اون بالا رو ابرا دیوونه تو رو دیوونه وار می خواد
@@ -21,3 +21,5 @@ F  Eb  Gm  F  Dm
 [↻ تکرار «آروم آروم اومد بارون»]
 ↻
 آروم آروم اومد بارون …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc583/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

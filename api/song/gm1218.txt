@@ -1,6 +1,6 @@
 آکورد آهنگ دوریت عادت میشه از مهدی جهانی
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/gm1218/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1218/
 
 [بند 1]
 Bm  Em  A  G
@@ -13,7 +13,7 @@ Bm  A  G  F#
 [همخوان]
 Bm  A  G
 دوریت عادت میشه برو واقعا دیگه ... برو تا فراموش کنیم همو با هم دیگه
-F#m
+G  F#m
 دوریت عادت میشه برو واقعا دیگه (×۲)
 
 [بند 2]
@@ -29,3 +29,5 @@ F#
 [↻ تکرار «دوریت عادت میشه»]
 ↻
 دوریت عادت میشه …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1218/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

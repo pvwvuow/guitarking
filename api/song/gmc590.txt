@@ -1,6 +1,6 @@
 آکورد آهنگ خواب جدایی از یوسف زمانی
 گام: Dm
-https://pvwvuow.github.io/guitarking/song/gmc590/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc590/
 
 [بند 1]
 Dm  Am  Bb  Am
@@ -19,7 +19,7 @@ Gm  Am  Dm
 من دوسش داشتم، اینو میدونست من، دوسش داشتم
 
 [بند 2]
-Am  Bb
+Dm  Am  Bb
 خیلی گذشت، حس میکردم میشه فراموشی بگیرم، فکر نمیکردم که میمیرم
 Am  Gm  Bb  Am
 از زمونه خیلی دلگیرم، هرچی وابسته‌تر از هر روز، ترسیدم ولی بهش افسوس...
@@ -27,3 +27,5 @@ Am  Gm  Bb  Am
 [↻ تکرار «من یه شب»]
 ↻
 من یه شب …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc590/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

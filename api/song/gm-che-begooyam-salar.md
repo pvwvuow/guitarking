@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Gm، Bb، Fm، Ab، Eb
 - صفحه: https://pvwvuow.github.io/guitarking/song/gm-che-begooyam-salar/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gm-che-begooyam-salar.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-che-begooyam-salar?transpose=0&sheet=1
 
 ```
 [برگه]
@@ -11,11 +11,11 @@ Cm  Gm  Bb  Fm
 چه بگویم ، نگفته هم پیداست غم این دل مگر یکی و دوتاست
 Ab  Gm  Eb  Fm  Cm
 به هم ریخته است گیسوی به هم ریخته است مدت هاست —
-Gm  Bb  Fm
+Cm  Gm  Bb  Fm
 چه بگویم نگفته هم پیداست غم این دل مگر یکی و دوتاست
 Ab  Gm  Eb  Fm  Cm
 به هم ریخته است گیسوی به هم ریخته است مدت هاست —
-Gm  Bb  Fm
+Cm  Gm  Bb  Fm
 یا برگرد ، یا آن دل را برگردان یا بنشین یا این آتش را بنشان
 Ab  Gm  Fm  Cm  Gm
 آه ای جان ، آخر تا کی سرگردان ای زیبا ای رویا —

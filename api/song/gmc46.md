@@ -3,13 +3,13 @@
 - گام: Bbm
 - آکوردها: Bbm، C#، D#m، B، F#m، G#m، F#
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc46/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc46.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc46?transpose=0&sheet=1
 
 ```
 [بند ۱]
 Bbm  C#  Bbm  C#  Bbm  C#  Bbm  C#  Bbm
 چنان مردم از بعد دل کندنت که روح من از خیر این تن گذشت گلایه ندارم نرو گوش کن تو باید بدانی چه بر من گذشت
-C#  Bbm  C#  Bbm  C#  Bbm  C#  Bbm
+Bbm  C#  Bbm  C#  Bbm  C#  Bbm  C#  Bbm
 تو باید بدانی چه بر من گذشت زمانی که دیدم کجا میروی تقاصت همین است عزیز دلم که بنشینی از کشتنم بشنوی
 
 [همخوان]

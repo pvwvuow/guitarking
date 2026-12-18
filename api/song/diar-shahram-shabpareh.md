@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، F#، Em، D
 - صفحه: https://pvwvuow.github.io/guitarking/song/diar-shahram-shabpareh/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/diar-shahram-shabpareh.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/diar-shahram-shabpareh?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -11,7 +11,7 @@ Bm  F#
 من به چشم خویشتن دیدم  نگارم می‌رود
 Em  Bm
 سرخی رخسارم از دنبال  یارم می‌رود
-F#
+Bm  F#
 من گرفتارم به طوفان در  دل دریای عشق
 Em  Bm
 یار من با کشتی نوح از کنارم می‌رود
@@ -27,17 +27,17 @@ Bm  F#
 آخه من به کی بگم از این قلب شکسته‌م
 Em  Bm
 چی بخونم دیگه من با  این صدای خسته‌م
-F#
+Bm  F#
 دل من پر می‌کشه به  اون دیار و شهرم
 Em  Bm
 چه کنم عاشقم و  عهدمو اونجا بسته‌م
 
 [بند ۳]
-F#
+Bm  F#
 ای رفیق با چشم خود  مردن دیدن مشکل است
 Em  Bm
 از برای مرغ پربسته  پریدن مشکل است
-F#
+Bm  F#
 لب من می‌خنده، افسوس  پر از رنجه دلم
 Em  Bm
 به خدا برای تهرون قشنگ  تنگه دلم

@@ -1,6 +1,6 @@
 آکورد آهنگ نابرده رنج از احسان خواجه‌امیری
 گام: Fm
-https://pvwvuow.github.io/guitarking/song/nabordeh-ranj-ehsan-khajeh-amiri/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/nabordeh-ranj-ehsan-khajeh-amiri/
 
 [بند ۱]
 Fm  Cm
@@ -9,7 +9,7 @@ Eb  Db
 کنار تو درگیر  آرامشم
 F  Cm
 همین از تمام  جهان کافیه
-Db  Eb
+Cm  Db  Eb
 همین که کنارت  نفس  می‌کشم
 Fm
 برام هیچ حسی  شبیه تو نیست
@@ -17,7 +17,7 @@ Eb  Db
 تو پایان هر  جستجوی منی
 Fm  Cm
 تماشای تو  عین آرامشه
-Db  Eb
+Cm  Db  Eb
 تو زیباترین  آرزوی  منی
 
 [همخوان (بین بندها تکرار می‌شود)]
@@ -31,6 +31,7 @@ Cm  Bbm
 همین که فکرمی  برای من بسه
 
 [بند ۲]
+Bbm
 از این عادت  با تو بودن هنوز
 Fm
 ببین لحظه‌لحظه‌م کنارت خوشه
@@ -38,6 +39,7 @@ Eb  Bbm
 همین عادت با  تو بودن یه روز
 Fm  Cm
 اگه بی‌تو باشم  منو می‌کشه
+Cm
 یه وقتایی انقدر حالم بده
 Bbm
 که می‌پرسم از  هر کسی حالتو
@@ -45,3 +47,5 @@ Eb
 یه روزایی حس  می‌کنم پشت من
 Cm  Db  Eb
 همه‌ی شهر می‌گرده  دنبال  تو
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/nabordeh-ranj-ehsan-khajeh-amiri/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

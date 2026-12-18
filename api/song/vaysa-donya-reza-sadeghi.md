@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، B، A، F#m
 - صفحه: https://pvwvuow.github.io/guitarking/song/vaysa-donya-reza-sadeghi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/vaysa-donya-reza-sadeghi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/vaysa-donya-reza-sadeghi?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -37,6 +37,7 @@ A  C#m
 وایسا دنیا، وایسا دنیا،  من می‌خوام پیاده شم
 
 [بند ۲]
+C#m
 همه حرف خوب  می‌زنن اما کی  خوبه این وسط
 B  A
 بد و خوبش  به شما، ما که رسیدیم ته خط

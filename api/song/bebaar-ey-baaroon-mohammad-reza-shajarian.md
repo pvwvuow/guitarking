@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Gm، A
 - صفحه: https://pvwvuow.github.io/guitarking/song/bebaar-ey-baaroon-mohammad-reza-shajarian/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/bebaar-ey-baaroon-mohammad-reza-shajarian.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/bebaar-ey-baaroon-mohammad-reza-shajarian?transpose=0&sheet=1
 
 ```
 [همخوان (تکرار می‌شود)]
@@ -17,13 +17,13 @@ Dm  A  Dm
 بهر لیلی چو مجنون  ببار، ای بارون
 
 [بند ۱]
-Gm
+Dm  Gm
 دلا خون شو،  خون ببار
 Dm  A
 بر کوه و دشت و  هامون ببار
 Gm  Dm
 به سرخی لب‌های  سرخ یار
-A
+Dm  A
 به یاد عاشقای این  دیار
 Gm  Dm  A
 به کام عاشقای  بی‌مزار، ای بارون
@@ -35,6 +35,6 @@ Dm  A
 با دلم به هوای  زلف یار
 Gm  Dm
 داد و بیداد از این  روزگار
-A  Dm
+Dm  A  Dm
 ماهو دادن به شب‌های  تار، ای بارون
 ```

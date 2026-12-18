@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: A، Dm، Bb، Gm، D، C
 - صفحه: https://pvwvuow.github.io/guitarking/song/ghesse-ye-eshgh-ebi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/ghesse-ye-eshgh-ebi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/ghesse-ye-eshgh-ebi?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -13,7 +13,7 @@ A  Dm
 به تو می‌خوام  مهتاب نرسه
 A
 بریم اونجا، اونجا که دیگه
-Dm
+A  Dm
 به تو دست  آفتاب نرسه
 A  Dm
 عاشقت بودن  عشق منه
@@ -27,9 +27,9 @@ A  Dm
 [همخوان]
 A  Bb  Dm
 قصه‌ی عشقت  باز تو  صدامه
-A
+Dm  A
 یه شب مستی  باز سر رامه
-Bb
+A  Bb
 یه نفس بیشتر  فاصله‌مون نیست
 Dm  A
 چه تب و تابی  باز تو شبامه

@@ -1,6 +1,6 @@
 آکورد آهنگ شال سه رنگ از رستاک
 گام: Am
-https://pvwvuow.github.io/guitarking/song/gmc570/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc570/
 
 [بند 1]
 Am  E  Dm  Am
@@ -15,7 +15,7 @@ A7  Dm  F  E
 [همخوان]
 Am  F  E  Am
 هوات هوایی میکنه خاکت مثه خون میکشه... عشق که کار پسرات به دشت مجنون و میکشه
-F  E  Am
+Am  F  E  Am
 ایران خانم مادر من شال ۳ رنگت گفتم... اسمت میاد دلم میخواد به سیم آخر بزنم
 
 [بند 2]
@@ -27,3 +27,5 @@ A7  Dm  F  E
 [↻ تکرار همخوان (×۲)]
 ↻
 هوات هوایی میکنه خاکت …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc570/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

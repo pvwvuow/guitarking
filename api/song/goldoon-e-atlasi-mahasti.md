@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، Em، Am، D، C
 - صفحه: https://pvwvuow.github.io/guitarking/song/goldoon-e-atlasi-mahasti/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/goldoon-e-atlasi-mahasti.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/goldoon-e-atlasi-mahasti?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -17,6 +17,7 @@ Bm
 سخته برای هر دومون می‌دونم
 
 [بند ۲]
+Bm
 فکر نکنی دوری و اینجا نیستی
 D  Bm
 قلب من اونجاست  تو تنها نیستی
@@ -26,6 +27,7 @@ C  Bm
 می‌شنوه حرفو ولی  بی‌جوابه
 
 [بند ۳]
+Bm
 رفتن من شاید یه امتحانه
 D  Bm
 واسه شناخت تو  تو این زمونه

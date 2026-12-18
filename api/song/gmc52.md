@@ -3,13 +3,13 @@
 - گام: Dm
 - آکوردها: Dm، Bb، Gm، A، Am، C، D، ↻
 - صفحه: https://pvwvuow.github.io/guitarking/song/gmc52/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc52.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc52?transpose=0&sheet=1
 
 ```
 [همخوان]
 Dm  Bb  Gm  A  Dm
 رفتم از قلب تو انگار فکرتم هر شبو هر جا میره این دل واست هر بار تو مرا دیوانه کردی
-Bb  Am  C  D  Gm  Dm
+Dm  Bb  Am  C  D  Gm  Dm
 کاشکی نداشتم تو رو از اولشم نبودی تو کاشکی که پیدات نمیشد بد دلمو شکوندی تو نموندی تو
 
 [↻ تکرار «رفتم از قلب تو»]
@@ -19,7 +19,7 @@ Bb  Am  C  D  Gm  Dm
 [بند]
 Dm  Bb  Gm  A  Dm
 ماهی برکه برقص کام دنیام شده تلخ بیخیاله هر چی غصه ست دل به دریا بزن
-Bb  Gm  A  Dm
+Dm  Bb  Gm  A  Dm
 اون همه خاطره رو میبرم غرق کنم به چه درد میخوره دریا با کی خلوت کنم
 
 [↻ تکرار «کاشکی نداشتم»]

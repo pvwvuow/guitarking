@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، A، Gm، Bb، C، Am
 - صفحه: https://pvwvuow.github.io/guitarking/song/khial-e-khosh-alireza-ghorbani/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/khial-e-khosh-alireza-ghorbani.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/khial-e-khosh-alireza-ghorbani?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -15,11 +15,11 @@ Dm  A
 تو همسفر  نیمه‌راه منی
 Gm  Bb  Dm
 چگونه هنوز از  تو می‌گویم
-A
+Dm  A
 پناه منی،  تکیه‌گاه منی
 Gm  C  Dm
 که زمزمه‌ات  مانده در  گوشم
-A
+Dm  A
 گناه منی،  بی‌گناه منی
 Gm  Bb  A
 که بار غمت  مانده بر  دوشم
@@ -35,19 +35,19 @@ Bb  A  Dm
 همیشه تویی  آخرین  راهم
 
 [بند ۲]
-A
+Dm  A
 صدای توام،  پا به پای توام
 Gm  Am  Dm
 تو می‌بری‌ام رو  به خاموشی
-A
+Dm  A
 غریبه‌ترین  آشنای توام
 Gm  Am  Dm
 که می‌شکندم  این  فراموشی
-A
+Dm  A
 تمام منی،  ناتمام منی
 Gm  C  Dm
 چه بغض بدی در  گلو دارم
-A
+Dm  A
 بیا و بگو  فکر حال منی
 Gm  Bb  A
 ببین که هنوز  آرزو  دارم

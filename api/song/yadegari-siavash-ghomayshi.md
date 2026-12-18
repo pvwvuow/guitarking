@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، Em، A، F#، G
 - صفحه: https://pvwvuow.github.io/guitarking/song/yadegari-siavash-ghomayshi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/yadegari-siavash-ghomayshi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/yadegari-siavash-ghomayshi?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -29,10 +29,10 @@ G  F#
 [بند ۲]
 A  Bm
 چشمای مونده به راه و  شب تنهایی و ماه و
-G
+Bm  G
 یه دل بی‌سرپناه و  من و خونه
 A  Bm
 ساعتای غرق خواب و  این منه بی‌تو خراب و
-G
+Bm  G
 یادت هرگز نمی‌مونه،  نمی‌مونه
 ```

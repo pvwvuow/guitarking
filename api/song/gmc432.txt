@@ -1,6 +1,6 @@
 آکورد آهنگ بگو ای یار بگو از ابی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc432/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc432/
 
 [همخوان]
 Cm  Bb  Cm  Bb  Cm  Bb  Ab  Bb  Cm
@@ -11,7 +11,7 @@ Bb  Fm  Bb  Ab  Bb  Cm
 بگو از خونه بگو، از گل پونه بگو ... از شب شب‌زده‌ها که نمی‌مونه بگو
 Bb  Fm  Bb  Ab  Bb  Cm
 بگو از محبوبه‌ها، نسترن‌های بنفش ... سفره‌های بی‌ریا، روی سبزه‌زار فرش
-Bb  Cm  Bb  Cm
+Cm  Bb  Cm  Bb  Cm
 بگو ای یار بگو، که دلم تنگ شده ... رو زمین جا ندارم، آسمون سنگ شده
 Fm  Bb  Cm  Bb  Ab  Cm
 بگو از شب کوچه‌ها پرسه‌های بی‌هدف ... کوچه‌باغ انتظار بوی بارون و علف
@@ -21,3 +21,5 @@ Fm  Bb  Cm  Bb  Ab  Cm
 [↻ تکرار «بگو از خونه بگو»]
 ↻
 بگو از خونه بگو …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc432/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

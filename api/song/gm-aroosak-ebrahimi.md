@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، G#m، B، Bbm، C#، 
 - صفحه: https://pvwvuow.github.io/guitarking/song/gm-aroosak-ebrahimi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gm-aroosak-ebrahimi.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-aroosak-ebrahimi?transpose=0&sheet=1
 
 ```
 [برگه]
@@ -13,11 +13,11 @@ D#m  G#m
 شب شد و گیج و خستم در خونتون نشستم ... سوگولی نگاه کن من به ساز تو برقصم
 D#m  B  G#m  D#m
 نگو دیره نه نگو دیره دل من آروم نمیگیره ... آخه بگو توی دل من کی میتونه جتو بگیره
-B  Bbm  G#m  C#  Bbm  G#m  D#m
+D#m  B  Bbm  G#m  C#  Bbm  G#m  D#m
 تو چشمات یه عشقه میباره چیکه چیکه ... بغل کن تو دستات بشم من تیکه تیکه —
-B  Bbm  G#m  C#  Bbm  G#m  D#m
+D#m  B  Bbm  G#m  C#  Bbm  G#m  D#m
 تو چشمات یه عشقه میباره چیکه چیکه ... بغل کن تو دستات بشم من تیکه تیکه —
-G#m  C#  D#m
+D#m  G#m  C#  D#m
 آهای عروسک جون واسه منه سرگردون ... ناز نکن شب من و توئه خوبه حال دوتامون (2)
 تو چشمات یه عشقه
 ```

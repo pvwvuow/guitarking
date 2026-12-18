@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، F، B، D، C
 - صفحه: https://pvwvuow.github.io/guitarking/song/golab-shahram-shabpareh/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/golab-shahram-shabpareh.png
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/golab-shahram-shabpareh?transpose=0&sheet=1
 
 ```
 [بند ۱]
@@ -59,6 +59,7 @@ Em
 نذار آبروم بریزه
 
 [بند ۳]
+Em
 عکستو رو طاقچه می‌ذارم
 Am
 از تو چشم برنمی‌دارم

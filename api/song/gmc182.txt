@@ -1,6 +1,6 @@
 آکورد آهنگ ناردون از مازیار فلاحی
 گام: Bbm
-https://pvwvuow.github.io/guitarking/song/gmc182/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc182/
 
 [بند 1]
 Bbm  Ebm-Fm  Bbm  Ebm-Fm
@@ -17,7 +17,7 @@ Bbm-Ab-Bbm  Gb-Ab  Ab  Fm  Bbm
 این قصه‌ی تکراری / این دوری اجباری / منو دیوونه کرد
 
 [بند 2]
-Ebm-Fm  Bbm  Ebm-Fm
+Bbm  Ebm-Fm  Bbm  Ebm-Fm
 هنوز عاشقم و دلهره‌ی چشماتو دارم / هنوز دیوونم و عکستو رو چشام میذارم
 Ebm  Fm  Bbm  Db  Ab  Gb  Ab
 هنوز عطر فضای خونه‌مون بارون و عوده / هنوز خاطره‌ها پاییز و برگ و عطر دوده
@@ -27,3 +27,5 @@ Bbm  Ab  Gb  Ab  Gb  Db-Gb-Ab
 قرار بود که برام یه آسمون هدیه بیاری / نه اینکه بری و هزار دفعه تنهام بذاری
 Bbm  Ab  Gb  Ab  Gb  Db-Gb-Ab
 میدونستی بری میمیرم و دیوونه میشم / با کل غصه‌های آسمون همخونه میشم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc182/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

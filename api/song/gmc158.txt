@@ -1,6 +1,6 @@
 آکورد آهنگ مادر من از خسرو شکیبایی
 گام: Am
-https://pvwvuow.github.io/guitarking/song/gmc158/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc158/
 
 [همخوان]
 Am  G  Dm
@@ -11,7 +11,7 @@ Dm  Am  G  Am
 بی عذر و بی‌بهونه قصه برام می‌خونه
 
 [بند 1]
-G  Am  G
+Am  G  Am  G
 مادر مهربونم قدر تو رو می‌دونم
 Dm  Am  Dm  Am
 تو با منی همیشه من برگم و تو ریشه
@@ -19,3 +19,5 @@ Dm  Am  Dm  Am
 [↻ تکرار «مادر من»]
 ↻
 مادر من مادر من تو یاری و یاور من …
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc158/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

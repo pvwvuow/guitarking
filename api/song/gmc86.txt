@@ -1,6 +1,6 @@
 آکورد آهنگ رسم مجنونی از فرهان صادقی
 گام: Cm
-https://pvwvuow.github.io/guitarking/song/gmc86/
+منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc86/
 
 [بند 1]
 Cm  Bb
@@ -15,7 +15,9 @@ Cm  Gm  Bb  Fm
 اگه دعوتم کردی به شهر عشق ... اجابت کن این دل پریشونیو
 Ab  Fm  Bb  Cm
 حواسم تو این روزا پرت توئه ... تو یادم بده رسم مجنونیو
-Gm  Bb  Fm
+Cm  Gm  Bb  Fm
 شکستم تو این لحظه ها تو خودم من از من به سمت تو راهی شدم
 Ab  Fm  Bb  Cm
 شاید سخته جبرانش اما ببخش اگه بنده ی رو سیاهی شدم
+
+— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc86/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
