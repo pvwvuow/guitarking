@@ -153,7 +153,8 @@
      "segments": [
       {
        "chord": "Am",
-       "text": "دوباره ماه و..."
+       "text": "دوباره ماه و...",
+       "carry": true
       }
      ]
     }

@@ -44,7 +44,8 @@
      "segments": [
       {
        "chord": "C",
-       "text": "ای جان دستی بزنو گردش"
+       "text": "ای جان دستی بزنو گردش",
+       "carry": true
       },
       {
        "chord": "Bb",

@@ -240,7 +240,8 @@
      "segments": [
       {
        "chord": "Bm",
-       "text": "(وای از عشق...."
+       "text": "(وای از عشق....",
+       "carry": true
       }
      ]
     }
