@@ -42,7 +42,8 @@
       },
       {
        "chord": "Dm",
-       "text": "مال تو"
+       "text": "مال تو",
+       "carry": true
       }
      ]
     },
@@ -134,7 +135,8 @@
       },
       {
        "chord": "Gm",
-       "text": "آهن و"
+       "text": "آهن و",
+       "carry": true
       },
       {
        "chord": "Dm",
@@ -278,7 +280,8 @@
       },
       {
        "chord": "Gm",
-       "text": "که هست،"
+       "text": "که هست،",
+       "carry": true
       },
       {
        "chord": "Dm",
@@ -286,7 +289,8 @@
       },
       {
        "chord": "Dm",
-       "text": "داد می‌زنم"
+       "text": "داد می‌زنم",
+       "carry": true
       }
      ]
     },
@@ -307,7 +311,8 @@
       },
       {
        "chord": "Dm",
-       "text": "مال من"
+       "text": "مال من",
+       "carry": true
       }
      ]
     },

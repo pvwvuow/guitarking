@@ -61,7 +61,8 @@
       },
       {
        "chord": "Gm",
-       "text": "بهت گفتم به"
+       "text": "بهت گفتم به",
+       "carry": true
       },
       {
        "chord": "F",
@@ -78,7 +79,8 @@
       },
       {
        "chord": "Bb",
-       "text": "که از"
+       "text": "که از",
+       "carry": true
       },
       {
        "chord": "C",
@@ -117,7 +119,8 @@
       },
       {
        "chord": "Am",
-       "text": "بهت دارم"
+       "text": "بهت دارم",
+       "carry": true
       },
       {
        "chord": "Gm",

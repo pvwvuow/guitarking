@@ -138,7 +138,8 @@
       },
       {
        "chord": "G",
-       "text": "جا باشی"
+       "text": "جا باشی",
+       "carry": true
       }
      ]
     },
@@ -151,7 +152,8 @@
       },
       {
        "chord": "Em",
-       "text": "جدا شی"
+       "text": "جدا شی",
+       "carry": true
       }
      ]
     },
@@ -302,7 +304,8 @@
       },
       {
        "chord": "D",
-       "text": "تو حسم"
+       "text": "تو حسم",
+       "carry": true
       },
       {
        "chord": "G",

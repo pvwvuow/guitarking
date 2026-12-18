@@ -85,7 +85,8 @@
       },
       {
        "chord": "Em",
-       "text": "باهات یه"
+       "text": "باهات یه",
+       "carry": true
       },
       {
        "chord": "F",

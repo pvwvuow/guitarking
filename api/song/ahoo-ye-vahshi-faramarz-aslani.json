@@ -34,7 +34,8 @@
       },
       {
        "chord": "Em",
-       "text": "وحشی،"
+       "text": "وحشی،",
+       "carry": true
       },
       {
        "chord": "Am",
@@ -68,7 +69,8 @@
       },
       {
        "chord": "Em",
-       "text": "سرگردان، دو"
+       "text": "سرگردان، دو",
+       "carry": true
       },
       {
        "chord": "Am",
@@ -102,7 +104,8 @@
       },
       {
        "chord": "Em",
-       "text": "یکدیگر"
+       "text": "یکدیگر",
+       "carry": true
       },
       {
        "chord": "Am",
@@ -141,7 +144,8 @@
       },
       {
        "chord": "Em",
-       "text": "این دشت"
+       "text": "این دشت",
+       "carry": true
       },
       {
        "chord": "Am",
@@ -175,7 +179,8 @@
       },
       {
        "chord": "Em",
-       "text": "بگویید ای"
+       "text": "بگویید ای",
+       "carry": true
       },
       {
        "chord": "Am",

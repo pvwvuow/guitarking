@@ -35,7 +35,8 @@
       },
       {
        "chord": "D#m",
-       "text": "ای دل"
+       "text": "ای دل",
+       "carry": true
       }
      ]
     },

@@ -117,7 +117,8 @@
       },
       {
        "chord": "G",
-       "text": "حالا یار که"
+       "text": "حالا یار که",
+       "carry": true
       },
       {
        "chord": "C",
@@ -151,7 +152,8 @@
       },
       {
        "chord": "G",
-       "text": "دلم طاقت"
+       "text": "دلم طاقت",
+       "carry": true
       },
       {
        "chord": "Am",

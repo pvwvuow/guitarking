@@ -62,7 +62,8 @@
       },
       {
        "chord": "G#m",
-       "text": "بردی"
+       "text": "بردی",
+       "carry": true
       },
       {
        "chord": "C#m",
@@ -70,11 +71,13 @@
       },
       {
        "chord": "C#m",
-       "text": "خاطره"
+       "text": "خاطره",
+       "carry": true
       },
       {
        "chord": "B",
-       "text": "جا"
+       "text": "جا",
+       "oneBeat": true
       },
       {
        "chord": "A",
@@ -87,7 +90,8 @@
      "segments": [
       {
        "chord": "A",
-       "text": "رو تموم"
+       "text": "رو تموم",
+       "carry": true
       },
       {
        "chord": "C#m",
@@ -103,7 +107,8 @@
       },
       {
        "chord": "A",
-       "text": "گذاشتی"
+       "text": "گذاشتی",
+       "carry": true
       }
      ]
     },
@@ -120,7 +125,8 @@
       },
       {
        "chord": "E",
-       "text": "عشق توئه"
+       "text": "عشق توئه",
+       "carry": true
       },
       {
        "chord": "C#m",
@@ -128,7 +134,8 @@
       },
       {
        "chord": "B",
-       "text": "خواهی"
+       "text": "خواهی",
+       "oneBeat": true
       },
       {
        "chord": "A",
@@ -141,7 +148,8 @@
      "segments": [
       {
        "chord": "A",
-       "text": "وقتی ساکتو"
+       "text": "وقتی ساکتو",
+       "carry": true
       },
       {
        "chord": "C#m",
@@ -171,7 +179,8 @@
      "segments": [
       {
        "chord": "G#m",
-       "text": "غم دوری"
+       "text": "غم دوری",
+       "carry": true
       },
       {
        "chord": "C#m",
@@ -179,7 +188,8 @@
       },
       {
        "chord": "C#m",
-       "text": "من حتی"
+       "text": "من حتی",
+       "carry": true
       },
       {
        "chord": "G#m",
@@ -187,7 +197,8 @@
       },
       {
        "chord": "E",
-       "text": "نمیره"
+       "text": "نمیره",
+       "oneBeat": true
       }
      ]
     },
@@ -204,7 +215,8 @@
       },
       {
        "chord": "C#m",
-       "text": "باشی"
+       "text": "باشی",
+       "oneBeat": true
       },
       {
        "chord": "B",
@@ -229,7 +241,8 @@
      "segments": [
       {
        "chord": "F#m",
-       "text": "ساده دل"
+       "text": "ساده دل",
+       "carry": true
       },
       {
        "chord": "B",
@@ -237,7 +250,8 @@
       },
       {
        "chord": "C#m",
-       "text": "عشق"
+       "text": "عشق",
+       "oneBeat": true
       },
       {
        "chord": "B",
@@ -313,7 +327,8 @@
       },
       {
        "chord": "A",
-       "text": "عکسی که جا"
+       "text": "عکسی که جا",
+       "oneBeat": true
       },
       {
        "chord": "C#m",
@@ -338,7 +353,8 @@
      "segments": [
       {
        "chord": "G#m",
-       "text": "یقه‌مو"
+       "text": "یقه‌مو",
+       "carry": true
       },
       {
        "chord": "E",
@@ -354,11 +370,13 @@
       },
       {
        "chord": "G#m",
-       "text": "خاطره"
+       "text": "خاطره",
+       "oneBeat": true
       },
       {
        "chord": "A",
-       "text": "که"
+       "text": "که",
+       "oneBeat": true
       },
       {
        "chord": "F#m",
@@ -371,7 +389,8 @@
      "segments": [
       {
        "chord": "F#m",
-       "text": "هنوز آروم‌ترین"
+       "text": "هنوز آروم‌ترین",
+       "carry": true
       },
       {
        "chord": "A",
@@ -404,7 +423,8 @@
      "segments": [
       {
        "chord": "G#m",
-       "text": "مقصد"
+       "text": "مقصد",
+       "carry": true
       },
       {
        "chord": "E",
@@ -464,7 +484,8 @@
       },
       {
        "chord": "C#m",
-       "text": "من حتی"
+       "text": "من حتی",
+       "carry": true
       },
       {
        "chord": "G#m",
@@ -472,7 +493,8 @@
       },
       {
        "chord": "G#m",
-       "text": "نمیره"
+       "text": "نمیره",
+       "carry": true
       }
      ]
     },
@@ -489,7 +511,8 @@
       },
       {
        "chord": "C#m",
-       "text": "باشی"
+       "text": "باشی",
+       "oneBeat": true
       },
       {
        "chord": "B",
@@ -514,7 +537,8 @@
      "segments": [
       {
        "chord": "F#m",
-       "text": "ساده دل"
+       "text": "ساده دل",
+       "carry": true
       },
       {
        "chord": "B",

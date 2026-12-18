@@ -76,7 +76,8 @@
      "segments": [
       {
        "chord": "Em",
-       "text": "از"
+       "text": "از",
+       "carry": true
       },
       {
        "chord": "Em",
@@ -88,7 +89,8 @@
       },
       {
        "chord": "F",
-       "text": "پل میزنم از تو به"
+       "text": "پل میزنم از تو به",
+       "carry": true
       },
       {
        "chord": "G",
@@ -138,7 +140,8 @@
       },
       {
        "chord": "F",
-       "text": "عشقی که تو نباشی"
+       "text": "عشقی که تو نباشی",
+       "carry": true
       },
       {
        "chord": "G",
@@ -155,7 +158,8 @@
       },
       {
        "chord": "G",
-       "text": "گل"
+       "text": "گل",
+       "carry": true
       },
       {
        "chord": "F",
@@ -192,7 +196,8 @@
       },
       {
        "chord": "F",
-       "text": "با"
+       "text": "با",
+       "carry": true
       },
       {
        "chord": "Dm",
@@ -243,7 +248,8 @@
       },
       {
        "chord": "F",
-       "text": "با"
+       "text": "با",
+       "carry": true
       },
       {
        "chord": "Dm",
@@ -340,7 +346,8 @@
       },
       {
        "chord": "F",
-       "text": "من آخر بازی رو"
+       "text": "من آخر بازی رو",
+       "carry": true
       },
       {
        "chord": "G",
@@ -498,7 +505,8 @@
       },
       {
        "chord": "F",
-       "text": "من آخر بازی رو"
+       "text": "من آخر بازی رو",
+       "carry": true
       },
       {
        "chord": "G",

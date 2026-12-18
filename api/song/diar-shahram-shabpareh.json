@@ -73,7 +73,8 @@
       },
       {
        "chord": "Em",
-       "text": "نوح از"
+       "text": "نوح از",
+       "carry": true
       },
       {
        "chord": "Bm",
@@ -126,7 +127,8 @@
       },
       {
        "chord": "Bm",
-       "text": "بگم از"
+       "text": "بگم از",
+       "carry": true
       },
       {
        "chord": "F#",

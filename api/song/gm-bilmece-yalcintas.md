@@ -21,7 +21,6 @@ A  G
 Yüzümden oldu ayrılık
 Em  A  G  F#m
 Bağışla kalbi tertemiz saflık —
-F#m
 Ben Ağlarım Seninle Ağlarım
 Bm  G  Bm
 Yazarız derdi tüm şehirlere Cennet Yanım

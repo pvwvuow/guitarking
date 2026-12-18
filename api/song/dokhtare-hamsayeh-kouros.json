@@ -35,7 +35,8 @@
       },
       {
        "chord": "Ebm",
-       "text": "شبای تابستون"
+       "text": "شبای تابستون",
+       "carry": true
       },
       {
        "chord": "Abm",

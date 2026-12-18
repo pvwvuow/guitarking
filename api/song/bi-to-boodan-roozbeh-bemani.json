@@ -35,7 +35,8 @@
       },
       {
        "chord": "Cm",
-       "text": "می‌بارم"
+       "text": "می‌بارم",
+       "carry": true
       }
      ]
     },
@@ -61,7 +62,8 @@
       },
       {
        "chord": "Fm",
-       "text": "می‌فهمه"
+       "text": "می‌فهمه",
+       "carry": true
       }
      ]
     },
@@ -87,7 +89,8 @@
       },
       {
        "chord": "Ab",
-       "text": "کم نشو از"
+       "text": "کم نشو از",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -117,7 +120,8 @@
       },
       {
        "chord": "Ab",
-       "text": "شد تازه قلبمو"
+       "text": "شد تازه قلبمو",
+       "carry": true
       },
       {
        "chord": "Fm",

@@ -118,7 +118,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "جان منی، تا"
+       "text": "جان منی، تا",
+       "carry": true
       },
       {
        "chord": "F#",

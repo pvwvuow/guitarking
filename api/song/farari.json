@@ -70,7 +70,8 @@
       },
       {
        "chord": "Fm",
-       "text": "نیست"
+       "text": "نیست",
+       "carry": true
       }
      ]
     },
@@ -83,7 +84,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "رفت"
+       "text": "رفت",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -113,7 +115,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "شه"
+       "text": "شه",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -135,11 +138,13 @@
      "segments": [
       {
        "chord": "Bbm",
-       "text": "از تو سرم"
+       "text": "از تو سرم",
+       "carry": true
       },
       {
        "chord": "Bbm",
-       "text": "فکرت نمیره"
+       "text": "فکرت نمیره",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -147,7 +152,8 @@
       },
       {
        "chord": "Fm",
-       "text": "سرم"
+       "text": "سرم",
+       "carry": true
       },
       {
        "chord": "Bbm",
@@ -155,7 +161,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "رفتم چون"
+       "text": "رفتم چون",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -172,7 +179,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "فکرت نمیره"
+       "text": "فکرت نمیره",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -180,7 +188,8 @@
       },
       {
        "chord": "Fm",
-       "text": "سرم"
+       "text": "سرم",
+       "carry": true
       },
       {
        "chord": "Bbm",
@@ -188,7 +197,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "رفتم چون"
+       "text": "رفتم چون",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -244,7 +254,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "از خاطرات"
+       "text": "از خاطرات",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -252,7 +263,8 @@
       },
       {
        "chord": "Fm",
-       "text": "توی دستای باد"
+       "text": "توی دستای باد",
+       "carry": true
       }
      ]
     },
@@ -265,11 +277,13 @@
       },
       {
        "chord": "Bbm",
-       "text": "شد از دریای"
+       "text": "شد از دریای",
+       "carry": true
       },
       {
        "chord": "Bbm",
-       "text": "بغض"
+       "text": "بغض",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -277,7 +291,8 @@
       },
       {
        "chord": "Fm",
-       "text": "اشکا بخواد"
+       "text": "اشکا بخواد",
+       "carry": true
       }
      ]
     },
@@ -290,7 +305,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "حالم ازت"
+       "text": "حالم ازت",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -298,11 +314,13 @@
       },
       {
        "chord": "Fm",
-       "text": "خب دیگه پایم"
+       "text": "خب دیگه پایم",
+       "carry": true
       },
       {
        "chord": "Fm",
-       "text": "که"
+       "text": "که",
+       "carry": true
       },
       {
        "chord": "Bbm",
@@ -310,7 +328,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "دیگه باشی بازم"
+       "text": "دیگه باشی بازم",
+       "carry": true
       }
      ]
     },
@@ -323,7 +342,8 @@
       },
       {
        "chord": "Fm",
-       "text": "کنارم مثل"
+       "text": "کنارم مثل",
+       "carry": true
       },
       {
        "chord": "Bbm",
@@ -341,11 +361,13 @@
      "segments": [
       {
        "chord": "Bbm",
-       "text": "از تو سرم"
+       "text": "از تو سرم",
+       "carry": true
       },
       {
        "chord": "Bbm",
-       "text": "فکرت نمیره"
+       "text": "فکرت نمیره",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -353,7 +375,8 @@
       },
       {
        "chord": "Fm",
-       "text": "سرم"
+       "text": "سرم",
+       "carry": true
       },
       {
        "chord": "Bbm",
@@ -361,7 +384,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "رفتم چون"
+       "text": "رفتم چون",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -378,7 +402,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "فکرت نمیره"
+       "text": "فکرت نمیره",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -386,7 +411,8 @@
       },
       {
        "chord": "Fm",
-       "text": "سرم"
+       "text": "سرم",
+       "carry": true
       },
       {
        "chord": "Bbm",
@@ -394,7 +420,8 @@
       },
       {
        "chord": "Bbm",
-       "text": "رفتم چون"
+       "text": "رفتم چون",
+       "carry": true
       },
       {
        "chord": "Fm",
@@ -454,7 +481,8 @@
       },
       {
        "chord": "Fm",
-       "text": "شاید"
+       "text": "شاید",
+       "carry": true
       },
       {
        "chord": "Bbm",
@@ -471,7 +499,8 @@
      "segments": [
       {
        "chord": "Fm",
-       "text": "چشام"
+       "text": "چشام",
+       "carry": true
       },
       {
        "chord": "Bbm",
@@ -483,7 +512,8 @@
       },
       {
        "chord": "Fm",
-       "text": "دیدی"
+       "text": "دیدی",
+       "carry": true
       },
       {
        "chord": "Bbm",

@@ -64,7 +64,8 @@
       },
       {
        "chord": "Em",
-       "text": "زمین گاهی ز"
+       "text": "زمین گاهی ز",
+       "carry": true
       },
       {
        "chord": "Am",
@@ -107,7 +108,8 @@
       },
       {
        "chord": "F",
-       "text": "نام دگر"
+       "text": "نام دگر",
+       "carry": true
       },
       {
        "chord": "G",
@@ -129,7 +131,8 @@
       },
       {
        "chord": "Em",
-       "text": "حدیث دل"
+       "text": "حدیث دل",
+       "carry": true
       },
       {
        "chord": "G",
@@ -159,7 +162,8 @@
       },
       {
        "chord": "F",
-       "text": "که از"
+       "text": "که از",
+       "carry": true
       },
       {
        "chord": "G",
@@ -181,7 +185,8 @@
       },
       {
        "chord": "Em",
-       "text": "من نمی‌روی"
+       "text": "من نمی‌روی",
+       "carry": true
       },
       {
        "chord": "Am",
