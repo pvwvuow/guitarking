@@ -474,7 +474,7 @@ export default function Home() {
       </aside>
       <div className="flex-1 min-w-0 gk-panel overflow-clip">
       {/* ── header (mobile / app bar) ── */}
-      <header className="sticky top-0 z-40 gk-surface-blur backdrop-blur-md lg:rounded-t-2xl">
+      <header className={"sticky top-0 z-40 backdrop-blur-md lg:rounded-t-2xl " + (view?.startsWith("song:") || view?.startsWith("artist:") ? "bg-transparent text-white" : "gk-surface-blur")}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
           <a href="#top" className="flex items-center gap-2.5 shrink-0">
             { }

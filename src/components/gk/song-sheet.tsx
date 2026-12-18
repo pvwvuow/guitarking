@@ -602,12 +602,12 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
 
   return (
     <div className="relative isolate overflow-x-clip pb-16">
-      {/* singer wallpaper covers the whole song page; while the
-          mini-player is open it stretches up behind the glass pill
-          (the pill pushes this page down in-flow, but no black band
-          is painted behind it — Mohammad 2026-12-18) */}
-      <img src={artistProfile(song.artist)?.background ?? songPoster(song)} alt="" aria-hidden className={"pointer-events-none absolute inset-x-0 -z-10 w-full object-cover object-top opacity-90 [mask-image:linear-gradient(to_bottom,black_42%,transparent_100%)] " + (player.song ? "-top-16 h-[calc(54vh+4rem)] min-h-[494px]" : "top-0 h-[54vh] min-h-[430px]")} />
-      <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 " + (player.song ? "-top-16 h-[calc(54vh+4rem)] min-h-[494px]" : "top-0 h-[54vh] min-h-[430px]")} />
+      {/* singer wallpaper covers the whole song page and always
+          stretches up behind the header/mini-player area, playing or
+          idle, so no black strip ever sits above it (Mohammad
+          2026-12-18) */}
+      <img src={artistProfile(song.artist)?.background ?? songPoster(song)} alt="" aria-hidden className={"pointer-events-none absolute inset-x-0 -z-10 w-full object-cover object-top opacity-90 [mask-image:linear-gradient(to_bottom,black_42%,transparent_100%)] -top-16 h-[calc(54vh+4rem)] min-h-[494px]"} />
+      <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(54vh+4rem)] min-h-[494px]"} />
       <div className="mx-auto w-full max-w-5xl px-4">
       {/* back */}
       <nav aria-label={tx(enMode, "مسیر", "Breadcrumb")} className="mt-4 flex flex-wrap items-center gap-2 text-sm text-white/80">
