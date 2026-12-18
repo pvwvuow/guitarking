@@ -30,6 +30,8 @@ interface Props {
       headphones play late, so the sheet must follow later) */
   syncOffset?: number;
   onSyncOffset?: (v: number) => void;
+  /** song pages: mini-player owns play/seek, keep only chord/beats/sync */
+  hideTransport?: boolean;
 }
 
 const STEP = 0.05;
@@ -66,6 +68,7 @@ export function PlayerCard({
   bpb,
   syncOffset = 0,
   onSyncOffset,
+  hideTransport = false,
 }: Props) {
   const en = useEnNames();
   const isN = currentChord === "N";
@@ -131,6 +134,7 @@ export function PlayerCard({
 
         {/* transport */}
         <div className="flex-1 w-full">
+          {!hideTransport && (
           <div className="flex items-center gap-3">
             <Button
               size="icon"
@@ -156,6 +160,7 @@ export function PlayerCard({
               {fmtTime(time)} / {fmtTime(duration)}
             </span>
           </div>
+          )}
           {onSyncOffset && (
             <div className="mt-3 flex flex-wrap items-center justify-center gap-1.5 text-[11px] text-muted-foreground sm:justify-start">
               <span>{tx(en, "هماهنگی متن با صدا:", "Lyrics sync offset:")}</span>

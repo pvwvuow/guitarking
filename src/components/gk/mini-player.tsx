@@ -35,6 +35,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   return (
     <div className="sticky top-16 z-30 bg-transparent px-3 pt-2 sm:px-4" dir={enMode ? "ltr" : "rtl"}>
       <div
+        key={song.slug}
         role={onThisSong ? undefined : "button"}
         tabIndex={onThisSong ? undefined : 0}
         aria-label={
@@ -50,7 +51,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           if (e.key === "Enter" && e.target === e.currentTarget) openSong();
         }}
         className={
-          "mx-auto flex w-full max-w-5xl items-center gap-2.5 rounded-full bg-black/35 py-1.5 pe-2 ps-1.5 ring-1 ring-white/20 shadow-[0_18px_40px_-18px_rgba(0,0,0,.75)] backdrop-blur-xl sm:gap-3 sm:pe-3 " +
+          "gk-mini-pop mx-auto flex w-full max-w-5xl items-center gap-2.5 rounded-full bg-black/35 py-1.5 pe-2 ps-1.5 ring-1 ring-white/20 shadow-[0_18px_40px_-18px_rgba(0,0,0,.75)] backdrop-blur-xl sm:gap-3 sm:pe-3 " +
           (onThisSong ? "" : "cursor-pointer")
         }
       >

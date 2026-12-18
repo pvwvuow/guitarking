@@ -17,9 +17,6 @@ import {
   Heart,
   Check,
   Sparkles,
-  Volume2,
-  Volume1,
-  VolumeX,
 } from "lucide-react";
 import type { SheetSeg, SongEntry } from "@/lib/songs";
 import { EN_NAMES, songChords } from "@/lib/songs";
@@ -56,9 +53,6 @@ import {
 } from "@/lib/sheet-fold";
 import { ChordDiagram } from "./chord-diagram";
 import { PlayerCard } from "./player-card";
-import { Slider } from "@/components/ui/slider";
-import { SeekBar } from "./seek-bar";
-import { fmtTime } from "@/lib/format";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { homeEn } from "@/lib/home-en";
@@ -216,8 +210,6 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
   const [folded, setFolded] = useState(true);
   const [follow, setFollow] = useState(true);
   const [syncOffset, setSyncOffset] = useState(0);
-  // transport strip (seek + volume) pops open under the action pill
-  // while this song is the global player's current song
   const t = useMemo(() => (c: string) => transposeChord(c, semi), [semi]);
   const currentKey = t(song.key);
   const diagrams = useMemo(() => songChords(song).map(t), [song, t]);
@@ -226,11 +218,9 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
   // element, so playback survives navigation; this sheet only reads it
   const player = usePlayer();
   const isCurrent = player.song?.slug === song.slug;
-  const transportOpen = isCurrent;
   const playing = isCurrent && player.playing;
   const clock = isCurrent ? player.time : 0;
   const volume = player.volume;
-  const muted = player.muted;
   const audioErr = isCurrent && player.error;
   // duration for display before first play: metadata probe only,
   // never plays and never touches the global player
@@ -652,67 +642,6 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
                 <button type="button" aria-label={tx(enMode, "نیم‌پرده بالا", "Half step up")} onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Plus className="h-4 w-4" /></button>
               </div>
             </div>
-            {/* transport strip: pops open under the action pill on Play —
-                seek/scrub + volume, same glass pill, no boxy panel */}
-            {song.audio && (
-              <div
-                dir={enMode ? "ltr" : "rtl"}
-                aria-hidden={!transportOpen}
-                className={
-                  "grid transition-all duration-500 ease-out " +
-                  (enMode ? "ml-3 mr-auto sm:ml-8 " : "mr-3 ml-auto sm:mr-8 ") +
-                  (transportOpen
-                    ? "mt-2 grid-rows-[1fr] opacity-100"
-                    : "pointer-events-none mt-0 grid-rows-[0fr] opacity-0")
-                }
-              >
-                <div className="min-h-0 overflow-hidden">
-                  <div className="flex w-[min(92vw,34rem)] max-w-full items-center gap-2 rounded-full bg-black/25 py-1.5 pe-3 ps-4 ring-1 ring-white/20 backdrop-blur-md sm:gap-3">
-                    <span className="chord-latin shrink-0 text-[11px] tabular-nums text-white/75" dir="ltr">
-                      {fmtTime(clock)} / {fmtTime(duration)}
-                    </span>
-                    <div className="min-w-0 flex-1" dir="ltr">
-                      <SeekBar
-                        time={clock}
-                        duration={duration}
-                        onSeek={seek}
-                        label={tx(enMode, "جلو و عقب بردن آهنگ", "Seek through the song")}
-                        trackClassName="bg-white/20"
-                        tabIndex={transportOpen ? undefined : -1}
-                      />
-                    </div>
-                    <div className="flex shrink-0 items-center gap-1.5 border-s border-white/15 ps-2">
-                      <button
-                        type="button"
-                        onClick={playerToggleMute}
-                        aria-label={muted || volume === 0 ? tx(enMode, "صدا را روشن کن", "Unmute") : tx(enMode, "صدا را قطع کن", "Mute")}
-                        title={tx(enMode, "صدا (M)", "Volume (M)")}
-                        tabIndex={transportOpen ? undefined : -1}
-                        className="flex h-8 w-8 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"
-                      >
-                        {muted || volume === 0 ? (
-                          <VolumeX className="h-4.5 w-4.5" />
-                        ) : volume < 0.5 ? (
-                          <Volume1 className="h-4.5 w-4.5" />
-                        ) : (
-                          <Volume2 className="h-4.5 w-4.5" />
-                        )}
-                      </button>
-                      <div className="w-16 sm:w-24" dir="ltr">
-                        <Slider
-                          value={[muted ? 0 : volume]}
-                          max={1}
-                          step={0.01}
-                          onValueChange={(v) => changeVolume(v[0])}
-                          aria-label={tx(enMode, "کم و زیاد کردن صدا", "Volume")}
-                          tabIndex={transportOpen ? undefined : -1}
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            )}
       </header>
 
       <section id="chord-sheet" className="relative mt-16 scroll-mt-24 sm:mt-20">
@@ -987,6 +916,7 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
             bpb={beats.length > 1 ? bpb : undefined}
             syncOffset={syncOffset}
             onSyncOffset={changeOffset}
+            hideTransport
           />
         </section>
       )}
