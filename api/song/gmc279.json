@@ -1,0 +1,207 @@
+{
+ "slug": "gmc279",
+ "title": "بی خواب",
+ "artist": "امین حبیبی",
+ "titleEn": "Bikhab",
+ "artistEn": "Amin Habibi",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Ab",
+  "Bbm",
+  "F#",
+  "Ebm",
+  "Fm-F#-Ab",
+  "Fm-Ab"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc279/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc279",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amin-habibi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc279.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "عشقم عزیز جونم ای عشقه مهربونم تو آغوشت بگیرم میخوام پیشت بمونم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "عشقم عزیز جونم"
+      },
+      {
+       "chord": "Ab",
+       "text": "ای عشقه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "مهربونم تو"
+      },
+      {
+       "chord": "F#",
+       "text": "آغوشت بگیرم"
+      },
+      {
+       "chord": "Fm",
+       "text": "میخوام پیشت بمونم"
+      }
+     ]
+    },
+    {
+     "text": "دستاتو مهربون کن چشماتو آسمون کن پر میکشم تو چشمات از عشق برات میخونم",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "دستاتو مهربون کن"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چشماتو آسمون کن"
+      },
+      {
+       "chord": "F#",
+       "text": "پر میکشم تو چشمات"
+      },
+      {
+       "chord": "Fm",
+       "text": "از عشق برات میخونم"
+      }
+     ]
+    },
+    {
+     "text": "اگه چشماتو نبینم میمیرم اگه دستاتو نگیرم دلگیرم اگه پیشم بمونی من آروم میگیرم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "اگه چشماتو نبینم میمیرم"
+      },
+      {
+       "chord": "Ab",
+       "text": "اگه دستاتو نگیرم"
+      },
+      {
+       "chord": "F#",
+       "text": "دلگیرم اگه پیشم بمونی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "من آروم میگیرم"
+      }
+     ]
+    },
+    {
+     "text": "اگه موهاتو ببینم من تو باد اگه قلبت بگه که منو میخواد دیگه از چشمای من اشکی نمیاد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اگه موهاتو ببینم من تو باد"
+      },
+      {
+       "chord": "F#",
+       "text": "اگه قلبت بگه که منو میخواد"
+      },
+      {
+       "chord": "Ab",
+       "text": "دیگه از چشمای من"
+      },
+      {
+       "chord": "Fm-F#-Ab",
+       "text": "اشکی نمیاد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تویه دلم آشوبه قلبم داره میکوبه چشمام همیشه بستست",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تویه دلم آشوبه"
+      },
+      {
+       "chord": "Fm-Ab",
+       "text": "قلبم داره"
+      },
+      {
+       "chord": "Fm-Ab",
+       "text": "میکوبه"
+      },
+      {
+       "chord": "Ebm",
+       "text": "چشمام همیشه بستست"
+      }
+     ]
+    },
+    {
+     "text": "از گریه دیگه خستست از وقتی گفتی میخوای بری دلم شکستست",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "از گریه دیگه خستست"
+      },
+      {
+       "chord": "Ab",
+       "text": "از وقتی گفتی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "میخوای بری"
+      },
+      {
+       "chord": "Fm",
+       "text": "دلم شکستست"
+      }
+     ]
+    },
+    {
+     "text": "روزام پر بی‌تابی شبام همش بی‌خوابی من بی تو سرد سردم",
+     "segments": [
+      {
+       "chord": "Fm-Ab",
+       "text": "روزام پر بی‌تابی"
+      },
+      {
+       "chord": "Fm-Ab",
+       "text": "شبام همش"
+      },
+      {
+       "chord": "Ebm",
+       "text": "بی‌خوابی من بی تو سرد سردم"
+      }
+     ]
+    },
+    {
+     "text": "بی تو یه کوه دردم بمون فدای چشمات بمون دورت بگردم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بی تو یه کوه دردم"
+      },
+      {
+       "chord": "Ab",
+       "text": "بمون فدای"
+      },
+      {
+       "chord": "Ebm",
+       "text": "چشمات بمون"
+      },
+      {
+       "chord": "Fm",
+       "text": "دورت بگردم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

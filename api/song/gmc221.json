@@ -1,0 +1,176 @@
+{
+ "slug": "gmc221",
+ "title": "قدم بزن",
+ "artist": "سامان جلیلی",
+ "titleEn": "Ghadam Bezan",
+ "artistEn": "Saman Jalili",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Am",
+  "Gm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc221/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc221",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/saman-jalili/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc221.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "گذشته ها گذشته دوره کن تمام زندگیمو / دیوونگیمو هی سادگیمو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "گذشته ها گذشته"
+      },
+      {
+       "chord": "Am",
+       "text": "دوره کن تمام زندگیمو /"
+      },
+      {
+       "chord": "Gm",
+       "text": "دیوونگیمو"
+      },
+      {
+       "chord": "Am",
+       "text": "هی سادگیمو"
+      }
+     ]
+    },
+    {
+     "text": "بیا برای آخرین دفعه تو ساحلای نمدار / بدون مقصد هی راه بریمو",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بیا برای آخرین دفعه"
+      },
+      {
+       "chord": "Am",
+       "text": "تو ساحلای نمدار /"
+      },
+      {
+       "chord": "Gm",
+       "text": "بدون مقصد"
+      },
+      {
+       "chord": "Am",
+       "text": "هی راه بریمو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "قسم به هرچی که تو میپرستی / تو اولین و آخرین عزیزم هستی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "قسم به هرچی که تو میپرستی /"
+      },
+      {
+       "chord": "Am",
+       "text": "تو اولین و آخرین عزیزم هستی"
+      }
+     ]
+    },
+    {
+     "text": "قسم به حلقه های اشک توی چشمام / من از تو غیر از تو چیزی نمیخوام",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "قسم به حلقه های اشک توی چشمام /"
+      },
+      {
+       "chord": "Am",
+       "text": "من از تو غیر از تو چیزی نمیخوام"
+      }
+     ]
+    },
+    {
+     "text": "تو خستگیم و زندگیم و مردگیمی / شبیه حس توی عکسای قدیمی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو خستگیم و زندگیم و مردگیمی /"
+      },
+      {
+       "chord": "Am",
+       "text": "شبیه حس توی عکسای قدیمی"
+      }
+     ]
+    },
+    {
+     "text": "دوست دارم تو دوست نداری عیب نداره / دل منم به اون خدا خدایی داره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دوست دارم تو دوست نداری عیب نداره /"
+      },
+      {
+       "chord": "Am",
+       "text": "دل منم به اون خدا خدایی داره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "قدم بزن که غم زده به سر تا پای قلب تنهام / به جز خود تو مگه چی میخوام",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "قدم بزن که غم زده"
+      },
+      {
+       "chord": "Am",
+       "text": "به سر تا پای قلب تنهام /"
+      },
+      {
+       "chord": "Gm",
+       "text": "به جز خود تو"
+      },
+      {
+       "chord": "Am",
+       "text": "مگه چی میخوام"
+      }
+     ]
+    },
+    {
+     "text": "صدام گرفته بس که اسمت صدا زدم عزیزم / منو نگاه کن بهت مریضم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "صدام گرفته بس که"
+      },
+      {
+       "chord": "Am",
+       "text": "اسمت صدا زدم عزیزم /"
+      },
+      {
+       "chord": "Gm",
+       "text": "منو نگاه"
+      },
+      {
+       "chord": "Am",
+       "text": "کن بهت مریضم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

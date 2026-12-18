@@ -1,0 +1,260 @@
+{
+ "slug": "gmc259",
+ "title": "بوی باران",
+ "artist": "محمد اصفهانی",
+ "titleEn": "Booy-e Baran",
+ "artistEn": "Mohammad Esfahani",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Bb",
+  "Gm7",
+  "C",
+  "Cm",
+  "Eb",
+  "D",
+  "G",
+  "G7",
+  "F",
+  "Gm-Bb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc259/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc259",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-esfahani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc259.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ای که بوی باران شکفته در هوایت یاد از آن بهاران که شد خزان به پایت",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ای که"
+      },
+      {
+       "chord": "Bb",
+       "text": "بوی باران"
+      },
+      {
+       "chord": "Gm7",
+       "text": "شکفته"
+      },
+      {
+       "chord": "C",
+       "text": "در هوایت"
+      },
+      {
+       "chord": "Gm",
+       "text": "یاد از آن"
+      },
+      {
+       "chord": "Bb",
+       "text": "بهاران که"
+      },
+      {
+       "chord": "Gm7",
+       "text": "شد خزان"
+      },
+      {
+       "chord": "C",
+       "text": "به پایت"
+      }
+     ]
+    },
+    {
+     "text": "شد خزان به پایت بهار باور من سایه‌بان مهرت نمانده بر سر من",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "شد خزان به پایت"
+      },
+      {
+       "chord": "Eb",
+       "text": "بهار باور من"
+      },
+      {
+       "chord": "D",
+       "text": "سایه‌بان"
+      },
+      {
+       "chord": "Gm",
+       "text": "مهرت نمانده بر سر من"
+      }
+     ]
+    },
+    {
+     "text": "جز غمت ندارم به حال دل گواهی ای که نور چشمم در این شب سیاهی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "جز غمت"
+      },
+      {
+       "chord": "Bb",
+       "text": "ندارم به"
+      },
+      {
+       "chord": "Gm7",
+       "text": "حال دل"
+      },
+      {
+       "chord": "C",
+       "text": "گواهی"
+      },
+      {
+       "chord": "Gm",
+       "text": "ای که نور"
+      },
+      {
+       "chord": "Bb",
+       "text": "چشمم در"
+      },
+      {
+       "chord": "Gm7",
+       "text": "این شب"
+      },
+      {
+       "chord": "C",
+       "text": "سیاهی"
+      }
+     ]
+    },
+    {
+     "text": "چشم من به راهت همیشه تا بیایی باغ من بهارم بهشت من کجایی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چشم من به راهت"
+      },
+      {
+       "chord": "Eb",
+       "text": "همیشه تا بیایی"
+      },
+      {
+       "chord": "D",
+       "text": "باغ من"
+      },
+      {
+       "chord": "Gm",
+       "text": "بهارم بهشت من کجایی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "جان من کجایی کجایی که بی تو دل شکسته‌ام",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "جان من"
+      },
+      {
+       "chord": "G",
+       "text": "کجایی"
+      },
+      {
+       "chord": "G7",
+       "text": "کجایی که"
+      },
+      {
+       "chord": "Cm",
+       "text": "بی تو دل شکسته‌ام"
+      }
+     ]
+    },
+    {
+     "text": "سر به زانوی غم نهادم به گوشه‌ای نشسته‌ام",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "سر به"
+      },
+      {
+       "chord": "Eb",
+       "text": "زانوی غم"
+      },
+      {
+       "chord": "Bb",
+       "text": "نهادم به"
+      },
+      {
+       "chord": "D",
+       "text": "گوشه‌ای نشسته‌ام"
+      }
+     ]
+    },
+    {
+     "text": "آتشم به جان و خموشم چو نای مانده از نوا",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "آتشم به"
+      },
+      {
+       "chord": "G",
+       "text": "جان و"
+      },
+      {
+       "chord": "G7",
+       "text": "خموشم چو"
+      },
+      {
+       "chord": "Cm",
+       "text": "نای مانده از نوا"
+      }
+     ]
+    },
+    {
+     "text": "مانده با نگاهی به راهی که میرود به ناکجا",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "مانده با"
+      },
+      {
+       "chord": "Eb",
+       "text": "نگاهی"
+      },
+      {
+       "chord": "Bb",
+       "text": "به راهی که"
+      },
+      {
+       "chord": "D",
+       "text": "میرود به ناکجا"
+      }
+     ]
+    },
+    {
+     "text": "ای گل آشنا بیقرارم بیا وای از این غم جدایی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ای گل آشنا"
+      },
+      {
+       "chord": "F",
+       "text": "بیقرارم بیا"
+      },
+      {
+       "chord": "Gm-Bb",
+       "text": "وای از این غم جدایی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

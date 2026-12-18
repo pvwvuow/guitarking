@@ -1,0 +1,242 @@
+{
+ "slug": "gmc363",
+ "title": "عمدا",
+ "artist": "سینا شعبانخانی",
+ "titleEn": "Amda",
+ "artistEn": "Sina Shabankhani",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "G#m",
+  "Bb",
+  "C#",
+  "B",
+  "A#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc363/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc363",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-shabankhani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc363.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "دنیا مال همه بیخیال همه من با تو حالم خوبه فقط",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دنیا مال همه"
+      },
+      {
+       "chord": "G#m",
+       "text": "بیخیال همه من با تو حالم خوبه فقط"
+      }
+     ]
+    },
+    {
+     "text": "بگو راحت چته من حواسم بهته کم نشه یک تار مو ازت",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بگو راحت چته"
+      },
+      {
+       "chord": "C#",
+       "text": "من حواسم بهته"
+      },
+      {
+       "chord": "G#m",
+       "text": "کم نشه یک"
+      },
+      {
+       "chord": "B",
+       "text": "تار مو ازت"
+      }
+     ]
+    },
+    {
+     "text": "هر جای عالمی وقتی دلتنگمی من خودمو بهت میرسونم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "هر جای عالمی"
+      },
+      {
+       "chord": "G#m",
+       "text": "وقتی دلتنگمی من خودمو بهت میرسونم"
+      }
+     ]
+    },
+    {
+     "text": "میخوامت بی حساب من بیدارم تو بخواب سرد بشه روتو بپوشونم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میخوامت بی حساب"
+      },
+      {
+       "chord": "C#",
+       "text": "من بیدارم تو بخواب"
+      },
+      {
+       "chord": "G#m",
+       "text": "سرد بشه روتو"
+      },
+      {
+       "chord": "B",
+       "text": "بپوشونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "عمدا از تو میپرسم کجا یعنی مثل دیوونه‌ها با من برو با من بیا از بس عاشقم رفتارم عجیبه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "عمدا از تو میپرسم"
+      },
+      {
+       "chord": "C#",
+       "text": "کجا یعنی"
+      },
+      {
+       "chord": "D#m",
+       "text": "مثل دیوونه‌ها"
+      },
+      {
+       "chord": "B",
+       "text": "با من برو"
+      },
+      {
+       "chord": "A#m",
+       "text": "با من بیا"
+      },
+      {
+       "chord": "C#",
+       "text": "از بس عاشقم"
+      },
+      {
+       "chord": "B",
+       "text": "رفتارم"
+      },
+      {
+       "chord": "D#m",
+       "text": "عجیبه"
+      }
+     ]
+    },
+    {
+     "text": "عمدا از تو میگیره دلم تو خودش میره دلم بفهمی گیره دلم جوری که تو رو دوست دارم عجیبه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "عمدا از تو میگیره"
+      },
+      {
+       "chord": "C#",
+       "text": "دلم تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "خودش میره دلم"
+      },
+      {
+       "chord": "B",
+       "text": "بفهمی"
+      },
+      {
+       "chord": "A#m",
+       "text": "گیره دلم"
+      },
+      {
+       "chord": "C#",
+       "text": "جوری که تو رو"
+      },
+      {
+       "chord": "B",
+       "text": "دوست دارم"
+      },
+      {
+       "chord": "D#m",
+       "text": "عجیبه"
+      }
+     ]
+    },
+    {
+     "text": "عاشقتم یعنی بهت یه وقتایی بیلم یه روزایی رو تعطیلم من دست خودم نیست که",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "عاشقتم یعنی"
+      },
+      {
+       "chord": "C#",
+       "text": "بهت یه وقتایی"
+      },
+      {
+       "chord": "B",
+       "text": "بیلم یه روزایی"
+      },
+      {
+       "chord": "A#m",
+       "text": "رو تعطیلم"
+      },
+      {
+       "chord": "D#m",
+       "text": "من دست خودم نیست که"
+      }
+     ]
+    },
+    {
+     "text": "عاشقتم یعنی تو خیلی فرق داری واسم بدبینمو حساسم من دست خودم نیست که من دست خودم نیست که",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "عاشقتم یعنی"
+      },
+      {
+       "chord": "C#",
+       "text": "تو خیلی"
+      },
+      {
+       "chord": "B",
+       "text": "فرق داری واسم"
+      },
+      {
+       "chord": "A#m",
+       "text": "بدبینمو حساسم"
+      },
+      {
+       "chord": "D#m",
+       "text": "من دست خودم نیست که"
+      },
+      {
+       "chord": "C#",
+       "text": "من دست"
+      },
+      {
+       "chord": "B",
+       "text": "خودم نیست"
+      },
+      {
+       "chord": "D#m",
+       "text": "که"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "slug": "gmc237",
+ "title": "میراث",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Miras",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Gm",
+  "F",
+  "Am",
+  "Bb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc237/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc237",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siavash-ghomayshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc237.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نشو تسلیم هنوزم میشه سر کرد میون آتیش و خاکستر و باد",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نشو تسلیم هنوزم میشه"
+      },
+      {
+       "chord": "C",
+       "text": "سر کرد"
+      },
+      {
+       "chord": "Gm",
+       "text": "میون آتیش و"
+      },
+      {
+       "chord": "Dm",
+       "text": "خاکستر و باد"
+      }
+     ]
+    },
+    {
+     "text": "هنوز میشه از این روزا گذر کرد هنوز حتی تو این دیوونه آباد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "هنوز"
+      },
+      {
+       "chord": "C",
+       "text": "میشه از این روزا"
+      },
+      {
+       "chord": "Am",
+       "text": "گذر کرد"
+      },
+      {
+       "chord": "C",
+       "text": "هنوز حتی تو این"
+      },
+      {
+       "chord": "Bb",
+       "text": "دیوونه آباد"
+      }
+     ]
+    },
+    {
+     "text": "مدارا کن شب یخ بستگی رو زمستون پشت دیوار اتاقه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "مدارا کن شب یخ"
+      },
+      {
+       "chord": "C",
+       "text": "بستگی رو"
+      },
+      {
+       "chord": "Gm",
+       "text": "زمستون پشت"
+      },
+      {
+       "chord": "Dm",
+       "text": "دیوار اتاقه"
+      }
+     ]
+    },
+    {
+     "text": "نذار گلای گلدونت بمیرن اگه این آخرین میراث باغه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "نذار گلای"
+      },
+      {
+       "chord": "C",
+       "text": "گلدونت"
+      },
+      {
+       "chord": "Am",
+       "text": "بمیرن"
+      },
+      {
+       "chord": "C",
+       "text": "اگه این آخرین"
+      },
+      {
+       "chord": "Bb",
+       "text": "میراث باغه"
+      }
+     ]
+    },
+    {
+     "text": "نترس و پا به پام از شب گذر کن که خورشید پشت پلکات خونه داره",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "نترس و پا به پام از"
+      },
+      {
+       "chord": "C",
+       "text": "شب گذر کن"
+      },
+      {
+       "chord": "Gm",
+       "text": "که خورشید پشت"
+      },
+      {
+       "chord": "Dm",
+       "text": "پلکات خونه داره"
+      }
+     ]
+    },
+    {
+     "text": "که فردا جشن فانوس و درخته همینجا با سقوط هر ستاره",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "که فردا جشن"
+      },
+      {
+       "chord": "C",
+       "text": "فانوس و"
+      },
+      {
+       "chord": "Am",
+       "text": "درخته"
+      },
+      {
+       "chord": "C",
+       "text": "همینجا با سقوط"
+      },
+      {
+       "chord": "Bb",
+       "text": "هر ستاره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «نشو تسلیم»",
+   "lines": [
+    {
+     "text": "نشو تسلیم …",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نشو تسلیم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

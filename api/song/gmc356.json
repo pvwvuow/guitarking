@@ -1,0 +1,229 @@
+{
+ "slug": "gmc356",
+ "title": "آروم برو",
+ "artist": "رضا صادقی",
+ "titleEn": "Aroom Boro",
+ "artistEn": "Reza Sadeghi",
+ "key": "Ebm",
+ "originalKey": "Ebm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Ebm",
+  "Bbm-B-Db-Abm-B-Db-Ebm",
+  "Abm-Db-B-Db-Ebm-Bbm",
+  "Abm-Db-Abm",
+  "Db-Ebm-Db",
+  "B-Db-Abm-Db-B-Bbm",
+  "Bbm-Abm-Bbm-B-Db-B",
+  "B",
+  "Gb-Db-B",
+  "Abm",
+  "Bbm-Db",
+  "Db-B"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc356/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc356",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc356.svg",
+ "sections": [
+  {
+   "label": "آغاز",
+   "lines": [
+    {
+     "text": "آروم برو",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "آروم برو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "شاید که خاطراتمون پشیمون کرد تو رو ببینی وقتی میری غصه‌ی این خونه رو",
+     "segments": [
+      {
+       "chord": "Bbm-B-Db-Abm-B-Db-Ebm",
+       "text": "شاید که خاطراتمون پشیمون کرد تو رو"
+      },
+      {
+       "chord": "Abm-Db-B-Db-Ebm-Bbm",
+       "text": "ببینی وقتی میری غصه‌ی این خونه رو"
+      }
+     ]
+    },
+    {
+     "text": "آروم برو آروم برو",
+     "segments": [
+      {
+       "chord": "Abm-Db-Abm",
+       "text": "آروم برو"
+      },
+      {
+       "chord": "Db-Ebm-Db",
+       "text": "آروم برو"
+      }
+     ]
+    },
+    {
+     "text": "اینجا بدونت حجم زندگی برام کمه وقتی نباشی حس مردن همراهمه",
+     "segments": [
+      {
+       "chord": "B-Db-Abm-Db-B-Bbm",
+       "text": "اینجا بدونت حجم زندگی برام کمه"
+      },
+      {
+       "chord": "Bbm-Abm-Bbm-B-Db-B",
+       "text": "وقتی نباشی حس مردن همراهمه"
+      }
+     ]
+    },
+    {
+     "text": "آروم برو آروم برو",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "آروم برو"
+      },
+      {
+       "chord": "Gb-Db-B",
+       "text": "آروم برو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "باور کن این رفتن شروع درد ماست جز ما یه بغض کهنه‌ای همدرد ماست",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "باور کن"
+      },
+      {
+       "chord": "B",
+       "text": "این رفتن"
+      },
+      {
+       "chord": "Bbm-Db",
+       "text": "شروع درد ماست"
+      },
+      {
+       "chord": "Abm",
+       "text": "جز ما یه بغض کهنه‌ای"
+      },
+      {
+       "chord": "B",
+       "text": "همدرد ماست"
+      }
+     ]
+    },
+    {
+     "text": "آروم برو آروم برو",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "آروم برو"
+      },
+      {
+       "chord": "Db-B",
+       "text": "آروم برو"
+      }
+     ]
+    },
+    {
+     "text": "یه لحظه از خودت بپرس بعدش که چی حرفای ما رو بعد ما میگی به کی",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "یه لحظه از خودت بپرس"
+      },
+      {
+       "chord": "B",
+       "text": "بعدش که چی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "حرفای ما رو بعد ما"
+      },
+      {
+       "chord": "Ebm",
+       "text": "میگی به کی"
+      }
+     ]
+    },
+    {
+     "text": "آروم برو",
+     "segments": [
+      {
+       "chord": "Abm-Bbm",
+       "text": "آروم برو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "شاید دلت لرزید و دید این حال و روز ناامید از رفتنت دست بکشی آروم بری دارو ندارم جونه که",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "شاید دلت لرزید و دید"
+      },
+      {
+       "chord": "Ebm",
+       "text": "این حال و روز ناامید"
+      },
+      {
+       "chord": "Bbm",
+       "text": "از رفتنت دست"
+      },
+      {
+       "chord": "Abm",
+       "text": "بکشی آروم بری"
+      },
+      {
+       "chord": "Gb",
+       "text": "دارو ندارم"
+      },
+      {
+       "chord": "Bbm-Db-B",
+       "text": "جونه که"
+      }
+     ]
+    },
+    {
+     "text": "جونی براش نمونده که بهت بگه جون گلا میشه نری",
+     "segments": [
+      {
+       "chord": "Abm-B",
+       "text": "جونی براش نمونده که"
+      },
+      {
+       "chord": "B-Bbm",
+       "text": "بهت بگه جون گلا میشه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نری"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

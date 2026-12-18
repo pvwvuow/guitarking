@@ -1,0 +1,195 @@
+{
+ "slug": "gmc233",
+ "title": "ستاره",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Setareh",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Gm",
+  "Bb",
+  "Am",
+  "A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc233/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc233",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siavash-ghomayshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc233.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو همون ستاره بودی که به من راهو نشون داد",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو همون ستاره بودی که به من راهو"
+      },
+      {
+       "chord": "C",
+       "text": "نشون داد"
+      }
+     ]
+    },
+    {
+     "text": "سرنوشت من تو بودی که مسیرم به تو افتاد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "سرنوشت من تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "بودی"
+      },
+      {
+       "chord": "Am",
+       "text": "که مسیرم به تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "افتاد"
+      }
+     ]
+    },
+    {
+     "text": "رو به بی راهه میرفتم اگه تو نمیرسیدی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "رو به بی راهه میرفتم اگه تو"
+      },
+      {
+       "chord": "C",
+       "text": "نمیرسیدی"
+      }
+     ]
+    },
+    {
+     "text": "اگه از اون طرف شب تنهاییمو نمیدیدی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اگه از اون طرف"
+      },
+      {
+       "chord": "Bb",
+       "text": "شب"
+      },
+      {
+       "chord": "Am",
+       "text": "تنهاییمو"
+      },
+      {
+       "chord": "Dm",
+       "text": "نمیدیدی"
+      }
+     ]
+    },
+    {
+     "text": "این تو بودی که شنیدی هق هق بی کسیامو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "این تو بودی که"
+      },
+      {
+       "chord": "Bb",
+       "text": "شنیدی"
+      },
+      {
+       "chord": "Gm",
+       "text": "هق هق بی"
+      },
+      {
+       "chord": "Dm",
+       "text": "کسیامو"
+      }
+     ]
+    },
+    {
+     "text": "تو به جون و دل خریدی همه دلواپسیامو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو به جون و دل"
+      },
+      {
+       "chord": "Bb",
+       "text": "خریدی"
+      },
+      {
+       "chord": "C",
+       "text": "همه"
+      },
+      {
+       "chord": "Dm",
+       "text": "دلواپسیامو"
+      }
+     ]
+    },
+    {
+     "text": "اگه تو نبودی امروز از نفس افتاده بودم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "اگه تو نبودی امروز از نفس"
+      },
+      {
+       "chord": "Gm",
+       "text": "افتاده بودم"
+      }
+     ]
+    },
+    {
+     "text": "خاطرات فرداهامو دست دیروز داده بودم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خاطرات فرداهامو"
+      },
+      {
+       "chord": "A",
+       "text": "دست دیروز داده بودم"
+      }
+     ]
+    },
+    {
+     "text": "با تو میدونم که دیگه نمیرم رو به تباهی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "با تو میدونم که دیگه نمیرم رو به"
+      },
+      {
+       "chord": "Gm",
+       "text": "تباهی"
+      }
+     ]
+    },
+    {
+     "text": "دیگه راهو اشتباهی نمیرم سمت سیاهی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دیگه راهو اشتباهی نمیرم سمت"
+      },
+      {
+       "chord": "A",
+       "text": "سیاهی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

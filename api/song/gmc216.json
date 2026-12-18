@@ -1,0 +1,293 @@
+{
+ "slug": "gmc216",
+ "title": "زمستون",
+ "artist": "حمید حامی",
+ "titleEn": "Zemestoon",
+ "artistEn": "Hamid Hami",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Dm",
+  "C7",
+  "Em-B-B7",
+  "Am",
+  "B7",
+  "Am-Dm-Em",
+  "F"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc216/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc216",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-hami/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc216.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "زمستون که میشه به یادت می افتم یاد رویاهایی که به تو نگفتم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "زمستون که میشه به یادت می افتم"
+      },
+      {
+       "chord": "Dm",
+       "text": "یاد رویاهایی"
+      },
+      {
+       "chord": "C7",
+       "text": "که به"
+      },
+      {
+       "chord": "Em-B-B7",
+       "text": "تو نگفتم"
+      }
+     ]
+    },
+    {
+     "text": "مث برفایی که می شینن رو شیشه همینجایی انگار زمستون که میشه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مث برفایی"
+      },
+      {
+       "chord": "Em",
+       "text": "که می شینن"
+      },
+      {
+       "chord": "B7",
+       "text": "رو شیشه"
+      },
+      {
+       "chord": "Em",
+       "text": "همینجایی"
+      },
+      {
+       "chord": "Am",
+       "text": "انگار"
+      },
+      {
+       "chord": "Em",
+       "text": "زمستون"
+      },
+      {
+       "chord": "Dm",
+       "text": "که"
+      },
+      {
+       "chord": "Em",
+       "text": "میشه"
+      }
+     ]
+    },
+    {
+     "text": "مث سوز سرما توو رگهامی انگار یه ها کن رو شیشه واسه آخرین بار",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مث سوز سرما"
+      },
+      {
+       "chord": "Em",
+       "text": "توو رگهامی"
+      },
+      {
+       "chord": "B7",
+       "text": "انگار"
+      },
+      {
+       "chord": "Em",
+       "text": "یه ها کن"
+      },
+      {
+       "chord": "Am",
+       "text": "رو شیشه"
+      },
+      {
+       "chord": "Em",
+       "text": "واسه"
+      },
+      {
+       "chord": "Dm",
+       "text": "آخرین"
+      },
+      {
+       "chord": "Em",
+       "text": "بار"
+      }
+     ]
+    },
+    {
+     "text": "به یادت میوفتم...",
+     "segments": [
+      {
+       "chord": "Em-B-B7",
+       "text": "به یادت میوفتم..."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "ببین رد بغضم هنوز روی شیشه ست بی تو یه درختم که بی برگ و ریشه ست",
+     "segments": [
+      {
+       "chord": "Am-Dm-Em",
+       "text": "ببین رد بغضم هنوز"
+      },
+      {
+       "chord": "Dm",
+       "text": "روی شیشه ست"
+      },
+      {
+       "chord": "Am",
+       "text": "بی تو"
+      },
+      {
+       "chord": "F",
+       "text": "یه درختم"
+      },
+      {
+       "chord": "Dm",
+       "text": "که بی برگ و"
+      },
+      {
+       "chord": "Em",
+       "text": "ریشه ست"
+      }
+     ]
+    },
+    {
+     "text": "تو نیستی می ترسم که دنیام خراب شه قدم می زنم تا یخ کوچه آب شه",
+     "segments": [
+      {
+       "chord": "Am-Dm-Em",
+       "text": "تو نیستی می ترسم"
+      },
+      {
+       "chord": "Dm",
+       "text": "که دنیام"
+      },
+      {
+       "chord": "F",
+       "text": "خراب شه"
+      },
+      {
+       "chord": "Em",
+       "text": "قدم می زنم"
+      },
+      {
+       "chord": "Dm",
+       "text": "تا یخ"
+      },
+      {
+       "chord": "Am",
+       "text": "کوچه"
+      },
+      {
+       "chord": "F",
+       "text": "آب"
+      },
+      {
+       "chord": "Dm",
+       "text": "شه"
+      }
+     ]
+    },
+    {
+     "text": "تو گرمای عشقو از این خونه بردی همه شهرو انگار به طوفان سپردی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو گرمای عشقو"
+      },
+      {
+       "chord": "Dm",
+       "text": "از این خونه"
+      },
+      {
+       "chord": "F",
+       "text": "بردی"
+      },
+      {
+       "chord": "Em",
+       "text": "همه شهرو"
+      },
+      {
+       "chord": "Em",
+       "text": "انگار"
+      },
+      {
+       "chord": "F",
+       "text": "به طوفان"
+      },
+      {
+       "chord": "Dm",
+       "text": "سپردی"
+      }
+     ]
+    },
+    {
+     "text": "زمستون که میشه گرفتار بغضم مث بارش برف رو تکرار بغضم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "زمستون که میشه"
+      },
+      {
+       "chord": "Dm",
+       "text": "گرفتار"
+      },
+      {
+       "chord": "F",
+       "text": "بغضم"
+      },
+      {
+       "chord": "Em",
+       "text": "مث بارش"
+      },
+      {
+       "chord": "Em",
+       "text": "برف رو"
+      },
+      {
+       "chord": "F",
+       "text": "تکرار"
+      },
+      {
+       "chord": "Dm",
+       "text": "بغضم"
+      }
+     ]
+    },
+    {
+     "text": "گرفتار بغضم رو تکرار بغضم....",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "گرفتار بغضم رو"
+      },
+      {
+       "chord": "Em",
+       "text": "تکرار"
+      },
+      {
+       "chord": "Dm",
+       "text": "بغضم...."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

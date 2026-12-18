@@ -1,0 +1,215 @@
+{
+ "slug": "gmc2",
+ "title": "ستاره",
+ "artist": "رامین بی‌باک",
+ "titleEn": "Setareh",
+ "artistEn": "Ramin Bibak",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "G",
+  "Bm",
+  "A",
+  "↻",
+  "D"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc2/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc2",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ramin-bibak-gmc2/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc2.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "میخوام بهت ثابت شه دیوونم شدی زندگیم شدی جونم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "میخوام بهت ثابت شه دیوونم"
+      },
+      {
+       "chord": "G",
+       "text": "شدی"
+      },
+      {
+       "chord": "F#m",
+       "text": "زندگیم شدی"
+      },
+      {
+       "chord": "G",
+       "text": "جونم"
+      }
+     ]
+    },
+    {
+     "text": "حالی که تو این روزا دارم به تو و عشق تو مدیونم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "حالی که تو این روزا"
+      },
+      {
+       "chord": "A",
+       "text": "دارم به تو"
+      },
+      {
+       "chord": "G",
+       "text": "و عشق تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "مدیونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «حالی که تو این روزا»",
+   "lines": [
+    {
+     "text": "حالی که تو این روزا …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "حالی که تو این روزا …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من همه دنیارو با تو دارم کیو جات بذارم کی به جز تو میتونه قلبمو آروم کنه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "من همه دنیارو با تو دارم"
+      },
+      {
+       "chord": "A",
+       "text": "کیو جات بذارم"
+      },
+      {
+       "chord": "G",
+       "text": "کی به جز تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "میتونه قلبمو آروم کنه"
+      }
+     ]
+    },
+    {
+     "text": "تویی تک ستارم همه ی دار و ندارم اون چشا میتونه جادوم کنه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "تویی تک ستارم"
+      },
+      {
+       "chord": "G",
+       "text": "همه ی دار و ندارم"
+      },
+      {
+       "chord": "D",
+       "text": "اون چشا"
+      },
+      {
+       "chord": "G",
+       "text": "میتونه"
+      },
+      {
+       "chord": "F#m",
+       "text": "جادوم کنه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «من همه دنیارو»",
+   "lines": [
+    {
+     "text": "من همه دنیارو با تو دارم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "من همه دنیارو با تو دارم …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "همین که تو باشی برام بسه تو خود خود آرزوهامی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "همین که تو باشی برام بسه تو"
+      },
+      {
+       "chord": "G",
+       "text": "خود"
+      },
+      {
+       "chord": "F#m",
+       "text": "خود"
+      },
+      {
+       "chord": "G",
+       "text": "آرزوهامی"
+      }
+     ]
+    },
+    {
+     "text": "دیگه چیزی نمیخوام از دنیا تو درست همون که میخوامی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دیگه چیزی نمیخوام از دنیا"
+      },
+      {
+       "chord": "A",
+       "text": "تو"
+      },
+      {
+       "chord": "G",
+       "text": "درست همون که"
+      },
+      {
+       "chord": "F#m",
+       "text": "میخوامی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «دیگه چیزی نمیخوام»",
+   "lines": [
+    {
+     "text": "دیگه چیزی نمیخوام از دنیا …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "دیگه چیزی نمیخوام از دنیا …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

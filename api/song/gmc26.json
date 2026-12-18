@@ -1,0 +1,180 @@
+{
+ "slug": "gmc26",
+ "title": "هولم نکن",
+ "artist": "سینا شعبانخانی",
+ "titleEn": "Holam Nakon",
+ "artistEn": "Sina Shabankhani",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G#m",
+  "C#m",
+  "F#m",
+  "B",
+  "A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc26/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc26",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-shabankhani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc26.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "دلی که رو هوا زدی دادی دست باد ببره دلت و گوش مالی میدم که عشق و از یاد ببره",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "دلی که رو هوا زدی"
+      },
+      {
+       "chord": "C#m",
+       "text": "دادی دست"
+      },
+      {
+       "chord": "G#m",
+       "text": "باد ببره"
+      },
+      {
+       "chord": "F#m",
+       "text": "دلت و گوش مالی میدم"
+      },
+      {
+       "chord": "G#m",
+       "text": "که عشق و از یاد ببره"
+      }
+     ]
+    },
+    {
+     "text": "با این همه هزاریم که تو بخوای بد شی باهام یه حرفی رو دلم نشست هولم نکن میگم الان",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "با این همه هزاریم"
+      },
+      {
+       "chord": "C#m",
+       "text": "که تو بخوای"
+      },
+      {
+       "chord": "G#m",
+       "text": "بد شی باهام"
+      },
+      {
+       "chord": "F#m",
+       "text": "یه حرفی رو دلم نشست"
+      },
+      {
+       "chord": "G#m",
+       "text": "هولم نکن میگم الان"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تو اون دل دیوونت جای منه منم عاشقت میشم جای همه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو اون دل دیوونت"
+      },
+      {
+       "chord": "B",
+       "text": "جای منه"
+      },
+      {
+       "chord": "A",
+       "text": "منم عاشقت میشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "جای همه"
+      }
+     ]
+    },
+    {
+     "text": "اگه حالم و میدونی درکم کن بیا شر غم و دیگه کمتر کن",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "اگه حالم و میدونی"
+      },
+      {
+       "chord": "G#m",
+       "text": "درکم کن"
+      },
+      {
+       "chord": "A",
+       "text": "بیا شر غم و"
+      },
+      {
+       "chord": "G#m",
+       "text": "دیگه کمتر کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "من که نازتو گرون میخرم سنگتو به جون میزنم واسه تو جنون دارم و از بقیه دل میکنم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "من که نازتو گرون میخرم"
+      },
+      {
+       "chord": "F#m",
+       "text": "سنگتو به جون میزنم"
+      },
+      {
+       "chord": "G#m",
+       "text": "واسه تو جنون دارم و"
+      },
+      {
+       "chord": "B",
+       "text": "از بقیه دل میکنم"
+      }
+     ]
+    },
+    {
+     "text": "این عاشق و نذار که بره هی گره نزن رو گره کی مثه منه واسه تو اینقده امون بت بده",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "این عاشق و نذار که بره"
+      },
+      {
+       "chord": "F#m",
+       "text": "هی گره نزن رو گره"
+      },
+      {
+       "chord": "G#m",
+       "text": "کی مثه منه واسه تو"
+      },
+      {
+       "chord": "A",
+       "text": "اینقده"
+      },
+      {
+       "chord": "G#m",
+       "text": "امون بت بده"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

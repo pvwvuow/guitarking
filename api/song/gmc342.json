@@ -1,0 +1,188 @@
+{
+ "slug": "gmc342",
+ "title": "قلب ساعتی",
+ "artist": "احسان خواجه‌امیری",
+ "titleEn": "Ghalbe Saati",
+ "artistEn": "Ehsan Khajeh Amiri",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "G#m",
+  "A",
+  "G#-G#m",
+  "F#m",
+  "B",
+  "G#",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc342/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc342",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ehsan-khajeh-amiri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc342.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "توی قلب کوچیکم جاتو محکم میکنم … تا به تو اضافه شه از خودم کم میکنم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "توی قلب کوچیکم"
+      },
+      {
+       "chord": "G#m",
+       "text": "جاتو محکم میکنم …"
+      },
+      {
+       "chord": "A",
+       "text": "تا به تو اضافه شه"
+      },
+      {
+       "chord": "G#-G#m",
+       "text": "از خودم کم میکنم"
+      }
+     ]
+    },
+    {
+     "text": "همه چیزم واسه تو چی بهم میدی به جاش … حرفتو راحت بزن نگران من نباش",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "همه چیزم واسه تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "چی بهم میدی به جاش …"
+      },
+      {
+       "chord": "A",
+       "text": "حرفتو راحت بزن"
+      },
+      {
+       "chord": "G#-G#m",
+       "text": "نگران من نباش"
+      }
+     ]
+    },
+    {
+     "text": "من بمونم یا برم تو چجوری راحتی … قلب من وصله الان به یه بمب ساعتی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "من بمونم یا برم"
+      },
+      {
+       "chord": "A",
+       "text": "تو چجوری راحتی …"
+      },
+      {
+       "chord": "G#m",
+       "text": "قلب من وصله الان"
+      },
+      {
+       "chord": "A",
+       "text": "به یه بمب ساعتی"
+      }
+     ]
+    },
+    {
+     "text": "جز من ساده بگو کی برات تب کرده بود … واسه تو اتاقشو کی مرتب کرده بود",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "جز من ساده بگو"
+      },
+      {
+       "chord": "A",
+       "text": "کی برات تب کرده بود …"
+      },
+      {
+       "chord": "G#m",
+       "text": "واسه تو اتاقشو"
+      },
+      {
+       "chord": "F#m",
+       "text": "کی مرتب کرده بود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "نفسم در نمیاد به کی میسپاری منو … بی تو تمرین میکنم تو جوونی مردنو",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نفسم در نمیاد"
+      },
+      {
+       "chord": "G#m",
+       "text": "به کی میسپاری منو …"
+      },
+      {
+       "chord": "C#m",
+       "text": "بی تو تمرین میکنم"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو جوونی"
+      },
+      {
+       "chord": "A",
+       "text": "مردنو"
+      }
+     ]
+    },
+    {
+     "text": "فاصله نگیر ازم که بری دق میکنم … با تو از این پنجره شهرو عاشق میکنم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "فاصله نگیر ازم که"
+      },
+      {
+       "chord": "A",
+       "text": "بری دق میکنم …"
+      },
+      {
+       "chord": "G#m",
+       "text": "با تو از این پنجره"
+      },
+      {
+       "chord": "F#m",
+       "text": "شهرو عاشق"
+      },
+      {
+       "chord": "G#",
+       "text": "میکنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «من بمونم یا برم»",
+   "lines": [
+    {
+     "text": "من بمونم یا برم…",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "من بمونم یا برم…"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

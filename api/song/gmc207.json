@@ -1,0 +1,178 @@
+{
+ "slug": "gmc207",
+ "title": "برف",
+ "artist": "مهدی جهانی",
+ "titleEn": "Barf",
+ "artistEn": "Mehdi Jahani",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "G",
+  "D",
+  "A",
+  "F#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc207/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc207",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-jahani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc207.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "میباره اشکام رو شهر گونم ... تا وقتی زندم با تو میمونم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "میباره اشکام"
+      },
+      {
+       "chord": "G",
+       "text": "رو شهر"
+      },
+      {
+       "chord": "Bm",
+       "text": "گونم ..."
+      },
+      {
+       "chord": "G",
+       "text": "تا وقتی زندم"
+      },
+      {
+       "chord": "Bm",
+       "text": "با تو میمونم"
+      }
+     ]
+    },
+    {
+     "text": "احساس من رو قلبت میدونه ... دوست دارم دیوونه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "احساس من رو"
+      },
+      {
+       "chord": "D",
+       "text": "قلبت"
+      },
+      {
+       "chord": "A",
+       "text": "میدونه ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "دوست"
+      },
+      {
+       "chord": "G",
+       "text": "دارم"
+      },
+      {
+       "chord": "Bm",
+       "text": "دیوونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "من به تو دلگرمم با اینکه برف میاد ... یه روزی میای و لب ها به حرف میاد",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "من به تو"
+      },
+      {
+       "chord": "G",
+       "text": "دلگرمم با اینکه"
+      },
+      {
+       "chord": "D",
+       "text": "برف میاد ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "یه روزی"
+      },
+      {
+       "chord": "G",
+       "text": "میای و لب ها به"
+      },
+      {
+       "chord": "D",
+       "text": "حرف میاد"
+      }
+     ]
+    },
+    {
+     "text": "من به تو و فردا خیلی امیدوارم ... خیلی برام خوبه که تورو دوست دارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "من به تو و"
+      },
+      {
+       "chord": "G",
+       "text": "فردا خیلی"
+      },
+      {
+       "chord": "D",
+       "text": "امیدوارم ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "خیلی برام"
+      },
+      {
+       "chord": "G",
+       "text": "خوبه که"
+      },
+      {
+       "chord": "D",
+       "text": "تورو دوست"
+      },
+      {
+       "chord": "Bm",
+       "text": "دارم"
+      }
+     ]
+    },
+    {
+     "text": "شالت میرقصید تو دستای باد ... قلبم لرزید و عشق تو رو داد",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "شالت میرقصید"
+      },
+      {
+       "chord": "G",
+       "text": "تو دستای"
+      },
+      {
+       "chord": "Bm",
+       "text": "باد ..."
+      },
+      {
+       "chord": "G",
+       "text": "قلبم لرزید و"
+      },
+      {
+       "chord": "Bm",
+       "text": "عشق تو رو داد"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

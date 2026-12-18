@@ -1,0 +1,321 @@
+{
+ "slug": "gmc372",
+ "title": "شوق تنهایی",
+ "artist": "حمید حامی",
+ "titleEn": "Shoghe Tanhaei",
+ "artistEn": "Hamid Hami",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "C",
+  "C7",
+  "Fm-Db-Bbm",
+  "Db",
+  "Bbm",
+  "Eb",
+  "Fm-Db-Cm",
+  "Fm-Db",
+  "Cm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc372/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc372",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-hami/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc372.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "نمیدونم عاشقم یا دیوونه ... هر چی هست دیگه عذابت نمیدم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "نمیدونم"
+      },
+      {
+       "chord": "C",
+       "text": "عاشقم یا"
+      },
+      {
+       "chord": "C7",
+       "text": "دیوونه ... هر چی هست دیگه عذابت"
+      },
+      {
+       "chord": "Fm-Db-Bbm",
+       "text": "نمیدم"
+      }
+     ]
+    },
+    {
+     "text": "دیگه شوقی تویه چشمای تو نیست ... حالا که به مرز گریه رسیدم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دیگه شوقی"
+      },
+      {
+       "chord": "C7",
+       "text": "تویه"
+      },
+      {
+       "chord": "Db",
+       "text": "چشمای تو نیست ..."
+      },
+      {
+       "chord": "Bbm",
+       "text": "حالا که به"
+      },
+      {
+       "chord": "Db",
+       "text": "مرز گریه"
+      },
+      {
+       "chord": "Fm",
+       "text": "رسیدم"
+      }
+     ]
+    },
+    {
+     "text": "به همین سادگی ترکم میکنی ... نمیذاری سر رو شونت بذارم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "به همین"
+      },
+      {
+       "chord": "Db",
+       "text": "سادگی"
+      },
+      {
+       "chord": "Fm",
+       "text": "ترکم میکنی ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "نمیذاری سر"
+      },
+      {
+       "chord": "C",
+       "text": "رو شونت"
+      },
+      {
+       "chord": "Fm",
+       "text": "بذارم"
+      }
+     ]
+    },
+    {
+     "text": "اینطوری بی حوصله نگام نکن ... برو من هم دیگه دوست ندارم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "اینطوری"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بی حوصله"
+      },
+      {
+       "chord": "Db",
+       "text": "نگام نکن ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "برو من هم"
+      },
+      {
+       "chord": "Db",
+       "text": "دیگه دوست"
+      },
+      {
+       "chord": "Fm",
+       "text": "ندارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "تو قشنگ ترین دروغی هستی که ... عاشقونه باورت کرده بودم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تو قشنگ ترین"
+      },
+      {
+       "chord": "Fm",
+       "text": "دروغی هستی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "که ..."
+      },
+      {
+       "chord": "Db",
+       "text": "عاشقونه"
+      },
+      {
+       "chord": "Eb",
+       "text": "باورت کرده بودم"
+      }
+     ]
+    },
+    {
+     "text": "کاش همون لحظه ی اول عزیزم ... توی دستام پرپرت کرده بودم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "کاش همون لحظه ی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "اول"
+      },
+      {
+       "chord": "Db",
+       "text": "عزیزم ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "توی دستام"
+      },
+      {
+       "chord": "Fm-Db-Cm",
+       "text": "پرپرت کرده بودم"
+      }
+     ]
+    },
+    {
+     "text": "تو با من به آرزوهات رسیدی ... من کنارت تلخو نیمه جون شدم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تو با من"
+      },
+      {
+       "chord": "Fm-Db",
+       "text": "به"
+      },
+      {
+       "chord": "Bbm",
+       "text": "آرزوهات رسیدی ..."
+      },
+      {
+       "chord": "Db",
+       "text": "من کنارت تلخو نیمه جون"
+      },
+      {
+       "chord": "Eb",
+       "text": "شدم"
+      }
+     ]
+    },
+    {
+     "text": "این همه دلهره حق من نبود ... من با تو شکسته و ویرون شدم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "این همه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دلهره"
+      },
+      {
+       "chord": "Db",
+       "text": "حق من نبود ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "من با تو شکسته و ویرون"
+      },
+      {
+       "chord": "Fm-Db-Cm",
+       "text": "شدم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "برو من هم دیگه دوست ندارم ... حالا که میتونی تنهام بذاری",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "برو من هم"
+      },
+      {
+       "chord": "Cm",
+       "text": "دیگه"
+      },
+      {
+       "chord": "Fm",
+       "text": "دوست ندارم ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "حالا که"
+      },
+      {
+       "chord": "Db",
+       "text": "میتونی تنهام"
+      },
+      {
+       "chord": "Fm",
+       "text": "بذاری"
+      }
+     ]
+    },
+    {
+     "text": "دیگه حتی گریه هم نمیکنی ... تو شباهتی به خوابم نداری ... تو شباهتی به خوابم نداری",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "دیگه حتی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "گریه"
+      },
+      {
+       "chord": "Db",
+       "text": "هم نمیکنی ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "تو شباهتی"
+      },
+      {
+       "chord": "Fm-Db-Cm",
+       "text": "به خوابم نداری ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "تو شباهتی به"
+      },
+      {
+       "chord": "C",
+       "text": "خوابم"
+      },
+      {
+       "chord": "Fm",
+       "text": "نداری"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "slug": "gmc20",
+ "title": "زیبای چشم سفید",
+ "artist": "شهاب مظفری",
+ "titleEn": "Zibaye Cheshm Sefid",
+ "artistEn": "Shahab Mozaffari",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "C#",
+  "Bbm",
+  "C",
+  "Eb",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc20/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc20",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shahab-mozaffari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc20.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "جونم به لب رسید تا عاشقم شدی تا بی قرار و مجنون و شیدا مثل خودم شدی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "جونم به لب رسید"
+      },
+      {
+       "chord": "C#",
+       "text": "تا عاشقم شدی تا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بی قرار و مجنون"
+      },
+      {
+       "chord": "Fm",
+       "text": "و شیدا"
+      },
+      {
+       "chord": "C",
+       "text": "مثل خودم شدی"
+      }
+     ]
+    },
+    {
+     "text": "حالا که وقتشه پاتو عقب نکش تصویر عشقو خاموشو تنها رو پوست شب نکش",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "حالا که وقتشه پاتو"
+      },
+      {
+       "chord": "C#",
+       "text": "عقب نکش تصویر"
+      },
+      {
+       "chord": "Bbm",
+       "text": "عشقو خاموشو"
+      },
+      {
+       "chord": "Fm",
+       "text": "تنها رو پوست"
+      },
+      {
+       "chord": "C",
+       "text": "شب نکش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بی قراری نکن دلم گریه زاری نکن دلم قایق گم شدم ببین تا کمر غرق تو گلم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بی قراری نکن دلم"
+      },
+      {
+       "chord": "Fm",
+       "text": "گریه زاری نکن دلم"
+      },
+      {
+       "chord": "Eb",
+       "text": "قایق گم شدم ببین تا"
+      },
+      {
+       "chord": "C#",
+       "text": "کمر غرق"
+      },
+      {
+       "chord": "C",
+       "text": "تو گلم"
+      }
+     ]
+    },
+    {
+     "text": "استخونم شکسته شد در زدم هر جا بسته شد",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "استخونم شکسته شد در زدم هر جا"
+      },
+      {
+       "chord": "Fm",
+       "text": "بسته شد"
+      }
+     ]
+    },
+    {
+     "text": "وقتی افسرده تر شدم عشقمم دیگه خسته شد",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "وقتی افسرده تر شدم"
+      },
+      {
+       "chord": "C#",
+       "text": "عشقمم دیگه"
+      },
+      {
+       "chord": "C",
+       "text": "خسته شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "وابسته تر شدم اون خسته تر شدو با خنده میگفت ای بابا ول کن حرفای بیخودو",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "وابسته تر شدم اون"
+      },
+      {
+       "chord": "C#",
+       "text": "خسته تر شدو با"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خنده میگفت ای"
+      },
+      {
+       "chord": "Fm",
+       "text": "بابا ول کن حرفای"
+      },
+      {
+       "chord": "C",
+       "text": "بیخودو"
+      }
+     ]
+    },
+    {
+     "text": "بغض منو ندید اشک منو ندید تا زندگیمون اومد شروع شه اون به تهش رسید",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بغض منو ندید اشک"
+      },
+      {
+       "chord": "C#",
+       "text": "منو ندید تا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "زندگیمون اومد"
+      },
+      {
+       "chord": "Fm",
+       "text": "شروع شه اون به"
+      },
+      {
+       "chord": "C",
+       "text": "تهش رسید"
+      }
+     ]
+    },
+    {
+     "text": "زیبای چشم سفید",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "زیبای چشم سفید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «بی قراری نکن دلم»",
+   "lines": [
+    {
+     "text": "بی قراری نکن دلم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "بی قراری نکن دلم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

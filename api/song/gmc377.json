@@ -1,0 +1,322 @@
+{
+ "slug": "gmc377",
+ "title": "از من نگذر",
+ "artist": "محمدرضا مقدم و مهدی بابلوست",
+ "titleEn": "Az Man Nagzar",
+ "artistEn": "Mohammadreza Moghaddam & Mehdi Babloust",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Bb",
+  "C",
+  "C-Bb-Am",
+  "Dm",
+  "Gm",
+  "AmC",
+  "Bb-C-Am",
+  "Am-Dm",
+  "Gm-Dm",
+  "C-Am",
+  "Am-Gm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc377/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc377",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammadreza-moghaddam-mehdi-babloust/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc377.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "میری به روت نمیاری که من اینجا / بد جوری انگاری دلم گیره نفسم میره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میری به روت"
+      },
+      {
+       "chord": "Bb",
+       "text": "نمیاری که من اینجا /"
+      },
+      {
+       "chord": "C",
+       "text": "بد جوری انگاری دلم"
+      },
+      {
+       "chord": "Bb",
+       "text": "گیره نفسم میره"
+      }
+     ]
+    },
+    {
+     "text": "بودنم واست خیلی نفس گیره / میدونم بعد تو حالم خیلی دلگیره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بودنم واست"
+      },
+      {
+       "chord": "Bb",
+       "text": "خیلی"
+      },
+      {
+       "chord": "C",
+       "text": "نفس گیره /"
+      },
+      {
+       "chord": "Bb",
+       "text": "میدونم بعد تو حالم خیلی"
+      },
+      {
+       "chord": "C",
+       "text": "دلگیره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "از من نگذر که من این روزا رو با یاد تو میگذرونم",
+     "segments": [
+      {
+       "chord": "C-Bb-Am",
+       "text": "از من نگذر که"
+      },
+      {
+       "chord": "Dm",
+       "text": "من"
+      },
+      {
+       "chord": "Gm",
+       "text": "این روزا رو"
+      },
+      {
+       "chord": "AmC",
+       "text": "با یاد تو"
+      },
+      {
+       "chord": "Bb-C-Am",
+       "text": "میگذرونم"
+      }
+     ]
+    },
+    {
+     "text": "وقتی رفتی انتظار یه خبر از تو از این و اونم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "وقتی رفتی"
+      },
+      {
+       "chord": "Dm",
+       "text": "انتظار"
+      },
+      {
+       "chord": "Gm",
+       "text": "یه خبر از تو"
+      },
+      {
+       "chord": "C",
+       "text": "از این و"
+      },
+      {
+       "chord": "Am-Dm",
+       "text": "اونم"
+      }
+     ]
+    },
+    {
+     "text": "من این حال و هوا رو خیلی وقته بی تو دارم طاقت میارم",
+     "segments": [
+      {
+       "chord": "C-Bb-Am",
+       "text": "من این حال و هوا رو"
+      },
+      {
+       "chord": "Gm-Dm",
+       "text": "خیلی وقته بی تو"
+      },
+      {
+       "chord": "AmC",
+       "text": "دارم"
+      },
+      {
+       "chord": "Bb",
+       "text": "طاقت"
+      },
+      {
+       "chord": "C-Am",
+       "text": "میارم"
+      }
+     ]
+    },
+    {
+     "text": "برگرد به من مثل گذشته تو مهربون باش بمون کنارم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "برگرد به من مثل"
+      },
+      {
+       "chord": "Gm-Dm",
+       "text": "گذشته تو"
+      },
+      {
+       "chord": "C",
+       "text": "مهربون باش"
+      },
+      {
+       "chord": "Am",
+       "text": "بمون"
+      },
+      {
+       "chord": "Dm",
+       "text": "کنارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "من، با این قلب دیوونه، که آروم نمیمونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من،"
+      },
+      {
+       "chord": "C",
+       "text": "با این"
+      },
+      {
+       "chord": "Dm",
+       "text": "قلب دیوونه،"
+      },
+      {
+       "chord": "C",
+       "text": "که آروم"
+      },
+      {
+       "chord": "Dm",
+       "text": "نمیمونه"
+      }
+     ]
+    },
+    {
+     "text": "تو سینه باز هوای تو رو کرده و خوب میدونه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تو سینه"
+      },
+      {
+       "chord": "C",
+       "text": "باز هوای تو رو کرده و خوب"
+      },
+      {
+       "chord": "Am",
+       "text": "میدونه"
+      }
+     ]
+    },
+    {
+     "text": "که دیگه بی تو باید عمری و تنها بمونه ، دله دیوونه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "که دیگه بی تو باید عمری و"
+      },
+      {
+       "chord": "Bb",
+       "text": "تنها بمونه ، دله"
+      },
+      {
+       "chord": "Am-Gm",
+       "text": "دیوونه"
+      }
+     ]
+    },
+    {
+     "text": "من، با این حال دیوونم که آروم نمیمونم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من،"
+      },
+      {
+       "chord": "C",
+       "text": "با این"
+      },
+      {
+       "chord": "Dm",
+       "text": "حال دیوونم که"
+      },
+      {
+       "chord": "C",
+       "text": "آروم"
+      },
+      {
+       "chord": "Dm",
+       "text": "نمیمونم"
+      }
+     ]
+    },
+    {
+     "text": "نباشی حال و روزم بد تر از این میشه میدونم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نباشی"
+      },
+      {
+       "chord": "C",
+       "text": "حال و روزم بد تر از این میشه"
+      },
+      {
+       "chord": "Am",
+       "text": "میدونم"
+      }
+     ]
+    },
+    {
+     "text": "تو اونقدر مهربونی نمیذاری تنها بمونم ، عشق دیوونم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تو اونقدر مهربونی نمیذاری"
+      },
+      {
+       "chord": "Bb",
+       "text": "تنها بمونم ، عشق"
+      },
+      {
+       "chord": "Am-Gm",
+       "text": "دیوونم"
+      }
+     ]
+    },
+    {
+     "text": "از من نگذر...",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "از من نگذر..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

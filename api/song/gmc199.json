@@ -1,0 +1,254 @@
+{
+ "slug": "gmc199",
+ "title": "شهید آب و آتش",
+ "artist": "احسان خواجه‌امیری",
+ "titleEn": "Shahide Abo Atash",
+ "artistEn": "Ehsan Khajeh Amiri",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Dm",
+  "G",
+  "Am"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc199/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc199",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ehsan-khajeh-amiri/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc199.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "واسه آرامش من هر دقیقه ... به استقبال یک تشویش رفتی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "واسه آرامش"
+      },
+      {
+       "chord": "Dm",
+       "text": "من هر"
+      },
+      {
+       "chord": "Em",
+       "text": "دقیقه ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "به استقبال یک"
+      },
+      {
+       "chord": "Em",
+       "text": "تشویش رفتی"
+      }
+     ]
+    },
+    {
+     "text": "تو با این قلب دریایی امیدم ... چجوری تو دل آتیش رفتی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "تو با این قلب"
+      },
+      {
+       "chord": "Am",
+       "text": "دریایی امیدم ..."
+      },
+      {
+       "chord": "Em",
+       "text": "چجوری"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو دل آتیش"
+      },
+      {
+       "chord": "Em",
+       "text": "رفتی"
+      }
+     ]
+    },
+    {
+     "text": "تو پای عشق از جونت گذشتی ... همین عشق فرق بین عشق و عادت",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو پای عشق"
+      },
+      {
+       "chord": "Dm",
+       "text": "از جونت"
+      },
+      {
+       "chord": "Em",
+       "text": "گذشتی ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "همین عشق فرق بین"
+      },
+      {
+       "chord": "Em",
+       "text": "عشق و عادت"
+      }
+     ]
+    },
+    {
+     "text": "اگه راه شهادت این نباشه ... تو این دنیا به چی میگن شهادت",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "اگه راه شهادت"
+      },
+      {
+       "chord": "Am",
+       "text": "این نباشه ..."
+      },
+      {
+       "chord": "Em",
+       "text": "تو این دنیا"
+      },
+      {
+       "chord": "Dm",
+       "text": "به چی میگن"
+      },
+      {
+       "chord": "Em",
+       "text": "شهادت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دل تو عمق اقیانوس رو داره ... دل تو سمت هر راهی نمیره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دل تو عمق"
+      },
+      {
+       "chord": "Em",
+       "text": "اقیانوس رو داره ..."
+      },
+      {
+       "chord": "G",
+       "text": "دل تو سمت"
+      },
+      {
+       "chord": "Am",
+       "text": "هر راهی نمیره"
+      }
+     ]
+    },
+    {
+     "text": "نمیدونم تو این دنیا کسی هست ... که این دل توی سینش جا بگیره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نمیدونم تو این"
+      },
+      {
+       "chord": "Em",
+       "text": "دنیا کسی هست ..."
+      },
+      {
+       "chord": "G",
+       "text": "که این دل توی"
+      },
+      {
+       "chord": "Am",
+       "text": "سینش جا بگیره"
+      }
+     ]
+    },
+    {
+     "text": "تو پا میزاری تو کابوس ما ... نگاهت رو به رویامه همیشه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو پا میزاری تو کابوس ما ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "نگاهت رو به"
+      },
+      {
+       "chord": "Em",
+       "text": "رویامه همیشه"
+      }
+     ]
+    },
+    {
+     "text": "تا وقتی تو دلت آتیش میری ... نگاهت مثل ابراهیم میشه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تا وقتی تو دلت"
+      },
+      {
+       "chord": "Dm",
+       "text": "آتیش میری ..."
+      },
+      {
+       "chord": "Am",
+       "text": "نگاهت مثل"
+      },
+      {
+       "chord": "Em",
+       "text": "ابراهیم میشه"
+      }
+     ]
+    },
+    {
+     "text": "تو میسوزی که امیدم نسوزه ... تو که رویای هر روز و هنوزی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو میسوزی که امیدم نسوزه ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "تو که رویای هر روز و"
+      },
+      {
+       "chord": "Em",
+       "text": "هنوزی"
+      }
+     ]
+    },
+    {
+     "text": "به وقتایی واسه پرواز کردن ... فقط انگار حق داری بسوزی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "به وقتایی واسه"
+      },
+      {
+       "chord": "Dm",
+       "text": "پرواز کردن ..."
+      },
+      {
+       "chord": "Am",
+       "text": "فقط انگار حق داری"
+      },
+      {
+       "chord": "Em",
+       "text": "بسوزی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

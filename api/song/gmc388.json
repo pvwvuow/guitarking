@@ -1,0 +1,180 @@
+{
+ "slug": "gmc388",
+ "title": "بعد تو",
+ "artist": "محمد طاهر",
+ "titleEn": "Ba'de To",
+ "artistEn": "Mohammad Taher",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Dm",
+  "Cm",
+  "Bb",
+  "Eb",
+  "Gm-F",
+  "Dm-Cm",
+  "F"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc388/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc388",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-taher/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc388.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "قبل تو همه چی سرد بود/نگاهم به دنیا بد بود",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "قبل تو همه چی سرد بود/نگاهم به دنیا بد بود"
+      }
+     ]
+    },
+    {
+     "text": "اومدی شدی زندگیم/همه چی تغییر کرد زود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "اومدی شدی زندگیم/همه چی تغییر کرد"
+      },
+      {
+       "chord": "Cm",
+       "text": "زود"
+      }
+     ]
+    },
+    {
+     "text": "بعد تو هنوز تنهام",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بعد"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو"
+      },
+      {
+       "chord": "Eb",
+       "text": "هنوز"
+      },
+      {
+       "chord": "Dm",
+       "text": "تنهام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من هنوز حالم بده یه درد عمیق به قلبم زده",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من هنوز حالم بده یه درد عمیق به قلبم زده"
+      }
+     ]
+    },
+    {
+     "text": "منو به دوریت عادت نده که این دل هنوز وابستته",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "منو به دوریت عادت نده که این دل هنوز وابستته"
+      }
+     ]
+    },
+    {
+     "text": "من هنوز حالم بده یه درد عمیق به قلبم زده",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من هنوز حالم بده یه درد عمیق به قلبم زده"
+      }
+     ]
+    },
+    {
+     "text": "منو به دوریت عادت نده که این دل هنوز وابستته",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "منو به دوریت عادت نده که این دل هنوز"
+      },
+      {
+       "chord": "Gm-F",
+       "text": "وابستته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "درد تو کل جونم پیچیده نمیتونم آروم بمونم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "درد تو کل جونم پیچیده نمیتونم آروم بمونم"
+      }
+     ]
+    },
+    {
+     "text": "بگو چی شد تو زندگیمون که تو عوض شدی و من همونم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بگو چی شد تو زندگیمون که تو عوض شدی و من"
+      },
+      {
+       "chord": "Dm-Cm",
+       "text": "همونم"
+      }
+     ]
+    },
+    {
+     "text": "خاطراتمونو چطور فراموش میکنی بگو بدونم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "خاطراتمونو"
+      },
+      {
+       "chord": "Cm",
+       "text": "چطور فراموش میکنی بگو"
+      },
+      {
+       "chord": "F",
+       "text": "بدونم"
+      }
+     ]
+    },
+    {
+     "text": "آره هنوز همون دیوونتم جهنمه برام حتی خونم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آره هنوز همون دیوونتم جهنمه برام حتی"
+      },
+      {
+       "chord": "Gm",
+       "text": "خونم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "slug": "gmc27",
+ "title": "یار روزای روشن",
+ "artist": "سارا نائینی",
+ "titleEn": "Yar-e Roozaye Roshan",
+ "artistEn": "Sara Naeini",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "D#m",
+  "F#",
+  "F",
+  "Ab",
+  "C#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc27/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc27",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sara-naeini/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc27.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "آمده از خیالی دور رو برویم نشسته",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "آمده"
+      },
+      {
+       "chord": "D#m",
+       "text": "از خیالی"
+      },
+      {
+       "chord": "F#",
+       "text": "دور رو"
+      },
+      {
+       "chord": "D#m",
+       "text": "برویم"
+      },
+      {
+       "chord": "F",
+       "text": "نشسته"
+      }
+     ]
+    },
+    {
+     "text": "آمده گر چه خیلی دیر با غروری شکسته",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "آمده گر چه خیلی"
+      },
+      {
+       "chord": "F",
+       "text": "دیر با غروری"
+      },
+      {
+       "chord": "Bbm",
+       "text": "شکسته"
+      }
+     ]
+    },
+    {
+     "text": "روزگار از منو از او خنده ها برده بسیار",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "روزگار"
+      },
+      {
+       "chord": "D#m",
+       "text": "از منو"
+      },
+      {
+       "chord": "F#",
+       "text": "از او"
+      },
+      {
+       "chord": "D#m",
+       "text": "خنده ها برده"
+      },
+      {
+       "chord": "F",
+       "text": "بسیار"
+      }
+     ]
+    },
+    {
+     "text": "روبروی همو این بار هر دو در حال انکار",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "روبروی همو این"
+      },
+      {
+       "chord": "F",
+       "text": "بار هر دو در حال"
+      },
+      {
+       "chord": "Bbm",
+       "text": "انکار"
+      }
+     ]
+    },
+    {
+     "text": "بازی چرخ بازیگر چرخش شوخ ایام",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بازی"
+      },
+      {
+       "chord": "D#m",
+       "text": "چرخ بازیگر"
+      },
+      {
+       "chord": "Ab",
+       "text": "چرخش"
+      },
+      {
+       "chord": "C#",
+       "text": "شوخ"
+      },
+      {
+       "chord": "F",
+       "text": "ایام"
+      }
+     ]
+    },
+    {
+     "text": "روبروی همو این بار مثل یک خواب آرام",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "روبروی همو این"
+      },
+      {
+       "chord": "D#m",
+       "text": "بار"
+      },
+      {
+       "chord": "F",
+       "text": "مثل یک خواب"
+      },
+      {
+       "chord": "Bbm",
+       "text": "آرام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "گفتنی ها چه آسان ست با رفیق قدیمی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "گفتنی"
+      },
+      {
+       "chord": "D#m",
+       "text": "ها چه"
+      },
+      {
+       "chord": "Ab",
+       "text": "آسان ست"
+      },
+      {
+       "chord": "C#",
+       "text": "با رفیق"
+      },
+      {
+       "chord": "F",
+       "text": "قدیمی"
+      }
+     ]
+    },
+    {
+     "text": "سخته گفتن ولی از آن خاطرات صمیمی",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "سخته"
+      },
+      {
+       "chord": "D#m",
+       "text": "گفتن ولی"
+      },
+      {
+       "chord": "Ab",
+       "text": "از آن"
+      },
+      {
+       "chord": "C#",
+       "text": "خاطرات"
+      },
+      {
+       "chord": "F",
+       "text": "صمیمی"
+      }
+     ]
+    },
+    {
+     "text": "یار شب های بی پایان یار روزای روشن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "یار شب های بی پایان"
+      },
+      {
+       "chord": "D#m",
+       "text": "یار"
+      },
+      {
+       "chord": "Ab",
+       "text": "روزای"
+      },
+      {
+       "chord": "C#",
+       "text": "روشن"
+      }
+     ]
+    },
+    {
+     "text": "تا ابد در زمان جاریست خاطرات تو با من",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "تا ابد در زمان جاریست"
+      },
+      {
+       "chord": "F",
+       "text": "خاطرات تو با"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

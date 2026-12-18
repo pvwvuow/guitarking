@@ -1,0 +1,142 @@
+{
+ "slug": "gmc350",
+ "title": "شهر غرق بارونه",
+ "artist": "محمد طاهر",
+ "titleEn": "Shahr-e Ghargh-e Baroone",
+ "artistEn": "Mohammad Taher",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Cm",
+  "Dm",
+  "Gm-Dm-Eb-Dm",
+  "Eb",
+  "F"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc350/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc350",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammad-taher/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc350.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "همه جا سوتو کوره/ آسمون ابره/شهر چقدر آرومه/انگاری میدونه/ حال منو که داغونه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "همه جا سوتو کوره/"
+      },
+      {
+       "chord": "Cm",
+       "text": "آسمون ابره/شهر چقدر آرومه/انگاری میدونه/"
+      },
+      {
+       "chord": "Dm",
+       "text": "حال منو که داغونه"
+      }
+     ]
+    },
+    {
+     "text": "منو که داغونه..",
+     "segments": [
+      {
+       "chord": "Gm-Dm-Eb-Dm",
+       "text": "منو که داغونه.."
+      }
+     ]
+    },
+    {
+     "text": "شهر غرق بارونه باز من دیوونه/ آروم نمیگیرم تنها تو این خونه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "شهر غرق بارونه باز من دیوونه/"
+      },
+      {
+       "chord": "Eb",
+       "text": "آروم نمیگیرم تنها تو این خونه"
+      }
+     ]
+    },
+    {
+     "text": "تو زیر بارونی با اون آرومی/ من دلم آروم نیست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو زیر بارونی با اون آرومی/"
+      },
+      {
+       "chord": "Cm",
+       "text": "من دلم آروم نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تر شده چشم من حال و روزم غم/ نیستی تو شبای من/روشن شمع تو اتاق من",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تر شده چشم من حال و روزم غم/"
+      },
+      {
+       "chord": "F",
+       "text": "نیستی تو شبای من/روشن شمع تو اتاق من"
+      }
+     ]
+    },
+    {
+     "text": "کاش یکم آروم شم/توی آغوشم/ نیستی و سخته من آروم شم..",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "کاش یکم آروم شم/توی آغوشم/"
+      },
+      {
+       "chord": "Dm",
+       "text": "نیستی و سخته من آروم شم.."
+      }
+     ]
+    },
+    {
+     "text": "صدای تیک تیک ساعتو بارون/دوباره تنها زدم تو خیابون/ بعد تو حالم بده",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "صدای تیک تیک ساعتو بارون/دوباره تنها زدم تو خیابون/"
+      },
+      {
+       "chord": "F",
+       "text": "بعد تو حالم بده"
+      }
+     ]
+    },
+    {
+     "text": "چند وقتیه ماتم زده/به خاطراتی که داشتیم تو دلم یه عالم غمه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چند وقتیه ماتم زده/به خاطراتی که داشتیم"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو دلم یه عالم غمه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

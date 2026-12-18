@@ -1,0 +1,222 @@
+{
+ "slug": "gmc206",
+ "title": "ماه دلگیر",
+ "artist": "حمید حامی",
+ "titleEn": "Mahe Delgir",
+ "artistEn": "Hamid Hami",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "G",
+  "C",
+  "Am",
+  "D"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc206/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc206",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/hamid-hami/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc206.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خداحافظ ای ماه دلگیرم خداحافظ که بعد از تو آروم نمی گیرم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "خداحافظ ای"
+      },
+      {
+       "chord": "Em",
+       "text": "ماه دلگیرم"
+      },
+      {
+       "chord": "Bm",
+       "text": "خداحافظ که"
+      },
+      {
+       "chord": "G",
+       "text": "بعد از تو"
+      },
+      {
+       "chord": "Em",
+       "text": "آروم نمی"
+      },
+      {
+       "chord": "Bm",
+       "text": "گیرم"
+      }
+     ]
+    },
+    {
+     "text": "تو رو به دست خدا سپردم تنهایی و جدایی تقدیر ما بود همراه و عاشقانه از هم گذشتیم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تو رو به"
+      },
+      {
+       "chord": "Bm",
+       "text": "دست"
+      },
+      {
+       "chord": "Am",
+       "text": "خدا"
+      },
+      {
+       "chord": "Bm",
+       "text": "سپردم"
+      },
+      {
+       "chord": "D",
+       "text": "تنهایی و"
+      },
+      {
+       "chord": "Am",
+       "text": "جدایی"
+      },
+      {
+       "chord": "C",
+       "text": "تقدیر ما"
+      },
+      {
+       "chord": "Em",
+       "text": "بود همراه و"
+      },
+      {
+       "chord": "Am",
+       "text": "عاشقانه"
+      },
+      {
+       "chord": "C",
+       "text": "از هم"
+      },
+      {
+       "chord": "Em",
+       "text": "گذشتیم"
+      }
+     ]
+    },
+    {
+     "text": "افسوس که دنیای ما از هم جدا بود افسوس که غربت ما بی انتها بود",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "افسوس که"
+      },
+      {
+       "chord": "Am",
+       "text": "دنیای ما"
+      },
+      {
+       "chord": "C",
+       "text": "از هم جدا"
+      },
+      {
+       "chord": "Em",
+       "text": "بود"
+      },
+      {
+       "chord": "Am",
+       "text": "افسوس که"
+      },
+      {
+       "chord": "C",
+       "text": "غربت ما"
+      },
+      {
+       "chord": "Em",
+       "text": "بی انتها"
+      },
+      {
+       "chord": "Bm",
+       "text": "بود"
+      }
+     ]
+    },
+    {
+     "text": "خداحافظ رویای شیرینم هنوزم تو نگاه تو فردامو میبینم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "خداحافظ"
+      },
+      {
+       "chord": "Em",
+       "text": "رویای شیرینم"
+      },
+      {
+       "chord": "Bm",
+       "text": "هنوزم تو"
+      },
+      {
+       "chord": "Em",
+       "text": "نگاه تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "فردامو میبینم"
+      }
+     ]
+    },
+    {
+     "text": "دلم گرفته فرصت نشد پناه بی کسی تو باشم با بغضی عاشقانه باید ازت جدا شم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دلم گرفته"
+      },
+      {
+       "chord": "Bm",
+       "text": "فرصت"
+      },
+      {
+       "chord": "Am",
+       "text": "نشد"
+      },
+      {
+       "chord": "Em",
+       "text": "پناه"
+      },
+      {
+       "chord": "Am",
+       "text": "بی کسی"
+      },
+      {
+       "chord": "Em",
+       "text": "تو باشم"
+      },
+      {
+       "chord": "Am",
+       "text": "با بغضی"
+      },
+      {
+       "chord": "Em",
+       "text": "عاشقانه"
+      },
+      {
+       "chord": "Am",
+       "text": "باید"
+      },
+      {
+       "chord": "Em",
+       "text": "ازت جدا"
+      },
+      {
+       "chord": "Bm",
+       "text": "شم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

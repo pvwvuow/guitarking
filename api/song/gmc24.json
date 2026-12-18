@@ -1,0 +1,245 @@
+{
+ "slug": "gmc24",
+ "title": "دیوونگی",
+ "artist": "رامین بی‌باک",
+ "titleEn": "Divoonegi",
+ "artistEn": "Ramin Bibak",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "Bbm",
+  "C#",
+  "G#m",
+  "B",
+  "D#"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc24/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc24",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ramin-bibak-gmc2/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc24.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "خوب بودی تو ذهنم نمیتونی بد باشی اونیکه حرفاشو به من نمیزد باشی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "خوب بودی تو ذهنم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نمیتونی بد باشی"
+      },
+      {
+       "chord": "C#",
+       "text": "اونیکه حرفاشو"
+      },
+      {
+       "chord": "G#m",
+       "text": "به من نمیزد باشی"
+      }
+     ]
+    },
+    {
+     "text": "خوب میدونی قلبم به چی خوش این روزا",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "خوب میدونی قلبم به چی خوش"
+      },
+      {
+       "chord": "Bbm",
+       "text": "این روزا"
+      }
+     ]
+    },
+    {
+     "text": "راحت تو دنیایه تو همیشه انکار میشم تو این خونه کم کم دارم به دیوار میشم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "راحت تو دنیایه تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "همیشه انکار میشم"
+      },
+      {
+       "chord": "C#",
+       "text": "تو این خونه کم کم دارم"
+      },
+      {
+       "chord": "G#m",
+       "text": "به دیوار میشم"
+      }
+     ]
+    },
+    {
+     "text": "میبندم چشمامو به یادت بیدار میشم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "میبندم چشمامو به یادت"
+      },
+      {
+       "chord": "G#m",
+       "text": "بیدار"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "من اونم که هنوز خونش داره واسه تو میجوشه لباسی که تو دوست داشتی واسه کسی نمیپوشه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "من اونم که هنوز"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خونش داره واسه تو میجوشه"
+      },
+      {
+       "chord": "C#",
+       "text": "لباسی که تو دوست داشتی"
+      },
+      {
+       "chord": "G#m",
+       "text": "واسه کسی نمیپوشه"
+      }
+     ]
+    },
+    {
+     "text": "من اونم که دلش میخواست تو دستای تو جادو شه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "من اونم که دلش میخواست تو دستای تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "جادو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "شه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تو که نباشی این دیوونگی میاد سراغم یه چند وقتیه که به یاد تو پریده خوابم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تو که نباشی این دیوونگی"
+      },
+      {
+       "chord": "B",
+       "text": "میاد"
+      },
+      {
+       "chord": "Bbm",
+       "text": "سراغم"
+      },
+      {
+       "chord": "C#",
+       "text": "یه چند وقتیه که به یاد تو"
+      },
+      {
+       "chord": "D#",
+       "text": "پریده"
+      },
+      {
+       "chord": "G#m",
+       "text": "خوابم"
+      }
+     ]
+    },
+    {
+     "text": "من که چیزی نخواستم غیر موندن که دنیا جا بشه تویه اتاقم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "من که چیزی نخواستم غیر موندن که"
+      },
+      {
+       "chord": "C#",
+       "text": "دنیا جا بشه"
+      },
+      {
+       "chord": "G#m",
+       "text": "تویه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "اتاقم"
+      }
+     ]
+    },
+    {
+     "text": "اشکی شدم که از چشمت افتاد اما ندیدی چه جوری میشکست",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "اشکی شدم که از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چشمت افتاد"
+      },
+      {
+       "chord": "D#m",
+       "text": "اما ندیدی چه جوری"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میشکست"
+      }
+     ]
+    },
+    {
+     "text": "کجای راهی رو به بن بست میدونی راه نرفتم هست",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "کجای راهی رو به بن بست میدونی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "راه"
+      },
+      {
+       "chord": "B",
+       "text": "نرفتم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "هست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

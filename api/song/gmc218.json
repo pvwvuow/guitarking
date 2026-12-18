@@ -1,0 +1,231 @@
+{
+ "slug": "gmc218",
+ "title": "پاییز",
+ "artist": "مهدی یراحی",
+ "titleEn": "Paeez",
+ "artistEn": "Mehdi Yarrahi",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m-C#m",
+  "C#m",
+  "F#m",
+  "B",
+  "G#m",
+  "C#m-A",
+  "A",
+  "B-A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc218/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc218",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-yarrahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc218.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خوش به حال اون که تو رو داره بعد من کنار تو کم نمیاره قد من",
+     "segments": [
+      {
+       "chord": "F#m-C#m",
+       "text": "خوش به حال"
+      },
+      {
+       "chord": "F#m-C#m",
+       "text": "اون که تو رو داره"
+      },
+      {
+       "chord": "C#m",
+       "text": "بعد من"
+      },
+      {
+       "chord": "F#m",
+       "text": "کنار تو"
+      },
+      {
+       "chord": "C#m",
+       "text": "کم نمیاره"
+      },
+      {
+       "chord": "B",
+       "text": "قد"
+      },
+      {
+       "chord": "C#m",
+       "text": "من"
+      }
+     ]
+    },
+    {
+     "text": "همه ی سعیمو کردم همه چی ایده آلت شه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "همه ی سعیمو کردم"
+      },
+      {
+       "chord": "G#m",
+       "text": "همه چی ایده آلت شه"
+      }
+     ]
+    },
+    {
+     "text": "اما تو خواستی برم خواستی دلم بیخیالت شه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "اما تو خواستی برم"
+      },
+      {
+       "chord": "C#m-A",
+       "text": "خواستی دلم بیخیالت شه"
+      }
+     ]
+    },
+    {
+     "text": "مث یه برگ خشکیدم که از شاخه افتاده فاصلمون از هم زیاده",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "مث یه برگ خشکیدم"
+      },
+      {
+       "chord": "G#m",
+       "text": "که از شاخه افتاده"
+      },
+      {
+       "chord": "B",
+       "text": "فاصلمون از هم زیاده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "پاییز تنها یادگاریه از تو",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "پاییز تنها"
+      },
+      {
+       "chord": "B",
+       "text": "یادگاریه از تو"
+      }
+     ]
+    },
+    {
+     "text": "چی مونده از اولین برخورد دلتنگیام آواره",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "چی مونده از اولین برخورد"
+      },
+      {
+       "chord": "G#m",
+       "text": "دلتنگیام"
+      },
+      {
+       "chord": "B",
+       "text": "آواره"
+      }
+     ]
+    },
+    {
+     "text": "پاییز منو تو خواب خودت حبس کن",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "پاییز منو تو خواب"
+      },
+      {
+       "chord": "B",
+       "text": "خودت حبس کن"
+      }
+     ]
+    },
+    {
+     "text": "روزا و شبامو برعکس کن فرقی واسم نداره",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "روزا و شبامو برعکس کن"
+      },
+      {
+       "chord": "B-A",
+       "text": "فرقی"
+      },
+      {
+       "chord": "G#m",
+       "text": "واسم"
+      },
+      {
+       "chord": "C#m",
+       "text": "نداره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "رد پاهامو باد ساده پاک میکنه / ذهن تو خاطراتمون خاک میکنه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "رد پاهامو"
+      },
+      {
+       "chord": "G#m",
+       "text": "باد ساده"
+      },
+      {
+       "chord": "C#m",
+       "text": "پاک میکنه /"
+      },
+      {
+       "chord": "G#m",
+       "text": "ذهن تو خاطراتمون"
+      },
+      {
+       "chord": "C#m",
+       "text": "خاک میکنه"
+      }
+     ]
+    },
+    {
+     "text": "تبریک من برای این شروع تازه / خوشحالم که خیالت راحته",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "تبریک من برای"
+      },
+      {
+       "chord": "F#m",
+       "text": "این شروع تازه /"
+      },
+      {
+       "chord": "B",
+       "text": "خوشحالم که"
+      },
+      {
+       "chord": "C#m-A",
+       "text": "خیالت راحته"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

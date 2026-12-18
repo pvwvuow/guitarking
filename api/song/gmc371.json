@@ -1,0 +1,284 @@
+{
+ "slug": "gmc371",
+ "title": "ادعا",
+ "artist": "سون بند",
+ "titleEn": "Eddea",
+ "artistEn": "Seven Band",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Ab",
+  "Bb-Gm-Cm",
+  "Fm",
+  "Gm",
+  "Ab-Fm",
+  "Fm-Cm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc371/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc371",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/seven-band/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc371.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "از همون لحظه که عاشقت شدم ... تو رو خواستم حتی بیشتر از خودم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "از همون لحظه که عاشقت شدم ... تو رو خواستم حتی بیشتر از"
+      },
+      {
+       "chord": "Bb",
+       "text": "خودم"
+      }
+     ]
+    },
+    {
+     "text": "حس دلتنگی رو داشتم ... تو رو تنها نمیذاشتم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "حس دلتنگی رو"
+      },
+      {
+       "chord": "Ab",
+       "text": "داشتم ... تو رو تنها"
+      },
+      {
+       "chord": "Bb-Gm-Cm",
+       "text": "نمیذاشتم"
+      }
+     ]
+    },
+    {
+     "text": "کاش میشد بیای و باز شروع کنی ... دوباره قلبمو زیرو رو کنی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "کاش میشد بیای و باز شروع کنی ... دوباره قلبمو زیرو رو"
+      },
+      {
+       "chord": "Bb",
+       "text": "کنی"
+      }
+     ]
+    },
+    {
+     "text": "آخه تو هنوز باهامی ... تو هوای نفسامی",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "آخه تو هنوز"
+      },
+      {
+       "chord": "Ab",
+       "text": "باهامی ... تو هوای"
+      },
+      {
+       "chord": "Bb-Gm-Cm",
+       "text": "نفسامی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "عشقت باهامه این ادعامه که کسی مثله من عاشق تو نیست",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "عشقت باهامه"
+      },
+      {
+       "chord": "Ab",
+       "text": "این ادعامه"
+      },
+      {
+       "chord": "Cm",
+       "text": "که کسی مثله"
+      },
+      {
+       "chord": "Bb",
+       "text": "من"
+      },
+      {
+       "chord": "Ab",
+       "text": "عاشق تو نیست"
+      }
+     ]
+    },
+    {
+     "text": "قلبت چی میشه مال کی میشه وقتی که هیچ کسی لایق تو نیست",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "قلبت چی میشه"
+      },
+      {
+       "chord": "Ab",
+       "text": "مال کی میشه"
+      },
+      {
+       "chord": "Bb",
+       "text": "وقتی"
+      },
+      {
+       "chord": "Gm",
+       "text": "که هیچ کسی"
+      },
+      {
+       "chord": "Cm",
+       "text": "لایق تو نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "تو کجای زندگیمی که نمیری ... نمی خوای دست بکشی اروم بگیری",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو کجای زندگیمی"
+      },
+      {
+       "chord": "Gm",
+       "text": "که نمیری ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "نمی خوای"
+      },
+      {
+       "chord": "Gm",
+       "text": "دست بکشی"
+      },
+      {
+       "chord": "Bb",
+       "text": "اروم"
+      },
+      {
+       "chord": "Ab-Fm",
+       "text": "بگیری"
+      }
+     ]
+    },
+    {
+     "text": "چرا تنهام نمیذاری تو یه لحظه ... چرا هر لحظه دلم واست میلرزه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "چرا تنهام"
+      },
+      {
+       "chord": "Ab",
+       "text": "نمیذاری"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو یه لحظه ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "چرا هر"
+      },
+      {
+       "chord": "Bb",
+       "text": "لحظه"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلم واست"
+      },
+      {
+       "chord": "Fm-Cm",
+       "text": "میلرزه"
+      }
+     ]
+    },
+    {
+     "text": "منو دوست داشتنه بی اندازم ... منو قلبی که بهت میبازم قلبی که بهت میبازم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "منو دوست"
+      },
+      {
+       "chord": "Ab",
+       "text": "داشتنه بی اندازم ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "منو قلبی"
+      },
+      {
+       "chord": "Ab",
+       "text": "که بهت میبازم"
+      },
+      {
+       "chord": "Fm",
+       "text": "قلبی که"
+      },
+      {
+       "chord": "Gm",
+       "text": "بهت"
+      },
+      {
+       "chord": "Ab",
+       "text": "میبازم"
+      }
+     ]
+    },
+    {
+     "text": "تو و حسی که تک و تنها مونده ... منو هر چی که ازت جا مونده",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو و حسی که تک و تنها مونده ... منو هر چی که ازت جا"
+      },
+      {
+       "chord": "Fm",
+       "text": "مونده"
+      }
+     ]
+    },
+    {
+     "text": "تو که دل کندی به دلت چی افتاد ... منو قلبی که هواتو می خواد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تو که دل کندی"
+      },
+      {
+       "chord": "Gm",
+       "text": "به دلت چی افتاد ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "منو قلبی که"
+      },
+      {
+       "chord": "Ab",
+       "text": "هواتو می خواد"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

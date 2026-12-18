@@ -1,0 +1,285 @@
+{
+ "slug": "gmc368",
+ "title": "نرو",
+ "artist": "شهاب رمضان",
+ "titleEn": "Naro",
+ "artistEn": "Shahab Ramezan",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Eb",
+  "Db",
+  "Cm",
+  "Fm-Eb",
+  "Bbm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc368/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc368",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shahab-ramezan/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc368.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "خاطراتو مرور میکنم توی ذهنمو دلم میگیره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خاطراتو مرور میکنم"
+      },
+      {
+       "chord": "Eb",
+       "text": "توی ذهنمو"
+      },
+      {
+       "chord": "Db",
+       "text": "دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "میگیره"
+      }
+     ]
+    },
+    {
+     "text": "دوباره نم نم بارون حسی که توی دلم نمیمیره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دوباره نم نم بارون"
+      },
+      {
+       "chord": "Eb",
+       "text": "حسی که توی"
+      },
+      {
+       "chord": "Db",
+       "text": "دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمیمیره"
+      }
+     ]
+    },
+    {
+     "text": "خودمو از همه دور میکنم کسی نیست که بهم بگه گریه نکن گریه نکن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خودمو از همه دور میکنم"
+      },
+      {
+       "chord": "Eb",
+       "text": "کسی نیست که"
+      },
+      {
+       "chord": "Db",
+       "text": "بهم بگه"
+      },
+      {
+       "chord": "Fm-Eb",
+       "text": "گریه نکن"
+      },
+      {
+       "chord": "Fm-Eb",
+       "text": "گریه نکن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "نرو تو که شدی آرامشم تو که شدی همه خواهشم نذار که بی خاطره بشم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "نرو"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو که شدی آرامشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو که شدی"
+      },
+      {
+       "chord": "Cm",
+       "text": "همه خواهشم"
+      },
+      {
+       "chord": "Db",
+       "text": "نذار که بی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خاطره"
+      },
+      {
+       "chord": "Eb",
+       "text": "بشم"
+      }
+     ]
+    },
+    {
+     "text": "نرو دونه دونه اشکامو ببین تو رو میخوام از خدا همین آسمونو نیار به زمین",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "نرو"
+      },
+      {
+       "chord": "Cm",
+       "text": "دونه دونه اشکامو ببین"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو رو میخوام"
+      },
+      {
+       "chord": "Cm",
+       "text": "از خدا همین"
+      },
+      {
+       "chord": "Db",
+       "text": "آسمونو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نیار به"
+      },
+      {
+       "chord": "Eb",
+       "text": "زمین"
+      }
+     ]
+    },
+    {
+     "text": "بی معرفت چجوری دلت اومد بری کسی دلمو نبرد تو اولین نفری",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بی معرفت"
+      },
+      {
+       "chord": "Eb",
+       "text": "چجوری دلت اومد بری"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کسی دلمو نبرد"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو اولین نفری"
+      }
+     ]
+    },
+    {
+     "text": "بی معرفت چجوری دلت اومد بری چجوری میخوای این احساسو از بین ببری",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بی معرفت"
+      },
+      {
+       "chord": "Eb",
+       "text": "چجوری دلت اومد بری"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چجوری میخوای این احساسو"
+      },
+      {
+       "chord": "Cm",
+       "text": "از بین ببری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "لب پنجره خیره به شهری که بعد تو حسی نداره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "لب پنجره خیره"
+      },
+      {
+       "chord": "Eb",
+       "text": "به شهری که"
+      },
+      {
+       "chord": "Db",
+       "text": "بعد تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "حسی نداره"
+      }
+     ]
+    },
+    {
+     "text": "دوباره بغضی که میشکنه خونه‌ای که تو رو یادم میاره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دوباره بغضی که میشکنه"
+      },
+      {
+       "chord": "Eb",
+       "text": "خونه‌ای که"
+      },
+      {
+       "chord": "Db",
+       "text": "تو رو"
+      },
+      {
+       "chord": "Cm",
+       "text": "یادم میاره"
+      }
+     ]
+    },
+    {
+     "text": "دلمو باختمو و حال من اینه میخوای مثل من نشی عاشق نشو عاشق نشو",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دلمو باختمو"
+      },
+      {
+       "chord": "Eb",
+       "text": "و حال من اینه میخوای"
+      },
+      {
+       "chord": "Db",
+       "text": "مثل من نشی"
+      },
+      {
+       "chord": "Fm-Eb",
+       "text": "عاشق نشو"
+      },
+      {
+       "chord": "Fm-Eb",
+       "text": "عاشق نشو"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

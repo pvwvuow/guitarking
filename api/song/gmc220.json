@@ -1,0 +1,307 @@
+{
+ "slug": "gmc220",
+ "title": "سفر",
+ "artist": "علی لهراسبی",
+ "titleEn": "Safar",
+ "artistEn": "Ali Lohrasbi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Gm",
+  "Bbm",
+  "Cm",
+  "Gm-Cm",
+  "Ab",
+  "Bb",
+  "Ab-Bb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc220/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc220",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ali-lohrasbi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc220.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "سفر یعنی تو آهسته از آغوشم جدا میشی / دوباره تو هجوم شب شبیه سایه ها میشی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "سفر یعنی تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "آهسته"
+      },
+      {
+       "chord": "Bbm",
+       "text": "از آغوشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "جدا میشی /"
+      },
+      {
+       "chord": "Cm",
+       "text": "دوباره تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "هجوم شب"
+      },
+      {
+       "chord": "Fm",
+       "text": "شبیه سایه ها"
+      },
+      {
+       "chord": "Cm",
+       "text": "میشی"
+      }
+     ]
+    },
+    {
+     "text": "سفر یعنی جدا میشی جدا میشی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "سفر یعنی جدا میشی"
+      },
+      {
+       "chord": "Gm-Cm",
+       "text": "جدا"
+      },
+      {
+       "chord": "Cm",
+       "text": "میشی"
+      }
+     ]
+    },
+    {
+     "text": "سکوت لحظه ی رفتن برام تلخ و غم انگیزه / سفر یعنی نمیبینی چشام از گریه لبریزه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "سکوت لحظه ی"
+      },
+      {
+       "chord": "Gm",
+       "text": "رفتن"
+      },
+      {
+       "chord": "Bbm",
+       "text": "برام تلخ"
+      },
+      {
+       "chord": "Fm",
+       "text": "و غم انگیزه /"
+      },
+      {
+       "chord": "Cm",
+       "text": "سفر یعنی"
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیبینی"
+      },
+      {
+       "chord": "Fm",
+       "text": "چشام از گریه"
+      },
+      {
+       "chord": "Cm",
+       "text": "لبریزه"
+      }
+     ]
+    },
+    {
+     "text": "سکوت تو غم انگیزه غم انگیزه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "سکوت تو غم انگیزه"
+      },
+      {
+       "chord": "Gm-Cm",
+       "text": "غم"
+      },
+      {
+       "chord": "Cm",
+       "text": "انگیزه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "فراموشم نکن وقتی پشیمونم / من این چشمای غمگینو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "فراموشم نکن"
+      },
+      {
+       "chord": "Ab",
+       "text": "وقتی"
+      },
+      {
+       "chord": "Bb",
+       "text": "پشیمونم /"
+      },
+      {
+       "chord": "Gm",
+       "text": "من این"
+      },
+      {
+       "chord": "Ab-Bb",
+       "text": "چشمای غمگینو"
+      }
+     ]
+    },
+    {
+     "text": "به آغوش تو مدیونم به آغوش تو مدیونم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "به آغوش تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "مدیونم"
+      },
+      {
+       "chord": "Ab",
+       "text": "به آغوش"
+      },
+      {
+       "chord": "Gm",
+       "text": "تو مدیونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "فراموشم نکن وقتی به دنیای تو وابستم / هنوزم میشه برگردی هنوزم عاشقت هستم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "فراموشم نکن"
+      },
+      {
+       "chord": "Gm",
+       "text": "وقتی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "به دنیای تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "وابستم /"
+      },
+      {
+       "chord": "Cm",
+       "text": "هنوزم میشه"
+      },
+      {
+       "chord": "Gm",
+       "text": "برگردی"
+      },
+      {
+       "chord": "Fm",
+       "text": "هنوزم عاشقت"
+      },
+      {
+       "chord": "Cm",
+       "text": "هستم"
+      }
+     ]
+    },
+    {
+     "text": "هنوزم عاشقت هستم عاشقت هستم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "هنوزم عاشقت هستم"
+      },
+      {
+       "chord": "Gm-Cm",
+       "text": "عاشقت"
+      },
+      {
+       "chord": "Cm",
+       "text": "هستم"
+      }
+     ]
+    },
+    {
+     "text": "جای دست های تو مونده هنوزم رو تن سردم / سفر یعنی من آشفته پی رد تو میگردم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "جای دست های تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "مونده"
+      },
+      {
+       "chord": "Bbm",
+       "text": "هنوزم رو"
+      },
+      {
+       "chord": "Fm",
+       "text": "تن سردم /"
+      },
+      {
+       "chord": "Cm",
+       "text": "سفر یعنی من"
+      },
+      {
+       "chord": "Gm",
+       "text": "آشفته"
+      },
+      {
+       "chord": "Fm",
+       "text": "پی رد تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "میگردم"
+      }
+     ]
+    },
+    {
+     "text": "پی رد تو میگردم رو تن سردم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "پی رد تو میگردم"
+      },
+      {
+       "chord": "Gm-Cm",
+       "text": "رو تن"
+      },
+      {
+       "chord": "Cm",
+       "text": "سردم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

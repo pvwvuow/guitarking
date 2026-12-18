@@ -1,0 +1,216 @@
+{
+ "slug": "gmc234",
+ "title": "طبیعت",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Tabiat",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "A",
+  "Bb",
+  "Gm",
+  "C"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc234/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc234",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siavash-ghomayshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc234.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بزن بیرون ببین فصلای سالو بهار و تیر و مردادش مهم نیست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بزن بیرون ببین فصلای"
+      },
+      {
+       "chord": "A",
+       "text": "سالو بهار و"
+      },
+      {
+       "chord": "Bb",
+       "text": "تیر و مردادش"
+      },
+      {
+       "chord": "Dm",
+       "text": "مهم نیست"
+      }
+     ]
+    },
+    {
+     "text": "پر از زیبایی ذات طبیعت تگرگ و باد و بورانش مهم نیست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "پر از زیبایی ذات"
+      },
+      {
+       "chord": "A",
+       "text": "طبیعت"
+      },
+      {
+       "chord": "Bb",
+       "text": "تگرگ و باد و"
+      },
+      {
+       "chord": "Dm",
+       "text": "بورانش مهم نیست"
+      }
+     ]
+    },
+    {
+     "text": "برو از کوچه های شب گذر کن ببین تنهایی هم دنیایی داره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "برو از کوچه های شب گذر"
+      },
+      {
+       "chord": "Dm",
+       "text": "کن"
+      },
+      {
+       "chord": "A",
+       "text": "ببین تنهایی هم"
+      },
+      {
+       "chord": "Dm",
+       "text": "دنیایی داره"
+      }
+     ]
+    },
+    {
+     "text": "خدا همراهه شبگردای تنهاست محاله که تو رو تنها بذاره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خدا"
+      },
+      {
+       "chord": "A",
+       "text": "همراهه شبگردای"
+      },
+      {
+       "chord": "Bb",
+       "text": "تنهاست"
+      },
+      {
+       "chord": "Gm",
+       "text": "محاله"
+      },
+      {
+       "chord": "Bb",
+       "text": "که تو رو تنها"
+      },
+      {
+       "chord": "A",
+       "text": "بذاره"
+      }
+     ]
+    },
+    {
+     "text": "بزن بیرون همون وقتای تلخی که دردات گر میگیرن تووی سینه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بزن بیرون همون وقتای"
+      },
+      {
+       "chord": "C",
+       "text": "تلخی"
+      },
+      {
+       "chord": "Bb",
+       "text": "که دردات گر میگیرن تووی سینه"
+      }
+     ]
+    },
+    {
+     "text": "نذار یادت بره دنیا دو روزه نذار غصه تووی قلبت بشینه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نذار یادت"
+      },
+      {
+       "chord": "Gm",
+       "text": "بره"
+      },
+      {
+       "chord": "A",
+       "text": "دنیا دو روزه"
+      },
+      {
+       "chord": "Bb",
+       "text": "نذار"
+      },
+      {
+       "chord": "Gm",
+       "text": "غصه"
+      },
+      {
+       "chord": "A",
+       "text": "تووی قلبت بشینه"
+      }
+     ]
+    },
+    {
+     "text": "بزن بیرون بدون عقل و منطق یکم دیوونگی خوبه همیشه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بزن بیرون بدون عقل و"
+      },
+      {
+       "chord": "C",
+       "text": "منطق"
+      },
+      {
+       "chord": "Bb",
+       "text": "یکم دیوونگی خوبه همیشه"
+      }
+     ]
+    },
+    {
+     "text": "تموم زندگی قد یه لحظه ست نگو فردا و پس فردا چی میشه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تموم زندگی"
+      },
+      {
+       "chord": "Gm",
+       "text": "قد"
+      },
+      {
+       "chord": "A",
+       "text": "یه لحظه ست"
+      },
+      {
+       "chord": "Bb",
+       "text": "نگو فردا"
+      },
+      {
+       "chord": "Gm",
+       "text": "و پس فردا"
+      },
+      {
+       "chord": "A",
+       "text": "چی میشه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

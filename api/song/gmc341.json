@@ -1,0 +1,179 @@
+{
+ "slug": "gmc341",
+ "title": "منو ترکم نکن",
+ "artist": "شهاب مظفری",
+ "titleEn": "Mano Tarkam Nakon",
+ "artistEn": "Shahab Mozaffari",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "D",
+  "E",
+  "C#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc341/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc341",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/shahab-mozaffari/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc341.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دلم واست تنگ میشه هر روزی که رد میشه واسه من یه زندونه این خونه بی تو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دلم واست تنگ میشه"
+      },
+      {
+       "chord": "D",
+       "text": "هر روزی که رد میشه"
+      },
+      {
+       "chord": "E",
+       "text": "واسه من یه زندونه"
+      },
+      {
+       "chord": "C#m",
+       "text": "این خونه بی تو"
+      }
+     ]
+    },
+    {
+     "text": "چشات منو میگیره میخندی جونم میره دیوونه میشم واست میشم هی بی‌تابت",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "چشات منو میگیره"
+      },
+      {
+       "chord": "D",
+       "text": "میخندی جونم میره دیوونه"
+      },
+      {
+       "chord": "E",
+       "text": "میشم واست میشم هی"
+      },
+      {
+       "chord": "C#m",
+       "text": "بی‌تابت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "منو ترکم نکن اصلاً بی تو من از همه خستم همه دنیام تو نگاته نگیر از من چشاتو",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "منو ترکم نکن اصلاً"
+      },
+      {
+       "chord": "E",
+       "text": "بی تو من از همه خستم همه دنیام"
+      },
+      {
+       "chord": "C#m",
+       "text": "تو نگاته نگیر"
+      },
+      {
+       "chord": "D",
+       "text": "از من"
+      },
+      {
+       "chord": "F#m",
+       "text": "چشاتو"
+      }
+     ]
+    },
+    {
+     "text": "تو دیوونه منم عاشق و پرنده روی ابرا میرسیم ما ته دنیا نگیر از من چشاتو",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "تو دیوونه منم عاشق"
+      },
+      {
+       "chord": "E",
+       "text": "و پرنده روی ابرا میرسیم ما"
+      },
+      {
+       "chord": "C#m",
+       "text": "ته دنیا نگیر"
+      },
+      {
+       "chord": "D",
+       "text": "از من"
+      },
+      {
+       "chord": "F#m",
+       "text": "چشاتو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "برام سخت شده نمیتونم از فکر تو درام حواسم به توئه سمت اون چشات که پیچیده به پام",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "برام سخت شده نمیتونم از فکر تو درام"
+      },
+      {
+       "chord": "E",
+       "text": "حواسم به توئه سمت"
+      },
+      {
+       "chord": "C#m",
+       "text": "اون چشات که"
+      },
+      {
+       "chord": "D",
+       "text": "پیچیده به پام"
+      }
+     ]
+    },
+    {
+     "text": "نفس حبس شده کارم سخت شده دلم تنگه هی همش من تورو میخوام",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "نفس حبس شده کارم سخت شده"
+      },
+      {
+       "chord": "C#m",
+       "text": "دلم تنگه"
+      },
+      {
+       "chord": "E",
+       "text": "هی همش من"
+      },
+      {
+       "chord": "C#m",
+       "text": "تورو"
+      },
+      {
+       "chord": "F#m",
+       "text": "میخوام"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

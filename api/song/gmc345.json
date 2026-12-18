@@ -1,0 +1,205 @@
+{
+ "slug": "gmc345",
+ "title": "همش یادت میفتم",
+ "artist": "میلاد فرهودی",
+ "titleEn": "Hamash Yadet Mioftam",
+ "artistEn": "Milad Farhoudi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Ab",
+  "Cm",
+  "Fm",
+  "Bb",
+  "Gm-Ab-Bb",
+  "Gm-Gm-Fm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc345/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc345",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/milad-farhoodi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc345.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "رفتی و هر کی اومد جاتو پر نکرد برام ... دوریمون باعث نشد که دیگه تو رو نخوام",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "رفتی و هر کی"
+      },
+      {
+       "chord": "Ab",
+       "text": "اومد جاتو پر نکرد برام ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "دوریمون باعث نشد که"
+      },
+      {
+       "chord": "Ab",
+       "text": "دیگه تو رو نخوام"
+      }
+     ]
+    },
+    {
+     "text": "باید اعتراف کنم نگرانت هستمو ... بی تو از هر چی که هست از خودم خستمو از خودم خستمو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "باید اعتراف کنم"
+      },
+      {
+       "chord": "Cm",
+       "text": "نگرانت هستمو ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "بی تو از هر چی که هست"
+      },
+      {
+       "chord": "Gm",
+       "text": "از خودم خستمو"
+      },
+      {
+       "chord": "Fm",
+       "text": "از خودم خستمو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "همش یادت میفتم یاد دستات تویه دستم زیر بارون",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "همش یادت میفتم"
+      },
+      {
+       "chord": "Ab",
+       "text": "یاد دستات تویه"
+      },
+      {
+       "chord": "Bb",
+       "text": "دستم زیر بارون"
+      }
+     ]
+    },
+    {
+     "text": "همش یادت میفتم یاد چشمات روز آخر تو خیابون ... همش یادت میفتم یاد اشکات زیر بارون",
+     "segments": [
+      {
+       "chord": "Gm-Ab-Bb",
+       "text": "همش یادت میفتم"
+      },
+      {
+       "chord": "Bb",
+       "text": "یاد چشمات"
+      },
+      {
+       "chord": "Ab",
+       "text": "روز آخر"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو خیابون ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "همش یادت میفتم"
+      },
+      {
+       "chord": "Fm",
+       "text": "یاد اشکات"
+      },
+      {
+       "chord": "Bb",
+       "text": "زیر"
+      },
+      {
+       "chord": "Gm-Gm-Fm",
+       "text": "بارون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "رفتی و خاطره هات واسه من پر رنگ شده ... واسه با تو بودنم دلم خیلی تنگ شده",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "رفتی و خاطره هات"
+      },
+      {
+       "chord": "Ab",
+       "text": "واسه من پر رنگ شده ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "واسه با تو بودنم"
+      },
+      {
+       "chord": "Ab",
+       "text": "دلم خیلی تنگ شده"
+      }
+     ]
+    },
+    {
+     "text": "رفتی و خوب میدونم من خودم مقصرم ... چجوری باید دیگه تویه فکر تو نرم من خودم مقصرم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "رفتی و خوب میدونم"
+      },
+      {
+       "chord": "Cm",
+       "text": "من خودم مقصرم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "چجوری باید دیگه"
+      },
+      {
+       "chord": "Gm",
+       "text": "تویه فکر تو نرم"
+      },
+      {
+       "chord": "Fm",
+       "text": "من خودم مقصرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «همش یادت میفتم»",
+   "lines": [
+    {
+     "text": "همش یادت میفتم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "همش یادت میفتم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

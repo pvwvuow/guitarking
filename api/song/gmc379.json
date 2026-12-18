@@ -1,0 +1,292 @@
+{
+ "slug": "gmc379",
+ "title": "عطر تو",
+ "artist": "ابی",
+ "titleEn": "Atre To",
+ "artistEn": "Ebi",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "F",
+  "Bbm",
+  "C",
+  "C7",
+  "Db",
+  "Eb",
+  "Fm-Db-Eb",
+  "Cm",
+  "Fm-Eb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc379/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc379",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ebi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc379.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "همین امشب فقط امشب فقط هم بغض من باش",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "همین امشب فقط"
+      },
+      {
+       "chord": "F",
+       "text": "امشب فقط"
+      },
+      {
+       "chord": "Bbm",
+       "text": "هم بغض من باش"
+      }
+     ]
+    },
+    {
+     "text": "همین امشب فقط مثل خود عاشق شدن باش",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "همین امشب فقط"
+      },
+      {
+       "chord": "C7",
+       "text": "مثل خود"
+      },
+      {
+       "chord": "Fm",
+       "text": "عاشق شدن باش"
+      }
+     ]
+    },
+    {
+     "text": "در آوار همه آینه ها تکرار من باش ... همین امشب کلید قفل این زندون تن باش",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "در آوار همه آینه ها"
+      },
+      {
+       "chord": "F",
+       "text": "تکرار"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من باش ..."
+      },
+      {
+       "chord": "C",
+       "text": "همین امشب"
+      },
+      {
+       "chord": "C7",
+       "text": "کلید قفل این زندون تن"
+      },
+      {
+       "chord": "Fm",
+       "text": "باش"
+      }
+     ]
+    },
+    {
+     "text": "رو گلدون رفاقت ... بریز عطر سخاوت ... بهاش رنگ طراوت",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "رو گلدون"
+      },
+      {
+       "chord": "C",
+       "text": "رفاقت ... بریز"
+      },
+      {
+       "chord": "Fm",
+       "text": "عطر"
+      },
+      {
+       "chord": "Db",
+       "text": "سخاوت ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "بهاش رنگ طراوت"
+      }
+     ]
+    },
+    {
+     "text": "ای جان جانان ای درد و درمان ... ای سخت و آسان آغاز و پایان",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "ای جان"
+      },
+      {
+       "chord": "Bbm",
+       "text": "جانان"
+      },
+      {
+       "chord": "Eb",
+       "text": "ای درد و درمان ..."
+      },
+      {
+       "chord": "C",
+       "text": "ای سخت و"
+      },
+      {
+       "chord": "Fm",
+       "text": "آسان"
+      },
+      {
+       "chord": "Bbm",
+       "text": "آغاز و"
+      },
+      {
+       "chord": "Fm-Db-Eb",
+       "text": "پایان"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "بیار ای ابرکم بر من بیارو تازه تر شو ... بیارو قطره قطره، نم نمک، آزاده تر شو",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بیار ای ابرکم بر من"
+      },
+      {
+       "chord": "F",
+       "text": "بیارو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تازه تر شو ..."
+      },
+      {
+       "chord": "C",
+       "text": "بیارو قطره"
+      },
+      {
+       "chord": "C7",
+       "text": "قطره، نم نمک، آزاده تر"
+      },
+      {
+       "chord": "Fm",
+       "text": "شو"
+      }
+     ]
+    },
+    {
+     "text": "تو این باغ بر از برگ و بر از خواب ستاره ... اگه بر میوه ای بر سایه ای افتاده تر شو",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو این باغ بر از برگ و بر از"
+      },
+      {
+       "chord": "F",
+       "text": "خواب"
+      },
+      {
+       "chord": "Bbm",
+       "text": "ستاره ..."
+      },
+      {
+       "chord": "C",
+       "text": "اگه بر میوه ای بر"
+      },
+      {
+       "chord": "C7",
+       "text": "سایه ای افتاده تر"
+      },
+      {
+       "chord": "Fm",
+       "text": "شو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "امشب ببین که دست من عطر تورو کم میاره ... امشب همین ترانه هم نفس نفس دوست داره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "امشب ببین که دست من"
+      },
+      {
+       "chord": "Eb",
+       "text": "عطر تورو کم"
+      },
+      {
+       "chord": "Db",
+       "text": "میاره ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "امشب همین"
+      },
+      {
+       "chord": "Cm",
+       "text": "ترانه هم"
+      },
+      {
+       "chord": "Fm-Eb",
+       "text": "نفس نفس دوست داره"
+      }
+     ]
+    },
+    {
+     "text": "صدا، صدا، صدای من به وسعت یکی شدن ... بیا بیا، شکن شکن، بیا به جنگ تن به تن بیا به جنگ تن به تن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "صدا، صدا، صدای من"
+      },
+      {
+       "chord": "Eb",
+       "text": "به وسعت یکی"
+      },
+      {
+       "chord": "Db",
+       "text": "شدن ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "بیا بیا،"
+      },
+      {
+       "chord": "Cm",
+       "text": "شکن شکن،"
+      },
+      {
+       "chord": "Fm-Eb",
+       "text": "بیا به"
+      },
+      {
+       "chord": "Cm",
+       "text": "جنگ تن به تن"
+      },
+      {
+       "chord": "Fm-Eb",
+       "text": "بیا به جنگ تن به تن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

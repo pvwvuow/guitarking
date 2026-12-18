@@ -1,0 +1,226 @@
+{
+ "slug": "gmc360",
+ "title": "ماه عسل",
+ "artist": "سینا شعبانخانی",
+ "titleEn": "Mahe Asal",
+ "artistEn": "Sina Shabankhani",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m",
+  "Em",
+  "A",
+  "G"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc360/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc360",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/sina-shabankhani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc360.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "طاقت ندارم دور شی از من … این آدما از درد من دورن",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "طاقت ندارم دور شی از من …"
+      },
+      {
+       "chord": "F#m",
+       "text": "این آدما"
+      },
+      {
+       "chord": "Em",
+       "text": "از درد"
+      },
+      {
+       "chord": "F#m",
+       "text": "من دورن"
+      }
+     ]
+    },
+    {
+     "text": "قلبم تویی بغضم ولی دریاست … دریا رو با دریا نمیشورن",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "قلبم تویی بغضم ولی دریاست …"
+      },
+      {
+       "chord": "F#m",
+       "text": "دریا رو"
+      },
+      {
+       "chord": "Em",
+       "text": "با دریا"
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیشورن"
+      }
+     ]
+    },
+    {
+     "text": "از لحظه‌های بی تو میترسم … یک لحظه فکر این هراسم باش",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "از لحظه‌های بی تو میترسم …"
+      },
+      {
+       "chord": "A",
+       "text": "یک لحظه"
+      },
+      {
+       "chord": "G",
+       "text": "فکر این"
+      },
+      {
+       "chord": "F#m",
+       "text": "هراسم باش"
+      }
+     ]
+    },
+    {
+     "text": "هرجا که سر رو سجده میزارم … تو روبروی التماسم باش",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "هرجا که سر رو سجده میزارم …"
+      },
+      {
+       "chord": "A",
+       "text": "تو روبروی"
+      },
+      {
+       "chord": "G",
+       "text": "التماسم"
+      },
+      {
+       "chord": "F#m",
+       "text": "باش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "شاید این حسرت من راه یکی شدن شد … شب تنهایی تو غرق هوای من شد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "شاید این حسرت من"
+      },
+      {
+       "chord": "A",
+       "text": "راه یکی"
+      },
+      {
+       "chord": "Bm",
+       "text": "شدن شد …"
+      },
+      {
+       "chord": "G",
+       "text": "شب تنهایی تو"
+      },
+      {
+       "chord": "A",
+       "text": "غرق هوای"
+      },
+      {
+       "chord": "F#m",
+       "text": "من شد"
+      }
+     ]
+    },
+    {
+     "text": "خنده‌های تو همه فرصت زندگیم بود … بغض تو گریه‌ترین جای صدای من شد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "خنده‌های تو همه"
+      },
+      {
+       "chord": "A",
+       "text": "فرصت"
+      },
+      {
+       "chord": "Bm",
+       "text": "زندگیم بود …"
+      },
+      {
+       "chord": "G",
+       "text": "بغض تو"
+      },
+      {
+       "chord": "A",
+       "text": "گریه‌ترین جای"
+      },
+      {
+       "chord": "Bm",
+       "text": "صدای من شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "مدیونتم تا آخر دنیا … تا زخم‌های تو تو این تن هست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "مدیونتم تا آخر دنیا …"
+      },
+      {
+       "chord": "A",
+       "text": "تا زخم‌های"
+      },
+      {
+       "chord": "G",
+       "text": "تو تو این تن"
+      },
+      {
+       "chord": "F#m",
+       "text": "هست"
+      }
+     ]
+    },
+    {
+     "text": "تا نشکنم من زیر پای تو … این دین روی گردن من هست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تا نشکنم من زیر پای تو …"
+      },
+      {
+       "chord": "A",
+       "text": "این دین"
+      },
+      {
+       "chord": "G",
+       "text": "روی گردن من"
+      },
+      {
+       "chord": "F#m",
+       "text": "هست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

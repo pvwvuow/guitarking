@@ -1,0 +1,390 @@
+{
+ "slug": "gmc222",
+ "title": "چالوس",
+ "artist": "روزبه بمانی",
+ "titleEn": "Chalus",
+ "artistEn": "Rouzbeh Bemani",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m-Bb-G#m-D#m",
+  "B",
+  "G#m",
+  "A#m",
+  "D#m",
+  "C#",
+  "C#-G#m",
+  "Bb",
+  "D#m-B-G#m-D#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc222/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc222",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/roozbeh-bemani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc222.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چشاتو بگیرم یه روز از خودم / صداتو صداتو چه باید کنم",
+     "segments": [
+      {
+       "chord": "D#m-Bb-G#m-D#m",
+       "text": "چشاتو بگیرم یه روز از خودم /"
+      },
+      {
+       "chord": "B",
+       "text": "صداتو"
+      },
+      {
+       "chord": "G#m",
+       "text": "صداتو چه"
+      },
+      {
+       "chord": "A#m",
+       "text": "باید کنم"
+      }
+     ]
+    },
+    {
+     "text": "اصلا راه که میرم تو هرجای شهر / هواتو هواتو چه باید کنم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "اصلا راه که میرم"
+      },
+      {
+       "chord": "C#",
+       "text": "تو هرجای"
+      },
+      {
+       "chord": "B",
+       "text": "شهر /"
+      },
+      {
+       "chord": "C#-G#m",
+       "text": "هواتو هواتو"
+      },
+      {
+       "chord": "Bb",
+       "text": "چه باید کنم"
+      }
+     ]
+    },
+    {
+     "text": "هواتو بگیرم یه روز از خودم / دارم دور قلبم قفس میکشم",
+     "segments": [
+      {
+       "chord": "D#m-B-G#m-D#m",
+       "text": "هواتو بگیرم یه روز از خودم /"
+      },
+      {
+       "chord": "C#",
+       "text": "دارم دور"
+      },
+      {
+       "chord": "B",
+       "text": "قلبم قفس"
+      },
+      {
+       "chord": "Bb",
+       "text": "میکشم"
+      }
+     ]
+    },
+    {
+     "text": "یقین دارم عطرت تو اون نقطه هست / تو هر جا که راحت نفس میکشم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "یقین دارم عطرت"
+      },
+      {
+       "chord": "B",
+       "text": "تو اون نقطه"
+      },
+      {
+       "chord": "C#",
+       "text": "هست /"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو هر جا که"
+      },
+      {
+       "chord": "B",
+       "text": "راحت"
+      },
+      {
+       "chord": "C#",
+       "text": "نفس"
+      },
+      {
+       "chord": "A#m",
+       "text": "میکشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "به چی فکر کنم توی تنهاییام / که سمت تو یک شب حواسم نره",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "به چی"
+      },
+      {
+       "chord": "A#m",
+       "text": "فکر کنم"
+      },
+      {
+       "chord": "D#m",
+       "text": "توی"
+      },
+      {
+       "chord": "A#m",
+       "text": "تنهاییام /"
+      },
+      {
+       "chord": "D#m",
+       "text": "که سمت تو"
+      },
+      {
+       "chord": "A#m",
+       "text": "یک شب"
+      },
+      {
+       "chord": "B",
+       "text": "حواسم نره"
+      }
+     ]
+    },
+    {
+     "text": "چه رختی بپوشم تو روزای سرد / که عطر تو توی لباسم نره",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "چه رختی"
+      },
+      {
+       "chord": "B",
+       "text": "بپوشم"
+      },
+      {
+       "chord": "C#",
+       "text": "تو روزای"
+      },
+      {
+       "chord": "B",
+       "text": "سرد /"
+      },
+      {
+       "chord": "C#",
+       "text": "که عطر تو"
+      },
+      {
+       "chord": "B",
+       "text": "توی لباسم"
+      },
+      {
+       "chord": "D#m",
+       "text": "نره"
+      }
+     ]
+    },
+    {
+     "text": "به غیر از تو باید به چی فکر کنم / تو چالوس وقتی که بارونیه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "به غیر از تو"
+      },
+      {
+       "chord": "A#m",
+       "text": "باید"
+      },
+      {
+       "chord": "D#m",
+       "text": "به چی"
+      },
+      {
+       "chord": "A#m",
+       "text": "فکر کنم /"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو چالوس"
+      },
+      {
+       "chord": "A#m",
+       "text": "وقتی که"
+      },
+      {
+       "chord": "B",
+       "text": "بارونیه"
+      }
+     ]
+    },
+    {
+     "text": "بدون تو لعنت به این جاده ها / که هر چهار فصلش زمستونیه",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "بدون تو"
+      },
+      {
+       "chord": "B",
+       "text": "لعنت"
+      },
+      {
+       "chord": "C#",
+       "text": "به این جاده ها /"
+      },
+      {
+       "chord": "B",
+       "text": "که هر چهار"
+      },
+      {
+       "chord": "C#",
+       "text": "فصلش"
+      },
+      {
+       "chord": "B",
+       "text": "زمستونیه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دلم نیست بعد تو جایی برم / برم از خودم از تو به کی بگم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دلم نیست بعد تو"
+      },
+      {
+       "chord": "C#",
+       "text": "جایی برم /"
+      },
+      {
+       "chord": "B",
+       "text": "برم از خودم"
+      },
+      {
+       "chord": "C#",
+       "text": "از تو به"
+      },
+      {
+       "chord": "B",
+       "text": "کی"
+      },
+      {
+       "chord": "D#m",
+       "text": "بگم"
+      }
+     ]
+    },
+    {
+     "text": "میون یه مشت زوج خوشبخت که / تو رو میشناسن برم چی بگم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "میون یه مشت"
+      },
+      {
+       "chord": "C#",
+       "text": "زوج خوشبخت"
+      },
+      {
+       "chord": "B",
+       "text": "که /"
+      },
+      {
+       "chord": "C#",
+       "text": "تو رو میشناسن"
+      },
+      {
+       "chord": "B",
+       "text": "برم چی"
+      },
+      {
+       "chord": "D#m",
+       "text": "بگم"
+      }
+     ]
+    },
+    {
+     "text": "من از فکر هرکی به غیر از خودت / پر از اضطرابم پر از دلهره",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "من از فکر هرکی"
+      },
+      {
+       "chord": "B",
+       "text": "به غیر از"
+      },
+      {
+       "chord": "C#",
+       "text": "خودت /"
+      },
+      {
+       "chord": "B",
+       "text": "پر از اضطرابم"
+      },
+      {
+       "chord": "C#",
+       "text": "پر از"
+      },
+      {
+       "chord": "D#m",
+       "text": "دلهره"
+      }
+     ]
+    },
+    {
+     "text": "از اینکه کسی تو اتاقم بیاد / از این خونه حالم بهم میخوره",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "از اینکه کسی"
+      },
+      {
+       "chord": "B",
+       "text": "تو اتاقم"
+      },
+      {
+       "chord": "C#",
+       "text": "بیاد /"
+      },
+      {
+       "chord": "B",
+       "text": "از این خونه"
+      },
+      {
+       "chord": "C#",
+       "text": "حالم بهم"
+      },
+      {
+       "chord": "A#m",
+       "text": "میخوره"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "slug": "gmc210",
+ "title": "مستی",
+ "artist": "اسفندیار",
+ "titleEn": "Masti",
+ "artistEn": "Esfandiar",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Ab",
+  "Fm",
+  "G",
+  "Gm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc210/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc210",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/esfandiar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc210.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خوشم اینقدر خوشم زبون ازش قاصره ... ساقیا کاری کن امشبو یادم نره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "خوشم اینقدر"
+      },
+      {
+       "chord": "Bb",
+       "text": "خوشم"
+      },
+      {
+       "chord": "Ab",
+       "text": "زبون ازش"
+      },
+      {
+       "chord": "Bb",
+       "text": "قاصره ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "ساقیا کاری کن"
+      },
+      {
+       "chord": "G",
+       "text": "امشبو یادم نره"
+      }
+     ]
+    },
+    {
+     "text": "باده از نو بده هنوز حواسم به جاست ... اختیار دلم ساقی به دست شماست",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "باده از نو"
+      },
+      {
+       "chord": "Bb",
+       "text": "بده هنوز"
+      },
+      {
+       "chord": "Ab",
+       "text": "حواسم به"
+      },
+      {
+       "chord": "Bb",
+       "text": "جاست ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "اختیار دلم ساقی"
+      },
+      {
+       "chord": "G",
+       "text": "به دست شماست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "مست مستم کن جامو ببر بالا بزن به دست ما، می پرستم کن تو عالم مستی امشب شب یلداست",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "مست مستم"
+      },
+      {
+       "chord": "Bb",
+       "text": "کن جامو"
+      },
+      {
+       "chord": "Gm",
+       "text": "ببر بالا"
+      },
+      {
+       "chord": "Ab",
+       "text": "بزن به دست ما،"
+      },
+      {
+       "chord": "Bb",
+       "text": "می پرستم"
+      },
+      {
+       "chord": "Gm",
+       "text": "کن تو عالم"
+      },
+      {
+       "chord": "Ab",
+       "text": "مستی امشب"
+      },
+      {
+       "chord": "Fm",
+       "text": "شب"
+      },
+      {
+       "chord": "Bb",
+       "text": "یلداست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "می زنم می پشت هم پیمونه پیمونه ... امشبو جا خوش کنم تو کنج میخونه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "می زنم می"
+      },
+      {
+       "chord": "Ab",
+       "text": "پشت هم"
+      },
+      {
+       "chord": "Fm",
+       "text": "پیمونه پیمونه ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "امشبو جا"
+      },
+      {
+       "chord": "Gm",
+       "text": "خوش کنم"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو کنج"
+      },
+      {
+       "chord": "Fm",
+       "text": "میخونه"
+      }
+     ]
+    },
+    {
+     "text": "بی خیال غصه ها با می خوش و مستم ... انگاری امشب یکی غیر از خودم هستم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بی خیال غصه ها"
+      },
+      {
+       "chord": "Ab",
+       "text": "با می خوش"
+      },
+      {
+       "chord": "Fm",
+       "text": "و مستم ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "انگاری امشب"
+      },
+      {
+       "chord": "Gm",
+       "text": "یکی غیر"
+      },
+      {
+       "chord": "Ab",
+       "text": "از خودم"
+      },
+      {
+       "chord": "Fm",
+       "text": "هستم"
+      }
+     ]
+    },
+    {
+     "text": "لبریز کن جام را هم پایه ساقی منم ... باده اگه یاری کنه تا صبح هم می می زنم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "لبریز کن"
+      },
+      {
+       "chord": "Bb",
+       "text": "جام را هم"
+      },
+      {
+       "chord": "Gm",
+       "text": "پایه ساقی"
+      },
+      {
+       "chord": "Ab",
+       "text": "منم ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "باده اگه یاری کنه"
+      },
+      {
+       "chord": "Bb",
+       "text": "تا صبح هم می"
+      },
+      {
+       "chord": "Cm",
+       "text": "می زنم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

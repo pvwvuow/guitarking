@@ -1,0 +1,191 @@
+{
+ "slug": "gmc230",
+ "title": "خون بس",
+ "artist": "روزبه بمانی",
+ "titleEn": "Khoon Bas",
+ "artistEn": "Rouzbeh Bemani",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "D#m-G#m",
+  "B",
+  "C#",
+  "D#m-C#",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc230/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc230",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/roozbeh-bemani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc230.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "امشب شب عروسیه خونه / شاهد عقد لیلا مجنونه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "امشب شب"
+      },
+      {
+       "chord": "D#m-G#m",
+       "text": "عروسیه خونه /"
+      },
+      {
+       "chord": "D#m",
+       "text": "شاهد عقد"
+      },
+      {
+       "chord": "D#m-G#m",
+       "text": "لیلا مجنونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "خدانگهدار دنیا خدانگهدار / مبارکت باد لیلا خدانگهدار",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "خدانگهدار"
+      },
+      {
+       "chord": "C#",
+       "text": "دنیا"
+      },
+      {
+       "chord": "D#m",
+       "text": "خدانگهدار /"
+      },
+      {
+       "chord": "B",
+       "text": "مبارکت"
+      },
+      {
+       "chord": "C#",
+       "text": "باد لیلا"
+      },
+      {
+       "chord": "D#m",
+       "text": "خدانگهدار"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "رو سرش نقل میریزه دیوونه / دست خودش نیست آخه مجنونه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "رو سرش"
+      },
+      {
+       "chord": "D#m-G#m",
+       "text": "نقل میریزه دیوونه /"
+      },
+      {
+       "chord": "D#m",
+       "text": "دست خودش"
+      },
+      {
+       "chord": "D#m-G#m",
+       "text": "نیست آخه مجنونه"
+      }
+     ]
+    },
+    {
+     "text": "اون سر کوچه جهاز میخرن / این سر مجنونو رو دست میبرن",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "اون سر کوچه"
+      },
+      {
+       "chord": "D#m-C#",
+       "text": "جهاز میخرن /"
+      },
+      {
+       "chord": "B",
+       "text": "این سر مجنونو"
+      },
+      {
+       "chord": "D#m-C#",
+       "text": "رو دست میبرن"
+      }
+     ]
+    },
+    {
+     "text": "با اینکه مجنون دلش آتیشه / آرزوش خوشبختی لیلیشه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "با اینکه مجنون"
+      },
+      {
+       "chord": "D#m-C#",
+       "text": "دلش آتیشه /"
+      },
+      {
+       "chord": "B",
+       "text": "آرزوش خوشبختی"
+      },
+      {
+       "chord": "D#m-C#",
+       "text": "لیلیشه"
+      }
+     ]
+    },
+    {
+     "text": "مجنون شب آخر دنیاشه / حال مجنون چی میتونه باشه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "مجنون شب"
+      },
+      {
+       "chord": "D#m-G#m",
+       "text": "آخر دنیاشه /"
+      },
+      {
+       "chord": "D#m",
+       "text": "حال مجنون چی"
+      },
+      {
+       "chord": "D#m-G#m",
+       "text": "میتونه باشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار همخوان",
+   "lines": [
+    {
+     "text": "خدانگهدار دنیا خدانگهدار …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "خدانگهدار دنیا خدانگهدار …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

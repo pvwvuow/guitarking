@@ -1,0 +1,225 @@
+{
+ "slug": "gmc249",
+ "title": "آرزو",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Arezoo",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D",
+  "C",
+  "G",
+  "A",
+  "Em",
+  "Bm",
+  "F#m",
+  "Bm-F#m-A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc249/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc249",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siavash-ghomayshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc249.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آرزو کن واسه فردا اگه امروزتو چیدن آرزوهاتو بغل کن آرزوهات همه چیدم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "آرزو"
+      },
+      {
+       "chord": "C",
+       "text": "کن واسه فردا"
+      },
+      {
+       "chord": "G",
+       "text": "اگه امروزتو"
+      },
+      {
+       "chord": "D",
+       "text": "چیدن"
+      },
+      {
+       "chord": "D",
+       "text": "آرزوهاتو"
+      },
+      {
+       "chord": "A",
+       "text": "بغل کن"
+      },
+      {
+       "chord": "C",
+       "text": "آرزوهات همه"
+      },
+      {
+       "chord": "D",
+       "text": "چیدم"
+      }
+     ]
+    },
+    {
+     "text": "اگه دنیات رفته از دست اگه غمگینی و بی کس آرزو کن که حواس یه نفر هنوز به تو هست",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "اگه دنیات رفته"
+      },
+      {
+       "chord": "C",
+       "text": "از دست"
+      },
+      {
+       "chord": "G",
+       "text": "اگه غمگینی و"
+      },
+      {
+       "chord": "D",
+       "text": "بی کس"
+      },
+      {
+       "chord": "D",
+       "text": "آرزو کن که"
+      },
+      {
+       "chord": "A",
+       "text": "حواس"
+      },
+      {
+       "chord": "C",
+       "text": "یه نفر هنوز به تو"
+      },
+      {
+       "chord": "D",
+       "text": "هست"
+      }
+     ]
+    },
+    {
+     "text": "زندگی همین یه باره نزار فرصت بره از دست آرزوهاتو بغل کن تا خدا هست زندگی هست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "زندگی"
+      },
+      {
+       "chord": "D",
+       "text": "همین یه باره نزار"
+      },
+      {
+       "chord": "G",
+       "text": "فرصت بره از دست"
+      },
+      {
+       "chord": "Em",
+       "text": "آرزوهاتو بغل کن تا خدا هست زندگی"
+      },
+      {
+       "chord": "D",
+       "text": "هست"
+      }
+     ]
+    },
+    {
+     "text": "یکیو خواستی و رفته من میفهمم که چه سخته داره با خاطره بازی میگذره روزای هفته",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "یکیو خواستی و رفته"
+      },
+      {
+       "chord": "Bm",
+       "text": "من میفهمم که چه"
+      },
+      {
+       "chord": "Em",
+       "text": "سخته داره با خاطره"
+      },
+      {
+       "chord": "G",
+       "text": "بازی میگذره روزای"
+      },
+      {
+       "chord": "D",
+       "text": "هفته"
+      }
+     ]
+    },
+    {
+     "text": "وسط این همه کابوس یادش آرومت نکرده آرزو کن اگه شاده دیگ هیچ وقت برنگرده",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "وسط"
+      },
+      {
+       "chord": "F#m",
+       "text": "این همه کابوس"
+      },
+      {
+       "chord": "A",
+       "text": "یادش آرومت"
+      },
+      {
+       "chord": "G",
+       "text": "نکرده"
+      },
+      {
+       "chord": "G",
+       "text": "آرزو کن"
+      },
+      {
+       "chord": "A",
+       "text": "اگه شاده"
+      },
+      {
+       "chord": "F#m",
+       "text": "دیگ هیچ وقت"
+      },
+      {
+       "chord": "Bm",
+       "text": "برنگرده"
+      }
+     ]
+    },
+    {
+     "text": "عشق آدم هر جا باشه یادش آرزو میسازه پس به یاد اون شروع کن با یه آرزوی تازه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "عشق"
+      },
+      {
+       "chord": "G",
+       "text": "آدم هر جا باشه یادش"
+      },
+      {
+       "chord": "A",
+       "text": "آرزو"
+      },
+      {
+       "chord": "A",
+       "text": "میسازه"
+      },
+      {
+       "chord": "G",
+       "text": "پس به یاد اون شروع"
+      },
+      {
+       "chord": "Bm-F#m-A",
+       "text": "کن با یه آرزوی تازه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "slug": "gmc235",
+ "title": "آواره",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Avareh",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "Gm",
+  "A",
+  "C"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc235/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc235",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siavash-ghomayshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc235.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "سفرها رفتمو اما دلم راضی نشد هرگز",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "سفرها رفتمو اما دلم"
+      },
+      {
+       "chord": "Bb",
+       "text": "راضی نشد"
+      },
+      {
+       "chord": "Gm",
+       "text": "هرگز"
+      }
+     ]
+    },
+    {
+     "text": "پاهام میرفتن این راهو دلم راضی نشد هرگز",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "پاهام میرفتن این راهو دلم"
+      },
+      {
+       "chord": "Bb",
+       "text": "راضی نشد"
+      },
+      {
+       "chord": "Gm",
+       "text": "هرگز"
+      }
+     ]
+    },
+    {
+     "text": "نشد قانع که تنهایی تو کنج غصه میسوزه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نشد قانع که تنهایی تو کنج غصه"
+      },
+      {
+       "chord": "C",
+       "text": "میسوزه"
+      }
+     ]
+    },
+    {
+     "text": "میره آروم یک گوشه میمونه تا که میپوسه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میره آروم"
+      },
+      {
+       "chord": "Gm",
+       "text": "یک گوشه"
+      },
+      {
+       "chord": "A",
+       "text": "میمونه تا که میپوسه"
+      }
+     ]
+    },
+    {
+     "text": "دلم موند و حواسم رفت پی این راه طولانی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلم موند و حواسم رفت پی این راه"
+      },
+      {
+       "chord": "Bb",
+       "text": "طولانی"
+      }
+     ]
+    },
+    {
+     "text": "همش غرق خودم بودم تو این دریای طوفانی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "همش غرق خودم بودم تو این دریای"
+      },
+      {
+       "chord": "Bb",
+       "text": "طوفانی"
+      }
+     ]
+    },
+    {
+     "text": "منو میبرد تنهایی دلم هی دورتر میشد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "منو میبرد تنهایی"
+      },
+      {
+       "chord": "A",
+       "text": "دلم هی دورتر میشد"
+      }
+     ]
+    },
+    {
+     "text": "همه دلتنگیام انگار فقط هی بیشتر میشد",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "همه دلتنگیام"
+      },
+      {
+       "chord": "Bb",
+       "text": "انگار فقط"
+      },
+      {
+       "chord": "Gm",
+       "text": "هی بیشتر"
+      },
+      {
+       "chord": "A",
+       "text": "میشد"
+      }
+     ]
+    },
+    {
+     "text": "دلم موند و خودم پوسید ته مرداب دلتنگی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلم موند و خودم پوسید ته مرداب"
+      },
+      {
+       "chord": "C",
+       "text": "دلتنگی"
+      }
+     ]
+    },
+    {
+     "text": "همش حبس خودم بودم یه چار دیواری سنگی",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "همش حبس خودم"
+      },
+      {
+       "chord": "Gm",
+       "text": "بودم یه چار"
+      },
+      {
+       "chord": "A",
+       "text": "دیواری سنگی"
+      }
+     ]
+    },
+    {
+     "text": "یه زندونی یه آواره که تقدیرش خیابونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یه زندونی یه آواره که تقدیرش"
+      },
+      {
+       "chord": "C",
+       "text": "خیابونه"
+      }
+     ]
+    },
+    {
+     "text": "یه چشم انداز تلخی که تا میبینی زمستونه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "یه چشم انداز"
+      },
+      {
+       "chord": "Gm",
+       "text": "تلخی که تا"
+      },
+      {
+       "chord": "A",
+       "text": "میبینی زمستونه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

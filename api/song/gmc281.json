@@ -1,0 +1,196 @@
+{
+ "slug": "gmc281",
+ "title": "بهم خیلی بد کردی",
+ "artist": "محمدرضا گلزار",
+ "titleEn": "Beham Kheili Bad Kardi",
+ "artistEn": "Mohammad Reza Golzar",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Am-Dm-Em",
+  "G",
+  "Dm",
+  "Am-G-Dm",
+  "Em",
+  "Am-G",
+  "F-Am-Em",
+  "F",
+  "C",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc281/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc281",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mohammadreza-golzar/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc281.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "میدونم تنگه دله تو هم مثه من ولی خب میدونی نمیشه دیگه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میدونم تنگه دله تو هم مثه من ولی خب میدونی"
+      },
+      {
+       "chord": "Am-Dm-Em",
+       "text": "نمیشه دیگه"
+      }
+     ]
+    },
+    {
+     "text": "میفهمم پشیمونی واسه همه‌ی اون روزا چشم تو دروغ نمیگه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میفهمم پشیمونی واسه همه‌ی اون روزا چشم تو"
+      },
+      {
+       "chord": "Am-Dm-Em",
+       "text": "دروغ نمیگه"
+      }
+     ]
+    },
+    {
+     "text": "میدونی بهم خیلی بد کردی میدونی راهی به جز رفتن نیست میدونی نمیشه برگردی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "میدونی بهم خیلی بد کردی"
+      },
+      {
+       "chord": "Dm",
+       "text": "میدونی راهی به جز رفتن نیست"
+      },
+      {
+       "chord": "G",
+       "text": "میدونی نمیشه"
+      },
+      {
+       "chord": "Am-G-Dm",
+       "text": "برگردی"
+      }
+     ]
+    },
+    {
+     "text": "فک نکن تو رو تو دلم راه میدم مثه شبایی که تا صبح باریدم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "فک نکن تو رو تو دلم راه میدم"
+      },
+      {
+       "chord": "G",
+       "text": "مثه شبایی که تا صبح باریدم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بد نیست یکم بیخوابی بکشی به یاد شبایی که من نخوابیدم به یاد شبایی که من نخوابیدم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بد نیست یکم بیخوابی بکشی"
+      },
+      {
+       "chord": "Am-G",
+       "text": "به یاد شبایی که من"
+      },
+      {
+       "chord": "Dm",
+       "text": "نخوابیدم"
+      },
+      {
+       "chord": "G",
+       "text": "به یاد شبایی که"
+      },
+      {
+       "chord": "F-Am-Em",
+       "text": "من نخوابیدم"
+      }
+     ]
+    },
+    {
+     "text": "نمیخوام بمونی باز پیشم نه نمیخوام اونی که خواستیمشم حالا که وقته تلافیه منم مثه تو میشم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نمیخوام بمونی باز پیشم"
+      },
+      {
+       "chord": "G",
+       "text": "نه نمیخوام اونی که خواستیمشم"
+      },
+      {
+       "chord": "Dm",
+       "text": "حالا که وقته"
+      },
+      {
+       "chord": "F",
+       "text": "تلافیه"
+      },
+      {
+       "chord": "C",
+       "text": "منم مثه"
+      },
+      {
+       "chord": "Am-G",
+       "text": "تو میشم"
+      }
+     ]
+    },
+    {
+     "text": "میشم مثه خودت منم مثه اونایی که دورت زدن دیگه چیکار به من داری مگه دورت کمن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میشم مثه خودت منم مثه اونایی"
+      },
+      {
+       "chord": "G",
+       "text": "که دورت زدن دیگه"
+      },
+      {
+       "chord": "Dm",
+       "text": "چیکار به من داری"
+      },
+      {
+       "chord": "C",
+       "text": "مگه دورت"
+      },
+      {
+       "chord": "Am-G",
+       "text": "کمن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «فک نکن تو رو تو دلم راه میدم»",
+   "lines": [
+    {
+     "text": "فک نکن تو رو تو دلم راه میدم…",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "فک نکن تو رو تو دلم راه میدم…"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

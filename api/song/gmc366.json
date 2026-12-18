@@ -1,0 +1,224 @@
+{
+ "slug": "gmc366",
+ "title": "من دوست دارم",
+ "artist": "رضا صادقی",
+ "titleEn": "Man Doost Daram",
+ "artistEn": "Reza Sadeghi",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Cm",
+  "Eb",
+  "Bbm",
+  "Fm-Db-Eb",
+  "Ab",
+  "Db"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc366/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc366",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/reza-sadeghi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc366.svg",
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "تو این شهر به هر کی شبیه توئه بهش بی اراده نگاه میکنم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو این شهر به هر کی"
+      },
+      {
+       "chord": "Cm",
+       "text": "شبیه توئه"
+      },
+      {
+       "chord": "Eb",
+       "text": "بهش بی اراده"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نگاه میکنم"
+      }
+     ]
+    },
+    {
+     "text": "میدونم که نزدیک من نیستی میدونم دارم اشتباه میکنم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "میدونم که نزدیک من نیستی"
+      },
+      {
+       "chord": "Cm",
+       "text": "میدونم دارم"
+      },
+      {
+       "chord": "Fm-Db-Eb",
+       "text": "اشتباه میکنم"
+      }
+     ]
+    },
+    {
+     "text": "تو نیستی و من مثل دیوونه‌ها دارم زیر بارون قدم میزنم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو نیستی و من"
+      },
+      {
+       "chord": "Cm",
+       "text": "مثل دیوونه‌ها"
+      },
+      {
+       "chord": "Eb",
+       "text": "دارم زیر بارون"
+      },
+      {
+       "chord": "Bbm",
+       "text": "قدم میزنم"
+      }
+     ]
+    },
+    {
+     "text": "تو رو اونقدر از خدا خواستم زمینو زمانو بهم میزنم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو رو اونقدر از خدا خواستم"
+      },
+      {
+       "chord": "Cm",
+       "text": "زمینو زمانو"
+      },
+      {
+       "chord": "Fm-Db-Eb",
+       "text": "بهم میزنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "مثل یه دیوونه‌ام دلتنگو بارونی اشکام سر میره تو هر خیابونی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "مثل یه دیوونه‌ام"
+      },
+      {
+       "chord": "Cm",
+       "text": "دلتنگو بارونی"
+      },
+      {
+       "chord": "Eb",
+       "text": "اشکام سر میره"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو هر خیابونی"
+      }
+     ]
+    },
+    {
+     "text": "قلبم ترک خورده حال بدی دارم هیچ وقت نفهمیدی چقدر دوست دارم",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "قلبم ترک خورده"
+      },
+      {
+       "chord": "Bbm",
+       "text": "حال بدی دارم"
+      },
+      {
+       "chord": "Eb",
+       "text": "هیچ وقت نفهمیدی"
+      },
+      {
+       "chord": "Cm",
+       "text": "چقدر دوست"
+      },
+      {
+       "chord": "Fm",
+       "text": "دارم"
+      }
+     ]
+    },
+    {
+     "text": "(هیچ وقت نفهمیدی من دوستت دارم)",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "(هیچ وقت نفهمیدی"
+      },
+      {
+       "chord": "Cm",
+       "text": "من دوستت"
+      },
+      {
+       "chord": "Fm",
+       "text": "دارم)"
+      }
+     ]
+    },
+    {
+     "text": "هر بار باریدم هم بغض بارونا دستاتو کم دارم تو این خیابونا",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "هر بار باریدم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "هم بغض بارونا"
+      },
+      {
+       "chord": "Eb",
+       "text": "دستاتو کم دارم"
+      },
+      {
+       "chord": "Db",
+       "text": "تو این خیابونا"
+      }
+     ]
+    },
+    {
+     "text": "هر گوشه‌ی این شهر تو هر پیاده رو هر بار حس کردم این جای خالی رو",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "هر گوشه‌ی این شهر تو"
+      },
+      {
+       "chord": "Eb",
+       "text": "هر پیاده رو"
+      },
+      {
+       "chord": "Db",
+       "text": "هر بار حس کردم"
+      },
+      {
+       "chord": "Cm",
+       "text": "این جای خالی"
+      },
+      {
+       "chord": "Fm",
+       "text": "رو"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

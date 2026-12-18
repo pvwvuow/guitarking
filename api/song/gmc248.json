@@ -1,0 +1,137 @@
+{
+ "slug": "gmc248",
+ "title": "تنها",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Tanha",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "C#",
+  "B",
+  "Bb",
+  "G#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc248/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc248",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/siavash-ghomayshi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc248.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "اگه تنها موندی با این همه تنهایی و درد اگه هیشکی به دل ساده ی تو وفا نکرد",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "اگه تنها موندی با این همه"
+      },
+      {
+       "chord": "C#",
+       "text": "تنهایی و درد"
+      },
+      {
+       "chord": "B",
+       "text": "اگه هیشکی به دل ساده ی تو وفا نکرد"
+      }
+     ]
+    },
+    {
+     "text": "نذار تا غصه بشه ترانه خون زندگیت بگیره رنگ اسارت همه ی دلبستگیت",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "نذار تا غصه بشه"
+      },
+      {
+       "chord": "Bb",
+       "text": "ترانه خون"
+      },
+      {
+       "chord": "G#m",
+       "text": "زندگیت بگیره رنگ اسارت"
+      },
+      {
+       "chord": "Bb",
+       "text": "همه ی دلبستگیت"
+      }
+     ]
+    },
+    {
+     "text": "جون بکن تو تنهاییت اینجوری ساده خم نشو به دلت می ارزی تو بیشتر از اینا کم نشو",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "جون بکن تو"
+      },
+      {
+       "chord": "B",
+       "text": "تنهاییت اینجوری ساده"
+      },
+      {
+       "chord": "G#m",
+       "text": "خم نشو به دلت می ارزی"
+      },
+      {
+       "chord": "B",
+       "text": "تو بیشتر از اینا"
+      },
+      {
+       "chord": "Bb",
+       "text": "کم نشو"
+      }
+     ]
+    },
+    {
+     "text": "کی میگه تنها شدن یه قصه ی پر از غمه کی میگه یه جون واسه پریدن از قفس کمه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "کی میگه تنها شدن یه"
+      },
+      {
+       "chord": "C#",
+       "text": "قصه ی پر از غمه"
+      },
+      {
+       "chord": "B",
+       "text": "کی میگه یه جون واسه پریدن از قفس کمه"
+      }
+     ]
+    },
+    {
+     "text": "میشه باز ترانه شی رو مرز فریاد و سکوت یه پرنده شی که معنی نداره واسش سقوط",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "میشه"
+      },
+      {
+       "chord": "Bb",
+       "text": "باز ترانه شی رو مرز"
+      },
+      {
+       "chord": "B",
+       "text": "فریاد و سکوت"
+      },
+      {
+       "chord": "G#m",
+       "text": "یه پرنده شی که معنی"
+      },
+      {
+       "chord": "Bb",
+       "text": "نداره واسش سقوط"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
