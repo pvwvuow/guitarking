@@ -41,15 +41,20 @@ export default {
     const r = await fetch(api, {cf:{cacheTtl:3600}});
     if (!r.ok) return new Response("song not found", {status:404});
     const d = await r.json(); d.transpose = t;
-    const svg = renderSheet(d, page);
     if (m[2] === "png") {
-      // Rasterize on demand via the free weserv image proxy (libvips): a paste-deployed
-      // Worker cannot bundle resvg-wasm + a Persian font, and ChatGPT will not embed SVG.
+      // ChatGPT will not embed SVG, and a paste-deployed Worker cannot bundle
+      // resvg-wasm + a Persian font. Fetching weserv from inside Cloudflare
+      // fails (weserv blocks/stalls CF egress), so 302-redirect the client
+      // straight to weserv, which rasterizes this Worker's .svg on demand
+      // (libvips) and serves a real image/png. Markdown image embeds in AI
+      // chats follow the redirect. Nothing is stored per song.
       const src = encodeURIComponent(`${u.origin}/sheet/${m[1]}.svg?transpose=${t}&page=${page}`);
-      const png = await fetch(`https://images.weserv.nl/?url=${src}&output=png&w=1240`, {cf:{cacheTtl:86400}});
-      if (png.ok) return new Response(png.body, {headers:{"content-type":"image/png","cache-control":"public, max-age=86400","access-control-allow-origin":"*","content-disposition":`inline; filename="guitarking-${m[1]}.png"`}});
-      // fall through to SVG if the rasterizer is unavailable
+      return new Response(null, {status:302, headers:{
+        "location":`https://images.weserv.nl/?url=${src}&output=png&w=1240`,
+        "cache-control":"public, max-age=3600",
+        "access-control-allow-origin":"*"}});
     }
+    const svg = renderSheet(d, page);
     return new Response(svg, {headers:{"content-type":"image/svg+xml; charset=utf-8","cache-control":"public, max-age=86400","access-control-allow-origin":"*"}});
   }
 };
