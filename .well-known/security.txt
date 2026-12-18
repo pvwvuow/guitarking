@@ -1,0 +1,3 @@
+Contact: https://github.com/pvwvuow/guitarking/issues
+Preferred-Languages: fa, en
+Canonical: https://pvwvuow.github.io/guitarking/.well-known/security.txt

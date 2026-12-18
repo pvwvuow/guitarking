@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hash routing (#/song/...) means song pages are not separately
+     indexable URLs yet; the sitemap lists the canonical root only.
+     Regenerate with real paths when routing moves off the hash
+     (see docs/LAUNCH.md). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://pvwvuow.github.io/guitarking/</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
