@@ -1,0 +1,183 @@
+{
+ "slug": "gmc580",
+ "title": "گریه کن",
+ "artist": "یوسف زمانی",
+ "titleEn": "Gerye Kon",
+ "artistEn": "Yousef Zamani",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Cm",
+  "Db",
+  "Bbm",
+  "Ab",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc580/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc580",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/yousef-zamani/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc580.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "قدم بزن تو بارون تو تنهایی ... یه بغض سینه‌سوز و بی‌صدایی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "قدم بزن تو بارون"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو تنهایی ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "یه بغض سینه‌سوز و"
+      },
+      {
+       "chord": "Cm",
+       "text": "بی‌صدایی"
+      }
+     ]
+    },
+    {
+     "text": "بذار که بغضت هم‌رنگ بارون شه ... گریه کن تا قلبت یکم آروم شه",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "بذار که بغضت هم‌رنگ بارون"
+      },
+      {
+       "chord": "Cm",
+       "text": "شه ..."
+      },
+      {
+       "chord": "Db",
+       "text": "گریه کن تا قلبت یکم"
+      },
+      {
+       "chord": "Cm",
+       "text": "آروم شه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دلت بدون اون گرفته گریه کن ... تو دلتنگیا نیست کنارت گریه کن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دلت بدون اون"
+      },
+      {
+       "chord": "Cm",
+       "text": "گرفته گریه کن ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "تو دلتنگیا نیست کنارت"
+      },
+      {
+       "chord": "Cm",
+       "text": "گریه کن"
+      }
+     ]
+    },
+    {
+     "text": "گریه کن واسه عشقی که باختی ... تو زندونی که واسه خودت ساختی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "گریه کن واسه عشقی که"
+      },
+      {
+       "chord": "Ab",
+       "text": "باختی ..."
+      },
+      {
+       "chord": "Db",
+       "text": "تو زندونی که واسه"
+      },
+      {
+       "chord": "Cm",
+       "text": "خودت ساختی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "هوای تازه‌تر میخوای که باشه ... این حس بی‌کسی ازت جدا شه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "هوای تازه‌تر میخوای که"
+      },
+      {
+       "chord": "Cm",
+       "text": "باشه ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "این حس بی‌کسی ازت"
+      },
+      {
+       "chord": "Cm",
+       "text": "جدا شه"
+      }
+     ]
+    },
+    {
+     "text": "سبک بشی و آروم بگیره دلت ... این اشکا همین احساسو میده بهت",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "سبک بشی و آروم بگیره"
+      },
+      {
+       "chord": "Cm",
+       "text": "دلت ..."
+      },
+      {
+       "chord": "Db",
+       "text": "این اشکا همین احساسو"
+      },
+      {
+       "chord": "Cm",
+       "text": "میده بهت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «دلت بدون اون»",
+   "lines": [
+    {
+     "text": "دلت بدون اون …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "دلت بدون اون …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

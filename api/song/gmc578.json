@@ -1,0 +1,260 @@
+{
+ "slug": "gmc578",
+ "title": "موج منفی",
+ "artist": "مهدی احمدوند",
+ "titleEn": "Moje Manfi",
+ "artistEn": "Mehdi Ahmadvand",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D",
+  "Bm",
+  "D-C-Bm-C-D",
+  "C",
+  "Bm-C-D",
+  "Am-Bm-C",
+  "Am",
+  "Bm-Em-D",
+  "D-C-Bm",
+  "C-Em",
+  "Em-D-Em",
+  "C-D"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc578/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc578",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/mehdi-ahmadvand/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc578.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من نمیتونم بخندم دست خودم نیست ... واسه دیدنت یک لحظه دل تو دلم نیست",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "من"
+      },
+      {
+       "chord": "Bm",
+       "text": "نمیتونم"
+      },
+      {
+       "chord": "D-C-Bm-C-D",
+       "text": "بخندم دست خودم"
+      },
+      {
+       "chord": "C",
+       "text": "نیست ... واسه"
+      },
+      {
+       "chord": "Bm",
+       "text": "دیدنت"
+      },
+      {
+       "chord": "D",
+       "text": "یک لحظه"
+      },
+      {
+       "chord": "C",
+       "text": "دل تو"
+      },
+      {
+       "chord": "Bm-C-D",
+       "text": "دلم نیست"
+      }
+     ]
+    },
+    {
+     "text": "♪♪♪",
+     "segments": [
+      {
+       "chord": "Am-Bm-C",
+       "text": "♪♪♪"
+      }
+     ]
+    },
+    {
+     "text": "هنوز از یادم نرفته مهربونیات و کارات ... مگه تو بهم نگفتی که میخوامت با نگاهات",
+     "segments": [
+      {
+       "chord": "Bm-C-D",
+       "text": "هنوز از یادم نرفته"
+      },
+      {
+       "chord": "D",
+       "text": "مهربونیات"
+      },
+      {
+       "chord": "C",
+       "text": "و کارات ..."
+      },
+      {
+       "chord": "Am",
+       "text": "مگه تو بهم"
+      },
+      {
+       "chord": "Bm-Em-D",
+       "text": "نگفتی که میخوامت"
+      },
+      {
+       "chord": "C",
+       "text": "با نگاهات"
+      }
+     ]
+    },
+    {
+     "text": "♪ ♪ ♪ ♪ ♪♪♪",
+     "segments": [
+      {
+       "chord": "Bm-C-D",
+       "text": "♪"
+      },
+      {
+       "chord": "C",
+       "text": "♪"
+      },
+      {
+       "chord": "D",
+       "text": "♪"
+      },
+      {
+       "chord": "C",
+       "text": "♪"
+      },
+      {
+       "chord": "D-C-Bm",
+       "text": "♪♪♪"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "باورش برام عجیبه که شنیدم تنها نیستی ... داری از اون ور دنیا موج منفی میفرستی",
+     "segments": [
+      {
+       "chord": "C-Em",
+       "text": "باورش برام"
+      },
+      {
+       "chord": "D",
+       "text": "عجیبه که"
+      },
+      {
+       "chord": "Em-D-Em",
+       "text": "شنیدم تنها"
+      },
+      {
+       "chord": "D",
+       "text": "نیستی ..."
+      },
+      {
+       "chord": "C",
+       "text": "داری از"
+      },
+      {
+       "chord": "C-D",
+       "text": "اون ور دنیا"
+      },
+      {
+       "chord": "D",
+       "text": "موج منفی میفرستی"
+      }
+     ]
+    },
+    {
+     "text": "باورش برام عجیبه که میگن منو نمیخوای ... که دیگه مثل قدیما سر نمیزنی نمیای",
+     "segments": [
+      {
+       "chord": "Bm-Am-C",
+       "text": "باورش برام"
+      },
+      {
+       "chord": "D",
+       "text": "عجیبه که"
+      },
+      {
+       "chord": "Am",
+       "text": "میگن منو"
+      },
+      {
+       "chord": "D",
+       "text": "نمیخوای ..."
+      },
+      {
+       "chord": "C",
+       "text": "که دیگه"
+      },
+      {
+       "chord": "D",
+       "text": "مثل قدیما"
+      },
+      {
+       "chord": "Bm-C-D",
+       "text": "سر نمیزنی نمیای"
+      }
+     ]
+    },
+    {
+     "text": "شاید اشتباه من بود که ازت فرشته ساختم ... پای دوست داشتن تو من همه زندگیمو باختم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "شاید"
+      },
+      {
+       "chord": "Em",
+       "text": "اشتباه"
+      },
+      {
+       "chord": "Am",
+       "text": "من بود که"
+      },
+      {
+       "chord": "Em",
+       "text": "ازت فرشته"
+      },
+      {
+       "chord": "D",
+       "text": "ساختم ..."
+      },
+      {
+       "chord": "C",
+       "text": "پای دوست"
+      },
+      {
+       "chord": "Bm-C-D",
+       "text": "داشتن تو من"
+      },
+      {
+       "chord": "D",
+       "text": "همه"
+      },
+      {
+       "chord": "C",
+       "text": "زندگیمو باختم"
+      }
+     ]
+    },
+    {
+     "text": "♪♪♪",
+     "segments": [
+      {
+       "chord": "Am-Bm-C",
+       "text": "♪♪♪"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

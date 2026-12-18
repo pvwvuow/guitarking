@@ -1,0 +1,64 @@
+{
+ "slug": "gmc577",
+ "title": "عشق تو",
+ "artist": "امیرعباس گلاب",
+ "titleEn": "Eshghe To",
+ "artistEn": "Amir Abbas Golab",
+ "key": "—",
+ "originalKey": "—",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "TAB"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc577/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc577",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/amirabbas-golab/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc577.svg",
+ "sections": [
+  {
+   "label": "تبلچر ملودی (برگه بدون آکورد و شعر)",
+   "lines": [
+    {
+     "text": "میزان ۱: فرت‌های ۵-۵-۷-۵-۳ روی سیم اول",
+     "segments": [
+      {
+       "chord": "TAB",
+       "text": "میزان ۱: فرت‌های ۵-۵-۷-۵-۳ روی سیم اول"
+      }
+     ]
+    },
+    {
+     "text": "میزان ۲: ۳-۵ و ۵-۳ (اسلاید)",
+     "segments": [
+      {
+       "chord": "TAB",
+       "text": "میزان ۲: ۳-۵ و ۵-۳ (اسلاید)"
+      }
+     ]
+    },
+    {
+     "text": "میزان ۳: فرت‌های ۷-۷-۸-۷-۵ روی سیم اول",
+     "segments": [
+      {
+       "chord": "TAB",
+       "text": "میزان ۳: فرت‌های ۷-۷-۸-۷-۵ روی سیم اول"
+      }
+     ]
+    },
+    {
+     "text": "میزان ۴: ۵-۷ و ۷-۵ (اسلاید) — تکرار از میزان ۱",
+     "segments": [
+      {
+       "chord": "TAB",
+       "text": "میزان ۴: ۵-۷ و ۷-۵ (اسلاید) — تکرار از میزان ۱"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

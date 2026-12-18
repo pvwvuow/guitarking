@@ -1,0 +1,252 @@
+{
+ "slug": "gmc574",
+ "title": "بغض و بارون",
+ "artist": "ابی",
+ "titleEn": "Boghz o Baroon",
+ "artistEn": "Ebi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Fm",
+  "Bb",
+  "Cm-Bb-Ab",
+  "Ab",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc574/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc574",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/ebi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc574.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "سکوت و انتظارو بغض و بارون ... نه عطری نه نگاهی نه یه لبخند",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "سکوت و انتظارو"
+      },
+      {
+       "chord": "Fm",
+       "text": "بغض و بارون ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "نه عطری نه"
+      },
+      {
+       "chord": "Cm",
+       "text": "نگاهی نه یه لبخند"
+      }
+     ]
+    },
+    {
+     "text": "چطور عادت کنم به دوری از تو ... مگه می شه که از عشق تو دل کند",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چطور عادت کنم"
+      },
+      {
+       "chord": "Fm",
+       "text": "به دوری از تو ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "مگه می شه که"
+      },
+      {
+       "chord": "Cm-Bb-Ab",
+       "text": "از عشق تو دل کند"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "نگو تقدیره برگرد دلت می گیره برگرد ... وجود عاشق من واست می میره برگرد (×۲)",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نگو تقدیره"
+      },
+      {
+       "chord": "Cm",
+       "text": "برگرد"
+      },
+      {
+       "chord": "Bb",
+       "text": "دلت می گیره"
+      },
+      {
+       "chord": "Cm",
+       "text": "برگرد ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "وجود عاشق"
+      },
+      {
+       "chord": "Bb",
+       "text": "من واست"
+      },
+      {
+       "chord": "Ab",
+       "text": "می میره"
+      },
+      {
+       "chord": "Cm",
+       "text": "برگرد (×۲)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بغل کن اضطراب لحظه هامو ... بغل کن بی تو آرامش ندارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بغل کن اضطراب"
+      },
+      {
+       "chord": "Ab",
+       "text": "لحظه هامو ..."
+      },
+      {
+       "chord": "Bb",
+       "text": "بغل کن"
+      },
+      {
+       "chord": "Ab",
+       "text": "بی تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "آرامش"
+      },
+      {
+       "chord": "Cm",
+       "text": "ندارم"
+      }
+     ]
+    },
+    {
+     "text": "نمی دونی چه ترسی داره دوریت ... نمی دونی چه سخته روزگارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نمی دونی چه"
+      },
+      {
+       "chord": "Ab",
+       "text": "ترسی داره"
+      },
+      {
+       "chord": "Bb",
+       "text": "دوریت ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "نمی دونی"
+      },
+      {
+       "chord": "Bb",
+       "text": "چه سخته"
+      },
+      {
+       "chord": "Cm",
+       "text": "روزگارم"
+      }
+     ]
+    },
+    {
+     "text": "من از بس که دلم تنگه بریدم ... یه عالم درد سنگین تو سینم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من از بس که"
+      },
+      {
+       "chord": "Ab",
+       "text": "دلم تنگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "بریدم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "یه عالم"
+      },
+      {
+       "chord": "Bb",
+       "text": "درد سنگین"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو سینم"
+      }
+     ]
+    },
+    {
+     "text": "من اینجا تا دلت بخواد تنهام ... من اینجا تا دلت بخواد غمگینم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من اینجا تا"
+      },
+      {
+       "chord": "Ab",
+       "text": "دلت بخواد"
+      },
+      {
+       "chord": "Bb",
+       "text": "تنهام ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "من اینجا"
+      },
+      {
+       "chord": "Bb",
+       "text": "تا دلت بخواد"
+      },
+      {
+       "chord": "Cm",
+       "text": "غمگینم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «نگو تقدیره برگرد»",
+   "lines": [
+    {
+     "text": "نگو تقدیره برگرد …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "نگو تقدیره برگرد …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

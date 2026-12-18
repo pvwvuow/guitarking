@@ -1,0 +1,230 @@
+{
+ "slug": "gmc575",
+ "title": "مادر",
+ "artist": "گرشا رضایی",
+ "titleEn": "Madar",
+ "artistEn": "Garsha Rezaei",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "C#",
+  "D#m",
+  "B",
+  "G#m",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc575/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc575",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/garsha-rezaei/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc575.svg",
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دل هواتو کرده خونه بی تو سرده قلبم کوهه درده مادر",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دل هواتو کرده"
+      },
+      {
+       "chord": "C#",
+       "text": "خونه بی تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "سرده قلبم کوهه درده مادر"
+      }
+     ]
+    },
+    {
+     "text": "وقتی نیستی پیشم دل میگیره بونه سرد و تاره خونه مادر، مادر، مادر",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "وقتی نیستی"
+      },
+      {
+       "chord": "G#m",
+       "text": "پیشم دل میگیره"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بونه سرد و"
+      },
+      {
+       "chord": "G#m",
+       "text": "تاره خونه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "مادر،"
+      },
+      {
+       "chord": "G#m",
+       "text": "مادر،"
+      },
+      {
+       "chord": "Bbm",
+       "text": "مادر"
+      }
+     ]
+    },
+    {
+     "text": "قلب دنیا سنگه روز و شب دلتنگه زندگیم بی رنگه مادر",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "قلب دنیا سنگه"
+      },
+      {
+       "chord": "C#",
+       "text": "روز و شب"
+      },
+      {
+       "chord": "D#m",
+       "text": "دلتنگه زندگیم بی رنگه مادر"
+      }
+     ]
+    },
+    {
+     "text": "ای چراغ خونم باز برات میخونم خسته و ویرونم مادر، مادر، مادر",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "ای چراغ"
+      },
+      {
+       "chord": "G#m",
+       "text": "خونم باز برات"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میخونم خسته و"
+      },
+      {
+       "chord": "G#m",
+       "text": "ویرونم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "مادر،"
+      },
+      {
+       "chord": "G#m",
+       "text": "مادر،"
+      },
+      {
+       "chord": "Bbm",
+       "text": "مادر"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "بی قرارم امشب گریه دارم امشب ... آغوشتو وا کن باز منو صدا کن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بی قرارم امشب"
+      },
+      {
+       "chord": "G#m",
+       "text": "گریه"
+      },
+      {
+       "chord": "B",
+       "text": "دارم امشب ..."
+      },
+      {
+       "chord": "Bbm",
+       "text": "آغوشتو وا"
+      },
+      {
+       "chord": "G#m",
+       "text": "کن باز"
+      },
+      {
+       "chord": "B",
+       "text": "منو صدا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "بگو جونم مهربونم بگو لالایی عشقو ... تا دوباره جون بگیرم تا دیگه بونه نگیرم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "بگو جونم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "مهربونم"
+      },
+      {
+       "chord": "B",
+       "text": "بگو"
+      },
+      {
+       "chord": "G#m",
+       "text": "لالایی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "عشقو ..."
+      },
+      {
+       "chord": "D#m",
+       "text": "تا دوباره"
+      },
+      {
+       "chord": "Bbm",
+       "text": "جون"
+      },
+      {
+       "chord": "B",
+       "text": "بگیرم"
+      },
+      {
+       "chord": "G#m",
+       "text": "تا دیگه بونه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نگیرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «دل هواتو کرده»",
+   "lines": [
+    {
+     "text": "دل هواتو کرده …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "دل هواتو کرده …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "gmc587",
+ "title": "بی قرار",
+ "artist": "مازیار فلاحی",
+ "titleEn": "Bi Gharar",
+ "artistEn": "Maziar Fallahi",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "—"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://pvwvuow.github.io/guitarking/song/gmc587/",
+ "appUrl": "https://pvwvuow.github.io/guitarking/#/song/gmc587",
+ "artistUrl": "https://pvwvuow.github.io/guitarking/artist/maziar-fallahi/",
+ "image": "https://pvwvuow.github.io/guitarking/api/song/gmc587.svg",
+ "sections": [
+  {
+   "label": "ملودی (TAB)",
+   "lines": [
+    {
+     "text": "سیم ۱: 11-9-7-9-9~11",
+     "segments": [
+      {
+       "chord": "—",
+       "text": "سیم ۱: 11-9-7-9-9~11"
+      }
+     ]
+    },
+    {
+     "text": "سیم ۱: 14-12-12~11-11",
+     "segments": [
+      {
+       "chord": "—",
+       "text": "سیم ۱: 14-12-12~11-11"
+      }
+     ]
+    },
+    {
+     "text": "سیم ۱: 9-11-11~12",
+     "segments": [
+      {
+       "chord": "—",
+       "text": "سیم ۱: 9-11-11~12"
+      }
+     ]
+    },
+    {
+     "text": "سیم ۱: 11-9-9",
+     "segments": [
+      {
+       "chord": "—",
+       "text": "سیم ۱: 11-9-9"
+      }
+     ]
+    },
+    {
+     "text": "سیم ۱: 7-9-9~11",
+     "segments": [
+      {
+       "chord": "—",
+       "text": "سیم ۱: 7-9-9~11"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
