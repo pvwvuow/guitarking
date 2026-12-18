@@ -1,12 +1,13 @@
 // GuitarKing on-demand A4 sheet image generator (Cloudflare Worker, free tier).
-// GET /sheet/<slug>.svg?transpose=-1&page=1  -> full lyrics+chords A4 SVG image
+// GET /sheet/<slug>.png?transpose=-1&page=1  -> full lyrics+chords A4 PNG image (for AI chat embeds; SVG does not render in ChatGPT)
+// GET /sheet/<slug>.svg?transpose=-1&page=1  -> same sheet as SVG
 // Renders at request time from the static API JSON; nothing stored per song.
 const BASE = "https://pvwvuow.github.io/guitarking";
 const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 export function renderSheet(d, page = 1) {
   const W = 1240, H = 1754, lines = [];
   for (const block of d.text.split("\n")) lines.push(block);
-  const per = 34, pages = Math.max(1, Math.ceil(lines.length / per));
+  const per = 28, pages = Math.max(1, Math.ceil(lines.length / per));
   const slice = lines.slice((page-1)*per, page*per);
   let y = 210, body = "";
   for (const ln of slice) {
@@ -33,13 +34,22 @@ export default {
   async fetch(req) {
     const u = new URL(req.url);
     const m = u.pathname.match(/^\/sheet\/([a-z0-9-]+)\.(svg|png)$/);
-    if (!m) return new Response("GuitarKing sheet generator: /sheet/<slug>.svg?transpose=-1", {status:404});
+    if (!m) return new Response("GuitarKing sheet generator: /sheet/<slug>.png?transpose=-1", {status:404});
     const t = Math.max(-6, Math.min(6, parseInt(u.searchParams.get("transpose") || "0", 10) || 0));
     const page = Math.max(1, parseInt(u.searchParams.get("page") || "1", 10) || 1);
     const api = t === 0 ? `${BASE}/api/song/${m[1]}.json` : `${BASE}/api/song/${m[1]}/transpose/${t}.json`;
     const r = await fetch(api, {cf:{cacheTtl:3600}});
     if (!r.ok) return new Response("song not found", {status:404});
     const d = await r.json(); d.transpose = t;
-    return new Response(renderSheet(d, page), {headers:{"content-type":"image/svg+xml; charset=utf-8","cache-control":"public, max-age=86400","access-control-allow-origin":"*"}});
+    const svg = renderSheet(d, page);
+    if (m[2] === "png") {
+      // Rasterize on demand via the free weserv image proxy (libvips): a paste-deployed
+      // Worker cannot bundle resvg-wasm + a Persian font, and ChatGPT will not embed SVG.
+      const src = encodeURIComponent(`${u.origin}/sheet/${m[1]}.svg?transpose=${t}&page=${page}`);
+      const png = await fetch(`https://images.weserv.nl/?url=${src}&output=png&w=1240`, {cf:{cacheTtl:86400}});
+      if (png.ok) return new Response(png.body, {headers:{"content-type":"image/png","cache-control":"public, max-age=86400","access-control-allow-origin":"*","content-disposition":`inline; filename="guitarking-${m[1]}.png"`}});
+      // fall through to SVG if the rasterizer is unavailable
+    }
+    return new Response(svg, {headers:{"content-type":"image/svg+xml; charset=utf-8","cache-control":"public, max-age=86400","access-control-allow-origin":"*"}});
   }
 };
