@@ -5,15 +5,44 @@
  "key": "Fm",
  "originalKey": "Cm",
  "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
+  "Fm7",
+  "Ebm7",
+  "Gb",
+  "Ab7",
+  "A#m",
   "Fm",
   "Ab",
-  "A#m",
-  "F#",
-  "Ebm",
+  "A#m7",
   "Db"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/gmc18/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gmc18.svg",
- "text": "[بند 1]\nFm  Ab  A#m\nهمسایه ی دیوار به دیوارم خوابیدی و من هنوز بیدارم\nF#  Ebm  Ab  Fm\nتو ماه سپیدی که نمی تابی من ابر سیاهم که نمیبارم\nAb  A#m\nبی رحم ترین آدم دنیامی مربوط ترین عاشق چشماتم\nEbm  F#  Ebm\nمن عاشقتم منی که معمولا از آدم بی عاطفه بیزارم\n\n[همخوان]\nFm  Ebm  Fm  Ebm\nاز خونه ی من تا تو چقدر راهه دیواره من اینقدر کوتاهه\nA#m  Fm  Db  Ebm  Fm\nاینقدر که وقتی که تو خوابیدی معلومه که من هنوز بیدارم\n\n[بند 2]\nEbm  Fm  Ebm\nتو نقطه ی پیوند شب و روزی خوش میبری و خوب نمیدوزی\nA#m  Fm  Db  Ebm  Fm\nروزم به شبم دوخته شد با عشق تا صبح بهم پلک نمیذارم\nDb  Ebm  Fm\nتا صبح بهم پلک نمیذارم"
+ "url": "https://gitarking.ir/song/gmc18/",
+ "canonical": "https://gitarking.ir/song/gmc18/",
+ "sheet": "https://gitarking.ir/#/song/gmc18?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgmc18.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/gmc18/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ همسایه از سینا پارسیان: https://gitarking.ir/song/gmc18/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[اینترو]\nFm7  Ebm7  Fm7  Ebm7  Fm7  Gb  Ebm7  Ab7  Fm7  A#m  Ebm7  Fm\n— — — — — — — — — — — —\n\n[بند اول]\nFm  Ab  A#m7\nهمسایه ی دیوار به دیوارم خوابیدی و من هنوز بیدارم\nA#m7  Ebm7  Gb  Fm\nتو ماه سپیدی که نمی تابی من ابر سیاهم که نمیبارم\nFm  Ab  A#m7\nبی رحم ترین آدم دنیامی مربوط ترین عاشق چشماتم —\nA#m7  Ebm7  Gb  Fm7\nمن عاشقتم منی که معمولا از آدم بی عاطفه بیزارم\n\n[میان‌نوازی]\nFm7  Ebm7  Fm7  Ebm7  Fm7  Gb\n— — — — — —\n\n[همخوان]\nGb  Ebm7  Ab7  Fm7  A#m-  Db  Ebm7  Fm7  Ebm7  Fm7  Ebm7  A#m7\nاز خونه ی من تا تو چقدر راهه — دیوار من انقد کوتاهه —\nA#m7  Fm7  Db  Ebm7  Fm7\nانقد که وقتی که تو خوابیدی معلومه که من هنوز بیدارم\nFm7  Ebm7  Fm7  Ebm7\nتو نقطه پیوند شب و روزی خوش میبری و خوب نمیدوزی —\nEbm7  A#m7  Fm7  Db  Ebm7  Fm7\nروزم به شبم دوخته شد با عشق تا صبح بهم پلک نمیذارم —\nFm7  Db  Ebm7  Fm7  Ebm7  Fm7\nتا صبح بهم پلک نمیذارم — —\n\n[اوترو]\nFm7  Ebm7  Fm7  Gb  Ebm7  Ab7  Fm7  Db  A#m-  Ebm7  Fm7  Gb  Ebm7  Ab7  Fm7  Db  A#m-  Ebm7  Fm\n— — — — — — — — — — — — — — — — — — —"
 }

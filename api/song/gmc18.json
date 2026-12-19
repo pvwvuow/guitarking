@@ -7,18 +7,21 @@
  "key": "Cm",
  "originalKey": "Cm",
  "transpose": 0,
- "tempo": null,
+ "tempo": 103,
  "genre": "پاپ",
  "difficulty": "متوسط",
  "chords": [
+  "Cm7",
+  "Bbm7",
+  "Db",
+  "Eb7",
+  "Fm",
   "Cm",
   "Eb",
-  "Fm",
-  "C#",
-  "Bbm",
+  "Fm7",
   "Ab"
  ],
- "credit": "گیتارمن",
+ "credit": null,
  "url": "https://gitarking.ir/song/gmc18/",
  "appUrl": "https://gitarking.ir/#/song/gmc18",
  "artistUrl": "https://gitarking.ir/artist/sina-parsian/",
@@ -50,22 +53,80 @@
  },
  "sections": [
   {
-   "label": "بند 1",
+   "label": "اینترو",
+   "lines": [
+    {
+     "text": "— — — — — — — — — — — —",
+     "segments": [
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Db",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Eb7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Fm",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند اول",
    "lines": [
     {
      "text": "همسایه ی دیوار به دیوارم خوابیدی و من هنوز بیدارم",
      "segments": [
       {
        "chord": "Cm",
-       "text": "همسایه ی دیوار به"
+       "text": "همسایه ی دیوار به دیوارم"
       },
       {
        "chord": "Eb",
-       "text": "دیوارم خوابیدی و من"
+       "text": "خوابیدی و من هنوز"
       },
       {
-       "chord": "Fm",
-       "text": "هنوز بیدارم"
+       "chord": "Fm7",
+       "text": "بیدارم"
       }
      ]
     },
@@ -73,37 +134,37 @@
      "text": "تو ماه سپیدی که نمی تابی من ابر سیاهم که نمیبارم",
      "segments": [
       {
-       "chord": "C#",
-       "text": "تو ماه"
+       "chord": "Fm7",
+       "text": "تو"
       },
       {
-       "chord": "Bbm",
-       "text": "سپیدی که نمی"
+       "chord": "Bbm7",
+       "text": "ماه سپیدی که نمی تابی"
       },
       {
-       "chord": "Eb",
-       "text": "تابی من ابر"
+       "chord": "Db",
+       "text": "من ابر سیاهم که"
       },
       {
        "chord": "Cm",
-       "text": "سیاهم که نمیبارم"
+       "text": "نمیبارم"
       }
      ]
     },
     {
-     "text": "بی رحم ترین آدم دنیامی مربوط ترین عاشق چشماتم",
+     "text": "بی رحم ترین آدم دنیامی مربوط ترین عاشق چشماتم —",
      "segments": [
       {
        "chord": "Cm",
-       "text": "بی رحم ترین آدم"
+       "text": "بی رحم ترین آدم دنیامی مربوط"
       },
       {
        "chord": "Eb",
-       "text": "دنیامی مربوط ترین"
+       "text": "ترین عاشق چشماتم"
       },
       {
-       "chord": "Fm",
-       "text": "عاشق چشماتم"
+       "chord": "Fm7",
+       "text": "—"
       }
      ]
     },
@@ -111,16 +172,54 @@
      "text": "من عاشقتم منی که معمولا از آدم بی عاطفه بیزارم",
      "segments": [
       {
-       "chord": "Bbm",
-       "text": "من عاشقتم منی که"
+       "chord": "Fm7",
+       "text": "من"
       },
       {
-       "chord": "C#",
-       "text": "معمولا از آدم"
+       "chord": "Bbm7",
+       "text": "عاشقتم منی که معمولا از"
       },
       {
-       "chord": "Bbm",
-       "text": "بی عاطفه بیزارم"
+       "chord": "Db",
+       "text": "آدم بی عاطفه"
+      },
+      {
+       "chord": "Cm7",
+       "text": "بیزارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "میان‌نوازی",
+   "lines": [
+    {
+     "text": "— — — — — —",
+     "segments": [
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Db",
+       "text": "—"
       }
      ]
     }
@@ -130,35 +229,68 @@
    "label": "همخوان",
    "lines": [
     {
-     "text": "از خونه ی من تا تو چقدر راهه دیواره من اینقدر کوتاهه",
+     "text": "از خونه ی من تا تو چقدر راهه — دیوار من انقد کوتاهه —",
      "segments": [
       {
-       "chord": "Cm",
-       "text": "از خونه ی من تا تو"
+       "chord": "Db",
+       "text": "از"
       },
       {
-       "chord": "Bbm",
+       "chord": "Bbm7",
+       "text": "خونه"
+      },
+      {
+       "chord": "Eb7",
+       "text": "ی"
+      },
+      {
+       "chord": "Cm7",
+       "text": "من"
+      },
+      {
+       "chord": "Fm",
+       "text": "تا",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "تو"
+      },
+      {
+       "chord": "Bbm7",
        "text": "چقدر"
       },
       {
-       "chord": "Cm",
-       "text": "راهه دیواره من"
+       "chord": "Cm7",
+       "text": "راهه"
       },
       {
-       "chord": "Bbm",
-       "text": "اینقدر کوتاهه"
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "دیوار من انقد"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "کوتاهه"
+      },
+      {
+       "chord": "Fm7",
+       "text": "—"
       }
      ]
     },
     {
-     "text": "اینقدر که وقتی که تو خوابیدی معلومه که من هنوز بیدارم",
+     "text": "انقد که وقتی که تو خوابیدی معلومه که من هنوز بیدارم",
      "segments": [
       {
-       "chord": "Fm",
-       "text": "اینقدر که وقتی که تو"
+       "chord": "Fm7",
+       "text": "انقد که وقتی که تو"
       },
       {
-       "chord": "Cm",
+       "chord": "Cm7",
        "text": "خوابیدی"
       },
       {
@@ -166,80 +298,179 @@
        "text": "معلومه که"
       },
       {
-       "chord": "Bbm",
+       "chord": "Bbm7",
        "text": "من هنوز"
       },
       {
-       "chord": "Cm",
+       "chord": "Cm7",
        "text": "بیدارم"
+      }
+     ]
+    },
+    {
+     "text": "تو نقطه پیوند شب و روزی خوش میبری و خوب نمیدوزی —",
+     "segments": [
+      {
+       "chord": "Cm7",
+       "text": "تو نقطه پیوند شب"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "و روزی خوش"
+      },
+      {
+       "chord": "Cm7",
+       "text": "میبری و خوب نمیدوزی"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "روزم به شبم دوخته شد با عشق تا صبح بهم پلک نمیذارم —",
+     "segments": [
+      {
+       "chord": "Bbm7",
+       "text": "روزم به"
+      },
+      {
+       "chord": "Fm7",
+       "text": "شبم دوخته شد با"
+      },
+      {
+       "chord": "Cm7",
+       "text": "عشق تا"
+      },
+      {
+       "chord": "Ab",
+       "text": "صبح بهم پلک"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "نمیذارم"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "تا صبح بهم پلک نمیذارم — —",
+     "segments": [
+      {
+       "chord": "Cm7",
+       "text": "تا"
+      },
+      {
+       "chord": "Ab",
+       "text": "صبح بهم"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "پلک"
+      },
+      {
+       "chord": "Cm7",
+       "text": "نمیذارم"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
       }
      ]
     }
    ]
   },
   {
-   "label": "بند 2",
+   "label": "اوترو",
    "lines": [
     {
-     "text": "تو نقطه ی پیوند شب و روزی خوش میبری و خوب نمیدوزی",
+     "text": "— — — — — — — — — — — — — — — — — — —",
      "segments": [
       {
-       "chord": "Cm",
-       "text": "تو نقطه ی پیوند شب و"
+       "chord": "Cm7",
+       "text": "—"
       },
       {
-       "chord": "Bbm",
-       "text": "روزی"
+       "chord": "Bbm7",
+       "text": "—"
       },
       {
-       "chord": "Cm",
-       "text": "خوش میبری و"
+       "chord": "Cm7",
+       "text": "—"
       },
       {
-       "chord": "Bbm",
-       "text": "خوب نمیدوزی"
-      }
-     ]
-    },
-    {
-     "text": "روزم به شبم دوخته شد با عشق تا صبح بهم پلک نمیذارم",
-     "segments": [
+       "chord": "Db",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Eb7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Ab",
+       "text": "—"
+      },
       {
        "chord": "Fm",
-       "text": "روزم به شبم دوخته شد با"
+       "text": "—",
+       "oneBeat": true
       },
       {
-       "chord": "Cm",
-       "text": "عشق تا صبح"
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Db",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Eb7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
       },
       {
        "chord": "Ab",
-       "text": "بهم"
+       "text": "—"
       },
       {
-       "chord": "Bbm",
-       "text": "پلک"
+       "chord": "Fm",
+       "text": "—",
+       "oneBeat": true
       },
       {
-       "chord": "Cm",
-       "text": "نمیذارم"
-      }
-     ]
-    },
-    {
-     "text": "تا صبح بهم پلک نمیذارم",
-     "segments": [
-      {
-       "chord": "Ab",
-       "text": "تا صبح"
-      },
-      {
-       "chord": "Bbm",
-       "text": "بهم پلک"
+       "chord": "Bbm7",
+       "text": "—"
       },
       {
        "chord": "Cm",
-       "text": "نمیذارم"
+       "text": "—"
       }
      ]
     }
