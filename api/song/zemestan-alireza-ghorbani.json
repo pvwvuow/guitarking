@@ -13,16 +13,16 @@
  "chords": [
   "Cm",
   "Eb",
-  "Abmaj7",
-  "Gsus4",
+  "Ab",
   "G",
   "G7",
   "Fm",
   "Fm7",
+  "Gm7",
+  "Gm",
   "Dm7b5",
-  "Ab",
-  "Fm/Eb",
-  "Bb"
+  "Bb",
+  "Bb7"
  ],
  "credit": null,
  "url": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
@@ -59,7 +59,7 @@
    "label": "اینترو",
    "lines": [
     {
-     "text": "— — — — —",
+     "text": "— — — —",
      "segments": [
       {
        "chord": "Cm",
@@ -70,11 +70,7 @@
        "text": "—"
       },
       {
-       "chord": "Abmaj7",
-       "text": "—"
-      },
-      {
-       "chord": "Gsus4",
+       "chord": "Ab",
        "text": "—"
       },
       {
@@ -93,12 +89,7 @@
      "segments": [
       {
        "chord": "G",
-       "text": "من آن ابر خشکم"
-      },
-      {
-       "chord": "G",
-       "text": "که باران که",
-       "carry": true
+       "text": "من آن ابر خشکم که باران که"
       },
       {
        "chord": "Cm",
@@ -107,7 +98,7 @@
      ]
     },
     {
-     "text": "که در بارش باورش جان",
+     "text": "که در بارش باورش — جان —",
      "segments": [
       {
        "chord": "Cm",
@@ -115,7 +106,20 @@
       },
       {
        "chord": "G7",
-       "text": "بارش باورش جان"
+       "text": "بارش باورش"
+      },
+      {
+       "chord": "G",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "G7",
+       "text": "جان"
+      },
+      {
+       "chord": "G",
+       "text": "—"
       }
      ]
     },
@@ -124,7 +128,8 @@
      "segments": [
       {
        "chord": "G",
-       "text": "که در"
+       "text": "که در",
+       "oneBeat": true
       },
       {
        "chord": "G7",
@@ -141,15 +146,10 @@
      "segments": [
       {
        "chord": "Cm",
-       "text": "من آن ابر خشکم"
+       "text": "من آن ابر خشکم که در"
       },
       {
-       "chord": "Cm",
-       "text": "که در",
-       "carry": true
-      },
-      {
-       "chord": "Abmaj7",
+       "chord": "Ab",
        "text": "واژه‌هایم"
       }
      ]
@@ -158,7 +158,7 @@
      "text": "سلامی برای زمستان ندارد",
      "segments": [
       {
-       "chord": "Abmaj7",
+       "chord": "Ab",
        "text": "سلامی برای"
       },
       {
@@ -168,15 +168,54 @@
      ]
     },
     {
-     "text": "که باور به فصل زمستان ندارد",
+     "text": "که باور به فصل زمستان ندارد —",
      "segments": [
       {
        "chord": "Fm",
-       "text": "که باور به فصل"
+       "text": "که باور به"
       },
       {
        "chord": "Fm7",
-       "text": "زمستان ندارد"
+       "text": "فصل",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
+       "text": "زمستان"
+      },
+      {
+       "chord": "Fm7",
+       "text": "ندارد"
+      },
+      {
+       "chord": "Gm7",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "— — — — —",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "G7",
+       "text": "—"
+      },
+      {
+       "chord": "Gm7",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
       }
      ]
     }
@@ -186,7 +225,7 @@
    "label": "همخوان",
    "lines": [
     {
-     "text": "زمستان زمستان زمین را به سرمای نامت نلرزان",
+     "text": "زمستان زمستان — زمین را به سرمای نامت نلرزان — —",
      "segments": [
       {
        "chord": "G",
@@ -197,34 +236,58 @@
        "text": "زمستان"
       },
       {
+       "chord": "Ab",
+       "text": "—"
+      },
+      {
        "chord": "G7",
-       "text": "زمین را به"
+       "text": "زمین را"
       },
       {
        "chord": "Fm7",
-       "text": "سرمای"
+       "text": "به سرمای"
       },
       {
        "chord": "Fm",
-       "text": "نامت نلرزان"
+       "text": "نامت"
+      },
+      {
+       "chord": "Dm7b5",
+       "text": "نلرزان"
+      },
+      {
+       "chord": "G7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
       }
      ]
     },
     {
-     "text": "نلرزان زمستان زمستان",
+     "text": "نلرزان زمستان زمستان — —",
      "segments": [
       {
        "chord": "Cm",
-       "text": "نلرزان زمستان"
+       "text": "نلرزان"
       },
       {
        "chord": "Eb",
-       "text": "زمستان"
+       "text": "زمستان زمستان"
+      },
+      {
+       "chord": "Ab",
+       "text": "—"
+      },
+      {
+       "chord": "G7",
+       "text": "—"
       }
      ]
     },
     {
-     "text": "چه می‌خواهی از جان این ابر بی‌جان زمستان",
+     "text": "چه می‌خواهی از جان این ابر بی‌جان زمستان —",
      "segments": [
       {
        "chord": "G7",
@@ -245,6 +308,10 @@
       {
        "chord": "G7",
        "text": "زمستان"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
       }
      ]
     }
@@ -254,7 +321,7 @@
    "label": "میان‌نواز",
    "lines": [
     {
-     "text": "— — — — — — — — — — — — — — — — —",
+     "text": "— — — — — — — — — — — — — — — — — —",
      "segments": [
       {
        "chord": "Cm",
@@ -277,7 +344,7 @@
        "text": "—"
       },
       {
-       "chord": "Fm/Eb",
+       "chord": "Fm",
        "text": "—"
       },
       {
@@ -297,7 +364,7 @@
        "text": "—"
       },
       {
-       "chord": "Abmaj7",
+       "chord": "Ab",
        "text": "—"
       },
       {
@@ -305,11 +372,16 @@
        "text": "—"
       },
       {
+       "chord": "Gm7",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
        "chord": "Fm7",
        "text": "—"
       },
       {
-       "chord": "Fm/Eb",
+       "chord": "Fm",
        "text": "—"
       },
       {
@@ -340,12 +412,16 @@
       },
       {
        "chord": "Gm",
-       "text": "پوششی بر تن شاخه‌ها نیست"
+       "text": "پوششی بر تن شاخه‌ها"
+      },
+      {
+       "chord": "Fm",
+       "text": "نیست"
       }
      ]
     },
     {
-     "text": "ببین بر لب هیچ برگی صدا نیست",
+     "text": "ببین بر لب هیچ برگی صدا نیست — —",
      "segments": [
       {
        "chord": "Fm",
@@ -353,7 +429,20 @@
       },
       {
        "chord": "Bb7",
-       "text": "لب هیچ برگی صدا نیست"
+       "text": "لب هیچ برگی صدا"
+      },
+      {
+       "chord": "Cm",
+       "text": "نیست"
+      },
+      {
+       "chord": "Bb",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "—"
       }
      ]
     },
@@ -362,16 +451,12 @@
      "segments": [
       {
        "chord": "Ab",
-       "text": "ببین"
+       "text": "ببین",
+       "oneBeat": true
       },
       {
        "chord": "Gm",
-       "text": "یخ در این راه"
-      },
-      {
-       "chord": "Gm",
-       "text": "لغزان چه",
-       "carry": true
+       "text": "یخ در این راه لغزان چه"
       },
       {
        "chord": "Bb",
@@ -406,7 +491,7 @@
    "label": "همخوان دوم",
    "lines": [
     {
-     "text": "زمستان زمستان زمین را به سرمای نامت نلرزان",
+     "text": "زمستان زمستان — زمین را به سرمای نامت نلرزان — —",
      "segments": [
       {
        "chord": "G",
@@ -417,21 +502,37 @@
        "text": "زمستان"
       },
       {
+       "chord": "Ab",
+       "text": "—"
+      },
+      {
        "chord": "G7",
-       "text": "زمین را به"
+       "text": "زمین را"
       },
       {
        "chord": "Fm7",
-       "text": "سرمای"
+       "text": "به سرمای"
       },
       {
        "chord": "Fm",
-       "text": "نامت نلرزان"
+       "text": "نامت"
+      },
+      {
+       "chord": "Dm7b5",
+       "text": "نلرزان"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
       }
      ]
     },
     {
-     "text": "نلرزان زمستان زمستان",
+     "text": "نلرزان زمستان زمستان — —",
      "segments": [
       {
        "chord": "Cm",
@@ -440,11 +541,19 @@
       {
        "chord": "Bb",
        "text": "زمستان"
+      },
+      {
+       "chord": "Ab",
+       "text": "—"
+      },
+      {
+       "chord": "G7",
+       "text": "—"
       }
      ]
     },
     {
-     "text": "چه می‌خواهی از جان این ابر بی‌جان زمستان",
+     "text": "چه می‌خواهی از جان این ابر بی‌جان زمستان —",
      "segments": [
       {
        "chord": "G7",
@@ -452,11 +561,11 @@
       },
       {
        "chord": "Fm7",
-       "text": "می‌خواهی از جان"
+       "text": "می‌خواهی از جان این"
       },
       {
        "chord": "Fm",
-       "text": "این ابر"
+       "text": "ابر"
       },
       {
        "chord": "Dm7b5",
@@ -465,6 +574,10 @@
       {
        "chord": "G7",
        "text": "زمستان"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
       }
      ]
     }
@@ -474,7 +587,7 @@
    "label": "اوترو",
    "lines": [
     {
-     "text": "— — — — — — — — — — — — — — — — —",
+     "text": "— — — — — — — — — — — — — — — — — — —",
      "segments": [
       {
        "chord": "Cm",
@@ -485,7 +598,7 @@
        "text": "—"
       },
       {
-       "chord": "Abmaj7",
+       "chord": "Ab",
        "text": "—"
       },
       {
@@ -494,10 +607,21 @@
       },
       {
        "chord": "Fm7",
-       "text": "—"
+       "text": "—",
+       "oneBeat": true
       },
       {
-       "chord": "Fm/Eb",
+       "chord": "Fm",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm7",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
        "text": "—"
       },
       {
@@ -529,7 +653,7 @@
        "text": "—"
       },
       {
-       "chord": "Fm/Eb",
+       "chord": "Fm",
        "text": "—"
       },
       {
