@@ -1,6 +1,6 @@
 آکورد آهنگ آزادی از سامان جلیلی
 گام: Cm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc11/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc11/
 
 [بند 1]
 Cm  C#  Cm  C#
@@ -36,4 +36,4 @@ Cm  C#  Cm  C#
 ↻
 از اولم دل تو واسه من نبود …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc11/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc11/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Fm، Eb، Cm، Ab، Bb، 
-- صفحه: https://pvwvuow.github.io/guitarking/song/gm-kooh-shadmehr/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-kooh-shadmehr?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gm-kooh-shadmehr/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gm-kooh-shadmehr?transpose=0&sheet=1
 
 ```
 [برگه]

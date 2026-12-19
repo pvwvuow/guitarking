@@ -1,6 +1,6 @@
 آکورد آهنگ ستاره از رامین بی‌باک
 گام: Bm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc2/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc2/
 
 [بند 1]
 F#m  G  F#m  G
@@ -32,4 +32,4 @@ Bm  A  G  F#m
 ↻
 دیگه چیزی نمیخوام از دنیا …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc2/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc2/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

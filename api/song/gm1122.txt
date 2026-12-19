@@ -1,6 +1,6 @@
 آکورد آهنگ حیف 2 از سامان جلیلی
 گام: Bm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1122/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1122/
 
 [بند 1]
 Bm  F#m-  G-  A  F#m-  G-  A  Em-  F#m-  G
@@ -32,4 +32,4 @@ G  A  Em  F#m
 ↻
 حیف دوست داشتنش …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1122/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1122/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

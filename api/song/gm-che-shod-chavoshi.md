@@ -2,8 +2,8 @@
 
 - گام: Ab
 - آکوردها: Ab، Fm، Bbm، Db، Ebm، Bb، 
-- صفحه: https://pvwvuow.github.io/guitarking/song/gm-che-shod-chavoshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-che-shod-chavoshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gm-che-shod-chavoshi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gm-che-shod-chavoshi?transpose=0&sheet=1
 
 ```
 [برگه]

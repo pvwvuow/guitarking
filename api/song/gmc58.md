@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Dm، Eb، F، Cm
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc58/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc58?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gmc58/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc58?transpose=0&sheet=1
 
 ```
 [بند 1]

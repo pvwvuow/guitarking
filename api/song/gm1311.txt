@@ -1,6 +1,6 @@
 آکورد آهنگ دل ندارم از گرشا رضایی
 گام: F#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1311/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1311/
 
 [بند 1]
 F#m  A  B  A  G#m  A
@@ -20,4 +20,4 @@ F#m  A  B  A  G#m  A  C#m
 F#m
 اینم از من …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1311/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1311/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

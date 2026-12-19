@@ -1,6 +1,6 @@
 آکورد آهنگ روزگار بدیه از امیر عظیمی
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1264/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1264/
 
 [بند 1]
 C#m  G#m  C#m  G#m  C#m
@@ -22,4 +22,4 @@ C#m  B  A  G#m
 ↻
 زندگی کن عشق من …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1264/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1264/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

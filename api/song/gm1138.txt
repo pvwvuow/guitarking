@@ -1,6 +1,6 @@
 آکورد آهنگ دوباره به سرم زده از حمید امینی
 گام: F#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1138/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1138/
 
 [بند 1]
 F#m  E
@@ -26,4 +26,4 @@ F#m  E  D  E  D  C#m
 ↻
 بی تو این حال من …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1138/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1138/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

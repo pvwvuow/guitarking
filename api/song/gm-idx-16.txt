@@ -1,6 +1,6 @@
 آکورد آهنگ آره یا نه از رضا صادقی
 گام: Bm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm-idx-16/
+منبع: گیتارکینگ https://gitarking.ir/song/gm-idx-16/
 
 [بند 1]
 Bm  G  F#  Bm  G  F#
@@ -26,4 +26,4 @@ Em  G  F#  D
 Em  Bm  F#  G  F#  Bm  G  Bm
 شب یلدا بگو هستی پای حرفات آره یا نه آره یا نه آره یا نه
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm-idx-16/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm-idx-16/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,6 +1,6 @@
 آکورد آهنگ حرفای تکراری از سامان جلیلی
 گام: Bm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1121/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1121/
 
 [بند 1]
 F#m  G  F#m  F#m  G  F#m
@@ -32,4 +32,4 @@ F#m  G  F#m  F#m  G  F#m
 Bm  F#m  G  F#m
 فقط خواستم اینکه به تو ثابت شه ... ادامه دارم بی تو نمیمیرم
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1121/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1121/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

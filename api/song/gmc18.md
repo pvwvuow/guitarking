@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Eb، Fm، C#، Bbm، Ab
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc18/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc18?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gmc18/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc18?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -1,6 +1,6 @@
 آکورد آهنگ یه گیتار از آرش آردفروشان
 گام: F#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1150/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1150/
 
 [بند 1]
 F#m  D  Bm  E
@@ -32,4 +32,4 @@ C#m  D  E  F#m
 ↻
 عشق یعنی گریه های زیر رگبار …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1150/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1150/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

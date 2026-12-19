@@ -1,9 +1,9 @@
 # آکورد آهنگ لبخندت از علیرضا ادیب
 
 - گام: Bm
-- آکوردها: Bm، Em، D، A، G، Bm-A-G، ↻
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc69/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc69?transpose=0&sheet=1
+- آکوردها: Bm، Em، D، A، G، ↻
+- صفحه: https://gitarking.ir/song/gmc69/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc69?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -13,9 +13,9 @@ Bm  Em  D  A  G  A  Bm
 تو پیچ و تاب موهای تو میرسم به دریا ... میرقصی و میرقصه به سازت همه دنیا
 
 [همخوان]
-Bm  G  Bm-A-G  A  Bm-A-G
+Bm  G  Bm-  A-  G  A  Bm-  A-  G
 عشق یعنی لبخندت دل منی که میره ... آرامش چشمات یه حس بی نظیره
-Bm  G  Bm-A-G  A  Bm-A-G
+Bm  G  Bm-  A-  G  A  Bm-  A-  G
 عشق یعنی همین حال خوش دلت کنارم ... یعنی دستتو بگیرم و تنهات نذارم
 
 [بند 2]

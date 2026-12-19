@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، Bbm، C#، G#m، B، D#
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc24/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc24?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gmc24/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc24?transpose=0&sheet=1
 
 ```
 [بند ۱]

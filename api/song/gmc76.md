@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Gm، Am، C، Bb، F، ↻
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc76/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc76.png
+- صفحه: https://gitarking.ir/song/gmc76/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc76?transpose=0&sheet=1
 
 ```
 [بند 1]

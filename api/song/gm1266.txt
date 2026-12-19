@@ -1,6 +1,6 @@
 آکورد آهنگ کجا دنبالت بگردم از فرزاد فرزین
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1266/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1266/
 
 [بند 1]
 C#m  A  B  A  F#m  G#
@@ -24,4 +24,4 @@ A  F#m  B  A
 ↻
 کجا دنبالت بگردم …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1266/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1266/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

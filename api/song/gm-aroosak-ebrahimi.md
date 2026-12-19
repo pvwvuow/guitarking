@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، G#m، B، Bbm، C#، 
-- صفحه: https://pvwvuow.github.io/guitarking/song/gm-aroosak-ebrahimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-aroosak-ebrahimi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gm-aroosak-ebrahimi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gm-aroosak-ebrahimi?transpose=0&sheet=1
 
 ```
 [برگه]

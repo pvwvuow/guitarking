@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، A، Em، F#، G، F#7، ↻
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc82/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc82.png
+- صفحه: https://gitarking.ir/song/gmc82/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc82?transpose=0&sheet=1
 
 ```
 [بند 1]

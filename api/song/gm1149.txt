@@ -1,6 +1,6 @@
 آکورد آهنگ میدونستم میری از زانیار
 گام: F#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1149/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1149/
 
 [بند 1]
 F#m  Bm  D  C#
@@ -22,4 +22,4 @@ F#m  C#m  D  C#
 ↻
 معرفت گیره منفعتت بود …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1149/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1149/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

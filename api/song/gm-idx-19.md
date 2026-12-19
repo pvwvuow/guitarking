@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Fm، Bb، Eb، Gm
-- صفحه: https://pvwvuow.github.io/guitarking/song/gm-idx-19/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-idx-19?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gm-idx-19/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gm-idx-19?transpose=0&sheet=1
 
 ```
 [Verse]

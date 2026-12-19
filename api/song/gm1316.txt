@@ -1,6 +1,6 @@
 آکورد آهنگ عشقه از علی لهراسبی
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1316/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1316/
 
 [بند 1]
 C#m  F#m  C#m
@@ -22,4 +22,4 @@ F#m  G#m  A  E  C#m
 C#m  B  A  G#m  F#m  E  A
 همه چی رو هواست همیشه این حالا باورش نمیشه مثه هوا تو بهاره که بهت میچسبه اما بی اعتباره
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1316/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1316/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

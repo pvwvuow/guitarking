@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: F، Em، Am، G، ↻
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc85/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc85.png
+- صفحه: https://gitarking.ir/song/gmc85/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc85?transpose=0&sheet=1
 
 ```
 [بند 1]

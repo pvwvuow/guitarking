@@ -1,6 +1,6 @@
 آکورد آهنگ خوزستان از محسن چاوشی
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/gmc87/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc87/
 
 [بند 1]
 C#m  E
@@ -39,3 +39,5 @@ F#m  E  B
 [↻ تکرار «ای قاضی مردم چی میگن آبادی»]
 ↻
 ای قاضی مردم چی میگن آبادی …
+
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc87/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

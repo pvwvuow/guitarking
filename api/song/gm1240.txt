@@ -1,6 +1,6 @@
 آکورد آهنگ انفرادی از حمید هیراد
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1240/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1240/
 
 [بند 1]
 G#m  C#m  A  F#m  G#m
@@ -22,4 +22,4 @@ C#m  G#m  C#m  G#m  C#m  F#m  A  G#m
 G#m
 انفرادی شده …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1240/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1240/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

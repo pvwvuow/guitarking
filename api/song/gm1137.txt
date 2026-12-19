@@ -1,6 +1,6 @@
 آکورد آهنگ بریم دریا از امیرعباس گلاب
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1137/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1137/
 
 [بند 1]
 C#m  F#m  E-  F#m-  C#m  F#m  C#m
@@ -24,4 +24,4 @@ F#m  B  G#m  C#m  F#m  B  F#m  G#
 ↻
 تا آخر جاده با رویات …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1137/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1137/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

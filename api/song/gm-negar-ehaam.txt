@@ -1,6 +1,6 @@
 آکورد آهنگ نگار از ایهام
 گام: Bbm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm-negar-ehaam/
+منبع: گیتارکینگ https://gitarking.ir/song/gm-negar-ehaam/
 
 [برگه]
 Bbm  C#  B  D#m  Bbm
@@ -28,4 +28,4 @@ F#  G#m  Bbm
 آرزویت نباشد
 بی قرارم نگارم ...
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm-negar-ehaam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm-negar-ehaam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

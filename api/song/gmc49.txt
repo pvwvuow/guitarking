@@ -1,6 +1,6 @@
 آکورد آهنگ حق میدم از علی منتظری
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/gmc49/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc49/
 
 [بند 1]
 C#m  G#m  B  A  F#m
@@ -27,3 +27,5 @@ C#m  B  A  G#m  E  F#m  C#m
 [↻ تکرار همخوان]
 ↻
 تو رو... به هرکی میپرستی قسم...
+
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc49/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

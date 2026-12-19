@@ -1,6 +1,6 @@
 آکورد آهنگ نموند و رفت از امو بند
 گام: F#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1195/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1195/
 
 [بند ۱]
 F#m  A  G
@@ -34,4 +34,4 @@ F#m  A  G  Em  F#m  G  F#m
 F#m  Bm  Em
 به فکر برگشتنش نباش فقط..
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1195/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1195/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

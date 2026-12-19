@@ -1,6 +1,6 @@
 آکورد آهنگ شیدایی از بابک جهانبخش
 گام: Bm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm-idx-18/
+منبع: گیتارکینگ https://gitarking.ir/song/gm-idx-18/
 
 [بند 1]
 Bm  G  Em  F#m
@@ -30,4 +30,4 @@ Bm  Em  A  D  Em  Em7  F#
 Bm
 عاشقت هستم و ...
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm-idx-18/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm-idx-18/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

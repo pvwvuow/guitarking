@@ -1,6 +1,6 @@
 آکورد آهنگ بهترین اتفاق از امو بند
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gm1176/
+منبع: گیتارکینگ https://gitarking.ir/song/gm1176/
 
 [بند 1]
 C#m  G#m  A  G#m
@@ -16,4 +16,4 @@ C#m  G#m  A  G#m
 C#m  G#m  A  G#m
 چشمات اخه تمومه زندگیم شده از تو حسی تو دلم کم نشده باید تو بمونی فقط مال خود من
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gm1176/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1176/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,17 +1,17 @@
 # آکورد آهنگ من دیوانه نیستم از سیامک عباسی
 
 - گام: Bm
-- آکوردها: Bm، F#m، Em، G، A، Bm-Em
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc75/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc75?transpose=0&sheet=1
+- آکوردها: Bm، F#m، Em، G، A
+- صفحه: https://gitarking.ir/song/gmc75/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc75?transpose=0&sheet=1
 
 ```
 [بند 1]
-Bm  F#m  Em  Bm  F#m  G  Em
+Bm  F#m  Em  Bm  Bm  F#m  G  Em
 درسته که درگیر روزای سختم / برای تو که وقت دارم عزیزم
 A  F#m  G  Em  A  G  Bm
 واسه این همه نا امیدی دعا کن / دعا کنی فقط کم نیارم عزیزم
-Bm  F#m  Em  Bm  F#m  G  Em
+Bm  F#m  Em  Bm  Bm  F#m  G  Em
 جوونم جوونم جوونم جوونم / نه اونقد که از عشق چیزی ندونم
 A  F#m  G  Em  A  G  Em  Bm
 نه اونقد که عین خیالم نباشه / نه اونقد که بی تو بخوام و بتونم
@@ -19,7 +19,7 @@ A  F#m  G  Em  A  G  Em  Bm
 [همخوان]
 Bm  A  G  Em
 ای عشق ببین دلم شکسته از این شبای خسته از این همه جدایی (بار دوم: B)
-A  G  A  Bm-Em
+A  G  A  Bm-  Em
 ای عشق خراب حال و روزم میسازمو میسوزم تو تنهایی
 
 [بند 2]

@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، G، Em، F#m، A، D، Em7، F#
-- صفحه: https://pvwvuow.github.io/guitarking/song/gm-idx-18/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-idx-18?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gm-idx-18/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gm-idx-18?transpose=0&sheet=1
 
 ```
 [بند 1]

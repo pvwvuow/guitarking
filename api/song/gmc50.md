@@ -1,9 +1,9 @@
 # آکورد آهنگ دو برابر از شهاب مظفری
 
 - گام: Am
-- آکوردها: G، F، Dm، Em، Am، C، Am-G-Am
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc50/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc50.png
+- آکوردها: G، F، Dm، Em، Am، C
+- صفحه: https://gitarking.ir/song/gmc50/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc50?transpose=0&sheet=1
 
 ```
 [بند 1]
@@ -25,6 +25,6 @@ G  F  Dm  Em
 کاش میشد یه جور بشه یه شب یهو وا بشه در من میمیرم واسه این اومدنای بی خبر
 Dm  Am  F  Em  G  Am
 لحظه به لحظه ی من یعنی از تو شکنجه شدن از الان تا ابد دیگه درد تورو دارم
-Dm  Am-G-Am  Em  G  Am
+Dm  Am-  G-  Am  Em  G  Am
 وای به خاطره هات به غمایی که داره میاد دیگه تو اتاقمون پامو نمیذارم
 ```

@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، F، Cm، Dm
-- صفحه: https://pvwvuow.github.io/guitarking/song/gm-idx-13/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gm-idx-13?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gm-idx-13/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gm-idx-13?transpose=0&sheet=1
 
 ```
 [بند 1]

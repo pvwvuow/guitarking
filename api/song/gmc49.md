@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، G#m، B، A، F#m، E، ↻
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc49/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/gmc49.png
+- صفحه: https://gitarking.ir/song/gmc49/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc49?transpose=0&sheet=1
 
 ```
 [بند 1]

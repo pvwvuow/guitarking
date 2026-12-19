@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، F#، Ab، D#m، C#، Bbm
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc29/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc29?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gmc29/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc29?transpose=0&sheet=1
 
 ```
 [بند ۱]
