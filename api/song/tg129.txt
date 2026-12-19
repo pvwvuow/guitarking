@@ -1,6 +1,6 @@
 آکورد آهنگ حست میکنم از احمد سعیدی
 گام: G#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg129/
+منبع: گیتارکینگ https://gitarking.ir/song/tg129/
 
 [بند 1]
 C#m  F#m  C#m  G#m  F#m
@@ -17,4 +17,4 @@ C#m  G#m  A  F#m  G#m  F#m  G#m
 بزار برات ترسیم کنم یه قلب یه حس یه دم تو فکرتم ببینمت ببینمت ببینمت
 حست میکنم تو خیالم تو پیشمی ...
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg129/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg129/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

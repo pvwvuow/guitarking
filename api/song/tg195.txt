@@ -1,6 +1,6 @@
 آکورد آهنگ حسودیم میشه از زانیار
 گام: F#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg195/
+منبع: گیتارکینگ https://gitarking.ir/song/tg195/
 
 [بند 1]
 F#m  E
@@ -45,4 +45,4 @@ E  C#m  D  E  F#m
 [بند 5]
 وقتی رفتی واست یه آرزو کردم..
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg195/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg195/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

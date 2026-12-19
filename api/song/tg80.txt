@@ -1,6 +1,6 @@
 آکورد آهنگ همین ساعت از مهدی یراحی
 گام: A
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg80/
+منبع: گیتارکینگ https://gitarking.ir/song/tg80/
 
 [بند 1]
 A  C#m  D  A
@@ -19,4 +19,4 @@ F#m  C#m  Bm  C#m
 این لحظه که دلگیره ، دلگیرتر از غربت این لحظه چه شیرین بود ، دیروز همین ساعت
 دیروز چه کوتاه و ، امروز چه طولانی..
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg80/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg80/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

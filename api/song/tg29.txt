@@ -1,6 +1,6 @@
 آکورد آهنگ ماه عسل از محمد علیزاده
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg29/
+منبع: گیتارکینگ https://gitarking.ir/song/tg29/
 
 [بند 1]
 C#m  B  A
@@ -19,4 +19,4 @@ B  F#m  C#m
 محاله یک نفر پیدا شه این عشقو بتونه یک نفس از لحظه‌های من بگیره
 نگو توی این شبا نمیدونی من چیه دردم...
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg29/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg29/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,6 +1,6 @@
 آکورد آهنگ زخمای عاشقی از یوسف زمانی
 گام: G#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg112/
+منبع: گیتارکینگ https://gitarking.ir/song/tg112/
 
 [بند 1]
 G#m  B
@@ -45,4 +45,4 @@ A  F#m  G#m
 [بند 5]
 دیگه نمیشی اونی که...
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg112/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg112/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

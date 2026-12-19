@@ -1,6 +1,6 @@
 آکورد آهنگ دلم پیش تونه از علیرضا طلیسچی
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg203/
+منبع: گیتارکینگ https://gitarking.ir/song/tg203/
 
 [بند 1]
 C#m  F#m
@@ -30,7 +30,7 @@ B  C#m
 C#m  G#m
 منو به حال و هوای بی قراری برسون
 G#m  B  C#m  G#m
-همیشه مال خودم باش همیشه ساده بمون —
+همیشه مال خودم باش همیشه ساده بمون
 
 [بند 4]
 C#m  G#m  C#m
@@ -38,4 +38,4 @@ C#m  G#m  C#m
 C#m  G#m  C#m
 همیشه بمون کنارم خب دلم پیش توعه
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg203/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg203/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

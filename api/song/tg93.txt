@@ -1,6 +1,6 @@
 آکورد آهنگ چشمانت آرزوست از ایهام
 گام: A
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg93/
+منبع: گیتارکینگ https://gitarking.ir/song/tg93/
 
 [بند 1]
 C#m  A  G#m
@@ -32,4 +32,4 @@ C#m  B
 A  G#m  A
 به گریه تکیه میکنم مرا اگر نخواهی
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg93/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg93/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

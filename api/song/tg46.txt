@@ -1,6 +1,6 @@
 آکورد آهنگ گریه کن از مرتضی پاشایی
 گام: C#
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg46/
+منبع: گیتارکینگ https://gitarking.ir/song/tg46/
 
 [بند 1]
 D#m  B  C#  A#m
@@ -38,4 +38,4 @@ C#  G#m
 C#  B  D#m
 آخه میدونی نمیشه
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg46/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg46/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

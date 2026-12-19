@@ -1,6 +1,6 @@
 آکورد آهنگ تلقین از مهدی یراحی
 گام: G#m
-https://pvwvuow.github.io/guitarking/song/tg115/
+منبع: گیتارکینگ https://gitarking.ir/song/tg115/
 
 [بند 1]
 D#m  Bbm  C#
@@ -18,3 +18,5 @@ D#m  G#m  C#  F#  G#m  Bbm
 G#m  C#  G#m  C#  G#m  B  G#m  Bbm
 صبرم کمه بگو این چندمین شبه تا کی باید تلقین کنم همه چی مرتبه
 تنها دلخوشیم اینه...
+
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg115/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

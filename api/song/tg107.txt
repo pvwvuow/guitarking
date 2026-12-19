@@ -1,6 +1,6 @@
 آکورد آهنگ اون منم از میلاد بابایی
 گام: A
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg107/
+منبع: گیتارکینگ https://gitarking.ir/song/tg107/
 
 [بند 1]
 C#m  E  F#m
@@ -40,4 +40,4 @@ F#m  A  G#
 C#m  A  F#m  G#
 اون تویی اون تویی اون تویی اون تویی
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg107/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg107/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

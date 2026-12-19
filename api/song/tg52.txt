@@ -1,6 +1,6 @@
 آکورد آهنگ سرت رو برنگردوندی از مرتضی پاشایی
 گام: C#
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg52/
+منبع: گیتارکینگ https://gitarking.ir/song/tg52/
 
 [بند 1]
 D#m  C#  G#m  C#  A#m  D#m
@@ -16,4 +16,4 @@ B  G#m  C#
 A#m  B  C#  D#m
 به جز اینکه ازت چشم برندارم..
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg52/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg52/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

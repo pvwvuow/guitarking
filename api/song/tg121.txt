@@ -1,6 +1,6 @@
 آکورد آهنگ زیبایی از رستاک
 گام: C#
-https://pvwvuow.github.io/guitarking/song/tg121/
+منبع: گیتارکینگ https://gitarking.ir/song/tg121/
 
 [بند 1]
 F#m  Bm  C#  F#m  C#  F#m
@@ -18,3 +18,5 @@ Bm  E  A  D  Bm  C#
 بگو منو یاد کی میندازی ........
 بگو تورو قبلا کجا دیدم .......
 نه چشمات آبیه .......
+
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg121/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

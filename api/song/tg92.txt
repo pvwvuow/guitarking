@@ -1,6 +1,6 @@
 آکورد آهنگ ای وای از بابک جهانبخش
 گام: B
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg92/
+منبع: گیتارکینگ https://gitarking.ir/song/tg92/
 
 [بند 1]
 C#m  B
@@ -25,4 +25,4 @@ A  G#m  A  F#m  G#m
 [بند 3]
 ای وای ای وای ای وای از اون چشمات .....
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg92/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg92/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

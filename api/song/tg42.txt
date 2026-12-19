@@ -1,6 +1,6 @@
 آکورد آهنگ دلم شکست از محمدرضا گلزار
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/tg42/
+منبع: گیتارکینگ https://gitarking.ir/song/tg42/
 
 [بند 1]
 C#m
@@ -37,3 +37,5 @@ F#m  C#m
 چرا یه بار تا همیشه دلت گرفتار ما نمیشه
 Ab  C#m
 من تو فکر تو فکر تو یه کس دیگه آخه اینکه عادلانه نیست
+
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg42/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

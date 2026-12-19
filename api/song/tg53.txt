@@ -1,6 +1,6 @@
 آکورد آهنگ آخر شب از مهدی حسینی
 گام: F#
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg53/
+منبع: گیتارکینگ https://gitarking.ir/song/tg53/
 
 [بند 1]
 G#m  F#
@@ -33,4 +33,4 @@ E  F#
 [بند 4]
 آخرشم تا آخر شب...
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg53/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg53/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

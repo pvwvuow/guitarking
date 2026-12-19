@@ -1,6 +1,6 @@
 آکورد آهنگ ماه عسل از امیرعلی بهادری
 گام: A
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg145/
+منبع: گیتارکینگ https://gitarking.ir/song/tg145/
 
 [بند 1]
 C#m  A  E
@@ -32,4 +32,4 @@ B  A  F#m  E
 B  A  F#m  G#
 می فهمم اینو سخته، این لحظه رو باور کنی
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg145/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg145/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
