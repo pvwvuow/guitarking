@@ -13,6 +13,7 @@ import { transposeChord } from "../src/lib/transpose";
 import { GOATCOUNTER_CODE, CLOUDFLARE_ANALYTICS_TOKEN, UMAMI_WEBSITE_ID } from "../src/lib/analytics";
 import { mkdirSync, writeFileSync, existsSync, readFileSync } from "fs";
 import { join } from "path";
+import SONG_DATES from "../seo/song-dates.json";
 
 const OUT = join(process.cwd(), "out");
 const BASE = "https://gitarking.ir";
@@ -426,6 +427,7 @@ for (let p = 0; p < songIndexPages; p++) {
   let home = readFileSync(homePath, "utf8");
   if (!home.includes("gk-noscript-index")) {
     const headLinks = [
+      `<link rel="alternate" type="application/rss+xml" title="GuitarKing new songs" href="${BASE}/feed.xml">`,
       `<link rel="alternate" type="text/plain" title="GuitarKing llms.txt" href="${BASE}/llms.txt">`,
       `<link rel="alternate" type="application/json" title="GuitarKing songs API" href="${BASE}/api/songs.json">`,
       `<link rel="alternate" type="application/json" title="GuitarKing artists API" href="${BASE}/api/artists.json">`,
@@ -446,14 +448,45 @@ ${aiLinks}
   }
 }
 
-const TODAY = new Date().toISOString().slice(0, 10);
+/* Honest lastmod (docs/INDEXING.md): only URLs with a known significant-change
+   date in seo/song-dates.json get <lastmod>. Stamping every URL with the build
+   date teaches Google to ignore the signal. changefreq/priority are omitted:
+   Google ignores both. */
+const DATES = SONG_DATES as Record<string, string>;
+const maxDate = (ds: (string | undefined)[]) => ds.filter(Boolean).sort().at(-1);
+const latestSongDate = maxDate(Object.values(DATES));
+const lastmodOf = (u: string): string | undefined => {
+  const song = u.match(/\/song\/([^/]+)\//);
+  if (song) return DATES[song[1]];
+  const artist = u.match(/\/artist\/([^/]+)\//);
+  if (artist) {
+    const a = [...artists.values()].find((x) => x.slug === artist[1]);
+    return a ? maxDate(a.songs.map((x) => DATES[x.slug])) : undefined;
+  }
+  return latestSongDate;
+};
 writeFileSync(join(OUT, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   sitemap.map((u) => {
-    const prio = u === `${BASE}/` ? "1.0" : u.includes("/song/") ? "0.8" : u.includes("/artist/") ? "0.7" : "0.6";
-    const freq = u === `${BASE}/` ? "daily" : "weekly";
-    return `<url><loc>${u}</loc><lastmod>${TODAY}</lastmod><changefreq>${freq}</changefreq><priority>${prio}</priority></url>`;
+    const lm = lastmodOf(u);
+    return `<url><loc>${u}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ""}</url>`;
   }).join("\n") + `\n</urlset>\n`);
+
+/* RSS of dated (new/updated) songs — a discovery hint for readers and
+   feed-aware crawlers; Google discovery still relies on the sitemap. */
+const feedSongs = SONGS.filter((x) => DATES[x.slug])
+  .sort((a, b) => DATES[b.slug].localeCompare(DATES[a.slug])).slice(0, 50);
+writeFileSync(join(OUT, "feed.xml"),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>` +
+  `<title>گیتارکینگ — آکوردهای تازه</title><link>${BASE}/</link>` +
+  `<description>تازه‌ترین آکورد گیتار آهنگ‌های فارسی در گیتارکینگ</description><language>fa-IR</language>` +
+  (latestSongDate ? `<lastBuildDate>${new Date(latestSongDate + "T00:00:00Z").toUTCString()}</lastBuildDate>` : "") +
+  feedSongs.map((x) =>
+    `<item><title>${esc(`آکورد آهنگ ${x.title} از ${x.artist}`)}</title>` +
+    `<link>${BASE}/song/${x.slug}/</link><guid isPermaLink="true">${BASE}/song/${x.slug}/</guid>` +
+    `<pubDate>${new Date(DATES[x.slug] + "T00:00:00Z").toUTCString()}</pubDate>` +
+    `<description>${esc(`آکورد گیتار «${x.title}» از ${x.artist} با متن کامل ترانه، گام ${x.key}`)}</description></item>`
+  ).join("\n") + `</channel></rss>\n`);
 
 const AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web",
   "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Googlebot",
