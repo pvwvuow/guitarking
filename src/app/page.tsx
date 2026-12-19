@@ -173,6 +173,51 @@ export default function Home() {
   const [artistsExpanded, setArtistsExpanded] = useState(false);
   const [searchShown, setSearchShown] = useState(12);
   const [mounted, setMounted] = useState(false);
+  /* Font gate (Mohammad 2026-12-19): the page stays on its skeleton
+     until every webfont the UI uses has actually loaded, so text never
+     paints in a fallback font and then swaps. The app renders behind
+     the skeleton overlay (which also starts the font downloads); the
+     overlay lifts only when all faces below + document.fonts.ready
+     settle. An 8s ceiling keeps a dead font CDN from trapping the
+     site on the skeleton forever. */
+  const [fontsReady, setFontsReady] = useState(false);
+  useEffect(() => {
+    let live = true;
+    const reveal = () => { if (live) setFontsReady(true); };
+    const ceiling = setTimeout(reveal, 8000);
+    if (!document.fonts?.load) { reveal(); return () => { live = false; clearTimeout(ceiling); }; }
+    const fa = "گیتارکینگ آکورد ۱۲۳";
+    const en = "GuitarKing Chords 123";
+    const specs: Array<[string, string]> = [
+      ...[300, 400, 500, 600, 700, 800, 900].map((w): [string, string] => [`${w} 16px Vazirmatn`, fa]),
+      [`400 16px Gulzar`, fa],
+      ...[400, 600, 700, 900].map((w): [string, string] => [`${w} 16px Cinzel`, en]),
+      ...[500, 700, 800, 900].map((w): [string, string] => [`${w} 16px "Playfair Display"`, en]),
+      ...[600, 800].map((w): [string, string] => [`italic ${w} 16px "Playfair Display"`, en]),
+    ];
+    /* font CSS is async (layout.tsx): @font-face rules register only
+       once it lands, and fonts.load() before that would resolve empty
+       and lift the gate early — wait for both stylesheets first */
+    const cssReady = new Promise<void>((resolve) => {
+      const check = () => {
+        const links = document.querySelectorAll("link[data-gk-font-css]");
+        if (!links.length || Array.from(links).every((l) => (l as HTMLElement).dataset.loaded === "1")) resolve();
+        else if (live) setTimeout(check, 50);
+      };
+      check();
+    });
+    cssReady
+      .then(() => Promise.allSettled(specs.map(([spec, text]) => document.fonts.load(spec, text))))
+      .then(() => document.fonts.ready)
+      .then(reveal, reveal);
+    return () => { live = false; clearTimeout(ceiling); };
+  }, []);
+  useEffect(() => {
+    if (fontsReady) return;
+    const prev = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = "hidden";
+    return () => { document.documentElement.style.overflow = prev; };
+  }, [fontsReady]);
   const enNames = useEnNames();
   const [theme, setTheme] = useState<"dark"|"light">("dark");
   useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);
@@ -535,8 +580,39 @@ export default function Home() {
   const featured = getSong(FEATURED_SLUG);
   const filtered = genre === "همه" ? SONGS : SONGS.filter((s) => s.genre === genre);
 
+  /* skeleton shown while webfonts load — shaped like the page being
+     opened, same ghosts the dynamic views use */
+  const fontGateSkeleton = view?.startsWith("song:") ? <SongSkeleton />
+    : view?.startsWith("artist:") ? <ArtistSkeleton />
+    : view?.startsWith("post:") ? <PostSkeleton />
+    : view === "/account" ? <AccountSkeleton />
+    : view === "/tuner" ? <TunerSkeleton />
+    : view === "/library" ? <LibrarySkeleton />
+    : view === "/blog" ? <BlogSkeleton />
+    : view === "/writer" ? <WriterSkeleton />
+    : view === "/stats" ? <StatsSkeleton />
+    : view === "/sources" ? <SourcesSkeleton />
+    : view === "/chords" || view === "/search" ? <ChordsSkeleton />
+    : <HomeSkeleton />;
+
   return (
     <div className="min-h-[100dvh] gk-shell text-foreground lg:p-2">
+     {!fontsReady && (
+      <div className="gk-font-gate fixed inset-0 z-[90] flex flex-col overflow-hidden bg-background text-foreground" role="status" aria-busy="true" aria-label="در حال بارگذاری">
+        <noscript><style>{".gk-font-gate{display:none}"}</style></noscript>
+        <div aria-hidden className="gk-ambient pointer-events-none absolute inset-x-0 top-0 h-[440px]" />
+        <div aria-hidden className="relative mx-auto flex h-16 w-full max-w-6xl shrink-0 items-center justify-between px-4">
+          <div className="flex items-center gap-2.5">
+            <div className="gk-skeleton h-9 w-9 rounded-full" />
+            <div className="gk-skeleton h-5 w-28" />
+          </div>
+          <div className="flex items-center gap-2">
+            {[0, 1, 2, 3].map((i) => <div key={i} className="gk-skeleton h-11 w-11 rounded-full" />)}
+          </div>
+        </div>
+        <div className="relative flex min-h-0 flex-1 flex-col overflow-hidden">{fontGateSkeleton}</div>
+      </div>
+     )}
      <div className="flex gap-2 items-start">
       {/* ── Spotify-like sidebar (desktop) ── */}
       <aside className="hidden lg:flex w-72 shrink-0 sticky top-2 h-[calc(100vh-1rem)] flex-col gap-2">

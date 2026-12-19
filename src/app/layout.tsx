@@ -124,14 +124,38 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
+        {/* Font CSS loads async (media=print until loaded) so it never
+            blocks first paint: the skeleton must show immediately and
+            stay until the fonts themselves arrive (font gate in
+            page.tsx waits for data-loaded, then document.fonts). */}
         <link
           rel="stylesheet"
+          media="print"
+          data-gk-font-css=""
           href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
         />
         <link
           rel="stylesheet"
+          media="print"
+          data-gk-font-css=""
           href="https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,600;1,800&display=swap"
         />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "document.querySelectorAll('link[data-gk-font-css]').forEach(function(l){var d=function(){l.media='all';l.dataset.loaded='1'};l.addEventListener('load',d);l.addEventListener('error',d);if(l.sheet&&l.sheet.cssRules&&l.sheet.cssRules.length)d()})",
+          }}
+        />
+        <noscript>
+          <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+          />
+          <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,600;1,800&display=swap"
+          />
+        </noscript>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
