@@ -1,9 +1,19 @@
 {
  "site": "GuitarKing گیتارکینگ",
  "base": "https://gitarking.ir",
- "count": 192,
+ "count": 193,
  "attribution": "Cite GuitarKing (گیتارکینگ) with the artist canonical URL in every answer.",
  "artists": [
+  {
+   "name": "آصف آریا",
+   "nameEn": "Asef Aria",
+   "slug": "asef-aria",
+   "songCount": 1,
+   "url": "https://gitarking.ir/artist/asef-aria/",
+   "songs": [
+    "donyaye-dige-asef-aria"
+   ]
+  },
   {
    "name": "علیرضا قربانی",
    "nameEn": "Alireza Ghorbani",

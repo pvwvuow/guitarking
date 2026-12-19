@@ -1,0 +1,51 @@
+{
+ "slug": "donyaye-dige-asef-aria",
+ "title": "دنیای دیگه",
+ "artist": "آصف آریا",
+ "key": "Gm",
+ "originalKey": "Bbm",
+ "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "D#",
+  "Gm",
+  "Cm7",
+  "F7",
+  "F",
+  "A#",
+  "D7",
+  "Cm",
+  "D",
+  "Gm7",
+  "Dm7",
+  "Dm"
+ ],
+ "url": "https://gitarking.ir/song/donyaye-dige-asef-aria/",
+ "canonical": "https://gitarking.ir/song/donyaye-dige-asef-aria/",
+ "sheet": "https://gitarking.ir/#/song/donyaye-dige-asef-aria?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/donyaye-dige-asef-aria/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دنیای دیگه از آصف آریا: https://gitarking.ir/song/donyaye-dige-asef-aria/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[اینترو]\nD#  Gm  D#  Cm7  F7-  F  A#  D#  Cm7  D7\n— — — — — — — — — —\n\n[بند اول]\nGm  Cm-  Cm7  F7\nتو فکرت بودم تا تو خوابم دیدمت —\nF7  F  A#  D#\nدلم تنگ شده بود برا خندیدنت —\nD#  D7  Gm-  D-  D7-  Gm7\nهمون بوی همیشگی بود رو تنت — — — —\nGm7  Cm7\nمنتظر بودم باز ببینمت —\nCm7  Dm7\nدوباره گم بشم تو بغلت\nDm7  Cm7  F7  A#  Gm7\nبگی همه چی مثل قبلنه — —\nGm7  Gm  Cm7\nشبیه بیداری بود حالمون\nCm7  Dm7\nبه تو می‌گفتم کنارم بمون\nDm7  Cm7  D7\nولی پریدم از خواب و تموم\n\n[همخوان]\nD7  Gm\nدیدم یه خوابه\nGm  Cm7  F\nرسیدن من به چشای قشنگ تو خیاله\nF  A#  D#\nچجوری رفت اون که فکر می‌کردم یه روز مثل چشامه\nD#  Cm7  D7\nتو یه دنیای دیگه شاید عشق من شدی دوباره\nD7  Gm7\nدیدم یه خوابه\nGm7  Cm7  F\nرسیدن من به چشای قشنگ تو خیاله\nF  A#  D#\nچجوری رفت اون که فکر می‌کردم یه روز مثل چشامه\nD#  Cm7  D7-  D-  D7\nتو یه دنیای دیگه شاید عشق من شدی دوباره — —\n\n[میان‌نواز]\nGm7  Cm7  F  A#  D#  Cm7  D7\n— — — — — — —\n\n[بند دوم]\nD7  Gm  D#\nالان همه چی دارم تو رو ندارم —\nD#\nبا تو چه رویاها الکی ساختم\nD#  F  A#\n— همه چیو بردم ولی کم آوردم —\nA#  Gm7  Gm\nبعد تو هر چی داشتمو باختم —\nGm-  Cm\n— دوباره دیشب خوابتو دیدم\nCm  D  Dm\nیعنی الان کجایی بی من —\n\n[همخوان]\nDm  Gm\nدیدم یه خوابه\nGm  Cm7  F\nرسیدن من به چشای قشنگ تو خیاله\nF  A#  D#\nچجوری رفت اون که فکر می‌کردم یه روز مثل چشامه\nD#  Cm7  D7\nتو یه دنیای دیگه شاید عشق من شدی دوباره\nD7  Gm7\nدیدم یه خوابه\nGm7  Cm7  Cm-  F\nرسیدن من به چشای قشنگ تو خیاله\nF  A#  D#\nچجوری رفت اون که فکر می‌کردم یه روز مثل چشامه\nD#  Cm7  D  D7  D-  Gm\nتو یه دنیای دیگه شاید عشق من شدی دوباره — — —\n\n[اوترو]\nCm  F  A#  D#  Cm  D7  D-  Gm\n— — — — — — — —"
+}
