@@ -6,7 +6,10 @@
    - api/song/<slug>/transpose/<n>.json  (n = -6..+6, pre-generated)
    - llms.txt, llms-full.txt, sitemap.xml, robots.txt (AI crawlers allowed)
    Hash routing alone is not indexable; these static pages are what
-   Google / AI search bots read, and they deep-link into the app. */
+   Google / AI search bots read. Song pages keep their full indexable
+   prerender (title/meta/canonical/JSON-LD/lyrics+chords in the HTML) and
+   immediately open the same song in the main app (/#/song/<slug>,
+   preserving ?transpose=) for human visitors (Mohammad 2026-12-19). */
 import { SONGS, EN_NAMES, songChords, type SongEntry } from "../src/lib/songs";
 import { ARTIST_PROFILES } from "../src/lib/artists";
 import { transposeChord } from "../src/lib/transpose";
@@ -166,6 +169,7 @@ img.poster{width:180px;border-radius:14px}li{margin:6px 0}code{direction:ltr;uni
 function page(opts: {
   title: string; desc: string; canonical: string; body: string;
   jsonld: object; keywords?: string; image?: string; ogType?: string;
+  appRedirect?: string;
 }): string {
   return `<!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8">
@@ -192,6 +196,7 @@ ${opts.image ? `<meta name="twitter:image" content="${opts.image}"><meta propert
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(opts.jsonld)}</script>${ANALYTICS_SNIPPET}
+${opts.appRedirect ? `<script>(function(){var t=new URLSearchParams(location.search).get("transpose");location.replace("${BASE}/#/song/${opts.appRedirect}"+(t?"?transpose="+encodeURIComponent(t):""));})();</script>` : ""}
 </head><body><main>${opts.body}
 <footer class="meta"><hr><a href="${BASE}/">گیتارکینگ</a> — مرجع آکورد گیتار آهنگ‌های فارسی</footer>
 </main></body></html>`;
@@ -233,14 +238,12 @@ ${s.credit ? `<p class="meta">منبع برگه آکورد: ${esc(s.credit.name)
  · <a href="${BASE}/api/song/${s.slug}.md">مارک‌داون</a> · <a href="${sheetUrl(s.slug)}">ساخت برگه A4 (متن کامل + آکورد)</a></p>
 <h2>آکوردهای دیگر ${esc(s.artist)}</h2>
 <ul>${related.map((r) => `<li><a href="${BASE}/song/${r.slug}/">آکورد آهنگ ${esc(r.title)} از ${esc(r.artist)}</a></li>`).join("")}</ul>
-<p><a href="${BASE}/artist/${a.slug}/">همه آکوردهای ${esc(s.artist)}</a></p>
-<script>var t=new URLSearchParams(location.search).get("transpose");
-if(t){location.replace("${BASE}/#/song/${s.slug}?transpose="+encodeURIComponent(t));}</script>`;
+<p><a href="${BASE}/artist/${a.slug}/">همه آکوردهای ${esc(s.artist)}</a></p>`;
   const dir = join(OUT, "song", s.slug);
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), page({
     title, desc, keywords, canonical: `${BASE}/song/${s.slug}/`, body,
-    image: `${BASE}/${s.poster}`, ogType: "music.song",
+    image: `${BASE}/${s.poster}`, ogType: "music.song", appRedirect: s.slug,
     jsonld: {
       "@context": "https://schema.org", "@type": "MusicRecording",
       name: s.title, alternateName: en.title,
