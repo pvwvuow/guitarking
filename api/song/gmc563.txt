@@ -1,6 +1,6 @@
 آکورد آهنگ اون شب از علی عبدالمالکی
 گام: Bm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc563/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc563/
 
 [همخوان]
 Bm  Em  D  Am  C  Bm  Em  D  Am  C
@@ -9,8 +9,8 @@ Bm  Em  D  Am  C  Bm  Em  D  Am  C
 [بند 1]
 Am  D  C  D  Am  D  C  D  Am
 به یاد اون شبی که واسه آخرین بار دیدمت ... چطور دلت اومد بری من که تورو میپرستیدمت
-Bm-C-D
-… ملودی … …
+Bm-  C-  D  Bm-  C-  D
+… ملودی … …  …
 
 [↻ تکرار همخوان]
 ↻
@@ -28,4 +28,4 @@ D  C  Bm
 Bm
 خدا کنه که بارون ...
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc563/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc563/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

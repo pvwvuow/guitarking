@@ -1,6 +1,6 @@
 آکورد آهنگ یه حالی دارم این روزا از علیرضا قرایی‌منش
 گام: A#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc565/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc565/
 
 [بند 1]
 A#m  Ab  F#  Fm  A#m  Ab  F#  Fm
@@ -9,7 +9,7 @@ D#m  A#m  Ab  Fm  D#m  A#m  Ab  Fm
 دارم حس میکنم هر روز به تو وابسته تر میشم ... تو انگار حواست نیست دارم دیوونه تر میشم
 
 [همخوان]
-Ab-F#-A#m  Ab  A#m  Ab-F#-A#m  Ab  A#m
+Ab-  F#-  A#m  Ab  A#m  Ab-  F#-  A#m  Ab  A#m
 یه حالی دارم این روزا نه آرومم نه آشوبم ... به حالم اعتباری نیست تو که خوبی منم خوبم
 Ab  A#m
 تو که خوبی منم خوبم
@@ -26,4 +26,4 @@ A#m
 ↻
 چه جوری شد نمیدونم که عشق افتاده به جونم …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc565/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc565/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

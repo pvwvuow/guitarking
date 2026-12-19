@@ -1,6 +1,6 @@
 آکورد آهنگ داری به چی فکر میکنی از امیر تتلو
 گام: F#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc527/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc527/
 
 [بند 1]
 F#m  E  A  C#m  D
@@ -30,4 +30,4 @@ F#m  C#m  D  C#m
 ↻
 داری به چی فکر میکنی جواب منو میدی یا نه …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc527/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc527/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

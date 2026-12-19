@@ -1,6 +1,6 @@
 آکورد آهنگ مادر از گرشا رضایی
 گام: Bbm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc575/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc575/
 
 [بند 1]
 Bbm  C#  D#m
@@ -22,4 +22,4 @@ D#m  Bbm  B  G#m  Bbm  D#m  Bbm  B  G#m  Bbm
 ↻
 دل هواتو کرده …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc575/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc575/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,11 +1,11 @@
 آکورد آهنگ بغض و بارون از ابی
 گام: Cm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc574/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc574/
 
 [بند 1]
 Cm  Fm  Bb  Cm
 سکوت و انتظارو بغض و بارون ... نه عطری نه نگاهی نه یه لبخند
-Cm  Fm  Bb  Cm-Bb-Ab
+Cm  Fm  Bb  Cm-  Bb-  Ab
 چطور عادت کنم به دوری از تو ... مگه می شه که از عشق تو دل کند
 
 [همخوان]
@@ -26,4 +26,4 @@ Cm  Ab  Bb  Ab  Bb  Cm
 ↻
 نگو تقدیره برگرد …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc574/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc574/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

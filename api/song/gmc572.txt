@@ -1,6 +1,6 @@
 آکورد آهنگ همخونه از سینا شعبانخانی
 گام: F#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc572/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc572/
 
 [بند 1]
 F#m  C#m  Bm  C#m
@@ -20,4 +20,4 @@ E  Bm  E  D  C#m  D  E  Bm
 F#m
 نباشی
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc572/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc572/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

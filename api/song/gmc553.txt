@@ -1,6 +1,6 @@
 آکورد آهنگ دیدار از احمد سعیدی
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/gmc553/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc553/
 
 [بند 1]
 C#m  B  C#m  B
@@ -23,3 +23,5 @@ C#m  A  F#m  Ab  B  A  F#m
 [↻ تکرار «واست میشم همونی»]
 ↻
 واست میشم همونی که باید باشم …
+
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc553/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
