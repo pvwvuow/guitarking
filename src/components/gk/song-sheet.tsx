@@ -20,7 +20,8 @@ import {
   PenLine,
 } from "lucide-react";
 import type { SheetSeg, SongEntry } from "@/lib/songs";
-import { EN_NAMES, songChords } from "@/lib/songs";
+import { songChords } from "@/lib/songs";
+import { EN_NAMES } from "@/lib/songs-meta";
 import { artistProfile, songPoster } from "@/lib/artists";
 import { transposeChord } from "@/lib/transpose";
 import { downloadSongSheetImage } from "@/lib/sheet-image";

@@ -22,7 +22,7 @@ import {
   UserPlus,
   X,
 } from "lucide-react";
-import { getSong, type SongEntry } from "@/lib/songs";
+import { getSongMeta as getSong, type SongMeta } from "@/lib/songs-meta";
 import { artistProfile, songPoster } from "@/lib/artists";
 import type { GkFolder } from "@/lib/library";
 import { cn } from "@/lib/utils";
@@ -34,7 +34,7 @@ import { tx } from "@/lib/ui-text";
 const normQ = (v: string) =>
   v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/آ/g, "ا")
     .replace(/[\u200c\s'-]+/g, "");
-const matchSong = (x: SongEntry, q: string) => {
+const matchSong = (x: SongMeta, q: string) => {
   const tokens = q.split(/\s+/).map(normQ).filter(Boolean);
   if (!tokens.length) return true;
   const en = homeEn(x);
@@ -43,7 +43,7 @@ const matchSong = (x: SongEntry, q: string) => {
 };
 
 export interface LibraryViewProps {
-  songs: SongEntry[];
+  songs: SongMeta[];
   likes: string[];
   recent: string[];
   folders: GkFolder[];
@@ -79,7 +79,7 @@ export function LibraryView(p: LibraryViewProps) {
   };
 
   const artistGroups = useMemo(() => {
-    const map = new Map<string, SongEntry[]>();
+    const map = new Map<string, SongMeta[]>();
     for (const s of p.songs) {
       const arr = map.get(s.artist);
       if (arr) arr.push(s);
@@ -89,8 +89,8 @@ export function LibraryView(p: LibraryViewProps) {
   }, [p.songs]);
 
   const openFolder = p.folders.find((f) => f.id === p.openFolderId) ?? null;
-  const likedSongs = p.likes.map(getSong).filter(Boolean) as SongEntry[];
-  const recentSongs = p.recent.map(getSong).filter(Boolean) as SongEntry[];
+  const likedSongs = p.likes.map(getSong).filter(Boolean) as SongMeta[];
+  const recentSongs = p.recent.map(getSong).filter(Boolean) as SongMeta[];
   const q = query.trim();
   const matchName = (name: string) => !q || normQ(name).includes(normQ(q));
 
@@ -115,7 +115,7 @@ export function LibraryView(p: LibraryViewProps) {
   const songsShown = p.songs.filter((s) => matchSong(s, q));
 
   return (
-    <section dir={enMode ? "ltr" : "rtl"} className="gk-view mx-auto w-full max-w-6xl px-4 py-6 sm:py-8" aria-labelledby="library-h">
+    <section dir={enMode ? "ltr" : "rtl"} className="gk-view mx-auto max-w-6xl px-4 py-6 sm:py-8" aria-labelledby="library-h">
       {/* header */}
       <div className="flex flex-wrap items-center gap-4 sm:items-end sm:gap-5">
         <span className="flex h-20 w-20 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-[oklch(0.35_0.15_320)] shadow-2xl shadow-primary/30 sm:h-28 sm:w-28">
@@ -166,7 +166,7 @@ export function LibraryView(p: LibraryViewProps) {
             onChange={(e) => setQuery(e.target.value)}
             placeholder={tx(enMode, "جستجو در کتابخانه…", "Search your library…")}
             aria-label={tx(enMode, "جستجو در کتابخانه", "Search your library")}
-            className="gk-search-input w-full min-w-0 bg-transparent text-sm outline-none placeholder:text-muted-foreground"
+            className="gk-search-input w-full bg-transparent text-sm outline-none placeholder:text-muted-foreground"
           />
           {query && (
             <button type="button" aria-label={tx(enMode, "پاک کردن جستجو", "Clear search")} onClick={() => setQuery("")}>
@@ -326,7 +326,7 @@ export function LibraryView(p: LibraryViewProps) {
 /* ── folder / liked detail ──────────────────────────────────────────── */
 
 function FolderDetail(
-  p: LibraryViewProps & { folder: GkFolder | null; likedSongs: SongEntry[]; showToast: (m: string) => void; toast: string }
+  p: LibraryViewProps & { folder: GkFolder | null; likedSongs: SongMeta[]; showToast: (m: string) => void; toast: string }
 ) {
   const enMode = useEnNames();
   const [adding, setAdding] = useState(false);
@@ -336,14 +336,14 @@ function FolderDetail(
   const isLiked = !p.folder;
   const songs = isLiked
     ? p.likedSongs
-    : (p.folder!.songs.map(getSong).filter(Boolean) as SongEntry[]);
+    : (p.folder!.songs.map(getSong).filter(Boolean) as SongMeta[]);
   const back = () => {
     p.setOpenFolderId(null);
     if (isLiked) p.setFilter("همه");
   };
 
   return (
-    <section dir={enMode ? "ltr" : "rtl"} className="gk-view mx-auto w-full max-w-6xl px-4 py-6 sm:py-8" aria-labelledby="folder-h">
+    <section dir={enMode ? "ltr" : "rtl"} className="gk-view mx-auto max-w-6xl px-4 py-6 sm:py-8" aria-labelledby="folder-h">
       <button type="button" onClick={back} className="inline-flex items-center gap-2 text-sm text-muted-foreground transition hover:text-primary">
         <ArrowRight className="h-4 w-4" aria-hidden /> {tx(enMode, "بازگشت به کتابخانه", "Back to library")}
       </button>
@@ -474,7 +474,7 @@ function FolderDetail(
               onChange={(e) => setAddQuery(e.target.value)}
               placeholder={tx(enMode, "آهنگ یا خواننده…", "Song or singer…")}
               aria-label={tx(enMode, "جستجوی آکورد برای افزودن", "Search chords to add")}
-              className="gk-search-input w-full min-w-0 bg-transparent text-sm outline-none placeholder:text-muted-foreground"
+              className="gk-search-input w-full bg-transparent text-sm outline-none placeholder:text-muted-foreground"
             />
           </label>
           <div className="mt-3 max-h-96 overflow-y-auto gk-scroll">
@@ -517,7 +517,7 @@ function FolderDetail(
 /* ── rows & small pieces ────────────────────────────────────────────── */
 
 function SongList(
-  p: LibraryViewProps & { list: SongEntry[]; empty: string; showToast: (m: string) => void }
+  p: LibraryViewProps & { list: SongMeta[]; empty: string; showToast: (m: string) => void }
 ) {
   const enMode = useEnNames();
   if (!p.list.length)
@@ -563,7 +563,7 @@ function LibSongRow({
   onToggleInFolder,
   onRemove,
 }: {
-  song: SongEntry;
+  song: SongMeta;
   liked: boolean;
   onLike: () => void;
   onOpen: () => void;

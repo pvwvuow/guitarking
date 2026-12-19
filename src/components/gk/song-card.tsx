@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Bot, BookOpen, Heart } from "lucide-react";
-import type { SongEntry } from "@/lib/songs";
+import type { SongMeta } from "@/lib/songs-meta";
 import { songPoster } from "@/lib/artists";
 import { cn } from "@/lib/utils";
 import { setGkDrag } from "@/lib/library";
@@ -15,7 +15,7 @@ export function Poster({
   song,
   className,
 }: {
-  song: SongEntry;
+  song: SongMeta;
   className?: string;
 }) {
   const [errSrc, setErrSrc] = useState("");
@@ -49,7 +49,7 @@ export function Poster({
 
 /* Archive card — modern minimal: a soft white tile with a square
    photo, floating key chip, gentle hover lift and red accents. */
-export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:SongEntry;onOpen:()=>void;delay:number;liked?:boolean;onLike?:()=>void;onOpenArtist?:(n:string)=>void}) {
+export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:SongMeta;onOpen:()=>void;delay:number;liked?:boolean;onLike?:()=>void;onOpenArtist?:(n:string)=>void}) {
   const enMode = useEnNames();
   const en = enMode ? homeEn(song) : null;
   return (

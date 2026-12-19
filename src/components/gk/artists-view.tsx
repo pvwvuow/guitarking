@@ -1,7 +1,8 @@
 "use client";
 
 import { ArrowRight, Check, Plus } from "lucide-react";
-import type { SongEntry } from "@/lib/songs";
+import { groupByArtist, type ArtistGroup } from "@/lib/artist-groups";
+export { groupByArtist, type ArtistGroup };
 import { SongCard } from "./song-card";
 import { Ornament } from "./ornament";
 import { artistProfile } from "@/lib/artists";
@@ -9,28 +10,6 @@ import { homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 
-export interface ArtistGroup {
-  name: string;
-  songs: SongEntry[];
-  keys: string[];
-}
-
-/** group archive songs by artist (stable, sorted by Persian name) */
-export function groupByArtist(songs: SongEntry[]): ArtistGroup[] {
-  const map = new Map<string, SongEntry[]>();
-  for (const s of songs) {
-    const arr = map.get(s.artist);
-    if (arr) arr.push(s);
-    else map.set(s.artist, [s]);
-  }
-  return [...map.entries()]
-    .map(([name, songs]) => ({
-      name,
-      songs,
-      keys: [...new Set(songs.map((s) => s.key))].slice(0, 4),
-    }))
-    .sort((a, b) => a.name.localeCompare(b.name, "fa"));
-}
 
 /* ── single artist page (opened from the blog's artists index) ──────── */
 

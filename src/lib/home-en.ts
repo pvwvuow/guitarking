@@ -3,7 +3,7 @@
    Revert: remove the enNames/homeEn usages in page.tsx + song-card.tsx
    and delete this file. Telegram titles had no English name yet, so
    their Finglish titles live here (homepage test scope only). */
-import { EN_NAMES, type SongEntry } from "./songs";
+import { EN_NAMES, type SongMeta } from "./songs-meta";
 import { artistProfile } from "./artists";
 
 const TG_TITLES: Record<string, string> = {
@@ -79,7 +79,7 @@ const TG_TITLES: Record<string, string> = {
 const isLatin = (v?: string) => !!v && !/[\u0600-\u06FF]/.test(v);
 
 /** English display names for the homepage test; falls back to Persian. */
-export function homeEn(song: SongEntry): { title: string; artist: string } {
+export function homeEn(song: Pick<SongMeta, "slug" | "title" | "artist">): { title: string; artist: string } {
   const en = EN_NAMES[song.slug];
   return {
     title: TG_TITLES[song.slug] ?? (isLatin(en?.title) ? en!.title : song.title),

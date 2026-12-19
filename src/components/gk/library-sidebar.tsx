@@ -11,7 +11,7 @@ import {
   ArrowDown, ArrowDownWideNarrow, ArrowUp, Check, FolderPlus, GripVertical, Heart, Library,
   MoreHorizontal, Pencil, Pin, PinOff, Plus, Trash2, UserMinus, UserPlus, X,
 } from "lucide-react";
-import { SONGS } from "@/lib/songs";
+import { SONGS_META as SONGS } from "@/lib/songs-meta";
 import { artistProfile } from "@/lib/artists";
 import { getGkDrag, isGkDrag, type GkFolder } from "@/lib/library";
 import { FolderCover } from "./folder-cover";
