@@ -914,7 +914,7 @@ export default function Home() {
                 </div>
                 <img src="emblem.svg" alt={tx(enNames,"لوگوی گیتارکینگ","Guitar King logo")} className="relative mx-auto w-14 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-20" />
                 <h1 className="font-display relative mt-3 text-[1.65rem] font-black leading-tight tracking-[0.14em] sm:text-5xl">GUITAR KING</h1>
-                <p className="font-fantasy relative mt-1 text-2xl leading-[1.9] text-primary sm:text-3xl">{tx(enNames,"گیتارکینگ برگشته","Guitar King is back")}</p>
+                <p className={enNames?"font-display relative mt-0.5 text-lg font-bold leading-tight tracking-[0.22em] text-primary sm:text-2xl":"font-fantasy relative mt-1 text-2xl leading-[1.9] text-primary sm:text-3xl"}>{tx(enNames,"گیتارکینگ برگشته","Guitar King is back")}</p>
               </div>
               {/* featured chord: compact app card, poster beside title */}
               {featured && (
