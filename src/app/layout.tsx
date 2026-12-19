@@ -127,29 +127,39 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
-        {/* Font CSS is a plain render-blocking stylesheet, like
-            before: the async media=print trick raced with cached
-            CSS (load event already fired, cross-origin cssRules
-            throws), so the links sometimes stayed media=print and
-            the Persian fonts never applied at all. The skeleton
-            gate in page.tsx still waits for the font files
-            themselves via document.fonts; this inline script only
-            marks the (already applied) stylesheets as loaded. */}
+        {/* Font CSS is a plain render-blocking stylesheet on purpose
+            (Mohammad 2026-12-19: fonts looked different on every
+            load). The previous async media=print trick raced: with
+            cached CSS the load event could fire before the inline
+            script attached its listener, and the cross-origin
+            cssRules fallback check throws — so the links sometimes
+            stayed media=print and the fonts never applied at all
+            that load, and sometimes they did. Blocking CSS registers
+            every @font-face deterministically before first paint;
+            the skeleton gate in page.tsx then waits for the font
+            files themselves via document.fonts. display=block (not
+            swap) so text never paints in a fallback then swaps. */}
+        <link
+          rel="preload"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+          href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2"
+        />
+        <link
+          rel="preload"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+          href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2"
+        />
         <link
           rel="stylesheet"
-          data-gk-font-css=""
           href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
         />
         <link
           rel="stylesheet"
-          data-gk-font-css=""
-          href="https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,600;1,800&display=swap"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html:
-              "document.querySelectorAll('link[data-gk-font-css]').forEach(function(l){l.dataset.loaded='1'})",
-          }}
+          href="https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@700&family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,600;1,800&display=block"
         />
         <script
           type="application/ld+json"

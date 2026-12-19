@@ -194,22 +194,15 @@ export default function Home() {
       ...[300, 400, 500, 600, 700, 800, 900].map((w): [string, string] => [`${w} 16px Vazirmatn`, fa]),
       [`400 16px Gulzar`, fa],
       ...[400, 600, 700, 900].map((w): [string, string] => [`${w} 16px Cinzel`, en]),
+      [`700 16px "Cinzel Decorative"`, en],
       ...[500, 700, 800, 900].map((w): [string, string] => [`${w} 16px "Playfair Display"`, en]),
       ...[600, 800].map((w): [string, string] => [`italic ${w} 16px "Playfair Display"`, en]),
     ];
-    /* font CSS is async (layout.tsx): @font-face rules register only
-       once it lands, and fonts.load() before that would resolve empty
-       and lift the gate early — wait for both stylesheets first */
-    const cssReady = new Promise<void>((resolve) => {
-      const check = () => {
-        const links = document.querySelectorAll("link[data-gk-font-css]");
-        if (!links.length || Array.from(links).every((l) => (l as HTMLElement).dataset.loaded === "1")) resolve();
-        else if (live) setTimeout(check, 50);
-      };
-      check();
-    });
-    cssReady
-      .then(() => Promise.allSettled(specs.map(([spec, text]) => document.fonts.load(spec, text))))
+    /* font CSS is render-blocking (layout.tsx), so every @font-face
+       is already registered when this runs — no stylesheet race to
+       wait out. Load each face explicitly; the gate lifts only
+       after all of them settle, every load the same way. */
+    Promise.allSettled(specs.map(([spec, text]) => document.fonts.load(spec, text)))
       .then(() => document.fonts.ready)
       .then(reveal, reveal);
     return () => { live = false; clearTimeout(ceiling); };
@@ -894,7 +887,7 @@ export default function Home() {
                 </div>
                 <img src="emblem.svg" alt={tx(enNames,"لوگوی گیتارکینگ","Guitar King logo")} className="relative mx-auto w-14 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-20" />
                 <h1 className="font-display relative mt-3 text-[1.65rem] font-black leading-tight tracking-[0.14em] sm:text-5xl">GUITAR KING</h1>
-                <p className={enNames?"font-display relative mt-0.5 text-lg font-bold leading-tight tracking-[0.22em] text-primary sm:text-2xl":"font-fantasy relative mt-1 text-2xl leading-[1.9] text-primary sm:text-3xl"}>{tx(enNames,"گیتارکینگ برگشته","Guitar King is back")}</p>
+                <p className={enNames?"font-display relative -mt-1.5 text-lg font-bold leading-tight tracking-[0.22em] text-primary sm:-mt-2 sm:text-2xl":"font-fantasy relative mt-1 text-2xl leading-[1.9] text-primary sm:text-3xl"}>{tx(enNames,"گیتارکینگ برگشته","Guitar King is back")}</p>
               </div>
               {/* featured chord: compact app card, poster beside title */}
               {featured && (
