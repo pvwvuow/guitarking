@@ -1,6 +1,6 @@
 آکورد آهنگ ای دریغا از محسن چاوشی و سینا سرلک
 گام: G#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc344/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc344/
 
 [بند 1]
 G#m  C#m  E  G#m
@@ -30,4 +30,4 @@ G#m  C#m-  G#  E  G#m
 G#m  Eb  E  G#m
 طاقت ماندن ندارم آه ای دنیا خداحافظ میروم تنهای تنها ای گل زیبا خداحافظ
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc344/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc344/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

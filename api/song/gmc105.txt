@@ -1,6 +1,6 @@
 آکورد آهنگ یه اشتباه از هوروش بند
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc105/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc105/
 
 [بند 1]
 C#m
@@ -24,4 +24,4 @@ G#m  A
 B  A  G#m
 ما هر چی خواستیم زندگی نذاشت هی بد اومد فرصتی نداشت
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc105/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc105/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

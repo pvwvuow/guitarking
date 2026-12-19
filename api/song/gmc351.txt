@@ -1,6 +1,6 @@
 آکورد آهنگ غربت از ابی
 گام: D
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc351/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc351/
 
 [بند 1]
 D  A  C#dim  D  G  D  A  C#dim  D
@@ -24,4 +24,4 @@ A  D  G  D  A  D  A  D
 ↻
 نمیتونم غریبه باشم …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc351/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc351/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,6 +1,6 @@
 آکورد آهنگ هوای تو از امیر عظیمی
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/gmc494/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc494/
 
 [بند 1]
 C#m  B  F#m  G#m
@@ -23,3 +23,5 @@ F#m  C#m  F#m  C#m  A  F#m  G#m
 [↻ تکرار «نشد حرفی بگم از عشق»]
 ↻
 نشد حرفی بگم از عشق …
+
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc494/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

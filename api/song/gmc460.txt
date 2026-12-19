@@ -1,6 +1,6 @@
 آکورد آهنگ پناه از سامان جلیلی
 گام: Bbm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc460/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc460/
 
 [همخوان]
 Bbm  B  Bbm  B  Bbm
@@ -26,4 +26,4 @@ C#  B  Bbm  G#m  C#  B  G#m  Bbm
 ↻
 نمی خوام دل بسوزونه …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc460/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc460/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

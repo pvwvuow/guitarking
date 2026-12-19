@@ -1,6 +1,6 @@
 آکورد آهنگ بی آسمون از بابک مافی
 گام: F#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc289/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc289/
 
 [بند 1]
 F#m  D
@@ -30,4 +30,4 @@ A  F#m  D
 C#m  Bm  C#m
 مجبوریم جدا باشیم از این عشقی که یه عمره واسه‌ی اون جنگیدیم
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc289/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc289/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

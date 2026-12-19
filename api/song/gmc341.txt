@@ -1,6 +1,6 @@
 آکورد آهنگ منو ترکم نکن از شهاب مظفری
 گام: F#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc341/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc341/
 
 [بند 1]
 F#m  D  E  C#m
@@ -20,4 +20,4 @@ F#m  E  C#m  D
 E  C#m  E  C#m  F#m
 نفس حبس شده کارم سخت شده دلم تنگه هی همش من تورو میخوام
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc341/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc341/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

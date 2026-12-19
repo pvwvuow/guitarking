@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: C#، F#m، B، E، Bm، C#m، D، A، G#m، F#
-- صفحه: https://pvwvuow.github.io/guitarking/song/gmc99/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gmc99?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gmc99/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gmc99?transpose=0&sheet=1
 
 ```
 [بند 1]

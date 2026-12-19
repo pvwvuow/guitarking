@@ -1,6 +1,6 @@
 آکورد آهنگ Vurulmuşum از Mustafa Ceceli, Cinare Melikzade
 گام: F#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc99/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc99/
 
 [بند 1]
 C#  F#m  B  E
@@ -30,4 +30,4 @@ Sarılmışım boş yere, tutunurdum sevgiye
 Bm  A  F#  Bm  C#m
 Başka şarkı dinleme, şarkıları bile kıskanırım
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc99/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc99/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

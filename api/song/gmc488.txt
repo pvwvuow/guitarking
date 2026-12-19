@@ -1,6 +1,6 @@
 آکورد آهنگ سخته از علی عبدالمالکی
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc488/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc488/
 
 [بند 1]
 C#m  Bm  D  C#m
@@ -11,9 +11,9 @@ D  Bm  C#m
 سخته سخته سخته
 
 [همخوان]
-Bm-D-E-F#m-C#m  C#m-Bm-A-D-E
+Bm-  D-  E-  F#m-  C#m  C#m-  Bm-  A-  D-  E
 آرزوهای زیادی داشتیم اما ... تو به فکر آرزوهاشی و اون نه
-Bm-D-E-F#m-C#m  C#m-Bm-A-D-E
+Bm-  D-  E-  F#m-  C#m  C#m-  Bm-  A-  D-  E
 سخته که قدم‌زنون گم بشی و باز ... اطراف اون خونه پیدا شی و اون نه
 C#m  E  D  Bm
 سخته آیندتو پاش ببازی اما ... فکر خوشبختیه فرداشی و اون نه
@@ -26,4 +26,4 @@ C#m  E  D  Bm
 Bm  D  Bm  E  C#m
 سخته وقتی که باهاش روبرو میشی ... تو فقط محو تماشاشی و اون نه
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc488/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc488/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

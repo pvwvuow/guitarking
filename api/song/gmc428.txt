@@ -1,6 +1,6 @@
 آکورد آهنگ به چشمات قسم از حامد همایون
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc428/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc428/
 
 [بند 1]
 C#m  G#m  C#m
@@ -28,4 +28,4 @@ C#m  F#m  C#m
 B  C#m-  G#m-  A
 نمیدونم هوا ابره یا تو موهاتو وا کردی
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc428/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc428/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

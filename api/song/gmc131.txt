@@ -1,6 +1,6 @@
 آکورد آهنگ هوای یار از صاحب اسماعیلی
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc131/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc131/
 
 [بند 1]
 C#m  A  C#m  A
@@ -24,4 +24,4 @@ C#m  F#m  Ab  C#m  F#m  Ab
 ↻
 من بی قرارم …
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc131/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc131/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,6 +1,6 @@
 آکورد آهنگ حیف از سامان جلیلی
 گام: G#m
-https://pvwvuow.github.io/guitarking/song/gmc495/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc495/
 
 [بند 1]
 G#m  A  G#m  A
@@ -31,3 +31,5 @@ B  A  B  A
 [↻ تکرار «گفت دلم پیش کس دیگست»]
 ↻
 گفت دلم پیش کس دیگست …
+
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc495/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

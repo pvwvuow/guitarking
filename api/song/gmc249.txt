@@ -1,6 +1,6 @@
 آکورد آهنگ آرزو از سیاوش قمیشی
 گام: Bm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/gmc249/
+منبع: گیتارکینگ https://gitarking.ir/song/gmc249/
 
 [بند 1]
 D  C  G  D  D  A  C  D
@@ -16,4 +16,4 @@ Bm  F#m  A  G  G  A  F#m  Bm
 Bm  G  A  A  G  Bm-  F#m-  A
 عشق آدم هر جا باشه یادش آرزو میسازه پس به یاد اون شروع کن با یه آرزوی تازه
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/gmc249/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc249/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
