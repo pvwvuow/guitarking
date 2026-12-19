@@ -85,6 +85,7 @@ export function TunerView({ en }: { en: boolean }) {
   const [autoNext, setAutoNext] = useState(true);
   const [starting, setStarting] = useState(false);
 
+  const levelRef = useRef(0);
   const ctxRef = useRef<AudioContext | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
   const rafRef = useRef(0);
@@ -184,7 +185,7 @@ export function TunerView({ en }: { en: boolean }) {
     streamRef.current?.getTracks().forEach((t) => t.stop());
     streamRef.current = null;
     wakeRef.current?.release().catch(() => {}); wakeRef.current = null;
-    setListening(false); setStarting(false); setFreq(null); setLevel(0);
+    setListening(false); setStarting(false); setFreq(null); levelRef.current = 0; setLevel(0);
     historyRef.current = []; smoothRef.current = null;
   }, []);
 
@@ -222,6 +223,12 @@ export function TunerView({ en }: { en: boolean }) {
         const now = performance.now();
         // never let the reference tone tune itself through the mic
         const hit = playingRef.current === null ? detectPitch(buf, ctx.sampleRate) : null;
+        // input level: log (dB) scale -60..-6 dB, fast attack / slow release
+        let sum = 0; for (let i = 0; i < buf.length; i += 4) sum += buf[i] * buf[i];
+        const rms = Math.sqrt(sum / (buf.length / 4));
+        const db = 20 * Math.log10(Math.max(rms, 1e-6));
+        const target = Math.min(1, Math.max(0, (db + 60) / 54));
+        levelRef.current += (target - levelRef.current) * (target > levelRef.current ? 0.45 : 0.08);
         if (hit) {
           historyRef.current = [...historyRef.current.slice(-6), hit.freq];
           const sorted = [...historyRef.current].sort((a, b) => a - b);
@@ -235,9 +242,12 @@ export function TunerView({ en }: { en: boolean }) {
               : median;
           }
           lastSeenRef.current = now;
-          if (now - lastUi > 50) { lastUi = now; setFreq(smoothRef.current); setLevel(hit.level); }
-        } else if (now - lastSeenRef.current > 1200) {
-          if (smoothRef.current !== null) { smoothRef.current = null; historyRef.current = []; setFreq(null); setLevel(0); }
+          if (now - lastUi > 50) { lastUi = now; setFreq(smoothRef.current); setLevel(levelRef.current); }
+        } else {
+          if (now - lastUi > 50) { lastUi = now; setLevel(levelRef.current); }
+          if (now - lastSeenRef.current > 1200 && smoothRef.current !== null) {
+            smoothRef.current = null; historyRef.current = []; setFreq(null);
+          }
         }
         rafRef.current = requestAnimationFrame(tick);
       };
@@ -272,10 +282,23 @@ export function TunerView({ en }: { en: boolean }) {
               {tx(en, "کوک گیتار", "Guitar Tuner")}
             </h1>
           </div>
-          <button type="button" onClick={() => { buzz(10); setSelected(null); }} aria-pressed={selected === null}
-            className="tn-flat text-[13px]">
-            {tx(en, "خودکار", "Auto")}
-          </button>
+          <div className="flex shrink-0 items-center gap-4">
+            <button type="button" onClick={() => (listening ? stopMic() : void startMic())} aria-pressed={listening}
+              className="tn-flat flex items-center gap-2 text-[13px] font-bold"
+              style={{ color: "var(--tn-red)" }}>
+              <span className="relative">
+                {listening ? <MicOff className="h-5 w-5" /> : <Mic className="h-5 w-5" />}
+                {listening && <span aria-hidden className="absolute -end-1.5 -top-1 h-2 w-2 animate-pulse rounded-full bg-red-500" />}
+              </span>
+              <span dir={en ? "ltr" : "rtl"}>
+                {starting ? tx(en, "در حال روشن شدن…", "Starting…") : listening ? tx(en, "گوش می‌دم… خاموش کن", "Listening… tap to stop") : tx(en, "شروع کوک با میکروفون", "Tune with microphone")}
+              </span>
+            </button>
+            <button type="button" onClick={() => { buzz(10); setSelected(null); }} aria-pressed={selected === null}
+              className="tn-flat text-[13px]">
+              {tx(en, "خودکار", "Auto")}
+            </button>
+          </div>
         </div>
 
         {/* tuning presets — one glass pill, divided */}
@@ -413,8 +436,13 @@ export function TunerView({ en }: { en: boolean }) {
         <div className="mt-5 flex items-center gap-3" dir={en ? "ltr" : "rtl"}>
           <span className="tn-faint text-[11px] font-bold">{tx(en, "صدای ورودی", "Input")}</span>
           <div className="h-1 flex-1 overflow-hidden rounded-full" style={{ background: "var(--tn-line)" }}>
-            <div className="h-full rounded-full transition-[width] duration-100"
-              style={{ width: `${Math.round(level * 100)}%`, background: level > 0.85 ? "var(--tn-red)" : "var(--tn-gold)" }} />
+            <div className="h-full rounded-full transition-[width,background-color] duration-150 ease-out"
+              style={{
+                width: `${(level * 100).toFixed(1)}%`,
+                background: cents === null
+                  ? "var(--tn-dim)"
+                  : `hsl(${Math.round(45 - Math.min(1, Math.abs(cents) / 50) * 45)} 85% 52%)`,
+              }} />
           </div>
           <button type="button" aria-pressed={autoNext} onClick={() => { buzz(8); setAutoNext(!autoNext); }}
             className="tn-flat text-xs">
@@ -452,20 +480,6 @@ export function TunerView({ en }: { en: boolean }) {
             dir={en ? "ltr" : "rtl"}>{error}</p>
         )}
 
-        {/* mic */}
-        <div className="flex justify-center pt-8">
-          <button type="button" onClick={() => (listening ? stopMic() : void startMic())} aria-pressed={listening}
-            className="tn-flat flex items-center gap-2.5 text-[15px]"
-            style={listening ? { color: "var(--tn-red)" } : undefined}>
-            <span className="relative">
-              {listening ? <MicOff className="h-5 w-5" /> : <Mic className="h-5 w-5" />}
-              {listening && <span aria-hidden className="absolute -end-1.5 -top-1 h-2 w-2 animate-pulse rounded-full bg-red-500" />}
-            </span>
-            <span dir={en ? "ltr" : "rtl"}>
-              {starting ? tx(en, "در حال روشن شدن…", "Starting…") : listening ? tx(en, "گوش می‌دم… خاموش کن", "Listening… tap to stop") : tx(en, "شروع کوک با میکروفون", "Tune with microphone")}
-            </span>
-          </button>
-        </div>
       </div>
     </section>
   );
