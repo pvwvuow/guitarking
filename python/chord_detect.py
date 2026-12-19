@@ -1133,6 +1133,7 @@ def snap_to_beats(segments, beats, dur):
 def analyze(path):
     # ---------- 0. deep engine (v7 primary) ----------
     deep_ok = False
+    deep_error = None
     try:
         segs_p, key_p, conf_p, F = deep_engine(path)
         deep_ok = True
@@ -1140,8 +1141,16 @@ def analyze(path):
             segs_p, key_p, "v7-chordnet-beat", conf_p
     except SystemExit:
         raise
-    except Exception:
-        deep_ok = False
+    except Exception as e:  # never fall back silently (Zemestan, 2026-12-19:
+        deep_ok = False     # torch missing -> weak DSP sheet was published
+        deep_error = f"{type(e).__name__}: {e}"  # as if it were the deep one)
+        import os
+        if os.environ.get("GK_REQUIRE_DEEP") == "1":
+            fail(f"موتور عمیق اجرا نشد ({deep_error})؛ "
+                 "خروجی DSP برای انتشار کافی نیست.")
+        print(f"WARNING: deep engine failed ({deep_error}); "
+              "falling back to DSP - do not publish without review",
+              file=sys.stderr)
 
     # ---------- 1. DSP fallback ----------
     if not deep_ok:
@@ -1189,6 +1198,12 @@ def analyze(path):
     period = F["period"]
     if C is not None and C.size > 12:
         key = refine_key(key, segments, C.mean(axis=1))
+    # deep engine can return a placeholder key (C major, confidence 0)
+    # while its own segments are clearly e.g. C minor - trust the segments
+    if not key or not key.get("confidence"):
+        derived = best_key_overall(segments)
+        if derived:
+            key = derived
     key = key or {"tonic": "C", "mode": "major", "confidence": 0.0,
                   "tonicFa": "دو", "modeFa": "ماژور"}
 
@@ -1342,6 +1357,8 @@ def analyze(path):
     return {
         "ok": True,
         "engine": engine,
+        "quality": "deep" if engine == "v7-chordnet-beat" else "fallback",
+        "deepError": deep_error,
         "tuning": round(float(tuning), 3),
         "duration": round(dur, 2),
         "tempo": tempo_out,
