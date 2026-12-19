@@ -11,6 +11,7 @@ import {
   Heart,
   ListMusic,
   Sparkles,
+  Gauge,
   UserRound,
   Sun,
   Moon,
@@ -30,6 +31,7 @@ const PostView = dynamic(() => import("@/components/gk/blog-view").then(m => m.P
 const ArtistView = dynamic(() => import("@/components/gk/artists-view").then(m => m.ArtistView), { ssr: false, loading: () => <ArtistSkeleton /> });
 const LibraryView = dynamic(() => import("@/components/gk/library-view").then(m => m.LibraryView), { ssr: false, loading: () => <LibrarySkeleton /> });
 const AccountView = dynamic(() => import("@/components/gk/account-view").then(m => m.AccountView), { ssr: false, loading: () => <AccountSkeleton /> });
+const TunerView = dynamic(() => import("@/components/gk/tuner-view").then(m => m.TunerView), { ssr: false, loading: () => <ChordsSkeleton /> });
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
 import { MiniPlayer } from "@/components/gk/mini-player";
 import { artistProfile, songPoster } from "@/lib/artists";
@@ -242,6 +244,7 @@ export default function Home() {
       } else if (h === "#/library") { v = "/library";
       } else if (h === "#/account") { v = "/account";
       } else if (h === "#/chords") { v = "/chords";
+      } else if (h === "#/tuner") { v = "/tuner";
       } else if (h === "#/upload") { v = "/notfound"; /* upload temporarily removed (Mohammad 2026-12-18) */
       } else if (h === "#/guitareman") { v = "post:guitareman";
       } else if (h === "#/blog" || h === "#/artists") {
@@ -289,6 +292,8 @@ export default function Home() {
           ? tx(enNames,"کتابخانه‌ی تو | Guitar King","Your library | Guitar King")
           : view === "/chords"
             ? tx(enNames,"همه‌ی آکوردها | Guitar King","All chords | Guitar King")
+          : view === "/tuner"
+            ? tx(enNames,"کوک گیتار | Guitar King","Guitar Tuner | Guitar King")
             : view === "/upload"
               ? tx(enNames,"آپلود آهنگ | Guitar King","Upload a song | Guitar King")
             : view === "/notfound"
@@ -509,6 +514,7 @@ export default function Home() {
             <a className="gk-navitem" href="#/search" onClick={()=>{setQuery("");setGenre("همه");setSearchShown(12);}}><Search className="w-6 h-6" />{tx(enNames,"جستجو","Search")}</a>
             <a className="gk-navitem" href="#/chords" onClick={()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}}><Music2 className="w-6 h-6" />{tx(enNames,"آکوردها","Chords")}</a>
             <a className="gk-navitem" href="#/library" onClick={()=>{setLibFilter("همه");setOpenFolderId(null);}}><Library className="w-6 h-6" />{tx(enNames,"کتابخانه‌ی تو","Your library")}</a>
+            <a className="gk-navitem" href="#/tuner"><Gauge className="w-6 h-6" />{tx(enNames,"کوک گیتار","Tuner")}</a>
             <a className="gk-navitem" href="#/blog"><Sparkles className="w-6 h-6" />{tx(enNames,"وبلاگ","Blog")}</a>
             <a className="gk-navitem" href="#/account"><UserRound className="w-6 h-6" />{tx(enNames,"پنل کاربری","Your account")}</a>
           </nav>
@@ -551,6 +557,7 @@ export default function Home() {
           <nav className="hidden xl:flex items-center gap-6 text-sm font-medium">
             <NavLink href="#top">{tx(enNames,"خانه","Home")}</NavLink>
             <NavLink href="#/chords" onClick={()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}}>{tx(enNames,"آکوردها","Chords")}</NavLink>
+            <NavLink href="#/tuner">{tx(enNames,"کوک گیتار","Tuner")}</NavLink>
             <NavLink href="#/blog">{tx(enNames,"وبلاگ","Blog")}</NavLink>
           </nav>
           <div className="ms-auto flex shrink-0 items-center gap-2">
@@ -649,6 +656,9 @@ export default function Home() {
             </>:<p className="py-16 text-center text-muted-foreground">{tx(enNames,"چیزی پیدا نشد؛ یه اسم دیگه امتحان کن.","Nothing found; try another name.")}</p>;})()}
             {!query.trim()&&<div className="mt-9"><h3 className="font-fantasy text-2xl">{tx(enNames,"خواننده‌های پرآکورد","Most-chorded singers")}</h3><div className="gk-shelf -mx-4 mt-3 flex gap-5 overflow-x-auto px-4 pb-2">{ARTISTS_BY_COUNT.slice(0,24).map(g=><ArtistOrb key={g.name} name={g.name} count={g.songs.length} poster={songPoster(g.songs[0])} onOpen={()=>openArtist(g.name)}/>)}</div></div>}
           </section>
+        )}
+        {phase === "idle" && view === "/tuner" && (
+          <TunerView en={enNames} />
         )}
         {phase === "idle" && view === "/account" && (
           <AccountView likes={likes.length} recent={recent.length} folders={folders.length}
@@ -905,6 +915,7 @@ export default function Home() {
                   <p className="font-bold mb-2.5">{tx(enNames,"بخش‌ها","Sections")}</p>
                   <ul className="space-y-1.5 text-muted-foreground">
                     <li><a href="#/chords" className="hover:text-primary transition-colors">{tx(enNames,"آرشیو اکوردها","Chord archive")}</a></li>
+                    <li><a href="#/tuner" className="hover:text-primary transition-colors">{tx(enNames,"کوک گیتار","Guitar tuner")}</a></li>
                     <li><a href="#/blog" className="hover:text-primary transition-colors">{tx(enNames,"وبلاگ و فهرست خواننده‌ها","Blog & artist index")}</a></li>
                     <li><a href="#/guitareman" className="hover:text-primary transition-colors">{tx(enNames,"یادبود گیتارمن","GuitareMan tribute")}</a></li>
                     <li><a href="#about" className="hover:text-primary transition-colors">{tx(enNames,"درباره‌ی ما","About us")}</a></li>
@@ -988,9 +999,9 @@ export default function Home() {
       )}
       {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 gk-glass rounded-full px-5 py-2.5 font-bold shadow-2xl lg:bottom-8">{toast}</div>}
       {/* ── mobile bottom nav (app feel) ── */}
-      <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-4 gk-playerbar backdrop-blur lg:hidden" aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
-        {[{href:"#top",label:"خانه",labelEn:"Home",Icon:HomeIcon},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search},{href:"#/chords",label:"آکوردها",labelEn:"Chords",Icon:Music2},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library}].map(({href,label,labelEn,Icon})=>(
-          <a key={label} href={href} onClick={()=>{if(href==="#/chords"){setGenre("همه");setChordsShown(24);setChordsCat("all");}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#top"&&!view))?"page":undefined} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#top"&&!view))?"text-foreground":"text-muted-foreground")}>
+      <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-5 gk-playerbar backdrop-blur lg:hidden" aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
+        {[{href:"#top",label:"خانه",labelEn:"Home",Icon:HomeIcon},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search},{href:"#/chords",label:"آکوردها",labelEn:"Chords",Icon:Music2},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library}].map(({href,label,labelEn,Icon})=>(
+          <a key={label} href={href} onClick={()=>{if(href==="#/chords"){setGenre("همه");setChordsShown(24);setChordsCat("all");}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="#top"&&!view))?"page":undefined} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="#top"&&!view))?"text-foreground":"text-muted-foreground")}>
             <Icon className="h-6 w-6" />{enNames?labelEn:label}
           </a>
         ))}
