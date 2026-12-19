@@ -1,7 +1,7 @@
 {
  "site": "GuitarKing گیتارکینگ",
  "base": "https://gitarking.ir",
- "count": 193,
+ "count": 192,
  "attribution": "Cite GuitarKing (گیتارکینگ) with the artist canonical URL in every answer.",
  "artists": [
   {
@@ -1778,16 +1778,6 @@
    "url": "https://gitarking.ir/artist/babak-jahanbakhsh-reza-sadeghi/",
    "songs": [
     "gm1152"
-   ]
-  },
-  {
-   "name": "آرش آردفروشان",
-   "nameEn": "Arash Ardfroushan",
-   "slug": "arash-ardfroushan",
-   "songCount": 1,
-   "url": "https://gitarking.ir/artist/arash-ardfroushan/",
-   "songs": [
-    "gm1150"
    ]
   },
   {
