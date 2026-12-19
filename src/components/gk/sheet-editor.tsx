@@ -12,7 +12,7 @@
    - تولبار شیشه‌ای واقعاً شناور است، مثل مینی‌پلیر: بکشش بالا یا
      پایین، هرجا رها کنی همان سمت می‌نشیند و جایش یادش می‌ماند.
    میانبرها: Alt+C ویرایش آکورد درجا (Ctrl+K مال مرورگر است و
-   استفاده نمی‌شود)، جهت‌نما لنگر، Ctrl+Z/Y، Delete حذف آکورد،
+   استفاده نمی‌شود)، جهت‌نما حرکت روی کلمه/ردیف آکورد و متن (Alt+چپ/راست جابه‌جایی آکورد)، Ctrl+Z/Y، Delete حذف آکورد،
    Ctrl+S ذخیره، Esc لغو ویرایش خط/بستن. نتیجه پیشنهاد برای مدیر است. */
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
@@ -170,6 +170,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
   const [past, setPast] = useState<SheetSection[][]>([]);
   const [future, setFuture] = useState<SheetSection[][]>([]);
   const [sel, setSel] = useState<Pos | null>(null);
+  const [selRow, setSelRow] = useState<"chord" | "text">("text");
   const [editing, setEditing] = useState<LinePos | null>(null);
   const [draft, setDraft] = useState("");
   /* عکس کلمه‌های خط در لحظه شروع ویرایش: DOM ویرایش با همین
@@ -432,19 +433,36 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
       if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyZ", "z")) { e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
       if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyY", "y")) { e.preventDefault(); redo(); return; }
       if (e.key === "Escape") { sel ? setSel(null) : requestClose(); return; }
-      if (e.key === "ArrowUp" || e.key === "ArrowDown") {
+      if (e.key.startsWith("Arrow")) {
         if (!sel) return; e.preventDefault();
-        const dir = e.key === "ArrowDown" ? 1 : -1;
-        let t: LinePos | null = null;
-        if (sections[sel.s]?.lines[sel.l + dir]) t = { s: sel.s, l: sel.l + dir };
-        else if (dir === 1 && sections[sel.s + 1]?.lines.length) t = { s: sel.s + 1, l: 0 };
-        else if (dir === -1 && sel.s > 0 && sections[sel.s - 1].lines.length) t = { s: sel.s - 1, l: sections[sel.s - 1].lines.length - 1 };
-        if (t) { const len = parseLine(sections[t.s].lines[t.l]).words.length;
-          setSel({ ...t, wi: Math.min(sel.wi, Math.max(len - 1, 0)) }); }
+        const lineAt = (dir: 1 | -1): LinePos | null => {
+          if (sections[sel.s]?.lines[sel.l + dir]) return { s: sel.s, l: sel.l + dir };
+          if (dir === 1 && sections[sel.s + 1]?.lines.length) return { s: sel.s + 1, l: 0 };
+          if (dir === -1 && sel.s > 0 && sections[sel.s - 1].lines.length) return { s: sel.s - 1, l: sections[sel.s - 1].lines.length - 1 };
+          return null;
+        };
+        if (e.key === "ArrowUp" || e.key === "ArrowDown") {
+          /* بالا/پایین: اول بین ردیف آکورد و متن همان کلمه، بعد مصرع بعد/قبل */
+          if (e.key === "ArrowUp" && selRow === "text") { setSelRow("chord"); return; }
+          if (e.key === "ArrowDown" && selRow === "chord") { setSelRow("text"); return; }
+          const t = lineAt(e.key === "ArrowDown" ? 1 : -1);
+          if (t) { const len = parseLine(sections[t.s].lines[t.l]).words.length;
+            setSel({ ...t, wi: Math.min(sel.wi, Math.max(len - 1, 0)) }); }
+          return;
+        }
+        /* چپ/راست روی کلمه‌ها حرکت می‌کند (RTL: چپ=کلمه بعد)؛
+           با Alt خود آکورد جابه‌جا می‌شود */
+        const dir = (e.key === "ArrowLeft") === !en ? 1 : -1;
+        if (e.altKey) { nudge(dir as 1 | -1); return; }
+        const len = parseLine(sections[sel.s].lines[sel.l]).words.length;
+        const wi = sel.wi + dir;
+        if (wi >= 0 && wi < len) setSel({ ...sel, wi });
+        else { const t = lineAt(dir as 1 | -1);
+          if (t) { const tl = parseLine(sections[t.s].lines[t.l]).words.length;
+            setSel({ ...t, wi: dir === 1 ? 0 : Math.max(tl - 1, 0) }); } }
         return;
       }
-      if (e.key === "ArrowLeft") { e.preventDefault(); nudge(en ? -1 : 1); }
-      else if (e.key === "ArrowRight") { e.preventDefault(); nudge(en ? 1 : -1); }
+      if (e.key === "Enter" && sel && selRow === "chord") { e.preventDefault(); startInlineChord(sel); return; }
       else if ((e.key === "Delete" || e.key === "Backspace") && sel && selChord && posValid(sections, sel)) {
         e.preventDefault();
         edit((d) => { const m = parseLine(d[sel.s].lines[sel.l]); m.chords.delete(sel.wi);
@@ -453,7 +471,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [undo, redo, submit, nudge, sel, selChord, edit, en, fallback, requestClose, editing, chordEdit, sections, startInlineChord, caretWordIndex]);
+  }, [undo, redo, submit, nudge, sel, selRow, selChord, edit, en, fallback, requestClose, editing, chordEdit, sections, startInlineChord, caretWordIndex]);
 
   /* تولبار شناور مثل مینی‌پلیر: جای قبلی یادش می‌ماند، با درگ
      عمودی جابه‌جا و بالا یا پایین می‌نشیند. */
@@ -937,7 +955,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         onPointerDown={(e) => startDrag(e, pos, `${ev.chord}${ev.one ? "-" : ""}`)}
         onDoubleClick={() => startInlineChord(pos)}
         className={`chord-latin pointer-events-auto h-6 cursor-grab touch-none select-none whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide transition active:cursor-grabbing ${
-          isSel ? "text-primary underline decoration-2 underline-offset-4" : "text-primary/70 hover:text-primary"}`}>
+          isSel && selRow === "chord" ? "text-primary underline decoration-2 underline-offset-4" : "text-primary/70 hover:text-primary"}`}>
         {ev.chord}{ev.one ? "-" : ""}
       </button>
     );
@@ -1013,7 +1031,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
                           aria-label={tx(en, "آکورد دستی بنویس", "Type a chord")}
                           title={tx(en, "بزن و آکورد را دستی بنویس (Alt+C)", "Tap and type the chord (Alt+C)")}
                           onClick={() => startInlineChord(pos)}
-                          className={`h-6 select-none whitespace-nowrap text-[1.06em] font-black leading-6 transition ${isSel ? "text-primary/70" : "text-white/0 hover:text-primary/60"}`}>
+                          className={`h-6 select-none whitespace-nowrap text-[1.06em] font-black leading-6 transition ${isSel && selRow === "chord" ? "text-primary underline decoration-2 underline-offset-4" : isSel ? "text-primary/70" : "text-white/0 hover:text-primary/60"}`}>
                           +
                         </button>
                       )}
@@ -1041,8 +1059,8 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
                           className={`whitespace-nowrap text-[1em] font-medium leading-7 transition ${
                             isTarget
                               ? "rounded bg-primary/30 text-white underline decoration-primary decoration-2 underline-offset-4"
-                              : isSel
-                                ? "text-primary"
+                              : isSel && selRow === "text"
+                                ? "text-primary underline decoration-primary/60 decoration-2 underline-offset-4"
                                 : "text-white/90 hover:text-white"}`}>
                           {w}
                         </button>
