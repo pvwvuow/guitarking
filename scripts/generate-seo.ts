@@ -10,6 +10,7 @@
 import { SONGS, EN_NAMES, songChords, type SongEntry } from "../src/lib/songs";
 import { ARTIST_PROFILES } from "../src/lib/artists";
 import { transposeChord } from "../src/lib/transpose";
+import { GOATCOUNTER_CODE, CLOUDFLARE_ANALYTICS_TOKEN, UMAMI_WEBSITE_ID } from "../src/lib/analytics";
 import { mkdirSync, writeFileSync, existsSync, readFileSync } from "fs";
 import { join } from "path";
 
@@ -20,6 +21,14 @@ if (!existsSync(join(OUT, "index.html"))) {
   process.exit(1);
 }
 
+/* privacy-friendly analytics snippet for static pages (docs/ANALYTICS.md) */
+const ANALYTICS_SNIPPET = GOATCOUNTER_CODE
+  ? `<script data-goatcounter="https://${GOATCOUNTER_CODE}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`
+  : CLOUDFLARE_ANALYTICS_TOKEN
+    ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${CLOUDFLARE_ANALYTICS_TOKEN}"}'></script>`
+    : UMAMI_WEBSITE_ID
+      ? `<script defer src="https://cloud.umami.is/script.js" data-website-id="${UMAMI_WEBSITE_ID}"></script>`
+      : "";
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const slugify = (s: string) =>
@@ -179,7 +188,7 @@ ${opts.image ? `<meta name="twitter:image" content="${opts.image}"><meta propert
 <link rel="apple-touch-icon" href="${BASE}/emblem.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
 <style>${CSS}</style>
-<script type="application/ld+json">${JSON.stringify(opts.jsonld)}</script>
+<script type="application/ld+json">${JSON.stringify(opts.jsonld)}</script>${ANALYTICS_SNIPPET}
 </head><body><main>${opts.body}
 <footer class="meta"><hr><a href="${BASE}/">گیتارکینگ</a> — مرجع آکورد گیتار آهنگ‌های فارسی</footer>
 </main></body></html>`;

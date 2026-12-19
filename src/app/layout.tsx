@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
+import { Analytics } from "@/components/gk/analytics";
 
 const SITE_URL = "https://pvwvuow.github.io/guitarking/";
 
@@ -64,12 +65,12 @@ export const viewport: Viewport = {
    needs a real host or CDN in front (see docs/LAUNCH.md). */
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline'",
+  "script-src 'self' 'unsafe-inline' https://gc.zgo.at https://static.cloudflareinsights.com https://cloud.umami.is",
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net",
   "font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net",
-  "img-src 'self' data: blob:",
+  "img-src 'self' data: blob: https://*.goatcounter.com",
   "media-src 'self' blob: https://dl.gisomusic.com https://dl.mahanmusic.net https://dl.hamavayetaraneh.com https://dl.rozmusic.com https://dl.uptune.ir https://media.tebyan.net",
-  "connect-src 'self' https://guitarking-sheet.pvwvuow.workers.dev https://*.supabase.co wss://*.supabase.co",
+  "connect-src 'self' https://*.goatcounter.com https://cloudflareinsights.com https://cloud.umami.is https://guitarking-sheet.pvwvuow.workers.dev https://*.supabase.co wss://*.supabase.co",
   "frame-src 'none'",
   "manifest-src 'self'",
   "worker-src 'self' blob:",
@@ -141,6 +142,7 @@ export default function RootLayout({
       <body className="antialiased bg-background text-foreground min-h-screen">
         {children}
         <Toaster />
+        <Analytics />
       </body>
     </html>
   );

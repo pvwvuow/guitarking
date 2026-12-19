@@ -34,6 +34,7 @@ const LibraryView = dynamic(() => import("@/components/gk/library-view").then(m 
 const AccountView = dynamic(() => import("@/components/gk/account-view").then(m => m.AccountView), { ssr: false, loading: () => <AccountSkeleton /> });
 const TunerView = dynamic(() => import("@/components/gk/tuner-view").then(m => m.TunerView), { ssr: false, loading: () => <ChordsSkeleton /> });
 const WriterView = dynamic(() => import("@/components/gk/writer-view").then(m => m.WriterView), { ssr: false, loading: () => <AccountSkeleton /> });
+const StatsView = dynamic(() => import("@/components/gk/stats-view").then(m => m.StatsView), { ssr: false, loading: () => <AccountSkeleton /> });
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
 import { MiniPlayer } from "@/components/gk/mini-player";
 import { artistProfile, songPoster } from "@/lib/artists";
@@ -250,6 +251,7 @@ export default function Home() {
       } else if (h === "#/chords") { v = "/chords";
       } else if (h === "#/tuner") { v = "/tuner";
       } else if (h === "#/writer") { v = "/writer";
+      } else if (h === "#/stats") { v = "/stats";
       } else if (h === "#/upload") { v = "/notfound"; /* upload temporarily removed (Mohammad 2026-12-18) */
       } else if (h === "#/guitareman") { v = "post:guitareman";
       } else if (h === "#/blog" || h === "#/artists") {
@@ -301,6 +303,8 @@ export default function Home() {
             ? tx(enNames,"کوک گیتار | Guitar King","Guitar Tuner | Guitar King")
           : view === "/writer"
             ? tx(enNames,"پنل نویسندگی | Guitar King","Writer panel | Guitar King")
+          : view === "/stats"
+            ? tx(enNames,"آمار بازدید | Guitar King","Visit statistics | Guitar King")
             : view === "/upload"
               ? tx(enNames,"آپلود آهنگ | Guitar King","Upload a song | Guitar King")
             : view === "/notfound"
@@ -671,6 +675,9 @@ export default function Home() {
         )}
         {phase === "idle" && view === "/writer" && (
           <WriterView />
+        )}
+        {phase === "idle" && view === "/stats" && (
+          <StatsView />
         )}
         {phase === "idle" && view === "/account" && (
           <AccountView likes={likes.length} recent={recent.length} folders={folders.length}
