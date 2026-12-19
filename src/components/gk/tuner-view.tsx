@@ -82,9 +82,7 @@ export function TunerView({ en }: { en: boolean }) {
   const [a4, setA4] = useState(440);
   const [tuned, setTuned] = useState<Set<number>>(new Set());
   const [level, setLevel] = useState(0);
-  const [autoNext, setAutoNext] = useState(true);
   const [starting, setStarting] = useState(false);
-  const [success, setSuccess] = useState<{ i: number; n: number } | null>(null);
 
   const engineRef = useRef<TunerEngine | null>(null);
   const ctxRef = useRef<AudioContext | null>(null);
@@ -97,10 +95,6 @@ export function TunerView({ en }: { en: boolean }) {
   const sourceRef = useRef<MediaStreamAudioSourceNode | null>(null);
   const wakeRef = useRef<{ release: () => Promise<void> } | null>(null);
   const playingRef = useRef<number | null>(null);
-  const autoNextRef = useRef(true);
-  const advanceRef = useRef(0);
-  const successRef = useRef(0);
-  autoNextRef.current = autoNext;
 
   useEffect(() => {
     try {
@@ -108,14 +102,13 @@ export function TunerView({ en }: { en: boolean }) {
       if (raw) { const v = JSON.parse(raw);
         if (v.tuning in TUNINGS) setTuning(v.tuning);
         if (v.a4 >= 430 && v.a4 <= 450) setA4(v.a4);
-        if (typeof v.autoNext === "boolean") setAutoNext(v.autoNext);
       }
     } catch { /* private mode */ }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   useEffect(() => {
-    try { localStorage.setItem("gk-tuner", JSON.stringify({ tuning, a4, autoNext })); } catch { /* ignore */ }
-  }, [tuning, a4, autoNext]);
+    try { localStorage.setItem("gk-tuner", JSON.stringify({ tuning, a4 })); } catch { /* ignore */ }
+  }, [tuning, a4]);
 
   const strings = TUNINGS[tuning].notes.map((s) => ({ ...s, freq: s.freq * (a4 / 440) }));
   const nearestIdx = freq
@@ -136,20 +129,8 @@ export function TunerView({ en }: { en: boolean }) {
       if (wasInTuneRef.current) return;
       wasInTuneRef.current = true;
       buzz([18, 40, 28]);
-      setSuccess({ i: active, n: Date.now() });
-      window.clearTimeout(successRef.current);
-      successRef.current = window.setTimeout(() => setSuccess(null), 1650);
-      setTuned((prev) => {
-        const next = new Set(prev).add(active);
-        if (autoNextRef.current && next.size < 6) {
-          const nxt = [0,1,2,3,4,5].find((i) => !next.has(i));
-          if (nxt !== undefined) {
-            window.clearTimeout(advanceRef.current);
-            advanceRef.current = window.setTimeout(() => setSelected(nxt), 1600);
-          }
-        }
-        return next;
-      });
+      // No auto-advance: stay on this string; only its key turns green.
+      setTuned((prev) => new Set(prev).add(active));
     }, Math.max(0, 700 - (performance.now() - inTuneSinceRef.current)));
     return () => window.clearTimeout(t);
   }, [inTune, active]);
@@ -191,7 +172,6 @@ export function TunerView({ en }: { en: boolean }) {
     streamRef.current?.getTracks().forEach((t) => t.stop());
     streamRef.current = null;
     wakeRef.current?.release().catch(() => {}); wakeRef.current = null;
-    window.clearTimeout(advanceRef.current); setSuccess(null);
     setListening(false); setStarting(false); setFreq(null); setLevel(0);
     engineRef.current?.reset();
   }, []);
@@ -257,26 +237,13 @@ export function TunerView({ en }: { en: boolean }) {
 
   useEffect(() => () => { stopMic(); stopTone(); }, [stopMic, stopTone]);
 
-  const pickString = (i: number) => { buzz(10); window.clearTimeout(advanceRef.current); setSelected(selected === i ? null : i); };
+  const pickString = (i: number) => { buzz(10); setSelected(selected === i ? null : i); };
   const allTuned = tuned.size === 6;
   const refIndex = active ?? 0;
 
   return (
     <section className="gk-view gk-tuner relative isolate overflow-hidden" aria-labelledby="tuner-h" dir="ltr">
       <div className="relative mx-auto flex w-full max-w-3xl flex-col px-4 pb-24 pt-6 sm:pb-12 lg:pt-10">
-        {success && (
-          <div key={success.n} aria-hidden className="pointer-events-none absolute inset-0 z-10">
-            <div className="tn-success-glow absolute inset-0" />
-            <div className="absolute inset-x-0 top-[30%] flex justify-center">
-              <span className="tn-success-pop flex items-center gap-2 rounded-full px-5 py-2.5 text-base font-bold text-white shadow-lg"
-                style={{ background: "oklch(0.55 0.18 150/.92)", backdropFilter: "blur(10px)" }}
-                dir={en ? "ltr" : "rtl"}>
-                ✓ {tx(en, `${strings[success.i].name} in tune`, `${STRING_FA[success.i]} کوک شد`)}
-              </span>
-            </div>
-          </div>
-        )}
-
         {/* header */}
         <div className="flex items-end justify-between gap-4">
           <div>
@@ -304,7 +271,7 @@ export function TunerView({ en }: { en: boolean }) {
           aria-label={tx(en, "نوع کوک", "Tuning")}>
           {(Object.keys(TUNINGS) as TuningId[]).map((id) => (
             <button key={id} type="button" aria-pressed={tuning === id}
-              onClick={() => { buzz(10); window.clearTimeout(advanceRef.current); setSuccess(null); setTuning(id); setTuned(new Set()); }}
+              onClick={() => { buzz(10); setTuning(id); setTuned(new Set()); }}
               className="tn-flat shrink-0 whitespace-nowrap text-[13px]">
               {en ? TUNINGS[id].en : TUNINGS[id].fa}
             </button>
@@ -402,14 +369,14 @@ export function TunerView({ en }: { en: boolean }) {
               <button key={i} type="button" onClick={() => pickString(i)} aria-pressed={selected === i}
                 aria-label={`${en ? `String ${6 - i}` : STRING_FA[i]} ${s.name}`}
                 className={cn("relative flex flex-col items-center gap-0.5 px-1 py-3.5 transition-colors duration-500",
-                  tuned.has(i) ? "tn-key-tuned" : isActive ? "tn-key-active" : "")}>
+                  tuned.has(i) && "tn-key-tuned", isActive && "tn-key-active tn-key-selected")}>
                 <span className={cn("font-display text-xl font-semibold leading-none",
                   tuned.has(i) || isActive ? "" : "tn-dim")}
                   style={tuned.has(i) || (isActive && inTune && freq) ? { color: "var(--tn-green)" } : undefined}>
                   {s.name}
                 </span>
                 <span className="tn-faint text-[10px] font-semibold tabular-nums">{s.freq.toFixed(0)} Hz</span>
-                {!tuned.has(i) && isActive && <span aria-hidden className="absolute bottom-1.5 h-1 w-1 rounded-full bg-primary" />}
+                {isActive && <span aria-hidden className="absolute bottom-1.5 h-1.5 w-1.5 rounded-full" style={{ background: "var(--tn-red)" }} />}
               </button>
             );
           })}
@@ -428,7 +395,7 @@ export function TunerView({ en }: { en: boolean }) {
           </p>
         </div>
 
-        {/* input level + auto-advance */}
+        {/* input level */}
         <div className="mt-5 flex items-center gap-3" dir={en ? "ltr" : "rtl"}>
           <span className="tn-faint text-[11px] font-bold">{tx(en, "صدای ورودی", "Input")}</span>
           <div className="h-1 flex-1 overflow-hidden rounded-full" style={{ background: "var(--tn-line)" }}>
@@ -440,10 +407,6 @@ export function TunerView({ en }: { en: boolean }) {
                   : `hsl(${Math.round(45 - Math.min(1, Math.abs(cents) / 50) * 45)} 85% 52%)`,
               }} />
           </div>
-          <button type="button" aria-pressed={autoNext} onClick={() => { buzz(8); setAutoNext(!autoNext); }}
-            className="tn-flat text-xs">
-            {tx(en, "سیم بعدی خودکار", "Auto next")}
-          </button>
         </div>
 
         {/* reference tone + A4 */}

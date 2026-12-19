@@ -489,11 +489,8 @@ html.light .gk-tuner{--tn-fg:oklch(0.22 0.012 55);--tn-dim:oklch(0.45 0.014 60);
 .gk-tuner .tn-key-active{background:var(--tn-key-active)}
 .gk-tuner .tn-key-tuned{background:oklch(0.72 0.19 150/.22);color:var(--tn-green)}
 .gk-tuner .tn-key-tuned .tn-faint{color:var(--tn-green);opacity:.75}
-@keyframes tn-success-glow{0%{opacity:0}18%{opacity:1}70%{opacity:1}100%{opacity:0}}
-@keyframes tn-success-pop{0%{opacity:0;transform:scale(.82) translateY(8px)}22%{opacity:1;transform:scale(1.04) translateY(0)}34%{transform:scale(1)}78%{opacity:1}100%{opacity:0;transform:scale(.98) translateY(-6px)}}
-.gk-tuner .tn-success-glow{animation:tn-success-glow 1.6s ease forwards;background:radial-gradient(ellipse 70% 55% at 50% 38%,oklch(0.72 0.19 150/.34),transparent 70%)}
-.gk-tuner .tn-success-pop{animation:tn-success-pop 1.6s cubic-bezier(.34,1.4,.5,1) forwards}
-@media (prefers-reduced-motion:reduce){.gk-tuner .tn-success-glow,.gk-tuner .tn-success-pop{animation-duration:.01s}}
+.gk-tuner .tn-key-selected{box-shadow:inset 0 0 0 1.5px var(--tn-red);filter:brightness(1.35)}
+.gk-tuner .tn-key-tuned.tn-key-selected{background:oklch(0.72 0.19 150/.36)}
 .gk-tuner .tn-flat{position:relative;padding:.35rem .1rem;font-weight:700;color:var(--tn-faint);transition:color .25s}
 .gk-tuner .tn-flat:hover{color:var(--tn-fg)}
 .gk-tuner .tn-flat[aria-pressed="true"]{color:var(--tn-fg)}
