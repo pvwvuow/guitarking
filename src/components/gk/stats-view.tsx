@@ -13,7 +13,7 @@ export function StatsView() {
   const en = useEnNames();
   const on = !!analyticsProvider;
   return (
-    <section className="gk-view mx-auto max-w-3xl px-4 py-8">
+    <section className="gk-view mx-auto w-full max-w-3xl px-4 py-8">
       <h1 className="flex items-center gap-2 text-2xl font-black">
         <BarChart3 className="h-7 w-7 text-primary" />
         {tx(en, "آمار بازدید", "Visit statistics")}

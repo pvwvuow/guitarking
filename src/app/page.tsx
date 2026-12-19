@@ -662,7 +662,7 @@ export default function Home() {
               onOpenGenre={openGenre}
               onPlayDemo={loadDemo}
             />
-            <section className="mx-auto max-w-6xl px-4 pb-14">
+            <section className="mx-auto w-full max-w-6xl px-4 pb-14">
               <div className="flex items-center justify-between"><h3 className="flex items-center gap-2 text-xl font-black"><ListMusic className="h-6 w-6 text-primary"/>{tx(enNames,"بعدی در صف","Up next")}</h3>
               <button onClick={()=>toggleLike(song.slug)} className={cn("flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold ring-1 ring-foreground/15",likes.includes(song.slug)?"text-primary":"text-muted-foreground")}><Heart className={cn("h-5 w-5",likes.includes(song.slug)&&"fill-primary")}/>{likes.includes(song.slug)?tx(enNames,"پسندیدی","Liked"):tx(enNames,"بپسند","Like")}</button></div>
               <div className="mt-4 space-y-1">{[...SONGS.filter(x=>x.slug!==song.slug&&x.artist===song.artist),...SONGS.filter(x=>x.slug!==song.slug&&x.artist!==song.artist)].slice(0,5).map(x=><SongRow key={x.slug} song={x} liked={likes.includes(x.slug)} onLike={()=>toggleLike(x.slug)} onOpen={()=>openSong(x.slug)} onOpenArtist={openArtist}/>)}</div><a href="#/chords" className="mt-3 inline-block text-sm font-bold text-primary hover:underline">{tx(enNames,"دیدن همه‌ی آکوردها ←","See all chords →")}</a>
@@ -672,10 +672,10 @@ export default function Home() {
 
 
         {phase === "idle" && view === "/search" && (
-          <section className="gk-view mx-auto max-w-6xl px-4 py-8">
+          <section className="gk-view mx-auto w-full max-w-6xl px-4 py-8">
             <h2 className="font-fantasy text-4xl">{tx(enNames,"جستجو","Search")}</h2>
             <label className="mt-5 flex items-center gap-3 rounded-full bg-foreground/[0.08] px-5 py-3.5 ring-1 ring-foreground/10 focus-within:ring-2 focus-within:ring-primary">
-              <Search className="h-6 w-6 shrink-0"/><input autoFocus value={query} onChange={e=>{setQuery(e.target.value);setSearchShown(12);}} placeholder={tx(enNames,"آهنگ، خواننده یا کلید… مثلا Em","Song, artist or key… e.g. Em")} className="gk-search-input w-full bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
+              <Search className="h-6 w-6 shrink-0"/><input autoFocus value={query} onChange={e=>{setQuery(e.target.value);setSearchShown(12);}} placeholder={tx(enNames,"آهنگ، خواننده یا کلید… مثلا Em","Song, artist or key… e.g. Em")} className="gk-search-input w-full min-w-0 bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
             </label>
             <div className="mt-4 flex flex-wrap gap-2">{GENRES.map(g=><button key={g} onClick={()=>setGenre(g as typeof genre)} className={cn("gk-chip",genre===g&&"gk-chip-on")}>{enNames?genreEn(g):g}</button>)}</div>
             {(()=>{const q=query.trim();const list=SONGS.filter(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,q));const singers=q?artistResults(q,genre):[];return (list.length||singers.length)?<>
@@ -726,7 +726,7 @@ export default function Home() {
           const cat = CHORD_CATS.find((c) => c.id === chordsCat) ?? CHORD_CATS[0];
           const catSongs = SONGS.filter(cat.test);
           return (
-          <section className="gk-view mx-auto max-w-6xl px-4 py-8" aria-labelledby="chords-h">
+          <section className="gk-view mx-auto w-full max-w-6xl px-4 py-8" aria-labelledby="chords-h">
             {/* header: overline + Nastaliq title + red hairline, like home */}
             <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">Chord Archive</p>
             <h1 id="chords-h" className="font-fantasy mt-1 text-5xl leading-[1.9]">{tx(enNames,"آکوردها","Chords")}</h1>
@@ -804,7 +804,7 @@ export default function Home() {
         })()}
 
         {phase === "idle" && view === "/notfound" && (
-          <section className="gk-view mx-auto max-w-2xl px-4 py-20 text-center">
+          <section className="gk-view mx-auto w-full max-w-2xl px-4 py-20 text-center">
             <h1 className="font-fantasy text-5xl">{tx(enNames,"پیدا نشد","Not found")}</h1>
             <p className="mt-3 leading-8 text-muted-foreground">{tx(enNames,"این لینک به جایی نمی‌رسه؛ شاید آهنگ یا خواننده جابه‌جا شده. از آکوردها پیداش کن.","This link leads nowhere — the song or artist may have moved. Find it in the chords.")}</p>
             <div className="mt-6 flex flex-wrap justify-center gap-2">
@@ -870,7 +870,7 @@ export default function Home() {
             {recent.length>0&&<Shelf title={tx(enNames,"اخیرا دیدی","Recently viewed")} songs={recent.map(getSong).filter(Boolean) as SongEntry[]} likes={likes} onLike={toggleLike} onOpen={openSong} onOpenArtist={openArtist} onMore={()=>openLibrary("اخیرا دیده‌شده")}/> }
             {likes.length>0&&<Shelf title={tx(enNames,"پسندیده‌های تو","Your liked songs")} songs={SONGS.filter(x=>likes.includes(x.slug))} likes={likes} onLike={toggleLike} onOpen={openSong} onOpenArtist={openArtist} onMore={()=>openLibrary("پسندیده‌ها-detail")}/> }
             {/* archive */}
-            <section id="archive" className="max-w-6xl mx-auto px-4 pt-16">
+            <section id="archive" className="mx-auto w-full max-w-6xl px-4 pt-16">
               <div className="rv">
                 <div className="flex items-end justify-between gap-4 flex-wrap">
                   <div>
@@ -921,14 +921,14 @@ export default function Home() {
               </div>
             </section>
 
-            <section className="mx-auto max-w-6xl px-4 pt-16"><h2 className="font-fantasy text-4xl">{tx(enNames,"خواننده‌ها","Artists")}</h2>
+            <section className="mx-auto w-full max-w-6xl px-4 pt-16"><h2 className="font-fantasy text-4xl">{tx(enNames,"خواننده‌ها","Artists")}</h2>
               <div className="gk-shelf -mx-4 mt-2 flex items-start gap-5 overflow-x-auto px-4 pb-2 pt-2">{ARTISTS_BY_COUNT.map((g,i)=>(
                 <ArtistOrb key={g.name} name={g.name} count={g.songs.length} poster={songPoster(g.songs[0])} big={i<3} onOpen={()=>openArtist(g.name)}/>))}</div>
             </section>
             <Ornament />
 
             {/* about */}
-            <section id="about" className="max-w-3xl mx-auto px-4 pt-20 text-center rv">
+            <section id="about" className="mx-auto w-full max-w-3xl px-4 pt-20 text-center rv">
               <h2 className="font-fantasy text-3xl sm:text-4xl">{tx(enNames,"درباره‌ی گیتار کینگ","About Guitar King")}</h2>
               <p className="text-muted-foreground mt-4 leading-8">
                 {tx(enNames,"ما برای گیتاریست‌ها اکورد می‌نویسیم. هر آهنگی که منتشر شود، اکوردش را با گوشِ گیتارکینگ اینجا پیدا می‌کنی؛ ساده، سریع و همیشه رایگان.","We write chords for guitarists. For every song released, you will find its chords here by Guitar King's ear. Simple, fast and always free.")}
@@ -1012,7 +1012,7 @@ export default function Home() {
             <div className="flex items-center gap-3">
               <label className="flex flex-1 items-center gap-3 rounded-full bg-foreground/[0.08] px-5 py-3.5 ring-1 ring-foreground/10 focus-within:ring-2 focus-within:ring-primary">
                 <Search className="h-6 w-6 shrink-0 text-primary"/>
-                <input autoFocus value={query} onChange={e=>setQuery(e.target.value)} onKeyDown={e=>{if(e.key==="Enter"&&query.trim()){const singer=artistResults(query.trim(),genre)[0];const exact=singer&&(normQ(singer.name)===normQ(query.trim())||normQ(homeArtistEn(singer.name))===normQ(query.trim()));if(exact){setSearchOpen(false);openArtist(singer.name);return;}const first=SONGS.find(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,query.trim()));if(first){setSearchOpen(false);openSong(first.slug);}else if(singer){setSearchOpen(false);openArtist(singer.name);}}}} placeholder={tx(enNames,"آهنگ، خواننده یا کلید… مثلا Em","Song, artist or key… e.g. Em")} className="gk-search-input w-full bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
+                <input autoFocus value={query} onChange={e=>setQuery(e.target.value)} onKeyDown={e=>{if(e.key==="Enter"&&query.trim()){const singer=artistResults(query.trim(),genre)[0];const exact=singer&&(normQ(singer.name)===normQ(query.trim())||normQ(homeArtistEn(singer.name))===normQ(query.trim()));if(exact){setSearchOpen(false);openArtist(singer.name);return;}const first=SONGS.find(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,query.trim()));if(first){setSearchOpen(false);openSong(first.slug);}else if(singer){setSearchOpen(false);openArtist(singer.name);}}}} placeholder={tx(enNames,"آهنگ، خواننده یا کلید… مثلا Em","Song, artist or key… e.g. Em")} className="gk-search-input w-full min-w-0 bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
               </label>
               <button type="button" onClick={()=>setSearchOpen(false)} aria-label={tx(enNames,"بستن جستجو","Close search")} className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full ring-1 ring-foreground/15"><X className="h-6 w-6"/></button>
             </div>
@@ -1096,7 +1096,7 @@ function Shelf({title,songs,likes,onLike,onOpen,more,onMore,onOpenArtist}:{title
   const btn="flex h-9 w-9 items-center justify-center rounded-full bg-foreground/[0.07] text-lg transition hover:bg-foreground/15 disabled:opacity-30 disabled:pointer-events-none";
   const backBtn=<button key="b" type="button" disabled={ends.back} aria-label={tx(enMode,"قبلی","Previous")} onClick={()=>go(false)} className={btn}>{enMode?"‹":"›"}</button>;
   const fwdBtn=<button key="f" type="button" disabled={ends.fwd} aria-label={tx(enMode,"بعدی","Next")} onClick={()=>go(true)} className={btn}>{enMode?"›":"‹"}</button>;
-  return <section className="mx-auto max-w-6xl px-4 pt-9"><div className="flex items-end justify-between"><h2 className="text-2xl font-black">{onMore?<button type="button" onClick={onMore} className="transition hover:text-primary hover:underline">{title}</button>:more?<a href={more} className="transition hover:text-primary hover:underline">{title}</a>:title}</h2><span className="flex items-center gap-2">{(more||onMore)&&(more?<a href={more} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</a>:<button type="button" onClick={onMore} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</button>)}{backBtn}{fwdBtn}</span></div>
+  return <section className="mx-auto w-full max-w-6xl px-4 pt-9"><div className="flex items-end justify-between"><h2 className="text-2xl font-black">{onMore?<button type="button" onClick={onMore} className="transition hover:text-primary hover:underline">{title}</button>:more?<a href={more} className="transition hover:text-primary hover:underline">{title}</a>:title}</h2><span className="flex items-center gap-2">{(more||onMore)&&(more?<a href={more} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</a>:<button type="button" onClick={onMore} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</button>)}{backBtn}{fwdBtn}</span></div>
   <div ref={ref} className="gk-shelf -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-2">{songs.map(song=>(
     <div key={song.slug} className="w-40 shrink-0 sm:w-44"><SongCard song={song} delay={0} liked={likes.includes(song.slug)} onLike={()=>onLike(song.slug)} onOpen={()=>onOpen(song.slug)} onOpenArtist={onOpenArtist}/></div>))}</div></section>;
 }

@@ -67,7 +67,7 @@ export function WriterView() {
     return SONGS.find((x) => x.artist === newSinger.trim() && x.title === newTitle.trim()) ?? null;
   }, [newSinger, newTitle]);
 
-  if (!st) return <section className="gk-view mx-auto max-w-3xl px-4 py-8" />;
+  if (!st) return <section className="gk-view mx-auto w-full max-w-3xl px-4 py-8" />;
   const say = (fa: string, enT: string) => setMsg(tx(en, fa, enT));
 
   const register = async () => {
@@ -173,7 +173,7 @@ export function WriterView() {
   const stepNames = [tx(en, "خواننده", "Singer"), tx(en, "آهنگ و پوستر", "Song & poster"), tx(en, "متن آهنگ", "Lyrics"), tx(en, "آکوردها", "Chords")];
 
   return (
-    <section className="gk-view mx-auto max-w-5xl px-4 py-8" aria-labelledby="writer-h">
+    <section className="gk-view mx-auto w-full max-w-5xl px-4 py-8" aria-labelledby="writer-h">
       <h1 id="writer-h" className="font-fantasy text-5xl">{tx(en, "پنل نویسندگی", "Writer panel")}</h1>
       {(canWrite || bootstrap) && <p className="mt-3 flex items-start gap-2 text-sm font-bold text-primary"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
         {tx(en, "حالت محلی: سرور ابری هنوز وصل نیست؛ حساب و امتیاز فقط در همین مرورگر ذخیره می‌شود و بین کاربران مشترک نیست.",

@@ -27,7 +27,7 @@ export function SourcesView() {
      "Vazirmatn and Gulzar fonts (OFL), the pitchy tuner engine (MIT), and GoatCounter analytics (no cookies or personal tracking)."],
   ];
   return (
-    <section className="gk-view mx-auto max-w-3xl px-4 py-8">
+    <section className="gk-view mx-auto w-full max-w-3xl px-4 py-8">
       <h1 className="flex items-center gap-2 text-2xl font-black">
         <BookOpenCheck className="h-7 w-7 text-primary" />
         {tx(en, "منابع و حقوق", "Sources & rights")}

@@ -115,7 +115,7 @@ export function LibraryView(p: LibraryViewProps) {
   const songsShown = p.songs.filter((s) => matchSong(s, q));
 
   return (
-    <section dir={enMode ? "ltr" : "rtl"} className="gk-view mx-auto max-w-6xl px-4 py-6 sm:py-8" aria-labelledby="library-h">
+    <section dir={enMode ? "ltr" : "rtl"} className="gk-view mx-auto w-full max-w-6xl px-4 py-6 sm:py-8" aria-labelledby="library-h">
       {/* header */}
       <div className="flex flex-wrap items-center gap-4 sm:items-end sm:gap-5">
         <span className="flex h-20 w-20 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-primary to-[oklch(0.35_0.15_320)] shadow-2xl shadow-primary/30 sm:h-28 sm:w-28">
@@ -166,7 +166,7 @@ export function LibraryView(p: LibraryViewProps) {
             onChange={(e) => setQuery(e.target.value)}
             placeholder={tx(enMode, "جستجو در کتابخانه…", "Search your library…")}
             aria-label={tx(enMode, "جستجو در کتابخانه", "Search your library")}
-            className="gk-search-input w-full bg-transparent text-sm outline-none placeholder:text-muted-foreground"
+            className="gk-search-input w-full min-w-0 bg-transparent text-sm outline-none placeholder:text-muted-foreground"
           />
           {query && (
             <button type="button" aria-label={tx(enMode, "پاک کردن جستجو", "Clear search")} onClick={() => setQuery("")}>
@@ -343,7 +343,7 @@ function FolderDetail(
   };
 
   return (
-    <section dir={enMode ? "ltr" : "rtl"} className="gk-view mx-auto max-w-6xl px-4 py-6 sm:py-8" aria-labelledby="folder-h">
+    <section dir={enMode ? "ltr" : "rtl"} className="gk-view mx-auto w-full max-w-6xl px-4 py-6 sm:py-8" aria-labelledby="folder-h">
       <button type="button" onClick={back} className="inline-flex items-center gap-2 text-sm text-muted-foreground transition hover:text-primary">
         <ArrowRight className="h-4 w-4" aria-hidden /> {tx(enMode, "بازگشت به کتابخانه", "Back to library")}
       </button>
@@ -474,7 +474,7 @@ function FolderDetail(
               onChange={(e) => setAddQuery(e.target.value)}
               placeholder={tx(enMode, "آهنگ یا خواننده…", "Song or singer…")}
               aria-label={tx(enMode, "جستجوی آکورد برای افزودن", "Search chords to add")}
-              className="gk-search-input w-full bg-transparent text-sm outline-none placeholder:text-muted-foreground"
+              className="gk-search-input w-full min-w-0 bg-transparent text-sm outline-none placeholder:text-muted-foreground"
             />
           </label>
           <div className="mt-3 max-h-96 overflow-y-auto gk-scroll">
