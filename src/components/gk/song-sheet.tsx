@@ -777,7 +777,14 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
               }
               const rowLive = playing && item.lines.some((l) => l.li === liveLi);
               const rowChars = item.lines.reduce((n, l) => n + l.line.reduce((m, sg) => m + sg.text.length + 1, 0), 0);
-              const rowFont = `min(18px, ${(94 / Math.max(rowChars * 0.52, 1)).toFixed(2)}vw)`;
+              /* Readable, near-uniform size on every row (Mohammad
+                 2026-12-19): the old formula shrank a long بیت to
+                 ~9px on a phone while short rows stayed 18px, and
+                 nowrap words overlapped. Now the size only eases
+                 between 15px and 18px; a row that still does not
+                 fit wraps to a second visual line (flex-wrap below)
+                 instead of shrinking or overlapping. */
+              const rowFont = `clamp(15px, ${(94 / Math.max(rowChars * 0.52, 1)).toFixed(2)}vw, 18px)`;
               const pass = item.times ? passOf(item.vi) : 0;
               return (
                 <Fragment key={item.key}>
@@ -795,7 +802,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                   id={`sheet-row-${ri}`}
                   style={{ fontSize: rowFont }}
                   className={cn(
-                    "relative flex flex-nowrap justify-center gap-x-1 px-1 py-0 scroll-mt-32 transition-all duration-500 sm:gap-x-2",
+                    "relative flex flex-wrap justify-center gap-x-1 gap-y-1 px-1 py-0 scroll-mt-32 transition-all duration-500 sm:gap-x-2",
                     ri > 0 && !item.label && "mt-1.5",
                     rowLive && "scale-[1.015]"
                   )}
@@ -808,7 +815,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                         {k > 0 && (
                           <i
                             aria-hidden
-                            className="self-center w-1.5 h-1.5 border border-primary/40 rotate-45 inline-block"
+                            className="self-center shrink-0 w-1.5 h-1.5 border border-primary/40 rotate-45 inline-block"
                           />
                         )}
                         {line.map((seg, si) => {
@@ -834,14 +841,20 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                               }
                               disabled={!seekable}
                               className={cn(
-                                "inline-flex min-w-0 flex-col items-start px-0.5 py-0 text-start",
+                                /* shrink-0: a segment is as wide as its
+                                   widest of chord/lyric, never squeezed
+                                   under its own nowrap text (overlap) */
+                                "inline-flex shrink-0 flex-col items-start px-0.5 py-0 text-start",
                                 seekable && "cursor-pointer",
                                 isNow && "[text-shadow:0_0_22px_oklch(0.545_0.212_26/.45)]"
                               )}
                             >
                               <b
                                 className={cn(
-                                  "relative inline-block origin-right chord-latin text-[1.06em] font-black leading-6 tracking-wide transition-[color,transform] duration-150",
+                                  /* chords bigger than the lyric: there is
+                                     room above the words, and the segment
+                                     widens to the chord when needed */
+                                  "relative inline-block origin-right chord-latin text-[1.22em] font-black leading-6 tracking-wide transition-[color,transform] duration-150",
                                   isChordNow
                                     ? "text-primary scale-110"
                                     : isChordNext
@@ -892,7 +905,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                   {item.times && (
                     <span
                       className={cn(
-                        "self-end inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] transition-colors",
+                        "self-end shrink-0 inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] transition-colors",
                         pass > 0 && playing
                           ? "border-primary/50 text-primary"
                           : "text-muted-foreground"
