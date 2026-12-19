@@ -8,9 +8,14 @@
  "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Fm",
+  "Ab",
+  "Db",
   "C",
   "A#m",
-  "Db"
+  "Gm7b5",
+  "A#m/Ab",
+  "Eb",
+  "Cm"
  ],
  "url": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
  "canonical": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
@@ -39,5 +44,5 @@
   "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زمستان از علیرضا قربانی: https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
   "site": "https://pvwvuow.github.io/guitarking/"
  },
- "text": "[اینترو]\nFm  C  A#m  Fm\n— — — —\n\n[بند اول]\nFm  A#m\nمن آن ابر خشکم که باران ندارد\nDb  C\nکه در بارش باورش جان ندارد\nFm  A#m\nمن آن ابر خشکم که در واژه‌هایم\nDb  C  Fm\nسلامی برای زمستان ندارد که باور به فصل زمستان ندارد\n\n[همخوان]\nFm\nزمستان زمستان\nDb  C\nزمین را به سرمای نامت نلرزان نلرزان\nFm\nزمستان زمستان\nA#m  C  Fm\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[بند دوم]\nFm  A#m\nببین پوششی بر تن شاخه‌ها نیست\nDb  C\nببین بر لب هیچ برگی صدا نیست\nFm  A#m\nببین یخ در این راه لغزان چه کرده\nDb  C\nببین برف با جان انسان چه کرده\n\n[همخوان]\nFm\nزمستان زمستان ↻\n\n[اوترو]\nA#m  Fm  C  Fm\n— — — —"
+ "text": "[اینترو]\nFm  Ab  Db  C\n— — — —\n\n[بند اول]\nC  Fm\nمن آن ابر خشکم که باران که باران ندارد\nFm  C\nکه در بارش باورش جان\nC  Fm\nکه در بارش باورش جان ندارد\nFm  Db\nمن آن ابر خشکم که در واژه‌هایم\nDb  A#m\nسلامی برای زمستان ندارد\nA#m\nکه باور به فصل زمستان ندارد\n\n[همخوان]\nC  Fm  C  A#m\nزمستان زمستان زمین را به سرمای نامت نلرزان\nFm  Ab\nنلرزان زمستان زمستان\nC  A#m  Gm7b5  C\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[میان‌نواز]\nFm  Ab  Db  C  A#m  A#m/Ab  Gm7b5  C  Fm  Eb  Db  C  A#m  A#m/Ab  Gm7b5  C  Fm\n— — — — — — — — — — — — — — — — —\n\n[بند دوم]\nFm  Cm\nببین پوششی بر تن شاخه‌ها نیست\nA#m  Eb\nببین بر لب هیچ برگی صدا نیست\nDb  Cm  Eb\nببین یخ در این راه لغزان چه کرده\nEb  Fm  Db  C\nببین برف با جان انسان چه کرده\n\n[همخوان دوم]\nC  Fm  C  A#m\nزمستان زمستان زمین را به سرمای نامت نلرزان\nFm  Eb\nنلرزان زمستان زمستان\nC  A#m  Gm7b5  C\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[اوترو]\nFm  Ab  Db  C  A#m  A#m/Ab  Gm7b5  C  Fm  Ab  Db  C  A#m  A#m/Ab  Gm7b5  C  Fm\n— — — — — — — — — — — — — — — — —"
 }

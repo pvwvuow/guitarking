@@ -8,9 +8,14 @@
  "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Am",
+  "C",
+  "F",
   "E",
   "Dm",
-  "F"
+  "Bm7b5",
+  "Dm/C",
+  "G",
+  "Em"
  ],
  "url": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
  "canonical": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
@@ -39,5 +44,5 @@
   "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زمستان از علیرضا قربانی: https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
   "site": "https://pvwvuow.github.io/guitarking/"
  },
- "text": "[اینترو]\nAm  E  Dm  Am\n— — — —\n\n[بند اول]\nAm  Dm\nمن آن ابر خشکم که باران ندارد\nF  E\nکه در بارش باورش جان ندارد\nAm  Dm\nمن آن ابر خشکم که در واژه‌هایم\nF  E  Am\nسلامی برای زمستان ندارد که باور به فصل زمستان ندارد\n\n[همخوان]\nAm\nزمستان زمستان\nF  E\nزمین را به سرمای نامت نلرزان نلرزان\nAm\nزمستان زمستان\nDm  E  Am\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[بند دوم]\nAm  Dm\nببین پوششی بر تن شاخه‌ها نیست\nF  E\nببین بر لب هیچ برگی صدا نیست\nAm  Dm\nببین یخ در این راه لغزان چه کرده\nF  E\nببین برف با جان انسان چه کرده\n\n[همخوان]\nAm\nزمستان زمستان ↻\n\n[اوترو]\nDm  Am  E  Am\n— — — —"
+ "text": "[اینترو]\nAm  C  F  E\n— — — —\n\n[بند اول]\nE  Am\nمن آن ابر خشکم که باران که باران ندارد\nAm  E\nکه در بارش باورش جان\nE  Am\nکه در بارش باورش جان ندارد\nAm  F\nمن آن ابر خشکم که در واژه‌هایم\nF  Dm\nسلامی برای زمستان ندارد\nDm\nکه باور به فصل زمستان ندارد\n\n[همخوان]\nE  Am  E  Dm\nزمستان زمستان زمین را به سرمای نامت نلرزان\nAm  C\nنلرزان زمستان زمستان\nE  Dm  Bm7b5  E\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[میان‌نواز]\nAm  C  F  E  Dm  Dm/C  Bm7b5  E  Am  G  F  E  Dm  Dm/C  Bm7b5  E  Am\n— — — — — — — — — — — — — — — — —\n\n[بند دوم]\nAm  Em\nببین پوششی بر تن شاخه‌ها نیست\nDm  G\nببین بر لب هیچ برگی صدا نیست\nF  Em  G\nببین یخ در این راه لغزان چه کرده\nG  Am  F  E\nببین برف با جان انسان چه کرده\n\n[همخوان دوم]\nE  Am  E  Dm\nزمستان زمستان زمین را به سرمای نامت نلرزان\nAm  G\nنلرزان زمستان زمستان\nE  Dm  Bm7b5  E\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[اوترو]\nAm  C  F  E  Dm  Dm/C  Bm7b5  E  Am  C  F  E  Dm  Dm/C  Bm7b5  E  Am\n— — — — — — — — — — — — — — — — —"
 }

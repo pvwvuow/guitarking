@@ -8,9 +8,14 @@
  "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Gm",
+  "Bb",
+  "Eb",
   "D",
   "Cm",
-  "Eb"
+  "Am7b5",
+  "Cm/Bb",
+  "F",
+  "Dm"
  ],
  "url": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
  "canonical": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
@@ -39,5 +44,5 @@
   "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زمستان از علیرضا قربانی: https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
   "site": "https://pvwvuow.github.io/guitarking/"
  },
- "text": "[اینترو]\nGm  D  Cm  Gm\n— — — —\n\n[بند اول]\nGm  Cm\nمن آن ابر خشکم که باران ندارد\nEb  D\nکه در بارش باورش جان ندارد\nGm  Cm\nمن آن ابر خشکم که در واژه‌هایم\nEb  D  Gm\nسلامی برای زمستان ندارد که باور به فصل زمستان ندارد\n\n[همخوان]\nGm\nزمستان زمستان\nEb  D\nزمین را به سرمای نامت نلرزان نلرزان\nGm\nزمستان زمستان\nCm  D  Gm\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[بند دوم]\nGm  Cm\nببین پوششی بر تن شاخه‌ها نیست\nEb  D\nببین بر لب هیچ برگی صدا نیست\nGm  Cm\nببین یخ در این راه لغزان چه کرده\nEb  D\nببین برف با جان انسان چه کرده\n\n[همخوان]\nGm\nزمستان زمستان ↻\n\n[اوترو]\nCm  Gm  D  Gm\n— — — —"
+ "text": "[اینترو]\nGm  Bb  Eb  D\n— — — —\n\n[بند اول]\nD  Gm\nمن آن ابر خشکم که باران که باران ندارد\nGm  D\nکه در بارش باورش جان\nD  Gm\nکه در بارش باورش جان ندارد\nGm  Eb\nمن آن ابر خشکم که در واژه‌هایم\nEb  Cm\nسلامی برای زمستان ندارد\nCm\nکه باور به فصل زمستان ندارد\n\n[همخوان]\nD  Gm  D  Cm\nزمستان زمستان زمین را به سرمای نامت نلرزان\nGm  Bb\nنلرزان زمستان زمستان\nD  Cm  Am7b5  D\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[میان‌نواز]\nGm  Bb  Eb  D  Cm  Cm/Bb  Am7b5  D  Gm  F  Eb  D  Cm  Cm/Bb  Am7b5  D  Gm\n— — — — — — — — — — — — — — — — —\n\n[بند دوم]\nGm  Dm\nببین پوششی بر تن شاخه‌ها نیست\nCm  F\nببین بر لب هیچ برگی صدا نیست\nEb  Dm  F\nببین یخ در این راه لغزان چه کرده\nF  Gm  Eb  D\nببین برف با جان انسان چه کرده\n\n[همخوان دوم]\nD  Gm  D  Cm\nزمستان زمستان زمین را به سرمای نامت نلرزان\nGm  F\nنلرزان زمستان زمستان\nD  Cm  Am7b5  D\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[اوترو]\nGm  Bb  Eb  D  Cm  Cm/Bb  Am7b5  D  Gm  Bb  Eb  D  Cm  Cm/Bb  Am7b5  D  Gm\n— — — — — — — — — — — — — — — — —"
 }
