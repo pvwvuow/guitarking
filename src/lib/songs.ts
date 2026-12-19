@@ -35,6 +35,7 @@ export interface BotSection {
 /* artist avatar/background: src/lib/artists.ts (one profile per singer) */
 /** English display names for the song-page header (Mohammad 2026-12-17) */
 export const EN_NAMES: Record<string, { title: string; artist: string }> = {
+  "zemestan-alireza-ghorbani": { title: "Zemestan", artist: "Alireza Ghorbani" },
   "farari": { title: "Farari", artist: "Sogand" },
   "atre-moohat": { title: "Atre Moohat", artist: "Babak Jahanbakhsh" },
   "ghame-paeez": { title: "Ghame Paeez", artist: "Siavash Ghomayshi" },
@@ -170,6 +171,286 @@ export interface SongEntry {
 }
 
 export const SONGS: SongEntry[] = [
+{
+ "slug": "zemestan-alireza-ghorbani",
+ "title": "زمستان",
+ "artist": "علیرضا قربانی",
+ "genre": "سنتی، تلفیقی",
+ "dateFa": "۲۷ آذر ۱۴۰۵",
+ "isNew": true,
+ "key": "Cm",
+ "tempo": 65,
+ "difficulty": "متوسط",
+ "poster": "posters/zemestan-alireza-ghorbani.svg",
+ "source": "bot",
+ "audio": "https://dl.musicdel.ir/Music/1405/09/alireza-ghorbani-zemestan-musicdel.ir-128.mp3",
+ "sourceRef": {
+  "name": "آپ‌تون (uptune.ir)",
+  "url": "https://uptune.ir/music/21824/"
+ },
+ "officialLyrics": true,
+ "description": "«زمستان» علیرضا قربانی (شعر: محمدعلی بهمنی، آهنگساز و تنظیم: علیرضا افکاری، منتشرشده ۲۷ آذر ۱۴۰۵)؛ گیتارکینگ کل آهنگ را با موتور تشخیص آکورد خودش شنیده و کیارا متن و آکوردها را عبارت‌به‌عبارت بازبینی کرده است: گام دو مینور، بندها Cm – Fm – Ab – G و همخوان Cm – Ab – G – Fm. متن از آپ‌تون و فایل صوتی از موزیکدل آمده (با ذکر منبع)؛ آکوردها از برگه‌ی آماده‌ای کپی نشده‌اند.",
+ "sections": [
+  {
+   "label": "اینترو",
+   "lines": [
+    [
+     {
+      "chord": "Cm",
+      "text": "—",
+      "t": 0,
+      "ct": 0
+     },
+     {
+      "chord": "G",
+      "text": "—",
+      "t": 4.2,
+      "ct": 4.2
+     },
+     {
+      "chord": "Fm",
+      "text": "—",
+      "t": 7.9,
+      "ct": 7.9
+     },
+     {
+      "chord": "Cm",
+      "text": "—",
+      "t": 11.6,
+      "ct": 11.6
+     }
+    ]
+   ]
+  },
+  {
+   "label": "بند اول",
+   "lines": [
+    [
+     {
+      "chord": "Cm",
+      "text": "من آن ابر خشکم که",
+      "t": 18.6,
+      "ct": 18.6
+     },
+     {
+      "chord": "Fm",
+      "text": "باران ندارد",
+      "t": 24.2,
+      "ct": 24.2
+     }
+    ],
+    [
+     {
+      "chord": "Ab",
+      "text": "که در بارش باورش",
+      "t": 29.8,
+      "ct": 29.8
+     },
+     {
+      "chord": "G",
+      "text": "جان ندارد",
+      "t": 35.4,
+      "ct": 35.4
+     }
+    ],
+    [
+     {
+      "chord": "Cm",
+      "text": "من آن ابر خشکم که در",
+      "t": 41.0,
+      "ct": 41.0
+     },
+     {
+      "chord": "Fm",
+      "text": "واژه‌هایم",
+      "t": 46.6,
+      "ct": 46.6
+     }
+    ],
+    [
+     {
+      "chord": "Ab",
+      "text": "سلامی برای",
+      "t": 52.2,
+      "ct": 52.2
+     },
+     {
+      "chord": "G",
+      "text": "زمستان ندارد",
+      "t": 55.9,
+      "ct": 55.9
+     },
+     {
+      "chord": "Cm",
+      "text": "که باور به فصل زمستان ندارد",
+      "t": 61.5,
+      "ct": 61.5
+     }
+    ]
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    [
+     {
+      "chord": "Cm",
+      "text": "زمستان زمستان",
+      "t": 70.7,
+      "ct": 70.7
+     }
+    ],
+    [
+     {
+      "chord": "Ab",
+      "text": "زمین را به سرمای نامت",
+      "t": 76.3,
+      "ct": 76.3
+     },
+     {
+      "chord": "G",
+      "text": "نلرزان نلرزان",
+      "t": 83.7,
+      "ct": 83.7
+     }
+    ],
+    [
+     {
+      "chord": "Cm",
+      "text": "زمستان زمستان",
+      "t": 89.3,
+      "ct": 89.3
+     }
+    ],
+    [
+     {
+      "chord": "Fm",
+      "text": "چه می‌خواهی از جان این",
+      "t": 94.9,
+      "ct": 94.9
+     },
+     {
+      "chord": "G",
+      "text": "ابر بی‌جان",
+      "t": 101.4,
+      "ct": 101.4
+     },
+     {
+      "chord": "Cm",
+      "text": "زمستان",
+      "t": 105.1,
+      "ct": 105.1
+     }
+    ]
+   ]
+  },
+  {
+   "label": "بند دوم",
+   "lines": [
+    [
+     {
+      "chord": "Cm",
+      "text": "ببین پوششی بر تن",
+      "t": 118.0,
+      "ct": 118.0
+     },
+     {
+      "chord": "Fm",
+      "text": "شاخه‌ها نیست",
+      "t": 123.6,
+      "ct": 123.6
+     }
+    ],
+    [
+     {
+      "chord": "Ab",
+      "text": "ببین بر لب هیچ برگی",
+      "t": 129.2,
+      "ct": 129.2
+     },
+     {
+      "chord": "G",
+      "text": "صدا نیست",
+      "t": 134.8,
+      "ct": 134.8
+     }
+    ],
+    [
+     {
+      "chord": "Cm",
+      "text": "ببین یخ در این راه",
+      "t": 140.4,
+      "ct": 140.4
+     },
+     {
+      "chord": "Fm",
+      "text": "لغزان چه کرده",
+      "t": 146.0,
+      "ct": 146.0
+     }
+    ],
+    [
+     {
+      "chord": "Ab",
+      "text": "ببین برف با جان",
+      "t": 151.6,
+      "ct": 151.6
+     },
+     {
+      "chord": "G",
+      "text": "انسان چه کرده",
+      "t": 155.3,
+      "ct": 155.3
+     }
+    ]
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    [
+     {
+      "chord": "Cm",
+      "text": "زمستان زمستان ↻",
+      "t": 163.0,
+      "ct": 163.0
+     }
+    ]
+   ]
+  },
+  {
+   "label": "اوترو",
+   "lines": [
+    [
+     {
+      "chord": "Fm",
+      "text": "—",
+      "t": 231.3,
+      "ct": 231.3
+     },
+     {
+      "chord": "Cm",
+      "text": "—",
+      "t": 240.5,
+      "ct": 240.5
+     },
+     {
+      "chord": "G",
+      "text": "—",
+      "t": 249.8,
+      "ct": 249.8
+     },
+     {
+      "chord": "Cm",
+      "text": "—",
+      "t": 259.0,
+      "ct": 259.0
+     }
+    ]
+   ]
+  }
+ ]
+},
 {
   slug: 'farari',
  "title": "فراری",
