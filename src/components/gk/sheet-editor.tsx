@@ -1,58 +1,109 @@
 "use client";
-/* ویرایشگر برگه آکورد — برای نویسنده‌ها: جابه‌جایی لنگر آکورد
-   جلو/عقب کلمه‌به‌کلمه، ویرایش/حذف آکورد و متن، تک‌ضرب، حذف/افزودن
-   بخش و خط. نتیجه به‌صورت پیشنهاد ویرایش برای مدیر فرستاده می‌شود؛
-   کاتالوگ مستقیم عوض نمی‌شود. */
-import { useMemo, useState } from "react";
-import {
-  ArrowDown, ArrowUp, Check, ChevronLeft, ChevronRight,
-  Copy, Plus, Redo2, RotateCcw, Send, Trash2, Undo2, X,
-} from "lucide-react";
+/* ویرایشگر برگه آکورد — مینیمال، مثل کنترل‌های صفحه آهنگ:
+   آکورد را با انگشت/ماوس بکش و روی کلمه مقصد رها کن (کلمه مقصد
+   زنده هایلایت می‌شود)، روی آکورد یا کلمه بزن تا در تولبار
+   شیشه‌ای پایین ویرایش شود. دکمه اضافه و مستطیل نداریم.
+   میانبرها: جهت‌نما لنگر را کلمه‌به‌کلمه می‌برد، Ctrl+Z/Y
+   برگردان/دوباره، Delete حذف برچسب آکورد، Ctrl+S فرستادن،
+   Esc بستن. نتیجه پیشنهاد ویرایش برای مدیر است. */
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import { Redo2, Send, Undo2, X } from "lucide-react";
 import type { SheetSection, SheetSeg, SongEntry } from "@/lib/songs";
 import { tx } from "@/lib/ui-text";
 import { loadWriterState, newId, saveWriterState } from "@/lib/writer-db";
 
-type Sel = { s: number; l: number; g: number };
-const pill = "inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-bold ring-1 ring-foreground/15 backdrop-blur transition hover:ring-primary/60 disabled:opacity-40";
-const words = (t: string) => t.trim().split(/\s+/).filter(Boolean);
+type Pos = { s: number; l: number; wi: number };
+type ChordEv = { chord: string; one?: boolean };
+type LineModel = { words: string[]; chords: Map<number, ChordEv>; times: Map<number, number>; carryChord?: string };
 
-export function SheetEditor({ song, en, onClose }: { song: SongEntry; en: boolean; onClose: () => void }) {
+const splitWords = (t: string) => t.trim().split(/\s+/).filter(Boolean);
+
+function parseLine(line: SheetSeg[]): LineModel {
+  const words: string[] = []; const chords = new Map<number, ChordEv>();
+  const times = new Map<number, number>(); let carryChord: string | undefined;
+  for (const seg of line) {
+    const ws = splitWords(seg.text);
+    if (seg.t != null && ws.length) times.set(words.length, seg.t);
+    if (seg.carry) { if (!words.length) carryChord = seg.chord; }
+    else if (ws.length) chords.set(words.length, { chord: seg.chord, one: seg.one });
+    words.push(...ws);
+  }
+  return { words, chords, times, carryChord };
+}
+
+function buildLine(m: LineModel, fallback: string): SheetSeg[] {
+  if (!m.words.length) return [];
+  const firstChord = [...m.chords.entries()].sort((a, b) => a[0] - b[0])[0]?.[1].chord;
+  const segs: SheetSeg[] = []; let cur: SheetSeg | null = null;
+  m.words.forEach((w, i) => {
+    const ev = m.chords.get(i);
+    if (ev || !cur) {
+      cur = ev
+        ? { chord: ev.chord, text: w, ...(ev.one ? { one: true } : {}) }
+        : { chord: m.carryChord ?? firstChord ?? fallback, text: w, carry: true };
+      if (m.times.has(i)) cur.t = m.times.get(i);
+      segs.push(cur);
+    } else cur.text += " " + w;
+  });
+  return segs;
+}
+
+/* جابه‌جایی آکورد از کلمه مبدأ به کلمه مقصد؛ اگر مقصد آکورد دارد
+   جایشان عوض می‌شود. روی کپی کار می‌کند و برمی‌گرداند. */
+function moveChord(sections: SheetSection[], src: Pos, dst: Pos, fallback: string): SheetSection[] | null {
+  if (src.s === dst.s && src.l === dst.l && src.wi === dst.wi) return null;
+  const d = structuredClone(sections);
+  const srcLine = parseLine(d[src.s].lines[src.l]);
+  const moved = srcLine.chords.get(src.wi);
+  if (!moved) return null;
+  const sameLine = src.s === dst.s && src.l === dst.l;
+  const dstLine = sameLine ? srcLine : parseLine(d[dst.s].lines[dst.l]);
+  const occupant = dstLine.chords.get(dst.wi);
+  srcLine.chords.delete(src.wi);
+  if (occupant) srcLine.chords.set(src.wi, occupant);
+  dstLine.chords.set(dst.wi, moved);
+  d[src.s].lines[src.l] = buildLine(srcLine, fallback);
+  if (!sameLine) d[dst.s].lines[dst.l] = buildLine(dstLine, fallback);
+  return d;
+}
+
+const txtBtn = "px-2 py-1 text-sm font-bold text-muted-foreground transition hover:text-primary disabled:opacity-30";
+const tabBtn = (active: boolean) =>
+  `border-b-2 px-1 pb-0.5 text-sm font-black transition ${active ? "border-primary text-primary" : "border-transparent text-muted-foreground hover:text-foreground"}`;
+
+export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: SongEntry; en: boolean; onClose: () => void; onSubmitSections?: (sections: SheetSection[]) => string }) {
   const [sections, setSections] = useState<SheetSection[]>(() => structuredClone(song.sections));
   const [past, setPast] = useState<SheetSection[][]>([]);
   const [future, setFuture] = useState<SheetSection[][]>([]);
-  const [sel, setSel] = useState<Sel | null>(null);
+  const [sel, setSel] = useState<Pos | null>(null);
   const [msg, setMsg] = useState("");
-  const seg: SheetSeg | undefined = sel ? sections[sel.s]?.lines[sel.l]?.[sel.g] : undefined;
+  const [drag, setDrag] = useState<{ label: string; x: number; y: number; target: Pos | null } | null>(null);
+  const chordInputRef = useRef<HTMLInputElement>(null);
+  const fallback = song.key || "Am";
   const dirty = useMemo(() => JSON.stringify(sections) !== JSON.stringify(song.sections), [sections, song]);
 
-  const commit = (next: SheetSection[]) => {
+  const commit = useCallback((next: SheetSection[]) => {
     setPast((p) => [...p.slice(-49), sections]); setFuture([]); setSections(next);
-  };
-  const edit = (fn: (d: SheetSection[]) => void) => { const d = structuredClone(sections); fn(d); commit(d); };
-  const undo = () => { const prev = past[past.length - 1]; if (!prev) return;
-    setPast(past.slice(0, -1)); setFuture([sections, ...future]); setSections(prev); setSel(null); };
-  const redo = () => { const next = future[0]; if (!next) return;
-    setFuture(future.slice(1)); setPast([...past, sections]); setSections(next); setSel(null); };
+  }, [sections]);
+  const edit = useCallback((fn: (d: SheetSection[]) => void) => {
+    const d = structuredClone(sections); fn(d); commit(d);
+  }, [sections, commit]);
+  const undo = useCallback(() => {
+    const prev = past[past.length - 1]; if (!prev) return;
+    setPast(past.slice(0, -1)); setFuture([sections, ...future]); setSections(prev);
+  }, [past, future, sections]);
+  const redo = useCallback(() => {
+    const next = future[0]; if (!next) return;
+    setFuture(future.slice(1)); setPast([...past, sections]); setSections(next);
+  }, [past, future, sections]);
 
-  /* لنگر جلو: کلمه اول این سگمنت از زیر آکورد بیرون می‌آید و
-     بدون برچسب (carry) می‌شود؛ آکورد روی کلمه بعدی می‌نشیند. */
-  const anchorForward = () => { if (!sel || !seg) return; const w = words(seg.text);
-    if (w.length < 2) return;
-    edit((d) => { const line = d[sel.s].lines[sel.l]; const g = line[sel.g];
-      line.splice(sel.g, 1, { chord: g.chord, text: w[0], carry: true },
-        { ...g, text: w.slice(1).join(" ") }); });
-    setSel({ ...sel, g: sel.g + 1 }); };
-  /* لنگر عقب: آخرین کلمه سگمنت قبلی زیر این آکورد می‌آید. */
-  const anchorBack = () => { if (!sel || !seg || sel.g === 0) return;
-    const prev = sections[sel.s].lines[sel.l][sel.g - 1]; const pw = words(prev.text);
-    if (!pw.length) return;
-    edit((d) => { const line = d[sel.s].lines[sel.l];
-      line[sel.g].text = pw[pw.length - 1] + (line[sel.g].text.trim() ? " " + line[sel.g].text.trim() : "");
-      line[sel.g - 1].text = pw.slice(0, -1).join(" ");
-      if (!line[sel.g - 1].text) line.splice(sel.g - 1, 1); });
-    setSel({ ...sel, g: pw.length === 1 ? sel.g - 1 : sel.g }); };
+  const selModel = sel ? parseLine(sections[sel.s]?.lines[sel.l] ?? []) : null;
+  const selChord = sel && selModel ? selModel.chords.get(sel.wi) : undefined;
+  const selWord = sel && selModel ? selModel.words[sel.wi] : undefined;
 
-  const submit = () => {
+  const submit = useCallback(() => {
+    if (onSubmitSections) { setMsg(onSubmitSections(sections)); return; }
     const st = loadWriterState();
     const me = st.users.find((u) => u.id === st.sessionUserId);
     if (!me || (me.role !== "writer" && me.role !== "admin")) {
@@ -66,105 +117,229 @@ export function SheetEditor({ song, en, onClose }: { song: SongEntry; en: boolea
       proposed: JSON.stringify(sections), reason: tx(en, "ویرایش کامل برگه از ویرایشگر آهنگ", "Full sheet edit from the song editor"),
       status: "pending", pointsAwarded: 0, createdAt: Date.now() });
     saveWriterState(st);
-    setMsg(tx(en, "ویرایشت به‌صورت پیشنهاد برای مدیر فرستاده شد؛ با تأییدش امتیاز می‌گیری. در پنل نویسندگی می‌توانی وضعیتش را ببینی.",
-                 "Your edit was sent to the admin as a proposal; approval earns points. Track it in the writer panel."));
+    setMsg(tx(en, "ویرایشت به‌صورت پیشنهاد برای مدیر فرستاده شد؛ با تأییدش امتیاز می‌گیری.",
+                 "Your edit was sent to the admin as a proposal; approval earns points."));
+  }, [dirty, en, sections, song, onSubmitSections]);
+
+  /* حرکت لنگر با کیبورد: در متن راست‌به‌چپ، جهت‌نمای چپ یعنی
+     کلمه بعدی و راست یعنی کلمه قبلی. */
+  const nudge = useCallback((dir: 1 | -1) => {
+    if (!sel || !selChord) return;
+    const lineLen = parseLine(sections[sel.s].lines[sel.l]).words.length;
+    const wi = sel.wi + dir;
+    if (wi < 0 || wi >= lineLen) return;
+    const next = moveChord(sections, sel, { ...sel, wi }, fallback);
+    if (next) { commit(next); setSel({ ...sel, wi }); }
+  }, [sel, selChord, sections, commit, fallback]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const typing = (e.target as HTMLElement)?.tagName === "INPUT" || (e.target as HTMLElement)?.tagName === "TEXTAREA";
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { e.preventDefault(); submit(); return; }
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") { e.preventDefault(); redo(); return; }
+      if (e.key === "Escape") { typing ? (e.target as HTMLElement).blur() : sel ? setSel(null) : onClose(); return; }
+      if (typing) return;
+      if (e.key === "ArrowLeft") { e.preventDefault(); nudge(en ? -1 : 1); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); nudge(en ? 1 : -1); }
+      else if ((e.key === "Delete" || e.key === "Backspace") && sel && selChord) {
+        e.preventDefault();
+        edit((d) => { const m = parseLine(d[sel.s].lines[sel.l]); m.chords.delete(sel.wi);
+          d[sel.s].lines[sel.l] = buildLine(m, fallback); });
+      } else if (e.key === "Enter" && selChord) { e.preventDefault(); chordInputRef.current?.focus(); chordInputRef.current?.select(); }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [undo, redo, submit, nudge, sel, selChord, edit, en, fallback, onClose]);
+
+  /* درگ آکورد: اشاره‌گر را دنبال می‌کنیم، کلمه زیر اشاره‌گر از
+     data-drop خوانده و هایلایت می‌شود، رها کردن یعنی جابه‌جایی. */
+  const startDrag = (e: React.PointerEvent, src: Pos, label: string) => {
+    if (e.button !== undefined && e.button !== 0) return;
+    const startX = e.clientX, startY = e.clientY; let active = false;
+    const targetAt = (x: number, y: number): Pos | null => {
+      const el = document.elementFromPoint(x, y)?.closest<HTMLElement>("[data-drop]");
+      if (!el?.dataset.drop) return null;
+      const [s, l, wi] = el.dataset.drop.split(",").map(Number);
+      return { s, l, wi };
+    };
+    const move = (ev: PointerEvent) => {
+      if (!active && Math.hypot(ev.clientX - startX, ev.clientY - startY) < 7) return;
+      active = true;
+      setDrag({ label, x: ev.clientX, y: ev.clientY, target: targetAt(ev.clientX, ev.clientY) });
+    };
+    const up = (ev: PointerEvent) => {
+      window.removeEventListener("pointermove", move);
+      window.removeEventListener("pointerup", up);
+      window.removeEventListener("pointercancel", up);
+      if (!active) { setSel(src); return; }
+      const dst = targetAt(ev.clientX, ev.clientY);
+      setDrag(null);
+      if (dst) {
+        const next = moveChord(sections, src, dst, fallback);
+        if (next) { commit(next); setSel(dst); return; }
+      }
+      setSel(src);
+    };
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", up);
+    window.addEventListener("pointercancel", up);
   };
 
-  return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-black/70 backdrop-blur-sm" role="dialog" aria-modal="true"
+  const setChordAt = (fn: (m: LineModel) => void) => {
+    if (!sel) return;
+    edit((d) => { const m = parseLine(d[sel.s].lines[sel.l]); fn(m);
+      d[sel.s].lines[sel.l] = buildLine(m, fallback); });
+  };
+
+  return createPortal(
+    <div className="fixed inset-0 z-[70] overflow-y-auto bg-black/70 backdrop-blur-sm" role="dialog" aria-modal="true"
       aria-label={tx(en, "ویرایش برگه آکورد", "Edit chord sheet")}>
-      <div className="mx-auto my-10 w-[min(96vw,56rem)] rounded-[2rem] bg-background/95 p-4 shadow-2xl ring-1 ring-foreground/10 backdrop-blur-xl sm:p-6">
-        <div className="flex flex-wrap items-center gap-2">
+      <div className="mx-auto my-6 w-[min(96vw,52rem)] px-2 pb-28 pt-2 text-white sm:my-10">
+        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <h2 className="font-fantasy text-3xl">{tx(en, "ویرایش برگه", "Edit sheet")}</h2>
-          <span className="text-sm text-muted-foreground">{song.artist} / {song.title}</span>
-          <span className="ms-auto flex gap-1.5">
-            <button onClick={undo} disabled={!past.length} className={pill}><Undo2 className="h-3.5 w-3.5" />{tx(en, "برگردان", "Undo")}</button>
-            <button onClick={redo} disabled={!future.length} className={pill}><Redo2 className="h-3.5 w-3.5" />{tx(en, "دوباره", "Redo")}</button>
-            <button onClick={() => { commit(structuredClone(song.sections)); setSel(null); }} disabled={!dirty} className={pill}><RotateCcw className="h-3.5 w-3.5" />{tx(en, "از اول", "Reset")}</button>
-            <button onClick={onClose} className={pill}><X className="h-3.5 w-3.5" />{tx(en, "بستن", "Close")}</button>
-          </span>
+          <span className="text-sm text-white/60">{song.artist} / {song.title}</span>
+          <button onClick={onClose} className="ms-auto flex items-center gap-1 text-sm font-bold text-white/70 transition hover:text-primary">
+            <X className="h-4 w-4" />{tx(en, "بستن", "Close")}
+          </button>
         </div>
-        <p className="mt-2 text-sm leading-7 text-muted-foreground">
-          {tx(en, "روی هر آکورد بزن تا انتخاب شود؛ بعد لنگرش را کلمه‌به‌کلمه جلو یا عقب ببر، اسمش را عوض کن یا حذفش کن. متن هر تکه هم قابل ویرایش است.",
-                 "Tap a chord to select it, then move its anchor word by word, rename or delete it. Every text piece is editable too.")}
+        <p className="mt-1 text-sm leading-7 text-white/60">
+          {tx(en, "آکورد را بکش و روی کلمه درست رها کن. روی آکورد یا کلمه بزن تا پایین ویرایش شود.",
+                 "Drag a chord onto the right word. Tap a chord or word to edit it below.")}
         </p>
-        {msg && <p role="status" className="mt-3 rounded-full bg-primary/10 px-4 py-2 text-sm font-bold text-primary ring-1 ring-primary/25">{msg}</p>}
+        {msg && <p role="status" className="mt-2 text-sm font-bold text-primary">{msg}</p>}
 
-        {sel && seg && (
-          <div className="sticky top-2 z-10 mt-4 flex flex-wrap items-center gap-1.5 rounded-[2rem] bg-background/90 p-2 ring-1 ring-primary/30 backdrop-blur-xl">
-            <span className="chord-latin px-2 font-black text-primary" dir="ltr">{seg.carry ? "—" : seg.chord}{seg.one ? "-" : ""}</span>
-            <button onClick={anchorBack} disabled={sel.g === 0} className={pill} title={tx(en, "لنگر یک کلمه عقب", "Anchor one word back")}>
-              {en ? <ChevronLeft className="h-3.5 w-3.5" /> : <ChevronRight className="h-3.5 w-3.5" />}{tx(en, "لنگر عقب", "Anchor back")}</button>
-            <button onClick={anchorForward} disabled={words(seg.text).length < 2} className={pill} title={tx(en, "لنگر یک کلمه جلو", "Anchor one word forward")}>
-              {tx(en, "لنگر جلو", "Anchor fwd")}{en ? <ChevronRight className="h-3.5 w-3.5" /> : <ChevronLeft className="h-3.5 w-3.5" />}</button>
-            <input value={seg.chord} dir="ltr" aria-label={tx(en, "اسم آکورد", "Chord name")}
-              onChange={(e) => edit((d) => { d[sel.s].lines[sel.l][sel.g].chord = e.target.value; })}
-              className="chord-latin w-24 rounded-full bg-foreground/[0.06] px-3 py-1.5 text-center text-sm font-black outline-none ring-1 ring-foreground/15 focus:ring-primary/60" />
-            <button onClick={() => edit((d) => { const g = d[sel.s].lines[sel.l][sel.g]; g.one = !g.one; })} aria-pressed={!!seg.one}
-              className={`${pill} ${seg.one ? "bg-primary text-white ring-primary" : ""}`}>{tx(en, "تک‌ضرب", "One beat")}</button>
-            <button onClick={() => edit((d) => { const g = d[sel.s].lines[sel.l][sel.g]; g.carry = !g.carry; })} aria-pressed={!!seg.carry}
-              className={`${pill} ${seg.carry ? "bg-primary text-white ring-primary" : ""}`}>{tx(en, "بدون برچسب", "No label")}</button>
-            <button onClick={() => edit((d) => { d[sel.s].lines[sel.l].splice(sel.g + 1, 0, { chord: seg.chord, text: tx(en, "کلمه", "word") }); })} className={pill}>
-              <Plus className="h-3.5 w-3.5" />{tx(en, "تکه بعد", "Add piece")}</button>
-            <button onClick={() => { edit((d) => { d[sel.s].lines[sel.l].splice(sel.g, 1); }); setSel(null); }} className={`${pill} text-red-400 ring-red-400/40`}>
-              <Trash2 className="h-3.5 w-3.5" />{tx(en, "حذف تکه", "Delete piece")}</button>
-          </div>
-        )}
-
-        <div dir="rtl" className="mt-5 space-y-6">
+        <div dir="rtl" className="mt-6 space-y-8">
           {sections.map((sec, si) => (
             <div key={si}>
-              <div className="flex flex-wrap items-center gap-1.5">
+              <div className="flex items-baseline gap-3">
                 <input value={sec.label} aria-label={tx(en, "اسم بخش", "Section name")}
                   onChange={(e) => edit((d) => { d[si].label = e.target.value; })}
-                  className="rounded-full bg-foreground/[0.06] px-3 py-1 text-sm font-black outline-none ring-1 ring-foreground/10 focus:ring-primary/60" />
-                <button onClick={() => edit((d) => { d[si].lines.push([{ chord: song.key || "Am", text: tx(en, "متن تازه", "new text") }]); })} className={pill}><Plus className="h-3.5 w-3.5" />{tx(en, "خط", "Line")}</button>
-                <button onClick={() => edit((d) => { d.splice(si + 1, 0, { label: tx(en, "بخش تازه", "New section"), lines: [[{ chord: song.key || "Am", text: tx(en, "متن تازه", "new text") }]] }); })} className={pill}><Plus className="h-3.5 w-3.5" />{tx(en, "بخش", "Section")}</button>
-                <button onClick={() => { edit((d) => { d.splice(si, 1); }); setSel(null); }} className={`${pill} text-red-400 ring-red-400/40`}><Trash2 className="h-3.5 w-3.5" />{tx(en, "حذف بخش", "Delete section")}</button>
+                  className="w-36 border-b border-transparent bg-transparent pb-0.5 text-sm font-black text-white/80 outline-none transition focus:border-primary/60" />
+                <button className="text-xs font-bold text-white/40 transition hover:text-primary"
+                  onClick={() => edit((d) => { d[si].lines.push([{ chord: fallback, text: tx(en, "متن تازه", "new text") }]); })}>
+                  + {tx(en, "خط", "Line")}
+                </button>
+                <button className="text-xs font-bold text-white/40 transition hover:text-red-400"
+                  onClick={() => { edit((d) => { d.splice(si, 1); }); setSel(null); }}>
+                  {tx(en, "حذف بخش", "Delete section")}
+                </button>
               </div>
-              <div className="mt-3 space-y-3">
-                {sec.lines.map((line, li) => (
-                  <div key={li} className="flex items-start gap-2">
-                    <div className="flex flex-1 flex-wrap items-end justify-center gap-x-2 gap-y-2 rounded-3xl bg-foreground/[0.03] px-3 py-2 ring-1 ring-foreground/[0.06]">
-                      {line.map((g, gi) => {
-                        const active = sel?.s === si && sel?.l === li && sel?.g === gi;
+              <div className="mt-2 space-y-1">
+                {sec.lines.map((line, li) => {
+                  const m = parseLine(line);
+                  return (
+                    <p key={li} className="flex flex-wrap items-end justify-center gap-x-2.5 gap-y-1 py-1 text-center text-lg leading-8">
+                      {m.words.map((w, wi) => {
+                        const ev = m.chords.get(wi);
+                        const isSel = sel?.s === si && sel?.l === li && sel?.wi === wi;
+                        const isTarget = drag?.target?.s === si && drag?.target?.l === li && drag?.target?.wi === wi;
                         return (
-                          <span key={gi} className={`inline-flex flex-col items-center rounded-2xl px-1.5 py-1 ${active ? "bg-primary/10 ring-1 ring-primary/50" : ""}`}>
-                            <button type="button" dir="ltr" onClick={() => setSel({ s: si, l: li, g: gi })}
-                              className="chord-latin min-h-6 px-1 text-sm font-black text-primary" aria-pressed={active}>
-                              {g.carry ? "·" : `${g.chord}${g.one ? "-" : ""}`}
+                          <span key={wi} data-drop={`${si},${li},${wi}`}
+                            className="inline-flex select-none flex-col items-center">
+                            <span className="flex h-6 items-end">
+                              {ev ? (
+                                <button type="button" dir="ltr" aria-pressed={isSel}
+                                  aria-label={`${ev.chord} — ${tx(en, "بکش تا جابه‌جا شود", "drag to move")}`}
+                                  onPointerDown={(e) => startDrag(e, { s: si, l: li, wi }, `${ev.chord}${ev.one ? "-" : ""}`)}
+                                  onClick={() => setSel({ s: si, l: li, wi })}
+                                  className={`chord-latin cursor-grab touch-none px-1 text-sm font-black transition active:cursor-grabbing ${
+                                    isSel ? "text-primary underline decoration-2 underline-offset-4" : "text-primary/90 hover:text-primary"}`}>
+                                  {ev.chord}{ev.one ? "-" : ""}
+                                </button>
+                              ) : isTarget && drag ? (
+                                <span dir="ltr" className="chord-latin px-1 text-sm font-black text-primary/50">{drag.label}</span>
+                              ) : null}
+                            </span>
+                            <button type="button" onClick={() => setSel({ s: si, l: li, wi })}
+                              className={`px-0.5 transition ${isTarget
+                                ? "rounded bg-primary/25 text-white underline decoration-primary decoration-2 underline-offset-4"
+                                : isSel ? "text-primary" : "text-white/90 hover:text-white"}`}>
+                              {w}
                             </button>
-                            <input value={g.text} aria-label={tx(en, "متن تکه", "Piece text")}
-                              onFocus={() => setSel({ s: si, l: li, g: gi })}
-                              onChange={(e) => edit((d) => { d[si].lines[li][gi].text = e.target.value; })}
-                              style={{ width: `${Math.max(3, g.text.length + 1)}ch` }}
-                              className="bg-transparent text-center outline-none focus:text-primary" />
-                          </span>);
+                          </span>
+                        );
                       })}
-                      {line.length === 0 && <span className="py-2 text-sm text-muted-foreground">{tx(en, "خط خالی", "Empty line")}</span>}
-                    </div>
-                    <span className="flex flex-col gap-1">
-                      <button disabled={li === 0} onClick={() => edit((d) => { const [x] = d[si].lines.splice(li, 1); d[si].lines.splice(li - 1, 0, x); })} className={pill} aria-label={tx(en, "خط بالا", "Line up")}><ArrowUp className="h-3.5 w-3.5" /></button>
-                      <button disabled={li === sec.lines.length - 1} onClick={() => edit((d) => { const [x] = d[si].lines.splice(li, 1); d[si].lines.splice(li + 1, 0, x); })} className={pill} aria-label={tx(en, "خط پایین", "Line down")}><ArrowDown className="h-3.5 w-3.5" /></button>
-                      <button onClick={() => edit((d) => { d[si].lines.splice(li + 1, 0, structuredClone(d[si].lines[li])); })} className={pill} aria-label={tx(en, "تکثیر خط", "Duplicate line")}><Copy className="h-3.5 w-3.5" /></button>
-                      <button onClick={() => { edit((d) => { d[si].lines.splice(li, 1); }); setSel(null); }} className={`${pill} text-red-400 ring-red-400/40`} aria-label={tx(en, "حذف خط", "Delete line")}><Trash2 className="h-3.5 w-3.5" /></button>
-                    </span>
-                  </div>
-                ))}
+                      {m.words.length === 0 && <span className="text-sm text-white/40">{tx(en, "خط خالی", "Empty line")}</span>}
+                    </p>
+                  );
+                })}
               </div>
             </div>
           ))}
         </div>
+        <button className="mt-6 text-sm font-bold text-white/40 transition hover:text-primary"
+          onClick={() => edit((d) => { d.push({ label: tx(en, "بخش تازه", "New section"), lines: [[{ chord: fallback, text: tx(en, "متن تازه", "new text") }]] }); })}>
+          + {tx(en, "بخش تازه", "New section")}
+        </button>
+      </div>
 
-        <div className="mt-6 flex flex-wrap items-center gap-2">
-          <button onClick={submit} disabled={!dirty}
-            className="inline-flex items-center gap-1.5 rounded-full bg-primary px-6 py-3 font-black text-white transition hover:brightness-110 disabled:opacity-50">
-            <Send className="h-4 w-4" />{tx(en, "فرستادن ویرایش برای مدیر", "Send edit to admin")}
+      {drag && (
+        <span dir="ltr" style={{ left: drag.x, top: drag.y }}
+          className="chord-latin pointer-events-none fixed z-[90] -translate-x-1/2 -translate-y-[180%] rounded-full bg-black/70 px-3 py-1 text-sm font-black text-primary ring-1 ring-primary/50 backdrop-blur">
+          {drag.label}
+        </span>
+      )}
+
+      {/* تولبار شیشه‌ای واحد، مثل کنترل‌های صفحه آهنگ */}
+      <div className="fixed inset-x-0 bottom-4 z-[80] flex justify-center px-3">
+        <div className="flex max-w-full flex-wrap items-center justify-center gap-x-1 gap-y-1 rounded-full bg-black/60 px-3 py-2 text-white shadow-2xl ring-1 ring-white/15 backdrop-blur-xl">
+          {sel && selWord !== undefined ? (
+            <>
+              {selChord ? (
+                <>
+                  <input ref={chordInputRef} value={selChord.chord} dir="ltr"
+                    aria-label={tx(en, "اسم آکورد", "Chord name")}
+                    onChange={(e) => setChordAt((m) => { const ev = m.chords.get(sel.wi); if (ev) ev.chord = e.target.value; })}
+                    className="chord-latin w-20 bg-transparent text-center text-base font-black text-primary outline-none" />
+                  <button onClick={() => setChordAt((m) => { const ev = m.chords.get(sel.wi); if (ev) ev.one = !ev.one; })}
+                    aria-pressed={!!selChord.one} className={tabBtn(!!selChord.one)}>
+                    {tx(en, "تک‌ضرب", "One beat")}
+                  </button>
+                  <button onClick={() => setChordAt((m) => { m.chords.delete(sel.wi); })}
+                    className={`${txtBtn} hover:text-red-400`}>{tx(en, "حذف آکورد", "Remove chord")}</button>
+                </>
+              ) : (
+                <button onClick={() => setChordAt((m) => { m.chords.set(sel.wi, { chord: fallback }); })}
+                  className={`${txtBtn} text-primary`}>+ {tx(en, "آکورد", "Chord")}</button>
+              )}
+              <span className="h-5 w-px bg-white/15" aria-hidden />
+              <input value={selWord} aria-label={tx(en, "متن کلمه", "Word text")}
+                onChange={(e) => setChordAt((m) => { m.words[sel.wi] = e.target.value; })}
+                className="w-24 bg-transparent text-center font-bold outline-none" />
+              <button onClick={() => { setChordAt((m) => { m.words.splice(sel.wi + 1, 0, tx(en, "کلمه", "word"));
+                  const shifted = new Map<number, ChordEv>();
+                  m.chords.forEach((ev, i) => shifted.set(i > sel.wi ? i + 1 : i, ev)); m.chords = shifted; });
+                  setSel({ ...sel, wi: sel.wi + 1 }); }}
+                className={txtBtn}>+ {tx(en, "کلمه", "Word")}</button>
+              <button onClick={() => { setChordAt((m) => { m.words.splice(sel.wi, 1);
+                  const shifted = new Map<number, ChordEv>();
+                  m.chords.forEach((ev, i) => { if (i !== sel.wi) shifted.set(i > sel.wi ? i - 1 : i, ev); }); m.chords = shifted; });
+                  setSel(null); }}
+                className={`${txtBtn} hover:text-red-400`}>{tx(en, "حذف کلمه", "Delete word")}</button>
+              <button onClick={() => { edit((d) => { d[sel.s].lines.splice(sel.l, 1); }); setSel(null); }}
+                className={`${txtBtn} hover:text-red-400`}>{tx(en, "حذف خط", "Delete line")}</button>
+              <span className="h-5 w-px bg-white/15" aria-hidden />
+            </>
+          ) : (
+            <span className="px-2 text-sm text-white/60">
+              {tx(en, "آکورد را بکش، یا روی کلمه بزن", "Drag a chord, or tap a word")}
+            </span>
+          )}
+          <button onClick={undo} disabled={!past.length} className={txtBtn} aria-label={tx(en, "برگردان", "Undo")}>
+            <Undo2 className="h-4 w-4" /></button>
+          <button onClick={redo} disabled={!future.length} className={txtBtn} aria-label={tx(en, "دوباره", "Redo")}>
+            <Redo2 className="h-4 w-4" /></button>
+          <button onClick={() => { commit(structuredClone(song.sections)); setSel(null); }} disabled={!dirty} className={txtBtn}>
+            {tx(en, "از اول", "Reset")}</button>
+          <span className="h-5 w-px bg-white/15" aria-hidden />
+          <button onClick={submit} disabled={!dirty && !onSubmitSections}
+            className="flex items-center gap-1.5 px-2 py-1 text-sm font-black text-primary transition hover:brightness-125 disabled:opacity-30">
+            <Send className="h-4 w-4" />{tx(en, "فرستادن برای مدیر", "Send to admin")}
           </button>
-          <a href="#/writer" onClick={onClose} className={pill}>{tx(en, "پنل نویسندگی", "Writer panel")}</a>
-          {dirty && <span className="flex items-center gap-1 text-sm font-bold text-primary"><Check className="h-4 w-4" />{tx(en, "تغییر داری", "You have changes")}</span>}
         </div>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }

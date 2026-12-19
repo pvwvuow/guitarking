@@ -5,7 +5,8 @@
    می‌شود؛ طرح ابری در docs/WRITER_PANEL.md است. */
 import { useEffect, useMemo, useState } from "react";
 import { Award, Check, Crown, LogOut, PenLine, Send, ShieldCheck, Trophy, X } from "lucide-react";
-import { SONGS } from "@/lib/songs";
+import { SONGS, type SheetSection, type SongEntry } from "@/lib/songs";
+import { SheetEditor } from "./sheet-editor";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 import {
@@ -13,10 +14,14 @@ import {
   type ChordProposal, type ProposalField, type WriterState,
 } from "@/lib/writer-db";
 
-const input = "w-full rounded-full bg-foreground/[0.06] px-4 py-2.5 outline-none ring-1 ring-foreground/10 backdrop-blur focus:ring-primary/60";
-const pill = "inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-bold ring-1 ring-foreground/15 backdrop-blur transition hover:ring-primary/60";
-const pillRed = "inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-sm font-black text-white transition hover:brightness-110 disabled:opacity-50";
-const card = "rounded-3xl bg-foreground/[0.04] p-5 ring-1 ring-foreground/[0.08] backdrop-blur";
+/* مینیمال و تخت، مثل تیونر نهایی و کنترل‌های صفحه آهنگ:
+   بدون کارت مستطیلی و دکمه کروی؛ متن ساده، خط مویی و
+   فعال با خط قرمز زیرش. فقط اکشن اصلی قرص شیشه‌ای است. */
+const input = "w-full border-b border-foreground/15 bg-transparent px-1 py-2.5 outline-none transition placeholder:text-muted-foreground/70 focus:border-primary/70";
+const pill = "border-b-2 border-transparent px-1 pb-0.5 text-sm font-black text-muted-foreground transition hover:text-foreground";
+const pillOn = "border-primary text-primary";
+const pillRed = "inline-flex items-center gap-1.5 rounded-full bg-black/50 px-6 py-2.5 text-sm font-black text-primary ring-1 ring-white/15 backdrop-blur-xl transition hover:ring-primary/60 disabled:opacity-50 dark:bg-black/60";
+const card = "border-t border-foreground/10 pt-5";
 
 export function WriterView() {
   const en = useEnNames();
@@ -27,6 +32,11 @@ export function WriterView() {
   const [songQ, setSongQ] = useState(""); const [slug, setSlug] = useState("");
   const [field, setField] = useState<ProposalField>("chord");
   const [current, setCurrent] = useState(""); const [proposed, setProposed] = useState(""); const [reason, setReason] = useState("");
+  const [newSinger, setNewSinger] = useState(""); const [newTitle, setNewTitle] = useState("");
+  const [newKey, setNewKey] = useState("Am"); const [newTempo, setNewTempo] = useState("");
+  const [poster, setPoster] = useState(""); const [lyricsPaste, setLyricsPaste] = useState("");
+  const [newSongOpen, setNewSongOpen] = useState(false);
+  const artists = useMemo(() => [...new Set(SONGS.map((x) => x.artist))].sort(), []);
   useEffect(() => { setSt(loadWriterState()); }, []);
   const update = (fn: (s: WriterState) => WriterState) => setSt((prev) => {
     if (!prev) return prev; const next = fn(structuredClone(prev)); saveWriterState(next); return next;
@@ -92,6 +102,27 @@ export function WriterView() {
       const u = s.users.find((x) => x.id === p.userId); if (u) u.points += POINTS_PER_APPROVED; }
     return s;
   });
+  const submitNewSong = (sections: SheetSection[]): string => {
+    if (!me) return tx(en, "اول وارد شو.", "Log in first.");
+    const p: ChordProposal = { id: newId(), userId: me.id, songSlug: "new-song",
+      songTitle: newTitle.trim(), artist: newSinger.trim(), field: "other",
+      current: tx(en, "آهنگ تازه", "New song"),
+      proposed: JSON.stringify({ newSong: { singer: newSinger.trim(), title: newTitle.trim(),
+        key: newKey.trim() || "Am", tempo: Number(newTempo) || null, poster, sections } }),
+      reason: tx(en, "ساخت آهنگ تازه از پنل نویسندگی", "New song created in the writer panel"),
+      status: "pending", pointsAwarded: 0, createdAt: Date.now() };
+    update((st2) => ({ ...st2, proposals: [...st2.proposals, p] }));
+    setNewSongOpen(false);
+    return tx(en, "آهنگ تازه برای مدیر فرستاده شد؛ با تأییدش منتشر می‌شود و امتیاز می‌گیری.",
+                 "New song sent to the admin; approval publishes it and earns points.");
+  };
+  const blankSong = (): SongEntry => {
+    const lines = lyricsPaste.split("\n").map((x) => x.trim()).filter(Boolean);
+    const sheetLines = (lines.length ? lines : ["", "", "", ""]).map((line) =>
+      [{ chord: newKey.trim() || "Am", text: line || tx(en, "متن تازه", "new text") }]);
+    return { slug: "new-song", title: newTitle.trim(), artist: newSinger.trim(),
+      key: newKey.trim() || "Am", sections: [{ label: tx(en, "ورس", "Verse"), lines: sheetLines }] } as SongEntry;
+  };
   const statusFa = (s: string) => s === "pending" ? tx(en, "در انتظار", "Pending") : s === "approved" ? tx(en, "تأییدشده", "Approved") : tx(en, "ردشده", "Rejected");
   const fieldFa = (f: ProposalField) => ({ chord: tx(en, "آکورد", "Chord"), lyric: tx(en, "متن", "Lyric"), key: tx(en, "کلید", "Key"), tempo: tx(en, "تمپو", "Tempo"), other: tx(en, "دیگر", "Other") }[f]);
   const userName = (id: string) => st.users.find((u) => u.id === id)?.name ?? "—";
@@ -106,7 +137,7 @@ export function WriterView() {
         {tx(en, "ثبت‌نام کن، درخواست نویسندگی بده؛ مدیر که تأیید کرد می‌توانی برای آکوردهای اشتباه پیشنهاد ویرایش بفرستی و با هر پیشنهاد تأییدشده امتیاز بگیری.",
                "Register and request authorship; once an admin approves you, send chord-fix proposals and earn points for each approved one.")}
       </p>
-      <p className="mt-3 rounded-full bg-primary/10 px-4 py-2 text-sm font-bold text-primary ring-1 ring-primary/25">
+      <p className="mt-3 flex items-start gap-2 text-sm font-bold text-primary"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
         {tx(en, "حالت محلی: سرور ابری هنوز وصل نیست؛ حساب و امتیاز فقط در همین مرورگر ذخیره می‌شود و بین کاربران مشترک نیست.",
                "Local mode: the cloud server is not connected yet; accounts and points live only in this browser.")}
       </p>
@@ -117,7 +148,7 @@ export function WriterView() {
           <div className="flex gap-2">
             {(["register", "login"] as const).map((m) => (
               <button key={m} onClick={() => setMode(m)} aria-pressed={mode === m}
-                className={`${pill} ${mode === m ? "bg-primary text-white ring-primary" : ""}`}>
+                className={`${pill} ${mode === m ? pillOn : ""}`}>
                 {m === "register" ? tx(en, "ثبت‌نام", "Register") : tx(en, "ورود", "Log in")}
               </button>))}
           </div>
@@ -133,7 +164,7 @@ export function WriterView() {
       ) : (
         <>
           <div className={`${card} mt-6 flex flex-wrap items-center gap-4`}>
-            <span className="flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-primary to-[oklch(0.35_0.15_320)] font-fantasy text-3xl text-white">{me.name.slice(0, 1)}</span>
+            <span className="font-fantasy text-5xl leading-none text-primary">{me.name.slice(0, 1)}</span>
             <div className="min-w-0 flex-1">
               <p className="text-xl font-black">{me.name}</p>
               <p className="text-sm text-muted-foreground">
@@ -154,7 +185,7 @@ export function WriterView() {
                     {myRequest?.status === "rejected" && <p className="mt-2 text-muted-foreground">{tx(en, "درخواست قبلی رد شد؛ می‌توانی دوباره بفرستی.", "Your last request was rejected; you may send a new one.")}</p>}
                     <textarea value={note} onChange={(e) => setNote(e.target.value)} rows={3}
                       placeholder={tx(en, "چرا می‌خواهی نویسنده شوی؟ سابقه‌ات با گیتار و آکورد چیست؟", "Why do you want to write? Your guitar/chord background?")}
-                      className="mt-3 w-full rounded-3xl bg-foreground/[0.06] px-4 py-3 outline-none ring-1 ring-foreground/10 focus:ring-primary/60" />
+                      className="mt-3 w-full resize-none border-b border-foreground/15 bg-transparent px-1 py-2 leading-8 outline-none transition placeholder:text-muted-foreground/70 focus:border-primary/70" />
                     <button onClick={requestAuthorship} className={`${pillRed} mt-3`}><Send className="h-4 w-4" />{tx(en, "فرستادن درخواست", "Send request")}</button>
                   </>}
             </div>
@@ -168,12 +199,12 @@ export function WriterView() {
               <input value={songQ} onChange={(e) => { setSongQ(e.target.value); setSlug(""); }} placeholder={tx(en, "جستجوی آهنگ یا خواننده…", "Search song or singer…")} className={`${input} mt-3`} />
               {songHits.length > 0 && <div className="mt-2 flex flex-wrap gap-2">
                 {songHits.map((s) => <button key={s.slug} onClick={() => { setSlug(s.slug); setSongQ(`${s.artist} / ${s.title}`); }}
-                  className={`${pill} ${slug === s.slug ? "bg-primary text-white ring-primary" : ""}`}>{s.artist} / {s.title}</button>)}
+                  className={`${pill} ${slug === s.slug ? pillOn : ""}`}>{s.artist} / {s.title}</button>)}
               </div>}
               <div className="mt-3 flex flex-wrap gap-2">
                 {(["chord", "lyric", "key", "tempo", "other"] as ProposalField[]).map((f) => (
                   <button key={f} onClick={() => setField(f)} aria-pressed={field === f}
-                    className={`${pill} ${field === f ? "bg-primary text-white ring-primary" : ""}`}>{fieldFa(f)}</button>))}
+                    className={`${pill} ${field === f ? pillOn : ""}`}>{fieldFa(f)}</button>))}
               </div>
               <div className="mt-3 grid gap-3 sm:grid-cols-2">
                 <input value={current} onChange={(e) => setCurrent(e.target.value)} placeholder={tx(en, "الان چیست؟ (مثلاً Am روی «عشقم»)", "Current (e.g. Am over a word)")} className={input} />
@@ -181,8 +212,47 @@ export function WriterView() {
               </div>
               <textarea value={reason} onChange={(e) => setReason(e.target.value)} rows={2}
                 placeholder={tx(en, "دلیلت چیست؟ کجای آهنگ؟", "Why? Where in the song?")}
-                className="mt-3 w-full rounded-3xl bg-foreground/[0.06] px-4 py-3 outline-none ring-1 ring-foreground/10 focus:ring-primary/60" />
+                className="mt-3 w-full resize-none border-b border-foreground/15 bg-transparent px-1 py-2 leading-8 outline-none transition placeholder:text-muted-foreground/70 focus:border-primary/70" />
               <button onClick={submitProposal} className={`${pillRed} mt-3`}><Send className="h-4 w-4" />{tx(en, "فرستادن پیشنهاد", "Send proposal")}</button>
+            </div>
+          )}
+
+          {(me.role === "writer" || me.role === "admin") && (
+            <div className={`${card} mt-4`}>
+              <h2 className="font-black">{tx(en, "ساخت آهنگ تازه", "Create a new song")}</h2>
+              <p className="mt-1 text-sm text-muted-foreground">{tx(en,
+                "خواننده و اسم آهنگ را بنویس، پوستر را انتخاب کن، متن را بچسبان و آکوردها را با کشیدن روی کلمه‌ها بچین.",
+                "Pick the singer and title, choose a poster, paste the lyrics and drag chords onto words.")}</p>
+              <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                <input value={newSinger} onChange={(e) => setNewSinger(e.target.value)} list="gk-artists"
+                  placeholder={tx(en, "خواننده (موجود یا تازه)", "Singer (existing or new)")} className={input} />
+                <datalist id="gk-artists">{artists.map((a) => <option key={a} value={a} />)}</datalist>
+                <input value={newTitle} onChange={(e) => setNewTitle(e.target.value)}
+                  placeholder={tx(en, "اسم آهنگ", "Song title")} className={input} />
+                <input value={newKey} onChange={(e) => setNewKey(e.target.value)} dir="ltr"
+                  placeholder={tx(en, "کلید، مثل Am", "Key, e.g. Am")} className={`${input} text-left`} />
+                <input value={newTempo} onChange={(e) => setNewTempo(e.target.value)} dir="ltr" inputMode="numeric"
+                  placeholder={tx(en, "تمپو (اختیاری)", "Tempo (optional)")} className={`${input} text-left`} />
+              </div>
+              <div className="mt-4 flex flex-wrap items-center gap-4">
+                {poster
+                  ? <img src={poster} alt={tx(en, "پوستر آهنگ", "Song poster")} className="h-20 w-20 object-cover" />
+                  : <span className="text-sm text-muted-foreground">{tx(en, "پوستری انتخاب نشده", "No poster yet")}</span>}
+                <label className={`${pill} cursor-pointer`}>
+                  {tx(en, "انتخاب پوستر", "Choose poster")}
+                  <input type="file" accept="image/*" className="hidden"
+                    onChange={(e) => { const f = e.target.files?.[0]; if (!f) return;
+                      const r = new FileReader(); r.onload = () => setPoster(String(r.result)); r.readAsDataURL(f); }} />
+                </label>
+                {poster && <button onClick={() => setPoster("")} className={`${pill} hover:text-red-400`}>{tx(en, "حذف پوستر", "Remove poster")}</button>}
+              </div>
+              <textarea value={lyricsPaste} onChange={(e) => setLyricsPaste(e.target.value)} rows={5}
+                placeholder={tx(en, "متن آهنگ را اینجا بچسبان؛ هر خط یک بیت…", "Paste the lyrics here; one بیت per line…")}
+                className="mt-3 w-full resize-none border-b border-foreground/15 bg-transparent px-1 py-2 leading-8 outline-none transition placeholder:text-muted-foreground/70 focus:border-primary/70" />
+              <button disabled={!newSinger.trim() || !newTitle.trim()}
+                onClick={() => setNewSongOpen(true)} className={`${pillRed} mt-4`}>
+                <PenLine className="h-4 w-4" />{tx(en, "نوشتن آکوردها", "Write the chords")}
+              </button>
             </div>
           )}
 
@@ -190,10 +260,10 @@ export function WriterView() {
             <div className={`${card} mt-4`}>
               <h2 className="font-black">{tx(en, "پیشنهادهای من", "My proposals")}</h2>
               <ul className="mt-3 space-y-2">
-                {myProp.map((p) => <li key={p.id} className="flex flex-wrap items-center gap-2 text-sm">
+                {myProp.map((p) => <li key={p.id} className="flex flex-wrap items-center gap-2 border-b border-foreground/[0.06] pb-2 text-sm last:border-0">
                   <a href={`#/song/${p.songSlug}`} className="font-bold hover:text-primary">{p.artist} / {p.songTitle}</a>
                   <span className="text-muted-foreground">{fieldFa(p.field)}: {p.current || "—"} ← {p.proposed.slice(0, 60)}</span>
-                  <span className="ms-auto rounded-full px-3 py-1 text-xs font-black ring-1 ring-foreground/15">{statusFa(p.status)}{p.pointsAwarded ? ` · +${p.pointsAwarded}` : ""}</span>
+                  <span className="ms-auto text-xs font-black text-primary">{statusFa(p.status)}{p.pointsAwarded ? ` · +${p.pointsAwarded}` : ""}</span>
                 </li>)}
               </ul>
             </div>
@@ -238,14 +308,18 @@ export function WriterView() {
         <h2 className="flex items-center gap-2 font-black"><Trophy className="h-5 w-5 text-primary" />{tx(en, "جدول برترین نویسنده‌ها", "Top writers")}</h2>
         {board.length === 0 ? <p className="mt-2 text-sm text-muted-foreground">{tx(en, "هنوز نویسنده‌ای نیست؛ اولین نفر باش.", "No writers yet; be the first.")}</p>
           : <ol className="mt-3 space-y-2">{board.map((u, i) => (
-              <li key={u.id} className="flex items-center gap-3 text-sm">
-                <span className={`flex h-8 w-8 items-center justify-center rounded-full font-black ring-1 ${i === 0 ? "bg-primary text-white ring-primary" : "ring-foreground/15"}`}>{i + 1}</span>
+              <li key={u.id} className="flex items-center gap-3 border-b border-foreground/[0.06] pb-2 text-sm last:border-0">
+                <span className={`w-6 font-black ${i === 0 ? "text-primary" : "text-muted-foreground"}`}>{i + 1}</span>
                 <b>{u.name}</b>
                 {i === 0 && u.points > 0 && <Crown className="h-4 w-4 text-primary" />}
                 <span className="text-muted-foreground">{tx(en, levelOf(u.points).fa, levelOf(u.points).en)}</span>
                 <span className="ms-auto font-black text-primary">{u.points}</span>
               </li>))}</ol>}
       </div>
+      {newSongOpen && me && (
+        <SheetEditor song={blankSong()} en={en} onClose={() => setNewSongOpen(false)}
+          onSubmitSections={submitNewSong} />
+      )}
     </section>
   );
 }
