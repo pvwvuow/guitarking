@@ -1,12 +1,12 @@
 {
   "name": "Guitar King | گیتارکینگ",
   "short_name": "GuitarKing",
-  "description": "آرشیو آماده‌ی آکورد ۷۹۷ آهنگ فارسی از ۱۹۲ خواننده با تغییر گام، تیونر گیتار و برگه A4.",
+  "description": "آرشیو آماده‌ی آکورد ۷۹۸ آهنگ فارسی از ۱۹۲ خواننده با تغییر گام، تیونر گیتار و برگه A4.",
   "lang": "fa",
   "dir": "rtl",
-  "id": "/guitarking/",
-  "start_url": "/guitarking/",
-  "scope": "/guitarking/",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#0a0a0a",
@@ -40,7 +40,7 @@
     {
       "name": "کوک گیتار",
       "short_name": "تیونر",
-      "url": "/guitarking/#/tuner",
+      "url": "/#/tuner",
       "icons": [
         {
           "src": "emblem.svg",
@@ -52,7 +52,7 @@
     {
       "name": "آکوردها",
       "short_name": "آکوردها",
-      "url": "/guitarking/#/chords",
+      "url": "/#/chords",
       "icons": [
         {
           "src": "emblem.svg",
@@ -64,7 +64,7 @@
     {
       "name": "کتابخانه",
       "short_name": "کتابخانه",
-      "url": "/guitarking/#/library",
+      "url": "/#/library",
       "icons": [
         {
           "src": "emblem.svg",
