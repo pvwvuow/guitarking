@@ -11,7 +11,7 @@ const nextConfig: NextConfig = {
   output: isStatic ? "export" : "standalone",
   /* project pages URL is pvwvuow.github.io/guitarking/ — Next's own
      JS/CSS need the prefix; relative asset refs in src/ are unaffected */
-  basePath: isStatic ? "/guitarking" : undefined,
+  basePath: undefined, /* custom domain gitarking.ir serves at root */
   images: { unoptimized: isStatic },
   typescript: {
     ignoreBuildErrors: true,

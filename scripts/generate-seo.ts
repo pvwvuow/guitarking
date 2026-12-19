@@ -15,7 +15,7 @@ import { mkdirSync, writeFileSync, existsSync, readFileSync } from "fs";
 import { join } from "path";
 
 const OUT = join(process.cwd(), "out");
-const BASE = "https://pvwvuow.github.io/guitarking";
+const BASE = "https://gitarking.ir";
 if (!existsSync(join(OUT, "index.html"))) {
   console.error("out/index.html missing — run the static export first");
   process.exit(1);
@@ -73,7 +73,7 @@ const sheetImagesByTranspose = (slug: string) =>
   Object.fromEntries(Array.from({ length: 13 }, (_, i) => i - 6)
     .map((n) => [String(n), sheetImageUrl(slug, n)]));
 const SHEET_EMBED_RULE =
-  "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.";
+  "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.";
 const SHEET_DOWNLOAD_TEMPLATE =
   "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2F<slug>.svg%3Ftranspose%3D<n>%26page%3D1%26v%3D" +
   SHEET_VERSION + "&output=png&w=2480";
@@ -164,7 +164,7 @@ img.poster{width:180px;border-radius:14px}li{margin:6px 0}code{direction:ltr;uni
 
 function page(opts: {
   title: string; desc: string; canonical: string; body: string;
-  jsonld: object; keywords?: string; image?: string;
+  jsonld: object; keywords?: string; image?: string; ogType?: string;
 }): string {
   return `<!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8">
@@ -173,7 +173,9 @@ function page(opts: {
 <meta name="description" content="${esc(opts.desc)}">
 ${opts.keywords ? `<meta name="keywords" content="${esc(opts.keywords)}">` : ""}
 <link rel="canonical" href="${opts.canonical}">
-<meta property="og:type" content="music.song"><meta property="og:title" content="${esc(opts.title)}">
+<link rel="alternate" hreflang="fa-IR" href="${opts.canonical}">
+<link rel="alternate" hreflang="x-default" href="${opts.canonical}">
+<meta property="og:type" content="${opts.ogType ?? "website"}"><meta property="og:title" content="${esc(opts.title)}">
 <meta property="og:description" content="${esc(opts.desc)}"><meta property="og:url" content="${opts.canonical}">
 ${opts.image ? `<meta property="og:image" content="${opts.image}">` : ""}
 <meta name="twitter:card" content="summary_large_image">
@@ -237,7 +239,7 @@ if(t){location.replace("${BASE}/#/song/${s.slug}?transpose="+encodeURIComponent(
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), page({
     title, desc, keywords, canonical: `${BASE}/song/${s.slug}/`, body,
-    image: `${BASE}/${s.poster}`,
+    image: `${BASE}/${s.poster}`, ogType: "music.song",
     jsonld: {
       "@context": "https://schema.org", "@type": "MusicRecording",
       name: s.title, alternateName: en.title,
@@ -286,7 +288,7 @@ for (const a of artists.values()) {
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), page({
     title, desc, canonical: `${BASE}/artist/${a.slug}/`, body,
-    keywords: `آکوردهای ${a.name}، آکورد گیتار ${a.name}، ${a.en} chords`,
+    keywords: `آکوردهای ${a.name}، آکورد گیتار ${a.name}، ${a.en} chords`, ogType: "profile",
     jsonld: {
       "@context": "https://schema.org", "@type": "Person",
       name: a.name, alternateName: a.en, url: `${BASE}/artist/${a.slug}/`,
@@ -295,6 +297,33 @@ for (const a of artists.values()) {
   }));
   sitemap.push(`${BASE}/artist/${a.slug}/`);
   artistPages++;
+}
+
+
+/* ---- Genre category pages (دسته‌بندی‌ها) + sources page ---- */
+const GENRE_SLUGS: Record<string,string> = {"پاپ":"pop","فولک":"folk","راک":"rock","سنتی، تلفیقی":"traditional","سنتی":"traditional","تلفیقی":"fusion"};
+const genreMap = new Map<string, SongEntry[]>();
+for (const s of SONGS) for (const g of String(s.genre).split("،").map(x=>x.trim()).filter(Boolean)) {
+  if (!genreMap.has(g)) genreMap.set(g, []); genreMap.get(g)!.push(s);
+}
+const genreSlug = (g:string)=>GENRE_SLUGS[g] ?? slugify(g);
+{
+  const cats=[...genreMap.entries()].sort((a,b)=>b[1].length-a[1].length);
+  const body=`\n<h1>دسته‌بندی آکوردها بر اساس ژانر | گیتارکینگ</h1>\n<p class="meta">آکورد گیتار آهنگ‌های فارسی در ${cats.length} دسته‌بندی.</p>\n<ul>${cats.map(([g,ss])=>`<li><a href="${BASE}/category/${genreSlug(g)}/">آکوردهای ${esc(g)}</a> <span class="meta">(${ss.length} آهنگ)</span></li>`).join("")}</ul>`;
+  mkdirSync(join(OUT,"categories"),{recursive:true});
+  writeFileSync(join(OUT,"categories","index.html"),page({title:"دسته‌بندی آکوردها بر اساس ژانر | گیتارکینگ",desc:`دسته‌بندی آکورد گیتار ${SONGS.length} آهنگ فارسی بر اساس ژانر در گیتارکینگ.`,canonical:`${BASE}/categories/`,body,keywords:"دسته‌بندی آکورد، آکورد پاپ، آکورد فولک، آکورد راک، گیتارکینگ",jsonld:{"@context":"https://schema.org","@type":"ItemList",name:"دسته‌بندی آکوردهای گیتارکینگ",url:`${BASE}/categories/`,itemListElement:cats.map(([g],i)=>({"@type":"ListItem",position:i+1,name:`آکوردهای ${g}`,url:`${BASE}/category/${genreSlug(g)}/`}))}}));
+  sitemap.push(`${BASE}/categories/`);
+  for (const [g,ss] of cats) {
+    const slug=genreSlug(g); const sorted=[...ss].sort((x,y)=>x.artist.localeCompare(y.artist,"fa")||x.title.localeCompare(y.title,"fa"));
+    const body=`\n<nav class="meta"><a href="${BASE}/">گیتارکینگ</a> ← <a href="${BASE}/categories/">دسته‌بندی‌ها</a> ← ${esc(g)}</nav>\n<h1>آکورد آهنگ‌های ${esc(g)} | گیتارکینگ</h1>\n<p class="meta">${ss.length} آهنگ ${esc(g)} با آکورد گیتار، متن کامل و تغییر گام.</p>\n<ul>${sorted.map(s=>`<li><a href="${BASE}/song/${s.slug}/">آکورد آهنگ ${esc(s.title)} از ${esc(s.artist)}</a> <span class="meta">(گام ${esc(s.key)})</span></li>`).join("")}</ul>`;
+    mkdirSync(join(OUT,"category",slug),{recursive:true});
+    writeFileSync(join(OUT,"category",slug,"index.html"),page({title:`آکورد آهنگ‌های ${g} | گیتارکینگ`,desc:`مجموعه آکورد گیتار ${ss.length} آهنگ ${g} فارسی با متن کامل ترانه و تغییر گام در گیتارکینگ.`,canonical:`${BASE}/category/${slug}/`,body,keywords:`آکورد ${g}، آکورد آهنگ ${g}، آکورد گیتار ${g}، گیتارکینگ`,jsonld:{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage",name:`آکورد آهنگ‌های ${g}`,url:`${BASE}/category/${slug}/`,inLanguage:"fa-IR"},{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"گیتارکینگ",item:`${BASE}/`},{"@type":"ListItem",position:2,name:"دسته‌بندی‌ها",item:`${BASE}/categories/`},{"@type":"ListItem",position:3,name:g,item:`${BASE}/category/${slug}/`}]}]}}));
+    sitemap.push(`${BASE}/category/${slug}/`);
+  }
+  const sbody=`\n<h1>منابع و حقوق | گیتارکینگ</h1>\n<p>منابع پوسترها، والپیپرها، فایل‌های صوتی، متن ترانه‌ها و برگه‌های آکورد گیتارکینگ و راه درخواست حذف یا اصلاح در صفحه منابع سایت آمده است.</p>\n<a class="btn" href="${BASE}/#/sources">مشاهده منابع و حقوق</a>`;
+  mkdirSync(join(OUT,"sources"),{recursive:true});
+  writeFileSync(join(OUT,"sources","index.html"),page({title:"منابع و حقوق | گیتارکینگ",desc:"منابع و حقوق پوسترها، والپیپرها، فایل‌های صوتی، متن‌ها و آکوردهای گیتارکینگ و راه درخواست حذف یا اصلاح.",canonical:`${BASE}/sources/`,body:sbody,keywords:"منابع گیتارکینگ، حقوق، کپی‌رایت",jsonld:{"@context":"https://schema.org","@type":"WebPage",name:"منابع و حقوق گیتارکینگ",url:`${BASE}/sources/`,inLanguage:"fa-IR"}}));
+  sitemap.push(`${BASE}/sources/`);
 }
 
 // machine-readable indexes

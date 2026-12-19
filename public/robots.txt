@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://pvwvuow.github.io/guitarking/sitemap.xml
+Sitemap: https://gitarking.ir/sitemap.xml

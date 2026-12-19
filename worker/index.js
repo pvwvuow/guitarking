@@ -10,7 +10,7 @@
 //      this workers.dev host is reachable; the Worker itself fetches
 //      GitHub Pages fine (the sheet renderer already depends on it).
 // Renders/proxies at request time; nothing stored per song.
-const BASE = "https://pvwvuow.github.io/guitarking";
+const BASE = "https://gitarking.ir";
 // Bump when the sheet design changes: weserv caches rasterized PNGs by the
 // source SVG URL, so a version param forces it to re-fetch the new sheet
 // instead of serving the old cached image.
@@ -318,7 +318,7 @@ export async function renderSheet(d,page=1){
  let body="";
  if(emblem){const eh=700,ew=(emblem.w/emblem.h)*eh;body+=`<image href="${emblem.uri}" x="${W/2-ew/2}" y="${hd.top+bodyH/2-eh/2}" width="${ew}" height="${eh}" opacity="0.06" preserveAspectRatio="xMidYMid meet"/>`;}
  let used=0;for(const r of rows){body+=r.paint(hd.top+used);used+=r.h;}
- const credit=d.credit&&d.credit.name?`GuitarKing · pvwvuow.github.io/guitarking  ·  ${d.credit.name}`:"GuitarKing · pvwvuow.github.io/guitarking";
+ const credit=d.credit&&d.credit.name?`GuitarKing · gitarking.ir  ·  ${d.credit.name}`:"GuitarKing · gitarking.ir";
  const footTxt=(pages.length>1?txt(`صفحه‌ی ${faNum(idx+1)} از ${faNum(pages.length)}`,"pageno",M,footTop+42,'text-anchor="start"'):"")+txt(credit,"foot",W/2,footTop+42);
  const defs=[...glyphDefs].map(([id,d])=>`<path id="${id}" d="${d}"/>`).join("");
  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`+
@@ -389,7 +389,7 @@ const CORS={"access-control-allow-origin":"*","access-control-allow-methods":"GE
 const jsonRes=(o,st=200)=>new Response(JSON.stringify(o,null,1),{status:st,headers:{...CORS,"content-type":"application/json; charset=utf-8","cache-control":"public, max-age=3600"}});
 const clampT=v=>Math.max(-6,Math.min(6,parseInt(v||"0",10)||0));
 function manifest(origin){return {name:"GuitarKing API",version:"1.0.0",description:"Persian guitar chord archive: full lyrics, chords anchored to words, transpose, on-demand A4 sheet PNG/PDF. No auth, no cookies, no JavaScript needed.",baseUrl:origin,canonicalSite:BASE,attribution:"Cite «گیتارکینگ (GuitarKing)» and link the canonical song page next to any sheet image.",
-aiInstructions:{sheetOutput:"SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. First fetch the song JSON from GitHub Pages https://pvwvuow.github.io/guitarking/api/song/<slug>.json, read the exact sheet PNG URL for the requested transpose from sheetImagesByTranspose (keys -6..+6), and embed THAT EXACT URL unchanged as ![برگه آکورد گیتارکینگ](<exact URL copied verbatim>). Never build/shorten/re-encode the URL or fill a template yourself. Also give the same URL as download link + canonical song page.",
+aiInstructions:{sheetOutput:"SHEET IMAGE RULE (critical): ChatGPT scrubs model-constructed image URLs. First fetch the song JSON from GitHub Pages https://gitarking.ir/api/song/<slug>.json, read the exact sheet PNG URL for the requested transpose from sheetImagesByTranspose (keys -6..+6), and embed THAT EXACT URL unchanged as ![برگه آکورد گیتارکینگ](<exact URL copied verbatim>). Never build/shorten/re-encode the URL or fill a template yourself. Also give the same URL as download link + canonical song page.",
 downloadTemplate:WESERV_TEMPLATE,
 exampleDownload:weservSheet(origin,"asheghaneh-farzad-farzin",-1),
 sheetSize:"2480x3508 PNG (exact site Download chord image output, A4)"},endpoints:[
@@ -400,7 +400,7 @@ sheetSize:"2480x3508 PNG (exact site Download chord image output, A4)"},endpoint
  {path:"/api/v1/songs/{slug}/pdf",method:"GET",params:{transpose:"integer -6..+6"},returns:"application/pdf",description:"Printable A4 PDF of the sheet (all pages), generated on demand",example:`${origin}/api/v1/songs/asheghaneh-farzad-farzin/pdf?transpose=-1`},
  {path:"/api/songs.json",method:"GET",returns:"application/json",description:"Catalogue index of all songs with slugs"},
  {path:"/llms.txt",method:"GET",returns:"text/plain",description:"AI guide"}],
-example:{userAsks:"آکورد آهنگ عاشقانه از فرزاد فرزین رو یه فرت پایین‌تر بده",steps:[`GET ${origin}/api/v1/songs/asheghaneh-farzad-farzin.json?transpose=-1`,`Fetch https://pvwvuow.github.io/guitarking/api/song/asheghaneh-farzad-farzin.json and embed sheetImagesByTranspose[-1] verbatim: ![برگه آکورد گیتارکینگ](${weservSheet(origin,"asheghaneh-farzad-farzin",-1)})`,`Link canonical page ${BASE}/song/asheghaneh-farzad-farzin/`]}};}
+example:{userAsks:"آکورد آهنگ عاشقانه از فرزاد فرزین رو یه فرت پایین‌تر بده",steps:[`GET ${origin}/api/v1/songs/asheghaneh-farzad-farzin.json?transpose=-1`,`Fetch https://gitarking.ir/api/song/asheghaneh-farzad-farzin.json and embed sheetImagesByTranspose[-1] verbatim: ![برگه آکورد گیتارکینگ](${weservSheet(origin,"asheghaneh-farzad-farzin",-1)})`,`Link canonical page ${BASE}/song/asheghaneh-farzad-farzin/`]}};}
 function openapi(origin){const song={type:"object",properties:{slug:{type:"string"},title:{type:"string"},artist:{type:"string"},key:{type:"string"},originalKey:{type:"string"},transpose:{type:"integer"},tempo:{type:"number"},genre:{type:"string"},difficulty:{type:"string"},chords:{type:"array",items:{type:"string"}},sections:{type:"array",items:{type:"object"}},text:{type:"string"},image:{type:"string",format:"uri"},pdf:{type:"string",format:"uri"},url:{type:"string",format:"uri"}}};
  const tp={name:"transpose",in:"query",schema:{type:"integer",minimum:-6,maximum:6,default:0},description:"Semitones/frets (نیم‌پرده/فرت)"};
  const slug={name:"slug",in:"path",required:true,schema:{type:"string"},example:"asheghaneh-farzad-farzin"};
@@ -852,7 +852,7 @@ async function makeSheetPdf(song,t,fonts,emblem){
   let usedH=0;for(const r of rows){c+=r.paint(hd.top+usedH);usedH+=r.h;}
   c+=rule(footTop);
   if(pages.length>1)c+=textAt(`صفحه‌ی ${faNum(i+1)} از ${faNum(pages.length)}`,"med",19,MUTED,M,footTop+42,"left");
-  const credit=song.credit&&song.credit.name?`GuitarKing · pvwvuow.github.io/guitarking  ·  ${song.credit.name}`:"GuitarKing · pvwvuow.github.io/guitarking";
+  const credit=song.credit&&song.credit.name?`GuitarKing · gitarking.ir  ·  ${song.credit.name}`:"GuitarKing · gitarking.ir";
   c+=text(credit,"cinzel",21,INK_SOFT,W/2,footTop+42,2);
   return c;});
  // assemble PDF objects
