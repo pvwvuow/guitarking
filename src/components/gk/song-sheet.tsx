@@ -56,6 +56,7 @@ import {
 } from "@/lib/sheet-fold";
 import { ChordDiagram } from "./chord-diagram";
 import { SheetEditor } from "./sheet-editor";
+import { loadWriterState } from "@/lib/writer-db";
 import { PlayerCard } from "./player-card";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -208,6 +209,14 @@ function cardLabel(label: string) {
 
 export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike }: Props) {
   const [editing, setEditing] = useState(false);
+  /* دکمه ویرایش آکورد فقط برای کاربری است که مدیر دسترسی
+     نویسندگی داده؛ بقیه اصلاً نمی‌بینندش. */
+  const [canEdit, setCanEdit] = useState(false);
+  useEffect(() => {
+    const st = loadWriterState();
+    const me = st.users.find((u) => u.id === st.sessionUserId);
+    setCanEdit(!!me && (me.role === "writer" || me.role === "admin"));
+  }, []);
   const enMode = useEnNames(); const en = homeEn(song);
   const num = (n: number) => (enMode ? String(n) : faNum(n));
   const [semi, setSemi] = useState(0);
@@ -677,7 +686,7 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
                 {exporting ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : <ImageDown className="h-4.5 w-4.5" />}
                 {exporting ? tx(enMode, "در حال ساخت…", "Making…") : <><span className="sm:hidden">{tx(enMode, "دانلود عکس", "Download")}</span><span className="hidden sm:inline">{tx(enMode, "دانلود عکس آکورد", "Download chord image")}</span></>}
               </button>
-              <button type="button" onClick={() => setEditing(true)} className="flex h-10 items-center gap-1.5 rounded-full px-2.5 text-sm sm:px-4 font-bold text-white transition-colors hover:bg-white/10"><PenLine className="h-4.5 w-4.5" /><span className="sm:hidden">{tx(enMode, "ویرایش", "Edit")}</span><span className="hidden sm:inline">{tx(enMode, "ویرایش آکورد", "Edit chords")}</span></button>
+              {canEdit && <button type="button" onClick={() => setEditing(true)} className="flex h-10 items-center gap-1.5 rounded-full px-2.5 text-sm sm:px-4 font-bold text-white transition-colors hover:bg-white/10"><PenLine className="h-4.5 w-4.5" /><span className="sm:hidden">{tx(enMode, "ویرایش", "Edit")}</span><span className="hidden sm:inline">{tx(enMode, "ویرایش آکورد", "Edit chords")}</span></button>}
               <button type="button" aria-label={tx(enMode, "اشتراک", "Share")} title={shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک", "Share")} onClick={async () => { const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { throw new Error("no-share"); } } catch (err) { if ((err as Error)?.name === "AbortError") return; try { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } catch {} } }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10">{shared ? <Check className="h-5 w-5 text-emerald-300" /> : <Share2 className="h-5 w-5" />}</button>
               {onLike && <button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} title={tx(enMode, "پسندیدن", "Like")} onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
               <div className="flex h-10 items-center gap-0.5 border-s border-white/15 ps-1.5" title={tx(enMode, "تغییر گام (+ / −)", "Transpose (+ / −)")}>
