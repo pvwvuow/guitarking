@@ -230,7 +230,7 @@ export const SONGS: SongEntry[] = [
      "chord": "G",
      "text": "من آن ابر خشکم که باران که",
      "t": 18.35,
-     "ct": 15.279,
+     "ct": 14.838,
      "w": [
       18.35,
       18.6,
@@ -447,13 +447,28 @@ export const SONGS: SongEntry[] = [
      "chord": "Gm",
      "text": "—",
      "t": 79.88,
-     "ct": 79.88
+     "ct": 79.88,
+     "one": true
+    },
+    {
+     "chord": "Eb",
+     "text": "—",
+     "t": 80.78,
+     "ct": 80.78,
+     "one": true
+    },
+    {
+     "chord": "Gm",
+     "text": "—",
+     "t": 81.25,
+     "ct": 81.25,
+     "one": true
     },
     {
      "chord": "G",
      "text": "—",
-     "t": 81.71,
-     "ct": 81.71
+     "t": 82.59,
+     "ct": 82.59
     }
    ]
   ]
@@ -466,10 +481,17 @@ export const SONGS: SongEntry[] = [
      "chord": "G",
      "text": "زمستان",
      "t": 84.38,
-     "ct": 81.711,
+     "ct": 82.593,
      "w": [
       84.38
      ]
+    },
+    {
+     "chord": "Gm",
+     "text": "—",
+     "t": 84.799,
+     "ct": 84.799,
+     "one": true
     },
     {
      "chord": "Cm",
@@ -479,6 +501,20 @@ export const SONGS: SongEntry[] = [
      "w": [
       86.9
      ]
+    },
+    {
+     "chord": "Bb",
+     "text": "—",
+     "t": 88.12,
+     "ct": 88.12,
+     "one": true
+    },
+    {
+     "chord": "Cm",
+     "text": "—",
+     "t": 88.584,
+     "ct": 88.584,
+     "one": true
     },
     {
      "chord": "Ab",
@@ -997,7 +1033,7 @@ export const SONGS: SongEntry[] = [
      "chord": "Bb",
      "text": "زمستان",
      "t": 210.2,
-     "ct": 209.142,
+     "ct": 209.607,
      "w": [
       210.2
      ]
@@ -1174,7 +1210,15 @@ export const SONGS: SongEntry[] = [
      "chord": "Fm",
      "text": "—",
      "t": 253.45,
-     "ct": 253.45
+     "ct": 253.45,
+     "one": true
+    },
+    {
+     "chord": "Ab",
+     "text": "—",
+     "t": 254.38,
+     "ct": 254.38,
+     "one": true
     },
     {
      "chord": "Dm7b5",

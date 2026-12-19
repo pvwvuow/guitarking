@@ -90,10 +90,10 @@ KEEP_GAIN = 0.5    # ...unless it beats its neighbour by this per beat
 REPEAT_W = 0.5     # weight of the repeats' evidence (0 = off)
 REPEAT_THR = 0.75  # centred chroma-window similarity for "a repeat"
 RESCUE = 1          # v7.4 one-beat chord rescue (0 = v7.3 behaviour)
-RESCUE_GAIN = 2.2   # beat log-prob advantage over the decoded chord
-RESCUE_HALF = 0.5    # v7.9: was 0.75 - half-beat agreement gate
+RESCUE_GAIN = 0.5   # v7.9: was 2.2, ~3x above real candidates
+RESCUE_HALF = 0.35   # v7.9: mean of halves (was both >= 0.75)
 RESCUE_MAX = 2      # longest rescued run (beats)
-RESCUE_CAP = 0.08   # at most this share of the beats is rescued
+RESCUE_CAP = 0.15   # at most this share of beats (min 4 runs)
 MIN_SEG_BEATS = 0.7  # deep path: shortest chord segment kept (beats)
 SPLIT_GAIN = 0.25    # v7.5: per-beat advantage that splits a long run
 SPLIT_MIN_RUN = 4    # v7.9: was 8 - shorter runs hide quality changes too
@@ -401,34 +401,75 @@ def rescue_allowed(disp_all, key, path, min_beats_total=2):
 
 def rescue_short(path, em, em_half, allowed, disp_all, gain=RESCUE_GAIN,
                  half_gain=RESCUE_HALF, max_beats=RESCUE_MAX, cap=RESCUE_CAP):
-    """Give 1..max_beats beat runs the chord the network clearly hears there.
-    em: (n_chord, T) beat log emissions (silence already masked);
-    em_half: (n_chord, 2T) half-beat log emissions or None.
+    """Give 1..max_beats beat runs the chord the network hears there.
+
+    v7.9 redesign: the old version took the single argmax template and
+    then vetoed it (family/bass), so a strong second candidate was
+    never tried, and RESCUE_GAIN=2.2 sat ~3x above the whole real
+    candidate distribution (Zemestan max advantage 0.85) - rescue
+    fired 0 times. Now candidates are PLAIN labels only (maj/m/7/m7/
+    maj7, no slash/sus/dim - no exotic rescues), scored by their best
+    template, and the best candidate SUBJECT TO the family constraint
+    wins. Half-beat rule: mean of halves >= half_gain and neither
+    half strongly against (an end-of-mesra anticipation starts late
+    in the beat and fails a both-halves rule by construction).
+    em: (n_chord, T) beat log emissions; em_half: (n_chord, 2T) or None.
     -> (new path, number of rescued runs)"""
     path = np.array(path, dtype=np.int32)
     T = len(path)
     if T < 3 or allowed is None or not np.any(allowed):
         return path, 0
     fam = [chord_family(d) for d in disp_all]
-    bass = [chord_bass(d) for d in disp_all]
-    cand = np.where(np.asarray(allowed)[:, None], em, -np.inf)
-    best = np.argmax(cand, axis=0)
+    # plain-label groups: label -> template indices (best template wins,
+    # preferring the plain non-slash template for the path itself)
+    groups = {}
+    for idx, d in enumerate(disp_all):
+        base = (d or "").split("/")[0]
+        pc, q = _root_pc(base)
+        if pc is None or q not in ("", "m", "7", "m7", "maj7"):
+            continue
+        if not allowed[idx]:
+            continue
+        groups.setdefault(base, []).append(idx)
+    if not groups:
+        return path, 0
+    labels = list(groups)
+    # per-label beat scores + representative template per beat
+    lab_em = np.stack([np.max(em[groups[l]], axis=0) for l in labels])
+    lab_rep = np.stack([np.array(groups[l])[
+        np.argmax(em[groups[l]], axis=0)] for l in labels])
+    lab_fam = [chord_family(l) for l in labels]
     cols = np.arange(T)
-    adv = cand[best, cols] - em[path, cols]
-    ok = np.zeros(T, dtype=bool)
+    dec_em = em[path, cols]
+    best = np.full(T, -1, dtype=np.int32)   # template index
+    adv = np.full(T, -np.inf)
     for j in range(T):
-        b, c = int(best[j]), int(path[j])
-        if b == c or not np.isfinite(adv[j]) or adv[j] < gain:
-            continue
-        if fam[b] is None or fam[c] is None or fam[b] == fam[c]:
-            continue
-        if bass[b] is not None and bass[b] == bass[c]:
-            continue        # same bass + a melody note on top
-        ok[j] = True
-    if em_half is not None and em_half.shape[1] >= 2 * T:
-        h0 = em_half[best, 2 * cols] - em_half[path, 2 * cols]
-        h1 = em_half[best, 2 * cols + 1] - em_half[path, 2 * cols + 1]
-        ok &= (h0 >= half_gain) & (h1 >= half_gain)
+        c = int(path[j])
+        order = np.argsort(-lab_em[:, j])
+        for li in order:
+            if lab_fam[li] is None or fam[c] is None:
+                continue
+            if lab_fam[li] == fam[c]:
+                continue        # quality colour is split's job
+            a = float(lab_em[li, j] - dec_em[j])
+            if a >= gain:
+                best[j] = int(lab_rep[li, j])
+                adv[j] = a
+            break
+    ok = best >= 0
+    if em_half is not None and em_half.shape[1] >= 2 * T and np.any(ok):
+        # label-level half scores for the chosen label only
+        h = np.zeros((2, T))
+        for j in range(T):
+            if not ok[j]:
+                continue
+            base = disp_all[int(best[j])].split("/")[0]
+            idxs = groups[base]
+            for k in range(2):
+                h[k, j] = (np.max(em_half[idxs, 2 * j + k])
+                           - em_half[int(path[j]), 2 * j + k])
+        ok &= ((h[0] + h[1]) / 2.0 >= half_gain) & \
+              (np.minimum(h[0], h[1]) >= -0.25)
     runs = []
     i = 0
     while i < T:
@@ -436,18 +477,26 @@ def rescue_short(path, em, em_half, allowed, disp_all, gain=RESCUE_GAIN,
             i += 1
             continue
         j = i
-        while j + 1 < T and ok[j + 1] and fam[int(best[j + 1])] == fam[int(best[i])]:
+        while j + 1 < T and ok[j + 1] and \
+                fam[int(best[j + 1])] == fam[int(best[i])]:
             j += 1
-        if j - i + 1 <= max_beats:
+        # v7.9: a run longer than max_beats keeps its strongest
+        # contiguous window instead of being discarded whole
+        if j - i + 1 > max_beats:
+            w = max(range(i, j - max_beats + 2),
+                    key=lambda a: float(np.mean(adv[a:a + max_beats])))
+            runs.append((float(np.mean(adv[w:w + max_beats])),
+                         w, w + max_beats - 1))
+        else:
             runs.append((float(np.mean(adv[i:j + 1])), i, j))
         i = j + 1
     if cap > 0:
         runs.sort(key=lambda r: -r[0])
-        runs = runs[:max(int(cap * T), 0)]
+        runs = runs[:max(int(cap * T), 4)]
     for _g, i, j in runs:
-        path[i:j + 1] = best[i]
+        for k in range(i, j + 1):
+            path[k] = best[k]
     return path, len(runs)
-
 
 
 def split_long_runs(path, em, disp_all, gain=SPLIT_GAIN,
@@ -481,11 +530,21 @@ def split_long_runs(path, em, disp_all, gain=SPLIT_GAIN,
             base = [(d or "").split("/")[0] for d in disp_all]
             labels = {}
             for idx in np.where(roots == roots[path[i]])[0]:
+                pc, q = _root_pc(base[idx])
+                if q not in ("", "m", "7", "m7", "maj7"):
+                    continue    # v7.9: no exotic split labels
                 labels.setdefault(base[idx], []).append(idx)
-            cand = np.array([v[0] for v in labels.values()])
+            if base[path[i]] not in labels:
+                labels[base[path[i]]] = [int(path[i])]
             sub = np.stack([np.max(em[np.ix_(v, np.arange(i, j + 1))],
                                    axis=0) for v in labels.values()])
-            best = cand[np.argmax(sub, axis=0)]
+            # v7.9: write the BEST template of the winning label (was
+            # v[0], often a slash variant with emission -13 vs -1,
+            # poisoning rescue/confidence downstream)
+            rep = np.stack([np.array(v)[np.argmax(
+                em[np.ix_(v, np.arange(i, j + 1))], axis=0)]
+                for v in labels.values()])
+            best = rep[np.argmax(sub, axis=0), np.arange(j - i + 1)]
             dec = sub[list(labels).index(base[path[i]])]
             adv = np.max(sub, axis=0) - dec
             lab = np.where(adv >= gain, best, path[i]).astype(np.int32)
