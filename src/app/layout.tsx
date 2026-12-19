@@ -19,7 +19,18 @@ export const metadata: Metadata = {
     "گیتارکینگ",
   ],
   alternates: { canonical: SITE_URL },
-  robots: { index: true, follow: true },
+  applicationName: "GuitarKing",
+  authors: [{ name: "GuitarKing" }],
+  creator: "GuitarKing",
+  publisher: "GuitarKing",
+  category: "music",
+  formatDetection: { telephone: false, email: false, address: false },
+  appleWebApp: { capable: true, title: "GuitarKing", statusBarStyle: "black-translucent" },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  },
   manifest: "manifest.webmanifest",
   openGraph: {
     title: "Guitar King | پادشاه اکوردها",
@@ -28,10 +39,10 @@ export const metadata: Metadata = {
     locale: "fa_IR",
     siteName: "Guitar King",
     url: SITE_URL,
-    images: [{ url: "emblem.png", alt: "Guitar King" }],
+    images: [{ url: "emblem.png", width: 512, height: 548, alt: "نشان گیتارکینگ — Guitar King" }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Guitar King | پادشاه اکوردها",
     description: "آرشیو آماده‌ی آکورد ۷۹۷ آهنگ فارسی از ۱۹۲ خواننده، با تغییر گام.",
     images: ["emblem.png"],
@@ -58,7 +69,9 @@ const CSP = [
   "font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net",
   "img-src 'self' data: blob:",
   "media-src 'self' blob: https://dl.gisomusic.com https://dl.mahanmusic.net https://dl.hamavayetaraneh.com https://dl.rozmusic.com https://dl.uptune.ir https://media.tebyan.net",
-  "connect-src 'self'",
+  "connect-src 'self' https://guitarking-sheet.pvwvuow.workers.dev https://*.supabase.co wss://*.supabase.co",
+  "frame-src 'none'",
+  "manifest-src 'self'",
   "worker-src 'self' blob:",
   "object-src 'none'",
   "base-uri 'self'",
@@ -67,13 +80,32 @@ const CSP = [
 
 const JSON_LD = {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: "Guitar King",
-  alternateName: "گیتارکینگ",
-  url: SITE_URL,
-  inLanguage: "fa-IR",
-  description:
-    "آرشیو آماده‌ی آکورد ۷۹۷ آهنگ فارسی از ۱۹۲ خواننده با تغییر گام و پخش همزمان؛ آپلودر فایل صوتی نیست.",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": SITE_URL + "#website",
+      name: "Guitar King",
+      alternateName: "گیتارکینگ",
+      url: SITE_URL,
+      inLanguage: "fa-IR",
+      description:
+        "آرشیو آماده‌ی آکورد ۷۹۷ آهنگ فارسی از ۱۹۲ خواننده با تغییر گام و پخش همزمان؛ آپلودر فایل صوتی نیست.",
+      publisher: { "@id": SITE_URL + "#org" },
+      potentialAction: {
+        "@type": "SearchAction",
+        target: { "@type": "EntryPoint", urlTemplate: SITE_URL + "#/search?q={search_term_string}" },
+        "query-input": "required name=search_term_string",
+      },
+    },
+    {
+      "@type": "Organization",
+      "@id": SITE_URL + "#org",
+      name: "GuitarKing",
+      alternateName: "گیتارکینگ",
+      url: SITE_URL,
+      logo: SITE_URL + "emblem.png",
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -105,6 +137,7 @@ export default function RootLayout({
         />
       </head>
       <script dangerouslySetInnerHTML={{__html:"try{if(localStorage.getItem('gk-theme')==='light')document.documentElement.classList.add('light')}catch(e){}"}} />
+      <script dangerouslySetInnerHTML={{__html:"if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}"}} />
       <body className="antialiased bg-background text-foreground min-h-screen">
         {children}
         <Toaster />

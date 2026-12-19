@@ -1,16 +1,77 @@
 {
   "name": "Guitar King | گیتارکینگ",
   "short_name": "GuitarKing",
-  "description": "آرشیو اکورد آهنگ‌های فارسی برای گیتاریست‌ها",
+  "description": "آرشیو آماده‌ی آکورد ۷۹۷ آهنگ فارسی از ۱۹۲ خواننده با تغییر گام، تیونر گیتار و برگه A4.",
   "lang": "fa",
   "dir": "rtl",
-  "start_url": ".",
-  "scope": ".",
+  "id": "/guitarking/",
+  "start_url": "/guitarking/",
+  "scope": "/guitarking/",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#0a0a0a",
   "theme_color": "#0a0a0a",
+  "categories": [
+    "music",
+    "entertainment",
+    "education"
+  ],
   "icons": [
-    { "src": "emblem.png", "sizes": "512x548", "type": "image/png", "purpose": "any" },
-    { "src": "emblem.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    {
+      "src": "emblem.png",
+      "sizes": "512x548",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "emblem.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "emblem.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "کوک گیتار",
+      "short_name": "تیونر",
+      "url": "/guitarking/#/tuner",
+      "icons": [
+        {
+          "src": "emblem.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "آکوردها",
+      "short_name": "آکوردها",
+      "url": "/guitarking/#/chords",
+      "icons": [
+        {
+          "src": "emblem.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "کتابخانه",
+      "short_name": "کتابخانه",
+      "url": "/guitarking/#/library",
+      "icons": [
+        {
+          "src": "emblem.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
   ]
 }

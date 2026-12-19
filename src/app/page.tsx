@@ -242,7 +242,9 @@ export default function Home() {
         v = groupByArtist(SONGS).some((g) => g.name === name)
           ? `artist:${name}`
           : "/notfound";
-      } else if (h === "#/search") { v = "/search";
+      } else if (h === "#/search" || h.startsWith("#/search?")) { v = "/search";
+        const q = new URLSearchParams(h.slice(h.indexOf("?") + 1)).get("q");
+        if (q) setQuery(q);
       } else if (h === "#/library") { v = "/library";
       } else if (h === "#/account") { v = "/account";
       } else if (h === "#/chords") { v = "/chords";

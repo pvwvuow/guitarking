@@ -168,6 +168,15 @@ ${opts.keywords ? `<meta name="keywords" content="${esc(opts.keywords)}">` : ""}
 <meta property="og:description" content="${esc(opts.desc)}"><meta property="og:url" content="${opts.canonical}">
 ${opts.image ? `<meta property="og:image" content="${opts.image}">` : ""}
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(opts.title)}">
+<meta name="twitter:description" content="${esc(opts.desc)}">
+${opts.image ? `<meta name="twitter:image" content="${opts.image}"><meta property="og:image:alt" content="${esc(opts.title)}">` : ""}
+<meta property="og:site_name" content="GuitarKing — گیتارکینگ">
+<meta property="og:locale" content="fa_IR">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="${BASE}/emblem.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${BASE}/emblem.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(opts.jsonld)}</script>
@@ -223,8 +232,8 @@ if(t){location.replace("${BASE}/#/song/${s.slug}?transpose="+encodeURIComponent(
     jsonld: {
       "@context": "https://schema.org", "@type": "MusicRecording",
       name: s.title, alternateName: en.title,
-      byArtist: { "@type": "MusicGroup", name: s.artist, alternateName: en.artist, url: `${BASE}/artist/${a.slug}/` },
-      inLanguage: "fa", genre: s.genre, url: `${BASE}/song/${s.slug}/`,
+      byArtist: { "@type": "Person", name: s.artist, alternateName: en.artist, url: `${BASE}/artist/${a.slug}/` },
+      inLanguage: "fa-IR", genre: s.genre, url: `${BASE}/song/${s.slug}/`,
       image: `${BASE}/${s.poster}`,
       description: desc,
     },
@@ -270,7 +279,7 @@ for (const a of artists.values()) {
     title, desc, canonical: `${BASE}/artist/${a.slug}/`, body,
     keywords: `آکوردهای ${a.name}، آکورد گیتار ${a.name}، ${a.en} chords`,
     jsonld: {
-      "@context": "https://schema.org", "@type": "MusicGroup",
+      "@context": "https://schema.org", "@type": "Person",
       name: a.name, alternateName: a.en, url: `${BASE}/artist/${a.slug}/`,
       track: a.songs.map((s) => ({ "@type": "MusicRecording", name: s.title, url: `${BASE}/song/${s.slug}/` })),
     },
@@ -399,9 +408,14 @@ ${aiLinks}
   }
 }
 
+const TODAY = new Date().toISOString().slice(0, 10);
 writeFileSync(join(OUT, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-  sitemap.map((u) => `<url><loc>${u}</loc></url>`).join("\n") + `\n</urlset>\n`);
+  sitemap.map((u) => {
+    const prio = u === `${BASE}/` ? "1.0" : u.includes("/song/") ? "0.8" : u.includes("/artist/") ? "0.7" : "0.6";
+    const freq = u === `${BASE}/` ? "daily" : "weekly";
+    return `<url><loc>${u}</loc><lastmod>${TODAY}</lastmod><changefreq>${freq}</changefreq><priority>${prio}</priority></url>`;
+  }).join("\n") + `\n</urlset>\n`);
 
 const AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web",
   "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Googlebot",
