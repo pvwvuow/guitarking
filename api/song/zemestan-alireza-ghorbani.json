@@ -13,13 +13,16 @@
  "chords": [
   "Cm",
   "Eb",
-  "Ab",
+  "Abmaj7",
+  "Gsus4",
   "G",
+  "G7",
   "Fm",
+  "Fm7",
   "Dm7b5",
+  "Ab",
   "Fm/Eb",
-  "Bb",
-  "Gm"
+  "Bb"
  ],
  "credit": null,
  "url": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
@@ -56,7 +59,7 @@
    "label": "اینترو",
    "lines": [
     {
-     "text": "— — — —",
+     "text": "— — — — —",
      "segments": [
       {
        "chord": "Cm",
@@ -67,7 +70,11 @@
        "text": "—"
       },
       {
-       "chord": "Ab",
+       "chord": "Abmaj7",
+       "text": "—"
+      },
+      {
+       "chord": "Gsus4",
        "text": "—"
       },
       {
@@ -107,7 +114,7 @@
        "text": "که در"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "بارش باورش جان"
       }
      ]
@@ -117,7 +124,11 @@
      "segments": [
       {
        "chord": "G",
-       "text": "که در بارش باورش جان"
+       "text": "که در"
+      },
+      {
+       "chord": "G7",
+       "text": "بارش باورش جان"
       },
       {
        "chord": "Cm",
@@ -138,7 +149,7 @@
        "carry": true
       },
       {
-       "chord": "Ab",
+       "chord": "Abmaj7",
        "text": "واژه‌هایم"
       }
      ]
@@ -147,7 +158,7 @@
      "text": "سلامی برای زمستان ندارد",
      "segments": [
       {
-       "chord": "Ab",
+       "chord": "Abmaj7",
        "text": "سلامی برای"
       },
       {
@@ -164,9 +175,8 @@
        "text": "که باور به فصل"
       },
       {
-       "chord": "Fm",
-       "text": "زمستان ندارد",
-       "carry": true
+       "chord": "Fm7",
+       "text": "زمستان ندارد"
       }
      ]
     }
@@ -187,12 +197,16 @@
        "text": "زمستان"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "زمین را به"
       },
       {
+       "chord": "Fm7",
+       "text": "سرمای"
+      },
+      {
        "chord": "Fm",
-       "text": "سرمای نامت نلرزان"
+       "text": "نامت نلرزان"
       }
      ]
     },
@@ -213,19 +227,23 @@
      "text": "چه می‌خواهی از جان این ابر بی‌جان زمستان",
      "segments": [
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "چه"
       },
       {
+       "chord": "Fm7",
+       "text": "می‌خواهی از جان این"
+      },
+      {
        "chord": "Fm",
-       "text": "می‌خواهی از جان این ابر"
+       "text": "ابر"
       },
       {
        "chord": "Dm7b5",
        "text": "بی‌جان"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "زمستان"
       }
      ]
@@ -251,11 +269,11 @@
        "text": "—"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "—"
       },
       {
-       "chord": "Fm",
+       "chord": "Fm7",
        "text": "—"
       },
       {
@@ -267,7 +285,7 @@
        "text": "—"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "—"
       },
       {
@@ -279,15 +297,15 @@
        "text": "—"
       },
       {
-       "chord": "Ab",
+       "chord": "Abmaj7",
        "text": "—"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "—"
       },
       {
-       "chord": "Fm",
+       "chord": "Fm7",
        "text": "—"
       },
       {
@@ -299,7 +317,7 @@
        "text": "—"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "—"
       },
       {
@@ -334,7 +352,7 @@
        "text": "ببین بر"
       },
       {
-       "chord": "Bb",
+       "chord": "Bb7",
        "text": "لب هیچ برگی صدا نیست"
       }
      ]
@@ -399,12 +417,16 @@
        "text": "زمستان"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "زمین را به"
       },
       {
+       "chord": "Fm7",
+       "text": "سرمای"
+      },
+      {
        "chord": "Fm",
-       "text": "سرمای نامت نلرزان"
+       "text": "نامت نلرزان"
       }
      ]
     },
@@ -425,19 +447,23 @@
      "text": "چه می‌خواهی از جان این ابر بی‌جان زمستان",
      "segments": [
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "چه"
       },
       {
+       "chord": "Fm7",
+       "text": "می‌خواهی از جان"
+      },
+      {
        "chord": "Fm",
-       "text": "می‌خواهی از جان این ابر"
+       "text": "این ابر"
       },
       {
        "chord": "Dm7b5",
        "text": "بی‌جان"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "زمستان"
       }
      ]
@@ -459,15 +485,15 @@
        "text": "—"
       },
       {
-       "chord": "Ab",
+       "chord": "Abmaj7",
        "text": "—"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "—"
       },
       {
-       "chord": "Fm",
+       "chord": "Fm7",
        "text": "—"
       },
       {
@@ -479,7 +505,7 @@
        "text": "—"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "—"
       },
       {
@@ -495,11 +521,11 @@
        "text": "—"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "—"
       },
       {
-       "chord": "Fm",
+       "chord": "Fm7",
        "text": "—"
       },
       {
@@ -511,7 +537,7 @@
        "text": "—"
       },
       {
-       "chord": "G",
+       "chord": "G7",
        "text": "—"
       },
       {

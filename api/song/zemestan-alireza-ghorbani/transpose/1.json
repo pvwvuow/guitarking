@@ -9,13 +9,16 @@
  "chords": [
   "C#m",
   "E",
-  "A",
+  "Amaj7",
+  "G#sus4",
   "G#",
+  "G#7",
   "F#m",
+  "F#m7",
   "D#m7b5",
+  "A",
   "F#m/E",
-  "B",
-  "G#m"
+  "B"
  ],
  "url": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
  "canonical": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
@@ -44,5 +47,5 @@
   "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زمستان از علیرضا قربانی: https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
   "site": "https://pvwvuow.github.io/guitarking/"
  },
- "text": "[اینترو]\nC#m  E  A  G#\n— — — —\n\n[بند اول]\nG#  C#m\nمن آن ابر خشکم که باران که باران ندارد\nC#m  G#\nکه در بارش باورش جان\nG#  C#m\nکه در بارش باورش جان ندارد\nC#m  A\nمن آن ابر خشکم که در واژه‌هایم\nA  F#m\nسلامی برای زمستان ندارد\nF#m\nکه باور به فصل زمستان ندارد\n\n[همخوان]\nG#  C#m  G#  F#m\nزمستان زمستان زمین را به سرمای نامت نلرزان\nC#m  E\nنلرزان زمستان زمستان\nG#  F#m  D#m7b5  G#\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[میان‌نواز]\nC#m  E  A  G#  F#m  F#m/E  D#m7b5  G#  C#m  B  A  G#  F#m  F#m/E  D#m7b5  G#  C#m\n— — — — — — — — — — — — — — — — —\n\n[بند دوم]\nC#m  G#m\nببین پوششی بر تن شاخه‌ها نیست\nF#m  B\nببین بر لب هیچ برگی صدا نیست\nA  G#m  B\nببین یخ در این راه لغزان چه کرده\nB  C#m  A  G#\nببین برف با جان انسان چه کرده\n\n[همخوان دوم]\nG#  C#m  G#  F#m\nزمستان زمستان زمین را به سرمای نامت نلرزان\nC#m  B\nنلرزان زمستان زمستان\nG#  F#m  D#m7b5  G#\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[اوترو]\nC#m  E  A  G#  F#m  F#m/E  D#m7b5  G#  C#m  E  A  G#  F#m  F#m/E  D#m7b5  G#  C#m\n— — — — — — — — — — — — — — — — —"
+ "text": "[اینترو]\nC#m  E  Amaj7  G#sus4  G#\n— — — — —\n\n[بند اول]\nG#  C#m\nمن آن ابر خشکم که باران که باران ندارد\nC#m  G#7\nکه در بارش باورش جان\nG#  G#7  C#m\nکه در بارش باورش جان ندارد\nC#m  Amaj7\nمن آن ابر خشکم که در واژه‌هایم\nAmaj7  F#m\nسلامی برای زمستان ندارد\nF#m  F#m7\nکه باور به فصل زمستان ندارد\n\n[همخوان]\nG#  C#m  G#7  F#m7  F#m\nزمستان زمستان زمین را به سرمای نامت نلرزان\nC#m  E\nنلرزان زمستان زمستان\nG#7  F#m7  F#m  D#m7b5  G#7\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[میان‌نواز]\nC#m  E  A  G#7  F#m7  F#m/E  D#m7b5  G#7  C#m  B  Amaj7  G#7  F#m7  F#m/E  D#m7b5  G#7  C#m\n— — — — — — — — — — — — — — — — —\n\n[بند دوم]\nC#m  G#m\nببین پوششی بر تن شاخه‌ها نیست\nF#m  B7\nببین بر لب هیچ برگی صدا نیست\nA  G#m  B\nببین یخ در این راه لغزان چه کرده\nB  C#m  A  G#\nببین برف با جان انسان چه کرده\n\n[همخوان دوم]\nG#  C#m  G#7  F#m7  F#m\nزمستان زمستان زمین را به سرمای نامت نلرزان\nC#m  B\nنلرزان زمستان زمستان\nG#7  F#m7  F#m  D#m7b5  G#7\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[اوترو]\nC#m  E  Amaj7  G#7  F#m7  F#m/E  D#m7b5  G#7  C#m  E  A  G#7  F#m7  F#m/E  D#m7b5  G#7  C#m\n— — — — — — — — — — — — — — — — —"
 }
