@@ -10,7 +10,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Mic, Volume2, Square, Check, Minus, Plus } from "lucide-react";
 import { tx } from "@/lib/ui-text";
 import { cn } from "@/lib/utils";
-import { detectPitch, centsBetween } from "@/lib/pitch";
+import { TunerEngine, TUNER_BUFFER, centsBetween } from "@/lib/pitch";
 
 type TuningId = "standard" | "dropd" | "halfdown" | "wholedown" | "dropc" | "dadgad" | "openg";
 
@@ -85,15 +85,12 @@ export function TunerView({ en }: { en: boolean }) {
   const [autoNext, setAutoNext] = useState(true);
   const [starting, setStarting] = useState(false);
 
-  const levelRef = useRef(0);
+  const engineRef = useRef<TunerEngine | null>(null);
   const ctxRef = useRef<AudioContext | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
   const rafRef = useRef(0);
   const toneRef = useRef<{ stop: () => void } | null>(null);
-  const historyRef = useRef<number[]>([]);
-  const lastSeenRef = useRef(0);
   const wasInTuneRef = useRef(false);
-  const smoothRef = useRef<number | null>(null);
   const inTuneSinceRef = useRef(0);
   const generationRef = useRef(0);
   const sourceRef = useRef<MediaStreamAudioSourceNode | null>(null);
@@ -185,8 +182,8 @@ export function TunerView({ en }: { en: boolean }) {
     streamRef.current?.getTracks().forEach((t) => t.stop());
     streamRef.current = null;
     wakeRef.current?.release().catch(() => {}); wakeRef.current = null;
-    setListening(false); setStarting(false); setFreq(null); levelRef.current = 0; setLevel(0);
-    historyRef.current = []; smoothRef.current = null;
+    setListening(false); setStarting(false); setFreq(null); setLevel(0);
+    engineRef.current?.reset();
   }, []);
 
   const startMic = useCallback(async () => {
@@ -208,7 +205,7 @@ export function TunerView({ en }: { en: boolean }) {
       const source = ctx.createMediaStreamSource(stream);
       sourceRef.current = source;
       const analyser = ctx.createAnalyser();
-      analyser.fftSize = 8192;
+      analyser.fftSize = TUNER_BUFFER;
       source.connect(analyser);
       const buf = new Float32Array(analyser.fftSize);
       setListening(true); setStarting(false);
@@ -216,38 +213,22 @@ export function TunerView({ en }: { en: boolean }) {
         const nav = navigator as Navigator & { wakeLock?: { request: (t: string) => Promise<{ release: () => Promise<void> }> } };
         wakeRef.current = (await nav.wakeLock?.request("screen")) ?? null;
       } catch { /* wake lock optional */ }
+      engineRef.current ??= new TunerEngine();
+      engineRef.current.reset();
       let lastUi = 0;
       const tick = () => {
         if (gen !== generationRef.current) return;
         analyser.getFloatTimeDomainData(buf);
         const now = performance.now();
-        // never let the reference tone tune itself through the mic
-        const hit = playingRef.current === null ? detectPitch(buf, ctx.sampleRate) : null;
-        // input level: log (dB) scale -60..-6 dB, fast attack / slow release
-        let sum = 0; for (let i = 0; i < buf.length; i += 4) sum += buf[i] * buf[i];
-        const rms = Math.sqrt(sum / (buf.length / 4));
-        const db = 20 * Math.log10(Math.max(rms, 1e-6));
-        const target = Math.min(1, Math.max(0, (db + 60) / 54));
-        levelRef.current += (target - levelRef.current) * (target > levelRef.current ? 0.45 : 0.08);
-        if (hit) {
-          historyRef.current = [...historyRef.current.slice(-6), hit.freq];
-          const sorted = [...historyRef.current].sort((a, b) => a - b);
-          const median = sorted[Math.floor(sorted.length / 2)];
-          // reject octave jumps vs current smoothed value unless persistent
-          const prev = smoothRef.current;
-          const jump = prev ? Math.abs(centsBetween(median, prev)) : 0;
-          if (!prev || jump < 400 || historyRef.current.length >= 7) {
-            smoothRef.current = prev && jump < 120
-              ? prev * Math.pow(2, centsBetween(median, prev) * 0.35 / 1200)
-              : median;
-          }
-          lastSeenRef.current = now;
-          if (now - lastUi > 50) { lastUi = now; setFreq(smoothRef.current); setLevel(levelRef.current); }
-        } else {
-          if (now - lastUi > 50) { lastUi = now; setLevel(levelRef.current); }
-          if (now - lastSeenRef.current > 1200 && smoothRef.current !== null) {
-            smoothRef.current = null; historyRef.current = []; setFreq(null);
-          }
+        // pitchy (McLeod) engine + tracker; pitch paused while a
+        // reference tone plays so the tuner never tunes itself.
+        const reading = engineRef.current!.analyze(buf, ctx.sampleRate, now, {
+          pitch: playingRef.current === null,
+        });
+        if (now - lastUi > 33) {
+          lastUi = now;
+          setFreq(reading.freq);
+          setLevel(reading.level);
         }
         rafRef.current = requestAnimationFrame(tick);
       };
@@ -431,7 +412,7 @@ export function TunerView({ en }: { en: boolean }) {
         <div className="mt-5 flex items-center gap-3" dir={en ? "ltr" : "rtl"}>
           <span className="tn-faint text-[11px] font-bold">{tx(en, "صدای ورودی", "Input")}</span>
           <div className="h-1 flex-1 overflow-hidden rounded-full" style={{ background: "var(--tn-line)" }}>
-            <div className="h-full rounded-full transition-[width,background-color] duration-150 ease-out"
+            <div className="h-full rounded-full transition-[width,background-color] duration-75 ease-linear"
               style={{
                 width: `${(level * 100).toFixed(1)}%`,
                 background: cents === null
