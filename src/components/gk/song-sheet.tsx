@@ -207,7 +207,11 @@ function cardLabel(label: string) {
   return label.replace(/^تکرار\s+/, "").trim() || label;
 }
 
-export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike }: Props) {
+export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, liked, onLike }: Props) {
+  const [overrideTick, setOverrideTick] = useState(0);
+  useEffect(() => { const f=()=>setOverrideTick(n=>n+1); window.addEventListener("gk-sheet-saved",f); return ()=>window.removeEventListener("gk-sheet-saved",f); },[]);
+  const song = useMemo(() => { void overrideTick; try { const raw=window.localStorage.getItem("gk-sheet-overrides"); const secs=raw?JSON.parse(raw)[baseSong.slug]:null;
+    return secs ? { ...baseSong, sections: secs } : baseSong; } catch { return baseSong; } }, [baseSong, overrideTick]);
   const [editing, setEditing] = useState(false);
   /* دکمه ویرایش آکورد فقط برای کاربری است که مدیر دسترسی
      نویسندگی داده؛ بقیه اصلاً نمی‌بینندش. */

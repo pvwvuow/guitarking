@@ -15,7 +15,7 @@
    فرستادن، Esc لغو ویرایش خط/بستن. نتیجه پیشنهاد برای مدیر است. */
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { ChevronDown, ChevronUp, GripHorizontal, Pencil, Redo2, Send, Undo2, X } from "lucide-react";
+import { Check, ChevronDown, ChevronUp, GripHorizontal, Pencil, Redo2, Save, Undo2, X } from "lucide-react";
 import type { SheetSection, SheetSeg, SongEntry } from "@/lib/songs";
 import { tx } from "@/lib/ui-text";
 import { effectiveWriterRole, loadWriterState, newId, saveWriterState } from "@/lib/writer-db";
@@ -137,6 +137,10 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
   const lastSnapRef = useRef(0);
   const chordInputRef = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState("");
+  const [saved, setSaved] = useState(false);
+  const [chordEdit, setChordEdit] = useState<Pos | null>(null);
+  const [chordDraft, setChordDraft] = useState("");
+  const inlineChordRef = useRef<HTMLInputElement>(null);
   const [drag, setDrag] = useState<{ label: string; x: number; y: number; target: Pos | null } | null>(null);
   const [dock, setDock] = useState<"top" | "bottom">("bottom");
   const [dragY, setDragY] = useState<number | null>(null);
@@ -152,7 +156,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
   const dirty = useMemo(() => JSON.stringify(sections) !== JSON.stringify(song.sections), [sections, song]);
 
   const commit = useCallback((next: SheetSection[]) => {
-    setPast((p) => [...p.slice(-49), sections]); setFuture([]); setSections(next);
+    setPast((p) => [...p.slice(-49), sections]); setFuture([]); setSections(next); setSaved(false);
   }, [sections]);
   const edit = useCallback((fn: (d: SheetSection[]) => void) => {
     const d = structuredClone(sections); fn(d); commit(d);
@@ -193,7 +197,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         return;
       }
     }
-    if (onSubmitSections) { setMsg(onSubmitSections(secs)); return; }
+    if (onSubmitSections) { setMsg(onSubmitSections(secs)); setSaved(true); return; }
     const st = loadWriterState();
     const me = st.users.find((u) => u.id === st.sessionUserId);
     if (!me || (me.role !== "writer" && me.role !== "admin")) {
@@ -207,8 +211,18 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
       proposed: JSON.stringify(secs), reason: tx(en, "ویرایش کامل برگه از ویرایشگر آهنگ", "Full sheet edit from the song editor"),
       status: "pending", pointsAwarded: 0, createdAt: Date.now() });
     saveWriterState(st);
-    setMsg(tx(en, "ویرایشت به‌صورت پیشنهاد برای مدیر فرستاده شد؛ با تأییدش امتیاز می‌گیری.",
-                 "Your edit was sent to the admin as a proposal; approval earns points."));
+    if (me.role === "admin") {
+      try { const raw = window.localStorage.getItem("gk-sheet-overrides"); const all = raw ? JSON.parse(raw) : {};
+        all[song.slug] = secs; window.localStorage.setItem("gk-sheet-overrides", JSON.stringify(all));
+        window.dispatchEvent(new Event("gk-sheet-saved")); } catch {}
+      setSaved(true);
+      setMsg(tx(en, "✓ ذخیره و روی همین آهنگ اعمال شد.", "✓ Saved and applied to this song."));
+      window.setTimeout(onClose, 700);
+    } else {
+      setSaved(true);
+      setMsg(tx(en, "✓ ذخیره شد و به‌صورت پیشنهاد برای مدیر فرستاده شد؛ با تأییدش روی سایت اعمال می‌شود.",
+                   "✓ Saved and sent to the admin; it applies on the site after approval."));
+    }
   }, [flushDraft, editing, sections, commit, en, song, onSubmitSections, canEditText]);
 
   const nudge = useCallback((dir: 1 | -1) => {
@@ -276,10 +290,18 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [editing, editEpoch]);
 
+  /* Ctrl+K وسط تایپ متن: ویرایش آکورد درجا بالای همان کلمه */
+  const startInlineChord = useCallback((pos: Pos) => {
+    const base = editing && editing.s===pos.s && editing.l===pos.l ? remapModel(parseLine(sections[pos.s]?.lines[pos.l] ?? []), splitWords(draft)) : parseLine(sections[pos.s]?.lines[pos.l] ?? []);
+    setSel(pos); setChordDraft(base.chords.get(pos.wi)?.chord ?? ""); setChordEdit(pos);
+    window.setTimeout(() => { inlineChordRef.current?.focus(); inlineChordRef.current?.select(); }, 40);
+  }, [editing, sections, draft]);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const typing = (e.target as HTMLElement)?.tagName === "INPUT" || (e.target as HTMLElement)?.tagName === "TEXTAREA";
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { e.preventDefault(); submit(); return; }
+      if (((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") || (e.altKey && e.key.toLowerCase() === "c")) {
+        e.preventDefault(); if (sel) startInlineChord(sel); return; }
       if (typing) return; /* برگردان متن و Esc داخل خود خط مدیریت می‌شود */
       if (editing && (e.ctrlKey || e.metaKey) && ["z", "y"].includes(e.key.toLowerCase())) return; /* Ctrl+Z تایپ داخل خط */
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
@@ -295,7 +317,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [undo, redo, submit, nudge, sel, selChord, edit, en, fallback, onClose, editing]);
+  }, [undo, redo, submit, nudge, sel, selChord, edit, en, fallback, onClose, editing, startInlineChord]);
 
   /* تولبار شناور مثل مینی‌پلیر: جای قبلی یادش می‌ماند، با درگ
      عمودی جابه‌جا و بالا یا پایین می‌نشیند. */
@@ -402,6 +424,16 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
     if (editing && editing.s === sel.s && editing.l === sel.l) {
       setDraft(m.words.join(" ")); setEditWords(m.words.length ? m.words : [""]);
     }
+  };
+  const finishInlineChord = (apply: boolean) => {
+    const pos = chordEdit; setChordEdit(null);
+    if (apply && pos) { const v = chordDraft.replace(/\s+/g, "");
+      setSel(pos);
+      const base = flushDraft(); const d = structuredClone(base); const line=d[pos.s]?.lines[pos.l];
+      if (line) { const m=parseLine(line); if(v) m.chords.set(pos.wi,{chord:v,one:m.chords.get(pos.wi)?.one}); else m.chords.delete(pos.wi);
+        d[pos.s].lines[pos.l]=buildLine(m,fallback); commit(d); setSaved(false); }
+    }
+    window.setTimeout(() => lineInputRef.current?.focus(), 40);
   };
   const focusChordInput = () => {
     window.setTimeout(() => { chordInputRef.current?.focus(); chordInputRef.current?.select(); }, 60);
@@ -604,6 +636,12 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
   const lineKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
     const el = e.currentTarget;
     const { caret, collapsed } = caretOffset();
+    if (((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") || (e.altKey && e.key.toLowerCase() === "c")) {
+      e.preventDefault(); syncSelFromCaret();
+      const words = splitWords(draft); let wi = 0, acc = 0;
+      for (let i=0;i<words.length;i++){ if (caret <= acc + words[i].length) { wi=i; break; } acc += words[i].length+1; wi=i; }
+      if (editing) startInlineChord({ ...editing, wi }); return;
+    }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") {
       e.preventDefault();
       if (e.shiftKey) draftRedo(); else draftUndo();
@@ -712,7 +750,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         aria-label={`${ev.chord} — ${tx(en, "بکش تا جابه‌جا شود", "drag to move")}`}
         title={tx(en, "بکش تا روی کلمه دیگری بنشیند", "Drag onto another word")}
         onPointerDown={(e) => startDrag(e, pos, `${ev.chord}${ev.one ? "-" : ""}`)}
-        onDoubleClick={() => { setSel(pos); focusChordInput(); }}
+        onDoubleClick={() => startInlineChord(pos)}
         className={`chord-latin pointer-events-auto h-6 cursor-grab touch-none select-none whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide transition active:cursor-grabbing ${
           isSel ? "text-primary underline decoration-2 underline-offset-4" : "text-primary/70 hover:text-primary"}`}>
         {ev.chord}{ev.one ? "-" : ""}
@@ -735,8 +773,8 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         <p className="mt-1 flex items-center gap-1.5 text-sm leading-7 text-white/60">
           <Pencil className="h-4 w-4 shrink-0 text-primary" />
           {canEditText
-            ? tx(en, "روی هر خط بزن تا مثل چت ویرایش شود؛ Ctrl+Z تایپ را برمی‌گرداند و بک‌اسپیس خط خالی را پاک می‌کند. بالای هر کلمه بزن تا آکورد را دستی بنویسی، یا آکورد را بکش و روی کلمه درست رها کن.",
-                     "Tap any line to edit it like a chat; Ctrl+Z undoes typing and Backspace deletes an empty line. Tap above a word to type its chord, or drag a chord onto the right word.")
+            ? tx(en, "روی هر خط بزن تا مثل چت ویرایش شود؛ Ctrl+Z تایپ را برمی‌گرداند و بک‌اسپیس خط خالی را پاک می‌کند. وسط تایپ Ctrl+K بزن تا آکورد درجا بالای همان کلمه ویرایش شود؛ بالای هر کلمه هم می‌توانی بزنی، یا آکورد را بکش و روی کلمه درست رها کن.",
+                     "Tap any line to edit it like a chat; Ctrl+Z undoes typing and Backspace deletes an empty line. Press Ctrl+K while typing to edit the chord inline above the word, tap above a word, or drag a chord onto the right word.")
             : tx(en, "متن آهنگ قفل است تا دنبال‌کننده همگام به هم نریزد؛ فقط آکوردها را جابه‌جا یا دستی بنویس و مصرع را با ↑↓ بالا و پایین ببر.",
                      "Lyrics are locked so synced playback stays intact; move or type chords and use ↑↓ to move a line.")}
         </p>
@@ -775,11 +813,18 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
                   return (
                     <span key={wi} data-drop={`${si},${li},${wi}`}
                       className="relative inline-flex min-w-0 flex-col items-start px-0.5">
-                      {ev ? chordButton(pos, ev) : (
+                      {samePos(chordEdit, pos) ? (
+                        <input ref={inlineChordRef} value={chordDraft} dir="ltr" contentEditable={false}
+                          placeholder={fallback} aria-label={tx(en,"آکورد بالای کلمه","Chord above word")}
+                          onChange={(e)=>setChordDraft(e.target.value.replace(/\s+/g,""))}
+                          onKeyDown={(e)=>{ e.stopPropagation(); if(e.key==="Enter"){e.preventDefault();finishInlineChord(true);} else if(e.key==="Escape"){e.preventDefault();finishInlineChord(false);} }}
+                          onBlur={()=>finishInlineChord(true)}
+                          className="chord-latin h-6 w-16 rounded-full bg-black/70 px-2 text-center text-[1.06em] font-black leading-6 text-primary outline-none ring-1 ring-primary/70" />
+                      ) : ev ? chordButton(pos, ev) : (
                         <button type="button" contentEditable={false}
                           aria-label={tx(en, "آکورد دستی بنویس", "Type a chord")}
                           title={tx(en, "بزن و آکورد را دستی بنویس", "Tap and type the chord")}
-                          onClick={() => { setSel(pos); focusChordInput(); }}
+                          onClick={() => startInlineChord(pos)}
                           className={`h-6 select-none whitespace-nowrap text-[1.06em] font-black leading-6 transition ${isSel ? "text-primary/70" : "text-white/0 hover:text-primary/60"}`}>
                           +
                         </button>
@@ -929,9 +974,10 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         <button onClick={() => { if (!editing || !draftRedo()) redo(); }} disabled={!future.length && !editing} className={txtBtn} aria-label={tx(en, "دوباره", "Redo")}>
           <Redo2 className="h-4 w-4" /></button>
         <span className="h-5 w-px shrink-0 bg-white/15" aria-hidden />
-        <button onClick={submit} disabled={!dirty && !editing && !onSubmitSections}
-          className="flex items-center gap-1.5 px-2 py-1 text-sm font-black text-primary transition hover:brightness-125 disabled:opacity-30">
-          <Send className="h-4 w-4" />{tx(en, "فرستادن برای مدیر", "Send")}
+        <button onClick={submit}
+          className={`flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-black transition hover:brightness-125 ${saved ? "bg-emerald-500/20 text-emerald-300 ring-1 ring-emerald-400/50" : "bg-primary/20 text-primary ring-1 ring-primary/50"}`}>
+          {saved ? <Check className="h-4 w-4" /> : <Save className="h-4 w-4" />}
+          {saved ? tx(en, "ذخیره شد ✓", "Saved ✓") : tx(en, "ذخیره تغییرات", "Save changes")}
         </button>
       </div>
     </>,
