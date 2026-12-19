@@ -525,7 +525,7 @@ export default function Home() {
   const filtered = genre === "همه" ? SONGS : SONGS.filter((s) => s.genre === genre);
 
   return (
-    <div className="min-h-screen gk-shell text-foreground lg:p-2 pb-20 lg:pb-2">
+    <div className="min-h-screen gk-shell text-foreground lg:p-2 pb-16 lg:pb-2">
      <div className="flex gap-2 items-start">
       {/* ── Spotify-like sidebar (desktop) ── */}
       <aside className="hidden lg:flex w-72 shrink-0 sticky top-2 h-[calc(100vh-1rem)] flex-col gap-2">
@@ -561,7 +561,7 @@ export default function Home() {
           onDropArtist={dropArtist}
         />
       </aside>
-      <div className="relative isolate flex min-h-[calc(100dvh-5rem)] flex-1 flex-col min-w-0 gk-panel overflow-clip lg:min-h-[calc(100dvh-1rem)]">
+      <div className="relative isolate flex min-h-[calc(100dvh-4rem)] flex-1 flex-col min-w-0 gk-panel overflow-clip lg:min-h-[calc(100dvh-1rem)]">
       {/* ambient page backdrop extends behind the transparent header on
           every page without its own wallpaper (home hero / song / artist
           paint theirs), so no black strip sits above any page —

@@ -67,9 +67,9 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
   ];
   if (checking) return <AccountSkeleton />;
   return (
-    <section className="gk-view relative isolate flex-1 overflow-hidden" aria-labelledby="account-h">
+    <section className="gk-view relative isolate flex flex-1 overflow-hidden" aria-labelledby="account-h">
       <div aria-hidden className="gk-ambient pointer-events-none absolute inset-0 -z-10" />
-      <div className="relative mx-auto w-full max-w-md px-5 pb-24 pt-10 sm:pb-16 lg:pt-14">
+      <div className="relative m-auto w-full max-w-md px-5 py-10">
         {!cloudUser ? (<>
           <div className="flex items-center justify-between gap-4">
             <div className="flex items-center gap-3">
