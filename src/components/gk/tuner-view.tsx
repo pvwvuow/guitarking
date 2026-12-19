@@ -72,9 +72,7 @@ const centsBetween = (freq: number, target: number) => 1200 * Math.log2(freq / t
 const buzz = (ms: number | number[]) => { try { navigator.vibrate?.(ms); } catch { /* no haptics */ } };
 const faNum = (n: number) => n.toLocaleString("fa-IR");
 
-/* the song-page glass pill, verbatim treatment */
-const GLASS =
-  "border border-white/20 bg-white/[0.08] shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_12px_30px_-18px_rgba(0,0,0,0.75)] backdrop-blur-[14px] backdrop-saturate-[1.35]";
+/* flat minimal controls; only the string keys keep the glass bar */
 
 export function TunerView({ en }: { en: boolean }) {
   const [tuning, setTuning] = useState<TuningId>("standard");
@@ -196,33 +194,30 @@ export function TunerView({ en }: { en: boolean }) {
   const refIndex = active ?? 0;
 
   return (
-    <section className="gk-view relative isolate overflow-hidden text-white" aria-labelledby="tuner-h" dir="ltr"
-      style={{ background: "radial-gradient(80% 45% at 50% -12%, oklch(0.55 0.21 26 / .14), transparent 62%), linear-gradient(180deg, #111113, #0a0a0b 46%, #080809)" }}>
+    <section className="gk-view gk-tuner relative isolate overflow-hidden" aria-labelledby="tuner-h" dir="ltr">
       <div className="relative mx-auto flex w-full max-w-3xl flex-col px-4 pb-24 pt-6 sm:pb-12 lg:pt-10">
 
         {/* header */}
         <div className="flex items-end justify-between gap-4">
           <div>
-            <p className="text-[10px] font-bold uppercase tracking-[0.34em] text-white/40">Guitar King · Tuner</p>
+            <p className="tn-faint text-[10px] font-bold uppercase tracking-[0.34em]">Guitar King · Tuner</p>
             <h1 id="tuner-h" className="mt-1.5 text-[26px] font-bold leading-tight" dir={en ? "ltr" : "rtl"}>
               {tx(en, "کوک گیتار", "Guitar Tuner")}
             </h1>
           </div>
           <button type="button" onClick={() => { buzz(10); setSelected(null); }} aria-pressed={selected === null}
-            className={cn(GLASS, "rounded-full px-4 py-2 text-[13px] font-bold transition-colors",
-              selected === null ? "border-primary/60 bg-primary/15 text-white" : "text-white/60 hover:text-white")}>
+            className="tn-flat text-[13px]">
             {tx(en, "خودکار", "Auto")}
           </button>
         </div>
 
         {/* tuning presets — one glass pill, divided */}
-        <div className={cn(GLASS, "mx-auto mt-5 flex rounded-full p-1")} role="group"
+        <div className="mx-auto mt-5 flex items-center gap-7" role="group"
           aria-label={tx(en, "نوع کوک", "Tuning")}>
           {(Object.keys(TUNINGS) as TuningId[]).map((id) => (
             <button key={id} type="button" aria-pressed={tuning === id}
               onClick={() => { buzz(10); setTuning(id); setTuned(new Set()); }}
-              className={cn("rounded-full px-4 py-2 text-[13px] font-bold transition-colors duration-300 sm:px-6",
-                tuning === id ? "bg-white/[0.14] text-white ring-1 ring-white/25" : "text-white/50 hover:text-white")}>
+              className="tn-flat text-[13px]">
               {en ? TUNINGS[id].en : TUNINGS[id].fa}
             </button>
           ))}
@@ -233,7 +228,7 @@ export function TunerView({ en }: { en: boolean }) {
           <svg viewBox="0 0 400 216" className="mx-auto w-full max-w-[520px]" role="img"
             aria-label={cents === null ? tx(en, "در انتظار صدا", "Waiting for sound") : `${Math.round(cents)} cents`}>
             <path d="M 44 196 A 162 162 0 0 1 356 196" fill="none"
-              stroke="rgba(255,255,255,0.14)" strokeWidth="1.5" strokeLinecap="round" />
+              stroke="var(--tn-line)" strokeWidth="1.5" strokeLinecap="round" />
             {Array.from({ length: 21 }).map((_, i) => {
               const t = -50 + i * 5;
               const a = ((t / 50) * 58 - 90) * (Math.PI / 180);
@@ -246,12 +241,12 @@ export function TunerView({ en }: { en: boolean }) {
                     x2={200 + 162 * Math.cos(a)} y2={196 + 162 * Math.sin(a)}
                     strokeWidth={t === 0 ? 2.5 : major ? 2 : 1.2} strokeLinecap="round"
                     stroke={lit
-                      ? (inTune ? "oklch(0.85 0.14 82)" : "oklch(0.64 0.21 26)")
-                      : t === 0 ? "rgba(255,255,255,0.55)" : "rgba(255,255,255,0.22)"}
+                      ? (inTune ? "var(--tn-gold)" : "var(--tn-red)")
+                      : t === 0 ? "var(--tn-dim)" : "var(--tn-line)"}
                     style={{ transition: "stroke .15s" }} />
                   {major && (
                     <text x={200 + 120 * Math.cos(a)} y={196 + 120 * Math.sin(a) + 4} textAnchor="middle"
-                      fontSize="11" fontWeight="600" fill={t === 0 ? "rgba(255,255,255,0.75)" : "rgba(255,255,255,0.35)"}>
+                      fontSize="11" fontWeight="600" fill={t === 0 ? "var(--tn-dim)" : "var(--tn-faint)"}>
                       {t > 0 ? `+${t}` : t}
                     </text>
                   )}
@@ -262,16 +257,16 @@ export function TunerView({ en }: { en: boolean }) {
             <g style={{ transform: `rotate(${angle}deg)`, transformOrigin: "200px 196px",
               transition: "transform 130ms cubic-bezier(.34,1.3,.5,1)" }}>
               <line x1="200" y1="196" x2="200" y2="52" strokeWidth="2" strokeLinecap="round"
-                stroke={cents === null ? "rgba(255,255,255,0.3)" : inTune ? "oklch(0.85 0.14 82)" : "oklch(0.64 0.21 26)"} />
+                stroke={cents === null ? "var(--tn-faint)" : inTune ? "var(--tn-gold)" : "var(--tn-red)"} />
               <circle cx="200" cy="52" r="3.5"
-                fill={cents === null ? "rgba(255,255,255,0.3)" : inTune ? "oklch(0.85 0.14 82)" : "oklch(0.64 0.21 26)"} />
+                fill={cents === null ? "var(--tn-faint)" : inTune ? "var(--tn-gold)" : "var(--tn-red)"} />
             </g>
-            <circle cx="200" cy="196" r="7" fill="#17171a" stroke="rgba(255,255,255,0.35)" strokeWidth="1.2" />
+            <circle cx="200" cy="196" r="7" fill="var(--tn-hub)" stroke="var(--tn-faint)" strokeWidth="1.2" />
             <circle cx="200" cy="196" r="2.4"
-              fill={cents === null ? "rgba(255,255,255,0.4)" : inTune ? "oklch(0.85 0.14 82)" : "oklch(0.64 0.21 26)"} />
+              fill={cents === null ? "var(--tn-faint)" : inTune ? "var(--tn-gold)" : "var(--tn-red)"} />
           </svg>
 
-          <div aria-hidden className="mx-auto -mt-5 flex max-w-[520px] justify-between px-12 text-[11px] font-bold text-white/35">
+          <div aria-hidden className="mx-auto -mt-5 flex max-w-[520px] justify-between px-12 tn-faint text-[11px] font-bold">
             <span>♭ {tx(en, "بمه", "Flat")}</span>
             <span>{tx(en, "تیزه", "Sharp")} ♯</span>
           </div>
@@ -281,24 +276,25 @@ export function TunerView({ en }: { en: boolean }) {
         <div className="mt-2 text-center">
           <div key={target?.name ?? "none"}
             className="font-display text-[76px] font-light leading-none tracking-tight transition-colors duration-300 sm:text-[96px]"
-            style={{ color: target ? (inTune ? "oklch(0.87 0.14 82)" : "#fff") : "rgba(255,255,255,0.3)" }}>
+            style={{ color: target ? (inTune ? "var(--tn-gold)" : "var(--tn-fg)") : "var(--tn-faint)" }}>
             {target ? target.name : "—"}
           </div>
 
-          <div className={cn(GLASS, "mx-auto mt-4 flex w-fit items-center rounded-full text-sm font-bold tabular-nums")}>
-            <span className="px-4 py-2 text-white/85">{freq ? `${freq.toFixed(1)} Hz` : "— Hz"}</span>
-            <span aria-hidden className="h-4 w-px bg-white/15" />
-            <span className={cn("px-4 py-2", inTune ? "text-[oklch(0.87_0.14_82)]" : "text-white/85")}>
+          <div className="mx-auto mt-4 flex w-fit items-center gap-4 text-sm font-bold tabular-nums">
+            <span>{freq ? `${freq.toFixed(1)} Hz` : "— Hz"}</span>
+            <span aria-hidden className="tn-faint">·</span>
+            <span style={inTune ? { color: "var(--tn-gold)" } : undefined}>
               {cents === null ? "— ¢" : `${cents > 0 ? "+" : ""}${Math.round(cents)} ¢`}
             </span>
-            <span aria-hidden className="h-4 w-px bg-white/15" />
-            <span className="px-4 py-2 text-white/60" dir={en ? "ltr" : "rtl"}>
+            <span aria-hidden className="tn-faint">·</span>
+            <span className="tn-dim" dir={en ? "ltr" : "rtl"}>
               {target ? (en ? `String ${6 - (active ?? 0)}` : STRING_FA[active ?? 0]) : tx(en, "سیم", "String")}
             </span>
           </div>
 
           <p className={cn("mt-4 h-6 text-[15px] font-bold",
-            cents === null ? "text-white/40" : inTune ? "text-[oklch(0.87_0.14_82)]" : "text-red-300")}
+            cents === null ? "tn-faint" : "")}
+            style={cents !== null ? { color: inTune ? "var(--tn-gold)" : "var(--tn-red)" } : undefined}
             dir={en ? "ltr" : "rtl"} aria-live="polite">
             {cents === null
               ? (listening ? tx(en, "سیم رو بزن…", "Pluck a string…") : tx(en, "میکروفون رو روشن کن و سیم رو بزن", "Start the mic and pluck a string"))
@@ -310,7 +306,7 @@ export function TunerView({ en }: { en: boolean }) {
         </div>
 
         {/* strings — one long glass pill bar */}
-        <div className={cn(GLASS, "mt-6 grid grid-cols-6 divide-x divide-white/10 overflow-hidden rounded-full")}
+        <div className="tn-keys mt-6 grid grid-cols-6 overflow-hidden rounded-full"
           role="group" aria-label={tx(en, "انتخاب سیم", "Select string")}>
           {strings.map((s, i) => {
             const isActive = active === i;
@@ -318,14 +314,15 @@ export function TunerView({ en }: { en: boolean }) {
               <button key={i} type="button" onClick={() => pickString(i)} aria-pressed={selected === i}
                 aria-label={`${en ? `String ${6 - i}` : STRING_FA[i]} ${s.name}`}
                 className={cn("relative flex flex-col items-center gap-0.5 px-1 py-3.5 transition-colors duration-300",
-                  isActive ? "bg-white/[0.13]" : "hover:bg-white/[0.06]")}>
+                  isActive ? "tn-key-active" : "")}>
                 <span className={cn("font-display text-xl font-semibold leading-none",
-                  isActive ? (inTune && freq ? "text-[oklch(0.87_0.14_82)]" : "text-white") : "text-white/55")}>
+                  isActive ? "" : "tn-dim")}
+                  style={isActive && inTune && freq ? { color: "var(--tn-gold)" } : undefined}>
                   {s.name}
                 </span>
-                <span className="text-[10px] font-semibold tabular-nums text-white/35">{s.freq.toFixed(0)} Hz</span>
+                <span className="tn-faint text-[10px] font-semibold tabular-nums">{s.freq.toFixed(0)} Hz</span>
                 {tuned.has(i)
-                  ? <Check className="absolute end-2 top-2 h-3 w-3 text-[oklch(0.85_0.14_82)]" />
+                  ? <Check className="absolute end-2 top-2 h-3 w-3" style={{ color: "var(--tn-gold)" }} />
                   : isActive && <span aria-hidden className="absolute bottom-1.5 h-1 w-1 rounded-full bg-primary" />}
               </button>
             );
@@ -334,11 +331,11 @@ export function TunerView({ en }: { en: boolean }) {
 
         {/* progress */}
         <div className="mt-4 flex items-center gap-3" dir={en ? "ltr" : "rtl"}>
-          <div className="h-px flex-1 bg-white/10">
-            <div className="h-px bg-[oklch(0.8_0.14_82)] transition-all duration-700"
-              style={{ width: `${(tuned.size / 6) * 100}%` }} />
+          <div className="h-px flex-1" style={{ background: "var(--tn-line)" }}>
+            <div className="h-px transition-all duration-700"
+              style={{ width: `${(tuned.size / 6) * 100}%`, background: "var(--tn-gold)" }} />
           </div>
-          <p className="text-xs font-semibold text-white/45">
+          <p className="tn-dim text-xs font-semibold">
             {allTuned
               ? tx(en, "هر ۶ سیم کوکه ✓", "All 6 strings in tune ✓")
               : tx(en, `${faNum(tuned.size)} از ۶ سیم کوک شده`, `${tuned.size} of 6 strings tuned`)}
@@ -349,44 +346,40 @@ export function TunerView({ en }: { en: boolean }) {
         <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
           <button type="button" onClick={() => playTone(refIndex, strings[refIndex].freq)}
             aria-label={tx(en, `صدای مرجع سیم ${strings[refIndex].name}`, `Reference tone ${strings[refIndex].name}`)}
-            className={cn(GLASS, "flex items-center gap-2.5 rounded-full py-2 pe-5 ps-2 text-sm font-bold transition-colors hover:bg-white/[0.13]")}>
-            <span className={cn("grid h-9 w-9 place-items-center rounded-full ring-1",
-              playing === refIndex ? "bg-white text-black ring-white" : "bg-white/10 ring-white/20")}>
-              {playing === refIndex ? <Square className="h-3.5 w-3.5" /> : <Volume2 className="h-[18px] w-[18px]" />}
-            </span>
+            className="tn-flat flex items-center gap-2 text-sm" aria-pressed={playing === refIndex}>
+            {playing === refIndex ? <Square className="h-4 w-4" /> : <Volume2 className="h-[18px] w-[18px]" />}
             <span dir={en ? "ltr" : "rtl"}>
               {tx(en, "صدای مرجع", "Reference")} · <span className="font-display">{strings[refIndex].name}</span>
             </span>
           </button>
 
-          <div className={cn(GLASS, "flex items-center rounded-full text-sm font-bold tabular-nums")}>
-            <span className="ps-4 text-[11px] font-bold uppercase tracking-widest text-white/40">A4</span>
+          <div className="flex items-center text-sm font-bold tabular-nums">
+            <span className="tn-faint text-[11px] font-bold uppercase tracking-widest">A4</span>
             <button type="button" aria-label="A4 -1" onClick={() => { buzz(8); setA4(Math.max(430, a4 - 1)); }}
-              className="grid h-11 w-10 place-items-center text-white/70 transition hover:text-white active:scale-90">
+              className="tn-dim grid h-11 w-9 place-items-center transition active:scale-90">
               <Minus className="h-4 w-4" />
             </button>
             <span className="min-w-16 text-center">{a4} Hz</span>
             <button type="button" aria-label="A4 +1" onClick={() => { buzz(8); setA4(Math.min(450, a4 + 1)); }}
-              className="grid h-11 w-10 place-items-center text-white/70 transition hover:text-white active:scale-90">
+              className="tn-dim grid h-11 w-9 place-items-center transition active:scale-90">
               <Plus className="h-4 w-4" />
             </button>
           </div>
         </div>
 
         {error && (
-          <p className="mx-auto mt-5 max-w-lg text-center text-sm leading-7 text-red-300" role="alert"
+          <p className="mx-auto mt-5 max-w-lg text-center text-sm leading-7" role="alert"
             dir={en ? "ltr" : "rtl"}>{error}</p>
         )}
 
         {/* mic */}
         <div className="flex justify-center pt-8">
           <button type="button" onClick={() => (listening ? stopMic() : void startMic())} aria-pressed={listening}
-            className={cn(GLASS, "flex items-center gap-3 rounded-full py-2 pe-7 ps-2 text-[15px] font-bold transition-all duration-300 active:scale-[0.98]",
-              listening ? "border-primary/60 bg-primary/15" : "hover:bg-white/[0.13]")}>
-            <span className={cn("relative grid h-11 w-11 place-items-center rounded-full ring-1",
-              listening ? "bg-primary text-white ring-primary/60" : "bg-white/10 ring-white/20")}>
+            className="tn-flat flex items-center gap-2.5 text-[15px]"
+            style={listening ? { color: "var(--tn-red)" } : undefined}>
+            <span className="relative">
               {listening ? <MicOff className="h-5 w-5" /> : <Mic className="h-5 w-5" />}
-              {listening && <span aria-hidden className="absolute -end-0.5 -top-0.5 h-2.5 w-2.5 animate-pulse rounded-full bg-red-400 ring-2 ring-[#0a0a0b]" />}
+              {listening && <span aria-hidden className="absolute -end-1.5 -top-1 h-2 w-2 animate-pulse rounded-full bg-red-500" />}
             </span>
             <span dir={en ? "ltr" : "rtl"}>
               {listening ? tx(en, "گوش می‌دم… خاموش کن", "Listening… tap to stop") : tx(en, "شروع کوک با میکروفون", "Tune with microphone")}
