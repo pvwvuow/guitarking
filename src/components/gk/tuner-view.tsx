@@ -376,7 +376,7 @@ export function TunerView({ en }: { en: boolean }) {
                   {s.name}
                 </span>
                 <span className="tn-faint text-[10px] font-semibold tabular-nums">{s.freq.toFixed(0)} Hz</span>
-                {isActive && <span aria-hidden className="absolute bottom-1.5 h-1.5 w-1.5 rounded-full" style={{ background: "var(--tn-red)" }} />}
+                {isActive && <span aria-hidden className="absolute bottom-1.5 h-1.5 w-1.5 rounded-full" style={{ background: "var(--tn-red)", boxShadow: "0 0 0 1.5px var(--tn-ring)" }} />}
               </button>
             );
           })}
