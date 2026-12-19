@@ -425,6 +425,15 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         }
         return;
       }
+      /* Ctrl+بالا/پایین: مستقیم ویرایش آکورد همان کلمه (Bm یا + بالای متن) */
+      if ((e.ctrlKey || e.metaKey) && (e.key === "ArrowUp" || e.key === "ArrowDown")) {
+        if (chordEdit || inInput) return;
+        e.preventDefault();
+        setSelRow("chord");
+        if (editing) startInlineChord({ ...editing, wi: caretWordIndex() });
+        else if (sel) startInlineChord(sel);
+        return;
+      }
       if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyS", "s")) { e.preventDefault(); submit(); return; }
       /* وسط تایپ خط یا اینپوت‌ها هیچ کلیدی مال برگه نیست: قبلاً
          بک‌اسپیس/جهت‌نما همین‌جا آکورد را پاک/جابه‌جا می‌کرد و
@@ -977,8 +986,8 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         <p className="mt-1 flex items-center gap-1.5 text-sm leading-7 text-white/60">
           <Pencil className="h-4 w-4 shrink-0 text-primary" />
           {canEditText
-            ? tx(en, "روی هر خط بزن تا مثل چت ویرایش شود؛ Ctrl+Z تایپ را برمی‌گرداند و بک‌اسپیس خط خالی را پاک می‌کند. وسط تایپ Alt+C بزن تا آکورد درجا بالای همان کلمه ویرایش شود؛ بالای هر کلمه هم می‌توانی بزنی، یا آکورد را بکش و روی کلمه درست رها کن.",
-                     "Tap any line to edit it like a chat; Ctrl+Z undoes typing and Backspace deletes an empty line. Press Alt+C while typing to edit the chord inline above the word, tap above a word, or drag a chord onto the right word.")
+            ? tx(en, "روی هر خط بزن تا مثل چت ویرایش شود؛ Ctrl+Z تایپ را برمی‌گرداند و بک‌اسپیس خط خالی را پاک می‌کند. وسط تایپ Alt+C یا Ctrl+بالا/پایین بزن تا آکورد درجا بالای همان کلمه ویرایش شود؛ بالای هر کلمه هم می‌توانی بزنی، یا آکورد را بکش و روی کلمه درست رها کن.",
+                     "Tap any line to edit it like a chat; Ctrl+Z undoes typing and Backspace deletes an empty line. Press Alt+C or Ctrl+Up/Down while typing to edit the chord inline above the word, tap above a word, or drag a chord onto the right word.")
             : tx(en, "متن آهنگ قفل است تا دنبال‌کننده همگام به هم نریزد؛ فقط آکوردها را جابه‌جا یا با Alt+C دستی بنویس و مصرع را با ↑↓ بالا و پایین ببر.",
                      "Lyrics are locked so synced playback stays intact; move chords, type them with Alt+C, and use ↑↓ to move a line.")}
         </p>
