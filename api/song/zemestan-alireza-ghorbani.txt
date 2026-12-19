@@ -19,12 +19,12 @@ Ab  Fm
 سلامی برای زمستان ندارد
 Fm  Fm7-  Fm  Fm7  Gm7
 که باور به فصل زمستان ندارد —
-G  G7  Gm7-  Gm  G
-— — — — —
+G  G7  Gm7-  Gm-  Eb-  Gm-  G
+— — — — — — —
 
 [همخوان]
-G  Cm  Ab  G7  Fm7  Fm  Dm7b5  G7  Cm
-زمستان زمستان — زمین را به سرمای نامت نلرزان — —
+G  Gm-  Cm  Bb-  Cm-  Ab  G7  Fm7  Fm  Dm7b5  G7  Cm
+زمستان — زمستان — — — زمین را به سرمای نامت نلرزان — —
 Cm  Eb  Ab  G7
 نلرزان زمستان زمستان — —
 G7  Fm7  Fm  Dm7b5  G7  Cm
@@ -53,7 +53,7 @@ G7  Fm7  Fm  Dm7b5  G7  Cm
 چه می‌خواهی از جان این ابر بی‌جان زمستان —
 
 [اوترو]
-Cm  Eb  Ab  G7  Fm7-  Fm-  Fm7-  Fm  Dm7b5  G7  Cm  Eb  Ab  G7  Fm7  Fm  Dm7b5  G7  Cm
-— — — — — — — — — — — — — — — — — — —
+Cm  Eb  Ab  G7  Fm7-  Fm-  Fm7-  Fm  Dm7b5  G7  Cm  Eb  Ab  G7  Fm7  Fm-  Ab-  Dm7b5  G7  Cm
+— — — — — — — — — — — — — — — — — — — —
 
 — منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

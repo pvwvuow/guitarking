@@ -1,7 +1,7 @@
 # آکورد آهنگ زمستان از علیرضا قربانی
 
 - گام: Cm
-- آکوردها: Cm، Eb، Ab، G، G7، Fm، Fm7، Gm7، Gm، Dm7b5، Bb، Bb7
+- آکوردها: Cm، Eb، Ab، G، G7، Fm، Fm7، Gm7، Gm، Bb، Dm7b5، Bb7
 - صفحه: https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/
 - ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/zemestan-alireza-ghorbani?transpose=0&sheet=1
 
@@ -23,12 +23,12 @@ Ab  Fm
 سلامی برای زمستان ندارد
 Fm  Fm7-  Fm  Fm7  Gm7
 که باور به فصل زمستان ندارد —
-G  G7  Gm7-  Gm  G
-— — — — —
+G  G7  Gm7-  Gm-  Eb-  Gm-  G
+— — — — — — —
 
 [همخوان]
-G  Cm  Ab  G7  Fm7  Fm  Dm7b5  G7  Cm
-زمستان زمستان — زمین را به سرمای نامت نلرزان — —
+G  Gm-  Cm  Bb-  Cm-  Ab  G7  Fm7  Fm  Dm7b5  G7  Cm
+زمستان — زمستان — — — زمین را به سرمای نامت نلرزان — —
 Cm  Eb  Ab  G7
 نلرزان زمستان زمستان — —
 G7  Fm7  Fm  Dm7b5  G7  Cm
@@ -57,6 +57,6 @@ G7  Fm7  Fm  Dm7b5  G7  Cm
 چه می‌خواهی از جان این ابر بی‌جان زمستان —
 
 [اوترو]
-Cm  Eb  Ab  G7  Fm7-  Fm-  Fm7-  Fm  Dm7b5  G7  Cm  Eb  Ab  G7  Fm7  Fm  Dm7b5  G7  Cm
-— — — — — — — — — — — — — — — — — — —
+Cm  Eb  Ab  G7  Fm7-  Fm-  Fm7-  Fm  Dm7b5  G7  Cm  Eb  Ab  G7  Fm7  Fm-  Ab-  Dm7b5  G7  Cm
+— — — — — — — — — — — — — — — — — — — —
 ```

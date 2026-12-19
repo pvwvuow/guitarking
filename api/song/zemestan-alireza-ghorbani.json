@@ -20,8 +20,8 @@
   "Fm7",
   "Gm7",
   "Gm",
-  "Dm7b5",
   "Bb",
+  "Dm7b5",
   "Bb7"
  ],
  "credit": null,
@@ -194,7 +194,7 @@
      ]
     },
     {
-     "text": "— — — — —",
+     "text": "— — — — — — —",
      "segments": [
       {
        "chord": "G",
@@ -211,7 +211,18 @@
       },
       {
        "chord": "Gm",
-       "text": "—"
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Eb",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
+       "text": "—",
+       "oneBeat": true
       },
       {
        "chord": "G",
@@ -225,15 +236,30 @@
    "label": "همخوان",
    "lines": [
     {
-     "text": "زمستان زمستان — زمین را به سرمای نامت نلرزان — —",
+     "text": "زمستان — زمستان — — — زمین را به سرمای نامت نلرزان — —",
      "segments": [
       {
        "chord": "G",
        "text": "زمستان"
       },
       {
+       "chord": "Gm",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
        "chord": "Cm",
        "text": "زمستان"
+      },
+      {
+       "chord": "Bb",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Cm",
+       "text": "—",
+       "oneBeat": true
       },
       {
        "chord": "Ab",
@@ -587,7 +613,7 @@
    "label": "اوترو",
    "lines": [
     {
-     "text": "— — — — — — — — — — — — — — — — — — —",
+     "text": "— — — — — — — — — — — — — — — — — — — —",
      "segments": [
       {
        "chord": "Cm",
@@ -654,7 +680,13 @@
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "—",
+       "oneBeat": true
       },
       {
        "chord": "Dm7b5",
