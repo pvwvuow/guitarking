@@ -232,7 +232,7 @@ export function LibrarySidebar(p: {
       </div>
 
       {adding && (
-        <div className="gk-view mt-3 rounded-[1.5rem] bg-foreground/[0.05] p-3 ring-1 ring-foreground/10 backdrop-blur-md">
+        <div className="gk-sidebar-add gk-view mt-3 rounded-[1.5rem] bg-foreground/[0.05] p-3 ring-1 ring-foreground/10 backdrop-blur-md">
           <label className="text-[11px] font-bold tracking-[0.18em] text-muted-foreground">
             {adding === "folder" ? tx(enMode,"اسم پوشه‌ی جدید","New folder name") : tx(enMode,"اسم خواننده","Artist name")}
           </label>
@@ -241,14 +241,14 @@ export function LibrarySidebar(p: {
               onKeyDown={(e) => { if (e.key === "Enter") submitAdd(); if (e.key === "Escape") setAdding(null); }}
               list={adding === "artist" ? "gk-artist-suggestions" : undefined}
               placeholder={adding === "folder" ? tx(enMode,"مثلاً تمرین‌های من","e.g. My practice") : tx(enMode,"مثلاً شادمهر عقیلی","e.g. Shadmehr Aghili")}
-              className="gk-field-input min-w-0 flex-1 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm font-bold outline-none ring-1 ring-foreground/10 backdrop-blur-md transition placeholder:font-normal hover:bg-foreground/[0.11] focus:bg-foreground/[0.11] focus:ring-primary/50" />
+              className="gk-dialog-pill gk-field-input min-w-0 flex-1 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm font-bold outline-none ring-1 ring-foreground/10 backdrop-blur-md transition placeholder:font-normal hover:bg-foreground/[0.11] focus:bg-foreground/[0.11] focus:ring-primary/50" />
             {adding === "artist" && (
               <datalist id="gk-artist-suggestions">
                 {artistSuggestions.map((a) => <option key={a} value={enMode?homeArtistEn(a):a} />)}
               </datalist>
             )}
-            <button type="button" onClick={submitAdd} className="shrink-0 rounded-full bg-primary/15 px-4 text-sm font-black text-primary ring-1 ring-primary/40 backdrop-blur-md transition hover:bg-primary/25 hover:ring-primary/60">{tx(enMode,"افزودن","Add")}</button>
-            <button type="button" aria-label={tx(enMode,"بستن","Close")} onClick={() => setAdding(null)} className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-foreground/[0.05] text-muted-foreground ring-1 ring-foreground/[0.15] backdrop-blur-md transition hover:text-primary hover:ring-primary/50"><X className="h-4 w-4" /></button>
+            <button type="button" onClick={submitAdd} className="gk-dialog-submit shrink-0 rounded-full bg-primary/15 px-4 text-sm font-black text-primary ring-1 ring-primary/40 backdrop-blur-md transition hover:bg-primary/25 hover:ring-primary/60">{tx(enMode,"افزودن","Add")}</button>
+            <button type="button" aria-label={tx(enMode,"بستن","Close")} onClick={() => setAdding(null)} className="gk-dialog-soft flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-foreground/[0.05] text-muted-foreground ring-1 ring-foreground/[0.15] backdrop-blur-md transition hover:text-primary hover:ring-primary/50"><X className="h-4 w-4" /></button>
           </div>
         </div>
       )}

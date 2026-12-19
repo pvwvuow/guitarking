@@ -720,10 +720,10 @@ function FolderRow({
 
 /* قرص شیشه‌ای مثل جست‌وجوی هدر و ورودی‌های حساب؛ فوکوس دور کل قرص */
 const dialogPill =
-  "flex w-full items-center gap-2.5 rounded-full bg-foreground/[0.07] px-4 py-3 ring-1 ring-foreground/10 backdrop-blur-md transition hover:bg-foreground/[0.11] focus-within:bg-foreground/[0.11] focus-within:ring-primary/50";
+  "gk-dialog-pill flex w-full items-center gap-2.5 rounded-full bg-foreground/[0.07] px-4 py-3 ring-1 ring-foreground/10 backdrop-blur-md transition hover:bg-foreground/[0.11] focus-within:bg-foreground/[0.11] focus-within:ring-primary/50";
 const dialogField = "gk-field-input min-w-0 flex-1 bg-transparent font-bold outline-none placeholder:font-normal placeholder:text-muted-foreground";
 const dialogSubmit =
-  "flex h-11 items-center justify-center rounded-full bg-primary/15 text-sm font-black text-primary ring-1 ring-primary/40 backdrop-blur-md transition hover:bg-primary/25 hover:ring-primary/60 disabled:opacity-40";
+  "gk-dialog-submit flex h-11 items-center justify-center rounded-full bg-primary/15 text-sm font-black text-primary ring-1 ring-primary/40 backdrop-blur-md transition hover:bg-primary/25 hover:ring-primary/60 disabled:opacity-40";
 
 function DialogShell({
   title,
@@ -743,23 +743,17 @@ function DialogShell({
     return () => window.removeEventListener("keydown", onKey, true);
   }, [onClose]);
   return (
-    <div className="fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto bg-black/55 p-4 backdrop-blur-md" onClick={onClose}>
+    <div className="gk-dialog-overlay fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto p-4 backdrop-blur-md" onClick={onClose}>
       <div
         role="dialog"
         aria-modal="true"
         aria-label={title}
-        className="gk-view max-h-[calc(100dvh-2rem)] w-full max-w-sm overflow-y-auto rounded-[2rem] p-5 ring-1 ring-foreground/15 backdrop-blur-xl sm:p-6"
-        style={{
-          background:
-            "radial-gradient(130% 90% at 50% 0%, oklch(0.545 0.212 26 / 0.20), transparent 62%), color-mix(in oklab, var(--foreground) 6%, transparent)",
-          boxShadow:
-            "inset 0 1px 0 color-mix(in oklab, var(--foreground) 14%, transparent), 0 24px 60px -24px oklch(0 0 0 / 0.8), 0 0 44px -18px oklch(0.545 0.212 26 / 0.65)",
-        }}
+        className="gk-dialog-panel gk-view max-h-[calc(100dvh-2rem)] w-full max-w-sm overflow-y-auto rounded-[2rem] p-5 ring-1 ring-foreground/15 backdrop-blur-xl sm:p-6"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between gap-3">
           <h2 className="text-lg font-black">{title}</h2>
-          <button type="button" onClick={onClose} aria-label={tx(enMode, "بستن", "Close")} className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-foreground/[0.05] ring-1 ring-foreground/[0.15] backdrop-blur-md transition hover:text-primary hover:ring-primary/50">
+          <button type="button" onClick={onClose} aria-label={tx(enMode, "بستن", "Close")} className="gk-dialog-soft flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-foreground/[0.05] ring-1 ring-foreground/[0.15] backdrop-blur-md transition hover:text-primary hover:ring-primary/50">
             <X className="h-4.5 w-4.5" />
           </button>
         </div>
@@ -874,16 +868,16 @@ function AddArtistDialog({
             key={a}
             type="button"
             onClick={() => onAdd(a)}
-            className="flex w-full items-center gap-3 rounded-full px-2.5 py-2 text-start ring-1 ring-transparent transition hover:bg-foreground/[0.07] hover:ring-foreground/10"
+            className="gk-dialog-row flex w-full items-center gap-3 rounded-full px-2.5 py-2 text-start ring-1 ring-transparent transition hover:bg-foreground/[0.07] hover:ring-foreground/10"
           >
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-foreground/[0.06] font-fantasy text-xl text-primary ring-1 ring-foreground/10">
+            <span className="gk-dialog-soft flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-foreground/[0.06] font-fantasy text-xl text-primary ring-1 ring-foreground/10">
               {enMode ? homeArtistEn(a).slice(0, 1) : a.slice(0, 1)}
             </span>
             <span className="min-w-0 flex-1">
               <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeArtistEn(a):a}</span>
               <span className="block text-xs text-muted-foreground">{enMode ? `Singer · ${counts.get(a) ?? 0} chord(s)` : `خواننده · ${counts.get(a) ?? 0} آکورد`}</span>
             </span>
-            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-foreground/[0.05] text-muted-foreground ring-1 ring-foreground/10"><Plus className="h-4 w-4" aria-hidden /></span>
+            <span className="gk-dialog-soft flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-foreground/[0.05] text-muted-foreground ring-1 ring-foreground/10"><Plus className="h-4 w-4" aria-hidden /></span>
           </button>
         ))}
         {suggestions.length === 0 && (
