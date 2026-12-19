@@ -76,8 +76,6 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
             {[1,1.4,1.8,2.2,2.7,3.2].map((h,i)=>(<span key={i} className="gk-string w-full" style={{height:h}}/>))}
           </div>
           <img src="emblem.svg" alt={tx(enMode,"لوگوی گیتارکینگ","Guitar King logo")} className="relative mx-auto w-12 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-14" />
-          <p className="font-display relative mt-2 text-2xl font-black leading-tight tracking-[0.14em] sm:text-3xl">GUITAR KING</p>
-          <p className="font-fantasy relative mt-0.5 text-xl leading-[1.9] text-primary">{tx(enMode,"گیتارکینگ برگشته","Guitar King is back")}</p>
         </div>
         {!cloudUser ? (<>
           <div className="flex items-center justify-between gap-4">
