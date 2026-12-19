@@ -7,7 +7,7 @@ const SITE_URL = "https://gitarking.ir/";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Guitar King | پادشاه اکوردها",
+  title: "گیتارکینگ | GuitarKing",
   description:
     "آرشیو آماده‌ی آکورد ۷۹۸ آهنگ فارسی از ۱۹۲ خواننده؛ متن و آکورد هر آهنگ با تغییر گام و پخش همزمان، بدون نیاز به آپلود فایل.",
   keywords: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
   manifest: "manifest.webmanifest",
   openGraph: {
-    title: "Guitar King | پادشاه اکوردها",
+    title: "گیتارکینگ | GuitarKing",
     description: "آرشیو آماده‌ی آکورد ۷۹۸ آهنگ فارسی از ۱۹۲ خواننده، با تغییر گام.",
     type: "website",
     locale: "fa_IR",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Guitar King | پادشاه اکوردها",
+    title: "گیتارکینگ | GuitarKing",
     description: "آرشیو آماده‌ی آکورد ۷۹۸ آهنگ فارسی از ۱۹۲ خواننده، با تغییر گام.",
     images: ["emblem.png"],
   },

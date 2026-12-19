@@ -436,7 +436,7 @@ for (let p = 0; p < songIndexPages; p++) {
     const aiLinks = `<p>برای هوش مصنوعی و جستجو: <a href="${BASE}/llms.txt">llms.txt</a> · <a href="${BASE}/llms-full.txt">llms-full.txt</a> · <a href="${BASE}/api/songs.json">api/songs.json</a> · <a href="${BASE}/api/artists.json">api/artists.json</a> · <a href="${BASE}/sitemap.xml">sitemap.xml</a></p>
 <p>مثال: <a href="${BASE}/song/atre-moohat/">آکورد آهنگ عطر موهات از بابک جهانبخش</a> — واحد ترنسپوز نیم‌پرده (یک فرت) است: ‎-۱ یعنی یک نیم‌پرده/یک فرت پایین‌تر: <a href="${BASE}/api/song/atre-moohat/transpose/-1.json">api/song/atre-moohat/transpose/-1.json</a> و ‎-۲ یعنی یک پرده کامل (whole tone) پایین‌تر: <a href="${BASE}/api/song/atre-moohat/transpose/-2.json">api/song/atre-moohat/transpose/-2.json</a></p>`;
     const noscript = `<noscript id="gk-noscript-index"><section dir="rtl" lang="fa" style="max-width:760px;margin:0 auto;padding:24px 18px;line-height:2">
-<h1>گیتارکینگ — پادشاه آکوردها</h1>
+<h1>گیتارکینگ (GuitarKing)</h1>
 <p>آرشیو آماده آکورد ${SONGS.length} آهنگ فارسی از ${artists.size} خواننده، با متن کامل ترانه و تغییر گام. این سایت آپلودر/استخراج‌کننده فایل صوتی نیست؛ آکورد هر آهنگ آماده است. جستجوی تعاملی به جاوااسکریپت نیاز دارد، ولی فهرست کامل بدون جاوااسکریپت اینجاست:</p>
 <p><a href="${BASE}/songs/">فهرست همه آهنگ‌ها</a> · <a href="${BASE}/artists/">فهرست خواننده‌ها</a></p>
 ${aiLinks}
