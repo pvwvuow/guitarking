@@ -32,6 +32,19 @@ export interface WriterState {
 }
 
 export const WRITER_KEY = "gk-writer-v1";
+/* پنل نویسندگی فعلاً عمومی نیست (محمد، 2026-12-19): هیچ ورودی
+   عمومی در ناوبری/حساب کاربری نیست و ویرایش آکورد هم فقط برای
+   مدیر و نویسنده تأییدشده دیده می‌شود، تا وقتی خودش بگوید
+   لانچ شود. مسیر مستقیم فقط ورودِ حساب تأییدشده را نشان می‌دهد. */
+export const WRITER_PUBLIC = false;
+export function currentWriterUser(): WriterUser | null {
+  const st = loadWriterState();
+  return st.users.find((u) => u.id === st.sessionUserId) ?? null;
+}
+export function hasWriterAccess(): boolean {
+  const me = currentWriterUser();
+  return !!me && (me.role === "writer" || me.role === "admin");
+}
 /* امتیاز هر پیشنهاد تأییدشده؛ در حالت ابری trigger دیتابیس همین را می‌دهد */
 export const POINTS_PER_APPROVED = 10;
 
@@ -50,6 +63,7 @@ export function loadWriterState(): WriterState {
 }
 export function saveWriterState(s: WriterState) {
   try { localStorage.setItem(WRITER_KEY, JSON.stringify(s)); } catch {}
+  try { window.dispatchEvent(new Event("gk-writer-change")); } catch {}
 }
 export function newId(): string {
   return Math.random().toString(36).slice(2, 10) + Date.now().toString(36);

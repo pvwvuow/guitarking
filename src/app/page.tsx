@@ -50,6 +50,7 @@ import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames, setEnNames } from "@/lib/name-mode";
 import { tx, genreEn } from "@/lib/ui-text";
 import { transposeChord } from "@/lib/transpose";
+import { hasWriterAccess } from "@/lib/writer-db";
 import demoAnalysis from "@/data/demo-song.json";
 import { cn } from "@/lib/utils";
 
@@ -127,6 +128,17 @@ const CHORD_CATS: { id: string; fa: string; en: string; test: (s: SongEntry) => 
 
 export default function Home() {
   const [phase, setPhase] = useState<Phase>("idle");
+  /* پنل نویسندگی عمومی نیست: لینکش فقط برای مدیر/نویسنده تأییدشده */
+  const [writerAccess, setWriterAccess] = useState(false);
+  useEffect(() => {
+    const check = () => setWriterAccess(hasWriterAccess());
+    check();
+    window.addEventListener("hashchange", check);
+    window.addEventListener("focus", check);
+    window.addEventListener("storage", check);
+    window.addEventListener("gk-writer-change", check);
+    return () => { window.removeEventListener("hashchange", check); window.removeEventListener("focus", check); window.removeEventListener("storage", check); window.removeEventListener("gk-writer-change", check); };
+  }, []);
   const [uploadPct, setUploadPct] = useState(0);
   const [result, setResult] = useState<AnalysisResult | null>(null);
   const [error, setError] = useState("");
@@ -527,7 +539,7 @@ export default function Home() {
             <a className="gk-navitem" href="#/library" onClick={()=>{setLibFilter("همه");setOpenFolderId(null);}}><Library className="w-6 h-6" />{tx(enNames,"کتابخانه‌ی تو","Your library")}</a>
             <a className="gk-navitem" href="#/tuner"><Gauge className="w-6 h-6" />{tx(enNames,"کوک گیتار","Tuner")}</a>
             <a className="gk-navitem" href="#/blog"><Sparkles className="w-6 h-6" />{tx(enNames,"وبلاگ","Blog")}</a>
-            <a className="gk-navitem" href="#/writer"><PenLine className="w-6 h-6" />{tx(enNames,"پنل نویسندگی","Writer panel")}</a>
+            {writerAccess && <a className="gk-navitem" href="#/writer"><PenLine className="w-6 h-6" />{tx(enNames,"پنل نویسندگی","Writer panel")}</a>}
             <a className="gk-navitem" href="#/account"><UserRound className="w-6 h-6" />{tx(enNames,"پنل کاربری","Your account")}</a>
           </nav>
         </div>
@@ -570,7 +582,7 @@ export default function Home() {
             <NavLink href="#top">{tx(enNames,"خانه","Home")}</NavLink>
             <NavLink href="#/chords" onClick={()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}}>{tx(enNames,"آکوردها","Chords")}</NavLink>
             <NavLink href="#/tuner">{tx(enNames,"کوک گیتار","Tuner")}</NavLink>
-            <NavLink href="#/writer">{tx(enNames,"نویسندگی","Writers")}</NavLink>
+            {writerAccess && <NavLink href="#/writer">{tx(enNames,"نویسندگی","Writers")}</NavLink>}
             <NavLink href="#/blog">{tx(enNames,"وبلاگ","Blog")}</NavLink>
           </nav>
           <div className="ms-auto flex shrink-0 items-center gap-2">

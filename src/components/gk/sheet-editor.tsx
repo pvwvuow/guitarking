@@ -3,25 +3,31 @@
    کلمه‌ها و همان اندازه‌ها، بدون جابه‌جایی متن. آکورد بالای کلمه
    شناور است و پهنایش فاصله کلمه‌ها را عوض نمی‌کند (کلمه‌های کوتاه
    مثل «تو» هم جابه‌جا نمی‌شوند).
-   - روی هر کلمه بزن: همان‌جا، مثل چت، ویرایش می‌شود.
+   - روی هر خط بزن: کل خط مثل چت ویرایش می‌شود، بدون باکس و بردر.
+     کل خط را می‌شود پاک کرد؛ بک‌اسپیس در ابتدای خط به خط قبلی
+     می‌افتد و آنجا هم پاک می‌کند؛ Enter خط را دوتا می‌کند.
    - فقط خود آکورد کشیده می‌شود؛ مقصد نزدیک‌ترین کلمه است، حتی
-     کلمه کوتاه، و زنده هایلایت می‌شود.
-   - تولبار کوچک شناور کنار انتخاب می‌ایستد و فقط ابزار ضروری دارد.
+     کلمه کوتاه، و زنده هایلایت می‌شود. لنگر آکورد با ویرایش متن
+     روی همان کلمه می‌ماند.
+   - تولبار شیشه‌ای واقعاً شناور است، مثل مینی‌پلیر: بکشش بالا یا
+     پایین، هرجا رها کنی همان سمت می‌نشیند و جایش یادش می‌ماند.
    میانبرها: جهت‌نما لنگر، Ctrl+Z/Y، Delete حذف آکورد، Ctrl+S
-   فرستادن، Esc بستن. نتیجه پیشنهاد ویرایش برای مدیر است. */
+   فرستادن، Esc لغو ویرایش خط/بستن. نتیجه پیشنهاد برای مدیر است. */
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { Pencil, Redo2, Send, Undo2, X } from "lucide-react";
+import { GripHorizontal, Pencil, Redo2, Send, Undo2, X } from "lucide-react";
 import type { SheetSection, SheetSeg, SongEntry } from "@/lib/songs";
 import { tx } from "@/lib/ui-text";
 import { loadWriterState, newId, saveWriterState } from "@/lib/writer-db";
 
 type Pos = { s: number; l: number; wi: number };
+type LinePos = { s: number; l: number };
 type ChordEv = { chord: string; one?: boolean };
 type LineModel = { words: string[]; chords: Map<number, ChordEv>; times: Map<number, number>; carryChord?: string };
 
 const splitWords = (t: string) => t.trim().split(/\s+/).filter(Boolean);
 const samePos = (a: Pos | null, b: Pos) => !!a && a.s === b.s && a.l === b.l && a.wi === b.wi;
+const BAR_DOCK_KEY = "gk-editor-bar-dock";
 
 function parseLine(line: SheetSeg[]): LineModel {
   const words: string[] = []; const chords = new Map<number, ChordEv>();
@@ -53,6 +59,35 @@ function buildLine(m: LineModel, fallback: string): SheetSeg[] {
   return segs;
 }
 
+/* لنگرها (آکورد/زمان) وقتی متن خط عوض می‌شود روی همان کلمه
+   می‌مانند: پیشوند و پسوند مشترک ثابت است، کلمه ویرایش‌شده
+   آکوردش را نگه می‌دارد و کلمه حذف‌شده آکوردش را با خودش می‌برد. */
+function remapIndex(oldWords: string[], newWords: string[], i: number): number {
+  const min = Math.min(oldWords.length, newWords.length);
+  let p = 0; while (p < min && oldWords[p] === newWords[p]) p++;
+  let s = 0; while (s < min - p && oldWords[oldWords.length - 1 - s] === newWords[newWords.length - 1 - s]) s++;
+  if (i < p) return i;
+  if (i >= oldWords.length - s) return i + (newWords.length - oldWords.length);
+  return i === p && newWords.length - s > p ? p : -1;
+}
+function remapModel(m: LineModel, newWords: string[]): LineModel {
+  const chords = new Map<number, ChordEv>(); const times = new Map<number, number>();
+  m.chords.forEach((ev, i) => { const j = remapIndex(m.words, newWords, i); if (j >= 0 && !chords.has(j)) chords.set(j, ev); });
+  m.times.forEach((t, i) => { const j = remapIndex(m.words, newWords, i); if (j >= 0 && !times.has(j)) times.set(j, t); });
+  return { words: newWords, chords, times, carryChord: m.carryChord };
+}
+
+/* متن تازه کل خط را جایگزین می‌کند؛ خط خالی یعنی حذف خود خط. */
+function replaceLineText(sections: SheetSection[], pos: LinePos, text: string, fallback: string): SheetSection[] {
+  const old = parseLine(sections[pos.s]?.lines[pos.l] ?? []);
+  if (text.trim() === old.words.join(" ")) return sections;
+  const d = structuredClone(sections);
+  const fresh = splitWords(text);
+  if (!fresh.length) { d[pos.s].lines.splice(pos.l, 1); return d; }
+  d[pos.s].lines[pos.l] = buildLine(remapModel(old, fresh), fallback);
+  return d;
+}
+
 /* جابه‌جایی آکورد روی کلمه مقصد؛ اگر مقصد آکورد دارد جایشان عوض
    می‌شود تا هیچ آکوردی گم نشود. کلمه‌ها دست نمی‌خورند. */
 function moveChord(sections: SheetSection[], src: Pos, dst: Pos, fallback: string): SheetSection[] | null {
@@ -72,27 +107,6 @@ function moveChord(sections: SheetSection[], src: Pos, dst: Pos, fallback: strin
   return d;
 }
 
-/* ویرایش یک کلمه درجا: متن تازه می‌تواند چند کلمه باشد (کلمه‌ها
-   اضافه می‌شوند و آکوردهای بعدی درست جابه‌جا می‌شوند) یا خالی
-   باشد (کلمه حذف می‌شود). هیچ کلمه‌ای به هم نمی‌چسبد یا قاطی
-   نمی‌شود. */
-function replaceWord(sections: SheetSection[], pos: Pos, text: string, fallback: string): SheetSection[] {
-  const d = structuredClone(sections);
-  const m = parseLine(d[pos.s].lines[pos.l]);
-  const fresh = splitWords(text);
-  const delta = fresh.length - 1;
-  const chords = new Map<number, ChordEv>();
-  m.chords.forEach((ev, i) => {
-    if (i < pos.wi) chords.set(i, ev);
-    else if (i === pos.wi) { if (fresh.length) chords.set(i, ev); }
-    else chords.set(i + delta, ev);
-  });
-  m.words.splice(pos.wi, 1, ...fresh);
-  m.chords = chords;
-  d[pos.s].lines[pos.l] = buildLine(m, fallback);
-  return d;
-}
-
 const txtBtn = "px-2 py-1 text-sm font-bold text-white/80 transition hover:text-primary disabled:opacity-30";
 
 export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: SongEntry; en: boolean; onClose: () => void; onSubmitSections?: (sections: SheetSection[]) => string }) {
@@ -100,12 +114,20 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
   const [past, setPast] = useState<SheetSection[][]>([]);
   const [future, setFuture] = useState<SheetSection[][]>([]);
   const [sel, setSel] = useState<Pos | null>(null);
-  const [editing, setEditing] = useState<Pos | null>(null);
+  const [editing, setEditing] = useState<LinePos | null>(null);
   const [draft, setDraft] = useState("");
   const [msg, setMsg] = useState("");
   const [drag, setDrag] = useState<{ label: string; x: number; y: number; target: Pos | null } | null>(null);
-  const [barPos, setBarPos] = useState<{ x: number; y: number } | null>(null);
+  const [dock, setDock] = useState<"top" | "bottom">("bottom");
+  const [dragY, setDragY] = useState<number | null>(null);
+  const [barH, setBarH] = useState(48);
+  const [vh, setVh] = useState(800);
   const rootRef = useRef<HTMLDivElement>(null);
+  const barRef = useRef<HTMLDivElement>(null);
+  const lineInputRef = useRef<HTMLTextAreaElement>(null);
+  const pendingCaretRef = useRef<number | null>(null);
+  const suppressBlurRef = useRef(false);
+  const barDragRef = useRef<{ startClientY: number; startTop: number; moved: boolean } | null>(null);
   const fallback = song.key || "Am";
   const dirty = useMemo(() => JSON.stringify(sections) !== JSON.stringify(song.sections), [sections, song]);
 
@@ -124,11 +146,27 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     setFuture(future.slice(1)); setPast([...past, sections]); setSections(next);
   }, [past, future, sections]);
 
-  const selModel = sel ? parseLine(sections[sel.s]?.lines[sel.l] ?? []) : null;
+  /* مدل مؤثر خط انتخاب‌شده؛ وسط ویرایش خط، کلمه‌های پیش‌نویس و
+     لنگرهای جابه‌جا شده با همان‌ها حساب می‌شوند. */
+  const selModel = useMemo(() => {
+    if (!sel) return null;
+    const m = parseLine(sections[sel.s]?.lines[sel.l] ?? []);
+    return editing && editing.s === sel.s && editing.l === sel.l ? remapModel(m, splitWords(draft)) : m;
+  }, [sel, sections, editing, draft]);
   const selChord = sel && selModel ? selModel.chords.get(sel.wi) : undefined;
+  const selWord = sel && selModel ? selModel.words[sel.wi] : undefined;
+
+  const flushDraft = useCallback(
+    () => (editing ? replaceLineText(sections, editing, draft, fallback) : sections),
+    [editing, sections, draft, fallback],
+  );
 
   const submit = useCallback(() => {
-    if (onSubmitSections) { setMsg(onSubmitSections(sections)); return; }
+    const secs = flushDraft();
+    if (editing) { suppressBlurRef.current = true; setEditing(null); }
+    if (secs !== sections) commit(secs);
+    const isDirty = JSON.stringify(secs) !== JSON.stringify(song.sections);
+    if (onSubmitSections) { setMsg(onSubmitSections(secs)); return; }
     const st = loadWriterState();
     const me = st.users.find((u) => u.id === st.sessionUserId);
     if (!me || (me.role !== "writer" && me.role !== "admin")) {
@@ -136,15 +174,15 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
                    "Register in the writer panel and get authorship before sending edits."));
       return;
     }
-    if (!dirty) { setMsg(tx(en, "هنوز چیزی عوض نشده است.", "Nothing changed yet.")); return; }
+    if (!isDirty) { setMsg(tx(en, "هنوز چیزی عوض نشده است.", "Nothing changed yet.")); return; }
     st.proposals.push({ id: newId(), userId: me.id, songSlug: song.slug, songTitle: song.title, artist: song.artist,
       field: "chord", current: tx(en, "برگه فعلی سایت", "Current site sheet"),
-      proposed: JSON.stringify(sections), reason: tx(en, "ویرایش کامل برگه از ویرایشگر آهنگ", "Full sheet edit from the song editor"),
+      proposed: JSON.stringify(secs), reason: tx(en, "ویرایش کامل برگه از ویرایشگر آهنگ", "Full sheet edit from the song editor"),
       status: "pending", pointsAwarded: 0, createdAt: Date.now() });
     saveWriterState(st);
     setMsg(tx(en, "ویرایشت به‌صورت پیشنهاد برای مدیر فرستاده شد؛ با تأییدش امتیاز می‌گیری.",
                  "Your edit was sent to the admin as a proposal; approval earns points."));
-  }, [dirty, en, sections, song, onSubmitSections]);
+  }, [flushDraft, editing, sections, commit, en, song, onSubmitSections]);
 
   const nudge = useCallback((dir: 1 | -1) => {
     if (!sel || !selChord) return;
@@ -155,25 +193,44 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     if (next) { commit(next); setSel({ ...sel, wi }); }
   }, [sel, selChord, sections, commit, fallback]);
 
-  const commitWord = useCallback(() => {
+  /* پایان ویرایش خط با کلیک بیرون: متن ثبت می‌شود، خط خالی حذف. */
+  const commitLineEdit = useCallback(() => {
+    if (suppressBlurRef.current) { suppressBlurRef.current = false; return; }
     if (!editing) return;
-    const pos = editing; setEditing(null);
-    const cur = parseLine(sections[pos.s].lines[pos.l]).words[pos.wi];
-    if (draft.trim() !== cur) commit(replaceWord(sections, pos, draft, fallback));
-    setSel(pos);
-  }, [editing, draft, sections, commit, fallback]);
+    const next = flushDraft();
+    setEditing(null);
+    if (next !== sections) commit(next);
+  }, [editing, flushDraft, sections, commit]);
+
+  const startLineEdit = (pos: LinePos, words: string[], caret: number, wi: number) => {
+    suppressBlurRef.current = false;
+    pendingCaretRef.current = caret;
+    setSel({ ...pos, wi });
+    setDraft(words.join(" "));
+    setEditing(pos);
+  };
+
+  /* فوکوس و جای نشانگر وقتی ویرایش خطی شروع یا به خط دیگری می‌رود */
+  useEffect(() => {
+    if (!editing) return;
+    const el = lineInputRef.current;
+    if (!el) return;
+    el.focus();
+    const c = Math.min(pendingCaretRef.current ?? el.value.length, el.value.length);
+    pendingCaretRef.current = null;
+    try { el.setSelectionRange(c, c); } catch {}
+    const timer = setTimeout(() => { suppressBlurRef.current = false; }, 60);
+    return () => clearTimeout(timer);
+  }, [editing]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const typing = (e.target as HTMLElement)?.tagName === "INPUT" || (e.target as HTMLElement)?.tagName === "TEXTAREA";
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { e.preventDefault(); submit(); return; }
+      if (typing) return; /* برگردان متن و Esc داخل خود خط مدیریت می‌شود */
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") { e.preventDefault(); redo(); return; }
-      if (e.key === "Escape") {
-        if (editing) { setEditing(null); return; }
-        typing ? (e.target as HTMLElement).blur() : sel ? setSel(null) : onClose(); return;
-      }
-      if (typing) return;
+      if (e.key === "Escape") { sel ? setSel(null) : onClose(); return; }
       if (e.key === "ArrowLeft") { e.preventDefault(); nudge(en ? -1 : 1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); nudge(en ? 1 : -1); }
       else if ((e.key === "Delete" || e.key === "Backspace") && sel && selChord) {
@@ -184,28 +241,44 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [undo, redo, submit, nudge, sel, selChord, edit, en, fallback, onClose, editing]);
+  }, [undo, redo, submit, nudge, sel, selChord, edit, en, fallback, onClose]);
 
-  /* تولبار شناور کنار کلمه انتخاب‌شده می‌ایستد و با اسکرول همراهش
-     می‌آید؛ پایین صفحه گیر نکرده است. */
+  /* تولبار شناور مثل مینی‌پلیر: جای قبلی یادش می‌ماند، با درگ
+     عمودی جابه‌جا و بالا یا پایین می‌نشیند. */
   useEffect(() => {
-    if (!sel) { setBarPos(null); return; }
-    const place = () => {
-      const el = rootRef.current?.querySelector<HTMLElement>(`[data-drop="${sel.s},${sel.l},${sel.wi}"]`);
-      if (!el) return;
-      const r = el.getBoundingClientRect();
-      setBarPos({ x: Math.min(Math.max(r.left + r.width / 2, 150), window.innerWidth - 150),
-                  y: r.bottom + 10 });
-    };
-    place();
-    window.addEventListener("scroll", place, true);
-    window.addEventListener("resize", place);
-    return () => { window.removeEventListener("scroll", place, true); window.removeEventListener("resize", place); };
-  }, [sel, sections]);
+    try { if (window.localStorage.getItem(BAR_DOCK_KEY) === "top") setDock("top"); } catch {}
+    const measure = () => { setVh(window.innerHeight); if (barRef.current) setBarH(barRef.current.offsetHeight || 48); };
+    measure();
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, [sel]);
+  const dockTop = dock === "top" ? 12 : Math.max(12, vh - barH - 16);
+  const clampBarTop = (y: number) => Math.min(Math.max(y, 12), Math.max(12, vh - barH - 16));
+  const barPointerDown = (e: React.PointerEvent) => {
+    if ((e.target as HTMLElement).closest("button,input")) return;
+    barDragRef.current = { startClientY: e.clientY, startTop: dragY ?? dockTop, moved: false };
+    (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId);
+  };
+  const barPointerMove = (e: React.PointerEvent) => {
+    const d = barDragRef.current;
+    if (!d) return;
+    const dy = e.clientY - d.startClientY;
+    if (Math.abs(dy) > 6) d.moved = true;
+    if (d.moved) setDragY(clampBarTop(d.startTop + dy));
+  };
+  const barPointerUp = () => {
+    const d = barDragRef.current;
+    barDragRef.current = null;
+    if (!d || !d.moved) { setDragY(null); return; }
+    const mid = (dragY ?? dockTop) + barH / 2;
+    const next: "top" | "bottom" = mid > vh / 2 ? "bottom" : "top";
+    setDock(next);
+    try { window.localStorage.setItem(BAR_DOCK_KEY, next); } catch {}
+    setDragY(null);
+  };
 
   /* مقصد درگ = نزدیک‌ترین کلمه به اشاره‌گر، نه فقط کلمه‌ای که
-     دقیقاً زیر آن است؛ کلمه کوتاه «تو» هم راحت گرفته می‌شود و
-     برچسب شناور یا آکورد همسایه راه را نمی‌بندد. */
+     دقیقاً زیر آن است؛ کلمه کوتاه «تو» هم راحت گرفته می‌شود. */
   const targetAt = useCallback((x: number, y: number): Pos | null => {
     const els = rootRef.current?.querySelectorAll<HTMLElement>("[data-drop]");
     if (!els) return null;
@@ -214,7 +287,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
       const r = el.getBoundingClientRect();
       const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
       const dy = Math.abs(y - cy);
-      if (dy > 44) return; /* فقط همان خط و دوروبرش */
+      if (dy > 44) return;
       const score = Math.abs(x - cx) + dy * 2;
       if (score < bestScore) {
         bestScore = score;
@@ -242,8 +315,13 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
       if (!active) { setSel(src); return; }
       const dst = targetAt(ev.clientX, ev.clientY);
       if (dst && !samePos(src, dst)) {
-        const next = moveChord(sections, src, dst, fallback);
-        if (next) { commit(next); setSel(dst); return; }
+        /* وسط ویرایش خط، اول متن ثبت می‌شود تا لنگرها گم نشوند */
+        const base = flushDraft();
+        const next = moveChord(base, src, dst, fallback);
+        if (next) {
+          if (editing) { suppressBlurRef.current = true; setEditing(null); }
+          commit(next); setSel(dst); return;
+        }
       }
       setSel(src);
     };
@@ -258,14 +336,184 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
       d[sel.s].lines[sel.l] = buildLine(m, fallback); });
   };
 
-  const startWordEdit = (pos: Pos, word: string) => {
-    setSel(pos); setEditing(pos); setDraft(word);
+  /* بک‌اسپیس اول خط: خط به خط قبلی می‌چسبد و نشانگر همان‌جا
+     می‌ایستد تا پاک کردن در خط قبلی ادامه پیدا کند. خط خالی
+     فقط حذف می‌شود و نشانگر آخر خط قبلی می‌رود. */
+  const mergeWithPrev = () => {
+    if (!editing) return;
+    const base = flushDraft();
+    const empty = !splitWords(draft).length;
+    let prev: LinePos | null = null;
+    if (editing.l > 0) prev = { s: editing.s, l: editing.l - 1 };
+    else if (editing.s > 0 && base[editing.s - 1].lines.length)
+      prev = { s: editing.s - 1, l: base[editing.s - 1].lines.length - 1 };
+    if (!prev) return;
+    const prevModel = parseLine(base[prev.s].lines[prev.l]);
+    const prevText = prevModel.words.join(" ");
+    suppressBlurRef.current = true;
+    if (empty) {
+      commit(base);
+      pendingCaretRef.current = prevText.length;
+      setDraft(prevText);
+      setSel({ ...prev, wi: Math.max(prevModel.words.length - 1, 0) });
+      setEditing(prev);
+      return;
+    }
+    const curModel = parseLine(base[editing.s].lines[editing.l]);
+    const merged: LineModel = {
+      words: [...prevModel.words, ...curModel.words],
+      chords: new Map(prevModel.chords),
+      times: new Map(prevModel.times),
+      carryChord: prevModel.carryChord,
+    };
+    curModel.chords.forEach((ev, i) => merged.chords.set(i + prevModel.words.length, ev));
+    curModel.times.forEach((t, i) => merged.times.set(i + prevModel.words.length, t));
+    const d = structuredClone(base);
+    d[prev.s].lines[prev.l] = buildLine(merged, fallback);
+    d[editing.s].lines.splice(editing.l, 1);
+    if (editing.s !== prev.s && !d[editing.s].lines.length) d.splice(editing.s, 1);
+    commit(d);
+    pendingCaretRef.current = prevText.length;
+    setDraft(merged.words.join(" "));
+    setSel({ ...prev, wi: Math.max(prevModel.words.length - 1, 0) });
+    setEditing(prev);
+  };
+
+  /* Delete آخر خط: خط بعدی به این خط می‌چسبد، مثل چت. */
+  const mergeWithNext = () => {
+    if (!editing) return;
+    const base = flushDraft();
+    const empty = !splitWords(draft).length;
+    if (empty) {
+      const nextLine = base[editing.s]?.lines[editing.l];
+      if (!nextLine) return;
+      const nextText = parseLine(nextLine).words.join(" ");
+      suppressBlurRef.current = true;
+      commit(base);
+      pendingCaretRef.current = 0;
+      setDraft(nextText);
+      setSel({ ...editing, wi: 0 });
+      setEditing({ ...editing });
+      return;
+    }
+    let next: LinePos | null = null;
+    if (editing.l + 1 < base[editing.s].lines.length) next = { s: editing.s, l: editing.l + 1 };
+    else if (editing.s + 1 < base.length && base[editing.s + 1].lines.length) next = { s: editing.s + 1, l: 0 };
+    if (!next) return;
+    const curModel = parseLine(base[editing.s].lines[editing.l]);
+    const nextModel = parseLine(base[next.s].lines[next.l]);
+    const merged: LineModel = {
+      words: [...curModel.words, ...nextModel.words],
+      chords: new Map(curModel.chords),
+      times: new Map(curModel.times),
+      carryChord: curModel.carryChord,
+    };
+    nextModel.chords.forEach((ev, i) => merged.chords.set(i + curModel.words.length, ev));
+    nextModel.times.forEach((t, i) => merged.times.set(i + curModel.words.length, t));
+    const d = structuredClone(base);
+    d[editing.s].lines[editing.l] = buildLine(merged, fallback);
+    d[next.s].lines.splice(next.l, 1);
+    if (next.s !== editing.s && !d[next.s].lines.length) d.splice(next.s, 1);
+    suppressBlurRef.current = true;
+    commit(d);
+    pendingCaretRef.current = curModel.words.join(" ").length;
+    setDraft(merged.words.join(" "));
+    setEditing({ ...editing });
+  };
+
+  /* Enter: خط از جای نشانگر دوتا می‌شود و آکوردهای نیمه دوم
+     همراهش می‌روند. */
+  const splitLineAt = (caret: number) => {
+    if (!editing) return;
+    if (!splitWords(draft).length) {
+      const d = structuredClone(sections);
+      d[editing.s].lines.splice(editing.l + 1, 0, []);
+      suppressBlurRef.current = true;
+      commit(d);
+      pendingCaretRef.current = 0;
+      setDraft("");
+      setSel({ s: editing.s, l: editing.l + 1, wi: 0 });
+      setEditing({ s: editing.s, l: editing.l + 1 });
+      return;
+    }
+    const base = flushDraft();
+    const leftText = draft.slice(0, caret).trim();
+    const rightText = draft.slice(caret).trim();
+    const leftWords = splitWords(leftText);
+    const rightWords = splitWords(rightText);
+    const curModel = parseLine(base[editing.s]?.lines[editing.l] ?? []);
+    const left: LineModel = { words: leftWords, chords: new Map(), times: new Map(), carryChord: curModel.carryChord };
+    const right: LineModel = { words: rightWords, chords: new Map(), times: new Map() };
+    curModel.chords.forEach((ev, i) => {
+      if (i < leftWords.length) left.chords.set(i, ev);
+      else right.chords.set(i - leftWords.length, ev);
+    });
+    curModel.times.forEach((t, i) => {
+      if (i < leftWords.length) left.times.set(i, t);
+      else right.times.set(i - leftWords.length, t);
+    });
+    const d = structuredClone(base);
+    if (!d[editing.s].lines[editing.l] && !leftWords.length && !rightWords.length) return;
+    d[editing.s].lines[editing.l] = buildLine(left, fallback);
+    d[editing.s].lines.splice(editing.l + 1, 0, buildLine(right, fallback));
+    suppressBlurRef.current = true;
+    commit(d);
+    pendingCaretRef.current = 0;
+    setDraft(rightText);
+    setSel({ s: editing.s, l: editing.l + 1, wi: 0 });
+    setEditing({ s: editing.s, l: editing.l + 1 });
+  };
+
+  const lineKeyDown = (e: React.KeyboardEvent<HTMLTextAreaElement>) => {
+    const el = e.currentTarget;
+    const caret = el.selectionStart ?? 0;
+    const noSelection = el.selectionStart === el.selectionEnd;
+    if (e.key === "Escape") {
+      e.preventDefault();
+      suppressBlurRef.current = true;
+      setEditing(null);
+      el.blur();
+    } else if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      splitLineAt(caret);
+    } else if (e.key === "Backspace" && noSelection && caret === 0) {
+      e.preventDefault();
+      mergeWithPrev();
+    } else if (e.key === "Delete" && noSelection && caret === el.value.length) {
+      e.preventDefault();
+      mergeWithNext();
+    }
+  };
+
+  /* انتخاب تولبار با نشانگر حرکت می‌کند تا آکورد همان کلمه را نشان دهد */
+  const syncSelFromCaret = (el: HTMLTextAreaElement) => {
+    if (!editing) return;
+    const caret = el.selectionStart ?? 0;
+    const spans = [...draft.matchAll(/\S+/g)];
+    let wi = 0;
+    spans.forEach((m, i) => { if (caret >= (m.index ?? 0)) wi = i; });
+    if (spans.length) wi = Math.min(wi, spans.length - 1);
+    setSel((prev) => (prev && prev.s === editing.s && prev.l === editing.l && prev.wi === wi ? prev : { ...editing, wi }));
+  };
+
+  const chordButton = (pos: Pos, ev: ChordEv) => {
+    const isSel = samePos(sel, pos);
+    return (
+      <button type="button" dir="ltr" aria-pressed={isSel}
+        aria-label={`${ev.chord} — ${tx(en, "بکش تا جابه‌جا شود", "drag to move")}`}
+        title={tx(en, "بکش تا روی کلمه دیگری بنشیند", "Drag onto another word")}
+        onPointerDown={(e) => startDrag(e, pos, `${ev.chord}${ev.one ? "-" : ""}`)}
+        className={`chord-latin pointer-events-auto absolute bottom-full right-0.5 cursor-grab touch-none whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide transition active:cursor-grabbing ${
+          isSel ? "text-primary underline decoration-2 underline-offset-4" : "text-primary/70 hover:text-primary"}`}>
+        {ev.chord}{ev.one ? "-" : ""}
+      </button>
+    );
   };
 
   return createPortal(
     <div ref={rootRef} className="fixed inset-0 z-[70] overflow-y-auto bg-black/70 backdrop-blur-sm" role="dialog" aria-modal="true"
       aria-label={tx(en, "ویرایش برگه آکورد", "Edit chord sheet")}>
-      <div className="mx-auto my-6 w-[min(96vw,56rem)] px-2 pb-32 pt-2 text-white sm:my-10">
+      <div className={`mx-auto my-6 w-[min(96vw,56rem)] px-2 pt-2 text-white transition-[padding] duration-300 sm:my-10 ${dock === "top" ? "pb-10 pt-16" : "pb-32"}`}>
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <h2 className="font-fantasy text-3xl">{tx(en, "ویرایش برگه", "Edit sheet")}</h2>
           <span className="text-sm text-white/60">{song.artist} / {song.title}</span>
@@ -275,8 +523,8 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
         </div>
         <p className="mt-1 flex items-center gap-1.5 text-sm leading-7 text-white/60">
           <Pencil className="h-4 w-4 shrink-0 text-primary" />
-          {tx(en, "روی هر کلمه بزن تا همان‌جا ویرایش شود. آکورد را بکش و روی کلمه درست رها کن.",
-                 "Tap any word to edit it in place. Drag a chord onto the right word.")}
+          {tx(en, "روی هر خط بزن تا مثل چت ویرایش شود؛ بک‌اسپیس اول خط به خط قبلی می‌افتد. آکورد را بکش و روی کلمه درست رها کن.",
+                 "Tap any line to edit it like a chat; Backspace at its start falls into the previous line. Drag a chord onto the right word.")}
         </p>
         {msg && <p role="status" className="mt-2 text-sm font-bold text-primary">{msg}</p>}
 
@@ -298,66 +546,100 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
               </div>
               {sec.lines.map((line, li) => {
                 const m = parseLine(line);
-                const rowChars = m.words.join(" ").length + 1;
+                const isEditingLine = !!editing && editing.s === si && editing.l === li;
+                const shownWords = isEditingLine ? splitWords(draft) : m.words;
+                const shownModel = isEditingLine ? remapModel(m, shownWords) : m;
+                const rowChars = (isEditingLine ? draft.length : m.words.join(" ").length) + 1;
                 const rowFont = `min(18px, ${(94 / Math.max(rowChars * 0.52, 1)).toFixed(2)}vw)`;
+                if (isEditingLine) {
+                  return (
+                    <div key={li} style={{ fontSize: rowFont }} className={`relative px-1 pt-6 ${li > 0 ? "mt-1.5" : ""}`}>
+                      {/* نوار آکوردها بالای خط در حال ویرایش؛ کلمه‌ها
+                          نامرئی‌اند تا آکوردها سر جایشان بمانند و
+                          همچنان کشیده شوند */}
+                      <div aria-hidden={false} className="pointer-events-none flex flex-nowrap justify-center gap-x-1 sm:gap-x-2">
+                        {(shownWords.length ? shownWords : [" "]).map((w, wi) => {
+                          const ev = shownModel.chords.get(wi);
+                          const pos = { s: si, l: li, wi };
+                          const isTarget = !!drag && samePos(drag.target, pos);
+                          return (
+                            <span key={wi} data-drop={`${si},${li},${wi}`}
+                              className="relative inline-flex min-w-0 flex-col items-start px-0.5">
+                              {ev && chordButton(pos, ev)}
+                              {isTarget && drag && !ev && (
+                                <span dir="ltr" aria-hidden
+                                  className="chord-latin pointer-events-none absolute bottom-full right-0.5 whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide text-primary/50">
+                                  {drag.label}
+                                </span>
+                              )}
+                              <span className="whitespace-nowrap text-[1em] font-medium leading-7 text-transparent">{w}</span>
+                            </span>
+                          );
+                        })}
+                      </div>
+                      {/* خود خط، مثل چت: بدون باکس، بدون بردر، فقط متن و نشانگر */}
+                      <textarea ref={lineInputRef} value={draft} dir="rtl" rows={1}
+                        aria-label={tx(en, "ویرایش خط", "Edit line")}
+                        onChange={(e) => setDraft(e.target.value)}
+                        onSelect={(e) => syncSelFromCaret(e.currentTarget)}
+                        onKeyDown={lineKeyDown}
+                        onBlur={commitLineEdit}
+                        style={{ outline: "none", boxShadow: "none" }}
+                        className="absolute inset-x-1 bottom-0 w-[calc(100%-0.5rem)] resize-none overflow-hidden border-none bg-transparent text-center text-[1em] font-medium leading-7 text-white caret-primary shadow-none outline-none ring-0 selection:bg-primary/30" />
+                    </div>
+                  );
+                }
                 return (
                   <div key={li} style={{ fontSize: rowFont }}
-                    className={`relative flex flex-nowrap justify-center gap-x-1 px-1 pb-0 pt-6 sm:gap-x-2 ${li > 0 ? "mt-1.5" : ""}`}>
+                    onClick={(e) => {
+                      if ((e.target as HTMLElement).closest("button")) return;
+                      const text = m.words.join(" ");
+                      const r = e.currentTarget.getBoundingClientRect();
+                      const caret = e.clientX > r.left + r.width / 2 ? 0 : text.length;
+                      startLineEdit({ s: si, l: li }, m.words, caret, caret === 0 ? 0 : Math.max(m.words.length - 1, 0));
+                    }}
+                    className={`relative flex cursor-text flex-nowrap justify-center gap-x-1 px-1 pb-0 pt-6 sm:gap-x-2 ${li > 0 ? "mt-1.5" : ""}`}>
                     {m.words.map((w, wi) => {
                       const ev = m.chords.get(wi);
                       const pos = { s: si, l: li, wi };
                       const isSel = samePos(sel, pos);
                       const isTarget = !!drag && samePos(drag.target, pos);
-                      const isEditing = samePos(editing, pos);
                       return (
                         <span key={wi} data-drop={`${si},${li},${wi}`}
                           className="relative inline-flex min-w-0 flex-col items-start px-0.5">
-                          {ev && (
-                            <button type="button" dir="ltr" aria-pressed={isSel}
-                              aria-label={`${ev.chord} — ${tx(en, "بکش تا جابه‌جا شود", "drag to move")}`}
-                              title={tx(en, "بکش تا روی کلمه دیگری بنشیند", "Drag onto another word")}
-                              onPointerDown={(e) => startDrag(e, pos, `${ev.chord}${ev.one ? "-" : ""}`)}
-                              className={`chord-latin absolute bottom-full right-0.5 cursor-grab touch-none whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide transition active:cursor-grabbing ${
-                                isSel ? "text-primary underline decoration-2 underline-offset-4" : "text-primary/70 hover:text-primary"}`}>
-                              {ev.chord}{ev.one ? "-" : ""}
-                            </button>
-                          )}
+                          {ev && chordButton(pos, ev)}
                           {isTarget && drag && !ev && (
                             <span dir="ltr" aria-hidden
                               className="chord-latin pointer-events-none absolute bottom-full right-0.5 whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide text-primary/50">
                               {drag.label}
                             </span>
                           )}
-                          {isEditing ? (
-                            <input autoFocus value={draft} dir="rtl"
-                              aria-label={tx(en, "ویرایش کلمه", "Edit word")}
-                              onChange={(e) => setDraft(e.target.value)}
-                              onBlur={commitWord}
-                              onKeyDown={(e) => {
-                                if (e.key === "Enter") { e.preventDefault(); commitWord(); }
-                                if (e.key === "Escape") { e.preventDefault(); setEditing(null); }
-                              }}
-                              ref={(el) => { if (el && document.activeElement === el && !el.dataset.sel) { el.dataset.sel = "1"; el.select(); } }}
-                              style={{ width: `${Math.max(draft.length + 1, 3)}ch` }}
-                              className="rounded-full bg-black/60 px-2 text-center text-[1em] font-medium leading-7 text-white ring-1 ring-primary/70 backdrop-blur outline-none" />
-                          ) : (
-                            <button type="button"
-                              onClick={() => startWordEdit(pos, w)}
-                              onDoubleClick={() => startWordEdit(pos, w)}
-                              title={tx(en, "بزن تا همین کلمه ویرایش شود", "Tap to edit this word")}
-                              className={`whitespace-nowrap text-[1em] font-medium leading-7 transition ${
-                                isTarget
-                                  ? "rounded bg-primary/30 text-white underline decoration-primary decoration-2 underline-offset-4"
-                                  : isSel
-                                    ? "text-primary underline decoration-dotted decoration-primary/70 underline-offset-4"
-                                    : "text-white/90 underline decoration-dotted decoration-white/25 underline-offset-4 hover:text-white hover:decoration-primary/70"}`}>
-                              {w}
-                            </button>
-                          )}
+                          <button type="button"
+                            onClick={(e) => {
+                              const r = e.currentTarget.getBoundingClientRect();
+                              const ratio = r.width ? (e.clientX - r.left) / r.width : 0.5;
+                              const inWord = Math.round((1 - ratio) * w.length);
+                              const prefix = m.words.slice(0, wi).join(" ").length + (wi ? 1 : 0);
+                              startLineEdit({ s: si, l: li }, m.words, prefix + inWord, wi);
+                            }}
+                            title={tx(en, "بزن تا این خط ویرایش شود", "Tap to edit this line")}
+                            className={`whitespace-nowrap text-[1em] font-medium leading-7 transition ${
+                              isTarget
+                                ? "rounded bg-primary/30 text-white underline decoration-primary decoration-2 underline-offset-4"
+                                : isSel
+                                  ? "text-primary"
+                                  : "text-white/90 hover:text-white"}`}>
+                            {w}
+                          </button>
                         </span>
                       );
                     })}
-                    {m.words.length === 0 && <span className="text-sm text-white/40">{tx(en, "خط خالی", "Empty line")}</span>}
+                    {m.words.length === 0 && (
+                      <button type="button" onClick={() => startLineEdit({ s: si, l: li }, [], 0, 0)}
+                        className="text-sm text-white/40 transition hover:text-white">
+                        {tx(en, "خط خالی — بزن و بنویس", "Empty line — tap and type")}
+                      </button>
+                    )}
                   </div>
                 );
               })}
@@ -383,11 +665,16 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
         </span>
       )}
 
-      {/* تولبار شناور ضروری، کنار انتخاب */}
-      {sel && barPos && !drag && (
-        <div style={{ left: barPos.x, top: Math.min(barPos.y, window.innerHeight - 64) }}
-          className="fixed z-[80] flex -translate-x-1/2 items-center gap-x-1 whitespace-nowrap rounded-full bg-black/60 px-3 py-1.5 text-white shadow-2xl ring-1 ring-white/15 backdrop-blur-xl">
-          {selChord ? (
+      {/* تولبار شناور مثل مینی‌پلیر: از هر جایش بکش بالا یا پایین */}
+      <div ref={barRef}
+        onPointerDown={barPointerDown} onPointerMove={barPointerMove}
+        onPointerUp={barPointerUp} onPointerCancel={barPointerUp}
+        title={tx(en, "بکش بالا یا پایین تا جاش عوض بشه", "Drag up or down to move the toolbar")}
+        style={{ top: dragY ?? dockTop, transition: dragY === null ? "top .45s cubic-bezier(.22,1,.36,1)" : "none" }}
+        className={`fixed left-1/2 z-[80] flex max-w-[96vw] -translate-x-1/2 touch-none select-none items-center gap-x-1 overflow-x-auto whitespace-nowrap rounded-full bg-black/60 px-3 py-1.5 text-white shadow-2xl ring-1 ring-white/15 backdrop-blur-xl ${dragY !== null ? "cursor-grabbing" : "cursor-grab"}`}>
+        <span className="-my-1 shrink-0 cursor-grab px-2 py-2" aria-hidden><GripHorizontal className="h-4 w-4 text-white/40" /></span>
+        {sel && selWord !== undefined ? (
+          selChord ? (
             <>
               <input value={selChord.chord} dir="ltr" aria-label={tx(en, "اسم آکورد", "Chord name")}
                 onChange={(e) => setChordAt((m) => { const ev = m.chords.get(sel.wi); if (ev) ev.chord = e.target.value; })}
@@ -403,36 +690,23 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
           ) : (
             <button onClick={() => setChordAt((m) => { m.chords.set(sel.wi, { chord: fallback }); })}
               className={`${txtBtn} text-primary`}>+ {tx(en, "آکورد", "Chord")}</button>
-          )}
-          <span className="h-5 w-px bg-white/15" aria-hidden />
-          <button onClick={undo} disabled={!past.length} className={txtBtn} aria-label={tx(en, "برگردان", "Undo")}>
-            <Undo2 className="h-4 w-4" /></button>
-          <button onClick={redo} disabled={!future.length} className={txtBtn} aria-label={tx(en, "دوباره", "Redo")}>
-            <Redo2 className="h-4 w-4" /></button>
-          <span className="h-5 w-px bg-white/15" aria-hidden />
-          <button onClick={submit} disabled={!dirty && !onSubmitSections}
-            className="flex items-center gap-1.5 px-2 py-1 text-sm font-black text-primary transition hover:brightness-125 disabled:opacity-30">
-            <Send className="h-4 w-4" />{tx(en, "فرستادن برای مدیر", "Send")}
-          </button>
-        </div>
-      )}
-      {!sel && (
-        <div className="fixed inset-x-0 bottom-4 z-[80] flex justify-center px-3">
-          <div className="flex items-center gap-x-1 rounded-full bg-black/60 px-3 py-1.5 text-white shadow-2xl ring-1 ring-white/15 backdrop-blur-xl">
-            <span className="px-2 text-sm text-white/60">
-              {tx(en, "روی کلمه بزن یا آکورد را بکش", "Tap a word or drag a chord")}
-            </span>
-            <button onClick={undo} disabled={!past.length} className={txtBtn} aria-label={tx(en, "برگردان", "Undo")}>
-              <Undo2 className="h-4 w-4" /></button>
-            <button onClick={redo} disabled={!future.length} className={txtBtn} aria-label={tx(en, "دوباره", "Redo")}>
-              <Redo2 className="h-4 w-4" /></button>
-            <button onClick={submit} disabled={!dirty && !onSubmitSections}
-              className="flex items-center gap-1.5 px-2 py-1 text-sm font-black text-primary transition hover:brightness-125 disabled:opacity-30">
-              <Send className="h-4 w-4" />{tx(en, "فرستادن برای مدیر", "Send")}
-            </button>
-          </div>
-        </div>
-      )}
+          )
+        ) : (
+          <span className="px-2 text-sm text-white/60">
+            {tx(en, "روی خط بزن یا آکورد را بکش", "Tap a line or drag a chord")}
+          </span>
+        )}
+        <span className="h-5 w-px shrink-0 bg-white/15" aria-hidden />
+        <button onClick={undo} disabled={!past.length} className={txtBtn} aria-label={tx(en, "برگردان", "Undo")}>
+          <Undo2 className="h-4 w-4" /></button>
+        <button onClick={redo} disabled={!future.length} className={txtBtn} aria-label={tx(en, "دوباره", "Redo")}>
+          <Redo2 className="h-4 w-4" /></button>
+        <span className="h-5 w-px shrink-0 bg-white/15" aria-hidden />
+        <button onClick={submit} disabled={!dirty && !editing && !onSubmitSections}
+          className="flex items-center gap-1.5 px-2 py-1 text-sm font-black text-primary transition hover:brightness-125 disabled:opacity-30">
+          <Send className="h-4 w-4" />{tx(en, "فرستادن برای مدیر", "Send")}
+        </button>
+      </div>
     </div>,
     document.body,
   );

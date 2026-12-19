@@ -56,7 +56,7 @@ import {
 } from "@/lib/sheet-fold";
 import { ChordDiagram } from "./chord-diagram";
 import { SheetEditor } from "./sheet-editor";
-import { loadWriterState } from "@/lib/writer-db";
+import { hasWriterAccess } from "@/lib/writer-db";
 import { PlayerCard } from "./player-card";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -213,9 +213,10 @@ export function SongSheet({ song, onBack, onOpenGenre, onPlayDemo, liked, onLike
      نویسندگی داده؛ بقیه اصلاً نمی‌بینندش. */
   const [canEdit, setCanEdit] = useState(false);
   useEffect(() => {
-    const st = loadWriterState();
-    const me = st.users.find((u) => u.id === st.sessionUserId);
-    setCanEdit(!!me && (me.role === "writer" || me.role === "admin"));
+    const check = () => setCanEdit(hasWriterAccess());
+    check();
+    window.addEventListener("gk-writer-change", check);
+    return () => window.removeEventListener("gk-writer-change", check);
   }, []);
   const enMode = useEnNames(); const en = homeEn(song);
   const num = (n: number) => (enMode ? String(n) : faNum(n));

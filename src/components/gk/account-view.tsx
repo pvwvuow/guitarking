@@ -5,11 +5,14 @@ import { Download, FolderOpen, Heart, History, Trash2, Upload, UserRound, Users 
 import { loadProfile, saveProfile, exportUserData, importUserData, wipeUserData, userDataBytes } from "@/lib/user-db";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
+import { hasWriterAccess } from "@/lib/writer-db";
 
 export function AccountView(p: { likes: number; recent: number; folders: number; artists: number; folderSongs: number; onOpenLibrary?: (filter: string) => void }) {
   const enMode = useEnNames();
   const [name, setName] = useState(""); const [email, setEmail] = useState("");
   const [msg, setMsg] = useState(""); const [bytes, setBytes] = useState(0);
+  const [writerAccess, setWriterAccess] = useState(false);
+  useEffect(() => { setWriterAccess(hasWriterAccess()); }, []);
   const fileRef = useRef<HTMLInputElement>(null);
   useEffect(() => { const pr = loadProfile(); setName(pr.name); setEmail(pr.email); setBytes(userDataBytes()); }, []);
   const save = () => { saveProfile({ name: name.trim(), email: email.trim(), createdAt: loadProfile().createdAt }); setMsg(tx(enMode, "پروفایل ذخیره شد ✓", "Profile saved ✓")); };
@@ -70,9 +73,11 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
         <button onClick={() => { if (confirm(tx(enMode, "همه داده‌های کتابخانه و پروفایل پاک شود؟", "Delete all library and profile data?"))) { wipeUserData(); location.reload(); } }}
           className="flex items-center gap-2 rounded-full px-5 py-2.5 font-bold text-red-400 ring-1 ring-red-400/40 transition hover:bg-red-400/10"><Trash2 className="h-4 w-4" />{tx(enMode, "پاک کردن داده‌ها", "Delete data")}</button>
       </div>
-      <h2 className="mt-10 text-lg font-black">{tx(enMode, "نویسندگی", "Authorship")}</h2>
-      <p className="mt-2 leading-8 text-muted-foreground">{tx(enMode, "اگر آکورد اشتباهی می‌بینی، در پنل نویسندگی ثبت‌نام کن و درخواست نویسندگی بده؛ با تأیید مدیر می‌توانی ویرایش بفرستی و امتیاز بگیری.", "Spot a wrong chord? Register in the writer panel and request authorship; once approved you can send edits and earn points.")}</p>
-      <a href="#/writer" className="mt-3 inline-flex items-center gap-2 rounded-full px-5 py-2.5 font-bold ring-1 ring-foreground/20 transition hover:ring-primary/60">{tx(enMode, "رفتن به پنل نویسندگی", "Open writer panel")}</a>
+      {writerAccess && <>
+        <h2 className="mt-10 text-lg font-black">{tx(enMode, "نویسندگی", "Authorship")}</h2>
+        <p className="mt-2 leading-8 text-muted-foreground">{tx(enMode, "دسترسی نویسندگی برایت فعال است؛ از پنل نویسندگی آکوردها را ویرایش کن و امتیاز بگیر.", "Your writer access is active; edit chords and earn points in the writer panel.")}</p>
+        <a href="#/writer" className="mt-3 inline-flex items-center gap-2 rounded-full px-5 py-2.5 font-bold ring-1 ring-foreground/20 transition hover:ring-primary/60">{tx(enMode, "رفتن به پنل نویسندگی", "Open writer panel")}</a>
+      </>}
       {msg && <p role="status" className="mt-4 font-bold text-primary">{msg}</p>}
     </section>
   );

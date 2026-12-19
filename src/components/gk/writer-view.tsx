@@ -27,9 +27,9 @@ const card = "border-t border-foreground/10 pt-5";
 export function WriterView() {
   const en = useEnNames();
   const [st, setSt] = useState<WriterState | null>(null);
-  const [mode, setMode] = useState<"login" | "register">("register");
+  const [mode, setMode] = useState<"login" | "register">("login");
   const [name, setName] = useState(""); const [email, setEmail] = useState(""); const [pass, setPass] = useState("");
-  const [note, setNote] = useState(""); const [msg, setMsg] = useState("");
+  const [msg, setMsg] = useState("");
   const [songQ, setSongQ] = useState(""); const [slug, setSlug] = useState("");
   const [field, setField] = useState<ProposalField>("chord");
   const [current, setCurrent] = useState(""); const [proposed, setProposed] = useState(""); const [reason, setReason] = useState("");
@@ -46,7 +46,6 @@ export function WriterView() {
     if (!prev) return prev; const next = fn(structuredClone(prev)); saveWriterState(next); return next;
   });
   const me = st?.users.find((u) => u.id === st.sessionUserId) ?? null;
-  const myRequest = me ? [...(st?.requests ?? [])].reverse().find((r) => r.userId === me.id) : undefined;
   const songHits = useMemo(() => {
     const q = songQ.trim(); if (!q) return [];
     return SONGS.filter((s) => s.title.includes(q) || s.artist.includes(q) || s.slug.includes(q.toLowerCase())).slice(0, 6);
@@ -85,11 +84,6 @@ export function WriterView() {
     if (!u || (await hashPassword(pass, u.salt)) !== u.passHash)
       return say("ایمیل یا رمز درست نیست.", "Wrong email or password.");
     update((s) => ({ ...s, sessionUserId: u.id })); say(`خوش برگشتی ${u.name}`, `Welcome back ${u.name}`);
-  };
-  const requestAuthorship = () => {
-    if (!me) return;
-    update((s) => ({ ...s, requests: [...s.requests, { id: newId(), userId: me.id, note: note.trim(), status: "pending", createdAt: Date.now() }] }));
-    setNote(""); say("درخواست نویسندگی ثبت شد و منتظر تأیید مدیر است.", "Authorship request sent; waiting for admin approval.");
   };
   const decideRequest = (id: string, ok: boolean) => update((s) => {
     const r = s.requests.find((x) => x.id === id); if (!r) return s;
@@ -153,79 +147,56 @@ export function WriterView() {
     { id: "board", fa: "برترین‌ها", enT: "Top writers", icon: <Trophy className="h-4 w-4" />, show: true },
   ];
   const goNew = () => { setPage("new"); setStep(1); };
+  /* پنل فعلاً عمومی نیست: بدون دسترسی تأییدشده فقط ورود دیده
+     می‌شود؛ ثبت‌نام فقط برای نخستین حساب این مرورگر است تا
+     مدیر روی دستگاه تازه هم بتواند وارد شود. */
+  const bootstrap = st.users.length === 0;
+  const authMode = bootstrap ? mode : "login";
   const stepNames = [tx(en, "خواننده", "Singer"), tx(en, "آهنگ و پوستر", "Song & poster"), tx(en, "متن آهنگ", "Lyrics"), tx(en, "آکوردها", "Chords")];
 
   return (
     <section className="gk-view mx-auto max-w-5xl px-4 py-8" aria-labelledby="writer-h">
       <h1 id="writer-h" className="font-fantasy text-5xl">{tx(en, "پنل نویسندگی", "Writer panel")}</h1>
-      <p className="mt-3 flex items-start gap-2 text-sm font-bold text-primary"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
+      {(canWrite || bootstrap) && <p className="mt-3 flex items-start gap-2 text-sm font-bold text-primary"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
         {tx(en, "حالت محلی: سرور ابری هنوز وصل نیست؛ حساب و امتیاز فقط در همین مرورگر ذخیره می‌شود و بین کاربران مشترک نیست.",
                "Local mode: the cloud server is not connected yet; accounts and points live only in this browser.")}
-      </p>
+      </p>}
       {msg && <p role="status" className="mt-4 font-bold text-primary">{msg}</p>}
 
       {!me ? (
         <div className="mx-auto mt-10 max-w-md">
           <p className="leading-8 text-muted-foreground">
-            {tx(en, "پنل نویسندگی جای نویسنده‌های گیتارکینگ است: آهنگ تازه می‌سازی، آکورد اشتباه را اصلاح می‌کنی و با هر پیشنهاد تأییدشده امتیاز می‌گیری و در جدول برترین‌ها بالا می‌روی.",
-                   "The writer panel is where GuitarKing writers create songs, fix wrong chords, earn points and climb the leaderboard.")}
+            {bootstrap
+              ? tx(en, "هنوز حسابی در این مرورگر ساخته نشده؛ نخستین حساب، مدیر پنل می‌شود.",
+                       "No account exists in this browser yet; the first account becomes the panel admin.")
+              : tx(en, "این بخش فعلاً عمومی نیست؛ فقط مدیر و نویسنده‌های تأییدشده وارد می‌شوند.",
+                       "This section is not public yet; only the admin and approved writers can enter.")}
           </p>
-          <ol className="mt-5 space-y-3 leading-8 text-muted-foreground">
-            {[
-              tx(en, "ثبت‌نام کن.", "Register."),
-              tx(en, "درخواست نویسندگی بفرست و سابقه‌ات را بنویس.", "Send an authorship request with your background."),
-              tx(en, "مدیر درخواست را بررسی می‌کند؛ تا تأیید نشود پنل نویسندگی باز نمی‌شود.", "An admin reviews it; the writer panel stays closed until approval."),
-              tx(en, "بعد از تأیید: ساخت آهنگ تازه، ویرایش آکورد و امتیاز.", "After approval: create songs, edit chords, earn points."),
-            ].map((t, i) => (
-              <li key={t} className="flex gap-3"><span className="font-black text-primary">{i + 1}.</span><span>{t}</span></li>
-            ))}
-          </ol>
-          <p className="mt-4 leading-8 text-muted-foreground">
-          </p>
-          <div className="mt-6 flex gap-5">
-            {(["register", "login"] as const).map((m) => (
-              <button key={m} onClick={() => setMode(m)} aria-pressed={mode === m}
-                className={`${pill} ${mode === m ? pillOn : ""}`}>
-                {m === "register" ? tx(en, "ثبت‌نام", "Register") : tx(en, "ورود", "Log in")}
-              </button>))}
-          </div>
+          {bootstrap && (
+            <div className="mt-6 flex gap-5">
+              {(["register", "login"] as const).map((m) => (
+                <button key={m} onClick={() => setMode(m)} aria-pressed={authMode === m}
+                  className={`${pill} ${authMode === m ? pillOn : ""}`}>
+                  {m === "register" ? tx(en, "ساخت حساب مدیر", "Create admin account") : tx(en, "ورود", "Log in")}
+                </button>))}
+            </div>
+          )}
           <div className="mt-4 grid gap-3">
-            {mode === "register" && <input value={name} onChange={(e) => setName(e.target.value)} placeholder={tx(en, "اسمت", "Your name")} className={input} />}
+            {authMode === "register" && <input value={name} onChange={(e) => setName(e.target.value)} placeholder={tx(en, "اسمت", "Your name")} className={input} />}
             <input value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" dir="ltr" className={`${input} text-left`} />
             <input value={pass} onChange={(e) => setPass(e.target.value)} type="password" placeholder={tx(en, "رمز عبور", "Password")} dir="ltr" className={`${input} text-left`} />
           </div>
-          <button onClick={mode === "register" ? register : login} className={`${pillRed} mt-5`}>
-            <PenLine className="h-4 w-4" />{mode === "register" ? tx(en, "ساخت حساب", "Create account") : tx(en, "ورود", "Log in")}
+          <button onClick={authMode === "register" ? register : login} className={`${pillRed} mt-5`}>
+            <PenLine className="h-4 w-4" />{authMode === "register" ? tx(en, "ساخت حساب مدیر", "Create admin account") : tx(en, "ورود", "Log in")}
           </button>
         </div>
       ) : me.role === "user" ? (
         <div className="mx-auto mt-10 max-w-xl">
           <h2 className="font-fantasy text-3xl">{tx(en, `سلام ${me.name}`, `Hi ${me.name}`)}</h2>
           <p className="mt-3 leading-9 text-muted-foreground">
-            {tx(en, "حسابت ساخته شده، اما هنوز نویسنده نیستی. پنل نویسندگی — ساخت آهنگ تازه و ویرایش آکورد — فقط برای نویسنده‌هایی باز است که مدیر تأییدشان کرده باشد.",
-                   "Your account exists, but you are not a writer yet. The writer panel — creating songs and editing chords — opens only for admin-approved writers.")}
+            {tx(en, "پنل نویسندگی فعلاً عمومی نیست و دسترسی نویسندگی برای حسابت فعال نشده است.",
+                   "The writer panel is not public yet and writer access is not enabled for your account.")}
           </p>
-          <ol className="mt-6 space-y-3 leading-8 text-muted-foreground">
-            {[
-              tx(en, "درخواست نویسندگی را همین‌جا بفرست.", "Send your authorship request here."),
-              tx(en, "مدیر بررسی می‌کند و تأیید یا رد می‌کند.", "An admin reviews and approves or rejects it."),
-              tx(en, "با تأیید مدیر، پنل نویسندگی برایت باز می‌شود.", "Once approved, the writer panel opens for you."),
-            ].map((t, i) => (
-              <li key={t} className="flex gap-3"><span className="font-black text-primary">{i + 1}.</span><span>{t}</span></li>
-            ))}
-          </ol>
-          <div className={`${card} mt-8`}>
-            <h3 className="font-black">{tx(en, "درخواست نویسندگی", "Request authorship")}</h3>
-            {myRequest?.status === "pending"
-              ? <p className="mt-2 leading-8 text-muted-foreground">{tx(en, "درخواستت ثبت شده و منتظر بررسی مدیر است. نتیجه همین‌جا معلوم می‌شود؛ تا آن موقع پنل بسته می‌ماند.", "Your request is with the admin. The result shows here; the panel stays closed until then.")}</p>
-              : <>
-                  {myRequest?.status === "rejected" && <p className="mt-2 text-muted-foreground">{tx(en, "درخواست قبلی رد شد؛ می‌توانی با توضیح بهتر دوباره بفرستی.", "Your last request was rejected; you may send a new one with a better note.")}</p>}
-                  <textarea value={note} onChange={(e) => setNote(e.target.value)} rows={4}
-                    placeholder={tx(en, "چرا می‌خواهی نویسنده شوی؟ سابقه‌ات با گیتار و آکورد چیست؟", "Why do you want to write? Your guitar/chord background?")}
-                    className="mt-3 w-full resize-none border-b border-foreground/15 bg-transparent px-1 py-2 leading-8 outline-none transition placeholder:text-muted-foreground/70 focus:border-primary/70" />
-                  <button onClick={requestAuthorship} className={`${pillRed} mt-3`}><Send className="h-4 w-4" />{tx(en, "فرستادن درخواست برای مدیر", "Send request to admin")}</button>
-                </>}
-          </div>
           <button onClick={() => update((s) => ({ ...s, sessionUserId: null }))} className={`${pill} mt-6 flex items-center gap-2`}>
             <LogOut className="h-4 w-4" />{tx(en, "خروج", "Log out")}</button>
         </div>
