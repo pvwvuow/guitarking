@@ -426,12 +426,17 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         return;
       }
       /* Ctrl+بالا/پایین: مستقیم ویرایش آکورد همان کلمه (Bm یا + بالای متن) */
-      if ((e.ctrlKey || e.metaKey) && (e.key === "ArrowUp" || e.key === "ArrowDown")) {
-        if (chordEdit || inInput) return;
-        e.preventDefault();
+      if ((e.ctrlKey || e.metaKey) && (e.code === "ArrowUp" || e.code === "ArrowDown" || e.key === "ArrowUp" || e.key === "ArrowDown")) {
+        if (chordEdit) return;
+        e.preventDefault(); e.stopPropagation();
         setSelRow("chord");
         if (editing) startInlineChord({ ...editing, wi: caretWordIndex() });
         else if (sel) startInlineChord(sel);
+        else {
+          const s0 = sections.findIndex((sec) => sec.lines.some((line) => parseLine(line).words.length));
+          if (s0 >= 0) { const l0 = sections[s0].lines.findIndex((line) => parseLine(line).words.length);
+            startInlineChord({ s: s0, l: l0, wi: 0 }); }
+        }
         return;
       }
       if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyS", "s")) { e.preventDefault(); submit(); return; }
@@ -443,12 +448,21 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
       if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyY", "y")) { e.preventDefault(); redo(); return; }
       if (e.key === "Escape") { sel ? setSel(null) : requestClose(); return; }
       if (e.key.startsWith("Arrow")) {
-        if (!sel) return; e.preventDefault();
+        e.preventDefault(); e.stopPropagation();
+        if (!sel) {
+          const s0 = sections.findIndex((sec) => sec.lines.some((line) => parseLine(line).words.length));
+          if (s0 >= 0) { const l0 = sections[s0].lines.findIndex((line) => parseLine(line).words.length);
+            setSel({ s: s0, l: l0, wi: 0 }); setSelRow("text"); }
+          return;
+        }
         const lineAt = (dir: 1 | -1): LinePos | null => {
-          if (sections[sel.s]?.lines[sel.l + dir]) return { s: sel.s, l: sel.l + dir };
-          if (dir === 1 && sections[sel.s + 1]?.lines.length) return { s: sel.s + 1, l: 0 };
-          if (dir === -1 && sel.s > 0 && sections[sel.s - 1].lines.length) return { s: sel.s - 1, l: sections[sel.s - 1].lines.length - 1 };
-          return null;
+          let s = sel.s, l = sel.l;
+          for (;;) {
+            l += dir;
+            if (l < 0) { s--; if (s < 0) return null; l = sections[s].lines.length - 1; continue; }
+            if (l >= sections[s].lines.length) { s++; if (s >= sections.length) return null; l = 0; continue; }
+            if (parseLine(sections[s].lines[l]).words.length) return { s, l };
+          }
         };
         if (e.key === "ArrowUp" || e.key === "ArrowDown") {
           /* بالا/پایین: اول بین ردیف آکورد و متن همان کلمه، بعد مصرع بعد/قبل */
@@ -478,8 +492,8 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
           d[sel.s].lines[sel.l] = buildLine(m, fallback); });
       }
     };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    window.addEventListener("keydown", onKey, true);
+    return () => window.removeEventListener("keydown", onKey, true);
   }, [undo, redo, submit, nudge, sel, selRow, selChord, edit, en, fallback, requestClose, editing, chordEdit, sections, startInlineChord, caretWordIndex]);
 
   /* تولبار شناور مثل مینی‌پلیر: جای قبلی یادش می‌ماند، با درگ
