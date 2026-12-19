@@ -119,8 +119,11 @@ export default function RootLayout({
       <head>
         <meta httpEquiv="Content-Security-Policy" content={CSP} />
         <meta name="referrer" content="strict-origin-when-cross-origin" />
-        <link rel="icon" href="emblem.svg" type="image/svg+xml" />
-        <link rel="apple-touch-icon" href="emblem.png" />
+        {/* Square favicon so Google Search shows the emblem beside
+            the result; the old non-square emblem.svg/PNG was not
+            picked up. */}
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
+        <link rel="apple-touch-icon" href="/emblem.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />

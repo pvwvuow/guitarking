@@ -187,7 +187,7 @@ ${opts.image ? `<meta name="twitter:image" content="${opts.image}"><meta propert
 <meta property="og:locale" content="fa_IR">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#0a0a0a">
-<link rel="icon" href="${BASE}/emblem.svg" type="image/svg+xml">
+<link rel="icon" href="${BASE}/favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="${BASE}/emblem.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
 <style>${CSS}</style>
