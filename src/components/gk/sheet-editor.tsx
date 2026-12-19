@@ -546,7 +546,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
       window.removeEventListener("pointerup", up);
       window.removeEventListener("pointercancel", up);
       setDrag(null);
-      if (!active) { setSel(src); return; }
+      if (!active) { setSel(src); setSelRow("chord"); return; }
       const dst = targetAt(ev.clientX, ev.clientY);
       if (dst && !samePos(src, dst)) {
         /* وسط ویرایش خط، اول متن ثبت می‌شود تا لنگرها گم نشوند */
@@ -955,7 +955,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         onPointerDown={(e) => startDrag(e, pos, `${ev.chord}${ev.one ? "-" : ""}`)}
         onDoubleClick={() => startInlineChord(pos)}
         className={`chord-latin pointer-events-auto h-6 cursor-grab touch-none select-none whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide transition active:cursor-grabbing ${
-          isSel && selRow === "chord" ? "text-primary underline decoration-2 underline-offset-4" : "text-primary/70 hover:text-primary"}`}>
+          isSel && selRow === "chord" ? "text-cyan-300 underline decoration-cyan-300 decoration-2 underline-offset-4" : "text-primary/70 hover:text-primary"}`}>
         {ev.chord}{ev.one ? "-" : ""}
       </button>
     );
@@ -1031,7 +1031,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
                           aria-label={tx(en, "آکورد دستی بنویس", "Type a chord")}
                           title={tx(en, "بزن و آکورد را دستی بنویس (Alt+C)", "Tap and type the chord (Alt+C)")}
                           onClick={() => startInlineChord(pos)}
-                          className={`h-6 select-none whitespace-nowrap text-[1.06em] font-black leading-6 transition ${isSel && selRow === "chord" ? "text-primary underline decoration-2 underline-offset-4" : isSel ? "text-primary/70" : "text-white/0 hover:text-primary/60"}`}>
+                          className={`h-6 select-none whitespace-nowrap text-[1.06em] font-black leading-6 transition ${isSel && selRow === "chord" ? "text-cyan-300 underline decoration-cyan-300 decoration-2 underline-offset-4" : isSel ? "text-primary/70" : "text-white/0 hover:text-primary/60"}`}>
                           +
                         </button>
                       )}
@@ -1043,7 +1043,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
                       )}
                       {editingWord ? (
                         <span data-edit-word={wi} suppressContentEditableWarning
-                          className={`min-w-[0.5em] whitespace-nowrap text-[1em] font-medium leading-7 ${isSel ? "text-primary" : "text-white/90"}`}>
+                          className={`min-w-[0.5em] whitespace-nowrap text-[1em] font-medium leading-7 ${isSel && selRow === "text" ? "text-cyan-300" : "text-white/90"}`}>
                           {w}
                         </span>
                       ) : (
@@ -1060,7 +1060,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
                             isTarget
                               ? "rounded bg-primary/30 text-white underline decoration-primary decoration-2 underline-offset-4"
                               : isSel && selRow === "text"
-                                ? "text-primary underline decoration-primary/60 decoration-2 underline-offset-4"
+                                ? "text-cyan-300 underline decoration-cyan-300 decoration-2 underline-offset-4"
                                 : "text-white/90 hover:text-white"}`}>
                           {w}
                         </button>
