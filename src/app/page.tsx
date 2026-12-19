@@ -12,6 +12,7 @@ import {
   ListMusic,
   Sparkles,
   Gauge,
+  PenLine,
   UserRound,
   Sun,
   Moon,
@@ -32,6 +33,7 @@ const ArtistView = dynamic(() => import("@/components/gk/artists-view").then(m =
 const LibraryView = dynamic(() => import("@/components/gk/library-view").then(m => m.LibraryView), { ssr: false, loading: () => <LibrarySkeleton /> });
 const AccountView = dynamic(() => import("@/components/gk/account-view").then(m => m.AccountView), { ssr: false, loading: () => <AccountSkeleton /> });
 const TunerView = dynamic(() => import("@/components/gk/tuner-view").then(m => m.TunerView), { ssr: false, loading: () => <ChordsSkeleton /> });
+const WriterView = dynamic(() => import("@/components/gk/writer-view").then(m => m.WriterView), { ssr: false, loading: () => <AccountSkeleton /> });
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
 import { MiniPlayer } from "@/components/gk/mini-player";
 import { artistProfile, songPoster } from "@/lib/artists";
@@ -245,6 +247,7 @@ export default function Home() {
       } else if (h === "#/account") { v = "/account";
       } else if (h === "#/chords") { v = "/chords";
       } else if (h === "#/tuner") { v = "/tuner";
+      } else if (h === "#/writer") { v = "/writer";
       } else if (h === "#/upload") { v = "/notfound"; /* upload temporarily removed (Mohammad 2026-12-18) */
       } else if (h === "#/guitareman") { v = "post:guitareman";
       } else if (h === "#/blog" || h === "#/artists") {
@@ -294,6 +297,8 @@ export default function Home() {
             ? tx(enNames,"همه‌ی آکوردها | Guitar King","All chords | Guitar King")
           : view === "/tuner"
             ? tx(enNames,"کوک گیتار | Guitar King","Guitar Tuner | Guitar King")
+          : view === "/writer"
+            ? tx(enNames,"پنل نویسندگی | Guitar King","Writer panel | Guitar King")
             : view === "/upload"
               ? tx(enNames,"آپلود آهنگ | Guitar King","Upload a song | Guitar King")
             : view === "/notfound"
@@ -516,6 +521,7 @@ export default function Home() {
             <a className="gk-navitem" href="#/library" onClick={()=>{setLibFilter("همه");setOpenFolderId(null);}}><Library className="w-6 h-6" />{tx(enNames,"کتابخانه‌ی تو","Your library")}</a>
             <a className="gk-navitem" href="#/tuner"><Gauge className="w-6 h-6" />{tx(enNames,"کوک گیتار","Tuner")}</a>
             <a className="gk-navitem" href="#/blog"><Sparkles className="w-6 h-6" />{tx(enNames,"وبلاگ","Blog")}</a>
+            <a className="gk-navitem" href="#/writer"><PenLine className="w-6 h-6" />{tx(enNames,"پنل نویسندگی","Writer panel")}</a>
             <a className="gk-navitem" href="#/account"><UserRound className="w-6 h-6" />{tx(enNames,"پنل کاربری","Your account")}</a>
           </nav>
         </div>
@@ -558,6 +564,7 @@ export default function Home() {
             <NavLink href="#top">{tx(enNames,"خانه","Home")}</NavLink>
             <NavLink href="#/chords" onClick={()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}}>{tx(enNames,"آکوردها","Chords")}</NavLink>
             <NavLink href="#/tuner">{tx(enNames,"کوک گیتار","Tuner")}</NavLink>
+            <NavLink href="#/writer">{tx(enNames,"نویسندگی","Writers")}</NavLink>
             <NavLink href="#/blog">{tx(enNames,"وبلاگ","Blog")}</NavLink>
           </nav>
           <div className="ms-auto flex shrink-0 items-center gap-2">
@@ -659,6 +666,9 @@ export default function Home() {
         )}
         {phase === "idle" && view === "/tuner" && (
           <TunerView en={enNames} />
+        )}
+        {phase === "idle" && view === "/writer" && (
+          <WriterView />
         )}
         {phase === "idle" && view === "/account" && (
           <AccountView likes={likes.length} recent={recent.length} folders={folders.length}

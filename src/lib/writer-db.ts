@@ -1,0 +1,71 @@
+/* ── پنل نویسندگی گیتارکینگ ───────────────────────────────────────
+   امروز (نسخه استاتیک GitHub Pages، بدون کلید Supabase): حالت محلی.
+   حساب‌ها، درخواست‌های نویسندگی، پیشنهادهای ویرایش و امتیازها فقط
+   در localStorage همین مرورگر ذخیره می‌شوند و بین کاربران مشترک
+   نیستند. این ماژول لایه دسترسی واحد است؛ وقتی Supabase وصل شد
+   فقط همین فایل با کوئری‌های واقعی عوض می‌شود.
+   طرح جداول و policyها: docs/WRITER_PANEL.md + supabase/writer-panel.sql */
+
+export type WriterRole = "user" | "writer" | "admin";
+export type RequestStatus = "pending" | "approved" | "rejected";
+export type ProposalStatus = "pending" | "approved" | "rejected";
+export type ProposalField = "chord" | "lyric" | "key" | "tempo" | "other";
+
+export interface WriterUser {
+  id: string; name: string; email: string;
+  passHash: string; salt: string;
+  role: WriterRole; points: number; createdAt: number;
+}
+export interface WriterRequest {
+  id: string; userId: string; note: string;
+  status: RequestStatus; createdAt: number; decidedAt?: number;
+}
+export interface ChordProposal {
+  id: string; userId: string; songSlug: string; songTitle: string; artist: string;
+  field: ProposalField; current: string; proposed: string; reason: string;
+  status: ProposalStatus; pointsAwarded: number;
+  createdAt: number; decidedAt?: number;
+}
+export interface WriterState {
+  users: WriterUser[]; requests: WriterRequest[]; proposals: ChordProposal[];
+  sessionUserId: string | null;
+}
+
+export const WRITER_KEY = "gk-writer-v1";
+/* امتیاز هر پیشنهاد تأییدشده؛ در حالت ابری trigger دیتابیس همین را می‌دهد */
+export const POINTS_PER_APPROVED = 10;
+
+export function emptyWriterState(): WriterState {
+  return { users: [], requests: [], proposals: [], sessionUserId: null };
+}
+export function loadWriterState(): WriterState {
+  try {
+    const s = JSON.parse(localStorage.getItem(WRITER_KEY) || "null");
+    if (s && Array.isArray(s.users) && Array.isArray(s.requests) && Array.isArray(s.proposals)) {
+      return { users: s.users, requests: s.requests, proposals: s.proposals,
+               sessionUserId: typeof s.sessionUserId === "string" ? s.sessionUserId : null };
+    }
+  } catch {}
+  return emptyWriterState();
+}
+export function saveWriterState(s: WriterState) {
+  try { localStorage.setItem(WRITER_KEY, JSON.stringify(s)); } catch {}
+}
+export function newId(): string {
+  return Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+}
+/* رمز فقط به‌صورت هش نمک‌دار نگه داشته می‌شود، حتی در حالت محلی.
+   توجه: هش سمت مرورگر جای احراز هویت سروری را نمی‌گیرد؛ در حالت
+   ابری Supabase Auth مسئول رمز است و این فیلد حذف می‌شود. */
+export async function hashPassword(password: string, salt: string): Promise<string> {
+  const data = new TextEncoder().encode(salt + ":" + password);
+  const buf = await crypto.subtle.digest("SHA-256", data);
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+export function levelOf(points: number): { fa: string; en: string } {
+  if (points >= 200) return { fa: "استاد آکورد", en: "Chord master" };
+  if (points >= 100) return { fa: "نویسنده ارشد", en: "Senior writer" };
+  if (points >= 50) return { fa: "نویسنده فعال", en: "Active writer" };
+  if (points >= 10) return { fa: "نویسنده تازه‌کار", en: "New writer" };
+  return { fa: "تازه‌وارد", en: "Newcomer" };
+}
