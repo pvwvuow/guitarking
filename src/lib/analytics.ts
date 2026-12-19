@@ -2,7 +2,7 @@
    Fill in ONE of these (docs/ANALYTICS.md) and rebuild; empty = off,
    nothing is loaded and no request is made.
    Recommended: GoatCounter (free, daily visits dashboard). */
-export const GOATCOUNTER_CODE = ""; // e.g. "guitarking" -> guitarking.goatcounter.com
+export const GOATCOUNTER_CODE = "guitarking"; // e.g. "guitarking" -> guitarking.goatcounter.com
 export const CLOUDFLARE_ANALYTICS_TOKEN = ""; // Web Analytics beacon token
 export const UMAMI_WEBSITE_ID = ""; // Umami Cloud website id
 
