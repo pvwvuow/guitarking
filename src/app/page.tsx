@@ -35,6 +35,7 @@ const AccountView = dynamic(() => import("@/components/gk/account-view").then(m 
 const TunerView = dynamic(() => import("@/components/gk/tuner-view").then(m => m.TunerView), { ssr: false, loading: () => <ChordsSkeleton /> });
 const WriterView = dynamic(() => import("@/components/gk/writer-view").then(m => m.WriterView), { ssr: false, loading: () => <AccountSkeleton /> });
 const StatsView = dynamic(() => import("@/components/gk/stats-view").then(m => m.StatsView), { ssr: false, loading: () => <AccountSkeleton /> });
+const SourcesView = dynamic(() => import("@/components/gk/sources-view").then(m => m.SourcesView), { ssr: false, loading: () => <AccountSkeleton /> });
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
 import { MiniPlayer } from "@/components/gk/mini-player";
 import { artistProfile, songPoster } from "@/lib/artists";
@@ -264,6 +265,7 @@ export default function Home() {
       } else if (h === "#/tuner") { v = "/tuner";
       } else if (h === "#/writer") { v = "/writer";
       } else if (h === "#/stats") { v = "/stats";
+      } else if (h === "#/sources") { v = "/sources";
       } else if (h === "#/upload") { v = "/notfound"; /* upload temporarily removed (Mohammad 2026-12-18) */
       } else if (h === "#/guitareman") { v = "post:guitareman";
       } else if (h === "#/blog" || h === "#/artists") {
@@ -691,6 +693,9 @@ export default function Home() {
         {phase === "idle" && view === "/stats" && (
           <StatsView />
         )}
+        {phase === "idle" && view === "/sources" && (
+          <SourcesView />
+        )}
         {phase === "idle" && view === "/account" && (
           <AccountView likes={likes.length} recent={recent.length} folders={folders.length}
             artists={followedArtists.length} folderSongs={folders.reduce((a,f)=>a+f.songs.length,0)} onOpenLibrary={openLibrary} />
@@ -948,6 +953,7 @@ export default function Home() {
                     <li><a href="#/chords" className="hover:text-primary transition-colors">{tx(enNames,"آرشیو اکوردها","Chord archive")}</a></li>
                     <li><a href="#/tuner" className="hover:text-primary transition-colors">{tx(enNames,"کوک گیتار","Guitar tuner")}</a></li>
                     <li><a href="#/blog" className="hover:text-primary transition-colors">{tx(enNames,"وبلاگ و فهرست خواننده‌ها","Blog & artist index")}</a></li>
+                    <li><a href="#/sources" className="hover:text-primary transition-colors">{tx(enNames,"منابع و حقوق","Sources & rights")}</a></li>
                     <li><a href="#/guitareman" className="hover:text-primary transition-colors">{tx(enNames,"یادبود گیتارمن","GuitareMan tribute")}</a></li>
                     <li><a href="#about" className="hover:text-primary transition-colors">{tx(enNames,"درباره‌ی ما","About us")}</a></li>
                   </ul>
