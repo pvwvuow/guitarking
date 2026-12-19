@@ -481,12 +481,19 @@ html.light .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.44),
 .gk-seek:focus-visible{outline:2px solid var(--ring);outline-offset:4px}
 
 /* tuner: theme-aware, flat minimal controls (Mohammad 2026-12-19) */
-.gk-tuner{--tn-fg:#fff;--tn-dim:rgba(255,255,255,.55);--tn-faint:rgba(255,255,255,.35);--tn-line:rgba(255,255,255,.14);--tn-gold:oklch(0.87 0.14 82);--tn-red:oklch(0.64 0.21 26);--tn-key:rgba(255,255,255,.08);--tn-key-border:rgba(255,255,255,.2);--tn-key-active:rgba(255,255,255,.13);--tn-hub:#17171a;color:var(--tn-fg);background:transparent}
-html.light .gk-tuner{--tn-fg:oklch(0.22 0.012 55);--tn-dim:oklch(0.45 0.014 60);--tn-faint:oklch(0.6 0.012 60);--tn-line:oklch(0.22 0.012 55/16%);--tn-gold:oklch(0.55 0.11 62);--tn-red:oklch(0.55 0.22 26);--tn-key:oklch(1 0 0/.65);--tn-key-border:oklch(0.22 0.012 55/14%);--tn-key-active:oklch(0.22 0.012 55/.08);--tn-hub:#fff;background:transparent}
+.gk-tuner{--tn-fg:#fff;--tn-dim:rgba(255,255,255,.55);--tn-faint:rgba(255,255,255,.35);--tn-line:rgba(255,255,255,.14);--tn-gold:oklch(0.87 0.14 82);--tn-green:oklch(0.78 0.19 150);--tn-red:oklch(0.64 0.21 26);--tn-key:rgba(255,255,255,.08);--tn-key-border:rgba(255,255,255,.2);--tn-key-active:rgba(255,255,255,.13);--tn-hub:#17171a;color:var(--tn-fg);background:transparent}
+html.light .gk-tuner{--tn-fg:oklch(0.22 0.012 55);--tn-dim:oklch(0.45 0.014 60);--tn-faint:oklch(0.6 0.012 60);--tn-line:oklch(0.22 0.012 55/16%);--tn-gold:oklch(0.55 0.11 62);--tn-green:oklch(0.52 0.17 150);--tn-red:oklch(0.55 0.22 26);--tn-key:oklch(1 0 0/.65);--tn-key-border:oklch(0.22 0.012 55/14%);--tn-key-active:oklch(0.22 0.012 55/.08);--tn-hub:#fff;background:transparent}
 .gk-tuner .tn-dim{color:var(--tn-dim)}.gk-tuner .tn-faint{color:var(--tn-faint)}
 .gk-tuner .tn-keys{background:var(--tn-key);border:1px solid var(--tn-key-border);box-shadow:inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(14px) saturate(1.35)}
 .gk-tuner .tn-keys>*+*{border-inline-start:1px solid var(--tn-line)}
 .gk-tuner .tn-key-active{background:var(--tn-key-active)}
+.gk-tuner .tn-key-tuned{background:oklch(0.72 0.19 150/.22);color:var(--tn-green)}
+.gk-tuner .tn-key-tuned .tn-faint{color:var(--tn-green);opacity:.75}
+@keyframes tn-success-glow{0%{opacity:0}18%{opacity:1}70%{opacity:1}100%{opacity:0}}
+@keyframes tn-success-pop{0%{opacity:0;transform:scale(.82) translateY(8px)}22%{opacity:1;transform:scale(1.04) translateY(0)}34%{transform:scale(1)}78%{opacity:1}100%{opacity:0;transform:scale(.98) translateY(-6px)}}
+.gk-tuner .tn-success-glow{animation:tn-success-glow 1.6s ease forwards;background:radial-gradient(ellipse 70% 55% at 50% 38%,oklch(0.72 0.19 150/.34),transparent 70%)}
+.gk-tuner .tn-success-pop{animation:tn-success-pop 1.6s cubic-bezier(.34,1.4,.5,1) forwards}
+@media (prefers-reduced-motion:reduce){.gk-tuner .tn-success-glow,.gk-tuner .tn-success-pop{animation-duration:.01s}}
 .gk-tuner .tn-flat{position:relative;padding:.35rem .1rem;font-weight:700;color:var(--tn-faint);transition:color .25s}
 .gk-tuner .tn-flat:hover{color:var(--tn-fg)}
 .gk-tuner .tn-flat[aria-pressed="true"]{color:var(--tn-fg)}

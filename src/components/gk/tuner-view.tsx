@@ -7,7 +7,7 @@
    Pitch detection: autocorrelation, fully client-side. */
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Mic, Volume2, Square, Check, Minus, Plus } from "lucide-react";
+import { Mic, Volume2, Square, Minus, Plus } from "lucide-react";
 import { tx } from "@/lib/ui-text";
 import { cn } from "@/lib/utils";
 import { TunerEngine, TUNER_BUFFER, centsBetween } from "@/lib/pitch";
@@ -84,6 +84,7 @@ export function TunerView({ en }: { en: boolean }) {
   const [level, setLevel] = useState(0);
   const [autoNext, setAutoNext] = useState(true);
   const [starting, setStarting] = useState(false);
+  const [success, setSuccess] = useState<{ i: number; n: number } | null>(null);
 
   const engineRef = useRef<TunerEngine | null>(null);
   const ctxRef = useRef<AudioContext | null>(null);
@@ -97,6 +98,8 @@ export function TunerView({ en }: { en: boolean }) {
   const wakeRef = useRef<{ release: () => Promise<void> } | null>(null);
   const playingRef = useRef<number | null>(null);
   const autoNextRef = useRef(true);
+  const advanceRef = useRef(0);
+  const successRef = useRef(0);
   autoNextRef.current = autoNext;
 
   useEffect(() => {
@@ -133,11 +136,17 @@ export function TunerView({ en }: { en: boolean }) {
       if (wasInTuneRef.current) return;
       wasInTuneRef.current = true;
       buzz([18, 40, 28]);
+      setSuccess({ i: active, n: Date.now() });
+      window.clearTimeout(successRef.current);
+      successRef.current = window.setTimeout(() => setSuccess(null), 1650);
       setTuned((prev) => {
         const next = new Set(prev).add(active);
         if (autoNextRef.current && next.size < 6) {
           const nxt = [0,1,2,3,4,5].find((i) => !next.has(i));
-          if (nxt !== undefined) window.setTimeout(() => setSelected(nxt), 450);
+          if (nxt !== undefined) {
+            window.clearTimeout(advanceRef.current);
+            advanceRef.current = window.setTimeout(() => setSelected(nxt), 1600);
+          }
         }
         return next;
       });
@@ -182,6 +191,7 @@ export function TunerView({ en }: { en: boolean }) {
     streamRef.current?.getTracks().forEach((t) => t.stop());
     streamRef.current = null;
     wakeRef.current?.release().catch(() => {}); wakeRef.current = null;
+    window.clearTimeout(advanceRef.current); setSuccess(null);
     setListening(false); setStarting(false); setFreq(null); setLevel(0);
     engineRef.current?.reset();
   }, []);
@@ -247,13 +257,25 @@ export function TunerView({ en }: { en: boolean }) {
 
   useEffect(() => () => { stopMic(); stopTone(); }, [stopMic, stopTone]);
 
-  const pickString = (i: number) => { buzz(10); setSelected(selected === i ? null : i); };
+  const pickString = (i: number) => { buzz(10); window.clearTimeout(advanceRef.current); setSelected(selected === i ? null : i); };
   const allTuned = tuned.size === 6;
   const refIndex = active ?? 0;
 
   return (
     <section className="gk-view gk-tuner relative isolate overflow-hidden" aria-labelledby="tuner-h" dir="ltr">
       <div className="relative mx-auto flex w-full max-w-3xl flex-col px-4 pb-24 pt-6 sm:pb-12 lg:pt-10">
+        {success && (
+          <div key={success.n} aria-hidden className="pointer-events-none absolute inset-0 z-10">
+            <div className="tn-success-glow absolute inset-0" />
+            <div className="absolute inset-x-0 top-[30%] flex justify-center">
+              <span className="tn-success-pop flex items-center gap-2 rounded-full px-5 py-2.5 text-base font-bold text-white shadow-lg"
+                style={{ background: "oklch(0.55 0.18 150/.92)", backdropFilter: "blur(10px)" }}
+                dir={en ? "ltr" : "rtl"}>
+                ✓ {tx(en, `${strings[success.i].name} in tune`, `${STRING_FA[success.i]} کوک شد`)}
+              </span>
+            </div>
+          </div>
+        )}
 
         {/* header */}
         <div className="flex items-end justify-between gap-4">
@@ -282,7 +304,7 @@ export function TunerView({ en }: { en: boolean }) {
           aria-label={tx(en, "نوع کوک", "Tuning")}>
           {(Object.keys(TUNINGS) as TuningId[]).map((id) => (
             <button key={id} type="button" aria-pressed={tuning === id}
-              onClick={() => { buzz(10); setTuning(id); setTuned(new Set()); }}
+              onClick={() => { buzz(10); window.clearTimeout(advanceRef.current); setSuccess(null); setTuning(id); setTuned(new Set()); }}
               className="tn-flat shrink-0 whitespace-nowrap text-[13px]">
               {en ? TUNINGS[id].en : TUNINGS[id].fa}
             </button>
@@ -307,7 +329,7 @@ export function TunerView({ en }: { en: boolean }) {
                     x2={200 + 162 * Math.cos(a)} y2={196 + 162 * Math.sin(a)}
                     strokeWidth={t === 0 ? 2.5 : major ? 2 : 1.2} strokeLinecap="round"
                     stroke={lit
-                      ? (inTune ? "var(--tn-gold)" : "var(--tn-red)")
+                      ? (inTune ? "var(--tn-green)" : "var(--tn-red)")
                       : t === 0 ? "var(--tn-dim)" : "var(--tn-line)"}
                     style={{ transition: "stroke .15s" }} />
                   {major && (
@@ -323,13 +345,13 @@ export function TunerView({ en }: { en: boolean }) {
             <g style={{ transform: `rotate(${angle}deg)`, transformOrigin: "200px 196px",
               transition: "transform 130ms cubic-bezier(.34,1.3,.5,1)" }}>
               <line x1="200" y1="196" x2="200" y2="52" strokeWidth="2" strokeLinecap="round"
-                stroke={cents === null ? "var(--tn-faint)" : inTune ? "var(--tn-gold)" : "var(--tn-red)"} />
+                stroke={cents === null ? "var(--tn-faint)" : inTune ? "var(--tn-green)" : "var(--tn-red)"} />
               <circle cx="200" cy="52" r="3.5"
-                fill={cents === null ? "var(--tn-faint)" : inTune ? "var(--tn-gold)" : "var(--tn-red)"} />
+                fill={cents === null ? "var(--tn-faint)" : inTune ? "var(--tn-green)" : "var(--tn-red)"} />
             </g>
             <circle cx="200" cy="196" r="7" fill="var(--tn-hub)" stroke="var(--tn-faint)" strokeWidth="1.2" />
             <circle cx="200" cy="196" r="2.4"
-              fill={cents === null ? "var(--tn-faint)" : inTune ? "var(--tn-gold)" : "var(--tn-red)"} />
+              fill={cents === null ? "var(--tn-faint)" : inTune ? "var(--tn-green)" : "var(--tn-red)"} />
           </svg>
 
           <div aria-hidden className="mx-auto -mt-5 flex max-w-[520px] justify-between px-12 tn-faint text-[11px] font-bold">
@@ -342,14 +364,14 @@ export function TunerView({ en }: { en: boolean }) {
         <div className="mt-2 text-center">
           <div key={target?.name ?? "none"}
             className="font-display text-[76px] font-light leading-none tracking-tight transition-colors duration-300 sm:text-[96px]"
-            style={{ color: target ? (inTune ? "var(--tn-gold)" : "var(--tn-fg)") : "var(--tn-faint)" }}>
+            style={{ color: target ? (inTune ? "var(--tn-green)" : "var(--tn-fg)") : "var(--tn-faint)" }}>
             {target ? target.name : "—"}
           </div>
 
           <div className="mx-auto mt-4 flex w-fit items-center gap-4 text-sm font-bold tabular-nums">
             <span>{freq ? `${freq.toFixed(1)} Hz` : "— Hz"}</span>
             <span aria-hidden className="tn-faint">·</span>
-            <span style={inTune ? { color: "var(--tn-gold)" } : undefined}>
+            <span style={inTune ? { color: "var(--tn-green)" } : undefined}>
               {cents === null ? "— ¢" : `${cents > 0 ? "+" : ""}${Math.round(cents)} ¢`}
             </span>
             <span aria-hidden className="tn-faint">·</span>
@@ -360,7 +382,7 @@ export function TunerView({ en }: { en: boolean }) {
 
           <p className={cn("mt-4 h-6 text-[15px] font-bold",
             cents === null ? "tn-faint" : "")}
-            style={cents !== null ? { color: inTune ? "var(--tn-gold)" : "var(--tn-red)" } : undefined}
+            style={cents !== null ? { color: inTune ? "var(--tn-green)" : "var(--tn-red)" } : undefined}
             dir={en ? "ltr" : "rtl"} aria-live="polite">
             {cents === null
               ? (listening ? tx(en, "سیم رو بزن…", "Pluck a string…") : tx(en, "میکروفون رو روشن کن و سیم رو بزن", "Start the mic and pluck a string"))
@@ -379,17 +401,15 @@ export function TunerView({ en }: { en: boolean }) {
             return (
               <button key={i} type="button" onClick={() => pickString(i)} aria-pressed={selected === i}
                 aria-label={`${en ? `String ${6 - i}` : STRING_FA[i]} ${s.name}`}
-                className={cn("relative flex flex-col items-center gap-0.5 px-1 py-3.5 transition-colors duration-300",
-                  isActive ? "tn-key-active" : "")}>
+                className={cn("relative flex flex-col items-center gap-0.5 px-1 py-3.5 transition-colors duration-500",
+                  tuned.has(i) ? "tn-key-tuned" : isActive ? "tn-key-active" : "")}>
                 <span className={cn("font-display text-xl font-semibold leading-none",
-                  isActive ? "" : "tn-dim")}
-                  style={isActive && inTune && freq ? { color: "var(--tn-gold)" } : undefined}>
+                  tuned.has(i) || isActive ? "" : "tn-dim")}
+                  style={tuned.has(i) || (isActive && inTune && freq) ? { color: "var(--tn-green)" } : undefined}>
                   {s.name}
                 </span>
                 <span className="tn-faint text-[10px] font-semibold tabular-nums">{s.freq.toFixed(0)} Hz</span>
-                {tuned.has(i)
-                  ? <Check className="absolute end-2 top-2 h-3 w-3" style={{ color: "var(--tn-gold)" }} />
-                  : isActive && <span aria-hidden className="absolute bottom-1.5 h-1 w-1 rounded-full bg-primary" />}
+                {!tuned.has(i) && isActive && <span aria-hidden className="absolute bottom-1.5 h-1 w-1 rounded-full bg-primary" />}
               </button>
             );
           })}
@@ -399,7 +419,7 @@ export function TunerView({ en }: { en: boolean }) {
         <div className="mt-4 flex items-center gap-3" dir={en ? "ltr" : "rtl"}>
           <div className="h-px flex-1" style={{ background: "var(--tn-line)" }}>
             <div className="h-px transition-all duration-700"
-              style={{ width: `${(tuned.size / 6) * 100}%`, background: "var(--tn-gold)" }} />
+              style={{ width: `${(tuned.size / 6) * 100}%`, background: "var(--tn-green)" }} />
           </div>
           <p className="tn-dim text-xs font-semibold">
             {allTuned

@@ -143,7 +143,7 @@ export interface SongEntry {
   slug: string;
   title: string;
   artist: string;
-  genre: "پاپ" | "راک" | "فولک";
+  genre: "پاپ" | "راک" | "فولک" | "سنتی، تلفیقی";
   dateFa: string;
   isNew?: boolean;
   key: string;
