@@ -7,7 +7,7 @@
    Pitch detection: autocorrelation, fully client-side. */
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Mic, MicOff, Volume2, Square, Check, Minus, Plus } from "lucide-react";
+import { Mic, Volume2, Square, Check, Minus, Plus } from "lucide-react";
 import { tx } from "@/lib/ui-text";
 import { cn } from "@/lib/utils";
 import { detectPitch, centsBetween } from "@/lib/pitch";
@@ -284,15 +284,10 @@ export function TunerView({ en }: { en: boolean }) {
           </div>
           <div className="flex shrink-0 items-center gap-4">
             <button type="button" onClick={() => (listening ? stopMic() : void startMic())} aria-pressed={listening}
-              className="tn-flat flex items-center gap-2 text-[13px] font-bold"
-              style={{ color: "var(--tn-red)" }}>
-              <span className="relative">
-                {listening ? <MicOff className="h-5 w-5" /> : <Mic className="h-5 w-5" />}
-                {listening && <span aria-hidden className="absolute -end-1.5 -top-1 h-2 w-2 animate-pulse rounded-full bg-red-500" />}
-              </span>
-              <span dir={en ? "ltr" : "rtl"}>
-                {starting ? tx(en, "در حال روشن شدن…", "Starting…") : listening ? tx(en, "گوش می‌دم… خاموش کن", "Listening… tap to stop") : tx(en, "شروع کوک با میکروفون", "Tune with microphone")}
-              </span>
+              aria-label={listening ? tx(en, "خاموش کردن میکروفون", "Stop microphone") : tx(en, "شروع کوک با میکروفون", "Tune with microphone")}
+              title={listening ? tx(en, "خاموش کردن میکروفون", "Stop microphone") : tx(en, "شروع کوک با میکروفون", "Tune with microphone")}
+              className="tn-flat flex items-center">
+              <Mic aria-hidden className={`h-6 w-6 ${listening || starting ? "animate-pulse text-green-500" : "text-red-500"}`} />
             </button>
             <button type="button" onClick={() => { buzz(10); setSelected(null); }} aria-pressed={selected === null}
               className="tn-flat text-[13px]">
