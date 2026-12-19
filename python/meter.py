@@ -53,11 +53,16 @@ VERSION = "7.3"
 # (bench/synthetic_decode.py, known 1/2/4/8-beat runs) change recall
 # 0.57 -> 0.64, precision 0.90 -> 0.97. Sheets under-write changes, so
 # the round-2 change-ratio argument for 0.005 was measuring the sheets.
+# v7.9 (owner: still missing single-beat / end-of-mesra changes):
+# raised again (4/4 off-bar 0.02 -> 0.05, half bar 0.06 -> 0.10;
+# other meters proportionally). Synthetic bench: recall 0.64 -> 0.68,
+# precision 0.97 -> 0.96 - timing recall is the priority, exotic
+# labels are not. GK_CP4=0.30,0.02,0.06,0.02 restores v7.5.
 CHANGE_P = {
-    4: (0.30, 0.02, 0.06, 0.02),
-    3: (0.32, 0.03, 0.03),
-    6: (0.32, 0.015, 0.015, 0.07, 0.015, 0.015),
-    8: (0.32, 0.012, 0.012, 0.012, 0.20, 0.012, 0.012, 0.012),
+    4: (0.35, 0.05, 0.10, 0.05),
+    3: (0.35, 0.06, 0.06),
+    6: (0.35, 0.04, 0.04, 0.12, 0.04, 0.04),
+    8: (0.35, 0.03, 0.03, 0.03, 0.25, 0.03, 0.03, 0.03),
 }
 SLIP_P = 0.002        # beat tracker dropped / doubled a beat
 ACCENT_W = 0.35       # weight of the onset accent on the downbeat state

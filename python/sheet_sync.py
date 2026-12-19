@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-GuitarKing — sheet sync (v7.8)
+GuitarKing — sheet sync (v7.9)
 ==============================
 Puts the chords of a hand-written / lyric-aligned sheet ON THE BEAT.
 
@@ -90,6 +90,29 @@ off"; place moved chords inside «سولوی گیتار»):
   * --check `off_word` uses the same rule as --fill / --place (the word
     search starts at the piece before) and only judges chords the engine
     confirms at their `ct` (others: a bar-line guess, nothing to judge).
+
+v7.9 (owner, 2026-12-19: single-beat and end-of-mesra chords still
+missed / pushed to the next line; timing recall over exotic labels):
+  * --fill counts a QUALITY change as a change (G -> G7): it compared
+    non-strictly, so every same-root colour change was skipped here
+    even when the engine heard it.
+  * --fill no longer excludes changes in the last half beat of a
+    segment span and measures an inserted chord's length on its FULL
+    engine span, not clipped at the next sheet chord: a one-beat chord
+    at the end of a line (after the last word) was dropped by both
+    rules and then showed up anchored on the NEXT line. It now lands
+    as a trailing '—' piece on its own line, `one: true` when it
+    lasts about one beat.
+  * sync's `inside` report and --check's new `missing_chord` report
+    every engine change (>= 0.7 beat) the sheet does not show -
+    including after the last word of a line - so a sheet is never
+    published with a silently dropped change (docs/CHORD_QUALITY.md).
+  * build_line(): the permanent sheet builder. It enumerates EVERY
+    engine segment overlapping a lyric line (never samples the chord
+    at word starts - that dropped every change between words and
+    after the last word), anchors each change on its word, and puts
+    a change after the last word as a trailing '—' piece on the SAME
+    line. Ad-hoc per-song builders are forbidden (CHORD_QUALITY).
 
 It also emits the song's beat grid (beats / downbeats / bpb) so the
 player can pulse with the beat.
@@ -209,10 +232,13 @@ def sync(sheet, res):
                            "text": seg.get("text", "")})
         words = [w for w in str(seg.get("text", "")).split() if w]
         for a, c in starts:
-            if ct + 2 * period - 1e-6 <= a < nxt - period and \
-                    not same_chord(c, seg["chord"]) and c != "N":
+            # v7.9: report EVERY change the sheet does not show, incl.
+            # one-beat and end-of-line ones (was: >= 2 beats and a full
+            # beat before the next segment - exactly the missed ones)
+            if ct + 0.5 * period - 1e-6 <= a < nxt - 0.25 * period and \
+                    not same_chord(c, seg["chord"], True) and c != "N":
                 e = next((s["end"] for s in segs if abs(s["start"] - a) < 1e-6), a)
-                if e - a < 2 * period - 1e-6:
+                if e - a < 0.7 * period - 1e-6:
                     continue
                 frac = (a - t) / max(nxt - t, 1e-6)
                 report.append({"type": "inside", "section": label, "line": li,
@@ -426,15 +452,24 @@ def fill_inside(sheet, res, key_label=None, min_beats=1):
                 current = seg["chord"]
                 inserts = []
                 for es in segs_e:
-                    s0, s1 = float(es["start"]), min(float(es["end"]), b)
-                    if s0 < a + 0.5 * period or s0 > b - 0.5 * period:
+                    s0 = float(es["start"])
+                    # v7.9: no dead zone at the span edges and no
+                    # clipping - a one-beat chord at the end of the
+                    # line starts inside (b-0.5beat, b) and its full
+                    # engine span may run past b; both rules dropped it
+                    if s0 < a + 0.25 * period or s0 >= b - 0.1 * period:
                         continue
-                    if s1 - s0 < min_beats * period - 0.05:
+                    if float(es["end"]) - s0 < min_beats * period - 0.05:
                         continue
                     ch = transpose(es["chord"], -shift, flats)
-                    if same_chord(ch, current):
+                    # v7.9: strict - G -> G7 is a real change the ear
+                    # hears; non-strict comparison skipped it here
+                    if same_chord(ch, current, True):
                         continue
-                    if not _fits(ch, vocab):
+                    # v7.9: end-of-line turnarounds are exactly where
+                    # chromatic passing chords live (secondary
+                    # dominants); the vocab guard must not eat them
+                    if not _fits(ch, vocab) and s0 < b - 2 * period:
                         report.append({"type": "skipped", "section":
                                        sec["label"], "line": li,
                                        "t": round(s0, 3), "chord": ch,
@@ -469,6 +504,10 @@ def fill_inside(sheet, res, key_label=None, min_beats=1):
                         piece["w"] = w_exact[lo:hi]
                     elif "w" in piece:
                         del piece["w"]
+                    # v7.9: about one beat long -> drawn with hyphen
+                    nxt_piece_ct = cts[j + 1] if j + 1 < len(cts) else b
+                    if nxt_piece_ct - cts[j] <= 1.5 * period:
+                        piece["one"] = True
                     if j:
                         piece["auto"] = True
                         report.append({"type": "added", "section":
@@ -478,6 +517,77 @@ def fill_inside(sheet, res, key_label=None, min_beats=1):
                     new_line.append(piece)
             sec["lines"][li] = new_line
     return report
+
+
+def build_line(words, segments, line_end, period, simplify=None):
+    """THE permanent sheet builder for one lyric line (v7.9).
+
+    words: [(word, start_time), ...] measured (lyric_align/whisper).
+    segments: engine [{'chord','start','end'}] for the whole song.
+    line_end: start time of the NEXT line's first word (or song end).
+    period: one beat in seconds (display tempo).
+
+    Enumerates EVERY engine segment overlapping [first word, line_end)
+    - never samples the chord at word starts, which dropped every
+    change between words and after the last word. Each change anchors
+    on the word sung at its start (word_at); a change after the last
+    word becomes a trailing '—' piece on THIS line, never the next.
+    A piece lasting about one beat gets one: true. `simplify` maps a
+    label to its printed form (no exotic labels: maj7/sus -> triad);
+    pieces that simplify to the same chord merge, so no timing change
+    is invented or lost by labelling.
+    -> [{'chord','text','t','w'?,'ct','one'?}, ...]"""
+    if not words:
+        return []
+    starts = [float(t) for _w, t in words]
+    a = starts[0]
+    # changes that own part of this line: segment active at the first
+    # word (its ct may precede the line) + every later start < line_end
+    ev = []
+    for s in segments:
+        if s["chord"] == "N":
+            continue
+        s0, s1 = float(s["start"]), float(s["end"])
+        if s1 <= a or s0 >= line_end:
+            continue
+        ch = simplify(s["chord"]) if simplify else s["chord"]
+        if ev and ev[-1][1] == ch:
+            continue
+        ev.append((s0, ch, s1))
+    if not ev:
+        return [{"chord": "N", "text": " ".join(w for w, _ in words),
+                 "t": round(a, 3), "w": [round(t, 3) for t in starts],
+                 "ct": round(a, 3)}]
+    cuts = []
+    for s0, _ch, _s1 in ev:
+        lo = cuts[-1] if cuts else 0
+        if s0 <= a + EARLY_TOL:
+            cuts.append(0)
+        else:
+            cuts.append(max(word_at(starts, s0, period, lo), lo))
+    # editorial anchor rule: a preposition stays with the previous
+    # piece, the chord lands on the content word (EDITORIAL 6)
+    prep = {"که", "در", "به", "از", "بر", "برای", "را", "با", "تا"}
+    for j in range(1, len(cuts)):
+        lo, hi = cuts[j], cuts[j + 1] if j + 1 < len(cuts) else len(words)
+        if hi - lo > 1 and words[lo][0] in prep:
+            cuts[j] = lo + 1
+    bounds = cuts + [len(words)]
+    out = []
+    for j, (s0, ch, s1) in enumerate(ev):
+        lo, hi = bounds[j], max(bounds[j], bounds[j + 1])
+        piece = {"chord": ch,
+                 "text": " ".join(w for w, _ in words[lo:hi]) if hi > lo
+                         else "—",
+                 "t": round(starts[lo], 3) if hi > lo else round(s0, 3),
+                 "ct": round(s0, 3)}
+        if hi > lo:
+            piece["w"] = [round(t, 3) for t in starts[lo:hi]]
+        nxt_ct = ev[j + 1][0] if j + 1 < len(ev) else line_end
+        if nxt_ct - s0 <= 1.5 * period and j + 1 < len(ev):
+            piece["one"] = True
+        out.append(piece)
+    return out
 
 
 # ----------------------------------------------------------------------
@@ -851,6 +961,43 @@ def check_sheet(sheet, res):
              "pattern": [f"{c}@{d}" for c, d in pats[j]],
              "engine": round(_agree(segs_e, _line_spans(sec["lines"][li], ends)), 2)}
             for j, (sec, li) in enumerate(occ)]})
+    # v7.9 missing_chord: every engine change >= 0.7 beat must be
+    # represented in the sheet (same strict chord within half a beat
+    # of its start) or it is reported - incl. after the last word of
+    # a line. A sheet with missing_chord entries is not publishable
+    # until each is written in or consciously rejected.
+    sheet_cts = [(float(sg["ct"]), sg["chord"])
+                 for sec in sheet["sections"] for line in sec["lines"]
+                 for sg in line
+                 if isinstance(sg.get("ct"), (int, float))
+                 and not sg.get("carry")]
+    for es in segs_e:
+        s0, s1 = float(es["start"]), float(es["end"])
+        if s1 - s0 < 0.7 * period:
+            continue
+        def _represented(ch):
+            # strict, except printed simplification (maj7/sus -> triad,
+            # slash -> root) counts as represented (CHORD_QUALITY v7.9)
+            if same_chord(es["chord"], ch, True):
+                return True
+            a = es["chord"].split("/")[0]
+            for suf in ("maj7", "sus4", "sus2"):
+                if a.endswith(suf):
+                    a = a[:-len(suf)]
+            return same_chord(a, ch, True)
+        if any(abs(s0 - ct) <= 0.5 * period and _represented(ch)
+               for ct, ch in sheet_cts):
+            continue
+        # the chord sounding in the sheet at s0 (last ct <= s0)
+        cur = None
+        for ct, ch in sorted(sheet_cts):
+            if ct <= s0 + 0.25 * period:
+                cur = ch
+        if cur is not None and _represented(cur):
+            continue
+        rep.append({"type": "missing_chord", "t": round(s0, 3),
+                    "chord": es["chord"], "sheet": cur,
+                    "beats": round((s1 - s0) / period, 2)})
     return rep
 
 

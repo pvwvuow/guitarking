@@ -60,6 +60,16 @@ removed every one-beat chord even when the audio was clear, and above
   min_segment(): the deep path keeps a chord of >= GK_MIN_SEG_BEATS
   beats (0.7, floor 0.2 s). GK_RESCUE=0 gives back v7.3 exactly (bench
   baseline). LAST_INFO["rescued"] counts the rescued runs.
+
+v7.9 (owner: single-beat / end-of-mesra changes still missed; timing
+recall over exotic labels): CHANGE_P off-bar raised again (meter.py),
+MIN_BEATS 4 -> 2, KEEP_GAIN 1.0 -> 0.5, RESCUE_HALF 0.75 -> 0.5,
+rescue vocab >= 2 beats (was 4), SPLIT_MIN_RUN 8 -> 4 and
+SPLIT_MIN_SUB 2 -> 1. The sheet side (sheet_sync v7.9) was dropping
+as many changes as the decode: fill's dead zone at segment edges,
+clipped durations, non-strict quality comparison, and builders that
+sampled the chord at word starts. Both sides are fixed together;
+docs/CHORD_QUALITY.md is the permanent rule set.
 """
 import hashlib
 import math
@@ -75,19 +85,19 @@ HOP = 512
 EM_TEMP = 0.5      # beat-level emission temperature (one column per beat)
 KEY_PENALTY = 0.3  # emission multiplier for out-of-key templates
 KEY_SLACK = 0.03   # key-constrained decode adopted if it costs <= this
-MIN_BEATS = 4      # shortest chord run kept (beats); 1 = off
-KEEP_GAIN = 1.0    # ...unless it beats its neighbour by this per beat
+MIN_BEATS = 2      # v7.9: was 4 - deleted real 2-beat/end-of-line chords
+KEEP_GAIN = 0.5    # ...unless it beats its neighbour by this per beat
 REPEAT_W = 0.5     # weight of the repeats' evidence (0 = off)
 REPEAT_THR = 0.75  # centred chroma-window similarity for "a repeat"
 RESCUE = 1          # v7.4 one-beat chord rescue (0 = v7.3 behaviour)
 RESCUE_GAIN = 2.2   # beat log-prob advantage over the decoded chord
-RESCUE_HALF = 0.75   # ...and on each half of the beat
+RESCUE_HALF = 0.5    # v7.9: was 0.75 - half-beat agreement gate
 RESCUE_MAX = 2      # longest rescued run (beats)
 RESCUE_CAP = 0.08   # at most this share of the beats is rescued
 MIN_SEG_BEATS = 0.7  # deep path: shortest chord segment kept (beats)
 SPLIT_GAIN = 0.25    # v7.5: per-beat advantage that splits a long run
-SPLIT_MIN_RUN = 8    # only runs at least this long are audited for splits
-SPLIT_MIN_SUB = 2    # shortest sub-run a split may create (beats)
+SPLIT_MIN_RUN = 4    # v7.9: was 8 - shorter runs hide quality changes too
+SPLIT_MIN_SUB = 1    # v7.9: was 2 - a one-beat quality change is real
 CACHE_VER = "p71"
 SPEC_DIM = 252          # mirrors model.py (kept here: no torch on a cache hit)
 SHIFT_HIGH, SHIFT_STEP = 6, 3
@@ -367,8 +377,9 @@ def chord_bass(label):
     return pc
 
 
-def rescue_allowed(disp_all, key, path, min_beats_total=4):
-    """states a rescue may use: diatonic to the key or used >= 4 beats"""
+def rescue_allowed(disp_all, key, path, min_beats_total=2):
+    """states a rescue may use: diatonic to the key or used >= 2 beats
+    (v7.9: was 4 - a passing chord used twice could never be rescued)"""
     base = [d.split("/")[0] for d in disp_all]
     allowed_key = set()
     if key:
