@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، B، F#m، A، E، G#m
-- صفحه: https://pvwvuow.github.io/guitarking/song/shab-e-royayi-aron-afshar/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/shab-e-royayi-aron-afshar.png
+- صفحه: https://gitarking.ir/song/shab-e-royayi-aron-afshar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shab-e-royayi-aron-afshar?transpose=0&sheet=1
 
 ```
 [بند ۱]

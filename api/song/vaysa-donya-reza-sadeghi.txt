@@ -1,6 +1,6 @@
 آکورد آهنگ وایسا دنیا از رضا صادقی
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/vaysa-donya-reza-sadeghi/
+منبع: گیتارکینگ https://gitarking.ir/song/vaysa-donya-reza-sadeghi/
 
 [بند ۱]
 C#m
@@ -52,4 +52,4 @@ F#m
 A  B
 این همه طلسم  و ورد، جای خوش‌دعا کجاست
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/vaysa-donya-reza-sadeghi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/vaysa-donya-reza-sadeghi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

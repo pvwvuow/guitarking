@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: F#m، G، A، Bm
-- صفحه: https://pvwvuow.github.io/guitarking/song/nashkan-delamo/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/nashkan-delamo.png
+- صفحه: https://gitarking.ir/song/nashkan-delamo/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nashkan-delamo?transpose=0&sheet=1
 
 ```
 [ورس]

@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، E، F#m، G#، A، C#، D
-- صفحه: https://pvwvuow.github.io/guitarking/song/soghati-hayedeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/soghati-hayedeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/soghati-hayedeh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/soghati-hayedeh?transpose=0&sheet=1
 
 ```
 [بند ۱ (در پایان تکرار می‌شود)]

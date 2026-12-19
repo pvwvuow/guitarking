@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، G#m، F#، C#m، E
-- صفحه: https://pvwvuow.github.io/guitarking/song/del-ey-del-leila-forouhar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/del-ey-del-leila-forouhar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/del-ey-del-leila-forouhar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/del-ey-del-leila-forouhar?transpose=0&sheet=1
 
 ```
 [همخوان]

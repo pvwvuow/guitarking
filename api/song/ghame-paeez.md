@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: C، Db، Eb، Fm، Ab
-- صفحه: https://pvwvuow.github.io/guitarking/song/ghame-paeez/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/ghame-paeez?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ghame-paeez/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ghame-paeez?transpose=0&sheet=1
 
 ```
 [اینترو]

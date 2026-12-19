@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، Em، A، D، F#، G
-- صفحه: https://pvwvuow.github.io/guitarking/song/cheshm-e-man-dariush/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/cheshm-e-man-dariush?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/cheshm-e-man-dariush/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/cheshm-e-man-dariush?transpose=0&sheet=1
 
 ```
 [بند ۱]

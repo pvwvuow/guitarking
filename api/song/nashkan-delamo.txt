@@ -1,6 +1,6 @@
 آکورد آهنگ نشکن دلمو از محسن یگانه
 گام: Bm
-https://pvwvuow.github.io/guitarking/song/nashkan-delamo/
+منبع: گیتارکینگ https://gitarking.ir/song/nashkan-delamo/
 
 [ورس]
 F#m
@@ -19,3 +19,5 @@ G  A  F#m
 نگو بی خبری نگو نمیدونی وقتی که نیستی گریه شده کار این دل عاشق شب و روز
 Bm
 دیوونه نکن دلمو آهم میگیره دامنتو عاقبت یه روز
+
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/nashkan-delamo/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

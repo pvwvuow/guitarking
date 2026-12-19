@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، G#m، F#m
-- صفحه: https://pvwvuow.github.io/guitarking/song/mikham-bebakhsham-khodamo-roozbeh-bemani/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/mikham-bebakhsham-khodamo-roozbeh-bemani.png
+- صفحه: https://gitarking.ir/song/mikham-bebakhsham-khodamo-roozbeh-bemani/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mikham-bebakhsham-khodamo-roozbeh-bemani?transpose=0&sheet=1
 
 ```
 [بند ۱]

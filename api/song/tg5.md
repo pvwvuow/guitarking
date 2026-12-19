@@ -2,15 +2,15 @@
 
 - گام: Cm
 - آکوردها: Cm، Bb، Fm، Ab
-- صفحه: https://pvwvuow.github.io/guitarking/song/tg5/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/tg5?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/tg5/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tg5?transpose=0&sheet=1
 
 ```
 [بند 1]
 Cm  Bb  Fm  Ab  Cm  Bb  Fm  Ab  Cm
 من با تو از زندگی پرم من با تو دور از تصورم
 Cm  Bb  Fm  Ab  Cm  Bb  Fm  Ab  Cm
-ما با هم حسمون عالیه دنیامون غرق خوشحالیه — —
+ما با هم حسمون عالیه دنیامون غرق خوشحالیه
 Cm  Bb  Ab  Bb  Cm
 من بی نگاهت بی اعتبارم عشقت نباشه چیزی ندارم
 Cm  Bb  Ab  Bb  Cm

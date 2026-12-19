@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، C، A
-- صفحه: https://pvwvuow.github.io/guitarking/song/iran-ey-saraye-omid-mohammad-reza-shajarian/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/iran-ey-saraye-omid-mohammad-reza-shajarian?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/iran-ey-saraye-omid-mohammad-reza-shajarian/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/iran-ey-saraye-omid-mohammad-reza-shajarian?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -1,6 +1,6 @@
 آکورد آهنگ بهار بهار از هایده
 گام: Dm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/bahar-bahar-hayedeh/
+منبع: گیتارکینگ https://gitarking.ir/song/bahar-bahar-hayedeh/
 
 [همخوان (بین بندها تکرار می‌شود)]
 Dm  C
@@ -32,4 +32,4 @@ G  Dm
 C  Bb  Dm
 آیینه و شمعدون جهاز مادرو  تو  طاقچه
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/bahar-bahar-hayedeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/bahar-bahar-hayedeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

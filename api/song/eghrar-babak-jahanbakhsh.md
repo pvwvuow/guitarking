@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، F، Bb، C، Am
-- صفحه: https://pvwvuow.github.io/guitarking/song/eghrar-babak-jahanbakhsh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/eghrar-babak-jahanbakhsh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/eghrar-babak-jahanbakhsh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/eghrar-babak-jahanbakhsh?transpose=0&sheet=1
 
 ```
 [بند ۱]

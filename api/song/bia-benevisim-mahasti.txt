@@ -1,6 +1,6 @@
 آکورد آهنگ بیا بنویسیم از مهستی
 گام: Dm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/bia-benevisim-mahasti/
+منبع: گیتارکینگ https://gitarking.ir/song/bia-benevisim-mahasti/
 
 [همخوان]
 Dm
@@ -50,4 +50,4 @@ Dm
 Gm  Dm
 بوی پیرهنت که بیاد  لحظه‌ی دیدنه
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/bia-benevisim-mahasti/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/bia-benevisim-mahasti/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

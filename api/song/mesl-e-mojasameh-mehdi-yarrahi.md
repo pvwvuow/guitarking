@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، Gm، Am، F
-- صفحه: https://pvwvuow.github.io/guitarking/song/mesl-e-mojasameh-mehdi-yarrahi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/mesl-e-mojasameh-mehdi-yarrahi.png
+- صفحه: https://gitarking.ir/song/mesl-e-mojasameh-mehdi-yarrahi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mesl-e-mojasameh-mehdi-yarrahi?transpose=0&sheet=1
 
 ```
 [بند ۱]

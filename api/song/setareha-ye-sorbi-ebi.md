@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Ab، Bb، G
-- صفحه: https://pvwvuow.github.io/guitarking/song/setareha-ye-sorbi-ebi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/setareha-ye-sorbi-ebi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/setareha-ye-sorbi-ebi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/setareha-ye-sorbi-ebi?transpose=0&sheet=1
 
 ```
 [بند ۱]

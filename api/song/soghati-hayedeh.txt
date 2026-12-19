@@ -1,6 +1,6 @@
 آکورد آهنگ سوغاتی از هایده
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/soghati-hayedeh/
+منبع: گیتارکینگ https://gitarking.ir/song/soghati-hayedeh/
 
 [بند ۱ (در پایان تکرار می‌شود)]
 C#m  E
@@ -62,4 +62,4 @@ D  F#m
 C#m  G#  F#m
 تو رو واسه‌ی  نفس  می‌خوام
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/soghati-hayedeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/soghati-hayedeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

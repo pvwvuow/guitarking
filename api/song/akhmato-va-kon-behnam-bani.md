@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، C، Gm، Am
-- صفحه: https://pvwvuow.github.io/guitarking/song/akhmato-va-kon-behnam-bani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/akhmato-va-kon-behnam-bani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/akhmato-va-kon-behnam-bani/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/akhmato-va-kon-behnam-bani?transpose=0&sheet=1
 
 ```
 [بند ۱]

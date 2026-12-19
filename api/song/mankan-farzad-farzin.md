@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Am، Bb، Gm، A، C
-- صفحه: https://pvwvuow.github.io/guitarking/song/mankan-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/mankan-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mankan-farzad-farzin/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mankan-farzad-farzin?transpose=0&sheet=1
 
 ```
 [بند ۱]

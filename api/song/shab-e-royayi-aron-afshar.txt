@@ -1,6 +1,6 @@
 آکورد آهنگ شب رویایی از آرون افشار
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/shab-e-royayi-aron-afshar/
+منبع: گیتارکینگ https://gitarking.ir/song/shab-e-royayi-aron-afshar/
 
 [بند ۱]
 C#m
@@ -41,3 +41,5 @@ C#m  F#m
 من با تو پر  از شوقم و در حیرتم
 B  E
 از این شب رویایی،  رویایی
+
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/shab-e-royayi-aron-afshar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

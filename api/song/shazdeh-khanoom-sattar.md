@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Am، Em، B7
-- صفحه: https://pvwvuow.github.io/guitarking/song/shazdeh-khanoom-sattar/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/shazdeh-khanoom-sattar.png
+- صفحه: https://gitarking.ir/song/shazdeh-khanoom-sattar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shazdeh-khanoom-sattar?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Dm، E، F، G
-- صفحه: https://pvwvuow.github.io/guitarking/song/mamnoonam-reza-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/mamnoonam-reza-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mamnoonam-reza-sadeghi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mamnoonam-reza-sadeghi?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -2,8 +2,8 @@
 
 - گام: E
 - آکوردها: E، C#m، A، B
-- صفحه: https://pvwvuow.github.io/guitarking/song/bekhand-refigh-sina-sarlak/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/bekhand-refigh-sina-sarlak?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/bekhand-refigh-sina-sarlak/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bekhand-refigh-sina-sarlak?transpose=0&sheet=1
 
 ```
 [بند ۱]

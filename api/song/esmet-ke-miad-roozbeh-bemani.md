@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Em، G، Dm، F
-- صفحه: https://pvwvuow.github.io/guitarking/song/esmet-ke-miad-roozbeh-bemani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/esmet-ke-miad-roozbeh-bemani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/esmet-ke-miad-roozbeh-bemani/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/esmet-ke-miad-roozbeh-bemani?transpose=0&sheet=1
 
 ```
 [بند ۱]

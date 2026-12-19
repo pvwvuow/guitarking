@@ -1,6 +1,6 @@
 آکورد آهنگ چرا رفتی از همایون شجریان
 گام: Dm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/chera-rafti-homayoun-shajarian/
+منبع: گیتارکینگ https://gitarking.ir/song/chera-rafti-homayoun-shajarian/
 
 [همخوان (بین بندها تکرار می‌شود)]
 Dm  Gm
@@ -28,4 +28,4 @@ Dm  Gm
 Dm  A  Dm
 مرا از هر دو عالم  بی‌خبر  کن
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/chera-rafti-homayoun-shajarian/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/chera-rafti-homayoun-shajarian/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

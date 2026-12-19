@@ -1,6 +1,6 @@
 آکورد آهنگ جنگ از علی یاسینی
 گام: C#m
-https://pvwvuow.github.io/guitarking/song/jang-ali-yasini/
+منبع: گیتارکینگ https://gitarking.ir/song/jang-ali-yasini/
 
 [بند ۱]
 C#m  F#m
@@ -39,3 +39,5 @@ C#m  F#m
 تو کل این دنیا  زورت به من رسید فقط
 Bm  E
 اگه نیای به خدا  می‌گم که نگذره ازت
+
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/jang-ali-yasini/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

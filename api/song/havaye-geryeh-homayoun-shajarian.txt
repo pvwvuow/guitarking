@@ -1,6 +1,6 @@
 آکورد آهنگ هوای گریه از همایون شجریان
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/havaye-geryeh-homayoun-shajarian/
+منبع: گیتارکینگ https://gitarking.ir/song/havaye-geryeh-homayoun-shajarian/
 
 [بند ۱]
 C#m  G#
@@ -26,4 +26,4 @@ C#m  F#m
 G#  A
 هوای گریه با  من
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/havaye-geryeh-homayoun-shajarian/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/havaye-geryeh-homayoun-shajarian/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

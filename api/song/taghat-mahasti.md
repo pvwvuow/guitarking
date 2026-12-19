@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Fm، Cm، Bb، Ab
-- صفحه: https://pvwvuow.github.io/guitarking/song/taghat-mahasti/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/taghat-mahasti?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/taghat-mahasti/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/taghat-mahasti?transpose=0&sheet=1
 
 ```
 [بند ۱]

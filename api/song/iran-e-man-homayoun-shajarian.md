@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، B7، D
-- صفحه: https://pvwvuow.github.io/guitarking/song/iran-e-man-homayoun-shajarian/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/iran-e-man-homayoun-shajarian?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/iran-e-man-homayoun-shajarian/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/iran-e-man-homayoun-shajarian?transpose=0&sheet=1
 
 ```
 [بند ۱]

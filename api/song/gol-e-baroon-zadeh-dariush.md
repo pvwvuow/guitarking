@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، E، Dm
-- صفحه: https://pvwvuow.github.io/guitarking/song/gol-e-baroon-zadeh-dariush/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/gol-e-baroon-zadeh-dariush?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/gol-e-baroon-zadeh-dariush/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gol-e-baroon-zadeh-dariush?transpose=0&sheet=1
 
 ```
 [بند ۱]

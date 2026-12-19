@@ -2,8 +2,8 @@
 
 - گام: B
 - آکوردها: B، E، F#، G#m، C#m
-- صفحه: https://pvwvuow.github.io/guitarking/song/tg2/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/tg2?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/tg2/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tg2?transpose=0&sheet=1
 
 ```
 [بند 1]

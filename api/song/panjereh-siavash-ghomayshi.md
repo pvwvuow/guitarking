@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، G، F، E، Dm
-- صفحه: https://pvwvuow.github.io/guitarking/song/panjereh-siavash-ghomayshi/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/panjereh-siavash-ghomayshi.png
+- صفحه: https://gitarking.ir/song/panjereh-siavash-ghomayshi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/panjereh-siavash-ghomayshi?transpose=0&sheet=1
 
 ```
 [بند ۱]

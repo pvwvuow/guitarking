@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Bbm، Db، Eb
-- صفحه: https://pvwvuow.github.io/guitarking/song/bahaneh-leila-forouhar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/bahaneh-leila-forouhar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/bahaneh-leila-forouhar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bahaneh-leila-forouhar?transpose=0&sheet=1
 
 ```
 [همخوان]

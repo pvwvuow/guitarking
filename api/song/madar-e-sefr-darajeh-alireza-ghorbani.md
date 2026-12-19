@@ -2,8 +2,8 @@
 
 - گام: Abm
 - آکوردها: Abm، Cm
-- صفحه: https://pvwvuow.github.io/guitarking/song/madar-e-sefr-darajeh-alireza-ghorbani/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/madar-e-sefr-darajeh-alireza-ghorbani.png
+- صفحه: https://gitarking.ir/song/madar-e-sefr-darajeh-alireza-ghorbani/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/madar-e-sefr-darajeh-alireza-ghorbani?transpose=0&sheet=1
 
 ```
 [بند ۱]

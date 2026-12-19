@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Bb، Cm، Dm
-- صفحه: https://pvwvuow.github.io/guitarking/song/har-ja-ye-shahr-ali-yasini/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/har-ja-ye-shahr-ali-yasini.png
+- صفحه: https://gitarking.ir/song/har-ja-ye-shahr-ali-yasini/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/har-ja-ye-shahr-ali-yasini?transpose=0&sheet=1
 
 ```
 [بند ۱]

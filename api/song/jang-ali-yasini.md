@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، F#m، Bm، E
-- صفحه: https://pvwvuow.github.io/guitarking/song/jang-ali-yasini/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/jang-ali-yasini.png
+- صفحه: https://gitarking.ir/song/jang-ali-yasini/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/jang-ali-yasini?transpose=0&sheet=1
 
 ```
 [بند ۱]

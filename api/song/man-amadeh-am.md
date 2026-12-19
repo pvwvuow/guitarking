@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: C#m، F#m، C#m6، D، E، B
-- صفحه: https://pvwvuow.github.io/guitarking/song/man-amadeh-am/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/man-amadeh-am?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/man-amadeh-am/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/man-amadeh-am?transpose=0&sheet=1
 
 ```
 [همخوان]

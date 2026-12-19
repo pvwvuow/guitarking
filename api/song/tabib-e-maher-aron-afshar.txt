@@ -1,6 +1,6 @@
 آکورد آهنگ طبیب ماهر از آرون افشار
 گام: C#m
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tabib-e-maher-aron-afshar/
+منبع: گیتارکینگ https://gitarking.ir/song/tabib-e-maher-aron-afshar/
 
 [بند ۱]
 C#m  F#m
@@ -36,4 +36,4 @@ C#m  F#m
 B  C#m
 دل من یوسف افتاده به  چاه تو عزیزم
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tabib-e-maher-aron-afshar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tabib-e-maher-aron-afshar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

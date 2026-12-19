@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، B، A، F#m
-- صفحه: https://pvwvuow.github.io/guitarking/song/vaysa-donya-reza-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/vaysa-donya-reza-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/vaysa-donya-reza-sadeghi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/vaysa-donya-reza-sadeghi?transpose=0&sheet=1
 
 ```
 [بند ۱]

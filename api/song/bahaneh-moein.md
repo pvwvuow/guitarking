@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، B، D، A
-- صفحه: https://pvwvuow.github.io/guitarking/song/bahaneh-moein/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/bahaneh-moein?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/bahaneh-moein/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bahaneh-moein?transpose=0&sheet=1
 
 ```
 [همخوان]

@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، F، E، Em، Dm
-- صفحه: https://pvwvuow.github.io/guitarking/song/taghas/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/taghas?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/taghas/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/taghas?transpose=0&sheet=1
 
 ```
 [اینترو]
@@ -75,7 +75,7 @@ Dm  E
 پشیمون میشی یه روزی که دیره، تو قلبم یکی جاتو می گیره
 
 [پایان]
-Dm  E
+Dm  E  E
 تو قلبم یکی جاتو می گیره —
 
 [اوترو]

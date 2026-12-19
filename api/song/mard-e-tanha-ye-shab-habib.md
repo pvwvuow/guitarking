@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، D، C، G
-- صفحه: https://pvwvuow.github.io/guitarking/song/mard-e-tanha-ye-shab-habib/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/mard-e-tanha-ye-shab-habib?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mard-e-tanha-ye-shab-habib/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mard-e-tanha-ye-shab-habib?transpose=0&sheet=1
 
 ```
 [بند ۱]

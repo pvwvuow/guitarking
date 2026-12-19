@@ -2,8 +2,8 @@
 
 - گام: D
 - آکوردها: D، Bm، G، A
-- صفحه: https://pvwvuow.github.io/guitarking/song/khaneh-sina-sarlak/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/khaneh-sina-sarlak.png
+- صفحه: https://gitarking.ir/song/khaneh-sina-sarlak/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khaneh-sina-sarlak?transpose=0&sheet=1
 
 ```
 [بند ۱]

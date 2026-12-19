@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، F#، Em، D
-- صفحه: https://pvwvuow.github.io/guitarking/song/diar-shahram-shabpareh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/diar-shahram-shabpareh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/diar-shahram-shabpareh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/diar-shahram-shabpareh?transpose=0&sheet=1
 
 ```
 [بند ۱]

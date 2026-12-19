@@ -1,6 +1,6 @@
 آکورد آهنگ خالق از معین
 گام: Cm
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/khalegh-moein/
+منبع: گیتارکینگ https://gitarking.ir/song/khalegh-moein/
 
 [همخوان]
 Cm  G
@@ -42,4 +42,4 @@ Bb  Cm
 Bb  Cm
 نگو که حرمت عشق شکسته  تو آبروی عشقی
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/khalegh-moein/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/khalegh-moein/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

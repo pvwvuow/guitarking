@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، Fm، Eb، Gm
-- صفحه: https://pvwvuow.github.io/guitarking/song/taghdir/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/taghdir.png
+- صفحه: https://gitarking.ir/song/taghdir/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/taghdir?transpose=0&sheet=1
 
 ```
 [ورس ۱]

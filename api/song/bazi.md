@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، F، G، Dm
-- صفحه: https://pvwvuow.github.io/guitarking/song/bazi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/bazi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/bazi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bazi?transpose=0&sheet=1
 
 ```
 [اینترو]

@@ -1,6 +1,6 @@
 آکورد آهنگ دنیای بعد تو از سون بند
 گام: C#
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/tg8/
+منبع: گیتارکینگ https://gitarking.ir/song/tg8/
 
 [بند 1]
 D#m  G#m
@@ -29,4 +29,4 @@ D#m  Bbm  C#  G#m  D#m  B  C#
 تنهایی منو دنیای بعد تو فکر همشگیت اشکای بی هوام وقتی که خستم از دست نبودنت چی از دنیا بخوام
 برای تو بمیرمو زنده بشم
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/tg8/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg8/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

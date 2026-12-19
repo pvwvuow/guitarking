@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: D#m، G#m، F#، E
-- صفحه: https://pvwvuow.github.io/guitarking/song/dehati/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/dehati?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/dehati/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dehati?transpose=0&sheet=1
 
 ```
 [ورس ۱]

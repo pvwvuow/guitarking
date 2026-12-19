@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Bm، Em، Am، D، C، G
-- صفحه: https://pvwvuow.github.io/guitarking/song/dooset-daram-babak-jahanbakhsh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/dooset-daram-babak-jahanbakhsh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/dooset-daram-babak-jahanbakhsh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dooset-daram-babak-jahanbakhsh?transpose=0&sheet=1
 
 ```
 [بند ۱]

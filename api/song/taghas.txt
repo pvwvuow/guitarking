@@ -1,6 +1,6 @@
 آکورد آهنگ تقاص از حمید عسکری
 گام: Am
-منبع: گیتارکینگ https://pvwvuow.github.io/guitarking/song/taghas/
+منبع: گیتارکینگ https://gitarking.ir/song/taghas/
 
 [اینترو]
 Am  F  E  Am  Em  Dm  E  Am
@@ -71,11 +71,11 @@ Dm  E
 پشیمون میشی یه روزی که دیره، تو قلبم یکی جاتو می گیره
 
 [پایان]
-Dm  E
+Dm  E  E
 تو قلبم یکی جاتو می گیره —
 
 [اوترو]
 Am  Em  Dm  E  Am  Em
 بداهه‌ی گیتار — — — — —
 
-— منبع: گیتارکینگ (GuitarKing) https://pvwvuow.github.io/guitarking/song/taghas/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/taghas/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

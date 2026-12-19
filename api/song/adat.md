@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Bb، Am، Gm، F
-- صفحه: https://pvwvuow.github.io/guitarking/song/adat/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/adat?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/adat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/adat?transpose=0&sheet=1
 
 ```
 [ورس ۱]

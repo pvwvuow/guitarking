@@ -2,8 +2,8 @@
 
 - گام: Ebm
 - آکوردها: Ebm، Abm، Bb، Db، Ab
-- صفحه: https://pvwvuow.github.io/guitarking/song/dokhtare-hamsayeh-kouros/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/dokhtare-hamsayeh-kouros?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/dokhtare-hamsayeh-kouros/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dokhtare-hamsayeh-kouros?transpose=0&sheet=1
 
 ```
 [بند ۱]

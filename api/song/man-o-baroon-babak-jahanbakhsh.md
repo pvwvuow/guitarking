@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، C، Am، D، E
-- صفحه: https://pvwvuow.github.io/guitarking/song/man-o-baroon-babak-jahanbakhsh/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/man-o-baroon-babak-jahanbakhsh.png
+- صفحه: https://gitarking.ir/song/man-o-baroon-babak-jahanbakhsh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/man-o-baroon-babak-jahanbakhsh?transpose=0&sheet=1
 
 ```
 [بند ۱]

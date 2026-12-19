@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Cm، Bb
-- صفحه: https://pvwvuow.github.io/guitarking/song/kaftar-e-kakol-besar-moein/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/kaftar-e-kakol-besar-moein?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/kaftar-e-kakol-besar-moein/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kaftar-e-kakol-besar-moein?transpose=0&sheet=1
 
 ```
 [همخوان]

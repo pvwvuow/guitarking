@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: A، Dm، Bb، Gm، D، C
-- صفحه: https://pvwvuow.github.io/guitarking/song/ghesse-ye-eshgh-ebi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/ghesse-ye-eshgh-ebi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ghesse-ye-eshgh-ebi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ghesse-ye-eshgh-ebi?transpose=0&sheet=1
 
 ```
 [بند ۱]

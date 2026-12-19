@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Dm، Bb، C، A
-- صفحه: https://pvwvuow.github.io/guitarking/song/hamsafar-sattar/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/hamsafar-sattar.png
+- صفحه: https://gitarking.ir/song/hamsafar-sattar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamsafar-sattar?transpose=0&sheet=1
 
 ```
 [همخوان]

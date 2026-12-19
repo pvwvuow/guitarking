@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، Bm، A، E، D، F#m
-- صفحه: https://pvwvuow.github.io/guitarking/song/lalaei-ali-zand-vakili/
-- تصویر برگه: https://pvwvuow.github.io/guitarking/api/song/lalaei-ali-zand-vakili.png
+- صفحه: https://gitarking.ir/song/lalaei-ali-zand-vakili/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/lalaei-ali-zand-vakili?transpose=0&sheet=1
 
 ```
 [بند ۱]

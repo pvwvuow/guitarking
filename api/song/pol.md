@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، Bm، C#7، D، E، E7، A
-- صفحه: https://pvwvuow.github.io/guitarking/song/pol/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://pvwvuow.github.io/guitarking/#/song/pol?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/pol/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/pol?transpose=0&sheet=1
 
 ```
 [بند ۱]
