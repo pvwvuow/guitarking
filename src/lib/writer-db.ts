@@ -45,6 +45,27 @@ export function hasWriterAccess(): boolean {
   const me = currentWriterUser();
   return !!me && (me.role === "writer" || me.role === "admin");
 }
+/* پیش‌نمایش مدیر به‌عنوان نویسنده (محمد، 2026-12-19): نقش واقعی
+   حساب مدیر می‌ماند، فقط نمایش و دسترسی‌ها موقتاً دقیقاً مثل
+   نویسنده می‌شود تا خودش ببیند نویسنده چه می‌بیند. پرچم در
+   sessionStorage است، پس با بستن تب خودش برمی‌گردد و مدیر
+   هیچ‌وقت قفل نمی‌شود؛ با همان دکمه هم دستی برمی‌گردد. */
+export const PREVIEW_WRITER_KEY = "gk-preview-as-writer";
+export function isPreviewAsWriter(): boolean {
+  try { return sessionStorage.getItem(PREVIEW_WRITER_KEY) === "1"; } catch { return false; }
+}
+export function setPreviewAsWriter(on: boolean) {
+  try {
+    if (on) sessionStorage.setItem(PREVIEW_WRITER_KEY, "1");
+    else sessionStorage.removeItem(PREVIEW_WRITER_KEY);
+  } catch {}
+  try { window.dispatchEvent(new Event("gk-writer-change")); } catch {}
+}
+/* نقش مؤثر برای نمایش و دسترسی: مدیر در حالت پیش‌نمایش، نویسنده است */
+export function effectiveWriterRole(me: WriterUser | null): WriterRole | null {
+  if (!me) return null;
+  return me.role === "admin" && isPreviewAsWriter() ? "writer" : me.role;
+}
 /* امتیاز هر پیشنهاد تأییدشده؛ در حالت ابری trigger دیتابیس همین را می‌دهد */
 export const POINTS_PER_APPROVED = 10;
 

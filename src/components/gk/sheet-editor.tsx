@@ -18,7 +18,7 @@ import { createPortal } from "react-dom";
 import { ChevronDown, ChevronUp, GripHorizontal, Pencil, Redo2, Send, Undo2, X } from "lucide-react";
 import type { SheetSection, SheetSeg, SongEntry } from "@/lib/songs";
 import { tx } from "@/lib/ui-text";
-import { loadWriterState, newId, saveWriterState } from "@/lib/writer-db";
+import { effectiveWriterRole, loadWriterState, newId, saveWriterState } from "@/lib/writer-db";
 
 type Pos = { s: number; l: number; wi: number };
 type LinePos = { s: number; l: number };
@@ -117,7 +117,8 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
   const [canEditText] = useState(() => {
     if (canEditTextProp !== undefined) return canEditTextProp;
     const st = loadWriterState();
-    return st.users.find((u) => u.id === st.sessionUserId)?.role === "admin";
+    /* در پیش‌نمایش «به‌عنوان نویسنده» متن برای مدیر هم قفل است */
+    return effectiveWriterRole(st.users.find((u) => u.id === st.sessionUserId) ?? null) === "admin";
   });
   const [sections, setSections] = useState<SheetSection[]>(() => structuredClone(song.sections));
   const [past, setPast] = useState<SheetSection[][]>([]);

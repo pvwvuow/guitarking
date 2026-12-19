@@ -4,14 +4,15 @@
    حالت فعلی محلی است (بدون کلید Supabase) و همین‌جا صادقانه گفته
    می‌شود؛ طرح ابری در docs/WRITER_PANEL.md است. */
 import { useEffect, useMemo, useState } from "react";
-import { ArrowLeft, ArrowRight, Award, Check, Crown, ImagePlus, LayoutDashboard, ListMusic, LogOut, PenLine, Plus, Search, Send, ShieldCheck, Trophy, UserRound, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, Award, Check, Crown, Eye, ImagePlus, LayoutDashboard, ListMusic, LogOut, PenLine, Plus, Search, Send, ShieldCheck, Trophy, UserRound, X } from "lucide-react";
 import { artistProfile } from "@/lib/artists";
 import { SONGS, type SheetSection, type SongEntry } from "@/lib/songs";
 import { SheetEditor } from "./sheet-editor";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 import {
-  hashPassword, levelOf, loadWriterState, newId, POINTS_PER_APPROVED, saveWriterState,
+  effectiveWriterRole, hashPassword, isPreviewAsWriter, levelOf, loadWriterState, newId,
+  POINTS_PER_APPROVED, saveWriterState, setPreviewAsWriter,
   type ChordProposal, type ProposalField, type WriterState,
 } from "@/lib/writer-db";
 
@@ -41,7 +42,12 @@ export function WriterView() {
   const [step, setStep] = useState(1);
   const [singerQ, setSingerQ] = useState("");
   const artists = useMemo(() => [...new Set(SONGS.map((x) => x.artist))].sort(), []);
-  useEffect(() => { setSt(loadWriterState()); }, []);
+  const [preview, setPreview] = useState(false);
+  useEffect(() => {
+    const sync = () => { setSt(loadWriterState()); setPreview(isPreviewAsWriter()); };
+    sync(); window.addEventListener("gk-writer-change", sync);
+    return () => window.removeEventListener("gk-writer-change", sync);
+  }, []);
   const update = (fn: (s: WriterState) => WriterState) => setSt((prev) => {
     if (!prev) return prev; const next = fn(structuredClone(prev)); saveWriterState(next); return next;
   });
@@ -137,13 +143,25 @@ export function WriterView() {
   const pendingProp = st.proposals.filter((p) => p.status === "pending");
   const myProp = me ? [...st.proposals].reverse().filter((p) => p.userId === me.id) : [];
 
-  const canWrite = me && (me.role === "writer" || me.role === "admin");
+  /* پیش‌نمایش مدیر به‌عنوان نویسنده: نقش واقعی مدیر می‌ماند،
+     ولی همه‌چیز دقیقاً مثل نویسنده دیده می‌شود. */
+  const effRole = effectiveWriterRole(me);
+  const previewing = me?.role === "admin" && preview;
+  const togglePreview = () => {
+    setPreviewAsWriter(!previewing);
+    if (!previewing && page === "admin") setPage("dashboard");
+    say(!previewing ? "حالا دقیقاً مثل نویسنده می‌بینی؛ متن قفل است و بخش بررسی مدیر نیست. با همان دکمه به مدیر برگرد."
+                    : "برگشتی به حالت مدیر.",
+        !previewing ? "You now see exactly what a writer sees; lyrics are locked and admin review is hidden. Use the same button to return."
+                    : "Back to admin mode.");
+  };
+  const canWrite = me && (effRole === "writer" || effRole === "admin");
   const navItems: { id: typeof page; fa: string; enT: string; icon: React.ReactNode; show: boolean }[] = [
     { id: "dashboard", fa: "داشبورد", enT: "Dashboard", icon: <LayoutDashboard className="h-4 w-4" />, show: true },
     { id: "new", fa: "ساخت آهنگ تازه", enT: "New song", icon: <Plus className="h-4 w-4" />, show: !!canWrite },
     { id: "fix", fa: "ویرایش آکورد موجود", enT: "Fix existing chords", icon: <PenLine className="h-4 w-4" />, show: !!canWrite },
     { id: "mine", fa: "پیشنهادهای من", enT: "My proposals", icon: <ListMusic className="h-4 w-4" />, show: true },
-    { id: "admin", fa: "بررسی مدیر", enT: "Admin review", icon: <ShieldCheck className="h-4 w-4" />, show: me?.role === "admin" },
+    { id: "admin", fa: "بررسی مدیر", enT: "Admin review", icon: <ShieldCheck className="h-4 w-4" />, show: effRole === "admin" },
     { id: "board", fa: "برترین‌ها", enT: "Top writers", icon: <Trophy className="h-4 w-4" />, show: true },
   ];
   const goNew = () => { setPage("new"); setStep(1); };
@@ -160,6 +178,12 @@ export function WriterView() {
       {(canWrite || bootstrap) && <p className="mt-3 flex items-start gap-2 text-sm font-bold text-primary"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
         {tx(en, "حالت محلی: سرور ابری هنوز وصل نیست؛ حساب و امتیاز فقط در همین مرورگر ذخیره می‌شود و بین کاربران مشترک نیست.",
                "Local mode: the cloud server is not connected yet; accounts and points live only in this browser.")}
+      </p>}
+      {previewing && <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-bold text-primary">
+        <span className="flex items-center gap-2"><Eye className="h-4 w-4" />
+          {tx(en, "داری به‌عنوان نویسنده می‌بینی؛ نقش واقعی‌ات مدیر است و با بستن تب خودش برمی‌گردد.",
+                 "Viewing as a writer; your real role is admin and closing the tab resets it.")}</span>
+        <button onClick={togglePreview} className={pill}>{tx(en, "برگرد به حالت مدیر", "Back to admin")}</button>
       </p>}
       {msg && <p role="status" className="mt-4 font-bold text-primary">{msg}</p>}
 
@@ -208,7 +232,7 @@ export function WriterView() {
             <div className="hidden md:block">
               <p className="text-lg font-black">{me.name}</p>
               <p className="mt-0.5 text-sm text-muted-foreground">
-                {me.role === "admin" ? tx(en, "مدیر", "Admin") : me.role === "writer" ? tx(en, "نویسنده", "Writer") : tx(en, "کاربر", "User")}
+                {effRole === "admin" ? tx(en, "مدیر", "Admin") : effRole === "writer" ? tx(en, "نویسنده", "Writer") : tx(en, "کاربر", "User")}
                 {" · "}{tx(en, levelOf(me.points).fa, levelOf(me.points).en)}
               </p>
               <p className="mt-2 flex items-center gap-1.5 font-black text-primary"><Award className="h-5 w-5" />{me.points} {tx(en, "امتیاز", "pts")}</p>
@@ -220,6 +244,13 @@ export function WriterView() {
                 {n.id === "admin" && (pendingReq.length + pendingProp.length) > 0 &&
                   <span className="text-primary">({pendingReq.length + pendingProp.length})</span>}
               </button>))}
+            {me.role === "admin" && (
+              <button onClick={togglePreview} aria-pressed={previewing}
+                className={`${pill} flex shrink-0 items-center gap-2 ${previewing ? pillOn : ""}`}>
+                <Eye className="h-4 w-4" />
+                {previewing ? tx(en, "برگرد به حالت مدیر", "Back to admin")
+                            : tx(en, "دیدن به‌عنوان نویسنده", "View as writer")}
+              </button>)}
             <button onClick={() => update((s) => ({ ...s, sessionUserId: null }))}
               className={`${pill} flex shrink-0 items-center gap-2 md:mt-4`}>
               <LogOut className="h-4 w-4" />{tx(en, "خروج", "Log out")}</button>
@@ -425,7 +456,7 @@ export function WriterView() {
                 {slug && <a href={`#/song/${slug}`} className={`${pill} mt-3 inline-flex items-center gap-2`}>
                   <PenLine className="h-4 w-4" />{tx(en, "باز کردن صفحه آهنگ و ویرایش برگه", "Open song page & edit sheet")}</a>}
                 <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
-                  {((me.role === "admin" ? ["chord", "lyric", "key", "tempo", "other"] : ["chord", "key", "tempo", "other"]) as ProposalField[]).map((f) => (
+                  {((effRole === "admin" ? ["chord", "lyric", "key", "tempo", "other"] : ["chord", "key", "tempo", "other"]) as ProposalField[]).map((f) => (
                     <button key={f} onClick={() => setField(f)} aria-pressed={field === f}
                       className={`${pill} ${field === f ? pillOn : ""}`}>{fieldFa(f)}</button>))}
                 </div>
@@ -455,7 +486,7 @@ export function WriterView() {
               </div>
             )}
 
-            {page === "admin" && me.role === "admin" && (
+            {page === "admin" && effRole === "admin" && (
               <div>
                 <h2 className="flex items-center gap-2 font-fantasy text-3xl"><ShieldCheck className="h-6 w-6 text-primary" />{tx(en, "بررسی مدیر", "Admin review")}</h2>
                 <h3 className="mt-6 text-sm font-black text-muted-foreground">{tx(en, "درخواست‌های نویسندگی", "Authorship requests")} ({pendingReq.length})</h3>
@@ -506,7 +537,7 @@ export function WriterView() {
         </div>
       )}
       {newSongOpen && me && (
-        <SheetEditor song={blankSong()} en={en} canEditText={me.role === "admin"} onClose={() => setNewSongOpen(false)}
+        <SheetEditor song={blankSong()} en={en} canEditText={effRole === "admin"} onClose={() => setNewSongOpen(false)}
           onSubmitSections={submitNewSong} />
       )}
     </section>
