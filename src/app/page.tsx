@@ -525,7 +525,7 @@ export default function Home() {
   const filtered = genre === "همه" ? SONGS : SONGS.filter((s) => s.genre === genre);
 
   return (
-    <div className="min-h-screen gk-shell text-foreground lg:p-2 pb-16 lg:pb-2">
+    <div className="min-h-[100dvh] gk-shell text-foreground lg:p-2">
      <div className="flex gap-2 items-start">
       {/* ── Spotify-like sidebar (desktop) ── */}
       <aside className="hidden lg:flex w-72 shrink-0 sticky top-2 h-[calc(100vh-1rem)] flex-col gap-2">
@@ -561,7 +561,7 @@ export default function Home() {
           onDropArtist={dropArtist}
         />
       </aside>
-      <div className="relative isolate flex min-h-[calc(100dvh-4rem)] flex-1 flex-col min-w-0 gk-panel overflow-clip lg:min-h-[calc(100dvh-1rem)]">
+      <div className="relative isolate flex min-h-[100dvh] flex-1 flex-col min-w-0 gk-panel overflow-clip lg:min-h-[calc(100dvh-1rem)]">
       {/* ambient page backdrop extends behind the transparent header on
           every page without its own wallpaper (home hero / song / artist
           paint theirs), so no black strip sits above any page —
@@ -601,7 +601,7 @@ export default function Home() {
       <MiniPlayer currentSlug={view?.startsWith("song:") ? view.slice(5) : null} />
 
       <a href="#main" className="gk-skip">{tx(enNames,"پرش به محتوا","Skip to content")}</a>
-      <main id="main" tabIndex={-1} className="flex flex-1 flex-col outline-none">
+      <main id="main" tabIndex={-1} className="flex flex-1 flex-col pb-16 outline-none lg:pb-0">
         {!mounted && <HomeSkeleton />}
         {/* ── analyzer states (replace page content) ── */}
         {(phase === "uploading" || phase === "analyzing") && (

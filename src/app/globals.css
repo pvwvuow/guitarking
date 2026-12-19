@@ -508,3 +508,13 @@ html.light .gk-tuner{--tn-fg:oklch(0.22 0.012 55);--tn-dim:oklch(0.45 0.014 60);
 .gk-tuner .tn-flat:hover{color:var(--tn-fg)}
 .gk-tuner .tn-flat[aria-pressed="true"]{color:var(--tn-fg)}
 .gk-tuner .tn-flat[aria-pressed="true"]::after{content:"";position:absolute;inset-inline:20%;bottom:0;height:2px;border-radius:2px;background:var(--tn-red)}
+
+/* viewport shell: panel fills the screen, no black strip below any page;
+   tuner fits without scrolling even on short/landscape phones (2026-12-19) */
+html,body{min-height:100dvh}
+body{background:var(--gk-shell)}
+@media (max-height:780px){.gk-tuner>div{zoom:.88}}
+@media (max-height:700px){.gk-tuner>div{zoom:.78}}
+@media (max-height:620px){.gk-tuner>div{zoom:.68}}
+@media (max-height:540px){.gk-tuner>div{zoom:.58}}
+@media (max-height:420px){.gk-tuner>div{zoom:.42}}

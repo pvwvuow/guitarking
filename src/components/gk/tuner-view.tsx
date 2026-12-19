@@ -242,8 +242,8 @@ export function TunerView({ en }: { en: boolean }) {
   const refIndex = active ?? 0;
 
   return (
-    <section className="gk-view gk-tuner relative isolate overflow-hidden" aria-labelledby="tuner-h" dir="ltr">
-      <div className="relative mx-auto flex w-full max-w-3xl flex-col px-4 pb-24 pt-6 sm:pb-12 lg:pt-10">
+    <section className="gk-view gk-tuner relative isolate flex flex-1 flex-col overflow-hidden" aria-labelledby="tuner-h" dir="ltr">
+      <div className="relative mx-auto flex min-h-0 w-full max-w-3xl flex-1 flex-col justify-between px-4 pb-3 pt-3 sm:pb-4 lg:pt-6">
         {/* header */}
         <div className="flex items-end justify-between gap-4">
           <div>
@@ -267,7 +267,7 @@ export function TunerView({ en }: { en: boolean }) {
         </div>
 
         {/* tuning presets — one glass pill, divided */}
-        <div className="mx-auto mt-5 flex max-w-full items-center gap-6 overflow-x-auto px-2 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" role="group"
+        <div className="mx-auto mt-2 flex max-w-full items-center gap-6 overflow-x-auto px-2 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" role="group"
           aria-label={tx(en, "نوع کوک", "Tuning")}>
           {(Object.keys(TUNINGS) as TuningId[]).map((id) => (
             <button key={id} type="button" aria-pressed={tuning === id}
@@ -279,8 +279,8 @@ export function TunerView({ en }: { en: boolean }) {
         </div>
 
         {/* dial */}
-        <div className="mt-4">
-          <svg viewBox="0 0 400 216" className="mx-auto w-full max-w-[520px]" role="img"
+        <div className="mt-1 flex min-h-0 flex-1 items-center">
+          <svg viewBox="0 0 400 216" className="mx-auto h-full max-h-[32dvh] w-full max-w-[520px]" role="img"
             aria-label={cents === null ? tx(en, "در انتظار صدا", "Waiting for sound") : `${Math.round(cents)} cents`}>
             <path d="M 44 196 A 162 162 0 0 1 356 196" fill="none"
               stroke="var(--tn-line)" strokeWidth="1.5" strokeLinecap="round" />
@@ -328,14 +328,14 @@ export function TunerView({ en }: { en: boolean }) {
         </div>
 
         {/* note + readout */}
-        <div className="mt-2 text-center">
+        <div className="text-center">
           <div key={target?.name ?? "none"}
-            className="font-display text-[76px] font-light leading-none tracking-tight transition-colors duration-300 sm:text-[96px]"
+            className="font-display text-[clamp(42px,8.5dvh,76px)] font-light leading-none tracking-tight transition-colors duration-300 sm:text-[clamp(54px,10.5dvh,96px)]"
             style={{ color: target ? (inTune ? "var(--tn-green)" : "var(--tn-fg)") : "var(--tn-faint)" }}>
             {target ? target.name : "—"}
           </div>
 
-          <div className="mx-auto mt-4 flex w-fit items-center gap-4 text-sm font-bold tabular-nums">
+          <div className="mx-auto mt-2 flex w-fit items-center gap-4 text-sm font-bold tabular-nums">
             <span>{freq ? `${freq.toFixed(1)} Hz` : "— Hz"}</span>
             <span aria-hidden className="tn-faint">·</span>
             <span style={inTune ? { color: "var(--tn-green)" } : undefined}>
@@ -347,7 +347,7 @@ export function TunerView({ en }: { en: boolean }) {
             </span>
           </div>
 
-          <p className={cn("mt-4 h-6 text-[15px] font-bold",
+          <p className={cn("mt-1 h-6 text-[15px] font-bold",
             cents === null ? "tn-faint" : "")}
             style={cents !== null ? { color: inTune ? "var(--tn-green)" : "var(--tn-red)" } : undefined}
             dir={en ? "ltr" : "rtl"} aria-live="polite">
@@ -361,14 +361,14 @@ export function TunerView({ en }: { en: boolean }) {
         </div>
 
         {/* strings — one long glass pill bar */}
-        <div className="tn-keys mt-6 grid grid-cols-6 overflow-hidden rounded-full"
+        <div className="tn-keys mt-3 grid grid-cols-6 overflow-hidden rounded-full"
           role="group" aria-label={tx(en, "انتخاب سیم", "Select string")}>
           {strings.map((s, i) => {
             const isActive = active === i;
             return (
               <button key={i} type="button" onClick={() => pickString(i)} aria-pressed={selected === i}
                 aria-label={`${en ? `String ${6 - i}` : STRING_FA[i]} ${s.name}`}
-                className={cn("relative flex flex-col items-center gap-0.5 px-1 py-3.5 transition-colors duration-500",
+                className={cn("relative flex flex-col items-center gap-0.5 px-1 py-2.5 transition-colors duration-500",
                   tuned.has(i) && "tn-key-tuned", isActive && "tn-key-active tn-key-selected")}>
                 <span className={cn("font-display text-xl font-semibold leading-none",
                   tuned.has(i) || isActive ? "" : "tn-dim")}
@@ -383,7 +383,7 @@ export function TunerView({ en }: { en: boolean }) {
         </div>
 
         {/* progress */}
-        <div className="mt-4 flex items-center gap-3" dir={en ? "ltr" : "rtl"}>
+        <div className="mt-3 flex items-center gap-3" dir={en ? "ltr" : "rtl"}>
           <div className="h-px flex-1" style={{ background: "var(--tn-line)" }}>
             <div className="h-px transition-all duration-700"
               style={{ width: `${(tuned.size / 6) * 100}%`, background: "var(--tn-green)" }} />
@@ -396,7 +396,7 @@ export function TunerView({ en }: { en: boolean }) {
         </div>
 
         {/* input level */}
-        <div className="mt-5 flex items-center gap-3" dir={en ? "ltr" : "rtl"}>
+        <div className="mt-3 flex items-center gap-3" dir={en ? "ltr" : "rtl"}>
           <span className="tn-faint text-[11px] font-bold">{tx(en, "صدای ورودی", "Input")}</span>
           <div className="h-1 flex-1 overflow-hidden rounded-full" style={{ background: "var(--tn-line)" }}>
             <div className="h-full rounded-full transition-[width,background-color] duration-75 ease-linear"
@@ -410,7 +410,7 @@ export function TunerView({ en }: { en: boolean }) {
         </div>
 
         {/* reference tone + A4 */}
-        <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+        <div className="mt-3 flex flex-wrap items-center justify-center gap-3">
           <button type="button" onClick={() => playTone(refIndex, strings[refIndex].freq)}
             aria-label={tx(en, `صدای مرجع سیم ${strings[refIndex].name}`, `Reference tone ${strings[refIndex].name}`)}
             className="tn-flat flex items-center gap-2 text-sm" aria-pressed={playing === refIndex}>
