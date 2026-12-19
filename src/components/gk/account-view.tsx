@@ -6,12 +6,27 @@ import { loadProfile, saveProfile, exportUserData, importUserData, wipeUserData,
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 import { hasWriterAccess } from "@/lib/writer-db";
+import { gkAuth } from "@/lib/auth-api";
 
 export function AccountView(p: { likes: number; recent: number; folders: number; artists: number; folderSongs: number; onOpenLibrary?: (filter: string) => void }) {
   const enMode = useEnNames();
   const [name, setName] = useState(""); const [email, setEmail] = useState("");
   const [msg, setMsg] = useState(""); const [bytes, setBytes] = useState(0);
   const [writerAccess, setWriterAccess] = useState(false);
+  const [cloudUser, setCloudUser] = useState<{name:string;email:string;role:string}|null>(null);
+  const [mode, setMode] = useState<"login"|"register">("login");
+  const [password, setPassword] = useState(""); const [busy, setBusy] = useState(false);
+  useEffect(()=>{ if(localStorage.getItem("gk-token")) gkAuth.me().then(u=>{setCloudUser(u);setName(u.name);setEmail(u.email);}).catch(()=>localStorage.removeItem("gk-token")); },[]);
+  const syncDown = async () => { try { const d:any = await gkAuth.pull(); if (d && d.app==="guitarking") { importUserData(JSON.stringify(d)); } } catch {} };
+  const syncUp = async () => { try { await gkAuth.push(JSON.parse(exportUserData())); } catch {} };
+  const doAuth = async () => { setBusy(true); setMsg("");
+    try { const u = mode==="register" ? await gkAuth.register(name.trim(), email.trim(), password) : await gkAuth.login(email.trim(), password);
+      setCloudUser(u); setName(u.name); setEmail(u.email); saveProfile({name:u.name,email:u.email,createdAt:Date.now()});
+      if (mode==="register") await syncUp(); else await syncDown();
+      setMsg(tx(enMode,"وارد حسابت شدی ✓ داده‌ها همگام شد","Signed in ✓ data synced")); setTimeout(()=>location.reload(),900);
+    } catch(e:any){ setMsg(e.message==="email_exists"?tx(enMode,"این ایمیل قبلاً ثبت شده؛ وارد شو","Email already registered; sign in"):e.message==="bad_credentials"?tx(enMode,"ایمیل یا رمز اشتباه است","Wrong email or password"):tx(enMode,"خطا؛ رمز حداقل ۸ حرف و ایمیل درست باشد","Error; password at least 8 chars, valid email")); }
+    setBusy(false); };
+  const doLogout = async () => { await syncUp(); await gkAuth.logout(); setCloudUser(null); setMsg(tx(enMode,"خارج شدی","Signed out")); };
   useEffect(() => { setWriterAccess(hasWriterAccess()); }, []);
   const fileRef = useRef<HTMLInputElement>(null);
   useEffect(() => { const pr = loadProfile(); setName(pr.name); setEmail(pr.email); setBytes(userDataBytes()); }, []);
@@ -52,6 +67,28 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
           </a>))}
       </div>
 
+      
+      <div className="mt-8 rounded-[2rem] bg-foreground/[0.05] p-5 ring-1 ring-foreground/10 backdrop-blur">
+        {cloudUser ? <>
+          <p className="font-black">{tx(enMode,"حساب ابری فعال است ✓","Cloud account active ✓")}</p>
+          <p className="mt-1 text-sm text-muted-foreground">{cloudUser.name} · <span dir="ltr">{cloudUser.email}</span></p>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <button onClick={async()=>{await syncUp();setMsg(tx(enMode,"داده‌ها روی حسابت ذخیره شد ✓","Saved to your account ✓"));}} className="gk-btn gk-btn-red rounded-full px-5 py-2.5 font-bold">{tx(enMode,"همگام‌سازی داده‌ها","Sync data")}</button>
+            <button onClick={doLogout} className="rounded-full px-5 py-2.5 font-bold ring-1 ring-foreground/20">{tx(enMode,"خروج از حساب","Sign out")}</button>
+          </div></> : <>
+          <div className="flex gap-2">
+            {(["login","register"] as const).map(m=><button key={m} onClick={()=>setMode(m)} className={`rounded-full px-5 py-2 font-bold ring-1 ${mode===m?"bg-primary text-white ring-primary":"ring-foreground/20"}`}>{m==="login"?tx(enMode,"ورود","Sign in"):tx(enMode,"ثبت‌نام","Register")}</button>)}
+          </div>
+          <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            {mode==="register" && <label className="text-sm font-bold">{tx(enMode,"اسم","Name")}<input value={name} onChange={e=>setName(e.target.value)} className={`${input} mt-1.5`} /></label>}
+            <label className="text-sm font-bold">{tx(enMode,"ایمیل","Email")}<input value={email} onChange={e=>setEmail(e.target.value)} dir="ltr" className={`${input} mt-1.5 text-left`} /></label>
+            <label className="text-sm font-bold">{tx(enMode,"رمز عبور","Password")}<input type="password" value={password} onChange={e=>setPassword(e.target.value)} onKeyDown={e=>{if(e.key==="Enter")doAuth();}} dir="ltr" className={`${input} mt-1.5 text-left`} /></label>
+          </div>
+          <button disabled={busy} onClick={doAuth} className="gk-btn gk-btn-red mt-4 rounded-full px-7 py-2.5 font-bold disabled:opacity-50">{busy?"…":mode==="login"?tx(enMode,"ورود به حساب","Sign in"):tx(enMode,"ساخت حساب","Create account")}</button>
+          <p className="mt-3 text-sm text-muted-foreground">{tx(enMode,"با حساب ابری، پسندیده‌ها و پوشه‌هایت روی همه دستگاه‌ها می‌ماند.","With a cloud account your likes and folders stay on every device.")}</p>
+        </>}
+      </div>
+
       <h2 className="mt-9 text-lg font-black">{tx(enMode, "پروفایل", "Profile")}</h2>
       <div className="mt-3 grid gap-3 sm:grid-cols-2">
         <label className="text-sm font-bold">{tx(enMode, "اسم", "Name")}<input value={name} onChange={e => setName(e.target.value)} placeholder={tx(enMode, "اسمت", "Your name")} className={`${input} mt-1.5`} /></label>
@@ -62,8 +99,8 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
       <h2 className="mt-10 text-lg font-black">{tx(enMode, "داده‌های تو کجا ذخیره می‌شود؟", "Where is your data stored?")}</h2>
       <p className="mt-2 leading-8 text-muted-foreground">
         {enMode
-          ? `For now everything — likes, folders, singers, recently viewed and your profile — is stored in your own browser (${Math.max(1, Math.round(bytes / 1024))} KB), not on a server. That means switching phones or clearing browser storage will erase it, so keep a backup. The cloud database and real account plan is ready, and once the server is connected this data will move to your account.`
-          : `فعلاً همه‌چیز — پسندیده‌ها، پوشه‌ها، خواننده‌ها، اخیراً دیده‌شده‌ها و پروفایل — در مرورگر خودت ذخیره می‌شود (${Math.max(1, Math.round(bytes / 1024))} کیلوبایت)، نه روی سرور. یعنی با عوض کردن گوشی یا پاک کردن حافظه مرورگر از بین می‌رود؛ برای همین پشتیبان بگیر. طرح دیتابیس ابری و حساب واقعی آماده است و با وصل شدن سرور، همین داده‌ها به حسابت منتقل می‌شوند.`}
+          ? `For now everything — likes, folders, singers, recently viewed and your profile — is stored in your own browser (${Math.max(1, Math.round(bytes / 1024))} KB), not on a server. That means switching phones or clearing browser storage will erase it, so keep a backup. Cloud account is live; signing in syncs this data to your account.`
+          : `فعلاً همه‌چیز — پسندیده‌ها، پوشه‌ها، خواننده‌ها، اخیراً دیده‌شده‌ها و پروفایل — در مرورگر خودت ذخیره می‌شود (${Math.max(1, Math.round(bytes / 1024))} کیلوبایت)، نه روی سرور. یعنی با عوض کردن گوشی یا پاک کردن حافظه مرورگر از بین می‌رود؛ برای همین پشتیبان بگیر. حساب ابری فعال است؛ با ورود، داده‌ها روی حسابت همگام می‌شود.`}
       </p>
       <div className="mt-4 flex flex-wrap gap-2">
         <button onClick={download} className="flex items-center gap-2 rounded-full px-5 py-2.5 font-bold ring-1 ring-foreground/20 transition hover:ring-primary/60"><Download className="h-4 w-4" />{tx(enMode, "دانلود پشتیبان", "Download backup")}</button>

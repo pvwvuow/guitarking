@@ -70,7 +70,7 @@ const CSP = [
   "font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net",
   "img-src 'self' data: blob: https://*.goatcounter.com",
   "media-src 'self' blob: https://dl.gisomusic.com https://dl.mahanmusic.net https://dl.hamavayetaraneh.com https://dl.rozmusic.com https://dl.uptune.ir https://media.tebyan.net https://dl.musicdel.ir",
-  "connect-src 'self' https://*.goatcounter.com https://cloudflareinsights.com https://cloud.umami.is https://guitarking-sheet.pvwvuow.workers.dev https://*.supabase.co wss://*.supabase.co",
+  "connect-src 'self' https://*.goatcounter.com https://cloudflareinsights.com https://cloud.umami.is https://guitarking-sheet.pvwvuow.workers.dev https://guitarking-auth.pvwvuow.workers.dev https://*.supabase.co wss://*.supabase.co",
   "frame-src 'none'",
   "manifest-src 'self'",
   "worker-src 'self' blob:",
