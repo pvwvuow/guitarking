@@ -872,7 +872,10 @@ def quality_simplify(segments, F):
                 if v.max() > 1e-9:
                     v = v / v.max()
                 seventh = (pc + 10) % 12
-                if v[seventh] < 0.55 or v[seventh] < 0.75 * v[pc]:
+                # v7.5: was 0.55/0.75 -- it demoted real dominant 7ths
+                # the deep net heard clearly (Zemestan G7 -> G) because
+                # the 7th tone is soft in the chroma of a string pad
+                if v[seventh] < 0.35 or v[seventh] < 0.45 * v[pc]:
                     demote = True
             if demote:
                 s = dict(s)

@@ -48,11 +48,16 @@ HOP = 512
 VERSION = "7.3"
 
 # P(chord change) when ARRIVING on bar position q (index 0 = downbeat)
+# v7.5: off-bar probabilities raised (0.005 -> 0.02, half bar 0.03 ->
+# 0.06). The old values deleted real changes: synthetic bench
+# (bench/synthetic_decode.py, known 1/2/4/8-beat runs) change recall
+# 0.57 -> 0.64, precision 0.90 -> 0.97. Sheets under-write changes, so
+# the round-2 change-ratio argument for 0.005 was measuring the sheets.
 CHANGE_P = {
-    4: (0.25, 0.005, 0.03, 0.005),
-    3: (0.30, 0.012, 0.012),
-    6: (0.30, 0.005, 0.005, 0.04, 0.005, 0.005),
-    8: (0.30, 0.004, 0.004, 0.004, 0.15, 0.004, 0.004, 0.004),
+    4: (0.30, 0.02, 0.06, 0.02),
+    3: (0.32, 0.03, 0.03),
+    6: (0.32, 0.015, 0.015, 0.07, 0.015, 0.015),
+    8: (0.32, 0.012, 0.012, 0.012, 0.20, 0.012, 0.012, 0.012),
 }
 SLIP_P = 0.002        # beat tracker dropped / doubled a beat
 ACCENT_W = 0.35       # weight of the onset accent on the downbeat state

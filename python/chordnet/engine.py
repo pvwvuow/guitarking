@@ -44,6 +44,19 @@ removed every one-beat chord even when the audio was clear, and above
     * it fits the song: diatonic to the decoded key, or used >= 4 beats
       elsewhere in the decode;
     * at most GK_RESCUE_CAP of the beats are rescued (strongest first).
+  v7.5 (merged lines): a long decoded run hid quality changes the ear
+  hears (Zemestan line 2: one "G" run was really G7 -> G -> G7 -> G;
+  the sheet builder also stripped 7/maj7, so even decoded G7 printed
+  as G). split_long_runs() audits runs >= GK_SPLIT_MIN_RUN beats: each
+  beat is relabelled by the best same-root quality when it beats the
+  decoded chord by >= GK_SPLIT_GAIN, sub-runs < GK_SPLIT_MIN_SUB are
+  reabsorbed. Rescue thresholds lowered (gain 3.0 -> 2.2, half 1.0 ->
+  0.75 (1.6/0.5 exploded on koo: 26 rescued runs): a raw log-prob advantage of 3 almost never happens on a real
+  one-beat chord) and split/rescue now read the RAW emissions, not the
+  repeat-pooled ones (pooling diluted Zemestan's G7 beats below G),
+  and meter CHANGE_P off-bar raised (synthetic bench
+  bench/synthetic_decode.py: change recall 0.57 -> 0.64 at precision
+  0.97). GK_SPLIT=0 / GK_RESCUE_GAIN=3 restores v7.4 behaviour.
   min_segment(): the deep path keeps a chord of >= GK_MIN_SEG_BEATS
   beats (0.7, floor 0.2 s). GK_RESCUE=0 gives back v7.3 exactly (bench
   baseline). LAST_INFO["rescued"] counts the rescued runs.
@@ -67,11 +80,14 @@ KEEP_GAIN = 1.0    # ...unless it beats its neighbour by this per beat
 REPEAT_W = 0.5     # weight of the repeats' evidence (0 = off)
 REPEAT_THR = 0.75  # centred chroma-window similarity for "a repeat"
 RESCUE = 1          # v7.4 one-beat chord rescue (0 = v7.3 behaviour)
-RESCUE_GAIN = 3.0   # beat log-prob advantage over the decoded chord
-RESCUE_HALF = 1.0   # ...and on each half of the beat
+RESCUE_GAIN = 2.2   # beat log-prob advantage over the decoded chord
+RESCUE_HALF = 0.75   # ...and on each half of the beat
 RESCUE_MAX = 2      # longest rescued run (beats)
 RESCUE_CAP = 0.08   # at most this share of the beats is rescued
 MIN_SEG_BEATS = 0.7  # deep path: shortest chord segment kept (beats)
+SPLIT_GAIN = 0.25    # v7.5: per-beat advantage that splits a long run
+SPLIT_MIN_RUN = 8    # only runs at least this long are audited for splits
+SPLIT_MIN_SUB = 2    # shortest sub-run a split may create (beats)
 CACHE_VER = "p71"
 SPEC_DIM = 252          # mirrors model.py (kept here: no torch on a cache hit)
 SHIFT_HIGH, SHIFT_STEP = 6, 3
@@ -422,6 +438,69 @@ def rescue_short(path, em, em_half, allowed, disp_all, gain=RESCUE_GAIN,
     return path, len(runs)
 
 
+
+def split_long_runs(path, em, disp_all, gain=SPLIT_GAIN,
+                    min_run=SPLIT_MIN_RUN, min_sub=SPLIT_MIN_SUB):
+    """Split long decoded runs at sustained quality changes (v7.5).
+
+    Inside a run of >= min_run beats, a beat takes the best same-root
+    chord (any quality: G7/Gm7/Gsus4 over a decoded G) when it beats
+    the decoded chord by >= gain log-prob; sub-runs shorter than
+    min_sub beats are reabsorbed into their neighbours. Root changes
+    are rescue_short's job; this is the colour the ear hears inside a
+    pedal. -> (new path, number of splits created)"""
+    path = np.array(path, dtype=np.int32)
+    T = len(path)
+    if T < min_run:
+        return path, 0
+    roots = []
+    for d in disp_all:
+        pc, _q = _root_pc((d or "").split("/")[0])
+        roots.append(pc)
+    roots = np.array([-1 if r is None else r for r in roots])
+    splits = 0
+    i = 0
+    while i < T:
+        j = i
+        while j + 1 < T and path[j + 1] == path[i]:
+            j += 1
+        if j - i + 1 >= min_run and roots[path[i]] >= 0:
+            # disp_all repeats labels (slash variants): score a label by
+            # its BEST template, else G7 compares as G7/B and never wins
+            base = [(d or "").split("/")[0] for d in disp_all]
+            labels = {}
+            for idx in np.where(roots == roots[path[i]])[0]:
+                labels.setdefault(base[idx], []).append(idx)
+            cand = np.array([v[0] for v in labels.values()])
+            sub = np.stack([np.max(em[np.ix_(v, np.arange(i, j + 1))],
+                                   axis=0) for v in labels.values()])
+            best = cand[np.argmax(sub, axis=0)]
+            dec = sub[list(labels).index(base[path[i]])]
+            adv = np.max(sub, axis=0) - dec
+            lab = np.where(adv >= gain, best, path[i]).astype(np.int32)
+            # reabsorb sub-runs shorter than min_sub
+            changed = True
+            while changed:
+                changed = False
+                a = 0
+                while a < len(lab):
+                    b = a
+                    while b + 1 < len(lab) and lab[b + 1] == lab[a]:
+                        b += 1
+                    if b - a + 1 < min_sub and len(lab) > b - a + 1:
+                        fill = lab[a - 1] if a > 0 else lab[b + 1]
+                        if fill != lab[a]:
+                            lab[a:b + 1] = fill
+                            changed = True
+                    a = b + 1
+            n_new = int(np.sum(np.diff(lab) != 0))
+            if n_new:
+                path[i:j + 1] = lab
+                splits += n_new
+        i = j + 1
+    return path, splits
+
+
 def rescue_on():
     return _knob("RESCUE", RESCUE) > 0
 
@@ -522,6 +601,16 @@ def analyze_deep(y, dur, beats, silent, accent=None):
             best_path, best_pos, best_key, best_score = p_k, q_k, k, sc
     path, pos, key = best_path, best_pos, best_key
     path = mt.merge_short(path, em_t, min_beats, keep_gain)
+    split_n = 0
+    if _knob("SPLIT", 1) > 0:
+        try:
+            path, split_n = split_long_runs(
+                path, em_raw, disp_all,
+                gain=_knob("SPLIT_GAIN", SPLIT_GAIN),
+                min_run=int(round(_knob("SPLIT_MIN_RUN", SPLIT_MIN_RUN))),
+                min_sub=int(round(_knob("SPLIT_MIN_SUB", SPLIT_MIN_SUB))))
+        except Exception:
+            split_n = -1
 
     # ---- v7.4: chords that last one (or two) beats ----
     rescued = 0
@@ -531,7 +620,7 @@ def analyze_deep(y, dur, beats, silent, accent=None):
                                           mt.cell_index)
             allowed = rescue_allowed(disp_all, key, path)
             path, rescued = rescue_short(
-                path, em, em_half, allowed, disp_all,
+                path, em_raw, em_half, allowed, disp_all,
                 gain=_knob("RESCUE_GAIN", RESCUE_GAIN),
                 half_gain=_knob("RESCUE_HALF", RESCUE_HALF),
                 max_beats=int(round(_knob("RESCUE_MAX", RESCUE_MAX))),
@@ -540,6 +629,7 @@ def analyze_deep(y, dur, beats, silent, accent=None):
             rescued = -1    # rescue failed: the v7.3 path stays
     LAST_INFO.clear()
     LAST_INFO["rescued"] = int(rescued)
+    LAST_INFO["split"] = int(split_n)
 
     chosen = np.array([em_raw[path[j], j] for j in range(n_beats)])
     conf = float(np.mean(np.exp(np.clip(chosen, -20.0, 0.0)))) if n_beats else 0.0
