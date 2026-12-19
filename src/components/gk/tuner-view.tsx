@@ -10,8 +10,9 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Mic, MicOff, Volume2, Square, Check, Minus, Plus } from "lucide-react";
 import { tx } from "@/lib/ui-text";
 import { cn } from "@/lib/utils";
+import { detectPitch, centsBetween } from "@/lib/pitch";
 
-type TuningId = "standard" | "dropd" | "halfdown";
+type TuningId = "standard" | "dropd" | "halfdown" | "wholedown" | "dropc" | "dadgad" | "openg";
 
 const TUNINGS: Record<TuningId, { fa: string; en: string; notes: { name: string; freq: number }[] }> = {
   standard: {
@@ -35,40 +36,37 @@ const TUNINGS: Record<TuningId, { fa: string; en: string; notes: { name: string;
       { name: "G♭", freq: 185.0 }, { name: "B♭", freq: 233.08 }, { name: "e♭", freq: 311.13 },
     ],
   },
+  wholedown: {
+    fa: "یک پرده پایین", en: "Whole step",
+    notes: [
+      { name: "D", freq: 73.42 }, { name: "G", freq: 98.0 }, { name: "C", freq: 130.81 },
+      { name: "F", freq: 174.61 }, { name: "A", freq: 220.0 }, { name: "d", freq: 293.66 },
+    ],
+  },
+  dropc: {
+    fa: "دراپ C", en: "Drop C",
+    notes: [
+      { name: "C", freq: 65.41 }, { name: "G", freq: 98.0 }, { name: "C", freq: 130.81 },
+      { name: "F", freq: 174.61 }, { name: "A", freq: 220.0 }, { name: "d", freq: 293.66 },
+    ],
+  },
+  dadgad: {
+    fa: "DADGAD", en: "DADGAD",
+    notes: [
+      { name: "D", freq: 73.42 }, { name: "A", freq: 110.0 }, { name: "D", freq: 146.83 },
+      { name: "G", freq: 196.0 }, { name: "A", freq: 220.0 }, { name: "d", freq: 293.66 },
+    ],
+  },
+  openg: {
+    fa: "اوپن G", en: "Open G",
+    notes: [
+      { name: "D", freq: 73.42 }, { name: "G", freq: 98.0 }, { name: "D", freq: 146.83 },
+      { name: "G", freq: 196.0 }, { name: "B", freq: 246.94 }, { name: "d", freq: 293.66 },
+    ],
+  },
 };
 const STRING_FA = ["سیم ۶", "سیم ۵", "سیم ۴", "سیم ۳", "سیم ۲", "سیم ۱"];
 
-function detectPitch(buf: Float32Array, sampleRate: number): { freq: number; level: number } | null {
-  const n = buf.length;
-  let rms = 0;
-  for (let i = 0; i < n; i++) rms += buf[i] * buf[i];
-  rms = Math.sqrt(rms / n);
-  if (rms < 0.012) return null;
-  const minPeriod = Math.floor(sampleRate / 420);
-  const maxPeriod = Math.min(Math.ceil(sampleRate / 55), n - 1);
-  const corr = new Float32Array(maxPeriod + 1);
-  let best = -1, bestVal = 0;
-  for (let lag = minPeriod; lag <= maxPeriod; lag++) {
-    let sum = 0, norm = 0;
-    for (let i = 0; i + lag < n; i++) { sum += buf[i] * buf[i + lag]; norm += buf[i] * buf[i]; }
-    const v = norm > 0 ? sum / norm : 0;
-    corr[lag] = v;
-    if (v > bestVal) { bestVal = v; best = lag; }
-  }
-  if (best < 0 || bestVal < 0.55) return null;
-  for (let lag = minPeriod + 1; lag < best; lag++) {
-    if (corr[lag] > 0.92 * bestVal && corr[lag] >= corr[lag - 1] && corr[lag] >= corr[lag + 1]) { best = lag; break; }
-  }
-  let shift = 0;
-  if (best > minPeriod && best < maxPeriod) {
-    const a = corr[best - 1], b = corr[best], c = corr[best + 1];
-    const d = a - 2 * b + c;
-    if (d !== 0) shift = 0.5 * (a - c) / d;
-  }
-  return { freq: sampleRate / (best + shift), level: Math.min(1, rms * 6) };
-}
-
-const centsBetween = (freq: number, target: number) => 1200 * Math.log2(freq / target);
 const buzz = (ms: number | number[]) => { try { navigator.vibrate?.(ms); } catch { /* no haptics */ } };
 const faNum = (n: number) => n.toLocaleString("fa-IR");
 
@@ -83,6 +81,9 @@ export function TunerView({ en }: { en: boolean }) {
   const [playing, setPlaying] = useState<number | null>(null);
   const [a4, setA4] = useState(440);
   const [tuned, setTuned] = useState<Set<number>>(new Set());
+  const [level, setLevel] = useState(0);
+  const [autoNext, setAutoNext] = useState(true);
+  const [starting, setStarting] = useState(false);
 
   const ctxRef = useRef<AudioContext | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
@@ -91,11 +92,36 @@ export function TunerView({ en }: { en: boolean }) {
   const historyRef = useRef<number[]>([]);
   const lastSeenRef = useRef(0);
   const wasInTuneRef = useRef(false);
+  const smoothRef = useRef<number | null>(null);
+  const inTuneSinceRef = useRef(0);
+  const generationRef = useRef(0);
+  const sourceRef = useRef<MediaStreamAudioSourceNode | null>(null);
+  const wakeRef = useRef<{ release: () => Promise<void> } | null>(null);
+  const playingRef = useRef<number | null>(null);
+  const autoNextRef = useRef(true);
+  autoNextRef.current = autoNext;
+
+  useEffect(() => {
+    try {
+      const raw = localStorage.getItem("gk-tuner");
+      if (raw) { const v = JSON.parse(raw);
+        if (v.tuning in TUNINGS) setTuning(v.tuning);
+        if (v.a4 >= 430 && v.a4 <= 450) setA4(v.a4);
+        if (typeof v.autoNext === "boolean") setAutoNext(v.autoNext);
+      }
+    } catch { /* private mode */ }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  useEffect(() => {
+    try { localStorage.setItem("gk-tuner", JSON.stringify({ tuning, a4, autoNext })); } catch { /* ignore */ }
+  }, [tuning, a4, autoNext]);
 
   const strings = TUNINGS[tuning].notes.map((s) => ({ ...s, freq: s.freq * (a4 / 440) }));
-  const nearest = freq
+  const nearestIdx = freq
     ? strings.reduce((bi, s, i) => (Math.abs(centsBetween(freq, s.freq)) < Math.abs(centsBetween(freq, strings[bi].freq)) ? i : bi), 0)
     : null;
+  const nearest = nearestIdx !== null && freq && Math.abs(centsBetween(freq, strings[nearestIdx].freq)) <= 150
+    ? nearestIdx : null;
   const active = selected ?? nearest ?? 0;
   const target = active !== null ? strings[active] : null;
   const cents = freq && target ? Math.max(-60, Math.min(60, centsBetween(freq, target.freq))) : null;
@@ -103,14 +129,25 @@ export function TunerView({ en }: { en: boolean }) {
   const angle = cents === null ? 0 : (Math.max(-50, Math.min(50, cents)) / 50) * 58;
 
   useEffect(() => {
-    if (inTune && !wasInTuneRef.current && active !== null) {
+    if (!inTune || active === null) { inTuneSinceRef.current = 0; wasInTuneRef.current = false; return; }
+    if (!inTuneSinceRef.current) inTuneSinceRef.current = performance.now();
+    const t = window.setTimeout(() => {
+      if (wasInTuneRef.current) return;
+      wasInTuneRef.current = true;
       buzz([18, 40, 28]);
-      setTuned((prev) => new Set(prev).add(active));
-    }
-    wasInTuneRef.current = inTune;
+      setTuned((prev) => {
+        const next = new Set(prev).add(active);
+        if (autoNextRef.current && next.size < 6) {
+          const nxt = [0,1,2,3,4,5].find((i) => !next.has(i));
+          if (nxt !== undefined) window.setTimeout(() => setSelected(nxt), 450);
+        }
+        return next;
+      });
+    }, Math.max(0, 700 - (performance.now() - inTuneSinceRef.current)));
+    return () => window.clearTimeout(t);
   }, [inTune, active]);
 
-  const stopTone = useCallback(() => { toneRef.current?.stop(); toneRef.current = null; setPlaying(null); }, []);
+  const stopTone = useCallback(() => { toneRef.current?.stop(); toneRef.current = null; playingRef.current = null; setPlaying(null); }, []);
 
   const playTone = useCallback((i: number, f: number) => {
     if (playing === i) { stopTone(); return; }
@@ -135,57 +172,87 @@ export function TunerView({ en }: { en: boolean }) {
       return o;
     });
     gain.connect(ctx.destination);
-    const timer = window.setTimeout(() => { toneRef.current = null; setPlaying(null); }, 2900);
-    toneRef.current = { stop: () => { window.clearTimeout(timer); oscs.forEach((o) => { try { o.stop(); } catch { /* done */ } }); gain.disconnect(); } };
-    setPlaying(i);
+    const timer = window.setTimeout(() => { toneRef.current = null; playingRef.current = null; setPlaying(null); }, 2900);
+    toneRef.current = { stop: () => { window.clearTimeout(timer); try { gain.gain.cancelScheduledValues(ctx.currentTime); gain.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.03); } catch { /* done */ } window.setTimeout(() => { oscs.forEach((o) => { try { o.stop(); } catch { /* done */ } }); gain.disconnect(); }, 120); } };
+    playingRef.current = i; setPlaying(i);
   }, [playing, stopTone]);
 
   const stopMic = useCallback(() => {
+    generationRef.current++;
     cancelAnimationFrame(rafRef.current);
+    sourceRef.current?.disconnect(); sourceRef.current = null;
     streamRef.current?.getTracks().forEach((t) => t.stop());
     streamRef.current = null;
-    setListening(false); setFreq(null); historyRef.current = [];
+    wakeRef.current?.release().catch(() => {}); wakeRef.current = null;
+    setListening(false); setStarting(false); setFreq(null); setLevel(0);
+    historyRef.current = []; smoothRef.current = null;
   }, []);
 
   const startMic = useCallback(async () => {
-    setError("");
-    buzz(15);
+    if (starting || listening) return;
+    setError(""); setStarting(true); buzz(15);
+    const gen = ++generationRef.current;
     try {
+      if (!navigator.mediaDevices?.getUserMedia) throw new Error("unsupported");
       const stream = await navigator.mediaDevices.getUserMedia({
         audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
       });
+      if (gen !== generationRef.current) { stream.getTracks().forEach((t) => t.stop()); return; }
       streamRef.current = stream;
+      stream.getAudioTracks().forEach((t) => { t.onended = () => { if (gen === generationRef.current) stopMic(); }; });
       const AC = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
       const ctx = ctxRef.current ?? new AC();
       ctxRef.current = ctx;
       await ctx.resume();
       const source = ctx.createMediaStreamSource(stream);
+      sourceRef.current = source;
       const analyser = ctx.createAnalyser();
-      analyser.fftSize = 4096;
+      analyser.fftSize = 8192;
       source.connect(analyser);
       const buf = new Float32Array(analyser.fftSize);
-      setListening(true);
+      setListening(true); setStarting(false);
+      try {
+        const nav = navigator as Navigator & { wakeLock?: { request: (t: string) => Promise<{ release: () => Promise<void> }> } };
+        wakeRef.current = (await nav.wakeLock?.request("screen")) ?? null;
+      } catch { /* wake lock optional */ }
+      let lastUi = 0;
       const tick = () => {
+        if (gen !== generationRef.current) return;
         analyser.getFloatTimeDomainData(buf);
-        const hit = detectPitch(buf, ctx.sampleRate);
         const now = performance.now();
-        if (hit && hit.freq > 55 && hit.freq < 450) {
-          historyRef.current = [...historyRef.current.slice(-4), hit.freq];
+        // never let the reference tone tune itself through the mic
+        const hit = playingRef.current === null ? detectPitch(buf, ctx.sampleRate) : null;
+        if (hit) {
+          historyRef.current = [...historyRef.current.slice(-6), hit.freq];
           const sorted = [...historyRef.current].sort((a, b) => a - b);
-          setFreq(sorted[Math.floor(sorted.length / 2)]);
+          const median = sorted[Math.floor(sorted.length / 2)];
+          // reject octave jumps vs current smoothed value unless persistent
+          const prev = smoothRef.current;
+          const jump = prev ? Math.abs(centsBetween(median, prev)) : 0;
+          if (!prev || jump < 400 || historyRef.current.length >= 7) {
+            smoothRef.current = prev && jump < 120
+              ? prev * Math.pow(2, centsBetween(median, prev) * 0.35 / 1200)
+              : median;
+          }
           lastSeenRef.current = now;
-        } else if (now - lastSeenRef.current > 1400) {
-          setFreq(null); historyRef.current = [];
+          if (now - lastUi > 50) { lastUi = now; setFreq(smoothRef.current); setLevel(hit.level); }
+        } else if (now - lastSeenRef.current > 1200) {
+          if (smoothRef.current !== null) { smoothRef.current = null; historyRef.current = []; setFreq(null); setLevel(0); }
         }
         rafRef.current = requestAnimationFrame(tick);
       };
       tick();
-    } catch {
-      setError(tx(en,
-        "دسترسی به میکروفون داده نشد. از تنظیمات مرورگر اجازه بده، یا با صدای مرجع هر سیم کوک کن.",
-        "Microphone access was denied. Allow it in your browser settings, or tune with the reference tones."));
+    } catch (e) {
+      setStarting(false);
+      const name = e instanceof Error ? e.name : "";
+      setError(name === "NotFoundError" || name === "OverconstrainedError"
+        ? tx(en, "میکروفونی پیدا نشد. با صدای مرجع هر سیم کوک کن.", "No microphone found. Tune with the reference tones.")
+        : name === "NotReadableError"
+          ? tx(en, "میکروفون درگیر برنامه دیگریه. ببندش و دوباره تلاش کن.", "Microphone is busy in another app. Close it and retry.")
+          : tx(en, "دسترسی به میکروفون داده نشد. از تنظیمات مرورگر اجازه بده، یا با صدای مرجع هر سیم کوک کن.",
+              "Microphone access was denied. Allow it in your browser settings, or tune with the reference tones."));
     }
-  }, [en]);
+  }, [en, starting, listening, stopMic]);
 
   useEffect(() => () => { stopMic(); stopTone(); }, [stopMic, stopTone]);
 
@@ -212,12 +279,12 @@ export function TunerView({ en }: { en: boolean }) {
         </div>
 
         {/* tuning presets — one glass pill, divided */}
-        <div className="mx-auto mt-5 flex items-center gap-7" role="group"
+        <div className="mx-auto mt-5 flex max-w-full items-center gap-6 overflow-x-auto px-2 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" role="group"
           aria-label={tx(en, "نوع کوک", "Tuning")}>
           {(Object.keys(TUNINGS) as TuningId[]).map((id) => (
             <button key={id} type="button" aria-pressed={tuning === id}
               onClick={() => { buzz(10); setTuning(id); setTuned(new Set()); }}
-              className="tn-flat text-[13px]">
+              className="tn-flat shrink-0 whitespace-nowrap text-[13px]">
               {en ? TUNINGS[id].en : TUNINGS[id].fa}
             </button>
           ))}
@@ -342,6 +409,19 @@ export function TunerView({ en }: { en: boolean }) {
           </p>
         </div>
 
+        {/* input level + auto-advance */}
+        <div className="mt-5 flex items-center gap-3" dir={en ? "ltr" : "rtl"}>
+          <span className="tn-faint text-[11px] font-bold">{tx(en, "صدای ورودی", "Input")}</span>
+          <div className="h-1 flex-1 overflow-hidden rounded-full" style={{ background: "var(--tn-line)" }}>
+            <div className="h-full rounded-full transition-[width] duration-100"
+              style={{ width: `${Math.round(level * 100)}%`, background: level > 0.85 ? "var(--tn-red)" : "var(--tn-gold)" }} />
+          </div>
+          <button type="button" aria-pressed={autoNext} onClick={() => { buzz(8); setAutoNext(!autoNext); }}
+            className="tn-flat text-xs">
+            {tx(en, "سیم بعدی خودکار", "Auto next")}
+          </button>
+        </div>
+
         {/* reference tone + A4 */}
         <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
           <button type="button" onClick={() => playTone(refIndex, strings[refIndex].freq)}
@@ -355,12 +435,12 @@ export function TunerView({ en }: { en: boolean }) {
 
           <div className="flex items-center text-sm font-bold tabular-nums">
             <span className="tn-faint text-[11px] font-bold uppercase tracking-widest">A4</span>
-            <button type="button" aria-label="A4 -1" onClick={() => { buzz(8); setA4(Math.max(430, a4 - 1)); }}
+            <button type="button" aria-label="A4 -1" onClick={() => { buzz(8); setA4(Math.max(430, a4 - 1)); setTuned(new Set()); }}
               className="tn-dim grid h-11 w-9 place-items-center transition active:scale-90">
               <Minus className="h-4 w-4" />
             </button>
             <span className="min-w-16 text-center">{a4} Hz</span>
-            <button type="button" aria-label="A4 +1" onClick={() => { buzz(8); setA4(Math.min(450, a4 + 1)); }}
+            <button type="button" aria-label="A4 +1" onClick={() => { buzz(8); setA4(Math.min(450, a4 + 1)); setTuned(new Set()); }}
               className="tn-dim grid h-11 w-9 place-items-center transition active:scale-90">
               <Plus className="h-4 w-4" />
             </button>
@@ -382,7 +462,7 @@ export function TunerView({ en }: { en: boolean }) {
               {listening && <span aria-hidden className="absolute -end-1.5 -top-1 h-2 w-2 animate-pulse rounded-full bg-red-500" />}
             </span>
             <span dir={en ? "ltr" : "rtl"}>
-              {listening ? tx(en, "گوش می‌دم… خاموش کن", "Listening… tap to stop") : tx(en, "شروع کوک با میکروفون", "Tune with microphone")}
+              {starting ? tx(en, "در حال روشن شدن…", "Starting…") : listening ? tx(en, "گوش می‌دم… خاموش کن", "Listening… tap to stop") : tx(en, "شروع کوک با میکروفون", "Tune with microphone")}
             </span>
           </button>
         </div>
