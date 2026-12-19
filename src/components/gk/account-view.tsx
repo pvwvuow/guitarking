@@ -1,21 +1,28 @@
 "use client";
-/* پنل کاربری گیتارکینگ — دقیقاً مثل صفحه تیونر (Mohammad 2026-12-19):
-   هیچ جعبه/کارت/مستطیلی نیست؛ فقط نوشته و کنترل‌های تخت مینیمال
-   روی محو قرمز→مشکی. فعال = خط قرمز زیر نوشته (tn-flat تیونر). */
+/* پنل کاربری گیتارکینگ — دقیقاً مثل نوار اصلی سایت (Mohammad 2026-12-19):
+   قرمز تیره، ورودی قرص شیشه‌ای مثل جست‌وجوی هدر، دکمه آیکن دایره‌ای
+   شیشه‌ای مثل آیکن‌های هدر، نوشته ناوبری تخت. مینیمال و حرفه‌ای. */
 import { useEffect, useRef, useState } from "react";
-import { Cloud, Download, Eye, EyeOff, FolderOpen, Heart, History, LogOut, PenLine, RefreshCw, Trash2, Upload, Users } from "lucide-react";
+import { Check, Cloud, Download, Eye, EyeOff, FolderOpen, Heart, History, Lock, LogOut, Mail, PenLine, RefreshCw, Trash2, Upload, UserRound, Users } from "lucide-react";
 import { loadProfile, saveProfile, exportUserData, importUserData, wipeUserData, userDataBytes } from "@/lib/user-db";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 import { hasWriterAccess } from "@/lib/writer-db";
 import { gkAuth } from "@/lib/auth-api";
+import { AccountSkeleton } from "./skeleton";
 
-/* ورودی تخت: فقط یک خط مویی زیر نوشته، بدون قاب */
-const field =
-  "w-full bg-transparent pb-2 pt-1 text-[15px] outline-none transition " +
-  "border-b border-[var(--tn-line)] placeholder:text-[var(--tn-faint)] focus:border-[var(--tn-red)]";
-const label = "tn-faint text-[10px] font-bold uppercase tracking-[0.28em]";
-const act = "tn-flat inline-flex items-center gap-2 text-[13px]";
+/* همان کلاس‌های هدر: قرص جست‌وجو + آیکن دایره‌ای + نوشته ناوبری */
+const pill =
+  "flex w-full items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-3 text-sm " +
+  "ring-1 ring-foreground/10 backdrop-blur-md transition hover:bg-foreground/[0.11] " +
+  "focus-within:bg-foreground/[0.11] focus-within:ring-primary/50";
+const field = "w-full bg-transparent text-sm outline-none placeholder:text-muted-foreground";
+const circle =
+  "flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-foreground/[0.05] " +
+  "ring-1 ring-foreground/[0.15] backdrop-blur-md transition hover:text-primary hover:ring-primary/50 " +
+  "shadow-[inset_0_1px_0_color-mix(in_oklab,var(--foreground)_12%,transparent),0_0_24px_-12px_oklch(0.545_0.212_26/.6)]";
+const nav = "text-sm font-medium transition hover:text-primary";
+const label = "text-[10px] font-bold uppercase tracking-[0.28em] text-muted-foreground";
 
 export function AccountView(p: { likes: number; recent: number; folders: number; artists: number; folderSongs: number; onOpenLibrary?: (filter: string) => void }) {
   const enMode = useEnNames();
@@ -26,7 +33,8 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
   const [mode, setMode] = useState<"login"|"register">("login");
   const [password, setPassword] = useState(""); const [busy, setBusy] = useState(false);
   const [showPw, setShowPw] = useState(false);
-  useEffect(()=>{ if(localStorage.getItem("gk-token")) gkAuth.me().then(u=>{setCloudUser(u);setName(u.name);setEmail(u.email);}).catch(()=>localStorage.removeItem("gk-token")); },[]);
+  const [checking, setChecking] = useState(true);
+  useEffect(()=>{ if(localStorage.getItem("gk-token")) gkAuth.me().then(u=>{setCloudUser(u);setName(u.name);setEmail(u.email);}).catch(()=>localStorage.removeItem("gk-token")).finally(()=>setChecking(false)); else setChecking(false); },[]);
   const syncDown = async () => { try { const d:any = await gkAuth.pull(); if (d && d.app==="guitarking") { importUserData(JSON.stringify(d)); } } catch {} };
   const syncUp = async () => { try { await gkAuth.push(JSON.parse(exportUserData())); } catch {} };
   const doAuth = async () => { setBusy(true); setMsg("");
@@ -57,108 +65,106 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
     { icon: Users, label: tx(enMode, "خواننده‌ها", "Singers"), value: p.artists, filter: "خواننده‌ها" },
     { icon: History, label: tx(enMode, "اخیراً دیده‌شده", "Recent"), value: p.recent, filter: "اخیرا دیده‌شده" },
   ];
+  if (checking) return <AccountSkeleton />;
   return (
-    <section className="gk-view gk-tuner relative isolate overflow-hidden" aria-labelledby="account-h">
+    <section className="gk-view relative isolate overflow-hidden" aria-labelledby="account-h">
       <div aria-hidden className="gk-ambient pointer-events-none absolute inset-x-0 top-0 -z-10 h-[440px]" />
-      <div className="relative mx-auto w-full max-w-md px-5 pb-24 pt-8 sm:pb-16 lg:pt-12">
+      <div className="relative mx-auto w-full max-w-md px-5 pb-24 pt-10 sm:pb-16 lg:pt-14">
         {!cloudUser ? (<>
-          {/* سربرگ — مثل تیونر: نوشته کوچک بالا، عنوان، کنترل تخت روبه‌رو */}
-          <div className="flex items-end justify-between gap-4">
-            <div>
-              <p className="tn-faint text-[10px] font-bold uppercase tracking-[0.34em]">Guitar King · Account</p>
-              <h1 id="account-h" className="mt-1.5 text-[26px] font-bold leading-tight">
-                {mode==="login"?tx(enMode,"خوش برگشتی","Welcome back"):tx(enMode,"به گیتارکینگ بپیوند","Join GuitarKing")}
-              </h1>
+          <div className="flex items-center justify-between gap-4">
+            <div className="flex items-center gap-3">
+              <span className={circle}><UserRound className="h-5 w-5" /></span>
+              <div>
+                <h1 id="account-h" className="font-display text-lg font-bold leading-tight tracking-wide">
+                  {mode==="login"?tx(enMode,"خوش برگشتی","Welcome back"):tx(enMode,"به گیتارکینگ بپیوند","Join GuitarKing")}
+                </h1>
+                <p className="text-xs text-muted-foreground">{tx(enMode,"پسندیده‌ها و پوشه‌ها روی همه دستگاه‌ها","Likes & folders on every device")}</p>
+              </div>
             </div>
-            <div className="flex shrink-0 items-center gap-5" role="tablist">
+            <nav className="flex shrink-0 items-center gap-5" role="tablist">
               {(["login","register"] as const).map(m=>(
                 <button key={m} type="button" role="tab" aria-selected={mode===m} aria-pressed={mode===m}
-                  onClick={()=>setMode(m)} className="tn-flat text-[13px]">
+                  onClick={()=>setMode(m)} className={`${nav} ${mode===m?"text-primary":"text-muted-foreground"}`}>
                   {m==="login"?tx(enMode,"ورود","Sign in"):tx(enMode,"ثبت‌نام","Register")}
                 </button>))}
-            </div>
+            </nav>
           </div>
-          <p className="tn-dim mt-2 text-[13px]">{tx(enMode,"پسندیده‌ها و پوشه‌ها روی همه دستگاه‌ها","Likes & folders on every device")}</p>
-
-          <div className="mt-9 grid gap-6">
+          <div className="mt-8 grid gap-3">
             {mode==="register"&&(
-              <label className="block"><span className={label}>{tx(enMode,"اسم","Name")}</span>
-                <input value={name} onChange={e=>setName(e.target.value)} placeholder={tx(enMode,"اسمت","Your name")} className={field}/></label>)}
-            <label className="block"><span className={label}>{tx(enMode,"ایمیل","Email")}</span>
-              <input value={email} onChange={e=>setEmail(e.target.value)} type="email" dir="ltr" placeholder="you@example.com" className={`${field} text-left`}/></label>
-            <div className="block"><span className={label}>{tx(enMode,"رمز عبور","Password")}</span>
-              <span className="relative block">
-              <input value={password} onChange={e=>setPassword(e.target.value)} type={showPw?"text":"password"} dir="ltr"
-                onKeyDown={e=>{if(e.key==="Enter")doAuth();}} placeholder="••••••••" className={`${field} pe-9 text-left`}/>
+              <label className={pill}><UserRound className="h-5 w-5 shrink-0 text-muted-foreground" />
+                <input aria-label={tx(enMode,"اسم","Name")} value={name} onChange={e=>setName(e.target.value)} placeholder={tx(enMode,"اسمت","Your name")} className={field}/></label>)}
+            <label className={pill}><Mail className="h-5 w-5 shrink-0 text-muted-foreground" />
+              <input aria-label={tx(enMode,"ایمیل","Email")} value={email} onChange={e=>setEmail(e.target.value)} type="email" dir="ltr" placeholder="you@example.com" className={`${field} text-left`}/></label>
+            <div className={pill}><Lock className="h-5 w-5 shrink-0 text-muted-foreground" />
+              <input aria-label={tx(enMode,"رمز عبور","Password")} value={password} onChange={e=>setPassword(e.target.value)} type={showPw?"text":"password"} dir="ltr"
+                onKeyDown={e=>{if(e.key==="Enter")doAuth();}} placeholder="••••••••" className={`${field} text-left`}/>
               <button type="button" onClick={()=>setShowPw(v=>!v)} aria-label={tx(enMode,"نشان دادن رمز","Show password")}
-                className="tn-flat absolute end-0 top-1/2 -translate-y-1/2">{showPw?<EyeOff className="h-4 w-4"/>:<Eye className="h-4 w-4"/>}</button>
-              </span>
+                className="shrink-0 text-muted-foreground transition hover:text-primary">{showPw?<EyeOff className="h-5 w-5"/>:<Eye className="h-5 w-5"/>}</button>
             </div>
           </div>
-
-          <div className="mt-8 flex items-center justify-between">
-            <button type="button" disabled={busy} onClick={doAuth} aria-pressed={!busy}
-              className="tn-flat text-[15px] font-black disabled:opacity-40">
+          <div className="mt-5 flex items-center gap-3">
+            <button type="button" disabled={busy} onClick={doAuth}
+              className="flex h-11 flex-1 items-center justify-center rounded-full bg-primary/15 text-sm font-black text-primary ring-1 ring-primary/40 backdrop-blur-md transition hover:bg-primary/25 hover:ring-primary/60 disabled:opacity-40">
               {busy?"…":mode==="login"?tx(enMode,"ورود","Sign in"):tx(enMode,"ساخت حساب","Create account")}
             </button>
-            <button type="button" onClick={()=>setMode(mode==="login"?"register":"login")} className="tn-flat text-[12px]">
+            <button type="button" onClick={()=>setMode(mode==="login"?"register":"login")} className={`${nav} shrink-0 text-muted-foreground`}>
               {mode==="login"?tx(enMode,"حساب نداری؟ ثبت‌نام","No account? Register"):tx(enMode,"حساب داری؟ ورود","Have an account? Sign in")}
             </button>
           </div>
         </>) : (<>
-          {/* پنل کاربری — فقط نوشته، بدون قاب */}
-          <div className="flex items-end justify-between gap-4">
-            <div className="min-w-0">
-              <p className="tn-faint text-[10px] font-bold uppercase tracking-[0.34em]">Guitar King · Account</p>
-              <h1 id="account-h" className="mt-1.5 truncate text-[26px] font-bold leading-tight">{cloudUser.name}</h1>
-              <p dir="ltr" className="tn-dim mt-1 truncate text-left text-[13px]">{cloudUser.email}</p>
+          <div className="flex items-center justify-between gap-4">
+            <div className="flex min-w-0 items-center gap-3">
+              <span className={circle}><UserRound className="h-5 w-5" /></span>
+              <div className="min-w-0">
+                <h1 id="account-h" className="truncate font-display text-lg font-bold leading-tight tracking-wide">{cloudUser.name}</h1>
+                <p dir="ltr" className="truncate text-left text-xs text-muted-foreground">{cloudUser.email}</p>
+              </div>
             </div>
-            <span className="tn-flat inline-flex shrink-0 items-center gap-1.5 text-[12px] font-bold" style={{color:"var(--tn-red)"}}>
-              <Cloud className="h-4 w-4"/>{tx(enMode,"ابری","Cloud")}
-            </span>
+            <span className={circle} title={tx(enMode,"حساب ابری فعال است","Cloud account active")}><Cloud className="h-5 w-5 text-primary" /></span>
           </div>
-
-          {/* آمار کتابخانه — عدد و نوشته، خط مویی بینشان */}
-          <div className="mt-9 flex items-start justify-between">
-            {stats.map((s,i)=>(
-              <a key={s.label} href="#/library" onClick={()=>p.onOpenLibrary?.(s.filter)}
-                className={`group flex flex-1 flex-col items-center gap-1 ${i>0?"border-s border-[var(--tn-line)]":""}`}>
-                <span className="text-[22px] font-black leading-none transition group-hover:text-[var(--tn-red)]">{s.value}</span>
-                <span className="tn-dim inline-flex items-center gap-1 text-[11px]"><s.icon className="h-3 w-3"/>{s.label}</span>
+          <div className="mt-8 flex items-start justify-between">
+            {stats.map(s=>(
+              <a key={s.label} href="#/library" onClick={()=>p.onOpenLibrary?.(s.filter)} className="group flex flex-1 flex-col items-center gap-1.5">
+                <span className={`${circle} group-hover:text-primary group-hover:ring-primary/50`}><s.icon className="h-5 w-5" /></span>
+                <span className="text-base font-black leading-none">{s.value}</span>
+                <span className="text-[11px] text-muted-foreground">{s.label}</span>
               </a>))}
           </div>
-          <p className="tn-faint mt-4 text-center text-[11px]">
+          <p className="mt-4 text-center text-[11px] text-muted-foreground">
             {p.folderSongs} {tx(enMode,"آکورد در پوشه‌ها","chords in folders")} · {Math.max(1,Math.round(bytes/1024))} KB
           </p>
-
-          {/* پروفایل */}
-          <div className="mt-10 border-t border-[var(--tn-line)] pt-6">
+          <div className="mt-9">
             <p className={label}>{tx(enMode,"پروفایل","Profile")}</p>
-            <div className="mt-4 grid gap-6">
-              <label className="block"><span className={label}>{tx(enMode,"اسم","Name")}</span>
-                <input value={name} onChange={e=>setName(e.target.value)} className={field}/></label>
+            <div className="mt-3 flex items-center gap-3">
+              <label className={pill}><UserRound className="h-5 w-5 shrink-0 text-muted-foreground" />
+                <input aria-label={tx(enMode,"اسم","Name")} value={name} onChange={e=>setName(e.target.value)} className={field}/></label>
+              <button type="button" onClick={save} aria-label={tx(enMode,"ذخیره","Save")} title={tx(enMode,"ذخیره","Save")} className={circle}><Check className="h-5 w-5" /></button>
             </div>
-            <button type="button" onClick={save} className="tn-flat mt-5 text-[13px]">{tx(enMode,"ذخیره","Save")}</button>
           </div>
-
-          {/* کارها — ردیف‌های نوشته‌ای */}
-          <div className="mt-10 border-t border-[var(--tn-line)] pt-6">
+          <div className="mt-9">
             <p className={label}>{tx(enMode,"حساب و داده‌ها","Account & data")}</p>
-            <div className="mt-4 flex flex-wrap gap-x-7 gap-y-3">
-              <button type="button" onClick={async()=>{await syncUp();setMsg(tx(enMode,"ذخیره شد ✓","Saved ✓"));}} className={act}><RefreshCw className="h-4 w-4"/>{tx(enMode,"همگام‌سازی","Sync")}</button>
-              <button type="button" onClick={download} className={act}><Download className="h-4 w-4"/>{tx(enMode,"پشتیبان","Backup")}</button>
-              <button type="button" onClick={()=>fileRef.current?.click()} className={act}><Upload className="h-4 w-4"/>{tx(enMode,"برگرداندن","Restore")}</button>
-              {writerAccess&&<a href="#/writer" className={act}><PenLine className="h-4 w-4"/>{tx(enMode,"نویسندگی","Writer")}</a>}
-              <button type="button" onClick={doLogout} className={act}><LogOut className="h-4 w-4"/>{tx(enMode,"خروج","Sign out")}</button>
-              <button type="button" className={act}
-                onClick={()=>{ if(confirm(tx(enMode,"همه داده‌های این مرورگر پاک شود؟","Erase all data in this browser?"))) { wipeUserData(); location.reload(); } }}>
-                <Trash2 className="h-4 w-4"/>{tx(enMode,"پاک کردن داده‌ها","Erase data")}
-              </button>
+            <div className="mt-4 flex flex-wrap gap-x-5 gap-y-4">
+              {[
+                { icon: RefreshCw, text: tx(enMode,"همگام‌سازی","Sync"), fn: async()=>{await syncUp();setMsg(tx(enMode,"ذخیره شد ✓","Saved ✓"));} },
+                { icon: Download, text: tx(enMode,"پشتیبان","Backup"), fn: download },
+                { icon: Upload, text: tx(enMode,"برگرداندن","Restore"), fn: ()=>fileRef.current?.click() },
+                { icon: LogOut, text: tx(enMode,"خروج","Sign out"), fn: doLogout },
+                { icon: Trash2, text: tx(enMode,"پاک کردن","Erase"), fn: ()=>{ if(confirm(tx(enMode,"همه داده‌های این مرورگر پاک شود؟","Erase all data in this browser?"))) { wipeUserData(); location.reload(); } } },
+              ].map(a=>(
+                <button key={a.text} type="button" onClick={a.fn} className="group flex flex-col items-center gap-1.5">
+                  <span className={`${circle} group-hover:text-primary group-hover:ring-primary/50`}><a.icon className="h-5 w-5" /></span>
+                  <span className="text-[11px] font-medium text-muted-foreground transition group-hover:text-primary">{a.text}</span>
+                </button>))}
+              {writerAccess&&(
+                <a href="#/writer" className="group flex flex-col items-center gap-1.5">
+                  <span className={`${circle} group-hover:text-primary group-hover:ring-primary/50`}><PenLine className="h-5 w-5" /></span>
+                  <span className="text-[11px] font-medium text-muted-foreground transition group-hover:text-primary">{tx(enMode,"نویسندگی","Writer")}</span>
+                </a>)}
             </div>
             <input ref={fileRef} type="file" accept="application/json" className="hidden" onChange={e=>{const f=e.target.files?.[0];if(f)restore(f);}}/>
           </div>
         </>)}
-        {msg&&<p role="status" className="mt-8 text-center text-[13px] font-bold" style={{color:"var(--tn-red)"}}>{msg}</p>}
+        {msg&&<p role="status" className="mt-8 text-center text-[13px] font-bold text-primary">{msg}</p>}
       </div>
     </section>
   );

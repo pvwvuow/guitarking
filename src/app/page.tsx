@@ -21,7 +21,7 @@ import {
 } from "lucide-react";
 import type { AnalysisResult } from "@/lib/types";
 import dynamic from "next/dynamic";
-import { HomeSkeleton, SongSkeleton, ArtistSkeleton, BlogSkeleton, PostSkeleton, LibrarySkeleton, AccountSkeleton, AnalyzingSkeleton, ChordsSkeleton } from "@/components/gk/skeleton";
+import { HomeSkeleton, SongSkeleton, ArtistSkeleton, BlogSkeleton, PostSkeleton, LibrarySkeleton, AccountSkeleton, AnalyzingSkeleton, ChordsSkeleton, TunerSkeleton, WriterSkeleton, StatsSkeleton, SourcesSkeleton } from "@/components/gk/skeleton";
 const AnalyzingView = dynamic(() => import("@/components/gk/analyzing-view").then(m => m.AnalyzingView), { ssr: false, loading: () => <AnalyzingSkeleton /> });
 const ResultsView = dynamic(() => import("@/components/gk/results-view").then(m => m.ResultsView), { ssr: false, loading: () => <ChordsSkeleton /> });
 const SongSheet = dynamic(() => import("@/components/gk/song-sheet").then(m => m.SongSheet), { ssr: false, loading: () => <SongSkeleton /> });
@@ -32,10 +32,10 @@ const PostView = dynamic(() => import("@/components/gk/blog-view").then(m => m.P
 const ArtistView = dynamic(() => import("@/components/gk/artists-view").then(m => m.ArtistView), { ssr: false, loading: () => <ArtistSkeleton /> });
 const LibraryView = dynamic(() => import("@/components/gk/library-view").then(m => m.LibraryView), { ssr: false, loading: () => <LibrarySkeleton /> });
 const AccountView = dynamic(() => import("@/components/gk/account-view").then(m => m.AccountView), { ssr: false, loading: () => <AccountSkeleton /> });
-const TunerView = dynamic(() => import("@/components/gk/tuner-view").then(m => m.TunerView), { ssr: false, loading: () => <ChordsSkeleton /> });
-const WriterView = dynamic(() => import("@/components/gk/writer-view").then(m => m.WriterView), { ssr: false, loading: () => <AccountSkeleton /> });
-const StatsView = dynamic(() => import("@/components/gk/stats-view").then(m => m.StatsView), { ssr: false, loading: () => <AccountSkeleton /> });
-const SourcesView = dynamic(() => import("@/components/gk/sources-view").then(m => m.SourcesView), { ssr: false, loading: () => <AccountSkeleton /> });
+const TunerView = dynamic(() => import("@/components/gk/tuner-view").then(m => m.TunerView), { ssr: false, loading: () => <TunerSkeleton /> });
+const WriterView = dynamic(() => import("@/components/gk/writer-view").then(m => m.WriterView), { ssr: false, loading: () => <WriterSkeleton /> });
+const StatsView = dynamic(() => import("@/components/gk/stats-view").then(m => m.StatsView), { ssr: false, loading: () => <StatsSkeleton /> });
+const SourcesView = dynamic(() => import("@/components/gk/sources-view").then(m => m.SourcesView), { ssr: false, loading: () => <SourcesSkeleton /> });
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
 import { MiniPlayer } from "@/components/gk/mini-player";
 import { artistProfile, songPoster } from "@/lib/artists";

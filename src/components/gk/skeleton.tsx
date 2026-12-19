@@ -158,20 +158,94 @@ export function LibrarySkeleton() {
     </Shell>
   );
 }
+/* حساب — دقیقاً شکل صفحه ورود/پنل: آیکن دایره‌ای + قرص‌های شیشه‌ای */
 export function AccountSkeleton() {
   return (
-    <Shell label="در حال بارگذاری حساب">
-      <div className="mt-10 flex items-center gap-5">
-        <Sk className="h-24 w-24 shrink-0 rounded-full" />
-        <div className="flex-1"><Sk className="h-8 w-52 max-w-full" /><Sk className="mt-3 h-4 w-64 max-w-full" /></div>
+    <section aria-busy="true" aria-label="در حال بارگذاری حساب" className="relative isolate overflow-hidden">
+      <div aria-hidden className="gk-ambient pointer-events-none absolute inset-x-0 top-0 -z-10 h-[440px]" />
+      <div className="relative mx-auto w-full max-w-md px-5 pb-24 pt-10 sm:pb-16 lg:pt-14">
+        <div className="flex items-center justify-between gap-4">
+          <div className="flex items-center gap-3">
+            <Sk className="h-11 w-11 shrink-0 rounded-full" />
+            <div><Sk className="h-5 w-32" /><Sk className="mt-2 h-3 w-44 max-w-full" /></div>
+          </div>
+          <div className="flex items-center gap-5"><Sk className="h-4 w-10" /><Sk className="h-4 w-14" /></div>
+        </div>
+        <div className="mt-8 grid gap-3">
+          <Sk className="h-[46px] w-full rounded-full" />
+          <Sk className="h-[46px] w-full rounded-full" />
+          <Sk className="h-[46px] w-full rounded-full" />
+        </div>
+        <div className="mt-5 flex items-center gap-3">
+          <Sk className="h-11 flex-1 rounded-full" /><Sk className="h-4 w-28 shrink-0" />
+        </div>
+        <div className="mt-10 flex items-start justify-between">
+          {Array.from({ length: 4 }).map((_, i) => (
+            <div key={i} className="flex flex-1 flex-col items-center gap-1.5">
+              <Sk className="h-11 w-11 rounded-full" /><Sk className="h-4 w-8" /><Sk className="h-3 w-14" />
+            </div>
+          ))}
+        </div>
       </div>
+    </section>
+  );
+}
+export function TunerSkeleton() {
+  return (
+    <Shell label="در حال بارگذاری تیونر">
+      <div className="mx-auto max-w-2xl pt-10 text-center">
+        <Sk className="mx-auto h-4 w-40" /><Sk className="mx-auto mt-3 h-12 w-24" />
+        <Sk className="mx-auto mt-6 h-24 w-full max-w-md rounded-full" />
+        <div className="mx-auto mt-8 flex max-w-md items-center justify-between">
+          {Array.from({ length: 6 }).map((_, i) => <Sk key={i} className="h-11 w-11 rounded-full" />)}
+        </div>
+        <div className="mt-8 flex flex-wrap justify-center gap-2">
+          {Array.from({ length: 5 }).map((_, i) => <Sk key={i} className="h-9 w-20 rounded-full" />)}
+        </div>
+      </div>
+    </Shell>
+  );
+}
+export function WriterSkeleton() {
+  return (
+    <Shell label="در حال بارگذاری پنل نویسندگی">
+      <Sk className="mt-8 h-10 w-56" /><Sk className="mt-3 h-4 w-80 max-w-full" />
+      <div className="mt-8 flex flex-wrap gap-2">
+        {Array.from({ length: 5 }).map((_, i) => <Sk key={i} className="h-9 w-24 rounded-full" />)}
+      </div>
+      <div className="mt-10"><ChordLines n={5} /></div>
+    </Shell>
+  );
+}
+export function StatsSkeleton() {
+  return (
+    <Shell label="در حال بارگذاری آمار">
+      <Sk className="mt-8 h-10 w-44" /><Sk className="mt-3 h-4 w-64 max-w-full" />
       <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
         {Array.from({ length: 4 }).map((_, i) => (
-          <div key={i}><Sk className="h-20 w-full rounded-3xl" /></div>
+          <div key={i} className="flex flex-col items-center gap-2">
+            <Sk className="h-11 w-11 rounded-full" /><Sk className="h-7 w-16" /><Sk className="h-3 w-20" />
+          </div>
         ))}
       </div>
-      <div className="mt-10 space-y-3">
-        {Array.from({ length: 4 }).map((_, i) => <Sk key={i} className="h-14 w-full rounded-2xl" />)}
+      <Sk className="mt-10 h-40 w-full rounded-[1.4rem]" />
+      <div className="mt-8"><Rows n={4} /></div>
+    </Shell>
+  );
+}
+export function SourcesSkeleton() {
+  return (
+    <Shell label="در حال بارگذاری منابع">
+      <div className="mx-auto max-w-3xl">
+        <Sk className="mt-8 h-10 w-52" /><Sk className="mt-3 h-4 w-full" /><Sk className="mt-2 h-4 w-4/5" />
+        <div className="mt-10 space-y-8">
+          {Array.from({ length: 4 }).map((_, i) => (
+            <div key={i}>
+              <Sk className="h-6 w-44" />
+              <Sk className="mt-3 h-4 w-full" /><Sk className="mt-2 h-4 w-full" /><Sk className="mt-2 h-4 w-3/5" />
+            </div>
+          ))}
+        </div>
       </div>
     </Shell>
   );
