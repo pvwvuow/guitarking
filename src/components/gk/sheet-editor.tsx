@@ -116,6 +116,9 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
   const [sel, setSel] = useState<Pos | null>(null);
   const [editing, setEditing] = useState<LinePos | null>(null);
   const [draft, setDraft] = useState("");
+  /* عکس کلمه‌های خط در لحظه شروع ویرایش: DOM ویرایش با همین
+     ساخته می‌شود تا کلیک و رها کردن هیچ جابه‌جایی‌ای نسازد */
+  const [editWords, setEditWords] = useState<string[]>([]);
   const [msg, setMsg] = useState("");
   const [drag, setDrag] = useState<{ label: string; x: number; y: number; target: Pos | null } | null>(null);
   const [dock, setDock] = useState<"top" | "bottom">("bottom");
@@ -124,7 +127,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
   const [vh, setVh] = useState(800);
   const rootRef = useRef<HTMLDivElement>(null);
   const barRef = useRef<HTMLDivElement>(null);
-  const lineInputRef = useRef<HTMLTextAreaElement>(null);
+  const lineInputRef = useRef<HTMLDivElement>(null);
   const pendingCaretRef = useRef<number | null>(null);
   const suppressBlurRef = useRef(false);
   const barDragRef = useRef<{ startClientY: number; startTop: number; moved: boolean } | null>(null);
@@ -207,6 +210,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     pendingCaretRef.current = caret;
     setSel({ ...pos, wi });
     setDraft(words.join(" "));
+    setEditWords(words.length ? words : [""]);
     setEditing(pos);
   };
 
@@ -216,11 +220,34 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     const el = lineInputRef.current;
     if (!el) return;
     el.focus();
-    const c = Math.min(pendingCaretRef.current ?? el.value.length, el.value.length);
+    const spans = el.querySelectorAll<HTMLElement>("[data-edit-word]");
+    let c = pendingCaretRef.current ?? draft.length;
     pendingCaretRef.current = null;
-    try { el.setSelectionRange(c, c); } catch {}
+    let placed = false;
+    spans.forEach((span) => {
+      if (placed) return;
+      const len = span.textContent?.length ?? 0;
+      if (c <= len) {
+        const node = span.firstChild;
+        const range = document.createRange();
+        if (node) range.setStart(node, Math.min(c, node.textContent?.length ?? 0));
+        else range.setStart(span, 0);
+        range.collapse(true);
+        const selObj = window.getSelection();
+        selObj?.removeAllRanges(); selObj?.addRange(range);
+        placed = true;
+      } else c -= len + 1;
+    });
+    if (!placed && spans.length) {
+      const span = spans[spans.length - 1];
+      const range = document.createRange();
+      range.selectNodeContents(span); range.collapse(false);
+      const selObj = window.getSelection();
+      selObj?.removeAllRanges(); selObj?.addRange(range);
+    }
     const timer = setTimeout(() => { suppressBlurRef.current = false; }, 60);
     return () => clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [editing]);
 
   useEffect(() => {
@@ -247,10 +274,14 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
      عمودی جابه‌جا و بالا یا پایین می‌نشیند. */
   useEffect(() => {
     try { if (window.localStorage.getItem(BAR_DOCK_KEY) === "top") setDock("top"); } catch {}
-    const measure = () => { setVh(window.innerHeight); if (barRef.current) setBarH(barRef.current.offsetHeight || 48); };
+    const measure = () => { setVh(window.visualViewport?.height ?? window.innerHeight); if (barRef.current) setBarH(barRef.current.offsetHeight || 48); };
     measure();
     window.addEventListener("resize", measure);
-    return () => window.removeEventListener("resize", measure);
+    window.visualViewport?.addEventListener("resize", measure);
+    window.visualViewport?.addEventListener("scroll", measure);
+    return () => { window.removeEventListener("resize", measure);
+      window.visualViewport?.removeEventListener("resize", measure);
+      window.visualViewport?.removeEventListener("scroll", measure); };
   }, [sel]);
   const dockTop = dock === "top" ? 12 : Math.max(12, vh - barH - 16);
   const clampBarTop = (y: number) => Math.min(Math.max(y, 12), Math.max(12, vh - barH - 16));
@@ -354,7 +385,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     if (empty) {
       commit(base);
       pendingCaretRef.current = prevText.length;
-      setDraft(prevText);
+      setDraft(prevText); setEditWords(prevModel.words.length?prevModel.words:[""]);
       setSel({ ...prev, wi: Math.max(prevModel.words.length - 1, 0) });
       setEditing(prev);
       return;
@@ -374,7 +405,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     if (editing.s !== prev.s && !d[editing.s].lines.length) d.splice(editing.s, 1);
     commit(d);
     pendingCaretRef.current = prevText.length;
-    setDraft(merged.words.join(" "));
+    setDraft(merged.words.join(" ")); setEditWords(merged.words.length?merged.words:[""]);
     setSel({ ...prev, wi: Math.max(prevModel.words.length - 1, 0) });
     setEditing(prev);
   };
@@ -391,7 +422,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
       suppressBlurRef.current = true;
       commit(base);
       pendingCaretRef.current = 0;
-      setDraft(nextText);
+      setDraft(nextText); setEditWords(splitWords(nextText).length?splitWords(nextText):[""]);
       setSel({ ...editing, wi: 0 });
       setEditing({ ...editing });
       return;
@@ -417,7 +448,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     suppressBlurRef.current = true;
     commit(d);
     pendingCaretRef.current = curModel.words.join(" ").length;
-    setDraft(merged.words.join(" "));
+    setDraft(merged.words.join(" ")); setEditWords(merged.words.length?merged.words:[""]);
     setEditing({ ...editing });
   };
 
@@ -431,7 +462,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
       suppressBlurRef.current = true;
       commit(d);
       pendingCaretRef.current = 0;
-      setDraft("");
+      setDraft(""); setEditWords([""]);
       setSel({ s: editing.s, l: editing.l + 1, wi: 0 });
       setEditing({ s: editing.s, l: editing.l + 1 });
       return;
@@ -459,16 +490,88 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     suppressBlurRef.current = true;
     commit(d);
     pendingCaretRef.current = 0;
-    setDraft(rightText);
+    setDraft(rightText); setEditWords(rightWords.length?rightWords:[""]);
     setSel({ s: editing.s, l: editing.l + 1, wi: 0 });
     setEditing({ s: editing.s, l: editing.l + 1 });
   };
 
-  const lineKeyDown = (e: React.KeyboardEvent<HTMLTextAreaElement>) => {
+  /* جای نشانگر در متن خط (بدون برچسب آکوردها) */
+  const caretOffset = (): { caret: number; collapsed: boolean } => {
+    const el = lineInputRef.current;
+    const selObj = window.getSelection();
+    if (!el || !selObj?.rangeCount) return { caret: draft.length, collapsed: true };
+    const range = selObj.getRangeAt(0);
+    const spans = [...el.querySelectorAll<HTMLElement>("[data-edit-word]")];
+    let caret = 0;
+    for (const span of spans) {
+      if (span.contains(range.startContainer)) {
+        const pre = document.createRange();
+        pre.selectNodeContents(span);
+        pre.setEnd(range.startContainer, range.startOffset);
+        return { caret: caret + pre.toString().length, collapsed: range.collapsed };
+      }
+      caret += (span.textContent?.length ?? 0) + 1;
+    }
+    return { caret: Math.max(caret - 1, 0), collapsed: range.collapsed };
+  };
+  const readDraftFromDom = () => {
+    const el = lineInputRef.current;
+    if (!el) return;
+    const words = [...el.querySelectorAll<HTMLElement>("[data-edit-word]")]
+      .map((span) => span.textContent ?? "");
+    setDraft(words.join(" "));
+  };
+
+  const lineKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
     const el = e.currentTarget;
-    const caret = el.selectionStart ?? 0;
-    const noSelection = el.selectionStart === el.selectionEnd;
-    if (e.key === "Escape") {
+    const { caret, collapsed } = caretOffset();
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "a") {
+      e.preventDefault();
+      const spans = el.querySelectorAll<HTMLElement>("[data-edit-word]");
+      if (spans.length) {
+        const range = document.createRange();
+        range.setStart(spans[0], 0);
+        range.setEnd(spans[spans.length - 1], spans[spans.length - 1].childNodes.length);
+        const selObj = window.getSelection();
+        selObj?.removeAllRanges(); selObj?.addRange(range);
+      }
+    } else if ((e.key === "Backspace" || e.key === "Delete") && !collapsed) {
+      /* حذف انتخاب چندکلمه‌ای/کل خط: مرورگر روی ستون‌های فلکس
+         و برچسب‌های غیرقابل‌ویرایش گیر می‌کند، دستی پاک می‌کنیم */
+      const selObj = window.getSelection();
+      if (selObj?.rangeCount) {
+        e.preventDefault();
+        const range = selObj.getRangeAt(0);
+        const spans = [...el.querySelectorAll<HTMLElement>("[data-edit-word]")];
+        let firstHit: { span: HTMLElement; offset: number } | null = null;
+        spans.forEach((span) => {
+          if (!range.intersectsNode(span)) return;
+          const text = span.textContent ?? "";
+          let from = 0, to = text.length;
+          if (span.contains(range.startContainer)) {
+            const pre = document.createRange();
+            pre.selectNodeContents(span); pre.setEnd(range.startContainer, range.startOffset);
+            from = pre.toString().length;
+          }
+          if (span.contains(range.endContainer)) {
+            const pre = document.createRange();
+            pre.selectNodeContents(span); pre.setEnd(range.endContainer, range.endOffset);
+            to = pre.toString().length;
+          }
+          if (!firstHit) firstHit = { span, offset: from };
+          span.textContent = text.slice(0, from) + text.slice(to);
+        });
+        readDraftFromDom();
+        if (firstHit) {
+          const { span, offset } = firstHit as { span: HTMLElement; offset: number };
+          const r = document.createRange();
+          if (span.firstChild) r.setStart(span.firstChild, Math.min(offset, span.textContent?.length ?? 0));
+          else r.setStart(span, 0);
+          r.collapse(true);
+          selObj.removeAllRanges(); selObj.addRange(r);
+        }
+      }
+    } else if (e.key === "Escape") {
       e.preventDefault();
       suppressBlurRef.current = true;
       setEditing(null);
@@ -476,34 +579,35 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     } else if (e.key === "Enter" && !e.shiftKey) {
       e.preventDefault();
       splitLineAt(caret);
-    } else if (e.key === "Backspace" && noSelection && caret === 0) {
+    } else if (e.key === "Backspace" && collapsed && caret === 0) {
       e.preventDefault();
       mergeWithPrev();
-    } else if (e.key === "Delete" && noSelection && caret === el.value.length) {
+    } else if (e.key === "Delete" && collapsed && caret >= draft.length) {
       e.preventDefault();
       mergeWithNext();
     }
   };
 
   /* انتخاب تولبار با نشانگر حرکت می‌کند تا آکورد همان کلمه را نشان دهد */
-  const syncSelFromCaret = (el: HTMLTextAreaElement) => {
+  const syncSelFromCaret = () => {
     if (!editing) return;
-    const caret = el.selectionStart ?? 0;
-    const spans = [...draft.matchAll(/\S+/g)];
-    let wi = 0;
-    spans.forEach((m, i) => { if (caret >= (m.index ?? 0)) wi = i; });
-    if (spans.length) wi = Math.min(wi, spans.length - 1);
+    const selObj = window.getSelection();
+    const node = selObj?.anchorNode;
+    const span = node instanceof Element ? node.closest("[data-edit-word]") : node?.parentElement?.closest("[data-edit-word]");
+    if (!span) return;
+    const wi = Number((span as HTMLElement).dataset.editWord);
+    if (Number.isNaN(wi)) return;
     setSel((prev) => (prev && prev.s === editing.s && prev.l === editing.l && prev.wi === wi ? prev : { ...editing, wi }));
   };
 
   const chordButton = (pos: Pos, ev: ChordEv) => {
     const isSel = samePos(sel, pos);
     return (
-      <button type="button" dir="ltr" aria-pressed={isSel}
+      <button type="button" dir="ltr" aria-pressed={isSel} contentEditable={false} data-chord-label
         aria-label={`${ev.chord} — ${tx(en, "بکش تا جابه‌جا شود", "drag to move")}`}
         title={tx(en, "بکش تا روی کلمه دیگری بنشیند", "Drag onto another word")}
         onPointerDown={(e) => startDrag(e, pos, `${ev.chord}${ev.one ? "-" : ""}`)}
-        className={`chord-latin pointer-events-auto absolute bottom-full right-0.5 cursor-grab touch-none whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide transition active:cursor-grabbing ${
+        className={`chord-latin pointer-events-auto h-6 cursor-grab touch-none select-none whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide transition active:cursor-grabbing ${
           isSel ? "text-primary underline decoration-2 underline-offset-4" : "text-primary/70 hover:text-primary"}`}>
         {ev.chord}{ev.one ? "-" : ""}
       </button>
@@ -511,6 +615,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
   };
 
   return createPortal(
+    <>
     <div ref={rootRef} className="fixed inset-0 z-[70] overflow-y-auto bg-black/70 backdrop-blur-sm" role="dialog" aria-modal="true"
       aria-label={tx(en, "ویرایش برگه آکورد", "Edit chord sheet")}>
       <div className={`mx-auto my-6 w-[min(96vw,56rem)] px-2 pt-2 text-white transition-[padding] duration-300 sm:my-10 ${dock === "top" ? "pb-10 pt-16" : "pb-32"}`}>
@@ -547,45 +652,68 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
               {sec.lines.map((line, li) => {
                 const m = parseLine(line);
                 const isEditingLine = !!editing && editing.s === si && editing.l === li;
-                const shownWords = isEditingLine ? splitWords(draft) : m.words;
-                const shownModel = isEditingLine ? remapModel(m, shownWords) : m;
-                const rowChars = (isEditingLine ? draft.length : m.words.join(" ").length) + 1;
+                /* فونت و چیدمان از متن ذخیره‌شده حساب می‌شود، نه پیش‌نویس:
+                   کلیک ویرایش و رها کردن هیچ جابه‌جایی‌ای نمی‌سازد */
+                const rowChars = m.words.join(" ").length + 1;
                 const rowFont = `min(18px, ${(94 / Math.max(rowChars * 0.52, 1)).toFixed(2)}vw)`;
+                const column = (w: string, wi: number, editingWord: boolean) => {
+                  const ev = m.chords.get(wi);
+                  const pos = { s: si, l: li, wi };
+                  const isSel = samePos(sel, pos);
+                  const isTarget = !!drag && samePos(drag.target, pos);
+                  return (
+                    <span key={wi} data-drop={`${si},${li},${wi}`}
+                      className="relative inline-flex min-w-0 flex-col items-start px-0.5">
+                      {ev ? chordButton(pos, ev) : (
+                        <span aria-hidden className="h-6 select-none text-[1.06em] font-black leading-6">{"\u00a0"}</span>
+                      )}
+                      {isTarget && drag && !ev && (
+                        <span dir="ltr" aria-hidden
+                          className="chord-latin pointer-events-none absolute right-0.5 top-0 whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide text-primary/50">
+                          {drag.label}
+                        </span>
+                      )}
+                      {editingWord ? (
+                        <span data-edit-word={wi} suppressContentEditableWarning
+                          className={`min-w-[0.5em] whitespace-nowrap text-[1em] font-medium leading-7 ${isSel ? "text-primary" : "text-white/90"}`}>
+                          {w}
+                        </span>
+                      ) : (
+                        <button type="button"
+                          onClick={(e) => {
+                            const r = e.currentTarget.getBoundingClientRect();
+                            const ratio = r.width ? (e.clientX - r.left) / r.width : 0.5;
+                            const inWord = Math.round((1 - ratio) * w.length);
+                            const prefix = m.words.slice(0, wi).join(" ").length + (wi ? 1 : 0);
+                            startLineEdit({ s: si, l: li }, m.words, prefix + inWord, wi);
+                          }}
+                          title={tx(en, "بزن تا این خط ویرایش شود", "Tap to edit this line")}
+                          className={`whitespace-nowrap text-[1em] font-medium leading-7 transition ${
+                            isTarget
+                              ? "rounded bg-primary/30 text-white underline decoration-primary decoration-2 underline-offset-4"
+                              : isSel
+                                ? "text-primary"
+                                : "text-white/90 hover:text-white"}`}>
+                          {w}
+                        </button>
+                      )}
+                    </span>
+                  );
+                };
                 if (isEditingLine) {
                   return (
-                    <div key={li} style={{ fontSize: rowFont }} className={`relative px-1 pt-6 ${li > 0 ? "mt-1.5" : ""}`}>
-                      {/* نوار آکوردها بالای خط در حال ویرایش؛ کلمه‌ها
-                          نامرئی‌اند تا آکوردها سر جایشان بمانند و
-                          همچنان کشیده شوند */}
-                      <div aria-hidden={false} className="pointer-events-none flex flex-nowrap justify-center gap-x-1 sm:gap-x-2">
-                        {(shownWords.length ? shownWords : [" "]).map((w, wi) => {
-                          const ev = shownModel.chords.get(wi);
-                          const pos = { s: si, l: li, wi };
-                          const isTarget = !!drag && samePos(drag.target, pos);
-                          return (
-                            <span key={wi} data-drop={`${si},${li},${wi}`}
-                              className="relative inline-flex min-w-0 flex-col items-start px-0.5">
-                              {ev && chordButton(pos, ev)}
-                              {isTarget && drag && !ev && (
-                                <span dir="ltr" aria-hidden
-                                  className="chord-latin pointer-events-none absolute bottom-full right-0.5 whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide text-primary/50">
-                                  {drag.label}
-                                </span>
-                              )}
-                              <span className="whitespace-nowrap text-[1em] font-medium leading-7 text-transparent">{w}</span>
-                            </span>
-                          );
-                        })}
-                      </div>
-                      {/* خود خط، مثل چت: بدون باکس، بدون بردر، فقط متن و نشانگر */}
-                      <textarea ref={lineInputRef} value={draft} dir="rtl" rows={1}
-                        aria-label={tx(en, "ویرایش خط", "Edit line")}
-                        onChange={(e) => setDraft(e.target.value)}
-                        onSelect={(e) => syncSelFromCaret(e.currentTarget)}
-                        onKeyDown={lineKeyDown}
-                        onBlur={commitLineEdit}
-                        style={{ outline: "none", boxShadow: "none" }}
-                        className="absolute inset-x-1 bottom-0 w-[calc(100%-0.5rem)] resize-none overflow-hidden border-none bg-transparent text-center text-[1em] font-medium leading-7 text-white caret-primary shadow-none outline-none ring-0 selection:bg-primary/30" />
+                    <div key={li} ref={lineInputRef} contentEditable suppressContentEditableWarning
+                      role="textbox" aria-label={tx(en, "ویرایش خط", "Edit line")}
+                      style={{ fontSize: rowFont, outline: "none", boxShadow: "none" }}
+                      onInput={() => { readDraftFromDom(); syncSelFromCaret(); }}
+                      onKeyDown={lineKeyDown}
+                      onKeyUp={syncSelFromCaret}
+                      onClick={syncSelFromCaret}
+                      onBlur={commitLineEdit}
+                      onPaste={(e) => { e.preventDefault();
+                        document.execCommand("insertText", false, e.clipboardData.getData("text/plain").replace(/\s+/g, " ")); }}
+                      className={`relative flex cursor-text flex-nowrap justify-center gap-x-1 px-1 pb-0 caret-primary selection:bg-primary/30 sm:gap-x-2 ${li > 0 ? "mt-1.5" : ""}`}>
+                      {editWords.map((w, wi) => column(w, wi, true))}
                     </div>
                   );
                 }
@@ -598,42 +726,8 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
                       const caret = e.clientX > r.left + r.width / 2 ? 0 : text.length;
                       startLineEdit({ s: si, l: li }, m.words, caret, caret === 0 ? 0 : Math.max(m.words.length - 1, 0));
                     }}
-                    className={`relative flex cursor-text flex-nowrap justify-center gap-x-1 px-1 pb-0 pt-6 sm:gap-x-2 ${li > 0 ? "mt-1.5" : ""}`}>
-                    {m.words.map((w, wi) => {
-                      const ev = m.chords.get(wi);
-                      const pos = { s: si, l: li, wi };
-                      const isSel = samePos(sel, pos);
-                      const isTarget = !!drag && samePos(drag.target, pos);
-                      return (
-                        <span key={wi} data-drop={`${si},${li},${wi}`}
-                          className="relative inline-flex min-w-0 flex-col items-start px-0.5">
-                          {ev && chordButton(pos, ev)}
-                          {isTarget && drag && !ev && (
-                            <span dir="ltr" aria-hidden
-                              className="chord-latin pointer-events-none absolute bottom-full right-0.5 whitespace-nowrap text-[1.06em] font-black leading-6 tracking-wide text-primary/50">
-                              {drag.label}
-                            </span>
-                          )}
-                          <button type="button"
-                            onClick={(e) => {
-                              const r = e.currentTarget.getBoundingClientRect();
-                              const ratio = r.width ? (e.clientX - r.left) / r.width : 0.5;
-                              const inWord = Math.round((1 - ratio) * w.length);
-                              const prefix = m.words.slice(0, wi).join(" ").length + (wi ? 1 : 0);
-                              startLineEdit({ s: si, l: li }, m.words, prefix + inWord, wi);
-                            }}
-                            title={tx(en, "بزن تا این خط ویرایش شود", "Tap to edit this line")}
-                            className={`whitespace-nowrap text-[1em] font-medium leading-7 transition ${
-                              isTarget
-                                ? "rounded bg-primary/30 text-white underline decoration-primary decoration-2 underline-offset-4"
-                                : isSel
-                                  ? "text-primary"
-                                  : "text-white/90 hover:text-white"}`}>
-                            {w}
-                          </button>
-                        </span>
-                      );
-                    })}
+                    className={`relative flex cursor-text flex-nowrap justify-center gap-x-1 px-1 pb-0 sm:gap-x-2 ${li > 0 ? "mt-1.5" : ""}`}>
+                    {m.words.map((w, wi) => column(w, wi, false))}
                     {m.words.length === 0 && (
                       <button type="button" onClick={() => startLineEdit({ s: si, l: li }, [], 0, 0)}
                         className="text-sm text-white/40 transition hover:text-white">
@@ -657,6 +751,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
           + {tx(en, "بخش تازه", "New section")}
         </button>
       </div>
+    </div>
 
       {drag && (
         <span dir="ltr" style={{ left: drag.x, top: drag.y }}
@@ -707,7 +802,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
           <Send className="h-4 w-4" />{tx(en, "فرستادن برای مدیر", "Send")}
         </button>
       </div>
-    </div>,
+    </>,
     document.body,
   );
 }
