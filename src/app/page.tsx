@@ -173,13 +173,15 @@ export default function Home() {
   const [artistsExpanded, setArtistsExpanded] = useState(false);
   const [searchShown, setSearchShown] = useState(12);
   const [mounted, setMounted] = useState(false);
-  /* Font gate (Mohammad 2026-12-19): the page stays on its skeleton
-     until every webfont the UI uses has actually loaded, so text never
-     paints in a fallback font and then swaps. The app renders behind
-     the skeleton overlay (which also starts the font downloads); the
-     overlay lifts only when all faces below + document.fonts.ready
-     settle. An 8s ceiling keeps a dead font CDN from trapping the
-     site on the skeleton forever. */
+  /* Font gate (Mohammad 2026-12-19): the exact previous skeleton
+     display stays until every webfont the UI uses has actually
+     loaded, so page text never paints in a fallback font and then
+     swaps. Only the timing changed: the shell (sidebar + header)
+     renders complete from the first paint as before, and the shaped
+     skeleton sits inside <main> where it always did — no full-page
+     overlay hiding the sidebar. The gate lifts only when all faces
+     below + document.fonts.ready settle; an 8s ceiling keeps a dead
+     font CDN from trapping the site on the skeleton forever. */
   const [fontsReady, setFontsReady] = useState(false);
   useEffect(() => {
     let live = true;
@@ -212,12 +214,6 @@ export default function Home() {
       .then(reveal, reveal);
     return () => { live = false; clearTimeout(ceiling); };
   }, []);
-  useEffect(() => {
-    if (fontsReady) return;
-    const prev = document.documentElement.style.overflow;
-    document.documentElement.style.overflow = "hidden";
-    return () => { document.documentElement.style.overflow = prev; };
-  }, [fontsReady]);
   const enNames = useEnNames();
   const [theme, setTheme] = useState<"dark"|"light">("dark");
   useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);
@@ -597,22 +593,6 @@ export default function Home() {
 
   return (
     <div className="min-h-[100dvh] gk-shell text-foreground lg:p-2">
-     {!fontsReady && (
-      <div className="gk-font-gate fixed inset-0 z-[90] flex flex-col overflow-hidden bg-background text-foreground" role="status" aria-busy="true" aria-label="در حال بارگذاری">
-        <noscript><style>{".gk-font-gate{display:none}"}</style></noscript>
-        <div aria-hidden className="gk-ambient pointer-events-none absolute inset-x-0 top-0 h-[440px]" />
-        <div aria-hidden className="relative mx-auto flex h-16 w-full max-w-6xl shrink-0 items-center justify-between px-4">
-          <div className="flex items-center gap-2.5">
-            <div className="gk-skeleton h-9 w-9 rounded-full" />
-            <div className="gk-skeleton h-5 w-28" />
-          </div>
-          <div className="flex items-center gap-2">
-            {[0, 1, 2, 3].map((i) => <div key={i} className="gk-skeleton h-11 w-11 rounded-full" />)}
-          </div>
-        </div>
-        <div className="relative flex min-h-0 flex-1 flex-col overflow-hidden">{fontGateSkeleton}</div>
-      </div>
-     )}
      <div className="flex gap-2 items-start">
       {/* ── Spotify-like sidebar (desktop) ── */}
       <aside className="hidden lg:flex w-72 shrink-0 sticky top-2 h-[calc(100vh-1rem)] flex-col gap-2">
@@ -689,9 +669,9 @@ export default function Home() {
 
       <a href="#main" className="gk-skip">{tx(enNames,"پرش به محتوا","Skip to content")}</a>
       <main id="main" tabIndex={-1} className="flex flex-1 flex-col pb-16 outline-none lg:pb-0">
-        {!mounted && <HomeSkeleton />}
+        {(!mounted || !fontsReady) && fontGateSkeleton}
         {/* ── analyzer states (replace page content) ── */}
-        {(phase === "uploading" || phase === "analyzing") && (
+        {fontsReady && (phase === "uploading" || phase === "analyzing") && (
           <div className="py-14">
             <AnalyzingView
               fileName={fileName}
@@ -702,7 +682,7 @@ export default function Home() {
           </div>
         )}
 
-        {phase === "done" && result && (
+        {fontsReady && phase === "done" && result && (
           <div className="py-10">
             <ResultsView
               result={result}
@@ -713,7 +693,7 @@ export default function Home() {
           </div>
         )}
 
-        {phase === "error" && (
+        {fontsReady && phase === "error" && (
           <div className="w-full max-w-xl mx-auto py-14 px-4">
             <div className="rounded-2xl border border-destructive/40 bg-card p-8 text-center">
               <div className="mx-auto w-14 h-14 rounded-full bg-destructive/15 flex items-center justify-center mb-4">
@@ -734,7 +714,7 @@ export default function Home() {
         )}
 
         {/* ── song article view ── */}
-        {phase === "idle" && view?.startsWith("song:") && (() => {
+        {fontsReady && phase === "idle" && view?.startsWith("song:") && (() => {
           const meta = getSong(view.slice(5));
           const song = fullSong?.slug === view.slice(5) ? fullSong : null;
           return !meta ? null : !song ? <SongSkeleton /> : (<div className="gk-view">
@@ -759,7 +739,7 @@ export default function Home() {
         })()}
 
 
-        {phase === "idle" && view === "/search" && (
+        {fontsReady && phase === "idle" && view === "/search" && (
           <section className="gk-view mx-auto w-full max-w-6xl px-4 py-8">
             <h2 className="font-fantasy text-4xl">{tx(enNames,"جستجو","Search")}</h2>
             <label className="mt-5 flex items-center gap-3 rounded-full bg-foreground/[0.08] px-5 py-3.5 ring-1 ring-foreground/10 focus-within:ring-2 focus-within:ring-primary">
@@ -773,23 +753,23 @@ export default function Home() {
             {!query.trim()&&<div className="mt-9"><h3 className="font-fantasy text-2xl">{tx(enNames,"خواننده‌های پرآکورد","Most-chorded singers")}</h3><div className="gk-shelf -mx-4 mt-3 flex gap-5 overflow-x-auto px-4 pb-2">{ARTISTS_BY_COUNT.slice(0,24).map(g=><ArtistOrb key={g.name} name={g.name} count={g.songs.length} poster={songPoster(g.songs[0])} onOpen={()=>openArtist(g.name)}/>)}</div></div>}
           </section>
         )}
-        {phase === "idle" && view === "/tuner" && (
+        {fontsReady && phase === "idle" && view === "/tuner" && (
           <TunerView en={enNames} />
         )}
-        {phase === "idle" && view === "/writer" && (
+        {fontsReady && phase === "idle" && view === "/writer" && (
           <WriterView />
         )}
-        {phase === "idle" && view === "/stats" && (
+        {fontsReady && phase === "idle" && view === "/stats" && (
           <StatsView />
         )}
-        {phase === "idle" && view === "/sources" && (
+        {fontsReady && phase === "idle" && view === "/sources" && (
           <SourcesView />
         )}
-        {phase === "idle" && view === "/account" && (
+        {fontsReady && phase === "idle" && view === "/account" && (
           <AccountView likes={likes.length} recent={recent.length} folders={folders.length}
             artists={followedArtists.length} folderSongs={folders.reduce((a,f)=>a+f.songs.length,0)} onOpenLibrary={openLibrary} />
         )}
-        {phase === "idle" && view === "/library" && (
+        {fontsReady && phase === "idle" && view === "/library" && (
           <LibraryView
             songs={SONGS}
             likes={likes}
@@ -810,7 +790,7 @@ export default function Home() {
             onToggleArtist={toggleArtist}
           />
         )}
-        {phase === "idle" && view === "/chords" && (() => {
+        {fontsReady && phase === "idle" && view === "/chords" && (() => {
           const cat = CHORD_CATS.find((c) => c.id === chordsCat) ?? CHORD_CATS[0];
           const catSongs = SONGS.filter(cat.test);
           return (
@@ -874,16 +854,16 @@ export default function Home() {
           );
         })()}
         {/* ── blog views ── */}
-        {phase === "idle" && view === "/blog" && (
+        {fontsReady && phase === "idle" && view === "/blog" && (
           <BlogView onOpen={openPost} onOpenSong={openSong} onBack={goHome} />
         )}
-        {phase === "idle" && view?.startsWith("post:") && (() => {
+        {fontsReady && phase === "idle" && view?.startsWith("post:") && (() => {
           const post = getPost(view.slice(5));
           return post ? <PostView post={post} onBack={goBlog} /> : null;
         })()}
 
         {/* ── artist views (opened from the blog index) ── */}
-        {phase === "idle" && view?.startsWith("artist:") && (() => {
+        {fontsReady && phase === "idle" && view?.startsWith("artist:") && (() => {
           const name = decodeURIComponent(view.slice(7));
           const group = groupByArtist(SONGS).find((g) => g.name === name);
           return group ? (
@@ -891,7 +871,7 @@ export default function Home() {
           ) : null;
         })()}
 
-        {phase === "idle" && view === "/notfound" && (
+        {fontsReady && phase === "idle" && view === "/notfound" && (
           <section className="gk-view mx-auto w-full max-w-2xl px-4 py-20 text-center">
             <h1 className="font-fantasy text-5xl">{tx(enNames,"پیدا نشد","Not found")}</h1>
             <p className="mt-3 leading-8 text-muted-foreground">{tx(enNames,"این لینک به جایی نمی‌رسه؛ شاید آهنگ یا خواننده جابه‌جا شده. از آکوردها پیداش کن.","This link leads nowhere — the song or artist may have moved. Find it in the chords.")}</p>
@@ -903,7 +883,7 @@ export default function Home() {
         )}
 
         {/* ── home ── */}
-        {mounted && phase === "idle" && !view && (
+        {mounted && fontsReady && phase === "idle" && !view && (
           <>
             {/* main: featured chord leads, then continue where you left off */}
             <section id="top" className="gk-hero relative -mt-16 overflow-hidden">
