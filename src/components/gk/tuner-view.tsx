@@ -243,7 +243,7 @@ export function TunerView({ en }: { en: boolean }) {
 
   return (
     <section className="gk-view gk-tuner relative isolate flex flex-1 flex-col overflow-hidden" aria-labelledby="tuner-h" dir="ltr">
-      <div className="relative mx-auto flex min-h-0 w-full max-w-3xl flex-1 flex-col justify-between px-4 pb-3 pt-3 sm:pb-4 lg:pt-6">
+      <div className="relative mx-auto flex min-h-0 w-full max-w-3xl flex-1 flex-col px-4 pb-3 pt-3 sm:pb-4 lg:pt-6">
         {/* header */}
         <div className="flex items-end justify-between gap-4">
           <div>
@@ -279,8 +279,8 @@ export function TunerView({ en }: { en: boolean }) {
         </div>
 
         {/* dial */}
-        <div className="mt-1 flex min-h-0 flex-1 items-center">
-          <svg viewBox="0 0 400 216" className="mx-auto h-full max-h-[32dvh] w-full max-w-[520px]" role="img"
+        <div className="mt-1 flex min-h-0 flex-1 flex-col items-center justify-center">
+          <svg viewBox="0 0 400 216" className="mx-auto block h-auto max-h-[32dvh] w-full max-w-[520px] shrink" role="img"
             aria-label={cents === null ? tx(en, "در انتظار صدا", "Waiting for sound") : `${Math.round(cents)} cents`}>
             <path d="M 44 196 A 162 162 0 0 1 356 196" fill="none"
               stroke="var(--tn-line)" strokeWidth="1.5" strokeLinecap="round" />
@@ -321,7 +321,7 @@ export function TunerView({ en }: { en: boolean }) {
               fill={cents === null ? "var(--tn-faint)" : inTune ? "var(--tn-green)" : "var(--tn-red)"} />
           </svg>
 
-          <div aria-hidden className="mx-auto -mt-5 flex max-w-[520px] justify-between px-12 tn-faint text-[11px] font-bold">
+          <div aria-hidden className="mx-auto -mt-4 flex w-full max-w-[520px] shrink-0 justify-between px-10 tn-faint text-[11px] font-bold sm:px-12">
             <span>♭ {tx(en, "بمه", "Flat")}</span>
             <span>{tx(en, "تیزه", "Sharp")} ♯</span>
           </div>
