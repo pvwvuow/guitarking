@@ -15,7 +15,7 @@
    فرستادن، Esc لغو ویرایش خط/بستن. نتیجه پیشنهاد برای مدیر است. */
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { GripHorizontal, Pencil, Redo2, Send, Undo2, X } from "lucide-react";
+import { ChevronDown, ChevronUp, GripHorizontal, Pencil, Redo2, Send, Undo2, X } from "lucide-react";
 import type { SheetSection, SheetSeg, SongEntry } from "@/lib/songs";
 import { tx } from "@/lib/ui-text";
 import { loadWriterState, newId, saveWriterState } from "@/lib/writer-db";
@@ -111,7 +111,14 @@ function moveChord(sections: SheetSection[], src: Pos, dst: Pos, fallback: strin
 
 const txtBtn = "px-2 py-1 text-sm font-bold text-white/80 transition hover:text-primary disabled:opacity-30";
 
-export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: SongEntry; en: boolean; onClose: () => void; onSubmitSections?: (sections: SheetSection[]) => string }) {
+export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: canEditTextProp }: { song: SongEntry; en: boolean; onClose: () => void; onSubmitSections?: (sections: SheetSection[]) => string; canEditText?: boolean }) {
+  /* متن آهنگ فقط دست مدیر است تا دنبال‌کننده همگام به هم نریزد؛
+     نویسنده فقط آکوردها و جای مصرع (بالا/پایین) را عوض می‌کند. */
+  const [canEditText] = useState(() => {
+    if (canEditTextProp !== undefined) return canEditTextProp;
+    const st = loadWriterState();
+    return st.users.find((u) => u.id === st.sessionUserId)?.role === "admin";
+  });
   const [sections, setSections] = useState<SheetSection[]>(() => structuredClone(song.sections));
   const [past, setPast] = useState<SheetSection[][]>([]);
   const [future, setFuture] = useState<SheetSection[][]>([]);
@@ -178,6 +185,13 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     if (editing) { suppressBlurRef.current = true; setEditing(null); }
     if (secs !== sections) commit(secs);
     const isDirty = JSON.stringify(secs) !== JSON.stringify(song.sections);
+    if (!canEditText) {
+      const lyricLines = (x: SheetSection[]) => x.flatMap((sec) => sec.lines.map((line) => parseLine(line).words.join(" "))).sort();
+      if (JSON.stringify(lyricLines(secs)) !== JSON.stringify(lyricLines(song.sections))) {
+        setMsg(tx(en, "نویسنده نمی‌تواند متن آهنگ را ویرایش یا حذف کند؛ فقط آکورد و جای مصرع.", "Writers cannot edit or delete lyrics; chords and line order only."));
+        return;
+      }
+    }
     if (onSubmitSections) { setMsg(onSubmitSections(secs)); return; }
     const st = loadWriterState();
     const me = st.users.find((u) => u.id === st.sessionUserId);
@@ -194,7 +208,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     saveWriterState(st);
     setMsg(tx(en, "ویرایشت به‌صورت پیشنهاد برای مدیر فرستاده شد؛ با تأییدش امتیاز می‌گیری.",
                  "Your edit was sent to the admin as a proposal; approval earns points."));
-  }, [flushDraft, editing, sections, commit, en, song, onSubmitSections]);
+  }, [flushDraft, editing, sections, commit, en, song, onSubmitSections, canEditText]);
 
   const nudge = useCallback((dir: 1 | -1) => {
     if (!sel || !selChord) return;
@@ -215,6 +229,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
   }, [editing, flushDraft, sections, commit]);
 
   const startLineEdit = (pos: LinePos, words: string[], caret: number, wi: number) => {
+    if (!canEditText) { setSel({ ...pos, wi }); return; }
     suppressBlurRef.current = false;
     draftPastRef.current = []; draftFutureRef.current = []; lastSnapRef.current = 0;
     pendingCaretRef.current = caret;
@@ -673,6 +688,22 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
     setSel((prev) => (prev && prev.s === editing.s && prev.l === editing.l && prev.wi === wi ? prev : { ...editing, wi }));
   };
 
+  /* جابه‌جایی مصرع بالا/پایین بدون دست خوردن متن و زمان‌هایش */
+  const moveLine = (pos: LinePos, dir: 1 | -1) => {
+    if (editing) return;
+    const d = structuredClone(sections);
+    let target: LinePos | null = null;
+    if (d[pos.s].lines[pos.l + dir]) target = { s: pos.s, l: pos.l + dir };
+    else if (dir === -1 && pos.s > 0 && d[pos.s - 1].lines.length) target = { s: pos.s - 1, l: d[pos.s - 1].lines.length - 1 };
+    else if (dir === 1 && pos.s + 1 < d.length && d[pos.s + 1].lines.length) target = { s: pos.s + 1, l: 0 };
+    if (!target) return;
+    const line = d[pos.s].lines[pos.l];
+    d[pos.s].lines[pos.l] = d[target.s].lines[target.l];
+    d[target.s].lines[target.l] = line;
+    commit(d);
+    setSel((prev) => prev && prev.s === pos.s && prev.l === pos.l ? { ...target, wi: prev.wi } : prev);
+  };
+
   const chordButton = (pos: Pos, ev: ChordEv) => {
     const isSel = samePos(sel, pos);
     return (
@@ -702,8 +733,11 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
         </div>
         <p className="mt-1 flex items-center gap-1.5 text-sm leading-7 text-white/60">
           <Pencil className="h-4 w-4 shrink-0 text-primary" />
-          {tx(en, "روی هر خط بزن تا مثل چت ویرایش شود؛ Ctrl+Z تایپ را برمی‌گرداند و بک‌اسپیس خط خالی را پاک می‌کند. بالای هر کلمه بزن تا آکورد را دستی بنویسی، یا آکورد را بکش و روی کلمه درست رها کن.",
-                 "Tap any line to edit it like a chat; Ctrl+Z undoes typing and Backspace deletes an empty line. Tap above a word to type its chord, or drag a chord onto the right word.")}
+          {canEditText
+            ? tx(en, "روی هر خط بزن تا مثل چت ویرایش شود؛ Ctrl+Z تایپ را برمی‌گرداند و بک‌اسپیس خط خالی را پاک می‌کند. بالای هر کلمه بزن تا آکورد را دستی بنویسی، یا آکورد را بکش و روی کلمه درست رها کن.",
+                     "Tap any line to edit it like a chat; Ctrl+Z undoes typing and Backspace deletes an empty line. Tap above a word to type its chord, or drag a chord onto the right word.")
+            : tx(en, "متن آهنگ قفل است تا دنبال‌کننده همگام به هم نریزد؛ فقط آکوردها را جابه‌جا یا دستی بنویس و مصرع را با ↑↓ بالا و پایین ببر.",
+                     "Lyrics are locked so synced playback stays intact; move or type chords and use ↑↓ to move a line.")}
         </p>
         {msg && <p role="status" className="mt-2 text-sm font-bold text-primary">{msg}</p>}
 
@@ -716,9 +750,11 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
                 <span className="h-px flex-1 bg-gradient-to-l from-transparent via-primary/35 to-primary/5" />
                 <span className="flex items-center gap-2 text-[11px] font-black tracking-wide text-white/60">
                   <i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />
-                  <input value={sec.label} aria-label={tx(en, "اسم بخش", "Section name")}
-                    onChange={(e) => edit((d) => { d[si].label = e.target.value; })}
-                    className="w-24 bg-transparent text-center outline-none transition focus:text-primary" />
+                  {canEditText ? (
+                    <input value={sec.label} aria-label={tx(en, "اسم بخش", "Section name")}
+                      onChange={(e) => edit((d) => { d[si].label = e.target.value; })}
+                      className="w-24 bg-transparent text-center outline-none transition focus:text-primary" />
+                  ) : <span className="w-24 text-center">{sec.label}</span>}
                   <i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />
                 </span>
                 <span className="h-px flex-1 bg-gradient-to-r from-transparent via-primary/35 to-primary/5" />
@@ -767,7 +803,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
                             const prefix = m.words.slice(0, wi).join(" ").length + (wi ? 1 : 0);
                             startLineEdit({ s: si, l: li }, m.words, prefix + inWord, wi);
                           }}
-                          title={tx(en, "بزن تا این خط ویرایش شود", "Tap to edit this line")}
+                          title={canEditText ? tx(en, "بزن تا این خط ویرایش شود", "Tap to edit this line") : tx(en, "متن قفل است؛ فقط آکورد", "Lyrics locked; chords only")}
                           className={`whitespace-nowrap text-[1em] font-medium leading-7 transition ${
                             isTarget
                               ? "rounded bg-primary/30 text-white underline decoration-primary decoration-2 underline-offset-4"
@@ -810,30 +846,38 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
                       const caret = e.clientX > r.left + r.width / 2 ? 0 : text.length;
                       startLineEdit({ s: si, l: li }, m.words, caret, caret === 0 ? 0 : Math.max(m.words.length - 1, 0));
                     }}
-                    className={`relative flex cursor-text flex-nowrap justify-center gap-x-1 px-1 pb-0 sm:gap-x-2 ${li > 0 ? "mt-1.5" : ""}`}>
+                    className={`relative flex flex-nowrap justify-center gap-x-1 px-1 pb-0 sm:gap-x-2 ${canEditText ? "cursor-text" : ""} ${li > 0 ? "mt-1.5" : ""}`}>
+                    <span className="absolute -start-1 top-5 flex flex-col text-white/35 sm:-start-4">
+                      <button type="button" aria-label={tx(en, "مصرع بالا", "Move line up")} title={tx(en, "مصرع بالا", "Move line up")}
+                        onClick={(e) => { e.stopPropagation(); moveLine({ s: si, l: li }, -1); }} className="transition hover:text-primary"><ChevronUp className="h-4 w-4" /></button>
+                      <button type="button" aria-label={tx(en, "مصرع پایین", "Move line down")} title={tx(en, "مصرع پایین", "Move line down")}
+                        onClick={(e) => { e.stopPropagation(); moveLine({ s: si, l: li }, 1); }} className="transition hover:text-primary"><ChevronDown className="h-4 w-4" /></button>
+                    </span>
                     {m.words.map((w, wi) => column(w, wi, false))}
                     {m.words.length === 0 && (
-                      <button type="button" onClick={() => startLineEdit({ s: si, l: li }, [], 0, 0)}
-                        className="text-sm text-white/40 transition hover:text-white">
-                        {tx(en, "خط خالی — بزن و بنویس", "Empty line — tap and type")}
-                      </button>
+                      canEditText ? (
+                        <button type="button" onClick={() => startLineEdit({ s: si, l: li }, [], 0, 0)}
+                          className="text-sm text-white/40 transition hover:text-white">
+                          {tx(en, "خط خالی — بزن و بنویس", "Empty line — tap and type")}
+                        </button>
+                      ) : <span className="text-sm text-white/30">—</span>
                     )}
                   </div>
                 );
               })}
-              <div className="mt-1 text-center">
+              {canEditText && <div className="mt-1 text-center">
                 <button className="text-xs font-bold text-white/40 transition hover:text-primary"
                   onClick={() => edit((d) => { d[si].lines.push([{ chord: fallback, text: tx(en, "متن تازه", "new text") }]); })}>
                   + {tx(en, "خط", "Line")}
                 </button>
-              </div>
+              </div>}
             </div>
           ))}
         </div>
-        <button className="mt-4 text-sm font-bold text-white/40 transition hover:text-primary"
+        {canEditText && <button className="mt-4 text-sm font-bold text-white/40 transition hover:text-primary"
           onClick={() => edit((d) => { d.push({ label: tx(en, "بخش تازه", "New section"), lines: [[{ chord: fallback, text: tx(en, "متن تازه", "new text") }]] }); })}>
           + {tx(en, "بخش تازه", "New section")}
-        </button>
+        </button>}
       </div>
     </div>
 
@@ -875,7 +919,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections }: { song: Son
           </>
         ) : (
           <span className="px-2 text-sm text-white/60">
-            {tx(en, "روی خط بزن یا آکورد را بکش", "Tap a line or drag a chord")}
+            {canEditText ? tx(en, "روی خط بزن یا آکورد را بکش", "Tap a line or drag a chord") : tx(en, "آکورد را بکش یا مصرع را جابه‌جا کن", "Drag a chord or move a line")}
           </span>
         )}
         <span className="h-5 w-px shrink-0 bg-white/15" aria-hidden />

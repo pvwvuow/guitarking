@@ -425,7 +425,7 @@ export function WriterView() {
                 {slug && <a href={`#/song/${slug}`} className={`${pill} mt-3 inline-flex items-center gap-2`}>
                   <PenLine className="h-4 w-4" />{tx(en, "باز کردن صفحه آهنگ و ویرایش برگه", "Open song page & edit sheet")}</a>}
                 <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
-                  {(["chord", "lyric", "key", "tempo", "other"] as ProposalField[]).map((f) => (
+                  {((me.role === "admin" ? ["chord", "lyric", "key", "tempo", "other"] : ["chord", "key", "tempo", "other"]) as ProposalField[]).map((f) => (
                     <button key={f} onClick={() => setField(f)} aria-pressed={field === f}
                       className={`${pill} ${field === f ? pillOn : ""}`}>{fieldFa(f)}</button>))}
                 </div>
@@ -506,7 +506,7 @@ export function WriterView() {
         </div>
       )}
       {newSongOpen && me && (
-        <SheetEditor song={blankSong()} en={en} onClose={() => setNewSongOpen(false)}
+        <SheetEditor song={blankSong()} en={en} canEditText={me.role === "admin"} onClose={() => setNewSongOpen(false)}
           onSubmitSections={submitNewSong} />
       )}
     </section>
