@@ -718,6 +718,13 @@ function FolderRow({
 
 /* ── dialogs ────────────────────────────────────────────────────────── */
 
+/* قرص شیشه‌ای مثل جست‌وجوی هدر و ورودی‌های حساب؛ فوکوس دور کل قرص */
+const dialogPill =
+  "flex w-full items-center gap-2.5 rounded-full bg-foreground/[0.07] px-4 py-3 ring-1 ring-foreground/10 backdrop-blur-md transition hover:bg-foreground/[0.11] focus-within:bg-foreground/[0.11] focus-within:ring-primary/50";
+const dialogField = "gk-field-input min-w-0 flex-1 bg-transparent font-bold outline-none placeholder:font-normal placeholder:text-muted-foreground";
+const dialogSubmit =
+  "flex h-11 items-center justify-center rounded-full bg-primary/15 text-sm font-black text-primary ring-1 ring-primary/40 backdrop-blur-md transition hover:bg-primary/25 hover:ring-primary/60 disabled:opacity-40";
+
 function DialogShell({
   title,
   onClose,
@@ -736,18 +743,24 @@ function DialogShell({
     return () => window.removeEventListener("keydown", onKey, true);
   }, [onClose]);
   return (
-    <div className="fixed inset-0 z-[70] flex items-end justify-center bg-black/60 p-4 backdrop-blur-sm sm:items-center" onClick={onClose}>
+    <div className="fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto bg-black/55 p-4 backdrop-blur-md" onClick={onClose}>
       <div
         role="dialog"
         aria-modal="true"
         aria-label={title}
-        className="w-full max-w-md rounded-2xl bg-[var(--gk-surface)] p-6 shadow-2xl ring-1 ring-foreground/15"
+        className="gk-view max-h-[calc(100dvh-2rem)] w-full max-w-sm overflow-y-auto rounded-[2rem] p-5 ring-1 ring-foreground/15 backdrop-blur-xl sm:p-6"
+        style={{
+          background:
+            "radial-gradient(130% 90% at 50% 0%, oklch(0.545 0.212 26 / 0.20), transparent 62%), color-mix(in oklab, var(--foreground) 6%, transparent)",
+          boxShadow:
+            "inset 0 1px 0 color-mix(in oklab, var(--foreground) 14%, transparent), 0 24px 60px -24px oklch(0 0 0 / 0.8), 0 0 44px -18px oklch(0.545 0.212 26 / 0.65)",
+        }}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between">
-          <h2 className="text-xl font-black">{title}</h2>
-          <button type="button" onClick={onClose} aria-label={tx(enMode, "بستن", "Close")} className="flex h-11 w-11 items-center justify-center rounded-full transition hover:bg-foreground/[0.08]">
-            <X className="h-5 w-5" />
+        <div className="flex items-center justify-between gap-3">
+          <h2 className="text-lg font-black">{title}</h2>
+          <button type="button" onClick={onClose} aria-label={tx(enMode, "بستن", "Close")} className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-foreground/[0.05] ring-1 ring-foreground/[0.15] backdrop-blur-md transition hover:text-primary hover:ring-primary/50">
+            <X className="h-4.5 w-4.5" />
           </button>
         </div>
         {children}
@@ -784,17 +797,20 @@ function NameDialog({
           if (n) onSubmit(n);
         }}
       >
-        <label className="block text-sm font-bold text-muted-foreground" htmlFor="gk-folder-name">{label}</label>
-        <input
-          id="gk-folder-name"
-          autoFocus
-          value={name}
-          onChange={(e) => setName(e.target.value)}
-          placeholder={placeholder}
-          maxLength={60}
-          className="mt-2 w-full rounded-xl bg-foreground/[0.08] px-4 py-3 text-lg font-bold outline-none ring-1 ring-foreground/15 focus:ring-primary"
-        />
-        <button type="submit" disabled={!name.trim()} className="gk-btn gk-btn-red mt-5 w-full py-3 font-bold disabled:opacity-40">
+        <label className="block text-[11px] font-bold tracking-[0.18em] text-muted-foreground" htmlFor="gk-folder-name">{label}</label>
+        <div className={dialogPill + " mt-2"}>
+          <FolderPlus className="h-4.5 w-4.5 shrink-0 text-primary" aria-hidden />
+          <input
+            id="gk-folder-name"
+            autoFocus
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            placeholder={placeholder}
+            maxLength={60}
+            className={dialogField + " text-base"}
+          />
+        </div>
+        <button type="submit" disabled={!name.trim()} className={dialogSubmit + " mt-4 w-full"}>
           {submit}
         </button>
       </form>
@@ -828,7 +844,7 @@ function AddArtistDialog({
         {tx(enMode, "اسم خواننده رو بنویس تا به کتابخانه‌ت اضافه بشه.", "Type a singer name to add them to your library.")}
       </p>
       <form
-        className="mt-3 flex gap-2"
+        className="mt-3 flex items-center gap-2"
         onSubmit={(e) => {
           e.preventDefault();
           if (!q) return;
@@ -836,35 +852,38 @@ function AddArtistDialog({
           onAdd(exact ?? q);
         }}
       >
-        <input
-          autoFocus
-          value={name}
-          onChange={(e) => setName(e.target.value)}
-          placeholder={tx(enMode, "مثلا: شادمهر عقیلی", "e.g. Shadmehr Aghili")}
-          aria-label={tx(enMode, "اسم خواننده", "Singer name")}
-          maxLength={60}
-          className="min-w-0 flex-1 rounded-xl bg-foreground/[0.08] px-4 py-3 font-bold outline-none ring-1 ring-foreground/15 focus:ring-primary"
-        />
-        <button type="submit" disabled={!q} className="gk-btn gk-btn-red shrink-0 px-5 font-bold disabled:opacity-40">
+        <div className={dialogPill + " min-w-0 flex-1"}>
+          <Search className="h-4.5 w-4.5 shrink-0 text-primary" aria-hidden />
+          <input
+            autoFocus
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            placeholder={tx(enMode, "مثلا: شادمهر عقیلی", "e.g. Shadmehr Aghili")}
+            aria-label={tx(enMode, "اسم خواننده", "Singer name")}
+            maxLength={60}
+            className={dialogField}
+          />
+        </div>
+        <button type="submit" disabled={!q} className={dialogSubmit + " shrink-0 px-5"}>
           {tx(enMode, "افزودن", "Add")}
         </button>
       </form>
-      <div className="mt-4 max-h-72 overflow-y-auto gk-scroll">
+      <div className="mt-3 max-h-[46dvh] space-y-0.5 overflow-y-auto gk-scroll">
         {suggestions.map((a) => (
           <button
             key={a}
             type="button"
             onClick={() => onAdd(a)}
-            className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-start transition hover:bg-foreground/[0.08]"
+            className="flex w-full items-center gap-3 rounded-full px-2.5 py-2 text-start ring-1 ring-transparent transition hover:bg-foreground/[0.07] hover:ring-foreground/10"
           >
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-foreground/10 font-fantasy text-xl text-primary">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-foreground/[0.06] font-fantasy text-xl text-primary ring-1 ring-foreground/10">
               {enMode ? homeArtistEn(a).slice(0, 1) : a.slice(0, 1)}
             </span>
             <span className="min-w-0 flex-1">
               <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeArtistEn(a):a}</span>
               <span className="block text-xs text-muted-foreground">{enMode ? `Singer · ${counts.get(a) ?? 0} chord(s)` : `خواننده · ${counts.get(a) ?? 0} آکورد`}</span>
             </span>
-            <Plus className="h-5 w-5 shrink-0 text-muted-foreground" aria-hidden />
+            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-foreground/[0.05] text-muted-foreground ring-1 ring-foreground/10"><Plus className="h-4 w-4" aria-hidden /></span>
           </button>
         ))}
         {suggestions.length === 0 && (
