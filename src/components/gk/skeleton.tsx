@@ -164,6 +164,11 @@ export function AccountSkeleton() {
     <section aria-busy="true" aria-label="در حال بارگذاری حساب" className="relative isolate flex flex-1 overflow-hidden">
       <div aria-hidden className="gk-ambient pointer-events-none absolute inset-0 -z-10" />
       <div className="relative m-auto w-full max-w-md px-5 py-10">
+        <div className="relative mb-9 flex flex-col items-center">
+          <Sk className="h-12 w-12 rounded-full sm:h-14 sm:w-14" />
+          <Sk className="mt-3 h-7 w-52 max-w-full" />
+          <Sk className="mt-2 h-5 w-36" />
+        </div>
         <div className="flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <Sk className="h-11 w-11 shrink-0 rounded-full" />
