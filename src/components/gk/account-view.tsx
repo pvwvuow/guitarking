@@ -16,7 +16,7 @@ const pill =
   "flex w-full items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-3 text-sm " +
   "ring-1 ring-foreground/10 backdrop-blur-md transition hover:bg-foreground/[0.11] " +
   "focus-within:bg-foreground/[0.11] focus-within:ring-primary/50";
-const field = "w-full bg-transparent text-sm outline-none placeholder:text-muted-foreground";
+const field = "gk-field-input w-full bg-transparent text-sm outline-none placeholder:text-muted-foreground";
 const circle =
   "flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-foreground/[0.05] " +
   "ring-1 ring-foreground/[0.15] backdrop-blur-md transition hover:text-primary hover:ring-primary/50 " +
@@ -67,8 +67,8 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
   ];
   if (checking) return <AccountSkeleton />;
   return (
-    <section className="gk-view relative isolate overflow-hidden" aria-labelledby="account-h">
-      <div aria-hidden className="gk-ambient pointer-events-none absolute inset-x-0 top-0 -z-10 h-[440px]" />
+    <section className="gk-view relative isolate flex-1 overflow-hidden" aria-labelledby="account-h">
+      <div aria-hidden className="gk-ambient pointer-events-none absolute inset-0 -z-10" />
       <div className="relative mx-auto w-full max-w-md px-5 pb-24 pt-10 sm:pb-16 lg:pt-14">
         {!cloudUser ? (<>
           <div className="flex items-center justify-between gap-4">
@@ -92,11 +92,11 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
           <div className="mt-8 grid gap-3">
             {mode==="register"&&(
               <label className={pill}><UserRound className="h-5 w-5 shrink-0 text-muted-foreground" />
-                <input aria-label={tx(enMode,"اسم","Name")} value={name} onChange={e=>setName(e.target.value)} placeholder={tx(enMode,"اسمت","Your name")} className={field}/></label>)}
+                <input aria-label={tx(enMode,"اسم","Name")} value={name} onChange={e=>setName(e.target.value)} placeholder={tx(enMode,"اسمت","Your name")} autoComplete="name" className={field}/></label>)}
             <label className={pill}><Mail className="h-5 w-5 shrink-0 text-muted-foreground" />
-              <input aria-label={tx(enMode,"ایمیل","Email")} value={email} onChange={e=>setEmail(e.target.value)} type="email" dir="ltr" placeholder="you@example.com" className={`${field} text-left`}/></label>
+              <input aria-label={tx(enMode,"ایمیل","Email")} value={email} onChange={e=>setEmail(e.target.value)} type="email" dir="ltr" autoComplete="email" placeholder="you@example.com" className={`${field} text-left`}/></label>
             <div className={pill}><Lock className="h-5 w-5 shrink-0 text-muted-foreground" />
-              <input aria-label={tx(enMode,"رمز عبور","Password")} value={password} onChange={e=>setPassword(e.target.value)} type={showPw?"text":"password"} dir="ltr"
+              <input aria-label={tx(enMode,"رمز عبور","Password")} value={password} onChange={e=>setPassword(e.target.value)} type={showPw?"text":"password"} dir="ltr" autoComplete={mode==="register"?"new-password":"current-password"}
                 onKeyDown={e=>{if(e.key==="Enter")doAuth();}} placeholder="••••••••" className={`${field} text-left`}/>
               <button type="button" onClick={()=>setShowPw(v=>!v)} aria-label={tx(enMode,"نشان دادن رمز","Show password")}
                 className="shrink-0 text-muted-foreground transition hover:text-primary">{showPw?<EyeOff className="h-5 w-5"/>:<Eye className="h-5 w-5"/>}</button>

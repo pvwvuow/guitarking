@@ -561,7 +561,7 @@ export default function Home() {
           onDropArtist={dropArtist}
         />
       </aside>
-      <div className="relative isolate flex-1 min-w-0 gk-panel overflow-clip">
+      <div className="relative isolate flex min-h-[calc(100dvh-5rem)] flex-1 flex-col min-w-0 gk-panel overflow-clip lg:min-h-[calc(100dvh-1rem)]">
       {/* ambient page backdrop extends behind the transparent header on
           every page without its own wallpaper (home hero / song / artist
           paint theirs), so no black strip sits above any page —
@@ -601,7 +601,7 @@ export default function Home() {
       <MiniPlayer currentSlug={view?.startsWith("song:") ? view.slice(5) : null} />
 
       <a href="#main" className="gk-skip">{tx(enNames,"پرش به محتوا","Skip to content")}</a>
-      <main id="main" tabIndex={-1} className="flex-1 outline-none">
+      <main id="main" tabIndex={-1} className="flex flex-1 flex-col outline-none">
         {!mounted && <HomeSkeleton />}
         {/* ── analyzer states (replace page content) ── */}
         {(phase === "uploading" || phase === "analyzing") && (

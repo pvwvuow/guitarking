@@ -161,8 +161,8 @@ export function LibrarySkeleton() {
 /* حساب — دقیقاً شکل صفحه ورود/پنل: آیکن دایره‌ای + قرص‌های شیشه‌ای */
 export function AccountSkeleton() {
   return (
-    <section aria-busy="true" aria-label="در حال بارگذاری حساب" className="relative isolate overflow-hidden">
-      <div aria-hidden className="gk-ambient pointer-events-none absolute inset-x-0 top-0 -z-10 h-[440px]" />
+    <section aria-busy="true" aria-label="در حال بارگذاری حساب" className="relative isolate flex-1 overflow-hidden">
+      <div aria-hidden className="gk-ambient pointer-events-none absolute inset-0 -z-10" />
       <div className="relative mx-auto w-full max-w-md px-5 pb-24 pt-10 sm:pb-16 lg:pt-14">
         <div className="flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">

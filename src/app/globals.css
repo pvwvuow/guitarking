@@ -472,6 +472,16 @@ html.light .gk-wall-scrim{background:linear-gradient(to bottom,oklch(0 0 0/.44),
 /* Search: only the outer pill lights up on focus, no inner outline */
 .gk-search-input:focus,.gk-search-input:focus-visible{outline:none!important;box-shadow:none!important}
 
+/* Account fields (name/email/password): border belongs to the whole glass
+   pill (focus-within ring), never an inner red outline on the input itself;
+   Chrome autofill must not paint its white/blue rectangle inside the pill
+   (Mohammad 2026-12-19) */
+.gk-field-input:focus,.gk-field-input:focus-visible{outline:none!important;box-shadow:none!important}
+.gk-field-input:-webkit-autofill,.gk-field-input:-webkit-autofill:hover,.gk-field-input:-webkit-autofill:focus{
+  -webkit-text-fill-color:var(--foreground);caret-color:var(--foreground);
+  -webkit-box-shadow:inset 0 0 0 1000px transparent;
+  transition:background-color 600000s ease-in-out 0s}
+
 .gk-shelf-animating{scroll-snap-type:none!important}.gk-shelf-dragging{cursor:grabbing!important;scroll-snap-type:none!important}.gk-shelf-dragging *{pointer-events:none!important}
 @media(max-width:1023px){.gk-shelf{scrollbar-width:none}.gk-shelf::-webkit-scrollbar{display:none}}
 
