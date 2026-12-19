@@ -11,8 +11,9 @@
      روی همان کلمه می‌ماند.
    - تولبار شیشه‌ای واقعاً شناور است، مثل مینی‌پلیر: بکشش بالا یا
      پایین، هرجا رها کنی همان سمت می‌نشیند و جایش یادش می‌ماند.
-   میانبرها: جهت‌نما لنگر، Ctrl+Z/Y، Delete حذف آکورد، Ctrl+S
-   فرستادن، Esc لغو ویرایش خط/بستن. نتیجه پیشنهاد برای مدیر است. */
+   میانبرها: Alt+C ویرایش آکورد درجا (Ctrl+K مال مرورگر است و
+   استفاده نمی‌شود)، جهت‌نما لنگر، Ctrl+Z/Y، Delete حذف آکورد،
+   Ctrl+S ذخیره، Esc لغو ویرایش خط/بستن. نتیجه پیشنهاد برای مدیر است. */
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Check, ChevronDown, ChevronUp, GripHorizontal, Pencil, Redo2, Save, Undo2, X } from "lucide-react";
@@ -28,6 +29,14 @@ type LineModel = { words: string[]; chords: Map<number, ChordEv>; times: Map<num
 const splitWords = (t: string) => t.trim().split(/\s+/).filter(Boolean);
 const samePos = (a: Pos | null, b: Pos) => !!a && a.s === b.s && a.l === b.l && a.wi === b.wi;
 const BAR_DOCK_KEY = "gk-editor-bar-dock";
+/* e.code تا میانبرها با کیبورد فارسی هم کار کنند (Ctrl+ز = Ctrl+Z) */
+const isKey = (e: { code?: string; key: string }, code: string, key: string) =>
+  e.code === code || e.key.toLowerCase() === key;
+const isAltChord = (e: { code?: string; key: string; altKey: boolean; ctrlKey: boolean; metaKey: boolean }) =>
+  e.altKey && !e.ctrlKey && !e.metaKey && isKey(e, "KeyC", "c");
+const posValid = (sections: SheetSection[], pos: Pos | null): pos is Pos =>
+  !!pos && !!sections[pos.s]?.lines[pos.l] &&
+  pos.wi >= 0 && pos.wi < Math.max(parseLine(sections[pos.s].lines[pos.l]).words.length, 1);
 
 function parseLine(line: SheetSeg[]): LineModel {
   const words: string[] = []; const chords = new Map<number, ChordEv>();
@@ -141,6 +150,9 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
   const [chordEdit, setChordEdit] = useState<Pos | null>(null);
   const [chordDraft, setChordDraft] = useState("");
   const inlineChordRef = useRef<HTMLInputElement>(null);
+  const inlineDoneRef = useRef(false);
+  const caretBeforeChordRef = useRef<number | null>(null);
+  const transientBaseRef = useRef<SheetSection[] | null>(null);
   const [drag, setDrag] = useState<{ label: string; x: number; y: number; target: Pos | null } | null>(null);
   const [dock, setDock] = useState<"top" | "bottom">("bottom");
   const [dragY, setDragY] = useState<number | null>(null);
@@ -163,11 +175,15 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
   }, [sections, commit]);
   const undo = useCallback(() => {
     const prev = past[past.length - 1]; if (!prev) return;
-    setPast(past.slice(0, -1)); setFuture([sections, ...future]); setSections(prev);
+    transientBaseRef.current = null;
+    setPast(past.slice(0, -1)); setFuture([sections, ...future]); setSections(prev); setSaved(false);
+    setChordEdit(null); setSel((cur) => (posValid(prev, cur) ? cur : null));
   }, [past, future, sections]);
   const redo = useCallback(() => {
     const next = future[0]; if (!next) return;
-    setFuture(future.slice(1)); setPast([...past, sections]); setSections(next);
+    transientBaseRef.current = null;
+    setFuture(future.slice(1)); setPast([...past, sections]); setSections(next); setSaved(false);
+    setChordEdit(null); setSel((cur) => (posValid(next, cur) ? cur : null));
   }, [past, future, sections]);
 
   /* مدل مؤثر خط انتخاب‌شده؛ وسط ویرایش خط، کلمه‌های پیش‌نویس و
@@ -226,10 +242,11 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
   }, [flushDraft, editing, sections, commit, en, song, onSubmitSections, canEditText]);
 
   const nudge = useCallback((dir: 1 | -1) => {
-    if (!sel || !selChord) return;
+    if (!posValid(sections, sel)) return;
     const lineLen = parseLine(sections[sel.s].lines[sel.l]).words.length;
     const wi = sel.wi + dir;
     if (wi < 0 || wi >= lineLen) return;
+    if (!selChord) { setSel({ ...sel, wi }); return; }
     const next = moveChord(sections, sel, { ...sel, wi }, fallback);
     if (next) { commit(next); setSel({ ...sel, wi }); }
   }, [sel, selChord, sections, commit, fallback]);
@@ -248,6 +265,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
     suppressBlurRef.current = false;
     draftPastRef.current = []; draftFutureRef.current = []; lastSnapRef.current = 0;
     pendingCaretRef.current = caret;
+    setChordEdit(null);
     setSel({ ...pos, wi });
     setDraft(words.join(" "));
     setEditWords(words.length ? words : [""]);
@@ -290,26 +308,74 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [editing, editEpoch]);
 
-  /* Ctrl+K وسط تایپ متن: ویرایش آکورد درجا بالای همان کلمه */
+  /* Alt+C وسط تایپ متن: ویرایش آکورد درجا بالای همان کلمه.
+     Ctrl+K عمداً نیست؛ مال خود مرورگر است و سرچ باز می‌کند. */
+  const caretWordIndex = useCallback(() => {
+    const words = splitWords(draft);
+    const el = lineInputRef.current;
+    const selObj = window.getSelection();
+    let caret = draft.length;
+    if (el && selObj?.rangeCount) {
+      const range = selObj.getRangeAt(0);
+      let acc = 0;
+      for (const span of el.querySelectorAll<HTMLElement>("[data-edit-word]")) {
+        if (span.contains(range.startContainer)) {
+          const pre = document.createRange();
+          pre.selectNodeContents(span); pre.setEnd(range.startContainer, range.startOffset);
+          caret = acc + pre.toString().length; break;
+        }
+        acc += (span.textContent?.length ?? 0) + 1;
+      }
+    }
+    caretBeforeChordRef.current = caret;
+    let wi = 0, acc = 0;
+    for (let i = 0; i < words.length; i++) {
+      wi = i;
+      if (caret <= acc + words[i].length) break;
+      acc += words[i].length + 1;
+    }
+    return wi;
+  }, [draft]);
   const startInlineChord = useCallback((pos: Pos) => {
+    if (!posValid(sections, pos)) return;
     const base = editing && editing.s===pos.s && editing.l===pos.l ? remapModel(parseLine(sections[pos.s]?.lines[pos.l] ?? []), splitWords(draft)) : parseLine(sections[pos.s]?.lines[pos.l] ?? []);
+    /* فوکوس اینپوت آکورد نباید ویرایش خط را ببندد؛ بعد از ثبت
+       نشانگر به همان جای تایپ برمی‌گردد */
+    if (editing) suppressBlurRef.current = true;
+    if (!editing || editing.s !== pos.s || editing.l !== pos.l) caretBeforeChordRef.current = null;
+    inlineDoneRef.current = false;
     setSel(pos); setChordDraft(base.chords.get(pos.wi)?.chord ?? ""); setChordEdit(pos);
     window.setTimeout(() => { inlineChordRef.current?.focus(); inlineChordRef.current?.select(); }, 40);
   }, [editing, sections, draft]);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      const typing = (e.target as HTMLElement)?.tagName === "INPUT" || (e.target as HTMLElement)?.tagName === "TEXTAREA";
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { e.preventDefault(); submit(); return; }
-      if (((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") || (e.altKey && e.key.toLowerCase() === "c")) {
-        e.preventDefault(); if (sel) startInlineChord(sel); return; }
-      if (typing) return; /* برگردان متن و Esc داخل خود خط مدیریت می‌شود */
-      if (editing && (e.ctrlKey || e.metaKey) && ["z", "y"].includes(e.key.toLowerCase())) return; /* Ctrl+Z تایپ داخل خط */
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") { e.preventDefault(); redo(); return; }
+      const t = e.target as HTMLElement | null;
+      const inInput = t?.tagName === "INPUT" || t?.tagName === "TEXTAREA" || t?.tagName === "SELECT";
+      if (isAltChord(e)) {
+        if (chordEdit || inInput) return;
+        e.preventDefault();
+        if (editing) startInlineChord({ ...editing, wi: caretWordIndex() });
+        else if (sel) startInlineChord(sel);
+        else {
+          const s0 = sections.findIndex((sec) => sec.lines.some((line) => parseLine(line).words.length));
+          if (s0 >= 0) {
+            const l0 = sections[s0].lines.findIndex((line) => parseLine(line).words.length);
+            startInlineChord({ s: s0, l: l0, wi: 0 });
+          }
+        }
+        return;
+      }
+      if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyS", "s")) { e.preventDefault(); submit(); return; }
+      /* وسط تایپ خط یا اینپوت‌ها هیچ کلیدی مال برگه نیست: قبلاً
+         بک‌اسپیس/جهت‌نما همین‌جا آکورد را پاک/جابه‌جا می‌کرد و
+         Ctrl+Z هم دوبار پردازش می‌شد و گیر می‌کرد */
+      if (editing || chordEdit || inInput || t?.isContentEditable) return;
+      if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyZ", "z")) { e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
+      if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyY", "y")) { e.preventDefault(); redo(); return; }
       if (e.key === "Escape") { sel ? setSel(null) : onClose(); return; }
       if (e.key === "ArrowLeft") { e.preventDefault(); nudge(en ? -1 : 1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); nudge(en ? 1 : -1); }
-      else if ((e.key === "Delete" || e.key === "Backspace") && sel && selChord) {
+      else if ((e.key === "Delete" || e.key === "Backspace") && sel && selChord && posValid(sections, sel)) {
         e.preventDefault();
         edit((d) => { const m = parseLine(d[sel.s].lines[sel.l]); m.chords.delete(sel.wi);
           d[sel.s].lines[sel.l] = buildLine(m, fallback); });
@@ -317,7 +383,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [undo, redo, submit, nudge, sel, selChord, edit, en, fallback, onClose, editing, startInlineChord]);
+  }, [undo, redo, submit, nudge, sel, selChord, edit, en, fallback, onClose, editing, chordEdit, sections, startInlineChord, caretWordIndex]);
 
   /* تولبار شناور مثل مینی‌پلیر: جای قبلی یادش می‌ماند، با درگ
      عمودی جابه‌جا و بالا یا پایین می‌نشیند. */
@@ -410,8 +476,15 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
     window.addEventListener("pointercancel", up);
   };
 
-  const setChordAt = (fn: (m: LineModel) => void) => {
-    if (!sel) return;
+  const beginTransient = () => { if (!transientBaseRef.current) transientBaseRef.current = sections; };
+  const endTransient = () => {
+    const base = transientBaseRef.current; transientBaseRef.current = null;
+    if (base && JSON.stringify(base) !== JSON.stringify(sections)) {
+      setPast((p) => [...p.slice(-49), base]); setFuture([]);
+    }
+  };
+  const setChordAt = (fn: (m: LineModel) => void, transient = false) => {
+    if (!posValid(sections, sel)) return;
     /* وسط ویرایش خط اول متن ثبت می‌شود تا آکورد دستی روی همان
        کلمه‌ای بنشیند که کاربر می‌بیند، نه متن قدیمی */
     const base = flushDraft();
@@ -420,20 +493,27 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
     if (!line) return;
     const m = parseLine(line); fn(m);
     d[sel.s].lines[sel.l] = buildLine(m, fallback);
-    commit(d);
+    if (transient) { setSections(d); setSaved(false); } else commit(d);
     if (editing && editing.s === sel.s && editing.l === sel.l) {
       setDraft(m.words.join(" ")); setEditWords(m.words.length ? m.words : [""]);
     }
   };
   const finishInlineChord = (apply: boolean) => {
+    /* Enter/Esc بعدش blur هم می‌آید؛ بدون این گارد Esc لغو نمی‌کرد
+       و Enter دوبار ثبت می‌کرد */
+    if (inlineDoneRef.current) return;
+    inlineDoneRef.current = true;
     const pos = chordEdit; setChordEdit(null);
-    if (apply && pos) { const v = chordDraft.replace(/\s+/g, "");
+    if (apply && pos && posValid(sections, pos)) { const v = chordDraft.replace(/\s+/g, "");
       setSel(pos);
       const base = flushDraft(); const d = structuredClone(base); const line=d[pos.s]?.lines[pos.l];
       if (line) { const m=parseLine(line); if(v) m.chords.set(pos.wi,{chord:v,one:m.chords.get(pos.wi)?.one}); else m.chords.delete(pos.wi);
         d[pos.s].lines[pos.l]=buildLine(m,fallback); commit(d); setSaved(false); }
     }
-    window.setTimeout(() => lineInputRef.current?.focus(), 40);
+    if (editing) {
+      pendingCaretRef.current = caretBeforeChordRef.current ?? draft.length;
+      setEditEpoch((n) => n + 1); /* فوکوس و نشانگر برگردد به تایپ */
+    }
   };
   const focusChordInput = () => {
     window.setTimeout(() => { chordInputRef.current?.focus(); chordInputRef.current?.select(); }, 60);
@@ -633,22 +713,48 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
     return true;
   };
 
+  /* Ctrl+Z نباید گیر کند: اول تایپ، بعد خود خط، بعد کل برگه */
+  const undoAction = () => {
+    if (editing) {
+      if (draftUndo()) return;
+      const original = parseLine(sections[editing.s]?.lines[editing.l] ?? []).words.join(" ");
+      if (draft.trim() !== original) {
+        draftFutureRef.current = [{ text: draft, caret: caretOffset().caret }, ...draftFutureRef.current];
+        restoreDraft({ text: original, caret: Math.min(caretOffset().caret, original.length) });
+        return;
+      }
+      suppressBlurRef.current = true; setEditing(null);
+    }
+    undo();
+  };
+  const redoAction = () => {
+    if (editing) {
+      if (draftRedo()) return;
+      suppressBlurRef.current = true; setEditing(null);
+    }
+    redo();
+  };
+
   const lineKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
     const el = e.currentTarget;
     const { caret, collapsed } = caretOffset();
-    if (((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") || (e.altKey && e.key.toLowerCase() === "c")) {
-      e.preventDefault(); syncSelFromCaret();
-      const words = splitWords(draft); let wi = 0, acc = 0;
-      for (let i=0;i<words.length;i++){ if (caret <= acc + words[i].length) { wi=i; break; } acc += words[i].length+1; wi=i; }
-      if (editing) startInlineChord({ ...editing, wi }); return;
+    /* هیچ کلید تایپ به هندلر سراسری برگه نمی‌رسد */
+    e.stopPropagation();
+    if (isAltChord(e)) {
+      e.preventDefault();
+      if (editing) startInlineChord({ ...editing, wi: caretWordIndex() });
+      return;
     }
-    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") {
+    if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyS", "s")) {
+      e.preventDefault(); submit(); return;
+    }
+    if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyZ", "z")) {
       e.preventDefault();
-      if (e.shiftKey) draftRedo(); else draftUndo();
-    } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") {
+      if (e.shiftKey) redoAction(); else undoAction();
+    } else if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyY", "y")) {
       e.preventDefault();
-      draftRedo();
-    } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "a") {
+      redoAction();
+    } else if ((e.ctrlKey || e.metaKey) && isKey(e, "KeyA", "a")) {
       e.preventDefault();
       const spans = el.querySelectorAll<HTMLElement>("[data-edit-word]");
       if (spans.length) {
@@ -773,10 +879,10 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         <p className="mt-1 flex items-center gap-1.5 text-sm leading-7 text-white/60">
           <Pencil className="h-4 w-4 shrink-0 text-primary" />
           {canEditText
-            ? tx(en, "روی هر خط بزن تا مثل چت ویرایش شود؛ Ctrl+Z تایپ را برمی‌گرداند و بک‌اسپیس خط خالی را پاک می‌کند. وسط تایپ Ctrl+K بزن تا آکورد درجا بالای همان کلمه ویرایش شود؛ بالای هر کلمه هم می‌توانی بزنی، یا آکورد را بکش و روی کلمه درست رها کن.",
-                     "Tap any line to edit it like a chat; Ctrl+Z undoes typing and Backspace deletes an empty line. Press Ctrl+K while typing to edit the chord inline above the word, tap above a word, or drag a chord onto the right word.")
-            : tx(en, "متن آهنگ قفل است تا دنبال‌کننده همگام به هم نریزد؛ فقط آکوردها را جابه‌جا یا دستی بنویس و مصرع را با ↑↓ بالا و پایین ببر.",
-                     "Lyrics are locked so synced playback stays intact; move or type chords and use ↑↓ to move a line.")}
+            ? tx(en, "روی هر خط بزن تا مثل چت ویرایش شود؛ Ctrl+Z تایپ را برمی‌گرداند و بک‌اسپیس خط خالی را پاک می‌کند. وسط تایپ Alt+C بزن تا آکورد درجا بالای همان کلمه ویرایش شود؛ بالای هر کلمه هم می‌توانی بزنی، یا آکورد را بکش و روی کلمه درست رها کن.",
+                     "Tap any line to edit it like a chat; Ctrl+Z undoes typing and Backspace deletes an empty line. Press Alt+C while typing to edit the chord inline above the word, tap above a word, or drag a chord onto the right word.")
+            : tx(en, "متن آهنگ قفل است تا دنبال‌کننده همگام به هم نریزد؛ فقط آکوردها را جابه‌جا یا با Alt+C دستی بنویس و مصرع را با ↑↓ بالا و پایین ببر.",
+                     "Lyrics are locked so synced playback stays intact; move chords, type them with Alt+C, and use ↑↓ to move a line.")}
         </p>
         {msg && <p role="status" className="mt-2 text-sm font-bold text-primary">{msg}</p>}
 
@@ -791,7 +897,8 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
                   <i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />
                   {canEditText ? (
                     <input value={sec.label} aria-label={tx(en, "اسم بخش", "Section name")}
-                      onChange={(e) => edit((d) => { d[si].label = e.target.value; })}
+                      onFocus={beginTransient} onBlur={endTransient}
+                      onChange={(e) => { const d = structuredClone(sections); d[si].label = e.target.value; setSections(d); setSaved(false); }}
                       className="w-24 bg-transparent text-center outline-none transition focus:text-primary" />
                   ) : <span className="w-24 text-center">{sec.label}</span>}
                   <i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />
@@ -823,7 +930,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
                       ) : ev ? chordButton(pos, ev) : (
                         <button type="button" contentEditable={false}
                           aria-label={tx(en, "آکورد دستی بنویس", "Type a chord")}
-                          title={tx(en, "بزن و آکورد را دستی بنویس", "Tap and type the chord")}
+                          title={tx(en, "بزن و آکورد را دستی بنویس (Alt+C)", "Tap and type the chord (Alt+C)")}
                           onClick={() => startInlineChord(pos)}
                           className={`h-6 select-none whitespace-nowrap text-[1.06em] font-black leading-6 transition ${isSel ? "text-primary/70" : "text-white/0 hover:text-primary/60"}`}>
                           +
@@ -871,7 +978,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
                         const t = (e.nativeEvent as InputEvent).inputType ?? "";
                         if (t.startsWith("insert") || t.startsWith("delete")) snapDraft(/\s/.test((e.nativeEvent as InputEvent).data ?? ""));
                       }}
-                      onInput={() => { snapDraft(); readDraftFromDom(); syncSelFromCaret(); }}
+                      onInput={() => { readDraftFromDom(); syncSelFromCaret(); }}
                       onKeyDown={lineKeyDown}
                       onKeyUp={syncSelFromCaret}
                       onClick={syncSelFromCaret}
@@ -942,14 +1049,18 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         style={{ top: dragY ?? dockTop, transition: dragY === null ? "top .45s cubic-bezier(.22,1,.36,1)" : "none" }}
         className={`fixed left-1/2 z-[80] flex max-w-[96vw] -translate-x-1/2 touch-none select-none items-center gap-x-1 overflow-x-auto whitespace-nowrap rounded-full bg-black/60 px-3 py-1.5 text-white shadow-2xl ring-1 ring-white/15 backdrop-blur-xl ${dragY !== null ? "cursor-grabbing" : "cursor-grab"}`}>
         <span className="-my-1 shrink-0 cursor-grab px-2 py-2" aria-hidden><GripHorizontal className="h-4 w-4 text-white/40" /></span>
+        {/* کلیک دکمه‌های تولبار نباید ویرایش خط را با blur ببندد */}
+        <span className="contents" onMouseDown={(e) => { if ((e.target as HTMLElement).closest("button")) e.preventDefault(); }}>
         {sel && selWord !== undefined ? (
           <>
             <input ref={chordInputRef} value={selChord?.chord ?? ""} dir="ltr"
               placeholder={fallback} aria-label={tx(en, "اسم آکورد — دستی بنویس", "Chord name — type it")}
-              title={tx(en, "آکورد را دستی بنویس، مثلاً C#m", "Type the chord, e.g. C#m")}
+              title={tx(en, "آکورد را دستی بنویس، مثلاً C#m (Alt+C درجا)", "Type the chord, e.g. C#m (Alt+C inline)")}
+              onFocus={beginTransient} onBlur={endTransient}
+              onKeyDown={(e) => { if (e.key === "Enter") e.currentTarget.blur(); }}
               onChange={(e) => { const v = e.target.value.replace(/\s+/g, "");
                 setChordAt((m) => { if (v) m.chords.set(sel.wi, { chord: v, one: m.chords.get(sel.wi)?.one });
-                  else m.chords.delete(sel.wi); }); }}
+                  else m.chords.delete(sel.wi); }, true); }}
               className="chord-latin w-16 bg-transparent text-center text-base font-black text-primary outline-none placeholder:text-white/30" />
             {selChord && (
               <>
@@ -969,9 +1080,9 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
           </span>
         )}
         <span className="h-5 w-px shrink-0 bg-white/15" aria-hidden />
-        <button onClick={() => { if (!editing || !draftUndo()) undo(); }} disabled={!past.length && !editing} className={txtBtn} aria-label={tx(en, "برگردان", "Undo")}>
+        <button onClick={undoAction} disabled={!past.length && !editing} className={txtBtn} aria-label={tx(en, "برگردان", "Undo")}>
           <Undo2 className="h-4 w-4" /></button>
-        <button onClick={() => { if (!editing || !draftRedo()) redo(); }} disabled={!future.length && !editing} className={txtBtn} aria-label={tx(en, "دوباره", "Redo")}>
+        <button onClick={redoAction} disabled={!future.length && !editing} className={txtBtn} aria-label={tx(en, "دوباره", "Redo")}>
           <Redo2 className="h-4 w-4" /></button>
         <span className="h-5 w-px shrink-0 bg-white/15" aria-hidden />
         <button onClick={submit}
@@ -979,6 +1090,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
           {saved ? <Check className="h-4 w-4" /> : <Save className="h-4 w-4" />}
           {saved ? tx(en, "ذخیره شد ✓", "Saved ✓") : tx(en, "ذخیره تغییرات", "Save changes")}
         </button>
+        </span>
       </div>
     </>,
     document.body,
