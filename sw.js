@@ -2,7 +2,7 @@
    HTML is network-first so a new publish is never masked by cached
    markup pointing at deleted chunks; hashed _next assets and images
    are stale-while-revalidate. Bump VERSION to drop old caches. */
-const VERSION = "gk-v2";
+const VERSION = "gk-v3";
 const STATIC_CACHE = VERSION + "-static";
 const RUNTIME_CACHE = VERSION + "-runtime";
 
@@ -38,6 +38,24 @@ self.addEventListener("fetch", (event) => {
           return res;
         })
         .catch(() => caches.match(request).then((hit) => hit || caches.match("./")))
+    );
+    return;
+  }
+
+  /* Artist avatars/wallpapers are replaced in place at the same URL;
+     network-first so a corrected photo shows immediately, cache only
+     as offline fallback. */
+  if (url.pathname.includes("/artists/")) {
+    event.respondWith(
+      fetch(request)
+        .then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(RUNTIME_CACHE).then((c) => c.put(request, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(request))
     );
     return;
   }
