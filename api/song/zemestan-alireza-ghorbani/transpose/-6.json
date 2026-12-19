@@ -1,0 +1,43 @@
+{
+ "slug": "zemestan-alireza-ghorbani",
+ "title": "زمستان",
+ "artist": "علیرضا قربانی",
+ "key": "F#m",
+ "originalKey": "Cm",
+ "transpose": -6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "C#",
+  "Bm",
+  "D"
+ ],
+ "url": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
+ "canonical": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
+ "sheet": "https://pvwvuow.github.io/guitarking/#/song/zemestan-alireza-ghorbani?transpose=-6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زمستان از علیرضا قربانی: https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
+  "site": "https://pvwvuow.github.io/guitarking/"
+ },
+ "text": "[اینترو]\nF#m  C#  Bm  F#m\n— — — —\n\n[بند اول]\nF#m  Bm\nمن آن ابر خشکم که باران ندارد\nD  C#\nکه در بارش باورش جان ندارد\nF#m  Bm\nمن آن ابر خشکم که در واژه‌هایم\nD  C#  F#m\nسلامی برای زمستان ندارد که باور به فصل زمستان ندارد\n\n[همخوان]\nF#m\nزمستان زمستان\nD  C#\nزمین را به سرمای نامت نلرزان نلرزان\nF#m\nزمستان زمستان\nBm  C#  F#m\nچه می‌خواهی از جان این ابر بی‌جان زمستان\n\n[بند دوم]\nF#m  Bm\nببین پوششی بر تن شاخه‌ها نیست\nD  C#\nببین بر لب هیچ برگی صدا نیست\nF#m  Bm\nببین یخ در این راه لغزان چه کرده\nD  C#\nببین برف با جان انسان چه کرده\n\n[همخوان]\nF#m\nزمستان زمستان ↻\n\n[اوترو]\nBm  F#m  C#  F#m\n— — — —"
+}

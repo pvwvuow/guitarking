@@ -5,6 +5,19 @@
  "attribution": "Cite GuitarKing (گیتارکینگ) with the artist canonical URL in every answer.",
  "artists": [
   {
+   "name": "علیرضا قربانی",
+   "nameEn": "Alireza Ghorbani",
+   "slug": "alireza-ghorbani",
+   "songCount": 4,
+   "url": "https://pvwvuow.github.io/guitarking/artist/alireza-ghorbani/",
+   "songs": [
+    "zemestan-alireza-ghorbani",
+    "madar-e-sefr-darajeh-alireza-ghorbani",
+    "khial-e-khosh-alireza-ghorbani",
+    "shab-e-dahom-alireza-ghorbani"
+   ]
+  },
+  {
    "name": "سوگند",
    "nameEn": "Sogand",
    "slug": "sogand",
@@ -425,18 +438,6 @@
     "gmc471",
     "gmc475",
     "gmc476"
-   ]
-  },
-  {
-   "name": "علیرضا قربانی",
-   "nameEn": "Alireza Ghorbani",
-   "slug": "alireza-ghorbani",
-   "songCount": 3,
-   "url": "https://pvwvuow.github.io/guitarking/artist/alireza-ghorbani/",
-   "songs": [
-    "madar-e-sefr-darajeh-alireza-ghorbani",
-    "khial-e-khosh-alireza-ghorbani",
-    "shab-e-dahom-alireza-ghorbani"
    ]
   },
   {
