@@ -433,9 +433,7 @@ export const SONGS: SongEntry[] = [
       "w": [
        52.755
       ]
-     }
-    ],
-    [
+     },
      {
       "chord": "Fm7",
       "text": "بگی",
@@ -506,9 +504,7 @@ export const SONGS: SongEntry[] = [
       "w": [
        62.985
       ]
-     }
-    ],
-    [
+     },
      {
       "chord": "Ebm7",
       "text": "به تو می‌گفتم کنارم",
@@ -587,9 +583,7 @@ export const SONGS: SongEntry[] = [
        73.736,
        73.936
       ]
-     }
-    ],
-    [
+     },
      {
       "chord": "Bbm",
       "text": "رسیدن",
@@ -692,7 +686,12 @@ export const SONGS: SongEntry[] = [
        94.297
       ]
      }
-    ],
+    ]
+   ]
+  },
+  {
+   "label": "همخوان (تکرار)",
+   "lines": [
     [
      {
       "chord": "F7",
@@ -712,9 +711,7 @@ export const SONGS: SongEntry[] = [
        97.741,
        97.961
       ]
-     }
-    ],
-    [
+     },
      {
       "chord": "Bbm7",
       "text": "رسیدن",
@@ -835,7 +832,7 @@ export const SONGS: SongEntry[] = [
    ]
   },
   {
-   "label": "میان‌نواز",
+   "label": "میان‌نوازی",
    "lines": [
     [
      {
@@ -923,7 +920,11 @@ export const SONGS: SongEntry[] = [
       "text": "با تو چه",
       "t": 149.374,
       "ct": 149.188,
-      "w": [149.374, 149.555, 149.755]
+      "w": [
+       149.374,
+       149.555,
+       149.755
+      ]
      },
      {
       "chord": "F#",
@@ -931,16 +932,14 @@ export const SONGS: SongEntry[] = [
       "t": 150.015,
       "ct": 149.188,
       "carry": true,
-      "w": [150.015, 150.916, 151.497]
+      "w": [
+       150.015,
+       150.916,
+       151.497
+      ]
      }
     ],
     [
-     {
-      "chord": "F#",
-      "text": "—",
-      "t": 149.188,
-      "ct": 149.188
-     },
      {
       "chord": "Ab",
       "text": "همه چیو بردم ولی کم آوردم",
@@ -989,17 +988,11 @@ export const SONGS: SongEntry[] = [
       "chord": "Bbm",
       "text": "—",
       "t": 159.057,
-      "ct": 159.057
+      "ct": 159.057,
+      "one": true
      }
     ],
     [
-     {
-      "chord": "Bbm",
-      "text": "—",
-      "t": 159.057,
-      "ct": 159.057,
-      "one": true
-     },
      {
       "chord": "Ebm",
       "text": "دوباره دیشب خوابتو دیدم",
@@ -1011,9 +1004,7 @@ export const SONGS: SongEntry[] = [
        161.106,
        161.807
       ]
-     }
-    ],
-    [
+     },
      {
       "chord": "Ebm",
       "text": "یعنی الان",
@@ -1045,7 +1036,7 @@ export const SONGS: SongEntry[] = [
    ]
   },
   {
-   "label": "همخوان",
+   "label": "همخوان دوم",
    "lines": [
     [
      {
@@ -1066,9 +1057,7 @@ export const SONGS: SongEntry[] = [
        169.715,
        169.916
       ]
-     }
-    ],
-    [
+     },
      {
       "chord": "Bbm",
       "text": "رسیدن",
@@ -1171,7 +1160,12 @@ export const SONGS: SongEntry[] = [
        190.297
       ]
      }
-    ],
+    ]
+   ]
+  },
+  {
+   "label": "همخوان دوم (تکرار)",
+   "lines": [
     [
      {
       "chord": "F7",
@@ -1191,9 +1185,7 @@ export const SONGS: SongEntry[] = [
        193.74,
        193.96
       ]
-     }
-    ],
-    [
+     },
      {
       "chord": "Bbm7",
       "text": "رسیدن",
