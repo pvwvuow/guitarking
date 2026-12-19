@@ -127,6 +127,20 @@ const CHORD_CATS: { id: string; fa: string; en: string; test: (s: SongMeta) => b
   { id: "guitareman", fa: "آرشیو گیتارمن", en: "GuitareMan archive", test: (s) => s.credit?.name === "گیتارمن" },
 ];
 
+/* Home has a clean URL (Mohammad 2026-12-19: «#top چیه تو آدرس؟»):
+   no fragment at all — gitarking.ir/ — instead of gitarking.ir/#top.
+   Other views keep hash routing (#/song/…, #/library): the app is a
+   single static page on GitHub Pages, so the fragment is what tells
+   it which view to show without a server. pushState does not fire
+   hashchange, so dispatch it for the router/analytics listeners. */
+function goHomeClean() {
+  if (window.location.hash) {
+    window.history.pushState(null, "", window.location.pathname + window.location.search);
+    window.dispatchEvent(new Event("hashchange"));
+  }
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
 export default function Home() {
   const [phase, setPhase] = useState<Phase>("idle");
   /* پنل نویسندگی عمومی نیست: لینکش فقط برای مدیر/نویسنده تأییدشده */
@@ -288,7 +302,13 @@ export default function Home() {
   /* ── hash-based view switching (single-route sandbox) ── */
   useEffect(() => {
     const apply = () => {
-      const h = window.location.hash;
+      let h = window.location.hash;
+      /* legacy home links (/#top) land on the clean home URL */
+      const wasTop = h === "#top";
+      if (wasTop) {
+        window.history.replaceState(null, "", window.location.pathname + window.location.search);
+        h = "";
+      }
       let v: string | null = null;
       let m: RegExpMatchArray | null;
       if ((m = h.match(/^#\/song\/([\w-]+)(\?.*)?$/))) {
@@ -322,9 +342,9 @@ export default function Home() {
       if (h === "#main") { setMounted(true); return; }
       setView(v); setMounted(true);
       /* any explicit navigation is an exit from the analyzer flow —
-         view links AND home anchors (#top/#archive/#bot…) alike;
+         view links AND home anchors (#archive/#bot…) alike;
          previously the results view trapped the user with no way back */
-      if (v || ["#top", "#featured", "#archive", "#bot", "#about"].includes(h)) {
+      if (v || wasTop || ["#featured", "#archive", "#bot", "#about"].includes(h)) {
         xhrRef.current?.abort();
         setPhase("idle");
         setResult(null);
@@ -529,8 +549,11 @@ export default function Home() {
     window.location.hash = "#/library";
   }, []);
 
-  const goHome = useCallback(() => {
-    window.location.hash = "#top";
+  const goHome = useCallback(() => { goHomeClean(); }, []);
+  const onHomeClick = useCallback((e: React.MouseEvent) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    goHomeClean();
   }, []);
 
   const goBlog = useCallback(() => {
@@ -550,7 +573,7 @@ export default function Home() {
         if (searchOpen) { setSearchOpen(false); return; }
         if (keysOpen) { setKeysOpen(false); return; }
         if (typing) { (el as HTMLElement).blur(); return; }
-        if (window.location.hash.startsWith("#/search")) window.location.hash = "#top";
+        if (window.location.hash.startsWith("#/search")) goHomeClean();
         return;
       }
       if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
@@ -559,7 +582,7 @@ export default function Home() {
       else if (e.key === "/") { e.preventDefault(); setSearchOpen(true); }
       else if (inSong) return; /* song page owns Space/arrows/J/L/M/+/- */
       else if (e.key.toLowerCase() === "t") toggleTheme();
-      else if (e.key.toLowerCase() === "h") window.location.hash = "#top";
+      else if (e.key.toLowerCase() === "h") goHomeClean();
       else if (e.key.toLowerCase() === "l") window.location.hash = "#/library";
     };
     window.addEventListener("keydown", onKey);
@@ -590,12 +613,12 @@ export default function Home() {
       {/* ── Spotify-like sidebar (desktop) ── */}
       <aside className="hidden lg:flex w-72 shrink-0 sticky top-2 h-[calc(100vh-1rem)] flex-col gap-2">
         <div className="rounded-2xl gk-surface p-4">
-          <a href="#top" className="flex items-center gap-2.5 px-2 py-1">
+          <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 px-2 py-1">
             <img src="emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-9 h-auto" />
             <span className="font-display font-bold text-lg">Guitar King</span>
           </a>
           <nav className="mt-4 space-y-1 text-[15px]">
-            <a className="gk-navitem" href="#top"><HomeIcon className="w-6 h-6" />{tx(enNames,"خانه","Home")}</a>
+            <a className="gk-navitem" href="./" onClick={onHomeClick}><HomeIcon className="w-6 h-6" />{tx(enNames,"خانه","Home")}</a>
             <a className="gk-navitem" href="#/search" onClick={()=>{setQuery("");setGenre("همه");setSearchShown(12);}}><Search className="w-6 h-6" />{tx(enNames,"جستجو","Search")}</a>
             <a className="gk-navitem" href="#/chords" onClick={()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}}><Music2 className="w-6 h-6" />{tx(enNames,"آکوردها","Chords")}</a>
             <a className="gk-navitem" href="#/library" onClick={()=>{setLibFilter("همه");setOpenFolderId(null);}}><Library className="w-6 h-6" />{tx(enNames,"کتابخانه‌ی تو","Your library")}</a>
@@ -632,7 +655,7 @@ export default function Home() {
       {/* ── header (mobile / app bar) ── */}
       <header className={"sticky top-0 z-40 bg-transparent backdrop-blur-md lg:backdrop-blur-xl lg:rounded-t-2xl " + (view?.startsWith("song:") || view?.startsWith("artist:") ? "text-white" : "text-foreground")}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
-          <a href="#top" className="flex items-center gap-2.5 shrink-0">
+          <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0">
             { }
             <img src="emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-8 h-auto" />
             <span className="font-display font-bold text-lg tracking-wide">
@@ -641,7 +664,7 @@ export default function Home() {
           </a>
           <a href="#/search" className="hidden md:flex flex-1 max-w-md items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>{tx(enNames,"دنبال چه آکوردی می‌گردی؟","What chord are you looking for?")}</a>
           <nav className="hidden xl:flex items-center gap-6 text-sm font-medium">
-            <NavLink href="#top">{tx(enNames,"خانه","Home")}</NavLink>
+            <NavLink href="./" onClick={onHomeClick}>{tx(enNames,"خانه","Home")}</NavLink>
             <NavLink href="#/chords" onClick={()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}}>{tx(enNames,"آکوردها","Chords")}</NavLink>
             <NavLink href="#/tuner">{tx(enNames,"کوک گیتار","Tuner")}</NavLink>
             {writerAccess && <NavLink href="#/writer">{tx(enNames,"نویسندگی","Writers")}</NavLink>}
@@ -870,7 +893,7 @@ export default function Home() {
             <p className="mt-3 leading-8 text-muted-foreground">{tx(enNames,"این لینک به جایی نمی‌رسه؛ شاید آهنگ یا خواننده جابه‌جا شده. از آکوردها پیداش کن.","This link leads nowhere — the song or artist may have moved. Find it in the chords.")}</p>
             <div className="mt-6 flex flex-wrap justify-center gap-2">
               <a href="#/chords" onClick={()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}} className="gk-btn gk-btn-red px-6 py-2.5 text-sm font-bold">{tx(enNames,"همه‌ی آکوردها","All chords")}</a>
-              <a href="#top" className="rounded-full px-6 py-2.5 text-sm font-bold ring-1 ring-foreground/20 transition hover:ring-primary/60">{tx(enNames,"خانه","Home")}</a>
+              <a href="./" onClick={onHomeClick} className="rounded-full px-6 py-2.5 text-sm font-bold ring-1 ring-foreground/20 transition hover:ring-primary/60">{tx(enNames,"خانه","Home")}</a>
             </div>
           </section>
         )}
@@ -1099,8 +1122,8 @@ export default function Home() {
       {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 gk-glass rounded-full px-5 py-2.5 font-bold shadow-2xl lg:bottom-8">{toast}</div>}
       {/* ── mobile bottom nav (app feel) ── */}
       <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-5 gk-playerbar backdrop-blur lg:hidden" aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
-        {[{href:"#top",label:"خانه",labelEn:"Home",Icon:HomeIcon},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search},{href:"#/chords",label:"آکوردها",labelEn:"Chords",Icon:Music2},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library}].map(({href,label,labelEn,Icon})=>(
-          <a key={label} href={href} onClick={()=>{if(href==="#/chords"){setGenre("همه");setChordsShown(24);setChordsCat("all");}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="#top"&&!view))?"page":undefined} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="#top"&&!view))?"text-foreground":"text-muted-foreground")}>
+        {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search},{href:"#/chords",label:"آکوردها",labelEn:"Chords",Icon:Music2},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library}].map(({href,label,labelEn,Icon})=>(
+          <a key={label} href={href} onClick={(e)=>{if(href==="./"){onHomeClick(e);}else if(href==="#/chords"){setGenre("همه");setChordsShown(24);setChordsCat("all");}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="./"&&!view))?"page":undefined} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="./"&&!view))?"text-foreground":"text-muted-foreground")}>
             <Icon className="h-6 w-6" />{enNames?labelEn:label}
           </a>
         ))}
@@ -1161,7 +1184,7 @@ function Shelf({title,songs,likes,onLike,onOpen,more,onMore,onOpenArtist}:{title
   <div ref={ref} className="gk-shelf -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-2">{songs.map(song=>(
     <div key={song.slug} className="w-40 shrink-0 sm:w-44"><SongCard song={song} delay={0} liked={likes.includes(song.slug)} onLike={()=>onLike(song.slug)} onOpen={()=>onOpen(song.slug)} onOpenArtist={onOpenArtist}/></div>))}</div></section>;
 }
-function NavLink({ href, children, onClick }: { href: string; children: React.ReactNode; onClick?: () => void }) {
+function NavLink({ href, children, onClick }: { href: string; children: React.ReactNode; onClick?: (e: React.MouseEvent) => void }) {
   return (
     <a
       href={href}
