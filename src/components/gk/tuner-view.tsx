@@ -237,7 +237,12 @@ export function TunerView({ en }: { en: boolean }) {
 
   useEffect(() => () => { stopMic(); stopTone(); }, [stopMic, stopTone]);
 
-  const pickString = (i: number) => { buzz(10); setSelected(selected === i ? null : i); };
+  // Manual pick always locks to that string; only the Auto toggle
+  // switches back to auto (clicking the same key must not re-enable it).
+  const pickString = (i: number) => { buzz(10); setSelected(i); };
+  // Auto is a real toggle: turning it off locks onto the string that is
+  // active right now, so the keys stop following the pitch.
+  const toggleAuto = () => { buzz(10); setSelected(selected === null ? active : null); };
   const allTuned = tuned.size === 6;
   const refIndex = active ?? 0;
 
@@ -259,7 +264,13 @@ export function TunerView({ en }: { en: boolean }) {
               className="tn-flat flex items-center">
               <Mic aria-hidden className={`h-6 w-6 ${listening || starting ? "animate-pulse text-green-500" : "text-red-500"}`} />
             </button>
-            <button type="button" onClick={() => { buzz(10); setSelected(null); }} aria-pressed={selected === null}
+            <button type="button" onClick={toggleAuto} aria-pressed={selected === null}
+              aria-label={selected === null
+                ? tx(en, "خاموش کردن حالت خودکار و قفل روی سیم فعلی", "Turn off auto and lock to the current string")
+                : tx(en, "روشن کردن حالت خودکار", "Turn on auto")}
+              title={selected === null
+                ? tx(en, "خاموش کردن حالت خودکار و قفل روی سیم فعلی", "Turn off auto and lock to the current string")
+                : tx(en, "روشن کردن حالت خودکار", "Turn on auto")}
               className="tn-flat text-[13px]">
               {tx(en, "خودکار", "Auto")}
             </button>
