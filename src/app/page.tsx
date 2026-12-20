@@ -47,6 +47,7 @@ import { groupByArtist } from "@/lib/artist-groups";
 import { getPost } from "@/lib/posts";
 import { Button } from "@/components/ui/button";
 import { SONGS_META as SONGS, FEATURED_SLUG, getSongMeta as getSong, type SongMeta } from "@/lib/songs-meta";
+import { featuredForWeek, type FeaturedPick } from "@/lib/featured";
 import type { SongEntry } from "@/lib/songs";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames, setEnNames } from "@/lib/name-mode";
@@ -589,7 +590,13 @@ export default function Home() {
     return () => window.removeEventListener("keydown", onKey);
   }, [toggleTheme, searchOpen, keysOpen]);
 
-  const featured = getSong(FEATURED_SLUG);
+  /* weekly featured chord: deterministic rotation over complete songs
+     (src/lib/featured.ts). Computed after mount so the static prerender
+     never freezes one week's pick; the old hardcoded song is only the
+     first-paint fallback. */
+  const [featuredPick, setFeaturedPick] = useState<FeaturedPick | null>(null);
+  useEffect(() => { setFeaturedPick(featuredForWeek(SONGS, new Date())); }, []);
+  const featured = featuredPick?.song ?? getSong(FEATURED_SLUG);
   const filtered = genre === "همه" ? SONGS : SONGS.filter((s) => s.genre === genre);
 
   /* skeleton shown while webfonts load — shaped like the page being
@@ -924,7 +931,13 @@ export default function Home() {
                   <div className="min-w-0 flex-1 py-1">
                     <p className="px-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:featured.artist})} onClick={()=>openArtist(featured.artist)} className={(enNames?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.22em] opacity-75 transition hover:text-primary hover:underline sm:text-xs"}>{enNames?homeEn(featured).artist:featured.artist}</button></p>
                     <h2 className={(enNames?"font-magazine italic ":"")+"px-1 text-start text-[1.55rem] font-black leading-tight sm:text-5xl"}><button type="button" onClick={()=>openSong(featured.slug)} className="text-start transition hover:text-primary">{enNames?homeEn(featured).title:featured.title}</button></h2>
-                    <p className="mt-1 px-1 text-sm opacity-80">{tx(enNames,"کلید","Key")} <b className="chord-latin text-primary">{featured.key}</b>{featured.tempo?<> · <span className="chord-latin">{featured.tempo} BPM</span></>:null}</p>
+                    <div className="mt-2.5 flex flex-wrap gap-1.5 px-1">
+                      <span className="gk-chip !px-3 !py-1 !text-[11px]">{enNames?genreEn(featured.genre):featured.genre}</span>
+                      <span className="gk-chip !px-3 !py-1 !text-[11px]">{tx(enNames,featured.difficulty,featured.difficulty==="آسان"?"Easy":featured.difficulty==="متوسط"?"Medium":"Hard")}</span>
+                      <span className="gk-chip !px-3 !py-1 !text-[11px]">{tx(enNames,"کلید","Key")} <b className="chord-latin text-primary">{featured.key}</b></span>
+                      {featured.tempo?<span className="gk-chip chord-latin !px-3 !py-1 !text-[11px]">{featured.tempo} BPM</span>:null}
+                    </div>
+                    {featuredPick&&<p className="mt-2 px-1 text-[11px] opacity-60">{tx(enNames,`انتخاب این هفته از میان ${featuredPick.poolSize.toLocaleString("fa-IR")} آهنگ کامل گیتارکینگ`,`This week's pick from ${featuredPick.poolSize} complete GuitarKing songs`)}</p>}
                     <div className="mt-4 flex flex-wrap gap-2 sm:mt-6 sm:gap-3">
                       <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red gap-2"><Play className="h-4 w-4 fill-current"/>{tx(enNames,"باز کردن آکورد","Open chords")}</Button>
                       <a href="#/chords"><Button variant="outline" className="gk-btn">{tx(enNames,"همه‌ی آکوردها","All chords")}</Button></a>
