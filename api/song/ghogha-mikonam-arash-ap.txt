@@ -1,6 +1,6 @@
 آکورد آهنگ غوغا میکنم از آرش Ap
 گام: Fm
-منبع: گیتارکینگ https://gitarking.ir/song/ghogha-mikonam-arash-ap/
+منبع: گیتارکینگ https://gitarking.ir/song/arash-ap/ghogha-mikonam/
 
 [بند 1]
 C#  Eb  Fm  C#  Eb  Fm
@@ -22,4 +22,4 @@ C#  Eb  Fm  C#  Eb  Fm
 ↻
 گلا رو آب میدم دوباره خواب دیدم …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ghogha-mikonam-arash-ap/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/arash-ap/ghogha-mikonam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

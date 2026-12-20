@@ -1,3 +1,3 @@
 آکورد آهنگ قدم بزن از سامان جلیلی
-نشانی تازه: https://gitarking.ir/song/ghadam-bezan-saman-jalili/
+نشانی تازه: https://gitarking.ir/song/saman-jalili/ghadam-bezan/
 JSON: https://gitarking.ir/api/song/ghadam-bezan-saman-jalili.json

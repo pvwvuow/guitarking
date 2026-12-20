@@ -1,6 +1,6 @@
 آکورد آهنگ فاز فراموشی از حمید عسکری
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/faz-e-faramooshi-hamid-askari/
+منبع: گیتارکینگ https://gitarking.ir/song/hamid-askari/faz-e-faramooshi/
 
 [بند 1]
 F#m  C#m
@@ -28,4 +28,4 @@ F#m  C#m  Bm  C#m
 F#m  C#m  Bm  C#m
 دنیا اون یه جای دور منم خیلی تنها قلبمو شکست اما هنوزم هواشو دارم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/faz-e-faramooshi-hamid-askari/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hamid-askari/faz-e-faramooshi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

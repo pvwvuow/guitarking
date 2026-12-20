@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Ab، Bb، G، Fm، ↻
-- صفحه: https://gitarking.ir/song/harighe-sabz-ebi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/harighe-sabz-ebi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ebi/harighe-sabz/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ebi/harighe-sabz?transpose=0&sheet=1
 
 ```
 [بند 1]

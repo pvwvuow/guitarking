@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Em، Bm، C، D
-- صفحه: https://gitarking.ir/song/hagham-ine-puzzle-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hagham-ine-puzzle-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/puzzle-band/hagham-ine/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/hagham-ine?transpose=0&sheet=1
 
 ```
 [بند 1]

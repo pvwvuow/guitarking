@@ -1,3 +1,3 @@
 # آکورد آهنگ خوزستان از محسن چاوشی
 
-نشانی تازه: https://gitarking.ir/song/khuzestan-mohsen-chavoshi/
+نشانی تازه: https://gitarking.ir/song/mohsen-chavoshi/khuzestan/

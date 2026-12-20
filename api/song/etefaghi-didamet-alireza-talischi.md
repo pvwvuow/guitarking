@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Gm، Ab، Fm، Bb، Eb
-- صفحه: https://gitarking.ir/song/etefaghi-didamet-alireza-talischi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/etefaghi-didamet-alireza-talischi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/alireza-talischi/etefaghi-didamet/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-talischi/etefaghi-didamet?transpose=0&sheet=1
 
 ```
 [بند ۱]

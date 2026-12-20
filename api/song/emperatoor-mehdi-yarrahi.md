@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، C، Bm
-- صفحه: https://gitarking.ir/song/emperatoor-mehdi-yarrahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/emperatoor-mehdi-yarrahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-yarrahi/emperatoor/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/emperatoor?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -2,8 +2,8 @@
 
 - گام: A
 - آکوردها: A، Bm، F#m، C#m، E
-- صفحه: https://gitarking.ir/song/ghesmat-hamed-homayoun/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ghesmat-hamed-homayoun?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamed-homayoun/ghesmat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamed-homayoun/ghesmat?transpose=0&sheet=1
 
 ```
 [بند 1]

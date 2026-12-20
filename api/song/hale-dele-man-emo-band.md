@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، F، Gm، Bb، C، ↻
-- صفحه: https://gitarking.ir/song/hale-dele-man-emo-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hale-dele-man-emo-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/emo-band/hale-dele-man/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/emo-band/hale-dele-man?transpose=0&sheet=1
 
 ```
 [بند ۱]

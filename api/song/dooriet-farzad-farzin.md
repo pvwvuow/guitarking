@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: Bm، F#m، C#m، D، E
-- صفحه: https://gitarking.ir/song/dooriet-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dooriet-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/dooriet/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/dooriet?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، F#m، B، A، G#m، E
-- صفحه: https://gitarking.ir/song/eshgheh-ali-lohrasbi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/eshgheh-ali-lohrasbi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-lohrasbi/eshgheh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-lohrasbi/eshgheh?transpose=0&sheet=1
 
 ```
 [بند 1]

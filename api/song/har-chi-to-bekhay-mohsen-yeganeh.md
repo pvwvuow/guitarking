@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Ab، Gm، Fm، Bb، Cm
-- صفحه: https://gitarking.ir/song/har-chi-to-bekhay-mohsen-yeganeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/har-chi-to-bekhay-mohsen-yeganeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-yeganeh/har-chi-to-bekhay/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-yeganeh/har-chi-to-bekhay?transpose=0&sheet=1
 
 ```
 [بند 1]

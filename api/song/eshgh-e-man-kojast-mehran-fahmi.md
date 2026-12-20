@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، G#m، B، F#m، A، ↻
-- صفحه: https://gitarking.ir/song/eshgh-e-man-kojast-mehran-fahmi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/eshgh-e-man-kojast-mehran-fahmi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehran-fahmi/eshgh-e-man-kojast/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehran-fahmi/eshgh-e-man-kojast?transpose=0&sheet=1
 
 ```
 [بند 1]

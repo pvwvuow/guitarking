@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، F#m، G#، B، E، A، G#m
-- صفحه: https://gitarking.ir/song/dorough-e-mahz-farshid-adhami/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dorough-e-mahz-farshid-adhami?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farshid-adhami/dorough-e-mahz/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farshid-adhami/dorough-e-mahz?transpose=0&sheet=1
 
 ```
 [بند 1]

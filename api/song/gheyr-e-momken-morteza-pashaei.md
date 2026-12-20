@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Gm، Am، Bb، D، C، F، A
-- صفحه: https://gitarking.ir/song/gheyr-e-momken-morteza-pashaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gheyr-e-momken-morteza-pashaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/morteza-pashaei/gheyr-e-momken/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/morteza-pashaei/gheyr-e-momken?transpose=0&sheet=1
 
 ```
 [بند 1]

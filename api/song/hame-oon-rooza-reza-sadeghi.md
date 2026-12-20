@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، D، E، C#m، Bm، C#، A
-- صفحه: https://gitarking.ir/song/hame-oon-rooza-reza-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hame-oon-rooza-reza-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-sadeghi/hame-oon-rooza/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/hame-oon-rooza?transpose=0&sheet=1
 
 ```
 [بند ۱]

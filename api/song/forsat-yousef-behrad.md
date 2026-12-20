@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، D#m، Ab، F#، Fm
-- صفحه: https://gitarking.ir/song/forsat-yousef-behrad/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/forsat-yousef-behrad?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/yousef-behrad/forsat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yousef-behrad/forsat?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: F#
 - آکوردها: Bbm، Fm، F#، G#، D#m
-- صفحه: https://gitarking.ir/song/eshgham-in-rooza-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/eshgham-in-rooza-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/eshgham-in-rooza/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/eshgham-in-rooza?transpose=0&sheet=1
 
 ```
 [بند 1]

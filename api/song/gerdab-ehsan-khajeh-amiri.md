@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Fm، C#، Eb، Bbm، ↻
-- صفحه: https://gitarking.ir/song/gerdab-ehsan-khajeh-amiri/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gerdab-ehsan-khajeh-amiri?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ehsan-khajeh-amiri/gerdab/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ehsan-khajeh-amiri/gerdab?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -1,6 +1,6 @@
 آکورد آهنگ همسایه از سینا پارسیان
 گام: Cm
-منبع: گیتارکینگ https://gitarking.ir/song/hamsayeh-sina-parsian/
+منبع: گیتارکینگ https://gitarking.ir/song/sina-parsian/hamsayeh/
 
 [اینترو]
 Cm7  Bbm7  Cm7  Bbm7  Cm7  Db  Bbm7  Eb7  Cm7  Fm  Bbm7  Cm
@@ -36,4 +36,4 @@ Cm7  Ab  Bbm7  Cm7  Bbm7  Cm7
 Cm7  Bbm7  Cm7  Db  Bbm7  Eb7  Cm7  Ab  Fm-  Bbm7  Cm7  Db  Bbm7  Eb7  Cm7  Ab  Fm-  Bbm7  Cm
 — — — — — — — — — — — — — — — — — — —
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hamsayeh-sina-parsian/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/sina-parsian/hamsayeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، Em، A، G، F#، F#m، ↻
-- صفحه: https://gitarking.ir/song/doorit-adat-mishe-mehdi-jahani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/doorit-adat-mishe-mehdi-jahani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-jahani/doorit-adat-mishe/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-jahani/doorit-adat-mishe?transpose=0&sheet=1
 
 ```
 [بند 1]

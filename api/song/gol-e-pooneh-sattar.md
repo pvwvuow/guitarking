@@ -2,8 +2,8 @@
 
 - گام: Db
 - آکوردها: Bbm، Ab، Db، Ebm، F
-- صفحه: https://gitarking.ir/song/gol-e-pooneh-sattar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gol-e-pooneh-sattar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sattar/gol-e-pooneh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sattar/gol-e-pooneh?transpose=0&sheet=1
 
 ```
 [همخوان]

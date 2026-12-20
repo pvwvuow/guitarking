@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، Em، Am، D، C
-- صفحه: https://gitarking.ir/song/goldoon-e-atlasi-mahasti/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/goldoon-e-atlasi-mahasti?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mahasti/goldoon-e-atlasi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mahasti/goldoon-e-atlasi?transpose=0&sheet=1
 
 ```
 [بند ۱]

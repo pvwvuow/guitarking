@@ -1,6 +1,6 @@
 آکورد آهنگ حالم خرابه از سون بند
 گام: Bm
-منبع: گیتارکینگ https://gitarking.ir/song/halam-kharabeh-seven-band/
+منبع: گیتارکینگ https://gitarking.ir/song/seven-band/halam-kharabeh/
 
 [بند 1]
 Bm  F#m  Bm  F#m
@@ -28,4 +28,4 @@ Bm  G  Em  A
 A  F#m  Em  F#  G  F#m
 دیدی که نتونستم دیدی که نمیتونی ما هر دو از این فاصله می میریم میمیریم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/halam-kharabeh-seven-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/seven-band/halam-kharabeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

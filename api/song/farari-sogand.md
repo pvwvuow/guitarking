@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Bbm، Fm
-- صفحه: https://gitarking.ir/song/farari-sogand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farari-sogand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sogand/farari/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sogand/farari?transpose=0&sheet=1
 
 ```
 [اینترو]

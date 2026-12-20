@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: C، Am، B، Em، F، ↻
-- صفحه: https://gitarking.ir/song/emrooz-o-farda-shadmehr-aghili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/emrooz-o-farda-shadmehr-aghili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shadmehr-aghili/emrooz-o-farda/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/emrooz-o-farda?transpose=0&sheet=1
 
 ```
 [همخوان]

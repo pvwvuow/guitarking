@@ -1,6 +1,6 @@
 آکورد آهنگ هر بار این درو از ماکان بند
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/har-bar-in-daro-macan-band/
+منبع: گیتارکینگ https://gitarking.ir/song/macan-band/har-bar-in-daro/
 
 [بند 1]
 F#m  C#m
@@ -24,4 +24,4 @@ Bm  C#m
 ↻
 هر بار این درو محکم نبند نرو …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/har-bar-in-daro-macan-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/macan-band/har-bar-in-daro/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

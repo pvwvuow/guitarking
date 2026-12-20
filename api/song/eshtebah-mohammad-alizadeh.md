@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Dm، Gm، C، Am، Bb
-- صفحه: https://gitarking.ir/song/eshtebah-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/eshtebah-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/eshtebah/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/eshtebah?transpose=0&sheet=1
 
 ```
 [بند 1]

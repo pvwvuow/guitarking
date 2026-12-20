@@ -2,8 +2,8 @@
 
 - گام: Bb
 - آکوردها: Dm، Gm، C، Bb، Am، D
-- صفحه: https://gitarking.ir/song/gahi-bekhand-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gahi-bekhand-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/gahi-bekhand/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/gahi-bekhand?transpose=0&sheet=1
 
 ```
 [بند 1]

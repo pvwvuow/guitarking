@@ -2,8 +2,8 @@
 
 - گام: Bb
 - آکوردها: D#m، G#m، Bb، B
-- صفحه: https://gitarking.ir/song/fandak-e-tab-dar-mohsen-chavoshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/fandak-e-tab-dar-mohsen-chavoshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-chavoshi/fandak-e-tab-dar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi/fandak-e-tab-dar?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Am، Gm
-- صفحه: https://gitarking.ir/song/ghadam-bezan-saman-jalili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ghadam-bezan-saman-jalili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/saman-jalili/ghadam-bezan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saman-jalili/ghadam-bezan?transpose=0&sheet=1
 
 ```
 [بند 1]

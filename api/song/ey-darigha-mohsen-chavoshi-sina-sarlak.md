@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: G#m، C#m، E، G#، Eb
-- صفحه: https://gitarking.ir/song/ey-darigha-mohsen-chavoshi-sina-sarlak/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ey-darigha-mohsen-chavoshi-sina-sarlak?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-chavoshi-sina-sarlak/ey-darigha/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi-sina-sarlak/ey-darigha?transpose=0&sheet=1
 
 ```
 [بند 1]

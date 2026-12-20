@@ -1,6 +1,6 @@
 آکورد آهنگ غم پاییز از سیاوش قمیشی
 گام: Fm
-منبع: گیتارکینگ https://gitarking.ir/song/ghame-paeez-siavash-ghomayshi/
+منبع: گیتارکینگ https://gitarking.ir/song/siavash-ghomayshi/ghame-paeez/
 
 [اینترو]
 C
@@ -56,4 +56,4 @@ Db
 Eb  C  Db  C
 — — — —
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ghame-paeez-siavash-ghomayshi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/siavash-ghomayshi/ghame-paeez/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

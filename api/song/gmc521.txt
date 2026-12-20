@@ -1,3 +1,3 @@
 آکورد آهنگ خاص از بابک جهانبخش
-نشانی تازه: https://gitarking.ir/song/khas-babak-jahanbakhsh/
+نشانی تازه: https://gitarking.ir/song/babak-jahanbakhsh/khas/
 JSON: https://gitarking.ir/api/song/khas-babak-jahanbakhsh.json

@@ -1,3 +1,3 @@
 آکورد آهنگ ستاره از سیاوش قمیشی
-نشانی تازه: https://gitarking.ir/song/setareh-siavash-ghomayshi/
+نشانی تازه: https://gitarking.ir/song/siavash-ghomayshi/setareh/
 JSON: https://gitarking.ir/api/song/setareh-siavash-ghomayshi.json

@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: F، G، Am، Em، Dm
-- صفحه: https://gitarking.ir/song/eshgh-e-to-sedam-maziar-fallahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/eshgh-e-to-sedam-maziar-fallahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/maziar-fallahi/eshgh-e-to-sedam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/maziar-fallahi/eshgh-e-to-sedam?transpose=0&sheet=1
 
 ```
 [بند 1]

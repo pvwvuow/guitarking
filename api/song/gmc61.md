@@ -1,3 +1,3 @@
 # آکورد آهنگ کور بودم از علی عبدالمالکی
 
-نشانی تازه: https://gitarking.ir/song/koor-boodam-ali-abdolmaleki/
+نشانی تازه: https://gitarking.ir/song/ali-abdolmaleki/koor-boodam/

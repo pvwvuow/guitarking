@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، F#m، Em، A، G، ↻
-- صفحه: https://gitarking.ir/song/etefaghi-nist-fereydoun-asraei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/etefaghi-nist-fereydoun-asraei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/fereydoun-asraei/etefaghi-nist/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/fereydoun-asraei/etefaghi-nist?transpose=0&sheet=1
 
 ```
 [بند 1]

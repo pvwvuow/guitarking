@@ -1,3 +1,3 @@
 # آکورد آهنگ نگار از ایهام
 
-نشانی تازه: https://gitarking.ir/song/negar-ehaam/
+نشانی تازه: https://gitarking.ir/song/ehaam/negar/

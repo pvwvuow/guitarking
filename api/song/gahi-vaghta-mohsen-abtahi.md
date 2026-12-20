@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Em، F، G
-- صفحه: https://gitarking.ir/song/gahi-vaghta-mohsen-abtahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gahi-vaghta-mohsen-abtahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-abtahi/gahi-vaghta/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-abtahi/gahi-vaghta?transpose=0&sheet=1
 
 ```
 [بند ۱]

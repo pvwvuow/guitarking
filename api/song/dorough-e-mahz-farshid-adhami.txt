@@ -1,6 +1,6 @@
 آکورد آهنگ دروغ محض از فرشید ادهمی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/dorough-e-mahz-farshid-adhami/
+منبع: گیتارکینگ https://gitarking.ir/song/farshid-adhami/dorough-e-mahz/
 
 [بند 1]
 C#m
@@ -32,4 +32,4 @@ C#m
 F#m  G#-  C#m
 میگم صبوره از اینجا دوره یه قلب عاشق پشته اون غروره
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/dorough-e-mahz-farshid-adhami/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/farshid-adhami/dorough-e-mahz/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

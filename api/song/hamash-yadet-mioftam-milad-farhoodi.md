@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Gm، Ab، Cm، Fm، Bb، ↻
-- صفحه: https://gitarking.ir/song/hamash-yadet-mioftam-milad-farhoodi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamash-yadet-mioftam-milad-farhoodi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/milad-farhoodi/hamash-yadet-mioftam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/milad-farhoodi/hamash-yadet-mioftam?transpose=0&sheet=1
 
 ```
 [بند 1]

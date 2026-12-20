@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Fm، G، Ab، Gm، Bb، Eb
-- صفحه: https://gitarking.ir/song/gamoonam-reza-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gamoonam-reza-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-sadeghi/gamoonam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/gamoonam?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: F#m، G، Bm، A
-- صفحه: https://gitarking.ir/song/harfaye-tekrari-saman-jalili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/harfaye-tekrari-saman-jalili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/saman-jalili/harfaye-tekrari/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saman-jalili/harfaye-tekrari?transpose=0&sheet=1
 
 ```
 [بند 1]

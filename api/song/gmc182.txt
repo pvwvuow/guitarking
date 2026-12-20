@@ -1,3 +1,3 @@
 آکورد آهنگ ناردون از مازیار فلاحی
-نشانی تازه: https://gitarking.ir/song/nardoon-maziar-fallahi/
+نشانی تازه: https://gitarking.ir/song/maziar-fallahi/nardoon/
 JSON: https://gitarking.ir/api/song/nardoon-maziar-fallahi.json

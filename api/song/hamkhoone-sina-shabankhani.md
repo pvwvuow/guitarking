@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، C#m، Bm، D، E، A
-- صفحه: https://gitarking.ir/song/hamkhoone-sina-shabankhani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamkhoone-sina-shabankhani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sina-shabankhani/hamkhoone/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-shabankhani/hamkhoone?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، G، Em، A، F#m
-- صفحه: https://gitarking.ir/song/esmesho-chi-bezaram-yousef-zamani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/esmesho-chi-bezaram-yousef-zamani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/yousef-zamani/esmesho-chi-bezaram/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yousef-zamani/esmesho-chi-bezaram?transpose=0&sheet=1
 
 ```
 [بند 1]

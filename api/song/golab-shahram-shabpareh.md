@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، F، B، D، C
-- صفحه: https://gitarking.ir/song/golab-shahram-shabpareh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/golab-shahram-shabpareh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shahram-shabpareh/golab/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahram-shabpareh/golab?transpose=0&sheet=1
 
 ```
 [بند ۱]

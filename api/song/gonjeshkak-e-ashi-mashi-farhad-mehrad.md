@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: G، A، Bm، F#
-- صفحه: https://gitarking.ir/song/gonjeshkak-e-ashi-mashi-farhad-mehrad/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gonjeshkak-e-ashi-mashi-farhad-mehrad?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farhad-mehrad/gonjeshkak-e-ashi-mashi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farhad-mehrad/gonjeshkak-e-ashi-mashi?transpose=0&sheet=1
 
 ```
 [بند (تکرار می‌شود)]

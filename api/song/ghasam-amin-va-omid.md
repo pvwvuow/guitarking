@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Am، F، Bb، Gm، C
-- صفحه: https://gitarking.ir/song/ghasam-amin-va-omid/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ghasam-amin-va-omid?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amin-va-omid/ghasam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amin-va-omid/ghasam?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: B
 - آکوردها: C#m، B، A، G#m
-- صفحه: https://gitarking.ir/song/eshgh-e-avval-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/eshgh-e-avval-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/eshgh-e-avval/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/eshgh-e-avval?transpose=0&sheet=1
 
 ```
 [بند 1]

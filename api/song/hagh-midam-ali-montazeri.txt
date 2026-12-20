@@ -1,6 +1,6 @@
 آکورد آهنگ حق میدم از علی منتظری
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/hagh-midam-ali-montazeri/
+منبع: گیتارکینگ https://gitarking.ir/song/ali-montazeri/hagh-midam/
 
 [بند 1]
 C#m  G#m  B  A  F#m
@@ -28,4 +28,4 @@ C#m  B  A  G#m  E  F#m  C#m
 ↻
 تو رو... به هرکی میپرستی قسم...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hagh-midam-ali-montazeri/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ali-montazeri/hagh-midam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

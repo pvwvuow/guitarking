@@ -2,8 +2,8 @@
 
 - گام: F
 - آکوردها: Gm، F، Eb
-- صفحه: https://gitarking.ir/song/ey-joonam-mehdi-jahani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ey-joonam-mehdi-jahani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-jahani/ey-joonam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-jahani/ey-joonam?transpose=0&sheet=1
 
 ```
 [بند 1]

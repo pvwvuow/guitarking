@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، F#، C#، G#، B
-- صفحه: https://gitarking.ir/song/ghors-e-ghamar-behnam-bani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ghors-e-ghamar-behnam-bani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/behnam-bani/ghors-e-ghamar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behnam-bani/ghors-e-ghamar?transpose=0&sheet=1
 
 ```
 [بند ۱]

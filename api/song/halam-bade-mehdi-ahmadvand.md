@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، Am، Gm، C
-- صفحه: https://gitarking.ir/song/halam-bade-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/halam-bade-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/halam-bade/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/halam-bade?transpose=0&sheet=1
 
 ```
 [بند 1]

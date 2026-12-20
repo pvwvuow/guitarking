@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: G#m، C#m، A، F#m، B
-- صفحه: https://gitarking.ir/song/enferadi-hamid-hirad/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/enferadi-hamid-hirad?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-hirad/enferadi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-hirad/enferadi?transpose=0&sheet=1
 
 ```
 [بند 1]

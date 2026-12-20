@@ -1,3 +1,3 @@
 آکورد آهنگ یکی بود یکی نبود از سامی بیگی
-نشانی تازه: https://gitarking.ir/song/yeki-bood-yeki-nabood-sami-beigi/
+نشانی تازه: https://gitarking.ir/song/sami-beigi/yeki-bood-yeki-nabood/
 JSON: https://gitarking.ir/api/song/yeki-bood-yeki-nabood-sami-beigi.json

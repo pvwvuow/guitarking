@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Gm، Ab، Bb، C7، Fm
-- صفحه: https://gitarking.ir/song/fekr-e-to-mohsen-yeganeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/fekr-e-to-mohsen-yeganeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-yeganeh/fekr-e-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-yeganeh/fekr-e-to?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Bb، F، C، Dm، Gm، ↻
-- صفحه: https://gitarking.ir/song/ghatar-sina-parsian/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ghatar-sina-parsian?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sina-parsian/ghatar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-parsian/ghatar?transpose=0&sheet=1
 
 ```
 [بند 1]

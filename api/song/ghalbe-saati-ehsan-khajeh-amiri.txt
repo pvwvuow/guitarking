@@ -1,6 +1,6 @@
 آکورد آهنگ قلب ساعتی از احسان خواجه‌امیری
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/ghalbe-saati-ehsan-khajeh-amiri/
+منبع: گیتارکینگ https://gitarking.ir/song/ehsan-khajeh-amiri/ghalbe-saati/
 
 [بند 1]
 C#m  G#m  A  G#-  G#m
@@ -22,4 +22,4 @@ B  A  G#m  F#m  G#
 ↻
 من بمونم یا برم…
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ghalbe-saati-ehsan-khajeh-amiri/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ehsan-khajeh-amiri/ghalbe-saati/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

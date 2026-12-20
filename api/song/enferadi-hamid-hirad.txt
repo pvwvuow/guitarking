@@ -1,6 +1,6 @@
 آکورد آهنگ انفرادی از حمید هیراد
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/enferadi-hamid-hirad/
+منبع: گیتارکینگ https://gitarking.ir/song/hamid-hirad/enferadi/
 
 [بند 1]
 G#m  C#m  A  F#m  G#m
@@ -22,4 +22,4 @@ C#m  G#m  C#m  G#m  C#m  F#m  A  G#m
 G#m
 انفرادی شده …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/enferadi-hamid-hirad/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hamid-hirad/enferadi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

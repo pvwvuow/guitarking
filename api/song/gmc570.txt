@@ -1,3 +1,3 @@
 آکورد آهنگ شال سه رنگ از رستاک
-نشانی تازه: https://gitarking.ir/song/shale-se-rang-rastak/
+نشانی تازه: https://gitarking.ir/song/rastak/shale-se-rang/
 JSON: https://gitarking.ir/api/song/shale-se-rang-rastak.json

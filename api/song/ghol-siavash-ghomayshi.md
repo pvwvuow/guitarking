@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Ab، F#، F
-- صفحه: https://gitarking.ir/song/ghol-siavash-ghomayshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ghol-siavash-ghomayshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/siavash-ghomayshi/ghol/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siavash-ghomayshi/ghol?transpose=0&sheet=1
 
 ```
 [بند 1]

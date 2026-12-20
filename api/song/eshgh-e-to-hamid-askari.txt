@@ -1,6 +1,6 @@
 آکورد آهنگ عشق تو از حمید عسکری
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/eshgh-e-to-hamid-askari/
+منبع: گیتارکینگ https://gitarking.ir/song/hamid-askari/eshgh-e-to/
 
 [بند 1]
 Bm  A  G  F#m
@@ -28,4 +28,4 @@ Bm  A  G  F#m
 A  G  F#m  Em
 از اینکه با فکر کی آروم میشی همه وجود من شده استرس
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/eshgh-e-to-hamid-askari/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hamid-askari/eshgh-e-to/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

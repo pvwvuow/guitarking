@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، G، F، C، Dm، Em
-- صفحه: https://gitarking.ir/song/fereshte-ye-nejat-kamran-hooman/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/fereshte-ye-nejat-kamran-hooman?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/kamran-hooman/fereshte-ye-nejat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kamran-hooman/fereshte-ye-nejat?transpose=0&sheet=1
 
 ```
 [بند 1]

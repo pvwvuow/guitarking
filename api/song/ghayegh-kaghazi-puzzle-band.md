@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: B، C#، D#m، Bbm، G#m، Bb
-- صفحه: https://gitarking.ir/song/ghayegh-kaghazi-puzzle-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ghayegh-kaghazi-puzzle-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/puzzle-band/ghayegh-kaghazi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/ghayegh-kaghazi?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -1,3 +1,3 @@
 آکورد آهنگ آواره از سیاوش قمیشی
-نشانی تازه: https://gitarking.ir/song/avareh-siavash-ghomayshi/
+نشانی تازه: https://gitarking.ir/song/siavash-ghomayshi/avareh/
 JSON: https://gitarking.ir/api/song/avareh-siavash-ghomayshi.json

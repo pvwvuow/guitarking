@@ -1,3 +1,3 @@
 # آکورد آهنگ قطار از سینا پارسیان
 
-نشانی تازه: https://gitarking.ir/song/ghatar-sina-parsian/
+نشانی تازه: https://gitarking.ir/song/sina-parsian/ghatar/

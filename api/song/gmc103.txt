@@ -1,3 +1,3 @@
 آکورد آهنگ قیصر از داریوش
-نشانی تازه: https://gitarking.ir/song/gheysar-dariush/
+نشانی تازه: https://gitarking.ir/song/dariush/gheysar/
 JSON: https://gitarking.ir/api/song/gheysar-dariush.json

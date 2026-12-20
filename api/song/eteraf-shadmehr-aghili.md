@@ -2,8 +2,8 @@
 
 - گام: C#
 - آکوردها: D#m، G#m، B، C#، Bbm
-- صفحه: https://gitarking.ir/song/eteraf-shadmehr-aghili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/eteraf-shadmehr-aghili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shadmehr-aghili/eteraf/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/eteraf?transpose=0&sheet=1
 
 ```
 [بند 1]

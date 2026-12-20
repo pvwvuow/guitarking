@@ -1,3 +1,3 @@
 آکورد آهنگ خستم از سحر
-نشانی تازه: https://gitarking.ir/song/khastam-sahar/
+نشانی تازه: https://gitarking.ir/song/sahar/khastam/
 JSON: https://gitarking.ir/api/song/khastam-sahar.json

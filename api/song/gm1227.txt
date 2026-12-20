@@ -1,3 +1,3 @@
 آکورد آهنگ تولد از اشوان
-نشانی تازه: https://gitarking.ir/song/tavalod-ashvan/
+نشانی تازه: https://gitarking.ir/song/ashvan/tavalod/
 JSON: https://gitarking.ir/api/song/tavalod-ashvan.json

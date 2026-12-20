@@ -1,6 +1,6 @@
 آکورد آهنگ غربت از ابی
 گام: D
-منبع: گیتارکینگ https://gitarking.ir/song/ghorbat-ebi/
+منبع: گیتارکینگ https://gitarking.ir/song/ebi/ghorbat/
 
 [بند 1]
 D  A  C#dim  D  G  D  A  C#dim  D
@@ -24,4 +24,4 @@ A  D  G  D  A  D  A  D
 ↻
 نمیتونم غریبه باشم …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ghorbat-ebi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ebi/ghorbat/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

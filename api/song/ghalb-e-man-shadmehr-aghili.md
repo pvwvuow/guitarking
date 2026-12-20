@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، F، C، A، Bb، Gm
-- صفحه: https://gitarking.ir/song/ghalb-e-man-shadmehr-aghili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ghalb-e-man-shadmehr-aghili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shadmehr-aghili/ghalb-e-man/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/ghalb-e-man?transpose=0&sheet=1
 
 ```
 [بند 1]

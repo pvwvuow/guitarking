@@ -1,3 +1,3 @@
 آکورد آهنگ دیدار از احمد سعیدی
-نشانی تازه: https://gitarking.ir/song/didar-ahmad-saeedi/
+نشانی تازه: https://gitarking.ir/song/ahmad-saeedi/didar/
 JSON: https://gitarking.ir/api/song/didar-ahmad-saeedi.json

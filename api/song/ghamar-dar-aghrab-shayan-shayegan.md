@@ -2,8 +2,8 @@
 
 - گام: A
 - آکوردها: Am، G#m، A، E، F#m، C#m
-- صفحه: https://gitarking.ir/song/ghamar-dar-aghrab-shayan-shayegan/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ghamar-dar-aghrab-shayan-shayegan?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shayan-shayegan/ghamar-dar-aghrab/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shayan-shayegan/ghamar-dar-aghrab?transpose=0&sheet=1
 
 ```
 [بند 1]

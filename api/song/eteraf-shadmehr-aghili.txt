@@ -1,6 +1,6 @@
 آکورد آهنگ اعتراف از شادمهر عقیلی
 گام: C#
-منبع: گیتارکینگ https://gitarking.ir/song/eteraf-shadmehr-aghili/
+منبع: گیتارکینگ https://gitarking.ir/song/shadmehr-aghili/eteraf/
 
 [بند 1]
 D#m  G#m  B  C#
@@ -27,4 +27,4 @@ D#m  C#  B  C#  B  D#m
 به این امید که هیچوقت ، تموم نمیشی واسم تموم نمیشی واسم
 این لحظه از سکوت ، من و تو...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/eteraf-shadmehr-aghili/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/shadmehr-aghili/eteraf/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

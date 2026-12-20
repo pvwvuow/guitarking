@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، G#m، B، A، F#m، E، ↻
-- صفحه: https://gitarking.ir/song/hagh-midam-ali-montazeri/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hagh-midam-ali-montazeri?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-montazeri/hagh-midam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-montazeri/hagh-midam?transpose=0&sheet=1
 
 ```
 [بند 1]

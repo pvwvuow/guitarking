@@ -1,3 +1,3 @@
 آکورد آهنگ بازنده از سارن
-نشانی تازه: https://gitarking.ir/song/bazandeh-saren/
+نشانی تازه: https://gitarking.ir/song/saren/bazandeh/
 JSON: https://gitarking.ir/api/song/bazandeh-saren.json

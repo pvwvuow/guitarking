@@ -1,3 +1,3 @@
 # آکورد آهنگ دو برابر از شهاب مظفری
 
-نشانی تازه: https://gitarking.ir/song/do-barabar-shahab-mozaffari/
+نشانی تازه: https://gitarking.ir/song/shahab-mozaffari/do-barabar/

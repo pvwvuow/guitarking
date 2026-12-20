@@ -1,6 +1,6 @@
 آکورد آهنگ همخونه از سینا شعبانخانی
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/hamkhoone-sina-shabankhani/
+منبع: گیتارکینگ https://gitarking.ir/song/sina-shabankhani/hamkhoone/
 
 [بند 1]
 F#m  C#m  Bm  C#m
@@ -20,4 +20,4 @@ E  Bm  E  D  C#m  D  E  Bm
 F#m
 نباشی
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hamkhoone-sina-shabankhani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/sina-shabankhani/hamkhoone/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

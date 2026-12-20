@@ -1,3 +1,3 @@
 آکورد آهنگ من یه دیوونم از بهنام بانی
-نشانی تازه: https://gitarking.ir/song/man-ye-divonam-behnam-bani/
+نشانی تازه: https://gitarking.ir/song/behnam-bani/man-ye-divonam/
 JSON: https://gitarking.ir/api/song/man-ye-divonam-behnam-bani.json

@@ -1,6 +1,6 @@
 آکورد آهنگ عشق من کجاست از مهران فهمی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/eshgh-e-man-kojast-mehran-fahmi/
+منبع: گیتارکینگ https://gitarking.ir/song/mehran-fahmi/eshgh-e-man-kojast/
 
 [بند 1]
 C#m  G#m
@@ -30,4 +30,4 @@ C#m  B  G#m
 ↻
 عشق من کجاست …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/eshgh-e-man-kojast-mehran-fahmi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mehran-fahmi/eshgh-e-man-kojast/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

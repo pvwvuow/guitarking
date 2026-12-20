@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، Am، Gm، C، ↻
-- صفحه: https://gitarking.ir/song/gisoo-fereydoun-asraei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/gisoo-fereydoun-asraei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/fereydoun-asraei/gisoo/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/fereydoun-asraei/gisoo?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -1,6 +1,6 @@
 آکورد آهنگ همه اون روزا از رضا صادقی
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/hame-oon-rooza-reza-sadeghi/
+منبع: گیتارکینگ https://gitarking.ir/song/reza-sadeghi/hame-oon-rooza/
 
 [بند ۱]
 F#m  D  E  C#m
@@ -32,4 +32,4 @@ F#m  D  E  C#m
 D  Bm  C#
 با تو تموم پاییزو زیر یه چتر دوباره قدم بزنم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hame-oon-rooza-reza-sadeghi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/reza-sadeghi/hame-oon-rooza/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
