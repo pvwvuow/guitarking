@@ -1,0 +1,17 @@
+# GuitarKing auth Worker (Cloudflare). Deploy: npx wrangler deploy -c wrangler.auth.toml
+# No secrets in this file. OWNER_EMAIL is a plain Worker var: set its
+# value in the Cloudflare dashboard (Workers > guitarking-auth >
+# Settings > Variables) to the owner's existing account email, so
+# login promotes that account to admin in D1. It is intentionally
+# NOT given a value here (an empty value would override the dashboard).
+name = "guitarking-auth"
+main = "auth.js"
+compatibility_date = "2026-01-01"
+
+# [vars]
+# OWNER_EMAIL = "<set in Cloudflare dashboard, never commit the value>"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "guitarking"
+database_id = "64d77022-fcd9-455a-afa3-b17bba6d104b"

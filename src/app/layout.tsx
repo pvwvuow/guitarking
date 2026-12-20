@@ -63,7 +63,7 @@ export const viewport: Viewport = {
    'unsafe-inline' there; everything else is locked to self plus the
    font CDNs and the external audio hosts actually used by songs.
    frame-ancestors / X-Frame-Options cannot be set via meta — that
-   needs a real host or CDN in front (see docs/LAUNCH.md). */
+   needs a real host or CDN in front. */
 const CSP = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' https://gc.zgo.at https://static.cloudflareinsights.com https://cloud.umami.is",
@@ -163,7 +163,7 @@ export default function RootLayout({
         />
       </head>
       <script dangerouslySetInnerHTML={{__html:"try{if(localStorage.getItem('gk-theme')==='light')document.documentElement.classList.add('light')}catch(e){}"}} />
-      <script dangerouslySetInnerHTML={{__html:"if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}"}} />
+      <script dangerouslySetInnerHTML={{__html:"if('serviceWorker' in navigator){var gkHadController=!!navigator.serviceWorker.controller,gkReloaded=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(gkHadController&&!gkReloaded){gkReloaded=true;try{if(sessionStorage.getItem('gk-sw-reloaded'))return;sessionStorage.setItem('gk-sw-reloaded','1')}catch(e){}location.reload()}});addEventListener('load',function(){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){return r.update()}).catch(function(){})})}"}} />
       <body className="antialiased bg-background text-foreground min-h-screen">
         {children}
         <Toaster />

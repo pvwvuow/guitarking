@@ -2,7 +2,7 @@
    امروز (نسخه استاتیک GitHub Pages): همه داده کاربر در مرورگر خودش
    ذخیره می‌شود (localStorage) — بدون سرور، بدون حساب ابری.
    این ماژول لایه دسترسی واحد است تا وقتی Supabase وصل شد، فقط
-   همین فایل عوض شود و بقیه سایت دست نخورد. طرح جداول: docs/DATABASE.md */
+   همین فایل عوض شود و بقیه سایت دست نخورد. */
 
 export interface GkProfile { name: string; email: string; createdAt: number; }
 export const PROFILE_KEY = "gk-profile";

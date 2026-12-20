@@ -45,8 +45,8 @@ export function StatsView() {
       </div>
       <p className="mt-4 text-sm leading-7 text-muted-foreground">
         {tx(en,
-          "گزینه‌های دیگر هم آماده‌اند: Cloudflare Web Analytics و Umami — هر کدام با یک توکن در همان فایل کانفیگ فعال می‌شود (docs/ANALYTICS.md).",
-          "Cloudflare Web Analytics and Umami are also wired: one token in the same config file enables either (docs/ANALYTICS.md).")}
+          "گزینه‌های دیگر هم آماده‌اند: Cloudflare Web Analytics و Umami — هر کدام با یک توکن در همان فایل تنظیمات فعال می‌شود.",
+          "Cloudflare Web Analytics and Umami are also wired: one token in the same config file enables either.")}
       </p>
     </section>
   );

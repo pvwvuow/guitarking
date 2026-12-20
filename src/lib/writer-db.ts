@@ -4,7 +4,8 @@
    در localStorage همین مرورگر ذخیره می‌شوند و بین کاربران مشترک
    نیستند. این ماژول لایه دسترسی واحد است؛ وقتی Supabase وصل شد
    فقط همین فایل با کوئری‌های واقعی عوض می‌شود.
-   طرح جداول و policyها: docs/WRITER_PANEL.md + supabase/writer-panel.sql */
+   طرح جداول و policyها: supabase/writer-panel.sql (اسناد داخلی
+   پروژه خصوصی‌اند و در ریپوی عمومی نیستند) */
 
 export type WriterRole = "user" | "writer" | "admin";
 export type RequestStatus = "pending" | "approved" | "rejected";

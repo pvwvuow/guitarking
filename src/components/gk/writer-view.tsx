@@ -2,7 +2,7 @@
 /* پنل نویسندگی گیتارکینگ — ثبت‌نام/ورود، درخواست نویسندگی، تأیید
    مدیر، پیشنهاد ویرایش آکورد، امتیاز و جدول برترین‌ها.
    حالت فعلی محلی است (بدون کلید Supabase) و همین‌جا صادقانه گفته
-   می‌شود؛ طرح ابری در docs/WRITER_PANEL.md است. */
+   می‌شود؛ نقش فقط از سرور ابری تأیید می‌شود. */
 import { useEffect, useMemo, useState } from "react";
 import { songPath } from "@/lib/song-paths";
 import { ArrowLeft, ArrowRight, Award, Check, Crown, Eye, ImagePlus, LayoutDashboard, ListMusic, LogOut, PenLine, Plus, Search, Send, ShieldCheck, Trophy, UserRound, X } from "lucide-react";

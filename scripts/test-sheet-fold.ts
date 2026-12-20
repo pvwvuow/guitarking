@@ -37,4 +37,7 @@ const exact7 = [seg("C#m7", "تو"), seg("C#m7", "خنده"), seg("G#m", "—")]
 const shown3 = exact7.map((g, i) => hidesChord(exact7, i) ? null :
   chordLabel(g as never, (g as { chord: string }).chord, exact7, i)).filter(Boolean);
 if (shown3.join(" ") !== "C#m G#m") throw new Error(`exact-7 run shown: ${shown3.join(" ")}`);
-console.log("test-sheet-fold: green/orange + pointless-7 collapse (C#m7×5 -> C#m) — PASS");
+// one-beat dash sits on the LEFT, between the two chords (-C#m, never C#m-)
+const oneBeat = { chord: "C#m", text: "جا", one: true } as never;
+if (chordLabel(oneBeat, "C#m") !== "-C#m") throw new Error("one-beat dash not prefix");
+console.log("test-sheet-fold: green/orange + pointless-7 collapse (C#m7×5 -> C#m) + dash prefix — PASS");

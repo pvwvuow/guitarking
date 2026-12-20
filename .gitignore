@@ -48,3 +48,13 @@ docs/BENCH*.md
 docs/CHORD_QUALITY.md
 docs/LYRIC_ALIGN.md
 docs/SHEET_*.md
+
+# internal project docs are private (re-audit 2026-12-20): never in public repo
+docs/EDITORIAL.md
+docs/AUTH.md
+docs/DATABASE.md
+docs/LAUNCH.md
+docs/INDEXING.md
+docs/ANALYTICS.md
+docs/STANDARDS.md
+docs/WRITER_PANEL.md

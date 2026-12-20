@@ -2,7 +2,7 @@
    Source: https://guitareman.rzb.ir/ — chord sheets credited «گیتارمن»
    under every sheet, with a tribute profile at #/post/guitareman.
    Batches land here as gm<postId> slugs after OCR + editorial review
-   (docs/EDITORIAL.md), deduped against the existing catalogue.
+   deduped against the existing catalogue.
    Manifest: ~/workspace/guitarking-guitareman/MANIFEST.md
    Batch 1 (2026-12-18): 46 songs. Batch 2 (2026-12-18): 40 songs (posts 1268-1219). Batch 3 (2026-12-18): 38 songs (posts 1218-1169). Batch 4 (2026-12-18): 41 songs (posts 1168-1119); excluded duplicate gm1139 اخماتو وا کن (already akhmato-va-kon-behnam-bani), melody/paid/shop 1168/1155/1153/1142/1141/1136/1131/1129; gm1138/gm1128 no verified cover (emblem/avatar fallback); excluded duplicates گونه/پنجره/بعد تو یگانه, 5 melody/tablature and 4 paid posts; gm1176 no verified cover (emblem/avatar fallback). Excluded: gm40/gm48 (missing sheet
    image), gm-idx-11 گنجشکک اشی مشی (already in catalogue), and

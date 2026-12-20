@@ -1,5 +1,5 @@
 /* GuitarKing analytics — privacy-friendly, no cookies, no fingerprinting.
-   Fill in ONE of these (docs/ANALYTICS.md) and rebuild; empty = off,
+   Fill in ONE of these and rebuild; empty = off,
    nothing is loaded and no request is made.
    Recommended: GoatCounter (free, daily visits dashboard). */
 export const GOATCOUNTER_CODE = "guitarking"; // e.g. "guitarking" -> guitarking.goatcounter.com
