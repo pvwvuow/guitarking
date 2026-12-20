@@ -1,0 +1,250 @@
+{
+ "slug": "khak-mehdi-yarrahi",
+ "title": "خاک",
+ "artist": "مهدی یراحی",
+ "titleEn": "Khak",
+ "artistEn": "Mehdi Yarrahi",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "G",
+  "F#",
+  "A",
+  "D",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/khak-mehdi-yarrahi/",
+ "appUrl": "https://gitarking.ir/#/song/khak-mehdi-yarrahi",
+ "artistUrl": "https://gitarking.ir/artist/mehdi-yarrahi/",
+ "sheet": "https://gitarking.ir/#/song/khak-mehdi-yarrahi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/khak-mehdi-yarrahi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/khak-mehdi-yarrahi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خاک از مهدی یراحی: https://gitarking.ir/song/khak-mehdi-yarrahi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دارم از سرزمینه داغ دیدم از این خاکه بر از پرواز میگم ... هنوزم زیر بارونه گلولست دارم از غربته اهواز میگم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دارم از سرزمینه داغ دیدم از این خاکه"
+      },
+      {
+       "chord": "Em",
+       "text": "بر از پرواز میگم ..."
+      },
+      {
+       "chord": "G",
+       "text": "هنوزم زیر بارونه گلولست"
+      },
+      {
+       "chord": "F#",
+       "text": "دارم از غربته اهواز میگم"
+      }
+     ]
+    },
+    {
+     "text": "هوا هر روز بدتر آب کمتر تمامه کار مردم انتظاره مگه میشه نشه کاری واسش کرد واسه خاکی که اینقد درد داره",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "هوا هر روز بدتر"
+      },
+      {
+       "chord": "Bm",
+       "text": "آب کمتر"
+      },
+      {
+       "chord": "G",
+       "text": "تمامه کار مردم انتظاره"
+      },
+      {
+       "chord": "A",
+       "text": "مگه میشه"
+      },
+      {
+       "chord": "Em",
+       "text": "نشه کاری واسش کرد"
+      },
+      {
+       "chord": "Bm",
+       "text": "واسه خاکی که"
+      },
+      {
+       "chord": "A",
+       "text": "اینقد درد"
+      },
+      {
+       "chord": "Bm",
+       "text": "داره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "آخه تا کی واسه حاله هوامون قراره رد بارونو بگیریم ... واسه آبادیه یک جایه دیگه نباید جون کارونو بگیریم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "آخه تا کی واسه حاله هوامون قراره"
+      },
+      {
+       "chord": "G",
+       "text": "رد بارونو"
+      },
+      {
+       "chord": "Em",
+       "text": "بگیریم ..."
+      },
+      {
+       "chord": "A",
+       "text": "واسه آبادیه"
+      },
+      {
+       "chord": "Em",
+       "text": "یک جایه دیگه"
+      },
+      {
+       "chord": "Bm",
+       "text": "نباید جون"
+      },
+      {
+       "chord": "D",
+       "text": "کارونو"
+      },
+      {
+       "chord": "A",
+       "text": "بگیریم"
+      }
+     ]
+    },
+    {
+     "text": "نباید جون کارونو بگیریم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "نباید جون"
+      },
+      {
+       "chord": "Bm",
+       "text": "کارونو بگیریم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تویی که عمرتو تو جنگ بودی توکه با گاز خردل آشنایی خدایی این هوای غرق در خاک چه فرقی میکنه با شیمیایی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تویی که عمرتو تو جنگ بودی"
+      },
+      {
+       "chord": "A",
+       "text": "توکه با گاز خردل آشنایی"
+      },
+      {
+       "chord": "G",
+       "text": "خدایی"
+      },
+      {
+       "chord": "Em",
+       "text": "این هوای غرق در خاک"
+      },
+      {
+       "chord": "D",
+       "text": "چه فرقی"
+      },
+      {
+       "chord": "A",
+       "text": "میکنه با"
+      },
+      {
+       "chord": "F#",
+       "text": "شیمیایی"
+      }
+     ]
+    },
+    {
+     "text": "یه شهری که طلا تویه رگاشه بذار خونه تنش خرجه خودش شه",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "یه شهری که طلا تویه رگاشه"
+      },
+      {
+       "chord": "Em",
+       "text": "بذار خونه تنش خرجه خودش شه"
+      }
+     ]
+    },
+    {
+     "text": "یه خاکی که به دنیا نفت میده بذار چند قطرشم خرج خودش شه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "یه خاکی که به دنیا نفت میده"
+      },
+      {
+       "chord": "F#",
+       "text": "بذار چند قطرشم خرج خودش شه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار همخوان",
+   "lines": [
+    {
+     "text": "آخه تا کی واسه حاله هوامون …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "آخه تا کی واسه حاله هوامون …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

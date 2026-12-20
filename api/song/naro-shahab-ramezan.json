@@ -1,0 +1,329 @@
+{
+ "slug": "naro-shahab-ramezan",
+ "title": "نرو",
+ "artist": "شهاب رمضان",
+ "titleEn": "Naro",
+ "artistEn": "Shahab Ramezan",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Eb",
+  "Db",
+  "Cm",
+  "Bbm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/naro-shahab-ramezan/",
+ "appUrl": "https://gitarking.ir/#/song/naro-shahab-ramezan",
+ "artistUrl": "https://gitarking.ir/artist/shahab-ramezan/",
+ "sheet": "https://gitarking.ir/#/song/naro-shahab-ramezan?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/naro-shahab-ramezan/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/naro-shahab-ramezan/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نرو از شهاب رمضان: https://gitarking.ir/song/naro-shahab-ramezan/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "خاطراتو مرور میکنم توی ذهنمو دلم میگیره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خاطراتو مرور میکنم"
+      },
+      {
+       "chord": "Eb",
+       "text": "توی ذهنمو"
+      },
+      {
+       "chord": "Db",
+       "text": "دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "میگیره"
+      }
+     ]
+    },
+    {
+     "text": "دوباره نم نم بارون حسی که توی دلم نمیمیره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دوباره نم نم بارون"
+      },
+      {
+       "chord": "Eb",
+       "text": "حسی که توی"
+      },
+      {
+       "chord": "Db",
+       "text": "دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمیمیره"
+      }
+     ]
+    },
+    {
+     "text": "خودمو از همه دور میکنم کسی نیست که بهم بگه گریه نکن گریه نکن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خودمو از همه دور میکنم"
+      },
+      {
+       "chord": "Eb",
+       "text": "کسی نیست که"
+      },
+      {
+       "chord": "Db",
+       "text": "بهم بگه"
+      },
+      {
+       "chord": "Fm",
+       "text": "گریه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Eb",
+       "text": "نکن"
+      },
+      {
+       "chord": "Fm",
+       "text": "گریه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Eb",
+       "text": "نکن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "نرو تو که شدی آرامشم تو که شدی همه خواهشم نذار که بی خاطره بشم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "نرو"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو که شدی آرامشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو که شدی"
+      },
+      {
+       "chord": "Cm",
+       "text": "همه خواهشم"
+      },
+      {
+       "chord": "Db",
+       "text": "نذار که بی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خاطره"
+      },
+      {
+       "chord": "Eb",
+       "text": "بشم"
+      }
+     ]
+    },
+    {
+     "text": "نرو دونه دونه اشکامو ببین تو رو میخوام از خدا همین آسمونو نیار به زمین",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "نرو"
+      },
+      {
+       "chord": "Cm",
+       "text": "دونه دونه اشکامو ببین"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو رو میخوام"
+      },
+      {
+       "chord": "Cm",
+       "text": "از خدا همین"
+      },
+      {
+       "chord": "Db",
+       "text": "آسمونو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نیار به"
+      },
+      {
+       "chord": "Eb",
+       "text": "زمین"
+      }
+     ]
+    },
+    {
+     "text": "بی معرفت چجوری دلت اومد بری کسی دلمو نبرد تو اولین نفری",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بی معرفت"
+      },
+      {
+       "chord": "Eb",
+       "text": "چجوری دلت اومد بری"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کسی دلمو نبرد"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو اولین نفری"
+      }
+     ]
+    },
+    {
+     "text": "بی معرفت چجوری دلت اومد بری چجوری میخوای این احساسو از بین ببری",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بی معرفت"
+      },
+      {
+       "chord": "Eb",
+       "text": "چجوری دلت اومد بری"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چجوری میخوای این احساسو"
+      },
+      {
+       "chord": "Cm",
+       "text": "از بین ببری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "لب پنجره خیره به شهری که بعد تو حسی نداره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "لب پنجره خیره"
+      },
+      {
+       "chord": "Eb",
+       "text": "به شهری که"
+      },
+      {
+       "chord": "Db",
+       "text": "بعد تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "حسی نداره"
+      }
+     ]
+    },
+    {
+     "text": "دوباره بغضی که میشکنه خونه‌ای که تو رو یادم میاره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دوباره بغضی که میشکنه"
+      },
+      {
+       "chord": "Eb",
+       "text": "خونه‌ای که"
+      },
+      {
+       "chord": "Db",
+       "text": "تو رو"
+      },
+      {
+       "chord": "Cm",
+       "text": "یادم میاره"
+      }
+     ]
+    },
+    {
+     "text": "دلمو باختمو و حال من اینه میخوای مثل من نشی عاشق نشو عاشق نشو",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دلمو باختمو"
+      },
+      {
+       "chord": "Eb",
+       "text": "و حال من اینه میخوای"
+      },
+      {
+       "chord": "Db",
+       "text": "مثل من نشی"
+      },
+      {
+       "chord": "Fm",
+       "text": "عاشق",
+       "oneBeat": true
+      },
+      {
+       "chord": "Eb",
+       "text": "نشو"
+      },
+      {
+       "chord": "Fm",
+       "text": "عاشق",
+       "oneBeat": true
+      },
+      {
+       "chord": "Eb",
+       "text": "نشو"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

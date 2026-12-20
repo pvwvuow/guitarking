@@ -1,0 +1,480 @@
+{
+ "slug": "hamsayeh-sina-parsian",
+ "title": "همسایه",
+ "artist": "سینا پارسیان",
+ "titleEn": "Hamsayeh",
+ "artistEn": "Sina Parsian",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": 103,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm7",
+  "Bbm7",
+  "Db",
+  "Eb7",
+  "Fm",
+  "Cm",
+  "Eb",
+  "Fm7",
+  "Ab"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/hamsayeh-sina-parsian/",
+ "appUrl": "https://gitarking.ir/#/song/hamsayeh-sina-parsian",
+ "artistUrl": "https://gitarking.ir/artist/sina-parsian/",
+ "sheet": "https://gitarking.ir/#/song/hamsayeh-sina-parsian?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/hamsayeh-sina-parsian/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hamsayeh-sina-parsian/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ همسایه از سینا پارسیان: https://gitarking.ir/song/hamsayeh-sina-parsian/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "اینترو",
+   "lines": [
+    {
+     "text": "— — — — — — — — — — — —",
+     "segments": [
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Db",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Eb7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Fm",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند اول",
+   "lines": [
+    {
+     "text": "همسایه ی دیوار به دیوارم خوابیدی و من هنوز بیدارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "همسایه ی دیوار به دیوارم"
+      },
+      {
+       "chord": "Eb",
+       "text": "خوابیدی و من هنوز"
+      },
+      {
+       "chord": "Fm7",
+       "text": "بیدارم"
+      }
+     ]
+    },
+    {
+     "text": "تو ماه سپیدی که نمی تابی من ابر سیاهم که نمیبارم",
+     "segments": [
+      {
+       "chord": "Fm7",
+       "text": "تو"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "ماه سپیدی که نمی تابی"
+      },
+      {
+       "chord": "Db",
+       "text": "من ابر سیاهم که"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمیبارم"
+      }
+     ]
+    },
+    {
+     "text": "بی رحم ترین آدم دنیامی مربوط ترین عاشق چشماتم —",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بی رحم ترین آدم دنیامی مربوط"
+      },
+      {
+       "chord": "Eb",
+       "text": "ترین عاشق چشماتم"
+      },
+      {
+       "chord": "Fm7",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "من عاشقتم منی که معمولا از آدم بی عاطفه بیزارم",
+     "segments": [
+      {
+       "chord": "Fm7",
+       "text": "من"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "عاشقتم منی که معمولا از"
+      },
+      {
+       "chord": "Db",
+       "text": "آدم بی عاطفه"
+      },
+      {
+       "chord": "Cm7",
+       "text": "بیزارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "میان‌نوازی",
+   "lines": [
+    {
+     "text": "— — — — — —",
+     "segments": [
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Db",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "از خونه ی من تا تو چقدر راهه — دیوار من انقد کوتاهه —",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "از"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "خونه"
+      },
+      {
+       "chord": "Eb7",
+       "text": "ی"
+      },
+      {
+       "chord": "Cm7",
+       "text": "من"
+      },
+      {
+       "chord": "Fm",
+       "text": "تا",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "تو"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "چقدر"
+      },
+      {
+       "chord": "Cm7",
+       "text": "راهه"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "دیوار من انقد"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "کوتاهه"
+      },
+      {
+       "chord": "Fm7",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "انقد که وقتی که تو خوابیدی معلومه که من هنوز بیدارم",
+     "segments": [
+      {
+       "chord": "Fm7",
+       "text": "انقد که وقتی که تو"
+      },
+      {
+       "chord": "Cm7",
+       "text": "خوابیدی"
+      },
+      {
+       "chord": "Ab",
+       "text": "معلومه که"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "من هنوز"
+      },
+      {
+       "chord": "Cm7",
+       "text": "بیدارم"
+      }
+     ]
+    },
+    {
+     "text": "تو نقطه پیوند شب و روزی خوش میبری و خوب نمیدوزی —",
+     "segments": [
+      {
+       "chord": "Cm7",
+       "text": "تو نقطه پیوند شب"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "و روزی خوش"
+      },
+      {
+       "chord": "Cm7",
+       "text": "میبری و خوب نمیدوزی"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "روزم به شبم دوخته شد با عشق تا صبح بهم پلک نمیذارم —",
+     "segments": [
+      {
+       "chord": "Bbm7",
+       "text": "روزم به"
+      },
+      {
+       "chord": "Fm7",
+       "text": "شبم دوخته شد با"
+      },
+      {
+       "chord": "Cm7",
+       "text": "عشق تا"
+      },
+      {
+       "chord": "Ab",
+       "text": "صبح بهم پلک"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "نمیذارم"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "تا صبح بهم پلک نمیذارم — —",
+     "segments": [
+      {
+       "chord": "Cm7",
+       "text": "تا"
+      },
+      {
+       "chord": "Ab",
+       "text": "صبح بهم"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "پلک"
+      },
+      {
+       "chord": "Cm7",
+       "text": "نمیذارم"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "اوترو",
+   "lines": [
+    {
+     "text": "— — — — — — — — — — — — — — — — — — —",
+     "segments": [
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Db",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Eb7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Ab",
+       "text": "—"
+      },
+      {
+       "chord": "Fm",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Db",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Eb7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm7",
+       "text": "—"
+      },
+      {
+       "chord": "Ab",
+       "text": "—"
+      },
+      {
+       "chord": "Fm",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

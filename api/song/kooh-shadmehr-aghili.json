@@ -1,0 +1,332 @@
+{
+ "slug": "kooh-shadmehr-aghili",
+ "title": "کوه",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "Kooh",
+ "artistEn": "Shadmehr Aghili",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Fm",
+  "Eb",
+  "Cm",
+  "Ab",
+  "Bb",
+  ""
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/kooh-shadmehr-aghili/",
+ "appUrl": "https://gitarking.ir/#/song/kooh-shadmehr-aghili",
+ "artistUrl": "https://gitarking.ir/artist/shadmehr-aghili/",
+ "sheet": "https://gitarking.ir/#/song/kooh-shadmehr-aghili?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooh-shadmehr-aghili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/kooh-shadmehr-aghili/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/kooh-shadmehr-aghili/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ کوه از شادمهر عقیلی: https://gitarking.ir/song/kooh-shadmehr-aghili/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "برگه",
+   "lines": [
+    {
+     "text": "آروم آروم مرد میشد رنگ چهره ش زرد میشد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "آروم آروم مرد میشد"
+      },
+      {
+       "chord": "Fm",
+       "text": "رنگ چهره ش زرد میشد"
+      }
+     ]
+    },
+    {
+     "text": "... از بلندی پرت میشد قصه این بود قصه این بود",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "... از بلندی پرت میشد"
+      },
+      {
+       "chord": "Cm",
+       "text": "قصه این بود"
+      },
+      {
+       "chord": "Gm",
+       "text": "قصه این بود"
+      }
+     ]
+    },
+    {
+     "text": "با یه مشت حرفای تازه بعد یه عمر روبرو شد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "با یه مشت حرفای تازه"
+      },
+      {
+       "chord": "Cm",
+       "text": "بعد یه عمر روبرو شد"
+      }
+     ]
+    },
+    {
+     "text": "این تموم ماجرا بود قصه اینجوری شروع شد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "این تموم ماجرا بود"
+      },
+      {
+       "chord": "Fm",
+       "text": "قصه اینجوری شروع شد"
+      }
+     ]
+    },
+    {
+     "text": "اون کی بود اون که دوست داشت ؟ بگو واقعا کی بود کی ؟",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اون کی بود اون که دوست داشت ؟"
+      },
+      {
+       "chord": "Cm",
+       "text": "بگو واقعا کی بود کی ؟"
+      }
+     ]
+    },
+    {
+     "text": "حالش مثل قبل نشد از وقتی با تو روبرو شد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "حالش مثل قبل نشد از"
+      },
+      {
+       "chord": "Ab",
+       "text": "وقتی با تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "روبرو شد"
+      }
+     ]
+    },
+    {
+     "text": "من بودم اون کوهی که به چشمای تو کوچیکه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "من بودم اون کوهی که"
+      },
+      {
+       "chord": "Fm",
+       "text": "به چشمای تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "کوچیکه"
+      },
+      {
+       "chord": "Gm",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "منم من همون آغوشی که یه روزی خونه ت بود",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "منم من همون آغوشی که"
+      },
+      {
+       "chord": "Fm",
+       "text": "یه روزی"
+      },
+      {
+       "chord": "Bb",
+       "text": "خونه ت"
+      },
+      {
+       "chord": "Ab",
+       "text": "بود"
+      },
+      {
+       "chord": "Gm",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "من بودم آی دیوونه حیف یادت نمی مونه",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "من بودم آی دیوونه"
+      },
+      {
+       "chord": "Fm",
+       "text": "حیف یادت"
+      },
+      {
+       "chord": "Bb",
+       "text": "نمی"
+      },
+      {
+       "chord": "Gm",
+       "text": "مونه"
+      }
+     ]
+    },
+    {
+     "text": "یادت رفته این آدم یه روز دیوونه ت بود",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "یادت رفته این آدم"
+      },
+      {
+       "chord": "Fm",
+       "text": "یه روز"
+      },
+      {
+       "chord": "Bb",
+       "text": "دیوونه ت"
+      },
+      {
+       "chord": "Ab",
+       "text": "بود"
+      },
+      {
+       "chord": "Gm",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "آروم آروم مرد میشد با خودش همدرد میشد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "آروم آروم مرد میشد با"
+      },
+      {
+       "chord": "Fm",
+       "text": "خودش همدرد میشد"
+      }
+     ]
+    },
+    {
+     "text": "... یخ میزد خونسرد میشد قصه این بود قصه این بود",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "... یخ میزد خونسرد میشد"
+      },
+      {
+       "chord": "Cm",
+       "text": "قصه این بود"
+      },
+      {
+       "chord": "Gm",
+       "text": "قصه این بود"
+      }
+     ]
+    },
+    {
+     "text": "با یه مشت حرفای تازه بعد یه عمر روبرو شد",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "با یه مشت حرفای تازه"
+      },
+      {
+       "chord": "Cm",
+       "text": "بعد یه عمر روبرو شد"
+      }
+     ]
+    },
+    {
+     "text": "این تموم ماجرا بود قصه اینجوری شروع شد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "این تموم ماجرا بود"
+      },
+      {
+       "chord": "Fm",
+       "text": "قصه اینجوری شروع شد"
+      }
+     ]
+    },
+    {
+     "text": "اون کی بود اون که دوست داشت ؟ بگو واقعا کی بود کی ؟",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اون کی بود اون که دوست داشت ؟"
+      },
+      {
+       "chord": "Cm",
+       "text": "بگو واقعا کی بود کی ؟"
+      }
+     ]
+    },
+    {
+     "text": "حالش مثل قبل نشد از وقتی با تو روبرو شد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "حالش مثل قبل نشد از"
+      },
+      {
+       "chord": "Ab",
+       "text": "وقتی با تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "روبرو شد"
+      }
+     ]
+    },
+    {
+     "text": "من بودم اون کوهی که ...",
+     "segments": [
+      {
+       "chord": "",
+       "text": "من بودم اون کوهی که ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "slug": "hasrat-morteza-pashaei",
+ "title": "حسرت",
+ "artist": "مرتضی پاشایی",
+ "titleEn": "حسرت",
+ "artistEn": "Morteza Pashaei",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Dm",
+  "Gm",
+  "Bb",
+  "C"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/hasrat-morteza-pashaei/",
+ "appUrl": "https://gitarking.ir/#/song/hasrat-morteza-pashaei",
+ "artistUrl": "https://gitarking.ir/artist/morteza-pashaei/",
+ "sheet": "https://gitarking.ir/#/song/hasrat-morteza-pashaei?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasrat-morteza-pashaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/hasrat-morteza-pashaei/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hasrat-morteza-pashaei/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حسرت از مرتضی پاشایی: https://gitarking.ir/song/hasrat-morteza-pashaei/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "سهم من از تو شده حسرت دردای عادت کابوس و وحشت عشقم کجا رفت",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سهم",
+       "carry": true
+      },
+      {
+       "chord": "Am",
+       "text": "من از"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو شده حسرت"
+      },
+      {
+       "chord": "Gm",
+       "text": "دردای عادت"
+      },
+      {
+       "chord": "Am",
+       "text": "کابوس"
+      },
+      {
+       "chord": "Bb",
+       "text": "و وحشت"
+      },
+      {
+       "chord": "Am",
+       "text": "عشقم کجا رفت"
+      }
+     ]
+    },
+    {
+     "text": "سهم تو از من شده رویا تنهای تنهای تنها با خاطراتم توی دنیا سهم من از تو چیه آخه دنیام سیاهه دل بی گناهه این پناهه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سهم تو از",
+       "carry": true
+      },
+      {
+       "chord": "C",
+       "text": "من شده"
+      },
+      {
+       "chord": "Bb",
+       "text": "رویا تنهای"
+      },
+      {
+       "chord": "Am",
+       "text": "تنهای تنها"
+      },
+      {
+       "chord": "Gm",
+       "text": "با خاطراتم"
+      },
+      {
+       "chord": "Dm",
+       "text": "توی دنیا سهم"
+      },
+      {
+       "chord": "Gm",
+       "text": "من از"
+      },
+      {
+       "chord": "Am",
+       "text": "تو چیه"
+      },
+      {
+       "chord": "Bb",
+       "text": "آخه دنیام"
+      },
+      {
+       "chord": "Am",
+       "text": "سیاهه دل بی گناهه این پناهه"
+      }
+     ]
+    },
+    {
+     "text": "سهم تو از من شده دوری خیلی صبوری مثل من زنده به گوری",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سهم تو",
+       "carry": true
+      },
+      {
+       "chord": "C",
+       "text": "از من"
+      },
+      {
+       "chord": "Bb",
+       "text": "شده دوری"
+      },
+      {
+       "chord": "Am",
+       "text": "خیلی صبوری"
+      },
+      {
+       "chord": "Gm",
+       "text": "مثل من زنده"
+      },
+      {
+       "chord": "Dm",
+       "text": "به گوری"
+      }
+     ]
+    },
+    {
+     "text": "اینروزا حس میکنم دوباره باز کنارمی تو داره میمیره قلب من دوباره بیتو چی میشه حرف قلبتو بهم بگی تو عزیزم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اینروزا حس میکنم دوباره باز کنارمی تو داره"
+      },
+      {
+       "chord": "Am",
+       "text": "میمیره قلب من دوباره بیتو چی میشه"
+      },
+      {
+       "chord": "Gm",
+       "text": "حرف قلبتو"
+      },
+      {
+       "chord": "Dm",
+       "text": "بهم بگی تو عزیزم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اینروزا همش دلم میگیره و دیوونه میشه بهش میگم طاقت بیار میگه نمیشه توی دلم نشستی واسه همیشه عزیزم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اینروزا همش دلم میگیره و دیوونه میشه بهش"
+      },
+      {
+       "chord": "Am",
+       "text": "میگم طاقت بیار میگه نمیشه توی"
+      },
+      {
+       "chord": "Gm",
+       "text": "دلم نشستی"
+      },
+      {
+       "chord": "Dm",
+       "text": "واسه همیشه عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "سهم من از تو شب تاره دل بی قراره بارون میباره دوباره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "سهم من از"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو شب"
+      },
+      {
+       "chord": "Gm",
+       "text": "تاره دل بی"
+      },
+      {
+       "chord": "Am",
+       "text": "قراره بارون"
+      },
+      {
+       "chord": "Bb",
+       "text": "میباره"
+      },
+      {
+       "chord": "Am",
+       "text": "دوباره"
+      }
+     ]
+    },
+    {
+     "text": "سهم تو از من چش خیسه حست عزیزه اشکات رو گونه میریزه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سهم تو",
+       "carry": true
+      },
+      {
+       "chord": "C",
+       "text": "از من"
+      },
+      {
+       "chord": "Bb",
+       "text": "چش خیسه حست"
+      },
+      {
+       "chord": "Am",
+       "text": "عزیزه اشکات"
+      },
+      {
+       "chord": "Gm",
+       "text": "رو گونه"
+      },
+      {
+       "chord": "Dm",
+       "text": "میریزه"
+      }
+     ]
+    },
+    {
+     "text": "سهم من از تو یه ستاره دل پاره پاره آروم نداره دوباره",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "سهم",
+       "carry": true
+      },
+      {
+       "chord": "Gm",
+       "text": "من از تو"
+      },
+      {
+       "chord": "Am",
+       "text": "یه ستاره دل"
+      },
+      {
+       "chord": "Bb",
+       "text": "پاره پاره"
+      },
+      {
+       "chord": "Am",
+       "text": "آروم نداره دوباره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "سهم تو از من دل خونه بی آشیونه تنها میمونه میدونه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "سهم تو",
+       "carry": true
+      },
+      {
+       "chord": "C",
+       "text": "از من"
+      },
+      {
+       "chord": "Bb",
+       "text": "دل خونه"
+      },
+      {
+       "chord": "Am",
+       "text": "بی آشیونه تنها"
+      },
+      {
+       "chord": "Gm",
+       "text": "میمونه"
+      },
+      {
+       "chord": "Dm",
+       "text": "میدونه"
+      }
+     ]
+    },
+    {
+     "text": "این روزا حس میکنم دوباره باز......",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "این روزا حس میکنم دوباره باز......",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

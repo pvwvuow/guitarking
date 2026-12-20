@@ -1,21 +1,3 @@
 آکورد آهنگ تمرین تنهایی از روزبه بمانی
-گام: Cm
-منبع: گیتارکینگ https://gitarking.ir/song/gmc47/
-
-[بند ۱]
-Cm  Eb  Cm  Fm  Ab  Gm  Fm  Cm
-تو از من چی رو میگیری همین حسی که بخشیدی چه فردایی توو رویاته که امروز اونو فهمیدی
-Cm  Eb  Cm  Fm  Bb  Ab  Gm  Fm  Cm
-من از تو چی رو میگیرم که تن میدی به تبعیدم نرو دنبال آرامش من این حسو بهت میدم
-
-[همخوان]
-Cm  Gm  Eb  Ab  Fm  Bb  Ab  Gm  Cm
-شریک سقف هم بودن دلیل موندگاری نیست تو دنیای منی اما به دنیا اعتباری نیست
-
-[بند ۲]
-Cm  Fm  Bb  Bb  Ab  Gm  Cm
-سراب پیش چشماتو یه اقیانوس میبینی منو که ماه تو بودم داری فانوس میبینی
-Cm  Fm  Bb  Bb  Ab  Fm  Gm
-نمیدونم تو چی میخوای از این تمرین تنهایی از اینکه نیستی با من ولی با من همینجایی
-
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc47/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+نشانی تازه: https://gitarking.ir/song/tamrin-e-tanhaei-roozbeh-bemani/
+JSON: https://gitarking.ir/api/song/tamrin-e-tanhaei-roozbeh-bemani.json

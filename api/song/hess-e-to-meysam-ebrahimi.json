@@ -1,0 +1,258 @@
+{
+ "slug": "hess-e-to-meysam-ebrahimi",
+ "title": "حس تو",
+ "artist": "میثم ابراهیمی",
+ "titleEn": "حس تو",
+ "artistEn": "Meysam Ebrahimi",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "F#m",
+  "G",
+  "C",
+  "Bm"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/hess-e-to-meysam-ebrahimi/",
+ "appUrl": "https://gitarking.ir/#/song/hess-e-to-meysam-ebrahimi",
+ "artistUrl": "https://gitarking.ir/artist/meysam-ebrahimi/",
+ "sheet": "https://gitarking.ir/#/song/hess-e-to-meysam-ebrahimi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhess-e-to-meysam-ebrahimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/hess-e-to-meysam-ebrahimi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hess-e-to-meysam-ebrahimi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حس تو از میثم ابراهیمی: https://gitarking.ir/song/hess-e-to-meysam-ebrahimi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من همه چیزم قبل تو انگار یخ زده سرده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من همه چیزم قبل تو انگار یخ زده سرده"
+      }
+     ]
+    },
+    {
+     "text": "حس تو توی این دل تنهام معجزه کرده",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "حس تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "توی این دل"
+      },
+      {
+       "chord": "G",
+       "text": "تنهام معجزه کرده"
+      }
+     ]
+    },
+    {
+     "text": "من تو رو خواستم، تو رو دارم، نمیخوام دیگه اون روزا برگرده",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "من تو رو خواستم، تو رو دارم،"
+      },
+      {
+       "chord": "Am",
+       "text": "نمیخوام"
+      },
+      {
+       "chord": "C",
+       "text": "دیگه اون روزا برگرده"
+      }
+     ]
+    },
+    {
+     "text": "سخته بتونم بی تو بمونم حالا میدونم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "سخته بتونم"
+      },
+      {
+       "chord": "Em",
+       "text": "بی تو بمونم"
+      },
+      {
+       "chord": "G",
+       "text": "حالا میدونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "گم شدی تو دنیای منو خیلی پریشونم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "گم شدی تو دنیای"
+      },
+      {
+       "chord": "Am",
+       "text": "منو خیلی پریشونم"
+      }
+     ]
+    },
+    {
+     "text": "سخته بمونم تو غریبی، تو که میدونی بی تو نمیتونم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "سخته بمونم تو غریبی،"
+      },
+      {
+       "chord": "Am",
+       "text": "تو که میدونی"
+      },
+      {
+       "chord": "C",
+       "text": "بی تو نمیتونم"
+      }
+     ]
+    },
+    {
+     "text": "من حسی جز تو ندارم نه این بار نمیزام",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من حسی جز"
+      },
+      {
+       "chord": "Am",
+       "text": "تو ندارم نه"
+      },
+      {
+       "chord": "Em",
+       "text": "این بار نمیزام"
+      }
+     ]
+    },
+    {
+     "text": "هیشکی جای تو باشه دنیام داره میپاشه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "هیشکی جای تو باشه دنیام داره میپاشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "آرامم کن از این درد، تنهایی بغلم کرد دور از دستات",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "آرامم کن"
+      },
+      {
+       "chord": "Am",
+       "text": "از این درد، تنهایی"
+      },
+      {
+       "chord": "Bm",
+       "text": "بغلم کرد دور از دستات"
+      }
+     ]
+    },
+    {
+     "text": "تو این دنیای دو روزه حیفه قلبی بسوزه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو این"
+      },
+      {
+       "chord": "F#m",
+       "text": "دنیای دو روزه"
+      },
+      {
+       "chord": "Em",
+       "text": "حیفه قلبی بسوزه"
+      }
+     ]
+    },
+    {
+     "text": "آتیش تو نفسامه درده خاطره هامه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "آتیش تو نفسامه درده خاطره هامه"
+      }
+     ]
+    },
+    {
+     "text": "عادت کردم عزیزم اشکامو اینجا بریزم پیش چشمات",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "عادت کردم عزیزم"
+      },
+      {
+       "chord": "Am",
+       "text": "اشکامو اینجا"
+      },
+      {
+       "chord": "Bm",
+       "text": "بریزم پیش چشمات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "پیش چشمات",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "پیش چشمات"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

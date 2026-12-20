@@ -1,0 +1,293 @@
+{
+ "slug": "havasam-be-toe-seven-band",
+ "title": "حواسم به توئه",
+ "artist": "سون بند",
+ "titleEn": "حواسم به توئه",
+ "artistEn": "Seven Band",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "F",
+  "Dm",
+  "Em",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/havasam-be-toe-seven-band/",
+ "appUrl": "https://gitarking.ir/#/song/havasam-be-toe-seven-band",
+ "artistUrl": "https://gitarking.ir/artist/seven-band/",
+ "sheet": "https://gitarking.ir/#/song/havasam-be-toe-seven-band?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-be-toe-seven-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/havasam-be-toe-seven-band/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/havasam-be-toe-seven-band/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حواسم به توئه از سون بند: https://gitarking.ir/song/havasam-be-toe-seven-band/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو رو می‌بینم و عشق منو سمتت میکشه بودنت برای من باعث آرامشه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو رو می‌بینم و"
+      },
+      {
+       "chord": "G",
+       "text": "عشق منو"
+      },
+      {
+       "chord": "F",
+       "text": "سمتت میکشه"
+      },
+      {
+       "chord": "Dm",
+       "text": "بودنت برای"
+      },
+      {
+       "chord": "Em",
+       "text": "من باعث"
+      },
+      {
+       "chord": "F",
+       "text": "آرامشه"
+      }
+     ]
+    },
+    {
+     "text": "تو بخندی همه چی با خوشی حل میشه بین ما خوشبختی حرف اول میشه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو بخندی همه چی"
+      },
+      {
+       "chord": "G",
+       "text": "با خوشی"
+      },
+      {
+       "chord": "F",
+       "text": "حل میشه بین"
+      },
+      {
+       "chord": "Dm",
+       "text": "ما خوشبختی"
+      },
+      {
+       "chord": "Em",
+       "text": "حرف اول میشه"
+      }
+     ]
+    },
+    {
+     "text": "من حواسم به توئه دلخوشی‌هام با توئه توی فکرم این روزا فکر فردام با توئه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من حواسم به"
+      },
+      {
+       "chord": "E",
+       "text": "توئه دلخوشی‌هام"
+      },
+      {
+       "chord": "F",
+       "text": "با توئه توی"
+      },
+      {
+       "chord": "Em",
+       "text": "فکرم این"
+      },
+      {
+       "chord": "Dm",
+       "text": "روزا فکر"
+      },
+      {
+       "chord": "E",
+       "text": "فردام با"
+      },
+      {
+       "chord": "Am",
+       "text": "توئه"
+      }
+     ]
+    },
+    {
+     "text": "فکر آرامش تو فکر دنیای توئم وقتی که حرف میزنی محو چشمای توئم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "فکر آرامش تو"
+      },
+      {
+       "chord": "E",
+       "text": "فکر دنیای"
+      },
+      {
+       "chord": "F",
+       "text": "توئم وقتی که"
+      },
+      {
+       "chord": "Dm",
+       "text": "حرف میزنی"
+      },
+      {
+       "chord": "G",
+       "text": "محو چشمای"
+      },
+      {
+       "chord": "Am",
+       "text": "توئم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تو یه حس تازه به شروعی واسم اومدی تا با عشق خودمو بشناسم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو یه حس تازه"
+      },
+      {
+       "chord": "G",
+       "text": "به شروعی"
+      },
+      {
+       "chord": "Dm",
+       "text": "واسم اومدی"
+      },
+      {
+       "chord": "F",
+       "text": "تا با عشق"
+      },
+      {
+       "chord": "Em",
+       "text": "خودمو"
+      },
+      {
+       "chord": "Am",
+       "text": "بشناسم"
+      }
+     ]
+    },
+    {
+     "text": "خنده‌هات تصویر خوبی از هر فصله یه جهان آرامش به نگاهت وصله",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "خنده‌هات تصویر"
+      },
+      {
+       "chord": "G",
+       "text": "خوبی از هر"
+      },
+      {
+       "chord": "Dm",
+       "text": "فصله یه جهان"
+      },
+      {
+       "chord": "F",
+       "text": "آرامش به"
+      },
+      {
+       "chord": "Em",
+       "text": "نگاهت"
+      },
+      {
+       "chord": "E",
+       "text": "وصله"
+      }
+     ]
+    },
+    {
+     "text": "من حواسم به توئه دلخوشی‌هام با توئه توی فکرم این روزا فکر فردام با توئه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من حواسم به توئه"
+      },
+      {
+       "chord": "Am",
+       "text": "دلخوشی‌هام"
+      },
+      {
+       "chord": "G",
+       "text": "با توئه توی فکرم این روزا فکر فردام"
+      },
+      {
+       "chord": "F",
+       "text": "با توئه"
+      }
+     ]
+    },
+    {
+     "text": "فکر آرامش تو فکر دنیای توئم وقتی که حرف میزنی محو چشمای توئم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "فکر آرامش تو فکر"
+      },
+      {
+       "chord": "Am",
+       "text": "دنیای توئم وقتی"
+      },
+      {
+       "chord": "G",
+       "text": "که حرف میزنی محو"
+      },
+      {
+       "chord": "F",
+       "text": "چشمای توئم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "محو چشمای توئم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "محو چشمای توئم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

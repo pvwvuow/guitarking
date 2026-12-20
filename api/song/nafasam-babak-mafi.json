@@ -1,0 +1,318 @@
+{
+ "slug": "nafasam-babak-mafi",
+ "title": "نفسم",
+ "artist": "بابک مافی",
+ "titleEn": "Nafasam",
+ "artistEn": "Babak Mafi",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "F#",
+  "Ab",
+  "D#m",
+  "C#",
+  "Bbm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/nafasam-babak-mafi/",
+ "appUrl": "https://gitarking.ir/#/song/nafasam-babak-mafi",
+ "artistUrl": "https://gitarking.ir/artist/babak-mafi/",
+ "sheet": "https://gitarking.ir/#/song/nafasam-babak-mafi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafasam-babak-mafi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/nafasam-babak-mafi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/nafasam-babak-mafi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نفسم از بابک مافی: https://gitarking.ir/song/nafasam-babak-mafi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "همین که مهربونه دلت پام میمونه دلت خود عاشقیه عزیزم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "همین که مهربونه"
+      },
+      {
+       "chord": "F#",
+       "text": "دلت پام"
+      },
+      {
+       "chord": "Ab",
+       "text": "میمونه دلت"
+      },
+      {
+       "chord": "F#",
+       "text": "خود عاشقیه"
+      },
+      {
+       "chord": "Fm",
+       "text": "عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "ساده میگی عشق منی بهم زل میزنی خود عاشقیه عزیزم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "ساده میگی عشق منی"
+      },
+      {
+       "chord": "F#",
+       "text": "بهم زل میزنی"
+      },
+      {
+       "chord": "Ab",
+       "text": "خود"
+      },
+      {
+       "chord": "F#",
+       "text": "عاشقیه"
+      },
+      {
+       "chord": "Fm",
+       "text": "عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "میره قلبم با صدای تو خودمو میبینم تو چشمای تو",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "میره قلبم با صدای تو"
+      },
+      {
+       "chord": "F#",
+       "text": "خودمو میبینم"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "چشمای"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "نفسم میره دیگه برای تو نفسم",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "نفسم میره دیگه"
+      },
+      {
+       "chord": "D#m",
+       "text": "برای تو"
+      },
+      {
+       "chord": "C#",
+       "text": "نفسم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "قلبم مال خود خودته عشقم میزارمت رو دوتا چشمم کاش بمونی تو برام",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "قلبم مال خود خودته"
+      },
+      {
+       "chord": "D#m",
+       "text": "عشقم میزارمت"
+      },
+      {
+       "chord": "Ab",
+       "text": "رو دوتا"
+      },
+      {
+       "chord": "C#",
+       "text": "چشمم"
+      },
+      {
+       "chord": "F#",
+       "text": "کاش بمونی"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "برام"
+      }
+     ]
+    },
+    {
+     "text": "عزیزم مگه این دل دست برداره تورو خیلی دوست داره کاش بمونی تو برام",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "عزیزم مگه این دل"
+      },
+      {
+       "chord": "D#m",
+       "text": "دست برداره"
+      },
+      {
+       "chord": "Ab",
+       "text": "تورو"
+      },
+      {
+       "chord": "C#",
+       "text": "خیلی دوست داره"
+      },
+      {
+       "chord": "F#",
+       "text": "کاش بمونی"
+      },
+      {
+       "chord": "D#m",
+       "text": "تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "برام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "هر دفعه حرف تو که میشه تو دلم آتیشه خاطرت چه عزیزه برام",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "هر دفعه حرف تو که میشه"
+      },
+      {
+       "chord": "F#",
+       "text": "تو دلم آتیشه"
+      },
+      {
+       "chord": "Ab",
+       "text": "خاطرت"
+      },
+      {
+       "chord": "F#",
+       "text": "چه عزیزه"
+      },
+      {
+       "chord": "Fm",
+       "text": "برام"
+      }
+     ]
+    },
+    {
+     "text": "عشقم منو کشته چشات نگم اینو برات خاطرت که عزیزه برام",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "عشقم منو کشته چشات"
+      },
+      {
+       "chord": "F#",
+       "text": "نگم اینو برات"
+      },
+      {
+       "chord": "Ab",
+       "text": "خاطرت"
+      },
+      {
+       "chord": "F#",
+       "text": "که عزیزه"
+      },
+      {
+       "chord": "Fm",
+       "text": "برام"
+      }
+     ]
+    },
+    {
+     "text": "مگه میشه به تو دل ندم واست حتی قید دنیارو زدم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "مگه میشه به تو"
+      },
+      {
+       "chord": "F#",
+       "text": "دل ندم واست"
+      },
+      {
+       "chord": "D#m",
+       "text": "حتی قید"
+      },
+      {
+       "chord": "Ab",
+       "text": "دنیارو"
+      },
+      {
+       "chord": "D#m",
+       "text": "زدم"
+      }
+     ]
+    },
+    {
+     "text": "میبینی با قلبم سمتت اومدم نفسم",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "میبینی با قلبم"
+      },
+      {
+       "chord": "D#m",
+       "text": "سمتت اومدم"
+      },
+      {
+       "chord": "C#",
+       "text": "نفسم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

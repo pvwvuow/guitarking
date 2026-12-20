@@ -1,0 +1,229 @@
+{
+ "slug": "naro-garsha-rezaei",
+ "title": "نرو",
+ "artist": "گرشا رضایی",
+ "titleEn": "Naro",
+ "artistEn": "Garsha Rezaei",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "Ab",
+  "F#",
+  "Fm",
+  "D#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/naro-garsha-rezaei/",
+ "appUrl": "https://gitarking.ir/#/song/naro-garsha-rezaei",
+ "artistUrl": "https://gitarking.ir/artist/garsha-rezaei/",
+ "sheet": "https://gitarking.ir/#/song/naro-garsha-rezaei?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-garsha-rezaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/naro-garsha-rezaei/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/naro-garsha-rezaei/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نرو از گرشا رضایی: https://gitarking.ir/song/naro-garsha-rezaei/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من از هوای بی تو بیزارم به بودنت یه عمر بیمارم ... بالاتر از جونم عزیزه من دوست دارم دوست دارم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من از هوای بی تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "بیزارم به بودنت"
+      },
+      {
+       "chord": "F#",
+       "text": "یه عمر بیمارم ... بالاتر"
+      },
+      {
+       "chord": "Fm",
+       "text": "از جونم عزیزه من"
+      },
+      {
+       "chord": "D#m",
+       "text": "دوست دارم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "بدونه تو میدونی میمیرم من به هوای تو گرفتارم ... تمومه دنیای من این حرفه دوست دارم دوست دارم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بدونه تو میدونی"
+      },
+      {
+       "chord": "Ab",
+       "text": "میمیرم من به هوای"
+      },
+      {
+       "chord": "F#",
+       "text": "تو گرفتارم ... تمومه"
+      },
+      {
+       "chord": "Fm",
+       "text": "دنیای من این حرفه"
+      },
+      {
+       "chord": "D#m",
+       "text": "دوست دارم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دوست دارم"
+      }
+     ]
+    },
+    {
+     "text": "نرو نرو دوباره نشکن این شکسته رو نذار بگیر جاتو غم نرو که عاشقت بباره کم نرو",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نرو نرو دوباره"
+      },
+      {
+       "chord": "Fm",
+       "text": "نشکن این شکسته رو"
+      },
+      {
+       "chord": "Ab",
+       "text": "نذار"
+      },
+      {
+       "chord": "F#",
+       "text": "بگیر جاتو"
+      },
+      {
+       "chord": "D#m",
+       "text": "غم نرو که عاشقت"
+      },
+      {
+       "chord": "Fm",
+       "text": "بباره کم نرو"
+      }
+     ]
+    },
+    {
+     "text": "بمون بمون به حرمت روزایه رفتمون نذار بیفتم از نفس بمون منو نذار تو این قفس بمون نرو نرو",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بمون بمون به"
+      },
+      {
+       "chord": "Fm",
+       "text": "حرمت روزایه رفتمون"
+      },
+      {
+       "chord": "Ab",
+       "text": "نذار بیفتم"
+      },
+      {
+       "chord": "F#",
+       "text": "از نفس"
+      },
+      {
+       "chord": "D#m",
+       "text": "بمون منو نذار تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "این قفس بمون"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نرو نرو"
+      }
+     ]
+    },
+    {
+     "text": "نذار دلم بمیره بشکنه بسوزه باز نذار که غم بیاد دوباره باز بشینه جات",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نذار دلم بمیره بشکنه"
+      },
+      {
+       "chord": "Ab",
+       "text": "بسوزه باز نذار که غم"
+      },
+      {
+       "chord": "F#",
+       "text": "بیاد دوباره باز بشینه جات"
+      }
+     ]
+    },
+    {
+     "text": "بشه واسم دلیله گریه یاد خنده هات یاد خنده هات خنده هات",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "بشه واسم دلیله"
+      },
+      {
+       "chord": "Fm",
+       "text": "گریه یاد"
+      },
+      {
+       "chord": "D#m",
+       "text": "خنده هات یاد"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خنده هات خنده هات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «نرو نرو»",
+   "lines": [
+    {
+     "text": "نرو نرو …",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نرو نرو …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

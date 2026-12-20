@@ -1,0 +1,251 @@
+{
+ "slug": "minay-e-del-hayedeh",
+ "title": "مینای دل",
+ "artist": "هایده",
+ "titleEn": "Minay-e Del",
+ "artistEn": "Hayedeh",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Fm",
+  "F",
+  "Eb",
+  "Bbm",
+  "Db"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/minay-e-del-hayedeh/",
+ "appUrl": "https://gitarking.ir/#/song/minay-e-del-hayedeh",
+ "artistUrl": "https://gitarking.ir/artist/hayedeh/",
+ "sheet": "https://gitarking.ir/#/song/minay-e-del-hayedeh?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fminay-e-del-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/minay-e-del-hayedeh/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/minay-e-del-hayedeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ مینای دل از هایده: https://gitarking.ir/song/minay-e-del-hayedeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خودم تنها تنها دلم چو شام بی‌فردا دلم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "خودم تنها"
+      },
+      {
+       "chord": "Fm",
+       "text": "تنها دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "چو شام بی‌فردا"
+      },
+      {
+       "chord": "Fm",
+       "text": "دلم"
+      }
+     ]
+    },
+    {
+     "text": "چو کشتی بی‌ناخدا به سینه‌ی دریا دلم به سینه‌ی دریا دلم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "چو کشتی بی‌ناخدا"
+      },
+      {
+       "chord": "Fm",
+       "text": "به سینه‌ی دریا"
+      },
+      {
+       "chord": "F",
+       "text": "دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "به سینه‌ی دریا"
+      },
+      {
+       "chord": "Eb",
+       "text": "دلم"
+      }
+     ]
+    },
+    {
+     "text": "تو ای خدای مهربان تو ای پناه بی‌کسان",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو ای خدای"
+      },
+      {
+       "chord": "Fm",
+       "text": "مهربان"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو ای پناه"
+      },
+      {
+       "chord": "Fm",
+       "text": "بی‌کسان"
+      }
+     ]
+    },
+    {
+     "text": "به سنگ غم مشکن دگر چو شیشه مینا دلم چو شیشه مینا دلم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "به سنگ غم مشکن دگر"
+      },
+      {
+       "chord": "Fm",
+       "text": "چو شیشه مینا"
+      },
+      {
+       "chord": "F",
+       "text": "دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "چو شیشه مینا"
+      },
+      {
+       "chord": "Eb",
+       "text": "دلم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تو هم برو ای بی‌وفا مبر بر لب نام مرا دل تنگم بیگانه شد نمی‌خواهد نمی‌خواهد دیگر تو را",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو هم برو ای بی‌وفا"
+      },
+      {
+       "chord": "Cm",
+       "text": "مبر",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "بر لب نام مرا"
+      },
+      {
+       "chord": "Cm",
+       "text": "دل",
+       "oneBeat": true
+      },
+      {
+       "chord": "Db",
+       "text": "تنگم بیگانه شد"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمی‌خواهد",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "نمی‌خواهد"
+      },
+      {
+       "chord": "Cm",
+       "text": "دیگر",
+       "oneBeat": true
+      },
+      {
+       "chord": "Db",
+       "text": "تو را"
+      }
+     ]
+    },
+    {
+     "text": "نشان من دیگر مجو حدیث دل دیگر مگو دلم شکسته زیر پا",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "نشان من دیگر مجو"
+      },
+      {
+       "chord": "Fm",
+       "text": "حدیث دل"
+      },
+      {
+       "chord": "Cm",
+       "text": "دیگر مگو"
+      },
+      {
+       "chord": "Fm",
+       "text": "دلم شکسته"
+      },
+      {
+       "chord": "Cm",
+       "text": "زیر پا"
+      }
+     ]
+    },
+    {
+     "text": "نمی‌خواهد دیگر تو را نمی‌خواهد دیگر تو را",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "نمی‌خواهد دیگر تو را"
+      },
+      {
+       "chord": "Cm",
+       "text": "نمی‌خواهد"
+      },
+      {
+       "chord": "Eb",
+       "text": "دیگر"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو",
+       "oneBeat": true
+      },
+      {
+       "chord": "Db",
+       "text": "را"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

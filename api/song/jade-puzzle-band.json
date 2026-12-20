@@ -1,0 +1,234 @@
+{
+ "slug": "jade-puzzle-band",
+ "title": "جاده",
+ "artist": "پازل بند",
+ "titleEn": "Jade",
+ "artistEn": "Puzzle Band",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "Eb",
+  "Cm",
+  "Dm",
+  "D",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/jade-puzzle-band/",
+ "appUrl": "https://gitarking.ir/#/song/jade-puzzle-band",
+ "artistUrl": "https://gitarking.ir/artist/puzzle-band/",
+ "sheet": "https://gitarking.ir/#/song/jade-puzzle-band?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjade-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/jade-puzzle-band/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/jade-puzzle-band/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ جاده از پازل بند: https://gitarking.ir/song/jade-puzzle-band/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "برو برو، نمیبخشه دلم تو رو، یه غریبه شدی تو هم بزن زیر حرفات",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "برو برو، نمیبخشه"
+      },
+      {
+       "chord": "Eb",
+       "text": "دلم تو رو،"
+      },
+      {
+       "chord": "Cm",
+       "text": "یه غریبه شدی تو هم بزن"
+      },
+      {
+       "chord": "Dm",
+       "text": "زیر حرفات"
+      }
+     ]
+    },
+    {
+     "text": "برو برو، بذار دور بشم از هوات، بار آخره گریه میکنم واسه چشمات",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "برو برو، بذار"
+      },
+      {
+       "chord": "Eb",
+       "text": "دور بشم از هوات،"
+      },
+      {
+       "chord": "Cm",
+       "text": "بار آخره"
+      },
+      {
+       "chord": "Dm",
+       "text": "گریه میکنم واسه"
+      },
+      {
+       "chord": "Gm",
+       "text": "چشمات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "جاده، پای پیاده، منم و آخر خط و یه دوستی ساده",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "جاده، پای پیاده، منم و آخر خط و یه دوستی ساده"
+      }
+     ]
+    },
+    {
+     "text": "اشکام نمیشه پنهون، دوباره بغضمو میشکنه نم نم بارون، قلبم میگه نه این بار بذار برهههههه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اشکام نمیشه پنهون، دوباره"
+      },
+      {
+       "chord": "D",
+       "text": "بغضمو میشکنه نم نم بارون، قلبم میگه نه"
+      },
+      {
+       "chord": "Cm",
+       "text": "این بار بذار"
+      },
+      {
+       "chord": "Gm",
+       "text": "برهههههه"
+      }
+     ]
+    },
+    {
+     "text": "آروم نمیشن ابرا، دوباره من تک و تنها میرم لب دریا، بی عشق همه چی سرده",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "آروم نمیشن ابرا، دوباره من تک و تنها میرم لب دریا،"
+      },
+      {
+       "chord": "Gm",
+       "text": "بی عشق همه چی سرده"
+      }
+     ]
+    },
+    {
+     "text": "نمیمونه اونی که منو دیوونه کرده، قلبم میگه نه این بار بذار برهههههه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نمیمونه اونی که منو دیوونه کرده،"
+      },
+      {
+       "chord": "D",
+       "text": "قلبم میگه نه این بار بذار"
+      },
+      {
+       "chord": "Gm",
+       "text": "برهههههه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "به خاطر، تو و این همه خاطره، دلم من ته قصمون رسید ته دنیا",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "به خاطر، تو و این همه خاطره،"
+      },
+      {
+       "chord": "Eb",
+       "text": "دلم من ته قصمون رسید"
+      },
+      {
+       "chord": "Cm",
+       "text": "ته"
+      },
+      {
+       "chord": "Dm",
+       "text": "دنیا"
+      }
+     ]
+    },
+    {
+     "text": "برو برو کسی دردمو حس نکرد، دیگه هیچموقع برنگرد به این دل تنها",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "برو برو کسی دردمو حس نکرد،"
+      },
+      {
+       "chord": "Eb",
+       "text": "دیگه هیچموقع برنگرد"
+      },
+      {
+       "chord": "Cm",
+       "text": "به این"
+      },
+      {
+       "chord": "Dm",
+       "text": "دل"
+      },
+      {
+       "chord": "Gm",
+       "text": "تنها"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «جاده پای پیاده»",
+   "lines": [
+    {
+     "text": "جاده پای پیاده …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "جاده پای پیاده …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

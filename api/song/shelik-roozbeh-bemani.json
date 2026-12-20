@@ -1,0 +1,379 @@
+{
+ "slug": "shelik-roozbeh-bemani",
+ "title": "شلیک",
+ "artist": "روزبه بمانی",
+ "titleEn": "Shelik",
+ "artistEn": "Roozbeh Bemani",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "",
+  "Eb",
+  "Cm",
+  "Ab",
+  "Bb",
+  "Fm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/shelik-roozbeh-bemani/",
+ "appUrl": "https://gitarking.ir/#/song/shelik-roozbeh-bemani",
+ "artistUrl": "https://gitarking.ir/artist/roozbeh-bemani/",
+ "sheet": "https://gitarking.ir/#/song/shelik-roozbeh-bemani?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshelik-roozbeh-bemani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/shelik-roozbeh-bemani/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shelik-roozbeh-bemani/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ شلیک از روزبه بمانی: https://gitarking.ir/song/shelik-roozbeh-bemani/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "گنجشک ترین آدم او من شده بودم او دغدغش بود مرا باز بگیرد",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "گنجشک ترین آدم او من شده بودم"
+      },
+      {
+       "chord": "",
+       "text": "او دغدغش بود مرا باز بگیرد"
+      }
+     ]
+    },
+    {
+     "text": "حرصش که درآمد بدنم خون به جگر شد من سیب شدم بلکه مرا گاز بگیرد",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "حرصش که درآمد بدنم خون به جگر شد"
+      },
+      {
+       "chord": "",
+       "text": "من سیب شدم بلکه مرا گاز بگیرد"
+      }
+     ]
+    },
+    {
+     "text": "می آمد و میدید مرا مثل دوتا دوست من را به دلش یکسره نزدیک نمیکرد",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "می آمد و میدید مرا مثل دوتا دوست"
+      },
+      {
+       "chord": "",
+       "text": "من را به دلش یکسره نزدیک نمیکرد"
+      }
+     ]
+    },
+    {
+     "text": "در جوخه اعدام من بی همه چیزش می آمد و پا میشد و شلیک نمیکرد",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "در جوخه اعدام من بی همه چیزش"
+      },
+      {
+       "chord": "Gm",
+       "text": "می آمد و پا میشد و شلیک نمیکرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دیوونتم با اینکه فهمیدم یه عمره این رابطه از سمت تو عاشق نداره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دیوونتم با"
+      },
+      {
+       "chord": "Cm",
+       "text": "اینکه"
+      },
+      {
+       "chord": "Gm",
+       "text": "فهمیدم"
+      },
+      {
+       "chord": "Cm",
+       "text": "یه عمره"
+      },
+      {
+       "chord": "Ab",
+       "text": "این رابطه از سمت تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "عاشق نداره"
+      }
+     ]
+    },
+    {
+     "text": "انقدر نگو احساست از دیوونگیته احساس اسمش روشه چون منطق نداره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "انقدر نگو"
+      },
+      {
+       "chord": "Bb",
+       "text": "احساست از دیوونگیته"
+      },
+      {
+       "chord": "Ab",
+       "text": "احساس اسمش روشه"
+      },
+      {
+       "chord": "Fm",
+       "text": "چون"
+      },
+      {
+       "chord": "Bb",
+       "text": "منطق"
+      },
+      {
+       "chord": "Gm",
+       "text": "نداره"
+      }
+     ]
+    },
+    {
+     "text": "من آرزویی غیر احساست ندارم از بس که رویامو بهت نزدیک کردم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "من آرزویی"
+      },
+      {
+       "chord": "Cm",
+       "text": "غیر"
+      },
+      {
+       "chord": "Gm",
+       "text": "احساست"
+      },
+      {
+       "chord": "Cm",
+       "text": "ندارم"
+      },
+      {
+       "chord": "Ab",
+       "text": "از بس که رویامو"
+      },
+      {
+       "chord": "Bb",
+       "text": "بهت نزدیک کردم"
+      }
+     ]
+    },
+    {
+     "text": "یکبار که دنبال ردت رفته بودم من به خودم از پشت سر شلیک کردم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "یکبار که"
+      },
+      {
+       "chord": "Bb",
+       "text": "دنبال ردت"
+      },
+      {
+       "chord": "Fm",
+       "text": "رفته"
+      },
+      {
+       "chord": "Bb",
+       "text": "بودم"
+      },
+      {
+       "chord": "Ab",
+       "text": "من به خودم از پشت سر"
+      },
+      {
+       "chord": "Fm",
+       "text": "شلیک"
+      },
+      {
+       "chord": "Cm",
+       "text": "کردم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "حال من حال اون آدم زخمیه که خودش دیده زخمش چقدر کاریه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "حال من حال اون"
+      },
+      {
+       "chord": "Bb",
+       "text": "آدم زخمیه"
+      },
+      {
+       "chord": "Ab",
+       "text": "که خودش دیده زخمش چقدر کاریه"
+      }
+     ]
+    },
+    {
+     "text": "اما جایی نمیره خوش نشسته بمیره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "اما جایی"
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیره"
+      },
+      {
+       "chord": "Ab",
+       "text": "خوش نشسته"
+      },
+      {
+       "chord": "Gm",
+       "text": "بمیره"
+      }
+     ]
+    },
+    {
+     "text": "من بمیرم بمونم تهش عاشقم بی تو این حسم این عشقم این منطقم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من بمیرم بمونم"
+      },
+      {
+       "chord": "Bb",
+       "text": "تهش عاشقم"
+      },
+      {
+       "chord": "Ab",
+       "text": "بی تو این حسم این عشقم این منطقم"
+      }
+     ]
+    },
+    {
+     "text": "تا تو باشی همینم تا تو باشی همینم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تا تو باشی"
+      },
+      {
+       "chord": "Gm",
+       "text": "همینم"
+      },
+      {
+       "chord": "Ab",
+       "text": "تا تو باشی"
+      },
+      {
+       "chord": "Gm",
+       "text": "همینم"
+      }
+     ]
+    },
+    {
+     "text": "میری ببینی جات و با کی میشه پر کرد با اینکه این دوری تحمل کردنی نیست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "میری ببینی"
+      },
+      {
+       "chord": "Cm",
+       "text": "جات و با کی"
+      },
+      {
+       "chord": "Gm",
+       "text": "میشه پر"
+      },
+      {
+       "chord": "Cm",
+       "text": "کرد"
+      },
+      {
+       "chord": "Ab",
+       "text": "با اینکه این دوری"
+      },
+      {
+       "chord": "Bb",
+       "text": "تحمل کردنی نیست"
+      }
+     ]
+    },
+    {
+     "text": "تو انقدر بودی کنار من بفهمی جای کسی با هیچ کس پر کردنی نیست",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو انقدر"
+      },
+      {
+       "chord": "Bb",
+       "text": "بودی کنار"
+      },
+      {
+       "chord": "Fm",
+       "text": "من"
+      },
+      {
+       "chord": "Bb",
+       "text": "بفهمی"
+      },
+      {
+       "chord": "Ab",
+       "text": "جای کسی با هیچ کس"
+      },
+      {
+       "chord": "Fm",
+       "text": "پر"
+      },
+      {
+       "chord": "Cm",
+       "text": "کردنی نیست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

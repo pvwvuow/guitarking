@@ -1,0 +1,259 @@
+{
+ "slug": "monzavi-rastak",
+ "title": "منزوی",
+ "artist": "رستاک",
+ "titleEn": "Monzavi",
+ "artistEn": "Rastaak",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Bm",
+  "G",
+  "Am",
+  "B",
+  "D",
+  "C"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/monzavi-rastak/",
+ "appUrl": "https://gitarking.ir/#/song/monzavi-rastak",
+ "artistUrl": "https://gitarking.ir/artist/rastak/",
+ "sheet": "https://gitarking.ir/#/song/monzavi-rastak?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmonzavi-rastak.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/monzavi-rastak/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/monzavi-rastak/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ منزوی از رستاک: https://gitarking.ir/song/monzavi-rastak/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خودمو دور کردم از چشمات که بیوفته تبت از آغوشم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خودمو دور کردم از چشمات"
+      },
+      {
+       "chord": "Bm",
+       "text": "که بیوفته تبت از آغوشم"
+      }
+     ]
+    },
+    {
+     "text": "از همون شب موهام سفید شد و از همون شب سیاه می پوشم از همون شب",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "از همون شب موهام سفید شد"
+      },
+      {
+       "chord": "Am",
+       "text": "و از همون شب سیاه می پوشم"
+      },
+      {
+       "chord": "B",
+       "text": "از همون شب"
+      }
+     ]
+    },
+    {
+     "text": "ترک کردم هوای دختریو که هواییم کرده بود چشاش",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ترک کردم هوای دختریو"
+      },
+      {
+       "chord": "Bm",
+       "text": "که هواییم کرده بود چشاش"
+      }
+     ]
+    },
+    {
+     "text": "توی تب سوختم نفهمیدی تب واگیر من مراقب باش مراقب باش",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "توی تب سوختم نفهمیدی"
+      },
+      {
+       "chord": "Am",
+       "text": "تب واگیر من مراقب باش"
+      },
+      {
+       "chord": "B",
+       "text": "مراقب باش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "فک کردی تمام مشکل تو توی آغوش گرم حل کردی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "فک"
+      },
+      {
+       "chord": "D",
+       "text": "کردی تمام"
+      },
+      {
+       "chord": "Em",
+       "text": "مشکل"
+      },
+      {
+       "chord": "D",
+       "text": "تو توی"
+      },
+      {
+       "chord": "G",
+       "text": "آغوش گرم حل"
+      },
+      {
+       "chord": "C",
+       "text": "کردی"
+      }
+     ]
+    },
+    {
+     "text": "نه عزیزم کدوم آرامش منه دیوونه رو بغل کردی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نه عزیزم کدوم"
+      },
+      {
+       "chord": "B",
+       "text": "آرامش منه"
+      },
+      {
+       "chord": "C",
+       "text": "دیوونه رو بغل کردی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "همه میگن که مردا معمولا زیر آواره غم قوی میشن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "همه میگن که مردا"
+      },
+      {
+       "chord": "D",
+       "text": "معمولا"
+      },
+      {
+       "chord": "G",
+       "text": "زیر آواره غم"
+      },
+      {
+       "chord": "C",
+       "text": "قوی میشن"
+      }
+     ]
+    },
+    {
+     "text": "بعضی از مردا اما میشکنن شکل شعرای منزوی میشن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بعضی از مردا"
+      },
+      {
+       "chord": "B",
+       "text": "اما میشکنن"
+      },
+      {
+       "chord": "Am",
+       "text": "شکل شعرای"
+      },
+      {
+       "chord": "B",
+       "text": "منزوی میشن"
+      }
+     ]
+    },
+    {
+     "text": "تو دل خونه نه عزیز دلم مردا تو راه خونه میبارن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تو دل خونه نه"
+      },
+      {
+       "chord": "D",
+       "text": "عزیز دلم"
+      },
+      {
+       "chord": "G",
+       "text": "مردا تو راه"
+      },
+      {
+       "chord": "C",
+       "text": "خونه میبارن"
+      }
+     ]
+    },
+    {
+     "text": "مثل ابرای سرد و سنگینن که همیشه شبونه میبارن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مثل ابرای سرد و"
+      },
+      {
+       "chord": "B",
+       "text": "سنگینن که"
+      },
+      {
+       "chord": "Am",
+       "text": "همیشه شبونه"
+      },
+      {
+       "chord": "B",
+       "text": "میبارن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "slug": "mazerat-shahab-mozaffari",
+ "title": "معذرت",
+ "artist": "شهاب مظفری",
+ "titleEn": "Mazerat",
+ "artistEn": "Shahab Mozaffari",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "B7",
+  "G#",
+  "A",
+  "G#m",
+  "F#m",
+  "B",
+  "E"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/mazerat-shahab-mozaffari/",
+ "appUrl": "https://gitarking.ir/#/song/mazerat-shahab-mozaffari",
+ "artistUrl": "https://gitarking.ir/artist/shahab-mozaffari/",
+ "sheet": "https://gitarking.ir/#/song/mazerat-shahab-mozaffari?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/mazerat-shahab-mozaffari/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mazerat-shahab-mozaffari/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ معذرت از شهاب مظفری: https://gitarking.ir/song/mazerat-shahab-mozaffari/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "معذرت اگه کمم واسه دلت نگفتم حرفامو بهت گذاشتم عاشقم بشی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "معذرت اگه کمم واسه دلت نگفتم حرفامو"
+      },
+      {
+       "chord": "B7",
+       "text": "بهت گذاشتم عاشقم بشی"
+      }
+     ]
+    },
+    {
+     "text": "شدم تمام عامل سرگیجه های دائمت نفهمیدی که عشق من تو زندگیت مزاحمه",
+     "segments": [
+      {
+       "chord": "G#",
+       "text": "شدم تمام عامل سرگیجه های دائمت"
+      },
+      {
+       "chord": "A",
+       "text": "نفهمیدی که عشق"
+      },
+      {
+       "chord": "G#m",
+       "text": "من تو زندگیت"
+      },
+      {
+       "chord": "A",
+       "text": "مزاحمه"
+      }
+     ]
+    },
+    {
+     "text": "معذرت اگه داد میزدم سرت اگه چشمات همش تره اگه بعد از این بازیات میگفتم بار آخره",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "معذرت اگه داد میزدم سرت اگه چشمات همش تره"
+      },
+      {
+       "chord": "F#m",
+       "text": "اگه بعد از این بازیات میگفتم بار آخره"
+      }
+     ]
+    },
+    {
+     "text": "شکستنت جلو چشام منو از رو نمیبره دروغام میشد باورت منو ببخش",
+     "segments": [
+      {
+       "chord": "B7",
+       "text": "شکستنت جلو چشام"
+      },
+      {
+       "chord": "A",
+       "text": "منو از رو"
+      },
+      {
+       "chord": "G#m",
+       "text": "نمیبره"
+      },
+      {
+       "chord": "A",
+       "text": "دروغام میشد"
+      },
+      {
+       "chord": "C#m",
+       "text": "باورت منو ببخش"
+      }
+     ]
+    },
+    {
+     "text": "معذرت اگه مجبور شدی بری حق داری هرچی که بگی کاری کردم که دائما بگی لعنت به زندگی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "معذرت"
+      },
+      {
+       "chord": "C#m",
+       "text": "اگه مجبور شدی"
+      },
+      {
+       "chord": "B",
+       "text": "بری"
+      },
+      {
+       "chord": "A",
+       "text": "حق داری"
+      },
+      {
+       "chord": "A",
+       "text": "هرچی که بگی"
+      },
+      {
+       "chord": "G#m",
+       "text": "کاری کردم که"
+      },
+      {
+       "chord": "F#m",
+       "text": "دائما بگی"
+      },
+      {
+       "chord": "B",
+       "text": "لعنت به"
+      },
+      {
+       "chord": "G#m",
+       "text": "زندگی"
+      }
+     ]
+    },
+    {
+     "text": "ترسیدم خیانت کنم بهت از روی بچگی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "ترسیدم خیانت کنم"
+      },
+      {
+       "chord": "G#m",
+       "text": "بهت از روی"
+      },
+      {
+       "chord": "C#m",
+       "text": "بچگی"
+      }
+     ]
+    },
+    {
+     "text": "معذرت واسه قرصای هر شبت که هرکدومشم کمه واسه آروم گرفتنت",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "معذرت"
+      },
+      {
+       "chord": "C#m",
+       "text": "واسه قرصای"
+      },
+      {
+       "chord": "B",
+       "text": "هر شبت"
+      },
+      {
+       "chord": "A",
+       "text": "که"
+      },
+      {
+       "chord": "A",
+       "text": "هرکدومشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "کمه واسه"
+      },
+      {
+       "chord": "F#m",
+       "text": "آروم"
+      },
+      {
+       "chord": "B",
+       "text": "گرفتنت"
+      }
+     ]
+    },
+    {
+     "text": "میدونم هرچی میکشی همش به خاطر منه پشیمونم ببین منو معذرت تنها حرفمه",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "میدونم هرچی"
+      },
+      {
+       "chord": "E",
+       "text": "میکشی"
+      },
+      {
+       "chord": "G#m",
+       "text": "همش به"
+      },
+      {
+       "chord": "A",
+       "text": "خاطر منه"
+      },
+      {
+       "chord": "G#m",
+       "text": "پشیمونم"
+      },
+      {
+       "chord": "F#m",
+       "text": "ببین منو"
+      },
+      {
+       "chord": "G#m",
+       "text": "معذرت"
+      },
+      {
+       "chord": "C#m",
+       "text": "تنها"
+      },
+      {
+       "chord": "B",
+       "text": "حرفمه"
+      },
+      {
+       "chord": "A",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "معذرت واسه اون همه خاطره که کرده بازی با دلت",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "معذرت واسه اون همه خاطره"
+      },
+      {
+       "chord": "A",
+       "text": "که کرده بازی"
+      },
+      {
+       "chord": "E",
+       "text": "با دلت"
+      }
+     ]
+    },
+    {
+     "text": "معذرت اگه همش مرددم گفته بودم که قید احساسمو دیگه زدم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "معذرت اگه همش مرددم"
+      },
+      {
+       "chord": "E",
+       "text": "گفته بودم که"
+      },
+      {
+       "chord": "G#",
+       "text": "قید احساسمو"
+      },
+      {
+       "chord": "C#m",
+       "text": "دیگه زدم"
+      }
+     ]
+    },
+    {
+     "text": "تو لیاقتت این نبود نمیدونستی من بدم هی بهونه کردم چطور دیگه جوابتو ندم منو ببخش",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو لیاقتت این نبود"
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیدونستی"
+      },
+      {
+       "chord": "A",
+       "text": "من بدم هی"
+      },
+      {
+       "chord": "G#m",
+       "text": "بهونه کردم"
+      },
+      {
+       "chord": "F#m",
+       "text": "چطور دیگه"
+      },
+      {
+       "chord": "E",
+       "text": "جوابتو ندم"
+      },
+      {
+       "chord": "C#m",
+       "text": "منو ببخش"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

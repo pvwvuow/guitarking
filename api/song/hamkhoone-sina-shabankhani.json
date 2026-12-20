@@ -1,0 +1,238 @@
+{
+ "slug": "hamkhoone-sina-shabankhani",
+ "title": "همخونه",
+ "artist": "سینا شعبانخانی",
+ "titleEn": "Hamkhoone",
+ "artistEn": "Sina Shabankhani",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "C#m",
+  "Bm",
+  "D",
+  "E",
+  "A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/hamkhoone-sina-shabankhani/",
+ "appUrl": "https://gitarking.ir/#/song/hamkhoone-sina-shabankhani",
+ "artistUrl": "https://gitarking.ir/artist/sina-shabankhani/",
+ "sheet": "https://gitarking.ir/#/song/hamkhoone-sina-shabankhani?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamkhoone-sina-shabankhani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/hamkhoone-sina-shabankhani/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hamkhoone-sina-shabankhani/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ همخونه از سینا شعبانخانی: https://gitarking.ir/song/hamkhoone-sina-shabankhani/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "از کنارم نرو این راهش نیست پشیمون میشی این راهش نیست",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "از کنارم نرو"
+      },
+      {
+       "chord": "C#m",
+       "text": "این راهش نیست"
+      },
+      {
+       "chord": "Bm",
+       "text": "پشیمون میشی"
+      },
+      {
+       "chord": "C#m",
+       "text": "این راهش نیست"
+      }
+     ]
+    },
+    {
+     "text": "با دل من بساز ای همخونه بریدن که اسمش سازش نیست",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "با دل من بساز"
+      },
+      {
+       "chord": "C#m",
+       "text": "ای همخونه"
+      },
+      {
+       "chord": "Bm",
+       "text": "بریدن که"
+      },
+      {
+       "chord": "C#m",
+       "text": "اسمش سازش نیست"
+      }
+     ]
+    },
+    {
+     "text": "روزگار من و تو دنیای پاییزه ... آدمای خوب شهر برگه که میریزه (×۲)",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "روزگار من و"
+      },
+      {
+       "chord": "Bm",
+       "text": "تو"
+      },
+      {
+       "chord": "D",
+       "text": "دنیای پاییزه ..."
+      },
+      {
+       "chord": "C#m",
+       "text": "آدمای"
+      },
+      {
+       "chord": "E",
+       "text": "خوب"
+      },
+      {
+       "chord": "D",
+       "text": "شهر"
+      },
+      {
+       "chord": "C#m",
+       "text": "برگه"
+      },
+      {
+       "chord": "F#m",
+       "text": "که میریزه (×۲)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تو تنهام نذار تو غم هام نذار می میرم اگه نباشی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "تو تنهام نذار"
+      },
+      {
+       "chord": "A",
+       "text": "تو غم هام نذار"
+      },
+      {
+       "chord": "Bm",
+       "text": "می میرم"
+      },
+      {
+       "chord": "E",
+       "text": "اگه"
+      },
+      {
+       "chord": "F#m",
+       "text": "نباشی"
+      }
+     ]
+    },
+    {
+     "text": "دنیای منی فردای منی می میرم اگه نباشی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دنیای منی"
+      },
+      {
+       "chord": "A",
+       "text": "فردای منی"
+      },
+      {
+       "chord": "Bm",
+       "text": "می میرم"
+      },
+      {
+       "chord": "E",
+       "text": "اگه"
+      },
+      {
+       "chord": "C#m",
+       "text": "نباشی"
+      }
+     ]
+    },
+    {
+     "text": "بی تو تو دلم آتیشی به پاست دنیای منی دنیامو از هم نباشی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "بی تو تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "دلم آتیشی"
+      },
+      {
+       "chord": "E",
+       "text": "به پاست"
+      },
+      {
+       "chord": "D",
+       "text": "دنیای منی"
+      },
+      {
+       "chord": "C#m",
+       "text": "دنیامو"
+      },
+      {
+       "chord": "D",
+       "text": "از"
+      },
+      {
+       "chord": "E",
+       "text": "هم"
+      },
+      {
+       "chord": "Bm",
+       "text": "نباشی"
+      }
+     ]
+    },
+    {
+     "text": "نباشی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نباشی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

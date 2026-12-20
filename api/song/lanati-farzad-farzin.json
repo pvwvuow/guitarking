@@ -1,0 +1,300 @@
+{
+ "slug": "lanati-farzad-farzin",
+ "title": "لعنتی",
+ "artist": "فرزاد فرزین",
+ "titleEn": "Lanati",
+ "artistEn": "Farzad Farzin",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Gm",
+  "Am",
+  "Bb",
+  "A",
+  "C",
+  "F",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/lanati-farzad-farzin/",
+ "appUrl": "https://gitarking.ir/#/song/lanati-farzad-farzin",
+ "artistUrl": "https://gitarking.ir/artist/farzad-farzin/",
+ "sheet": "https://gitarking.ir/#/song/lanati-farzad-farzin?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/lanati-farzad-farzin/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/lanati-farzad-farzin/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ لعنتی از فرزاد فرزین: https://gitarking.ir/song/lanati-farzad-farzin/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بدون تو کجا برم وقتی با هم این کوچه رو قدم زدیم دیگه باید باور کنم رفتنتو تو نیستی و به هم زدیم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بدون تو کجا"
+      },
+      {
+       "chord": "Gm",
+       "text": "برم وقتی"
+      },
+      {
+       "chord": "Am",
+       "text": "با هم این"
+      },
+      {
+       "chord": "Bb",
+       "text": "کوچه رو قدم"
+      },
+      {
+       "chord": "Dm",
+       "text": "زدیم دیگه"
+      },
+      {
+       "chord": "Gm",
+       "text": "باید باور"
+      },
+      {
+       "chord": "Am",
+       "text": "کنم رفتنتو"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو نیستی و به هم زدیم"
+      }
+     ]
+    },
+    {
+     "text": "مگه میشه یادم بره عشق از ذهن آدم بره مگه میشه بدون تو تو این شبا خوابم بره",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "مگه میشه یادم بره عشق از ذهن آدم بره"
+      },
+      {
+       "chord": "Am",
+       "text": "مگه میشه بدون تو تو این شبا"
+      },
+      {
+       "chord": "Bb",
+       "text": "خوابم"
+      },
+      {
+       "chord": "A",
+       "text": "بره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "لعنتی مگه بهت بد کرده بودم لعنتی من که بهت وابسته بودم لعنتی الان کجایی لعنتی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "لعنتی مگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "بهت بد کرده"
+      },
+      {
+       "chord": "C",
+       "text": "بودم لعنتی من که"
+      },
+      {
+       "chord": "F",
+       "text": "بهت وابسته بودم"
+      },
+      {
+       "chord": "A",
+       "text": "لعنتی الان کجایی لعنتی"
+      }
+     ]
+    },
+    {
+     "text": "لعنتی مگه بهت بد کرده بودم لعنتی من که بهت وابسته بودم لعنتی الان چجوری راحتی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "لعنتی مگه بهت بد کرده بودم لعنتی من"
+      },
+      {
+       "chord": "Gm",
+       "text": "که بهت وابسته بودم لعنتی الان"
+      },
+      {
+       "chord": "A",
+       "text": "چجوری راحتی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "هر کجا نشستم از تو میگفتم تو که دنیامو بهم ریختی غریبه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "هر کجا"
+      },
+      {
+       "chord": "C",
+       "text": "نشستم از تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "میگفتم تو که"
+      },
+      {
+       "chord": "Dm",
+       "text": "دنیامو بهم"
+      },
+      {
+       "chord": "Bb",
+       "text": "ریختی"
+      },
+      {
+       "chord": "Dm",
+       "text": "غریبه"
+      }
+     ]
+    },
+    {
+     "text": "یه روز سردی میاد که مث من میشکنه دلت رو یه آدم دیگه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "یه روز"
+      },
+      {
+       "chord": "Bb",
+       "text": "سردی میاد"
+      },
+      {
+       "chord": "C",
+       "text": "که مث من"
+      },
+      {
+       "chord": "Dm",
+       "text": "میشکنه"
+      },
+      {
+       "chord": "C",
+       "text": "دلت رو یه"
+      },
+      {
+       "chord": "Dm",
+       "text": "آدم دیگه"
+      }
+     ]
+    },
+    {
+     "text": "تو که احساس منو باور نکردی منی که یه عمری عاشق تو بودم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو که احساس"
+      },
+      {
+       "chord": "C",
+       "text": "منو باور"
+      },
+      {
+       "chord": "Bb",
+       "text": "نکردی منی"
+      },
+      {
+       "chord": "Dm",
+       "text": "که یه عمری"
+      },
+      {
+       "chord": "Bb",
+       "text": "عاشق تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "بودم"
+      }
+     ]
+    },
+    {
+     "text": "اون روزی میفهمی از مردم این شهر من تو زندگیت یه اشتباه نبودم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اون روزی"
+      },
+      {
+       "chord": "Bb",
+       "text": "میفهمی از"
+      },
+      {
+       "chord": "C",
+       "text": "مردم این"
+      },
+      {
+       "chord": "Bb",
+       "text": "شهر من تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "زندگیت یه"
+      },
+      {
+       "chord": "A",
+       "text": "اشتباه نبودم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «لعنتی مگه بهت بد کرده»",
+   "lines": [
+    {
+     "text": "↻ تکرار «لعنتی مگه بهت بد کرده...»",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «لعنتی مگه بهت بد کرده...»"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

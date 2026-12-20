@@ -1,0 +1,345 @@
+{
+ "slug": "ordibehesht-kian-darat",
+ "title": "اردیبهشت",
+ "artist": "کیان دارات",
+ "titleEn": "Ordibehesht",
+ "artistEn": "Kian Darat",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G#m",
+  "A",
+  "C#m",
+  "B",
+  "F#m",
+  "E"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/ordibehesht-kian-darat/",
+ "appUrl": "https://gitarking.ir/#/song/ordibehesht-kian-darat",
+ "artistUrl": "https://gitarking.ir/artist/kian-darat/",
+ "sheet": "https://gitarking.ir/#/song/ordibehesht-kian-darat?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/ordibehesht-kian-darat/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ordibehesht-kian-darat/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ اردیبهشت از کیان دارات: https://gitarking.ir/song/ordibehesht-kian-darat/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ما که تو بهار با هم آشنا شدیم/ ما که بی نهایت شبیه همیم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "ما که تو بهار"
+      },
+      {
+       "chord": "A",
+       "text": "با هم آشنا شدیم/"
+      },
+      {
+       "chord": "G#m",
+       "text": "ما که بی نهایت"
+      },
+      {
+       "chord": "A",
+       "text": "شبیه همیم"
+      }
+     ]
+    },
+    {
+     "text": "ما که تو یه ماه دنیا اومدیم",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "ما که تو"
+      },
+      {
+       "chord": "B",
+       "text": "یه ماه"
+      },
+      {
+       "chord": "A",
+       "text": "دنیا"
+      },
+      {
+       "chord": "G#m",
+       "text": "اومدیم"
+      }
+     ]
+    },
+    {
+     "text": "من الان یه ساله دور از توام/ تو الان یه ساله که دور از منی/ کی میخوای تو قفل این سکوتو بشکنی",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "من الان یه ساله"
+      },
+      {
+       "chord": "A",
+       "text": "دور از توام/"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو الان یه ساله"
+      },
+      {
+       "chord": "A",
+       "text": "که دور از منی/"
+      },
+      {
+       "chord": "C#m",
+       "text": "کی میخوای تو"
+      },
+      {
+       "chord": "B",
+       "text": "قفل این"
+      },
+      {
+       "chord": "A",
+       "text": "سکوتو"
+      },
+      {
+       "chord": "G#m",
+       "text": "بشکنی"
+      }
+     ]
+    },
+    {
+     "text": "اردیبهشت امسالو توی خونمون نشستم/ سرزده شاید بیای و مطمئن بشی که هستم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "اردیبهشت امسالو"
+      },
+      {
+       "chord": "C#m",
+       "text": "توی خونمون نشستم/"
+      },
+      {
+       "chord": "G#m",
+       "text": "سرزده شاید"
+      },
+      {
+       "chord": "B",
+       "text": "بیای و"
+      },
+      {
+       "chord": "A",
+       "text": "مطمئن بشی"
+      },
+      {
+       "chord": "G#m",
+       "text": "که"
+      },
+      {
+       "chord": "F#m",
+       "text": "هستم"
+      }
+     ]
+    },
+    {
+     "text": "سرزده شاید بیای و با خنده هات سال من شروع شه/ تو گذشته هاش غرقه مردی که حضورت آرزوشه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "سرزده شاید بیای و"
+      },
+      {
+       "chord": "G#m",
+       "text": "با خنده هات سال من"
+      },
+      {
+       "chord": "B",
+       "text": "شروع شه/"
+      },
+      {
+       "chord": "A",
+       "text": "تو گذشته هاش غرقه"
+      },
+      {
+       "chord": "G#m",
+       "text": "مردی که حضورت"
+      },
+      {
+       "chord": "F#m",
+       "text": "آرزوشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "عشقم کل سالو هر جای دنیایی ماه تولدم رو اردیبهشت و برگرد  برگرد",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "عشقم کل سالو"
+      },
+      {
+       "chord": "G#m",
+       "text": "هر جای دنیایی"
+      },
+      {
+       "chord": "F#m",
+       "text": "ماه تولدم رو"
+      },
+      {
+       "chord": "A",
+       "text": "اردیبهشت و"
+      },
+      {
+       "chord": "E",
+       "text": "برگرد",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "G#m",
+       "text": "برگرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "یک ساله چشام به در خیره مونده تا تو برگردی/ بگو چجوری تو با این همه سکوت و درد سر کردی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "یک ساله چشام به در"
+      },
+      {
+       "chord": "C#m",
+       "text": "خیره مونده"
+      },
+      {
+       "chord": "F#m",
+       "text": "تا تو برگردی/"
+      },
+      {
+       "chord": "B",
+       "text": "بگو"
+      },
+      {
+       "chord": "C#m",
+       "text": "چجوری تو"
+      },
+      {
+       "chord": "B",
+       "text": "با این"
+      },
+      {
+       "chord": "A",
+       "text": "همه"
+      },
+      {
+       "chord": "G#m",
+       "text": "سکوت و"
+      },
+      {
+       "chord": "F#m",
+       "text": "درد سر"
+      },
+      {
+       "chord": "G#m",
+       "text": "کردی"
+      }
+     ]
+    },
+    {
+     "text": "یک ساله که روی هر چی عشقه پا گذاشتم/ پا گذاشتم/ قلبمو آخه تو کفشای تو جا گذاشتم",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "یک ساله که روی"
+      },
+      {
+       "chord": "C#m",
+       "text": "هر چی عشقه"
+      },
+      {
+       "chord": "G#m",
+       "text": "پا",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "گذاشتم/",
+       "oneBeat": true
+      },
+      {
+       "chord": "G#m",
+       "text": "پا گذاشتم/"
+      },
+      {
+       "chord": "B",
+       "text": "قلبمو آخه"
+      },
+      {
+       "chord": "C#m",
+       "text": "تو کفشای تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "جا"
+      },
+      {
+       "chord": "F#m",
+       "text": "گذاشتم"
+      }
+     ]
+    },
+    {
+     "text": "جا گذاشتم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "جا"
+      },
+      {
+       "chord": "C#m",
+       "text": "گذاشتم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

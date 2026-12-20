@@ -1,17 +1,3 @@
 آکورد آهنگ بی قرار از مازیار فلاحی
-گام: G#m
-منبع: گیتارکینگ https://gitarking.ir/song/gmc587/
-
-[ملودی (TAB)]
-—
-سیم ۱: 11-9-7-9-9~11
-—
-سیم ۱: 14-12-12~11-11
-—
-سیم ۱: 9-11-11~12
-—
-سیم ۱: 11-9-9
-—
-سیم ۱: 7-9-9~11
-
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc587/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+نشانی تازه: https://gitarking.ir/song/bi-gharar-maziar-fallahi/
+JSON: https://gitarking.ir/api/song/bi-gharar-maziar-fallahi.json

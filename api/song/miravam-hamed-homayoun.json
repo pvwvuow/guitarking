@@ -1,0 +1,206 @@
+{
+ "slug": "miravam-hamed-homayoun",
+ "title": "میروم",
+ "artist": "حامد همایون",
+ "titleEn": "میروم",
+ "artistEn": "Hamed Homayoun",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Gm",
+  "Ab",
+  "Fm"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/miravam-hamed-homayoun/",
+ "appUrl": "https://gitarking.ir/#/song/miravam-hamed-homayoun",
+ "artistUrl": "https://gitarking.ir/artist/hamed-homayoun/",
+ "sheet": "https://gitarking.ir/#/song/miravam-hamed-homayoun?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiravam-hamed-homayoun.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/miravam-hamed-homayoun/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/miravam-hamed-homayoun/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ میروم از حامد همایون: https://gitarking.ir/song/miravam-hamed-homayoun/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "میروم از پس این قصه بجایی برسم یا به هر آدمک بی سر و پایی برسم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "میروم از پس این قصه بجایی برسم یا"
+      },
+      {
+       "chord": "Bb",
+       "text": "به هر آدمک"
+      },
+      {
+       "chord": "Cm",
+       "text": "بی سر و"
+      },
+      {
+       "chord": "Bb",
+       "text": "پایی"
+      },
+      {
+       "chord": "Cm",
+       "text": "برسم"
+      }
+     ]
+    },
+    {
+     "text": "میروم بلکه مرا این سفر آرام کند غم دل کندن من قلب تورا رام کند",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میروم بلکه مرا این سفر آرام کند"
+      },
+      {
+       "chord": "Gm",
+       "text": "غم دل کندن من"
+      },
+      {
+       "chord": "Ab",
+       "text": "قلب تورا رام کند"
+      }
+     ]
+    },
+    {
+     "text": "رفتنم مصلحتی نیست بدان مجبورم اینهمه حادثه کافیست بدان مجبورم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "رفتنم مصلحتی نیست بدان مجبورم"
+      },
+      {
+       "chord": "Bb",
+       "text": "اینهمه حادثه"
+      },
+      {
+       "chord": "Cm",
+       "text": "کافیست"
+      },
+      {
+       "chord": "Bb",
+       "text": "بدان"
+      },
+      {
+       "chord": "Cm",
+       "text": "مجبورم"
+      }
+     ]
+    },
+    {
+     "text": "خوب من با دگران زمزمه کردن غلط است بی وفایی غلط و همهمه کردن غلط است",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "خوب من با دگران زمزمه کردن غلط است"
+      },
+      {
+       "chord": "Gm",
+       "text": "بی وفایی غلط و"
+      },
+      {
+       "chord": "Bb",
+       "text": "همهمه کردن"
+      },
+      {
+       "chord": "Gm",
+       "text": "غلط"
+      },
+      {
+       "chord": "Bb",
+       "text": "است"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بعد من یار زیادست مبارک بادت یار نه ، بار زیادست مبارک بادت",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بعد من یار زیادست مبارک بادت یار نه ،"
+      },
+      {
+       "chord": "Cm",
+       "text": "بار زیادست"
+      },
+      {
+       "chord": "Fm",
+       "text": "مبارک"
+      },
+      {
+       "chord": "Cm",
+       "text": "بادت"
+      }
+     ]
+    },
+    {
+     "text": "میروم از دلت اما عقب سر نگران تو بمان و دگران وای بحال دگران !",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میروم از دلت اما عقب سر نگران"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو بمان و"
+      },
+      {
+       "chord": "Bb",
+       "text": "دگران وای"
+      },
+      {
+       "chord": "Cm",
+       "text": "بحال دگران !"
+      }
+     ]
+    },
+    {
+     "text": "میروم از پس این قصه به جایی برسم..",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "میروم از پس این قصه به جایی برسم..",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

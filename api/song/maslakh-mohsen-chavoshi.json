@@ -1,0 +1,379 @@
+{
+ "slug": "maslakh-mohsen-chavoshi",
+ "title": "مسلخ",
+ "artist": "محسن چاوشی",
+ "titleEn": "Maslakh",
+ "artistEn": "Mohsen Chavoshi",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "D",
+  "F",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/maslakh-mohsen-chavoshi/",
+ "appUrl": "https://gitarking.ir/#/song/maslakh-mohsen-chavoshi",
+ "artistUrl": "https://gitarking.ir/artist/mohsen-chavoshi/",
+ "sheet": "https://gitarking.ir/#/song/maslakh-mohsen-chavoshi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmaslakh-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/maslakh-mohsen-chavoshi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/maslakh-mohsen-chavoshi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ مسلخ از محسن چاوشی: https://gitarking.ir/song/maslakh-mohsen-chavoshi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "داغ جوون دیده‌ی پرپر منم مسلخ سروای تناور منم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "داغ جوون دیده‌ی"
+      },
+      {
+       "chord": "D",
+       "text": "پرپر منم"
+      },
+      {
+       "chord": "Am",
+       "text": "مسلخ سروای"
+      },
+      {
+       "chord": "D",
+       "text": "تناور منم"
+      }
+     ]
+    },
+    {
+     "text": "باغ گل بی بر و بی برگ من حرمت آهوی جوون مرگ من",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "باغ گل بی بر و"
+      },
+      {
+       "chord": "Am",
+       "text": "بی برگ من"
+      },
+      {
+       "chord": "F",
+       "text": "حرمت آهوی"
+      },
+      {
+       "chord": "Am",
+       "text": "جوون مرگ من"
+      }
+     ]
+    },
+    {
+     "text": "ناجی باغ گل بی برگ کو ضامن آهوی جوون مرگ کو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ناجی باغ گل"
+      },
+      {
+       "chord": "D",
+       "text": "بی برگ کو"
+      },
+      {
+       "chord": "Am",
+       "text": "ضامن آهوی"
+      },
+      {
+       "chord": "D",
+       "text": "جوون مرگ کو"
+      }
+     ]
+    },
+    {
+     "text": "شب شد و پیک تب و غم سر رسید عطر گلاب از خود قمصر رسید",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "شب شد و پیک تب و"
+      },
+      {
+       "chord": "Am",
+       "text": "غم سر رسید"
+      },
+      {
+       "chord": "F",
+       "text": "عطر گلاب از خود"
+      },
+      {
+       "chord": "Am",
+       "text": "قمصر رسید"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "جنگو جلو جهل و جنون آوردن دختر شاه پریونو بردن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "جنگو جلو جهل و"
+      },
+      {
+       "chord": "D",
+       "text": "جنون آوردن"
+      },
+      {
+       "chord": "Am",
+       "text": "دختر شاه"
+      },
+      {
+       "chord": "D",
+       "text": "پریونو بردن"
+      }
+     ]
+    },
+    {
+     "text": "حال من از رفته و مونده بد شد قالی کرمون تو دبی لگد شد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "حال من از رفته و"
+      },
+      {
+       "chord": "Am",
+       "text": "مونده بد شد"
+      },
+      {
+       "chord": "F",
+       "text": "قالی کرمون تو"
+      },
+      {
+       "chord": "Am",
+       "text": "دبی لگد شد"
+      }
+     ]
+    },
+    {
+     "text": "غیرت من خار بیابون شده بی تو کفن خواب خیابون شده",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "غیرت من خار"
+      },
+      {
+       "chord": "Am",
+       "text": "بیابون شده"
+      },
+      {
+       "chord": "F",
+       "text": "بی تو کفن خواب"
+      },
+      {
+       "chord": "Am",
+       "text": "خیابون شده"
+      }
+     ]
+    },
+    {
+     "text": "بغض من از سنگ و سفاله ولی این من و این گریه بگو یا علی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بغض من از سنگ و"
+      },
+      {
+       "chord": "D",
+       "text": "سفاله ولی"
+      },
+      {
+       "chord": "Am",
+       "text": "این من و این"
+      },
+      {
+       "chord": "D",
+       "text": "گریه بگو یا علی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "حق ابرای جهان در توئه آخ نگو بغض اخوان در توئه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "حق ابرای جهان"
+      },
+      {
+       "chord": "Am",
+       "text": "در توئه آخ"
+      },
+      {
+       "chord": "F",
+       "text": "نگو بغض اخوان"
+      },
+      {
+       "chord": "Am",
+       "text": "در توئه"
+      }
+     ]
+    },
+    {
+     "text": "رحم به ابرای بهارم کنین شاخه گلی خرج مزارم کنین",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "رحم به ابرای"
+      },
+      {
+       "chord": "D",
+       "text": "بهارم کنین"
+      },
+      {
+       "chord": "Am",
+       "text": "شاخه گلی"
+      },
+      {
+       "chord": "D",
+       "text": "خرج مزارم کنین"
+      }
+     ]
+    },
+    {
+     "text": "جهلو جلو جرم و جنون آوردن دختر شاه پریونو بردن",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "جهلو جلو جرم و"
+      },
+      {
+       "chord": "Am",
+       "text": "جنون آوردن"
+      },
+      {
+       "chord": "F",
+       "text": "دختر شاه"
+      },
+      {
+       "chord": "Am",
+       "text": "پریونو بردن"
+      }
+     ]
+    },
+    {
+     "text": "دست عجم خار رطب میخوره شیره نخلارو عرب میخوره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دست عجم خار"
+      },
+      {
+       "chord": "D",
+       "text": "رطب میخوره"
+      },
+      {
+       "chord": "Am",
+       "text": "شیره نخلارو"
+      },
+      {
+       "chord": "D",
+       "text": "عرب میخوره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تا میری آتیش بکشی غماتو پیرهن عثمون میکنم صداتو",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تا میری آتیش بکشی"
+      },
+      {
+       "chord": "Am",
+       "text": "غماتو"
+      },
+      {
+       "chord": "F",
+       "text": "پیرهن عثمون"
+      },
+      {
+       "chord": "Am",
+       "text": "میکنم صداتو"
+      }
+     ]
+    },
+    {
+     "text": "از من و از غیرتم ای هم نفس گریه به خاک پدری موند و بس",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "از من و از غیرتم"
+      },
+      {
+       "chord": "Am",
+       "text": "ای هم نفس"
+      },
+      {
+       "chord": "F",
+       "text": "گریه به خاک پدری"
+      },
+      {
+       "chord": "Am",
+       "text": "موند و بس"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار همخوان",
+   "lines": [
+    {
+     "text": "تا میری آتیش بکشی غماتو …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "تا میری آتیش بکشی غماتو …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "slug": "mahshar-puzzle-band",
+ "title": "محشر",
+ "artist": "پازل بند",
+ "titleEn": "Mahshar",
+ "artistEn": "Puzzle Band",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "G#m",
+  "C#",
+  "B",
+  "A#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/mahshar-puzzle-band/",
+ "appUrl": "https://gitarking.ir/#/song/mahshar-puzzle-band",
+ "artistUrl": "https://gitarking.ir/artist/puzzle-band/",
+ "sheet": "https://gitarking.ir/#/song/mahshar-puzzle-band?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahshar-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/mahshar-puzzle-band/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mahshar-puzzle-band/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ محشر از پازل بند: https://gitarking.ir/song/mahshar-puzzle-band/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آمدی و آمدنت محشر به پا کرد",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "آمدی و آمدنت"
+      },
+      {
+       "chord": "G#m",
+       "text": "محشر به پا"
+      },
+      {
+       "chord": "D#m",
+       "text": "کرد"
+      }
+     ]
+    },
+    {
+     "text": "ای جان جانم جانم ای جان جانم جانم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "ای جان جانم جانم"
+      },
+      {
+       "chord": "G#m",
+       "text": "ای جان جانم"
+      },
+      {
+       "chord": "D#m",
+       "text": "جانم"
+      }
+     ]
+    },
+    {
+     "text": "به چه شور و شرری یک دم به پا کرد",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "به چه شور و شرری"
+      },
+      {
+       "chord": "G#m",
+       "text": "یک دم به پا"
+      },
+      {
+       "chord": "D#m",
+       "text": "کرد"
+      }
+     ]
+    },
+    {
+     "text": "ای جان جانم جانم ای جان جانم جانم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "ای جان جانم جانم"
+      },
+      {
+       "chord": "G#m",
+       "text": "ای جان جانم"
+      },
+      {
+       "chord": "D#m",
+       "text": "جانم"
+      }
+     ]
+    },
+    {
+     "text": "نور دیده آرمیده به برت عاشق تو ای",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "نور دیده"
+      },
+      {
+       "chord": "C#",
+       "text": "آرمیده"
+      },
+      {
+       "chord": "B",
+       "text": "به برت"
+      },
+      {
+       "chord": "A#m",
+       "text": "عاشق تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "ای"
+      }
+     ]
+    },
+    {
+     "text": "کم شود سایه من کم نشود سایه تو ای",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "کم شود سایه من"
+      },
+      {
+       "chord": "C#",
+       "text": "کم نشود"
+      },
+      {
+       "chord": "B",
+       "text": "سایه"
+      },
+      {
+       "chord": "A#m",
+       "text": "تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "ای"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "عاشق کش زیبارو کز عشق سر و پایی / ای شرقی چشم تو شد معنی زیبایی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "عاشق کش"
+      },
+      {
+       "chord": "A#m",
+       "text": "زیبارو"
+      },
+      {
+       "chord": "D#m",
+       "text": "کز عشق"
+      },
+      {
+       "chord": "A#m",
+       "text": "سر و"
+      },
+      {
+       "chord": "D#m",
+       "text": "پایی / ای"
+      },
+      {
+       "chord": "C#",
+       "text": "شرقی"
+      },
+      {
+       "chord": "B",
+       "text": "چشم تو شد"
+      },
+      {
+       "chord": "A#m",
+       "text": "معنی زیبایی"
+      }
+     ]
+    },
+    {
+     "text": "ثروتم تو تویی عاقبتم تو تویی دین من تو تویی آخرتم تو تویی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "ثروتم تو تویی عاقبتم تو تویی"
+      },
+      {
+       "chord": "G#m",
+       "text": "دین من تو تویی"
+      },
+      {
+       "chord": "D#m",
+       "text": "آخرتم تو تویی"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

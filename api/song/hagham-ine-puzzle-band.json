@@ -1,0 +1,298 @@
+{
+ "slug": "hagham-ine-puzzle-band",
+ "title": "حقم اینه",
+ "artist": "پازل بند",
+ "titleEn": "حقم اینه",
+ "artistEn": "Puzzle Band",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Bm",
+  "C",
+  "D"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/hagham-ine-puzzle-band/",
+ "appUrl": "https://gitarking.ir/#/song/hagham-ine-puzzle-band",
+ "artistUrl": "https://gitarking.ir/artist/puzzle-band/",
+ "sheet": "https://gitarking.ir/#/song/hagham-ine-puzzle-band?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/hagham-ine-puzzle-band/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hagham-ine-puzzle-band/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حقم اینه از پازل بند: https://gitarking.ir/song/hagham-ine-puzzle-band/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نه قراره بیای سراغم نه تو فکر یه اتفاقم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "نه قراره بیای"
+      },
+      {
+       "chord": "Bm",
+       "text": "سراغم نه تو فکر یه اتفاقم"
+      }
+     ]
+    },
+    {
+     "text": "نفسم گرفت تو رو شکستم این تاوانشه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "نفسم گرفت"
+      },
+      {
+       "chord": "Bm",
+       "text": "تو رو شکستم این تاوانشه"
+      }
+     ]
+    },
+    {
+     "text": "داره میره چشم و چراغم گم شدم تو کنج اتاقم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "داره میره چشم و"
+      },
+      {
+       "chord": "Bm",
+       "text": "چراغم گم شدم تو کنج اتاقم"
+      }
+     ]
+    },
+    {
+     "text": "نفسم گرفت، باید حالم از این بدتر بشه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "نفسم گرفت،"
+      },
+      {
+       "chord": "Bm",
+       "text": "باید حالم"
+      },
+      {
+       "chord": "Em",
+       "text": "از این بدتر بشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "ای وای از این همه عذاب و درد از اینکه نشه جبران کرد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ای وای از این همه عذاب و درد از اینکه نشه جبران کرد",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "حقم اینه تنها بی تو توی این روزا مرگمو بخوام، در نیاد صدام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "حقم اینه"
+      },
+      {
+       "chord": "Em",
+       "text": "تنها بی تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "توی این روزا"
+      },
+      {
+       "chord": "C",
+       "text": "مرگمو بخوام،"
+      },
+      {
+       "chord": "D",
+       "text": "در نیاد صدام"
+      }
+     ]
+    },
+    {
+     "text": "حقم اینه اینجا بی تو بین این اشکا بشکنم ولی به چشم تو نیام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "حقم اینه"
+      },
+      {
+       "chord": "Em",
+       "text": "اینجا بی تو"
+      },
+      {
+       "chord": "Bm",
+       "text": "بین این اشکا"
+      },
+      {
+       "chord": "C",
+       "text": "بشکنم ولی"
+      },
+      {
+       "chord": "D",
+       "text": "به چشم"
+      },
+      {
+       "chord": "Em",
+       "text": "تو نیام"
+      }
+     ]
+    },
+    {
+     "text": "عادت دادم و بریدم، بودی و اشکو ندیدم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "عادت دادم و بریدم،"
+      },
+      {
+       "chord": "Bm",
+       "text": "بودی و اشکو ندیدم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "نفسم گرفت، تو دیگه به دادم نمیرسی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "نفسم گرفت،"
+      },
+      {
+       "chord": "Bm",
+       "text": "تو دیگه به دادم نمیرسی"
+      }
+     ]
+    },
+    {
+     "text": "نیستی و سر تو نا امیدم دیگه به بد حالی رسیدم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "نیستی و سر تو نا امیدم دیگه به بد حالی رسیدم",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "نفسم گرفت آخه نداشتنت یعنی بی کسی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "نفسم گرفت"
+      },
+      {
+       "chord": "Bm",
+       "text": "آخه نداشتنت"
+      },
+      {
+       "chord": "Em",
+       "text": "یعنی بی کسی"
+      }
+     ]
+    },
+    {
+     "text": "(حقم اینه تنها بی تو..)",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "(حقم اینه تنها بی تو..)",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "دوریت منو از پا در آورد آبرومو پیش خودم برد",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دوریت منو از پا در آورد"
+      },
+      {
+       "chord": "C",
+       "text": "آبرومو پیش خودم برد"
+      }
+     ]
+    },
+    {
+     "text": "رفتی اما عشق تو، تو قلبم نمرد نمرررد",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "رفتی اما عشق تو،"
+      },
+      {
+       "chord": "D",
+       "text": "تو قلبم"
+      },
+      {
+       "chord": "Bm",
+       "text": "نمرد"
+      },
+      {
+       "chord": "Em",
+       "text": "نمرررد"
+      }
+     ]
+    },
+    {
+     "text": "(حقم اینه تنها بی تو ...)",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "(حقم اینه تنها بی تو ...)",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

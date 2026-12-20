@@ -1,0 +1,267 @@
+{
+ "slug": "miresam-be-to-maziar-fallahi",
+ "title": "میرسم به تو",
+ "artist": "مازیار فلاحی",
+ "titleEn": "میرسم به تو",
+ "artistEn": "Maziar Fallahi",
+ "key": "D",
+ "originalKey": "D",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G",
+  "D",
+  "Bm",
+  "C",
+  "Am",
+  "Em",
+  "E",
+  "E7"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/miresam-be-to-maziar-fallahi/",
+ "appUrl": "https://gitarking.ir/#/song/miresam-be-to-maziar-fallahi",
+ "artistUrl": "https://gitarking.ir/artist/maziar-fallahi/",
+ "sheet": "https://gitarking.ir/#/song/miresam-be-to-maziar-fallahi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/miresam-be-to-maziar-fallahi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/miresam-be-to-maziar-fallahi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ میرسم به تو از مازیار فلاحی: https://gitarking.ir/song/miresam-be-to-maziar-fallahi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من وقتی با تو باشم چی میخوام از دنیا",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من وقتی با تو"
+      },
+      {
+       "chord": "D",
+       "text": "باشم چی میخوام از دنیا"
+      }
+     ]
+    },
+    {
+     "text": "با غیر تو غریبست این آدم تنها",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "با غیر تو"
+      },
+      {
+       "chord": "D",
+       "text": "غریبست این آدم تنها"
+      }
+     ]
+    },
+    {
+     "text": "میخوام   بمونی پیشم وقتی دلم میگیره",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "میخوام"
+      },
+      {
+       "chord": "D",
+       "text": ""
+      },
+      {
+       "chord": "C",
+       "text": ""
+      },
+      {
+       "chord": "Am",
+       "text": "بمونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "پیشم وقتی دلم"
+      },
+      {
+       "chord": "D",
+       "text": "میگیره"
+      }
+     ]
+    },
+    {
+     "text": "تا غم بیاد سراغم میبینه هستی میره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تا غم بیاد"
+      },
+      {
+       "chord": "D",
+       "text": "سراغم میبینه"
+      },
+      {
+       "chord": "Am",
+       "text": "هستی میره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "به فکرمی حتی وقتی من حواسم نیست",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "به فکرمی حتی وقتی من حواسم نیست"
+      }
+     ]
+    },
+    {
+     "text": "جز تو هیچی اون چیزی که من میخواستم نیست",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "جز تو هیچی اون چیزی که من میخواستم نیست"
+      }
+     ]
+    },
+    {
+     "text": "تو بهتر از هر کی میدونی وایستم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تو بهتر از هر کی میدونی وایستم"
+      }
+     ]
+    },
+    {
+     "text": "به تو به تو به تو دوس دارم حرفاتو",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "به تو به"
+      },
+      {
+       "chord": "E",
+       "text": "تو به تو"
+      },
+      {
+       "chord": "E7",
+       "text": "دوس دارم حرفاتو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "از هر مسیری برم آخرش میرسم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "از هر مسیری برم آخرش میرسم"
+      }
+     ]
+    },
+    {
+     "text": "به تو به تو به تو",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "به تو به تو به تو"
+      }
+     ]
+    },
+    {
+     "text": "من اونجوری که باید نبودم تو ببخش",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من اونجوری که"
+      },
+      {
+       "chord": "D",
+       "text": "باید نبودم تو ببخش"
+      }
+     ]
+    },
+    {
+     "text": "من اونجوری که باید ندونستم قدرتو",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من اونجوری که"
+      },
+      {
+       "chord": "D",
+       "text": "باید ندونستم قدرتو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "تو کاری کردی لحظه لحظه‌هام دوباره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو کاری کردی لحظه لحظه‌هام دوباره"
+      }
+     ]
+    },
+    {
+     "text": "پر شه از عطر تو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "پر شه از عطر تو"
+      }
+     ]
+    },
+    {
+     "text": "تا با تو آشنا شم تا عاشق تو باشم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "تا با تو آشنا"
+      },
+      {
+       "chord": "D",
+       "text": "شم تا عاشق تو باشم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

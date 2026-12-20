@@ -1,0 +1,318 @@
+{
+ "slug": "hasoodim-mishe-zaniar",
+ "title": "حسودیم میشه",
+ "artist": "زانیار",
+ "titleEn": "حسودیم میشه",
+ "artistEn": "Zaniar",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "E",
+  "D",
+  "C#m"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/hasoodim-mishe-zaniar/",
+ "appUrl": "https://gitarking.ir/#/song/hasoodim-mishe-zaniar",
+ "artistUrl": "https://gitarking.ir/artist/zaniar/",
+ "sheet": "https://gitarking.ir/#/song/hasoodim-mishe-zaniar?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoodim-mishe-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/hasoodim-mishe-zaniar/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hasoodim-mishe-zaniar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حسودیم میشه از زانیار: https://gitarking.ir/song/hasoodim-mishe-zaniar/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "حسودیم میشه به بارون که آروم میشینه رو گونه هات",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "حسودیم میشه به بارون که آروم"
+      },
+      {
+       "chord": "E",
+       "text": "میشینه رو گونه هات"
+      }
+     ]
+    },
+    {
+     "text": "اما من جایی نداشتم واسه گریه رو شونه هات",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "اما من جایی نداشتم واسه گریه"
+      },
+      {
+       "chord": "E",
+       "text": "رو شونه هات"
+      }
+     ]
+    },
+    {
+     "text": "حسودیم میشه به باد که هرجا بخواد عطرتو میبره",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "حسودیم میشه به باد که هرجا"
+      },
+      {
+       "chord": "E",
+       "text": "بخواد عطرتو میبره"
+      }
+     ]
+    },
+    {
+     "text": "اما من چی حتی خیالمم از ذهنت نمیگذره",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "اما من چی حتی خیالمم از"
+      },
+      {
+       "chord": "F#m",
+       "text": "ذهنت نمیگذره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "همه زندگیمو گرفتی بهم یه دنیا غم دادی",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "همه زندگیمو گرفتی بهم یه"
+      },
+      {
+       "chord": "E",
+       "text": "دنیا غم دادی"
+      }
+     ]
+    },
+    {
+     "text": "حسودی میکنم به اینکه بدون من بیشتر از همیشه شادی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "حسودی میکنم"
+      },
+      {
+       "chord": "C#m",
+       "text": "به اینکه"
+      },
+      {
+       "chord": "D",
+       "text": "بدون من"
+      },
+      {
+       "chord": "E",
+       "text": "بیشتر از همیشه"
+      },
+      {
+       "chord": "F#m",
+       "text": "شادی"
+      }
+     ]
+    },
+    {
+     "text": "وقتی رفتی واست یه آرزو کردم اینکه دنیا بهتریناشو سر راهت بذاره",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "وقتی رفتی واست یه آرزو کردم اینکه دنیا بهتریناشو"
+      },
+      {
+       "chord": "E",
+       "text": "سر راهت بذاره"
+      }
+     ]
+    },
+    {
+     "text": "وقتی رفتی گفتم بهت بخشیدمت آخه فکر میکردم که برمیگردی دوباره",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "وقتی رفتی گفتم بهت بخشیدمت آخه فکر میکردم که"
+      },
+      {
+       "chord": "F#m",
+       "text": "برمیگردی دوباره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "وقتی رفتی واست یه آرزو کردم اینکه دنیا بهتریناشو سر راهت بذاره",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "وقتی رفتی واست یه آرزو کردم اینکه دنیا بهتریناشو"
+      },
+      {
+       "chord": "E",
+       "text": "سر راهت بذاره"
+      }
+     ]
+    },
+    {
+     "text": "وقتی رفتی گفتم بهت بخشیدمت آخه فکر میکردم که برمیگردی دوباره",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "وقتی رفتی گفتم بهت بخشیدمت آخه فکر میکردم که"
+      },
+      {
+       "chord": "D",
+       "text": "برمیگردی دوباره"
+      }
+     ]
+    },
+    {
+     "text": "حسودیم میشه به آینه که هر روز چشماتو میبینه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "حسودیم میشه به آینه که هر روز"
+      },
+      {
+       "chord": "E",
+       "text": "چشماتو میبینه"
+      }
+     ]
+    },
+    {
+     "text": "این روزا کی باهات میخنده کنارت میشینه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "این روزا کی باهات میخنده"
+      },
+      {
+       "chord": "E",
+       "text": "کنارت میشینه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "حسودیم میشه به عشق که با غریبه قسمت کردی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "حسودیم میشه به عشق که با غریبه"
+      },
+      {
+       "chord": "D",
+       "text": "قسمت کردی"
+      }
+     ]
+    },
+    {
+     "text": "خوب باهات گرم میگیره بد باهام سردی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "خوب باهات گرم میگیره"
+      },
+      {
+       "chord": "C#m",
+       "text": "بد باهام سردی"
+      }
+     ]
+    },
+    {
+     "text": "خوش به حالت که خوشحالی خوش به حالت که آزادی",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "خوش به حالت که خوشحالی خوش به حالت که"
+      },
+      {
+       "chord": "E",
+       "text": "آزادی"
+      }
+     ]
+    },
+    {
+     "text": "حسودی میکنم به اینکه بدون من بیشتر از همیشه شادی",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "حسودی میکنم"
+      },
+      {
+       "chord": "C#m",
+       "text": "به اینکه"
+      },
+      {
+       "chord": "D",
+       "text": "بدون من"
+      },
+      {
+       "chord": "E",
+       "text": "بیشتر از همیشه"
+      },
+      {
+       "chord": "F#m",
+       "text": "شادی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 5",
+   "lines": [
+    {
+     "text": "وقتی رفتی واست یه آرزو کردم..",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "وقتی رفتی واست یه آرزو کردم..",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

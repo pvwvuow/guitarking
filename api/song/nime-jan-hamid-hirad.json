@@ -1,0 +1,265 @@
+{
+ "slug": "nime-jan-hamid-hirad",
+ "title": "نیمه جان",
+ "artist": "حمید هیراد",
+ "titleEn": "Nime Jan",
+ "artistEn": "Hamid Hiraad",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Fm",
+  "Eb",
+  "Db",
+  "Bbm",
+  "Ab",
+  "",
+  "Cm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/nime-jan-hamid-hirad/",
+ "appUrl": "https://gitarking.ir/#/song/nime-jan-hamid-hirad",
+ "artistUrl": "https://gitarking.ir/artist/hamid-hirad/",
+ "sheet": "https://gitarking.ir/#/song/nime-jan-hamid-hirad?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-jan-hamid-hirad.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/nime-jan-hamid-hirad/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/nime-jan-hamid-hirad/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نیمه جان از حمید هیراد: https://gitarking.ir/song/nime-jan-hamid-hirad/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "می نشینم با تو و دورت حصار میکشم / ناز چشمان تو را بی اختیار میکشم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "می نشینم با تو و دورت حصار میکشم /"
+      },
+      {
+       "chord": "Eb",
+       "text": "ناز چشمان تو را بی اختیار میکشم"
+      }
+     ]
+    },
+    {
+     "text": "مینشینی پیش مهتاب و تو ناز میکنی / کام این دیوانه را هر شب تو باز میکنی",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "مینشینی پیش مهتاب و"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تو ناز میکنی /"
+      },
+      {
+       "chord": "Eb",
+       "text": "کام این دیوانه را هر شب تو باز میکنی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "نیمه ی جانم ای نیمه ی جانم / چه حالی دارم امشب",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نیمه ی جانم ای نیمه ی جانم / چه حالی دارم امشب"
+      }
+     ]
+    },
+    {
+     "text": "روح و روانم آرام جهانم / هواتو دارم امشب",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "روح و روانم آرام"
+      },
+      {
+       "chord": "Ab",
+       "text": "جهانم / هواتو دارم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "امشب"
+      }
+     ]
+    },
+    {
+     "text": "یارم ای یار یار",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "یارم ای یار یار"
+      }
+     ]
+    },
+    {
+     "text": "یارم یار ای یار یار",
+     "segments": [
+      {
+       "chord": "",
+       "text": "یارم یار ای یار یار"
+      }
+     ]
+    },
+    {
+     "text": "جانم ای جان جان ای",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "جانم ای جان جان ای"
+      }
+     ]
+    },
+    {
+     "text": "یارم یار ای یار یار",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "یارم یار"
+      },
+      {
+       "chord": "Bbm",
+       "text": "ای یار یار"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "از عشقت بند بند این دل دیوانه میلرزد / خرابم میکنی هر دم خرابی با تو می ارزد",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "از عشقت بند بند این دل"
+      },
+      {
+       "chord": "Db",
+       "text": "دیوانه میلرزد /"
+      },
+      {
+       "chord": "Eb",
+       "text": "خرابم میکنی"
+      },
+      {
+       "chord": "Cm",
+       "text": "هر دم خرابی"
+      },
+      {
+       "chord": "Fm",
+       "text": "با تو می ارزد"
+      }
+     ]
+    },
+    {
+     "text": "ندارم طاقت دل کندن از تو / که هم جان از تو دارم هم تن از تو",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "ندارم طاقت دل کندن"
+      },
+      {
+       "chord": "Db",
+       "text": "از تو /"
+      },
+      {
+       "chord": "Eb",
+       "text": "که هم جان"
+      },
+      {
+       "chord": "Cm",
+       "text": "از تو دارم"
+      },
+      {
+       "chord": "Fm",
+       "text": "هم تن از تو"
+      }
+     ]
+    },
+    {
+     "text": "آخه عاشق شده این دل / پریشون شده این دل",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "آخه عاشق شده"
+      },
+      {
+       "chord": "Fm",
+       "text": "این دل /"
+      },
+      {
+       "chord": "Bbm",
+       "text": "پریشون شده"
+      },
+      {
+       "chord": "Fm",
+       "text": "این دل"
+      }
+     ]
+    },
+    {
+     "text": "عاشق شده این دل / مست و مجنون شده این دل",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "عاشق شده این دل /"
+      },
+      {
+       "chord": "Db",
+       "text": "مست و"
+      },
+      {
+       "chord": "Eb",
+       "text": "مجنون شده"
+      },
+      {
+       "chord": "Bbm",
+       "text": "این دل"
+      },
+      {
+       "chord": "Cm",
+       "text": ""
+      },
+      {
+       "chord": "Db",
+       "text": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

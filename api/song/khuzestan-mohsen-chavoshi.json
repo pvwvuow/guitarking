@@ -1,0 +1,288 @@
+{
+ "slug": "khuzestan-mohsen-chavoshi",
+ "title": "خوزستان",
+ "artist": "محسن چاوشی",
+ "titleEn": "Khuzestan",
+ "artistEn": "Mohsen Chavoshi",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "E",
+  "F#m",
+  "B",
+  "A",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/khuzestan-mohsen-chavoshi/",
+ "appUrl": "https://gitarking.ir/#/song/khuzestan-mohsen-chavoshi",
+ "artistUrl": "https://gitarking.ir/artist/mohsen-chavoshi/",
+ "sheet": "https://gitarking.ir/#/song/khuzestan-mohsen-chavoshi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/khuzestan-mohsen-chavoshi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/khuzestan-mohsen-chavoshi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خوزستان از محسن چاوشی: https://gitarking.ir/song/khuzestan-mohsen-chavoshi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تنهای تنهای تنهایی مظلوم مظلوم مظلومی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تنهای تنهای تنهایی مظلوم مظلوم"
+      },
+      {
+       "chord": "E",
+       "text": "مظلومی"
+      }
+     ]
+    },
+    {
+     "text": "بی یار بی یار بی یاری خوزستان خوزستان خوزستان",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "بی یار بی یار بی یاری"
+      },
+      {
+       "chord": "E",
+       "text": "خوزستان خوزستان"
+      },
+      {
+       "chord": "B",
+       "text": "خوزستان"
+      }
+     ]
+    },
+    {
+     "text": "بی دردا خوابیدن خوابیدن نامردا خوابیدن خوابیدن",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "بی دردا خوابیدن خوابیدن نامردا خوابیدن"
+      },
+      {
+       "chord": "E",
+       "text": "خوابیدن"
+      }
+     ]
+    },
+    {
+     "text": "اما تو بیداره بیداری خوزستان خوزستان خوزستان",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "اما تو بیداره بیداری"
+      },
+      {
+       "chord": "E",
+       "text": "خوزستان خوزستان"
+      },
+      {
+       "chord": "B",
+       "text": "خوزستان"
+      }
+     ]
+    },
+    {
+     "text": "ای مردم ای مردم ای مردم بارون کو بارون کو بارون کو",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "ای مردم ای مردم ای مردم بارون کو بارون کو بارون کو"
+      }
+     ]
+    },
+    {
+     "text": "ای بارون ای بارون ای بارون کارون کو کارون کو کارون کو",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "ای بارون ای بارون ای بارون"
+      },
+      {
+       "chord": "E",
+       "text": "کارون کو کارون کو کارون"
+      },
+      {
+       "chord": "B",
+       "text": "کو"
+      }
+     ]
+    },
+    {
+     "text": "از خاکت از نفتت از خون ات شب دستش رنگینه رنگینه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "از خاکت از نفتت از خون ات شب دستش رنگینه رنگینه"
+      }
+     ]
+    },
+    {
+     "text": "ای قاضی ای قاضی ای قاضی شب جرمش سنگینه سنگینه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "ای قاضی ای قاضی ای قاضی"
+      },
+      {
+       "chord": "E",
+       "text": "شب جرمش سنگینه"
+      },
+      {
+       "chord": "B",
+       "text": "سنگینه"
+      }
+     ]
+    },
+    {
+     "text": "بمب بارون بمب بارون بمب بارون طیاره طیاره طیاره",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "بمب بارون بمب بارون بمب بارون طیاره طیاره"
+      },
+      {
+       "chord": "B",
+       "text": "طیاره"
+      }
+     ]
+    },
+    {
+     "text": "نارنجک نارنجک نارنجک خمپاره خمپاره خمپاره",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "نارنجک نارنجک نارنجک خمپاره خمپاره"
+      },
+      {
+       "chord": "B",
+       "text": "خمپاره"
+      }
+     ]
+    },
+    {
+     "text": "این ظلمه وقتی که زالوها تو جیب این مردم میلولن",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "این ظلمه وقتی که زالوها تو جیب این مردم میلولن"
+      }
+     ]
+    },
+    {
+     "text": "وقتی که خیلی از این مردم بی پوله بی پوله بی پولن",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "وقتی که خیلی از این مردم"
+      },
+      {
+       "chord": "E",
+       "text": "بی پوله بی پوله بی"
+      },
+      {
+       "chord": "B",
+       "text": "پولن"
+      }
+     ]
+    },
+    {
+     "text": "ای قاضی این مردم چی میگن آبادی آبادی آبادی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "ای قاضی این مردم چی میگن آبادی آبادی آبادی"
+      }
+     ]
+    },
+    {
+     "text": "ای قاضی این مردم چی میخوان آزادی آزادی آزادی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "ای قاضی این مردم چی میخوان"
+      },
+      {
+       "chord": "E",
+       "text": "آزادی آزادی"
+      },
+      {
+       "chord": "B",
+       "text": "آزادی"
+      }
+     ]
+    },
+    {
+     "text": "جان آرا جان آرا جان آرا خوزستان تنهای تنها شد",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "جان آرا جان آرا جان آرا خوزستان تنهای تنها شد"
+      }
+     ]
+    },
+    {
+     "text": "خوزستان از اشکه این مردم دریا شد دریا شد دریا شد",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "خوزستان از اشکه این مردم"
+      },
+      {
+       "chord": "E",
+       "text": "دریا شد دریا شد دریا"
+      },
+      {
+       "chord": "B",
+       "text": "شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «ای قاضی مردم چی میگن آبادی»",
+   "lines": [
+    {
+     "text": "ای قاضی مردم چی میگن آبادی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "ای قاضی مردم چی میگن آبادی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

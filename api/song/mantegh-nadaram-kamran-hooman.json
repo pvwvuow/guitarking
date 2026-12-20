@@ -1,0 +1,293 @@
+{
+ "slug": "mantegh-nadaram-kamran-hooman",
+ "title": "منطق ندارم",
+ "artist": "کامران و هومن",
+ "titleEn": "منطق ندارم",
+ "artistEn": "Kamran & Hooman",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Bb",
+  "Fm",
+  "Ab"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/mantegh-nadaram-kamran-hooman/",
+ "appUrl": "https://gitarking.ir/#/song/mantegh-nadaram-kamran-hooman",
+ "artistUrl": "https://gitarking.ir/artist/kamran-hooman/",
+ "sheet": "https://gitarking.ir/#/song/mantegh-nadaram-kamran-hooman?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmantegh-nadaram-kamran-hooman.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/mantegh-nadaram-kamran-hooman/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mantegh-nadaram-kamran-hooman/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ منطق ندارم از کامران و هومن: https://gitarking.ir/song/mantegh-nadaram-kamran-hooman/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من با تو از زندگی پرم من با تو دور از تصورم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من با"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو از"
+      },
+      {
+       "chord": "Fm",
+       "text": "زندگی"
+      },
+      {
+       "chord": "Ab",
+       "text": "پرم"
+      },
+      {
+       "chord": "Cm",
+       "text": "من با"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "دور"
+      },
+      {
+       "chord": "Ab",
+       "text": "از"
+      },
+      {
+       "chord": "Cm",
+       "text": "تصورم"
+      }
+     ]
+    },
+    {
+     "text": "ما با هم حسمون عالیه دنیامون غرق خوشحالیه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "ما"
+      },
+      {
+       "chord": "Bb",
+       "text": "با هم"
+      },
+      {
+       "chord": "Fm",
+       "text": "حسمون"
+      },
+      {
+       "chord": "Ab",
+       "text": "عالیه"
+      },
+      {
+       "chord": "Cm",
+       "text": "دنیامون"
+      },
+      {
+       "chord": "Bb",
+       "text": "غرق"
+      },
+      {
+       "chord": "Fm",
+       "text": "خوشحالیه"
+      },
+      {
+       "chord": "Ab",
+       "text": ""
+      },
+      {
+       "chord": "Cm",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "من بی نگاهت بی اعتبارم عشقت نباشه چیزی ندارم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من بی نگاهت"
+      },
+      {
+       "chord": "Bb",
+       "text": "بی اعتبارم"
+      },
+      {
+       "chord": "Ab",
+       "text": "عشقت نباشه"
+      },
+      {
+       "chord": "Bb",
+       "text": "چیزی"
+      },
+      {
+       "chord": "Cm",
+       "text": "ندارم"
+      }
+     ]
+    },
+    {
+     "text": "تو انتخاب دیوونگیمی هم زندگیتم هم زندگیمی",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تو انتخاب"
+      },
+      {
+       "chord": "Bb",
+       "text": "دیوونگیمی"
+      },
+      {
+       "chord": "Ab",
+       "text": "هم زندگیتم"
+      },
+      {
+       "chord": "Bb",
+       "text": "هم"
+      },
+      {
+       "chord": "Cm",
+       "text": "زندگیمی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "(من به تو و احساسات جونمو بدهکارم پای تو وسط باشه منطق ندارم)۲",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "(من به تو و"
+      },
+      {
+       "chord": "Bb",
+       "text": "احساسات جونمو"
+      },
+      {
+       "chord": "Cm",
+       "text": "بدهکارم پای تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "وسط باشه منطق"
+      },
+      {
+       "chord": "Cm",
+       "text": "ندارم)۲"
+      }
+     ]
+    },
+    {
+     "text": "عشقت شده همه‌ی جونم این حالو به تو مدیونم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "عشقت شده"
+      },
+      {
+       "chord": "Ab",
+       "text": "همه‌ی جونم"
+      },
+      {
+       "chord": "Bb",
+       "text": "این حالو به"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو مدیونم"
+      }
+     ]
+    },
+    {
+     "text": "دور از تو من یه آواره‌ام دست از تو برنمیدارم دست از تو برنمیدارم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دور از تو من"
+      },
+      {
+       "chord": "Ab",
+       "text": "یه آواره‌ام"
+      },
+      {
+       "chord": "Bb",
+       "text": "دست از تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "برنمیدارم دست"
+      },
+      {
+       "chord": "Bb",
+       "text": "از تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "برنمیدارم"
+      }
+     ]
+    },
+    {
+     "text": "من به تو و احساسات ...",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من به تو و احساسات ...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "من با تو از زندگی پرم...",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "من با تو از زندگی پرم...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

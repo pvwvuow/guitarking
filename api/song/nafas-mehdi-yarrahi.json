@@ -1,0 +1,403 @@
+{
+ "slug": "nafas-mehdi-yarrahi",
+ "title": "نفس",
+ "artist": "مهدی یراحی",
+ "titleEn": "نفس",
+ "artistEn": "مهدی یراحی",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "G#m",
+  "E",
+  "F#",
+  "B",
+  "Eb"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/nafas-mehdi-yarrahi/",
+ "appUrl": "https://gitarking.ir/#/song/nafas-mehdi-yarrahi",
+ "artistUrl": "https://gitarking.ir/artist/mehdi-yarrahi/",
+ "sheet": "https://gitarking.ir/#/song/nafas-mehdi-yarrahi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/nafas-mehdi-yarrahi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/nafas-mehdi-yarrahi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نفس از مهدی یراحی: https://gitarking.ir/song/nafas-mehdi-yarrahi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خیس میشم با تو هر شب زیر بارونی که نیست دستتو محکم گرفتم تو خیابونی که نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "خیس میشم با"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو هر شب"
+      },
+      {
+       "chord": "E",
+       "text": "زیر بارونی"
+      },
+      {
+       "chord": "G#m",
+       "text": "که نیست"
+      },
+      {
+       "chord": "C#m",
+       "text": "دستتو محکم"
+      },
+      {
+       "chord": "G#m",
+       "text": "گرفتم تو"
+      },
+      {
+       "chord": "E",
+       "text": "خیابونی که نیست"
+      }
+     ]
+    },
+    {
+     "text": "باشم و عاشقم نباشم کار آسونی که نیست عاشقت میشم دوباره عاشق اونی که نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "باشم و عاشقم"
+      },
+      {
+       "chord": "F#",
+       "text": "نباشم کار"
+      },
+      {
+       "chord": "B",
+       "text": "آسونی که"
+      },
+      {
+       "chord": "C#m",
+       "text": "نیست عاشقت"
+      },
+      {
+       "chord": "G#m",
+       "text": "میشم دوباره"
+      },
+      {
+       "chord": "Eb",
+       "text": "عاشق اونی"
+      },
+      {
+       "chord": "G#m",
+       "text": "که نیست"
+      }
+     ]
+    },
+    {
+     "text": "من خدایی با تو اینجا از تو میسازم که نیست باید هر شب روی رازی پرده بندازم که نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "من خدایی با"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو اینجا از"
+      },
+      {
+       "chord": "E",
+       "text": "تو میسازم"
+      },
+      {
+       "chord": "G#m",
+       "text": "که نیست"
+      },
+      {
+       "chord": "C#m",
+       "text": "باید هر شب"
+      },
+      {
+       "chord": "G#m",
+       "text": "روی رازی پرده"
+      },
+      {
+       "chord": "E",
+       "text": "بندازم که نیست"
+      }
+     ]
+    },
+    {
+     "text": "تو منو به بند کشیدی توی زندونی که نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو منو به"
+      },
+      {
+       "chord": "F#",
+       "text": "بند کشیدی"
+      },
+      {
+       "chord": "B",
+       "text": "توی زندونی که نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "عاشقت میشم دوباره عاشق اونی که نیست عاشقت میشم دوباره عاشق اونی که نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "عاشقت میشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "دوباره عاشق"
+      },
+      {
+       "chord": "Eb",
+       "text": "اونی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "نیست"
+      },
+      {
+       "chord": "C#m",
+       "text": "عاشقت میشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "دوباره عاشق"
+      },
+      {
+       "chord": "Eb",
+       "text": "اونی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "این همه تصویر زیبا تو زمستونی که نیست با جنونه هر شب من جز تو مهمونی که نیست",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "این همه تصویر"
+      },
+      {
+       "chord": "C#m",
+       "text": "زیبا تو"
+      },
+      {
+       "chord": "B",
+       "text": "زمستونی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "نیست با"
+      },
+      {
+       "chord": "F#",
+       "text": "جنونه هر شب"
+      },
+      {
+       "chord": "C#m",
+       "text": "من جز تو"
+      },
+      {
+       "chord": "B",
+       "text": "مهمونی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "نامه هامو پاره کردم وقتی می خونی که نیست هرچی اینجا با تو ساختم خوب میدونی که نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نامه هامو پاره"
+      },
+      {
+       "chord": "G#m",
+       "text": "کردم وقتی"
+      },
+      {
+       "chord": "F#",
+       "text": "می خونی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "نیست هرچی"
+      },
+      {
+       "chord": "C#m",
+       "text": "اینجا با تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "ساختم خوب"
+      },
+      {
+       "chord": "Eb",
+       "text": "میدونی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "عاشقت میشم دوباره عاشق اونی که نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "عاشقت میشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "دوباره عاشق"
+      },
+      {
+       "chord": "Eb",
+       "text": "اونی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "نیست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "غرق میشم تو سیاه موج موهایی که نیست دور تو میگردم اینجا دور میدونی که نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "غرق میشم تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "سیاه موج"
+      },
+      {
+       "chord": "E",
+       "text": "موهایی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "نیست دور"
+      },
+      {
+       "chord": "C#m",
+       "text": "تو میگردم اینجا"
+      },
+      {
+       "chord": "G#m",
+       "text": "دور میدونی"
+      },
+      {
+       "chord": "E",
+       "text": "که نیست"
+      }
+     ]
+    },
+    {
+     "text": "تو یه روزی برمیگردی از خیابونی که نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تو یه روزی"
+      },
+      {
+       "chord": "F#",
+       "text": "برمیگردی از"
+      },
+      {
+       "chord": "B",
+       "text": "خیابونی که نیست"
+      }
+     ]
+    },
+    {
+     "text": "عاشقم میشی دوباره عاشق اونی که نیست عاشقت میشم دوباره عاشق اونی که نیست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "عاشقم میشی"
+      },
+      {
+       "chord": "G#m",
+       "text": "دوباره عاشق"
+      },
+      {
+       "chord": "Eb",
+       "text": "اونی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "نیست"
+      },
+      {
+       "chord": "C#m",
+       "text": "عاشقت میشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "دوباره عاشق"
+      },
+      {
+       "chord": "Eb",
+       "text": "اونی که"
+      },
+      {
+       "chord": "G#m",
+       "text": "نیست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

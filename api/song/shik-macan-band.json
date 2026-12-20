@@ -1,0 +1,193 @@
+{
+ "slug": "shik-macan-band",
+ "title": "شیک",
+ "artist": "ماکان بند",
+ "titleEn": "Shik",
+ "artistEn": "Macan Band",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "C",
+  "G",
+  "B",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/shik-macan-band/",
+ "appUrl": "https://gitarking.ir/#/song/shik-macan-band",
+ "artistUrl": "https://gitarking.ir/artist/macan-band/",
+ "sheet": "https://gitarking.ir/#/song/shik-macan-band?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshik-macan-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/shik-macan-band/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shik-macan-band/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ شیک از ماکان بند: https://gitarking.ir/song/shik-macan-band/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "جون چه شیک به هم زده فکر تو این آرامشو ... آخ چه شیکه واسه موندنت پیشم آماده شو",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "جون چه شیک به هم زده فکر تو این آرامشو ..."
+      },
+      {
+       "chord": "D",
+       "text": "آخ چه شیکه واسه موندنت پیشم آماده شو"
+      }
+     ]
+    },
+    {
+     "text": "دل من رفته برات نگیر ازم آمارشو ... جون بخند بخند که طعمش همیشه باهامه جون",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دل من رفته برات نگیر ازم آمارشو ..."
+      },
+      {
+       "chord": "D",
+       "text": "جون بخند بخند که طعمش همیشه باهامه جون"
+      }
+     ]
+    },
+    {
+     "text": "جونمی آره جونمی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "جونمی"
+      },
+      {
+       "chord": "G",
+       "text": "آره جونمی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "مگه نمیدونی چیه که من تنهام ... مگه نمیدونی که میره از دستام",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "مگه نمیدونی چیه که من تنهام ..."
+      },
+      {
+       "chord": "D",
+       "text": "مگه نمیدونی که میره از دستام"
+      }
+     ]
+    },
+    {
+     "text": "این گرما میشم تنها بری میمیرم (×۲)",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "این گرما"
+      },
+      {
+       "chord": "B",
+       "text": "میشم تنها بری میمیرم (×۲)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "جون دلم تو بخند جون دلم جاتو گریه میکنم من تو چشماتو ببند جون دلم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "جون دلم تو بخند"
+      },
+      {
+       "chord": "D",
+       "text": "جون دلم جاتو"
+      },
+      {
+       "chord": "C",
+       "text": "گریه میکنم من تو"
+      },
+      {
+       "chord": "D",
+       "text": "چشماتو ببند جون دلم"
+      }
+     ]
+    },
+    {
+     "text": "خوبه برام میگی تو از عشق و عاشقی ... کاشکی بخوای تو دلش پیش دلت باشه یکی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خوبه برام میگی"
+      },
+      {
+       "chord": "D",
+       "text": "تو از عشق و عاشقی ..."
+      },
+      {
+       "chord": "C",
+       "text": "کاشکی بخوای"
+      },
+      {
+       "chord": "D",
+       "text": "تو دلش پیش"
+      },
+      {
+       "chord": "B",
+       "text": "دلت باشه یکی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «مگه نمیدونی چیه»",
+   "lines": [
+    {
+     "text": "مگه نمیدونی چیه …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "مگه نمیدونی چیه …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

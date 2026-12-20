@@ -1,0 +1,273 @@
+{
+ "slug": "goldoon-mohsen-chavoshi",
+ "title": "گلدون",
+ "artist": "محسن چاوشی",
+ "titleEn": "Goldoon",
+ "artistEn": "Mohsen Chavoshi",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "G",
+  "F",
+  "Am",
+  "Dm",
+  "E",
+  "Em",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/goldoon-mohsen-chavoshi/",
+ "appUrl": "https://gitarking.ir/#/song/goldoon-mohsen-chavoshi",
+ "artistUrl": "https://gitarking.ir/artist/mohsen-chavoshi/",
+ "sheet": "https://gitarking.ir/#/song/goldoon-mohsen-chavoshi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/goldoon-mohsen-chavoshi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/goldoon-mohsen-chavoshi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ گلدون از محسن چاوشی: https://gitarking.ir/song/goldoon-mohsen-chavoshi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من یه گلدون پر از گل بودم وزش چشم تو پاییزم کرد ... عشق من عشق به دست آوردنت با همه دنیا گلاویزم کرد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "من یه گلدون پر از گل بودم"
+      },
+      {
+       "chord": "F",
+       "text": "وزش چشم تو"
+      },
+      {
+       "chord": "G",
+       "text": "پاییزم کرد ..."
+      },
+      {
+       "chord": "F",
+       "text": "عشق من عشق به دست"
+      },
+      {
+       "chord": "Am",
+       "text": "آوردنت با همه"
+      },
+      {
+       "chord": "F",
+       "text": "دنیا"
+      },
+      {
+       "chord": "Dm",
+       "text": "گلاویزم"
+      },
+      {
+       "chord": "E",
+       "text": "کرد"
+      }
+     ]
+    },
+    {
+     "text": "مردم از تشنگی اما لب تو یه عطش به خنده دعوتم نکرد ... بین این اومده‌ها و رفته‌ها هیچکس مثل تو اذیتم نکرد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "مردم از تشنگی اما لب تو"
+      },
+      {
+       "chord": "F",
+       "text": "یه عطش به خنده"
+      },
+      {
+       "chord": "G",
+       "text": "دعوتم نکرد ..."
+      },
+      {
+       "chord": "F",
+       "text": "بین این اومده‌ها و"
+      },
+      {
+       "chord": "Am",
+       "text": "رفته‌ها هیچکس"
+      },
+      {
+       "chord": "F",
+       "text": "مثل تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "اذیتم"
+      },
+      {
+       "chord": "E",
+       "text": "نکرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "سر این سفره هنوزم یه نفر روز و شب منتظر مهمونه ... مطمئن باش کسی قادر نیست منو از عشق تو برگردونه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "سر این سفره هنوزم"
+      },
+      {
+       "chord": "Dm",
+       "text": "یه نفر روز و شب منتظر مهمونه ..."
+      },
+      {
+       "chord": "G",
+       "text": "مطمئن باش کسی"
+      },
+      {
+       "chord": "Em",
+       "text": "قادر نیست منو از"
+      },
+      {
+       "chord": "F",
+       "text": "عشق تو"
+      },
+      {
+       "chord": "G",
+       "text": "برگردونه"
+      }
+     ]
+    },
+    {
+     "text": "سر این سفره هنوزم یه نفر",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "سر این سفره هنوزم"
+      },
+      {
+       "chord": "Dm",
+       "text": "یه نفر"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "مگه دوست نداشتی رنجوندنمو هیچ وقت از تو نمی رنجیدم ... اگه زندگی می‌کردی با من زندگیمو به تو می بخشیدم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "مگه دوست نداشتی رنجوندنمو"
+      },
+      {
+       "chord": "F",
+       "text": "هیچ وقت از تو نمی"
+      },
+      {
+       "chord": "G",
+       "text": "رنجیدم ..."
+      },
+      {
+       "chord": "F",
+       "text": "اگه زندگی می‌کردی"
+      },
+      {
+       "chord": "Am",
+       "text": "با من زندگیمو"
+      },
+      {
+       "chord": "F",
+       "text": "به تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "می"
+      },
+      {
+       "chord": "E",
+       "text": "بخشیدم"
+      }
+     ]
+    },
+    {
+     "text": "نبین امروز دارم به خاطرت دردم و توی خودم میریزم ... تو فقط اشاره کن ببین چطور همه دنیا رو بهم میریزم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "نبین امروز دارم به خاطرت"
+      },
+      {
+       "chord": "F",
+       "text": "دردم و توی خودم"
+      },
+      {
+       "chord": "G",
+       "text": "میریزم ..."
+      },
+      {
+       "chord": "F",
+       "text": "تو فقط اشاره کن"
+      },
+      {
+       "chord": "Am",
+       "text": "ببین چطور همه"
+      },
+      {
+       "chord": "F",
+       "text": "دنیا رو"
+      },
+      {
+       "chord": "Dm",
+       "text": "بهم"
+      },
+      {
+       "chord": "E",
+       "text": "میریزم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «سر این سفره هنوزم یه نفر»",
+   "lines": [
+    {
+     "text": "سر این سفره هنوزم یه نفر …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "سر این سفره هنوزم یه نفر …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

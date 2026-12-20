@@ -1,0 +1,176 @@
+{
+ "slug": "midoonestam-miri-zaniar",
+ "title": "میدونستم میری",
+ "artist": "زانیار",
+ "titleEn": "Midoonestam Miri",
+ "artistEn": "Xaniar Khosravi",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "Bm",
+  "D",
+  "C#",
+  "C#m",
+  "E",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/midoonestam-miri-zaniar/",
+ "appUrl": "https://gitarking.ir/#/song/midoonestam-miri-zaniar",
+ "artistUrl": "https://gitarking.ir/artist/zaniar/",
+ "sheet": "https://gitarking.ir/#/song/midoonestam-miri-zaniar?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmidoonestam-miri-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/midoonestam-miri-zaniar/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/midoonestam-miri-zaniar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ میدونستم میری از زانیار: https://gitarking.ir/song/midoonestam-miri-zaniar/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بس بلند پروازی منو از سرت داری میندازی ... هی داری قلبمو میدی بازی نمیسازی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "بس بلند پروازی منو از"
+      },
+      {
+       "chord": "Bm",
+       "text": "سرت داری میندازی ..."
+      },
+      {
+       "chord": "D",
+       "text": "هی داری قلبمو میدی"
+      },
+      {
+       "chord": "C#",
+       "text": "بازی نمیسازی"
+      }
+     ]
+    },
+    {
+     "text": "تو به چیت مینازی به خیالت من توی درد سر میندازی ... نه ولی این دفعه خود میبازی خودت میبازی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "تو به چیت مینازی به"
+      },
+      {
+       "chord": "Bm",
+       "text": "خیالت من توی درد سر میندازی ..."
+      },
+      {
+       "chord": "D",
+       "text": "نه ولی این دفعه خود"
+      },
+      {
+       "chord": "C#",
+       "text": "میبازی خودت میبازی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "(معرفت گیره منفعتت بود ... بودی و باز فکر رفتن تو سرت بود",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "(معرفت گیره منفعتت بود ..."
+      },
+      {
+       "chord": "C#m",
+       "text": "بودی و باز فکر رفتن تو سرت بود"
+      }
+     ]
+    },
+    {
+     "text": "میدونستم میری اما نه انقد زود ... بازی کردن با همه که عادتت بود) (×۲)",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "میدونستم میری اما نه"
+      },
+      {
+       "chord": "E",
+       "text": "انقد زود ... بازی کردن با همه که"
+      },
+      {
+       "chord": "F#m",
+       "text": "عادتت بود) (×۲)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "زندگیمو باختم تورو باز نشناختم چرا اینجوری شد اگه عاشق بودی میموندی میساختم تورو نمیباختم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "زندگیمو باختم تورو باز"
+      },
+      {
+       "chord": "C#m",
+       "text": "نشناختم چرا اینجوری شد اگه"
+      },
+      {
+       "chord": "D",
+       "text": "عاشق بودی میموندی میساختم تورو"
+      },
+      {
+       "chord": "C#",
+       "text": "نمیباختم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «معرفت گیره منفعتت بود»",
+   "lines": [
+    {
+     "text": "معرفت گیره منفعتت بود …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "معرفت گیره منفعتت بود …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

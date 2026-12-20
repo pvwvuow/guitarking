@@ -1,31 +1,3 @@
 آکورد آهنگ یمبو صحنه از ناصر عبداللهی
-گام: Gm
-منبع: گیتارکینگ https://gitarking.ir/song/gmc566/
-
-[بند 1]
-Gm  Cm  F  Gm
-هویلا هویلا هویلا به شر شیطان هویلا هویلا
-Gm  Cm  F  Gm
-هویلا هویلا هویلا به چاه و زندان هویلا هویلا
-Gm  Cm  F  Gm  Gm  Cm  F  Gm
-او که یاد بهار انا یمبو سنته ... گرگ با میش کنار انا یمبو سنته
-Gm  Cm  F  Gm  Gm  Eb  F  Gm
-کینه از سینه جدا یمبو سنته ... مهر انا وفا انا یمبو سنته
-
-[همخوان]
-Gm  Eb  F  Gm  Gm  Cm  F  Gm
-ماک ما هله یمبو سنته ... اک ماک ما ماک ما هله یمبو سنته
-
-[بند 2]
-Gm  Cm  F  Gm  Gm  Cm  F  Gm
-همه مهمون خدا یمبو سنته... دل پر از شکر و ثنا یمبو سنته
-Gm  Cm  F  Gm  Gm  Cm  F  Gm
-دور شیطون سر او یمبو سنته... از سرت دوره بلا یمبو سنته
-
-[↻ تکرار همخوان]
-↻
-ماک ما هله یمبو سنته …
-Gm  Eb  F  Gm  Gm  Eb  F  Gm
-ماک ما هله یمبو سنته ... ماک ما هله یمبو سنته
-
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc566/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+نشانی تازه: https://gitarking.ir/song/yembo-sahne-naser-abdollahi/
+JSON: https://gitarking.ir/api/song/yembo-sahne-naser-abdollahi.json

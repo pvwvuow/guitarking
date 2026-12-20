@@ -1,0 +1,369 @@
+{
+ "slug": "mojezeh-shahriar",
+ "title": "معجزه",
+ "artist": "شهریار",
+ "titleEn": "Mojezeh",
+ "artistEn": "Shahriar",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "C",
+  "Am",
+  "Bm",
+  "A7",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/mojezeh-shahriar/",
+ "appUrl": "https://gitarking.ir/#/song/mojezeh-shahriar",
+ "artistUrl": "https://gitarking.ir/artist/shahriar/",
+ "sheet": "https://gitarking.ir/#/song/mojezeh-shahriar?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/mojezeh-shahriar/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mojezeh-shahriar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ معجزه از شهریار: https://gitarking.ir/song/mojezeh-shahriar/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خدا منو آفرید که عاشق تو باشم... جز عاشق تو بودن کاری نداشته باشم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا منو آفرید که عاشق تو باشم..."
+      },
+      {
+       "chord": "D",
+       "text": "جز عاشق"
+      },
+      {
+       "chord": "C",
+       "text": "تو بودن کاری"
+      },
+      {
+       "chord": "Am",
+       "text": "نداشته"
+      },
+      {
+       "chord": "Em",
+       "text": "باشم"
+      }
+     ]
+    },
+    {
+     "text": "خدا به من نفس داد تا از تو شعر ببافم... تا که بینی هردم دور تو در طوافم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا به من نفس داد تا از تو شعر ببافم..."
+      },
+      {
+       "chord": "D",
+       "text": "تا که بینی"
+      },
+      {
+       "chord": "C",
+       "text": "هردم دور"
+      },
+      {
+       "chord": "Am",
+       "text": "تو در"
+      },
+      {
+       "chord": "Em",
+       "text": "طوافم"
+      }
+     ]
+    },
+    {
+     "text": "یه حسی داد تا زنده‌م صدات باشه تو گوشم... به شوق داشتن تو تن پوش عشق بپوشم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یه حسی داد تا زنده‌م صدات باشه"
+      },
+      {
+       "chord": "D",
+       "text": "تو گوشم... به"
+      },
+      {
+       "chord": "Em",
+       "text": "شوق داشتن تو تن"
+      },
+      {
+       "chord": "D",
+       "text": "پوش"
+      },
+      {
+       "chord": "Bm",
+       "text": "عشق"
+      },
+      {
+       "chord": "Em",
+       "text": "بپوشم"
+      }
+     ]
+    },
+    {
+     "text": "خدا چشامو وا کرد تا تو رو خوب ببینم... از دشت دلخوشیها برات شادی بچینم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا چشامو وا کرد تا تو رو خوب ببینم..."
+      },
+      {
+       "chord": "D",
+       "text": "از"
+      },
+      {
+       "chord": "Am",
+       "text": "دشت"
+      },
+      {
+       "chord": "Em",
+       "text": "دلخوشیها"
+      },
+      {
+       "chord": "C",
+       "text": "برات"
+      },
+      {
+       "chord": "D",
+       "text": "شادی"
+      },
+      {
+       "chord": "Em",
+       "text": "بچینم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "خدا دلو به من داد تا به تو مبتلا شم... که روز میلاد عشق دست خالی نباشم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا دلو به من داد تا به تو مبتلا شم..."
+      },
+      {
+       "chord": "D",
+       "text": "که روز"
+      },
+      {
+       "chord": "C",
+       "text": "میلاد عشق"
+      },
+      {
+       "chord": "D",
+       "text": "دست خالی"
+      },
+      {
+       "chord": "Em",
+       "text": "نباشم"
+      }
+     ]
+    },
+    {
+     "text": "خدا تو رو به من داد تا تو قلب تو جا شم... تو مروارید احساس من صدف تو باشم... من صدف تو باشم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا تو رو به من داد تا تو قلب تو جا شم..."
+      },
+      {
+       "chord": "A7",
+       "text": "تو مروارید احساس"
+      },
+      {
+       "chord": "D",
+       "text": "من صدف تو"
+      },
+      {
+       "chord": "C",
+       "text": "باشم..."
+      },
+      {
+       "chord": "D",
+       "text": "من"
+      },
+      {
+       "chord": "Em",
+       "text": "صدف"
+      },
+      {
+       "chord": "D",
+       "text": "تو"
+      },
+      {
+       "chord": "Em",
+       "text": "باشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خدا تو رو آفرید که من تنها نمونم... که اسمتو شب و روز شه ورد زبونم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا تو رو آفرید که من تنها نمونم..."
+      },
+      {
+       "chord": "D",
+       "text": "که اسمتو"
+      },
+      {
+       "chord": "C",
+       "text": "شب و روز"
+      },
+      {
+       "chord": "Am",
+       "text": "شه ورد"
+      },
+      {
+       "chord": "Em",
+       "text": "زبونم"
+      }
+     ]
+    },
+    {
+     "text": "خدا نگاه تو رو گره زد به نجاتت... تا من عاصی از بند راضی شم به اسارت",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا نگاه تو رو گره زد به نجاتت..."
+      },
+      {
+       "chord": "D",
+       "text": "تا من عاصی"
+      },
+      {
+       "chord": "C",
+       "text": "از بند"
+      },
+      {
+       "chord": "Am",
+       "text": "راضی شم به"
+      },
+      {
+       "chord": "Em",
+       "text": "اسارت"
+      }
+     ]
+    },
+    {
+     "text": "خدا با مهربونی دلتو آشنا کرد... تو قلب سوت و کورم چه محشری به پا کرد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا با مهربونی دلتو آشنا کرد..."
+      },
+      {
+       "chord": "D",
+       "text": "تو قلب"
+      },
+      {
+       "chord": "Em",
+       "text": "سوت و کورم"
+      },
+      {
+       "chord": "D",
+       "text": "چه"
+      },
+      {
+       "chord": "Bm",
+       "text": "محشری به پا"
+      },
+      {
+       "chord": "Em",
+       "text": "کرد"
+      }
+     ]
+    },
+    {
+     "text": "خدا تو رو آفرید که معجزه سینم... تا وقتی که تو باشی منم عاشق ترینم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خدا تو رو آفرید که معجزه"
+      },
+      {
+       "chord": "D",
+       "text": "سینم... تا"
+      },
+      {
+       "chord": "Am",
+       "text": "وقتی"
+      },
+      {
+       "chord": "Em",
+       "text": "که تو باشی"
+      },
+      {
+       "chord": "C",
+       "text": "منم"
+      },
+      {
+       "chord": "D",
+       "text": "عاشق"
+      },
+      {
+       "chord": "Em",
+       "text": "ترینم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «خدا دلو به من داد»",
+   "lines": [
+    {
+     "text": "خدا دلو به من داد …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "خدا دلو به من داد …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

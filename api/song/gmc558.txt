@@ -1,11 +1,3 @@
 آکورد آهنگ خواب ستاره از عارف
-گام: —
-منبع: گیتارکینگ https://gitarking.ir/song/gmc558/
-
-[نت و تبلچر (ملودی)]
-—
-میزان‌های ۱ تا ۸ — نت و تبلچر ملودی (Moderate، ♩=160)، بدون متن و آکورد روی برگه
-—
-میزان‌های ۹ تا ۱۴ — ادامه‌ی نت و تبلچر ملودی
-
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc558/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+نشانی تازه: https://gitarking.ir/song/khabe-setare-aref/
+JSON: https://gitarking.ir/api/song/khabe-setare-aref.json

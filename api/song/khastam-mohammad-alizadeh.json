@@ -1,0 +1,272 @@
+{
+ "slug": "khastam-mohammad-alizadeh",
+ "title": "خستم",
+ "artist": "محمد علیزاده",
+ "titleEn": "خستم",
+ "artistEn": "Mohammad Alizadeh",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Gm",
+  "F",
+  "Eb",
+  "Cm",
+  "Bb"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/khastam-mohammad-alizadeh/",
+ "appUrl": "https://gitarking.ir/#/song/khastam-mohammad-alizadeh",
+ "artistUrl": "https://gitarking.ir/artist/mohammad-alizadeh/",
+ "sheet": "https://gitarking.ir/#/song/khastam-mohammad-alizadeh?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/khastam-mohammad-alizadeh/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/khastam-mohammad-alizadeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خستم از محمد علیزاده: https://gitarking.ir/song/khastam-mohammad-alizadeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خسته ام مثل یه قایق شکسته ام ... که چشم رو درد دنیا بسته ام",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "خسته ام مثل یه"
+      },
+      {
+       "chord": "Gm",
+       "text": "قایق شکسته ام ... که"
+      },
+      {
+       "chord": "F",
+       "text": "چشم رو درد دنیا بسته ام"
+      }
+     ]
+    },
+    {
+     "text": "چشای بسته ی تو کی میبینه غصه ی منو",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "چشای بسته ی تو کی"
+      },
+      {
+       "chord": "Cm",
+       "text": "میبینه غصه ی منو"
+      }
+     ]
+    },
+    {
+     "text": "خسته ام که دیگه کوله بارو بسته ام ... غم تو میمونه رو دستم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خسته ام که دیگه کوله بارو"
+      },
+      {
+       "chord": "Dm",
+       "text": "بسته ام ... غم تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "میمونه رو دستم"
+      }
+     ]
+    },
+    {
+     "text": "چه بد دادی جواب گریه ها و غصه خوردنو",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "چه بد دادی"
+      },
+      {
+       "chord": "Cm",
+       "text": "جواب گریه ها و"
+      },
+      {
+       "chord": "Bb",
+       "text": "غصه خوردنو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دلت نخواست بمونیو باهام یه حس تازه تر بسازی ... دلت نخواست خطر کنی بیای همش میترسیدی ببازی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دلت نخواست بمونیو باهام یه حس تازه تر بسازی ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "دلت نخواست خطر کنی بیای"
+      },
+      {
+       "chord": "F",
+       "text": "همش میترسیدی"
+      },
+      {
+       "chord": "Eb",
+       "text": "ببازی"
+      }
+     ]
+    },
+    {
+     "text": "دلت نخواست نگو نشد، میشد، اگه میخواستی اما رفتی، با اینکه خستم عاشقم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دلت نخواست نگو نشد، میشد،"
+      },
+      {
+       "chord": "Eb",
+       "text": "اگه میخواستی اما"
+      },
+      {
+       "chord": "Dm",
+       "text": "رفتی، با اینکه خستم عاشقم"
+      }
+     ]
+    },
+    {
+     "text": "دلم میخواس یه جور دیگه میشد ته مسیر زندگیمون، دلم میخواس تا آخرش یه ریز ادامه داشت این عاشقیمون",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دلم میخواس یه جور دیگه میشد ته مسیر زندگیمون،"
+      },
+      {
+       "chord": "Dm",
+       "text": "دلم میخواس تا"
+      },
+      {
+       "chord": "F",
+       "text": "آخرش یه ریز ادامه"
+      },
+      {
+       "chord": "Eb",
+       "text": "داشت این عاشقیمون"
+      }
+     ]
+    },
+    {
+     "text": "دلم میخواست تموم نشه نری، تو بهتری از هرکی دیدم، حالا میفهمم عاشقم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "دلم میخواست تموم نشه نری، تو"
+      },
+      {
+       "chord": "Eb",
+       "text": "بهتری از هرکی"
+      },
+      {
+       "chord": "Dm",
+       "text": "دیدم، حالا میفهمم عاشقم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "خستم تو نیستی من همیشه هستم ... برات مهم نیست حتی یه کم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "خستم تو نیستی من همیشه"
+      },
+      {
+       "chord": "Gm",
+       "text": "هستم ... برات مهم"
+      },
+      {
+       "chord": "F",
+       "text": "نیست حتی یه کم"
+      }
+     ]
+    },
+    {
+     "text": "که کشتی دل من اینجوری به غرق گل نشست",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "که کشتی دل من"
+      },
+      {
+       "chord": "Cm",
+       "text": "اینجوری به غرق گل نشست"
+      }
+     ]
+    },
+    {
+     "text": "خستم برای تو یه حس مبهمم ... آخه چی میدونی تو از غمم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خستم برای تو یه حس"
+      },
+      {
+       "chord": "Dm",
+       "text": "مبهمم ... آخه چی میدونی"
+      },
+      {
+       "chord": "Cm",
+       "text": "تو از غمم"
+      }
+     ]
+    },
+    {
+     "text": "چجوری تو نفهمیدی چی میشه خیلی فاجعه‌ست",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "چجوری تو نفهمیدی"
+      },
+      {
+       "chord": "Cm",
+       "text": "چی میشه خیلی"
+      },
+      {
+       "chord": "Bb",
+       "text": "فاجعه‌ست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "slug": "molaghati-rastak",
+ "title": "ملاقاتی",
+ "artist": "رستاک",
+ "titleEn": "Molaghati",
+ "artistEn": "Rastaak",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "فولک",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "D",
+  "F#",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/molaghati-rastak/",
+ "appUrl": "https://gitarking.ir/#/song/molaghati-rastak",
+ "artistUrl": "https://gitarking.ir/artist/rastak/",
+ "sheet": "https://gitarking.ir/#/song/molaghati-rastak?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmolaghati-rastak.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/molaghati-rastak/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/molaghati-rastak/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ملاقاتی از رستاک: https://gitarking.ir/song/molaghati-rastak/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "اومدی سر بزنی بهم چی آوردی برام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اومدی سر بزنی بهم چی آوردی برام"
+      }
+     ]
+    },
+    {
+     "text": "بگو خنده‌هاتو آوردی که از غصه درام",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "بگو خنده‌هاتو آوردی که از غصه درام"
+      }
+     ]
+    },
+    {
+     "text": "رنگ موتو که عوض کردی غریبی میکنم گم شدن اما بهم میگن همین دور و ورام",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "رنگ موتو که عوض کردی غریبی میکنم"
+      },
+      {
+       "chord": "D",
+       "text": "گم شدن اما بهم میگن همین دور و"
+      },
+      {
+       "chord": "F#",
+       "text": "ورام"
+      }
+     ]
+    },
+    {
+     "text": "بعد عمری اومدی بازم ملاقاتی من",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "بعد عمری اومدی بازم ملاقاتی من"
+      }
+     ]
+    },
+    {
+     "text": "تازه میشه زخمای قلب خیالاتی من",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تازه میشه زخمای قلب خیالاتی من"
+      }
+     ]
+    },
+    {
+     "text": "اینو میگفتن بهم رفتی سفر یه جای دور حالا اشکاتو آوردی واسه سوغاتی من",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "اینو میگفتن بهم رفتی سفر یه جای دور"
+      },
+      {
+       "chord": "D",
+       "text": "حالا اشکاتو آوردی واسه"
+      },
+      {
+       "chord": "F#",
+       "text": "سوغاتی من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (×۲ در برگه)",
+   "lines": [
+    {
+     "text": "اومدی چی بگی با حال من چیکار داری",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اومدی چی بگی با حال من چیکار داری"
+      }
+     ]
+    },
+    {
+     "text": "روسریت آبیه حتما با اون قرار داری",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "روسریت آبیه حتما با اون قرار داری"
+      }
+     ]
+    },
+    {
+     "text": "زندگیمو ازم گرفتی انتظار داری چی رو یادم بره باشه یه نخ سیگار داری",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "زندگیمو ازم گرفتی انتظار داری"
+      },
+      {
+       "chord": "D",
+       "text": "چی رو یادم بره باشه یه نخ"
+      },
+      {
+       "chord": "F#",
+       "text": "سیگار داری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "چرا گریه میکنی خوب چیه این کارا بگو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "چرا گریه میکنی خوب چیه این کارا بگو"
+      }
+     ]
+    },
+    {
+     "text": "اینجا دلگیره به این تختا و دیوارا بگو",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "اینجا دلگیره به این تختا و دیوارا بگو"
+      }
+     ]
+    },
+    {
+     "text": "اینا حرف من دیوونه رو باور ندارن عاشقم بود یه روزی به پرستارا بگو",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "اینا حرف من دیوونه رو باور ندارن"
+      },
+      {
+       "chord": "D",
+       "text": "عاشقم بود یه روزی به"
+      },
+      {
+       "chord": "F#",
+       "text": "پرستارا بگو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «اومدی چی بگی»",
+   "lines": [
+    {
+     "text": "↻ تکرار «اومدی چی بگی...»",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «اومدی چی بگی...»"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "slug": "pir-shodam-milad-babaei",
+ "title": "پیر شدم",
+ "artist": "میلاد بابایی",
+ "titleEn": "پیر شدم",
+ "artistEn": "Milad Babaei",
+ "key": "Bb",
+ "originalKey": "Bb",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Eb",
+  "Bb",
+  "Gm",
+  "Fm",
+  "Ab"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/pir-shodam-milad-babaei/",
+ "appUrl": "https://gitarking.ir/#/song/pir-shodam-milad-babaei",
+ "artistUrl": "https://gitarking.ir/artist/milad-babaei/",
+ "sheet": "https://gitarking.ir/#/song/pir-shodam-milad-babaei?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/pir-shodam-milad-babaei/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/pir-shodam-milad-babaei/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ پیر شدم از میلاد بابایی: https://gitarking.ir/song/pir-shodam-milad-babaei/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خیلی سعی کردم تو دل تو جاشم همیشه سعی کردم که بد نباشم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "خیلی سعی"
+      },
+      {
+       "chord": "Eb",
+       "text": "کردم تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "دل تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "جاشم همیشه"
+      },
+      {
+       "chord": "Eb",
+       "text": "سعی کردم"
+      },
+      {
+       "chord": "Bb",
+       "text": "که بد نباشم"
+      }
+     ]
+    },
+    {
+     "text": "بعضی وقتا یه حرفایی شنیدم اما چیزی نگفتم با اینکه باعث شد از چشت بیوفتم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بعضی وقتا یه حرفایی شنیدم اما"
+      },
+      {
+       "chord": "Bb",
+       "text": "چیزی نگفتم"
+      },
+      {
+       "chord": "Cm",
+       "text": "با اینکه باعث"
+      },
+      {
+       "chord": "Gm",
+       "text": "شد از چشت بیوفتم"
+      }
+     ]
+    },
+    {
+     "text": "اگه نباشی تو تاریکه آسمون یه ستاره ام ولی غریب و بی نشون",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه نباشی تو تاریکه"
+      },
+      {
+       "chord": "Bb",
+       "text": "آسمون"
+      },
+      {
+       "chord": "Fm",
+       "text": "یه ستاره ام ولی"
+      },
+      {
+       "chord": "Bb",
+       "text": "غریب و بی نشون"
+      }
+     ]
+    },
+    {
+     "text": "اگه نباشی تو , از همه سیر میشم بهم میریزم و تلخو دلگیر میشم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه نباشی تو , از"
+      },
+      {
+       "chord": "Bb",
+       "text": "همه"
+      },
+      {
+       "chord": "Fm",
+       "text": "سیر میشم بهم میریزم و تلخو"
+      },
+      {
+       "chord": "Bb",
+       "text": "دلگیر"
+      },
+      {
+       "chord": "Cm",
+       "text": "میشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "یه مشت یادگاری عکسای دیواری هنوز نگاه تو تو یاد من هست صدای تو",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "یه مشت یادگاری عکسای"
+      },
+      {
+       "chord": "Bb",
+       "text": "دیواری هنوز نگاه تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو یاد من"
+      },
+      {
+       "chord": "Cm",
+       "text": "هست صدای تو"
+      }
+     ]
+    },
+    {
+     "text": "خاطراتی که از تو و من میگه از یادم نمیره تو ذهنم میمونه حسم به تو",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "خاطراتی که از تو و من میگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "از یادم نمیره"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو ذهنم"
+      },
+      {
+       "chord": "Cm",
+       "text": "میمونه حسم به تو"
+      }
+     ]
+    },
+    {
+     "text": "با اینکه پیر شدم ولی یادت باهامه تصویر تو توی ذهنم همونکه میخامه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "با اینکه پیر شدم"
+      },
+      {
+       "chord": "Fm",
+       "text": "ولی"
+      },
+      {
+       "chord": "Bb",
+       "text": "یادت باهامه تصویر"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو توی ذهنم همونکه میخامه"
+      }
+     ]
+    },
+    {
+     "text": "اگه نباشی تو , تاریکه آسمون ...",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "اگه نباشی تو , تاریکه آسمون ...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

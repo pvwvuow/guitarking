@@ -1,0 +1,264 @@
+{
+ "slug": "havaye-to-amir-azimi",
+ "title": "هوای تو",
+ "artist": "امیر عظیمی",
+ "titleEn": "Havaye To",
+ "artistEn": "Amir Azimi",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "B",
+  "F#m",
+  "G#m",
+  "A",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/havaye-to-amir-azimi/",
+ "appUrl": "https://gitarking.ir/#/song/havaye-to-amir-azimi",
+ "artistUrl": "https://gitarking.ir/artist/amir-azimi/",
+ "sheet": "https://gitarking.ir/#/song/havaye-to-amir-azimi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/havaye-to-amir-azimi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/havaye-to-amir-azimi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ هوای تو از امیر عظیمی: https://gitarking.ir/song/havaye-to-amir-azimi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه عکس خالی با یادت هوای تو هنوز اینجاست ... میخوام راهی بشم بازم با حسی که برام زیباست",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "یه عکس خالی با یادت"
+      },
+      {
+       "chord": "B",
+       "text": "هوای تو هنوز اینجاست ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "میخوام راهی بشم بازم"
+      },
+      {
+       "chord": "G#m",
+       "text": "با حسی که برام زیباست"
+      }
+     ]
+    },
+    {
+     "text": "تویه راهی شدن حالم منو راهیه برگشت کرد ... نشد عاشق بمونیم ما بیا خوبی کن و برگرد",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تویه راهی شدن حالم"
+      },
+      {
+       "chord": "B",
+       "text": "منو راهیه برگشت کرد ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "نشد عاشق بمونیم ما"
+      },
+      {
+       "chord": "A",
+       "text": "بیا خوبی کن و"
+      },
+      {
+       "chord": "G#m",
+       "text": "برگرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "نشد حرفی بگم از عشق تو باید زود میرفتی ... یه حرفی موند میونه ما نه من گفتم نه تو گفتی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نشد"
+      },
+      {
+       "chord": "C#m",
+       "text": "حرفی بگم از"
+      },
+      {
+       "chord": "F#m",
+       "text": "عشق تو باید"
+      },
+      {
+       "chord": "C#m",
+       "text": "زود میرفتی ... یه حرفی"
+      },
+      {
+       "chord": "A",
+       "text": "موند میونه ما"
+      },
+      {
+       "chord": "F#m",
+       "text": "نه من گفتم نه تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "گفتی"
+      }
+     ]
+    },
+    {
+     "text": "واست بیتابه بیتابم ندارم از تو هیچ سهمی ... تو حالم رو نمیفهمی چرا اینقدر بی رحمی",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "واست بیتابه"
+      },
+      {
+       "chord": "C#m",
+       "text": "بیتابم ندارم"
+      },
+      {
+       "chord": "F#m",
+       "text": "از تو هیچ"
+      },
+      {
+       "chord": "C#m",
+       "text": "سهمی ... تو حالم رو"
+      },
+      {
+       "chord": "A",
+       "text": "نمیفهمی"
+      },
+      {
+       "chord": "F#m",
+       "text": "چرا اینقدر بی"
+      },
+      {
+       "chord": "G#m",
+       "text": "رحمی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "من از عشقه تو اینطور سرد به این جاده نگاه کردم ... باید بودیو میدیدی چقدر من اشتباه کردم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "من از عشقه تو"
+      },
+      {
+       "chord": "C#m",
+       "text": "اینطور سرد"
+      },
+      {
+       "chord": "F#m",
+       "text": "به این جاده"
+      },
+      {
+       "chord": "C#m",
+       "text": "نگاه کردم ..."
+      },
+      {
+       "chord": "G#m",
+       "text": "باید بودیو"
+      },
+      {
+       "chord": "F#m",
+       "text": "میدیدی چقدر من"
+      },
+      {
+       "chord": "A",
+       "text": "اشتباه"
+      },
+      {
+       "chord": "C#m",
+       "text": "کردم"
+      }
+     ]
+    },
+    {
+     "text": "نمیشه یاد تو برد از همین روزایه پر حسرت ... یه راز ناتمومی موند از این عشق یا از این عادت",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نمیشه یاد تو"
+      },
+      {
+       "chord": "C#m",
+       "text": "برد از همین"
+      },
+      {
+       "chord": "F#m",
+       "text": "روزایه پر"
+      },
+      {
+       "chord": "C#m",
+       "text": "حسرت ... یه راز"
+      },
+      {
+       "chord": "A",
+       "text": "ناتمومی موند"
+      },
+      {
+       "chord": "F#m",
+       "text": "از این عشق یا از این"
+      },
+      {
+       "chord": "G#m",
+       "text": "عادت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «نشد حرفی بگم از عشق»",
+   "lines": [
+    {
+     "text": "نشد حرفی بگم از عشق …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "نشد حرفی بگم از عشق …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

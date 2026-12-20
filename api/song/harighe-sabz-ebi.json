@@ -1,0 +1,310 @@
+{
+ "slug": "harighe-sabz-ebi",
+ "title": "حریق سبز",
+ "artist": "ابی",
+ "titleEn": "Harighe Sabz",
+ "artistEn": "Ebi",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Ab",
+  "Bb",
+  "G",
+  "Fm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/harighe-sabz-ebi/",
+ "appUrl": "https://gitarking.ir/#/song/harighe-sabz-ebi",
+ "artistUrl": "https://gitarking.ir/artist/ebi/",
+ "sheet": "https://gitarking.ir/#/song/harighe-sabz-ebi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/harighe-sabz-ebi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/harighe-sabz-ebi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حریق سبز از ابی: https://gitarking.ir/song/harighe-sabz-ebi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بیا کنارم سرو ناز بیتاب، بیا کنارم زیر طاق مهتاب",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بیا کنارم"
+      },
+      {
+       "chord": "Ab",
+       "text": "سرو ناز"
+      },
+      {
+       "chord": "Bb",
+       "text": "بیتاب، بیا کنارم"
+      },
+      {
+       "chord": "Ab",
+       "text": "زیر طاق مهتاب"
+      }
+     ]
+    },
+    {
+     "text": "عطش ببازیم به نسیم دریا غزل برقصیم تا طلوع فردا",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "عطش ببازیم به نسیم دریا"
+      },
+      {
+       "chord": "Bb",
+       "text": "غزل برقصیم"
+      },
+      {
+       "chord": "Ab",
+       "text": "تا طلوع"
+      },
+      {
+       "chord": "G",
+       "text": "فردا"
+      }
+     ]
+    },
+    {
+     "text": "بیا کنارم ساقه بهاره، رو فرش برگ و پولک ستاره",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بیا کنارم"
+      },
+      {
+       "chord": "Ab",
+       "text": "ساقه"
+      },
+      {
+       "chord": "Bb",
+       "text": "بهاره، رو فرش برگ و"
+      },
+      {
+       "chord": "Ab",
+       "text": "پولک ستاره"
+      }
+     ]
+    },
+    {
+     "text": "خمار شعرم میشکنه پیش تو عجب شرابی نفس تو داره",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "خمار شعرم میشکنه پیش تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "عجب شرابی نفس"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو"
+      },
+      {
+       "chord": "G",
+       "text": "داره"
+      }
+     ]
+    },
+    {
+     "text": "گل بهارم در انتظارم حریق سبزی بیا کنارم بیا کنارم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "گل بهارم"
+      },
+      {
+       "chord": "Cm",
+       "text": "در انتظارم"
+      },
+      {
+       "chord": "Bb",
+       "text": "حریق سبزی"
+      },
+      {
+       "chord": "Cm",
+       "text": "بیا",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "کنارم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bb",
+       "text": "بیا کنارم"
+      }
+     ]
+    },
+    {
+     "text": "تن حریرت جوی عطر جاری صدای گرمت حیرت قناری",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "تن حریرت جوی عطر جاری"
+      },
+      {
+       "chord": "Fm",
+       "text": "صدای گرمت"
+      },
+      {
+       "chord": "G",
+       "text": "حیرت"
+      },
+      {
+       "chord": "Cm",
+       "text": "قناری"
+      }
+     ]
+    },
+    {
+     "text": "بذار بگیرم مثل تور دریا تو رو در آغوش ماهی فراری",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "بذار بگیرم مثل تور دریا"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو رو در آغوش"
+      },
+      {
+       "chord": "Cm",
+       "text": "ماهی فراری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «بیا کنارم»",
+   "lines": [
+    {
+     "text": "بیا کنارم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "بیا کنارم …"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اگه بدونن ابر و باد و بارون چه دل نوازِ این شب مهربون",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اگه بدونن ابر و باد و بارون"
+      },
+      {
+       "chord": "Fm",
+       "text": "چه دل نوازِ"
+      },
+      {
+       "chord": "G",
+       "text": "این شب"
+      },
+      {
+       "chord": "Cm",
+       "text": "مهربون"
+      }
+     ]
+    },
+    {
+     "text": "هجوم میارن روی چرت کوچه صدای شهرو میبرن آسمون",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "هجوم میارن روی چرت کوچه"
+      },
+      {
+       "chord": "Bb",
+       "text": "صدای شهرو"
+      },
+      {
+       "chord": "Cm",
+       "text": "میبرن آسمون"
+      }
+     ]
+    },
+    {
+     "text": "غروب گذشت و شب رسید به نیمه، تب تو میخواد گل سرخ هیمه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "غروب گذشت و شب رسید"
+      },
+      {
+       "chord": "Ab",
+       "text": "به نیمه، تب تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "میخواد گل سرخ"
+      },
+      {
+       "chord": "Ab",
+       "text": "هیمه"
+      }
+     ]
+    },
+    {
+     "text": "بگو بخوابن همه اهل دنیا هنوز یه نیمه مونده از شب ما",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بگو بخوابن همه اهل دنیا"
+      },
+      {
+       "chord": "Bb",
+       "text": "هنوز یه نیمه"
+      },
+      {
+       "chord": "Ab",
+       "text": "مونده از شب"
+      },
+      {
+       "chord": "G",
+       "text": "ما"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

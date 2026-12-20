@@ -1,0 +1,187 @@
+{
+ "slug": "shahr-e-baran-mohammad-alizadeh",
+ "title": "شهر باران",
+ "artist": "محمد علیزاده",
+ "titleEn": "شهر باران",
+ "artistEn": "Mohammad Alizadeh",
+ "key": "C",
+ "originalKey": "C",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Gm",
+  "Am",
+  "F",
+  "Bb"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/shahr-e-baran-mohammad-alizadeh/",
+ "appUrl": "https://gitarking.ir/#/song/shahr-e-baran-mohammad-alizadeh",
+ "artistUrl": "https://gitarking.ir/artist/mohammad-alizadeh/",
+ "sheet": "https://gitarking.ir/#/song/shahr-e-baran-mohammad-alizadeh?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/shahr-e-baran-mohammad-alizadeh/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shahr-e-baran-mohammad-alizadeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ شهر باران از محمد علیزاده: https://gitarking.ir/song/shahr-e-baran-mohammad-alizadeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "منم مثل تو مات این قصه ام تو هم مثل من امشبو دعوتی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "منم مثل تو مات این"
+      },
+      {
+       "chord": "C",
+       "text": "قصه ام تو هم مثل من امشبو دعوتی"
+      }
+     ]
+    },
+    {
+     "text": "درست تو همین ساعت و ثانیه سزاوار زیباترین رحمتی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "درست تو همین ساعت و"
+      },
+      {
+       "chord": "Am",
+       "text": "ثانیه سزاوار زیباترین رحمتی"
+      }
+     ]
+    },
+    {
+     "text": "تو این حس و حال عجیب و غریب دو تا بال میخوای که رو شونته",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تو این حس و حال عجیب و"
+      },
+      {
+       "chord": "C",
+       "text": "غریب دو تا بال میخوای که رو شونته"
+      }
+     ]
+    },
+    {
+     "text": "تو از هر مسیری بری میرسی تو از هر دری بگذری خونته",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو از هر مسیری بری میرسی"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو از هر دری بگذری خونته"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "از این سفره ها معجزه دور نیست ببین دست دنیا تو دست منه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "از این سفره ها معجزه دور نیست"
+      },
+      {
+       "chord": "C",
+       "text": "ببین دست دنیا تو دست منه"
+      }
+     ]
+    },
+    {
+     "text": "دعا میکنم تا اجابت بشه دعا میکنم چون دلم روشنه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دعا میکنم تا اجابت"
+      },
+      {
+       "chord": "C",
+       "text": "بشه دعا میکنم چون"
+      },
+      {
+       "chord": "Am",
+       "text": "دلم روشنه"
+      }
+     ]
+    },
+    {
+     "text": "من از عشق بارون به دریا زدم به بارونو به آسمون دعوتیم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "من از عشق بارون به"
+      },
+      {
+       "chord": "Gm",
+       "text": "دریا زدم به بارونو"
+      },
+      {
+       "chord": "C",
+       "text": "به آسمون"
+      },
+      {
+       "chord": "Am",
+       "text": "دعوتیم"
+      }
+     ]
+    },
+    {
+     "text": "چه مهمونی باشکوهی شده تو این لحظه هایی که هم صحبتیم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "چه مهمونی باشکوهی شده"
+      },
+      {
+       "chord": "C",
+       "text": "تو این لحظه"
+      },
+      {
+       "chord": "Am",
+       "text": "هایی که هم"
+      },
+      {
+       "chord": "Bb",
+       "text": "صحبتیم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

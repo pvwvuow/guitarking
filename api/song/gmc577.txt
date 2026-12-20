@@ -1,15 +1,3 @@
 آکورد آهنگ عشق تو از امیرعباس گلاب
-گام: —
-منبع: گیتارکینگ https://gitarking.ir/song/gmc577/
-
-[تبلچر ملودی (برگه بدون آکورد و شعر)]
-TAB
-میزان ۱: فرت‌های ۵-۵-۷-۵-۳ روی سیم اول
-TAB
-میزان ۲: ۳-۵ و ۵-۳ (اسلاید)
-TAB
-میزان ۳: فرت‌های ۷-۷-۸-۷-۵ روی سیم اول
-TAB
-میزان ۴: ۵-۷ و ۷-۵ (اسلاید) — تکرار از میزان ۱
-
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc577/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+نشانی تازه: https://gitarking.ir/song/eshghe-to-amirabbas-golab/
+JSON: https://gitarking.ir/api/song/eshghe-to-amirabbas-golab.json

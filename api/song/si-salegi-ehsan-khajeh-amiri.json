@@ -1,0 +1,353 @@
+{
+ "slug": "si-salegi-ehsan-khajeh-amiri",
+ "title": "سی سالگی",
+ "artist": "احسان خواجه‌امیری",
+ "titleEn": "سی سالگی",
+ "artistEn": "احسان خواجه‌امیری",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Cm",
+  "A#m"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/si-salegi-ehsan-khajeh-amiri/",
+ "appUrl": "https://gitarking.ir/#/song/si-salegi-ehsan-khajeh-amiri",
+ "artistUrl": "https://gitarking.ir/artist/ehsan-khajeh-amiri/",
+ "sheet": "https://gitarking.ir/#/song/si-salegi-ehsan-khajeh-amiri?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/si-salegi-ehsan-khajeh-amiri/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/si-salegi-ehsan-khajeh-amiri/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ سی سالگی از احسان خواجه‌امیری: https://gitarking.ir/song/si-salegi-ehsan-khajeh-amiri/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چه چیزی تو عمقه چشاته که من یک نگاهه تو رو به یه دنیا نمیدم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "چه چیزی تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "عمقه"
+      },
+      {
+       "chord": "Fm",
+       "text": "چشاته که"
+      },
+      {
+       "chord": "Cm",
+       "text": "من یک"
+      },
+      {
+       "chord": "Fm",
+       "text": "نگاهه تو رو به یه دنیا نمیدم"
+      }
+     ]
+    },
+    {
+     "text": "که بعد از تماشای چشمای تو از زمینو زمان عاشقانه بریدم",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "که بعد از"
+      },
+      {
+       "chord": "Cm",
+       "text": "تماشای"
+      },
+      {
+       "chord": "Fm",
+       "text": "چشمای تو"
+      },
+      {
+       "chord": "Cm",
+       "text": "از زمینو"
+      },
+      {
+       "chord": "A#m",
+       "text": "زمان عاشقانه بریدم"
+      }
+     ]
+    },
+    {
+     "text": "تو با کل رویای من اومدی تا تو سی سالگی باورم زیر و رو شه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو با کل"
+      },
+      {
+       "chord": "Cm",
+       "text": "رویای"
+      },
+      {
+       "chord": "Fm",
+       "text": "من اومدی"
+      },
+      {
+       "chord": "Cm",
+       "text": "تا تو سی"
+      },
+      {
+       "chord": "Fm",
+       "text": "سالگی باورم زیر و رو شه"
+      }
+     ]
+    },
+    {
+     "text": "که زیباترین خط شعرهای من از تماشای چشم تو هر شب شروع شه",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "که زیباترین"
+      },
+      {
+       "chord": "Cm",
+       "text": "خط"
+      },
+      {
+       "chord": "Fm",
+       "text": "شعرهای من"
+      },
+      {
+       "chord": "Cm",
+       "text": "از"
+      },
+      {
+       "chord": "Fm",
+       "text": "تماشای چشم تو هر شب شروع شه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اومدی تا بره فاصله دیوونگی شدی آرامشه کل این زندگی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "اومدی"
+      },
+      {
+       "chord": "Cm",
+       "text": "تا"
+      },
+      {
+       "chord": "Fm",
+       "text": "بره"
+      },
+      {
+       "chord": "Cm",
+       "text": "فاصله"
+      },
+      {
+       "chord": "Fm",
+       "text": "دیوونگی"
+      },
+      {
+       "chord": "Cm",
+       "text": "شدی"
+      },
+      {
+       "chord": "Fm",
+       "text": "آرامشه"
+      },
+      {
+       "chord": "A#m",
+       "text": "کل این زندگی"
+      }
+     ]
+    },
+    {
+     "text": "با تو هر ثانیه عاشقانست برام آرزوهامو از کی به جز تو بخوام",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "با تو هر"
+      },
+      {
+       "chord": "Cm",
+       "text": "ثانیه"
+      },
+      {
+       "chord": "A#m",
+       "text": "عاشقانست برام"
+      },
+      {
+       "chord": "Cm",
+       "text": "آرزوهامو از کی به جز تو بخوام"
+      }
+     ]
+    },
+    {
+     "text": "اومدی تا بره فاصله دیوونگی شدی آرامشه کل این زندگی",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "اومدی"
+      },
+      {
+       "chord": "Cm",
+       "text": "تا"
+      },
+      {
+       "chord": "Fm",
+       "text": "بره"
+      },
+      {
+       "chord": "Cm",
+       "text": "فاصله"
+      },
+      {
+       "chord": "Fm",
+       "text": "دیوونگی"
+      },
+      {
+       "chord": "Cm",
+       "text": "شدی"
+      },
+      {
+       "chord": "Fm",
+       "text": "آرامشه کل"
+      },
+      {
+       "chord": "Cm",
+       "text": "این زندگی"
+      }
+     ]
+    },
+    {
+     "text": "با تو هر ثانیه عاشقانست برام آرزوهامو از کی به جز تو بخوام",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "با تو هر"
+      },
+      {
+       "chord": "Cm",
+       "text": "ثانیه عاشقانست"
+      },
+      {
+       "chord": "A#m",
+       "text": "برام آرزوهامو از"
+      },
+      {
+       "chord": "Fm",
+       "text": "کی به جز تو بخوام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "دلم از تماشای چشمای تو یه حسی مثه پر گرفتن گرفت",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دلم از تماشای"
+      },
+      {
+       "chord": "Cm",
+       "text": "چشمای تو یه حسی مثه"
+      },
+      {
+       "chord": "A#m",
+       "text": "پر گرفتن گرفت"
+      }
+     ]
+    },
+    {
+     "text": "چشای تو تا پیشه چشم منه مگه میشه این حالو از من گرفت",
+     "segments": [
+      {
+       "chord": "A#m",
+       "text": "چشای تو تا"
+      },
+      {
+       "chord": "Cm",
+       "text": "پیشه چشم منه"
+      },
+      {
+       "chord": "A#m",
+       "text": "مگه میشه این"
+      },
+      {
+       "chord": "Fm",
+       "text": "حالو از من گرفت"
+      }
+     ]
+    },
+    {
+     "text": "تمام وجودم رو هر ثانیه تو دریای فکر تو حل میکنم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تمام وجودم رو هر"
+      },
+      {
+       "chord": "Cm",
+       "text": "ثانیه تو دریای فکر"
+      },
+      {
+       "chord": "A#m",
+       "text": "تو حل میکنم"
+      }
+     ]
+    },
+    {
+     "text": "نگاه کن واسه این که تو با منی چه جوری خدا رو بغل میکنم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "نگاه کن واسه این"
+      },
+      {
+       "chord": "Cm",
+       "text": "که تو با منی چه جوری"
+      },
+      {
+       "chord": "A#m",
+       "text": "خدا رو بغل میکنم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

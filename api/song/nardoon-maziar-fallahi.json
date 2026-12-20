@@ -1,0 +1,389 @@
+{
+ "slug": "nardoon-maziar-fallahi",
+ "title": "ناردون",
+ "artist": "مازیار فلاحی",
+ "titleEn": "Nardoon",
+ "artistEn": "Maziar Fallahi",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "Ebm",
+  "Fm",
+  "Db",
+  "Ab",
+  "Gb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/nardoon-maziar-fallahi/",
+ "appUrl": "https://gitarking.ir/#/song/nardoon-maziar-fallahi",
+ "artistUrl": "https://gitarking.ir/artist/maziar-fallahi/",
+ "sheet": "https://gitarking.ir/#/song/nardoon-maziar-fallahi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnardoon-maziar-fallahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/nardoon-maziar-fallahi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/nardoon-maziar-fallahi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ناردون از مازیار فلاحی: https://gitarking.ir/song/nardoon-maziar-fallahi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "هنوز دلتنگی قدم زدن با تو رو دارم / هنوز با نفسات تو باغچه شمعدونی میکارم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "هنوز دلتنگی قدم زدن"
+      },
+      {
+       "chord": "Ebm",
+       "text": "با",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
+       "text": "تو رو دارم / هنوز"
+      },
+      {
+       "chord": "Bbm",
+       "text": "با نفسات تو"
+      },
+      {
+       "chord": "Ebm",
+       "text": "باغچه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
+       "text": "شمعدونی میکارم"
+      }
+     ]
+    },
+    {
+     "text": "هنوز عاشقتم ماهک من از دل و از جون / با اون گوشواره‌های رنگی دونه‌های ناردون",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "هنوز عاشقتم"
+      },
+      {
+       "chord": "Fm",
+       "text": "ماهک"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من از دل"
+      },
+      {
+       "chord": "Db",
+       "text": "و از جون / با اون"
+      },
+      {
+       "chord": "Ab",
+       "text": "گوشواره‌های"
+      },
+      {
+       "chord": "Gb",
+       "text": "رنگی"
+      },
+      {
+       "chord": "Ab",
+       "text": "دونه‌های ناردون"
+      }
+     ]
+    },
+    {
+     "text": "با کل غصه‌های زندگیم باز زیر بارون",
+     "segments": [
+      {
+       "chord": "Gb",
+       "text": "با کل غصه‌های"
+      },
+      {
+       "chord": "Fm",
+       "text": "زندگیم"
+      },
+      {
+       "chord": "Ebm",
+       "text": "باز زیر بارون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "باور میکنی یا نه / من عاشقم اما نه / من دیوونه‌تم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "باور",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "میکنی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "یا نه /"
+      },
+      {
+       "chord": "Gb",
+       "text": "من",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "عاشقم"
+      },
+      {
+       "chord": "Fm",
+       "text": "اما",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "نه /"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من دیوونه‌تم"
+      }
+     ]
+    },
+    {
+     "text": "این قصه‌ی تکراری / این دوری اجباری / منو دیوونه کرد",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "این",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "قصه‌ی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "تکراری /"
+      },
+      {
+       "chord": "Gb",
+       "text": "این",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "دوری"
+      },
+      {
+       "chord": "Ab",
+       "text": "اجباری /"
+      },
+      {
+       "chord": "Fm",
+       "text": "منو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دیوونه کرد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "هنوز عاشقم و دلهره‌ی چشماتو دارم / هنوز دیوونم و عکستو رو چشام میذارم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "هنوز عاشقم و دلهره‌ی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "چشماتو",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
+       "text": "دارم / هنوز"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دیوونم و"
+      },
+      {
+       "chord": "Ebm",
+       "text": "عکستو",
+       "oneBeat": true
+      },
+      {
+       "chord": "Fm",
+       "text": "رو چشام میذارم"
+      }
+     ]
+    },
+    {
+     "text": "هنوز عطر فضای خونه‌مون بارون و عوده / هنوز خاطره‌ها پاییز و برگ و عطر دوده",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "هنوز عطر فضای"
+      },
+      {
+       "chord": "Fm",
+       "text": "خونه‌مون"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بارون و عوده /"
+      },
+      {
+       "chord": "Db",
+       "text": "هنوز خاطره‌ها"
+      },
+      {
+       "chord": "Ab",
+       "text": "پاییز و"
+      },
+      {
+       "chord": "Gb",
+       "text": "برگ و عطر"
+      },
+      {
+       "chord": "Ab",
+       "text": "دوده"
+      }
+     ]
+    },
+    {
+     "text": "به غیر یاد تو کنج دلم هیچی نبوده",
+     "segments": [
+      {
+       "chord": "Gb",
+       "text": "به غیر یاد تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "کنج"
+      },
+      {
+       "chord": "Ebm",
+       "text": "دلم هیچی نبوده"
+      }
+     ]
+    },
+    {
+     "text": "قرار بود که برام یه آسمون هدیه بیاری / نه اینکه بری و هزار دفعه تنهام بذاری",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "قرار بود که برام"
+      },
+      {
+       "chord": "Ab",
+       "text": "یه آسمون"
+      },
+      {
+       "chord": "Gb",
+       "text": "هدیه"
+      },
+      {
+       "chord": "Ab",
+       "text": "بیاری / نه اینکه"
+      },
+      {
+       "chord": "Gb",
+       "text": "بری و هزار"
+      },
+      {
+       "chord": "Db",
+       "text": "دفعه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gb",
+       "text": "تنهام",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "بذاری"
+      }
+     ]
+    },
+    {
+     "text": "میدونستی بری میمیرم و دیوونه میشم / با کل غصه‌های آسمون همخونه میشم همخونه میشم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "میدونستی بری"
+      },
+      {
+       "chord": "Ab",
+       "text": "میمیرم و"
+      },
+      {
+       "chord": "Gb",
+       "text": "دیوونه"
+      },
+      {
+       "chord": "Ab",
+       "text": "میشم / با کل"
+      },
+      {
+       "chord": "Gb",
+       "text": "غصه‌های آسمون"
+      },
+      {
+       "chord": "Db",
+       "text": "همخونه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gb",
+       "text": "میشم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "همخونه میشم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

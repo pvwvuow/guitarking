@@ -1,0 +1,212 @@
+{
+ "slug": "khoone-kharab-amirali",
+ "title": "خونه خراب",
+ "artist": "امیرعلی",
+ "titleEn": "خونه خراب",
+ "artistEn": "Amirali",
+ "key": "F#",
+ "originalKey": "F#",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "Em",
+  "G",
+  "F#",
+  "F#m",
+  "A"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/khoone-kharab-amirali/",
+ "appUrl": "https://gitarking.ir/#/song/khoone-kharab-amirali",
+ "artistUrl": "https://gitarking.ir/artist/amirali/",
+ "sheet": "https://gitarking.ir/#/song/khoone-kharab-amirali?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/khoone-kharab-amirali/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/khoone-kharab-amirali/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خونه خراب از امیرعلی: https://gitarking.ir/song/khoone-kharab-amirali/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "حاله مرا که بداند جز تو تو که درد مرا افزون کردی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "حاله مرا که بداند جز تو تو که"
+      },
+      {
+       "chord": "Em",
+       "text": "درد مرا افزون کردی"
+      }
+     ]
+    },
+    {
+     "text": "رفتی و بی خبر از تو چه کنم چشم مرا گریون کردی",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "رفتی و بی خبر از تو چه کنم"
+      },
+      {
+       "chord": "F#",
+       "text": "چشم مرا گریون کردی"
+      }
+     ]
+    },
+    {
+     "text": "داغم از این کوچه به آن کوچه دنباله تو میگردمو حیرانم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "داغم از این کوچه به آن کوچه"
+      },
+      {
+       "chord": "Em",
+       "text": "دنباله تو میگردمو حیرانم"
+      }
+     ]
+    },
+    {
+     "text": "از دله من تو خبر داری حاله تو را من که نمیدانم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "از دله من تو خبر داری حاله"
+      },
+      {
+       "chord": "F#",
+       "text": "تو را من که نمیدانم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خسته شدم از این همه درد این عشق با من چه کارا کرد",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "خسته شدم از این همه درد"
+      },
+      {
+       "chord": "F#m",
+       "text": "این عشق با من چه"
+      },
+      {
+       "chord": "A",
+       "text": "کارا کرد"
+      }
+     ]
+    },
+    {
+     "text": "این عشق از من عروسک ساخت نفرین به تو ای دنیای نامرد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "این عشق از من عروسک ساخت نفرین"
+      },
+      {
+       "chord": "F#",
+       "text": "به تو ای دنیای نامرد"
+      }
+     ]
+    },
+    {
+     "text": "ای وای از این حاله خرابو فکری که شد نقش بر آب ای وای از دنیایی که میساختمو یه روز شده خراب",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "ای وای از این حاله خرابو فکری که شد نقش بر آب ای وای از"
+      },
+      {
+       "chord": "Em",
+       "text": "دنیایی که میساختمو یه روز شده خراب"
+      }
+     ]
+    },
+    {
+     "text": "ای وای از دست تونه بی احساس ای وای ای وای از دست تونه لجباز یه دنده ی خونه خراب",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "ای وای از دست تونه بی احساس ای وای ای وای از"
+      },
+      {
+       "chord": "F#",
+       "text": "دست تونه لجباز یه دنده ی خونه خراب"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "عقلم رو گرفتی از منو از خودم چقدر دور شدم بدیهای تو رو ندیدم عاشق شدم کور شدم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "عقلم رو گرفتی از منو از خودم چقدر دور شدم"
+      },
+      {
+       "chord": "Em",
+       "text": "بدیهای تو رو ندیدم عاشق شدم کور شدم"
+      }
+     ]
+    },
+    {
+     "text": "اگه میبینی که دلم درگیر تونه بی احساسه نذار پای خودت کار دله لامصبه مجبور شدم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "اگه میبینی که دلم درگیر تونه بی احساسه نذار پای"
+      },
+      {
+       "chord": "F#",
+       "text": "خودت کار دله لامصبه مجبور شدم"
+      }
+     ]
+    },
+    {
+     "text": "خسته شدم از این همه درد ...",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "خسته شدم از این همه درد ...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
