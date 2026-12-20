@@ -1,0 +1,44 @@
+{
+ "slug": "yar-e-shirin-leila-forouhar",
+ "title": "یار شیرین",
+ "artist": "لیلا فروهر",
+ "key": "Em",
+ "originalKey": "Am",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "Am",
+  "D",
+  "C",
+  "B"
+ ],
+ "url": "https://gitarking.ir/song/leila-forouhar/yar-e-shirin/",
+ "canonical": "https://gitarking.ir/song/leila-forouhar/yar-e-shirin/",
+ "sheet": "https://gitarking.ir/#/song/leila-forouhar/yar-e-shirin?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/leila-forouhar/yar-e-shirin/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ یار شیرین از لیلا فروهر: https://gitarking.ir/song/leila-forouhar/yar-e-shirin/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  Am  Em  Am  Em\nچه دلنواز اومدم اما با ناز اومدم شکوفه‌ریز اومدم اما عزیز اومدم\nAm  Em  Am  Em\nآخه گفته بودی دیر نکن عاشقو دلگیر نکن\nAm  Em  Am  Em\nگفته بودی زود بیا لحظه‌ی موعود بیا\n\n[همخوان]\nEm  D  C  B  Em  D  C  B\nمنم اون یار شیرین منم اون یار با ناز واسه عاشق دلتنگ دلم خونه دلباز\n\n[بند 2]\nEm  Am  Em  Am  Em\nگفتی بیا بی‌قرار انگار که اومد بهار گفتی بیا سرزده انگار که عید اومده\nAm  Em  Am  Em\nبذار مهتابو پیرهن کنم چشمتو روشن کنم\nAm  Em  Am  Em\nسکه‌ی دیدار بشم عیدی واسه یار بشم\nC  B  C  B\nدلم خونه دلباز دلم خونه دلباز دلم خونه دلباز\n\n[بند 3]\nEm  D  C  C  B\nمن خواب شیرینتم کنار بالینتم می‌خوام قصه خواهش بگم شعر نوازش بگم\nEm  D  C\nحالا زلفالمو در هم بریز خوابمو برهم بریز\nC  B  C  B\nنگو دیر شد و شور و تاب رفت عاشق خسته خواب رفت"
+}

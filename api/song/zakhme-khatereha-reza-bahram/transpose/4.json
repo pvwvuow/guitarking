@@ -18,9 +18,9 @@
   "A#",
   "Gm7"
  ],
- "url": "https://gitarking.ir/song/zakhme-khatereha-reza-bahram/",
- "canonical": "https://gitarking.ir/song/zakhme-khatereha-reza-bahram/",
- "sheet": "https://gitarking.ir/#/song/zakhme-khatereha-reza-bahram?transpose=4&sheet=1",
+ "url": "https://gitarking.ir/song/reza-bahram/zakhme-khatereha/",
+ "canonical": "https://gitarking.ir/song/reza-bahram/zakhme-khatereha/",
+ "sheet": "https://gitarking.ir/#/song/reza-bahram/zakhme-khatereha?transpose=4&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzakhme-khatereha-reza-bahram.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
  "sheetImagesByTranspose": {
   "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzakhme-khatereha-reza-bahram.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
@@ -41,8 +41,8 @@
  "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
  "attribution": {
   "source": "GuitarKing — گیتارکینگ",
-  "canonical": "https://gitarking.ir/song/zakhme-khatereha-reza-bahram/",
-  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زخم خاطره‌ها از رضا بهرام: https://gitarking.ir/song/zakhme-khatereha-reza-bahram/",
+  "canonical": "https://gitarking.ir/song/reza-bahram/zakhme-khatereha/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زخم خاطره‌ها از رضا بهرام: https://gitarking.ir/song/reza-bahram/zakhme-khatereha/",
   "site": "https://gitarking.ir/"
  },
  "text": "[اینترو]\nCm  G  Cm  Fm  Cm  G  Cm\n— — — — — — —\n\n[بند اول]\nCm  G#  G  Cm\nای قرار دلم بی تو میکشدم زخم خاطره هایت —\nCm  G#  G  Cm  Fm-  Fm7\nمی زند به سرم می پرم شبی از چشم پنجره هایت — — —\n\n[همخوان]\nFm7  Cm\nبه درد دلم عاشقانه رسیدی —\nCm  G7\nهمیشه مرا بی بهانه شنیدی —\nG7  Cm  C7  Fm7\nتو از غم این ماجرا چه کشیدی — — —\nFm7  Cm\nتو خنده ی محبوب خاطره هایی —\nCm  G7\nتو لحظه پایان دلهره هایی —\nG7  Cm  Fm7  Cm\nدر این شب گیسو بریده کجایی — — —\n\n[میان‌نوازی]\nCm  Cm7-  G7  Cm  G  Cm\n— — — — — —\n\n[بند دوم]\nCm  Cm7  Cm-  A#  Fm\nدر این شب غم پیچکی شده عشق — بی تو دور گلویم —\nFm  A#  Fm  Cm\nعذاب من است این که با دگران بی تو از تو بگویم —\nCm  G#  A#  Fm\nچه شد که نشد بعد رفتن تو اشک غصه نریزم —\nFm  A#  Fm  Cm  Fm7\nچه شد که نشد از خیال خوش خنده ات بگریزم — —\n\n[همخوان (تکرار)]\nFm7  Cm7\nبه درد دلم عاشقانه رسیدی —\nCm7  Gm7\nهمیشه مرا بی بهانه شنیدی —\nGm7  Cm7  Fm7\nتو از غم این ماجرا چه کشیدی — —\nFm7  Fm-  Fm7-  Fm  Fm7  Cm\nتو خنده ی محبوب — خاطره هایی —\nCm  Cm7  Cm-  Cm7-  Gm7\nتو لحظه پایان دلهره هایی — —\nGm7  G7  Fm7  Cm\nدر این شب گیسو بریده کجایی —\nCm  G#  G  Cm  Fm  Cm  G\nدر این شب گیسو بریده کجایی — — — —\n\n[اوترو]\nG  G7  G-  Cm  Fm  Cm  G  Cm\n— — — — — — — —"

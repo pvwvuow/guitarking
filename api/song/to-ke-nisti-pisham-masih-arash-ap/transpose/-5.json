@@ -1,0 +1,45 @@
+{
+ "slug": "to-ke-nisti-pisham-masih-arash-ap",
+ "title": "تو که نیستی پیشم",
+ "artist": "مسیح و آرش Ap",
+ "key": "Dm",
+ "originalKey": "Gm",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "Bb",
+  "C",
+  "Am",
+  "Gm",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/masih-arash-ap/to-ke-nisti-pisham/",
+ "canonical": "https://gitarking.ir/song/masih-arash-ap/to-ke-nisti-pisham/",
+ "sheet": "https://gitarking.ir/#/song/masih-arash-ap/to-ke-nisti-pisham?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-nisti-pisham-masih-arash-ap.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/masih-arash-ap/to-ke-nisti-pisham/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ تو که نیستی پیشم از مسیح و آرش Ap: https://gitarking.ir/song/masih-arash-ap/to-ke-nisti-pisham/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nDm  Bb  Dm  C  Bb  Am\nتو که نیستی پیشم هرچی میگم به هر کی میگم که با من بمونه میذاره میره از دل من\nC  Bb  Am  Gm\nدیوونه میشم توی خیابون تنها میمونه دستای سرد و عاشق من\nDm  C  Bb  C  Dm  C  Bb  Am\nوقتی تو رووو می بینم ووو پر میکشم تو دستای گرمت مثل قدیما بچه میشم\nC  Bb  Am  Gm\nمیخوام با تو باشم تو دنیا جایی ندارم به جز دل تو اینو میگم\n\n[همخوان]\nDm  Bb  Gm  Bb  C  Am\nتو میتونی بمونی میتونی بسازی منو اونجوری که همه حسودم بشن آدمای این شهر\nC  Am  Bb  C  Am  Dm\nقول بده بمونی قلبمو بسازش فقط تو میتونی منو آروم کنی نرو بسه دیگه این قهر (۲ بار)\n\n[بند 2]\nDm  C  Bb  C  Dm  C  Bb  Am  C  Dm\nپیش من تو بمون پا به پام تو بیا بذار هرچی میگن بگن نمیدونن اونا که من عاشق شدم\n\n[↻ تکرار «تو میتونی بمونی»]\n↻\nتو میتونی بمونی …"
+}

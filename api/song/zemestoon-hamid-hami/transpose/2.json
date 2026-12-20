@@ -1,0 +1,46 @@
+{
+ "slug": "zemestoon-hamid-hami",
+ "title": "زمستون",
+ "artist": "حمید حامی",
+ "key": "F#m",
+ "originalKey": "Em",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "Em",
+  "D7",
+  "C#",
+  "C#7",
+  "Bm",
+  "G"
+ ],
+ "url": "https://gitarking.ir/song/hamid-hami/zemestoon/",
+ "canonical": "https://gitarking.ir/song/hamid-hami/zemestoon/",
+ "sheet": "https://gitarking.ir/#/song/hamid-hami/zemestoon?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestoon-hamid-hami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hamid-hami/zemestoon/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زمستون از حمید حامی: https://gitarking.ir/song/hamid-hami/zemestoon/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  Em  D7  F#m-  C#-  C#7\nزمستون که میشه به یادت می افتم یاد رویاهایی که به تو نگفتم تو نگفتم\nBm  F#m  C#7  F#m  Bm  F#m  Em  F#m\nمث برفایی که می شینن رو شیشه همینجایی انگار زمستون که میشه\nBm  F#m  C#7  F#m  Bm  F#m  Em  F#m\nمث سوز سرما توو رگهامی انگار یه ها کن رو شیشه واسه آخرین بار\nF#m-  C#-  C#7\nبه یادت میوفتم...\n\n[همخوان]\nBm-  Em-  F#m  Em  Bm  G  Em  F#m\nببین رد بغضم هنوز روی شیشه ست بی تو یه درختم که بی برگ و ریشه ست\nBm-  Em-  F#m  Em  G  F#m  Em  Bm  G  Em\nتو نیستی می ترسم که دنیام خراب شه قدم می زنم تا یخ کوچه آب شه\nF#m  Em  G  F#m  F#m  G  Em\nتو گرمای عشقو از این خونه بردی همه شهرو انگار به طوفان سپردی\nF#m  Em  G  F#m  F#m  G  Em\nزمستون که میشه گرفتار بغضم مث بارش برف رو تکرار بغضم\nEm  F#m  Em\nگرفتار بغضم رو تکرار بغضم...."
+}

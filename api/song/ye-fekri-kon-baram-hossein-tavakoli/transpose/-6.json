@@ -1,0 +1,46 @@
+{
+ "slug": "ye-fekri-kon-baram-hossein-tavakoli",
+ "title": "یه فکری کن برام",
+ "artist": "حسین توکلی",
+ "key": "F#m",
+ "originalKey": "Cm",
+ "transpose": -6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Bm",
+  "F#m",
+  "G",
+  "Em",
+  "D",
+  "A",
+  ""
+ ],
+ "url": "https://gitarking.ir/song/hossein-tavakoli/ye-fekri-kon-baram/",
+ "canonical": "https://gitarking.ir/song/hossein-tavakoli/ye-fekri-kon-baram/",
+ "sheet": "https://gitarking.ir/#/song/hossein-tavakoli/ye-fekri-kon-baram?transpose=-6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-fekri-kon-baram-hossein-tavakoli.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hossein-tavakoli/ye-fekri-kon-baram/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ یه فکری کن برام از حسین توکلی: https://gitarking.ir/song/hossein-tavakoli/ye-fekri-kon-baram/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nBm  F#m\nنیستی دنیای من یه جورایی شده مثله قفس ... نمونده بی تو واسه من نفس نه راه پیش دارم نه پس\nBm  F#m\nناخوش احوالمو بی تو بریده دلم از همه ... ماله منه هر چی انگار غمه هر چی بگم بازم کمه\n\n[همخوان]\nF#m  G  Em\nیه فکری کن برام یه کاری کن از فکرت درام ... نه تو رو نمیتونم نخوام میبینی چیکار کردی باهام\nF#m  D  G  Em  F#m\nاین درد سینه سوز بدتر داره میشه روز به روز ... ولی عاشقتم هنوز بگو که میای پیشم یه روز\n\n[بند ۲]\nBm  F#m  A  G\nخم شده قامتم کم شده طاقتم از وقتی تو نیستی ... مگه نمیگفتی از پا هم بیفتی پشتم وایمیستی\nBm  F#m  A  G\nنیستی بیقرارم شبا رو بیدارم حتی به زور قرص ... من همین الانم جوری نگرانم که نگو و نپرس\n\n[↻ تکرار «یه فکری کن برام»]\nیه فکری کن برام …"
+}

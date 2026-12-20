@@ -1,0 +1,45 @@
+{
+ "slug": "yade-man-bash-hamid-hami",
+ "title": "یاد من باش",
+ "artist": "حمید حامی",
+ "key": "Cm",
+ "originalKey": "Gm",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "Gm",
+  "A#",
+  "Ab",
+  "Fm",
+  "Eb"
+ ],
+ "url": "https://gitarking.ir/song/hamid-hami/yade-man-bash/",
+ "canonical": "https://gitarking.ir/song/hamid-hami/yade-man-bash/",
+ "sheet": "https://gitarking.ir/#/song/hamid-hami/yade-man-bash?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyade-man-bash-hamid-hami.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hamid-hami/yade-man-bash/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ یاد من باش از حمید حامی: https://gitarking.ir/song/hamid-hami/yade-man-bash/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm  Gm  Cm  Gm\nوقتی شب از کوچه رد شد حکم خنده تا ابد شد\nA#  Ab  A#  Gm  Cm\nوقتی گل صد تا سبد شد یاد من باش یاد من باش\nCm  Gm  Cm  Gm\nوقتی غم خونه نشین شد وقتی سایه نقطه چین شد\nA#  Ab  A#  Gm  Cm\nروزگار بهتر از این شد یاد من باش یاد من باش\nCm  Fm  Ab  Cm-  A#\nهرجا راه بسته دیدی آینه ی شکسته دیدی\nAb  A#  Gm  Ab  Cm\nیا یه مرد خسته دیدی یاد من باش یاد من باش\nCm  Fm  Ab  Cm\nسر پیچ هر ترانه پشت هر حرف و بهانه\nEb  Fm  A#  Ab  Gm  A#  Cm\nتا همیشه عاشقانه یاد من باش یاد من باش یاد من باش یاد من باش\nEb  Fm  Ab  Gm-  A#  Ab  A#  Gm  Cm\nجای من رو خالی کن اگه خورشید در اومد اومد اگه جادوی سیاهی بی اثر شد یاد من باش\nEb  Fm  Ab  Gm-  A#  Ab  A#  Gm  Cm\nجای من رو خالی کن اگه غصه سر اومد اومد اگه قاصدک دوباره خوش خبر شد یاد من باش\nA#  Ab  Gm  A#  Cm\nیاد من باش یاد من باش یاد من باش یاد من باش\nCm  Gm  Cm  Gm\nوقتی شب از کوچه رد شد یاد من باش یاد من باش"
+}

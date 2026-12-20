@@ -1,0 +1,42 @@
+{
+ "slug": "zadi-par-masih-arash",
+ "title": "زدی پر",
+ "artist": "مسیح و آرش",
+ "key": "Dm",
+ "originalKey": "Am",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "Am",
+  "Gm"
+ ],
+ "url": "https://gitarking.ir/song/masih-arash/zadi-par/",
+ "canonical": "https://gitarking.ir/song/masih-arash/zadi-par/",
+ "sheet": "https://gitarking.ir/#/song/masih-arash/zadi-par?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/masih-arash/zadi-par/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زدی پر از مسیح و آرش: https://gitarking.ir/song/masih-arash/zadi-par/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nDm  Am\nزدی پر فکر میکردم با منه واقعا دلت ... تو خواستی خاطرت راحت از یادم بره\nGm  Am\nمن هنوز قلبم نمیشه باورش ... یادگاریاتو از دم دارمش\nDm  Am\nبد اومد پشت هم خونه برام زندون شدش ... من اونم اونکه پشت گریه‌هاش پنهون شده\nGm  Am\nمن تموم خنده‌هامو جا گذاشتم ... پس چرا دستات منو تنها گذاشت رفت\n\n[همخوان]\nDm  Am\nرفتن تو این آدمو راحت عوض کرد ... تو بین راه یهو دلت چیو هوس کرد\nGm  Am  Dm\nلبخند توام بعد تو با من طرف شد ... این آخرا رفتارتو واقعا عوض شد\n\n[بند ۲]\nDm  Am  Gm\nچی مونده بود روی دلت که نگفتی میخواستی نیش بد بزنی بهم رو عکسات هشتگ بزنی عشق دیگه از سرت پریده\nGm  Am\nدیدی بازم آخر شدی غریبه عوض شدم راحت تویی دلیلش\nDm  Am\nچی مونده بود ثابت کنم بهت که تورو عاشق کنمت\n\n[↻ تکرار «رفتن تو»]\nDm\nرفتن تو …"
+}

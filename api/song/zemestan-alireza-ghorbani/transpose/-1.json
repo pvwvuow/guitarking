@@ -20,9 +20,9 @@
   "C#m7b5",
   "A7"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
- "canonical": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
- "sheet": "https://pvwvuow.github.io/guitarking/#/song/zemestan-alireza-ghorbani?transpose=-1&sheet=1",
+ "url": "https://gitarking.ir/song/alireza-ghorbani/zemestan/",
+ "canonical": "https://gitarking.ir/song/alireza-ghorbani/zemestan/",
+ "sheet": "https://gitarking.ir/#/song/alireza-ghorbani/zemestan?transpose=-1&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
  "sheetImagesByTranspose": {
   "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
@@ -40,12 +40,12 @@
   "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
  },
  "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzemestan-alireza-ghorbani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
- "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://pvwvuow.github.io/guitarking/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
  "attribution": {
   "source": "GuitarKing — گیتارکینگ",
-  "canonical": "https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
-  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زمستان از علیرضا قربانی: https://pvwvuow.github.io/guitarking/song/zemestan-alireza-ghorbani/",
-  "site": "https://pvwvuow.github.io/guitarking/"
+  "canonical": "https://gitarking.ir/song/alireza-ghorbani/zemestan/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زمستان از علیرضا قربانی: https://gitarking.ir/song/alireza-ghorbani/zemestan/",
+  "site": "https://gitarking.ir/"
  },
  "text": "[اینترو]\nBm  D  G  F#\n— — — —\n\n[بند اول]\nF#  Bm\nمن آن ابر خشکم که باران که باران ندارد\nBm  F#7  F#-  F#7  F#\nکه در بارش باورش — جان —\nF#-  F#7  Bm\nکه در بارش باورش جان ندارد\nBm  G\nمن آن ابر خشکم که در واژه‌هایم\nG  Em\nسلامی برای زمستان ندارد\nEm  Em7-  Em  Em7  F#m7\nکه باور به فصل زمستان ندارد —\nF#  F#7  F#m7-  F#m-  D-  F#m-  F#\n— — — — — — —\n\n[همخوان]\nF#  F#m-  Bm  A-  Bm-  G  F#7  Em7  Em  C#m7b5  F#7  Bm\nزمستان — زمستان — — — زمین را به سرمای نامت نلرزان — —\nBm  D  G  F#7\nنلرزان زمستان زمستان — —\nF#7  Em7  Em  C#m7b5  F#7  Bm\nچه می‌خواهی از جان این ابر بی‌جان زمستان —\n\n[میان‌نواز]\nBm  D  G  F#7  Em7  Em  C#m7b5  F#7  Bm  A  G  F#7  F#m7-  Em7  Em  C#m7b5  F#7  Bm\n— — — — — — — — — — — — — — — — — —\n\n[بند دوم]\nBm  F#m  Em\nببین پوششی بر تن شاخه‌ها نیست\nEm  A7  Bm  A-  G\nببین بر لب هیچ برگی صدا نیست — —\nG-  F#m  A\nببین یخ در این راه لغزان چه کرده\nA  Bm  G  F#\nببین برف با جان انسان چه کرده\n\n[همخوان دوم]\nF#  Bm  G  F#7  Em7  Em  C#m7b5  F#  Bm\nزمستان زمستان — زمین را به سرمای نامت نلرزان — —\nBm  A  G  F#7\nنلرزان زمستان زمستان — —\nF#7  Em7  Em  C#m7b5  F#7  Bm\nچه می‌خواهی از جان این ابر بی‌جان زمستان —\n\n[اوترو]\nBm  D  G  F#7  Em7-  Em-  Em7-  Em  C#m7b5  F#7  Bm  D  G  F#7  Em7  Em-  G-  C#m7b5  F#7  Bm\n— — — — — — — — — — — — — — — — — — — —"
 }

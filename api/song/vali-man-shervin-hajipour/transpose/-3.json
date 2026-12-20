@@ -1,0 +1,48 @@
+{
+ "slug": "vali-man-shervin-hajipour",
+ "title": "ولی من",
+ "artist": "شروین حاجی‌پور",
+ "key": "Fm",
+ "originalKey": "G#m",
+ "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "Cm",
+  "A#m/C#",
+  "Fm/G",
+  "C#",
+  "D#",
+  "A#m",
+  "C",
+  "G#"
+ ],
+ "url": "https://gitarking.ir/song/shervin-hajipour/vali-man/",
+ "canonical": "https://gitarking.ir/song/shervin-hajipour/vali-man/",
+ "sheet": "https://gitarking.ir/#/song/shervin-hajipour/vali-man?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvali-man-shervin-hajipour.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shervin-hajipour/vali-man/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ولی من از شروین حاجی‌پور: https://gitarking.ir/song/shervin-hajipour/vali-man/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[اینترو]\nFm  Cm  A#m/C#\nبداهه‌ی گیتار — —\n\n[بند اول]\nFm\nهنوز یه تیکه نور بود تو قلب سنگیم\nFm/G\nآخه فکر می‌کردم برمی‌گردیم\nCm\nولی دنیا نبود اونقدرا رنگی\nC#\nبه هم نرسیدیم هر چی زمین چرخید\nFm\nچیزای ناجوری جدیداً شنیدم\nFm/G\nشنیدم می‌گردی پی یکی شبیه من\nCm\nشاید همه چی از یادت رفته\nچقدر فراموشکار شدی عزیزم\n\n[همخوان]\nFm\nولی من اون سریالی که با تو می‌دیدمو دیگه ندیدم\nD#\nمن موزیکی که با تو شنیدمو گوش نمیدم\nCm\nتو مهمونی تا رفیقاتو می‌بینم می‌پیچم\nC#\nاون کافه‌هایی که با تو رفتمو دیگه نمیرم\nFm\nجردن کوچیک کرمت کنار تختمه\nD#\nنامه‌ای که نوشتی برام هنوز لای دفتره\nCm\nهر کاری می‌کنی منو پاک کنی از سرت\nC#\nهر کاری می‌کنم من ولی تو رو یادم نره\n\n[پل]\nC#  A#m\nاز اینکه دوست دارم متنفرم\nFm  D#  C#\nمنی که هنوز واست تنگ میشه دلم\nC  Fm  D#  C#  C  G#\nمتنفرم از اینکه هنوز واست تنگ میشه دلم —\n\n[بند دوم]\nFm\nنمی‌خوام بدونم کجایی کیه دم‌خورت\nFm/G\nآدم دوزاری ندیدم که کم دورت\nCm\nتکست میدی میگی تو سینه‌اته قلب هنوز\nC#\nولی واسه اینه که تو خونت الکله\nFm\nنگاه کجاها پشت سرم حرف زدی\nFm/G\nمی‌دونم واسم از بدخواهام بدتری\nCm\nشاید بتونی که منو فراموش کنی\n\n[همخوان دوم]\nFm\nولی من اون سریالی که با تو می‌دیدمو دیگه ندیدم\nD#\nمن موزیکی که با تو شنیدمو گوش نمیدم\nCm\nتو مهمونی تا رفیقاتو می‌بینم می‌پیچم\nC#\nاون کافه‌هایی که با تو رفتمو دیگه نمیرم\nFm\nجردن کوچیک کرمت کنار تختمه\nD#\nنامه‌ای که نوشتی برام هنوز لای دفتره\nCm\nهر کاری می‌کنی منو پاک کنی از سرت\nC#\nهر کاری می‌کنم من ولی تو رو یادم نره\n\n[پایان]\nC#  A#m\nاز اینکه دوست دارم متنفرم\nFm  D#  C#\nمنی که هنوز واست تنگ میشه دلم\nC  Fm  D#  C#  C  G#\nمتنفرم از اینکه هنوز واست تنگ میشه دلم — —"
+}

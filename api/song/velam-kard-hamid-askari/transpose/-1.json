@@ -1,0 +1,46 @@
+{
+ "slug": "velam-kard-hamid-askari",
+ "title": "ولم کرد",
+ "artist": "حمید عسکری",
+ "key": "Fm",
+ "originalKey": "F#m",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "A#m",
+  "Cm",
+  "D#",
+  "C#",
+  "G#",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/hamid-askari/velam-kard/",
+ "canonical": "https://gitarking.ir/song/hamid-askari/velam-kard/",
+ "sheet": "https://gitarking.ir/#/song/hamid-askari/velam-kard?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hamid-askari/velam-kard/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ولم کرد از حمید عسکری: https://gitarking.ir/song/hamid-askari/velam-kard/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nFm  A#m  Cm  D#\nولم کرد اون بی وفا بین زمین و آسمون ولم کرد میدونست چقد میخوام خاطرشو\nD#  Cm  C#  Cm  C#  Cm\nحالا باید چیکار کنم اون همه خاطرشو عشق من عشق من عشق من\n\n[همخوان]\nFm  Cm  D#  A#m  Cm\nحالم بده بیا برگرد عزیزم یه کاری دست دوتامون نده ... دیگه خستم از دنیایی که بعد تو شده ماتم کده حالم بده\nG#  Cm  D#  A#m  Cm\nجدایی بده جامو توی دلت به جز من به کسی عشق من نده ... دیگه بیشتر از این منو نسوزونو عذابم نده حالم بده\n\n[بند 2]\nFm  C#  Fm  Cm\nولم کرد به خاطر یکی دیگه بود یا اینکه واسه خودم بود که من عاشقم و حسود\nA#m  Cm  C#\nمیگه رنجوندمش زیاد ولی چرا یادم نمیاد اون دیگه پیشم نمیاد\n\n[↻ تکرار «حالم بده»]\n↻\nحالم بده …"
+}

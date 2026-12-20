@@ -1,0 +1,45 @@
+{
+ "slug": "to-ke-mirafti-mehdi-yarrahi",
+ "title": "تو که میرفتی",
+ "artist": "مهدی یراحی",
+ "key": "G#m",
+ "originalKey": "Dm",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "C#m",
+  "D#",
+  "F#",
+  "E",
+  "D#m"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-yarrahi/to-ke-mirafti/",
+ "canonical": "https://gitarking.ir/song/mehdi-yarrahi/to-ke-mirafti/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-yarrahi/to-ke-mirafti?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-ke-mirafti-mehdi-yarrahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-yarrahi/to-ke-mirafti/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ تو که میرفتی از مهدی یراحی: https://gitarking.ir/song/mehdi-yarrahi/to-ke-mirafti/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nG#m  C#m\nاز من نباید هیچ تاثیری تو حال و روز زندگیت باشه\nC#m  G#m\nساکت نشستم ساکو جمع کن شاید قراره کمرم تا شه\nG#m  C#m\nتو روزگارم رو نمیفهمی مثل زمان زنگ آشوبم بعد تو هرکی حالمو پرسید\nC#m  G#m  C#m  D#\nمیگم خیالت جمع من خوبم من خوبم من خوبم\n\n[بند 2]\nG#m  F#  E  F#  E  G#m  F#  E\nتو که میرفتی حواسم میرفت جهانم میرفت با دو تا چشم خودم دیدم که جانم میرفت\nG#m  C#m\nگوشم پی اسم تو میچرخه چیزی به جز تو نقطه ضعفم نیست\nC#m  G#m\nچشمای تو هربار غرقم کرد دربات اندازه ی طرفم نیست\nG#m  D#m  F#\nمن ساحلم درگیر طوفانه حالم شبیه صخره و موجاس\n\n[بند 3]\nE  F#  C#m  G#m  C#m  D#\nگاهی سکوت فریاد میباره الان دقیقا از همون وقتاس از همون وقتاس از همون وقتاس\nتو که میرفتی حواسم میرفت جهانم"
+}

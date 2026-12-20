@@ -1,0 +1,46 @@
+{
+ "slug": "vares-shadmehr-aghili",
+ "title": "وارث",
+ "artist": "شادمهر عقیلی",
+ "key": "G#m",
+ "originalKey": "Fm",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "Gb",
+  "Dbm",
+  "E",
+  "B",
+  "D#m",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/shadmehr-aghili/vares/",
+ "canonical": "https://gitarking.ir/song/shadmehr-aghili/vares/",
+ "sheet": "https://gitarking.ir/#/song/shadmehr-aghili/vares?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvares-shadmehr-aghili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shadmehr-aghili/vares/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ وارث از شادمهر عقیلی: https://gitarking.ir/song/shadmehr-aghili/vares/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nG#m  Gb  Dbm  E  B  D#m  Gb  G#m\nبا اینکه تو تقویم من و تو جز زمستون نیست با اینکه زندگی کردن تو این شرایط آسون نیست تو این شرایط آسون نیست\nG#m  Gb  E  Dbm  Gb  Dbm  B  D#m  Gb  G#m\nبا اینکه آرزوهامون به خواب و رویا محدوده تا میتونی تحمل کن که تا بوده همین بوده که تا بوده همین بوده\n\n[همخوان]\nG#m  D#m  Dbm  Gb  B  Dbm  G#m\nمن و تو زنده موندیم و به سختی زندگی کردیم گذشته حال و آینده من و تو وارث دردیم من و تو وارث دردیم\nG#m  D#m  Dbm  Gb  B  Dbm  G#m\nمن و تو زنده موندیم و به سختی زندگی کردیم واسه یه لحظه آرامش ما هر کاری کردیم ما هر کاری کردیم\n\n[بند 2]\nDbm  G#m  Dbm  E  G#m\nبا اینکه بغضمون کهنه‌ست با اینکه سفرمون پر نیست با اینکه خستگی‌هامون قابل تصور نیست\nDbm  G#m  Dbm  E  E-  Gb  G#m\nبا اینکه تو شبامون نشونی از جوانی نیست تا میتونی تحمل کن که خورشید اتفاقی نیست\n\n[↻ تکرار «من و تو زنده موندیم»]\n↻\nمن و تو زنده موندیم …"
+}

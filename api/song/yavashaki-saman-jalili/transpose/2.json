@@ -1,0 +1,44 @@
+{
+ "slug": "yavashaki-saman-jalili",
+ "title": "یواشکی",
+ "artist": "سامان جلیلی",
+ "key": "Em",
+ "originalKey": "Dm",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "F",
+  "Dm",
+  "Am",
+  "G"
+ ],
+ "url": "https://gitarking.ir/song/saman-jalili/yavashaki/",
+ "canonical": "https://gitarking.ir/song/saman-jalili/yavashaki/",
+ "sheet": "https://gitarking.ir/#/song/saman-jalili/yavashaki?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyavashaki-saman-jalili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/saman-jalili/yavashaki/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ یواشکی از سامان جلیلی: https://gitarking.ir/song/saman-jalili/yavashaki/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  F  Em  Dm\nخیلی دیونه ی من بود عوض شد اما خیلی زود\nEm  F  Em  Dm\nیه روز دلش یه جا جا موند شاید اون بهتر از من بود\nF  Em  Am  Em  F  Em  Am  Em\nبرای آخرین باره چشات بهم می گن آره ... می خوای بری برو عشقم دلم هواتو باز داره\n\n[همخوان]\nAm  F  Em  G  F  Dm  Em-  G\nداره این عشق و کی به کی داره ... هواتو هر کجا باشی دلم یواشکی داره داره\nF  Dm  G  Em  F\nکارت برام عجیبه این کارت ... کی جای من میشه یارت\nDm  G  Em\nبرو خدا نگهدارت\n\n[بند 2]\nEm  F  Em  Dm\nبرای دیدن حالت ... چشات نشونه ی من بود\nEm  F  Em  Dm\nتا پاک شه اشک اون چشمات ... سرت رو شونه ی من بود\nF  Em  Am  Em\nچی دیدی تو چشاش رفتی ... که من ندارم اون داره\nF  Em  F  Em-  G\nیه حسی مث دلسوزی ... دلم به هردومون داره داره"
+}

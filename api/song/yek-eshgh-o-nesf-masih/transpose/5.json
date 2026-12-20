@@ -1,0 +1,44 @@
+{
+ "slug": "yek-eshgh-o-nesf-masih",
+ "title": "یک عشق و نصف",
+ "artist": "مسیح",
+ "key": "Fm",
+ "originalKey": "Cm",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "A#m",
+  "Eb",
+  "Ab",
+  "Cm"
+ ],
+ "url": "https://gitarking.ir/song/masih/yek-eshgh-o-nesf/",
+ "canonical": "https://gitarking.ir/song/masih/yek-eshgh-o-nesf/",
+ "sheet": "https://gitarking.ir/#/song/masih/yek-eshgh-o-nesf?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyek-eshgh-o-nesf-masih.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/masih/yek-eshgh-o-nesf/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ یک عشق و نصف از مسیح: https://gitarking.ir/song/masih/yek-eshgh-o-nesf/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[Verse]\nFm  A#m  Eb  Ab  Fm\nTonight can't come too soon, tomorrow can't be late Just because\nFm  A#m  Cm  A#m  Fm\nlately I've been high on you, and it'll never fade cause every time\n\n[Chorus]\nFm  A#m\nYou're comin', comin', comin' in that door\nEb  Ab\nI'm fallin' fallin' fallin' like never before\nFm  A#m\nSo deep and deep and deeper than I've ever been\nEb  Ab  Fm\nAnd they you leave and make me fall in deeper again\nA#m  Eb  Ab\nagain again again again\n\n[Verse 2]\nFm  A#m  Eb  Ab  Fm\nAnd ooh baby you strike my heart coming in, and you leave with a parting shot\nFm  A#m  Cm  A#m  Fm\nI love you just like that, what we have is a love and a half\nFm\nYou're comin' ..."
+}

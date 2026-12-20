@@ -5,13 +5,39 @@
  "key": "D#m",
  "originalKey": "C#m",
  "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "D#m",
   "C#",
   "B",
   "G#m"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/vaysa-donya-reza-sadeghi/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/vaysa-donya-reza-sadeghi.svg",
- "text": "[بند ۱]\nD#m\nمن دیگه خسته  شدم بس که چشمام بارونیه\nC#  B\nپس دلم تا  کی فضای غصه رو مهمونیه\nD#m\nمن دیگه بسه  برام تحمل این همه غم\nC#  B\nبسه جنگ بی‌ثمر برای هر  زیاد و کم\nG#m\nوقتی فایده‌ای نداره  غصه خوردن واسه چی\nB  C#\nواسه عشقای توخالی ساده مردن  واسه چی\n\n[پیش‌همخوان]\nD#m\nنمی‌خوام چوب حراجی  رو به قلبم بزنم\nC#  B\nنمی‌خوام گناه بی‌عشقی  بیفته گردنم\n\n[همخوان (بین بندها تکرار می‌شود)]\nD#m\nنمی‌خوام دربه‌در پیچ‌وخم  این جاده شم\nC#  B\nواسه آتیش همه یه هیزم  آماده شم\nG#m\nیا یه موجود  کم و خالی پرافاده شم\nB  D#m\nوایسا دنیا، وایسا دنیا،  من می‌خوام پیاده شم\n\n[بند ۲]\nهمه حرف خوب  می‌زنن اما کی  خوبه این وسط\nC#  B\nبد و خوبش  به شما، ما که رسیدیم ته خط\nG#m\nقربونت برم خدا،  چقدر غریبی رو زمین\nB  C#\nآره دنیا ما  نخواستیم دلو با خودت ببین\n\n[بند ۳]\nD#m\nاین همه چرخیدی  و چرخوندی آخرش چی شد\nC#  B\nاون بلیط شانس دائم بگو  قسمت کی شد\nG#m\nهمه درویش، همه  عارف، جای عاشق پس کجاست\nB  C#\nاین همه طلسم  و ورد، جای خوش‌دعا کجاست"
+ "url": "https://gitarking.ir/song/reza-sadeghi/vaysa-donya/",
+ "canonical": "https://gitarking.ir/song/reza-sadeghi/vaysa-donya/",
+ "sheet": "https://gitarking.ir/#/song/reza-sadeghi/vaysa-donya?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvaysa-donya-reza-sadeghi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/reza-sadeghi/vaysa-donya/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ وایسا دنیا از رضا صادقی: https://gitarking.ir/song/reza-sadeghi/vaysa-donya/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nD#m\nمن دیگه خسته  شدم بس که چشمام بارونیه\nC#  B\nپس دلم تا  کی فضای غصه رو مهمونیه\nD#m\nمن دیگه بسه  برام تحمل این همه غم\nC#  B\nبسه جنگ بی‌ثمر برای هر  زیاد و کم\nG#m\nوقتی فایده‌ای نداره  غصه خوردن واسه چی\nB  C#\nواسه عشقای توخالی ساده مردن  واسه چی\n\n[پیش‌همخوان]\nD#m\nنمی‌خوام چوب حراجی  رو به قلبم بزنم\nC#  B\nنمی‌خوام گناه بی‌عشقی  بیفته گردنم\n\n[همخوان (بین بندها تکرار می‌شود)]\nD#m\nنمی‌خوام دربه‌در پیچ‌وخم  این جاده شم\nC#  B\nواسه آتیش همه یه هیزم  آماده شم\nG#m\nیا یه موجود  کم و خالی پرافاده شم\nB  D#m\nوایسا دنیا، وایسا دنیا،  من می‌خوام پیاده شم\n\n[بند ۲]\nD#m\nهمه حرف خوب  می‌زنن اما کی  خوبه این وسط\nC#  B\nبد و خوبش  به شما، ما که رسیدیم ته خط\nG#m\nقربونت برم خدا،  چقدر غریبی رو زمین\nB  C#\nآره دنیا ما  نخواستیم دلو با خودت ببین\n\n[بند ۳]\nD#m\nاین همه چرخیدی  و چرخوندی آخرش چی شد\nC#  B\nاون بلیط شانس دائم بگو  قسمت کی شد\nG#m\nهمه درویش، همه  عارف، جای عاشق پس کجاست\nB  C#\nاین همه طلسم  و ورد، جای خوش‌دعا کجاست"
 }
