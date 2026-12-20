@@ -43,6 +43,9 @@ export function beytRows(lines: SheetSeg[][]): number[][] {
   const rows: number[][] = [];
   let i = 0;
   while (i < lines.length) {
+    // one separator is enough (Mohammad 2026-12-20): consecutive
+    // blank/dash-only lines collapse to a single row, system-wide
+    if (!text[i] && rows.length && !text[rows[rows.length - 1][0]]) { i += 1; continue; }
     if (i + 1 < lines.length && canJoin(text[i], text[i + 1])) {
       rows.push([i, i + 1]);
       i += 2;

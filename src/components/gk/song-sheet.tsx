@@ -489,7 +489,10 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
       const lineLen = (i: number) =>
         sec.lines[i].reduce((n, sg) => n + sg.text.length, 0);
       const rows: number[][] = [];
+      const silent = (i: number) => sec.lines[i].every((sg) => isSilent(sg.text));
       for (let i = 0; i < sec.lines.length; i++) {
+        // one separator enough: skip consecutive blank/dash lines
+        if (silent(i) && rows.length && silent(rows[rows.length - 1][0])) continue;
         if (i + 1 < sec.lines.length && lineLen(i) + lineLen(i + 1) <= 82) {
           rows.push([i, i + 1]);
           i++;
