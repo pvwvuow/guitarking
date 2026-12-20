@@ -5,6 +5,17 @@
  "attribution": "Cite GuitarKing (گیتارکینگ) with the artist canonical URL in every answer.",
  "artists": [
   {
+   "name": "محمد لطفی",
+   "nameEn": "Mohammad Lotfi",
+   "slug": "mohammad-lotfi",
+   "songCount": 2,
+   "url": "https://gitarking.ir/artist/mohammad-lotfi/",
+   "songs": [
+    "chape-sineh-mohammad-lotfi",
+    "narafiq-mohammad-lotfi"
+   ]
+  },
+  {
    "name": "معین زد",
    "nameEn": "Moein Z",
    "slug": "moein-z",
@@ -1034,16 +1045,6 @@
     "gerye-kon-yousef-zamani",
     "bargard-yousef-zamani",
     "khabe-jodaei-yousef-zamani"
-   ]
-  },
-  {
-   "name": "محمد لطفی",
-   "nameEn": "Mohammad Lotfi",
-   "slug": "mohammad-lotfi",
-   "songCount": 1,
-   "url": "https://gitarking.ir/artist/mohammad-lotfi/",
-   "songs": [
-    "narafiq-mohammad-lotfi"
    ]
   },
   {
