@@ -307,7 +307,11 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
 
   // lyric clock (t) and chord clock (ct) are separate: singers push or
   // delay a syllable, the band changes chord on the beat
-  const lyricStarts = useMemo(() => timed.map((e) => e.t), [timed]);
+  // lyric follower ignores silent (instrumental) segments: they must not
+  // steal the highlight or make it jump forward/back during a break;
+  // chord highlighting below still uses every timed segment
+  const lyricTimed = useMemo(() => timed.filter((e) => !isSilent(e.text)), [timed]);
+  const lyricStarts = useMemo(() => lyricTimed.map((e) => e.t), [lyricTimed]);
   const byChord = useMemo(
     () => timed.filter((e) => !e.cont).sort((a, b) => a.ct - b.ct),
     [timed]
@@ -377,7 +381,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
 
   // which lyric segment is being sung right now?
   const activeIdx = hasSync ? lastAtOrBefore(lyricStarts, time) : -1;
-  const active = activeIdx >= 0 ? timed[activeIdx] : null;
+  const active = activeIdx >= 0 ? lyricTimed[activeIdx] : null;
 
   // which chord is sounding right now (and which one comes next)?
   const chordIdx = hasSync ? lastAtOrBefore(chordStarts, time) : -1;
@@ -393,10 +397,13 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
   // word-by-word progress inside the active lyric segment
   const karaoke = useMemo(() => {
     if (!active || isSilent(active.text)) return null;
-    const next = timed[activeIdx + 1];
-    const tNext = next ? next.t : duration || active.t + 6;
+    const next = lyricTimed[activeIdx + 1];
+    // cap at the next sung segment, but never stretch words across a
+    // long instrumental hole after this segment
+    const sungEnd = active.w?.length ? active.w[active.w.length - 1] + 1.5 : active.t + 6;
+    const tNext = Math.min(next ? next.t : duration || sungEnd, Math.max(sungEnd, active.t + 0.5));
     return { ...wordTimes(active.text, active.t, tNext, active.w), tNext };
-  }, [active, activeIdx, timed, duration]);
+  }, [active, activeIdx, lyricTimed, duration]);
   const wordIdx = karaoke ? lastAtOrBefore(karaoke.starts, time) : -1;
   let wordP = 0;
   if (karaoke && wordIdx >= 0) {
@@ -413,7 +420,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
     !!active &&
     !!karaoke &&
     time > karaoke.starts[karaoke.starts.length - 1] + 2.5 &&
-    karaoke.tNext - time > 1.5;
+    (lyricTimed[activeIdx + 1]?.t ?? Infinity) - time > 1.5;
 
   // where that is on the DRAWN sheet (a folded repeat lights its original)
   let liveLi = -1;
