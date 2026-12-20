@@ -158,6 +158,7 @@ function buildTimed(song: SongEntry): TimedSeg[] {
   const out: TimedSeg[] = [];
   let li = 0;
   let prevChord: string | undefined;
+  const flat = song.sections.flatMap((sec) => sec.lines);
   song.sections.forEach((sec) => {
     sec.lines.forEach((line) => {
       line.forEach((seg, si) => {
@@ -170,10 +171,10 @@ function buildTimed(song: SongEntry): TimedSeg[] {
             chord: seg.chord,
             text: seg.text,
             w: seg.w,
-            cont: hidesChord(line, si, prevChord),
+            cont: hidesChord(line, si, prevChord, flat[li + 1]),
           });
       });
-      prevChord = lastDrawnChord(line, prevChord);
+      prevChord = lastDrawnChord(line, prevChord, flat[li + 1]);
       li++;
     });
   });
@@ -502,16 +503,12 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
   const prevChordOfLine = useMemo(() => {
     const m = new Map<number, string | undefined>();
     let prev: string | undefined;
-    let li = 0;
-    song.sections.forEach((sec) =>
-      sec.lines.forEach((line) => {
-        m.set(li, prev);
-        prev = lastDrawnChord(line, prev);
-        li++;
-      })
-    );
+    flatLines.forEach((line, li) => {
+      m.set(li, prev);
+      prev = lastDrawnChord(line, prev, flatLines[li + 1]);
+    });
     return m;
-  }, [song]);
+  }, [flatLines]);
   const rowOfLine = useMemo(() => {
     const m = new Map<number, number>();
     sheetItems.forEach((it, ri) => {
@@ -826,7 +823,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                           const isChordNext =
                             nextP > 0 && li === nextAt.li && si === nextAt.si && !isChordNow;
                           const seekable = typeof seg.t === "number" && hasSync;
-                          const hide = hidesChord(line, si, prevChordOfLine.get(li));
+                          const hide = hidesChord(line, si, prevChordOfLine.get(li), flatLines[li + 1]);
                           const words = segWords(seg);
                           return (
                             <button

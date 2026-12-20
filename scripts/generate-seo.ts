@@ -102,11 +102,17 @@ type Seg = { chord: string; text: string; carry?: boolean; one?: boolean };
    before the first written chord) have no label (Mohammad
    2026-12-18 evening, tg35; overrides no-duplicate display);
    one-beat chords get a trailing hyphen (B- A = B-A) */
-const lineChords = (line: Seg[], semi = 0, prev?: string) => {
+const lineChords = (line: Seg[], semi = 0, prev?: string, nextLine?: Seg[]) => {
   const labels: string[] = [];
   let last = prev;
-  line.forEach((g) => {
-    const hide = !!g.carry;
+  line.forEach((g, si) => {
+    // end-of-مصرع change written (green) unless same chord opens next
+    // مصرع (orange duplicate) — Mohammad 2026-12-20, permanent
+    const silent = !(g.text || "").trim() || g.text.trim() === "—";
+    const trailing = silent && line.some((x) => (x.text || "").trim() && x.text.trim() !== "—") &&
+      line.slice(si).every((x) => !(x.text || "").trim() || x.text.trim() === "—");
+    const nextFirst = nextLine?.find((x) => x.chord && !x.carry);
+    const hide = !!g.carry || (trailing && !!nextFirst && nextFirst.chord === g.chord);
     if (!hide && g.chord) {
       labels.push(transposeChord(g.chord, semi) + (g.one ? "-" : ""));
       last = g.chord;
@@ -118,10 +124,13 @@ const lineChords = (line: Seg[], semi = 0, prev?: string) => {
 function sheetText(s: SongEntry, semi = 0): string {
   const out: string[] = [];
   let prev: string | undefined;
+  const flat = s.sections.flatMap((sec) => sec.lines);
+  let li = 0;
   for (const sec of s.sections) {
     out.push(`[${sec.label}]`);
     for (const line of sec.lines) {
-      const { labels: chords, last } = lineChords(line, semi, prev);
+      const { labels: chords, last } = lineChords(line, semi, prev, flat[li + 1]);
+      li++;
       prev = last;
       if (chords.length) out.push(chords.join("  "));
       const t = lineText(line);

@@ -41,15 +41,22 @@ export function isSilent(text: string | undefined) {
     one-beat chords included (Mohammad 2026-12-18 evening, tg35:
     hiding repeats made the sheet look like chords were missing;
     this overrides the earlier no-duplicate display rule) */
-export function hidesChord(line: SheetSeg[], si: number, _prevChord?: string): boolean {
+export function hidesChord(line: SheetSeg[], si: number, _prevChord?: string, nextLine?: SheetSeg[]): boolean {
   const seg = line[si];
   if (!seg) return false;
   if (seg.carry) return true;
-  // trailing gap chord at end of a sung مصرع (Mohammad 2026-12-20,
-  // Reza «می‌زند به سرم…» C#m7): not written there; it belongs at the
-  // start of the next مصرع, where it is already written (no repeat)
+  // End-of-مصرع chord change (Mohammad 2026-12-20, Reza sheet,
+  // green vs orange marks — PERMANENT): when the singer stops and the
+  // chord changes in the gap, that chord MUST be written at the end of
+  // this مصرع (green: dashes alone lose the change). The ONLY exception
+  // is when the exact same chord is already written at the start of the
+  // next مصرع (orange: G#m opening the next line) — then writing it at
+  // the end of this one too would be a needless duplicate.
   if (isSilent(seg.text) && line.some((g) => !isSilent(g.text)) &&
-      line.slice(si).every((g) => isSilent(g.text))) return true;
+      line.slice(si).every((g) => isSilent(g.text))) {
+    const nextFirst = nextLine?.find((g) => g.chord && !g.carry);
+    return !!nextFirst && nextFirst.chord === seg.chord;
+  }
   // spurious 7th only (Mohammad 2026-12-20): G#m G#m7 G#m — the 7
   // between two identical chords is fake colour, drop that label.
   // Everything else detailed stays: gap chords, repeats, real 7ths.
@@ -73,10 +80,10 @@ export function chordLabel(seg: SheetSeg, transposed: string): string {
 
 /** last drawn chord of a line (for cross-line dedupe), given the
     chord the line before it ended on */
-export function lastDrawnChord(line: SheetSeg[], prevChord?: string): string | undefined {
+export function lastDrawnChord(line: SheetSeg[], prevChord?: string, nextLine?: SheetSeg[]): string | undefined {
   let last = prevChord;
   line.forEach((seg, si) => {
-    if (!hidesChord(line, si, prevChord) && seg.chord) last = seg.chord;
+    if (!hidesChord(line, si, prevChord, nextLine) && seg.chord) last = seg.chord;
   });
   return last;
 }
