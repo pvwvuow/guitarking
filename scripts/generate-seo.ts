@@ -98,7 +98,7 @@ const attribution = (s: SongEntry) => ({
 });
 
 const lineText = (line: { chord: string; text: string }[]) =>
-  line.map((g) => g.text).join(" ").trim();
+  line.map((g) => (g.text.trim() === "—" ? "" : g.text)).join(" ").replace(/\s+/g, " ").trim();
 type Seg = { chord: string; text: string; carry?: boolean; one?: boolean };
 /* drawn chord labels: EVERY written chord is shown exactly as in
    the source — repeats across lines, same-chord repeats inside a
@@ -178,7 +178,7 @@ function songJson(s: SongEntry, semi = 0) {
       label: sec.label,
       lines: sec.lines.map((line) => ({
         text: lineText(line),
-        segments: line.map((g) => ({ chord: transposeChord(g.chord, semi), text: g.text, ...(g.carry ? { carry: true } : {}), ...(g.one ? { oneBeat: true } : {}) })),
+        segments: line.map((g) => ({ chord: transposeChord(g.chord, semi), text: g.text.trim() === "—" ? "" : g.text, ...(g.carry ? { carry: true } : {}), ...(g.one ? { oneBeat: true } : {}) })),
       })),
     })),
   };

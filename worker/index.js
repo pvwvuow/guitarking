@@ -273,7 +273,7 @@ export async function renderSheet(d,page=1){
     continue;}
    const flat=secs.flatMap(x=>x.lines);
    const off=secs.slice(0,view.s).reduce((n,x)=>n+x.lines.length,0);
-   const lines=sec.lines.map((ln,li)=>ln.map((sg,si)=>({chord:drawnLabel(ln,si,flat[off+li+1],t),text:sg.text})));
+   const lines=sec.lines.map((ln,li)=>ln.map((sg,si)=>({chord:drawnLabel(ln,si,flat[off+li+1],t),text:isSilent(sg.text)?"":sg.text})));
    const lineWidth=segs=>segs.reduce((w,sg)=>w+Math.max(textW(sg.text),sg.chord?chordW(sg.chord):0)+segPad*2+segGap,-segGap);
    const groups=[];
    for(let i=0;i<lines.length;i+=2){
@@ -845,7 +845,7 @@ async function makeSheetPdf(song,t,fonts,emblem){
     continue;}
    const flat=secs.flatMap(x=>x.lines);
    const off=secs.slice(0,view.s).reduce((n,x)=>n+x.lines.length,0);
-   const lines=sec.lines.map((ln,li)=>ln.map((sg,si)=>({chord:drawnLabel(ln,si,flat[off+li+1],t),text:sg.text})));
+   const lines=sec.lines.map((ln,li)=>ln.map((sg,si)=>({chord:drawnLabel(ln,si,flat[off+li+1],t),text:isSilent(sg.text)?"":sg.text})));
    const lineWidth=segs=>segs.reduce((w,sg)=>w+Math.max(textW(sg.text),sg.chord?chordW(sg.chord):0)+segPad*2+segGap,-segGap);
    const groups=[];
    for(let i=0;i<lines.length;i+=2){

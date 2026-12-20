@@ -20,7 +20,7 @@
 
 import type { AnalysisResult, ChordSegment } from "./types";
 import type { SheetSeg, SongEntry } from "./songs";
-import { chordLabel, faNum, foldSections, hidesChord, lastDrawnChord, runChords } from "./sheet-fold";
+import { chordLabel, faNum, foldSections, hidesChord, isSilent, lastDrawnChord, runChords } from "./sheet-fold";
 import { transposeChord } from "./transpose";
 import { fmtTime, keyLabelLatin } from "./format";
 
@@ -475,13 +475,11 @@ function layoutSongRows(
       const line: (SheetSeg | null)[] = [];
       grp.forEach((i, n) => {
         if (n > 0) line.push(null);
-        sec.lines[i].forEach((sg, si) =>
-          line.push(
-            hidesChord(sec.lines[i], si, prevOf[i], sec.lines[i + 1] ?? song.sections[view.s + 1]?.lines[0])
-              ? { ...sg, chord: "" }
-              : { ...sg, chord: chordLabel(sg, sg.chord, sec.lines[i], si) }
-          )
-        );
+        sec.lines[i].forEach((sg, si) => {
+          const hide = hidesChord(sec.lines[i], si, prevOf[i], sec.lines[i + 1] ?? song.sections[view.s + 1]?.lines[0]);
+          if (hide && isSilent(sg.text)) return; // no pointless dash
+          line.push({ ...sg, text: isSilent(sg.text) ? "" : sg.text, chord: hide ? "" : chordLabel(sg, sg.chord, sec.lines[i], si) });
+        });
       });
       // measure segments; wrap into visual lines within colW
       let cur: Seg[] = [];

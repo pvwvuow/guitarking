@@ -520,6 +520,32 @@ export const SONGS: SongEntry[] = [
    "lines": [
     [
      {
+      "chord": "C#m7",
+      "text": "—",
+      "t": 42.632,
+      "ct": 42.632
+     },
+     {
+      "chord": "F#7",
+      "text": "—",
+      "t": 45.232,
+      "ct": 45.232
+     },
+     {
+      "chord": "F#",
+      "text": "—",
+      "t": 46.533,
+      "ct": 46.533
+     },
+     {
+      "chord": "Bmaj7",
+      "text": "—",
+      "t": 47.833,
+      "ct": 47.833
+     }
+    ],
+    [
+     {
       "chord": "Emaj7",
       "text": "—",
       "t": 50.457,

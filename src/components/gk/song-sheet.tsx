@@ -307,10 +307,14 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
 
   // lyric clock (t) and chord clock (ct) are separate: singers push or
   // delay a syllable, the band changes chord on the beat
-  // lyric follower ignores silent (instrumental) segments: they must not
-  // steal the highlight or make it jump forward/back during a break;
-  // chord highlighting below still uses every timed segment
-  const lyricTimed = useMemo(() => timed.filter((e) => !isSilent(e.text)), [timed]);
+  // Follower: silent segments inside a sung مصرع (trailing dash) must
+  // not steal the highlight, but a fully silent line IS the interlude
+  // (میان‌نوازی/اینترو/اوترو) — after «هرجا» the follower must land on
+  // it, not stay stuck on the last sung word (Mohammad 2026-12-20)
+  const lyricTimed = useMemo(
+    () => timed.filter((e) => !isSilent(e.text) || flatLines[e.li]?.every((sg) => isSilent(sg.text))),
+    [timed, flatLines]
+  );
   const lyricStarts = useMemo(() => lyricTimed.map((e) => e.t), [lyricTimed]);
   const byChord = useMemo(
     () => timed.filter((e) => !e.cont).sort((a, b) => a.ct - b.ct),
@@ -838,6 +842,10 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                           const seekable = typeof seg.t === "number" && hasSync;
                           const hide = hidesChord(line, si, prevChordOfLine.get(li), flatLines[li + 1]);
                           const words = segWords(seg);
+                          // pointless dash: a hidden silent segment
+                          // (e.g. Bmaj7 — after «صافه», same chord opens
+                          // next مصرع) draws nothing at all
+                          if (hide && isSilent(seg.text)) return null;
                           return (
                             <button
                               key={si}
@@ -905,7 +913,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                                     isNow ? SUNG : "text-foreground/90"
                                   )}
                                 >
-                                  {seg.text}
+                                  {isSilent(seg.text) ? "\u00a0" : seg.text}
                                 </span>
                               )}
                             </button>
