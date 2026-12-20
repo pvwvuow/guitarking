@@ -17,7 +17,7 @@ Gb  Fm  Ebm
 [همخوان]
 Bbm-  Ab-  Bbm  Gb-  Ab  Fm-  Ab  Bbm
 باور میکنی یا نه / من عاشقم اما نه / من دیوونه‌تم
-Bbm-  Ab-  Bbm  Gb-  Ab  Ab  Fm  Bbm
+Bbm-  Ab-  Bbm  Gb-  Ab  Fm  Bbm
 این قصه‌ی تکراری / این دوری اجباری / منو دیوونه کرد
 
 [بند 2]
