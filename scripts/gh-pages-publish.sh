@@ -21,6 +21,11 @@ restore_api() {
 trap restore_api EXIT
 
 bun run build:pages >/tmp/pages-build.log 2>&1 || { tail -30 /tmp/pages-build.log; exit 1; }
+# SYSTEMIC GUARD: verify EVERY referenced asset (dynamic chunks, CSS,
+# sitemap files) exists in out/ and write the publish manifest BEFORE
+# touching gh-pages. Incomplete out/ can never be published.
+node scripts/verify-publish.mjs --out out --write-manifest || { echo "PUBLISH ABORT: out/ incomplete"; exit 1; }
+node scripts/publish-guard.mjs --out out || { echo "PUBLISH ABORT: publish guard"; exit 1; }
 restore_api
 trap - EXIT
 SIZE=$(du -sh out | cut -f1)
@@ -46,22 +51,26 @@ ghp, tmp = Path(sys.argv[1]), Path(sys.argv[2])
 try: names = json.loads((ghp / ".gk-chunks.json").read_text())
 except Exception: names = []
 for n in names:
-    src = ghp / "_next/static/chunks" / n
-    if src.is_file() and "/" not in n:
-        shutil.copy2(src, tmp / n)
+    for sub in ("chunks", "css", "media"):
+        src = ghp / "_next/static" / sub / n
+        if src.is_file() and "/" not in n:
+            (tmp / sub).mkdir(exist_ok=True)
+            shutil.copy2(src, tmp / sub / n)
 PYEOF
 fi
 find "$GHP" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
 cp -r out/. "$GHP"/
-mkdir -p "$GHP/_next/static/chunks"
-for f in "$PREV_TMP"/*; do [ -e "$f" ] && cp -n "$f" "$GHP/_next/static/chunks/" || true; done
+mkdir -p "$GHP/_next/static/chunks" "$GHP/_next/static/css" "$GHP/_next/static/media"
+for sub in chunks css media; do
+  for f in "$PREV_TMP/$sub"/*; do [ -e "$f" ] && cp -n "$f" "$GHP/_next/static/$sub/" || true; done
+done
 rm -rf "$PREV_TMP"
 # record THIS build's chunk names so the next publish retains them
 python3 - "$REPO/out" "$GHP" <<'PYEOF'
 import json, sys
 from pathlib import Path
 out, ghp = Path(sys.argv[1]), Path(sys.argv[2])
-names = sorted(p.name for p in (out / "_next/static/chunks").glob("*") if p.is_file())
+names = sorted({p.name for sub in ("chunks", "css", "media") for p in (out / "_next/static" / sub).glob("*") if p.is_file()})
 (ghp / ".gk-chunks.json").write_text(json.dumps(names))
 # fail the publish if index.html references a chunk missing from out/
 import re
@@ -73,6 +82,9 @@ print(f"chunk retention: {len(names)} current chunks recorded, index refs ok")
 PYEOF
 # without .nojekyll, GitHub Pages runs Jekyll and drops every _next/* path
 touch "$GHP/.nojekyll"
+# SYSTEMIC GUARD: staged tree must contain every out/ file byte-identical.
+# This makes partial snapshot/chunked pushes impossible to commit.
+node "$REPO/scripts/verify-publish.mjs" --out "$REPO/out" --staged "$GHP" || { echo "PUBLISH ABORT: staged tree incomplete, nothing committed"; exit 1; }
 cd "$GHP"
 git add -A
 git commit -q -m "pages build from $SRC" || echo "no changes to publish"
@@ -86,4 +98,6 @@ GIT_TERMINAL_PROMPT=0 git push -q "$PUSH_URL" HEAD:gh-pages || {
 }
 cd "$REPO"
 git worktree remove --force "$GHP"
-echo "gh-pages pushed (source commit $SRC)"
+echo "gh-pages pushed (source commit $SRC); verifying live…"
+node scripts/verify-publish.mjs --live https://gitarking.ir || { echo "PUBLISH NOT VERIFIED LIVE — do not report success"; exit 1; }
+echo "gh-pages published AND live-verified (source commit $SRC)"

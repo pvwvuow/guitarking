@@ -2,7 +2,7 @@
    HTML is network-first so a new publish is never masked by cached
    markup pointing at deleted chunks; hashed _next/static assets are
    cache-first; everything else network-first (no-cache). Bump VERSION to drop old caches. */
-const VERSION = "gk-v31";
+const VERSION = "gk-v32";
 const STATIC_CACHE = VERSION + "-static";
 const RUNTIME_CACHE = VERSION + "-runtime";
 
@@ -69,7 +69,9 @@ self.addEventListener("fetch", (event) => {
      always shows the latest publish; cache is offline fallback. */
   if (url.pathname.includes("/_next/static/")) {
     event.respondWith(
-      caches.match(request).then((hit) => {
+      /* match ONLY current-version caches: caches.match() searches old
+         versions too and could serve a stale chunk set after publish */
+      caches.open(RUNTIME_CACHE).then((cache) => cache.match(request)).then((hit) => {
         if (hit) return hit;
         return fetch(request).then((res) => {
           if (res.ok) {
