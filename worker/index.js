@@ -251,7 +251,8 @@ export async function renderSheet(d,page=1){
      if(n>=2&&rest.every((c,i)=>c===cyc[i])){prog=cyc;times=n;break;}}
     noteRow(`بداهه‌ی گیتار${times>1?` ↻ ×${faNum(times)}`:""}`,prog);
     continue;}
-   const lines=sec.lines.map(ln=>ln.map(sg=>({chord:sg.carry?"":(sg.chord?transposeChord(sg.chord,t)+(sg.one?"-":""):""),text:sg.text})));
+   const fam=c=>(c||"").replace(/(maj7|m7|7)$/,"");let lastCh=null;
+   const lines=sec.lines.map(ln=>{lastCh=null;const sung=ln.some(g=>g.text&&g.text.trim()&&g.text.trim()!=="—");return ln.map(sg=>{const silent=!sg.text||!sg.text.trim()||sg.text.trim()==="—";const hide=sg.carry||(sung&&silent)||(lastCh&&sg.chord&&fam(lastCh)===fam(sg.chord));if(!hide&&sg.chord)lastCh=sg.chord;return{chord:hide?"":(sg.chord?((sg.one?"-":"")+transposeChord(sg.chord,t)):""),text:silent?"":sg.text};});});
    const lineWidth=segs=>segs.reduce((w,sg)=>w+Math.max(textW(sg.text),sg.chord?chordW(sg.chord):0)+segPad*2+segGap,-segGap);
    const groups=[];
    for(let i=0;i<lines.length;i+=2){
@@ -823,7 +824,8 @@ async function makeSheetPdf(song,t,fonts,emblem){
      if(n>=2&&rest.every((c,i)=>c===cyc[i])){prog=cyc;times=n;break;}}
     noteRow(`بداهه‌ی گیتار${times>1?` ↻ ×${faNum(times)}`:""}`,prog);
     continue;}
-   const lines=sec.lines.map(ln=>ln.map(sg=>({chord:sg.carry?"":(sg.chord?transposeChord(sg.chord,t)+(sg.one?"-":""):""),text:sg.text})));
+   const fam=c=>(c||"").replace(/(maj7|m7|7)$/,"");let lastCh=null;
+   const lines=sec.lines.map(ln=>{lastCh=null;const sung=ln.some(g=>g.text&&g.text.trim()&&g.text.trim()!=="—");return ln.map(sg=>{const silent=!sg.text||!sg.text.trim()||sg.text.trim()==="—";const hide=sg.carry||(sung&&silent)||(lastCh&&sg.chord&&fam(lastCh)===fam(sg.chord));if(!hide&&sg.chord)lastCh=sg.chord;return{chord:hide?"":(sg.chord?((sg.one?"-":"")+transposeChord(sg.chord,t)):""),text:silent?"":sg.text};});});
    const lineWidth=segs=>segs.reduce((w,sg)=>w+Math.max(textW(sg.text),sg.chord?chordW(sg.chord):0)+segPad*2+segGap,-segGap);
    const groups=[];
    for(let i=0;i<lines.length;i+=2){

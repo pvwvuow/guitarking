@@ -34,17 +34,36 @@ export function isSilent(text: string | undefined) {
   return !t || t === "—";
 }
 
-/** a segment drawn without a chord label: ONLY carry (words sung
-    before the line's first written chord, still on that chord).
-    Every written chord label is shown exactly as in the source —
-    repeats across lines, same-chord repeats inside a line and
-    one-beat chords included (Mohammad 2026-12-18 evening, tg35:
-    hiding repeats made the sheet look like chords were missing;
-    this overrides the earlier no-duplicate display rule) */
-export function hidesChord(line: SheetSeg[], si: number, _prevChord?: string): boolean {
+/** chord family ignoring 7th colour: A#m7 and A#m are the same
+    chord for display (Mohammad 2026-12-20: audience is not pro,
+    constant changes are hard; 7ths are not mandatory, only an
+    unusual chord when truly needed) */
+export function chordFamily(chord: string): string {
+  return (chord || "").replace(/(maj7|m7|7)$/, "");
+}
+
+/** a segment drawn without a chord label (Mohammad 2026-12-20,
+    simplifying over-accurate sheets):
+    - carry (words before the line's first written chord)
+    - gap/interlude segments with no lyric ("—" placeholder) inside
+      a sung line: not written at all
+    - consecutive repeats of the same chord family (A#m then A#m7,
+      G#m G#m7 G#m): written once, the first label only
+    A fully instrumental line keeps its progression. */
+export function hidesChord(line: SheetSeg[], si: number, prevChord?: string): boolean {
   const seg = line[si];
-  if (!seg) return false;
-  return !!seg.carry;
+  if (!seg || !seg.chord) return true;
+  if (seg.carry) return true;
+  const sungLine = line.some((g) => !isSilent(g.text));
+  if (sungLine && isSilent(seg.text)) return true;
+  // previous drawn chord within this line only (a repeat opening the
+  // next line is still written)
+  let prev: string | undefined;
+  for (let i = 0; i < si; i++) {
+    if (!hidesChord(line, i) && line[i].chord) prev = line[i].chord;
+  }
+  if (prev && chordFamily(prev) === chordFamily(seg.chord)) return true;
+  return false;
 }
 
 /** drawn label of a chord segment: one-beat chords carry a hyphen
