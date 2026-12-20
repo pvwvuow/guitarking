@@ -40,7 +40,11 @@ mini-services/
 download/
 upload/
 
-# engine bench: local audio + analysis cache never committed (copyright)
-bench/audio/
-bench/cache/
-bench/chords/*.raw
+# chord robot is private (Mohammad, 2026-12-20): never commit it to the public repo
+python/
+bench/
+scripts/*.py
+docs/BENCH*.md
+docs/CHORD_QUALITY.md
+docs/LYRIC_ALIGN.md
+docs/SHEET_*.md

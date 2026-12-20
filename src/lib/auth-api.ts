@@ -8,6 +8,7 @@ export const gkAuth={
  async login(email:string,password:string){const d=await call("/auth/login",{email,password});localStorage.setItem("gk-token",d.token);return d.user;},
  me:()=>call("/auth/me").then(d=>d.user),
  async logout(){try{await call("/auth/logout",{});}finally{localStorage.removeItem("gk-token");}},
+ setRole:(email:string,role:string)=>call("/auth/admin/role",{email,role}),
  pull:()=>call("/auth/data").then(d=>d.data),
  push:(data:unknown)=>call("/auth/data",{data}),
 };

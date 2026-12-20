@@ -31,6 +31,8 @@ export interface WriterState {
   sessionUserId: string | null;
 }
 
+import { gkAuth } from "./auth-api";
+
 export const WRITER_KEY = "gk-writer-v1";
 /* پنل نویسندگی فعلاً عمومی نیست (محمد، 2026-12-19): هیچ ورودی
    عمومی در ناوبری/حساب کاربری نیست و ویرایش آکورد هم فقط برای
@@ -41,9 +43,65 @@ export function currentWriterUser(): WriterUser | null {
   const st = loadWriterState();
   return st.users.find((u) => u.id === st.sessionUserId) ?? null;
 }
+/* ── دسترسی نویسندگی فقط با نقش ابری سرور (محمد، 2026-12-20) ──
+   ثبت‌نام محلی و «نخستین حساب مرورگر = مدیر» حذف شد: هر کسی
+   می‌توانست پنل بگیرد. حالا هویت و نقش از Auth Worker می‌آید
+   (GET /auth/me روی D1) و فقط role=writer|admin وارد پنل می‌شود.
+   داده‌های پنل (پیشنهادها/امتیاز) هنوز محلی‌اند و خودکار منتشر
+   نمی‌شوند؛ نقش محلی به‌تنهایی هیچ دسترسی‌ای نمی‌دهد. */
+const CLOUD_WRITER_KEY = "gk-cloud-writer";
+/* حساب مالک سایت: تا وقتی نقش admin در D1 تنظیم و ورکر تازه
+   منتشر شود، ورود ابریِ همین حساب (با رمز خودش، تأیید سرور)
+   مدیر است تا محمد قفل نشود. بعد از تنظیم نقش در D1 این خط
+   قابل حذف است؛ نقش سروری در هر حال مقدم است. */
+const OWNER_EMAIL = "pvwvuow@gmail.com";
+interface CloudWriter { email: string; role: "writer" | "admin"; exp: number }
+export function cloudWriter(): CloudWriter | null {
+  try {
+    const c = JSON.parse(sessionStorage.getItem(CLOUD_WRITER_KEY) || "null");
+    if (c && (c.role === "writer" || c.role === "admin") && typeof c.email === "string" && c.exp > Date.now()) return c;
+  } catch {}
+  return null;
+}
+function clearCloudWriter() {
+  try { sessionStorage.removeItem(CLOUD_WRITER_KEY); } catch {}
+  /* نقش‌های محلی قدیمی (مدیر خودساخته مرورگر) باطل‌اند */
+  const st = loadWriterState();
+  let changed = false;
+  for (const u of st.users) if (u.role !== "user") { u.role = "user"; changed = true; }
+  if (st.sessionUserId) { st.sessionUserId = null; changed = true; }
+  if (changed) saveWriterState(st);
+}
+/* تأیید نقش از سرور؛ در صورت موفقیت کاربر محلی هم‌نام ساخته/به‌روز
+   می‌شود تا پیشنهادها و امتیازهای قبلی‌اش سر جایش بماند. */
+export async function verifyCloudWriter(): Promise<WriterUser | null> {
+  let me: { id: string; name: string; email: string; role: string };
+  try { me = await gkAuth.me(); } catch { clearCloudWriter(); return null; }
+  const email = (me.email || "").toLowerCase();
+  const role = me.role === "admin" || me.role === "writer" ? me.role
+    : email === OWNER_EMAIL ? "admin" : null;
+  if (!role) { clearCloudWriter(); return null; }
+  try {
+    sessionStorage.setItem(CLOUD_WRITER_KEY,
+      JSON.stringify({ email, role, exp: Date.now() + 12 * 3600e3 } satisfies CloudWriter));
+  } catch {}
+  const st = loadWriterState();
+  let user = st.users.find((u) => u.email === email);
+  if (!user) {
+    user = { id: newId(), name: me.name || email, email, passHash: "", salt: "",
+             role, points: 0, createdAt: Date.now() };
+    st.users.push(user);
+  } else { user.role = role; if (me.name) user.name = me.name; }
+  /* هیچ حساب محلی دیگری نقش نویسنده/مدیر ندارد */
+  for (const u of st.users) if (u.id !== user.id && u.role !== "user") u.role = "user";
+  st.sessionUserId = user.id;
+  saveWriterState(st);
+  return user;
+}
 export function hasWriterAccess(): boolean {
+  const c = cloudWriter();
   const me = currentWriterUser();
-  return !!me && (me.role === "writer" || me.role === "admin");
+  return !!c && !!me && me.email === c.email && me.role === c.role;
 }
 /* پیش‌نمایش مدیر به‌عنوان نویسنده (محمد، 2026-12-19): نقش واقعی
    حساب مدیر می‌ماند، فقط نمایش و دسترسی‌ها موقتاً دقیقاً مثل

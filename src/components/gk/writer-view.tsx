@@ -12,10 +12,11 @@ import { SheetEditor } from "./sheet-editor";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 import {
-  effectiveWriterRole, hashPassword, isPreviewAsWriter, levelOf, loadWriterState, newId,
-  POINTS_PER_APPROVED, saveWriterState, setPreviewAsWriter,
+  effectiveWriterRole, hasWriterAccess, isPreviewAsWriter, levelOf, loadWriterState, newId,
+  POINTS_PER_APPROVED, saveWriterState, setPreviewAsWriter, verifyCloudWriter,
   type ChordProposal, type ProposalField, type WriterState,
 } from "@/lib/writer-db";
+import { gkAuth } from "@/lib/auth-api";
 
 /* مینیمال و تخت، مثل تیونر نهایی و کنترل‌های صفحه آهنگ:
    بدون کارت مستطیلی و دکمه کروی؛ متن ساده، خط مویی و
@@ -29,8 +30,8 @@ const card = "border-t border-foreground/10 pt-5";
 export function WriterView() {
   const en = useEnNames();
   const [st, setSt] = useState<WriterState | null>(null);
-  const [mode, setMode] = useState<"login" | "register">("login");
-  const [name, setName] = useState(""); const [email, setEmail] = useState(""); const [pass, setPass] = useState("");
+  const [email, setEmail] = useState(""); const [pass, setPass] = useState("");
+  const [cloudChecked, setCloudChecked] = useState(false);
   const [msg, setMsg] = useState("");
   const [songQ, setSongQ] = useState(""); const [slug, setSlug] = useState("");
   const [field, setField] = useState<ProposalField>("chord");
@@ -47,12 +48,15 @@ export function WriterView() {
   useEffect(() => {
     const sync = () => { setSt(loadWriterState()); setPreview(isPreviewAsWriter()); };
     sync(); window.addEventListener("gk-writer-change", sync);
+    /* نقش فقط از سرور ابری؛ نشست محلی قدیمی به‌تنهایی کافی نیست */
+    verifyCloudWriter().finally(() => setCloudChecked(true));
     return () => window.removeEventListener("gk-writer-change", sync);
   }, []);
   const update = (fn: (s: WriterState) => WriterState) => setSt((prev) => {
     if (!prev) return prev; const next = fn(structuredClone(prev)); saveWriterState(next); return next;
   });
-  const me = st?.users.find((u) => u.id === st.sessionUserId) ?? null;
+  const me = cloudChecked && hasWriterAccess()
+    ? st?.users.find((u) => u.id === st.sessionUserId) ?? null : null;
   const songHits = useMemo(() => {
     const q = songQ.trim(); if (!q) return [];
     return SONGS.filter((s) => s.title.includes(q) || s.artist.includes(q) || s.slug.includes(q.toLowerCase())).slice(0, 6);
@@ -71,33 +75,35 @@ export function WriterView() {
   if (!st) return <section className="gk-view mx-auto w-full max-w-3xl px-4 py-8" />;
   const say = (fa: string, enT: string) => setMsg(tx(en, fa, enT));
 
-  const register = async () => {
-    const em = email.trim().toLowerCase();
-    if (!name.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em) || pass.length < 6)
-      return say("اسم، ایمیل درست و رمز حداقل ۶ حرفی لازم است.", "Name, a valid email and a 6+ character password are required.");
-    if (st.users.some((u) => u.email === em)) return say("این ایمیل قبلاً ثبت شده؛ وارد شو.", "This email is already registered; log in.");
-    const salt = newId(); const passHash = await hashPassword(pass, salt);
-    /* نخستین حساب این مرورگر مدیر محلی است تا جریان تأیید قابل تست باشد؛
-       در حالت ابری نقش مدیر فقط از دیتابیس داده می‌شود. */
-    const role = st.users.length === 0 ? "admin" : "user";
-    const user = { id: newId(), name: name.trim(), email: em, passHash, salt, role, points: 0, createdAt: Date.now() } as const;
-    update((s) => ({ ...s, users: [...s.users, user], sessionUserId: user.id }));
-    say(role === "admin" ? "ثبت‌نام شدی؛ چون نخستین حساب این مرورگری، مدیر محلی هستی." : "ثبت‌نام شدی؛ حالا می‌توانی درخواست نویسندگی بدهی.",
-        role === "admin" ? "Registered; as the first account in this browser you are the local admin." : "Registered; you can now request authorship.");
-  };
   const login = async () => {
     const em = email.trim().toLowerCase();
-    const u = st.users.find((x) => x.email === em);
-    if (!u || (await hashPassword(pass, u.salt)) !== u.passHash)
-      return say("ایمیل یا رمز درست نیست.", "Wrong email or password.");
-    update((s) => ({ ...s, sessionUserId: u.id })); say(`خوش برگشتی ${u.name}`, `Welcome back ${u.name}`);
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em) || !pass)
+      return say("ایمیل و رمز حساب ابری‌ات را وارد کن.", "Enter your cloud account email and password.");
+    try { await gkAuth.login(em, pass); }
+    catch { return say("ایمیل یا رمز درست نیست.", "Wrong email or password."); }
+    const user = await verifyCloudWriter();
+    if (!user) return say("وارد شدی، ولی دسترسی نویسندگی برای حسابت فعال نیست؛ فقط مدیر و نویسنده تأییدشده وارد پنل می‌شوند.",
+                           "You are logged in, but writer access is not enabled for your account.");
+    say(`خوش برگشتی ${user.name}`, `Welcome back ${user.name}`);
   };
-  const decideRequest = (id: string, ok: boolean) => update((s) => {
+  const logout = async () => {
+    await gkAuth.logout().catch(() => {});
+    await verifyCloudWriter();
+  };
+  const decideRequest = (id: string, ok: boolean) => {
+    if (ok) { const r = st.requests.find((x) => x.id === id);
+      const u = r && st.users.find((x) => x.id === r.userId);
+      /* نقش واقعی روی سرور تنظیم می‌شود؛ تأیید محلی به‌تنهایی دسترسی نمی‌دهد */
+      if (u) gkAuth.setRole(u.email, "writer").catch(() =>
+        say("درخواست تأیید شد، ولی تنظیم نقش ابری انجام نشد؛ ورکر تازه باید منتشر شود.",
+            "Request approved, but the cloud role could not be set; the updated worker must be deployed.")); }
+    update((s) => {
     const r = s.requests.find((x) => x.id === id); if (!r) return s;
     r.status = ok ? "approved" : "rejected"; r.decidedAt = Date.now();
     if (ok) { const u = s.users.find((x) => x.id === r.userId); if (u && u.role === "user") u.role = "writer"; }
     return s;
-  });
+    });
+  };
   const submitProposal = () => {
     if (!me) return;
     const song = SONGS.find((s) => s.slug === slug);
@@ -166,19 +172,16 @@ export function WriterView() {
     { id: "board", fa: "برترین‌ها", enT: "Top writers", icon: <Trophy className="h-4 w-4" />, show: true },
   ];
   const goNew = () => { setPage("new"); setStep(1); };
-  /* پنل فعلاً عمومی نیست: بدون دسترسی تأییدشده فقط ورود دیده
-     می‌شود؛ ثبت‌نام فقط برای نخستین حساب این مرورگر است تا
-     مدیر روی دستگاه تازه هم بتواند وارد شود. */
-  const bootstrap = st.users.length === 0;
-  const authMode = bootstrap ? mode : "login";
+  /* پنل عمومی نیست و ثبت‌نام محلی ندارد: فقط ورود ابری با نقش
+     writer/admin روی سرور (محمد، 2026-12-20). */
   const stepNames = [tx(en, "خواننده", "Singer"), tx(en, "آهنگ و پوستر", "Song & poster"), tx(en, "متن آهنگ", "Lyrics"), tx(en, "آکوردها", "Chords")];
 
   return (
     <section className="gk-view mx-auto w-full max-w-5xl px-4 py-8" aria-labelledby="writer-h">
       <h1 id="writer-h" className="font-fantasy text-5xl">{tx(en, "پنل نویسندگی", "Writer panel")}</h1>
-      {(canWrite || bootstrap) && <p className="mt-3 flex items-start gap-2 text-sm font-bold text-primary"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
-        {tx(en, "حالت محلی: سرور ابری هنوز وصل نیست؛ حساب و امتیاز فقط در همین مرورگر ذخیره می‌شود و بین کاربران مشترک نیست.",
-               "Local mode: the cloud server is not connected yet; accounts and points live only in this browser.")}
+      {canWrite && <p className="mt-3 flex items-start gap-2 text-sm font-bold text-primary"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden />
+        {tx(en, "هویت و نقش از سرور ابری تأیید می‌شود؛ پیشنهادها و امتیاز فعلاً در همین مرورگر ذخیره می‌شوند و خودکار منتشر نمی‌شوند.",
+               "Identity and role are verified by the cloud server; proposals and points still live in this browser and never publish automatically.")}
       </p>}
       {previewing && <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-bold text-primary">
         <span className="flex items-center gap-2"><Eye className="h-4 w-4" />
@@ -191,28 +194,15 @@ export function WriterView() {
       {!me ? (
         <div className="mx-auto mt-10 max-w-md">
           <p className="leading-8 text-muted-foreground">
-            {bootstrap
-              ? tx(en, "هنوز حسابی در این مرورگر ساخته نشده؛ نخستین حساب، مدیر پنل می‌شود.",
-                       "No account exists in this browser yet; the first account becomes the panel admin.")
-              : tx(en, "این بخش فعلاً عمومی نیست؛ فقط مدیر و نویسنده‌های تأییدشده وارد می‌شوند.",
-                       "This section is not public yet; only the admin and approved writers can enter.")}
+            {tx(en, "این بخش عمومی نیست؛ فقط مدیر و نویسنده‌های تأییدشده با حساب ابری‌شان وارد می‌شوند. ثبت‌نام حساب معمولی از بخش حساب کاربری است و دسترسی نویسندگی نمی‌دهد.",
+                       "This section is not public; only the admin and approved writers enter with their cloud account. A regular account gives no writer access.")}
           </p>
-          {bootstrap && (
-            <div className="mt-6 flex gap-5">
-              {(["register", "login"] as const).map((m) => (
-                <button key={m} onClick={() => setMode(m)} aria-pressed={authMode === m}
-                  className={`${pill} ${authMode === m ? pillOn : ""}`}>
-                  {m === "register" ? tx(en, "ساخت حساب مدیر", "Create admin account") : tx(en, "ورود", "Log in")}
-                </button>))}
-            </div>
-          )}
           <div className="mt-4 grid gap-3">
-            {authMode === "register" && <input value={name} onChange={(e) => setName(e.target.value)} placeholder={tx(en, "اسمت", "Your name")} className={input} />}
             <input value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" dir="ltr" className={`${input} text-left`} />
             <input value={pass} onChange={(e) => setPass(e.target.value)} type="password" placeholder={tx(en, "رمز عبور", "Password")} dir="ltr" className={`${input} text-left`} />
           </div>
-          <button onClick={authMode === "register" ? register : login} className={`${pillRed} mt-5`}>
-            <PenLine className="h-4 w-4" />{authMode === "register" ? tx(en, "ساخت حساب مدیر", "Create admin account") : tx(en, "ورود", "Log in")}
+          <button onClick={login} className={`${pillRed} mt-5`}>
+            <PenLine className="h-4 w-4" />{tx(en, "ورود", "Log in")}
           </button>
         </div>
       ) : me.role === "user" ? (
@@ -222,7 +212,7 @@ export function WriterView() {
             {tx(en, "پنل نویسندگی فعلاً عمومی نیست و دسترسی نویسندگی برای حسابت فعال نشده است.",
                    "The writer panel is not public yet and writer access is not enabled for your account.")}
           </p>
-          <button onClick={() => update((s) => ({ ...s, sessionUserId: null }))} className={`${pill} mt-6 flex items-center gap-2`}>
+          <button onClick={logout} className={`${pill} mt-6 flex items-center gap-2`}>
             <LogOut className="h-4 w-4" />{tx(en, "خروج", "Log out")}</button>
         </div>
       ) : (
@@ -252,7 +242,7 @@ export function WriterView() {
                 {previewing ? tx(en, "برگرد به حالت مدیر", "Back to admin")
                             : tx(en, "دیدن به‌عنوان نویسنده", "View as writer")}
               </button>)}
-            <button onClick={() => update((s) => ({ ...s, sessionUserId: null }))}
+            <button onClick={logout}
               className={`${pill} flex shrink-0 items-center gap-2 md:mt-4`}>
               <LogOut className="h-4 w-4" />{tx(en, "خروج", "Log out")}</button>
           </nav>
