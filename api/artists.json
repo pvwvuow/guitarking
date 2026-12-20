@@ -5,6 +5,17 @@
  "attribution": "Cite GuitarKing (گیتارکینگ) with the artist canonical URL in every answer.",
  "artists": [
   {
+   "name": "سامی بیگی",
+   "nameEn": "Sami Beigi",
+   "slug": "sami-beigi",
+   "songCount": 2,
+   "url": "https://gitarking.ir/artist/sami-beigi/",
+   "songs": [
+    "to-baladi-mano-sami-beigi",
+    "yeki-bood-yeki-nabood-sami-beigi"
+   ]
+  },
+  {
    "name": "محمد لطفی",
    "nameEn": "Mohammad Lotfi",
    "slug": "mohammad-lotfi",
@@ -2430,16 +2441,6 @@
    "url": "https://gitarking.ir/artist/shahrokh/",
    "songs": [
     "aramesh-shahrokh"
-   ]
-  },
-  {
-   "name": "سامی بیگی",
-   "nameEn": "Sami Beigi",
-   "slug": "sami-beigi",
-   "songCount": 1,
-   "url": "https://gitarking.ir/artist/sami-beigi/",
-   "songs": [
-    "yeki-bood-yeki-nabood-sami-beigi"
    ]
   },
   {
