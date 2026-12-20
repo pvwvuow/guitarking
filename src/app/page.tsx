@@ -1154,26 +1154,23 @@ export default function Home() {
 /* ── small components ─────────────────────────────────────────────────── */
 
 
-/* singer orb: circular avatar, name + chord count; draggable to library */
-function ArtistOrb({name,count,poster,big,onOpen}:{name:string;count:number;poster:string;big?:boolean;onOpen:()=>void}){
+/* singer orb: circular avatar and name only; draggable to library */
+function ArtistOrb({name,poster,big,onOpen}:{name:string;count:number;poster:string;big?:boolean;onOpen:()=>void}){
   const enMode=useEnNames();
   return <button type="button" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name})} onClick={onOpen} className="group w-28 shrink-0 cursor-grab text-center">
     <span className="relative mx-auto block w-fit">
       <img src={artistProfile(name)?.avatar ?? poster} alt={tx(enMode,`آواتار ${name}`,`${homeArtistEn(name)} avatar`)} loading="lazy" decoding="async" className={cn("h-28 w-28 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.04]",big?"border-2 border-primary":"ring-1 ring-foreground/10")}/>
-      <span className="chord-latin absolute -bottom-1 end-0 rounded-full bg-black/55 px-2 py-0.5 text-[11px] font-black text-white ring-1 ring-white/25 backdrop-blur-md">{count}</span>
     </span>
     <span dir={enMode?"ltr":undefined} className={(enMode?"font-magazine ":"")+"mt-3 block w-full truncate text-center text-[16px] font-extrabold transition group-hover:text-primary"}>{enMode?homeArtistEn(name):name}</span>
-    <span className="block w-full text-center text-xs text-muted-foreground">{tx(enMode,`خواننده · ${count} آکورد`,`Singer · ${count} chord(s)`)}</span>
   </button>;
 }
 /* singer profile result row (search + full singer grid) */
-function ArtistRow({name,count,poster,onOpen}:{name:string;count:number;poster:string;onOpen:()=>void}){
+function ArtistRow({name,poster,onOpen}:{name:string;count:number;poster:string;onOpen:()=>void}){
   const enMode=useEnNames();
   return <button type="button" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name})} onClick={onOpen} aria-label={tx(enMode,`پروفایل ${name}`,`${homeArtistEn(name)} profile`)} className="group flex w-full cursor-grab items-center gap-3 rounded-2xl p-2 text-start transition hover:bg-foreground/[0.07]">
     <img src={artistProfile(name)?.avatar ?? poster} alt={tx(enMode,`آواتار ${name}`,`${homeArtistEn(name)} avatar`)} loading="lazy" decoding="async" className="h-14 w-14 shrink-0 rounded-full object-cover ring-2 ring-primary/40"/>
     <span className="min-w-0 flex-1">
       <span dir={enMode?"ltr":undefined} className={(enMode?"font-magazine ":"")+"block truncate text-[17px] font-extrabold transition group-hover:text-primary"}>{enMode?homeArtistEn(name):name}</span>
-      <span className="block text-xs text-muted-foreground">{tx(enMode,`خواننده · ${count} آکورد · دیدن پروفایل`,`Singer · ${count} chord(s) · view profile`)}</span>
     </span>
     <span aria-hidden className="shrink-0 text-lg text-muted-foreground transition group-hover:text-primary">{enMode?"›":"‹"}</span>
   </button>;
