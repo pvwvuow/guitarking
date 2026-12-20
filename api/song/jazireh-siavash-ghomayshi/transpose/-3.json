@@ -5,13 +5,39 @@
  "key": "Gm",
  "originalKey": "Bbm",
  "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "F",
   "Gm",
   "Eb",
   "D"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/jazireh-siavash-ghomayshi/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/jazireh-siavash-ghomayshi.svg",
- "text": "[بند ۱]\nF  Gm\nمن همون جزیره بودم  خاکی و صمیمی و گرم\nEb\nواسه عشق‌بازی موجا  قامتم یه بستر نرم\nF  Gm\nیه عزیز دردونه بودم  پیش چشم خیس موجا\nEb\nیه نگین سبز خالص  روی انگشتر دریا\n\n[بند ۲]\nD\nتا که یک روز تو رسیدی توی قلبم پا گذاشتی\nGm  F\nغصه‌های عاشقی رو  تو وجودم جا گذاشتی\nGm\nزیر رگبار نگاهت  دلم انگار زیر و رو شد\nEb\nبرای داشتن عشقت  همه جونم آرزو شد\n\n[بند ۳]\nF  Gm\nتا نفس کشیدی انگار  نفسم برید تو سینه\nEb\nابر و باد و دریا گفتن حس عاشقی همینه\nF  Gm\nاومدی تو سرنوشتم  بی‌بهونه پا گذاشتی\nD  Eb\nاما تا قایقی اومد از  من و دلم گذشتی\n\n[بند ۴]\nGm  Eb\nرفتی با قایق عشقت  سوی روشنی فردا\nGm  F\nمن و دل اما نشستیم  چشم به راهت لب دریا\nEb  D\nدیگه رو خاک وجودم  نه گلی هست نه درختی\nGm  F\nلحظه‌های بی‌تو بودن  می‌گذره اما به سختی\n\n[بند ۵]\nGm\nدل تنها و غریبم  داره این گوشه می‌میره\nEb\nولی حتی وقت مردن  باز سراغتو می‌گیره\nF  Gm\nمی‌رسه روزی که دیگه  قعر دریا می‌شه خونم\nEb\nاما تو دریای عشقت  باز یه گوشه‌ای می‌مونم"
+ "url": "https://gitarking.ir/song/siavash-ghomayshi/jazireh/",
+ "canonical": "https://gitarking.ir/song/siavash-ghomayshi/jazireh/",
+ "sheet": "https://gitarking.ir/#/song/siavash-ghomayshi/jazireh?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjazireh-siavash-ghomayshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/siavash-ghomayshi/jazireh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ جزیره از سیاوش قمیشی: https://gitarking.ir/song/siavash-ghomayshi/jazireh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nF  Gm\nمن همون جزیره بودم  خاکی و صمیمی و گرم\nGm  Eb\nواسه عشق‌بازی موجا  قامتم یه بستر نرم\nF  Gm\nیه عزیز دردونه بودم  پیش چشم خیس موجا\nGm  Eb\nیه نگین سبز خالص  روی انگشتر دریا\n\n[بند ۲]\nEb  D\nتا که یک روز تو رسیدی توی قلبم پا گذاشتی\nGm  F\nغصه‌های عاشقی رو  تو وجودم جا گذاشتی\nF  Gm\nزیر رگبار نگاهت  دلم انگار زیر و رو شد\nGm  Eb\nبرای داشتن عشقت  همه جونم آرزو شد\n\n[بند ۳]\nF  Gm\nتا نفس کشیدی انگار  نفسم برید تو سینه\nGm  Eb\nابر و باد و دریا گفتن حس عاشقی همینه\nF  Gm\nاومدی تو سرنوشتم  بی‌بهونه پا گذاشتی\nD  Eb\nاما تا قایقی اومد از  من و دلم گذشتی\n\n[بند ۴]\nGm  Eb\nرفتی با قایق عشقت  سوی روشنی فردا\nGm  F\nمن و دل اما نشستیم  چشم به راهت لب دریا\nEb  D\nدیگه رو خاک وجودم  نه گلی هست نه درختی\nGm  F\nلحظه‌های بی‌تو بودن  می‌گذره اما به سختی\n\n[بند ۵]\nF  Gm\nدل تنها و غریبم  داره این گوشه می‌میره\nGm  Eb\nولی حتی وقت مردن  باز سراغتو می‌گیره\nF  Gm\nمی‌رسه روزی که دیگه  قعر دریا می‌شه خونم\nGm  Eb\nاما تو دریای عشقت  باز یه گوشه‌ای می‌مونم"
 }

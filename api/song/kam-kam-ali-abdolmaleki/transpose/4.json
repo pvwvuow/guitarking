@@ -1,0 +1,46 @@
+{
+ "slug": "kam-kam-ali-abdolmaleki",
+ "title": "کم‌کم",
+ "artist": "علی عبدالمالکی",
+ "key": "C#m",
+ "originalKey": "Am",
+ "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "C#m",
+  "D",
+  "F#m",
+  "E",
+  "Bm",
+  "A",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/ali-abdolmaleki/kam-kam/",
+ "canonical": "https://gitarking.ir/song/ali-abdolmaleki/kam-kam/",
+ "sheet": "https://gitarking.ir/#/song/ali-abdolmaleki/kam-kam?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ali-abdolmaleki/kam-kam/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ کم‌کم از علی عبدالمالکی: https://gitarking.ir/song/ali-abdolmaleki/kam-kam/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nC#m  D  F#m  E\nمن می‌خواستم بهترین دنیا رو واسه تو بسازم ... من جوونیم پای چشات رفت ولی بازم\nE  Bm  D  C#m\nاون دل تو جای دیگه بود ... دل تو جای دیگه بود\nC#m  D  F#m  E\nتو فقط اومدی به دلم امید دادی و رفتی ... تو گفتی محدودت کردم گفتی آزادی و رفتی\nE  Bm  D  C#m\nاون دل تو جای دیگه بود ... اون دل تو جای دیگه بود\n\n[همخوان]\nD  F#m  E  A\n(دارم از یاد تو میرم کم و کم و کم و کم کم ... داره بارونم میباره نم و نم و نم نم\nD  Bm  D  E  C#m\nازت یادگاری مونده گریه قرص سردرد ... ولی بازم دوست دارم اگه میشه برگرد برگرد)\nC#m  D  C#m  D  C#m\nبرگرد تا زندم تا نمردم ... تو برگرد که من کم غصه تو نخوردم\nBm  F#m  D  C#m  Bm  F#m  D  C#m\nوقتی بارون میباره تو رو یادم میاره ... شب و روز خاطراتمون منو تنها نمیذاره\n\n[↻ تکرار «دارم از یاد تو میرم»]\n↻\nدارم از یاد تو میرم …"
+}

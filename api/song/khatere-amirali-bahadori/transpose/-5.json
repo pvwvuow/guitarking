@@ -1,0 +1,47 @@
+{
+ "slug": "khatere-amirali-bahadori",
+ "title": "خاطره",
+ "artist": "امیرعلی بهادری",
+ "key": "Cm",
+ "originalKey": "Fm",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "Cm",
+  "C",
+  "C#m",
+  "G#",
+  "C#",
+  "A#m",
+  "D#"
+ ],
+ "url": "https://gitarking.ir/song/amirali-bahadori/khatere/",
+ "canonical": "https://gitarking.ir/song/amirali-bahadori/khatere/",
+ "sheet": "https://gitarking.ir/#/song/amirali-bahadori/khatere?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatere-amirali-bahadori.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amirali-bahadori/khatere/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خاطره از امیرعلی بهادری: https://gitarking.ir/song/amirali-bahadori/khatere/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nFm  Cm\nخلوتی شب منه دیوونه با این تن سرد و سرگردون\nC  C#m\nدوباره یه حس قدیمی گذشته هارو برگردوند\nFm  Cm\nتوو خیالم با تو از این خیابونا عبور میکنم\nC  C#m\nپیاده تمام پیاده رو هارو مرور میکنم\n\n[بند 2]\nG#\nیکی یکی ورق میزنم\nCm\nخاطره هارو عقب میبرم\nC  C#m\nتورو ببینمت بازم\nG#\nمث یه شمع تا خاموش بشم\n\n[بند 3]\nCm\nحال و هواتو نفس میکشم\nC  Cm  C#\nاینه همه ی احساسمه همه ی احساسم\nFm  C#\nما که نزدیک بودیم با هم هر روز و هر ساعت\nA#m  D#\nچی تورو از من جدا کرد\n\n[بند 4]\nCm  D#\nمنو تنهایی و خلوت نمیذاره راحت\nC  D#  Fm\nاز هر راهی شده برگرد\nFm  Cm\nیادگاریات منو اذیت میکنه\nC  C#m\nدلتنگی زیاد حال منو بد میکنه\n\n[بند 5]\nFm  D#\nتا صدات میپیچه توو گوشم\nC  C#m\nکاش بشه باز باهات روبرو شم\nC#\nروبرو شم"
+}

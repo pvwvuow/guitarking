@@ -5,6 +5,7 @@
  "key": "Fm",
  "originalKey": "Cm",
  "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Fm",
   "Db",
@@ -12,7 +13,32 @@
   "A#m",
   "Cm"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/khalij-e-fars-ebi/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/khalij-e-fars-ebi.svg",
- "text": "[بند ۱]\nFm  Db\nبا هر نگاه  بر آسمان این خاک\nEb  Fm\nهزار بوسه  می‌زنم\nDb\nنفسم را از رود سپید و آسمان خزر و\nEb  Fm\nخلیج همیشگی فارس  می‌گیرم\nA#m  Fm\nمن نگاهم از تنب کوچک و بزرگ و\nDb  Eb  Fm\nابوموسی  نور  می‌گیرد\nA#m  Fm\nمن عشقم را در  کوه گواتر\nDb  Eb\nدر سرخس و  خرمشهر\nA#m  Cm  Fm\nبه زبان مادری  فریاد خواهم  زد\n\n[بند ۲ (مصرع پایانی بند ۱ در اجرا تکرار می‌شود)]\nDb\nتفنگم در دست،  سرودم بر لب\nEb  Fm\nهمه‌ی ایران را  می‌بوسم\nA#m  Fm\nمن خورشید هزارپاره‌ی  عشق را\nDb  Eb\nبر خاک وطن  می‌آویزم\n\n[پایان]\nA#m  Fm\nای وارثان پاکی من،  آخرین نگاهم\nDb  Eb\nبر آسمان آبی  این خاک و\nFm  Cm\nخلیج همیشگی  فارس\nDb  Eb  Fm\nفارس، فارس  خواهد  بود"
+ "url": "https://gitarking.ir/song/ebi/khalij-e-fars/",
+ "canonical": "https://gitarking.ir/song/ebi/khalij-e-fars/",
+ "sheet": "https://gitarking.ir/#/song/ebi/khalij-e-fars?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalij-e-fars-ebi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ebi/khalij-e-fars/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خلیج فارس از ابی: https://gitarking.ir/song/ebi/khalij-e-fars/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nFm  Db\nبا هر نگاه  بر آسمان این خاک\nEb  Fm\nهزار بوسه  می‌زنم\nFm  Db\nنفسم را از رود سپید و آسمان خزر و\nEb  Fm\nخلیج همیشگی فارس  می‌گیرم\nA#m  Fm\nمن نگاهم از تنب کوچک و بزرگ و\nDb  Eb  Fm\nابوموسی  نور  می‌گیرد\nA#m  Fm\nمن عشقم را در  کوه گواتر\nDb  Eb\nدر سرخس و  خرمشهر\nA#m  Cm  Fm\nبه زبان مادری  فریاد خواهم  زد\n\n[بند ۲ (مصرع پایانی بند ۱ در اجرا تکرار می‌شود)]\nFm  Db\nتفنگم در دست،  سرودم بر لب\nEb  Fm\nهمه‌ی ایران را  می‌بوسم\nA#m  Fm\nمن خورشید هزارپاره‌ی  عشق را\nDb  Eb\nبر خاک وطن  می‌آویزم\n\n[پایان]\nA#m  Fm\nای وارثان پاکی من،  آخرین نگاهم\nDb  Eb\nبر آسمان آبی  این خاک و\nFm  Cm\nخلیج همیشگی  فارس\nDb  Eb  Fm\nفارس، فارس  خواهد  بود"
 }

@@ -5,6 +5,7 @@
  "key": "C#m",
  "originalKey": "Cm",
  "transpose": 1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "C#m",
   "G#",
@@ -13,7 +14,32 @@
   "E",
   "A"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/khalegh-moein/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/khalegh-moein.svg",
- "text": "[همخوان]\nC#m  G#\nای خالق هر قصه‌ی من  این من و این تو\nF#m  C#m\nبر ساز دلم زخمه بزن  این من و این تو\nG#\nهر لحظه جدا از تو برام ماهی و سالی\nF#m  C#m\nبا هر نفسم داد می‌زنم  جای تو خالی\n\n[بند ۱]\nمنم عاشق ناز تو کشیدن\nB  C#m\nبه خاطر تو از همه بریدن تنها تو رو دیدن\nمنم عاشق انتظار کشیدن\nB  C#m\nصدای پاتو از کوچه شنیدن  تنها تو رو دیدن\n\n[بند ۲]\nF#m  E\nتو اون ابر بلندی که دستات شفای شوره‌زاره\nF#m  B\nتو اون ساحل نوری که هر موج به تو سجده میاره\nC#m  G#\nتو فصل سبز عشقی که هر گل بهارو از تو داره\nA  C#m\nاگه نوازش تو نباشه  گل گلخونه خاره\n\n[بند ۳]\nE\nتو آخرین کلامی که شاعر  تو هر غزل میاره\nF#m  C#m\nبدون تو خدا هم تو شعراش دیگه غزل نداره\nB  C#m\nبمون که شوکت عشق بمونه که قصه‌گوی عشقی\nB  C#m\nنگو که حرمت عشق شکسته  تو آبروی عشقی"
+ "url": "https://gitarking.ir/song/moein/khalegh/",
+ "canonical": "https://gitarking.ir/song/moein/khalegh/",
+ "sheet": "https://gitarking.ir/#/song/moein/khalegh?transpose=1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhalegh-moein.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/moein/khalegh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خالق از معین: https://gitarking.ir/song/moein/khalegh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[همخوان]\nC#m  G#\nای خالق هر قصه‌ی من  این من و این تو\nF#m  C#m\nبر ساز دلم زخمه بزن  این من و این تو\nC#m  G#\nهر لحظه جدا از تو برام ماهی و سالی\nF#m  C#m\nبا هر نفسم داد می‌زنم  جای تو خالی\n\n[بند ۱]\nC#m\nمنم عاشق ناز تو کشیدن\nB  C#m\nبه خاطر تو از همه بریدن تنها تو رو دیدن\nC#m\nمنم عاشق انتظار کشیدن\nB  C#m\nصدای پاتو از کوچه شنیدن  تنها تو رو دیدن\n\n[بند ۲]\nF#m  E\nتو اون ابر بلندی که دستات شفای شوره‌زاره\nF#m  B\nتو اون ساحل نوری که هر موج به تو سجده میاره\nC#m  G#\nتو فصل سبز عشقی که هر گل بهارو از تو داره\nA  C#m\nاگه نوازش تو نباشه  گل گلخونه خاره\n\n[بند ۳]\nC#m  E\nتو آخرین کلامی که شاعر  تو هر غزل میاره\nF#m  C#m\nبدون تو خدا هم تو شعراش دیگه غزل نداره\nB  C#m\nبمون که شوکت عشق بمونه که قصه‌گوی عشقی\nB  C#m\nنگو که حرمت عشق شکسته  تو آبروی عشقی"
 }

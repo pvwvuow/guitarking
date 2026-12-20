@@ -5,13 +5,39 @@
  "key": "Cm",
  "originalKey": "Em",
  "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Cm",
   "Fm",
   "G7",
   "A#"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/iran-e-man-homayoun-shajarian/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/iran-e-man-homayoun-shajarian.svg",
- "text": "[بند ۱]\nCm  Fm\nآوازخوانی در شبم،  سرچشمه‌ی خورشید تو\nCm  G7  Cm\nیار و دیار  و عشق تو، سرچشمه‌ی امید  تو\nFm\nای صبح فروردین من،  ای تکیه‌گاه آخرین\nCm  G7  Cm\nای کهنه‌سرباز زمین،  جان جهان،  ایران زمین\n\n[همخوان (بین بندها تکرار می‌شود)]\nFm  Cm\nای در رگانم خون وطن،  ای پرچمت ما را کفن\nA#  G7  Cm\nدور از تو بادا اهرمن،  ایران من،  ایران من\n\n[بند ۲]\nFm\nدر ظلمت تاریک شب،  مرغ سحرخوان منی\nCm  G7  Cm\nآوازخوان شب‌شکن،  بار دگر  فریاد کن"
+ "url": "https://gitarking.ir/song/homayoun-shajarian/iran-e-man/",
+ "canonical": "https://gitarking.ir/song/homayoun-shajarian/iran-e-man/",
+ "sheet": "https://gitarking.ir/#/song/homayoun-shajarian/iran-e-man?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Firan-e-man-homayoun-shajarian.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/homayoun-shajarian/iran-e-man/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ایران من از همایون شجریان: https://gitarking.ir/song/homayoun-shajarian/iran-e-man/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nCm  Fm\nآوازخوانی در شبم،  سرچشمه‌ی خورشید تو\nCm  G7  Cm\nیار و دیار  و عشق تو، سرچشمه‌ی امید  تو\nCm  Fm\nای صبح فروردین من،  ای تکیه‌گاه آخرین\nCm  G7  Cm\nای کهنه‌سرباز زمین،  جان جهان،  ایران زمین\n\n[همخوان (بین بندها تکرار می‌شود)]\nFm  Cm\nای در رگانم خون وطن،  ای پرچمت ما را کفن\nA#  G7  Cm\nدور از تو بادا اهرمن،  ایران من،  ایران من\n\n[بند ۲]\nCm  Fm\nدر ظلمت تاریک شب،  مرغ سحرخوان منی\nCm  G7  Cm\nآوازخوان شب‌شکن،  بار دگر  فریاد کن"
 }

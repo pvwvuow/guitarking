@@ -1,0 +1,43 @@
+{
+ "slug": "hich-masoud-sadeghloo",
+ "title": "هیچ",
+ "artist": "مسعود صادقلو",
+ "key": "C",
+ "originalKey": "G",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "C",
+  "Bm",
+  "D"
+ ],
+ "url": "https://gitarking.ir/song/masoud-sadeghloo/hich/",
+ "canonical": "https://gitarking.ir/song/masoud-sadeghloo/hich/",
+ "sheet": "https://gitarking.ir/#/song/masoud-sadeghloo/hich?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhich-masoud-sadeghloo.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/masoud-sadeghloo/hich/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ هیچ از مسعود صادقلو: https://gitarking.ir/song/masoud-sadeghloo/hich/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  C  Bm  Em  Bm  C  Bm\nتا وابستت شدم تو گذاشتی رفتی فهمیدی دوست دارم باهام بازی کردی\nEm  C  D  Bm  Em  C  D  Bm\nتو میگفتی که عاشقمی نفست میره واسه دلم چی شد اون همه خاطره‌ها به همه چی بگم\nBm  C  Em  C  D  Bm\nKor Kurak Bir Ask Buyutdum Cok Uzak Ellerim De Buz Eritdim Hep Tutak\nBm  D  C  Em  C  D\nBir Siirle Cok Yetindim Gel Kurtar Gozlerimde Yas Suketdin Don Eya\n\n[بند 2]\nEm  Bm  Em  D  Em  Bm  D\nنگرفتی دستمو نمیدونی حس‌مو نمیفهمی قسمو تو ندیدی عشقمو\nEm  C  D  Bm  Em  C  D  Bm\nتو میگفتی که عاشقمی نفست میره واسه دلم چی شد اون همه خاطره‌ها به همه چی بگم\nBm  C  Em  C  D  Bm\nباورم نمیشد اینجوری تنها شم اون واست چیکار کرده که من کم گذاشتم\nD  C  Em  C  D  Bm\nقلبمو شکستی رفتی خیلی نامردی همون کارارو باهات میکنه که بامن کردی\n\n[بند 3]\nBm  C  Em  C  D  Bm\nKor Kurak Bir Ask Buyutdum Cok Uzak Ellerim De Buz Eritdim Hep Tutak\nBm  D  C  Em  C  D\nBir Siirle Cok Yetindim Gel Kurtar Gozlerimde Yas Suketdin Don Eya"
+}

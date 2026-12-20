@@ -1,0 +1,45 @@
+{
+ "slug": "heyf-saman-jalili",
+ "title": "حیف",
+ "artist": "سامان جلیلی",
+ "key": "A#m",
+ "originalKey": "G#m",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "A#m",
+  "B",
+  "C#",
+  "D#m",
+  "G#m",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/saman-jalili/heyf/",
+ "canonical": "https://gitarking.ir/song/saman-jalili/heyf/",
+ "sheet": "https://gitarking.ir/#/song/saman-jalili/heyf?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fheyf-saman-jalili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/saman-jalili/heyf/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حیف از سامان جلیلی: https://gitarking.ir/song/saman-jalili/heyf/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nA#m  B  A#m  B\nحیف روزای رفته حیف روزای با تو ... گفته بودم نباشی غصه می گیره جاتو\nC#  B  C#  B\nانتظاری ندارم از تو که داری میری ... فکرش می کردم یه روز دلخوشیم بگیری\nA#m  B  A#m  B\nفکر دنیای بی تو فکر عمری که میره ... گفته بودی که هرگز من رو یادت نمیره\nC#  B  C#  B\nخونده بودم من از چشات داری دل میکنی ... حالا که سوختم من به پات حرف رفتن می زنی\n\n[همخوان]\nD#m  G#m  D#m  G#m  C#  A#m\nگفت دلم پیش کس دیگست ... حقیقت اینی که میگست\nC#  B  C#  B  C#  B\nهمیشه می دیدم پیش من نیست یادش ... نگفته بود میخوادش\nD#m  G#m  D#m  G#m  C#  A#m\nرفت همون شد که خودش می خواست ... ولی خاطره هاش اینجاست\nC#  B  C#  B  C#  B\nتنهایی می گیره همه ی دنیامو ... به کی سپرده جامو\n\n[بند 2]\nA#m  B  A#m  B\nبعد دل کندن از من اینکه خواستی جدا شی ... فکرش عین عذاب با کی می تونی باشی\nC#  B  C#  B\nتو قسم خورده بودی که من درکم کنی ... چشمامو می بندم به روت بهتره ترکم کنی\n\n[↻ تکرار «گفت دلم پیش کس دیگست»]\n↻\nگفت دلم پیش کس دیگست …"
+}

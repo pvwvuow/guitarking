@@ -5,6 +5,7 @@
  "key": "Bm",
  "originalKey": "Dm",
  "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Bm",
   "F#",
@@ -13,7 +14,32 @@
   "A",
   "F#m"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/khial-e-khosh-alireza-ghorbani/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/khial-e-khosh-alireza-ghorbani.svg",
- "text": "[بند ۱]\nBm  F#\nتو آه منی،  اشتباه منی\nEm  G  F#\nچگونه هنوز از  تو می‌گویم\nBm  F#\nتو همسفر  نیمه‌راه منی\nEm  G  Bm\nچگونه هنوز از  تو می‌گویم\nF#\nپناه منی،  تکیه‌گاه منی\nEm  A  Bm\nکه زمزمه‌ات  مانده در  گوشم\nF#\nگناه منی،  بی‌گناه منی\nEm  G  F#\nکه بار غمت  مانده بر  دوشم\n\n[همخوان (بین بندها تکرار می‌شود)]\nEm  Bm\nبهانه‌ی من،  بغض خانه‌ی من\nG  F#\nگرفته دلم،  گریه می‌خواهم\nEm  Bm\nخیال خوش  عاشقانه‌ی من\nG  F#  Bm\nهمیشه تویی  آخرین  راهم\n\n[بند ۲]\nF#\nصدای توام،  پا به پای توام\nEm  F#m  Bm\nتو می‌بری‌ام رو  به خاموشی\nF#\nغریبه‌ترین  آشنای توام\nEm  F#m  Bm\nکه می‌شکندم  این  فراموشی\nF#\nتمام منی،  ناتمام منی\nEm  A  Bm\nچه بغض بدی در  گلو دارم\nF#\nبیا و بگو  فکر حال منی\nEm  G  F#\nببین که هنوز  آرزو  دارم"
+ "url": "https://gitarking.ir/song/alireza-ghorbani/khial-e-khosh/",
+ "canonical": "https://gitarking.ir/song/alireza-ghorbani/khial-e-khosh/",
+ "sheet": "https://gitarking.ir/#/song/alireza-ghorbani/khial-e-khosh?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/alireza-ghorbani/khial-e-khosh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خیال خوش از علیرضا قربانی: https://gitarking.ir/song/alireza-ghorbani/khial-e-khosh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nBm  F#\nتو آه منی،  اشتباه منی\nEm  G  F#\nچگونه هنوز از  تو می‌گویم\nBm  F#\nتو همسفر  نیمه‌راه منی\nEm  G  Bm\nچگونه هنوز از  تو می‌گویم\nBm  F#\nپناه منی،  تکیه‌گاه منی\nEm  A  Bm\nکه زمزمه‌ات  مانده در  گوشم\nBm  F#\nگناه منی،  بی‌گناه منی\nEm  G  F#\nکه بار غمت  مانده بر  دوشم\n\n[همخوان (بین بندها تکرار می‌شود)]\nEm  Bm\nبهانه‌ی من،  بغض خانه‌ی من\nG  F#\nگرفته دلم،  گریه می‌خواهم\nEm  Bm\nخیال خوش  عاشقانه‌ی من\nG  F#  Bm\nهمیشه تویی  آخرین  راهم\n\n[بند ۲]\nBm  F#\nصدای توام،  پا به پای توام\nEm  F#m  Bm\nتو می‌بری‌ام رو  به خاموشی\nBm  F#\nغریبه‌ترین  آشنای توام\nEm  F#m  Bm\nکه می‌شکندم  این  فراموشی\nBm  F#\nتمام منی،  ناتمام منی\nEm  A  Bm\nچه بغض بدی در  گلو دارم\nBm  F#\nبیا و بگو  فکر حال منی\nEm  G  F#\nببین که هنوز  آرزو  دارم"
 }

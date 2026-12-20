@@ -1,0 +1,45 @@
+{
+ "slug": "khab-e-siah-hamid-hami",
+ "title": "خواب سیاه",
+ "artist": "حمید حامی",
+ "key": "C#m",
+ "originalKey": "Bm",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "C#m",
+  "A",
+  "B",
+  "G#m",
+  "C#7",
+  "F#m"
+ ],
+ "url": "https://gitarking.ir/song/hamid-hami/khab-e-siah/",
+ "canonical": "https://gitarking.ir/song/hamid-hami/khab-e-siah/",
+ "sheet": "https://gitarking.ir/#/song/hamid-hami/khab-e-siah?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-siah-hamid-hami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hamid-hami/khab-e-siah/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خواب سیاه از حمید حامی: https://gitarking.ir/song/hamid-hami/khab-e-siah/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nC#m  A\nافتاده دردت تو سرم ...یه قرص ماه به من بده\nB  G#m  C#7  F#m  G#m  C#m\nبه من از این خواب سیاه ...جرات پا شدن بده...جرات پا شدن بده\nC#m  A\nمهمون چشمای توام ... قلبمو پشت در نذار\nB  G#m  C#7  F#m  G#m  C#m\nپای فراموشی شب ...صبح رو به خاطرم بیار...صبح رو به خاطرم بیار\n\n[ترجیع‌بند]\nC#m  F#m  B  G#m  F#m  B  G#m  B  C#m\nیه کاری کن دلشوره هام... آروم بگیرن یکمی...واسه یه لحظه هم شده... خیال کنم که پیشمی\nC#m  F#m  B  G#m  F#m  B  G#m  B  C#m\nیه کاری کن ستاره ها ...پس بکشن روی سرم...از دل تنگ این قفس ...تا ته دنیام ببرن\n\n[بند 2]\nC#m  G#m  A  B  G#m  C#m\nهر کی به قلب من رسید ...چند روزی موند و راهی شد...باز دل دریایی من ...اسیر تنگ ماهی شد\nC#m  G#m  A  B  G#m  C#m\nهر کی که شد سنگ صبور ...شیشه این دلو شکست...قید منو و عشق زد ...پنجره ی قلبش رو بست\n\n[↻ تکرار «یه کاری کن» و «افتاده دردت تو سرم»]\nC#m\nیه کاری کن... افتاده دردت تو سرم..."
+}

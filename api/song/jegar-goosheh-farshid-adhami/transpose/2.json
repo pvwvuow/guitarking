@@ -1,0 +1,44 @@
+{
+ "slug": "jegar-goosheh-farshid-adhami",
+ "title": "جگر گوشه",
+ "artist": "فرشید ادهمی",
+ "key": "Cm",
+ "originalKey": "A#m",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "G#",
+  "A#",
+  "D#",
+  "Gm"
+ ],
+ "url": "https://gitarking.ir/song/farshid-adhami/jegar-goosheh/",
+ "canonical": "https://gitarking.ir/song/farshid-adhami/jegar-goosheh/",
+ "sheet": "https://gitarking.ir/#/song/farshid-adhami/jegar-goosheh?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjegar-goosheh-farshid-adhami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/farshid-adhami/jegar-goosheh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ جگر گوشه از فرشید ادهمی: https://gitarking.ir/song/farshid-adhami/jegar-goosheh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm  G#  A#  D#\nآهای جگر گوشه ی من آرامشم تا پای جون دست و دلم بی تو به هیچ کاری نمیره مهربون\nCm  G#  A#  D#\nنمیره جز اسم تو هیچ اسمی تو گوش قلب من مثل یه خواب بعد ظهر فکر تو میچسبه به من\nCm  A#\nتو یه شبه رفتی ره صد ساله رو تو دلبری شدی جگر گوشه ی من که از همه عالم سری\nG#  A#\nسال به دوازده ماه دلم تنگ نمیشد واسه کسی تا نشست مهرت به دلم گفتی برام دلواپسی\nCm  A#  G#  Gm\nعشقم دوست دارمت رو چشم میذارمت واسه یه عمر میخوامت\nCm  A#  G#  Gm\nعشقم نور چشمم با تو تو بهشتم اسمتو روی قلبم نوشتم\nCm  G#  A#  D#\nآهای جگر گوشه ی من همه کسم هم نفسم مخاطب شعرام تویی جز تو کی میشه مونسم\nCm  G#  A#  D#\nتو حرفم هر جایی میرم اسم تورو هی میبرم ندارم آروم و قرار وقتی ازت بی خبرم\nCm  A#\nتنده آتیش قلبی که با دیدنت تند میزنه اما بدون وقتی ازم یه لحظه دور شی میشکنه\nG#  A#\nکی میرسه به گرد پات تو فوت و فن دلبری تا نشم باب میل تو هی میزنم به هر دری"
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "ideal-hamid-askari",
+ "title": "ایده آل",
+ "artist": "حمید عسکری",
+ "key": "G#m",
+ "originalKey": "Dm",
+ "transpose": -6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "D#m",
+  "E",
+  "C#m",
+  "F#",
+  "G#7"
+ ],
+ "url": "https://gitarking.ir/song/hamid-askari/ideal/",
+ "canonical": "https://gitarking.ir/song/hamid-askari/ideal/",
+ "sheet": "https://gitarking.ir/#/song/hamid-askari/ideal?transpose=-6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fideal-hamid-askari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hamid-askari/ideal/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ایده آل از حمید عسکری: https://gitarking.ir/song/hamid-askari/ideal/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nG#m  D#m\nدنیا رو اگه زیر رو کنم محاله به جز تو آرزو کنم\nE  C#m  D#m\nبهترین حس دنیا اینه که تو قلب تو زندگی کنم\nG#m  D#m  C#m\nتو عشق ایده آل منی دارم گرفتار تو میشم\nC#m  G#m  G#m  D#m  F#  E\nاگه دنیا تو رو تنها بزاره خودم طرفدار تو میشم\n\n[بند 2]\nG#m  E\nخوشبختی اینه که با تو زندگی کنم\nF#  D#m  G#7\nهر چی برگردم عقب باز انتخابت میکنم\nC#m  D#m  G#m\nبه تو و این آدما عشقمو ثابت می کنم\nG#m  E\nخوشبختی اینه که با تو زندگی کنم\n\n[بند 3]\nF#  D#m  G#7\nهر چی برگردم عقب باز انتخابت میکنم\nC#m  D#m  G#m\nهمیشه عاشقتم حرفمو ثابت میکنم\nG#m  D#m\nهر چی که میخواستم و نمیشد با تو داره پیش میاد برای من\nE  C#m  D#m\nخیلیا دوست دارم همین الان پیش تو باشن به جای من\n\n[بند 4]\nG#m  D#m  C#m\nتو عشق ایده آل منی دارم گرفتار تو میشم\nC#m  G#m  G#m  D#m  F#  E\nاگه دنیا تو رو تنها بزاره خودم طرفدار تو میشم"
+}

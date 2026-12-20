@@ -1,0 +1,46 @@
+{
+ "slug": "khak-mehdi-yarrahi",
+ "title": "خاک",
+ "artist": "مهدی یراحی",
+ "key": "Em",
+ "originalKey": "Bm",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "Am",
+  "C",
+  "B",
+  "D",
+  "G",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-yarrahi/khak/",
+ "canonical": "https://gitarking.ir/song/mehdi-yarrahi/khak/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-yarrahi/khak?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhak-mehdi-yarrahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-yarrahi/khak/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خاک از مهدی یراحی: https://gitarking.ir/song/mehdi-yarrahi/khak/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  Am  C  B\nدارم از سرزمینه داغ دیدم از این خاکه بر از پرواز میگم ... هنوزم زیر بارونه گلولست دارم از غربته اهواز میگم\nB  Em  C  D  Am  Em  D  Em\nهوا هر روز بدتر آب کمتر تمامه کار مردم انتظاره مگه میشه نشه کاری واسش کرد واسه خاکی که اینقد درد داره\n\n[همخوان]\nEm  C  Am  D  Am  Em  G  D\nآخه تا کی واسه حاله هوامون قراره رد بارونو بگیریم ... واسه آبادیه یک جایه دیگه نباید جون کارونو بگیریم\nAm  Em\nنباید جون کارونو بگیریم\n\n[بند 2]\nAm  D  C  Am  G  D  B\nتویی که عمرتو تو جنگ بودی توکه با گاز خردل آشنایی خدایی این هوای غرق در خاک چه فرقی میکنه با شیمیایی\nEm  Am\nیه شهری که طلا تویه رگاشه بذار خونه تنش خرجه خودش شه\nC  B\nیه خاکی که به دنیا نفت میده بذار چند قطرشم خرج خودش شه\n\n[↻ تکرار همخوان]\n↻\nآخه تا کی واسه حاله هوامون …"
+}

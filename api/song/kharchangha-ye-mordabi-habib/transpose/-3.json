@@ -5,13 +5,39 @@
  "key": "G#m",
  "originalKey": "Bm",
  "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "G#m",
   "C#m",
   "A",
   "B"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/kharchangha-ye-mordabi-habib/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/kharchangha-ye-mordabi-habib.svg",
- "text": "[بند ۱]\nG#m  C#m\nدر این زمانه‌ی بی‌های‌وهوی  لال‌پرست\nA  G#m\nخوشا به حال کلاغان  قیل‌وقال‌پرست\nC#m\nچگونه شرح دهم لحظه‌لحظه‌ی  خود را\nB  A\nبرای این همه  ناباور  خیال‌پرست\n\n[همخوان (بعد از هر بند تکرار می‌شود)]\nG#m  A\nبه شب‌نشینی خرچنگ‌های  مردابی\nB\nچگونه رقص کند ماهی  زلال‌پرست\nC#m\nرسیده‌ها چه غریب و نچیده  می‌افتند\nB  A  G#m\nبه پای هرزه‌علف‌های  باغ  کال‌پرست\n\n[بند ۲]\nA\nرسیده‌ام به کمالی که جز  انالحق نیست\nC#m  G#m\nکمال دار برای منِ  کمال‌پرست\nC#m\nهنوز زنده‌ام و زنده بودنم  خاری‌ست\nB  A\nبه تنگ‌چشمی نامردم  زوال‌پرست"
+ "url": "https://gitarking.ir/song/habib/kharchangha-ye-mordabi/",
+ "canonical": "https://gitarking.ir/song/habib/kharchangha-ye-mordabi/",
+ "sheet": "https://gitarking.ir/#/song/habib/kharchangha-ye-mordabi?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkharchangha-ye-mordabi-habib.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/habib/kharchangha-ye-mordabi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خرچنگ‌های مردابی از حبیب: https://gitarking.ir/song/habib/kharchangha-ye-mordabi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nG#m  C#m\nدر این زمانه‌ی بی‌های‌وهوی  لال‌پرست\nA  G#m\nخوشا به حال کلاغان  قیل‌وقال‌پرست\nG#m  C#m\nچگونه شرح دهم لحظه‌لحظه‌ی  خود را\nC#m  B  A\nبرای این همه  ناباور  خیال‌پرست\n\n[همخوان (بعد از هر بند تکرار می‌شود)]\nG#m  A\nبه شب‌نشینی خرچنگ‌های  مردابی\nA  B\nچگونه رقص کند ماهی  زلال‌پرست\nB  C#m\nرسیده‌ها چه غریب و نچیده  می‌افتند\nB  A  G#m\nبه پای هرزه‌علف‌های  باغ  کال‌پرست\n\n[بند ۲]\nG#m  A\nرسیده‌ام به کمالی که جز  انالحق نیست\nC#m  G#m\nکمال دار برای منِ  کمال‌پرست\nG#m  C#m\nهنوز زنده‌ام و زنده بودنم  خاری‌ست\nB  A\nبه تنگ‌چشمی نامردم  زوال‌پرست"
 }

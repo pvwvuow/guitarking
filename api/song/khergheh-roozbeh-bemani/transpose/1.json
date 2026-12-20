@@ -1,0 +1,44 @@
+{
+ "slug": "khergheh-roozbeh-bemani",
+ "title": "خرقه",
+ "artist": "روزبه بمانی",
+ "key": "D#m",
+ "originalKey": "Dm",
+ "transpose": 1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "D#m",
+  "A#m",
+  "C#",
+  "B",
+  "G#m"
+ ],
+ "url": "https://gitarking.ir/song/roozbeh-bemani/khergheh/",
+ "canonical": "https://gitarking.ir/song/roozbeh-bemani/khergheh/",
+ "sheet": "https://gitarking.ir/#/song/roozbeh-bemani/khergheh?transpose=1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhergheh-roozbeh-bemani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/roozbeh-bemani/khergheh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خرقه از روزبه بمانی: https://gitarking.ir/song/roozbeh-bemani/khergheh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nD#m  A#m  D#m  A#m\nبر تن مکن این خرقه را چون عشق در جان تو نیست\nC#  B  G#m  D#m-  A#m\nاین حجره داران را مبین این جامه دکان تو نیست\nD#m  A#m  D#m  A#m\nاز هر چه تزویرت کند این جامه یعنی دور شو\nC#  B  G#m  D#m-  A#m\nحتی سلیمانی اگر این جامه یعنی مور شو\n\n[همخوان]\nG#m  D#m  G#m  D#m\nاین خرقه بر تن می‌کنی تا عشق را لایق شوی\nC#  B  G#m  D#m\nدر آسمان حل می‌شوی تا در زمین عاشق شوی\nG#m  D#m  G#m  D#m\nاین خرقه بر این حکم نیست که تو خدای مردمی\nC#  B  G#m  A#m  B  C#  D#m\nپوشیده‌ای ثابت کنی که خاک پای مردمی که خاک پای مردمی\n\n[بند 2]\nD#m  A#m\nتو هر دروغت قحطی است وقتی که باور می‌شود\nG#m  C#  B  G#m  C#  D#m-  C#\nواعظ به کفر افتاد اگر یه شهر کافر می‌شود یه شهر کافر می‌شود می‌شود\nD#m  A#m\nعاشق زلیخا ماندن است چون قید دنیا را زده\nC#  B  C#  D#m\nتقصیر یوسف نیست که دلبر به دنیا آمده"
+}

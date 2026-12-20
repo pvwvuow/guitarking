@@ -5,13 +5,39 @@
  "key": "A#",
  "originalKey": "D",
  "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "A#",
   "Gm",
   "D#",
   "F"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/khaneh-sina-sarlak/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/khaneh-sina-sarlak.svg",
+ "url": "https://gitarking.ir/song/sina-sarlak/khaneh/",
+ "canonical": "https://gitarking.ir/song/sina-sarlak/khaneh/",
+ "sheet": "https://gitarking.ir/#/song/sina-sarlak/khaneh?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaneh-sina-sarlak.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/sina-sarlak/khaneh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خانه از سینا سرلک: https://gitarking.ir/song/sina-sarlak/khaneh/",
+  "site": "https://gitarking.ir/"
+ },
  "text": "[بند ۱]\nA#  Gm\nهر عبورت مثل یک  پایان شد\nD#  F\nهر قدم که دور شدی  طوفان شد\nA#  Gm\nعاقبت بین من و  احساسم\nD#  F\nقصه‌ی این گوی و این  میدان شد\nA#  Gm\nهر مسیری با تو بود  ویران شد\nD#  F\nقطره‌های اشک این  چشمان شد\nA#  Gm\nآن فرشته که همه  دنیام بود\nD#  F\nعاقبت در قالب  انسان شد\n\n[پیش‌همخوان]\nGm  D#\nدر دلت چه‌ها نبود  که بر زبانت رسید\nA#  F\nچه کرده بودمت به  جانت رسید\nGm  D#\nکه از من عاشق  بی‌قید و شرط\nA#  F\nبه تو فقط یه بغض  امانت رسید\n\n[همخوان (تکرار می‌شود)]\nA#  Gm\nهنوزم مو به موی  من فدای تار موی تو\nD#  F\nفرشته یا که آدمی  عزیز است هر دو روی تو\nA#  Gm\nگرفته کل خانه را  هوای عطر و بوی تو\nD#  F\nمن هر چه از  تو دور شدم رسیدم باز به سوی تو\n\n[بند ۲]\nA#  Gm\nهر مسیر زندگی رد پای  تو بود\nD#  F\nهر صدای قلب من هم‌صدای  تو بود\nA#  Gm\nهر قدم به تو  رسید هر تپش ز تو تپید\nD#  F\nهر ادامه‌ای که بود  بهر راه تو بود"
 }

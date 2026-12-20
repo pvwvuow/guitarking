@@ -1,0 +1,44 @@
+{
+ "slug": "khatereh-masoud-sadeghloo",
+ "title": "خاطره",
+ "artist": "مسعود صادقلو",
+ "key": "Fm",
+ "originalKey": "Am",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "C#",
+  "Cm",
+  "A#m",
+  "D#"
+ ],
+ "url": "https://gitarking.ir/song/masoud-sadeghloo/khatereh/",
+ "canonical": "https://gitarking.ir/song/masoud-sadeghloo/khatereh/",
+ "sheet": "https://gitarking.ir/#/song/masoud-sadeghloo/khatereh?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhatereh-masoud-sadeghloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/masoud-sadeghloo/khatereh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خاطره از مسعود صادقلو: https://gitarking.ir/song/masoud-sadeghloo/khatereh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nFm  C#  Cm  Fm  C#  Cm\nدوباره خنده هات بی رنگ و رو شدن کی حالتو بد کرد ... برو ولی اگه دلت هوایی شد بدون فکر برگرد\nFm  C#  Cm  Fm  C#  Cm\nبرو ولی هیچوقت یادت نره که من چشم انتظارتم ... دیوونه حالیت نیست دلت باهام نیست اما بیمارتم\nFm  C#\n(من که میدونم باز برمیگردی چه کاریه این همه نارو و نامردی\nA#m  D#  Cm  Fm\nمن که میدونم تو دووم نمیاری تو با من یه دنیا خاطره داری) ۲\nFm  C#  Cm\nمیگن که اشتباهمی قشنگ ترین گناهمی چرا باهام سردی\nD#  Cm  D#  Cm  C#  Fm\nدلیل اشک و آهمی تو بغض هر نگاهمی ولی کاش زود برگردی"
+}

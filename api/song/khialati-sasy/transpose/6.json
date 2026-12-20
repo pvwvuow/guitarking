@@ -1,0 +1,44 @@
+{
+ "slug": "khialati-sasy",
+ "title": "خیالاتی",
+ "artist": "ساسی مانکن",
+ "key": "Am",
+ "originalKey": "Ebm",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "F",
+  "Am",
+  "G",
+  "C"
+ ],
+ "url": "https://gitarking.ir/song/sasy/khialati/",
+ "canonical": "https://gitarking.ir/song/sasy/khialati/",
+ "sheet": "https://gitarking.ir/#/song/sasy/khialati?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhialati-sasy.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/sasy/khialati/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خیالاتی از ساسی مانکن: https://gitarking.ir/song/sasy/khialati/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  F\nدوباره منو شبو بیداریو فکر توئه لعنتی تا دم دمای صبح\nEm  F\nدوباره پاکت خالیو یه ذره خیالاتی که چی سرم میاد آخه بعد تو\nAm  F\nدوباره صدای گریه‌هام تو کل خونه میپیچه تو نمیبینی حالم بده خوب\nAm  G\nتو سرت گرمه یه جایی و ازت نیست هیچ صدایی و منمو این همه بغض\n\n[همخوان]\nF  G\nدیگه هر شبا مست و خرابم تو هم که نمیگیری سراغمو\nAm  C  G  Am\nمنم که همش حبس اتاقم نشستم که بگیری شمارمو باز\nAm  C  Em\nبگم بگی الو برگرد تو رو همینجور که هستی میخوامت\nG  C\nدیگه لازم نیست عوض شی حتی از این بدترم شی میخوامت\n\n[بند 2]\nC  G  Am  C\nاین روزا کارم، شبو روز اشکه، من دیگه آب از سرم گذشته\nG  Em\nمنو گذاشتی به حال خودمو یه فرصت ندادی همه چی حل شه\nC  G  Am  C\nاین دروغا رو به من نگو بچه، من چقدر پای تو موندم گرچه\nG  C\nتو اصن عین خیالتم نیست که تو این چند وقته به من چی گذشته"
+}

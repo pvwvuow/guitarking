@@ -1,0 +1,44 @@
+{
+ "slug": "in-rooza-reza-yazdani",
+ "title": "این روزا",
+ "artist": "رضا یزدانی",
+ "key": "Em",
+ "originalKey": "Am",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "Am",
+  "B",
+  "C",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/reza-yazdani/in-rooza/",
+ "canonical": "https://gitarking.ir/song/reza-yazdani/in-rooza/",
+ "sheet": "https://gitarking.ir/#/song/reza-yazdani/in-rooza?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-rooza-reza-yazdani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/reza-yazdani/in-rooza/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ این روزا از رضا یزدانی: https://gitarking.ir/song/reza-yazdani/in-rooza/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  Am  B\nحالا که تو کنار من نیستی عاشق و بیقرار من نیستی دشمنی دیگه یار من نیستی دلخوشی ندارم این روزا\nEm  Am  B\nپر شده دیگه کاسه ی صبرم منو بیرون بیارین از قبرم من همون آسمون پر ابرم دوست دارم ببارم این روزا\nEm  C  B\nبیتو غمگین و گیج و بیتابم چند وقته شبا نمی خوابم دیگه تو راه نرو رو اعصابم من خودم بیقرارم این روزا\n\n[بند 2]\nEm\nکی می گه تو همیشه باهامی یا همون آدمی که می خوامی\nEm  C  B\nتو همون درد بی سرانجامی که بهش من دچارم این روزا\nEm  Am  B\nاینکه مه نیست دود سیگاره خواب عکست هنوز رو دیواره خوب نگاه کن ببین چطور داره می گذره روزگارم\nEm  Am  B\nبا من از زلف یار صحبت کن از زمان قرار صحبت کن یه کمی از بهار صحبت کن خشک و بی برگ و بارم\n\n[↻ تکرار «بیتو غمگین و گیج و بیتابم»]\n↻\nبیتو غمگین و گیج و بیتابم …"
+}
