@@ -1,0 +1,43 @@
+{
+ "slug": "arbab-amirabbas-golab",
+ "title": "ارباب",
+ "artist": "امیرعباس گلاب",
+ "key": "Gm",
+ "originalKey": "Bbm",
+ "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Gm",
+  "D#",
+  "Dm",
+  "F"
+ ],
+ "url": "https://gitarking.ir/song/amirabbas-golab/arbab/",
+ "canonical": "https://gitarking.ir/song/amirabbas-golab/arbab/",
+ "sheet": "https://gitarking.ir/#/song/amirabbas-golab/arbab?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amirabbas-golab/arbab/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ارباب از امیرعباس گلاب: https://gitarking.ir/song/amirabbas-golab/arbab/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nGm  D#  Dm  F-  Gm\nخون می چکید از لب های باباش که پیش چشماش رو نیزه ها رفت\nGm  D#  Dm  F-  Gm\nبدون حتی یه قطره ی آب شنیدم ارباب رو نیزه ها رفت\nGm  D#  F  Dm  D#  Gm\nچجوری بعد تو بابا بگو آروم بگیرم نمی خوام زنده باشم کاش منم با تو بمیرم\nGm  D#  F  Dm  D#  Gm\nچجور طاقت بیارم دیدنت رو نیزه ها رو نمی تونم چجور پنهون کنم این گریه هارو\n\n[بند 2]\nGm  F  D#  Dm  Gm\nقلب سیامو ببخش خودخواهیمو ببخش درسته بد بودم ولی قبولم کن\nGm  F  D#  Dm  Gm\nمن دیگه خسته شدم از بدیای خودم درسته بد بودم ولی قبولم کن\nGm  D#  Dm  F-  Gm\nتو جان من هستی جانان من هستی من بی کس و کارم خودت پناهم باش\nGm  D#  Dm  F-  Gm\nتو شاه شاهانی تسکین این جانی محتاج دستانم خودت پناهم باش\n\n[بند 3]\nچجوری بعد تو بابا.."
+}

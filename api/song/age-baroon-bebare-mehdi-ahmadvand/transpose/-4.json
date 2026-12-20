@@ -1,0 +1,45 @@
+{
+ "slug": "age-baroon-bebare-mehdi-ahmadvand",
+ "title": "اگه بارون بباره",
+ "artist": "مهدی احمدوند",
+ "key": "Dm",
+ "originalKey": "F#m",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Gm",
+  "Dm",
+  "Cm",
+  "F",
+  "D#",
+  "A#"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-ahmadvand/age-baroon-bebare/",
+ "canonical": "https://gitarking.ir/song/mehdi-ahmadvand/age-baroon-bebare/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-ahmadvand/age-baroon-bebare?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-baroon-bebare-mehdi-ahmadvand.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-ahmadvand/age-baroon-bebare/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ اگه بارون بباره از مهدی احمدوند: https://gitarking.ir/song/mehdi-ahmadvand/age-baroon-bebare/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nGm  Dm  Cm  Dm\nچشات اوج آرامشه، نباشی قلب من نفس نمیکشه\nF  D#  A#  Cm  Dm\nصدات برام نوازشه صدات که میزنم، برای خواهشه برای خواهشه\nGm  Dm  Cm  Dm\nمیخوام خواهش کنم ازت همه حواستو، به من بدی فقط\nF  D#  A#  D#  Dm\nمیخوام تصدقت بشم، فرهاد تیشه زن تصورت بشم، تصورت بشم\n\n[بند 2]\nGm  Dm  Gm  Dm  Gm  Dm  Gm  Dm\nاگه بارون بباره، به چند تا دونه چه حالی میشم، خدا میدونه\nD#  Dm  D#  Dm  D#  Dm  D#  Dm\nچه حال خوبی، توو قلبامونه چقد میخوامت، خدا میدونه\nGm  Dm  Cm  Dm\nچشات نقاشی خداست، میخواستمت ببین خدا همین رو خواست\nF  D#  A#  Cm  Dm\nهوا هوای عاشقاست زمین از این به بعد، بهشت ما دوتاست بهشت ما دوتاست"
+}

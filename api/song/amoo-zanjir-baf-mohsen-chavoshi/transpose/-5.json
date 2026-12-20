@@ -1,0 +1,45 @@
+{
+ "slug": "amoo-zanjir-baf-mohsen-chavoshi",
+ "title": "عمو زنجیر باف",
+ "artist": "محسن چاوشی",
+ "key": "A#m",
+ "originalKey": "D#m",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#",
+  "D#m",
+  "A#m",
+  "G#",
+  "C#",
+  "D#"
+ ],
+ "url": "https://gitarking.ir/song/mohsen-chavoshi/amoo-zanjir-baf/",
+ "canonical": "https://gitarking.ir/song/mohsen-chavoshi/amoo-zanjir-baf/",
+ "sheet": "https://gitarking.ir/#/song/mohsen-chavoshi/amoo-zanjir-baf?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famoo-zanjir-baf-mohsen-chavoshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohsen-chavoshi/amoo-zanjir-baf/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عمو زنجیر باف از محسن چاوشی: https://gitarking.ir/song/mohsen-chavoshi/amoo-zanjir-baf/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nF#  D#m  A#m\nدیوونه کیه عاقل کیه جونور کامل کیه\nF#  D#m  A#m\nواسطه نیار به عزتت خمارم ... حوصله‌ی هیچ کسی رو ندارم\nF#  D#m  G#  A#m  F#  G#  A#m\nکفر نمیگم سوال دارم یک تریلی محال دارم ... تازه داره حالیم میشه چیکارم میچرخم و میچرخونم سیارم\nA#m  G#  F#  G#  A#m  F#  G#  A#m\nتازه دیدم حرف حسابت منم طلای نابت منم ... تازه دیدم که دل دارم بستمش راه دیدم نرفته بود رفتمش\nA#m  G#  F#\nجواب زنده بودنم مرگ نبود ... مردن من مردن یک برگ نبود\nG#  A#m  F#  A#m\nاون همه افسانه و افسون ولش ... این دل پر خون ولش\nA#m  G#  F#  G#  A#m\nدلهره‌ی گم کردن گدار مارون ولش تماشای پرنده‌ها بالای کارون ولش خیابونا سوت زدنا شب بارون ولش\n\n[↻ تکرار «دیوونه کیه»]\nF#\nدیوونه کیه عاقل کیه جونور کامل کیه …\n\n[بند ۲]\nA#m  C#  D#  D#m  A#m  C#  D#  D#m\nآوردی حیرونم کنی که چی بشه نه والله ... مات و پریشونم کنی که چی بشه نه بالله\nF#  G#  A#m\nپریشونت نبودم من حیرونت نبودم"
+}

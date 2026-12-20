@@ -1,0 +1,44 @@
+{
+ "slug": "agha-komak-kon-amir-tataloo",
+ "title": "آقا کمک کن",
+ "artist": "امیر تتلو",
+ "key": "D#m",
+ "originalKey": "Gm",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "E",
+  "D#m",
+  "Gb",
+  "C#m"
+ ],
+ "url": "https://gitarking.ir/song/amir-tataloo/agha-komak-kon/",
+ "canonical": "https://gitarking.ir/song/amir-tataloo/agha-komak-kon/",
+ "sheet": "https://gitarking.ir/#/song/amir-tataloo/agha-komak-kon?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fagha-komak-kon-amir-tataloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amir-tataloo/agha-komak-kon/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آقا کمک کن از امیر تتلو: https://gitarking.ir/song/amir-tataloo/agha-komak-kon/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nG#m  E  D#m  G#m  E  D#m\nصدای تبل و سنج و بوی اسپند ... همه یک رنگن و چه خوبه حسم\nGb  E  C#m  E  D#m\nهمه چشم انتظارن یه نگاه کن ... ببین با بوی هیئت خو گرفتن\nD#m  Gb  D#m  D#m  Gb  D#m\nهنوزم کوچه هامون تکیه داره ... تو نذری هامونم هرکی فکر کاره\nG#m  E  Gb  C#m  E  D#m\nهنوزم عاشقت خیلی زیاده ... فدات زندگیم با یک اشاره\n\n[همخوان]\nG#m  E  D#m  G#m  E  D#m\nمنم اشک چشام خون دلم آقا کمک کن ... میخوام دردا از این خونه برن آقا کمک کن\nG#m  E  C#m  E  C#m  D#m  E  D#m\nمنم محتاجم و غرق گناهم ... میخوام به قول مردونه بدم آقا کمک کن آقا کمک کن\n\n[بند ۲]\nD#m  E  C#m  E  D#m\nمن از این زمزمه غافل نمیشم ... همون دیوونم و عاقل نمیشم\nD#m  E  C#m  E  D#m\nمنم خب این دلم آروم نداره ... مگه آدم بدا عاشق نمیشن\nD#m  E  C#m  E  D#m\nمنم دل دارم و دلشوره دارم ... میدونم رو سیاهم دوره راهم\nD#m  E  C#m  E  D#m\nمگه بعد خدا جز تو کسی هست ... به دستش باشه گره ی کور کارم"
+}

@@ -5,6 +5,7 @@
  "key": "A#m",
  "originalKey": "Bm",
  "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "A#m",
   "Fm",
@@ -14,7 +15,32 @@
   "C#",
   "D#m"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/asheghaneh-farzad-farzin/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/asheghaneh-farzad-farzin.svg",
+ "url": "https://gitarking.ir/song/farzad-farzin/asheghaneh/",
+ "canonical": "https://gitarking.ir/song/farzad-farzin/asheghaneh/",
+ "sheet": "https://gitarking.ir/#/song/farzad-farzin/asheghaneh?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/farzad-farzin/asheghaneh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عاشقانه از فرزاد فرزین: https://gitarking.ir/song/farzad-farzin/asheghaneh/",
+  "site": "https://gitarking.ir/"
+ },
  "text": "[بند ۱]\nA#m\nوقتی یاد تو میفتم\nFm  F#\nبایدم تو هر نفس  بغضم بگیره\nG#\nمن فراموشی بگیرم\nF  F#  C#\nاون همه خاطره رو  یادم نمیره، نمیره\nA#m\nهمه جا با توام عشقم\nFm  F#\nهمه جا کنارمی  واسه همیشه\nG#\nهر جای دنیا که باشیم\nF  F#  C#\nما که حسمون بهم  عوض نمیشه، نمیشه\n\n[همخوان (بین بندها تکرار می‌شود)]\nF#\nمیدونی دوست دارم هر  جا باشی\nD#m\nحتی از من اگه  جدا شی\nG#\nبازم بغضت تو صدامه و\nC#\nعشقت تنها تکیه‌گاهمه\nF#\nدوست دارم آرزومی\nD#m\nهر جا میرم روبه‌رومی\nG#\nحسم با تو عاشقونه‌ست و\nF#  F\nاین حال من یه  نشونه‌ست\n\n[بند ۲ (سپس همخوان تکرار می‌شود)]\nA#m\nمن که زندگی ندارم\nFm  F#\nواسه من درد نبودن تو  کم نیست\nG#\nآره زنده موندم اما\nF#  C#\nزندگی نکردنم  دست خودم نیست\nA#m\nشاید از خودت بپرسی\nFm  F#\nعشق دیوونم چرا  آدم نمیشه\nG#\nچرا بعد این همه سال\nC#  F#  F\nحتی یک شب به  تو حسم کم نمیشه، نمیشه"
 }

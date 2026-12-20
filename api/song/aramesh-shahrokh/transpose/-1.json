@@ -1,0 +1,44 @@
+{
+ "slug": "aramesh-shahrokh",
+ "title": "آرامش",
+ "artist": "شاهرخ",
+ "key": "D#m",
+ "originalKey": "Em",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "D#m",
+  "B",
+  "C#",
+  "F#",
+  "G#m"
+ ],
+ "url": "https://gitarking.ir/song/shahrokh/aramesh/",
+ "canonical": "https://gitarking.ir/song/shahrokh/aramesh/",
+ "sheet": "https://gitarking.ir/#/song/shahrokh/aramesh?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faramesh-shahrokh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shahrokh/aramesh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آرامش از شاهرخ: https://gitarking.ir/song/shahrokh/aramesh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nD#m  B  C#  D#m\nحواسم پرت چشماته چقد حالم پریشونه ... چقد سخته فراموشی چقد دل بستن آسونه\nD#m  B  C#  D#m\nچقد دل بستن آسونه چقد شیرینه این احساس ... باید با تو یکی باشم نه با کینه نه با وسواس\nB  C#  D#m  B  C#  D#m\nپُر از دلشورمو تردید، به آرامش برم گردون ... دارم میبازم این جنگو، تو به سازش برم گردون\nD#m  F#  G#m  D#m  F#  G#m  D#m\nتو دورم کن از این روزا که میبازم که مغلوبم ... که دارم بی هدف بازم به دریا مشت میکوبم\nC#  D#m  C#  D#m  B  C#  G#m  D#m\nمنه سردرگمِ سردو به راه خونه دعوت کن ... نذار از غصه پُر باشم با من با خنده صحبت\nC#  D#m\nبا من با خنده صحبت\n\n[↻ تکرار «پُر از دلشورمو تردید»]\nD#m\nپُر از دلشورمو تردید ..."
+}

@@ -1,0 +1,44 @@
+{
+ "slug": "amir-e-kaenat-reza-sadeghi",
+ "title": "امیر کائنات",
+ "artist": "رضا صادقی",
+ "key": "Cm",
+ "originalKey": "Gm",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "Gm",
+  "Ab",
+  "A#",
+  "Fm"
+ ],
+ "url": "https://gitarking.ir/song/reza-sadeghi/amir-e-kaenat/",
+ "canonical": "https://gitarking.ir/song/reza-sadeghi/amir-e-kaenat/",
+ "sheet": "https://gitarking.ir/#/song/reza-sadeghi/amir-e-kaenat?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famir-e-kaenat-reza-sadeghi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/reza-sadeghi/amir-e-kaenat/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ امیر کائنات از رضا صادقی: https://gitarking.ir/song/reza-sadeghi/amir-e-kaenat/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm  Gm  Cm  Gm\nای امیر بی نظیر کائنات ... ای زلال اشک تو آب حیات\nAb  A#  Ab  Fm  Ab  Cm\nمادرت گفته به تو الماس من ... جان تو جان حسین عباس من\nCm  Gm  Cm  Gm\nمن تمام عمر نامت برده ام ... روزی از خانه کرامت خورده ام\nAb  A#  Ab  Fm  Ab  Cm\nمعرفت پیش تو قد خم میکند ... سجده بر سالار عالم میکند\n\n[بند 2]\nCm  A#  Ab  Fm  Cm\nسرو والا قامت ام البنین ... در میان نیزه های آتشین\nCm  A#  Ab  Fm  Cm\nماه زیبای بنی هاشم ببین ... گشته ام آواره ای خلوت نشین\nCm  A#  Ab  Gm\nای امید لحظه های ناگذیر ... ساقی بی دست دستم را بگیر\nCm  A#  Fm  Cm\nدست بی دستان گرفتن کار توست ... دست گیرم بودی از روز نخست\n\n[بند 3]\nCm  A#  Ab  A#\nبا که گویم شوق و شور من تویی ... مهربان سنگ صبور من تویی\nCm  A#  Fm  Cm\nساقی لب تشنه تا روز ابد ... آب از رویت خجالت میکشد\nCm  A#  Ab  A#\nای که دل در دام عشقت شد اسیر ... ساقی بی دست دستم را بگیر\nAb  A#  Cm\nدستم را بگیر ... دستم را بگیر ... دستم را بگیر"
+}

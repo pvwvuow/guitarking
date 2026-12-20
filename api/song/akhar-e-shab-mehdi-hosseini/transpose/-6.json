@@ -1,0 +1,43 @@
+{
+ "slug": "akhar-e-shab-mehdi-hosseini",
+ "title": "آخر شب",
+ "artist": "مهدی حسینی",
+ "key": "C",
+ "originalKey": "F#",
+ "transpose": -6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "C",
+  "A#",
+  "Am"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-hosseini/akhar-e-shab/",
+ "canonical": "https://gitarking.ir/song/mehdi-hosseini/akhar-e-shab/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-hosseini/akhar-e-shab?transpose=-6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakhar-e-shab-mehdi-hosseini.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-hosseini/akhar-e-shab/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آخر شب از مهدی حسینی: https://gitarking.ir/song/mehdi-hosseini/akhar-e-shab/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nDm  C\nچه راحت گرفتی، این زندگیمو میموندی پیشم، اینطور نمیمُرد\nA#  C\nاینطور نمیکند، از اون نگات دل دیگه دل نیست، شد دیگه باطل\nDm  C\nشد دیگه دور از تو و نگاهت قلبمو میکم، تو و نگاهت\nA#  C\nطرز نگاهت، آخر عوض شد آخر تنم از، این جاده پرت شد\n\n[بند 2]\nDm  C\nآخرشم تا آخر شب من موندم و اون خاطرات آخرش هم تو دادی به باد دادی به باد دنیامو باز\nDm  C\nآخرش هم تو دیدی که وابسته شدم گفتی ازت خسته شدم گفتی نباش دیگه دارم\nحالم خوش نیست، دیگه نیستی پیشم شب توو بالکن، تنها مثل دیشب\nDm  Am\nهر چی تو خواستی همون شده همه چی دیگه تموم شد رفتی و اون همه عشق و حال کردی قبول نداری اشتباه کردی\n\n[بند 3]\nDm  Am  Dm\nتو، چجوری دلت میذاره توو آغوشی بری که بهت حسی نداره اگه این نی پَ هرزگی چیه؟ دستنات بوی عطرشو میده\nآخرشم تا آخر شب ...\nDm  C\nچه راحت مسیرت، از من جدا شد دیگه بریدم، نه دیگه پاشو\nA#  C\nاز روی قلبم، این خونه با تو تاریکه تا صبح، تاریکه تا صبح\n\n[بند 4]\nآخرشم تا آخر شب..."
+}

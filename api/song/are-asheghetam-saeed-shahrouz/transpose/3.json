@@ -1,0 +1,45 @@
+{
+ "slug": "are-asheghetam-saeed-shahrouz",
+ "title": "آره عاشقتم",
+ "artist": "سعید شهروز",
+ "key": "F#m",
+ "originalKey": "D#m",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "D",
+  "C#m",
+  "E",
+  "Bm",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/saeed-shahrouz/are-asheghetam/",
+ "canonical": "https://gitarking.ir/song/saeed-shahrouz/are-asheghetam/",
+ "sheet": "https://gitarking.ir/#/song/saeed-shahrouz/are-asheghetam?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/saeed-shahrouz/are-asheghetam/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آره عاشقتم از سعید شهروز: https://gitarking.ir/song/saeed-shahrouz/are-asheghetam/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  D  F#m  C#m  E  F#m\nخستگی تو مال من... دیوونگیم برای تو... من از همه جدا شدم... همه به استثنای تو\nF#m  E  C#m  D  E  F#m\nاینجا یکی هست که می‌خواد... دور خودش خط بکشه... فکرش رو می‌کردی یه روز... اینجوری عاشقت بشه... اینجوری عاشقت بشه\n\n[همخوان]\nF#m  D  C#m  E  C#m  D\nآره عاشقتم... می‌بری دلیو که می‌بازه به تو... آره عاشقتم... نده دل به کسی که بازم دیده خوابتو عاشقتم\nC#m  D  E  F#m\nبا اینکه دلم واسه تو کمه بیشتر از همه عاشقتم ×2\n\n[بند 2]\nF#m  C#m  Bm  C#m\nاگه من می‌سوزم هیزوم آتش تویی... اگه دیوونه شدم باعث و بانیش تویی\nF#m  E  D  E  C#m\nدل بده بسه دیگه این دست و اون دست نکی... عاشق چشماتو راهی بن‌بست نکی\n\n[↻ تکرار «آره عاشقتم»]\n↻\nآره عاشقتم …"
+}

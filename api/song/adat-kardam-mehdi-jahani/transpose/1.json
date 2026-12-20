@@ -1,0 +1,43 @@
+{
+ "slug": "adat-kardam-mehdi-jahani",
+ "title": "عادت کردم",
+ "artist": "مهدی جهانی",
+ "key": "C",
+ "originalKey": "B",
+ "transpose": 1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "Am",
+  "A#",
+  "C"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-jahani/adat-kardam/",
+ "canonical": "https://gitarking.ir/song/mehdi-jahani/adat-kardam/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-jahani/adat-kardam?transpose=1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadat-kardam-mehdi-jahani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-jahani/adat-kardam/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عادت کردم از مهدی جهانی: https://gitarking.ir/song/mehdi-jahani/adat-kardam/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nDm  Am  A#  C  Dm  Am  A#  C\nاگه از هم جدا باشیم حاله من خیلی بد میشه نمیدونم میتونی تو بمونی تا همیشه\nDm  Am  A#  C\n(عادت کردم به همین خنده‌ی زیبات عادت کردم ای جان ای جان\nDm  Am  A#  C\nعادت کردم به آروم بودن چشمات عادت کردم ای جان ای جان)۲\nDm  Am\nبهت عادت کردم من راحت‌تر از تو با هیچکی نیستم منه لامصب\n\n[بند 2]\nA#  C\nواستم وقتی دوری طاقت کم دله من تو رو باور کرد\nDm  Am\nحتی استراحت بی تو دیگه حالش نی چه جوری بخوابم وقتی سرت رو بالش نیست\nA#  C\nوقتی هستی خوب وقتی نیستی اخما تو همو همه لباسا مشکی\nDm  Am\nوقتی صبح پا میشی کنار منو راه میریم کنار هم تو خیابون همه چشما رو مائه\n\n[بند 3]\nA#  C\nراه میریمو این شهر خوشحاله به خودش میباله که تو دلش مارو داره\nDm  Am  A#  C\nالان به تو دارم یه حسی که نمیدونم داره چه اسمی WOW ولی تو باید ماله من باشی آره شده به هر طلسمی\nDm  Am  A#  C  Dm  Am  A#  C\nپرم از حسه خوشتیپی با تو آسون میشه سختی با تو آروم میشه قلبم چه خوبه همدمم هستی\nDm  Am  A#  C\nدیوونم دیوونتم به خدا نمیشم از تو جدا دنیامی\n\n[بند 4]\nDm  Am  A#  C\nدیوونم دیوونتم به خدا نمیشم از تو جدا همراهمی\nعادت کردم"
+}

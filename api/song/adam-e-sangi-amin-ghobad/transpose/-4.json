@@ -1,0 +1,44 @@
+{
+ "slug": "adam-e-sangi-amin-ghobad",
+ "title": "آدم سنگی",
+ "artist": "امین قباد",
+ "key": "Gb",
+ "originalKey": "Bb",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "A#m",
+  "G#",
+  "Gb",
+  "Fm",
+  "D#m"
+ ],
+ "url": "https://gitarking.ir/song/amin-ghobad/adam-e-sangi/",
+ "canonical": "https://gitarking.ir/song/amin-ghobad/adam-e-sangi/",
+ "sheet": "https://gitarking.ir/#/song/amin-ghobad/adam-e-sangi?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-sangi-amin-ghobad.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amin-ghobad/adam-e-sangi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آدم سنگی از امین قباد: https://gitarking.ir/song/amin-ghobad/adam-e-sangi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nA#m  G#  Gb\nحالم خوش نیس تو ذوق دل بیچارمو کشتی خدا چن روزه چشماشو ندیدم\nFm\nاین گلایی که دوتایی چیدیمو تو دست من خشکید\nA#m  D#m  G#  Fm\nدل من با تو میخندید چشات برق داشت عشق من عاشق خنده هام بود فرق داشت\nGb  Fm\nبا همه دنیا آره اون فرق داشت ساعت لعنتی برگردی عقب ای کاش\n\n[بند 2]\nA#m  G#\nتو برس به داد این دلی که بی تو دیگه آروم نیست\nGb\nتو هممون ساحلی که قدم زدیم خنده هامون نیست\nFm\nتو که قول دادی نزاری این چشا بی تو بمونن خیس\nA#m\nآره بارون ببار تو یادته دستام که میلرزید\n\n[بند 3]\nG#  Gb\nبغلم میکرد و میگفت تا من اینجام از چی میترسی\nG#\nکجایی به سرش اومد دلم هرچی که میترسید\nA#m  Fm  A#m  D#m  G#\nدیوونه میشدم عاقل میشدی عاشق که کردی و بی رحم تر شدی\nGb  Fm  Gb\nبزار برقصه دل به ساز قلب توآواره میشدم تو راهی میشدی\n\n[بند 4]\nG#\nعکساتو میبینم چشمامو میبندم دستاتو میگیرم با گریه میخندم\nGb  A#m  Fm  A#m\nببین توی خوابم تنهات نمیزارم آدم سنگی نامرد هنوز دوست دارم\nتو برس به داد این دلی ......"
+}

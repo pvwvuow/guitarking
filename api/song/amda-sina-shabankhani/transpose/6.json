@@ -1,0 +1,45 @@
+{
+ "slug": "amda-sina-shabankhani",
+ "title": "عمدا",
+ "artist": "سینا شعبانخانی",
+ "key": "Am",
+ "originalKey": "D#m",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Am",
+  "Dm",
+  "E",
+  "G",
+  "F",
+  "Em"
+ ],
+ "url": "https://gitarking.ir/song/sina-shabankhani/amda/",
+ "canonical": "https://gitarking.ir/song/sina-shabankhani/amda/",
+ "sheet": "https://gitarking.ir/#/song/sina-shabankhani/amda?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/sina-shabankhani/amda/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عمدا از سینا شعبانخانی: https://gitarking.ir/song/sina-shabankhani/amda/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nAm  Dm\nدنیا مال همه بیخیال همه من با تو حالم خوبه فقط\nE  G  Dm  F\nبگو راحت چته من حواسم بهته کم نشه یک تار مو ازت\nAm  Dm\nهر جای عالمی وقتی دلتنگمی من خودمو بهت میرسونم\nE  G  Dm  F\nمیخوامت بی حساب من بیدارم تو بخواب سرد بشه روتو بپوشونم\n\n[همخوان]\nAm  G  Am  F  Em  G  F  Am\nعمدا از تو میپرسم کجا یعنی مثل دیوونه‌ها با من برو با من بیا از بس عاشقم رفتارم عجیبه\nAm  G  Am  F  Em  G  F  Am\nعمدا از تو میگیره دلم تو خودش میره دلم بفهمی گیره دلم جوری که تو رو دوست دارم عجیبه\nAm  G  F  Em  Am\nعاشقتم یعنی بهت یه وقتایی بیلم یه روزایی رو تعطیلم من دست خودم نیست که\nAm  G  F  Em  Am  G  F  Am\nعاشقتم یعنی تو خیلی فرق داری واسم بدبینمو حساسم من دست خودم نیست که من دست خودم نیست که"
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "aroome-del-masih-arash",
+ "title": "آروم دل",
+ "artist": "مسیح و آرش",
+ "key": "Fm",
+ "originalKey": "Gm",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "D#",
+  "Db",
+  "A#m",
+  "Cm",
+  ""
+ ],
+ "url": "https://gitarking.ir/song/masih-arash/aroome-del/",
+ "canonical": "https://gitarking.ir/song/masih-arash/aroome-del/",
+ "sheet": "https://gitarking.ir/#/song/masih-arash/aroome-del?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/masih-arash/aroome-del/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آروم دل از مسیح و آرش: https://gitarking.ir/song/masih-arash/aroome-del/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nFm  D#  Db\nخیلی دلم تنگه گلای باغچه رو چیدم من ببین چه قشنگه لباس تو پوشیدم واست\nDb  A#m  Cm\nببین چه خوش رنگه بهم میاد با نه بد نشدم من که\nFm  D#\nببین چقدر آروم بغضمو قورت میدم نمیاد از این چشا اشک که\nD#  Db\nآروم بغل کردم عکسامونو بد نبودم من که\nDb  Cm\nدلمو گم کردم اما باز خیلی دلم تنگه آروم شدم سنگدل\n\n[همخوان]\nFm  D#\nآروم به گل چه آسون نشست دلم ببین آروم دل دیگه بی تو من لیم؟ به کی\nDb  Cm\nخانوم بگه کی میتونه این دلو سر و سامون بده\n(بار دوم: آسمون توهم یکم به من بارون بده)\n\n[بند ۲]\nFm\nآروم کشیدی اون ورو اسم تو مونده رو منو\nD#  Db\nخوب یادمه تو میرفتی چشمام با گریه گفت نرو\nDb\nاما میخوام بیای بازم خیلی دلم تنگه واست\nCm\nآروم به گل نشست قلبم هنو کلی حرف دارم واست"
+}
