@@ -68,14 +68,20 @@ export function setGkDrag(e: React.DragEvent, payload: GkDragPayload) {
      (a detached canvas is ignored by Chrome, leaving the native ghost). */
   try {
     const src = e.currentTarget as HTMLElement;
-    const img = src.querySelector("img") || src.closest("[draggable]")?.querySelector("img")
-      || src.parentElement?.closest("div")?.querySelector("img");
-    const alt = (img?.getAttribute("alt") || "").replace(/^پوستر\s*/, "");
+    /* Song page: title/artist text sit beside the poster, not inside a
+       card with it, so walk up a few ancestors to find that poster —
+       same two drag states (song / artist), same ghost as everywhere. */
+    let img: HTMLImageElement | null = src.querySelector("img");
+    for (let node: HTMLElement | null = src, depth = 0; !img && node && node !== document.body && depth < 6; node = node.parentElement, depth++) {
+      const imgs = [...node.querySelectorAll("img")].filter((i) => !i.hasAttribute("aria-hidden"));
+      img = imgs.find((i) => /^(پوستر|Poster)/.test(i.getAttribute("alt") || "")) || imgs[0] || null;
+    }
+    const alt = (img?.getAttribute("alt") || "").replace(/^(?:پوستر\s*|Poster for\s*)/, "");
     const [altTitle, altArtist] = alt.split(" — ").map((x) => x.trim());
     const root = src.closest("[draggable]") || src.parentElement || src;
     const texts = [...root.querySelectorAll("button,h3,p,span")].map((x) => x.textContent?.trim() || "").filter(Boolean);
     const title = payload.kind === "artist" ? payload.name
-      : (altTitle || src.querySelector("h3")?.textContent?.trim()
+      : (altTitle || src.querySelector("h3")?.textContent?.trim() || src.textContent?.trim()
         || (src.getAttribute("aria-label") || "").replace(/^(?:دیدن اکورد|آکورد)\s*/, "").split(" از ")[0]
         || texts[0] || payload.slug).slice(0, 32);
     const artist = payload.kind === "song"
