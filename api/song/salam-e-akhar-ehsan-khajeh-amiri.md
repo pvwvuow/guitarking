@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Bbm، Eb، Db، Ab، F
-- صفحه: https://gitarking.ir/song/salam-e-akhar-ehsan-khajeh-amiri/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/salam-e-akhar-ehsan-khajeh-amiri?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ehsan-khajeh-amiri/salam-e-akhar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ehsan-khajeh-amiri/salam-e-akhar?transpose=0&sheet=1
 
 ```
 [بند ۱]

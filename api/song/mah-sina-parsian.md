@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Gm، Ab، Bb
-- صفحه: https://gitarking.ir/song/mah-sina-parsian/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mah-sina-parsian?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sina-parsian/mah/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-parsian/mah?transpose=0&sheet=1
 
 ```
 [بند 1]

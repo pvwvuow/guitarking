@@ -2,8 +2,8 @@
 
 - گام: E
 - آکوردها: C، Dm، E، F، G، Am
-- صفحه: https://gitarking.ir/song/mesl-e-shir-amir-tataloo/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mesl-e-shir-amir-tataloo?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amir-tataloo/mesl-e-shir/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-tataloo/mesl-e-shir?transpose=0&sheet=1
 
 ```
 [بند 1]

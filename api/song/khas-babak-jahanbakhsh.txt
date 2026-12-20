@@ -1,6 +1,6 @@
 آکورد آهنگ خاص از بابک جهانبخش
 گام: Bbm
-منبع: گیتارکینگ https://gitarking.ir/song/khas-babak-jahanbakhsh/
+منبع: گیتارکینگ https://gitarking.ir/song/babak-jahanbakhsh/khas/
 
 [بند 1]
 Bbm  C#  G#m  Bbm  F#  B  G#m-  Bbm
@@ -24,4 +24,4 @@ D#m  Bbm  D#m  Bbm  D#-  G#m-  Bbm
 ↻
 این ماجرا خاصه …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/khas-babak-jahanbakhsh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/babak-jahanbakhsh/khas/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

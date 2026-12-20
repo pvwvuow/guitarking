@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Bb، Gm، F، Am
-- صفحه: https://gitarking.ir/song/khoshbakhti-ahmad-saeedi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khoshbakhti-ahmad-saeedi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ahmad-saeedi/khoshbakhti/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ahmad-saeedi/khoshbakhti?transpose=0&sheet=1
 
 ```
 [بند 1]

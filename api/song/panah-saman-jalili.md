@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، B، C#، G#m، F#، ↻
-- صفحه: https://gitarking.ir/song/panah-saman-jalili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/panah-saman-jalili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/saman-jalili/panah/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saman-jalili/panah?transpose=0&sheet=1
 
 ```
 [همخوان]

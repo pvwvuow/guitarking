@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Cm، Eb، Db، C، Ab، Bbm، ↻
-- صفحه: https://gitarking.ir/song/pileh-siavash-ghomayshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/pileh-siavash-ghomayshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/siavash-ghomayshi/pileh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siavash-ghomayshi/pileh?transpose=0&sheet=1
 
 ```
 [بند 1]

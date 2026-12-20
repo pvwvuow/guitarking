@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: A، Gm، Am، Bb، ↻
-- صفحه: https://gitarking.ir/song/jodaei-shahab-mozaffari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/jodaei-shahab-mozaffari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shahab-mozaffari/jodaei/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/jodaei?transpose=0&sheet=1
 
 ```
 [بند 1]

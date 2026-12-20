@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Am، F، B، Em، G، Bb/F، E
-- صفحه: https://gitarking.ir/song/paeez-e-jari-reza-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/paeez-e-jari-reza-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-sadeghi/paeez-e-jari/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/paeez-e-jari?transpose=0&sheet=1
 
 ```
 [بند 1]

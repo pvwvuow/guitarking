@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، C، A
-- صفحه: https://gitarking.ir/song/iran-ey-saraye-omid-mohammadreza-shajarian/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/iran-ey-saraye-omid-mohammadreza-shajarian?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammadreza-shajarian/iran-ey-saraye-omid/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammadreza-shajarian/iran-ey-saraye-omid?transpose=0&sheet=1
 
 ```
 [بند ۱]

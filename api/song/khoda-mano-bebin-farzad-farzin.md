@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، G، F#m، Em، A، D، B، ↻
-- صفحه: https://gitarking.ir/song/khoda-mano-bebin-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khoda-mano-bebin-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/khoda-mano-bebin/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/khoda-mano-bebin?transpose=0&sheet=1
 
 ```
 [بند 1]

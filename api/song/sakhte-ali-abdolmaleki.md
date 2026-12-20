@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، Bm، D، E، F#m، A
-- صفحه: https://gitarking.ir/song/sakhte-ali-abdolmaleki/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sakhte-ali-abdolmaleki?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-abdolmaleki/sakhte/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-abdolmaleki/sakhte?transpose=0&sheet=1
 
 ```
 [بند 1]

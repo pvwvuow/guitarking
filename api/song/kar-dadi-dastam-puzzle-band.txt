@@ -1,6 +1,6 @@
 آکورد آهنگ کار دادی دستم از پازل بند
 گام: G#m
-منبع: گیتارکینگ https://gitarking.ir/song/kar-dadi-dastam-puzzle-band/
+منبع: گیتارکینگ https://gitarking.ir/song/puzzle-band/kar-dadi-dastam/
 
 [بند 1]
 G#m  F#  D#m  G#m  F#  D#m
@@ -22,4 +22,4 @@ G#m  F#  D#m  F#  E  D#m  G#m
 ↻
 تو که میخندی قلبم …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/kar-dadi-dastam-puzzle-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/puzzle-band/kar-dadi-dastam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

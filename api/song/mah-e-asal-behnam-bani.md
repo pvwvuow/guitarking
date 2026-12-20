@@ -2,8 +2,8 @@
 
 - گام: A#m
 - آکوردها: A#m، Fm، D#m، F#، G#
-- صفحه: https://gitarking.ir/song/mah-e-asal-behnam-bani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mah-e-asal-behnam-bani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/behnam-bani/mah-e-asal/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behnam-bani/mah-e-asal?transpose=0&sheet=1
 
 ```
 [بند 1]

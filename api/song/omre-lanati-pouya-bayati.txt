@@ -1,6 +1,6 @@
 آکورد آهنگ عمر لعنتی از پویا بیاتی
 گام: Bm
-منبع: گیتارکینگ https://gitarking.ir/song/omre-lanati-pouya-bayati/
+منبع: گیتارکینگ https://gitarking.ir/song/pouya-bayati/omre-lanati/
 
 [بند 1]
 F#m  A  Bm  E
@@ -28,4 +28,4 @@ Bm  F#m  Bm  D  F#m
 ↻
 دردی که تو قلبمه …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/omre-lanati-pouya-bayati/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/pouya-bayati/omre-lanati/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

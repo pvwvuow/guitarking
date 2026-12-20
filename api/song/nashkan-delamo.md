@@ -1,3 +1,3 @@
 # آکورد آهنگ نشکن دلمو از محسن یگانه
 
-نشانی تازه: https://gitarking.ir/song/nashkan-delamo-mohsen-yeganeh/
+نشانی تازه: https://gitarking.ir/song/mohsen-yeganeh/nashkan-delamo/

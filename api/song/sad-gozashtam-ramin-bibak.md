@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Cm، Bbm، Cm7، Ab
-- صفحه: https://gitarking.ir/song/sad-gozashtam-ramin-bibak/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sad-gozashtam-ramin-bibak?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ramin-bibak/sad-gozashtam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ramin-bibak/sad-gozashtam?transpose=0&sheet=1
 
 ```
 [اینترو]

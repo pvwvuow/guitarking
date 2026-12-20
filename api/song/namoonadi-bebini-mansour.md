@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Bb، Gm
-- صفحه: https://gitarking.ir/song/namoonadi-bebini-mansour/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/namoonadi-bebini-mansour?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mansour/namoonadi-bebini/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mansour/namoonadi-bebini?transpose=0&sheet=1
 
 ```
 [بند 1]

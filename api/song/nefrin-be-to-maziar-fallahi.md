@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Cm، Ab، G، Fm، Eb، Db، Bb، Gm
-- صفحه: https://gitarking.ir/song/nefrin-be-to-maziar-fallahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nefrin-be-to-maziar-fallahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/maziar-fallahi/nefrin-be-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/maziar-fallahi/nefrin-be-to?transpose=0&sheet=1
 
 ```
 [بند 1]

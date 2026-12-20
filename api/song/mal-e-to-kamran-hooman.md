@@ -2,8 +2,8 @@
 
 - گام: E
 - آکوردها: Am، Dm، F، E
-- صفحه: https://gitarking.ir/song/mal-e-to-kamran-hooman/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mal-e-to-kamran-hooman?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/kamran-hooman/mal-e-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kamran-hooman/mal-e-to?transpose=0&sheet=1
 
 ```
 [بند 1]

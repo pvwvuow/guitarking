@@ -1,6 +1,6 @@
 آکورد آهنگ ستاره از سیاوش قمیشی
 گام: Dm
-منبع: گیتارکینگ https://gitarking.ir/song/setareh-siavash-ghomayshi/
+منبع: گیتارکینگ https://gitarking.ir/song/siavash-ghomayshi/setareh/
 
 [بند 1]
 Dm  C
@@ -24,4 +24,4 @@ A  Gm
 Gm  A
 دیگه راهو اشتباهی نمیرم سمت سیاهی
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/setareh-siavash-ghomayshi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/siavash-ghomayshi/setareh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

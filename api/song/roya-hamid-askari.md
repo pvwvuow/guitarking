@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، F#m، A، G
-- صفحه: https://gitarking.ir/song/roya-hamid-askari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roya-hamid-askari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-askari/roya/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/roya?transpose=0&sheet=1
 
 ```
 [بند 1]

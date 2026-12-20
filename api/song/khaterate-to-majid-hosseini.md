@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، Am، Gm، A، C، F، ↻
-- صفحه: https://gitarking.ir/song/khaterate-to-majid-hosseini/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khaterate-to-majid-hosseini?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/majid-hosseini/khaterate-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/majid-hosseini/khaterate-to?transpose=0&sheet=1
 
 ```
 [بند 1]

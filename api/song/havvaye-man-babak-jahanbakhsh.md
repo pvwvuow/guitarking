@@ -2,8 +2,8 @@
 
 - گام: A#m
 - آکوردها: D#m، A#m، G#m، B، C#، F#
-- صفحه: https://gitarking.ir/song/havvaye-man-babak-jahanbakhsh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/havvaye-man-babak-jahanbakhsh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/babak-jahanbakhsh/havvaye-man/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/havvaye-man?transpose=0&sheet=1
 
 ```
 [بند 1]

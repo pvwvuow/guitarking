@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، B، A، G#m، F#m
-- صفحه: https://gitarking.ir/song/mah-e-asal-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mah-e-asal-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/mah-e-asal/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/mah-e-asal?transpose=0&sheet=1
 
 ```
 [بند 1]

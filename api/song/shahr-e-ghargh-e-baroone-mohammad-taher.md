@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Cm، Dm، Eb، F
-- صفحه: https://gitarking.ir/song/shahr-e-ghargh-e-baroone-mohammad-taher/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahr-e-ghargh-e-baroone-mohammad-taher?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-taher/shahr-e-ghargh-e-baroone/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-taher/shahr-e-ghargh-e-baroone?transpose=0&sheet=1
 
 ```
 [بند 1]

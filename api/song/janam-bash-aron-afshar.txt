@@ -1,6 +1,6 @@
 آکورد آهنگ جانم باش از آرون افشار
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/janam-bash-aron-afshar/
+منبع: گیتارکینگ https://gitarking.ir/song/aron-afshar/janam-bash/
 
 [بند ۱]
 F#m  C#m
@@ -32,4 +32,4 @@ A  C#m
 G#  F#m
 از عشقت  حیرانم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/janam-bash-aron-afshar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/aron-afshar/janam-bash/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

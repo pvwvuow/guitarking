@@ -1,6 +1,6 @@
 آکورد آهنگ نبض از میثم ابراهیمی
 گام: Bm
-منبع: گیتارکینگ https://gitarking.ir/song/nabz-meysam-ebrahimi/
+منبع: گیتارکینگ https://gitarking.ir/song/meysam-ebrahimi/nabz/
 
 [بند 1]
 Bm  Em  F#m  Bm
@@ -16,4 +16,4 @@ Bm  F#m  Bm  F#m  Em
 Bm  F#m  G  F#m  Bm
 عشقمو ببین تو این لحظه ها ... آخه تو زندگیم هستی تکیه گاه
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/nabz-meysam-ebrahimi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/meysam-ebrahimi/nabz/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

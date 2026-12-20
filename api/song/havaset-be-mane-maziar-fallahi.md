@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: A#m، F#، Ab، Fm، C#، Bbm، D#m
-- صفحه: https://gitarking.ir/song/havaset-be-mane-maziar-fallahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/havaset-be-mane-maziar-fallahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/maziar-fallahi/havaset-be-mane/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/maziar-fallahi/havaset-be-mane?transpose=0&sheet=1
 
 ```
 [بند 1]

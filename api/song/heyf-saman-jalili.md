@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: G#m، A، B، C#m، F#m، ↻
-- صفحه: https://gitarking.ir/song/heyf-saman-jalili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/heyf-saman-jalili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/saman-jalili/heyf/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saman-jalili/heyf?transpose=0&sheet=1
 
 ```
 [بند 1]

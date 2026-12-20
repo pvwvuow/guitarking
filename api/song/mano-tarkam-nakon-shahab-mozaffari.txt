@@ -1,6 +1,6 @@
 آکورد آهنگ منو ترکم نکن از شهاب مظفری
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/mano-tarkam-nakon-shahab-mozaffari/
+منبع: گیتارکینگ https://gitarking.ir/song/shahab-mozaffari/mano-tarkam-nakon/
 
 [بند 1]
 F#m  D  E  C#m
@@ -20,4 +20,4 @@ F#m  E  C#m  D
 E  C#m  E  C#m  F#m
 نفس حبس شده کارم سخت شده دلم تنگه هی همش من تورو میخوام
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mano-tarkam-nakon-shahab-mozaffari/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/shahab-mozaffari/mano-tarkam-nakon/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

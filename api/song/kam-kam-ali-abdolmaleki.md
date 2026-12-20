@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Bb، Dm، C، Gm، F، ↻
-- صفحه: https://gitarking.ir/song/kam-kam-ali-abdolmaleki/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kam-kam-ali-abdolmaleki?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-abdolmaleki/kam-kam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-abdolmaleki/kam-kam?transpose=0&sheet=1
 
 ```
 [بند 1]

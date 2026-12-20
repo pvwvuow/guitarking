@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Ab، F#، Fm، D#m
-- صفحه: https://gitarking.ir/song/naro-garsha-rezaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/naro-garsha-rezaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/garsha-rezaei/naro/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/garsha-rezaei/naro?transpose=0&sheet=1
 
 ```
 [بند 1]

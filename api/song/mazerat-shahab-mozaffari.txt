@@ -1,6 +1,6 @@
 آکورد آهنگ معذرت از شهاب مظفری
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/mazerat-shahab-mozaffari/
+منبع: گیتارکینگ https://gitarking.ir/song/shahab-mozaffari/mazerat/
 
 [بند 1]
 C#m  B7
@@ -26,4 +26,4 @@ B  E  G#  C#m
 C#m  F#m  A  G#m  F#m  E  C#m
 تو لیاقتت این نبود نمیدونستی من بدم هی بهونه کردم چطور دیگه جوابتو ندم منو ببخش
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mazerat-shahab-mozaffari/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/shahab-mozaffari/mazerat/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

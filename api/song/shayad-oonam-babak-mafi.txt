@@ -1,6 +1,6 @@
 آکورد آهنگ شاید اونم از بابک مافی
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/shayad-oonam-babak-mafi/
+منبع: گیتارکینگ https://gitarking.ir/song/babak-mafi/shayad-oonam/
 
 [بند 1]
 F#m  A  Bm  F#m  Bm  F#m  Bm  F#m
@@ -20,4 +20,4 @@ Em  Bm  Em  Bm  F#m  G  F#m  A  D  F#m  Bm
 F#m
 شاید اونم که برات ...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/shayad-oonam-babak-mafi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/babak-mafi/shayad-oonam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، B7، G#، A، G#m، F#m، B، E
-- صفحه: https://gitarking.ir/song/mazerat-shahab-mozaffari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mazerat-shahab-mozaffari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shahab-mozaffari/mazerat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/mazerat?transpose=0&sheet=1
 
 ```
 [بند 1]

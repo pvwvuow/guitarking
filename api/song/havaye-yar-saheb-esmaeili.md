@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، A، F#m، Ab، ↻
-- صفحه: https://gitarking.ir/song/havaye-yar-saheb-esmaeili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/havaye-yar-saheb-esmaeili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/saheb-esmaeili/havaye-yar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saheb-esmaeili/havaye-yar?transpose=0&sheet=1
 
 ```
 [بند 1]

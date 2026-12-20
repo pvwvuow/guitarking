@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Bbm، C، C#، ↻
-- صفحه: https://gitarking.ir/song/mishi-fadaash-mohsen-ebrahimzadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mishi-fadaash-mohsen-ebrahimzadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-ebrahimzadeh/mishi-fadaash/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-ebrahimzadeh/mishi-fadaash?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Eb، Cm، Dm، D، ↻
-- صفحه: https://gitarking.ir/song/jade-puzzle-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/jade-puzzle-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/puzzle-band/jade/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/jade?transpose=0&sheet=1
 
 ```
 [بند 1]

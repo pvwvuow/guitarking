@@ -2,8 +2,8 @@
 
 - گام: A#m
 - آکوردها: A#m، D#m، G#، F#، Fm
-- صفحه: https://gitarking.ir/song/man-ye-divonam-behnam-bani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/man-ye-divonam-behnam-bani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/behnam-bani/man-ye-divonam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behnam-bani/man-ye-divonam?transpose=0&sheet=1
 
 ```
 [بند 1]

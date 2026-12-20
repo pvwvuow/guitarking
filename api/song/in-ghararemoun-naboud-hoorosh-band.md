@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Ab، Gm، Bb، Gm/Bb/Ab/Cm، Fm، Gm/Ab/Bb، Fm/Gm/Ab
-- صفحه: https://gitarking.ir/song/in-ghararemoun-naboud-hoorosh-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/in-ghararemoun-naboud-hoorosh-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hoorosh-band/in-ghararemoun-naboud/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hoorosh-band/in-ghararemoun-naboud?transpose=0&sheet=1
 
 ```
 [بند 1]

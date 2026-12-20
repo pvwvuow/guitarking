@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Eb، Gm، F، Cm، ↻
-- صفحه: https://gitarking.ir/song/khat-e-khamoosh-reza-adeli/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khat-e-khamoosh-reza-adeli?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-adeli/khat-e-khamoosh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-adeli/khat-e-khamoosh?transpose=0&sheet=1
 
 ```
 [بند ۱]

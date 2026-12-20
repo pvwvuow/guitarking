@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، F#m، G، C، Bm
-- صفحه: https://gitarking.ir/song/hess-e-to-meysam-ebrahimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hess-e-to-meysam-ebrahimi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/meysam-ebrahimi/hess-e-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/hess-e-to?transpose=0&sheet=1
 
 ```
 [بند 1]

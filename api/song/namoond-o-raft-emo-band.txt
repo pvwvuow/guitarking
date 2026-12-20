@@ -1,6 +1,6 @@
 آکورد آهنگ نموند و رفت از امو بند
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/namoond-o-raft-emo-band/
+منبع: گیتارکینگ https://gitarking.ir/song/emo-band/namoond-o-raft/
 
 [بند ۱]
 F#m  A  G
@@ -34,4 +34,4 @@ F#m  A  G  Em  F#m  G  F#m
 F#m  Bm  Em
 به فکر برگشتنش نباش فقط..
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/namoond-o-raft-emo-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/emo-band/namoond-o-raft/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

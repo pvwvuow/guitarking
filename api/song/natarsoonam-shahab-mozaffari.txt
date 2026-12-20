@@ -1,6 +1,6 @@
 آکورد آهنگ نترسونم از شهاب مظفری
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/natarsoonam-shahab-mozaffari/
+منبع: گیتارکینگ https://gitarking.ir/song/shahab-mozaffari/natarsoonam/
 
 [بند 1]
 C#m  G#m  C#m  G#m
@@ -24,4 +24,4 @@ C#m  G#m  C#m  G#m
 C#m
 که جاتو تو دلم هیچکس نمیگیره نترسونم ... (نترسونم بمون با من که ...)
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/natarsoonam-shahab-mozaffari/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/shahab-mozaffari/natarsoonam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

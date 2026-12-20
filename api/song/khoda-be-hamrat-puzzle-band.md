@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Gm، Bb، Am، C
-- صفحه: https://gitarking.ir/song/khoda-be-hamrat-puzzle-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khoda-be-hamrat-puzzle-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/puzzle-band/khoda-be-hamrat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/khoda-be-hamrat?transpose=0&sheet=1
 
 ```
 [بند 1]

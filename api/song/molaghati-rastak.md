@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، Em، D، F#، ↻
-- صفحه: https://gitarking.ir/song/molaghati-rastak/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/molaghati-rastak?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/rastak/molaghati/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/rastak/molaghati?transpose=0&sheet=1
 
 ```
 [بند 1]

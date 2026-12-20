@@ -21,10 +21,10 @@
   "E"
  ],
  "credit": "گیتارمن",
- "url": "https://gitarking.ir/song/mazerat-shahab-mozaffari/",
- "appUrl": "https://gitarking.ir/#/song/mazerat-shahab-mozaffari",
+ "url": "https://gitarking.ir/song/shahab-mozaffari/mazerat/",
+ "appUrl": "https://gitarking.ir/#/song/shahab-mozaffari/mazerat",
  "artistUrl": "https://gitarking.ir/artist/shahab-mozaffari/",
- "sheet": "https://gitarking.ir/#/song/mazerat-shahab-mozaffari?transpose=0&sheet=1",
+ "sheet": "https://gitarking.ir/#/song/shahab-mozaffari/mazerat?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
  "sheetImagesByTranspose": {
   "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
@@ -43,11 +43,11 @@
  },
  "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
  "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
- "canonical": "https://gitarking.ir/song/mazerat-shahab-mozaffari/",
+ "canonical": "https://gitarking.ir/song/shahab-mozaffari/mazerat/",
  "attribution": {
   "source": "GuitarKing — گیتارکینگ",
-  "canonical": "https://gitarking.ir/song/mazerat-shahab-mozaffari/",
-  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ معذرت از شهاب مظفری: https://gitarking.ir/song/mazerat-shahab-mozaffari/",
+  "canonical": "https://gitarking.ir/song/shahab-mozaffari/mazerat/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ معذرت از شهاب مظفری: https://gitarking.ir/song/shahab-mozaffari/mazerat/",
   "site": "https://gitarking.ir/"
  },
  "sections": [

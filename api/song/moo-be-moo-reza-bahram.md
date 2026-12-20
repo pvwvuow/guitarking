@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، C، Bm، D، Am، B7
-- صفحه: https://gitarking.ir/song/moo-be-moo-reza-bahram/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/moo-be-moo-reza-bahram?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-bahram/moo-be-moo/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-bahram/moo-be-moo?transpose=0&sheet=1
 
 ```
 [بند 1]

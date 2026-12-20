@@ -2,8 +2,8 @@
 
 - گام: G
 - آکوردها: Cm، Eb، Bb، Fm، G، Ab
-- صفحه: https://gitarking.ir/song/shal-gardan-mehdi-yarrahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shal-gardan-mehdi-yarrahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-yarrahi/shal-gardan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/shal-gardan?transpose=0&sheet=1
 
 ```
 [بند 1]

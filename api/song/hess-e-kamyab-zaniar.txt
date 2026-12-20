@@ -1,6 +1,6 @@
 آکورد آهنگ حس کمیاب از زانیار
 گام: Em
-منبع: گیتارکینگ https://gitarking.ir/song/hess-e-kamyab-zaniar/
+منبع: گیتارکینگ https://gitarking.ir/song/zaniar/hess-e-kamyab/
 
 [بند 1]
 Am  C  Em  A  F#m
@@ -40,4 +40,4 @@ A  F#m
 G  Em
 من میخوام واست مرد روزای سخت باشم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hess-e-kamyab-zaniar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/zaniar/hess-e-kamyab/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

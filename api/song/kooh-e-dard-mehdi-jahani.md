@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Cm، C#، Eb
-- صفحه: https://gitarking.ir/song/kooh-e-dard-mehdi-jahani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kooh-e-dard-mehdi-jahani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-jahani/kooh-e-dard/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-jahani/kooh-e-dard?transpose=0&sheet=1
 
 ```
 [بند 1]

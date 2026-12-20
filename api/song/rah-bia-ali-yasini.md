@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، F، G، Dm، Em
-- صفحه: https://gitarking.ir/song/rah-bia-ali-yasini/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/rah-bia-ali-yasini?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-yasini/rah-bia/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-yasini/rah-bia?transpose=0&sheet=1
 
 ```
 [بند 1]

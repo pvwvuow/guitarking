@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، D، F، ↻
-- صفحه: https://gitarking.ir/song/maslakh-mohsen-chavoshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/maslakh-mohsen-chavoshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-chavoshi/maslakh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi/maslakh?transpose=0&sheet=1
 
 ```
 [بند 1]

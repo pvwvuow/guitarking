@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: C#m، G#m، F#m، B، A
-- صفحه: https://gitarking.ir/song/shabhay-divanegi-mohsen-ebrahimzadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shabhay-divanegi-mohsen-ebrahimzadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-ebrahimzadeh/shabhay-divanegi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-ebrahimzadeh/shabhay-divanegi?transpose=0&sheet=1
 
 ```
 [بند 1]

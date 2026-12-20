@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، G، Dm، ↻
-- صفحه: https://gitarking.ir/song/madar-e-man-khosro-shakibai/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/madar-e-man-khosro-shakibai?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/khosro-shakibai/madar-e-man/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khosro-shakibai/madar-e-man?transpose=0&sheet=1
 
 ```
 [همخوان]

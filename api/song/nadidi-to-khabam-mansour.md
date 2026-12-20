@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، G، Em، F، D7، Dm، ↻
-- صفحه: https://gitarking.ir/song/nadidi-to-khabam-mansour/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nadidi-to-khabam-mansour?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mansour/nadidi-to-khabam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mansour/nadidi-to-khabam?transpose=0&sheet=1
 
 ```
 [بند 1]

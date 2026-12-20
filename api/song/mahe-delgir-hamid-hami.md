@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، Em، G، C، Am، D
-- صفحه: https://gitarking.ir/song/mahe-delgir-hamid-hami/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mahe-delgir-hamid-hami?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-hami/mahe-delgir/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-hami/mahe-delgir?transpose=0&sheet=1
 
 ```
 [بند 1]

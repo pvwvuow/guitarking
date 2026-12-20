@@ -2,8 +2,8 @@
 
 - گام: Ab
 - آکوردها: Cm، Fm، Gm، Bb، Ab، Eb، G
-- صفحه: https://gitarking.ir/song/oghianous-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/oghianous-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/oghianous/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/oghianous?transpose=0&sheet=1
 
 ```
 [بند 1]

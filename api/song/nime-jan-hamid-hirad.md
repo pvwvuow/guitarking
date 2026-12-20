@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Eb، Db، Bbm، Ab، ، Cm
-- صفحه: https://gitarking.ir/song/nime-jan-hamid-hirad/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nime-jan-hamid-hirad?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-hirad/nime-jan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-hirad/nime-jan?transpose=0&sheet=1
 
 ```
 [بند 1]

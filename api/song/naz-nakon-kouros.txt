@@ -1,6 +1,6 @@
 آکورد آهنگ ناز نکن از کوروس
 گام: Dm
-منبع: گیتارکینگ https://gitarking.ir/song/naz-nakon-kouros/
+منبع: گیتارکینگ https://gitarking.ir/song/kouros/naz-nakon/
 
 [همخوان (بین بندها تکرار می‌شود)]
 Dm
@@ -42,4 +42,4 @@ Dm  F
 Bb  C  Dm
 از سر نگیر نامهربونی،  دختر بندر، باز  بی‌قرارم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/naz-nakon-kouros/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/kouros/naz-nakon/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

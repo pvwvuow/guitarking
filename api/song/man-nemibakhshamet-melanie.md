@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: G#m، F#، E، D#m
-- صفحه: https://gitarking.ir/song/man-nemibakhshamet-melanie/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/man-nemibakhshamet-melanie?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/melanie/man-nemibakhshamet/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/melanie/man-nemibakhshamet?transpose=0&sheet=1
 
 ```
 [بند 1]

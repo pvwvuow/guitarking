@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Am، B7، Em، F
-- صفحه: https://gitarking.ir/song/salam-e-asheghooneh-andy/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/salam-e-asheghooneh-andy?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/andy/salam-e-asheghooneh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/andy/salam-e-asheghooneh?transpose=0&sheet=1
 
 ```
 [بند ۱]

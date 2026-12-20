@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Eb، Db، Cm، Bbm
-- صفحه: https://gitarking.ir/song/naro-shahab-ramezan/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/naro-shahab-ramezan?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shahab-ramezan/naro/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-ramezan/naro?transpose=0&sheet=1
 
 ```
 [بند ۱]

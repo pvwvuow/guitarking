@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، G، A، Em، F#m، ↻
-- صفحه: https://gitarking.ir/song/hosele-kon-mehdi-yaghmaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hosele-kon-mehdi-yaghmaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-yaghmaei/hosele-kon/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yaghmaei/hosele-kon?transpose=0&sheet=1
 
 ```
 [بند 1]

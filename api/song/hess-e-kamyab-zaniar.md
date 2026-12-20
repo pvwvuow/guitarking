@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Am، C، Em، A، F#m، F، Dm، G، Bm
-- صفحه: https://gitarking.ir/song/hess-e-kamyab-zaniar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hess-e-kamyab-zaniar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/zaniar/hess-e-kamyab/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zaniar/hess-e-kamyab?transpose=0&sheet=1
 
 ```
 [بند 1]

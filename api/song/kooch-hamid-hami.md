@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، D، Bm، C، G، Am، B، ↻
-- صفحه: https://gitarking.ir/song/kooch-hamid-hami/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kooch-hamid-hami?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-hami/kooch/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-hami/kooch?transpose=0&sheet=1
 
 ```
 [بند 1]

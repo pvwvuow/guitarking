@@ -1,6 +1,6 @@
 آکورد آهنگ نگو نگفتی از مهدی یراحی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/nagu-nagofti-mehdi-yarrahi/
+منبع: گیتارکینگ https://gitarking.ir/song/mehdi-yarrahi/nagu-nagofti/
 
 [بند 1]
 C#m  G#m  B  G#m  F#m  C#m
@@ -22,4 +22,4 @@ C#m  F#m  B  F#m  C#m
 C#m
 بغضت دلیله...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/nagu-nagofti-mehdi-yarrahi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mehdi-yarrahi/nagu-nagofti/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

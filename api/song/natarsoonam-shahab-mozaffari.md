@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، G#m، A، F#m، E
-- صفحه: https://gitarking.ir/song/natarsoonam-shahab-mozaffari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/natarsoonam-shahab-mozaffari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shahab-mozaffari/natarsoonam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/natarsoonam?transpose=0&sheet=1
 
 ```
 [بند 1]

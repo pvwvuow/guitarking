@@ -1,6 +1,6 @@
 آکورد آهنگ شب گردی از محسن ابراهیم‌زاده
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/shabgardi-mohsen-ebrahimzadeh/
+منبع: گیتارکینگ https://gitarking.ir/song/mohsen-ebrahimzadeh/shabgardi/
 
 [بند 1]
 F#m  C#m
@@ -22,4 +22,4 @@ F#m  C#m
 Bm  C#m
 شبگردی کار منه غصه شبا یار منه آدمه عاقل که عشقشو از دلش آخه خط نمیزنه
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/shabgardi-mohsen-ebrahimzadeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mohsen-ebrahimzadeh/shabgardi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

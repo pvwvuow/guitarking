@@ -1,6 +1,6 @@
 آکورد آهنگ نگار از رضا بهرام
 گام: G#m
-منبع: گیتارکینگ https://gitarking.ir/song/negar-reza-bahram/
+منبع: گیتارکینگ https://gitarking.ir/song/reza-bahram/negar/
 
 [بند 1]
 G#m  B  A
@@ -20,4 +20,4 @@ G#m  B  C#m  A  G#m  G#  B  C#m  A  G#m
 G#m
 نگار دردت نبینم …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/negar-reza-bahram/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/reza-bahram/negar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

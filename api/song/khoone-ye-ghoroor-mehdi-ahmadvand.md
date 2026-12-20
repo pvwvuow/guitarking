@@ -2,8 +2,8 @@
 
 - گام: A#m
 - آکوردها: A#m، B، G#m
-- صفحه: https://gitarking.ir/song/khoone-ye-ghoroor-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khoone-ye-ghoroor-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/khoone-ye-ghoroor/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/khoone-ye-ghoroor?transpose=0&sheet=1
 
 ```
 [بند 1]

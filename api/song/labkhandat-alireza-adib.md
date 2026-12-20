@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، Em، D، A، G، ↻
-- صفحه: https://gitarking.ir/song/labkhandat-alireza-adib/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/labkhandat-alireza-adib?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/alireza-adib/labkhandat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-adib/labkhandat?transpose=0&sheet=1
 
 ```
 [بند 1]

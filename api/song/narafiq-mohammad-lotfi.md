@@ -2,8 +2,8 @@
 
 - گام: G
 - آکوردها: Bm، A، G، D، Em، F#m
-- صفحه: https://gitarking.ir/song/narafiq-mohammad-lotfi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/narafiq-mohammad-lotfi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-lotfi/narafiq/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-lotfi/narafiq?transpose=0&sheet=1
 
 ```
 [بند 1]

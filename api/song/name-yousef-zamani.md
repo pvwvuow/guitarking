@@ -2,8 +2,8 @@
 
 - گام: Bb
 - آکوردها: Bb، Am، Gm، Dm، C، F
-- صفحه: https://gitarking.ir/song/name-yousef-zamani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/name-yousef-zamani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/yousef-zamani/name/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yousef-zamani/name?transpose=0&sheet=1
 
 ```
 [بند 1]

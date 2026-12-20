@@ -1,6 +1,6 @@
 آکورد آهنگ مادر از گرشا رضایی
 گام: Bbm
-منبع: گیتارکینگ https://gitarking.ir/song/madar-garsha-rezaei/
+منبع: گیتارکینگ https://gitarking.ir/song/garsha-rezaei/madar/
 
 [بند 1]
 Bbm  C#  D#m
@@ -22,4 +22,4 @@ D#m  Bbm  B  G#m  Bbm  D#m  Bbm  B  G#m  Bbm
 ↻
 دل هواتو کرده …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/madar-garsha-rezaei/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/garsha-rezaei/madar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

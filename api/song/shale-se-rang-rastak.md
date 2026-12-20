@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، E، Dm، A7، F، ↻
-- صفحه: https://gitarking.ir/song/shale-se-rang-rastak/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shale-se-rang-rastak?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/rastak/shale-se-rang/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/rastak/shale-se-rang?transpose=0&sheet=1
 
 ```
 [بند 1]

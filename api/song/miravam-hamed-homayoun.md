@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Bb، Gm، Ab، Fm
-- صفحه: https://gitarking.ir/song/miravam-hamed-homayoun/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/miravam-hamed-homayoun?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamed-homayoun/miravam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamed-homayoun/miravam?transpose=0&sheet=1
 
 ```
 [بند 1]

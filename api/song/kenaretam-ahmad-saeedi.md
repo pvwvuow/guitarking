@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Cm، G#، Fm، Bb، Gm
-- صفحه: https://gitarking.ir/song/kenaretam-ahmad-saeedi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kenaretam-ahmad-saeedi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ahmad-saeedi/kenaretam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ahmad-saeedi/kenaretam?transpose=0&sheet=1
 
 ```
 [بند 1]

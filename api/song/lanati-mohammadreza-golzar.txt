@@ -1,6 +1,6 @@
 آکورد آهنگ لعنتی از محمدرضا گلزار
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/lanati-mohammadreza-golzar/
+منبع: گیتارکینگ https://gitarking.ir/song/mohammadreza-golzar/lanati/
 
 [بند 1]
 C#m  G#m  B
@@ -35,4 +35,4 @@ C#m  G#m  F#m  G#m  B  C#m
 [بند 4]
 خاطره هاتو وقتی نیستی زنده میکنم...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/lanati-mohammadreza-golzar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mohammadreza-golzar/lanati/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

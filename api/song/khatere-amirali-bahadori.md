@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: A#m، Fm، F، F#m، C#، F#، D#m، G#
-- صفحه: https://gitarking.ir/song/khatere-amirali-bahadori/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khatere-amirali-bahadori?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amirali-bahadori/khatere/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirali-bahadori/khatere?transpose=0&sheet=1
 
 ```
 [بند 1]

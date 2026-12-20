@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Dm، Gm، Bb، C
-- صفحه: https://gitarking.ir/song/hasrat-morteza-pashaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hasrat-morteza-pashaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/morteza-pashaei/hasrat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/morteza-pashaei/hasrat?transpose=0&sheet=1
 
 ```
 [بند 1]

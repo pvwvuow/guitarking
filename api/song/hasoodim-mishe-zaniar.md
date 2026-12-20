@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، E، D، C#m
-- صفحه: https://gitarking.ir/song/hasoodim-mishe-zaniar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hasoodim-mishe-zaniar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/zaniar/hasoodim-mishe/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zaniar/hasoodim-mishe?transpose=0&sheet=1
 
 ```
 [بند 1]

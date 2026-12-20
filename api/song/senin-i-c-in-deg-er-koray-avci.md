@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Am، Em، Dm، F، G
-- صفحه: https://gitarking.ir/song/senin-i-c-in-deg-er-koray-avci/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/senin-i-c-in-deg-er-koray-avci?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/koray-avci/senin-i-c-in-deg-er/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/koray-avci/senin-i-c-in-deg-er?transpose=0&sheet=1
 
 ```
 [بند 1]

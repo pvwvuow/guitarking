@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Ab، Bbm، Gb، F
-- صفحه: https://gitarking.ir/song/jazireh-siavash-ghomayshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/jazireh-siavash-ghomayshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/siavash-ghomayshi/jazireh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siavash-ghomayshi/jazireh?transpose=0&sheet=1
 
 ```
 [بند ۱]

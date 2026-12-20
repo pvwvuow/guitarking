@@ -1,6 +1,6 @@
 آکورد آهنگ ماه دلم از هوروش بند
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/mah-e-delam-hoorosh-band/
+منبع: گیتارکینگ https://gitarking.ir/song/hoorosh-band/mah-e-delam/
 
 [بند 1]
 C#m  E  C#m  E  Bm  D  E  C#m-  Bm-  A
@@ -26,4 +26,4 @@ C#m  E-  A  C#m  E-  D  Bm  C#m
 C#m  E-  A  C#m  E-  D  Bm  C#m
 همه درا رو بستی روم آخر چجور بیام سراغ تو تا که بشینم این گوشه دری واشه
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mah-e-delam-hoorosh-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hoorosh-band/mah-e-delam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: G#m، A، C#m، B، C#، F#m
-- صفحه: https://gitarking.ir/song/negah-e-to-meysam-ebrahimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/negah-e-to-meysam-ebrahimi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/meysam-ebrahimi/negah-e-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/negah-e-to?transpose=0&sheet=1
 
 ```
 [بند 1]

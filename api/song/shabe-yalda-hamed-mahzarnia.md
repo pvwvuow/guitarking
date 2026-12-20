@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: G#m، E، F#، C#m، D#m، B، ↻
-- صفحه: https://gitarking.ir/song/shabe-yalda-hamed-mahzarnia/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shabe-yalda-hamed-mahzarnia?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamed-mahzarnia/shabe-yalda/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamed-mahzarnia/shabe-yalda?transpose=0&sheet=1
 
 ```
 [بند 1]

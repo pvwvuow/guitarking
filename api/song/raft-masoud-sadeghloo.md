@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Eb، F، Dm، Cm
-- صفحه: https://gitarking.ir/song/raft-masoud-sadeghloo/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/raft-masoud-sadeghloo?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/masoud-sadeghloo/raft/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masoud-sadeghloo/raft?transpose=0&sheet=1
 
 ```
 [بند 1]

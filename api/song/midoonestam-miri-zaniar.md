@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، Bm، D، C#، C#m، E، ↻
-- صفحه: https://gitarking.ir/song/midoonestam-miri-zaniar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/midoonestam-miri-zaniar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/zaniar/midoonestam-miri/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zaniar/midoonestam-miri?transpose=0&sheet=1
 
 ```
 [بند 1]

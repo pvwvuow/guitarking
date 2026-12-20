@@ -1,6 +1,6 @@
 آکورد آهنگ شبت بخیر از امو بند
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/shabet-bekheyr-emo-band/
+منبع: گیتارکینگ https://gitarking.ir/song/emo-band/shabet-bekheyr/
 
 [بند 1]
 Bm  F#m
@@ -39,4 +39,4 @@ Bm  F#m
 G  F#m  Bm
 میدونم حتی اسم من نمونده یاد تو نبودنم نداره فرقیم به حال تو
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/shabet-bekheyr-emo-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/emo-band/shabet-bekheyr/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

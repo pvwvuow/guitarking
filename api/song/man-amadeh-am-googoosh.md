@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: C#m، F#m، C#m6، D، E، B
-- صفحه: https://gitarking.ir/song/man-amadeh-am-googoosh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/man-amadeh-am-googoosh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/googoosh/man-amadeh-am/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/googoosh/man-amadeh-am?transpose=0&sheet=1
 
 ```
 [همخوان]

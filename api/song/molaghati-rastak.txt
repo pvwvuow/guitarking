@@ -1,6 +1,6 @@
 آکورد آهنگ ملاقاتی از رستاک
 گام: Bm
-منبع: گیتارکینگ https://gitarking.ir/song/molaghati-rastak/
+منبع: گیتارکینگ https://gitarking.ir/song/rastak/molaghati/
 
 [بند 1]
 Bm
@@ -36,4 +36,4 @@ Em  D  F#
 ↻
 ↻ تکرار «اومدی چی بگی...»
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/molaghati-rastak/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/rastak/molaghati/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

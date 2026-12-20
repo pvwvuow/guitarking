@@ -1,6 +1,6 @@
 آکورد آهنگ نگاه تو از میثم ابراهیمی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/negah-e-to-meysam-ebrahimi/
+منبع: گیتارکینگ https://gitarking.ir/song/meysam-ebrahimi/negah-e-to/
 
 [بند 1]
 G#m  A  G#m  A  G#m
@@ -26,4 +26,4 @@ F#m  B  F#m  B
 F#m  A  G#m
 فقط میخوام بدونی تو شدی دلیل این نفس هام
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/negah-e-to-meysam-ebrahimi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/meysam-ebrahimi/negah-e-to/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

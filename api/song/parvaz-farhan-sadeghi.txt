@@ -1,6 +1,6 @@
 آکورد آهنگ پرواز از فرهان صادقی
 گام: Fm
-منبع: گیتارکینگ https://gitarking.ir/song/parvaz-farhan-sadeghi/
+منبع: گیتارکینگ https://gitarking.ir/song/farhan-sadeghi/parvaz/
 
 [بند 1]
 Fm  Bbm  Fm  C#  Cm  Bbm  Fm
@@ -24,4 +24,4 @@ C#  Bbm  Eb  C#
 ↻
 رها شو رها شو …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/parvaz-farhan-sadeghi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/farhan-sadeghi/parvaz/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

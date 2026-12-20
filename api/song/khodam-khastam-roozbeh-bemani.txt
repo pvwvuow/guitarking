@@ -1,6 +1,6 @@
 آکورد آهنگ خودم خواستم از روزبه بمانی
 گام: Bbm
-منبع: گیتارکینگ https://gitarking.ir/song/khodam-khastam-roozbeh-bemani/
+منبع: گیتارکینگ https://gitarking.ir/song/roozbeh-bemani/khodam-khastam/
 
 [بند ۱]
 Bbm  C#  Bbm  C#  Bbm  C#  Bbm  C#  Bbm
@@ -18,4 +18,4 @@ D#m  G#m  D#m  D#m  Bbm  C#  B  F#  Bbm
 D#m  G#m  D#m  G#m  C#  B  G#m  F#  G#m  Bbm
 چگونه بگویم چرا عاشقم مرا عشق راه فریبی شده چگونه تو را میپرستم هنوز عجب روزگار غریبی شده
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/khodam-khastam-roozbeh-bemani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/roozbeh-bemani/khodam-khastam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

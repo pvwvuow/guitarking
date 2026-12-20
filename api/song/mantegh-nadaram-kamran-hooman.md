@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Bb، Fm، Ab
-- صفحه: https://gitarking.ir/song/mantegh-nadaram-kamran-hooman/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mantegh-nadaram-kamran-hooman?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/kamran-hooman/mantegh-nadaram/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kamran-hooman/mantegh-nadaram?transpose=0&sheet=1
 
 ```
 [بند 1]

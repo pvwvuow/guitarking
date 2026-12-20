@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، A، G، F#m، F#
-- صفحه: https://gitarking.ir/song/mane-divooneh-sasy/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mane-divooneh-sasy?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sasy/mane-divooneh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sasy/mane-divooneh?transpose=0&sheet=1
 
 ```
 [بند 1]

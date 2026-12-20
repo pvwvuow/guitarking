@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Dm، F، Eb، Bb، Cm
-- صفحه: https://gitarking.ir/song/nazdikaye-paeez-sina-shabankhani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nazdikaye-paeez-sina-shabankhani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sina-shabankhani/nazdikaye-paeez/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-shabankhani/nazdikaye-paeez?transpose=0&sheet=1
 
 ```
 [بند 1]

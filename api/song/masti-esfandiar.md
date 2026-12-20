@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، Fm، G، Gm
-- صفحه: https://gitarking.ir/song/masti-esfandiar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masti-esfandiar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/esfandiar/masti/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/esfandiar/masti?transpose=0&sheet=1
 
 ```
 [بند 1]

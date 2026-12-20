@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: G#m، A، C#m، B، F#m، E
-- صفحه: https://gitarking.ir/song/ordibehesht-kian-darat/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ordibehesht-kian-darat?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/kian-darat/ordibehesht/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kian-darat/ordibehesht?transpose=0&sheet=1
 
 ```
 [بند 1]

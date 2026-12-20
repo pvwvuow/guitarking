@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، Gm، A، Am، C، D، ↻
-- صفحه: https://gitarking.ir/song/mara-divaneh-kardi-hoorosh-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mara-divaneh-kardi-hoorosh-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hoorosh-band/mara-divaneh-kardi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hoorosh-band/mara-divaneh-kardi?transpose=0&sheet=1
 
 ```
 [همخوان]

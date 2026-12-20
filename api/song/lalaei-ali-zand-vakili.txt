@@ -1,6 +1,6 @@
 آکورد آهنگ لالایی از علی زند وکیلی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/lalaei-ali-zand-vakili/
+منبع: گیتارکینگ https://gitarking.ir/song/ali-zand-vakili/lalaei/
 
 [بند ۱]
 C#m  Bm
@@ -58,4 +58,4 @@ F#m  Bm
 C#m  D
 حالا وقت فراموشی من  نیست
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/lalaei-ali-zand-vakili/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ali-zand-vakili/lalaei/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

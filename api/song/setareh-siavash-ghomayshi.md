@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Gm، Bb، Am، A
-- صفحه: https://gitarking.ir/song/setareh-siavash-ghomayshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/setareh-siavash-ghomayshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/siavash-ghomayshi/setareh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siavash-ghomayshi/setareh?transpose=0&sheet=1
 
 ```
 [بند 1]

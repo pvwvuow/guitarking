@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، Bm، C، D، E7
-- صفحه: https://gitarking.ir/song/kojayi-morteza-pashaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kojayi-morteza-pashaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/morteza-pashaei/kojayi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/morteza-pashaei/kojayi?transpose=0&sheet=1
 
 ```
 [بند 1]

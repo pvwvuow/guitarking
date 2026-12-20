@@ -1,6 +1,6 @@
 آکورد آهنگ مرغ سحر از محمدرضا شجریان
 گام: F#
-منبع: گیتارکینگ https://gitarking.ir/song/morgh-e-sahar-mohammadreza-shajarian/
+منبع: گیتارکینگ https://gitarking.ir/song/mohammadreza-shajarian/morgh-e-sahar/
 
 [بند ۱]
 F#  B  C#
@@ -50,4 +50,4 @@ F#
 B  C#  G#m  F#
 مرغ بی‌دل شرح هجران  مختصر، مختصر کن
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/morgh-e-sahar-mohammadreza-shajarian/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mohammadreza-shajarian/morgh-e-sahar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

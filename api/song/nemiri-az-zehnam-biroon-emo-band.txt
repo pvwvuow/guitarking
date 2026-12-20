@@ -1,6 +1,6 @@
 آکورد آهنگ نمیری از ذهنم بیرون از امو بند
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/nemiri-az-zehnam-biroon-emo-band/
+منبع: گیتارکینگ https://gitarking.ir/song/emo-band/nemiri-az-zehnam-biroon/
 
 [بند 1]
 F#m  C#m  D  F#m
@@ -29,4 +29,4 @@ F#m  E  D  F#m
 من از خودم از تو خستم چشمامو رو عشقت بستم
 بدون تمومه هر چی که بینه ما بوده ...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/nemiri-az-zehnam-biroon-emo-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/emo-band/nemiri-az-zehnam-biroon/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

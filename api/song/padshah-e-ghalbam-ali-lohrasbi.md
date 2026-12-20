@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، F، G، Dm، C، A، 
-- صفحه: https://gitarking.ir/song/padshah-e-ghalbam-ali-lohrasbi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/padshah-e-ghalbam-ali-lohrasbi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-lohrasbi/padshah-e-ghalbam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-lohrasbi/padshah-e-ghalbam?transpose=0&sheet=1
 
 ```
 [برگه]

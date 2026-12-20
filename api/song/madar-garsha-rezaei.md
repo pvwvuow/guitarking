@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، C#، D#m، B، G#m، ↻
-- صفحه: https://gitarking.ir/song/madar-garsha-rezaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/madar-garsha-rezaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/garsha-rezaei/madar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/garsha-rezaei/madar?transpose=0&sheet=1
 
 ```
 [بند 1]

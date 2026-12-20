@@ -1,6 +1,6 @@
 آکورد آهنگ لیلای من کو از حمید حامی
 گام: Bm
-منبع: گیتارکینگ https://gitarking.ir/song/leylaye-man-koo-hamid-hami/
+منبع: گیتارکینگ https://gitarking.ir/song/hamid-hami/leylaye-man-koo/
 
 [بند 1]
 Bm  F#m  G  A  F#m  Bm
@@ -22,4 +22,4 @@ A  G  Em  Bm
 A  G  Em  F#m-  Bm
 میگه عزلپوش تو رو نمیخواد ... لیلای خوابت دیگه نمیاد نمیاد
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/leylaye-man-koo-hamid-hami/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hamid-hami/leylaye-man-koo/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

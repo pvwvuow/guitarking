@@ -1,6 +1,6 @@
 آکورد آهنگ می‌خوام ببخشم خودمو از روزبه بمانی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/mikham-bebakhsham-khodamo-roozbeh-bemani/
+منبع: گیتارکینگ https://gitarking.ir/song/roozbeh-bemani/mikham-bebakhsham-khodamo/
 
 [بند ۱]
 C#m
@@ -52,4 +52,4 @@ G#m
 C#m  F#m
 آسمونو یاد من نیار، از  زمین به آسمون ببار
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mikham-bebakhsham-khodamo-roozbeh-bemani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/roozbeh-bemani/mikham-bebakhsham-khodamo/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

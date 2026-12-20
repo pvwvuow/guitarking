@@ -2,8 +2,8 @@
 
 - گام: F#
 - آکوردها: Bbm، D#m، Ab، F#، A#m، Fm
-- صفحه: https://gitarking.ir/song/khoone-khoobe-hamid-askari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khoone-khoobe-hamid-askari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-askari/khoone-khoobe/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/khoone-khoobe?transpose=0&sheet=1
 
 ```
 [بند 1]

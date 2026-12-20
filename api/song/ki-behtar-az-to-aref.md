@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Ab، F#، D#m، Fm، ↻، C#
-- صفحه: https://gitarking.ir/song/ki-behtar-az-to-aref/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ki-behtar-az-to-aref?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/aref/ki-behtar-az-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aref/ki-behtar-az-to?transpose=0&sheet=1
 
 ```
 [بند 1]

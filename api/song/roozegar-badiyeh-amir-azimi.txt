@@ -1,6 +1,6 @@
 آکورد آهنگ روزگار بدیه از امیر عظیمی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/roozegar-badiyeh-amir-azimi/
+منبع: گیتارکینگ https://gitarking.ir/song/amir-azimi/roozegar-badiyeh/
 
 [بند 1]
 C#m  G#m  C#m  G#m  C#m
@@ -22,4 +22,4 @@ C#m  B  A  G#m
 ↻
 زندگی کن عشق من …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/roozegar-badiyeh-amir-azimi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/amir-azimi/roozegar-badiyeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

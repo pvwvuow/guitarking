@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، C#، G#m، F#، B، D#m، D#، ↻
-- صفحه: https://gitarking.ir/song/khas-babak-jahanbakhsh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khas-babak-jahanbakhsh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/babak-jahanbakhsh/khas/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/khas?transpose=0&sheet=1
 
 ```
 [بند 1]

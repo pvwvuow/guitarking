@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Bb، Dm، Gm، Am، C، Fm، ↻
-- صفحه: https://gitarking.ir/song/havaye-paeez-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/havaye-paeez-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/havaye-paeez/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/havaye-paeez?transpose=0&sheet=1
 
 ```
 [بند 1]

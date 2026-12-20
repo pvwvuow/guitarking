@@ -2,8 +2,8 @@
 
 - گام: F#
 - آکوردها: F#، B، C#، G#m
-- صفحه: https://gitarking.ir/song/morgh-e-sahar-mohammadreza-shajarian/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/morgh-e-sahar-mohammadreza-shajarian?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammadreza-shajarian/morgh-e-sahar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammadreza-shajarian/morgh-e-sahar?transpose=0&sheet=1
 
 ```
 [بند ۱]

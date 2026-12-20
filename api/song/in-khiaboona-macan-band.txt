@@ -1,6 +1,6 @@
 آکورد آهنگ این خیابونا از ماکان بند
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/in-khiaboona-macan-band/
+منبع: گیتارکینگ https://gitarking.ir/song/macan-band/in-khiaboona/
 
 [بند ۱]
 F#m  B  C#m  F#m  G#m
@@ -14,4 +14,4 @@ C#m  G#m  F#m  G#m
 A  B  A  G#m  C#m
 این خیابونا منو که بی تو میبینن زیرپای من میشینن تا رسیدن
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/in-khiaboona-macan-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/macan-band/in-khiaboona/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

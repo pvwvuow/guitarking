@@ -1,6 +1,6 @@
 آکورد آهنگ ندیدنت از رضا صادقی
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/nadidanat-reza-sadeghi/
+منبع: گیتارکینگ https://gitarking.ir/song/reza-sadeghi/nadidanat/
 
 [بند 1]
 F#m  E  C#m  F#-  C#m  D  E  A
@@ -24,4 +24,4 @@ A  F#  Bm  E  D  C#  C#m
 ↻
 ندیدن و نشنیدنت …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/nadidanat-reza-sadeghi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/reza-sadeghi/nadidanat/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,6 +1,6 @@
 آکورد آهنگ نفس از مهدی یراحی
 گام: G#m
-منبع: گیتارکینگ https://gitarking.ir/song/nafas-mehdi-yarrahi/
+منبع: گیتارکینگ https://gitarking.ir/song/mehdi-yarrahi/nafas/
 
 [بند 1]
 C#m  G#m  E  G#m  C#m  G#m  E
@@ -30,4 +30,4 @@ C#m  F#  B
 C#m  G#m  Eb  G#m  C#m  G#m  Eb  G#m
 عاشقم میشی دوباره عاشق اونی که نیست عاشقت میشم دوباره عاشق اونی که نیست
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/nafas-mehdi-yarrahi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mehdi-yarrahi/nafas/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

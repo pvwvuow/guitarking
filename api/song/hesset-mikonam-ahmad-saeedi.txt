@@ -1,6 +1,6 @@
 آکورد آهنگ حست میکنم از احمد سعیدی
 گام: G#m
-منبع: گیتارکینگ https://gitarking.ir/song/hesset-mikonam-ahmad-saeedi/
+منبع: گیتارکینگ https://gitarking.ir/song/ahmad-saeedi/hesset-mikonam/
 
 [بند 1]
 C#m  F#m  C#m  G#m  F#m
@@ -17,4 +17,4 @@ C#m  G#m  A  F#m  G#m  F#m  G#m
 بزار برات ترسیم کنم یه قلب یه حس یه دم تو فکرتم ببینمت ببینمت ببینمت
 حست میکنم تو خیالم تو پیشمی ...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hesset-mikonam-ahmad-saeedi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ahmad-saeedi/hesset-mikonam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

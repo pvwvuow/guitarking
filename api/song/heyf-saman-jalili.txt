@@ -1,6 +1,6 @@
 آکورد آهنگ حیف از سامان جلیلی
 گام: G#m
-منبع: گیتارکینگ https://gitarking.ir/song/heyf-saman-jalili/
+منبع: گیتارکینگ https://gitarking.ir/song/saman-jalili/heyf/
 
 [بند 1]
 G#m  A  G#m  A
@@ -32,4 +32,4 @@ B  A  B  A
 ↻
 گفت دلم پیش کس دیگست …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/heyf-saman-jalili/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/saman-jalili/heyf/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

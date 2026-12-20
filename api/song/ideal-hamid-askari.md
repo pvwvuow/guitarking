@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Am، Bb، Gm، C، D7
-- صفحه: https://gitarking.ir/song/ideal-hamid-askari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ideal-hamid-askari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-askari/ideal/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/ideal?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Bb، Am، Gm، D، F، A، ↻
-- صفحه: https://gitarking.ir/song/sangdel-fereydoun-asraei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sangdel-fereydoun-asraei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/fereydoun-asraei/sangdel/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/fereydoun-asraei/sangdel?transpose=0&sheet=1
 
 ```
 [بند 1]

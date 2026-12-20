@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Dm، Bb، F، Am، Gm، C
-- صفحه: https://gitarking.ir/song/seshanbe-ye-sard-morteza-pashaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/seshanbe-ye-sard-morteza-pashaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/morteza-pashaei/seshanbe-ye-sard/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/morteza-pashaei/seshanbe-ye-sard?transpose=0&sheet=1
 
 ```
 [بند 1]

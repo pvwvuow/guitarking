@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Em، Bm، F#، F#7، ↻
-- صفحه: https://gitarking.ir/song/kashki-zemestoon-naboodam-mohammadreza-hedayati/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kashki-zemestoon-naboodam-mohammadreza-hedayati?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammadreza-hedayati/kashki-zemestoon-naboodam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammadreza-hedayati/kashki-zemestoon-naboodam?transpose=0&sheet=1
 
 ```
 [بند ۱]

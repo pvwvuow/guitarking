@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Bb7، D#m، Ab، F#، Fm، 
-- صفحه: https://gitarking.ir/song/khoone-ye-arezoo-moein/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khoone-ye-arezoo-moein?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/moein/khoone-ye-arezoo/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/moein/khoone-ye-arezoo?transpose=0&sheet=1
 
 ```
 [برگه]

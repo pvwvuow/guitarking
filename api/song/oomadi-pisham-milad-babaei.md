@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، F، G، Em، Dm
-- صفحه: https://gitarking.ir/song/oomadi-pisham-milad-babaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/oomadi-pisham-milad-babaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/milad-babaei/oomadi-pisham/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/milad-babaei/oomadi-pisham?transpose=0&sheet=1
 
 ```
 [بند ۱]

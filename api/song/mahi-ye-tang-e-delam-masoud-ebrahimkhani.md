@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Em، Am، F، Dm، G، C
-- صفحه: https://gitarking.ir/song/mahi-ye-tang-e-delam-masoud-ebrahimkhani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mahi-ye-tang-e-delam-masoud-ebrahimkhani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/masoud-ebrahimkhani/mahi-ye-tang-e-delam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masoud-ebrahimkhani/mahi-ye-tang-e-delam?transpose=0&sheet=1
 
 ```
 [بند 1]

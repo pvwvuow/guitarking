@@ -1,6 +1,6 @@
 آکورد آهنگ سرت رو برنگردوندی از مرتضی پاشایی
 گام: C#
-منبع: گیتارکینگ https://gitarking.ir/song/saret-ro-barnagardondi-morteza-pashaei/
+منبع: گیتارکینگ https://gitarking.ir/song/morteza-pashaei/saret-ro-barnagardondi/
 
 [بند 1]
 D#m  C#  G#m  C#  A#m  D#m
@@ -16,4 +16,4 @@ B  G#m  C#
 A#m  B  C#  D#m
 به جز اینکه ازت چشم برندارم..
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/saret-ro-barnagardondi-morteza-pashaei/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/morteza-pashaei/saret-ro-barnagardondi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

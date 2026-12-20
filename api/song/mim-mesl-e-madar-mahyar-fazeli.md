@@ -2,8 +2,8 @@
 
 - گام: Dbm
 - آکوردها: Dbm، B، F#m، Abm
-- صفحه: https://gitarking.ir/song/mim-mesl-e-madar-mahyar-fazeli/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mim-mesl-e-madar-mahyar-fazeli?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mahyar-fazeli/mim-mesl-e-madar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mahyar-fazeli/mim-mesl-e-madar?transpose=0&sheet=1
 
 ```
 [بند 1]

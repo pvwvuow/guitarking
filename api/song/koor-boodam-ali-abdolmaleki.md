@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، D، C، G، Bm، Am
-- صفحه: https://gitarking.ir/song/koor-boodam-ali-abdolmaleki/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/koor-boodam-ali-abdolmaleki?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-abdolmaleki/koor-boodam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-abdolmaleki/koor-boodam?transpose=0&sheet=1
 
 ```
 [بند 1]

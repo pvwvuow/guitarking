@@ -1,6 +1,6 @@
 آکورد آهنگ سلول بی مرز از داریوش
 گام: C
-منبع: گیتارکینگ https://gitarking.ir/song/sellool-e-bi-marz-dariush/
+منبع: گیتارکینگ https://gitarking.ir/song/dariush/sellool-e-bi-marz/
 
 [بند 1]
 C  Fm  D#
@@ -22,4 +22,4 @@ C  C#  D#  A#m  C
 C  C#  D#  A#m  C
 وقتی ازم دوری از زندگی سیرم ... دنیا رو با قلبت اندازه میگیرم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/sellool-e-bi-marz-dariush/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/dariush/sellool-e-bi-marz/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

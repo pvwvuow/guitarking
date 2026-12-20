@@ -1,6 +1,6 @@
 آکورد آهنگ خیالاتی از ساسی مانکن
 گام: Ebm
-منبع: گیتارکینگ https://gitarking.ir/song/khialati-sasy/
+منبع: گیتارکینگ https://gitarking.ir/song/sasy/khialati/
 
 [بند 1]
 Bbm  B
@@ -32,4 +32,4 @@ F#  Db  Ebm  F#
 Db  F#
 تو اصن عین خیالتم نیست که تو این چند وقته به من چی گذشته
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/khialati-sasy/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/sasy/khialati/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

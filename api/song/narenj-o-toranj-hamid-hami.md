@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Ab، G، G7، Fm
-- صفحه: https://gitarking.ir/song/narenj-o-toranj-hamid-hami/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/narenj-o-toranj-hamid-hami?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-hami/narenj-o-toranj/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-hami/narenj-o-toranj?transpose=0&sheet=1
 
 ```
 [بند 1]

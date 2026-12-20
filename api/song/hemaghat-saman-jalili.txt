@@ -1,6 +1,6 @@
 آکورد آهنگ حماقت از سامان جلیلی
 گام: A#m
-منبع: گیتارکینگ https://gitarking.ir/song/hemaghat-saman-jalili/
+منبع: گیتارکینگ https://gitarking.ir/song/saman-jalili/hemaghat/
 
 [بند 1]
 A#m  A#m-  D#m
@@ -28,4 +28,4 @@ A#m  C#  B  C#  B  D#m-  A#m-  C#
 ↻
 حماقت منو ببین …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hemaghat-saman-jalili/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/saman-jalili/hemaghat/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

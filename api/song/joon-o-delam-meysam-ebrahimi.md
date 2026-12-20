@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Ab، Bb، Gm، Fm
-- صفحه: https://gitarking.ir/song/joon-o-delam-meysam-ebrahimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/joon-o-delam-meysam-ebrahimi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/meysam-ebrahimi/joon-o-delam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/joon-o-delam?transpose=0&sheet=1
 
 ```
 [بند 1]

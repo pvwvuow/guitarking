@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Dm، F، G، E، C، Em، ↻
-- صفحه: https://gitarking.ir/song/koma-reza-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/koma-reza-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-sadeghi/koma/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/koma?transpose=0&sheet=1
 
 ```
 [بند 1]

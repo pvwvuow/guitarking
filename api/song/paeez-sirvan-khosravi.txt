@@ -1,6 +1,6 @@
 آکورد آهنگ پاییز از سیروان خسروی
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/paeez-sirvan-khosravi/
+منبع: گیتارکینگ https://gitarking.ir/song/sirvan-khosravi/paeez/
 
 [بند ۱]
 F#m  E  D  Db
@@ -26,4 +26,4 @@ D  E  D  Db
 ↻
 با خاطراتت…
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/paeez-sirvan-khosravi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/sirvan-khosravi/paeez/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

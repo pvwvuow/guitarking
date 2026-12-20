@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، E، —
-- صفحه: https://gitarking.ir/song/masir-siavash-ghomayshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masir-siavash-ghomayshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/siavash-ghomayshi/masir/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siavash-ghomayshi/masir?transpose=0&sheet=1
 
 ```
 [ملودی (TAB)]

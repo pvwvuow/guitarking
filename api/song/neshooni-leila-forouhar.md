@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Bb، Gm
-- صفحه: https://gitarking.ir/song/neshooni-leila-forouhar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/neshooni-leila-forouhar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/leila-forouhar/neshooni/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/leila-forouhar/neshooni?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -1,6 +1,6 @@
 آکورد آهنگ نگم برات از پازل بند
 گام: F#
-منبع: گیتارکینگ https://gitarking.ir/song/nagham-barat-puzzle-band/
+منبع: گیتارکینگ https://gitarking.ir/song/puzzle-band/nagham-barat/
 
 [بند 1]
 G#m  F#  G#m  E  F#
@@ -20,4 +20,4 @@ E  C#m  F#
 E  F#  G#m
 ینی فقط میخوام بگم برات نگم برات..
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/nagham-barat-puzzle-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/puzzle-band/nagham-barat/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

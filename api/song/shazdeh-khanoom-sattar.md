@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Am، Em، B7
-- صفحه: https://gitarking.ir/song/shazdeh-khanoom-sattar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shazdeh-khanoom-sattar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sattar/shazdeh-khanoom/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sattar/shazdeh-khanoom?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -1,6 +1,6 @@
 آکورد آهنگ کجا دنبالت بگردم از فرزاد فرزین
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/koja-donbalet-begardam-farzad-farzin/
+منبع: گیتارکینگ https://gitarking.ir/song/farzad-farzin/koja-donbalet-begardam/
 
 [بند 1]
 C#m  A  B  A  F#m  G#
@@ -24,4 +24,4 @@ A  F#m  B  A
 ↻
 کجا دنبالت بگردم …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/koja-donbalet-begardam-farzad-farzin/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/farzad-farzin/koja-donbalet-begardam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

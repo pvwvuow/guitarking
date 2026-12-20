@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Dm، E، F، ↻
-- صفحه: https://gitarking.ir/song/in-rooza-reza-yazdani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/in-rooza-reza-yazdani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-yazdani/in-rooza/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-yazdani/in-rooza?transpose=0&sheet=1
 
 ```
 [بند 1]

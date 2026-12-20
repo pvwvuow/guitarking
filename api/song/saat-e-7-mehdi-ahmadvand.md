@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Am، C، Bb، F، Gm
-- صفحه: https://gitarking.ir/song/saat-e-7-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saat-e-7-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/saat-e-7/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/saat-e-7?transpose=0&sheet=1
 
 ```
 [بند 1]

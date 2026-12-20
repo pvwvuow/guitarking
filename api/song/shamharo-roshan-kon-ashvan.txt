@@ -1,6 +1,6 @@
 آکورد آهنگ شمع هارو روشن کن از اشوان
 گام: G#m
-منبع: گیتارکینگ https://gitarking.ir/song/shamharo-roshan-kon-ashvan/
+منبع: گیتارکینگ https://gitarking.ir/song/ashvan/shamharo-roshan-kon/
 
 [بند 1]
 C#m  G#m  A  G#m
@@ -37,4 +37,4 @@ A  F#m  B  C#m
 یه روزی میفهمی کی بودم برات الان هنوز داغی نمیفهمی
 شمع هارو رون کن...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/shamharo-roshan-kon-ashvan/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ashvan/shamharo-roshan-kon/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

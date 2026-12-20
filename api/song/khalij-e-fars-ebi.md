@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Ab، Bb، Fm، Gm
-- صفحه: https://gitarking.ir/song/khalij-e-fars-ebi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khalij-e-fars-ebi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ebi/khalij-e-fars/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ebi/khalij-e-fars?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -1,6 +1,6 @@
 آکورد آهنگ نصیحت از عارف
 گام: Fm
-منبع: گیتارکینگ https://gitarking.ir/song/nasihat-aref/
+منبع: گیتارکینگ https://gitarking.ir/song/aref/nasihat/
 
 [بند ۱]
 C  C#  C  C#  C
@@ -24,4 +24,4 @@ Fm  Eb  Fm  Eb  C#  Eb  C
 Eb
 برو ای دل بخواب …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/nasihat-aref/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/aref/nasihat/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

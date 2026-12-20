@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Bb، G#، G
-- صفحه: https://gitarking.ir/song/noghte-zaf-shadmehr-aghili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/noghte-zaf-shadmehr-aghili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shadmehr-aghili/noghte-zaf/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/noghte-zaf?transpose=0&sheet=1
 
 ```
 [بند 1]

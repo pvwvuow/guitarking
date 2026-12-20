@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: G#m، C#m، F#، B، E، D#، C#dim، D#m، G#، ↻
-- صفحه: https://gitarking.ir/song/refigh-ghadimi-reza-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/refigh-ghadimi-reza-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-sadeghi/refigh-ghadimi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/refigh-ghadimi?transpose=0&sheet=1
 
 ```
 [بند 1]

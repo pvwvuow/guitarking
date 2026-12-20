@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Em، Bm، G، Am، B، D، C
-- صفحه: https://gitarking.ir/song/monzavi-rastak/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/monzavi-rastak?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/rastak/monzavi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/rastak/monzavi?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -1,6 +1,6 @@
 آکورد آهنگ من آمده‌ام از گوگوش
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/man-amadeh-am-googoosh/
+منبع: گیتارکینگ https://gitarking.ir/song/googoosh/man-amadeh-am/
 
 [همخوان]
 C#m  F#m  C#m6
@@ -26,4 +26,4 @@ E  B  E  B  E
 E  B  E  B  E
 جایی برسیم که هر دو  بیمار  شویم، تو از غم بی‌کسی و  من از غم  تو
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/man-amadeh-am-googoosh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/googoosh/man-amadeh-am/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

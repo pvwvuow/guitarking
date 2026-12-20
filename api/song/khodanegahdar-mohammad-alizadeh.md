@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Gm، Dm، Cm، Eb، F
-- صفحه: https://gitarking.ir/song/khodanegahdar-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khodanegahdar-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/khodanegahdar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/khodanegahdar?transpose=0&sheet=1
 
 ```
 [بند 1]

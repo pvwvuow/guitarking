@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Bm، D، C
-- صفحه: https://gitarking.ir/song/navazesh-amir-tataloo/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/navazesh-amir-tataloo?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amir-tataloo/navazesh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-tataloo/navazesh?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Ab
 - آکوردها: Bbm، Ab، F، F#، Ebm، Fm، C
-- صفحه: https://gitarking.ir/song/man-nemikham-avaz-besham-zaniar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/man-nemikham-avaz-besham-zaniar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/zaniar/man-nemikham-avaz-besham/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zaniar/man-nemikham-avaz-besham?transpose=0&sheet=1
 
 ```
 [بند 1]

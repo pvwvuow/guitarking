@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Gm، F، Eb، Cm، Bb
-- صفحه: https://gitarking.ir/song/khastam-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khastam-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/khastam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/khastam?transpose=0&sheet=1
 
 ```
 [بند 1]

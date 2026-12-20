@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، ، Eb، Cm، Ab، Bb، Fm
-- صفحه: https://gitarking.ir/song/shelik-roozbeh-bemani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shelik-roozbeh-bemani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/roozbeh-bemani/shelik/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roozbeh-bemani/shelik?transpose=0&sheet=1
 
 ```
 [بند 1]

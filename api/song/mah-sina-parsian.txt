@@ -1,6 +1,6 @@
 آکورد آهنگ ماه از سینا پارسیان
 گام: Cm
-منبع: گیتارکینگ https://gitarking.ir/song/mah-sina-parsian/
+منبع: گیتارکینگ https://gitarking.ir/song/sina-parsian/mah/
 
 [بند 1]
 Cm  Gm
@@ -30,4 +30,4 @@ Cm  Ab  Gm
 Bb  Gm  Ab  Cm
 اما خودم هم خوب میدانم این آخرین راه است دیوانه
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mah-sina-parsian/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/sina-parsian/mah/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

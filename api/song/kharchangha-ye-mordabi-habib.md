@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، Em، C، D
-- صفحه: https://gitarking.ir/song/kharchangha-ye-mordabi-habib/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kharchangha-ye-mordabi-habib?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/habib/kharchangha-ye-mordabi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/habib/kharchangha-ye-mordabi?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: G، Ab، Fm، Cm، Gm، Eb، Bb، ↻
-- صفحه: https://gitarking.ir/song/mahi-ghermez-amir-azimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mahi-ghermez-amir-azimi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amir-azimi/mahi-ghermez/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-azimi/mahi-ghermez?transpose=0&sheet=1
 
 ```
 [بند 1]

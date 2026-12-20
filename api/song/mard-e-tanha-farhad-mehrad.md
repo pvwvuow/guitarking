@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، Gm، F، C، A7
-- صفحه: https://gitarking.ir/song/mard-e-tanha-farhad-mehrad/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mard-e-tanha-farhad-mehrad?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farhad-mehrad/mard-e-tanha/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farhad-mehrad/mard-e-tanha?transpose=0&sheet=1
 
 ```
 [بند ۱]

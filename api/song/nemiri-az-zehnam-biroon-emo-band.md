@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، C#m، D، E
-- صفحه: https://gitarking.ir/song/nemiri-az-zehnam-biroon-emo-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nemiri-az-zehnam-biroon-emo-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/emo-band/nemiri-az-zehnam-biroon/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/emo-band/nemiri-az-zehnam-biroon?transpose=0&sheet=1
 
 ```
 [بند 1]

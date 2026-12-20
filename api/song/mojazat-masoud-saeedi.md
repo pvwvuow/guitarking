@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، F#m، B، A، G#m، E
-- صفحه: https://gitarking.ir/song/mojazat-masoud-saeedi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mojazat-masoud-saeedi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/masoud-saeedi/mojazat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masoud-saeedi/mojazat?transpose=0&sheet=1
 
 ```
 [بند 1]

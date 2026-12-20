@@ -2,8 +2,8 @@
 
 - گام: A#m
 - آکوردها: A#m، D#m، G#m، C#، B، ↻
-- صفحه: https://gitarking.ir/song/hemaghat-saman-jalili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hemaghat-saman-jalili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/saman-jalili/hemaghat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saman-jalili/hemaghat?transpose=0&sheet=1
 
 ```
 [بند 1]

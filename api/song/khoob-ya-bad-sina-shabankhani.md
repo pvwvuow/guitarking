@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Fm، Ab، Gm، Bb، Eb، ↻
-- صفحه: https://gitarking.ir/song/khoob-ya-bad-sina-shabankhani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khoob-ya-bad-sina-shabankhani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sina-shabankhani/khoob-ya-bad/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-shabankhani/khoob-ya-bad?transpose=0&sheet=1
 
 ```
 [بند 1]

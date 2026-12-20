@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، F#، A، F#m، Em، G، ↻
-- صفحه: https://gitarking.ir/song/man-be-jahannam-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/man-be-jahannam-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/man-be-jahannam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/man-be-jahannam?transpose=0&sheet=1
 
 ```
 [بند 1]

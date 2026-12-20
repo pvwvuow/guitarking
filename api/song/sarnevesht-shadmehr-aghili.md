@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، D، C، Am، Bm، Adim7
-- صفحه: https://gitarking.ir/song/sarnevesht-shadmehr-aghili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sarnevesht-shadmehr-aghili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shadmehr-aghili/sarnevesht/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/sarnevesht?transpose=0&sheet=1
 
 ```
 [بند ۱]

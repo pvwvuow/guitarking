@@ -1,6 +1,6 @@
 آکورد آهنگ هوای یار از صاحب اسماعیلی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/havaye-yar-saheb-esmaeili/
+منبع: گیتارکینگ https://gitarking.ir/song/saheb-esmaeili/havaye-yar/
 
 [بند 1]
 C#m  A  C#m  A
@@ -24,4 +24,4 @@ C#m  F#m  Ab  C#m  F#m  Ab
 ↻
 من بی قرارم …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/havaye-yar-saheb-esmaeili/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/saheb-esmaeili/havaye-yar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

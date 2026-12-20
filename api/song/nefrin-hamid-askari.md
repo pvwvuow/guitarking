@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، A، E، D، Bm، ↻
-- صفحه: https://gitarking.ir/song/nefrin-hamid-askari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nefrin-hamid-askari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-askari/nefrin/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/nefrin?transpose=0&sheet=1
 
 ```
 [بند 1]

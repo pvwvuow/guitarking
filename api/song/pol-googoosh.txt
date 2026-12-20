@@ -1,6 +1,6 @@
 آکورد آهنگ پل از گوگوش
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/pol-googoosh/
+منبع: گیتارکینگ https://gitarking.ir/song/googoosh/pol/
 
 [بند ۱]
 F#m  Bm  F#m  Bm  C#7  F#m
@@ -48,4 +48,4 @@ F#m  E  F#m
 D  E  F#m
 کمک کن تا برای هم  بمونیم،  کمک کن تا برای هم بمیریم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/pol-googoosh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/googoosh/pol/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

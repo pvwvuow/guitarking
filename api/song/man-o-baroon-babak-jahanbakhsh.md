@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، C، Am، D، E
-- صفحه: https://gitarking.ir/song/man-o-baroon-babak-jahanbakhsh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/man-o-baroon-babak-jahanbakhsh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/babak-jahanbakhsh/man-o-baroon/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/man-o-baroon?transpose=0&sheet=1
 
 ```
 [بند ۱]

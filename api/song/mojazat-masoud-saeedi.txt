@@ -1,6 +1,6 @@
 آکورد آهنگ مجازات از مسعود سعیدی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/mojazat-masoud-saeedi/
+منبع: گیتارکینگ https://gitarking.ir/song/masoud-saeedi/mojazat/
 
 [بند 1]
 C#m  F#m  C#m  B  A  G#m
@@ -28,4 +28,4 @@ C#m  B  C#m  B  A-  G#m
 B  G#m  B  A
 منو تو جهان خودت غرق کن ... تویی که تموم جهان منی
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mojazat-masoud-saeedi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/masoud-saeedi/mojazat/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

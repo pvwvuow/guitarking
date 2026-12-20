@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Eb، Dm، Cm، F، Bb، D
-- صفحه: https://gitarking.ir/song/khastam-sahar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khastam-sahar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sahar/khastam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sahar/khastam?transpose=0&sheet=1
 
 ```
 [بند ۱]

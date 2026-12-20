@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Bbm، C#، Cm، Eb، ↻
-- صفحه: https://gitarking.ir/song/parvaz-farhan-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/parvaz-farhan-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farhan-sadeghi/parvaz/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farhan-sadeghi/parvaz?transpose=0&sheet=1
 
 ```
 [بند 1]

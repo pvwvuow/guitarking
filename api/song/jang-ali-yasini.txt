@@ -1,6 +1,6 @@
 آکورد آهنگ جنگ از علی یاسینی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/jang-ali-yasini/
+منبع: گیتارکینگ https://gitarking.ir/song/ali-yasini/jang/
 
 [بند ۱]
 C#m  F#m
@@ -40,4 +40,4 @@ C#m  F#m
 Bm  E
 اگه نیای به خدا  می‌گم که نگذره ازت
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/jang-ali-yasini/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ali-yasini/jang/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

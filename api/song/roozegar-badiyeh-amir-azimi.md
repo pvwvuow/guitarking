@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، G#m، B، A، F#m، E، ↻
-- صفحه: https://gitarking.ir/song/roozegar-badiyeh-amir-azimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roozegar-badiyeh-amir-azimi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amir-azimi/roozegar-badiyeh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-azimi/roozegar-badiyeh?transpose=0&sheet=1
 
 ```
 [بند 1]

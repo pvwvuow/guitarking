@@ -1,6 +1,6 @@
 آکورد آهنگ پریزاد از بابک جهانبخش
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/paryzad-babak-jahanbakhsh/
+منبع: گیتارکینگ https://gitarking.ir/song/babak-jahanbakhsh/paryzad/
 
 [بند 1]
 C#m  G#m  B  F#m
@@ -26,4 +26,4 @@ A  B  G#m  G#
 ↻
 زیبای دلخواه …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/paryzad-babak-jahanbakhsh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/babak-jahanbakhsh/paryzad/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

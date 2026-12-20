@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، G#m، B، F#m، A، E
-- صفحه: https://gitarking.ir/song/nagu-nagofti-mehdi-yarrahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nagu-nagofti-mehdi-yarrahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-yarrahi/nagu-nagofti/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/nagu-nagofti?transpose=0&sheet=1
 
 ```
 [بند 1]

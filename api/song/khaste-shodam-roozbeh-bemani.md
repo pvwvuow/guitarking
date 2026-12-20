@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: Bbm، G#m، D#m، D#، Bb، B، C#، ↻
-- صفحه: https://gitarking.ir/song/khaste-shodam-roozbeh-bemani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khaste-shodam-roozbeh-bemani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/roozbeh-bemani/khaste-shodam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roozbeh-bemani/khaste-shodam?transpose=0&sheet=1
 
 ```
 [بند 1]

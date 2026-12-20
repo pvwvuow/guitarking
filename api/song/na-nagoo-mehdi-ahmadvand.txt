@@ -1,6 +1,6 @@
 آکورد آهنگ نه نگو از مهدی احمدوند
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/na-nagoo-mehdi-ahmadvand/
+منبع: گیتارکینگ https://gitarking.ir/song/mehdi-ahmadvand/na-nagoo/
 
 [بند 1]
 C#m  G#m  F#m  C#m
@@ -29,4 +29,4 @@ F#m  C#m  G#m  C#m
 برای بودنت اسیر خواهشم یه عشقی با منه که ندیدم خوابشم
 داره میره بالا تبم ...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/na-nagoo-mehdi-ahmadvand/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mehdi-ahmadvand/na-nagoo/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Bbm، Ebm، Gb، Ab، Db، ↻
-- صفحه: https://gitarking.ir/song/khandehaye-to-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khandehaye-to-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/khandehaye-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/khandehaye-to?transpose=0&sheet=1
 
 ```
 [بند 1]

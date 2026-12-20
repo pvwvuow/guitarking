@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، F#، Ab، D#m، C#، Bbm
-- صفحه: https://gitarking.ir/song/nafasam-babak-mafi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nafasam-babak-mafi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/babak-mafi/nafasam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-mafi/nafasam?transpose=0&sheet=1
 
 ```
 [بند ۱]

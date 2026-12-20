@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Em، F، Am، C، Dm، G، A
-- صفحه: https://gitarking.ir/song/hasoud-behnam-safavi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hasoud-behnam-safavi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/behnam-safavi/hasoud/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behnam-safavi/hasoud?transpose=0&sheet=1
 
 ```
 [بند 1]

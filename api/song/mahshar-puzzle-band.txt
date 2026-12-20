@@ -1,6 +1,6 @@
 آکورد آهنگ محشر از پازل بند
 گام: D#m
-منبع: گیتارکینگ https://gitarking.ir/song/mahshar-puzzle-band/
+منبع: گیتارکینگ https://gitarking.ir/song/puzzle-band/mahshar/
 
 [بند 1]
 D#m  G#m  D#m
@@ -22,4 +22,4 @@ D#m  A#m  D#m  A#m  D#m  C#  B  A#m
 D#m  G#m  D#m
 ثروتم تو تویی عاقبتم تو تویی دین من تو تویی آخرتم تو تویی
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mahshar-puzzle-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/puzzle-band/mahshar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

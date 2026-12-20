@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، F#m، Em، A، G
-- صفحه: https://gitarking.ir/song/mahe-asal-sina-shabankhani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mahe-asal-sina-shabankhani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sina-shabankhani/mahe-asal/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-shabankhani/mahe-asal?transpose=0&sheet=1
 
 ```
 [بند ۱]

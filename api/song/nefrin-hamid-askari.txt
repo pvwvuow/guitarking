@@ -1,6 +1,6 @@
 آکورد آهنگ نفرین از حمید عسکری
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/nefrin-hamid-askari/
+منبع: گیتارکینگ https://gitarking.ir/song/hamid-askari/nefrin/
 
 [بند 1]
 F#m  A  E  A  D
@@ -24,4 +24,4 @@ D  Bm-  E  A  F#m
 ↻
 نفرین به روزایی …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/nefrin-hamid-askari/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hamid-askari/nefrin/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

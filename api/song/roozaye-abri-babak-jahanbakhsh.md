@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Bb، Fm، Ab، Cm
-- صفحه: https://gitarking.ir/song/roozaye-abri-babak-jahanbakhsh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roozaye-abri-babak-jahanbakhsh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/babak-jahanbakhsh/roozaye-abri/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/roozaye-abri?transpose=0&sheet=1
 
 ```
 [بند 1]

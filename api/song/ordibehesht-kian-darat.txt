@@ -1,6 +1,6 @@
 آکورد آهنگ اردیبهشت از کیان دارات
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/ordibehesht-kian-darat/
+منبع: گیتارکینگ https://gitarking.ir/song/kian-darat/ordibehesht/
 
 [بند 1]
 G#m  A  G#m  A
@@ -26,4 +26,4 @@ E  C#m  G#m-  F#m-  G#m  B  C#m  G#m  F#m
 B  C#m
 جا گذاشتم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ordibehesht-kian-darat/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/kian-darat/ordibehesht/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

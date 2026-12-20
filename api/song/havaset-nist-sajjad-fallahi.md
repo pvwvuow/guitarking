@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، D#m، Ab، C#، F#
-- صفحه: https://gitarking.ir/song/havaset-nist-sajjad-fallahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/havaset-nist-sajjad-fallahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sajjad-fallahi/havaset-nist/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sajjad-fallahi/havaset-nist?transpose=0&sheet=1
 
 ```
 [بند ۱]

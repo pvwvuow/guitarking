@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Ab، Gb، Fm، F، Ebm، 
-- صفحه: https://gitarking.ir/song/roo-to-hassasam-maziar-fallahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roo-to-hassasam-maziar-fallahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/maziar-fallahi/roo-to-hassasam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/maziar-fallahi/roo-to-hassasam?transpose=0&sheet=1
 
 ```
 [بند ۱]

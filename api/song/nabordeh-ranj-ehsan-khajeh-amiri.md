@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Cm، Eb، Db، F، Bbm
-- صفحه: https://gitarking.ir/song/nabordeh-ranj-ehsan-khajeh-amiri/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nabordeh-ranj-ehsan-khajeh-amiri?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ehsan-khajeh-amiri/nabordeh-ranj/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ehsan-khajeh-amiri/nabordeh-ranj?transpose=0&sheet=1
 
 ```
 [بند ۱]

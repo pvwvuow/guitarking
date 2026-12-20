@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Ab، F#، Fm، F، ↻
-- صفحه: https://gitarking.ir/song/kook-e-halam-sina-derakhshandeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kook-e-halam-sina-derakhshandeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sina-derakhshandeh/kook-e-halam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-derakhshandeh/kook-e-halam?transpose=0&sheet=1
 
 ```
 [بند 1]

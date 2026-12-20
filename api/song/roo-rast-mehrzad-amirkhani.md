@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Ebm، Gb، Fm، Ab
-- صفحه: https://gitarking.ir/song/roo-rast-mehrzad-amirkhani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roo-rast-mehrzad-amirkhani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehrzad-amirkhani/roo-rast/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehrzad-amirkhani/roo-rast?transpose=0&sheet=1
 
 ```
 [بند 1]

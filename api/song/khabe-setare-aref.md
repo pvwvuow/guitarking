@@ -2,8 +2,8 @@
 
 - گام: —
 - آکوردها: —
-- صفحه: https://gitarking.ir/song/khabe-setare-aref/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khabe-setare-aref?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/aref/khabe-setare/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aref/khabe-setare?transpose=0&sheet=1
 
 ```
 [نت و تبلچر (ملودی)]

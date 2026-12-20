@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، F، C، Am، Gm
-- صفحه: https://gitarking.ir/song/pianist-reza-yazdani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/pianist-reza-yazdani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-yazdani/pianist/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-yazdani/pianist?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -1,6 +1,6 @@
 آکورد آهنگ سخته از علی عبدالمالکی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/sakhte-ali-abdolmaleki/
+منبع: گیتارکینگ https://gitarking.ir/song/ali-abdolmaleki/sakhte/
 
 [بند 1]
 C#m  Bm  D  C#m
@@ -26,4 +26,4 @@ C#m  E  D  Bm
 Bm  D  Bm  E  C#m
 سخته وقتی که باهاش روبرو میشی ... تو فقط محو تماشاشی و اون نه
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/sakhte-ali-abdolmaleki/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ali-abdolmaleki/sakhte/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

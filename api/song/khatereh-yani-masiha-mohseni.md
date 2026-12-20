@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Bm، Am، D، C، ↻
-- صفحه: https://gitarking.ir/song/khatereh-yani-masiha-mohseni/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khatereh-yani-masiha-mohseni?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/masiha-mohseni/khatereh-yani/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masiha-mohseni/khatereh-yani?transpose=0&sheet=1
 
 ```
 [بند 1]

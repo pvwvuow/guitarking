@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Gm، Bb، C، Am، ↻
-- صفحه: https://gitarking.ir/song/mardome-shahr-hamed-homayoun/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mardome-shahr-hamed-homayoun?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamed-homayoun/mardome-shahr/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamed-homayoun/mardome-shahr?transpose=0&sheet=1
 
 ```
 [بند 1]

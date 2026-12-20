@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Gm6، A، A7، Bb، Gm، Asus4، ↻
-- صفحه: https://gitarking.ir/song/khodahafezi-talkh-mohsen-chavoshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khodahafezi-talkh-mohsen-chavoshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-chavoshi/khodahafezi-talkh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi/khodahafezi-talkh?transpose=0&sheet=1
 
 ```
 [بند 1]

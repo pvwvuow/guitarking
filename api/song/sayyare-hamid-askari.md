@@ -2,8 +2,8 @@
 
 - گام: G
 - آکوردها: Bm، A، G، F#m
-- صفحه: https://gitarking.ir/song/sayyare-hamid-askari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sayyare-hamid-askari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-askari/sayyare/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/sayyare?transpose=0&sheet=1
 
 ```
 [بند 1]

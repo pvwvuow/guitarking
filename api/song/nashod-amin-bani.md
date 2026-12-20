@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Bb، Am، Gm، A
-- صفحه: https://gitarking.ir/song/nashod-amin-bani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nashod-amin-bani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amin-bani/nashod/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amin-bani/nashod?transpose=0&sheet=1
 
 ```
 [بند 1]

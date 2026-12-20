@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، B، F#m، G#m، A، ↻
-- صفحه: https://gitarking.ir/song/havaye-to-amir-azimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/havaye-to-amir-azimi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amir-azimi/havaye-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-azimi/havaye-to?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: A#
 - آکوردها: Gm، Cm، A#، Fm
-- صفحه: https://gitarking.ir/song/rad-dade-boodi-alireza-talischi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/rad-dade-boodi-alireza-talischi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/alireza-talischi/rad-dade-boodi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-talischi/rad-dade-boodi?transpose=0&sheet=1
 
 ```
 [بند 1]

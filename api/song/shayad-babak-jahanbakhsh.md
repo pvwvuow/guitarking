@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، F، Am، G، Dm، C، E، ↻
-- صفحه: https://gitarking.ir/song/shayad-babak-jahanbakhsh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shayad-babak-jahanbakhsh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/babak-jahanbakhsh/shayad/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/shayad?transpose=0&sheet=1
 
 ```
 [بند 1]

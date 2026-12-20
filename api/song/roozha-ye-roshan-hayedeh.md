@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Gm، Bb، C، F
-- صفحه: https://gitarking.ir/song/roozha-ye-roshan-hayedeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roozha-ye-roshan-hayedeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hayedeh/roozha-ye-roshan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hayedeh/roozha-ye-roshan?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]

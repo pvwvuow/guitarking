@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Ebm، Ab، C#، B، Abm، Bbm7، Abm7، C#7، Ebm7
-- صفحه: https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khoone-madarbozorghe-masih-arash-ap?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masih-arash-ap/khoone-madarbozorghe?transpose=0&sheet=1
 
 ```
 [اینترو]

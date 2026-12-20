@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Bb، Fm، Gm، ↻
-- صفحه: https://gitarking.ir/song/noghteye-kour-amirali-bahadori/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/noghteye-kour-amirali-bahadori?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amirali-bahadori/noghteye-kour/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirali-bahadori/noghteye-kour?transpose=0&sheet=1
 
 ```
 [بند 1]

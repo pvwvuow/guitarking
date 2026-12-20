@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، G، A، F#m، B7، Em
-- صفحه: https://gitarking.ir/song/khab-e-siah-hamid-hami/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/khab-e-siah-hamid-hami?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-hami/khab-e-siah/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-hami/khab-e-siah?transpose=0&sheet=1
 
 ```
 [بند 1]

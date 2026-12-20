@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، A، B، F#m، G#، G#m، E، ↻
-- صفحه: https://gitarking.ir/song/koja-donbalet-begardam-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/koja-donbalet-begardam-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/koja-donbalet-begardam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/koja-donbalet-begardam?transpose=0&sheet=1
 
 ```
 [بند 1]

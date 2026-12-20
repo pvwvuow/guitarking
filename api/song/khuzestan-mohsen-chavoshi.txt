@@ -1,6 +1,6 @@
 آکورد آهنگ خوزستان از محسن چاوشی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/khuzestan-mohsen-chavoshi/
+منبع: گیتارکینگ https://gitarking.ir/song/mohsen-chavoshi/khuzestan/
 
 [بند 1]
 C#m  E
@@ -40,4 +40,4 @@ F#m  E  B
 ↻
 ای قاضی مردم چی میگن آبادی …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/khuzestan-mohsen-chavoshi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mohsen-chavoshi/khuzestan/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

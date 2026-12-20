@@ -1,6 +1,6 @@
 آکورد آهنگ خونه خراب از امیرعلی
 گام: F#
-منبع: گیتارکینگ https://gitarking.ir/song/khoone-kharab-amirali/
+منبع: گیتارکینگ https://gitarking.ir/song/amirali/khoone-kharab/
 
 [بند 1]
 Bm  Em
@@ -29,4 +29,4 @@ G  F#
 اگه میبینی که دلم درگیر تونه بی احساسه نذار پای خودت کار دله لامصبه مجبور شدم
 خسته شدم از این همه درد ...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/khoone-kharab-amirali/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/amirali/khoone-kharab/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

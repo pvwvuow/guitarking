@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، G، Em، F
-- صفحه: https://gitarking.ir/song/nime-ye-gomshode-masoud-sadeghloo/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nime-ye-gomshode-masoud-sadeghloo?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/masoud-sadeghloo/nime-ye-gomshode/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masoud-sadeghloo/nime-ye-gomshode?transpose=0&sheet=1
 
 ```
 [بند 1]
