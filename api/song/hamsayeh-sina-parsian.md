@@ -25,7 +25,7 @@ Cm7  Bbm7  Cm7  Bbm7  Cm7  Db
 — — — — — —
 
 [همخوان]
-Db  Bbm7  Eb7  Cm7  Fm-  Ab  Bbm7  Cm7  Bbm7  Cm7  Bbm7
+Db  Bbm7  Eb7  Cm7  -Fm  Ab  Bbm7  Cm7  Bbm7  Cm7  Bbm7
 از خونه ی من تا تو چقدر راهه — دیوار من انقد کوتاهه —
 Fm7  Cm7  Ab  Bbm7  Cm7
 انقد که وقتی که تو خوابیدی معلومه که من هنوز بیدارم
@@ -37,6 +37,6 @@ Cm7  Ab  Bbm7  Cm7  Bbm7
 تا صبح بهم پلک نمیذارم — —
 
 [اوترو]
-Cm7  Bbm7  Cm7  Db  Bbm7  Eb7  Cm7  Ab  Fm-  Bbm7  Cm7  Db  Bbm7  Eb7  Cm7  Ab  Fm-  Bbm7  Cm
+Cm7  Bbm7  Cm7  Db  Bbm7  Eb7  Cm7  Ab  -Fm  Bbm7  Cm7  Db  Bbm7  Eb7  Cm7  Ab  -Fm  Bbm7  Cm
 — — — — — — — — — — — — — — — — — — —
 ```

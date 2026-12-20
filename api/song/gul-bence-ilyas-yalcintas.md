@@ -9,12 +9,12 @@
 [بند 1]
 Bm  F#m  G  F#m
 Bu aralar durgunum Nedensiz yorgunum
-Em-  F#m-  G  F#m  Em  D
+-Em  -F#m  G  F#m  Em  D
 Üzgünüm adını Üzgünüm adını unuttum O yüzden bu kadar mutsuzum
 
 [ترجیع‌بند]
 Bm  F#m
 Ben giderken sen üzülme Hatalıydım ben sence
-Em  F#m-  G-  A
+Em  -F#m  -G  A
 Ağlanacak şu haline Yana yana gül bence
 ```
