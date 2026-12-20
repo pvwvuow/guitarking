@@ -115,7 +115,12 @@ if (live) {
       // verify every _next asset + html/sw/manifest/api; sample the rest by size via HEAD
       const critical = path.startsWith("_next/") || /\.(html|xml|webmanifest)$/.test(path) || path === "sw.js" || path.startsWith("api/");
       try {
-        const r = await fetch(`${base}/${path.split("/").map(encodeURIComponent).join("/")}`, { method: critical ? "GET" : "HEAD", cache: "no-store" });
+        let r;
+        for (let a = 0; a < 4; a++) {
+          r = await fetch(`${base}/${path.split("/").map(encodeURIComponent).join("/")}`, { method: critical ? "GET" : "HEAD", cache: "no-store" });
+          if (r.status !== 503 && r.status !== 429) break;
+          await new Promise((res) => setTimeout(res, 2000 * (a + 1)));
+        }
         if (!r.ok) { if (badCount++ < 20) bad(`live ${r.status}: ${path}`); continue; }
         if (critical) {
           const buf = Buffer.from(await r.arrayBuffer());
@@ -127,7 +132,7 @@ if (live) {
       } catch (e) { if (badCount++ < 20) bad(`live fetch error ${path}: ${e.message}`); }
     }
   }
-  await Promise.all(Array.from({ length: 16 }, worker));
+  await Promise.all(Array.from({ length: 6 }, worker));
   if (!badCount) ok(`live verification: ${checked}/${entries.length} files present, critical files byte-identical`);
   process.exit(fail);
 }
