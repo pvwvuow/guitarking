@@ -1,0 +1,44 @@
+{
+ "slug": "roozaye-abri-babak-jahanbakhsh",
+ "title": "روزای ابری",
+ "artist": "بابک جهانبخش",
+ "key": "Cm",
+ "originalKey": "Gm",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "Eb",
+  "A#m",
+  "Db",
+  "Fm"
+ ],
+ "url": "https://gitarking.ir/song/babak-jahanbakhsh/roozaye-abri/",
+ "canonical": "https://gitarking.ir/song/babak-jahanbakhsh/roozaye-abri/",
+ "sheet": "https://gitarking.ir/#/song/babak-jahanbakhsh/roozaye-abri?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozaye-abri-babak-jahanbakhsh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/babak-jahanbakhsh/roozaye-abri/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ روزای ابری از بابک جهانبخش: https://gitarking.ir/song/babak-jahanbakhsh/roozaye-abri/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm  Eb  A#m\nچه حالی شدم وقتی دیدم تلاشم یهو بی ثمر شد\nCm  Eb  A#m  Cm\nچقد بی قراری کشیدم روزای بدی بود سر شد\nCm  Eb  A#m\nاگه خوبم روبراهم کنار اومدم من با دردم\nCm  Eb  A#m  Cm  A#m  Eb  Eb\nزمان داغمو سرد کرده ولی من فراموش نکردم ولی من فراموش نکردم\n\n[بند 2]\nCm  Db  A#m  Eb  A#m\nواسه این بلایی که با تو سر روزگارم آوردم\nFm  Cm  A#m  Eb  Cm\nهمینکه الان خوبه حالم یعنی نون قلبمو خوردم\nCm  Db  Eb  A#m\nواسه عمری که مفت دادم پای عاشقیه گرونت\nFm  Cm  A#m  Cm  A#m  Cm\nشکستم ولی باز مهم نیست همه خوبیام نوش جونت همه خوبیام نوش جونت\n\n[بند 3]\nCm  Fm  Cm\nدرسته که روزهای ابری دلم دیگه آشوب نمیشه\nCm  Fm\nولی بی تو جوری شکسته به این زودیا خوب نمیشه\nCm  Eb  Cm  Fm\nمهم نیست چقدر خیس شه گریم مهم نیست که دیگه نخندم\nFm  Eb  A#m  Cm  A#m  Cm\nولی هر کجا حرفمون شه میدونی چقدر سربلندم میدونی چقدر سربلندم\n\n[بند 4]\nواسه این بلایی که با تو..."
+}

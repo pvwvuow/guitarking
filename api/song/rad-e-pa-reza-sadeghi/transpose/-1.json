@@ -1,0 +1,46 @@
+{
+ "slug": "rad-e-pa-reza-sadeghi",
+ "title": "رد پا",
+ "artist": "رضا صادقی",
+ "key": "G#m",
+ "originalKey": "Am",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "D#m",
+  "E",
+  "F#",
+  "C#m",
+  "B",
+  "D#"
+ ],
+ "url": "https://gitarking.ir/song/reza-sadeghi/rad-e-pa/",
+ "canonical": "https://gitarking.ir/song/reza-sadeghi/rad-e-pa/",
+ "sheet": "https://gitarking.ir/#/song/reza-sadeghi/rad-e-pa?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-e-pa-reza-sadeghi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/reza-sadeghi/rad-e-pa/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ رد پا از رضا صادقی: https://gitarking.ir/song/reza-sadeghi/rad-e-pa/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nG#m  D#m  E  D#m\nکجای دلم بذارم این خاطره هاتو چجوری میشه پاک بکنم رد پاهاتو\nF#  E  D#m  E  C#m  G#m\nبگو به کجا برم که رو به روم نباشی کی آرزوم کنم که آرزوم نباشی\nG#m  F#  G#m  B  C#m\nکجای دلم بذارمت دلم آتیشه این دل دیوونه بی چشات آدم نمیشه\nD#m  F#  B  E  D#\nبگو به کجا برم کجای این خیابون که بی قراری نکنم واسه دوتامون\nG#m  F#  D#m  E\nسلامتیت که غمت قشنگه سلامتی دلت که تیکه سنگه\nC#m  F#  D#m  C#m  G#m\nخرابتم قشنگ ترین گناهم سلامتیت رفیق نیمه راهم\nG#m  E  G#m  E\nسلامتی دردی که از تو یادگاره درختی که شکسته تبر زدن نداره\nC#m  F#  D#m  E  F#  D#m\nهمیشه یکی میره یکی میمونه تا تهش این عشق و عاشقی رو سخته بگیری سادش\n\n[↻ تکرار «سلامتیت که»]\nG#m\nسلامتیت که …"
+}

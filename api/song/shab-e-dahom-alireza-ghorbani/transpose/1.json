@@ -5,6 +5,7 @@
  "key": "Fm",
  "originalKey": "Em",
  "transpose": 1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Fm",
   "A#m",
@@ -12,7 +13,32 @@
   "F#",
   "G#"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/shab-e-dahom-alireza-ghorbani/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/shab-e-dahom-alireza-ghorbani.svg",
- "text": "[بند ۱]\nFm  A#m\nمرز در عقل و جنون  باریک است\nD#m  F#  G#\nکفر و ایمان  چه به هم  نزدیک است\nFm  A#m\nعشق هم در دل ما  سردرگم\nD#m  F#  Fm\nمثل ویرانی و  بهت  مردم\nA#m\nگیسویت تعزیتی از  رؤیا\nD#m  G#\nشب طولانی خون تا  فردا\nFm  A#m\nخون چرا در رگ من  زنجیر است\nD#m  Fm\nزخم من تشنه‌تر از  شمشیر است\n\n[همخوان (در پایان تکرار می‌شود)]\nA#m  Fm\nمستم از جام  تهی حیرانی\nD#m  F#\nباده نوشیده شده  پنهانی\n\n[بند ۲]\nFm  A#m\nعشق تو پشت جنون  محو شده\nD#m  F#  G#\nهوشیاری‌ست،  مگو سهو  شده\nFm  A#m\nمن و رسوایی و  این بار گناه\nD#m  F#  Fm\nتو و تنهایی و  آن چشم  سیاه\nA#m\nاز من تازه‌مسلمان  بگذر\nD#m  F#  G#\nبگذر از سر  پیمان  بگذر\nFm  A#m\nدین دیوانه به  دین عشق تو شد\nD#m  F#  Fm\nجاده‌ی شک به  یقین عشق تو شد"
+ "url": "https://gitarking.ir/song/alireza-ghorbani/shab-e-dahom/",
+ "canonical": "https://gitarking.ir/song/alireza-ghorbani/shab-e-dahom/",
+ "sheet": "https://gitarking.ir/#/song/alireza-ghorbani/shab-e-dahom?transpose=1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-dahom-alireza-ghorbani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/alireza-ghorbani/shab-e-dahom/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ شب دهم از علیرضا قربانی: https://gitarking.ir/song/alireza-ghorbani/shab-e-dahom/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nFm  A#m\nمرز در عقل و جنون  باریک است\nD#m  F#  G#\nکفر و ایمان  چه به هم  نزدیک است\nFm  A#m\nعشق هم در دل ما  سردرگم\nD#m  F#  Fm\nمثل ویرانی و  بهت  مردم\nFm  A#m\nگیسویت تعزیتی از  رؤیا\nD#m  G#\nشب طولانی خون تا  فردا\nFm  A#m\nخون چرا در رگ من  زنجیر است\nD#m  Fm\nزخم من تشنه‌تر از  شمشیر است\n\n[همخوان (در پایان تکرار می‌شود)]\nA#m  Fm\nمستم از جام  تهی حیرانی\nD#m  F#\nباده نوشیده شده  پنهانی\n\n[بند ۲]\nFm  A#m\nعشق تو پشت جنون  محو شده\nD#m  F#  G#\nهوشیاری‌ست،  مگو سهو  شده\nFm  A#m\nمن و رسوایی و  این بار گناه\nD#m  F#  Fm\nتو و تنهایی و  آن چشم  سیاه\nFm  A#m\nاز من تازه‌مسلمان  بگذر\nD#m  F#  G#\nبگذر از سر  پیمان  بگذر\nFm  A#m\nدین دیوانه به  دین عشق تو شد\nD#m  F#  Fm\nجاده‌ی شک به  یقین عشق تو شد"
 }

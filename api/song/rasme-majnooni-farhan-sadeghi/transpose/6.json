@@ -1,0 +1,46 @@
+{
+ "slug": "rasme-majnooni-farhan-sadeghi",
+ "title": "رسم مجنونی",
+ "artist": "فرهان صادقی",
+ "key": "F#m",
+ "originalKey": "Cm",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "E",
+  "D",
+  "A",
+  "C#m",
+  "Bm",
+  "C#"
+ ],
+ "url": "https://gitarking.ir/song/farhan-sadeghi/rasme-majnooni/",
+ "canonical": "https://gitarking.ir/song/farhan-sadeghi/rasme-majnooni/",
+ "sheet": "https://gitarking.ir/#/song/farhan-sadeghi/rasme-majnooni?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frasme-majnooni-farhan-sadeghi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/farhan-sadeghi/rasme-majnooni/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ رسم مجنونی از فرهان صادقی: https://gitarking.ir/song/farhan-sadeghi/rasme-majnooni/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  E\nیه دنیا اگه آرزو تو دله همه آرزوم چتر دستانه و\nD  A  D  C#m  D  C#m\nتو این شهر بارون دلم تنگته میدونم تو میفهمی حال منو\nF#m  E  Bm\nچقدر حال من فرق داره ببین تو این لحظه هایی که سمتت میام\nE  D  Bm  C#\nهمینکه تو باور کنی کافیه من از دنیا جز تو چی آخه بخوام\nF#m  C#m  E  Bm\nاگه دعوتم کردی به شهر عشق ... اجابت کن این دل پریشونیو\nD  Bm  E  F#m\nحواسم تو این روزا پرت توئه ... تو یادم بده رسم مجنونیو\nF#m  C#m  E  Bm\nشکستم تو این لحظه ها تو خودم من از من به سمت تو راهی شدم\nD  Bm  E  F#m\nشاید سخته جبرانش اما ببخش اگه بنده ی رو سیاهی شدم"
+}

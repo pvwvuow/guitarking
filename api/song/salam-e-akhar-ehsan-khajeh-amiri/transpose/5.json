@@ -5,6 +5,7 @@
  "key": "A#m",
  "originalKey": "Fm",
  "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "A#m",
   "Ebm",
@@ -13,7 +14,32 @@
   "Db",
   "A#"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/salam-e-akhar-ehsan-khajeh-amiri/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/salam-e-akhar-ehsan-khajeh-amiri.svg",
- "text": "[بند ۱]\nA#m  Ebm  A#m\nسلام ای غروب  غریبانه‌ی  دل\nAb  Ebm\nسلام ای طلوع  سحرگاه رفتن\nGb  Db\nسلام ای غم  لحظه‌های جدایی\nA#m  Ab  Ebm\nخداحافظ ای  شعر  شب‌های روشن\n\n[بند ۲ (مصرع اول تکرار بند ۱)]\nA#m  Ebm\nخداحافظ ای  قصه‌ی عاشقانه\nGb  Db\nخداحافظ ای  آبی روشن عشق\nA#m  Ab  Ebm\nخداحافظ ای  عطر  شعر شبانه\nA#  Gb\nخداحافظ ای  همنشین همیشه\nAb\nخداحافظ ای  داغ بر دل نشسته\n\n[پل]\nتو تنها نمی‌مانی  ای مانده بی‌من\nA#m  Gb\nتو را می‌سپارم به  دل‌های خسته\nA#m  Gb\nتو را می‌سپارم به  مینای مهتاب\nAb\nتو را می‌سپارم به  دامان دریا\nاگر شب‌نشینم، اگر شب‌شکسته\nGb  Ab\nتو را می‌سپارم به  رؤیای فردا\n\n[بند پایانی]\nA#m  Ebm\nبه شب می‌سپارم  تو را تا نسوزد\nAb  Ebm\nبه دل می‌سپارم  تو را تا نمیرد\nGb  Db\nاگر چشمه‌ی واژه از  غم نخشکد\nA#m  Ab  Ebm\nاگر روزگار  این صدا را  نگیرد\nA#m  Ebm\nخداحافظ ای  برگ و بار دل من\nAb  Ebm\nخداحافظ ای  سایه‌سار همیشه\nGb  Db\nاگر سبز رفتی،  اگر زرد ماندم\nA#m  Ab  Ebm\nخداحافظ ای  نوبهار  همیشه"
+ "url": "https://gitarking.ir/song/ehsan-khajeh-amiri/salam-e-akhar/",
+ "canonical": "https://gitarking.ir/song/ehsan-khajeh-amiri/salam-e-akhar/",
+ "sheet": "https://gitarking.ir/#/song/ehsan-khajeh-amiri/salam-e-akhar?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-akhar-ehsan-khajeh-amiri.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ehsan-khajeh-amiri/salam-e-akhar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ سلام آخر از احسان خواجه‌امیری: https://gitarking.ir/song/ehsan-khajeh-amiri/salam-e-akhar/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nA#m  Ebm  A#m\nسلام ای غروب  غریبانه‌ی  دل\nAb  Ebm\nسلام ای طلوع  سحرگاه رفتن\nGb  Db\nسلام ای غم  لحظه‌های جدایی\nA#m  Ab  Ebm\nخداحافظ ای  شعر  شب‌های روشن\n\n[بند ۲ (مصرع اول تکرار بند ۱)]\nA#m  Ebm\nخداحافظ ای  قصه‌ی عاشقانه\nGb  Db\nخداحافظ ای  آبی روشن عشق\nA#m  Ab  Ebm\nخداحافظ ای  عطر  شعر شبانه\nA#  Gb\nخداحافظ ای  همنشین همیشه\nGb  Ab\nخداحافظ ای  داغ بر دل نشسته\n\n[پل]\nAb\nتو تنها نمی‌مانی  ای مانده بی‌من\nA#m  Gb\nتو را می‌سپارم به  دل‌های خسته\nA#m  Gb\nتو را می‌سپارم به  مینای مهتاب\nGb  Ab\nتو را می‌سپارم به  دامان دریا\nAb\nاگر شب‌نشینم، اگر شب‌شکسته\nGb  Ab\nتو را می‌سپارم به  رؤیای فردا\n\n[بند پایانی]\nA#m  Ebm\nبه شب می‌سپارم  تو را تا نسوزد\nAb  Ebm\nبه دل می‌سپارم  تو را تا نمیرد\nGb  Db\nاگر چشمه‌ی واژه از  غم نخشکد\nA#m  Ab  Ebm\nاگر روزگار  این صدا را  نگیرد\nA#m  Ebm\nخداحافظ ای  برگ و بار دل من\nAb  Ebm\nخداحافظ ای  سایه‌سار همیشه\nGb  Db\nاگر سبز رفتی،  اگر زرد ماندم\nA#m  Ab  Ebm\nخداحافظ ای  نوبهار  همیشه"
 }

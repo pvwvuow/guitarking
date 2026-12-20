@@ -1,0 +1,43 @@
+{
+ "slug": "rad-dade-boodi-alireza-talischi",
+ "title": "رد داده بودی",
+ "artist": "علیرضا طلیسچی",
+ "key": "D",
+ "originalKey": "A#",
+ "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Bm",
+  "Em",
+  "D",
+  "Am"
+ ],
+ "url": "https://gitarking.ir/song/alireza-talischi/rad-dade-boodi/",
+ "canonical": "https://gitarking.ir/song/alireza-talischi/rad-dade-boodi/",
+ "sheet": "https://gitarking.ir/#/song/alireza-talischi/rad-dade-boodi?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frad-dade-boodi-alireza-talischi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/alireza-talischi/rad-dade-boodi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ رد داده بودی از علیرضا طلیسچی: https://gitarking.ir/song/alireza-talischi/rad-dade-boodi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nBm  Em  Bm\nمن گیر توام نه گیر اشتباها دست من نی سمت تو که میره پاهام\nD  Am  D  Am  Bm\nپشتم همیشه گفتم تو خوبی با اینکه خیلی وقته دیگه خوب نبودی باهام\nBm  Em  Bm\nمن همیشه تنهام با دردم چشم بسته میرم تا آخرش با قلبم\nD  Am  Bm\nخسته میشم ولی ادامه میدم بیخیال اینکه با خودم چیکار می کردم\n\n[بند 2]\nEm  Bm  Em  D\nسر بهم نزدی نمی خوادم مگه دیگه چقد می کشه یه آدم\nD  Am  D  Am  Bm\nمی خواستی برگردی برگشته بودی دیگه چقد به بودنت امید میدادم\nAm  D  Am  D\nکلی حس بد داده بودی میگم عیب نداره رد داده بودی\nD  Am  D  Am  Bm\nهرچی درب و داغون می کنیم فدای اون روزا که خیلی فوق العاده بودی\n\n[بند 3]\nEm  D  Am  D\nدرکت نکنم که اسمم عاشق نیست ترکت کنمم چیزی جز هق هق نیست\nAm  D  Am  Bm\nخلاصه این منم و زندگی منه که توش هیچی جز فکرت آینه دق نیست\nEm  D  Am  D\nریز به ریز هرچی گفتی یادم موند بری میفهمی بینمون کی آدم بود\nD  Am  D  Am  Bm\nمنم که بخشیدم هرچی بینمون بود از تو واسه من یه عالمه غم موند"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "pol-googoosh",
+ "title": "پل",
+ "artist": "گوگوش",
+ "key": "G#m",
+ "originalKey": "F#m",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "C#m",
+  "D#7",
+  "E",
+  "F#",
+  "F#7",
+  "B"
+ ],
+ "url": "https://gitarking.ir/song/googoosh/pol/",
+ "canonical": "https://gitarking.ir/song/googoosh/pol/",
+ "sheet": "https://gitarking.ir/#/song/googoosh/pol?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpol-googoosh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/googoosh/pol/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ پل از گوگوش: https://gitarking.ir/song/googoosh/pol/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nG#m  C#m  G#m  C#m  D#7  G#m\nبرای خواب  معصومانه‌ی  عشق،  کمک کن بستری  از گل  بسازیم\nG#m  C#m  G#m  C#m  D#7  G#m\nبرای کوچ  شب‌هنگام  وحشت،  کمک کن با تن هم  پل  بسازیم\nE  F#  G#m\nکمک کن سایه‌بونی از  ترانه،  برای خواب ابریشم بسازیم\nE  F#  G#m\nکمک کن با کلام  عاشقانه،  برای زخم شب مرهم بسازیم\n\n[همخوان]\nC#m  F#7  B\nبذار قسمت کنیم تنهایی‌مونو،  میون سفره‌ی شب  تو با من\nE  C#m  D#7  G#m\nبذار بین من و تو، دستای  ما، پلی باشه واسه  از خود  گذشتن\n\n[بند ۲]\nG#m  C#m  G#m  C#m  D#7\nتو رو می‌شناسم ای  شبگرد  عاشق،  تو با اسم شب من  آشنایی\nG#m  C#m  G#m  C#m  D#7\nاز اندوه تو و  چشم تو  پیداست،  که از ایل و تبار  عاشقایی\nG#m  F#  G#m\nتو رو می‌شناسم ای سر در  گریبون،  غریبگی نکن با هق‌هق من\nE  F#  G#m\nتن شکستتو بسپار به دستِ  نوازش‌های دست عاشق  من\n\n[بند ۳]\nG#m  D#7  G#m\nبه دنبال کدوم حرف و  کلامی،  سکوتت گفتنِ تمام حرفاست\nE  D#7  G#m\nتو رو از طپش قلبت  شناختم،  تو قلبت قلب عاشق‌های دنیاست\nG#m  D#7  G#m\nتو با تن‌پوشی از گلبرگ و  بوسه،  منو به جشن نور و آینه بردی\nE  D#7  G#m\nچرا از سایه‌های شب  بترسم،  تو خورشیدو به دست من سپردی\n\n[بند ۴]\nG#m  C#m  G#m  C#m  D#7  G#m\nکمک کن  جاده‌های  مه‌گرفته،  من مسافرو  از تو  نگیرن\nG#m  C#m  G#m  C#m  D#7\nکمک کن تا  کبوترهای  خسته،  روی یخ‌بستگی  شاخه نمیرن\nG#m  F#  G#m\nکمک کن از مسافرهای  عاشق،  سراغ مهربونی رو بگیریم\nE  F#  G#m\nکمک کن تا برای هم  بمونیم،  کمک کن تا برای هم بمیریم"
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "setayesh-2-amirabbas-golab",
+ "title": "ستایش ۲",
+ "artist": "امیرعباس گلاب",
+ "key": "F#m",
+ "originalKey": "A#m",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "D",
+  "E",
+  "Bm",
+  "C#",
+  "C#m"
+ ],
+ "url": "https://gitarking.ir/song/amirabbas-golab/setayesh-2/",
+ "canonical": "https://gitarking.ir/song/amirabbas-golab/setayesh-2/",
+ "sheet": "https://gitarking.ir/#/song/amirabbas-golab/setayesh-2?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsetayesh-2-amirabbas-golab.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amirabbas-golab/setayesh-2/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ستایش ۲ از امیرعباس گلاب: https://gitarking.ir/song/amirabbas-golab/setayesh-2/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  D  E  Bm  C#\nبشین پای حرفای من بشین با تمام وجود من از عشق میگم توهم بگو رفتنت خواب بود\nF#m  D  E  Bm  C#\nبشین پای حرفای من بشین دل بده گوش کن درارو رو دنیا ببند جهان و فراموش کن\n\n[همخوان]\nF#m  D  E  Bm  F#m  E  D  Bm-  F#m\nفقط من فقط تو فقط منو تو می‌ارزیم به هم یه شب زندگی بی تو رو باید قیدشو می‌زدم می‌زدم\nF#m  D  E  D  E  D\nنبودی ببینی چقدر زمان بی تو غمگین گذشت تو رویای من غم نبود ولی تلخ و شیرین گذشت\nF#m  E  D  C#m  D  C#m\nنبودی ببینی عذاب چطور میکشه آدمو باید از یجایی به بعد ادامه نمیدادمو ادامه نمیدادمو ادامه نمیدادمو\n\n[بند 2]\nF#m  D  E  Bm  C#\nرسیدم به جایی که عشق نبودش یه کمبود شد زمین زیر پام خالی و یه آن زندگیم دود شد\nF#m  D  E  Bm  C#\nخوشی رفت و شادی نموند دلم شور فردا رو زد گذشته برام تازه شد مثه داغ روزای بد\nE  Bm  E  Bm  D\nمیدونم تلاشم یه روز یه جایی اثر میکنه ببین تا کجا تا چه حد یه عاشق خطر می‌کنه"
+}

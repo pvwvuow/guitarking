@@ -1,0 +1,46 @@
+{
+ "slug": "rabete-afshin-azari",
+ "title": "رابطه",
+ "artist": "افشین آذری",
+ "key": "F#m",
+ "originalKey": "G#m",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "G",
+  "Bm",
+  "A",
+  "Em",
+  "B",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/afshin-azari/rabete/",
+ "canonical": "https://gitarking.ir/song/afshin-azari/rabete/",
+ "sheet": "https://gitarking.ir/#/song/afshin-azari/rabete?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Frabete-afshin-azari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/afshin-azari/rabete/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ رابطه از افشین آذری: https://gitarking.ir/song/afshin-azari/rabete/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  G  Bm  A  G  F#m\nاین خوشی سهم دلم بود تو برام کاری نکردی ... ته دلخوشیم همین بود پس چرا برنمیگردی\nF#m  G  F#m  G  Bm  A  G  F#m\nجونمو خواستی بهت دادم لابد میگفتی چقد سادم ... (اشتباه من همین بود دل ندادی دل بهت دادم) ×2\n\n[همخوان]\nBm  A  G  F#m  A  G  F#m  Em\nتو یه رابطه میخواستی که فقط سرت شلوغ باشه ... واستم فرقی نداشت حرفایی که میگی دروغ باشه\nBm  A  G  F#m  A  B  Em  F#m\nیه چیزی هست تو دلم باید بگم نگم که میمیرم ... یه روزی مونده به مرگم من این انتقامو میگیرم\n\n[بند 2]\nF#m  G  Bm  A  G  F#m\nمنو یادت تک و تنها حرفای نگفته داریم ... انقده خوبیم که رو حرفامونم حرف نمیذاریم\nF#m  G  F#m  G  Bm  A  G  F#m\nفک میکردم که پریزادی بد بودی و خوب نشون دادی ... (دوست داری برگردی برگرد اما از چشم من افتادی) ×2\n\n[↻ تکرار «تو یه رابطه میخواستی»]\n↻\nتو یه رابطه میخواستی …"
+}

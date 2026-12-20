@@ -1,0 +1,45 @@
+{
+ "slug": "pir-shodam-milad-babaei",
+ "title": "پیر شدم",
+ "artist": "میلاد بابایی",
+ "key": "F",
+ "originalKey": "Bb",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Gm",
+  "Bb",
+  "F",
+  "Dm",
+  "Cm",
+  "Eb"
+ ],
+ "url": "https://gitarking.ir/song/milad-babaei/pir-shodam/",
+ "canonical": "https://gitarking.ir/song/milad-babaei/pir-shodam/",
+ "sheet": "https://gitarking.ir/#/song/milad-babaei/pir-shodam?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpir-shodam-milad-babaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/milad-babaei/pir-shodam/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ پیر شدم از میلاد بابایی: https://gitarking.ir/song/milad-babaei/pir-shodam/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nGm  Bb  F  Gm  Bb  F\nخیلی سعی کردم تو دل تو جاشم همیشه سعی کردم که بد نباشم\nGm  F  Gm  Dm\nبعضی وقتا یه حرفایی شنیدم اما چیزی نگفتم با اینکه باعث شد از چشت بیوفتم\nGm  F  Cm  F\nاگه نباشی تو تاریکه آسمون یه ستاره ام ولی غریب و بی نشون\nGm  F  Cm  F  Gm\nاگه نباشی تو , از همه سیر میشم بهم میریزم و تلخو دلگیر میشم\n\n[بند 2]\nBb  F  Cm  Gm\nیه مشت یادگاری عکسای دیواری هنوز نگاه تو تو یاد من هست صدای تو\nBb  F  Cm  Gm\nخاطراتی که از تو و من میگه از یادم نمیره تو ذهنم میمونه حسم به تو\nF  Cm  F  Eb\nبا اینکه پیر شدم ولی یادت باهامه تصویر تو توی ذهنم همونکه میخامه\nاگه نباشی تو , تاریکه آسمون ..."
+}

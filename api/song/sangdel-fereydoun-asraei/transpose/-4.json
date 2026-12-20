@@ -1,0 +1,48 @@
+{
+ "slug": "sangdel-fereydoun-asraei",
+ "title": "سنگدل",
+ "artist": "فریدون آسرایی",
+ "key": "A#m",
+ "originalKey": "Dm",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "A#m",
+  "G#",
+  "Gb",
+  "Fm",
+  "D#m",
+  "A#",
+  "C#",
+  "F",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/fereydoun-asraei/sangdel/",
+ "canonical": "https://gitarking.ir/song/fereydoun-asraei/sangdel/",
+ "sheet": "https://gitarking.ir/#/song/fereydoun-asraei/sangdel?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsangdel-fereydoun-asraei.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/fereydoun-asraei/sangdel/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ سنگدل از فریدون آسرایی: https://gitarking.ir/song/fereydoun-asraei/sangdel/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nA#m  G#  Gb  Fm\nکسی که سنگدله شاید یه روزی مهربون بوده ... شکستن اعتمادشو وقتی خیلی جوون بوده\nA#m  G#  D#m  Fm  A#m\nهر اندازه که میجنگه بازم حس میکنه بس نیست ... مثل تبعید تنهایی‌ش که منتظره هیچکس نیست\nA#m  Fm  D#m-  A#-  G#  G#  Fm  Gb  Fm-  A#m\nشاید پلای برگشتو خودش عمدا خراب کرده ... هزار بار با سفید باخته سیاهو انتخاب کرده کرده\nA#m  Fm  D#m-  A#-  G#  G#  Fm  Gb-  Fm-  A#m\nشاید به هرکی دل بسته ازش بدجوری رنجیده ... کسی که سنگدله شاید گذشته‌شو نبخشیده  نبخشیده\n\n[بند 2]\nA#m  D#m  G#  C#  A#  D#m  G#-  A#m\nاگه بیرحمه تو حرفاش اگه مه‌گیر و مرموزه ... تو چشماش یه شبه تو شب یه جنگل داره میسوزه میسوزه\nA#m  Fm  D#m  G#  C#-  F\nبازم فرارش از اینه که معلوم نشه غمگینه ... اونقدر بهش دروغ گفتن به عاشقانه بدبینه بدبینه\n\n[↻ تکرار «شاید پلای برگشتو»]\n↻\nشاید پلای برگشتو …"
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "pianist-reza-yazdani",
+ "title": "پیانیست",
+ "artist": "رضا یزدانی",
+ "key": "F#m",
+ "originalKey": "Dm",
+ "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "D",
+  "A",
+  "E",
+  "C#m",
+  "Bm"
+ ],
+ "url": "https://gitarking.ir/song/reza-yazdani/pianist/",
+ "canonical": "https://gitarking.ir/song/reza-yazdani/pianist/",
+ "sheet": "https://gitarking.ir/#/song/reza-yazdani/pianist?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpianist-reza-yazdani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/reza-yazdani/pianist/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ پیانیست از رضا یزدانی: https://gitarking.ir/song/reza-yazdani/pianist/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  D  A  E  F#m  D  A  E\nرویا به رویا زندگی کردم تو خوابهای بی سرانجامت تا هر کجا بهم بگی همراتم تا هرکجا که بگی میخوامت\nF#m  D  A  E  F#m  D  A  E\nدنیا به غیر از خنده های تو حرفی نداره واسه ی گفتن سر به هوا که میشی میفهمم چرا هواپیماها میوفتن\nD  F#m  C#m  A  D  F#m  C#m  A  Bm\nروزای سختی پیش رومونه من با تو اما مرد این راهم تو قاب دوربینم بمون امشب من عاشق فیلم های کوتاهم\nBm  F#m  D  Bm\nاز پشت سر چشم هاتو میگیرم تا گرمی دستامو بشناسی\nBm  F#m  D  A  F#m\nجز قلبی که دور از تو وایمیسته چی مونده از این مرد احساسی\nA  E  F#m  D  A  E  F#m  D\nمن بغضی ام که با غم و غصش تو موج لبخند تو گم میشه تو پشت میز من نمیشینی من کافه ایم که پلمپ میشه\nA  E  F#m  D  A  E  F#m  D  A  E\nتو شاید آسون بگذری اما من ول کن این ماجرا نیستم با اینکه موسیقی نمیدونم با لمس انگشتات پیانیستم\n\n[↻ تکرار «رویا به رویا»]\nF#m\nرویا به رویا زندگی کردم …"
+}

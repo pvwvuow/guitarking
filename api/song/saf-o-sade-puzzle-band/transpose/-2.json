@@ -1,0 +1,45 @@
+{
+ "slug": "saf-o-sade-puzzle-band",
+ "title": "صاف و ساده",
+ "artist": "پازل بند",
+ "key": "Fm",
+ "originalKey": "Gm",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "D#",
+  "Db",
+  "Cm",
+  "Ab",
+  "Gm"
+ ],
+ "url": "https://gitarking.ir/song/puzzle-band/saf-o-sade/",
+ "canonical": "https://gitarking.ir/song/puzzle-band/saf-o-sade/",
+ "sheet": "https://gitarking.ir/#/song/puzzle-band/saf-o-sade?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsaf-o-sade-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/puzzle-band/saf-o-sade/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ صاف و ساده از پازل بند: https://gitarking.ir/song/puzzle-band/saf-o-sade/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nFm  D#  Db  D#  Db\nبرو بگو همه ایرادا از من بود یادگاریاتو بوسیدم ریختم دور باورت کردم منه ساده چشم کور\nFm  D#  Cm  Fm  Cm  Db  Cm\nهی نمیگیرم دیگه حسی ازت انتخاب منی اما غلط تو اومدی منو دیوونه کردی فقط\nFm  D#\nما با تو صافو ساده تو با ما این شکلی اینقد عاشقت بودم فک کردی بی عیبی\nCm  Ab  Gm\nآرومو بی صدا داری میری کجا نداره زندگی بعد تو هیچ کیفی\n\n[بند 2]\nFm  D#\nپیشه تو وقتی دلت تنگه دورم میپلکی آخر همه ی این حرفا میره یکی\nFm  Ab  Gm  Fm\nخودمونیم بگو وقتی من نیستم میکنی خودتو با خنده تو دله کی\nFm  D#\nچه رویاهایی رو که با هم بافتیم اون همه خاطراتو با هم ساختیم\nGm  Cm\nمنو تو زندگیمونو به هم باختیم ، به هم باختیم\n\n[بند 3]\nFm  D#  Cm\nتو راجب خودت چی فکر کردی ، فکر کردی میری و بر نمیگردی\nDb  Cm  D#\nدستای منو بد جایی ول کردی ، بد جایی ول کردی\nما با تو صافو ساده تو با ما این شکلی........"
+}

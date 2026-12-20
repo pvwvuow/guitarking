@@ -5,13 +5,39 @@
  "key": "A#m",
  "originalKey": "Em",
  "transpose": -6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "D#m",
   "F7",
   "A#m",
   "B"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/salam-e-asheghooneh-andy/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/salam-e-asheghooneh-andy.svg",
- "text": "[بند ۱]\nD#m  F7  A#m\nقصه از کجا  شروع شد، از  گل و باغ و  جوونه\nD#m  F7  A#m\nاز صدای مهربون و یه  سلام عاشقونه\nD#m  F7\nاومدم به مهربونی  که بگم با تو  یه‌رنگم\nD#m  F7  A#m\nتا بگم چه نازنینی،  ای شکوفه‌ی  قشنگم\n\n[همخوان (بین بندها تکرار می‌شود)]\nD#m\nای سلام  عاشقونه، ای  عزیز آشیونه\nB  F7  A#m\nعشقمون کاشکی  همین‌جوری  بمونه\nD#m\nعشق تو برای  قلبم، اولین و  آخرینه\nB  F7  A#m\nتویی تنها هم‌زبونم که  همیشه  نازنینه\n\n[بند ۲ (سپس همخوان تکرار می‌شود)]\nD#m  F7  A#m\nاگه ده سال،  اگه صد سال شب و روز با تو  باشم\nD#m  F7\nتو واسم هنوز  همونی که برام عزیزترینی"
+ "url": "https://gitarking.ir/song/andy/salam-e-asheghooneh/",
+ "canonical": "https://gitarking.ir/song/andy/salam-e-asheghooneh/",
+ "sheet": "https://gitarking.ir/#/song/andy/salam-e-asheghooneh?transpose=-6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsalam-e-asheghooneh-andy.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/andy/salam-e-asheghooneh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ سلام عاشقونه از اندی: https://gitarking.ir/song/andy/salam-e-asheghooneh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nD#m  F7  A#m\nقصه از کجا  شروع شد، از  گل و باغ و  جوونه\nD#m  F7  A#m\nاز صدای مهربون و یه  سلام عاشقونه\nD#m  F7\nاومدم به مهربونی  که بگم با تو  یه‌رنگم\nD#m  F7  A#m\nتا بگم چه نازنینی،  ای شکوفه‌ی  قشنگم\n\n[همخوان (بین بندها تکرار می‌شود)]\nA#m  D#m\nای سلام  عاشقونه، ای  عزیز آشیونه\nB  F7  A#m\nعشقمون کاشکی  همین‌جوری  بمونه\nA#m  D#m\nعشق تو برای  قلبم، اولین و  آخرینه\nB  F7  A#m\nتویی تنها هم‌زبونم که  همیشه  نازنینه\n\n[بند ۲ (سپس همخوان تکرار می‌شود)]\nD#m  F7  A#m\nاگه ده سال،  اگه صد سال شب و روز با تو  باشم\nD#m  F7\nتو واسم هنوز  همونی که برام عزیزترینی"
 }

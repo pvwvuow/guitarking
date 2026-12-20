@@ -5,6 +5,7 @@
  "key": "F#m",
  "originalKey": "Dm",
  "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "F#m",
   "Bm",
@@ -12,7 +13,32 @@
   "E",
   "A"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/roozha-ye-roshan-hayedeh/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/roozha-ye-roshan-hayedeh.svg",
- "text": "[همخوان (بین بندها تکرار می‌شود)]\nF#m  Bm\nروزای روشن  خداحافظ\nD  E  F#m\nسرزمین من  خداحافظ،  خداحافظ\n\n[بند ۱]\nBm\nروزای خوبت  بگو کجا رفت\nD  E  F#m\nتو قصه‌ها رفت  یا از اینجا  رفت\nBm\nانگار که اینجا  هیچکی زنده نیست\nD  E  F#m\nگریه فراوون،  وقت خنده  نیست\nA  E\nگونه‌ها خیسه،  دلا پاییزه\nD  E  F#m\nبارون قحطی از  ابر می‌ریزه\nA  E\nهمه با هم قهر،  همه از هم دور\nD  E  F#m\nروزا مثل شب،  شبا سوت و  کور\n\n[بند ۲]\nBm\nهمه عزادار،  سر به گریبون\nD  E  F#m\nمردا سر دار،  زنا تو  زندون\nBm\nنه تو آسمون،  نه رو زمینیم\nD  E  F#m\nانگار که خوابیم،  کابوس  می‌بینیم\nA  E\nنوبت می‌گیریم،  گیج و بی‌هدف\nD  E  F#m\nواسه‌ی مردن هم  باید رفت تو  صف\nA  E\nروزا و شبا  اینجور می‌گذرن\nD  E  F#m\nهرجا که می‌خوان،  ما رو  می‌برن\n\n[بند ۳ (در پایان، «همه عزادار» و «پاشو کاری کن» تکرار می‌شود)]\nBm\nآخه تا به کی  آروم بشینیم\nD  E  F#m\nحسرت بکشیم،  گریه  ببینیم\nBm\nای زن تنها،  مرد آواره\nD  E  F#m\nوطن دل توست،  شده  صدپاره\nA  E\nپاشو کاری کن،  فکر چاره باش\nD  E  F#m\nفکر این دل  پاره‌پاره  باش"
+ "url": "https://gitarking.ir/song/hayedeh/roozha-ye-roshan/",
+ "canonical": "https://gitarking.ir/song/hayedeh/roozha-ye-roshan/",
+ "sheet": "https://gitarking.ir/#/song/hayedeh/roozha-ye-roshan?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hayedeh/roozha-ye-roshan/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ روزای روشن از هایده: https://gitarking.ir/song/hayedeh/roozha-ye-roshan/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[همخوان (بین بندها تکرار می‌شود)]\nF#m  Bm\nروزای روشن  خداحافظ\nD  E  F#m\nسرزمین من  خداحافظ،  خداحافظ\n\n[بند ۱]\nF#m  Bm\nروزای خوبت  بگو کجا رفت\nD  E  F#m\nتو قصه‌ها رفت  یا از اینجا  رفت\nF#m  Bm\nانگار که اینجا  هیچکی زنده نیست\nD  E  F#m\nگریه فراوون،  وقت خنده  نیست\nA  E\nگونه‌ها خیسه،  دلا پاییزه\nD  E  F#m\nبارون قحطی از  ابر می‌ریزه\nA  E\nهمه با هم قهر،  همه از هم دور\nD  E  F#m\nروزا مثل شب،  شبا سوت و  کور\n\n[بند ۲]\nF#m  Bm\nهمه عزادار،  سر به گریبون\nD  E  F#m\nمردا سر دار،  زنا تو  زندون\nF#m  Bm\nنه تو آسمون،  نه رو زمینیم\nD  E  F#m\nانگار که خوابیم،  کابوس  می‌بینیم\nA  E\nنوبت می‌گیریم،  گیج و بی‌هدف\nD  E  F#m\nواسه‌ی مردن هم  باید رفت تو  صف\nA  E\nروزا و شبا  اینجور می‌گذرن\nD  E  F#m\nهرجا که می‌خوان،  ما رو  می‌برن\n\n[بند ۳ (در پایان، «همه عزادار» و «پاشو کاری کن» تکرار می‌شود)]\nF#m  Bm\nآخه تا به کی  آروم بشینیم\nD  E  F#m\nحسرت بکشیم،  گریه  ببینیم\nF#m  Bm\nای زن تنها،  مرد آواره\nD  E  F#m\nوطن دل توست،  شده  صدپاره\nA  E\nپاشو کاری کن،  فکر چاره باش\nD  E  F#m\nفکر این دل  پاره‌پاره  باش"
 }

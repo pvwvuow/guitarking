@@ -1,0 +1,45 @@
+{
+ "slug": "seshanbe-ye-sard-morteza-pashaei",
+ "title": "سه شنبه سرد",
+ "artist": "مرتضی پاشایی",
+ "key": "C#m",
+ "originalKey": "Am",
+ "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "D",
+  "A",
+  "C#m",
+  "Bm",
+  "E"
+ ],
+ "url": "https://gitarking.ir/song/morteza-pashaei/seshanbe-ye-sard/",
+ "canonical": "https://gitarking.ir/song/morteza-pashaei/seshanbe-ye-sard/",
+ "sheet": "https://gitarking.ir/#/song/morteza-pashaei/seshanbe-ye-sard?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/morteza-pashaei/seshanbe-ye-sard/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ سه شنبه سرد از مرتضی پاشایی: https://gitarking.ir/song/morteza-pashaei/seshanbe-ye-sard/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  D\nاینو ثابت کردی اره، میتونی تنهام بزاری\nA  C#m\nحالا که این همه تنهام، با یه عالم یادگاری\nF#m  D\nفکر برگشتت انگار، دیگه از سرم پریده\nA  C#m\nمن همونم که یه روزی، تو رو با غریبه دیده\n\n[بند 2]\nF#m  D\n(کاش تورو ندیده بودم، توی اون سه شنبه سرد\nD  C#m  D  C#m\nکاش میشد شبا با گریه، بگم هر جوریه برگرد)۲\nBm  E  Bm  E\nروی شن‌های تو ساحل دو تا رد پا می‌بینم\nBm  C#m  D  C#m\nحالا با کدوم امیدی دیگه منتظر بشینم\n\n[بند 3]\nBm  E  Bm  E\nخوش به حال اونکه با تو راه میره کنار ساحل\nBm  C#m  D  C#m\nخوش به حال شب و اشکام خوش به حال منو این دل\nکاش تو رو ندیده.."
+}
