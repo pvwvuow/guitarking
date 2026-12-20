@@ -30,6 +30,7 @@ import { VISUAL_LEAD } from "@/lib/use-audio-clock";
 import {
   playerSeek,
   playerSetVolume,
+  playerCycleRate,
   playerToggleMute,
   playerToggleSong,
   usePlayer,
@@ -718,6 +719,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
               </button>
               {canEdit && <button type="button" onClick={async () => { const u = await verifyCloudWriter(); if (u) setEditing(true); else setCanEdit(false); }} className="flex h-10 items-center gap-1.5 rounded-full px-2.5 text-sm sm:px-4 font-bold text-white transition-colors hover:bg-white/10"><PenLine className="h-4.5 w-4.5" /><span className="sm:hidden">{tx(enMode, "ویرایش", "Edit")}</span><span className="hidden sm:inline">{tx(enMode, "ویرایش آکورد", "Edit chords")}</span></button>}
               <button type="button" aria-label={tx(enMode, "اشتراک", "Share")} title={shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک", "Share")} onClick={async () => { const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { throw new Error("no-share"); } } catch (err) { if ((err as Error)?.name === "AbortError") return; try { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } catch {} } }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10">{shared ? <Check className="h-5 w-5 text-emerald-300" /> : <Share2 className="h-5 w-5" />}</button>
+              {song.audio && <button type="button" onClick={playerCycleRate} aria-label={tx(enMode, "سرعت پخش", "Playback speed")} title={tx(enMode, "سرعت پخش برای تمرین", "Playback speed for practice")} className="chord-latin flex h-10 min-w-11 items-center justify-center rounded-full px-1 text-sm font-black text-white transition-colors hover:bg-white/10">{player.rate}×</button>}
               {onLike && <button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} title={tx(enMode, "پسندیدن", "Like")} onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
               <div className="flex h-10 items-center gap-0.5 border-s border-white/15 ps-1.5" title={tx(enMode, "تغییر گام (+ / −)", "Transpose (+ / −)")}>
                 <button type="button" aria-label={tx(enMode, "نیم‌پرده پایین", "Half step down")} onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Minus className="h-4 w-4" /></button>

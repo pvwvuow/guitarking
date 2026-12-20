@@ -25,10 +25,13 @@ export interface PlayerState {
   duration: number;
   volume: number;
   muted: boolean;
+  rate: number;
   error: boolean;
 }
 
 const VOLUME_KEY = "gk-volume";
+const RATE_KEY = "gk-rate";
+export const PLAYER_RATES = [1, 0.75, 0.5, 1.25];
 
 let state: PlayerState = {
   song: null,
@@ -37,6 +40,7 @@ let state: PlayerState = {
   duration: 0,
   volume: 1,
   muted: false,
+  rate: 1,
   error: false,
 };
 
@@ -67,8 +71,13 @@ function ensureAudio(): HTMLAudioElement {
   } catch {
     /* private mode */
   }
+  try {
+    const r = Number(window.localStorage.getItem(RATE_KEY));
+    if (PLAYER_RATES.includes(r)) state = { ...state, rate: r };
+  } catch { /* private mode */ }
   a.volume = state.volume;
   a.muted = state.muted;
+  a.playbackRate = state.rate;
   a.addEventListener("play", () => {
     emit({ playing: true, error: false });
     cancelAnimationFrame(raf);
@@ -139,6 +148,7 @@ export function playerToggleSong(song: PlayerSong) {
   a.src = song.audio;
   a.volume = state.volume;
   a.muted = state.muted;
+  a.playbackRate = state.rate;
   void playWithRetry(a);
 }
 
@@ -179,6 +189,15 @@ export function playerToggleMute() {
   const a = ensureAudio();
   a.muted = !state.muted;
   emit({ muted: a.muted });
+}
+
+export function playerCycleRate() {
+  const a = ensureAudio();
+  const i = PLAYER_RATES.indexOf(state.rate);
+  const rate = PLAYER_RATES[(i + 1) % PLAYER_RATES.length];
+  a.playbackRate = rate;
+  emit({ rate });
+  try { window.localStorage.setItem(RATE_KEY, String(rate)); } catch { /* private mode */ }
 }
 
 /** Stop playback and hide the mini-player. */

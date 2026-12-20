@@ -74,12 +74,17 @@ const normQ = (v: string) =>
   v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/آ/g, "ا")
     .replace(/[۰-۹]/g, (c) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(c)))
     .replace(/[\u200c\s'-]+/g, "");
+const skelQ = (v: string) => normQ(v).replace(/[aeiou]/g, "");
 const matchSong = (x: SongMeta, q: string) => {
   const tokens = q.split(/\s+/).map(normQ).filter(Boolean);
   if (!tokens.length) return true;
   const en = homeEn(x);
-  const hay = [x.title, x.artist, en.title, en.artist].map(normQ).join(" ");
-  return tokens.every((n) => hay.includes(n) || normQ(x.key) === n);
+  const hay = [x.title, x.artist, en.title, en.artist, x.slug].map(normQ).join(" ");
+  const haySkel = [en.title, en.artist, x.slug].map(skelQ).join(" ");
+  return tokens.every(
+    (n) => hay.includes(n) || normQ(x.key) === n ||
+      (/^[a-z]{5,}$/.test(n) && skelQ(n).length >= 3 && haySkel.includes(skelQ(n)))
+  );
 };
 
 /* ── singer search (Mohammad 2026-12-18): searching a singer's name —
