@@ -1,0 +1,45 @@
+{
+ "slug": "chalus-roozbeh-bemani",
+ "title": "چالوس",
+ "artist": "روزبه بمانی",
+ "key": "A#m",
+ "originalKey": "D#m",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "A#m",
+  "F",
+  "D#m",
+  "F#",
+  "Fm",
+  "G#"
+ ],
+ "url": "https://gitarking.ir/song/roozbeh-bemani/chalus/",
+ "canonical": "https://gitarking.ir/song/roozbeh-bemani/chalus/",
+ "sheet": "https://gitarking.ir/#/song/roozbeh-bemani/chalus?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchalus-roozbeh-bemani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/roozbeh-bemani/chalus/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چالوس از روزبه بمانی: https://gitarking.ir/song/roozbeh-bemani/chalus/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nA#m-  F-  D#m-  A#m  F#  D#m  Fm\nچشاتو بگیرم یه روز از خودم / صداتو صداتو چه باید کنم\nA#m  G#  F#  G#-  D#m  F\nاصلا راه که میرم تو هرجای شهر / هواتو هواتو چه باید کنم\nA#m-  F#-  D#m-  A#m  G#  F#  F\nهواتو بگیرم یه روز از خودم / دارم دور قلبم قفس میکشم\nA#m  F#  G#  D#m  F#  G#  Fm\nیقین دارم عطرت تو اون نقطه هست / تو هر جا که راحت نفس میکشم\n\n[همخوان]\nA#m  Fm  A#m  Fm  A#m  Fm  F#\nبه چی فکر کنم توی تنهاییام / که سمت تو یک شب حواسم نره\nG#  F#  G#  F#  G#  F#  A#m\nچه رختی بپوشم تو روزای سرد / که عطر تو توی لباسم نره\nA#m  Fm  A#m  Fm  A#m  Fm  F#\nبه غیر از تو باید به چی فکر کنم / تو چالوس وقتی که بارونیه\nG#  F#  G#  F#  G#  F#\nبدون تو لعنت به این جاده ها / که هر چهار فصلش زمستونیه\n\n[بند 2]\nA#m  G#  F#  G#  F#  A#m\nدلم نیست بعد تو جایی برم / برم از خودم از تو به کی بگم\nA#m  G#  F#  G#  F#  A#m\nمیون یه مشت زوج خوشبخت که / تو رو میشناسن برم چی بگم\nD#m  F#  G#  F#  G#  A#m\nمن از فکر هرکی به غیر از خودت / پر از اضطرابم پر از دلهره\nD#m  F#  G#  F#  G#  Fm\nاز اینکه کسی تو اتاقم بیاد / از این خونه حالم بهم میخوره"
+}

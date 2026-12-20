@@ -1,0 +1,45 @@
+{
+ "slug": "chand-sal-baad-hamid-amini",
+ "title": "چند سال بعد",
+ "artist": "حمید امینی",
+ "key": "C#m",
+ "originalKey": "Dm",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "C#m",
+  "A",
+  "B",
+  "G#m",
+  "E",
+  "F#m"
+ ],
+ "url": "https://gitarking.ir/song/hamid-amini/chand-sal-baad/",
+ "canonical": "https://gitarking.ir/song/hamid-amini/chand-sal-baad/",
+ "sheet": "https://gitarking.ir/#/song/hamid-amini/chand-sal-baad?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchand-sal-baad-hamid-amini.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hamid-amini/chand-sal-baad/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چند سال بعد از حمید امینی: https://gitarking.ir/song/hamid-amini/chand-sal-baad/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nC#m  A  B  G#m\nچند سال بعد وقتی که من نیستم ... دلتنگ من میشی روزی که من نیستم\nE  B  G#m  C#m\nچند سال بعد بزرگ تر از پیشم ... سر کنی هرجوری من از تو دور میشم\nC#m  A\nتو که رفتی بد گذشت، تا بد گذشت دیدم\nB  G#m  A  F#m\nتاوان کارایی که کردی رو من میدم ... خیلی وقته تو دلم یه چیزایی هستو\nB  G#m  C#m  A\nکه چجوری چشماشو رو همه چیز بستو ... تو که رفتی بعد من چند سالی می مونی\nB  G#m  A  F#m\nبا کسی که تو ازش چیزی نمیدونی ... با غریبه ها بگرد هرجوری خواستی باش\nG#m  C#m\nتنگ میشه دلت واسه اون که نموندی پاش\nF#m  E  B\nاون روزی که دیگه منو نمیبینی ... یا که یاد منی بی اراده ... یادت نمیره منو خوب میدونم\nG#m  C#m\nاز دست دادی منو خیلی ساده ... یه روزی میری بی هوا اون جایی که\nB  G#m  E  B\nبار اول منو دیدی ... چشاتو میبندی چرا نیستش ... اینو چند بار پرسیدی\nA  G#m  A  G#m\nاز خودت نمیتونی بمونی با کسی ... تو باهرکی بمونی یادمی ... هرجایی میدونی"
+}

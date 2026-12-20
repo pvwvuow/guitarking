@@ -1,0 +1,44 @@
+{
+ "slug": "cheshmanat-arezoost-ehaam",
+ "title": "چشمانت آرزوست",
+ "artist": "ایهام",
+ "key": "D",
+ "originalKey": "A",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "D",
+  "C#m",
+  "E",
+  "B"
+ ],
+ "url": "https://gitarking.ir/song/ehaam/cheshmanat-arezoost/",
+ "canonical": "https://gitarking.ir/song/ehaam/cheshmanat-arezoost/",
+ "sheet": "https://gitarking.ir/#/song/ehaam/cheshmanat-arezoost?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmanat-arezoost-ehaam.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ehaam/cheshmanat-arezoost/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چشمانت آرزوست از ایهام: https://gitarking.ir/song/ehaam/cheshmanat-arezoost/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  D  C#m\nمن بیقرارم از منه عاشق دلی دیوانه میخواهی که دارم\nE  C#m  F#m\nگریه کن یک شانه ی مردانه میخواهی که دارم من بی قرارم\nF#m  D  C#m\nبی تو عذابیست خنده هایی که به روی صورتم همچون نقابیست\nE  C#m  D\nکار من عشق است و کار چشم تو خانه خرابیست\n\n[بند 2]\nF#m  E\nچشمانت آرزوست از سر نمیپرد تو را ز خاطرم کسی نمیبرد\nD  C#m\nبه خاک و خون کشیده ای مرا زمن بریده ای مرو\nF#m  E\nبه دل نشسته ای چه کردی با دلم به گل نشسته ای میان ساحلم\nD  C#m\nبه خاک و خون کشیده ای مرا زمن بریده ای مرو\n\n[بند 3]\nF#m  E\nبمان که عاشقت منم چرا تو میروی در آسمان قلب من ستاره میشوی\nD  B  C#m\nبیا بمان که در شبم همیشه همچون ماهی\nF#m  E\nبمان که میکشد مرا تورا ندیدنت تو رفته ای و من هنوز ادامه میدمت\nD  C#m  D\nبه گریه تکیه میکنم مرا اگر نخواهی"
+}

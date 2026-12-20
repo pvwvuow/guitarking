@@ -1,0 +1,43 @@
+{
+ "slug": "delfarib-amirabbas-golab",
+ "title": "دلفریب",
+ "artist": "امیرعباس گلاب",
+ "key": "A#",
+ "originalKey": "E",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "C",
+  "A#",
+  "Am"
+ ],
+ "url": "https://gitarking.ir/song/amirabbas-golab/delfarib/",
+ "canonical": "https://gitarking.ir/song/amirabbas-golab/delfarib/",
+ "sheet": "https://gitarking.ir/#/song/amirabbas-golab/delfarib?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelfarib-amirabbas-golab.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amirabbas-golab/delfarib/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلفریب از امیرعباس گلاب: https://gitarking.ir/song/amirabbas-golab/delfarib/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nDm  C  A#\nدارم پیر می شم ولی عاشقم جهانم پر از حس و حال تونه\nA#  C  Dm\nهمه خنده ها دلنشینن ولی فقط بهترین خنده مال تونه\nDm  C  A#\nدارم پیر می شم ولی عاشقم تو این حال و روز برام ساختی\nA#  C  A#  Am\nبا اون خنده ی دلفریبت ببین دلم رو به چه روزی انداختی\n\n[بند 2]\nDm\n(کنارم بمون و بهم تکیه کن به جز عشق چیزی نمی خوام ازت\nC  A#\nکمک کن دلم قرص باشه، همین کمک کن عزیزم، کمک کن فقط)۲\nA#  C  Dm\nکمک کن کمک کن کمک کن فقط\nDm\nمی خوام دل بدم، ذوب شم، بشکنم\n\n[بند 3]\nC\nچشام مثل ابرای پاییز شه\nA#\nمی خوام زیر بارون برم، خیس شم\nAm\nولی روحم از عشق لبریز شه\nDm\nمی خوام تازه شم، سبز شم، گل کنم\n\n[بند 4]\nC\nبدون زمین خوردن و باختن\nA#\nاز این خاطرات بدم رد شم و\nAm\nبرم سمت آینده رو ساختن\nکنارم بمون...."
+}

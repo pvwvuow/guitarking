@@ -5,6 +5,7 @@
  "key": "A#m",
  "originalKey": "Bm",
  "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "A#m",
   "D#m",
@@ -13,7 +14,32 @@
   "F",
   "F#"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/cheshm-e-man-dariush/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/cheshm-e-man-dariush.svg",
- "text": "[بند ۱]\nA#m  D#m\nچشم من بیا منو  یاری بکن\nG#  C#  F\nگونه‌هام خشکیده شد،  کاری  بکن\nA#m  D#m\nغیر گریه مگه  کاری می‌شه کرد\nG#  C#  F\nکاری از ما نمیاد،  زاری  بکن\n\n[همخوان (بین بندها تکرار می‌شود)]\nD#m  G#  A#m\nاون که رفته دیگه  هیچ‌وقت  نمیاد\nD#m  G#  A#m\nتا قیامت  دل من  گریه می‌خواد\n\n[بند ۲]\nD#m\nهر چی دریا رو زمین  داره خدا\nG#  C#  F\nبا تموم  ابرای  آسمونا\nA#m  D#m\nکاشکی می‌داد همه رو به  چشم من\nG#  C#  F\nتا چشمام به حال من  گریه  کنن\n\n[پل ۱]\nD#m  F#\nقصه‌ی گذشته‌های  خوب من\nA#m  G#\nخیلی زود مثل یه خواب  تموم شدن\nD#m  F#\nحالا باید سر رو  زانوم بذارم\nA#m  G#\nتا قیامت  اشک حسرت ببارم\nA#m  F#\nدل هیشکی مثل من  غم نداره\nA#m  G#\nمثل من غربت و  ماتم نداره\nA#m  F#\nحالا که گریه  دوای دردمه\nA#m  G#\nچرا چشمام  اشکشو کم میاره\n\n[بند ۳]\nA#m  D#m\nخورشید روشن ما رو  دزدیدن\nG#  C#  F\nزیر اون  ابرای سنگین  کشیدن\nA#m  D#m\nهمه‌جا رنگ سیاه  ماتمه\nG#  C#  F\nفرصت موندنمون  خیلی  کمه\n\n[پل ۲]\nA#m  F#\nسرنوشت چشاش کوره،  نمی‌بینه\nA#m  G#\nزخم خنجرش می‌مونه  تو سینه\nA#m  F#\nلب بسته،  سینه‌ی غرق به خون\nA#m  G#\nقصه‌ی موندن آدم  همینه"
+ "url": "https://gitarking.ir/song/dariush/cheshm-e-man/",
+ "canonical": "https://gitarking.ir/song/dariush/cheshm-e-man/",
+ "sheet": "https://gitarking.ir/#/song/dariush/cheshm-e-man?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshm-e-man-dariush.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/dariush/cheshm-e-man/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چشم من از داریوش: https://gitarking.ir/song/dariush/cheshm-e-man/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nA#m  D#m\nچشم من بیا منو  یاری بکن\nG#  C#  F\nگونه‌هام خشکیده شد،  کاری  بکن\nA#m  D#m\nغیر گریه مگه  کاری می‌شه کرد\nG#  C#  F\nکاری از ما نمیاد،  زاری  بکن\n\n[همخوان (بین بندها تکرار می‌شود)]\nD#m  G#  A#m\nاون که رفته دیگه  هیچ‌وقت  نمیاد\nD#m  G#  A#m\nتا قیامت  دل من  گریه می‌خواد\n\n[بند ۲]\nA#m  D#m\nهر چی دریا رو زمین  داره خدا\nG#  C#  F\nبا تموم  ابرای  آسمونا\nA#m  D#m\nکاشکی می‌داد همه رو به  چشم من\nG#  C#  F\nتا چشمام به حال من  گریه  کنن\n\n[پل ۱]\nD#m  F#\nقصه‌ی گذشته‌های  خوب من\nA#m  G#\nخیلی زود مثل یه خواب  تموم شدن\nD#m  F#\nحالا باید سر رو  زانوم بذارم\nA#m  G#\nتا قیامت  اشک حسرت ببارم\nA#m  F#\nدل هیشکی مثل من  غم نداره\nA#m  G#\nمثل من غربت و  ماتم نداره\nA#m  F#\nحالا که گریه  دوای دردمه\nA#m  G#\nچرا چشمام  اشکشو کم میاره\n\n[بند ۳]\nA#m  D#m\nخورشید روشن ما رو  دزدیدن\nG#  C#  F\nزیر اون  ابرای سنگین  کشیدن\nA#m  D#m\nهمه‌جا رنگ سیاه  ماتمه\nG#  C#  F\nفرصت موندنمون  خیلی  کمه\n\n[پل ۲]\nA#m  F#\nسرنوشت چشاش کوره،  نمی‌بینه\nA#m  G#\nزخم خنجرش می‌مونه  تو سینه\nA#m  F#\nلب بسته،  سینه‌ی غرق به خون\nA#m  G#\nقصه‌ی موندن آدم  همینه"
 }

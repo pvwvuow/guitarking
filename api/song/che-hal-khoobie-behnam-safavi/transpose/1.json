@@ -1,0 +1,46 @@
+{
+ "slug": "che-hal-khoobie-behnam-safavi",
+ "title": "چه حال خوبیه",
+ "artist": "بهنام صفوی",
+ "key": "C#m",
+ "originalKey": "Cm",
+ "transpose": 1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "C#m",
+  "G#m",
+  "F#m",
+  "B",
+  "E",
+  "C#",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/behnam-safavi/che-hal-khoobie/",
+ "canonical": "https://gitarking.ir/song/behnam-safavi/che-hal-khoobie/",
+ "sheet": "https://gitarking.ir/#/song/behnam-safavi/che-hal-khoobie?transpose=1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hal-khoobie-behnam-safavi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/behnam-safavi/che-hal-khoobie/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چه حال خوبیه از بهنام صفوی: https://gitarking.ir/song/behnam-safavi/che-hal-khoobie/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nC#m  G#m  F#m  B  E\nچه حال خوبیه دوباره دیدنت شب عاشقانس تو لحظه های نفس کشیدنت\nC#m  G#m  F#m  B  C#m\nخیال من ازت همیشه راحته تو با منی این شبیه خوابه ولی حقیقته\n\n[همخوان]\nC#m  G#m  B  C#  F#m  B  C#m\nتو این خیابون بگو به بارون که با هم هستیم بگو قراره بازم بباره بگو که این عشق ادامه داره\nC#m  G#m  B  C#  F#m  B  C#m\nغما رو گم کن تو موج موهات بگو دوباره از آرزوهات با یک اشاره ببر دوباره منو به رویات\n\n[بند 2]\nC#m  G#m  F#m  B  E\nچه حال خوبیه همین که با توام تو این هیاهو منو صدا کن ببین که با توام\nC#m  G#m  F#m  B  C#m\nبه اعتماد من گذشتی از همه همیشگی باش که شونه ی من همیشه محکمه\n\n[↻ تکرار «تو این خیابون»]\n↻\nتو این خیابون …"
+}

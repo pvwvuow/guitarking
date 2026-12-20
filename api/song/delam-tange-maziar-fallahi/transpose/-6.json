@@ -1,0 +1,44 @@
+{
+ "slug": "delam-tange-maziar-fallahi",
+ "title": "دلم تنگه",
+ "artist": "مازیار فلاحی",
+ "key": "D#m",
+ "originalKey": "Am",
+ "transpose": -6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "D#m",
+  "A#",
+  "G#m",
+  "B",
+  "C#"
+ ],
+ "url": "https://gitarking.ir/song/maziar-fallahi/delam-tange/",
+ "canonical": "https://gitarking.ir/song/maziar-fallahi/delam-tange/",
+ "sheet": "https://gitarking.ir/#/song/maziar-fallahi/delam-tange?transpose=-6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-maziar-fallahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/maziar-fallahi/delam-tange/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلم تنگه از مازیار فلاحی: https://gitarking.ir/song/maziar-fallahi/delam-tange/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nD#m  A#  G#m  A#\nدلم تنگه باز هوا ابریه نمیدونم الان دلت با کیه\nG#m  A#  G#m  A#\nحواست اصلا ذره‌ای با منه تو شعراش یکی داره جون میکنه\nG#m  D#m  G#m  D#m\nمیدونم چقدر سخته که با توعه ولی باز چه خوشبخته که با توئه\nG#m  D#m  B  C#\nشبا پا برهنه تو ساحل برو از این حال و روزم تو غافل برو\n\n[بند 2]\nC#  B  C#-  D#m  C#  B\nگمونم که الان تو فکر منی که اینجوری آروم قدم میزنی\nD#m  B  G#m  A#\n(میدونم خیاله ولی کاش همون پیرهنی رو که دادم بهت تن کنی\nB  A#  G#m  A#\nاز اون بی‌قراری از اون مهربونی تو هم ذره‌ای با دل من کنی)۲\nG#m  D#m  B  A#\nنگاهت دل خستمو میبره دلم ناز چشماتو هی میخره\n\n[بند 3]\nG#m  D#m  B  D#m\nهوای نفس‌هات توی قلبمه یه روز یه شب واسه موندن کمه\nD#m  A#  D#m  A#\nدلم تنگه باز هوا ابریه نمیدونم الان دلت با کیه\nG#m  D#m  B  A#\nتو شعراش یکی داره جون میکنه حواست اصلا ذره‌ای با منه\nG#m  D#m  B  D#m\nهوای نفس‌هات توی قلبمه یه روز یه شب واسه موندن کمه\n\n[بند 4]\nمیدونم خیاله ولی کاش همون ..."
+}

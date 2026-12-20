@@ -1,0 +1,43 @@
+{
+ "slug": "cheshmaye-royayi-zaniar",
+ "title": "چشمای رویایی",
+ "artist": "زانیار",
+ "key": "C#",
+ "originalKey": "C",
+ "transpose": 1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "B",
+  "D#m",
+  "C#",
+  "A#m"
+ ],
+ "url": "https://gitarking.ir/song/zaniar/cheshmaye-royayi/",
+ "canonical": "https://gitarking.ir/song/zaniar/cheshmaye-royayi/",
+ "sheet": "https://gitarking.ir/#/song/zaniar/cheshmaye-royayi?transpose=1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/zaniar/cheshmaye-royayi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چشمای رویایی از زانیار: https://gitarking.ir/song/zaniar/cheshmaye-royayi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nB  D#m  C#  D#m\nاونکه حواسشو میده به تو اونکه دیوونه ی توئه منم\nB  D#m  C#  D#m\nحتی جونمو بگیری ازم خوشحالمو حرفی نمیزنم\nB  C#  D#m  C#  D#m\nیه جور حس نابی تو یه رویا و خوابی تو نیبم تو تابی تو بخند..\nB  C#  D#m  C#  D#m\nنمیشه دنیا بی تو همه ی دنیامی تو چشمای رویایی تو نبند...\n\n[بند 2]\nB  C#  A#m  D#m\nاونی که عاشقته همیشه از عشق تو نمیشه خسته منم\nB  C#  A#m  D#m\nخودشو رسونده به دل تو به دل تو دلشو بسته منم\nB  C#  D#m\nمنم اونکه میمیره بی تو\nB  C#  D#m\nتحمل نداره دوری تو\n\n[بند 3]\nB  D#m  C#  D#m\nوقتی منتظر نگاهتم هر ثانیه اش واسم یه ساعته\nB  D#m  C#  D#m\nنیستی دنیا واسم جهنمه باشی همه چی خوبو راحته\nB  C#  D#m  C#  D#m\nمیخندی میشم فدات آره میمیرم برات همه دنیارو به پات می ریزم..\nB  C#  D#m  C#  D#m\nندارم توقعی تا وقتی عشقم تویی هنوز یه حس نوعی عزیزم"
+}

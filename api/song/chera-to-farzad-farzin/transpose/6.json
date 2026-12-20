@@ -1,0 +1,46 @@
+{
+ "slug": "chera-to-farzad-farzin",
+ "title": "چرا تو",
+ "artist": "فرزاد فرزین",
+ "key": "F#m",
+ "originalKey": "Cm",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "A",
+  "C#m",
+  "E",
+  "Bm",
+  "D",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/farzad-farzin/chera-to/",
+ "canonical": "https://gitarking.ir/song/farzad-farzin/chera-to/",
+ "sheet": "https://gitarking.ir/#/song/farzad-farzin/chera-to?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-to-farzad-farzin.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/farzad-farzin/chera-to/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چرا تو از فرزاد فرزین: https://gitarking.ir/song/farzad-farzin/chera-to/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  A  F#m  C#m\nمن و شب و گریه‌ی دوباره... بارونم که داره میباره... تو رو خدا عشقم میبینی هوا رو\nE  C#m  E  F#m\nهوا که اینجوری میشه... یعنی تو دلت تنگ نمیشه... چجوری میتونی نبینی این گریه‌ها رو\nF#m  A  F#m  C#m\nتو که هنوز واسه من همونی... آخه بی معرفت میدونی... میدونی چند وقته که نشنیدم صداتو\n\n[همخوان]\nBm  A  D  C#m  F#m\nهرکی منو بشکنه مهم نیست... قلبمو بشکنه مهم نیست... اما بهم بگو عزیزم چرا تو... چرا تو\nF#m  D\nهرجای قلبمو که دست می‌زارم... یه زخمی از تو با خودم دارم\n\n[بند 2]\nE  F#m  C#m  F#m  C#m  F#m  C#m\nزخمایی که خورد ازت کم نیست... یه جای سالم توی قلبم نیست... توی قلبم نیست\nF#m  C#m  F#m  C#m\nنریزه و بریزه اشکام واسه تو فرقی نداره... اما بازم میمونم با فکر اونکه دوسم نداره\nE  D  Bm  C#m\nاونی که بخواد از تو و اون همه خاطره جدا شه... باید دیوونه باشه باید دیوونه باشه\n\n[↻ تکرار «من و شب و گریه‌ی دوباره»]\n↻\nمن و شب و گریه‌ی دوباره …"
+}

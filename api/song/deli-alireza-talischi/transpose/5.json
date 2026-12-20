@@ -1,0 +1,46 @@
+{
+ "slug": "deli-alireza-talischi",
+ "title": "دلی",
+ "artist": "علیرضا طلیسچی",
+ "key": "Dm",
+ "originalKey": "Am",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "C",
+  "A#",
+  "Am",
+  "Gm",
+  "F",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/alireza-talischi/deli/",
+ "canonical": "https://gitarking.ir/song/alireza-talischi/deli/",
+ "sheet": "https://gitarking.ir/#/song/alireza-talischi/deli?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/alireza-talischi/deli/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلی از علیرضا طلیسچی: https://gitarking.ir/song/alireza-talischi/deli/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nDm  C  A#  Am\nاین همه دیوونه داری خب یکیشم من ... یعنی تو قلبت یه لحظم جا نمیشم من\nDm  Gm  A#  Am\nمن نمیرم واسه تو پس واسه کی مردم ... من که با اسمت دل یه عالمو بردم\n\n[همخوان]\nDm  Gm  C  F  C  A#  Gm  A#-  Am\nمن دلی دوست دارم به خدا خیلی دوست دارم به خدا از این علاقه قلبی هیچی کم نشدا نشدا\nA#  Gm  C  F  C  A#  Gm  A#  Am\nمن بگم حرفامو جز تو به کی همه ی زندگیم خودتی منی که از تو خاک تو میرسم به خدا\n\n[بند 2]\nDm  A#  Am  C  Am  Dm\nقصه ی مهر تو اونجور که بخوای دل بکنی نیست ... حس قلبم به تو انقدره که نابود شدنی نیست\nA#  Am-  A#-  C  Gm  A#  C  Dm\nبایدم نفس کشید تو آسمون پر ستارت ... ریشه های این دیوونه جون بگیره زیر سایت\nDm  A#  Am  C  Am  F\nفرق تو با همه جاهای تو دنیا واسم اینه ... این که آغوش تو بی خطرترین جای زمینه\nA#  Am-  A#-  C  Gm  A#  C  Dm\nپای تو که در میون باشه من این جونو میذارم ... من که بالاتر از این زندگی چیزی رو ندارم\n\n[↻ تکرار «من دلی دوست دارم»]\n↻\nمن دلی دوست دارم …"
+}

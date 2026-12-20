@@ -5,6 +5,7 @@
  "key": "Gm",
  "originalKey": "Am",
  "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Gm",
   "Cm",
@@ -13,7 +14,32 @@
   "D",
   "A#"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/del-asireh-faramarz-aslani/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/del-asireh-faramarz-aslani.svg",
- "text": "[بند ۱ (در پایان تکرار می‌شود)]\nGm  Cm  F\nمی‌دونی دل اسیره،  اسیره تا  بمیره\nD#  Cm  D  Gm\nمی‌دونی بدون تو  دلم  آروم  نگیره\nCm  F\nمی‌دونی دل تنگ تو،  نموده آهنگ  تو\nD#  Cm  D  Gm\nولی بیهوده جوید،  بسی  بیهوده  پوید\n\n[بند ۲]\nF  A#\nبه من بگو بی‌وفا،  حالا یار که  هستی\nD#  D  Gm\nخزان عمرم رسید،  نوبهار که  هستی\nF  Gm\nمی‌خوام برم دور دورا،  دلم طاقت  نداره\nD#  D  Gm\nدست غم تو داره  روزامو  می‌شماره"
+ "url": "https://gitarking.ir/song/faramarz-aslani/del-asireh/",
+ "canonical": "https://gitarking.ir/song/faramarz-aslani/del-asireh/",
+ "sheet": "https://gitarking.ir/#/song/faramarz-aslani/del-asireh?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-asireh-faramarz-aslani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/faramarz-aslani/del-asireh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دل اسیره از فرامرز اصلانی: https://gitarking.ir/song/faramarz-aslani/del-asireh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱ (در پایان تکرار می‌شود)]\nGm  Cm  F\nمی‌دونی دل اسیره،  اسیره تا  بمیره\nD#  Cm  D  Gm\nمی‌دونی بدون تو  دلم  آروم  نگیره\nGm  Cm  F\nمی‌دونی دل تنگ تو،  نموده آهنگ  تو\nD#  Cm  D  Gm\nولی بیهوده جوید،  بسی  بیهوده  پوید\n\n[بند ۲]\nF  A#\nبه من بگو بی‌وفا،  حالا یار که  هستی\nD#  D  Gm\nخزان عمرم رسید،  نوبهار که  هستی\nF  Gm\nمی‌خوام برم دور دورا،  دلم طاقت  نداره\nD#  D  Gm\nدست غم تو داره  روزامو  می‌شماره"
 }
