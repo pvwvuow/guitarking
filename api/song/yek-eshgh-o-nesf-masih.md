@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Fm، Bb، Eb، Gm
-- صفحه: https://gitarking.ir/song/yek-eshgh-o-nesf-masih/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yek-eshgh-o-nesf-masih?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/masih/yek-eshgh-o-nesf/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masih/yek-eshgh-o-nesf?transpose=0&sheet=1
 
 ```
 [Verse]

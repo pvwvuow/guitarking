@@ -1,3 +1,3 @@
 آکورد آهنگ عادت کردم از مهدی جهانی
-نشانی تازه: https://gitarking.ir/song/adat-kardam-mehdi-jahani/
+نشانی تازه: https://gitarking.ir/song/mehdi-jahani/adat-kardam/
 JSON: https://gitarking.ir/api/song/adat-kardam-mehdi-jahani.json

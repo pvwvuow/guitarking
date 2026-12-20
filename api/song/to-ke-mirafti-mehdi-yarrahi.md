@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Gm، A، C، Bb، Am
-- صفحه: https://gitarking.ir/song/to-ke-mirafti-mehdi-yarrahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/to-ke-mirafti-mehdi-yarrahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-yarrahi/to-ke-mirafti/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/to-ke-mirafti?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، Bm، C#m، E، D، A، ↻
-- صفحه: https://gitarking.ir/song/velam-kard-hamid-askari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/velam-kard-hamid-askari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-askari/velam-kard/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/velam-kard?transpose=0&sheet=1
 
 ```
 [بند 1]

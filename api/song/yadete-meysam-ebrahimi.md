@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، G#m، C#، Bb7، B
-- صفحه: https://gitarking.ir/song/yadete-meysam-ebrahimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yadete-meysam-ebrahimi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/meysam-ebrahimi/yadete/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/yadete?transpose=0&sheet=1
 
 ```
 [بند 1]

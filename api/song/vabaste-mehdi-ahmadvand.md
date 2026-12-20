@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Bm، Am، D، C
-- صفحه: https://gitarking.ir/song/vabaste-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/vabaste-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/vabaste/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/vabaste?transpose=0&sheet=1
 
 ```
 [بند 1]

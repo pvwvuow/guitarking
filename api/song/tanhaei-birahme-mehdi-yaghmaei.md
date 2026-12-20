@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Eb، F، Dm، Cm، ↻
-- صفحه: https://gitarking.ir/song/tanhaei-birahme-mehdi-yaghmaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tanhaei-birahme-mehdi-yaghmaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-yaghmaei/tanhaei-birahme/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yaghmaei/tanhaei-birahme?transpose=0&sheet=1
 
 ```
 [بند 1]

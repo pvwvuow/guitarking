@@ -1,6 +1,6 @@
 آکورد آهنگ تیمار از امیر تتلو
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/timar-amir-tataloo/
+منبع: گیتارکینگ https://gitarking.ir/song/amir-tataloo/timar/
 
 [بند 1]
 Bm  F#m  Bm  F#m
@@ -20,4 +20,4 @@ Bm  F#m  Em  F#m
 بلندگوی صدای تو برام مثه یه گهواره یه موزیکه با تو دورم از این دنیا و انگار که تو آغوشت یه سیاره ی کوچیکه
 من در اختیار تو بیا ...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/timar-amir-tataloo/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/amir-tataloo/timar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -1,6 +1,6 @@
 آکورد آهنگ یکی بود یکی نبود از سامی بیگی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/yeki-bood-yeki-nabood-sami-beigi/
+منبع: گیتارکینگ https://gitarking.ir/song/sami-beigi/yeki-bood-yeki-nabood/
 
 [بند 1]
 C#m  F#m  B  G#m
@@ -32,4 +32,4 @@ C#m  F#m  B  C#m  F#m  B  C#m
 ↻
 آره منم دوست دارم …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/yeki-bood-yeki-nabood-sami-beigi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/sami-beigi/yeki-bood-yeki-nabood/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

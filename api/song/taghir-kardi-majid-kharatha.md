@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، E، C#m، G#m
-- صفحه: https://gitarking.ir/song/taghir-kardi-majid-kharatha/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/taghir-kardi-majid-kharatha?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/majid-kharatha/taghir-kardi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/majid-kharatha/taghir-kardi?transpose=0&sheet=1
 
 ```
 [بند 1]

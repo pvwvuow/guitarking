@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Am، Gm، C، Bb، ↻
-- صفحه: https://gitarking.ir/song/tajrobe-kon-shadmehr-aghili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tajrobe-kon-shadmehr-aghili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shadmehr-aghili/tajrobe-kon/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/tajrobe-kon?transpose=0&sheet=1
 
 ```
 [بند 1]

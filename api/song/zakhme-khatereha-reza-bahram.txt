@@ -1,6 +1,6 @@
 آکورد آهنگ زخم خاطره‌ها از رضا بهرام
 گام: G#m
-منبع: گیتارکینگ https://gitarking.ir/song/zakhme-khatereha-reza-bahram/
+منبع: گیتارکینگ https://gitarking.ir/song/reza-bahram/zakhme-khatereha/
 
 [اینترو]
 G#m  D#  G#m  C#m  G#m  D#  G#m
@@ -60,4 +60,4 @@ G#m  E  D#  G#m  C#m  G#m  D#
 D#  D#7  D#-  G#m  C#m  G#m  D#  G#m
 — — — — — — — —
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/zakhme-khatereha-reza-bahram/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/reza-bahram/zakhme-khatereha/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

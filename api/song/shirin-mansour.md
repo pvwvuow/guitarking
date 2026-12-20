@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Am، Gm، C، Bb، ↻
-- صفحه: https://gitarking.ir/song/shirin-mansour/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shirin-mansour?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mansour/shirin/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mansour/shirin?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، G، F، Dm، C، Em، ↻
-- صفحه: https://gitarking.ir/song/to-bi-man-shadmehr-aghili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/to-bi-man-shadmehr-aghili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shadmehr-aghili/to-bi-man/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/to-bi-man?transpose=0&sheet=1
 
 ```
 [بند 1]

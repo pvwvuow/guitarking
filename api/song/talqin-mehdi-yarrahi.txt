@@ -1,6 +1,6 @@
 آکورد آهنگ تلقین از مهدی یراحی
 گام: G#m
-منبع: گیتارکینگ https://gitarking.ir/song/talqin-mehdi-yarrahi/
+منبع: گیتارکینگ https://gitarking.ir/song/mehdi-yarrahi/talqin/
 
 [بند 1]
 D#m  Bbm  C#
@@ -19,4 +19,4 @@ G#m  C#  G#m  C#  G#m  B  G#m  Bbm
 صبرم کمه بگو این چندمین شبه تا کی باید تلقین کنم همه چی مرتبه
 تنها دلخوشیم اینه...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/talqin-mehdi-yarrahi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mehdi-yarrahi/talqin/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

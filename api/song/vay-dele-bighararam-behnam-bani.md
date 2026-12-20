@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، A، G، F#m، Em
-- صفحه: https://gitarking.ir/song/vay-dele-bighararam-behnam-bani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/vay-dele-bighararam-behnam-bani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/behnam-bani/vay-dele-bighararam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behnam-bani/vay-dele-bighararam?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Am، Bb، A
-- صفحه: https://gitarking.ir/song/yeki-haleto-bad-koneh-yousef-zamani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yeki-haleto-bad-koneh-yousef-zamani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/yousef-zamani/yeki-haleto-bad-koneh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yousef-zamani/yeki-haleto-bad-koneh?transpose=0&sheet=1
 
 ```
 [بند 1]

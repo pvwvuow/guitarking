@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: D، Gm، F، Eb، Bb، Cm، D7، G، Bb7
-- صفحه: https://gitarking.ir/song/taghat-dariush/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/taghat-dariush?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/dariush/taghat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dariush/taghat?transpose=0&sheet=1
 
 ```
 [بند 1]

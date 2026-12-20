@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، C#، Bbm، C، Eb، ↻
-- صفحه: https://gitarking.ir/song/zibaye-cheshm-sefid-shahab-mozaffari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zibaye-cheshm-sefid-shahab-mozaffari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shahab-mozaffari/zibaye-cheshm-sefid/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/zibaye-cheshm-sefid?transpose=0&sheet=1
 
 ```
 [بند 1]

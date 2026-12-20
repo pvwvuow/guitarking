@@ -2,8 +2,8 @@
 
 - گام: A#m
 - آکوردها: A#m، D#m، F#، G#، Fm
-- صفحه: https://gitarking.ir/song/to-az-koja-peydat-shod-amirabbas-golab/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/to-az-koja-peydat-shod-amirabbas-golab?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amirabbas-golab/to-az-koja-peydat-shod/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirabbas-golab/to-az-koja-peydat-shod?transpose=0&sheet=1
 
 ```
 [همخوان]

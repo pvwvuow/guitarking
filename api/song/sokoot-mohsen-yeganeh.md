@@ -2,8 +2,8 @@
 
 - گام: A#m
 - آکوردها: A#m، B، G#m، G#، D#m، F
-- صفحه: https://gitarking.ir/song/sokoot-mohsen-yeganeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sokoot-mohsen-yeganeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-yeganeh/sokoot/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-yeganeh/sokoot?transpose=0&sheet=1
 
 ```
 [ورس ۱]

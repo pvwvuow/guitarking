@@ -1,3 +1,3 @@
 # آکورد آهنگ منطق ندارم از کامران و هومن
 
-نشانی تازه: https://gitarking.ir/song/mantegh-nadaram-kamran-hooman/
+نشانی تازه: https://gitarking.ir/song/kamran-hooman/mantegh-nadaram/

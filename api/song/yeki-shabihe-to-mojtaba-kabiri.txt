@@ -1,6 +1,6 @@
 آکورد آهنگ یکی شبیه تو از مجتبی کبیری
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/yeki-shabihe-to-mojtaba-kabiri/
+منبع: گیتارکینگ https://gitarking.ir/song/mojtaba-kabiri/yeki-shabihe-to/
 
 [بند 1]
 C#m  E  B  G#m  C#m  E  B  G#m  C#m
@@ -22,4 +22,4 @@ F#m  C#m  E  B-  C#m
 ↻
 اگه هواشو دارم و سر به سرش میذارم …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/yeki-shabihe-to-mojtaba-kabiri/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mojtaba-kabiri/yeki-shabihe-to/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

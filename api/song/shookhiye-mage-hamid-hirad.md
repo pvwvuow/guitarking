@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، F، G، Em، Dm، ↻
-- صفحه: https://gitarking.ir/song/shookhiye-mage-hamid-hirad/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shookhiye-mage-hamid-hirad?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-hirad/shookhiye-mage/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-hirad/shookhiye-mage?transpose=0&sheet=1
 
 ```
 [بند ۱]

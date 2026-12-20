@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Fm، Ab، Gb، Ebm، Db، F، ↻
-- صفحه: https://gitarking.ir/song/shomal-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shomal-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/shomal/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/shomal?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Eb، Fm، Ab، Gm، Bb
-- صفحه: https://gitarking.ir/song/tamrin-e-tanhaei-roozbeh-bemani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tamrin-e-tanhaei-roozbeh-bemani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/roozbeh-bemani/tamrin-e-tanhaei/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roozbeh-bemani/tamrin-e-tanhaei?transpose=0&sheet=1
 
 ```
 [بند ۱]

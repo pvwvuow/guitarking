@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، A، G، F، C، Dm
-- صفحه: https://gitarking.ir/song/ye-khahesh-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ye-khahesh-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/ye-khahesh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/ye-khahesh?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: G
 - آکوردها: Em، Am، G، F، Dm، C، E
-- صفحه: https://gitarking.ir/song/yani-dard-reza-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yani-dard-reza-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-sadeghi/yani-dard/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/yani-dard?transpose=0&sheet=1
 
 ```
 [بند 1]

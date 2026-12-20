@@ -1,6 +1,6 @@
 آکورد آهنگ یار قدیمی از سینا سرلک
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/yar-e-ghadimi-sina-sarlak/
+منبع: گیتارکینگ https://gitarking.ir/song/sina-sarlak/yar-e-ghadimi/
 
 [بند ۱]
 C#m
@@ -46,4 +46,4 @@ A
 C#m
 با من  بسازی
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/yar-e-ghadimi-sina-sarlak/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/sina-sarlak/yar-e-ghadimi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

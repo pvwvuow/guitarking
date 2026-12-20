@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Em، F، Am، G، C، Dm، ↻
-- صفحه: https://gitarking.ir/song/to-ke-hassasi-babak-jahanbakhsh-reza-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/to-ke-hassasi-babak-jahanbakhsh-reza-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/babak-jahanbakhsh-reza-sadeghi/to-ke-hassasi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh-reza-sadeghi/to-ke-hassasi?transpose=0&sheet=1
 
 ```
 [بند 1]

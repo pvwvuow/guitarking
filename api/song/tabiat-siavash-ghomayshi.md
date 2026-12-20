@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، A، Bb، Gm، C
-- صفحه: https://gitarking.ir/song/tabiat-siavash-ghomayshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tabiat-siavash-ghomayshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/siavash-ghomayshi/tabiat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siavash-ghomayshi/tabiat?transpose=0&sheet=1
 
 ```
 [بند 1]

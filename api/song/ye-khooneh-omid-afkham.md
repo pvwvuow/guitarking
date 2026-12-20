@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Ab، Fm، C#، Bb، D#m، F#، F، 
-- صفحه: https://gitarking.ir/song/ye-khooneh-omid-afkham/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ye-khooneh-omid-afkham?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/omid-afkham/ye-khooneh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/omid-afkham/ye-khooneh?transpose=0&sheet=1
 
 ```
 [بند ۱]

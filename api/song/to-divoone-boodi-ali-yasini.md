@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: G#m، D#m، C#m، F#
-- صفحه: https://gitarking.ir/song/to-divoone-boodi-ali-yasini/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/to-divoone-boodi-ali-yasini?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-yasini/to-divoone-boodi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-yasini/to-divoone-boodi?transpose=0&sheet=1
 
 ```
 [بند 1]

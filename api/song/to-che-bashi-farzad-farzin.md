@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، C#، G#، Cm، A#m، ↻
-- صفحه: https://gitarking.ir/song/to-che-bashi-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/to-che-bashi-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/to-che-bashi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/to-che-bashi?transpose=0&sheet=1
 
 ```
 [بند 1]

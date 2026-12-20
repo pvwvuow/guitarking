@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Am، Dm، E
-- صفحه: https://gitarking.ir/song/yad-e-to-mioftam-hoorosh-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yad-e-to-mioftam-hoorosh-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hoorosh-band/yad-e-to-mioftam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hoorosh-band/yad-e-to-mioftam?transpose=0&sheet=1
 
 ```
 [بند 1]

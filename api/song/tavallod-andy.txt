@@ -1,6 +1,6 @@
 آکورد آهنگ تولد از اندی
 گام: C
-منبع: گیتارکینگ https://gitarking.ir/song/tavallod-andy/
+منبع: گیتارکینگ https://gitarking.ir/song/andy/tavallod/
 
 [همخوان (بین بندها تکرار می‌شود)]
 Am  E  Am
@@ -58,4 +58,4 @@ C  A
 Dm  E  Am
 آرزوی ما  بخت بلند در  طالع توست
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tavallod-andy/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/andy/tavallod/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

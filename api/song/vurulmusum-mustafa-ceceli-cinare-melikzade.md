@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: C#، F#m، B، E، Bm، C#m، D، A، G#m، F#
-- صفحه: https://gitarking.ir/song/vurulmusum-mustafa-ceceli-cinare-melikzade/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/vurulmusum-mustafa-ceceli-cinare-melikzade?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mustafa-ceceli-cinare-melikzade/vurulmusum/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mustafa-ceceli-cinare-melikzade/vurulmusum?transpose=0&sheet=1
 
 ```
 [بند 1]

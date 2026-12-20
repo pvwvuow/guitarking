@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Fm، Bbm، Eb، Db، Cm، ↻
-- صفحه: https://gitarking.ir/song/ta-key-farshid-adhami/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ta-key-farshid-adhami?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farshid-adhami/ta-key/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farshid-adhami/ta-key?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Bb، Gm، Ab
-- صفحه: https://gitarking.ir/song/to-fekretem-baz-alireza-mahdavi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/to-fekretem-baz-alireza-mahdavi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/alireza-mahdavi/to-fekretem-baz/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-mahdavi/to-fekretem-baz?transpose=0&sheet=1
 
 ```
 [بند 1]

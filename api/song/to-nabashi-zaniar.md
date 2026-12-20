@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Gm، Bb، Ab، Fm
-- صفحه: https://gitarking.ir/song/to-nabashi-zaniar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/to-nabashi-zaniar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/zaniar/to-nabashi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zaniar/to-nabashi?transpose=0&sheet=1
 
 ```
 [بند 1]

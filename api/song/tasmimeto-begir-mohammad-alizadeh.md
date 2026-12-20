@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، A، Em، G، Bm
-- صفحه: https://gitarking.ir/song/tasmimeto-begir-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tasmimeto-begir-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/tasmimeto-begir/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/tasmimeto-begir?transpose=0&sheet=1
 
 ```
 [بند 1]

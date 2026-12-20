@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Eb، Db، F، Ab، Bbm، Fm، ↻
-- صفحه: https://gitarking.ir/song/to-bayad-jaye-man-bashi-farham/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/to-bayad-jaye-man-bashi-farham?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farham/to-bayad-jaye-man-bashi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farham/to-bayad-jaye-man-bashi?transpose=0&sheet=1
 
 ```
 [بند 1]

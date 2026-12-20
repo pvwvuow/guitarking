@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، D#m، F#، F، Ab، C#
-- صفحه: https://gitarking.ir/song/yar-e-roozaye-roshan-sara-naeini/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yar-e-roozaye-roshan-sara-naeini?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sara-naeini/yar-e-roozaye-roshan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sara-naeini/yar-e-roozaye-roshan?transpose=0&sheet=1
 
 ```
 [بند ۱]

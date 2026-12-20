@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Dm، G، F، E
-- صفحه: https://gitarking.ir/song/yar-e-shirin-leila-forouhar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yar-e-shirin-leila-forouhar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/leila-forouhar/yar-e-shirin/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/leila-forouhar/yar-e-shirin?transpose=0&sheet=1
 
 ```
 [بند 1]

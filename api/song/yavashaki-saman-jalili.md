@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Eb، Cm، Gm، F
-- صفحه: https://gitarking.ir/song/yavashaki-saman-jalili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yavashaki-saman-jalili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/saman-jalili/yavashaki/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saman-jalili/yavashaki?transpose=0&sheet=1
 
 ```
 [بند 1]

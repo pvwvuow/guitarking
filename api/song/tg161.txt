@@ -1,3 +1,3 @@
 آکورد آهنگ نوازش از امیر تتلو
-نشانی تازه: https://gitarking.ir/song/navazesh-amir-tataloo/
+نشانی تازه: https://gitarking.ir/song/amir-tataloo/navazesh/
 JSON: https://gitarking.ir/api/song/navazesh-amir-tataloo.json

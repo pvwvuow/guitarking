@@ -2,8 +2,8 @@
 
 - گام: E
 - آکوردها: E، C، Am
-- صفحه: https://gitarking.ir/song/vay-vay-ali-yasini/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/vay-vay-ali-yasini?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-yasini/vay-vay/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-yasini/vay-vay?transpose=0&sheet=1
 
 ```
 [بند 1]

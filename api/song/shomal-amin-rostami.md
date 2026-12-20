@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، G، F، Dm
-- صفحه: https://gitarking.ir/song/shomal-amin-rostami/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shomal-amin-rostami?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amin-rostami/shomal/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amin-rostami/shomal?transpose=0&sheet=1
 
 ```
 [بند 1]

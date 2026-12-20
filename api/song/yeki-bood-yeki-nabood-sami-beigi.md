@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، F#m، B، G#m، ↻
-- صفحه: https://gitarking.ir/song/yeki-bood-yeki-nabood-sami-beigi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yeki-bood-yeki-nabood-sami-beigi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/sami-beigi/yeki-bood-yeki-nabood/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sami-beigi/yeki-bood-yeki-nabood?transpose=0&sheet=1
 
 ```
 [بند 1]

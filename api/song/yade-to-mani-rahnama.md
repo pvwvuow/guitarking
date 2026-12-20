@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، E، G، D، Bb، A، C، F، Gm، Am
-- صفحه: https://gitarking.ir/song/yade-to-mani-rahnama/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yade-to-mani-rahnama?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mani-rahnama/yade-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mani-rahnama/yade-to?transpose=0&sheet=1
 
 ```
 [بند 1]

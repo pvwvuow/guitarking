@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، Em، A، F#، G
-- صفحه: https://gitarking.ir/song/yadegari-siavash-ghomayshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yadegari-siavash-ghomayshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/siavash-ghomayshi/yadegari/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siavash-ghomayshi/yadegari?transpose=0&sheet=1
 
 ```
 [بند ۱]

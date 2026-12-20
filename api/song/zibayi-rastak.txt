@@ -1,6 +1,6 @@
 آکورد آهنگ زیبایی از رستاک
 گام: C#
-منبع: گیتارکینگ https://gitarking.ir/song/zibayi-rastak/
+منبع: گیتارکینگ https://gitarking.ir/song/rastak/zibayi/
 
 [بند 1]
 F#m  Bm  C#  F#m  C#  F#m
@@ -19,4 +19,4 @@ Bm  E  A  D  Bm  C#
 بگو تورو قبلا کجا دیدم .......
 نه چشمات آبیه .......
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/zibayi-rastak/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/rastak/zibayi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Eb، Ab، G، G7، Fm، Fm7، Gm7، Gm، Bb، Dm7b5، Bb7
-- صفحه: https://gitarking.ir/song/zemestan-alireza-ghorbani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zemestan-alireza-ghorbani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/alireza-ghorbani/zemestan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-ghorbani/zemestan?transpose=0&sheet=1
 
 ```
 [اینترو]

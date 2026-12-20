@@ -1,3 +1,3 @@
 آکورد آهنگ زیبایی از رستاک
-نشانی تازه: https://gitarking.ir/song/zibayi-rastak/
+نشانی تازه: https://gitarking.ir/song/rastak/zibayi/
 JSON: https://gitarking.ir/api/song/zibayi-rastak.json

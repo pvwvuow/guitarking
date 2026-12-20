@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Gb، Fm، Ab، Bb، Ebm
-- صفحه: https://gitarking.ir/song/soorat-ali-lohrasbi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/soorat-ali-lohrasbi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-lohrasbi/soorat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-lohrasbi/soorat?transpose=0&sheet=1
 
 ```
 [بند 1]

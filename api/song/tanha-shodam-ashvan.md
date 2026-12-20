@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، G#m، C#، Bbm، F#، B
-- صفحه: https://gitarking.ir/song/tanha-shodam-ashvan/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tanha-shodam-ashvan?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ashvan/tanha-shodam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ashvan/tanha-shodam?transpose=0&sheet=1
 
 ```
 [بند 1]

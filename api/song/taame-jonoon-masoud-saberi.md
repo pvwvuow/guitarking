@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، A، G، F#m
-- صفحه: https://gitarking.ir/song/taame-jonoon-masoud-saberi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/taame-jonoon-masoud-saberi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/masoud-saberi/taame-jonoon/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masoud-saberi/taame-jonoon?transpose=0&sheet=1
 
 ```
 [بند 1]

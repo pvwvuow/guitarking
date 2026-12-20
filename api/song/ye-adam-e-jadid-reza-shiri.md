@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، F، Eb، Dm، ↻
-- صفحه: https://gitarking.ir/song/ye-adam-e-jadid-reza-shiri/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ye-adam-e-jadid-reza-shiri?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-shiri/ye-adam-e-jadid/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-shiri/ye-adam-e-jadid?transpose=0&sheet=1
 
 ```
 [بند 1]

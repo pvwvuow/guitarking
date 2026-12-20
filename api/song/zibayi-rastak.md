@@ -2,8 +2,8 @@
 
 - گام: C#
 - آکوردها: F#m، Bm، C#، D، E، A
-- صفحه: https://gitarking.ir/song/zibayi-rastak/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zibayi-rastak?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/rastak/zibayi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/rastak/zibayi?transpose=0&sheet=1
 
 ```
 [بند 1]

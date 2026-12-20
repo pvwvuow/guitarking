@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، G، A، F#m، Em، ↻
-- صفحه: https://gitarking.ir/song/tighe-eshgh-maziar-fallahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tighe-eshgh-maziar-fallahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/maziar-fallahi/tighe-eshgh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/maziar-fallahi/tighe-eshgh?transpose=0&sheet=1
 
 ```
 [بند 1]

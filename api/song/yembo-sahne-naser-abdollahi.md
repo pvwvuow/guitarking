@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Cm، F، Eb، ↻
-- صفحه: https://gitarking.ir/song/yembo-sahne-naser-abdollahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yembo-sahne-naser-abdollahi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/naser-abdollahi/yembo-sahne/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/naser-abdollahi/yembo-sahne?transpose=0&sheet=1
 
 ```
 [بند 1]

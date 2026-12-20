@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، C، G، F، Em
-- صفحه: https://gitarking.ir/song/zakhmaye-man-alireza-talischi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zakhmaye-man-alireza-talischi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/alireza-talischi/zakhmaye-man/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-talischi/zakhmaye-man?transpose=0&sheet=1
 
 ```
 [بند 1]

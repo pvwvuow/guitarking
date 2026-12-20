@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، A#، Fm
-- صفحه: https://gitarking.ir/song/tavassol-amirabbas-golab/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tavassol-amirabbas-golab?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amirabbas-golab/tavassol/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirabbas-golab/tavassol?transpose=0&sheet=1
 
 ```
 [بند 1]

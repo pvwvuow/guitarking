@@ -1,6 +1,6 @@
 آکورد آهنگ تولد از اشوان
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/tavalod-ashvan/
+منبع: گیتارکینگ https://gitarking.ir/song/ashvan/tavalod/
 
 [بند ۱]
 B  A  B  F#m  B
@@ -28,4 +28,4 @@ F#m  B  A  B  A
 E
 تولدت مبارک …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tavalod-ashvan/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ashvan/tavalod/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

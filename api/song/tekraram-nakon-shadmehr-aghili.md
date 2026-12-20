@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، D، B7، B، C، ↻
-- صفحه: https://gitarking.ir/song/tekraram-nakon-shadmehr-aghili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tekraram-nakon-shadmehr-aghili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shadmehr-aghili/tekraram-nakon/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/tekraram-nakon?transpose=0&sheet=1
 
 ```
 [بند 1]

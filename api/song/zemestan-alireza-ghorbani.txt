@@ -1,6 +1,6 @@
 آکورد آهنگ زمستان از علیرضا قربانی
 گام: Cm
-منبع: گیتارکینگ https://gitarking.ir/song/zemestan-alireza-ghorbani/
+منبع: گیتارکینگ https://gitarking.ir/song/alireza-ghorbani/zemestan/
 
 [اینترو]
 Cm  Eb  Ab  G
@@ -56,4 +56,4 @@ G7  Fm7  Fm  Dm7b5  G7  Cm
 Cm  Eb  Ab  G7  Fm7-  Fm-  Fm7-  Fm  Dm7b5  G7  Cm  Eb  Ab  G7  Fm7  Fm-  Ab-  Dm7b5  G7  Cm
 — — — — — — — — — — — — — — — — — — — —
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/zemestan-alireza-ghorbani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/alireza-ghorbani/zemestan/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

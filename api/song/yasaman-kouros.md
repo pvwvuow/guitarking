@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Gm، Bb، C، A، F
-- صفحه: https://gitarking.ir/song/yasaman-kouros/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yasaman-kouros?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/kouros/yasaman/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kouros/yasaman?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -2,8 +2,8 @@
 
 - گام: A#m
 - آکوردها: D#m، B، C#، A#m، F#، A#، D#7، G#m
-- صفحه: https://gitarking.ir/song/zakhm-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zakhm-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/zakhm/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/zakhm?transpose=0&sheet=1
 
 ```
 [بند 1]

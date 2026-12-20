@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: B، A، F#m، E، C#m، G#m
-- صفحه: https://gitarking.ir/song/tavalod-ashvan/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/tavalod-ashvan?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ashvan/tavalod/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ashvan/tavalod?transpose=0&sheet=1
 
 ```
 [بند ۱]

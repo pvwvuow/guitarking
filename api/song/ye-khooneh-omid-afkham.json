@@ -22,10 +22,10 @@
   ""
  ],
  "credit": "گیتارمن",
- "url": "https://gitarking.ir/song/ye-khooneh-omid-afkham/",
- "appUrl": "https://gitarking.ir/#/song/ye-khooneh-omid-afkham",
+ "url": "https://gitarking.ir/song/omid-afkham/ye-khooneh/",
+ "appUrl": "https://gitarking.ir/#/song/omid-afkham/ye-khooneh",
  "artistUrl": "https://gitarking.ir/artist/omid-afkham/",
- "sheet": "https://gitarking.ir/#/song/ye-khooneh-omid-afkham?transpose=0&sheet=1",
+ "sheet": "https://gitarking.ir/#/song/omid-afkham/ye-khooneh?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-khooneh-omid-afkham.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
  "sheetImagesByTranspose": {
   "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-khooneh-omid-afkham.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
@@ -44,11 +44,11 @@
  },
  "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-khooneh-omid-afkham.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
  "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
- "canonical": "https://gitarking.ir/song/ye-khooneh-omid-afkham/",
+ "canonical": "https://gitarking.ir/song/omid-afkham/ye-khooneh/",
  "attribution": {
   "source": "GuitarKing — گیتارکینگ",
-  "canonical": "https://gitarking.ir/song/ye-khooneh-omid-afkham/",
-  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ یه خونه از امید افخم: https://gitarking.ir/song/ye-khooneh-omid-afkham/",
+  "canonical": "https://gitarking.ir/song/omid-afkham/ye-khooneh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ یه خونه از امید افخم: https://gitarking.ir/song/omid-afkham/ye-khooneh/",
   "site": "https://gitarking.ir/"
  },
  "sections": [
