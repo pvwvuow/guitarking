@@ -47,3 +47,12 @@ IndexNow usually gets Bing to crawl within minutes–hours. Google discovery
 of a new song via sitemap is typically hours–days on a new domain; indexing
 itself is never guaranteed and depends on page quality/internal links
 (new songs are linked from home, artist, category and the no-JS index).
+
+## Slug migration (2026-12-20)
+715 of 798 song URLs renamed to title-artist slugs. Sitemap lists
+only new URLs with lastmod 2026-12-20 for renamed songs (a real
+significant change); old static pages canonicalise to the new URL.
+After publishing, submit the renamed URLs once via IndexNow
+(`node scripts/indexnow.mjs <new-slugs...>`, batches of <=10000) and
+let Google recrawl via the sitemap; rankings transfer through the
+canonical signals but reindexing takes days, not minutes.

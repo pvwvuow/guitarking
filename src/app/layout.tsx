@@ -38,9 +38,9 @@ export const metadata: Metadata = {
     description: "آرشیو آماده‌ی آکورد ۷۹۸ آهنگ فارسی از ۱۹۲ خواننده، با تغییر گام.",
     type: "website",
     locale: "fa_IR",
-    siteName: "Guitar King",
+    siteName: "GuitarKing",
     url: SITE_URL,
-    images: [{ url: "emblem.png", width: 512, height: 548, alt: "نشان گیتارکینگ — Guitar King" }],
+    images: [{ url: "emblem.png", width: 512, height: 548, alt: "نشان گیتارکینگ — GuitarKing" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -85,18 +85,13 @@ const JSON_LD = {
     {
       "@type": "WebSite",
       "@id": SITE_URL + "#website",
-      name: "Guitar King",
+      name: "GuitarKing",
       alternateName: "گیتارکینگ",
       url: SITE_URL,
       inLanguage: "fa-IR",
       description:
         "آرشیو آماده‌ی آکورد ۷۹۸ آهنگ فارسی از ۱۹۲ خواننده با تغییر گام و پخش همزمان؛ آپلودر فایل صوتی نیست.",
       publisher: { "@id": SITE_URL + "#org" },
-      potentialAction: {
-        "@type": "SearchAction",
-        target: { "@type": "EntryPoint", urlTemplate: SITE_URL + "#/search?q={search_term_string}" },
-        "query-input": "required name=search_term_string",
-      },
     },
     {
       "@type": "Organization",

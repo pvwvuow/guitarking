@@ -40,633 +40,633 @@
 import type { SongEntry } from "./songs";
 
 export const GUITAREMAN_EN: Record<string, { title: string; artist: string }> = {
- "gm1318": {
+ "rad-e-pa-reza-sadeghi": {
   "title": "Rad-e Pa",
   "artist": "Reza Sadeghi"
  },
- "gm1317": {
+ "jegar-goosheh-farshid-adhami": {
   "title": "Jegar Goosheh",
   "artist": "Farshid Adhami"
  },
- "gm1309": {
+ "taskin-farshid-adhami": {
   "title": "Taskin",
   "artist": "Farshid Adhami"
  },
- "gm1316": {
+ "eshgheh-ali-lohrasbi": {
   "title": "Eshgheh",
   "artist": "Ali Lohrasbi"
  },
- "gm1315": {
+ "negar-reza-bahram": {
   "title": "Negar",
   "artist": "Reza Bahram"
  },
- "gm1314": {
+ "ki-mese-maneh-meysam-ebrahimi": {
   "title": "Ki Mese Maneh",
   "artist": "Meysam Ebrahimi"
  },
- "gm1313": {
+ "soorat-ali-lohrasbi": {
   "title": "Soorat",
   "artist": "Ali Lohrasbi"
  },
- "gm1312": {
+ "tamoom-e-donyam-reza-shiri": {
   "title": "Tamoom-e Donyam",
   "artist": "Reza Shiri"
  },
- "gm1311": {
+ "del-nadaram-garsha-rezaei": {
   "title": "Del Nadaram",
   "artist": "Garsha Rezaei"
  },
- "gm1310": {
+ "yeki-haleto-bad-koneh-yousef-zamani": {
   "title": "Yeki Haleto Bad Koneh",
   "artist": "Yousef Zamani"
  },
- "gm-idx-10": {
+ "moo-be-moo-reza-bahram": {
   "title": "Moo be Moo",
   "artist": "Reza Bahram"
  },
- "gm-idx-12": {
+ "royaye-man-farzad-farrokh": {
   "title": "Royaye Man",
   "artist": "Farzad Farrokh"
  },
- "gm-idx-13": {
+ "in-rooza-ali-yasini": {
   "title": "In Rooza",
   "artist": "Ali Yasini"
  },
- "gm-idx-14": {
+ "roo-rast-mehrzad-amirkhani": {
   "title": "Roo Rast",
   "artist": "Mehrzad Amirkhani"
  },
- "gm-idx-15": {
+ "hatta-age-pir-am-beshi-maziar-fallahi": {
   "title": "Hatta Age Pir-am Beshi",
   "artist": "Maziar Fallahi"
  },
- "gm-idx-16": {
+ "are-ya-na-reza-sadeghi": {
   "title": "Are Ya Na",
   "artist": "Reza Sadeghi"
  },
- "gm-idx-17": {
+ "shayad-oonam-babak-mafi": {
   "title": "Shayad Oonam",
   "artist": "Babak Mafi"
  },
- "gm-idx-18": {
+ "sheydaei-babak-jahanbakhsh": {
   "title": "Sheydaei",
   "artist": "Babak Jahanbakhsh"
  },
- "gm-idx-19": {
+ "yek-eshgh-o-nesf-masih": {
   "title": "Yek Eshgh-o Nesf",
   "artist": "Masih"
  },
- "gm-che-shod-chavoshi": {
+ "che-shod-mohsen-chavoshi": {
   "title": "Che Shod",
   "artist": "Mohsen Chavoshi"
  },
- "gm-yalda-alizadeh": {
+ "yalda-aref-alizadeh": {
   "title": "Yalda",
   "artist": "Aref Alizadeh"
  },
- "gm-padshah-ghalbam-lohrasbi": {
+ "padshah-e-ghalbam-ali-lohrasbi": {
   "title": "Padshah-e Ghalbam",
   "artist": "Ali Lohrasbi"
  },
- "gm-aroosak-ebrahimi": {
+ "aroosak-meysam-ebrahimi": {
   "title": "Aroosak",
   "artist": "Meysam Ebrahimi"
  },
- "gm-bilmece-yalcintas": {
+ "bilmece-ilyas-yalcintas": {
   "title": "Bilmece",
   "artist": "İlyas Yalçıntaş"
  },
- "gm-khooneh-arezoo-moein": {
+ "khoone-ye-arezoo-moein": {
   "title": "Khoone-ye Arezoo",
   "artist": "Moein"
  },
- "gm-kooh-shadmehr": {
+ "kooh-shadmehr-aghili": {
   "title": "Kooh",
   "artist": "Shadmehr Aghili"
  },
- "gm-che-begooyam-salar": {
+ "che-begooyam-salar-aghili": {
   "title": "Che Begooyam",
   "artist": "Salar Aghili"
  },
- "gm-negar-ehaam": {
+ "negar-ehaam": {
   "title": "Negar",
   "artist": "Ehaam"
  },
- "gm30": {
+ "janjal-hamid-hirad": {
   "title": "Janjal",
   "artist": "Hamid Hirad"
  },
- "gm31": {
+ "bazandeh-saren": {
   "title": "Bazandeh",
   "artist": "Saren"
  },
- "gm32": {
+ "bebar-be-nam-e-khodavandat-mohsen-chavoshi": {
   "title": "Bebar be Nam-e Khodavandat",
   "artist": "Mohsen Chavoshi"
  },
- "gm33": {
+ "historia-de-un-amor-faramarz-aslani": {
   "title": "Historia De Un Amor",
   "artist": "Faramarz Aslani"
  },
- "gm34": {
+ "deltangi-hani-mojtahedi": {
   "title": "Deltangi",
   "artist": "Hani Mojtahedi"
  },
- "gm35": {
+ "divoone-ye-doost-dashtani-alireza-talischi": {
   "title": "Divoone-ye Doost Dashtani",
   "artist": "Alireza Talischi"
  },
- "gm36": {
+ "khatereh-masoud-sadeghloo": {
   "title": "Khatereh",
   "artist": "Masoud Sadeghloo"
  },
- "gm37": {
+ "roo-to-hassasam-maziar-fallahi": {
   "title": "Roo To Hassasam",
   "artist": "Maziar Fallahi"
  },
- "gm38": {
+ "ye-khooneh-omid-afkham": {
   "title": "Ye Khooneh",
   "artist": "Omid Afkham"
  },
- "gm39": {
+ "ta-oomadi-emo-band": {
   "title": "Ta Oomadi",
   "artist": "Emo Band"
  },
- "gm41": {
+ "asheghiyat-reza-sadeghi": {
   "title": "Asheghiyat",
   "artist": "Reza Sadeghi"
  },
- "gm42": {
+ "etefaghi-nist-fereydoun-asraei": {
   "title": "Etefaghi Nist",
   "artist": "Fereydoun Asraei"
  },
- "gm43": {
+ "donya-ba-to-nima-masiha": {
   "title": "Donya Ba To",
   "artist": "Nima Masiha"
  },
- "gm44": {
+ "delbar-jan-shahab-mozaffari": {
   "title": "Delbar Jan",
   "artist": "Shahab Mozaffari"
  },
- "gm45": {
+ "baz-dareh-baroon-migireh-ali-hyper": {
   "title": "Baz Dareh Baroon Migireh",
   "artist": "Ali Hyper"
  },
- "gm46": {
+ "gol-e-ghermez-farzad-farrokh": {
   "title": "Gol-e Ghermez",
   "artist": "Farzad Farrokh"
  },
- "gm47": {
+ "daram-ashegh-misham-ashvan": {
   "title": "Daram Ashegh Misham",
   "artist": "Ashvan"
  },
- "gm49": {
+ "ta-key-farshid-adhami": {
   "title": "Ta Key",
   "artist": "Farshid Adhami"
  }
 ,
- "gm1268": {"title": "Mishi Fadaash", "artist": "Mohsen Ebrahimzadeh"},
- "gm1266": {"title": "Koja Donbalet Begardam", "artist": "Farzad Farzin"},
- "gm1265": {"title": "Man Be Jahannam", "artist": "Farzad Farzin"},
- "gm1264": {"title": "Roozegar Badiyeh", "artist": "Amir Azimi"},
- "gm1263": {"title": "Del-e Man", "artist": "Farzad Farzin"},
- "gm1262": {"title": "Shomal", "artist": "Farzad Farzin"},
- "gm1261": {"title": "Khandehaye To", "artist": "Farzad Farzin"},
- "gm1260": {"title": "Zendegi", "artist": "Mohammad Alizadeh"},
- "gm1259": {"title": "Delet Nakhad", "artist": "Garsha Rezaei"},
- "gm1256": {"title": "Ye Khahesh", "artist": "Farzad Farzin"},
- "gm1255": {"title": "Behtarin Vaght", "artist": "Siamak Abbasi"},
- "gm1254": {"title": "Pianist", "artist": "Reza Yazdani"},
- "gm1253": {"title": "Eshgh-e Bachegi", "artist": "Ahmad Safaei"},
- "gm1252": {"title": "Nafas", "artist": "Reza Sadeghi"},
- "gm1251": {"title": "Miram Pey-e Karam", "artist": "Alireza Talischi"},
- "gm1249": {"title": "Halam Kharabeh", "artist": "Seven Band"},
- "gm1248": {"title": "Naro", "artist": "Garsha Rezaei"},
- "gm1243": {"title": "Rah Bia", "artist": "Ali Yasini"},
- "gm1242": {"title": "Depress", "artist": "Morteza Ashrafi"},
- "gm1241": {"title": "Kheyli Mamnoon", "artist": "Afshin Azari"},
- "gm1240": {"title": "Enferadi", "artist": "Hamid Hiraad"},
- "gm1239": {"title": "Doroughe", "artist": "Mehdi Ahmadvand"},
- "gm1238": {"title": "Gerdab", "artist": "Ehsan Khajeh Amiri"},
- "gm1237": {"title": "Kook-e Halam", "artist": "Sina Derakhshandeh"},
- "gm1235": {"title": "Divoone Man", "artist": "Macan Band"},
- "gm1234": {"title": "Molaghati", "artist": "Rastaak"},
- "gm1233": {"title": "Kooch", "artist": "Hamid Hami"},
- "gm1232": {"title": "Divar", "artist": "Farzad Farrokh"},
- "gm1231": {"title": "Leyli Bi Eshgh", "artist": "Hoorosh Band"},
- "gm1230": {"title": "Lanati", "artist": "Farzad Farzin"},
- "gm1229": {"title": "Kooh", "artist": "Siamak Abbasi"},
- "gm1228": {"title": "Zadi Par", "artist": "Masih & Arash"},
- "gm1227": {"title": "Tavalod", "artist": "Ashvan"},
- "gm1226": {"title": "Amoo Zanjir Baf", "artist": "Mohsen Chavoshi"},
- "gm1224": {"title": "Banooye Moo Boland", "artist": "Valayar"},
- "gm1223": {"title": "Oomadi Pisham", "artist": "Milad Babaei"},
- "gm1222": {"title": "Nasihat", "artist": "Aref"},
- "gm1221": {"title": "Khastam", "artist": "Sahar"},
- "gm1220": {"title": "Begoo Ke Yadete", "artist": "Pouya Bayati"},
- "gm1219": {"title": "Khandehamo Doost Dasht", "artist": "Ali Yasini"},
- "gm1218": {"title": "Doorit Adat Mishe", "artist": "Mehdi Jahani"},
- "gm1216": {"title": "Dard-e Del", "artist": "Mohsen Ebrahimzadeh"},
- "gm1215": {"title": "Paryzad", "artist": "Babak Jahanbakhsh"},
- "gm1214": {"title": "Nime Jan", "artist": "Hamid Hiraad"},
- "gm1213": {"title": "To Bi Man", "artist": "Shadmehr Aghili"},
- "gm1211": {"title": "Delbarito Kamtaresh Kon", "artist": "Shahab Mozaffari"},
- "gm1210": {"title": "Havvaye Man", "artist": "Babak Jahanbakhsh"},
- "gm1208": {"title": "Sedaye Baroon", "artist": "Amirabbas Golab"},
- "gm1207": {"title": "Baad Az To", "artist": "Masih & Arash"},
- "gm1204": {"title": "Ghol", "artist": "Siavash Ghomayshi"},
- "gm1203": {"title": "Nazdikaye Paeez", "artist": "Sina Shabankhani"},
- "gm1202": {"title": "Monzavi", "artist": "Rastaak"},
- "gm1200": {"title": "Ravani", "artist": "Amin Ghobad"},
- "gm1199": {"title": "Eshgh", "artist": "Siamak Abbasi"},
- "gm1198": {"title": "Ye Lahze Negam Kon", "artist": "Macan Band"},
- "gm1197": {"title": "Daram Vasat", "artist": "Morteza Ashrafi"},
- "gm1195": {"title": "Namoond o Raft", "artist": "Emo Band"},
- "gm1194": {"title": "Baad-e To", "artist": "Ali Yasini"},
- "gm1193": {"title": "Shookhiye Mage", "artist": "Hamid Hiraad"},
- "gm1192": {"title": "Sarnevesht", "artist": "Shadmehr Aghili"},
- "gm1191": {"title": "Etefaghi Didamet", "artist": "Alireza Talischi"},
- "gm1190": {"title": "Aroome Del", "artist": "Masih & Arash"},
- "gm1189": {"title": "Ay Eshgham", "artist": "Mansour"},
- "gm1188": {"title": "Khalie Jaye To", "artist": "Hoorosh Band"},
- "gm1187": {"title": "Agha Komak Kon", "artist": "Amir Tataloo"},
- "gm1186": {"title": "In Khiaboona", "artist": "Macan Band"},
- "gm1184": {"title": "Ye Fekri Kon Baram", "artist": "Hossein Tavakoli"},
- "gm1183": {"title": "Nazar Beram", "artist": "Ali Abdolmaleki"},
- "gm1182": {"title": "Chamedoon", "artist": "Rastaak"},
- "gm1181": {"title": "Nago Barmigardi", "artist": "Edi Attar"},
- "gm1179": {"title": "Cheshme To", "artist": "Mehdi Yarrahi"},
- "gm1177": {"title": "Sadas", "artist": "Amirabbas Golab"},
- "gm1176": {"title": "Behtarin Etefagh", "artist": "Emo Band"},
- "gm1175": {"title": "Ghose Nakhor", "artist": "Moein Rahbar"},
- "gm1174": {"title": "Shomal", "artist": "Amin Rostami"},
- "gm1172": {"title": "Mazerat", "artist": "Shahab Mozaffari"},
- "gm1171": {"title": "Vay Dele Bighararam", "artist": "Behnam Bani"},
- "gm1169": {"title": "Paeez", "artist": "Amin Bani"},
- "gm1167": {"title": "Kar Dadi Dastam", "artist": "Puzzle Band"},
- "gm1166": {"title": "Ghalb-e Man", "artist": "Shadmehr Aghili"},
- "gm1165": {"title": "Baziche", "artist": "Macan Band"},
- "gm1164": {"title": "Ba To Aroomam", "artist": "Macan Band"},
- "gm1163": {"title": "Divoone Bazi", "artist": "Macan Band"},
- "gm1162": {"title": "Deli", "artist": "Alireza Talischi"},
- "gm1161": {"title": "Shik", "artist": "Macan Band"},
- "gm1160": {"title": "Asheghane", "artist": "Hamed Homayoun"},
- "gm1159": {"title": "Negah-e To", "artist": "Meysam Ebrahimi"},
- "gm1158": {"title": "Divoone", "artist": "Farzad Farzin"},
- "gm1157": {"title": "Leylaye Man Koo", "artist": "Hamid Hami"},
- "gm1156": {"title": "Akharin Baroon", "artist": "Mehdi Babadoost"},
- "gm1154": {"title": "Gerye Nakon", "artist": "Hamed Mahzarnia"},
- "gm1152": {"title": "To Ke Hassasi", "artist": "Babak Jahanbakhsh & Reza Sadeghi"},
- "gm1151": {"title": "Bist o Yek Rooz Baad", "artist": "Mehdi Yarrahi"},
- "gm1149": {"title": "Midoonestam Miri", "artist": "Xaniar Khosravi"},
- "gm1148": {"title": "Jodaei", "artist": "Shahab Mozaffari"},
- "gm1147": {"title": "Del-e Divoone", "artist": "Farshid Adhami"},
- "gm1146": {"title": "Gisoo", "artist": "Fereydoun Asraei"},
- "gm1145": {"title": "Yeho Mizare Mire", "artist": "Ramin Bibak & Karoel"},
- "gm1144": {"title": "Noosh Daroo", "artist": "Ehsan Khajeh Amiri"},
- "gm1143": {"title": "Khoob Ya Bad", "artist": "Sina Shabankhani"},
- "gm1140": {"title": "Bi To", "artist": "Amir Azimi"},
- "gm1138": {"title": "Dobare Be Saram Zade", "artist": "Hamid Amini"},
- "gm1137": {"title": "Berim Darya", "artist": "Amirabbas Golab"},
- "gm1135": {"title": "Khoda Mano Bebin", "artist": "Farzad Farzin"},
- "gm1134": {"title": "To Fekretem Baz", "artist": "Alireza Mahdavi"},
- "gm1133": {"title": "To Divoone Boodi", "artist": "Ali Yasini"},
- "gm1132": {"title": "Delgiri", "artist": "Macan Band"},
- "gm1130": {"title": "Eshgh-e To Sedam", "artist": "Maziar Fallahi"},
- "gm1128": {"title": "Hamkhoone", "artist": "Hamid Amini"},
- "gm1127": {"title": "Bardasht Raft", "artist": "Mohsen Ebrahimzadeh"},
- "gm1126": {"title": "Har Ja Ke Bashi", "artist": "Emo Band"},
- "gm1125": {"title": "Ye Adam-e Jadid", "artist": "Reza Shiri"},
- "gm1124": {"title": "Mah-e Delam", "artist": "Hoorosh Band"},
- "gm1123": {"title": "Divoone Jan", "artist": "Babak Jahanbakhsh"},
- "gm1122": {"title": "Heyf 2", "artist": "Saman Jalili"},
- "gm1121": {"title": "Harfaye Tekrari", "artist": "Saman Jalili"},
- "gm1120": {"title": "Hemaghat", "artist": "Saman Jalili"},
- "gm1119": {"title": "Basame", "artist": "Behnam Bani"},
- "gmc0": {"title": "Ghatar", "artist": "Sina Parsian"},
- "gmc2": {"title": "Setareh", "artist": "Ramin Bibak"},
- "gmc11": {"title": "Azadi", "artist": "Saman Jalili"},
- "gmc14": {"title": "Baroon Nam Nam", "artist": "Mohammad Alizadeh"},
- "gmc15": {"title": "Tanhaterin", "artist": "Reza Sadeghi"},
- "gmc16": {"title": "Mah", "artist": "Sina Parsian"},
- "gmc17": {"title": "Adelaneh Nist", "artist": "Reza Bahram"},
- "gmc18": {"title": "Hamsayeh", "artist": "Sina Parsian"},
- "gmc19": {"title": "Navazesh", "artist": "Meysam Ebrahimi"},
- "gmc20": {"title": "Zibaye Cheshm Sefid", "artist": "Shahab Mozaffari"},
- "gmc21": {"title": "Baz Amadam", "artist": "Mohsen Chavoshi"},
- "gmc24": {"title": "Divoonegi", "artist": "Ramin Bibak"},
- "gmc26": {"title": "Holam Nakon", "artist": "Sina Shabankhani"},
- "gmc27": {"title": "Yar-e Roozaye Roshan", "artist": "Sara Naeini"},
- "gmc29": {"title": "Nafasam", "artist": "Babak Mafi"},
- "gmc31": {"title": "Khodahafez", "artist": "Mohammad Setayesh"},
- "gmc43": {"title": "Khat-e Khamoosh", "artist": "Reza Adeli"},
- "gmc46": {"title": "Khodam Khastam", "artist": "Roozbeh Bemani"},
- "gmc47": {"title": "Tamrin-e Tanhaei", "artist": "Roozbeh Bemani"},
- "gmc48": {"title": "Havaset Nist", "artist": "Sajjad Fallahi"},
- "gmc49": {"title": "Hagh Midam", "artist": "Ali Montazeri"},
- "gmc50": {"title": "Do Barabar", "artist": "Shahab Mozaffari"},
- "gmc52": {"title": "Mara Divaneh Kardi", "artist": "Hoorosh Band"},
- "gmc53": {"title": "Shelik", "artist": "Roozbeh Bemani"},
- "gmc56": {"title": "Khak", "artist": "Mehdi Yarrahi"},
- "gmc58": {"title": "Amir-e Kaenat", "artist": "Reza Sadeghi"},
- "gmc59": {"title": "Delkhoon", "artist": "Mohsen Chavoshi"},
- "gmc60": {"title": "Bavar-e Man", "artist": "Mohammad Esmaeili & Hossein Taghizadeh"},
- "gmc61": {"title": "Koor Boodam", "artist": "Ali Abdolmaleki"},
- "gmc66": {"title": "Maslakh", "artist": "Mohsen Chavoshi"},
- "gmc69": {"title": "Labkhandat", "artist": "Alireza Adib"},
- "gmc70": {"title": "Parvaz", "artist": "Farhan Sadeghi"},
- "gmc74": {"title": "Az Eshgh Begoo", "artist": "Reza Bahram"},
- "gmc75": {"title": "Man Divane Nistam", "artist": "Siamak Abbasi"},
- "gmc76": {"title": "Ashegh Shodan", "artist": "Mohsen Ebrahimzadeh"},
- "gmc78": {"title": "Atre Lanati", "artist": "Reza Adeli"},
- "gmc81": {"title": "Belalım", "artist": "Mahsun Kırmızıgül"},
- "gmc82": {"title": "Be To Hedie Mikonam", "artist": "Aref"},
- "gmc83": {"title": "Delpasand", "artist": "Farhan Sadeghi"},
- "gmc84": {"title": "Rabete", "artist": "Afshin Azari"},
- "gmc85": {"title": "Divoone", "artist": "Saman Jalili"},
- "gmc86": {"title": "Rasme Majnooni", "artist": "Farhan Sadeghi"},
- "gmc87": {"title": "Khuzestan", "artist": "Mohsen Chavoshi"},
- "gmc88": {"title": "Avaz Kardi", "artist": "Hoorosh Band"},
- "gmc89": {"title": "Ajab Jayi", "artist": "Googoosh"},
- "gmc90": {"title": "Senin İçin Değer", "artist": "Koray Avcı"},
- "gmc91": {"title": "Bache Ke Nistam", "artist": "Macan Band"},
- "gmc93": {"title": "Havasam Nist", "artist": "Babak Mafi"},
- "gmc97": {"title": "Nashod", "artist": "Amin Bani"},
- "gmc98": {"title": "Che Kardi", "artist": "Amin Bani"},
- "gmc99": {"title": "Vurulmusum", "artist": "Mustafa Ceceli, Cinare Melikzade"},
- "gmc100": {"title": "Atesle Oynama", "artist": "Erol Evgin ft Sila"},
- "gmc101": {"title": "Gul Bence", "artist": "Ilyas Yalcintas"},
- "gmc102": {"title": "Sehrin Yolu", "artist": "Ilyas Yalcintas"},
- "gmc103": {"title": "Gheysar", "artist": "Dariush"},
- "gmc104": {"title": "Yade To", "artist": "Mani Rahnama"},
- "gmc105": {"title": "Ye Eshtebah", "artist": "Hoorosh Band"},
- "gmc106": {"title": "Hesse Man", "artist": "Sina Shabankhani"},
- "gmc107": {"title": "Joon o Delam", "artist": "Meysam Ebrahimi"},
- "gmc108": {"title": "Man Ye Divonam", "artist": "Behnam Bani"},
- "gmc109": {"title": "Del-e Divooneh", "artist": "Ahmad Saeedi"},
- "gmc110": {"title": "Bebin Cheghadr Doost Daram", "artist": "Siamak Abbasi"},
- "gmc111": {"title": "Ahay Khabardar", "artist": "Homayoun Shajarian"},
- "gmc112": {"title": "Abr Mibarad", "artist": "Homayoun Shajarian"},
- "gmc113": {"title": "Khergheh", "artist": "Roozbeh Bemani"},
- "gmc114": {"title": "Gamoonam", "artist": "Reza Sadeghi"},
- "gmc115": {"title": "Mah-e Asal", "artist": "Masih & Arash"},
- "gmc116": {"title": "Mah-e Asal", "artist": "Behnam Bani"},
- "gmc117": {"title": "Baroon", "artist": "Saman Jalili"},
- "gmc118": {"title": "Mahi-ye Tang-e Delam", "artist": "Masoud Ebrahimkhani"},
- "gmc119": {"title": "Ghorour", "artist": "Payam Shiari"},
- "gmc120": {"title": "Asheghoune", "artist": "Payam Shiari"},
- "gmc121": {"title": "Sad Sal", "artist": "Behnam Bani"},
- "gmc122": {"title": "Akharin Roya", "artist": "Ali Zand Vakili"},
- "gmc123": {"title": "Yar-e Shirin", "artist": "Leila Forouhar"},
- "gmc124": {"title": "Minay-e Del", "artist": "Hayedeh"},
- "gmc126": {"title": "Sarnevesht", "artist": "Saheb Esmaeili"},
- "gmc127": {"title": "In Ghararemoun Naboud", "artist": "Hoorosh"},
- "gmc128": {"title": "Delshoureh", "artist": "Saheb Esmaeili"},
- "gmc129": {"title": "Narenj o Toranj", "artist": "Hamid Hami"},
- "gmc130": {"title": "Khaterate To", "artist": "Majid Hosseini"},
- "gmc131": {"title": "Havaye Yar", "artist": "Saheb Esmaeili"},
- "gmc137": {"title": "Deltangi va Baroon", "artist": "Saheb Esmaeili"},
- "gmc139": {"title": "Eshghe Ghadimi", "artist": "Milad Masoumi"},
- "gmc140": {"title": "Eshghe Penhan", "artist": "Saheb Esmaeili"},
- "gmc141": {"title": "Bi Marefat", "artist": "Reza Adeli"},
- "gmc142": {"title": "Bedoone Tarikh Bedoone Emza", "artist": "Roozbeh Bemani"},
- "gmc143": {"title": "Booye Eydi", "artist": "Farhad Mehrad"},
- "gmc145": {"title": "Leyli va Farhad", "artist": "Saheb Esmaeili"},
- "gmc146": {"title": "Zendegi", "artist": "Amin Rostami"},
- "gmc156": {"title": "Mahshar", "artist": "Puzzle Band"},
- "gmc158": {"title": "Madar-e Man", "artist": "Khosro Shakibai"},
- "gmc159": {"title": "Mim Mesl-e Madar", "artist": "Mahyar Fazeli"},
- "gmc161": {"title": "Mitooni Mibari Del-e Mano", "artist": "Hamid Askari"},
- "gmc167": {"title": "Age Be Man Bood", "artist": "Ali Yasini"},
- "gmc169": {"title": "To Bayad Jaye Man Bashi", "artist": "Farham"},
- "gmc171": {"title": "Hast o Nist", "artist": "Sina Shabankhani"},
- "gmc174": {"title": "Mane Divooneh", "artist": "Sasy"},
- "gmc177": {"title": "Shabihe To", "artist": "Pouria Ebrahimi"},
- "gmc182": {"title": "Nardoon", "artist": "Maziar Fallahi"},
- "gmc188": {"title": "Barf", "artist": "Babak Jahanbakhsh"},
- "gmc189": {"title": "Kineei", "artist": "Mehdi Jahani"},
- "gmc199": {"title": "Shahide Abo Atash", "artist": "Ehsan Khajeh Amiri"},
- "gmc200": {"title": "Be Chi Zel Mizani", "artist": "Ali Yasini"},
- "gmc201": {"title": "Ghasam", "artist": "Amin va Omid"},
- "gmc203": {"title": "Shabhay Divanegi", "artist": "Mohsen Ebrahimzadeh"},
- "gmc206": {"title": "Mahe Delgir", "artist": "Hamid Hami"},
- "gmc207": {"title": "Barf", "artist": "Mehdi Jahani"},
- "gmc210": {"title": "Masti", "artist": "Esfandiar"},
- "gmc211": {"title": "Chera Nemiresi", "artist": "Mehdi Yarrahi"},
- "gmc212": {"title": "Shabe Yalda", "artist": "Hamed Mahzarnia"},
- "gmc216": {"title": "Zemestoon", "artist": "Hamid Hami"},
- "gmc218": {"title": "Paeez", "artist": "Mehdi Yarrahi"},
- "gmc220": {"title": "Safar", "artist": "Ali Lohrasbi"},
- "gmc221": {"title": "Ghadam Bezan", "artist": "Saman Jalili"},
- "gmc222": {"title": "Chalus", "artist": "Rouzbeh Bemani"},
- "gmc227": {"title": "Roozaye Tarik", "artist": "Farzad Farzin"},
- "gmc229": {"title": "Shabgardi", "artist": "Mohsen Ebrahimzadeh"},
- "gmc230": {"title": "Khoon Bas", "artist": "Rouzbeh Bemani"},
- "gmc232": {"title": "Pileh", "artist": "Siavash Ghomayshi"},
- "gmc233": {"title": "Setareh", "artist": "Siavash Ghomayshi"},
- "gmc234": {"title": "Tabiat", "artist": "Siavash Ghomayshi"},
- "gmc235": {"title": "Avareh", "artist": "Siavash Ghomayshi"},
- "gmc237": {"title": "Miras", "artist": "Siavash Ghomayshi"},
- "gmc239": {"title": "Yade Man Bash", "artist": "Hamid Hami"},
- "gmc240": {"title": "Ye Tikke Zamin", "artist": "Mohammad Esfahani"},
- "gmc244": {"title": "Havaye To", "artist": "Farzad Farrokh"},
- "gmc248": {"title": "Tanha", "artist": "Siavash Ghomayshi"},
- "gmc249": {"title": "Arezoo", "artist": "Siavash Ghomayshi"},
- "gmc252": {"title": "Taame Jonoon", "artist": "Masoud Saberi"},
- "gmc253": {"title": "Paeez-e Jari", "artist": "Reza Sadeghi"},
- "gmc254": {"title": "Dorough-e Mahz", "artist": "Farshid Adhami"},
- "gmc259": {"title": "Booy-e Baran", "artist": "Mohammad Esfahani"},
- "gmc260": {"title": "Ashegh Ke Beshi", "artist": "Ehsan Khajeh Amiri"},
- "gmc268": {"title": "Che Ghashang", "artist": "Masih & Arash"},
- "gmc278": {"title": "Man Nemibakhshamet", "artist": "Melani"},
- "gmc279": {"title": "Bikhab", "artist": "Amin Habibi"},
- "gmc280": {"title": "Setayesh 2", "artist": "Amirabbas Golab"},
- "gmc281": {"title": "Beham Kheili Bad Kardi", "artist": "Mohammad Reza Golzar"},
- "gmc289": {"title": "Bi Asemoon", "artist": "Babak Mafi"},
- "gmc300": {"title": "Harighe Sabz", "artist": "Ebi"},
- "gmc313": {"title": "Film Sigar Khab", "artist": "Amir Azimi"},
- "gmc321": {"title": "Khialati", "artist": "Sasy Mankan"},
- "gmc325": {"title": "To Az Koja Peydat Shod", "artist": "Amirabbas Golab"},
- "gmc330": {"title": "Cheshmaneto Beband", "artist": "Sina Shabankhani"},
- "gmc334": {"title": "Delaram", "artist": "Puzzle Band"},
- "gmc338": {"title": "Dobare To", "artist": "Ashvan"},
- "gmc341": {"title": "Mano Tarkam Nakon", "artist": "Shahab Mozaffari"},
- "gmc342": {"title": "Ghalbe Saati", "artist": "Ehsan Khajeh Amiri"},
- "gmc344": {"title": "Ey Darigha", "artist": "Mohsen Chavoshi, Sina Sarlak"},
- "gmc345": {"title": "Hamash Yadet Mioftam", "artist": "Milad Farhoudi"},
- "gmc346": {"title": "Har Bar In Daro", "artist": "Macan Band"},
- "gmc347": {"title": "Velam Kard", "artist": "Hamid Askari"},
- "gmc348": {"title": "Ordibehesht", "artist": "Kian Darat"},
- "gmc349": {"title": "Eshgh-e Man Kojast", "artist": "Mehran Fahimi"},
- "gmc350": {"title": "Shahr-e Ghargh-e Baroone", "artist": "Mohammad Taher"},
- "gmc351": {"title": "Ghorbat", "artist": "Ebi"},
- "gmc352": {"title": "Azabam Nade", "artist": "Alishams & Milad Kiani"},
- "gmc353": {"title": "Age Bad Shod", "artist": "Mehdi Yaghmaei"},
- "gmc354": {"title": "Bogzarim", "artist": "Mehrzad Amirkhani, Shahab Mozaffari & Arman Emami"},
- "gmc355": {"title": "Paeez", "artist": "Sirvan Khosravi"},
- "gmc356": {"title": "Aroom Boro", "artist": "Reza Sadeghi"},
- "gmc359": {"title": "Hale Baroon", "artist": "Reza Sadeghi"},
- "gmc360": {"title": "Mahe Asal", "artist": "Sina Shabankhani"},
- "gmc362": {"title": "Hame Oon Rooza", "artist": "Reza Sadeghi"},
- "gmc363": {"title": "Amda", "artist": "Sina Shabankhani"},
- "gmc364": {"title": "Kashki Zemestoon Naboodam", "artist": "Mohammadreza Hedayati"},
- "gmc365": {"title": "Akse Ghadimi", "artist": "Shahab Mozaffari"},
- "gmc366": {"title": "Man Doost Daram", "artist": "Reza Sadeghi"},
- "gmc368": {"title": "Naro", "artist": "Shahab Ramezan"},
- "gmc371": {"title": "Eddea", "artist": "Seven Band"},
- "gmc372": {"title": "Shoghe Tanhaei", "artist": "Hamid Hami"},
- "gmc373": {"title": "Man Asheghet Misham", "artist": "Seven Band"},
- "gmc375": {"title": "Hale Dele Man", "artist": "Emo Band"},
- "gmc377": {"title": "Az Man Nagzar", "artist": "Mohammadreza Moghaddam & Mehdi Babloust"},
- "gmc379": {"title": "Atre To", "artist": "Ebi"},
- "gmc382": {"title": "Gahi Vaghta", "artist": "Mohsen Abtahi"},
- "gmc388": {"title": "Ba'de To", "artist": "Mohammad Taher"},
- "gmc389": {"title": "Bia Inja", "artist": "Behnam Bani"},
- "gmc390": {"title": "Ashegham Karde", "artist": "Behnam Bani"},
- "gmc391": {"title": "Chand Sal Baad", "artist": "Hamid Amini"},
- "gmc393": {"title": "Khatereh Yani", "artist": "Masiha Mohseni"},
- "gmc394": {"title": "Yavashaki", "artist": "Saman Jalili"},
- "gmc395": {"title": "Ghogha Mikonam", "artist": "Arash Ap"},
- "gmc397": {"title": "Behtarin Hes", "artist": "Mehdi Yaghmaei"},
- "gmc399": {"title": "To Ke Nisti Pisham", "artist": "Masih & Arash Ap"},
- "gmc401": {"title": "Oon Manam", "artist": "Siamak Abbasi"},
- "gmc402": {"title": "Azizam", "artist": "Meysam Ebrahimi"},
- "gmc403": {"title": "Mahi Ghermez", "artist": "Amir Azimi"},
- "gmc404": {"title": "Refigh Ghadimi", "artist": "Reza Sadeghi"},
- "gmc407": {"title": "Goldoon", "artist": "Mohsen Chavoshi"},
- "gmc408": {"title": "Panjereh", "artist": "Majid Kharatha"},
- "gmc409": {"title": "Nadidanat", "artist": "Reza Sadeghi"},
- "gmc410": {"title": "Sangdel", "artist": "Fereydoun Asraei"},
- "gmc411": {"title": "Bi Defa", "artist": "Mehdi Yarrahi"},
- "gmc413": {"title": "Badeh Foroush", "artist": "Hayedeh"},
- "gmc418": {"title": "Koja Bayad Beram", "artist": "Roozbeh Bemani"},
- "gmc419": {"title": "Yeki Shabihe To", "artist": "Mojtaba Kabiri"},
- "gmc421": {"title": "Hanooz", "artist": "Siavash Ghomayshi"},
- "gmc428": {"title": "Be Cheshmat Ghasam", "artist": "Hamed Homayoun"},
- "gmc431": {"title": "Tekraram Nakon", "artist": "Shadmehr Aghili"},
- "gmc432": {"title": "Bego Ey Yar Bego", "artist": "Ebi"},
- "gmc433": {"title": "Zemestoon", "artist": "Amir Azimi"},
- "gmc434": {"title": "Mardome Shahr", "artist": "Hamed Homayoun"},
- "gmc435": {"title": "Eddea", "artist": "Shahab Mozaffari"},
- "gmc436": {"title": "Ghoroor", "artist": "Shadmehr Aghili"},
- "gmc439": {"title": "Hanooz Baram Hamooni", "artist": "Arian Band"},
- "gmc441": {"title": "Aghl o Eshgh", "artist": "Shadmehr Aghili"},
- "gmc442": {"title": "Rooze Sard", "artist": "Shadmehr Aghili"},
- "gmc444": {"title": "Hamishegi", "artist": "Shadmehr Aghili"},
- "gmc445": {"title": "Aziztarin", "artist": "Fataneh"},
- "gmc447": {"title": "Khoda", "artist": "Amin Rostami"},
- "gmc453": {"title": "Tajrobe Kon", "artist": "Shadmehr Aghili"},
- "gmc455": {"title": "To Bekhand", "artist": "Shahab Mozafari"},
- "gmc456": {"title": "Delpoosh", "artist": "Ebi"},
- "gmc457": {"title": "Ki Behtar Az To", "artist": "Aref"},
- "gmc458": {"title": "Ba Toam", "artist": "Ehsan Khaje Amiri"},
- "gmc459": {"title": "Khaste Shodam", "artist": "Roozbeh Bemani"},
- "gmc460": {"title": "Panah", "artist": "Saman Jalili"},
- "gmc461": {"title": "Ay", "artist": "Shahab Mozafari"},
- "gmc464": {"title": "Vares", "artist": "Shadmehr Aghili"},
- "gmc465": {"title": "Jade", "artist": "Puzzle Band"},
- "gmc466": {"title": "Kam Kam", "artist": "Ali Abdolmaleki"},
- "gmc467": {"title": "Kavir", "artist": "Mohsen Yeganeh"},
- "gmc469": {"title": "Dele Gharib", "artist": "Amirabbas Golab va Siamak Abbasi"},
- "gmc470": {"title": "Koma", "artist": "Reza Sadeghi"},
- "gmc471": {"title": "Ye Roozi Miad", "artist": "Ehsan Khajeh Amiri"},
- "gmc472": {"title": "Eshghe Door", "artist": "Siamak Abbasi"},
- "gmc473": {"title": "Tighe Eshgh", "artist": "Mazyar Fallahi"},
- "gmc475": {"title": "Baad To", "artist": "Ehsan Khajeh Amiri"},
- "gmc476": {"title": "Arezoo Kon", "artist": "Ehsan Khaje Amiri"},
- "gmc477": {"title": "Moamma", "artist": "Moein"},
- "gmc480": {"title": "Aspirin", "artist": "Mohammad Reza Moghadam"},
- "gmc481": {"title": "Dige Dire", "artist": "Shahab Mozaffari"},
- "gmc484": {"title": "Ghayegh Kaghazi", "artist": "Puzzle Band"},
- "gmc485": {"title": "Lanat", "artist": "Amir Abbas Golab & Amin Ghobad"},
- "gmc486": {"title": "Kojaei", "artist": "Babak Jahanbakhsh"},
- "gmc487": {"title": "Mojazat", "artist": "Masoud Saeedi"},
- "gmc488": {"title": "Sakhte", "artist": "Ali Abdolmaleki"},
- "gmc489": {"title": "Hasoud", "artist": "Behnam Safavi"},
- "gmc490": {"title": "Tanhaei Birahme", "artist": "Mehdi Yaghmaei"},
- "gmc492": {"title": "Nadidi To Khabam", "artist": "Mansour"},
- "gmc493": {"title": "Omre Lanati", "artist": "Pouya Bayati"},
- "gmc494": {"title": "Havaye To", "artist": "Amir Azimi"},
- "gmc495": {"title": "Heyf", "artist": "Saman Jalili"},
- "gmc496": {"title": "Delkhoshi", "artist": "Amirabbas Golab"},
- "gmc497": {"title": "Havaye Asheghone", "artist": "Pouya Bayati"},
- "gmc499": {"title": "Che Hes Khoobe", "artist": "Alireza Bohlouli"},
- "gmc500": {"title": "Bighararatam", "artist": "Reza Sadeghi"},
- "gmc501": {"title": "Che Hal Khoobie", "artist": "Behnam Safavi"},
- "gmc502": {"title": "Aramesh", "artist": "Shahrokh"},
- "gmc503": {"title": "Faghat Ba To Eshgham", "artist": "Shadmehr Aghili"},
- "gmc504": {"title": "Paeez", "artist": "Babak Jahanbakhsh"},
- "gmc505": {"title": "Khab-e Siah", "artist": "Hamid Hami"},
- "gmc506": {"title": "Bargard Khooneh", "artist": "Shahab Mozaffari"},
- "gmc507": {"title": "Eshgh Ye Talghineh", "artist": "Shahab Mozaffari"},
- "gmc508": {"title": "Natarsoonam", "artist": "Shahab Mozaffari"},
- "gmc509": {"title": "Nagu Nagofti", "artist": "Mehdi Yarrahi"},
- "gmc510": {"title": "Kasi Ke Dige Raft", "artist": "Alireza Talischi"},
- "gmc512": {"title": "Chand Vaghteh", "artist": "Ahmad Saeedi"},
- "gmc513": {"title": "Bi Ehsas", "artist": "Ali Abdolmaleki"},
- "gmc514": {"title": "Shah Maghsoud", "artist": "Mohsen Chavoshi"},
- "gmc516": {"title": "Baradar", "artist": "Mohammad Alizadeh"},
- "gmc518": {"title": "Yeki Bood Yeki Nabood", "artist": "Sami Beigi"},
- "gmc519": {"title": "Roya", "artist": "Hamid Askari"},
- "gmc520": {"title": "Hargez", "artist": "Babak Jahanbakhsh"},
- "gmc521": {"title": "Khas", "artist": "Babak Jahanbakhsh"},
- "gmc522": {"title": "Nescafe", "artist": "Rastak"},
- "gmc523": {"title": "Shayad", "artist": "Babak Jahanbakhsh"},
- "gmc525": {"title": "Nefrin", "artist": "Hamid Askari"},
- "gmc527": {"title": "Dari Be Chi Fekr Mikoni", "artist": "Amir Tataloo"},
- "gmc529": {"title": "Mojezeh", "artist": "Shahriar"},
- "gmc530": {"title": "Chera To", "artist": "Farzad Farzin"},
- "gmc532": {"title": "Otaghe Khab", "artist": "Hamid Askari"},
- "gmc533": {"title": "Ama Delam Vasat Tang Mishe", "artist": "Xaniar"},
- "gmc534": {"title": "Tavagho", "artist": "Hamid Askari"},
- "gmc535": {"title": "Khodahafezi Talkh", "artist": "Mohsen Chavoshi"},
- "gmc536": {"title": "Delam Az Rah Pare", "artist": "Amir Tajik"},
- "gmc538": {"title": "Are Asheghetam", "artist": "Saeed Shahrouz"},
- "gmc539": {"title": "To Residi", "artist": "Mehdi Yaghmaei"}, "gmc542": {"title": "Adat", "artist": "Ali Arshadi"},
- "gmc543": {"title": "Man o To", "artist": "Saman Jalili"},
- "gmc546": {"title": "Dir Oomadi", "artist": "Farzad Farzin"},
- "gmc547": {"title": "Hale Man", "artist": "Alireza Roozegar"},
- "gmc548": {"title": "Shirin", "artist": "Mansour"},
- "gmc549": {"title": "Aroomam Ba To", "artist": "Mehdi Ghodrati"},
- "gmc550": {"title": "Adamaye Bade To", "artist": "Farzad Farzin"},
- "gmc551": {"title": "To Che Bashi", "artist": "Farzad Farzin"},
- "gmc553": {"title": "Didar", "artist": "Ahmad Saeedi"},
- "gmc554": {"title": "Boghz-e Darya", "artist": "Aref"},
- "gmc555": {"title": "Noghteye Kour", "artist": "Amirali Bahadori"},
- "gmc556": {"title": "Avaz Nasho", "artist": "Amirali Bahadori"},
- "gmc558": {"title": "Khabe Setare", "artist": "Aref"},
- "gmc559": {"title": "Donyamo", "artist": "Emo Band"},
- "gmc560": {"title": "Hosele Kon", "artist": "Mehdi Yaghmaei"},
- "gmc562": {"title": "Namoonadi Bebini", "artist": "Mansour"},
- "gmc563": {"title": "Oon Shab", "artist": "Ali Abdolmaleki"},
- "gmc564": {"title": "Deltangam", "artist": "Mehdi Ghodrati"},
- "gmc565": {"title": "Ye Hali Daram In Rooza", "artist": "Alireza Gharaei Manesh"},
- "gmc566": {"title": "Yembo Sahne", "artist": "Naser Abdollahi"},
- "gmc568": {"title": "An Shab Ke To Bi Man Boodi", "artist": "Aref"},
- "gmc569": {"title": "Ashegham Bash", "artist": "Farzad Farzin"},
- "gmc570": {"title": "Shale Se Rang", "artist": "Rastak"},
- "gmc571": {"title": "Emrooz o Farda", "artist": "Shadmehr Aghili"},
- "gmc572": {"title": "Hamkhoone", "artist": "Sina Shabankhani"},
- "gmc573": {"title": "In Rooza", "artist": "Reza Yazdani"},
- "gmc574": {"title": "Boghz o Baroon", "artist": "Ebi"},
- "gmc575": {"title": "Madar", "artist": "Garsha Rezaei"},
- "gmc577": {"title": "Eshghe To", "artist": "Amir Abbas Golab"},
- "gmc578": {"title": "Moje Manfi", "artist": "Mehdi Ahmadvand"},
- "gmc580": {"title": "Gerye Kon", "artist": "Yousef Zamani"},
- "gmc581": {"title": "Bargard", "artist": "Yousef Zamani"},
- "gmc583": {"title": "Aroom Aroom", "artist": "Alishams & Mehdi Jahani"},
- "gmc585": {"title": "Havaye Paeez", "artist": "Mehdi Ahmadvand"},
- "gmc586": {"title": "Taghir Kardi", "artist": "Majid Kharatha"},
- "gmc587": {"title": "Bi Gharar", "artist": "Maziar Fallahi"},
- "gmc588": {"title": "Masir", "artist": "Siavash Ghomeyshi"},
- "gmc590": {"title": "Khabe Jodaei", "artist": "Yousef Zamani"},
- "gmc591": {"title": "Komak Kon", "artist": "Fereydoun Asraei & Farzad Farzin"},
+ "mishi-fadaash-mohsen-ebrahimzadeh": {"title": "Mishi Fadaash", "artist": "Mohsen Ebrahimzadeh"},
+ "koja-donbalet-begardam-farzad-farzin": {"title": "Koja Donbalet Begardam", "artist": "Farzad Farzin"},
+ "man-be-jahannam-farzad-farzin": {"title": "Man Be Jahannam", "artist": "Farzad Farzin"},
+ "roozegar-badiyeh-amir-azimi": {"title": "Roozegar Badiyeh", "artist": "Amir Azimi"},
+ "del-e-man-farzad-farzin": {"title": "Del-e Man", "artist": "Farzad Farzin"},
+ "shomal-farzad-farzin": {"title": "Shomal", "artist": "Farzad Farzin"},
+ "khandehaye-to-farzad-farzin": {"title": "Khandehaye To", "artist": "Farzad Farzin"},
+ "zendegi-mohammad-alizadeh": {"title": "Zendegi", "artist": "Mohammad Alizadeh"},
+ "delet-nakhad-garsha-rezaei": {"title": "Delet Nakhad", "artist": "Garsha Rezaei"},
+ "ye-khahesh-farzad-farzin": {"title": "Ye Khahesh", "artist": "Farzad Farzin"},
+ "behtarin-vaght-siamak-abbasi": {"title": "Behtarin Vaght", "artist": "Siamak Abbasi"},
+ "pianist-reza-yazdani": {"title": "Pianist", "artist": "Reza Yazdani"},
+ "eshgh-e-bachegi-ahmad-safaei": {"title": "Eshgh-e Bachegi", "artist": "Ahmad Safaei"},
+ "nafas-reza-sadeghi": {"title": "Nafas", "artist": "Reza Sadeghi"},
+ "miram-pey-e-karam-alireza-talischi": {"title": "Miram Pey-e Karam", "artist": "Alireza Talischi"},
+ "halam-kharabeh-seven-band": {"title": "Halam Kharabeh", "artist": "Seven Band"},
+ "naro-garsha-rezaei": {"title": "Naro", "artist": "Garsha Rezaei"},
+ "rah-bia-ali-yasini": {"title": "Rah Bia", "artist": "Ali Yasini"},
+ "depress-morteza-ashrafi": {"title": "Depress", "artist": "Morteza Ashrafi"},
+ "kheyli-mamnoon-afshin-azari": {"title": "Kheyli Mamnoon", "artist": "Afshin Azari"},
+ "enferadi-hamid-hirad": {"title": "Enferadi", "artist": "Hamid Hiraad"},
+ "doroughe-mehdi-ahmadvand": {"title": "Doroughe", "artist": "Mehdi Ahmadvand"},
+ "gerdab-ehsan-khajeh-amiri": {"title": "Gerdab", "artist": "Ehsan Khajeh Amiri"},
+ "kook-e-halam-sina-derakhshandeh": {"title": "Kook-e Halam", "artist": "Sina Derakhshandeh"},
+ "divoone-man-macan-band": {"title": "Divoone Man", "artist": "Macan Band"},
+ "molaghati-rastak": {"title": "Molaghati", "artist": "Rastaak"},
+ "kooch-hamid-hami": {"title": "Kooch", "artist": "Hamid Hami"},
+ "divar-farzad-farrokh": {"title": "Divar", "artist": "Farzad Farrokh"},
+ "leyli-bi-eshgh-hoorosh-band": {"title": "Leyli Bi Eshgh", "artist": "Hoorosh Band"},
+ "lanati-farzad-farzin": {"title": "Lanati", "artist": "Farzad Farzin"},
+ "kooh-siamak-abbasi": {"title": "Kooh", "artist": "Siamak Abbasi"},
+ "zadi-par-masih-arash": {"title": "Zadi Par", "artist": "Masih & Arash"},
+ "tavalod-ashvan": {"title": "Tavalod", "artist": "Ashvan"},
+ "amoo-zanjir-baf-mohsen-chavoshi": {"title": "Amoo Zanjir Baf", "artist": "Mohsen Chavoshi"},
+ "banooye-moo-boland-valayar": {"title": "Banooye Moo Boland", "artist": "Valayar"},
+ "oomadi-pisham-milad-babaei": {"title": "Oomadi Pisham", "artist": "Milad Babaei"},
+ "nasihat-aref": {"title": "Nasihat", "artist": "Aref"},
+ "khastam-sahar": {"title": "Khastam", "artist": "Sahar"},
+ "begoo-ke-yadete-pouya-bayati": {"title": "Begoo Ke Yadete", "artist": "Pouya Bayati"},
+ "khandehamo-doost-dasht-ali-yasini": {"title": "Khandehamo Doost Dasht", "artist": "Ali Yasini"},
+ "doorit-adat-mishe-mehdi-jahani": {"title": "Doorit Adat Mishe", "artist": "Mehdi Jahani"},
+ "dard-e-del-mohsen-ebrahimzadeh": {"title": "Dard-e Del", "artist": "Mohsen Ebrahimzadeh"},
+ "paryzad-babak-jahanbakhsh": {"title": "Paryzad", "artist": "Babak Jahanbakhsh"},
+ "nime-jan-hamid-hirad": {"title": "Nime Jan", "artist": "Hamid Hiraad"},
+ "to-bi-man-shadmehr-aghili": {"title": "To Bi Man", "artist": "Shadmehr Aghili"},
+ "delbarito-kamtaresh-kon-shahab-mozaffari": {"title": "Delbarito Kamtaresh Kon", "artist": "Shahab Mozaffari"},
+ "havvaye-man-babak-jahanbakhsh": {"title": "Havvaye Man", "artist": "Babak Jahanbakhsh"},
+ "sedaye-baroon-amirabbas-golab": {"title": "Sedaye Baroon", "artist": "Amirabbas Golab"},
+ "baad-az-to-masih-arash": {"title": "Baad Az To", "artist": "Masih & Arash"},
+ "ghol-siavash-ghomayshi": {"title": "Ghol", "artist": "Siavash Ghomayshi"},
+ "nazdikaye-paeez-sina-shabankhani": {"title": "Nazdikaye Paeez", "artist": "Sina Shabankhani"},
+ "monzavi-rastak": {"title": "Monzavi", "artist": "Rastaak"},
+ "ravani-amin-ghobad": {"title": "Ravani", "artist": "Amin Ghobad"},
+ "eshgh-siamak-abbasi": {"title": "Eshgh", "artist": "Siamak Abbasi"},
+ "ye-lahze-negam-kon-macan-band": {"title": "Ye Lahze Negam Kon", "artist": "Macan Band"},
+ "daram-vasat-morteza-ashrafi": {"title": "Daram Vasat", "artist": "Morteza Ashrafi"},
+ "namoond-o-raft-emo-band": {"title": "Namoond o Raft", "artist": "Emo Band"},
+ "baad-e-to-ali-yasini": {"title": "Baad-e To", "artist": "Ali Yasini"},
+ "shookhiye-mage-hamid-hirad": {"title": "Shookhiye Mage", "artist": "Hamid Hiraad"},
+ "sarnevesht-shadmehr-aghili": {"title": "Sarnevesht", "artist": "Shadmehr Aghili"},
+ "etefaghi-didamet-alireza-talischi": {"title": "Etefaghi Didamet", "artist": "Alireza Talischi"},
+ "aroome-del-masih-arash": {"title": "Aroome Del", "artist": "Masih & Arash"},
+ "ay-eshgham-mansour": {"title": "Ay Eshgham", "artist": "Mansour"},
+ "khalie-jaye-to-hoorosh-band": {"title": "Khalie Jaye To", "artist": "Hoorosh Band"},
+ "agha-komak-kon-amir-tataloo": {"title": "Agha Komak Kon", "artist": "Amir Tataloo"},
+ "in-khiaboona-macan-band": {"title": "In Khiaboona", "artist": "Macan Band"},
+ "ye-fekri-kon-baram-hossein-tavakoli": {"title": "Ye Fekri Kon Baram", "artist": "Hossein Tavakoli"},
+ "nazar-beram-ali-abdolmaleki": {"title": "Nazar Beram", "artist": "Ali Abdolmaleki"},
+ "chamedoon-rastak": {"title": "Chamedoon", "artist": "Rastaak"},
+ "nago-barmigardi-edi-attar": {"title": "Nago Barmigardi", "artist": "Edi Attar"},
+ "cheshme-to-mehdi-yarrahi": {"title": "Cheshme To", "artist": "Mehdi Yarrahi"},
+ "sadas-amirabbas-golab": {"title": "Sadas", "artist": "Amirabbas Golab"},
+ "behtarin-etefagh-emo-band": {"title": "Behtarin Etefagh", "artist": "Emo Band"},
+ "ghose-nakhor-moein-rahbar": {"title": "Ghose Nakhor", "artist": "Moein Rahbar"},
+ "shomal-amin-rostami": {"title": "Shomal", "artist": "Amin Rostami"},
+ "mazerat-shahab-mozaffari": {"title": "Mazerat", "artist": "Shahab Mozaffari"},
+ "vay-dele-bighararam-behnam-bani": {"title": "Vay Dele Bighararam", "artist": "Behnam Bani"},
+ "paeez-amin-bani": {"title": "Paeez", "artist": "Amin Bani"},
+ "kar-dadi-dastam-puzzle-band": {"title": "Kar Dadi Dastam", "artist": "Puzzle Band"},
+ "ghalb-e-man-shadmehr-aghili": {"title": "Ghalb-e Man", "artist": "Shadmehr Aghili"},
+ "baziche-macan-band": {"title": "Baziche", "artist": "Macan Band"},
+ "ba-to-aroomam-macan-band": {"title": "Ba To Aroomam", "artist": "Macan Band"},
+ "divoone-bazi-macan-band": {"title": "Divoone Bazi", "artist": "Macan Band"},
+ "deli-alireza-talischi": {"title": "Deli", "artist": "Alireza Talischi"},
+ "shik-macan-band": {"title": "Shik", "artist": "Macan Band"},
+ "asheghane-hamed-homayoun": {"title": "Asheghane", "artist": "Hamed Homayoun"},
+ "negah-e-to-meysam-ebrahimi": {"title": "Negah-e To", "artist": "Meysam Ebrahimi"},
+ "divoone-farzad-farzin": {"title": "Divoone", "artist": "Farzad Farzin"},
+ "leylaye-man-koo-hamid-hami": {"title": "Leylaye Man Koo", "artist": "Hamid Hami"},
+ "akharin-baroon-mehdi-babadoust": {"title": "Akharin Baroon", "artist": "Mehdi Babadoost"},
+ "gerye-nakon-hamed-mahzarnia": {"title": "Gerye Nakon", "artist": "Hamed Mahzarnia"},
+ "to-ke-hassasi-babak-jahanbakhsh-reza-sadeghi": {"title": "To Ke Hassasi", "artist": "Babak Jahanbakhsh & Reza Sadeghi"},
+ "bist-o-yek-rooz-baad-mehdi-yarrahi": {"title": "Bist o Yek Rooz Baad", "artist": "Mehdi Yarrahi"},
+ "midoonestam-miri-zaniar": {"title": "Midoonestam Miri", "artist": "Xaniar Khosravi"},
+ "jodaei-shahab-mozaffari": {"title": "Jodaei", "artist": "Shahab Mozaffari"},
+ "del-e-divoone-farshid-adhami": {"title": "Del-e Divoone", "artist": "Farshid Adhami"},
+ "gisoo-fereydoun-asraei": {"title": "Gisoo", "artist": "Fereydoun Asraei"},
+ "yeho-mizare-mire-ramin-bibak-karoel": {"title": "Yeho Mizare Mire", "artist": "Ramin Bibak & Karoel"},
+ "noosh-daroo-ehsan-khajeh-amiri": {"title": "Noosh Daroo", "artist": "Ehsan Khajeh Amiri"},
+ "khoob-ya-bad-sina-shabankhani": {"title": "Khoob Ya Bad", "artist": "Sina Shabankhani"},
+ "bi-to-amir-azimi": {"title": "Bi To", "artist": "Amir Azimi"},
+ "dobare-be-saram-zade-hamid-amini": {"title": "Dobare Be Saram Zade", "artist": "Hamid Amini"},
+ "berim-darya-amirabbas-golab": {"title": "Berim Darya", "artist": "Amirabbas Golab"},
+ "khoda-mano-bebin-farzad-farzin": {"title": "Khoda Mano Bebin", "artist": "Farzad Farzin"},
+ "to-fekretem-baz-alireza-mahdavi": {"title": "To Fekretem Baz", "artist": "Alireza Mahdavi"},
+ "to-divoone-boodi-ali-yasini": {"title": "To Divoone Boodi", "artist": "Ali Yasini"},
+ "delgiri-macan-band": {"title": "Delgiri", "artist": "Macan Band"},
+ "eshgh-e-to-sedam-maziar-fallahi": {"title": "Eshgh-e To Sedam", "artist": "Maziar Fallahi"},
+ "hamkhoone-hamid-amini": {"title": "Hamkhoone", "artist": "Hamid Amini"},
+ "bardasht-raft-mohsen-ebrahimzadeh": {"title": "Bardasht Raft", "artist": "Mohsen Ebrahimzadeh"},
+ "har-ja-ke-bashi-emo-band": {"title": "Har Ja Ke Bashi", "artist": "Emo Band"},
+ "ye-adam-e-jadid-reza-shiri": {"title": "Ye Adam-e Jadid", "artist": "Reza Shiri"},
+ "mah-e-delam-hoorosh-band": {"title": "Mah-e Delam", "artist": "Hoorosh Band"},
+ "divoone-jan-babak-jahanbakhsh": {"title": "Divoone Jan", "artist": "Babak Jahanbakhsh"},
+ "heyf-2-saman-jalili": {"title": "Heyf 2", "artist": "Saman Jalili"},
+ "harfaye-tekrari-saman-jalili": {"title": "Harfaye Tekrari", "artist": "Saman Jalili"},
+ "hemaghat-saman-jalili": {"title": "Hemaghat", "artist": "Saman Jalili"},
+ "basame-behnam-bani": {"title": "Basame", "artist": "Behnam Bani"},
+ "ghatar-sina-parsian": {"title": "Ghatar", "artist": "Sina Parsian"},
+ "setareh-ramin-bibak": {"title": "Setareh", "artist": "Ramin Bibak"},
+ "azadi-saman-jalili": {"title": "Azadi", "artist": "Saman Jalili"},
+ "baroon-nam-nam-mohammad-alizadeh": {"title": "Baroon Nam Nam", "artist": "Mohammad Alizadeh"},
+ "tanhaterin-reza-sadeghi": {"title": "Tanhaterin", "artist": "Reza Sadeghi"},
+ "mah-sina-parsian": {"title": "Mah", "artist": "Sina Parsian"},
+ "adelaneh-nist-reza-bahram": {"title": "Adelaneh Nist", "artist": "Reza Bahram"},
+ "hamsayeh-sina-parsian": {"title": "Hamsayeh", "artist": "Sina Parsian"},
+ "navazesh-meysam-ebrahimi": {"title": "Navazesh", "artist": "Meysam Ebrahimi"},
+ "zibaye-cheshm-sefid-shahab-mozaffari": {"title": "Zibaye Cheshm Sefid", "artist": "Shahab Mozaffari"},
+ "baz-amadam-mohsen-chavoshi": {"title": "Baz Amadam", "artist": "Mohsen Chavoshi"},
+ "divoonegi-ramin-bibak": {"title": "Divoonegi", "artist": "Ramin Bibak"},
+ "holam-nakon-sina-shabankhani": {"title": "Holam Nakon", "artist": "Sina Shabankhani"},
+ "yar-e-roozaye-roshan-sara-naeini": {"title": "Yar-e Roozaye Roshan", "artist": "Sara Naeini"},
+ "nafasam-babak-mafi": {"title": "Nafasam", "artist": "Babak Mafi"},
+ "khodahafez-mohammad-setayesh": {"title": "Khodahafez", "artist": "Mohammad Setayesh"},
+ "khat-e-khamoosh-reza-adeli": {"title": "Khat-e Khamoosh", "artist": "Reza Adeli"},
+ "khodam-khastam-roozbeh-bemani": {"title": "Khodam Khastam", "artist": "Roozbeh Bemani"},
+ "tamrin-e-tanhaei-roozbeh-bemani": {"title": "Tamrin-e Tanhaei", "artist": "Roozbeh Bemani"},
+ "havaset-nist-sajjad-fallahi": {"title": "Havaset Nist", "artist": "Sajjad Fallahi"},
+ "hagh-midam-ali-montazeri": {"title": "Hagh Midam", "artist": "Ali Montazeri"},
+ "do-barabar-shahab-mozaffari": {"title": "Do Barabar", "artist": "Shahab Mozaffari"},
+ "mara-divaneh-kardi-hoorosh-band": {"title": "Mara Divaneh Kardi", "artist": "Hoorosh Band"},
+ "shelik-roozbeh-bemani": {"title": "Shelik", "artist": "Roozbeh Bemani"},
+ "khak-mehdi-yarrahi": {"title": "Khak", "artist": "Mehdi Yarrahi"},
+ "amir-e-kaenat-reza-sadeghi": {"title": "Amir-e Kaenat", "artist": "Reza Sadeghi"},
+ "delkhoon-mohsen-chavoshi": {"title": "Delkhoon", "artist": "Mohsen Chavoshi"},
+ "bavar-e-man-mohammad-esmaeili-hossein-taghizadeh": {"title": "Bavar-e Man", "artist": "Mohammad Esmaeili & Hossein Taghizadeh"},
+ "koor-boodam-ali-abdolmaleki": {"title": "Koor Boodam", "artist": "Ali Abdolmaleki"},
+ "maslakh-mohsen-chavoshi": {"title": "Maslakh", "artist": "Mohsen Chavoshi"},
+ "labkhandat-alireza-adib": {"title": "Labkhandat", "artist": "Alireza Adib"},
+ "parvaz-farhan-sadeghi": {"title": "Parvaz", "artist": "Farhan Sadeghi"},
+ "az-eshgh-begoo-reza-bahram": {"title": "Az Eshgh Begoo", "artist": "Reza Bahram"},
+ "man-divane-nistam-siamak-abbasi": {"title": "Man Divane Nistam", "artist": "Siamak Abbasi"},
+ "ashegh-shodan-mohsen-ebrahimzadeh": {"title": "Ashegh Shodan", "artist": "Mohsen Ebrahimzadeh"},
+ "atre-lanati-reza-adeli": {"title": "Atre Lanati", "artist": "Reza Adeli"},
+ "belal-m-mahsun-kirmizigul": {"title": "Belalım", "artist": "Mahsun Kırmızıgül"},
+ "be-to-hedie-mikonam-aref": {"title": "Be To Hedie Mikonam", "artist": "Aref"},
+ "delpasand-farhan-sadeghi": {"title": "Delpasand", "artist": "Farhan Sadeghi"},
+ "rabete-afshin-azari": {"title": "Rabete", "artist": "Afshin Azari"},
+ "divoone-saman-jalili": {"title": "Divoone", "artist": "Saman Jalili"},
+ "rasme-majnooni-farhan-sadeghi": {"title": "Rasme Majnooni", "artist": "Farhan Sadeghi"},
+ "khuzestan-mohsen-chavoshi": {"title": "Khuzestan", "artist": "Mohsen Chavoshi"},
+ "avaz-kardi-hoorosh-band": {"title": "Avaz Kardi", "artist": "Hoorosh Band"},
+ "ajab-jayi-googoosh": {"title": "Ajab Jayi", "artist": "Googoosh"},
+ "senin-i-c-in-deg-er-koray-avci": {"title": "Senin İçin Değer", "artist": "Koray Avcı"},
+ "bache-ke-nistam-macan-band": {"title": "Bache Ke Nistam", "artist": "Macan Band"},
+ "havasam-nist-babak-mafi": {"title": "Havasam Nist", "artist": "Babak Mafi"},
+ "nashod-amin-bani": {"title": "Nashod", "artist": "Amin Bani"},
+ "che-kardi-amin-bani": {"title": "Che Kardi", "artist": "Amin Bani"},
+ "vurulmusum-mustafa-ceceli-cinare-melikzade": {"title": "Vurulmusum", "artist": "Mustafa Ceceli, Cinare Melikzade"},
+ "atesle-oynama-erol-evgin-sila": {"title": "Atesle Oynama", "artist": "Erol Evgin ft Sila"},
+ "gul-bence-ilyas-yalcintas": {"title": "Gul Bence", "artist": "Ilyas Yalcintas"},
+ "sehrin-yolu-ilyas-yalcintas": {"title": "Sehrin Yolu", "artist": "Ilyas Yalcintas"},
+ "gheysar-dariush": {"title": "Gheysar", "artist": "Dariush"},
+ "yade-to-mani-rahnama": {"title": "Yade To", "artist": "Mani Rahnama"},
+ "ye-eshtebah-hoorosh-band": {"title": "Ye Eshtebah", "artist": "Hoorosh Band"},
+ "hesse-man-sina-shabankhani": {"title": "Hesse Man", "artist": "Sina Shabankhani"},
+ "joon-o-delam-meysam-ebrahimi": {"title": "Joon o Delam", "artist": "Meysam Ebrahimi"},
+ "man-ye-divonam-behnam-bani": {"title": "Man Ye Divonam", "artist": "Behnam Bani"},
+ "del-e-divooneh-ahmad-saeedi": {"title": "Del-e Divooneh", "artist": "Ahmad Saeedi"},
+ "bebin-cheghadr-doost-daram-siamak-abbasi": {"title": "Bebin Cheghadr Doost Daram", "artist": "Siamak Abbasi"},
+ "ahay-khabardar-homayoun-shajarian": {"title": "Ahay Khabardar", "artist": "Homayoun Shajarian"},
+ "abr-mibarad-homayoun-shajarian": {"title": "Abr Mibarad", "artist": "Homayoun Shajarian"},
+ "khergheh-roozbeh-bemani": {"title": "Khergheh", "artist": "Roozbeh Bemani"},
+ "gamoonam-reza-sadeghi": {"title": "Gamoonam", "artist": "Reza Sadeghi"},
+ "mah-e-asal-masih-arash": {"title": "Mah-e Asal", "artist": "Masih & Arash"},
+ "mah-e-asal-behnam-bani": {"title": "Mah-e Asal", "artist": "Behnam Bani"},
+ "baroon-saman-jalili": {"title": "Baroon", "artist": "Saman Jalili"},
+ "mahi-ye-tang-e-delam-masoud-ebrahimkhani": {"title": "Mahi-ye Tang-e Delam", "artist": "Masoud Ebrahimkhani"},
+ "ghorour-payam-shiari": {"title": "Ghorour", "artist": "Payam Shiari"},
+ "asheghoune-payam-shiari": {"title": "Asheghoune", "artist": "Payam Shiari"},
+ "sad-sal-behnam-bani": {"title": "Sad Sal", "artist": "Behnam Bani"},
+ "akharin-roya-ali-zand-vakili": {"title": "Akharin Roya", "artist": "Ali Zand Vakili"},
+ "yar-e-shirin-leila-forouhar": {"title": "Yar-e Shirin", "artist": "Leila Forouhar"},
+ "minay-e-del-hayedeh": {"title": "Minay-e Del", "artist": "Hayedeh"},
+ "sarnevesht-saheb-esmaeili": {"title": "Sarnevesht", "artist": "Saheb Esmaeili"},
+ "in-ghararemoun-naboud-hoorosh-band": {"title": "In Ghararemoun Naboud", "artist": "Hoorosh"},
+ "delshoureh-saheb-esmaeili": {"title": "Delshoureh", "artist": "Saheb Esmaeili"},
+ "narenj-o-toranj-hamid-hami": {"title": "Narenj o Toranj", "artist": "Hamid Hami"},
+ "khaterate-to-majid-hosseini": {"title": "Khaterate To", "artist": "Majid Hosseini"},
+ "havaye-yar-saheb-esmaeili": {"title": "Havaye Yar", "artist": "Saheb Esmaeili"},
+ "deltangi-va-baroon-saheb-esmaeili": {"title": "Deltangi va Baroon", "artist": "Saheb Esmaeili"},
+ "eshghe-ghadimi-milad-masoumi": {"title": "Eshghe Ghadimi", "artist": "Milad Masoumi"},
+ "eshghe-penhan-saheb-esmaeili": {"title": "Eshghe Penhan", "artist": "Saheb Esmaeili"},
+ "bi-marefat-reza-adeli": {"title": "Bi Marefat", "artist": "Reza Adeli"},
+ "bedoone-tarikh-bedoone-emza-roozbeh-bemani": {"title": "Bedoone Tarikh Bedoone Emza", "artist": "Roozbeh Bemani"},
+ "booye-eydi-farhad-mehrad": {"title": "Booye Eydi", "artist": "Farhad Mehrad"},
+ "leyli-va-farhad-saheb-esmaeili": {"title": "Leyli va Farhad", "artist": "Saheb Esmaeili"},
+ "zendegi-amin-rostami": {"title": "Zendegi", "artist": "Amin Rostami"},
+ "mahshar-puzzle-band": {"title": "Mahshar", "artist": "Puzzle Band"},
+ "madar-e-man-khosro-shakibai": {"title": "Madar-e Man", "artist": "Khosro Shakibai"},
+ "mim-mesl-e-madar-mahyar-fazeli": {"title": "Mim Mesl-e Madar", "artist": "Mahyar Fazeli"},
+ "mitooni-mibari-del-e-mano-hamid-askari": {"title": "Mitooni Mibari Del-e Mano", "artist": "Hamid Askari"},
+ "age-be-man-bood-ali-yasini": {"title": "Age Be Man Bood", "artist": "Ali Yasini"},
+ "to-bayad-jaye-man-bashi-farham": {"title": "To Bayad Jaye Man Bashi", "artist": "Farham"},
+ "hast-o-nist-sina-shabankhani": {"title": "Hast o Nist", "artist": "Sina Shabankhani"},
+ "mane-divooneh-sasy": {"title": "Mane Divooneh", "artist": "Sasy"},
+ "shabihe-to-pouria-ebrahimi": {"title": "Shabihe To", "artist": "Pouria Ebrahimi"},
+ "nardoon-maziar-fallahi": {"title": "Nardoon", "artist": "Maziar Fallahi"},
+ "barf-babak-jahanbakhsh": {"title": "Barf", "artist": "Babak Jahanbakhsh"},
+ "kineei-mehdi-jahani": {"title": "Kineei", "artist": "Mehdi Jahani"},
+ "shahide-abo-atash-ehsan-khajeh-amiri": {"title": "Shahide Abo Atash", "artist": "Ehsan Khajeh Amiri"},
+ "be-chi-zel-mizani-ali-yasini": {"title": "Be Chi Zel Mizani", "artist": "Ali Yasini"},
+ "ghasam-amin-va-omid": {"title": "Ghasam", "artist": "Amin va Omid"},
+ "shabhay-divanegi-mohsen-ebrahimzadeh": {"title": "Shabhay Divanegi", "artist": "Mohsen Ebrahimzadeh"},
+ "mahe-delgir-hamid-hami": {"title": "Mahe Delgir", "artist": "Hamid Hami"},
+ "barf-mehdi-jahani": {"title": "Barf", "artist": "Mehdi Jahani"},
+ "masti-esfandiar": {"title": "Masti", "artist": "Esfandiar"},
+ "chera-nemiresi-mehdi-yarrahi": {"title": "Chera Nemiresi", "artist": "Mehdi Yarrahi"},
+ "shabe-yalda-hamed-mahzarnia": {"title": "Shabe Yalda", "artist": "Hamed Mahzarnia"},
+ "zemestoon-hamid-hami": {"title": "Zemestoon", "artist": "Hamid Hami"},
+ "paeez-mehdi-yarrahi": {"title": "Paeez", "artist": "Mehdi Yarrahi"},
+ "safar-ali-lohrasbi": {"title": "Safar", "artist": "Ali Lohrasbi"},
+ "ghadam-bezan-saman-jalili": {"title": "Ghadam Bezan", "artist": "Saman Jalili"},
+ "chalus-roozbeh-bemani": {"title": "Chalus", "artist": "Rouzbeh Bemani"},
+ "roozaye-tarik-farzad-farzin": {"title": "Roozaye Tarik", "artist": "Farzad Farzin"},
+ "shabgardi-mohsen-ebrahimzadeh": {"title": "Shabgardi", "artist": "Mohsen Ebrahimzadeh"},
+ "khoon-bas-roozbeh-bemani": {"title": "Khoon Bas", "artist": "Rouzbeh Bemani"},
+ "pileh-siavash-ghomayshi": {"title": "Pileh", "artist": "Siavash Ghomayshi"},
+ "setareh-siavash-ghomayshi": {"title": "Setareh", "artist": "Siavash Ghomayshi"},
+ "tabiat-siavash-ghomayshi": {"title": "Tabiat", "artist": "Siavash Ghomayshi"},
+ "avareh-siavash-ghomayshi": {"title": "Avareh", "artist": "Siavash Ghomayshi"},
+ "miras-siavash-ghomayshi": {"title": "Miras", "artist": "Siavash Ghomayshi"},
+ "yade-man-bash-hamid-hami": {"title": "Yade Man Bash", "artist": "Hamid Hami"},
+ "ye-tikke-zamin-mohammad-esfahani": {"title": "Ye Tikke Zamin", "artist": "Mohammad Esfahani"},
+ "havaye-to-farzad-farrokh": {"title": "Havaye To", "artist": "Farzad Farrokh"},
+ "tanha-siavash-ghomayshi": {"title": "Tanha", "artist": "Siavash Ghomayshi"},
+ "arezoo-siavash-ghomayshi": {"title": "Arezoo", "artist": "Siavash Ghomayshi"},
+ "taame-jonoon-masoud-saberi": {"title": "Taame Jonoon", "artist": "Masoud Saberi"},
+ "paeez-e-jari-reza-sadeghi": {"title": "Paeez-e Jari", "artist": "Reza Sadeghi"},
+ "dorough-e-mahz-farshid-adhami": {"title": "Dorough-e Mahz", "artist": "Farshid Adhami"},
+ "booy-e-baran-mohammad-esfahani": {"title": "Booy-e Baran", "artist": "Mohammad Esfahani"},
+ "ashegh-ke-beshi-ehsan-khajeh-amiri": {"title": "Ashegh Ke Beshi", "artist": "Ehsan Khajeh Amiri"},
+ "che-ghashang-masih-arash": {"title": "Che Ghashang", "artist": "Masih & Arash"},
+ "man-nemibakhshamet-melanie": {"title": "Man Nemibakhshamet", "artist": "Melani"},
+ "bikhab-amin-habibi": {"title": "Bikhab", "artist": "Amin Habibi"},
+ "setayesh-2-amirabbas-golab": {"title": "Setayesh 2", "artist": "Amirabbas Golab"},
+ "beham-kheili-bad-kardi-mohammadreza-golzar": {"title": "Beham Kheili Bad Kardi", "artist": "Mohammad Reza Golzar"},
+ "bi-asemoon-babak-mafi": {"title": "Bi Asemoon", "artist": "Babak Mafi"},
+ "harighe-sabz-ebi": {"title": "Harighe Sabz", "artist": "Ebi"},
+ "film-sigar-khab-amir-azimi": {"title": "Film Sigar Khab", "artist": "Amir Azimi"},
+ "khialati-sasy": {"title": "Khialati", "artist": "Sasy Mankan"},
+ "to-az-koja-peydat-shod-amirabbas-golab": {"title": "To Az Koja Peydat Shod", "artist": "Amirabbas Golab"},
+ "cheshmaneto-beband-sina-shabankhani": {"title": "Cheshmaneto Beband", "artist": "Sina Shabankhani"},
+ "delaram-puzzle-band": {"title": "Delaram", "artist": "Puzzle Band"},
+ "dobare-to-ashvan": {"title": "Dobare To", "artist": "Ashvan"},
+ "mano-tarkam-nakon-shahab-mozaffari": {"title": "Mano Tarkam Nakon", "artist": "Shahab Mozaffari"},
+ "ghalbe-saati-ehsan-khajeh-amiri": {"title": "Ghalbe Saati", "artist": "Ehsan Khajeh Amiri"},
+ "ey-darigha-mohsen-chavoshi-sina-sarlak": {"title": "Ey Darigha", "artist": "Mohsen Chavoshi, Sina Sarlak"},
+ "hamash-yadet-mioftam-milad-farhoodi": {"title": "Hamash Yadet Mioftam", "artist": "Milad Farhoudi"},
+ "har-bar-in-daro-macan-band": {"title": "Har Bar In Daro", "artist": "Macan Band"},
+ "velam-kard-hamid-askari": {"title": "Velam Kard", "artist": "Hamid Askari"},
+ "ordibehesht-kian-darat": {"title": "Ordibehesht", "artist": "Kian Darat"},
+ "eshgh-e-man-kojast-mehran-fahmi": {"title": "Eshgh-e Man Kojast", "artist": "Mehran Fahimi"},
+ "shahr-e-ghargh-e-baroone-mohammad-taher": {"title": "Shahr-e Ghargh-e Baroone", "artist": "Mohammad Taher"},
+ "ghorbat-ebi": {"title": "Ghorbat", "artist": "Ebi"},
+ "azabam-nade-alishams-milad-kiani": {"title": "Azabam Nade", "artist": "Alishams & Milad Kiani"},
+ "age-bad-shod-mehdi-yaghmaei": {"title": "Age Bad Shod", "artist": "Mehdi Yaghmaei"},
+ "bogzarim-mehrzad-amirkhani-shahab-mozaffari-arman-emami": {"title": "Bogzarim", "artist": "Mehrzad Amirkhani, Shahab Mozaffari & Arman Emami"},
+ "paeez-sirvan-khosravi": {"title": "Paeez", "artist": "Sirvan Khosravi"},
+ "aroom-boro-reza-sadeghi": {"title": "Aroom Boro", "artist": "Reza Sadeghi"},
+ "hale-baroon-reza-sadeghi": {"title": "Hale Baroon", "artist": "Reza Sadeghi"},
+ "mahe-asal-sina-shabankhani": {"title": "Mahe Asal", "artist": "Sina Shabankhani"},
+ "hame-oon-rooza-reza-sadeghi": {"title": "Hame Oon Rooza", "artist": "Reza Sadeghi"},
+ "amda-sina-shabankhani": {"title": "Amda", "artist": "Sina Shabankhani"},
+ "kashki-zemestoon-naboodam-mohammadreza-hedayati": {"title": "Kashki Zemestoon Naboodam", "artist": "Mohammadreza Hedayati"},
+ "akse-ghadimi-shahab-mozaffari": {"title": "Akse Ghadimi", "artist": "Shahab Mozaffari"},
+ "man-doost-daram-reza-sadeghi": {"title": "Man Doost Daram", "artist": "Reza Sadeghi"},
+ "naro-shahab-ramezan": {"title": "Naro", "artist": "Shahab Ramezan"},
+ "eddea-seven-band": {"title": "Eddea", "artist": "Seven Band"},
+ "shoghe-tanhaei-hamid-hami": {"title": "Shoghe Tanhaei", "artist": "Hamid Hami"},
+ "man-asheghet-misham-seven-band": {"title": "Man Asheghet Misham", "artist": "Seven Band"},
+ "hale-dele-man-emo-band": {"title": "Hale Dele Man", "artist": "Emo Band"},
+ "az-man-nagzar-mohammadreza-moghaddam-mehdi-babloust": {"title": "Az Man Nagzar", "artist": "Mohammadreza Moghaddam & Mehdi Babloust"},
+ "atre-to-ebi": {"title": "Atre To", "artist": "Ebi"},
+ "gahi-vaghta-mohsen-abtahi": {"title": "Gahi Vaghta", "artist": "Mohsen Abtahi"},
+ "bade-to-mohammad-taher": {"title": "Ba'de To", "artist": "Mohammad Taher"},
+ "bia-inja-behnam-bani": {"title": "Bia Inja", "artist": "Behnam Bani"},
+ "ashegham-karde-behnam-bani": {"title": "Ashegham Karde", "artist": "Behnam Bani"},
+ "chand-sal-baad-hamid-amini": {"title": "Chand Sal Baad", "artist": "Hamid Amini"},
+ "khatereh-yani-masiha-mohseni": {"title": "Khatereh Yani", "artist": "Masiha Mohseni"},
+ "yavashaki-saman-jalili": {"title": "Yavashaki", "artist": "Saman Jalili"},
+ "ghogha-mikonam-arash-ap": {"title": "Ghogha Mikonam", "artist": "Arash Ap"},
+ "behtarin-hes-mehdi-yaghmaei": {"title": "Behtarin Hes", "artist": "Mehdi Yaghmaei"},
+ "to-ke-nisti-pisham-masih-arash-ap": {"title": "To Ke Nisti Pisham", "artist": "Masih & Arash Ap"},
+ "oon-manam-siamak-abbasi": {"title": "Oon Manam", "artist": "Siamak Abbasi"},
+ "azizam-meysam-ebrahimi": {"title": "Azizam", "artist": "Meysam Ebrahimi"},
+ "mahi-ghermez-amir-azimi": {"title": "Mahi Ghermez", "artist": "Amir Azimi"},
+ "refigh-ghadimi-reza-sadeghi": {"title": "Refigh Ghadimi", "artist": "Reza Sadeghi"},
+ "goldoon-mohsen-chavoshi": {"title": "Goldoon", "artist": "Mohsen Chavoshi"},
+ "panjereh-majid-kharatha": {"title": "Panjereh", "artist": "Majid Kharatha"},
+ "nadidanat-reza-sadeghi": {"title": "Nadidanat", "artist": "Reza Sadeghi"},
+ "sangdel-fereydoun-asraei": {"title": "Sangdel", "artist": "Fereydoun Asraei"},
+ "bi-defa-mehdi-yarrahi": {"title": "Bi Defa", "artist": "Mehdi Yarrahi"},
+ "badeh-foroush-hayedeh": {"title": "Badeh Foroush", "artist": "Hayedeh"},
+ "koja-bayad-beram-roozbeh-bemani": {"title": "Koja Bayad Beram", "artist": "Roozbeh Bemani"},
+ "yeki-shabihe-to-mojtaba-kabiri": {"title": "Yeki Shabihe To", "artist": "Mojtaba Kabiri"},
+ "hanooz-siavash-ghomayshi": {"title": "Hanooz", "artist": "Siavash Ghomayshi"},
+ "be-cheshmat-ghasam-hamed-homayoun": {"title": "Be Cheshmat Ghasam", "artist": "Hamed Homayoun"},
+ "tekraram-nakon-shadmehr-aghili": {"title": "Tekraram Nakon", "artist": "Shadmehr Aghili"},
+ "bego-ey-yar-bego-ebi": {"title": "Bego Ey Yar Bego", "artist": "Ebi"},
+ "zemestoon-amir-azimi": {"title": "Zemestoon", "artist": "Amir Azimi"},
+ "mardome-shahr-hamed-homayoun": {"title": "Mardome Shahr", "artist": "Hamed Homayoun"},
+ "eddea-shahab-mozaffari": {"title": "Eddea", "artist": "Shahab Mozaffari"},
+ "ghoroor-shadmehr-aghili": {"title": "Ghoroor", "artist": "Shadmehr Aghili"},
+ "hanooz-baram-hamooni-arian-band": {"title": "Hanooz Baram Hamooni", "artist": "Arian Band"},
+ "aghl-o-eshgh-shadmehr-aghili": {"title": "Aghl o Eshgh", "artist": "Shadmehr Aghili"},
+ "rooze-sard-shadmehr-aghili": {"title": "Rooze Sard", "artist": "Shadmehr Aghili"},
+ "hamishegi-shadmehr-aghili": {"title": "Hamishegi", "artist": "Shadmehr Aghili"},
+ "aziztarin-fataneh": {"title": "Aziztarin", "artist": "Fataneh"},
+ "khoda-amin-rostami": {"title": "Khoda", "artist": "Amin Rostami"},
+ "tajrobe-kon-shadmehr-aghili": {"title": "Tajrobe Kon", "artist": "Shadmehr Aghili"},
+ "to-bekhand-shahab-mozaffari": {"title": "To Bekhand", "artist": "Shahab Mozafari"},
+ "delpoosh-ebi": {"title": "Delpoosh", "artist": "Ebi"},
+ "ki-behtar-az-to-aref": {"title": "Ki Behtar Az To", "artist": "Aref"},
+ "ba-toam-ehsan-khajeh-amiri": {"title": "Ba Toam", "artist": "Ehsan Khaje Amiri"},
+ "khaste-shodam-roozbeh-bemani": {"title": "Khaste Shodam", "artist": "Roozbeh Bemani"},
+ "panah-saman-jalili": {"title": "Panah", "artist": "Saman Jalili"},
+ "ay-shahab-mozaffari": {"title": "Ay", "artist": "Shahab Mozafari"},
+ "vares-shadmehr-aghili": {"title": "Vares", "artist": "Shadmehr Aghili"},
+ "jade-puzzle-band": {"title": "Jade", "artist": "Puzzle Band"},
+ "kam-kam-ali-abdolmaleki": {"title": "Kam Kam", "artist": "Ali Abdolmaleki"},
+ "kavir-mohsen-yeganeh": {"title": "Kavir", "artist": "Mohsen Yeganeh"},
+ "dele-gharib-amirabbas-golab-siamak-abbasi": {"title": "Dele Gharib", "artist": "Amirabbas Golab va Siamak Abbasi"},
+ "koma-reza-sadeghi": {"title": "Koma", "artist": "Reza Sadeghi"},
+ "ye-roozi-miad-ehsan-khajeh-amiri": {"title": "Ye Roozi Miad", "artist": "Ehsan Khajeh Amiri"},
+ "eshghe-door-siamak-abbasi": {"title": "Eshghe Door", "artist": "Siamak Abbasi"},
+ "tighe-eshgh-maziar-fallahi": {"title": "Tighe Eshgh", "artist": "Mazyar Fallahi"},
+ "baad-to-ehsan-khajeh-amiri": {"title": "Baad To", "artist": "Ehsan Khajeh Amiri"},
+ "arezoo-kon-ehsan-khajeh-amiri": {"title": "Arezoo Kon", "artist": "Ehsan Khaje Amiri"},
+ "moamma-moein": {"title": "Moamma", "artist": "Moein"},
+ "aspirin-mohammadreza-moghaddam": {"title": "Aspirin", "artist": "Mohammad Reza Moghadam"},
+ "dige-dire-shahab-mozaffari": {"title": "Dige Dire", "artist": "Shahab Mozaffari"},
+ "ghayegh-kaghazi-puzzle-band": {"title": "Ghayegh Kaghazi", "artist": "Puzzle Band"},
+ "lanat-amirabbas-golab-amin-ghobad": {"title": "Lanat", "artist": "Amir Abbas Golab & Amin Ghobad"},
+ "kojaei-babak-jahanbakhsh": {"title": "Kojaei", "artist": "Babak Jahanbakhsh"},
+ "mojazat-masoud-saeedi": {"title": "Mojazat", "artist": "Masoud Saeedi"},
+ "sakhte-ali-abdolmaleki": {"title": "Sakhte", "artist": "Ali Abdolmaleki"},
+ "hasoud-behnam-safavi": {"title": "Hasoud", "artist": "Behnam Safavi"},
+ "tanhaei-birahme-mehdi-yaghmaei": {"title": "Tanhaei Birahme", "artist": "Mehdi Yaghmaei"},
+ "nadidi-to-khabam-mansour": {"title": "Nadidi To Khabam", "artist": "Mansour"},
+ "omre-lanati-pouya-bayati": {"title": "Omre Lanati", "artist": "Pouya Bayati"},
+ "havaye-to-amir-azimi": {"title": "Havaye To", "artist": "Amir Azimi"},
+ "heyf-saman-jalili": {"title": "Heyf", "artist": "Saman Jalili"},
+ "delkhoshi-amirabbas-golab": {"title": "Delkhoshi", "artist": "Amirabbas Golab"},
+ "havaye-asheghone-pouya-bayati": {"title": "Havaye Asheghone", "artist": "Pouya Bayati"},
+ "che-hes-khoobe-alireza-bohlouli": {"title": "Che Hes Khoobe", "artist": "Alireza Bohlouli"},
+ "bighararatam-reza-sadeghi": {"title": "Bighararatam", "artist": "Reza Sadeghi"},
+ "che-hal-khoobie-behnam-safavi": {"title": "Che Hal Khoobie", "artist": "Behnam Safavi"},
+ "aramesh-shahrokh": {"title": "Aramesh", "artist": "Shahrokh"},
+ "faghat-ba-to-eshgham-shadmehr-aghili": {"title": "Faghat Ba To Eshgham", "artist": "Shadmehr Aghili"},
+ "paeez-babak-jahanbakhsh": {"title": "Paeez", "artist": "Babak Jahanbakhsh"},
+ "khab-e-siah-hamid-hami": {"title": "Khab-e Siah", "artist": "Hamid Hami"},
+ "bargard-khooneh-shahab-mozaffari": {"title": "Bargard Khooneh", "artist": "Shahab Mozaffari"},
+ "eshgh-ye-talghineh-shahab-mozaffari": {"title": "Eshgh Ye Talghineh", "artist": "Shahab Mozaffari"},
+ "natarsoonam-shahab-mozaffari": {"title": "Natarsoonam", "artist": "Shahab Mozaffari"},
+ "nagu-nagofti-mehdi-yarrahi": {"title": "Nagu Nagofti", "artist": "Mehdi Yarrahi"},
+ "kasi-ke-dige-raft-alireza-talischi": {"title": "Kasi Ke Dige Raft", "artist": "Alireza Talischi"},
+ "chand-vaghteh-ahmad-saeedi": {"title": "Chand Vaghteh", "artist": "Ahmad Saeedi"},
+ "bi-ehsas-ali-abdolmaleki": {"title": "Bi Ehsas", "artist": "Ali Abdolmaleki"},
+ "shah-maghsoud-mohsen-chavoshi": {"title": "Shah Maghsoud", "artist": "Mohsen Chavoshi"},
+ "baradar-mohammad-alizadeh": {"title": "Baradar", "artist": "Mohammad Alizadeh"},
+ "yeki-bood-yeki-nabood-sami-beigi": {"title": "Yeki Bood Yeki Nabood", "artist": "Sami Beigi"},
+ "roya-hamid-askari": {"title": "Roya", "artist": "Hamid Askari"},
+ "hargez-babak-jahanbakhsh": {"title": "Hargez", "artist": "Babak Jahanbakhsh"},
+ "khas-babak-jahanbakhsh": {"title": "Khas", "artist": "Babak Jahanbakhsh"},
+ "nescafe-rastak": {"title": "Nescafe", "artist": "Rastak"},
+ "shayad-babak-jahanbakhsh": {"title": "Shayad", "artist": "Babak Jahanbakhsh"},
+ "nefrin-hamid-askari": {"title": "Nefrin", "artist": "Hamid Askari"},
+ "dari-be-chi-fekr-mikoni-amir-tataloo": {"title": "Dari Be Chi Fekr Mikoni", "artist": "Amir Tataloo"},
+ "mojezeh-shahriar": {"title": "Mojezeh", "artist": "Shahriar"},
+ "chera-to-farzad-farzin": {"title": "Chera To", "artist": "Farzad Farzin"},
+ "otaghe-khab-hamid-askari": {"title": "Otaghe Khab", "artist": "Hamid Askari"},
+ "ama-delam-vasat-tang-mishe-zaniar": {"title": "Ama Delam Vasat Tang Mishe", "artist": "Xaniar"},
+ "tavagho-hamid-askari": {"title": "Tavagho", "artist": "Hamid Askari"},
+ "khodahafezi-talkh-mohsen-chavoshi": {"title": "Khodahafezi Talkh", "artist": "Mohsen Chavoshi"},
+ "delam-az-rah-pare-amir-tajik": {"title": "Delam Az Rah Pare", "artist": "Amir Tajik"},
+ "are-asheghetam-saeed-shahrouz": {"title": "Are Asheghetam", "artist": "Saeed Shahrouz"},
+ "to-residi-mehdi-yaghmaei": {"title": "To Residi", "artist": "Mehdi Yaghmaei"}, "adat-ali-arshadi": {"title": "Adat", "artist": "Ali Arshadi"},
+ "man-o-to-saman-jalili": {"title": "Man o To", "artist": "Saman Jalili"},
+ "dir-oomadi-farzad-farzin": {"title": "Dir Oomadi", "artist": "Farzad Farzin"},
+ "hale-man-alireza-roozegar": {"title": "Hale Man", "artist": "Alireza Roozegar"},
+ "shirin-mansour": {"title": "Shirin", "artist": "Mansour"},
+ "aroomam-ba-to-mehdi-ghodrati": {"title": "Aroomam Ba To", "artist": "Mehdi Ghodrati"},
+ "adamaye-bade-to-farzad-farzin": {"title": "Adamaye Bade To", "artist": "Farzad Farzin"},
+ "to-che-bashi-farzad-farzin": {"title": "To Che Bashi", "artist": "Farzad Farzin"},
+ "didar-ahmad-saeedi": {"title": "Didar", "artist": "Ahmad Saeedi"},
+ "boghz-e-darya-aref": {"title": "Boghz-e Darya", "artist": "Aref"},
+ "noghteye-kour-amirali-bahadori": {"title": "Noghteye Kour", "artist": "Amirali Bahadori"},
+ "avaz-nasho-amirali-bahadori": {"title": "Avaz Nasho", "artist": "Amirali Bahadori"},
+ "khabe-setare-aref": {"title": "Khabe Setare", "artist": "Aref"},
+ "donyamo-emo-band": {"title": "Donyamo", "artist": "Emo Band"},
+ "hosele-kon-mehdi-yaghmaei": {"title": "Hosele Kon", "artist": "Mehdi Yaghmaei"},
+ "namoonadi-bebini-mansour": {"title": "Namoonadi Bebini", "artist": "Mansour"},
+ "oon-shab-ali-abdolmaleki": {"title": "Oon Shab", "artist": "Ali Abdolmaleki"},
+ "deltangam-mehdi-ghodrati": {"title": "Deltangam", "artist": "Mehdi Ghodrati"},
+ "ye-hali-daram-in-rooza-alireza-gharaei-manesh": {"title": "Ye Hali Daram In Rooza", "artist": "Alireza Gharaei Manesh"},
+ "yembo-sahne-naser-abdollahi": {"title": "Yembo Sahne", "artist": "Naser Abdollahi"},
+ "an-shab-ke-to-bi-man-boodi-aref": {"title": "An Shab Ke To Bi Man Boodi", "artist": "Aref"},
+ "ashegham-bash-farzad-farzin": {"title": "Ashegham Bash", "artist": "Farzad Farzin"},
+ "shale-se-rang-rastak": {"title": "Shale Se Rang", "artist": "Rastak"},
+ "emrooz-o-farda-shadmehr-aghili": {"title": "Emrooz o Farda", "artist": "Shadmehr Aghili"},
+ "hamkhoone-sina-shabankhani": {"title": "Hamkhoone", "artist": "Sina Shabankhani"},
+ "in-rooza-reza-yazdani": {"title": "In Rooza", "artist": "Reza Yazdani"},
+ "boghz-o-baroon-ebi": {"title": "Boghz o Baroon", "artist": "Ebi"},
+ "madar-garsha-rezaei": {"title": "Madar", "artist": "Garsha Rezaei"},
+ "eshghe-to-amirabbas-golab": {"title": "Eshghe To", "artist": "Amir Abbas Golab"},
+ "moje-manfi-mehdi-ahmadvand": {"title": "Moje Manfi", "artist": "Mehdi Ahmadvand"},
+ "gerye-kon-yousef-zamani": {"title": "Gerye Kon", "artist": "Yousef Zamani"},
+ "bargard-yousef-zamani": {"title": "Bargard", "artist": "Yousef Zamani"},
+ "aroom-aroom-alishams-mehdi-jahani": {"title": "Aroom Aroom", "artist": "Alishams & Mehdi Jahani"},
+ "havaye-paeez-mehdi-ahmadvand": {"title": "Havaye Paeez", "artist": "Mehdi Ahmadvand"},
+ "taghir-kardi-majid-kharatha": {"title": "Taghir Kardi", "artist": "Majid Kharatha"},
+ "bi-gharar-maziar-fallahi": {"title": "Bi Gharar", "artist": "Maziar Fallahi"},
+ "masir-siavash-ghomayshi": {"title": "Masir", "artist": "Siavash Ghomeyshi"},
+ "khabe-jodaei-yousef-zamani": {"title": "Khabe Jodaei", "artist": "Yousef Zamani"},
+ "komak-kon-fereydoun-asraei-farzad-farzin": {"title": "Komak Kon", "artist": "Fereydoun Asraei & Farzad Farzin"},
 
 };
 
 export const GUITAREMAN_SONGS: SongEntry[] = [
  {
-  "slug": "gm1318",
+  "slug": "rad-e-pa-reza-sadeghi",
   "title": "رد پا",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -918,7 +918,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1317",
+  "slug": "jegar-goosheh-farshid-adhami",
   "title": "جگر گوشه",
   "artist": "فرشید ادهمی",
   "genre": "پاپ",
@@ -1127,7 +1127,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1309",
+  "slug": "taskin-farshid-adhami",
   "title": "تسکین",
   "artist": "فرشید ادهمی",
   "genre": "پاپ",
@@ -1495,7 +1495,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1316",
+  "slug": "eshgheh-ali-lohrasbi",
   "title": "عشقه",
   "artist": "علی لهراسبی",
   "genre": "پاپ",
@@ -1772,7 +1772,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1315",
+  "slug": "negar-reza-bahram",
   "title": "نگار",
   "artist": "رضا بهرام",
   "genre": "پاپ",
@@ -2050,7 +2050,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1314",
+  "slug": "ki-mese-maneh-meysam-ebrahimi",
   "title": "کی مثه منه",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -2240,7 +2240,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1313",
+  "slug": "soorat-ali-lohrasbi",
   "title": "صورت",
   "artist": "علی لهراسبی",
   "genre": "پاپ",
@@ -2642,7 +2642,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1312",
+  "slug": "tamoom-e-donyam-reza-shiri",
   "title": "تموم دنیام",
   "artist": "رضا شیری",
   "genre": "پاپ",
@@ -2795,7 +2795,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1311",
+  "slug": "del-nadaram-garsha-rezaei",
   "title": "دل ندارم",
   "artist": "گرشا رضایی",
   "genre": "پاپ",
@@ -3043,7 +3043,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1310",
+  "slug": "yeki-haleto-bad-koneh-yousef-zamani",
   "title": "یکی حالتو بد کنه",
   "artist": "یوسف زمانی",
   "genre": "پاپ",
@@ -3200,7 +3200,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-idx-10",
+  "slug": "moo-be-moo-reza-bahram",
   "title": "مو به مو",
   "artist": "رضا بهرام",
   "genre": "پاپ",
@@ -3513,7 +3513,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-idx-12",
+  "slug": "royaye-man-farzad-farrokh",
   "title": "رویای من",
   "artist": "فرزاد فرخ",
   "genre": "پاپ",
@@ -3670,7 +3670,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-idx-13",
+  "slug": "in-rooza-ali-yasini",
   "title": "این روزا",
   "artist": "علی یاسینی",
   "genre": "پاپ",
@@ -3810,7 +3810,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-idx-14",
+  "slug": "roo-rast-mehrzad-amirkhani",
   "title": "رو راست",
   "artist": "مهرزاد امیرخانی",
   "genre": "پاپ",
@@ -4029,7 +4029,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-idx-15",
+  "slug": "hatta-age-pir-am-beshi-maziar-fallahi",
   "title": "حتی اگه پیرم بشی",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -4341,7 +4341,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-idx-16",
+  "slug": "are-ya-na-reza-sadeghi",
   "title": "آره یا نه",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -4638,7 +4638,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-idx-17",
+  "slug": "shayad-oonam-babak-mafi",
   "title": "شاید اونم",
   "artist": "بابک مافی",
   "genre": "پاپ",
@@ -4904,7 +4904,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-idx-18",
+  "slug": "sheydaei-babak-jahanbakhsh",
   "title": "شیدایی",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -5270,7 +5270,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-idx-19",
+  "slug": "yek-eshgh-o-nesf-masih",
   "title": "یک عشق و نصف",
   "artist": "مسیح",
   "genre": "پاپ",
@@ -5494,7 +5494,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-che-shod-chavoshi",
+  "slug": "che-shod-mohsen-chavoshi",
   "title": "چه شد",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -5653,7 +5653,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-yalda-alizadeh",
+  "slug": "yalda-aref-alizadeh",
   "title": "یلدا",
   "artist": "عارف علیزاده",
   "genre": "پاپ",
@@ -5798,7 +5798,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-padshah-ghalbam-lohrasbi",
+  "slug": "padshah-e-ghalbam-ali-lohrasbi",
   "title": "پادشاه قلبم",
   "artist": "علی لهراسبی",
   "genre": "پاپ",
@@ -6005,7 +6005,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-aroosak-ebrahimi",
+  "slug": "aroosak-meysam-ebrahimi",
   "title": "عروسک",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -6164,7 +6164,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-bilmece-yalcintas",
+  "slug": "bilmece-ilyas-yalcintas",
   "title": "Bilmece",
   "artist": "İlyas Yalçıntaş",
   "genre": "پاپ",
@@ -6317,7 +6317,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-khooneh-arezoo-moein",
+  "slug": "khoone-ye-arezoo-moein",
   "title": "خونه ی آرزو",
   "artist": "معین",
   "genre": "پاپ",
@@ -6564,7 +6564,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-kooh-shadmehr",
+  "slug": "kooh-shadmehr-aghili",
   "title": "کوه",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -6815,7 +6815,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-che-begooyam-salar",
+  "slug": "che-begooyam-salar-aghili",
   "title": "چه بگویم",
   "artist": "سالار عقیلی",
   "genre": "فولک",
@@ -7040,7 +7040,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm-negar-ehaam",
+  "slug": "negar-ehaam",
   "title": "نگار",
   "artist": "ایهام",
   "genre": "پاپ",
@@ -7283,7 +7283,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm30",
+  "slug": "janjal-hamid-hirad",
   "title": "جنجال",
   "artist": "حمید هیراد",
   "genre": "پاپ",
@@ -7482,7 +7482,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm31",
+  "slug": "bazandeh-saren",
   "title": "بازنده",
   "artist": "سارن",
   "genre": "پاپ",
@@ -7717,7 +7717,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm32",
+  "slug": "bebar-be-nam-e-khodavandat-mohsen-chavoshi",
   "title": "ببر به نام خداوندت",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -7934,7 +7934,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm33",
+  "slug": "historia-de-un-amor-faramarz-aslani",
   "title": "Historia De Un Amor",
   "artist": "فرامرز اصلانی",
   "genre": "پاپ",
@@ -8221,7 +8221,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm34",
+  "slug": "deltangi-hani-mojtahedi",
   "title": "دلتنگی",
   "artist": "هانی مجتهدی",
   "genre": "فولک",
@@ -8468,7 +8468,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm35",
+  "slug": "divoone-ye-doost-dashtani-alireza-talischi",
   "title": "دیوونه ی دوست داشتنی",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -8675,7 +8675,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm36",
+  "slug": "khatereh-masoud-sadeghloo",
   "title": "خاطره",
   "artist": "مسعود صادقلو",
   "genre": "پاپ",
@@ -8824,7 +8824,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm37",
+  "slug": "roo-to-hassasam-maziar-fallahi",
   "title": "رو تو حساسم",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -9007,7 +9007,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm38",
+  "slug": "ye-khooneh-omid-afkham",
   "title": "یه خونه",
   "artist": "امید افخم",
   "genre": "پاپ",
@@ -9224,7 +9224,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm39",
+  "slug": "ta-oomadi-emo-band",
   "title": "تا اومدی",
   "artist": "امو بند",
   "genre": "پاپ",
@@ -9389,7 +9389,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm41",
+  "slug": "asheghiyat-reza-sadeghi",
   "title": "عاشقیت",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -9575,7 +9575,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm42",
+  "slug": "etefaghi-nist-fereydoun-asraei",
   "title": "اتفاقی نیست",
   "artist": "فریدون آسرایی",
   "genre": "پاپ",
@@ -9792,7 +9792,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm43",
+  "slug": "donya-ba-to-nima-masiha",
   "title": "دنیا با تو",
   "artist": "نیما مسیحا",
   "genre": "پاپ",
@@ -10012,7 +10012,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm44",
+  "slug": "delbar-jan-shahab-mozaffari",
   "title": "دلبر جان",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -10154,7 +10154,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm45",
+  "slug": "baz-dareh-baroon-migireh-ali-hyper",
   "title": "باز داره بارون میگیره",
   "artist": "علی هایپر",
   "genre": "پاپ",
@@ -10337,7 +10337,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm46",
+  "slug": "gol-e-ghermez-farzad-farrokh",
   "title": "گل قرمز",
   "artist": "فرزاد فرخ",
   "genre": "پاپ",
@@ -10450,7 +10450,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm47",
+  "slug": "daram-ashegh-misham-ashvan",
   "title": "دارم عاشق میشم",
   "artist": "اشوان",
   "genre": "پاپ",
@@ -10588,7 +10588,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm49",
+  "slug": "ta-key-farshid-adhami",
   "title": "تا کی",
   "artist": "فرشید ادهمی",
   "genre": "پاپ",
@@ -10767,7 +10767,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1268",
+  "slug": "mishi-fadaash-mohsen-ebrahimzadeh",
   "title": "میشی فداش",
   "artist": "محسن ابراهیم‌زاده",
   "genre": "پاپ",
@@ -10907,7 +10907,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1266",
+  "slug": "koja-donbalet-begardam-farzad-farzin",
   "title": "کجا دنبالت بگردم",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -11154,7 +11154,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1265",
+  "slug": "man-be-jahannam-farzad-farzin",
   "title": "من به جهنم",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -11347,7 +11347,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1264",
+  "slug": "roozegar-badiyeh-amir-azimi",
   "title": "روزگار بدیه",
   "artist": "امیر عظیمی",
   "genre": "پاپ",
@@ -11552,7 +11552,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1263",
+  "slug": "del-e-man-farzad-farzin",
   "title": "دل من",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -11741,7 +11741,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1262",
+  "slug": "shomal-farzad-farzin",
   "title": "شمال",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -11926,7 +11926,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1261",
+  "slug": "khandehaye-to-farzad-farzin",
   "title": "خنده‌های تو",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -12116,7 +12116,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1260",
+  "slug": "zendegi-mohammad-alizadeh",
   "title": "زندگی",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -12294,7 +12294,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1259",
+  "slug": "delet-nakhad-garsha-rezaei",
   "title": "دلت نخواد",
   "artist": "گرشا رضایی",
   "genre": "پاپ",
@@ -12502,7 +12502,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1256",
+  "slug": "ye-khahesh-farzad-farzin",
   "title": "یه خواهش",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -12749,7 +12749,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1255",
+  "slug": "behtarin-vaght-siamak-abbasi",
   "title": "بهترین وقت",
   "artist": "سیامک عباسی",
   "genre": "پاپ",
@@ -13012,7 +13012,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1254",
+  "slug": "pianist-reza-yazdani",
   "title": "پیانیست",
   "artist": "رضا یزدانی",
   "genre": "پاپ",
@@ -13327,7 +13327,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1253",
+  "slug": "eshgh-e-bachegi-ahmad-safaei",
   "title": "عشق بچگی",
   "artist": "احمد صفایی",
   "genre": "پاپ",
@@ -13515,7 +13515,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1252",
+  "slug": "nafas-reza-sadeghi",
   "title": "نفس",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -13730,7 +13730,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1251",
+  "slug": "miram-pey-e-karam-alireza-talischi",
   "title": "میرم پی کارم",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -13987,7 +13987,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1249",
+  "slug": "halam-kharabeh-seven-band",
   "title": "حالم خرابه",
   "artist": "سون بند",
   "genre": "پاپ",
@@ -14350,7 +14350,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1248",
+  "slug": "naro-garsha-rezaei",
   "title": "نرو",
   "artist": "گرشا رضایی",
   "genre": "پاپ",
@@ -14563,7 +14563,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1243",
+  "slug": "rah-bia-ali-yasini",
   "title": "راه بیا",
   "artist": "علی یاسینی",
   "genre": "پاپ",
@@ -14714,7 +14714,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1242",
+  "slug": "depress-morteza-ashrafi",
   "title": "دپرس",
   "artist": "مرتضی اشرفی",
   "genre": "پاپ",
@@ -14907,7 +14907,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1241",
+  "slug": "kheyli-mamnoon-afshin-azari",
   "title": "خیلی ممنون",
   "artist": "افشین آذری",
   "genre": "پاپ",
@@ -15165,7 +15165,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1240",
+  "slug": "enferadi-hamid-hirad",
   "title": "انفرادی",
   "artist": "حمید هیراد",
   "genre": "پاپ",
@@ -15435,7 +15435,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1239",
+  "slug": "doroughe-mehdi-ahmadvand",
   "title": "دروغه",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -15608,7 +15608,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1238",
+  "slug": "gerdab-ehsan-khajeh-amiri",
   "title": "گرداب",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -15920,7 +15920,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1237",
+  "slug": "kook-e-halam-sina-derakhshandeh",
   "title": "کوک حالم",
   "artist": "سینا درخشنده",
   "genre": "پاپ",
@@ -16058,7 +16058,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1235",
+  "slug": "divoone-man-macan-band",
   "title": "دیوونه من",
   "artist": "ماکان بند",
   "genre": "پاپ",
@@ -16225,7 +16225,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1234",
+  "slug": "molaghati-rastak",
   "title": "ملاقاتی",
   "artist": "رستاک",
   "genre": "فولک",
@@ -16400,7 +16400,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1233",
+  "slug": "kooch-hamid-hami",
   "title": "کوچ",
   "artist": "حمید حامی",
   "genre": "پاپ",
@@ -16747,7 +16747,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1232",
+  "slug": "divar-farzad-farrokh",
   "title": "دیوار",
   "artist": "فرزاد فرخ",
   "genre": "پاپ",
@@ -16928,7 +16928,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1231",
+  "slug": "leyli-bi-eshgh-hoorosh-band",
   "title": "لیلی بی عشق",
   "artist": "هوروش بند",
   "genre": "پاپ",
@@ -17150,7 +17150,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1230",
+  "slug": "lanati-farzad-farzin",
   "title": "لعنتی",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -17437,7 +17437,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1229",
+  "slug": "kooh-siamak-abbasi",
   "title": "کوه",
   "artist": "سیامک عباسی",
   "genre": "پاپ",
@@ -17821,7 +17821,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1228",
+  "slug": "zadi-par-masih-arash",
   "title": "زدی پر",
   "artist": "مسیح و آرش",
   "genre": "پاپ",
@@ -17990,7 +17990,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1227",
+  "slug": "tavalod-ashvan",
   "title": "تولد",
   "artist": "اشوان",
   "genre": "پاپ",
@@ -18319,7 +18319,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1226",
+  "slug": "amoo-zanjir-baf-mohsen-chavoshi",
   "title": "عمو زنجیر باف",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -18603,7 +18603,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1224",
+  "slug": "banooye-moo-boland-valayar",
   "title": "بانوی مو بلند",
   "artist": "والایار",
   "genre": "پاپ",
@@ -18833,7 +18833,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1223",
+  "slug": "oomadi-pisham-milad-babaei",
   "title": "اومدی پیشم",
   "artist": "میلاد بابایی",
   "genre": "پاپ",
@@ -19089,7 +19089,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1222",
+  "slug": "nasihat-aref",
   "title": "نصیحت",
   "artist": "عارف",
   "genre": "پاپ",
@@ -19322,7 +19322,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1221",
+  "slug": "khastam-sahar",
   "title": "خستم",
   "artist": "سحر",
   "genre": "پاپ",
@@ -19586,7 +19586,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1220",
+  "slug": "begoo-ke-yadete-pouya-bayati",
   "title": "بگو که یادته",
   "artist": "پویا بیاتی",
   "genre": "پاپ",
@@ -19854,7 +19854,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1219",
+  "slug": "khandehamo-doost-dasht-ali-yasini",
   "title": "خنده هامو دوست داشت",
   "artist": "علی یاسینی",
   "genre": "پاپ",
@@ -20028,7 +20028,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1218",
+  "slug": "doorit-adat-mishe-mehdi-jahani",
   "title": "دوریت عادت میشه",
   "artist": "مهدی جهانی",
   "genre": "پاپ",
@@ -20207,7 +20207,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1216",
+  "slug": "dard-e-del-mohsen-ebrahimzadeh",
   "title": "درد دل",
   "artist": "محسن ابراهیم‌زاده",
   "genre": "پاپ",
@@ -20346,7 +20346,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1215",
+  "slug": "paryzad-babak-jahanbakhsh",
   "title": "پریزاد",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -20621,7 +20621,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1214",
+  "slug": "nime-jan-hamid-hirad",
   "title": "نیمه جان",
   "artist": "حمید هیراد",
   "genre": "پاپ",
@@ -20854,7 +20854,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1213",
+  "slug": "to-bi-man-shadmehr-aghili",
   "title": "تو بی من",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -21054,7 +21054,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1211",
+  "slug": "delbarito-kamtaresh-kon-shahab-mozaffari",
   "title": "دلبریتو کمترش کن",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -21257,7 +21257,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1210",
+  "slug": "havvaye-man-babak-jahanbakhsh",
   "title": "حوای من",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -21598,7 +21598,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1208",
+  "slug": "sedaye-baroon-amirabbas-golab",
   "title": "صدای بارون",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -21827,7 +21827,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1207",
+  "slug": "baad-az-to-masih-arash",
   "title": "بعد از تو",
   "artist": "مسیح و آرش",
   "genre": "پاپ",
@@ -22013,7 +22013,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1204",
+  "slug": "ghol-siavash-ghomayshi",
   "title": "قول",
   "artist": "سیاوش قمیشی",
   "genre": "پاپ",
@@ -22222,7 +22222,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1203",
+  "slug": "nazdikaye-paeez-sina-shabankhani",
   "title": "نزدیکای پاییز",
   "artist": "سینا شعبانخانی",
   "genre": "پاپ",
@@ -22506,7 +22506,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1202",
+  "slug": "monzavi-rastak",
   "title": "منزوی",
   "artist": "رستاک",
   "genre": "پاپ",
@@ -22740,7 +22740,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1200",
+  "slug": "ravani-amin-ghobad",
   "title": "روانی",
   "artist": "امین قباد",
   "genre": "پاپ",
@@ -23090,7 +23090,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1199",
+  "slug": "eshgh-siamak-abbasi",
   "title": "عشق",
   "artist": "سیامک عباسی",
   "genre": "پاپ",
@@ -23414,7 +23414,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1198",
+  "slug": "ye-lahze-negam-kon-macan-band",
   "title": "یه لحظه نگام کن",
   "artist": "ماکان بند",
   "genre": "پاپ",
@@ -23613,7 +23613,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1197",
+  "slug": "daram-vasat-morteza-ashrafi",
   "title": "دارم واست",
   "artist": "مرتضی اشرفی",
   "genre": "پاپ",
@@ -23848,7 +23848,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1195",
+  "slug": "namoond-o-raft-emo-band",
   "title": "نموند و رفت",
   "artist": "امو بند",
   "genre": "پاپ",
@@ -24185,7 +24185,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1194",
+  "slug": "baad-e-to-ali-yasini",
   "title": "بعد تو",
   "artist": "علی یاسینی",
   "genre": "پاپ",
@@ -24352,7 +24352,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1193",
+  "slug": "shookhiye-mage-hamid-hirad",
   "title": "شوخیه مگه",
   "artist": "حمید هیراد",
   "genre": "پاپ",
@@ -24555,7 +24555,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1192",
+  "slug": "sarnevesht-shadmehr-aghili",
   "title": "سرنوشت",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -24829,7 +24829,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1191",
+  "slug": "etefaghi-didamet-alireza-talischi",
   "title": "اتفاقی دیدمت",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -25277,7 +25277,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1190",
+  "slug": "aroome-del-masih-arash",
   "title": "آروم دل",
   "artist": "مسیح و آرش",
   "genre": "پاپ",
@@ -25450,7 +25450,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1189",
+  "slug": "ay-eshgham-mansour",
   "title": "آی عشقم",
   "artist": "منصور",
   "genre": "پاپ",
@@ -25679,7 +25679,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1188",
+  "slug": "khalie-jaye-to-hoorosh-band",
   "title": "خالیه جای تو",
   "artist": "هوروش بند",
   "genre": "پاپ",
@@ -25842,7 +25842,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1187",
+  "slug": "agha-komak-kon-amir-tataloo",
   "title": "آقا کمک کن",
   "artist": "امیر تتلو",
   "genre": "پاپ",
@@ -26186,7 +26186,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1186",
+  "slug": "in-khiaboona-macan-band",
   "title": "این خیابونا",
   "artist": "ماکان بند",
   "genre": "پاپ",
@@ -26328,7 +26328,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1184",
+  "slug": "ye-fekri-kon-baram-hossein-tavakoli",
   "title": "یه فکری کن برام",
   "artist": "حسین توکلی",
   "genre": "پاپ",
@@ -26491,7 +26491,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1183",
+  "slug": "nazar-beram-ali-abdolmaleki",
   "title": "نذار برم",
   "artist": "علی عبدالمالکی",
   "genre": "پاپ",
@@ -26796,7 +26796,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1182",
+  "slug": "chamedoon-rastak",
   "title": "چمدون",
   "artist": "رستاک",
   "genre": "پاپ",
@@ -26955,7 +26955,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1181",
+  "slug": "nago-barmigardi-edi-attar",
   "title": "نگو بر میگردی",
   "artist": "ادی عطار",
   "genre": "پاپ",
@@ -27128,7 +27128,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1179",
+  "slug": "cheshme-to-mehdi-yarrahi",
   "title": "چشم تو",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -27375,7 +27375,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1177",
+  "slug": "sadas-amirabbas-golab",
   "title": "سادس",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -27687,7 +27687,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1176",
+  "slug": "behtarin-etefagh-emo-band",
   "title": "بهترین اتفاق",
   "artist": "امو بند",
   "genre": "پاپ",
@@ -27836,7 +27836,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1175",
+  "slug": "ghose-nakhor-moein-rahbar",
   "title": "غصه نخور",
   "artist": "معین راهبر",
   "genre": "پاپ",
@@ -27995,7 +27995,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1174",
+  "slug": "shomal-amin-rostami",
   "title": "شمال",
   "artist": "امین رستمی",
   "genre": "پاپ",
@@ -28229,7 +28229,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1172",
+  "slug": "mazerat-shahab-mozaffari",
   "title": "معذرت",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -28565,7 +28565,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1171",
+  "slug": "vay-dele-bighararam-behnam-bani",
   "title": "وای دل بی قرارم",
   "artist": "بهنام بانی",
   "genre": "پاپ",
@@ -28718,7 +28718,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1169",
+  "slug": "paeez-amin-bani",
   "title": "پاییز",
   "artist": "امین بانی",
   "genre": "پاپ",
@@ -28957,7 +28957,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1167",
+  "slug": "kar-dadi-dastam-puzzle-band",
   "title": "کار دادی دستم",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -29140,7 +29140,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1166",
+  "slug": "ghalb-e-man-shadmehr-aghili",
   "title": "قلب من",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -29310,7 +29310,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1165",
+  "slug": "baziche-macan-band",
   "title": "بازیچه",
   "artist": "ماکان بند",
   "genre": "پاپ",
@@ -29494,7 +29494,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1164",
+  "slug": "ba-to-aroomam-macan-band",
   "title": "با تو آرومم",
   "artist": "ماکان بند",
   "genre": "پاپ",
@@ -29655,7 +29655,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1163",
+  "slug": "divoone-bazi-macan-band",
   "title": "دیوونه بازی",
   "artist": "ماکان بند",
   "genre": "پاپ",
@@ -29843,7 +29843,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1162",
+  "slug": "deli-alireza-talischi",
   "title": "دلی",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -30185,7 +30185,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1161",
+  "slug": "shik-macan-band",
   "title": "شیک",
   "artist": "ماکان بند",
   "genre": "پاپ",
@@ -30345,7 +30345,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1160",
+  "slug": "asheghane-hamed-homayoun",
   "title": "عاشقانه",
   "artist": "حامد همایون",
   "genre": "پاپ",
@@ -30587,7 +30587,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1159",
+  "slug": "negah-e-to-meysam-ebrahimi",
   "title": "نگاه تو",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -30857,7 +30857,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1158",
+  "slug": "divoone-farzad-farzin",
   "title": "دیوونه",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -31053,7 +31053,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1157",
+  "slug": "leylaye-man-koo-hamid-hami",
   "title": "لیلای من کو",
   "artist": "حمید حامی",
   "genre": "پاپ",
@@ -31304,7 +31304,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1156",
+  "slug": "akharin-baroon-mehdi-babadoust",
   "title": "آخرین بارون",
   "artist": "مهدی بابادوست",
   "genre": "پاپ",
@@ -31653,7 +31653,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1154",
+  "slug": "gerye-nakon-hamed-mahzarnia",
   "title": "گریه نکن",
   "artist": "حامد محضرنیا",
   "genre": "پاپ",
@@ -31899,7 +31899,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1152",
+  "slug": "to-ke-hassasi-babak-jahanbakhsh-reza-sadeghi",
   "title": "تو که حساسی",
   "artist": "بابک جهانبخش و رضا صادقی",
   "genre": "پاپ",
@@ -32201,7 +32201,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1151",
+  "slug": "bist-o-yek-rooz-baad-mehdi-yarrahi",
   "title": "بیست و یک روز بعد",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -32496,7 +32496,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1149",
+  "slug": "midoonestam-miri-zaniar",
   "title": "میدونستم میری",
   "artist": "زانیار",
   "genre": "پاپ",
@@ -32642,7 +32642,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1148",
+  "slug": "jodaei-shahab-mozaffari",
   "title": "جدایی",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -32856,7 +32856,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1147",
+  "slug": "del-e-divoone-farshid-adhami",
   "title": "دل دیوونه",
   "artist": "فرشید ادهمی",
   "genre": "پاپ",
@@ -33159,7 +33159,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1146",
+  "slug": "gisoo-fereydoun-asraei",
   "title": "گیسو",
   "artist": "فریدون آسرایی",
   "genre": "پاپ",
@@ -33427,7 +33427,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1145",
+  "slug": "yeho-mizare-mire-ramin-bibak-karoel",
   "title": "یهو میذاره میره",
   "artist": "رامین بی باک و کاروئل",
   "genre": "پاپ",
@@ -33570,7 +33570,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1144",
+  "slug": "noosh-daroo-ehsan-khajeh-amiri",
   "title": "نوش دارو",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -33818,7 +33818,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1143",
+  "slug": "khoob-ya-bad-sina-shabankhani",
   "title": "خوب یا بد",
   "artist": "سینا شعبانخانی",
   "genre": "پاپ",
@@ -34099,7 +34099,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1140",
+  "slug": "bi-to-amir-azimi",
   "title": "بی تو",
   "artist": "امیر عظیمی",
   "genre": "پاپ",
@@ -34414,7 +34414,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1138",
+  "slug": "dobare-be-saram-zade-hamid-amini",
   "title": "دوباره به سرم زده",
   "artist": "حمید امینی",
   "genre": "پاپ",
@@ -34601,7 +34601,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1137",
+  "slug": "berim-darya-amirabbas-golab",
   "title": "بریم دریا",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -34893,7 +34893,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1135",
+  "slug": "khoda-mano-bebin-farzad-farzin",
   "title": "خدا منو ببین",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -35200,7 +35200,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1134",
+  "slug": "to-fekretem-baz-alireza-mahdavi",
   "title": "تو فکرتم باز",
   "artist": "علیرضا مهدوی",
   "genre": "پاپ",
@@ -35415,7 +35415,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1133",
+  "slug": "to-divoone-boodi-ali-yasini",
   "title": "تو دیوونه بودی",
   "artist": "علی یاسینی",
   "genre": "پاپ",
@@ -35553,7 +35553,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1132",
+  "slug": "delgiri-macan-band",
   "title": "دلگیری",
   "artist": "ماکان بند",
   "genre": "پاپ",
@@ -35712,7 +35712,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1130",
+  "slug": "eshgh-e-to-sedam-maziar-fallahi",
   "title": "عشق تو صدام",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -36230,7 +36230,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1128",
+  "slug": "hamkhoone-hamid-amini",
   "title": "همخونه",
   "artist": "حمید امینی",
   "genre": "پاپ",
@@ -36425,7 +36425,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1127",
+  "slug": "bardasht-raft-mohsen-ebrahimzadeh",
   "title": "برداشت رفت",
   "artist": "محسن ابراهیم‌زاده",
   "genre": "پاپ",
@@ -36638,7 +36638,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1126",
+  "slug": "har-ja-ke-bashi-emo-band",
   "title": "هر جا که باشی",
   "artist": "امو بند",
   "genre": "پاپ",
@@ -36849,7 +36849,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1125",
+  "slug": "ye-adam-e-jadid-reza-shiri",
   "title": "یه آدم جدید",
   "artist": "رضا شیری",
   "genre": "پاپ",
@@ -37086,7 +37086,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1124",
+  "slug": "mah-e-delam-hoorosh-band",
   "title": "ماه دلم",
   "artist": "هوروش بند",
   "genre": "پاپ",
@@ -37446,7 +37446,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1123",
+  "slug": "divoone-jan-babak-jahanbakhsh",
   "title": "دیوونه جان",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -37754,7 +37754,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1122",
+  "slug": "heyf-2-saman-jalili",
   "title": "حیف 2",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -38154,7 +38154,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1121",
+  "slug": "harfaye-tekrari-saman-jalili",
   "title": "حرفای تکراری",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -38464,7 +38464,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1120",
+  "slug": "hemaghat-saman-jalili",
   "title": "حماقت",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -38875,7 +38875,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gm1119",
+  "slug": "basame-behnam-bani",
   "title": "بسمه",
   "artist": "بهنام بانی",
   "genre": "پاپ",
@@ -39126,7 +39126,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc0",
+  "slug": "ghatar-sina-parsian",
   "title": "قطار",
   "artist": "سینا پارسیان",
   "genre": "پاپ",
@@ -39323,7 +39323,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc2",
+  "slug": "setareh-ramin-bibak",
   "title": "ستاره",
   "artist": "رامین بی‌باک",
   "genre": "پاپ",
@@ -39535,7 +39535,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc11",
+  "slug": "azadi-saman-jalili",
   "title": "آزادی",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -39793,7 +39793,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc14",
+  "slug": "baroon-nam-nam-mohammad-alizadeh",
   "title": "بارون نم نم",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -40077,7 +40077,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc15",
+  "slug": "tanhaterin-reza-sadeghi",
   "title": "تنهاترین",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -40339,7 +40339,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc16",
+  "slug": "mah-sina-parsian",
   "title": "ماه",
   "artist": "سینا پارسیان",
   "genre": "پاپ",
@@ -40590,7 +40590,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc17",
+  "slug": "adelaneh-nist-reza-bahram",
   "title": "عادلانه نیست",
   "artist": "رضا بهرام",
   "genre": "پاپ",
@@ -40868,7 +40868,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
- "slug": "gmc18",
+ "slug": "hamsayeh-sina-parsian",
  "title": "همسایه",
  "artist": "سینا پارسیان",
  "genre": "پاپ",
@@ -41616,7 +41616,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
  ]
 },
  {
-  "slug": "gmc19",
+  "slug": "navazesh-meysam-ebrahimi",
   "title": "نوازش",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -41846,7 +41846,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc20",
+  "slug": "zibaye-cheshm-sefid-shahab-mozaffari",
   "title": "زیبای چشم سفید",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -42068,7 +42068,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc21",
+  "slug": "baz-amadam-mohsen-chavoshi",
   "title": "باز آمدم",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -42293,7 +42293,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc24",
+  "slug": "divoonegi-ramin-bibak",
   "title": "دیوونگی",
   "artist": "رامین بی‌باک",
   "genre": "پاپ",
@@ -42542,7 +42542,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc26",
+  "slug": "holam-nakon-sina-shabankhani",
   "title": "هولم نکن",
   "artist": "سینا شعبانخانی",
   "genre": "پاپ",
@@ -42728,7 +42728,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc27",
+  "slug": "yar-e-roozaye-roshan-sara-naeini",
   "title": "یار روزای روشن",
   "artist": "سارا نائینی",
   "genre": "پاپ",
@@ -42992,7 +42992,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc29",
+  "slug": "nafasam-babak-mafi",
   "title": "نفسم",
   "artist": "بابک مافی",
   "genre": "پاپ",
@@ -43301,7 +43301,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc31",
+  "slug": "khodahafez-mohammad-setayesh",
   "title": "خداحافظ",
   "artist": "محمد ستایش",
   "genre": "پاپ",
@@ -43500,7 +43500,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc43",
+  "slug": "khat-e-khamoosh-reza-adeli",
   "title": "خط خاموش",
   "artist": "رضا عادلی",
   "genre": "پاپ",
@@ -43817,7 +43817,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc46",
+  "slug": "khodam-khastam-roozbeh-bemani",
   "title": "خودم خواستم",
   "artist": "روزبه بمانی",
   "genre": "پاپ",
@@ -44096,7 +44096,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc47",
+  "slug": "tamrin-e-tanhaei-roozbeh-bemani",
   "title": "تمرین تنهایی",
   "artist": "روزبه بمانی",
   "genre": "پاپ",
@@ -44345,7 +44345,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc48",
+  "slug": "havaset-nist-sajjad-fallahi",
   "title": "حواست نیست",
   "artist": "سجاد فلاحی",
   "genre": "پاپ",
@@ -44579,7 +44579,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc49",
+  "slug": "hagh-midam-ali-montazeri",
   "title": "حق میدم",
   "artist": "علی منتظری",
   "genre": "پاپ",
@@ -44866,7 +44866,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc50",
+  "slug": "do-barabar-shahab-mozaffari",
   "title": "دو برابر",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -45140,7 +45140,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc52",
+  "slug": "mara-divaneh-kardi-hoorosh-band",
   "title": "مرا دیوانه کردی",
   "artist": "هوروش بند",
   "genre": "پاپ",
@@ -45316,7 +45316,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc53",
+  "slug": "shelik-roozbeh-bemani",
   "title": "شلیک",
   "artist": "روزبه بمانی",
   "genre": "پاپ",
@@ -45683,7 +45683,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc56",
+  "slug": "khak-mehdi-yarrahi",
   "title": "خاک",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -45913,7 +45913,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc58",
+  "slug": "amir-e-kaenat-reza-sadeghi",
   "title": "امیر کائنات",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -46241,7 +46241,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc59",
+  "slug": "delkhoon-mohsen-chavoshi",
   "title": "دلخون",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -46556,7 +46556,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc60",
+  "slug": "bavar-e-man-mohammad-esmaeili-hossein-taghizadeh",
   "title": "باور من",
   "artist": "محمد اسماعیلی و حسین تقی زاده",
   "genre": "پاپ",
@@ -46893,7 +46893,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc61",
+  "slug": "koor-boodam-ali-abdolmaleki",
   "title": "کور بودم",
   "artist": "علی عبدالمالکی",
   "genre": "پاپ",
@@ -47114,7 +47114,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc66",
+  "slug": "maslakh-mohsen-chavoshi",
   "title": "مسلخ",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -47478,7 +47478,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc69",
+  "slug": "labkhandat-alireza-adib",
   "title": "لبخندت",
   "artist": "علیرضا ادیب",
   "genre": "پاپ",
@@ -47759,7 +47759,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc70",
+  "slug": "parvaz-farhan-sadeghi",
   "title": "پرواز",
   "artist": "فرهان صادقی",
   "genre": "پاپ",
@@ -48007,7 +48007,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc74",
+  "slug": "az-eshgh-begoo-reza-bahram",
   "title": "از عشق بگو",
   "artist": "رضا بهرام",
   "genre": "پاپ",
@@ -48242,7 +48242,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc75",
+  "slug": "man-divane-nistam-siamak-abbasi",
   "title": "من دیوانه نیستم",
   "artist": "سیامک عباسی",
   "genre": "پاپ",
@@ -48612,7 +48612,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc76",
+  "slug": "ashegh-shodan-mohsen-ebrahimzadeh",
   "title": "عاشق شدن",
   "artist": "محسن ابراهیم‌زاده",
   "genre": "پاپ",
@@ -48829,7 +48829,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc78",
+  "slug": "atre-lanati-reza-adeli",
   "title": "عطر لعنتی",
   "artist": "رضا عادلی",
   "genre": "پاپ",
@@ -49210,7 +49210,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc81",
+  "slug": "belal-m-mahsun-kirmizigul",
   "title": "Belalım",
   "artist": "Mahsun Kırmızıgül",
   "genre": "پاپ",
@@ -49356,7 +49356,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc82",
+  "slug": "be-to-hedie-mikonam-aref",
   "title": "به تو هدیه میکنم",
   "artist": "عارف",
   "genre": "پاپ",
@@ -49605,7 +49605,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc83",
+  "slug": "delpasand-farhan-sadeghi",
   "title": "دلپسند",
   "artist": "فرهان صادقی",
   "genre": "پاپ",
@@ -49848,7 +49848,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc84",
+  "slug": "rabete-afshin-azari",
   "title": "رابطه",
   "artist": "افشین آذری",
   "genre": "پاپ",
@@ -50131,7 +50131,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc85",
+  "slug": "divoone-saman-jalili",
   "title": "دیوونه",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -50336,7 +50336,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc86",
+  "slug": "rasme-majnooni-farhan-sadeghi",
   "title": "رسم مجنونی",
   "artist": "فرهان صادقی",
   "genre": "پاپ",
@@ -50536,7 +50536,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc87",
+  "slug": "khuzestan-mohsen-chavoshi",
   "title": "خوزستان",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -50779,7 +50779,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc88",
+  "slug": "avaz-kardi-hoorosh-band",
   "title": "عوض کردی",
   "artist": "هوروش بند",
   "genre": "پاپ",
@@ -50921,7 +50921,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc89",
+  "slug": "ajab-jayi-googoosh",
   "title": "عجب جایی",
   "artist": "گوگوش",
   "genre": "پاپ",
@@ -51209,7 +51209,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc90",
+  "slug": "senin-i-c-in-deg-er-koray-avci",
   "title": "Senin İçin Değer",
   "artist": "Koray Avcı",
   "genre": "پاپ",
@@ -51382,7 +51382,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc91",
+  "slug": "bache-ke-nistam-macan-band",
   "title": "بچه که نیستم",
   "artist": "ماکان بند",
   "genre": "پاپ",
@@ -51534,7 +51534,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc93",
+  "slug": "havasam-nist-babak-mafi",
   "title": "حواسم نیست",
   "artist": "بابک مافی",
   "genre": "پاپ",
@@ -51762,7 +51762,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc97",
+  "slug": "nashod-amin-bani",
   "title": "نشد",
   "artist": "امین بانی",
   "genre": "پاپ",
@@ -51977,7 +51977,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc98",
+  "slug": "che-kardi-amin-bani",
   "title": "چه کردی",
   "artist": "امین بانی",
   "genre": "پاپ",
@@ -52245,7 +52245,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc99",
+  "slug": "vurulmusum-mustafa-ceceli-cinare-melikzade",
   "title": "Vurulmuşum",
   "artist": "Mustafa Ceceli, Cinare Melikzade",
   "genre": "پاپ",
@@ -52541,7 +52541,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc100",
+  "slug": "atesle-oynama-erol-evgin-sila",
   "title": "Ateşle Oynama",
   "artist": "Erol Evgin ft Sıla",
   "genre": "پاپ",
@@ -52845,7 +52845,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc101",
+  "slug": "gul-bence-ilyas-yalcintas",
   "title": "Gül Bence",
   "artist": "İlyas Yalçıntaş",
   "genre": "پاپ",
@@ -52971,7 +52971,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc102",
+  "slug": "sehrin-yolu-ilyas-yalcintas",
   "title": "Şehrin Yolu",
   "artist": "İlyas Yalçıntaş",
   "genre": "پاپ",
@@ -53161,7 +53161,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc103",
+  "slug": "gheysar-dariush",
   "title": "قیصر",
   "artist": "داریوش",
   "genre": "پاپ",
@@ -53569,7 +53569,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc104",
+  "slug": "yade-to-mani-rahnama",
   "title": "یاد تو",
   "artist": "مانی رهنما",
   "genre": "پاپ",
@@ -53938,7 +53938,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc105",
+  "slug": "ye-eshtebah-hoorosh-band",
   "title": "یه اشتباه",
   "artist": "هوروش بند",
   "genre": "پاپ",
@@ -54096,7 +54096,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc106",
+  "slug": "hesse-man-sina-shabankhani",
   "title": "حس من",
   "artist": "سینا شعبانخانی",
   "genre": "پاپ",
@@ -54222,7 +54222,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc107",
+  "slug": "joon-o-delam-meysam-ebrahimi",
   "title": "جون و دلم",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -54427,7 +54427,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc108",
+  "slug": "man-ye-divonam-behnam-bani",
   "title": "من یه دیوونم",
   "artist": "بهنام بانی",
   "genre": "پاپ",
@@ -54611,7 +54611,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc109",
+  "slug": "del-e-divooneh-ahmad-saeedi",
   "title": "دل دیوونه",
   "artist": "احمد سعیدی",
   "genre": "پاپ",
@@ -54936,7 +54936,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc110",
+  "slug": "bebin-cheghadr-doost-daram-siamak-abbasi",
   "title": "ببین چقدر دوست دارم",
   "artist": "سیامک عباسی",
   "genre": "پاپ",
@@ -55205,7 +55205,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc111",
+  "slug": "ahay-khabardar-homayoun-shajarian",
   "title": "آهای خبردار",
   "artist": "همایون شجریان",
   "genre": "پاپ",
@@ -55621,7 +55621,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc112",
+  "slug": "abr-mibarad-homayoun-shajarian",
   "title": "ابر می‌بارد",
   "artist": "همایون شجریان",
   "genre": "پاپ",
@@ -55903,7 +55903,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc113",
+  "slug": "khergheh-roozbeh-bemani",
   "title": "خرقه",
   "artist": "روزبه بمانی",
   "genre": "پاپ",
@@ -56229,7 +56229,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc114",
+  "slug": "gamoonam-reza-sadeghi",
   "title": "گمونم",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -56543,7 +56543,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc115",
+  "slug": "mah-e-asal-masih-arash",
   "title": "ماه عسل",
   "artist": "مسیح و آرش",
   "genre": "پاپ",
@@ -56842,7 +56842,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc116",
+  "slug": "mah-e-asal-behnam-bani",
   "title": "ماه عسل",
   "artist": "بهنام بانی",
   "genre": "پاپ",
@@ -57030,7 +57030,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc117",
+  "slug": "baroon-saman-jalili",
   "title": "بارون",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -57368,7 +57368,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc118",
+  "slug": "mahi-ye-tang-e-delam-masoud-ebrahimkhani",
   "title": "ماهی تنگ دلم",
   "artist": "مسعود ابراهیم خانی",
   "genre": "پاپ",
@@ -57646,7 +57646,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc119",
+  "slug": "ghorour-payam-shiari",
   "title": "غرور",
   "artist": "پیام شیاری",
   "genre": "پاپ",
@@ -57924,7 +57924,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc120",
+  "slug": "asheghoune-payam-shiari",
   "title": "عاشقونه",
   "artist": "پیام شیاری",
   "genre": "پاپ",
@@ -58151,7 +58151,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc121",
+  "slug": "sad-sal-behnam-bani",
   "title": "صد سال",
   "artist": "بهنام بانی",
   "genre": "پاپ",
@@ -58289,7 +58289,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc122",
+  "slug": "akharin-roya-ali-zand-vakili",
   "title": "آخرین رؤیا",
   "artist": "علی زند وکیلی",
   "genre": "پاپ",
@@ -58546,7 +58546,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc123",
+  "slug": "yar-e-shirin-leila-forouhar",
   "title": "یار شیرین",
   "artist": "لیلا فروهر",
   "genre": "پاپ",
@@ -58862,7 +58862,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc124",
+  "slug": "minay-e-del-hayedeh",
   "title": "مینای دل",
   "artist": "هایده",
   "genre": "پاپ",
@@ -59100,7 +59100,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc126",
+  "slug": "sarnevesht-saheb-esmaeili",
   "title": "سرنوشت",
   "artist": "صاحب اسماعیلی",
   "genre": "پاپ",
@@ -59375,7 +59375,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc127",
+  "slug": "in-ghararemoun-naboud-hoorosh-band",
   "title": "این قرارمون نبود",
   "artist": "هوروش",
   "genre": "پاپ",
@@ -59546,7 +59546,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc128",
+  "slug": "delshoureh-saheb-esmaeili",
   "title": "دلشوره",
   "artist": "صاحب اسماعیلی",
   "genre": "پاپ",
@@ -59709,7 +59709,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc129",
+  "slug": "narenj-o-toranj-hamid-hami",
   "title": "نارنج و ترنج",
   "artist": "حمید حامی",
   "genre": "پاپ",
@@ -60076,7 +60076,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc130",
+  "slug": "khaterate-to-majid-hosseini",
   "title": "خاطرات تو",
   "artist": "مجید حسینی",
   "genre": "پاپ",
@@ -60331,7 +60331,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc131",
+  "slug": "havaye-yar-saheb-esmaeili",
   "title": "هوای یار",
   "artist": "صاحب اسماعیلی",
   "genre": "پاپ",
@@ -60584,7 +60584,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc137",
+  "slug": "deltangi-va-baroon-saheb-esmaeili",
   "title": "دلتنگی و بارون",
   "artist": "صاحب اسماعیلی",
   "genre": "پاپ",
@@ -60924,7 +60924,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc139",
+  "slug": "eshghe-ghadimi-milad-masoumi",
   "title": "عشق قدیمی",
   "artist": "میلاد معصومی",
   "genre": "پاپ",
@@ -61121,7 +61121,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc140",
+  "slug": "eshghe-penhan-saheb-esmaeili",
   "title": "عشق پنهان",
   "artist": "صاحب اسماعیلی",
   "genre": "پاپ",
@@ -61541,7 +61541,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc141",
+  "slug": "bi-marefat-reza-adeli",
   "title": "بی معرفت",
   "artist": "رضا عادلی",
   "genre": "پاپ",
@@ -61803,7 +61803,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc142",
+  "slug": "bedoone-tarikh-bedoone-emza-roozbeh-bemani",
   "title": "بدون تاریخ بدون امضا",
   "artist": "روزبه بمانی",
   "genre": "پاپ",
@@ -62085,7 +62085,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc143",
+  "slug": "booye-eydi-farhad-mehrad",
   "title": "بوی عیدی",
   "artist": "فرهاد مهراد",
   "genre": "پاپ",
@@ -62709,7 +62709,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc145",
+  "slug": "leyli-va-farhad-saheb-esmaeili",
   "title": "لیلی و فرهاد",
   "artist": "صاحب اسماعیلی",
   "genre": "پاپ",
@@ -62963,7 +62963,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc146",
+  "slug": "zendegi-amin-rostami",
   "title": "زندگی",
   "artist": "امین رستمی",
   "genre": "پاپ",
@@ -63117,7 +63117,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc156",
+  "slug": "mahshar-puzzle-band",
   "title": "محشر",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -63332,7 +63332,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc158",
+  "slug": "madar-e-man-khosro-shakibai",
   "title": "مادر من",
   "artist": "خسرو شکیبایی",
   "genre": "پاپ",
@@ -63478,7 +63478,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc159",
+  "slug": "mim-mesl-e-madar-mahyar-fazeli",
   "title": "میم مثل مادر",
   "artist": "مهیار فاضلی",
   "genre": "پاپ",
@@ -63777,7 +63777,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc161",
+  "slug": "mitooni-mibari-del-e-mano-hamid-askari",
   "title": "میتونی میبری دل منو",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -63900,7 +63900,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc167",
+  "slug": "age-be-man-bood-ali-yasini",
   "title": "اگه به من بود",
   "artist": "علی یاسینی",
   "genre": "پاپ",
@@ -64059,7 +64059,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc169",
+  "slug": "to-bayad-jaye-man-bashi-farham",
   "title": "تو باید جای من باشی",
   "artist": "فرهام",
   "genre": "پاپ",
@@ -64444,7 +64444,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc171",
+  "slug": "hast-o-nist-sina-shabankhani",
   "title": "هست و نیست",
   "artist": "سینا شعبانخانی",
   "genre": "پاپ",
@@ -64654,7 +64654,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc174",
+  "slug": "mane-divooneh-sasy",
   "title": "منه دیوونه",
   "artist": "ساسی",
   "genre": "پاپ",
@@ -64823,7 +64823,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc177",
+  "slug": "shabihe-to-pouria-ebrahimi",
   "title": "شبیه تو",
   "artist": "پوریا ابراهیمی",
   "genre": "پاپ",
@@ -65018,7 +65018,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc182",
+  "slug": "nardoon-maziar-fallahi",
   "title": "ناردون",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -65412,7 +65412,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc188",
+  "slug": "barf-babak-jahanbakhsh",
   "title": "برف",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -65786,7 +65786,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc189",
+  "slug": "kineei-mehdi-jahani",
   "title": "کینه ای",
   "artist": "مهدی جهانی",
   "genre": "پاپ",
@@ -65928,7 +65928,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc199",
+  "slug": "shahide-abo-atash-ehsan-khajeh-amiri",
   "title": "شهید آب و آتش",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -66192,7 +66192,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc200",
+  "slug": "be-chi-zel-mizani-ali-yasini",
   "title": "به چی زل میزنی",
   "artist": "علی یاسینی",
   "genre": "پاپ",
@@ -66381,7 +66381,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc201",
+  "slug": "ghasam-amin-va-omid",
   "title": "قسم",
   "artist": "امین و امید",
   "genre": "پاپ",
@@ -66652,7 +66652,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc203",
+  "slug": "shabhay-divanegi-mohsen-ebrahimzadeh",
   "title": "شب‌های دیوونگی",
   "artist": "محسن ابراهیم‌زاده",
   "genre": "پاپ",
@@ -66797,7 +66797,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc206",
+  "slug": "mahe-delgir-hamid-hami",
   "title": "ماه دلگیر",
   "artist": "حمید حامی",
   "genre": "پاپ",
@@ -67041,7 +67041,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc207",
+  "slug": "barf-mehdi-jahani",
   "title": "برف",
   "artist": "مهدی جهانی",
   "genre": "پاپ",
@@ -67230,7 +67230,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc210",
+  "slug": "masti-esfandiar",
   "title": "مستی",
   "artist": "اسفندیار",
   "genre": "پاپ",
@@ -67491,7 +67491,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc211",
+  "slug": "chera-nemiresi-mehdi-yarrahi",
   "title": "چرا نمیرسی",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -67711,7 +67711,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc212",
+  "slug": "shabe-yalda-hamed-mahzarnia",
   "title": "شب یلدا",
   "artist": "حامد محضرنیا",
   "genre": "پاپ",
@@ -67971,7 +67971,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc216",
+  "slug": "zemestoon-hamid-hami",
   "title": "زمستون",
   "artist": "حمید حامی",
   "genre": "پاپ",
@@ -68331,7 +68331,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc218",
+  "slug": "paeez-mehdi-yarrahi",
   "title": "پاییز",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -68590,7 +68590,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc220",
+  "slug": "safar-ali-lohrasbi",
   "title": "سفر",
   "artist": "علی لهراسبی",
   "genre": "پاپ",
@@ -68944,7 +68944,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc221",
+  "slug": "ghadam-bezan-saman-jalili",
   "title": "قدم بزن",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -69119,7 +69119,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc222",
+  "slug": "chalus-roozbeh-bemani",
   "title": "چالوس",
   "artist": "روزبه بمانی",
   "genre": "پاپ",
@@ -69579,7 +69579,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc227",
+  "slug": "roozaye-tarik-farzad-farzin",
   "title": "روزای تاریک",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -69782,7 +69782,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc229",
+  "slug": "shabgardi-mohsen-ebrahimzadeh",
   "title": "شب گردی",
   "artist": "محسن ابراهیم‌زاده",
   "genre": "پاپ",
@@ -69912,7 +69912,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc230",
+  "slug": "khoon-bas-roozbeh-bemani",
   "title": "خون بس",
   "artist": "روزبه بمانی",
   "genre": "پاپ",
@@ -70165,7 +70165,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc232",
+  "slug": "pileh-siavash-ghomayshi",
   "title": "پیله",
   "artist": "سیاوش قمیشی",
   "genre": "پاپ",
@@ -70366,7 +70366,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc233",
+  "slug": "setareh-siavash-ghomayshi",
   "title": "ستاره",
   "artist": "سیاوش قمیشی",
   "genre": "پاپ",
@@ -70555,7 +70555,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc234",
+  "slug": "tabiat-siavash-ghomayshi",
   "title": "طبیعت",
   "artist": "سیاوش قمیشی",
   "genre": "پاپ",
@@ -70780,7 +70780,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc235",
+  "slug": "avareh-siavash-ghomayshi",
   "title": "آواره",
   "artist": "سیاوش قمیشی",
   "genre": "پاپ",
@@ -70988,7 +70988,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc237",
+  "slug": "miras-siavash-ghomayshi",
   "title": "میراث",
   "artist": "سیاوش قمیشی",
   "genre": "پاپ",
@@ -71176,7 +71176,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc239",
+  "slug": "yade-man-bash-hamid-hami",
   "title": "یاد من باش",
   "artist": "حمید حامی",
   "genre": "پاپ",
@@ -71562,7 +71562,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc240",
+  "slug": "ye-tikke-zamin-mohammad-esfahani",
   "title": "یه تیکه زمین",
   "artist": "محمد اصفهانی",
   "genre": "پاپ",
@@ -71811,7 +71811,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc244",
+  "slug": "havaye-to-farzad-farrokh",
   "title": "هوای تو",
   "artist": "فرزاد فرخ",
   "genre": "پاپ",
@@ -72005,7 +72005,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc248",
+  "slug": "tanha-siavash-ghomayshi",
   "title": "تنها",
   "artist": "سیاوش قمیشی",
   "genre": "پاپ",
@@ -72144,7 +72144,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc249",
+  "slug": "arezoo-siavash-ghomayshi",
   "title": "آرزو",
   "artist": "سیاوش قمیشی",
   "genre": "پاپ",
@@ -72397,7 +72397,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc252",
+  "slug": "taame-jonoon-masoud-saberi",
   "title": "طعم جنون",
   "artist": "مسعود صابری",
   "genre": "پاپ",
@@ -72522,7 +72522,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc253",
+  "slug": "paeez-e-jari-reza-sadeghi",
   "title": "پاییز جاری",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -72991,7 +72991,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc254",
+  "slug": "dorough-e-mahz-farshid-adhami",
   "title": "دروغ محض",
   "artist": "فرشید ادهمی",
   "genre": "پاپ",
@@ -73240,7 +73240,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc259",
+  "slug": "booy-e-baran-mohammad-esfahani",
   "title": "بوی باران",
   "artist": "محمد اصفهانی",
   "genre": "پاپ",
@@ -73513,7 +73513,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc260",
+  "slug": "ashegh-ke-beshi-ehsan-khajeh-amiri",
   "title": "عاشق که بشی",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -73724,7 +73724,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc268",
+  "slug": "che-ghashang-masih-arash",
   "title": "چه قشنگ",
   "artist": "مسیح و آرش",
   "genre": "پاپ",
@@ -73893,7 +73893,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc278",
+  "slug": "man-nemibakhshamet-melanie",
   "title": "من نمی بخشمت",
   "artist": "ملانی",
   "genre": "پاپ",
@@ -74049,7 +74049,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc279",
+  "slug": "bikhab-amin-habibi",
   "title": "بی خواب",
   "artist": "امین حبیبی",
   "genre": "پاپ",
@@ -74295,7 +74295,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc280",
+  "slug": "setayesh-2-amirabbas-golab",
   "title": "ستایش ۲",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -74581,7 +74581,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc281",
+  "slug": "beham-kheili-bad-kardi-mohammadreza-golzar",
   "title": "بهم خیلی بد کردی",
   "artist": "محمدرضا گلزار",
   "genre": "پاپ",
@@ -74837,7 +74837,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc289",
+  "slug": "bi-asemoon-babak-mafi",
   "title": "بی آسمون",
   "artist": "بابک مافی",
   "genre": "پاپ",
@@ -75053,7 +75053,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc300",
+  "slug": "harighe-sabz-ebi",
   "title": "حریق سبز",
   "artist": "ابی",
   "genre": "پاپ",
@@ -75343,7 +75343,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc313",
+  "slug": "film-sigar-khab-amir-azimi",
   "title": "فیلم سیگار خواب",
   "artist": "امیر عظیمی",
   "genre": "پاپ",
@@ -75507,7 +75507,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc321",
+  "slug": "khialati-sasy",
   "title": "خیالاتی",
   "artist": "ساسی مانکن",
   "genre": "پاپ",
@@ -75725,7 +75725,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc325",
+  "slug": "to-az-koja-peydat-shod-amirabbas-golab",
   "title": "تو از کجا پیدات شد",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -76101,7 +76101,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc330",
+  "slug": "cheshmaneto-beband-sina-shabankhani",
   "title": "چشمانتو ببند",
   "artist": "سینا شعبانخانی",
   "genre": "پاپ",
@@ -76230,7 +76230,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc334",
+  "slug": "delaram-puzzle-band",
   "title": "دل آرام",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -76403,7 +76403,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc338",
+  "slug": "dobare-to-ashvan",
   "title": "دوباره تو",
   "artist": "اشوان",
   "genre": "پاپ",
@@ -76589,7 +76589,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc341",
+  "slug": "mano-tarkam-nakon-shahab-mozaffari",
   "title": "منو ترکم نکن",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -76775,7 +76775,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc342",
+  "slug": "ghalbe-saati-ehsan-khajeh-amiri",
   "title": "قلب ساعتی",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -76975,7 +76975,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc344",
+  "slug": "ey-darigha-mohsen-chavoshi-sina-sarlak",
   "title": "ای دریغا",
   "artist": "محسن چاوشی و سینا سرلک",
   "genre": "پاپ",
@@ -77295,7 +77295,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc345",
+  "slug": "hamash-yadet-mioftam-milad-farhoodi",
   "title": "همش یادت میفتم",
   "artist": "میلاد فرهودی",
   "genre": "پاپ",
@@ -77527,7 +77527,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc346",
+  "slug": "har-bar-in-daro-macan-band",
   "title": "هر بار این درو",
   "artist": "ماکان بند",
   "genre": "پاپ",
@@ -77650,7 +77650,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc347",
+  "slug": "velam-kard-hamid-askari",
   "title": "ولم کرد",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -77848,7 +77848,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc348",
+  "slug": "ordibehesht-kian-darat",
   "title": "اردیبهشت",
   "artist": "کیان دارات",
   "genre": "پاپ",
@@ -78194,7 +78194,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc349",
+  "slug": "eshgh-e-man-kojast-mehran-fahmi",
   "title": "عشق من کجاست",
   "artist": "مهران فهمی",
   "genre": "پاپ",
@@ -78399,7 +78399,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc350",
+  "slug": "shahr-e-ghargh-e-baroone-mohammad-taher",
   "title": "شهر غرق بارونه",
   "artist": "محمد طاهر",
   "genre": "پاپ",
@@ -78547,7 +78547,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc351",
+  "slug": "ghorbat-ebi",
   "title": "غربت",
   "artist": "ابی",
   "genre": "پاپ",
@@ -78845,7 +78845,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc352",
+  "slug": "azabam-nade-alishams-milad-kiani",
   "title": "عذابم نده",
   "artist": "علیشمس و میلاد کیانی",
   "genre": "پاپ",
@@ -79067,7 +79067,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc353",
+  "slug": "age-bad-shod-mehdi-yaghmaei",
   "title": "اگه بد شد",
   "artist": "مهدی یغمایی",
   "genre": "پاپ",
@@ -79276,7 +79276,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc354",
+  "slug": "bogzarim-mehrzad-amirkhani-shahab-mozaffari-arman-emami",
   "title": "بگذریم",
   "artist": "مهرزاد امیرخانی و شهاب مظفری و آرمان امامی",
   "genre": "پاپ",
@@ -79588,7 +79588,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc355",
+  "slug": "paeez-sirvan-khosravi",
   "title": "پاییز",
   "artist": "سیروان خسروی",
   "genre": "پاپ",
@@ -79793,7 +79793,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc356",
+  "slug": "aroom-boro-reza-sadeghi",
   "title": "آروم برو",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -80213,7 +80213,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc359",
+  "slug": "hale-baroon-reza-sadeghi",
   "title": "حال بارون",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -80500,7 +80500,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc360",
+  "slug": "mahe-asal-sina-shabankhani",
   "title": "ماه عسل",
   "artist": "سینا شعبانخانی",
   "genre": "پاپ",
@@ -80735,7 +80735,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc362",
+  "slug": "hame-oon-rooza-reza-sadeghi",
   "title": "همه اون روزا",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -81018,7 +81018,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc363",
+  "slug": "amda-sina-shabankhani",
   "title": "عمدا",
   "artist": "سینا شعبانخانی",
   "genre": "پاپ",
@@ -81273,7 +81273,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc364",
+  "slug": "kashki-zemestoon-naboodam-mohammadreza-hedayati",
   "title": "کاشکی زمستون نبودم",
   "artist": "محمدرضا هدایتی",
   "genre": "پاپ",
@@ -81518,7 +81518,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc365",
+  "slug": "akse-ghadimi-shahab-mozaffari",
   "title": "عکس قدیمی",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -81663,7 +81663,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc366",
+  "slug": "man-doost-daram-reza-sadeghi",
   "title": "من دوست دارم",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -81914,7 +81914,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc368",
+  "slug": "naro-shahab-ramezan",
   "title": "نرو",
   "artist": "شهاب رمضان",
   "genre": "پاپ",
@@ -82237,7 +82237,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc371",
+  "slug": "eddea-seven-band",
   "title": "ادعا",
   "artist": "سون بند",
   "genre": "پاپ",
@@ -82564,7 +82564,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc372",
+  "slug": "shoghe-tanhaei-hamid-hami",
   "title": "شوق تنهایی",
   "artist": "حمید حامی",
   "genre": "پاپ",
@@ -82957,7 +82957,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc373",
+  "slug": "man-asheghet-misham-seven-band",
   "title": "من عاشقت میشم",
   "artist": "سون بند",
   "genre": "پاپ",
@@ -83201,7 +83201,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc375",
+  "slug": "hale-dele-man-emo-band",
   "title": "حال دل من",
   "artist": "امو بند",
   "genre": "پاپ",
@@ -83553,7 +83553,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc377",
+  "slug": "az-man-nagzar-mohammadreza-moghaddam-mehdi-babloust",
   "title": "از من نگذر",
   "artist": "محمدرضا مقدم و مهدی بابلوست",
   "genre": "پاپ",
@@ -83950,7 +83950,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc379",
+  "slug": "atre-to-ebi",
   "title": "عطر تو",
   "artist": "ابی",
   "genre": "پاپ",
@@ -84287,7 +84287,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc382",
+  "slug": "gahi-vaghta-mohsen-abtahi",
   "title": "گاهی وقتا",
   "artist": "محسن ابطحی",
   "genre": "پاپ",
@@ -84684,7 +84684,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc388",
+  "slug": "bade-to-mohammad-taher",
   "title": "بعد تو",
   "artist": "محمد طاهر",
   "genre": "پاپ",
@@ -84857,7 +84857,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc389",
+  "slug": "bia-inja-behnam-bani",
   "title": "بیا اینجا",
   "artist": "بهنام بانی",
   "genre": "پاپ",
@@ -85167,7 +85167,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc390",
+  "slug": "ashegham-karde-behnam-bani",
   "title": "عاشقم کرده",
   "artist": "بهنام بانی",
   "genre": "پاپ",
@@ -85424,7 +85424,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc391",
+  "slug": "chand-sal-baad-hamid-amini",
   "title": "چند سال بعد",
   "artist": "حمید امینی",
   "genre": "پاپ",
@@ -85660,7 +85660,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc393",
+  "slug": "khatereh-yani-masiha-mohseni",
   "title": "خاطره یعنی",
   "artist": "مسیحا محسنی",
   "genre": "پاپ",
@@ -85938,7 +85938,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc394",
+  "slug": "yavashaki-saman-jalili",
   "title": "یواشکی",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -86244,7 +86244,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc395",
+  "slug": "ghogha-mikonam-arash-ap",
   "title": "غوغا میکنم",
   "artist": "آرش Ap",
   "genre": "پاپ",
@@ -86490,7 +86490,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc397",
+  "slug": "behtarin-hes-mehdi-yaghmaei",
   "title": "بهترین حس",
   "artist": "مهدی یغمایی",
   "genre": "پاپ",
@@ -86814,7 +86814,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc399",
+  "slug": "to-ke-nisti-pisham-masih-arash-ap",
   "title": "تو که نیستی پیشم",
   "artist": "مسیح و آرش Ap",
   "genre": "پاپ",
@@ -87099,7 +87099,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc401",
+  "slug": "oon-manam-siamak-abbasi",
   "title": "اون منم",
   "artist": "سیامک عباسی",
   "genre": "پاپ",
@@ -87476,7 +87476,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc402",
+  "slug": "azizam-meysam-ebrahimi",
   "title": "عزیزم",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -87801,7 +87801,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc403",
+  "slug": "mahi-ghermez-amir-azimi",
   "title": "ماهی قرمز",
   "artist": "امیر عظیمی",
   "genre": "پاپ",
@@ -88057,7 +88057,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc404",
+  "slug": "refigh-ghadimi-reza-sadeghi",
   "title": "رفیق قدیمی",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -88468,7 +88468,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc407",
+  "slug": "goldoon-mohsen-chavoshi",
   "title": "گلدون",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -88731,7 +88731,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc408",
+  "slug": "panjereh-majid-kharatha",
   "title": "پنجره",
   "artist": "مجید خراطها",
   "genre": "پاپ",
@@ -88983,7 +88983,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc409",
+  "slug": "nadidanat-reza-sadeghi",
   "title": "ندیدنت",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -89297,7 +89297,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc410",
+  "slug": "sangdel-fereydoun-asraei",
   "title": "سنگدل",
   "artist": "فریدون آسرایی",
   "genre": "پاپ",
@@ -89579,7 +89579,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc411",
+  "slug": "bi-defa-mehdi-yarrahi",
   "title": "بی‌دفاع",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -89949,7 +89949,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc413",
+  "slug": "badeh-foroush-hayedeh",
   "title": "باده‌فروش",
   "artist": "هایده",
   "genre": "پاپ",
@@ -90361,7 +90361,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc418",
+  "slug": "koja-bayad-beram-roozbeh-bemani",
   "title": "کجا باید برم",
   "artist": "روزبه بمانی",
   "genre": "پاپ",
@@ -90588,7 +90588,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc419",
+  "slug": "yeki-shabihe-to-mojtaba-kabiri",
   "title": "یکی شبیه تو",
   "artist": "مجتبی کبیری",
   "genre": "پاپ",
@@ -90848,7 +90848,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc421",
+  "slug": "hanooz-siavash-ghomayshi",
   "title": "هنوز",
   "artist": "سیاوش قمیشی",
   "genre": "پاپ",
@@ -91014,7 +91014,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc428",
+  "slug": "be-cheshmat-ghasam-hamed-homayoun",
   "title": "به چشمات قسم",
   "artist": "حامد همایون",
   "genre": "پاپ",
@@ -91245,7 +91245,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc431",
+  "slug": "tekraram-nakon-shadmehr-aghili",
   "title": "تکرارم نکن",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -91486,7 +91486,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc432",
+  "slug": "bego-ey-yar-bego-ebi",
   "title": "بگو ای یار بگو",
   "artist": "ابی",
   "genre": "پاپ",
@@ -91734,7 +91734,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc433",
+  "slug": "zemestoon-amir-azimi",
   "title": "زمستون",
   "artist": "امیر عظیمی",
   "genre": "پاپ",
@@ -91994,7 +91994,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc434",
+  "slug": "mardome-shahr-hamed-homayoun",
   "title": "مردم شهر",
   "artist": "حامد همایون",
   "genre": "پاپ",
@@ -92224,7 +92224,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc435",
+  "slug": "eddea-shahab-mozaffari",
   "title": "ادعا",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -92792,7 +92792,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc436",
+  "slug": "ghoroor-shadmehr-aghili",
   "title": "غرور",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -92982,7 +92982,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc439",
+  "slug": "hanooz-baram-hamooni-arian-band",
   "title": "هنوز برام همونی",
   "artist": "گروه آریان",
   "genre": "پاپ",
@@ -93339,7 +93339,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc441",
+  "slug": "aghl-o-eshgh-shadmehr-aghili",
   "title": "عقل و عشق",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -93628,7 +93628,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc442",
+  "slug": "rooze-sard-shadmehr-aghili",
   "title": "روز سرد",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -93822,7 +93822,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc444",
+  "slug": "hamishegi-shadmehr-aghili",
   "title": "همیشگی",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -94038,7 +94038,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc445",
+  "slug": "aziztarin-fataneh",
   "title": "عزیزترین",
   "artist": "فتانه",
   "genre": "پاپ",
@@ -94307,7 +94307,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc447",
+  "slug": "khoda-amin-rostami",
   "title": "خدا",
   "artist": "امین رستمی",
   "genre": "پاپ",
@@ -94589,7 +94589,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc453",
+  "slug": "tajrobe-kon-shadmehr-aghili",
   "title": "تجربه کن",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -94854,7 +94854,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc455",
+  "slug": "to-bekhand-shahab-mozaffari",
   "title": "تو بخند",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -95195,7 +95195,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc456",
+  "slug": "delpoosh-ebi",
   "title": "دلپوش",
   "artist": "ابی",
   "genre": "پاپ",
@@ -95634,7 +95634,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc457",
+  "slug": "ki-behtar-az-to-aref",
   "title": "کی بهتر از تو",
   "artist": "عارف",
   "genre": "پاپ",
@@ -95888,7 +95888,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc458",
+  "slug": "ba-toam-ehsan-khajeh-amiri",
   "title": "با توام",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -96212,7 +96212,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc459",
+  "slug": "khaste-shodam-roozbeh-bemani",
   "title": "خسته شدم",
   "artist": "روزبه بمانی",
   "genre": "پاپ",
@@ -96547,7 +96547,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc460",
+  "slug": "panah-saman-jalili",
   "title": "پناه",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -96803,7 +96803,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc461",
+  "slug": "ay-shahab-mozaffari",
   "title": "آی",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -97106,7 +97106,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc464",
+  "slug": "vares-shadmehr-aghili",
   "title": "وارث",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -97390,7 +97390,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc465",
+  "slug": "jade-puzzle-band",
   "title": "جاده",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -97597,7 +97597,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc466",
+  "slug": "kam-kam-ali-abdolmaleki",
   "title": "کم‌کم",
   "artist": "علی عبدالمالکی",
   "genre": "پاپ",
@@ -97849,7 +97849,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc467",
+  "slug": "kavir-mohsen-yeganeh",
   "title": "کویر",
   "artist": "محسن یگانه",
   "genre": "پاپ",
@@ -97960,7 +97960,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc469",
+  "slug": "dele-gharib-amirabbas-golab-siamak-abbasi",
   "title": "دل غریب",
   "artist": "امیرعباس گلاب و سیامک عباسی",
   "genre": "پاپ",
@@ -98215,7 +98215,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc470",
+  "slug": "koma-reza-sadeghi",
   "title": "کما",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -98461,7 +98461,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc471",
+  "slug": "ye-roozi-miad-ehsan-khajeh-amiri",
   "title": "یه روزی میاد",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -98736,7 +98736,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc472",
+  "slug": "eshghe-door-siamak-abbasi",
   "title": "عشق دور",
   "artist": "سیامک عباسی",
   "genre": "پاپ",
@@ -99047,7 +99047,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc473",
+  "slug": "tighe-eshgh-maziar-fallahi",
   "title": "تیغ عشق",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -99408,7 +99408,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc475",
+  "slug": "baad-to-ehsan-khajeh-amiri",
   "title": "بعد تو",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -99640,7 +99640,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc476",
+  "slug": "arezoo-kon-ehsan-khajeh-amiri",
   "title": "آرزو کن",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -99934,7 +99934,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc477",
+  "slug": "moamma-moein",
   "title": "معما",
   "artist": "معین",
   "genre": "پاپ",
@@ -100150,7 +100150,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc480",
+  "slug": "aspirin-mohammadreza-moghaddam",
   "title": "اسپیرین",
   "artist": "محمدرضا مقدم",
   "genre": "پاپ",
@@ -100409,7 +100409,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc481",
+  "slug": "dige-dire-shahab-mozaffari",
   "title": "دیگه دیره",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -100533,7 +100533,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc484",
+  "slug": "ghayegh-kaghazi-puzzle-band",
   "title": "قایق کاغذی",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -100934,7 +100934,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc485",
+  "slug": "lanat-amirabbas-golab-amin-ghobad",
   "title": "لعنت",
   "artist": "امیرعباس گلاب و امین قباد",
   "genre": "پاپ",
@@ -101242,7 +101242,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc486",
+  "slug": "kojaei-babak-jahanbakhsh",
   "title": "کجایی",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -101513,7 +101513,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc487",
+  "slug": "mojazat-masoud-saeedi",
   "title": "مجازات",
   "artist": "مسعود سعیدی",
   "genre": "پاپ",
@@ -101844,7 +101844,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc488",
+  "slug": "sakhte-ali-abdolmaleki",
   "title": "سخته",
   "artist": "علی عبدالمالکی",
   "genre": "پاپ",
@@ -102157,7 +102157,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc489",
+  "slug": "hasoud-behnam-safavi",
   "title": "حسود",
   "artist": "بهنام صفوی",
   "genre": "پاپ",
@@ -102450,7 +102450,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc490",
+  "slug": "tanhaei-birahme-mehdi-yaghmaei",
   "title": "تنهایی بی‌رحمه",
   "artist": "مهدی یغمایی",
   "genre": "پاپ",
@@ -102761,7 +102761,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc492",
+  "slug": "nadidi-to-khabam-mansour",
   "title": "ندیدی تو خوابم",
   "artist": "منصور",
   "genre": "پاپ",
@@ -103050,7 +103050,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc493",
+  "slug": "omre-lanati-pouya-bayati",
   "title": "عمر لعنتی",
   "artist": "پویا بیاتی",
   "genre": "پاپ",
@@ -103307,7 +103307,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc494",
+  "slug": "havaye-to-amir-azimi",
   "title": "هوای تو",
   "artist": "امیر عظیمی",
   "genre": "پاپ",
@@ -103560,7 +103560,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc495",
+  "slug": "heyf-saman-jalili",
   "title": "حیف",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -103871,7 +103871,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc496",
+  "slug": "delkhoshi-amirabbas-golab",
   "title": "دلخوشی",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -104220,7 +104220,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc497",
+  "slug": "havaye-asheghone-pouya-bayati",
   "title": "هوای عاشقونه",
   "artist": "پویا بیاتی",
   "genre": "پاپ",
@@ -104499,7 +104499,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc499",
+  "slug": "che-hes-khoobe-alireza-bohlouli",
   "title": "چه حس خوبه",
   "artist": "علیرضا بهلولی",
   "genre": "پاپ",
@@ -104684,7 +104684,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc500",
+  "slug": "bighararatam-reza-sadeghi",
   "title": "بی قرارتم",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -104952,7 +104952,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc501",
+  "slug": "che-hal-khoobie-behnam-safavi",
   "title": "چه حال خوبیه",
   "artist": "بهنام صفوی",
   "genre": "پاپ",
@@ -105185,7 +105185,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc502",
+  "slug": "aramesh-shahrokh",
   "title": "آرامش",
   "artist": "شاهرخ",
   "genre": "پاپ",
@@ -105393,7 +105393,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc503",
+  "slug": "faghat-ba-to-eshgham-shadmehr-aghili",
   "title": "فقط با تو عشقم",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -105566,7 +105566,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc504",
+  "slug": "paeez-babak-jahanbakhsh",
   "title": "پاییز",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -105893,7 +105893,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc505",
+  "slug": "khab-e-siah-hamid-hami",
   "title": "خواب سیاه",
   "artist": "حمید حامی",
   "genre": "پاپ",
@@ -106190,7 +106190,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc506",
+  "slug": "bargard-khooneh-shahab-mozaffari",
   "title": "برگرد خونه",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -106441,7 +106441,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc507",
+  "slug": "eshgh-ye-talghineh-shahab-mozaffari",
   "title": "عشق یه تلقینه",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -106609,7 +106609,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc508",
+  "slug": "natarsoonam-shahab-mozaffari",
   "title": "نترسونم",
   "artist": "شهاب مظفری",
   "genre": "پاپ",
@@ -106802,7 +106802,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc509",
+  "slug": "nagu-nagofti-mehdi-yarrahi",
   "title": "نگو نگفتی",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -107020,7 +107020,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc510",
+  "slug": "kasi-ke-dige-raft-alireza-talischi",
   "title": "کسی که دیگه رفت",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -107286,7 +107286,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc512",
+  "slug": "chand-vaghteh-ahmad-saeedi",
   "title": "چند وقته",
   "artist": "احمد سعیدی",
   "genre": "پاپ",
@@ -107547,7 +107547,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc513",
+  "slug": "bi-ehsas-ali-abdolmaleki",
   "title": "بی احساس",
   "artist": "علی عبدالمالکی",
   "genre": "پاپ",
@@ -107815,7 +107815,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc514",
+  "slug": "shah-maghsoud-mohsen-chavoshi",
   "title": "شاه مقصود",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -108024,7 +108024,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc516",
+  "slug": "baradar-mohammad-alizadeh",
   "title": "برادر",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -108295,7 +108295,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc518",
+  "slug": "yeki-bood-yeki-nabood-sami-beigi",
   "title": "یکی بود یکی نبود",
   "artist": "سامی بیگی",
   "genre": "پاپ",
@@ -108574,7 +108574,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc519",
+  "slug": "roya-hamid-askari",
   "title": "رویا",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -108747,7 +108747,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc520",
+  "slug": "hargez-babak-jahanbakhsh",
   "title": "هرگز",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -109218,7 +109218,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc521",
+  "slug": "khas-babak-jahanbakhsh",
   "title": "خاص",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -109494,7 +109494,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc522",
+  "slug": "nescafe-rastak",
   "title": "نسکافه",
   "artist": "رستاک",
   "genre": "پاپ",
@@ -109733,7 +109733,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc523",
+  "slug": "shayad-babak-jahanbakhsh",
   "title": "شاید",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -110041,7 +110041,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc525",
+  "slug": "nefrin-hamid-askari",
   "title": "نفرین",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -110262,7 +110262,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc527",
+  "slug": "dari-be-chi-fekr-mikoni-amir-tataloo",
   "title": "داری به چی فکر میکنی",
   "artist": "امیر تتلو",
   "genre": "پاپ",
@@ -110504,7 +110504,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc529",
+  "slug": "mojezeh-shahriar",
   "title": "معجزه",
   "artist": "شهریار",
   "genre": "پاپ",
@@ -110870,7 +110870,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc530",
+  "slug": "chera-to-farzad-farzin",
   "title": "چرا تو",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -111107,7 +111107,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc532",
+  "slug": "otaghe-khab-hamid-askari",
   "title": "اتاق خواب",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -111150,7 +111150,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc533",
+  "slug": "ama-delam-vasat-tang-mishe-zaniar",
   "title": "اما دلم واست تنگ میشه",
   "artist": "زانیار",
   "genre": "پاپ",
@@ -111382,7 +111382,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc534",
+  "slug": "tavagho-hamid-askari",
   "title": "توقع",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -111565,7 +111565,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc535",
+  "slug": "khodahafezi-talkh-mohsen-chavoshi",
   "title": "خداحافظی تلخ",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -111828,7 +111828,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc536",
+  "slug": "delam-az-rah-pare-amir-tajik",
   "title": "دلم از راه پره",
   "artist": "امیر تاجیک",
   "genre": "پاپ",
@@ -112167,7 +112167,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc538",
+  "slug": "are-asheghetam-saeed-shahrouz",
   "title": "آره عاشقتم",
   "artist": "سعید شهروز",
   "genre": "پاپ",
@@ -112385,7 +112385,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc539",
+  "slug": "to-residi-mehdi-yaghmaei",
   "title": "تو رسیدی",
   "artist": "مهدی یغمایی",
   "genre": "پاپ",
@@ -112735,7 +112735,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc542",
+  "slug": "adat-ali-arshadi",
   "title": "عادت",
   "artist": "علی ارشدی",
   "genre": "پاپ",
@@ -112987,7 +112987,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc543",
+  "slug": "man-o-to-saman-jalili",
   "title": "من و تو",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -113324,7 +113324,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc546",
+  "slug": "dir-oomadi-farzad-farzin",
   "title": "دیر اومدی",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -113658,7 +113658,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc547",
+  "slug": "hale-man-alireza-roozegar",
   "title": "حال من",
   "artist": "علیرضا روزگار",
   "genre": "پاپ",
@@ -113946,7 +113946,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc548",
+  "slug": "shirin-mansour",
   "title": "شیرین",
   "artist": "منصور",
   "genre": "پاپ",
@@ -114238,7 +114238,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc549",
+  "slug": "aroomam-ba-to-mehdi-ghodrati",
   "title": "آرومم با تو",
   "artist": "مهدی قدرتی",
   "genre": "پاپ",
@@ -114466,7 +114466,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc550",
+  "slug": "adamaye-bade-to-farzad-farzin",
   "title": "آدمای بعد تو",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -114730,7 +114730,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc551",
+  "slug": "to-che-bashi-farzad-farzin",
   "title": "تو چه باشی",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -114963,7 +114963,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc553",
+  "slug": "didar-ahmad-saeedi",
   "title": "دیدار",
   "artist": "احمد سعیدی",
   "genre": "پاپ",
@@ -115204,7 +115204,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc554",
+  "slug": "boghz-e-darya-aref",
   "title": "بغض دریا",
   "artist": "عارف",
   "genre": "پاپ",
@@ -115416,7 +115416,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc555",
+  "slug": "noghteye-kour-amirali-bahadori",
   "title": "نقطه ی کور",
   "artist": "امیرعلی بهادری",
   "genre": "پاپ",
@@ -115702,7 +115702,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc556",
+  "slug": "avaz-nasho-amirali-bahadori",
   "title": "عوض نشو",
   "artist": "امیرعلی بهادری",
   "genre": "پاپ",
@@ -115930,7 +115930,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc558",
+  "slug": "khabe-setare-aref",
   "title": "خواب ستاره",
   "artist": "عارف",
   "genre": "پاپ",
@@ -115973,7 +115973,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc559",
+  "slug": "donyamo-emo-band",
   "title": "دنیامو",
   "artist": "امو بند",
   "genre": "پاپ",
@@ -116236,7 +116236,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc560",
+  "slug": "hosele-kon-mehdi-yaghmaei",
   "title": "حوصله کن",
   "artist": "مهدی یغمایی",
   "genre": "پاپ",
@@ -116569,7 +116569,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc562",
+  "slug": "namoonadi-bebini-mansour",
   "title": "نموندی ببینی",
   "artist": "منصور",
   "genre": "پاپ",
@@ -116858,7 +116858,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc563",
+  "slug": "oon-shab-ali-abdolmaleki",
   "title": "اون شب",
   "artist": "علی عبدالمالکی",
   "genre": "پاپ",
@@ -117169,7 +117169,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc564",
+  "slug": "deltangam-mehdi-ghodrati",
   "title": "دلتنگم",
   "artist": "مهدی قدرتی",
   "genre": "پاپ",
@@ -117384,7 +117384,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc565",
+  "slug": "ye-hali-daram-in-rooza-alireza-gharaei-manesh",
   "title": "یه حالی دارم این روزا",
   "artist": "علیرضا قرایی‌منش",
   "genre": "پاپ",
@@ -117678,7 +117678,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc566",
+  "slug": "yembo-sahne-naser-abdollahi",
   "title": "یمبو صحنه",
   "artist": "ناصر عبداللهی",
   "genre": "پاپ",
@@ -118025,7 +118025,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc568",
+  "slug": "an-shab-ke-to-bi-man-boodi-aref",
   "title": "آن شب که تو بی من بودی",
   "artist": "عارف",
   "genre": "پاپ",
@@ -118327,7 +118327,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc569",
+  "slug": "ashegham-bash-farzad-farzin",
   "title": "عاشقم باش",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -118648,7 +118648,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc570",
+  "slug": "shale-se-rang-rastak",
   "title": "شال سه رنگ",
   "artist": "رستاک",
   "genre": "پاپ",
@@ -118875,7 +118875,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc571",
+  "slug": "emrooz-o-farda-shadmehr-aghili",
   "title": "امروز و فردا",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -119108,7 +119108,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc572",
+  "slug": "hamkhoone-sina-shabankhani",
   "title": "همخونه",
   "artist": "سینا شعبانخانی",
   "genre": "پاپ",
@@ -119331,7 +119331,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc573",
+  "slug": "in-rooza-reza-yazdani",
   "title": "این روزا",
   "artist": "رضا یزدانی",
   "genre": "پاپ",
@@ -119486,7 +119486,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc574",
+  "slug": "boghz-o-baroon-ebi",
   "title": "بغض و بارون",
   "artist": "ابی",
   "genre": "پاپ",
@@ -119763,7 +119763,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc575",
+  "slug": "madar-garsha-rezaei",
   "title": "مادر",
   "artist": "گرشا رضایی",
   "genre": "پاپ",
@@ -120006,7 +120006,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc577",
+  "slug": "eshghe-to-amirabbas-golab",
   "title": "عشق تو",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -120063,7 +120063,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc578",
+  "slug": "moje-manfi-mehdi-ahmadvand",
   "title": "موج منفی",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -120501,7 +120501,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc580",
+  "slug": "gerye-kon-yousef-zamani",
   "title": "گریه کن",
   "artist": "یوسف زمانی",
   "genre": "پاپ",
@@ -120684,7 +120684,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc581",
+  "slug": "bargard-yousef-zamani",
   "title": "برگرد",
   "artist": "یوسف زمانی",
   "genre": "پاپ",
@@ -121056,7 +121056,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc583",
+  "slug": "aroom-aroom-alishams-mehdi-jahani",
   "title": "آروم آروم",
   "artist": "علیشمس و مهدی جهانی",
   "genre": "پاپ",
@@ -121257,7 +121257,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc585",
+  "slug": "havaye-paeez-mehdi-ahmadvand",
   "title": "هوای پاییز",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -121551,7 +121551,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc586",
+  "slug": "taghir-kardi-majid-kharatha",
   "title": "تغییر کردی",
   "artist": "مجید خراطها",
   "genre": "پاپ",
@@ -121864,7 +121864,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc587",
+  "slug": "bi-gharar-maziar-fallahi",
   "title": "بی قرار",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -121928,7 +121928,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc588",
+  "slug": "masir-siavash-ghomayshi",
   "title": "مسیر",
   "artist": "سیاوش قمیشی",
   "genre": "پاپ",
@@ -121999,7 +121999,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc590",
+  "slug": "khabe-jodaei-yousef-zamani",
   "title": "خواب جدایی",
   "artist": "یوسف زمانی",
   "genre": "پاپ",
@@ -122191,7 +122191,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "gmc591",
+  "slug": "komak-kon-fereydoun-asraei-farzad-farzin",
   "title": "کمک کن",
   "artist": "فریدون آسرایی و فرزاد فرزین",
   "genre": "پاپ",

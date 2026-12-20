@@ -46,7 +46,7 @@ import {
 import { groupByArtist } from "@/lib/artist-groups";
 import { getPost } from "@/lib/posts";
 import { Button } from "@/components/ui/button";
-import { SONGS_META as SONGS, FEATURED_SLUG, getSongMeta as getSong, type SongMeta } from "@/lib/songs-meta";
+import { SONGS_META as SONGS, FEATURED_SLUG, getSongMeta as getSong, resolveSlug, type SongMeta } from "@/lib/songs-meta";
 import { featuredForWeek, type FeaturedPick } from "@/lib/featured";
 import type { SongEntry } from "@/lib/songs";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
@@ -262,7 +262,7 @@ export default function Home() {
       if(Math.abs(v)>=0.4)rafs.set(d.shelf,requestAnimationFrame(glide));};
     document.addEventListener("pointerdown",onDown);document.addEventListener("pointermove",onMove,{passive:false});document.addEventListener("pointerup",onUp);document.addEventListener("pointercancel",onUp);
     return ()=>{document.removeEventListener("gk-shelf-go",onGo);document.removeEventListener("wheel",onWheel);document.removeEventListener("pointerdown",onDown);document.removeEventListener("pointermove",onMove);document.removeEventListener("pointerup",onUp);document.removeEventListener("pointercancel",onUp);};},[]);
-  useEffect(()=>{const arr=(k:string)=>{try{const v=JSON.parse(localStorage.getItem(k)||"[]");return Array.isArray(v)?v.filter((x):x is string=>typeof x==="string"):[];}catch{return[];}};setLikes(arr("gk-likes"));setRecent(arr("gk-recent"));setFolders(loadFolders());setFollowedArtists(loadFollowedArtists());},[]);
+  useEffect(()=>{const arr=(k:string)=>{try{const v=JSON.parse(localStorage.getItem(k)||"[]");return Array.isArray(v)?v.filter((x):x is string=>typeof x==="string"):[];}catch{return[];}};setLikes([...new Set(arr("gk-likes").map(resolveSlug))]);setRecent([...new Set(arr("gk-recent").map(resolveSlug))]);setFolders(loadFolders());setFollowedArtists(loadFollowedArtists());},[]);
   const createFolder=useCallback((name:string)=>{const f:GkFolder={id:newFolderId(),name,songs:[],createdAt:Date.now()};setFolders(prev=>{const n=[f,...prev];saveFolders(n);return n;});return f;},[]);
   const renameFolder=useCallback((id:string,name:string)=>{setFolders(prev=>{const n=prev.map(f=>f.id===id?{...f,name}:f);saveFolders(n);return n;});},[]);
   const deleteFolder=useCallback((id:string)=>{setFolders(prev=>{const n=prev.filter(f=>f.id!==id);saveFolders(n);return n;});setOpenFolderId(cur=>cur===id?null:cur);},[]);
@@ -313,7 +313,13 @@ export default function Home() {
       let v: string | null = null;
       let m: RegExpMatchArray | null;
       if ((m = h.match(/^#\/song\/([\w-]+)(\?.*)?$/))) {
-        v = getSong(m[1]) ? `song:${m[1]}` : "/notfound";
+        const resolved = resolveSlug(m[1]);
+        if (resolved !== m[1] && getSong(resolved)) {
+          /* legacy slug (pre-2026-12-20 restructuring): canonicalise URL */
+          window.history.replaceState(null, "", `#/song/${resolved}${m[2] ?? ""}`);
+          h = window.location.hash;
+        }
+        v = getSong(resolved) ? `song:${resolved}` : "/notfound";
       } else if ((m = h.match(/^#\/post\/([\w-]+)$/))) {
         v = getPost(m[1]) ? `post:${m[1]}` : "/notfound";
       } else if ((m = h.match(/^#\/artist\/(.+)$/))) {
@@ -370,27 +376,27 @@ export default function Home() {
     document.documentElement.lang = enNames ? "en" : "fa";
     if (view) window.scrollTo({ top: 0 });
     document.title = view?.startsWith("song:")
-      ? (()=>{const sg=getSong(view.slice(5));return sg?`${enNames?homeEn(sg).artist:sg.artist} / ${enNames?homeEn(sg).title:sg.title} — ${tx(enNames,"آکورد","Chords")} | Guitar King`:"Guitar King";})()
+      ? (()=>{const sg=getSong(view.slice(5));return sg?`${enNames?homeEn(sg).artist:sg.artist} / ${enNames?homeEn(sg).title:sg.title} — ${tx(enNames,"آکورد","Chords")} | GuitarKing`:"GuitarKing";})()
       : view === "/search"
-        ? tx(enNames,"جستجو | Guitar King","Search | Guitar King")
+        ? tx(enNames,"جستجو | GuitarKing","Search | GuitarKing")
         : view === "/account"
-          ? tx(enNames,"پنل کاربری | Guitar King","Your account | Guitar King")
+          ? tx(enNames,"پنل کاربری | GuitarKing","Your account | GuitarKing")
         : view === "/library"
-          ? tx(enNames,"کتابخانه‌ی تو | Guitar King","Your library | Guitar King")
+          ? tx(enNames,"کتابخانه‌ی تو | GuitarKing","Your library | GuitarKing")
           : view === "/chords"
-            ? tx(enNames,"همه‌ی آکوردها | Guitar King","All chords | Guitar King")
+            ? tx(enNames,"همه‌ی آکوردها | GuitarKing","All chords | GuitarKing")
           : view === "/tuner"
-            ? tx(enNames,"کوک گیتار | Guitar King","Guitar Tuner | Guitar King")
+            ? tx(enNames,"کوک گیتار | GuitarKing","Guitar Tuner | GuitarKing")
           : view === "/writer"
-            ? tx(enNames,"پنل نویسندگی | Guitar King","Writer panel | Guitar King")
+            ? tx(enNames,"پنل نویسندگی | GuitarKing","Writer panel | GuitarKing")
           : view === "/stats"
-            ? tx(enNames,"آمار بازدید | Guitar King","Visit statistics | Guitar King")
+            ? tx(enNames,"آمار بازدید | GuitarKing","Visit statistics | GuitarKing")
             : view === "/upload"
-              ? tx(enNames,"آپلود آهنگ | Guitar King","Upload a song | Guitar King")
+              ? tx(enNames,"آپلود آهنگ | GuitarKing","Upload a song | GuitarKing")
             : view === "/notfound"
-              ? tx(enNames,"پیدا نشد | Guitar King","Not found | Guitar King")
+              ? tx(enNames,"پیدا نشد | GuitarKing","Not found | GuitarKing")
           : view === "/blog" || view?.startsWith("post:")
-            ? tx(enNames,"وبلاگ | Guitar King","Blog | Guitar King")
+            ? tx(enNames,"وبلاگ | GuitarKing","Blog | GuitarKing")
             : tx(enNames,"گیتارکینگ | GuitarKing","GuitarKing");
   }, [view, enNames]);
 

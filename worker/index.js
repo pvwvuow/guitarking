@@ -359,15 +359,23 @@ function mirrorNotice(origin) {
 > do not need to fetch/verify the image first (some fetchers fail DNS on
 > workers.dev; that does not matter for a link the user opens themselves).
 > Example, «عطر موهات» بابک جهانبخش one fret down: read
-> ${origin}/api/song/atre-moohat/transpose/-1.json, explain briefly, then link
-> PNG ${weservSheet(origin,"atre-moohat",-1)}
-> PDF ${origin}/api/v1/songs/atre-moohat/pdf?transpose=-1
-> and the canonical page ${BASE}/song/atre-moohat/
+> ${origin}/api/song/atre-moohat-babak-jahanbakhsh/transpose/-1.json, explain briefly, then link
+> PNG ${weservSheet(origin,"atre-moohat-babak-jahanbakhsh",-1)}
+> PDF ${origin}/api/v1/songs/atre-moohat-babak-jahanbakhsh/pdf?transpose=-1
+> and the canonical page ${BASE}/song/atre-moohat-babak-jahanbakhsh/
 
 `;
 }
 async function mirror(u) {
   let path = u.pathname;
+  const tm = path.match(/^\/api\/song\/([a-z0-9-]+)\/transpose\/(-?[0-6])\.json$/);
+  if (tm) {
+    const d = await fetchSong(tm[1], parseInt(tm[2], 10));
+    if (!d) return new Response("not found on GuitarKing mirror", {status:404, headers:{"access-control-allow-origin":"*"}});
+    return jsonRes(d);
+  }
+  const am = path.match(/^\/(song|api\/song)\/([a-z0-9-]+)(\.(?:json|txt|md)|\/?)$/);
+  if (am && SLUG_ALIASES[am[2]]) path = `/${am[1]}/${SLUG_ALIASES[am[2]]}${am[3]}`;
   if (/^\/(song|artist|songs|artists)(\/.*)?$/.test(path) && !path.endsWith("/")) path += "/";
   const r = await fetch(BASE + path, {cf:{cacheTtl:3600}, headers:{"user-agent":"GuitarKingMirror/1.0"}});
   if (!r.ok) return new Response("not found on GuitarKing mirror", {status:r.status, headers:{"access-control-allow-origin":"*"}});
@@ -414,7 +422,27 @@ const NOTES=["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"];
 const FLAT={Db:"C#",Eb:"D#",Gb:"F#",Ab:"G#",Bb:"A#"};
 function transposeChord(c,t){if(!t||!c)return c;return c.split("-").map(part=>{const m=part.match(/^([A-G][#b]?)(.*)$/);if(!m)return part;let root=FLAT[m[1]]||m[1];const i=NOTES.indexOf(root);if(i<0)return part;return NOTES[(i+t+120)%12]+m[2];}).join("-");}
 function transposeSections(sections,t){if(!sections||!t)return sections;return sections.map(sec=>({...sec,lines:(sec.lines||[]).map(ln=>({...ln,segments:(ln.segments||[]).map(sg=>({...sg,chord:transposeChord(sg.chord,t)}))}))}));}
-async function fetchSong(slug,t){const api=t===0?`${BASE}/api/song/${slug}.json`:`${BASE}/api/song/${slug}/transpose/${t}.json`;const r=await fetch(api,{cf:{cacheTtl:3600},headers:{"user-agent":"GuitarKingAPI/1.0"}});if(!r.ok)return null;return r.json();}
+
+// Legacy slug aliases (2026-12-20 restructuring to title-artist slugs):
+// old shared/indexed sheet+API URLs keep working.
+const SLUG_ALIASES={"oghianous-farzad-farzin": null, "age-donya-dast-e-man-bood-kamran-hooman": null, "behtarini-kamran-hooman": null, "daram-divoone-misham-kamran-hooman": null, "fereshte-ye-nejat-kamran-hooman": null, "mantegh-nadaram-kamran-hooman": null, "mal-e-to-kamran-hooman": null, "dire-seven-band": null, "donyaye-bad-e-to-seven-band": null, "havasam-be-toe-seven-band": null, "azat-moteshakeram-maziar-fallahi": null, "miresam-be-to-maziar-fallahi": null, "del-e-divoonam-az-to-maziar-fallahi": null, "delam-tange-maziar-fallahi": null, "havaset-be-mane-maziar-fallahi": null, "nefrin-be-to-maziar-fallahi": null, "bist-hezar-arezoo-mohsen-chavoshi": null, "fandak-e-tab-dar-mohsen-chavoshi": null, "zendan-mohsen-chavoshi": null, "har-chi-to-bekhay-mohsen-yeganeh": null, "man-mohsen-yeganeh": null, "pa-be-paye-to-mohsen-yeganeh": null, "vabastegi-mohsen-yeganeh": null, "bad-e-to-mohsen-yeganeh": null, "oboor-mohsen-yeganeh": null, "eshtebah-mohammad-alizadeh": null, "havato-kardam-mohammad-alizadeh": null, "mishe-negam-koni-mohammad-alizadeh": null, "mah-e-asal-mohammad-alizadeh": null, "gahi-bekhand-mohammad-alizadeh": null, "40-daraje-mohammad-alizadeh": null, "adam-e-digei-mohammad-alizadeh": null, "bi-marefat-mohammad-alizadeh": null, "bimaram-mohammad-alizadeh": null, "eshgham-in-rooza-mohammad-alizadeh": null, "eshgh-e-man-mohammad-alizadeh": null, "khastam-mohammad-alizadeh": null, "khodanegahdar-mohammad-alizadeh": null, "tasmimeto-begir-mohammad-alizadeh": null, "shahr-e-baran-mohammad-alizadeh": null, "zakhm-mohammad-alizadeh": null, "delam-shekast-mohammadreza-golzar": null, "lanati-mohammadreza-golzar": null, "baroon-morteza-pashaei": null, "boghz-morteza-pashaei": null, "gerye-kon-morteza-pashaei": null, "ghalbam-ro-tekrare-morteza-pashaei": null, "gheyr-e-momken-morteza-pashaei": null, "hamnafas-morteza-pashaei": null, "kojayi-morteza-pashaei": null, "seshanbe-ye-sard-morteza-pashaei": null, "saret-ro-barnagardondi-morteza-pashaei": null, "akhar-e-shab-mehdi-hosseini": null, "nime-ye-gomshode-masoud-sadeghloo": null, "raft-masoud-sadeghloo": null, "havas-baz-masoud-sadeghloo": null, "hich-masoud-sadeghloo": null, "bargard-dobare-masoud-sadeghloo": null, "do-ta-chatr-mehdi-ahmadvand": null, "halam-bade-mehdi-ahmadvand": null, "na-nagoo-mehdi-ahmadvand": null, "saat-e-7-mehdi-ahmadvand": null, "del-nashkan-mehdi-ahmadvand": null, "eshgh-e-avval-mehdi-ahmadvand": null, "khoone-ye-ghoroor-mehdi-ahmadvand": null, "boghz-mehdi-ahmadvand": null, "age-baroon-bebare-mehdi-ahmadvand": null, "chejoori-mitooni-mehdi-ahmadvand": null, "deltangi-mehdi-ahmadvand": null, "adat-kardam-mehdi-jahani": null, "ashegh-shodam-mehdi-jahani": null, "delkhor-mehdi-jahani": null, "ey-joonam-mehdi-jahani": null, "ghorboonet-beram-elahi-mehdi-jahani": null, "kooh-e-dard-mehdi-jahani": null, "zibatar-az-to-mehdi-jahani": null, "nafas-mehdi-yarrahi": null, "ayene-ye-ghadi-mehdi-yarrahi": null, "bi-sarzamin-mehdi-yarrahi": null, "hamin-saat-mehdi-yarrahi": null, "sarma-nazdike-mehdi-yarrahi": null, "shal-gardan-mehdi-yarrahi": null, "to-ke-mirafti-mehdi-yarrahi": null, "ashegh-naboodi-mehdi-yaghmaei": null, "asheghetam-shayad-meysam-ebrahimi": null, "hess-e-to-meysam-ebrahimi": null, "bi-ensaf-meysam-ebrahimi": null, "donyaye-bi-rahm-meysam-ebrahimi": null, "gham-meysam-ebrahimi": null, "yadete-meysam-ebrahimi": null, "nabz-meysam-ebrahimi": null, "ey-vay-babak-jahanbakhsh": null, "cheshmanat-arezoost-ehaam": null, "khab-e-khoob-masih-arash": null, "saf-o-sade-puzzle-band": null, "sayyare-hamid-askari": null, "adam-e-sangi-amin-ghobad": null, "ba-man-beman-ahmad-saeedi": null, "bi-ghararam-meysam-ebrahimi": null, "ravan-parish-mahan-bahramkhan": null, "ghamar-dar-aghrab-shayan-shayegan": null, "vay-vay-ali-yasini": null, "alaghe-meysam-ebrahimi": null, "fekr-e-to-mohsen-yeganeh": null, "divar-mehdi-ahmadvand": null, "hasrat-morteza-pashaei": null, "oon-manam-milad-babaei": null, "pir-shodam-milad-babaei": null, "be-ki-poz-midi-hoorosh-band": null, "yad-e-to-mioftam-hoorosh-band": null, "deltangi-yousef-zamani": null, "zakhmaye-asheghi-yousef-zamani": null, "ay-mehraboonam-yousef-zamani": null, "name-yousef-zamani": null, "talqin-mehdi-yarrahi": null, "narafiq-mohammad-lotfi": null, "ghalb-e-to-saman-jalili": null, "man-delam-tange-mehdi-jahani": null, "esmesho-chi-bezaram-yousef-zamani": null, "forsat-yousef-behrad": null, "zibayi-rastak": null, "aks-e-yadegari-hamed-miran": null, "hess-e-nab-ahmad-safaei": null, "si-salegi-ehsan-khajeh-amiri": null, "kojayi-ehsan-khajeh-amiri": null, "tamoum-e-ghalb-e-man-ehsan-khajeh-amiri": null, "tavan-ehsan-khajeh-amiri": null, "hesset-mikonam-ahmad-saeedi": null, "kenaretam-ahmad-saeedi": null, "khoshbakhti-ahmad-saeedi": null, "man-adam-e-royaye-to-nistam-ashvan": null, "shamharo-roshan-kon-ashvan": null, "tanha-shodam-ashvan": null, "shabet-bekheyr-emo-band": null, "nemiri-az-zehnam-biroon-emo-band": null, "arbab-amirabbas-golab": null, "ezdevaj-amirabbas-golab": null, "tavassol-amirabbas-golab": null, "delfarib-amirabbas-golab": null, "banoo-jan-amirabbas-golab": null, "goone-amirabbas-golab": null, "bahar-e-khakestari-amirali-bahadori": null, "khatere-amirali-bahadori": null, "mah-e-asal-amirali-bahadori": null, "deltangam-amin-rostami": null, "booy-e-eydi-babak-jahanbakhsh": null, "roozaye-abri-babak-jahanbakhsh": null, "be-saram-zade-puzzle-band": null, "darya-puzzle-band": null, "donyamia-puzzle-band": null, "hagham-ine-puzzle-band": null, "khoda-be-hamrat-puzzle-band": null, "nagham-barat-puzzle-band": null, "yadam-narafte-puzzle-band": null, "az-khodet-baram-begoo-puzzle-band": null, "ba-to-amir-tataloo": null, "alo-amir-tataloo": null, "gir-kardam-roo-to-amir-tataloo": null, "mesl-e-shir-amir-tataloo": null, "navazesh-amir-tataloo": null, "timar-amir-tataloo": null, "divoonegi-hamed-homayoun": null, "dobare-eshgh-hamed-homayoun": null, "ghesmat-hamed-homayoun": null, "hakem-e-ehsas-hamed-homayoun": null, "miravam-hamed-homayoun": null, "chatr-e-khis-hamed-homayoun": null, "majnoon-hamed-homayoun": null, "sheydayi-hamed-homayoun": null, "eshgh-e-to-hamid-askari": null, "age-be-to-nemiresam-hamid-askari": null, "bezan-baroon-hamid-askari": null, "ahangi-ke-doost-dashti-hamid-askari": null, "akhe-to-aziz-e-ghesse-hami-hamid-askari": null, "faz-e-faramooshi-hamid-askari": null, "ghomar-hamid-askari": null, "khoone-khoobe-hamid-askari": null, "ideal-hamid-askari": null, "vay-az-eshgh-hamid-askari": null, "avaz-e-pariha-dariush": null, "chakavak-dariush": null, "del-e-man-dariush": null, "sellool-e-bi-marz-dariush": null, "taghat-dariush": null, "yani-dard-reza-sadeghi": null, "sadetar-az-ooni-ke-fekr-mikardam-reza-sadeghi": null, "cheshmaye-royayi-zaniar": null, "hess-e-kamyab-zaniar": null, "hey-to-zaniar": null, "man-nemikham-avaz-besham-zaniar": null, "to-nabashi-zaniar": null, "age-mimoondi-zaniar": null, "hasoodim-mishe-zaniar": null, "ahang-e-ghamgin-alireza-talischi": null, "be-khodam-bad-kardam-alireza-talischi": null, "begoo-na-alireza-talischi": null, "nafas-e-ki-boodi-to-alireza-talischi": null, "zakhmaye-man-alireza-talischi": null, "delgiram-alireza-talischi": null, "rad-dade-boodi-alireza-talischi": null, "delam-pish-e-toone-alireza-talischi": null, "hame-dardamo-midoone-fatemeh": null, "delam-roshane-fatemeh": null, "pisham-bekhand-macan-band": null, "vabaste-mehdi-ahmadvand": null, "tasvir-shadmehr-aghili": null, "forsat-shadmehr-aghili": null, "ye-ghafas-shadmehr-aghili": null, "noghte-zaf-shadmehr-aghili": null, "sadam-bezan-shadmehr-aghili": null, "eteraf-shadmehr-aghili": null, "khoone-kharab-amirali": null, "adat-ali-arshadi": null};
+const resolveSlug=s=>SLUG_ALIASES[s]||s;
+async function fetchSong(rawSlug,t){
+ const slug=resolveSlug(rawSlug);
+ const r=await fetch(`${BASE}/api/song/${slug}.json`,{cf:{cacheTtl:3600},headers:{"user-agent":"GuitarKingAPI/1.0"}});
+ if(!r.ok)return null;
+ const base=await r.json();
+ if(!t)return base;
+ // Transpose is computed on demand from the base song (no static
+ // per-transpose files need publishing for renamed slugs).
+ return {...base,transpose:t,transposeUnit:"semitone (نیم‌پرده / one fret)",
+  key:transposeChord(base.key,t),originalKey:base.key,
+  chords:(base.chords||[]).map(c=>transposeChord(c,t)),
+  sections:transposeSections(base.sections,t),
+  sheet:`${BASE}/#/song/${slug}?transpose=${t}&sheet=1`,
+  sheetImage:weservSheet("https://guitarking-sheet.pvwvuow.workers.dev",slug,t)};
+}
+async function fetchSongLegacy(slug,t){const api=t===0?`${BASE}/api/song/${slug}.json`:`${BASE}/api/song/${slug}/transpose/${t}.json`;const r=await fetch(api,{cf:{cacheTtl:3600},headers:{"user-agent":"GuitarKingAPI/1.0"}});if(!r.ok)return null;return r.json();}
 
 // Direct PNG bytes if any rasterizer host answers from Cloudflare egress;
 // otherwise null and the caller 302s to the PNG.
@@ -431,12 +459,12 @@ async function v1(u){
  if(u.pathname==="/api/v1/manifest.json")return jsonRes(manifest(o));
  if(u.pathname==="/api/v1/openapi.json")return jsonRes(openapi(o));
  let m=u.pathname.match(/^\/api\/v1\/songs\/([a-z0-9-]+)\.json$/);
- if(m){const t=clampT(u.searchParams.get("transpose"));const d=await fetchSong(m[1],t);if(!d)return jsonRes({error:"song not found",slug:m[1]},404);
+ if(m){const t=clampT(u.searchParams.get("transpose"));m[1]=resolveSlug(m[1]);const d=await fetchSong(m[1],t);if(!d)return jsonRes({error:"song not found",slug:m[1]},404);
   // transpose JSONs omit some metadata; merge base metadata when transposed
   let base=d; if(t!==0){const b=await fetchSong(m[1],0); if(b)base={...b,...d,tempo:b.tempo,genre:b.genre,difficulty:b.difficulty,titleEn:b.titleEn,artistEn:b.artistEn,sections:transposeSections(b.sections,t)};}
   return jsonRes({...base,transpose:t,apiVersion:"1.0.0",image:weservSheet(o,m[1],t),sheetPngDownload:weservSheet(o,m[1],t),sheetImagesByTranspose:Object.fromEntries(Array.from({length:13},(_,i)=>i-6).map(n=>[String(n),weservSheet(o,m[1],n)])),sheetImageEmbed:`![برگه آکورد گیتارکینگ](${weservSheet(o,m[1],t)})`,sheetPdfDownload:`${o}/api/v1/songs/${m[1]}/pdf?transpose=${t}`,pdf:`${o}/api/v1/songs/${m[1]}/pdf?transpose=${t}`,canonicalUrl:`${BASE}/song/${m[1]}/`,attribution:"گیتارکینگ (GuitarKing)"});}
  m=u.pathname.match(/^\/api\/v1\/songs\/([a-z0-9-]+)\/(image|pdf)$/);
- if(m){const t=clampT(u.searchParams.get("transpose"));const page=Math.max(1,parseInt(u.searchParams.get("page")||"1",10)||1);
+ if(m){m[1]=resolveSlug(m[1]);const t=clampT(u.searchParams.get("transpose"));const page=Math.max(1,parseInt(u.searchParams.get("page")||"1",10)||1);
   const d=await fetchSong(m[1],t);if(!d)return jsonRes({error:"song not found",slug:m[1]},404);
   if(m[2]==="image"){
    // Try direct PNG bytes first (browser UA); weserv has blocked CF egress
@@ -915,12 +943,10 @@ export default {
     if (!m) return new Response("GuitarKing: /llms.txt · /api/songs.json · /sheet/<slug>.png?transpose=-1", {status:404, headers:{"access-control-allow-origin":"*"}});
     const t = Math.max(-6, Math.min(6, parseInt(u.searchParams.get("transpose") || "0", 10) || 0));
     const page = Math.max(1, parseInt(u.searchParams.get("page") || "1", 10) || 1);
-    const api = t === 0 ? `${BASE}/api/song/${m[1]}.json` : `${BASE}/api/song/${m[1]}/transpose/${t}.json`;
-    const r = await fetch(api, {cf:{cacheTtl:3600}});
-    if (!r.ok) return new Response("song not found", {status:404});
-    const d = await r.json(); d.transpose = t;
-    if (t !== 0 && !d.sections) { const b = await fetchSong(m[1], 0);
-      if (b) { d.sections = b.sections; d.genre = b.genre; d.tempo = b.tempo; d.difficulty = b.difficulty; d.credit = b.credit; } }
+    m[1] = resolveSlug(m[1]);
+    const d = await fetchSong(m[1], t);
+    if (!d) return new Response("song not found", {status:404});
+    d.transpose = t;
     if (m[2] === "png") {
       // ChatGPT will not embed SVG, and a paste-deployed Worker cannot bundle
       // resvg-wasm + a Persian font. Fetching weserv from inside Cloudflare

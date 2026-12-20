@@ -17,6 +17,7 @@
 
 import { TELEGRAM_SONGS, TELEGRAM_EN } from "./telegram-songs";
 import { GUITAREMAN_SONGS, GUITAREMAN_EN } from "./guitareman-songs";
+import { resolveSlug } from "./slug-aliases";
 export interface SheetSeg {
   chord: string;
   text: string;
@@ -37,23 +38,23 @@ export interface BotSection {
 export const EN_NAMES: Record<string, { title: string; artist: string }> = {
   "donyaye-dige-asef-aria": { title: "Donyaye Dige", artist: "Asef Aria" },
   "zemestan-alireza-ghorbani": { title: "Zemestan", artist: "Alireza Ghorbani" },
-  "farari": { title: "Farari", artist: "Sogand" },
-  "atre-moohat": { title: "Atre Moohat", artist: "Babak Jahanbakhsh" },
-  "ghame-paeez": { title: "Ghame Paeez", artist: "Siavash Ghomayshi" },
-  "vali-man": { title: "Vali Man", artist: "Shervin Hajipour" },
-  bazi: { title: "Bazi", artist: "Valayar" },
-  taghas: { title: "Taghas", artist: "Hamid Askari" },
-  "sad-gozashtam": { title: "Sad Gozashtam", artist: "Ramin Bibak" },
-  "koo-beheshtemoon": { title: "Koo Beheshtemoon", artist: "Amin Ghobad" },
-  "dehati": { title: "Dehati", artist: "Shadmehr Aghili" },
-  "taghdir": { title: "Taghdir", artist: "Shadmehr Aghili" },
-  "adat": { title: "Adat", artist: "Shadmehr Aghili" },
-  "nashkan-delamo": { title: "Nashkan Delamo", artist: "Mohsen Yeganeh" },
-  "sokoot": { title: "Sokoot", artist: "Mohsen Yeganeh" },
-  "behet-ghol-midam": { title: "Behet Ghol Midam", artist: "Mohsen Yeganeh" },
-  "man-amadeh-am": { title: "Man Amadeh Am", artist: "Googoosh" },
-  "do-panjereh": { title: "Do Panjereh", artist: "Googoosh" },
-  "pol": { title: "Pol", artist: "Googoosh" },
+  "farari-sogand": { title: "Farari", artist: "Sogand" },
+  "atre-moohat-babak-jahanbakhsh": { title: "Atre Moohat", artist: "Babak Jahanbakhsh" },
+  "ghame-paeez-siavash-ghomayshi": { title: "Ghame Paeez", artist: "Siavash Ghomayshi" },
+  "vali-man-shervin-hajipour": { title: "Vali Man", artist: "Shervin Hajipour" },
+  "bazi-valayar": { title: "Bazi", artist: "Valayar" },
+  "taghas-hamid-askari": { title: "Taghas", artist: "Hamid Askari" },
+  "sad-gozashtam-ramin-bibak": { title: "Sad Gozashtam", artist: "Ramin Bibak" },
+  "koo-beheshtemoon-amin-ghobad": { title: "Koo Beheshtemoon", artist: "Amin Ghobad" },
+  "dehati-shadmehr-aghili": { title: "Dehati", artist: "Shadmehr Aghili" },
+  "taghdir-shadmehr-aghili": { title: "Taghdir", artist: "Shadmehr Aghili" },
+  "adat-shadmehr-aghili": { title: "Adat", artist: "Shadmehr Aghili" },
+  "nashkan-delamo-mohsen-yeganeh": { title: "Nashkan Delamo", artist: "Mohsen Yeganeh" },
+  "sokoot-mohsen-yeganeh": { title: "Sokoot", artist: "Mohsen Yeganeh" },
+  "behet-ghol-midam-mohsen-yeganeh": { title: "Behet Ghol Midam", artist: "Mohsen Yeganeh" },
+  "man-amadeh-am-googoosh": { title: "Man Amadeh Am", artist: "Googoosh" },
+  "do-panjereh-googoosh": { title: "Do Panjereh", artist: "Googoosh" },
+  "pol-googoosh": { title: "Pol", artist: "Googoosh" },
   "gol-e-baroon-zadeh-dariush": { title: "Gol E Baroon Zadeh", artist: "Dariush" },
   "booy-e-gandom-dariush": { title: "Booy E Gandom", artist: "Dariush" },
   "cheshm-e-man-dariush": { title: "Cheshm E Man", artist: "Dariush" },
@@ -108,9 +109,9 @@ export const EN_NAMES: Record<string, { title: string; artist: string }> = {
   "chera-rafti-homayoun-shajarian": { title: "Chera Rafti", artist: "Homayoun Shajarian" },
   "havaye-geryeh-homayoun-shajarian": { title: "Havaye Geryeh", artist: "Homayoun Shajarian" },
   "iran-e-man-homayoun-shajarian": { title: "Iran E Man", artist: "Homayoun Shajarian" },
-  "morgh-e-sahar-mohammad-reza-shajarian": { title: "Morgh-e Sahar", artist: "Mohammad Reza Shajarian" },
-  "bebaar-ey-baaroon-mohammad-reza-shajarian": { title: "Bebaar Ey Baaroon", artist: "Mohammad Reza Shajarian" },
-  "iran-ey-saraye-omid-mohammad-reza-shajarian": { title: "Iran Ey Saraye Omid", artist: "Mohammad Reza Shajarian" },
+  "morgh-e-sahar-mohammadreza-shajarian": { title: "Morgh-e Sahar", artist: "Mohammad Reza Shajarian" },
+  "bebaar-ey-baaroon-mohammadreza-shajarian": { title: "Bebaar Ey Baaroon", artist: "Mohammad Reza Shajarian" },
+  "iran-ey-saraye-omid-mohammadreza-shajarian": { title: "Iran Ey Saraye Omid", artist: "Mohammad Reza Shajarian" },
   "ghors-e-ghamar-behnam-bani": { title: "Ghors-e Ghamar", artist: "Behnam Bani" },
   "akhmato-va-kon-behnam-bani": { title: "Akhmato Va Kon", artist: "Behnam Bani" },
   "hame-ye-donyam-behnam-bani": { title: "Hame-ye Donyam", artist: "Behnam Bani" },
@@ -2450,7 +2451,7 @@ export const SONGS: SongEntry[] = [
 ]
 },
 {
-  slug: 'farari',
+  slug: 'farari-sogand',
  "title": "فراری",
  "artist": "سوگند",
  "genre": "پاپ",
@@ -3436,7 +3437,7 @@ export const SONGS: SongEntry[] = [
  ]
 },
 {
-  slug: 'atre-moohat',
+  slug: 'atre-moohat-babak-jahanbakhsh',
  "title": "عطر موهات",
  "artist": "بابک جهانبخش",
  "genre": "پاپ",
@@ -4483,7 +4484,7 @@ export const SONGS: SongEntry[] = [
  ]
 },
 {
- slug: 'ghame-paeez',
+ slug: 'ghame-paeez-siavash-ghomayshi',
  "title": "غم پاییز",
  "artist": "سیاوش قمیشی",
  "genre": "پاپ",
@@ -5003,7 +5004,7 @@ export const SONGS: SongEntry[] = [
  ]
 },
 {
-  slug: 'vali-man',
+  slug: 'vali-man-shervin-hajipour',
  "title": "ولی من",
  "artist": "شروین حاجی‌پور",
  "genre": "پاپ",
@@ -6372,7 +6373,7 @@ export const SONGS: SongEntry[] = [
  "bpb": 4
 },
 {
-  slug: 'bazi',
+  slug: 'bazi-valayar',
   title: 'بازی',
   artist: 'والایار',
   genre: 'پاپ',
@@ -6561,7 +6562,7 @@ export const SONGS: SongEntry[] = [
     bpb: 4,
 },
 {
-  slug: 'taghas',
+  slug: 'taghas-hamid-askari',
   title: 'تقاص',
   artist: 'حمید عسکری',
   genre: 'پاپ',
@@ -6805,7 +6806,7 @@ export const SONGS: SongEntry[] = [
     bpb: 4,
 },
   {
-    slug: "sad-gozashtam",
+    slug: "sad-gozashtam-ramin-bibak",
     title: "صد گذاشتم",
     artist: "رامین بی باک",
     genre: "پاپ",
@@ -7295,7 +7296,7 @@ export const SONGS: SongEntry[] = [
     },
   },
   {
-    slug: "koo-beheshtemoon",
+    slug: "koo-beheshtemoon-amin-ghobad",
     title: "کو بهشتمون",
     artist: "امین قباد",
     genre: "پاپ",
@@ -7475,7 +7476,7 @@ export const SONGS: SongEntry[] = [
     },
   },
 {
- slug: 'dehati',
+ slug: 'dehati-shadmehr-aghili',
  "title": "دهاتی",
  "artist": "شادمهر عقیلی",
  "genre": "پاپ",
@@ -7649,7 +7650,7 @@ export const SONGS: SongEntry[] = [
  "tempo": 120
 },
 {
- slug: 'taghdir',
+ slug: 'taghdir-shadmehr-aghili',
  "title": "تقدیر",
  "artist": "شادمهر عقیلی",
  "genre": "پاپ",
@@ -7863,7 +7864,7 @@ export const SONGS: SongEntry[] = [
  "tempo": 114
 },
 {
- slug: 'adat',
+ slug: 'adat-shadmehr-aghili',
  "title": "عادت",
  "artist": "شادمهر عقیلی",
  "genre": "پاپ",
@@ -8063,7 +8064,7 @@ export const SONGS: SongEntry[] = [
  "tempo": 72
 },
 {
- slug: 'nashkan-delamo',
+ slug: 'nashkan-delamo-mohsen-yeganeh',
  "title": "نشکن دلمو",
  "artist": "محسن یگانه",
  "genre": "پاپ",
@@ -8152,7 +8153,7 @@ export const SONGS: SongEntry[] = [
  ]
 },
 {
- slug: 'sokoot',
+ slug: 'sokoot-mohsen-yeganeh',
  "title": "سکوت",
  "artist": "محسن یگانه",
  "genre": "پاپ",
@@ -8302,7 +8303,7 @@ export const SONGS: SongEntry[] = [
  ]
 },
 {
- slug: 'behet-ghol-midam',
+ slug: 'behet-ghol-midam-mohsen-yeganeh',
  "title": "بهت قول میدم",
  "artist": "محسن یگانه",
  "genre": "پاپ",
@@ -8462,7 +8463,7 @@ export const SONGS: SongEntry[] = [
  ]
 },
 {
- slug: 'man-amadeh-am',
+ slug: 'man-amadeh-am-googoosh',
  "title": "من آمده‌ام",
  "artist": "گوگوش",
  "genre": "پاپ",
@@ -8698,7 +8699,7 @@ export const SONGS: SongEntry[] = [
  ]
 },
 {
- slug: 'do-panjereh',
+ slug: 'do-panjereh-googoosh',
  "title": "دو پنجره",
  "artist": "گوگوش",
  "genre": "پاپ",
@@ -9004,7 +9005,7 @@ export const SONGS: SongEntry[] = [
  ]
 },
 {
- slug: 'pol',
+ slug: 'pol-googoosh',
  "title": "پل",
  "artist": "گوگوش",
  "genre": "پاپ",
@@ -22610,7 +22611,7 @@ export const SONGS: SongEntry[] = [
  ]
 },
 {
- slug: "morgh-e-sahar-mohammad-reza-shajarian",
+ slug: "morgh-e-sahar-mohammadreza-shajarian",
  "title": "مرغ سحر",
  "artist": "محمدرضا شجریان",
  "genre": "فولک",
@@ -22938,7 +22939,7 @@ export const SONGS: SongEntry[] = [
  ]
 },
 {
- slug: "bebaar-ey-baaroon-mohammad-reza-shajarian",
+ slug: "bebaar-ey-baaroon-mohammadreza-shajarian",
  "title": "ببار ای بارون",
  "artist": "محمدرضا شجریان",
  "genre": "فولک",
@@ -23140,7 +23141,7 @@ export const SONGS: SongEntry[] = [
  ]
 },
 {
- slug: "iran-ey-saraye-omid-mohammad-reza-shajarian",
+ slug: "iran-ey-saraye-omid-mohammadreza-shajarian",
  "title": "ایران ای سرای امید",
  "artist": "محمدرضا شجریان",
  "genre": "فولک",
@@ -29717,10 +29718,11 @@ export const SONGS: SongEntry[] = [
 
 SONGS.push(...TELEGRAM_SONGS, ...GUITAREMAN_SONGS);
 
-export const FEATURED_SLUG = "koo-beheshtemoon";
+export const FEATURED_SLUG = "koo-beheshtemoon-amin-ghobad";
 
 export function getSong(slug: string): SongEntry | undefined {
-  return SONGS.find((s) => s.slug === slug);
+  const resolved = resolveSlug(slug);
+  return SONGS.find((s) => s.slug === resolved);
 }
 
 /** unique chords of a song, in order of appearance (cap 12) */

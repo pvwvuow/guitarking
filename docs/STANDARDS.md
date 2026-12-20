@@ -1,4 +1,4 @@
-# GuitarKing standards audit (2026-12-19)
+# GuitarKing standards audit (2026-12-19, slug/SEO update 2026-12-20)
 
 Checked: SEO, accessibility, performance, security, PWA, metadata,
 sitemap, robots, structured data.
@@ -24,3 +24,24 @@ sitemap, robots, structured data.
   official custom domain are owner-account steps.
 - CSP still needs 'unsafe-inline' for Next static export inline
   script/style; a nonce-based policy needs a server/CDN.
+
+## Slug structure (2026-12-20)
+- Every song URL is `title-artist` transliterated, lowercase,
+  hyphenated (e.g. `/song/bad-e-to-mohsen-yeganeh/`); no opaque
+  archive codes (tg24/gm1313/gmc18) in any user-visible URL.
+  New songs MUST follow this; English title/artist names are the
+  slug source, so add them with the song.
+- Legacy slugs live in `src/lib/slug-aliases.ts` and keep working:
+  app hash routes canonicalise, static old pages canonical-link to
+  the new URL and redirect visitors to the app, library/favourites
+  stored slugs resolve, sheet Worker resolves old API/sheet slugs.
+  Alias pages are never in the sitemap; canonical/internal links/
+  API/llms only ever name the new slug.
+- Standards applied with the migration (Google Search Central URL
+  structure + title-link guidance): descriptive hyphenated words,
+  one canonical per song, BreadcrumbList on song/artist/category
+  pages, MusicRecording/Person JSON-LD matching visible content,
+  no meta keywords, no hash-URL SearchAction, transpose computed
+  on demand by the sheet Worker instead of static per-transpose
+  files. Skipped: hreflang-en (EN is a same-URL toggle, no separate
+  English URLs), square OG raster (known icon gap above).

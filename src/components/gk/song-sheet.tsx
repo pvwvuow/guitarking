@@ -1055,7 +1055,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
               </div>
             ))}
           </div>
-          {onPlayDemo && song.slug === "koo-beheshtemoon" && (
+          {onPlayDemo && song.slug === "koo-beheshtemoon-amin-ghobad" && (
             <Button className="mt-5 gk-btn gk-btn-red" onClick={onPlayDemo}>
               {tx(enMode, "پخش و تحلیل کامل این آهنگ", "Play and fully analyze this song")}
             </Button>

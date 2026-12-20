@@ -4,7 +4,7 @@ import { SONGS } from "../src/lib/songs";
 import { writeFileSync } from "fs";
 
 const slugs = process.argv.slice(2).length ? process.argv.slice(2)
-  : ["bazi", "taghas", "sad-gozashtam", "koo-beheshtemoon"];
+  : ["bazi-valayar", "taghas-hamid-askari", "sad-gozashtam-ramin-bibak", "koo-beheshtemoon-amin-ghobad"];
 for (const slug of slugs) {
   const s = SONGS.find((x) => x.slug === slug);
   if (!s) throw new Error("song not found: " + slug);

@@ -2,6 +2,8 @@
    Folders/playlists and followed artists live only in the browser,
    like likes (gk-likes) and recent (gk-recent). */
 
+import { resolveSlug } from "./slug-aliases";
+
 export interface GkFolder {
   id: string;
   name: string;
@@ -17,10 +19,12 @@ export function loadFolders(): GkFolder[] {
   try {
     const raw = JSON.parse(localStorage.getItem(FOLDERS_KEY) || "[]");
     if (!Array.isArray(raw)) return [];
-    return raw.filter(
-      (f): f is GkFolder =>
-        f && typeof f.id === "string" && typeof f.name === "string" && Array.isArray(f.songs)
-    );
+    return raw
+      .filter(
+        (f): f is GkFolder =>
+          f && typeof f.id === "string" && typeof f.name === "string" && Array.isArray(f.songs)
+      )
+      .map((f) => ({ ...f, songs: [...new Set(f.songs.map(resolveSlug))] }));
   } catch {
     return [];
   }

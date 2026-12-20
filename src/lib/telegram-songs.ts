@@ -1,858 +1,858 @@
 /* Telegram chord sheets (Mohammad's own GuitarKing sheets, extracted 2026-12-17) */
 import type { SongEntry } from "./songs";
 export const TELEGRAM_EN: Record<string,{title:string;artist:string}> = {
- "tg0": {
+ "oghianous-farzad-farzin": {
   "title": "اقیانوس",
   "artist": "فرزاد فرزین"
  },
- "tg1": {
+ "age-donya-dast-e-man-bood-kamran-hooman": {
   "title": "اگه دنیا دست من بود",
   "artist": "Kamran & Hooman"
  },
- "tg2": {
+ "behtarini-kamran-hooman": {
   "title": "بهترینی",
   "artist": "Kamran & Hooman"
  },
- "tg3": {
+ "daram-divoone-misham-kamran-hooman": {
   "title": "دارم دیوونه میشم",
   "artist": "Kamran & Hooman"
  },
- "tg4": {
+ "fereshte-ye-nejat-kamran-hooman": {
   "title": "فرشته نجات",
   "artist": "Kamran & Hooman"
  },
- "tg5": {
+ "mantegh-nadaram-kamran-hooman": {
   "title": "منطق ندارم",
   "artist": "Kamran & Hooman"
  },
- "tg6": {
+ "mal-e-to-kamran-hooman": {
   "title": "مال تو",
   "artist": "Kamran & Hooman"
  },
- "tg7": {
+ "dire-seven-band": {
   "title": "دیره",
   "artist": "Seven Band"
  },
- "tg8": {
+ "donyaye-bad-e-to-seven-band": {
   "title": "دنیای بعد تو",
   "artist": "Seven Band"
  },
- "tg9": {
+ "havasam-be-toe-seven-band": {
   "title": "حواسم به توئه",
   "artist": "Seven Band"
  },
- "tg10": {
+ "azat-moteshakeram-maziar-fallahi": {
   "title": "ازت متشکرم",
   "artist": "Maziar Fallahi"
  },
- "tg11": {
+ "miresam-be-to-maziar-fallahi": {
   "title": "میرسم به تو",
   "artist": "Maziar Fallahi"
  },
- "tg12": {
+ "del-e-divoonam-az-to-maziar-fallahi": {
   "title": "دل دیوونم از تو",
   "artist": "Maziar Fallahi"
  },
- "tg13": {
+ "delam-tange-maziar-fallahi": {
   "title": "دلم تنگه",
   "artist": "Maziar Fallahi"
  },
- "tg14": {
+ "havaset-be-mane-maziar-fallahi": {
   "title": "حواست به منه",
   "artist": "Maziar Fallahi"
  },
- "tg15": {
+ "nefrin-be-to-maziar-fallahi": {
   "title": "نفرین به تو",
   "artist": "Maziar Fallahi"
  },
- "tg16": {
+ "bist-hezar-arezoo-mohsen-chavoshi": {
   "title": "بیست هزار آرزو",
   "artist": "Mohsen Chavoshi"
  },
- "tg17": {
+ "fandak-e-tab-dar-mohsen-chavoshi": {
   "title": "فندک تب دار",
   "artist": "Mohsen Chavoshi"
  },
- "tg18": {
+ "zendan-mohsen-chavoshi": {
   "title": "زندان",
   "artist": "Mohsen Chavoshi"
  },
- "tg19": {
+ "har-chi-to-bekhay-mohsen-yeganeh": {
   "title": "هر چی تو بخوای",
   "artist": "محسن یگانه"
  },
- "tg20": {
+ "man-mohsen-yeganeh": {
   "title": "من",
   "artist": "محسن یگانه"
  },
- "tg22": {
+ "pa-be-paye-to-mohsen-yeganeh": {
   "title": "پا به پای تو",
   "artist": "محسن یگانه"
  },
- "tg23": {
+ "vabastegi-mohsen-yeganeh": {
   "title": "وابستگی",
   "artist": "محسن یگانه"
  },
- "tg24": {
+ "bad-e-to-mohsen-yeganeh": {
   "title": "بعد تو",
   "artist": "محسن یگانه"
  },
- "tg25": {
+ "oboor-mohsen-yeganeh": {
   "title": "عبور",
   "artist": "محسن یگانه"
  },
- "tg26": {
+ "eshtebah-mohammad-alizadeh": {
   "title": "اشتباه",
   "artist": "Mohammad Alizadeh"
  },
- "tg27": {
+ "havato-kardam-mohammad-alizadeh": {
   "title": "هواتو کردم",
   "artist": "Mohammad Alizadeh"
  },
- "tg28": {
+ "mishe-negam-koni-mohammad-alizadeh": {
   "title": "میشه نگام کنی",
   "artist": "Mohammad Alizadeh"
  },
- "tg29": {
+ "mah-e-asal-mohammad-alizadeh": {
   "title": "ماه عسل",
   "artist": "Mohammad Alizadeh"
  },
- "tg30": {
+ "gahi-bekhand-mohammad-alizadeh": {
   "title": "گاهی بخند",
   "artist": "Mohammad Alizadeh"
  },
- "tg31": {
+ "40-daraje-mohammad-alizadeh": {
   "title": "۴۰ درجه",
   "artist": "Mohammad Alizadeh"
  },
- "tg32": {
+ "adam-e-digei-mohammad-alizadeh": {
   "title": "آدم دیگه ای",
   "artist": "Mohammad Alizadeh"
  },
- "tg33": {
+ "bi-marefat-mohammad-alizadeh": {
   "title": "بی معرفت",
   "artist": "Mohammad Alizadeh"
  },
- "tg34": {
+ "bimaram-mohammad-alizadeh": {
   "title": "بیمارم",
   "artist": "Mohammad Alizadeh"
  },
- "tg35": {
+ "eshgham-in-rooza-mohammad-alizadeh": {
   "title": "عشقم این روزا",
   "artist": "Mohammad Alizadeh"
  },
- "tg36": {
+ "eshgh-e-man-mohammad-alizadeh": {
   "title": "عشق من",
   "artist": "Mohammad Alizadeh"
  },
- "tg37": {
+ "khastam-mohammad-alizadeh": {
   "title": "خستم",
   "artist": "Mohammad Alizadeh"
  },
- "tg38": {
+ "khodanegahdar-mohammad-alizadeh": {
   "title": "خدانگهدار",
   "artist": "Mohammad Alizadeh"
  },
- "tg39": {
+ "tasmimeto-begir-mohammad-alizadeh": {
   "title": "تصمیمتو بگیر",
   "artist": "Mohammad Alizadeh"
  },
- "tg40": {
+ "shahr-e-baran-mohammad-alizadeh": {
   "title": "شهر باران",
   "artist": "Mohammad Alizadeh"
  },
- "tg41": {
+ "zakhm-mohammad-alizadeh": {
   "title": "زخم",
   "artist": "Mohammad Alizadeh"
  },
- "tg42": {
+ "delam-shekast-mohammadreza-golzar": {
   "title": "دلم شکست",
   "artist": "Mohammadreza Golzar"
  },
- "tg43": {
+ "lanati-mohammadreza-golzar": {
   "title": "لعنتی",
   "artist": "Mohammadreza Golzar"
  },
- "tg44": {
+ "baroon-morteza-pashaei": {
   "title": "بارون",
   "artist": "Morteza Pashaei"
  },
- "tg45": {
+ "boghz-morteza-pashaei": {
   "title": "بغض",
   "artist": "Morteza Pashaei"
  },
- "tg46": {
+ "gerye-kon-morteza-pashaei": {
   "title": "گریه کن",
   "artist": "Morteza Pashaei"
  },
- "tg47": {
+ "ghalbam-ro-tekrare-morteza-pashaei": {
   "title": "قلبم رو تکراره",
   "artist": "Morteza Pashaei"
  },
- "tg48": {
+ "gheyr-e-momken-morteza-pashaei": {
   "title": "غیر ممکن",
   "artist": "Morteza Pashaei"
  },
- "tg49": {
+ "hamnafas-morteza-pashaei": {
   "title": "هم نفس",
   "artist": "Morteza Pashaei"
  },
- "tg50": {
+ "kojayi-morteza-pashaei": {
   "title": "کجایی",
   "artist": "Morteza Pashaei"
  },
- "tg51": {
+ "seshanbe-ye-sard-morteza-pashaei": {
   "title": "سه شنبه سرد",
   "artist": "Morteza Pashaei"
  },
- "tg52": {
+ "saret-ro-barnagardondi-morteza-pashaei": {
   "title": "سرت رو برنگردوندی",
   "artist": "Morteza Pashaei"
  },
- "tg53": {
+ "akhar-e-shab-mehdi-hosseini": {
   "title": "آخر شب",
   "artist": "Mehdi Hosseini"
  },
- "tg54": {
+ "nime-ye-gomshode-masoud-sadeghloo": {
   "title": "نیمه گمشده",
   "artist": "Masoud Sadeghloo"
  },
- "tg55": {
+ "raft-masoud-sadeghloo": {
   "title": "رفت",
   "artist": "Masoud Sadeghloo"
  },
- "tg56": {
+ "havas-baz-masoud-sadeghloo": {
   "title": "هوس باز",
   "artist": "Masoud Sadeghloo"
  },
- "tg57": {
+ "hich-masoud-sadeghloo": {
   "title": "هیچ",
   "artist": "Masoud Sadeghloo"
  },
- "tg58": {
+ "bargard-dobare-masoud-sadeghloo": {
   "title": "برگرد دوباره",
   "artist": "Masoud Sadeghloo"
  },
- "tg59": {
+ "do-ta-chatr-mehdi-ahmadvand": {
   "title": "دو تا چتر",
   "artist": "Mehdi Ahmadvand"
  },
- "tg60": {
+ "halam-bade-mehdi-ahmadvand": {
   "title": "حالم بده",
   "artist": "Mehdi Ahmadvand"
  },
- "tg61": {
+ "na-nagoo-mehdi-ahmadvand": {
   "title": "نه نگو",
   "artist": "Mehdi Ahmadvand"
  },
- "tg62": {
+ "saat-e-7-mehdi-ahmadvand": {
   "title": "ساعت ۷",
   "artist": "Mehdi Ahmadvand"
  },
- "tg63": {
+ "del-nashkan-mehdi-ahmadvand": {
   "title": "دل نشکن",
   "artist": "Mehdi Ahmadvand"
  },
- "tg64": {
+ "eshgh-e-avval-mehdi-ahmadvand": {
   "title": "عشق اول",
   "artist": "Mehdi Ahmadvand"
  },
- "tg65": {
+ "khoone-ye-ghoroor-mehdi-ahmadvand": {
   "title": "خونه‌ی غرور",
   "artist": "Mehdi Ahmadvand"
  },
- "tg66": {
+ "boghz-mehdi-ahmadvand": {
   "title": "بغض",
   "artist": "Mehdi Ahmadvand"
  },
- "tg67": {
+ "age-baroon-bebare-mehdi-ahmadvand": {
   "title": "اگه بارون بباره",
   "artist": "Mehdi Ahmadvand"
  },
- "tg68": {
+ "chejoori-mitooni-mehdi-ahmadvand": {
   "title": "چجوری میتونی",
   "artist": "Mehdi Ahmadvand"
  },
- "tg69": {
+ "deltangi-mehdi-ahmadvand": {
   "title": "دلتنگی",
   "artist": "Mehdi Ahmadvand"
  },
- "tg70": {
+ "adat-kardam-mehdi-jahani": {
   "title": "عادت کردم",
   "artist": "Mehdi Jahani"
  },
- "tg71": {
+ "ashegh-shodam-mehdi-jahani": {
   "title": "عاشق شدم",
   "artist": "Mehdi Jahani"
  },
- "tg72": {
+ "delkhor-mehdi-jahani": {
   "title": "دلخور",
   "artist": "Mehdi Jahani"
  },
- "tg73": {
+ "ey-joonam-mehdi-jahani": {
   "title": "ای جونم",
   "artist": "Mehdi Jahani"
  },
- "tg74": {
+ "ghorboonet-beram-elahi-mehdi-jahani": {
   "title": "قربونت برم الهی",
   "artist": "Mehdi Jahani"
  },
- "tg75": {
+ "kooh-e-dard-mehdi-jahani": {
   "title": "کوه درد",
   "artist": "Mehdi Jahani"
  },
- "tg76": {
+ "zibatar-az-to-mehdi-jahani": {
   "title": "زیباتر از تو",
   "artist": "Mehdi Jahani"
  },
- "tg77": {
+ "nafas-mehdi-yarrahi": {
   "title": "نفس",
   "artist": "مهدی یراحی"
  },
- "tg78": {
+ "ayene-ye-ghadi-mehdi-yarrahi": {
   "title": "آینه ی قدی",
   "artist": "مهدی یراحی"
  },
- "tg79": {
+ "bi-sarzamin-mehdi-yarrahi": {
   "title": "بی سرزمین",
   "artist": "مهدی یراحی"
  },
- "tg80": {
+ "hamin-saat-mehdi-yarrahi": {
   "title": "همین ساعت",
   "artist": "مهدی یراحی"
  },
- "tg81": {
+ "sarma-nazdike-mehdi-yarrahi": {
   "title": "سرما نزدیکه",
   "artist": "مهدی یراحی"
  },
- "tg82": {
+ "shal-gardan-mehdi-yarrahi": {
   "title": "شال گردن",
   "artist": "مهدی یراحی"
  },
- "tg83": {
+ "to-ke-mirafti-mehdi-yarrahi": {
   "title": "تو که میرفتی",
   "artist": "مهدی یراحی"
  },
- "tg84": {
+ "ashegh-naboodi-mehdi-yaghmaei": {
   "title": "عاشق نبودی",
   "artist": "Mehdi Yaghmaei"
  },
- "tg85": {
+ "asheghetam-shayad-meysam-ebrahimi": {
   "title": "عاشقتم شاید",
   "artist": "Meysam Ebrahimi"
  },
- "tg86": {
+ "hess-e-to-meysam-ebrahimi": {
   "title": "حس تو",
   "artist": "Meysam Ebrahimi"
  },
- "tg87": {
+ "bi-ensaf-meysam-ebrahimi": {
   "title": "بی انصاف",
   "artist": "Meysam Ebrahimi"
  },
- "tg88": {
+ "donyaye-bi-rahm-meysam-ebrahimi": {
   "title": "دنیای بی رحم",
   "artist": "Meysam Ebrahimi"
  },
- "tg89": {
+ "gham-meysam-ebrahimi": {
   "title": "غم",
   "artist": "Meysam Ebrahimi"
  },
- "tg90": {
+ "yadete-meysam-ebrahimi": {
   "title": "یادته",
   "artist": "Meysam Ebrahimi"
  },
- "tg91": {
+ "nabz-meysam-ebrahimi": {
   "title": "نبض",
   "artist": "Meysam Ebrahimi"
  },
- "tg92": {
+ "ey-vay-babak-jahanbakhsh": {
   "title": "ای وای",
   "artist": "بابک جهانبخش"
  },
- "tg93": {
+ "cheshmanat-arezoost-ehaam": {
   "title": "چشمانت آرزوست",
   "artist": "Ehaam"
  },
- "tg94": {
+ "khab-e-khoob-masih-arash": {
   "title": "خواب خوب",
   "artist": "Masih & Arash"
  },
- "tg95": {
+ "saf-o-sade-puzzle-band": {
   "title": "صاف و ساده",
   "artist": "Puzzle Band"
  },
- "tg96": {
+ "sayyare-hamid-askari": {
   "title": "سیاره",
   "artist": "حمید عسکری"
  },
- "tg97": {
+ "adam-e-sangi-amin-ghobad": {
   "title": "آدم سنگی",
   "artist": "امین قباد"
  },
- "tg98": {
+ "ba-man-beman-ahmad-saeedi": {
   "title": "با من بمان",
   "artist": "Ahmad Saeedi"
  },
- "tg99": {
+ "bi-ghararam-meysam-ebrahimi": {
   "title": "بی قرارم",
   "artist": "Meysam Ebrahimi"
  },
- "tg100": {
+ "ravan-parish-mahan-bahramkhan": {
   "title": "روان پریش",
   "artist": "Mahan Bahramkhan"
  },
- "tg101": {
+ "ghamar-dar-aghrab-shayan-shayegan": {
   "title": "قمر در عقرب",
   "artist": "Shayan Shayegan"
  },
- "tg102": {
+ "vay-vay-ali-yasini": {
   "title": "وای وای",
   "artist": "علی یاسینی"
  },
- "tg103": {
+ "alaghe-meysam-ebrahimi": {
   "title": "علاقه",
   "artist": "Meysam Ebrahimi"
  },
- "tg104": {
+ "fekr-e-to-mohsen-yeganeh": {
   "title": "فکر تو",
   "artist": "محسن یگانه"
  },
- "tg105": {
+ "divar-mehdi-ahmadvand": {
   "title": "دیوار",
   "artist": "Mehdi Ahmadvand"
  },
- "tg106": {
+ "hasrat-morteza-pashaei": {
   "title": "حسرت",
   "artist": "Morteza Pashaei"
  },
- "tg107": {
+ "oon-manam-milad-babaei": {
   "title": "اون منم",
   "artist": "Milad Babaei"
  },
- "tg108": {
+ "pir-shodam-milad-babaei": {
   "title": "پیر شدم",
   "artist": "Milad Babaei"
  },
- "tg109": {
+ "be-ki-poz-midi-hoorosh-band": {
   "title": "به کی پز میدی",
   "artist": "Hoorosh Band"
  },
- "tg110": {
+ "yad-e-to-mioftam-hoorosh-band": {
   "title": "یاد تو میفتم",
   "artist": "Hoorosh Band"
  },
- "tg111": {
+ "deltangi-yousef-zamani": {
   "title": "دلتنگی",
   "artist": "Yousef Zamani"
  },
- "tg112": {
+ "zakhmaye-asheghi-yousef-zamani": {
   "title": "زخمای عاشقی",
   "artist": "Yousef Zamani"
  },
- "tg113": {
+ "ay-mehraboonam-yousef-zamani": {
   "title": "آی مهربونم",
   "artist": "Yousef Zamani"
  },
- "tg114": {
+ "name-yousef-zamani": {
   "title": "نامه",
   "artist": "Yousef Zamani"
  },
- "tg115": {
+ "talqin-mehdi-yarrahi": {
   "title": "تلقین",
   "artist": "مهدی یراحی"
  },
- "tg116": {
+ "narafiq-mohammad-lotfi": {
   "title": "نارفیق",
   "artist": "Mohammad Lotfi"
  },
- "tg117": {
+ "ghalb-e-to-saman-jalili": {
   "title": "قلب تو",
   "artist": "Saman Jalili"
  },
- "tg118": {
+ "man-delam-tange-mehdi-jahani": {
   "title": "من دلم تنگه",
   "artist": "Mehdi Jahani"
  },
- "tg119": {
+ "esmesho-chi-bezaram-yousef-zamani": {
   "title": "اسمشو چی بزارم",
   "artist": "Yousef Zamani"
  },
- "tg120": {
+ "forsat-yousef-behrad": {
   "title": "فرصت",
   "artist": "Yousef Behrad"
  },
- "tg121": {
+ "zibayi-rastak": {
   "title": "زیبایی",
   "artist": "Rastak"
  },
- "tg122": {
+ "aks-e-yadegari-hamed-miran": {
   "title": "عکس یادگاری",
   "artist": "Hamed Miran"
  },
- "tg123": {
+ "hess-e-nab-ahmad-safaei": {
   "title": "حس ناب",
   "artist": "Ahmad Safaei"
  },
- "tg124": {
+ "si-salegi-ehsan-khajeh-amiri": {
   "title": "سی سالگی",
   "artist": "احسان خواجه‌امیری"
  },
- "tg126": {
+ "kojayi-ehsan-khajeh-amiri": {
   "title": "کجایی",
   "artist": "احسان خواجه‌امیری"
  },
- "tg127": {
+ "tamoum-e-ghalb-e-man-ehsan-khajeh-amiri": {
   "title": "تموم قلب من",
   "artist": "احسان خواجه‌امیری"
  },
- "tg128": {
+ "tavan-ehsan-khajeh-amiri": {
   "title": "تاوان",
   "artist": "احسان خواجه‌امیری"
  },
- "tg129": {
+ "hesset-mikonam-ahmad-saeedi": {
   "title": "حست میکنم",
   "artist": "Ahmad Saeedi"
  },
- "tg130": {
+ "kenaretam-ahmad-saeedi": {
   "title": "کنارتم",
   "artist": "Ahmad Saeedi"
  },
- "tg131": {
+ "khoshbakhti-ahmad-saeedi": {
   "title": "خوشبختی",
   "artist": "Ahmad Saeedi"
  },
- "tg132": {
+ "man-adam-e-royaye-to-nistam-ashvan": {
   "title": "من آدم رویای تو نیستم",
   "artist": "Ashvan"
  },
- "tg133": {
+ "shamharo-roshan-kon-ashvan": {
   "title": "شمع هارو روشن کن",
   "artist": "Ashvan"
  },
- "tg134": {
+ "tanha-shodam-ashvan": {
   "title": "تنها شدم",
   "artist": "Ashvan"
  },
- "tg135": {
+ "shabet-bekheyr-emo-band": {
   "title": "شبت بخیر",
   "artist": "Emo Band"
  },
- "tg136": {
+ "nemiri-az-zehnam-biroon-emo-band": {
   "title": "نمیری از ذهنم بیرون",
   "artist": "Emo Band"
  },
- "tg137": {
+ "arbab-amirabbas-golab": {
   "title": "ارباب",
   "artist": "Amirabbas Golab"
  },
- "tg138": {
+ "ezdevaj-amirabbas-golab": {
   "title": "ازدواج",
   "artist": "Amirabbas Golab"
  },
- "tg139": {
+ "tavassol-amirabbas-golab": {
   "title": "توسل",
   "artist": "Amirabbas Golab"
  },
- "tg140": {
+ "delfarib-amirabbas-golab": {
   "title": "دلفریب",
   "artist": "Amirabbas Golab"
  },
- "tg141": {
+ "banoo-jan-amirabbas-golab": {
   "title": "بانو جان",
   "artist": "Amirabbas Golab"
  },
- "tg142": {
+ "goone-amirabbas-golab": {
   "title": "گونه",
   "artist": "Amirabbas Golab"
  },
- "tg143": {
+ "bahar-e-khakestari-amirali-bahadori": {
   "title": "بهار خاکستری",
   "artist": "Amirali Bahadori"
  },
- "tg144": {
+ "khatere-amirali-bahadori": {
   "title": "خاطره",
   "artist": "Amirali Bahadori"
  },
- "tg145": {
+ "mah-e-asal-amirali-bahadori": {
   "title": "ماه عسل",
   "artist": "Amirali Bahadori"
  },
- "tg146": {
+ "deltangam-amin-rostami": {
   "title": "دلتنگم",
   "artist": "Amin Rostami"
  },
- "tg147": {
+ "booy-e-eydi-babak-jahanbakhsh": {
   "title": "بوی عیدی",
   "artist": "بابک جهانبخش"
  },
- "tg148": {
+ "roozaye-abri-babak-jahanbakhsh": {
   "title": "روزای ابری",
   "artist": "بابک جهانبخش"
  },
- "tg149": {
+ "be-saram-zade-puzzle-band": {
   "title": "به سرم زده",
   "artist": "Puzzle Band"
  },
- "tg150": {
+ "darya-puzzle-band": {
   "title": "دریا",
   "artist": "Puzzle Band"
  },
- "tg151": {
+ "donyamia-puzzle-band": {
   "title": "دنیامیا",
   "artist": "Puzzle Band"
  },
- "tg152": {
+ "hagham-ine-puzzle-band": {
   "title": "حقم اینه",
   "artist": "Puzzle Band"
  },
- "tg153": {
+ "khoda-be-hamrat-puzzle-band": {
   "title": "خدا به همرات",
   "artist": "Puzzle Band"
  },
- "tg154": {
+ "nagham-barat-puzzle-band": {
   "title": "نگم برات",
   "artist": "Puzzle Band"
  },
- "tg155": {
+ "yadam-narafte-puzzle-band": {
   "title": "یادم نرفته",
   "artist": "Puzzle Band"
  },
- "tg156": {
+ "az-khodet-baram-begoo-puzzle-band": {
   "title": "از خودت برام بگو",
   "artist": "Puzzle Band"
  },
- "tg157": {
+ "ba-to-amir-tataloo": {
   "title": "با تو",
   "artist": "Amir Tataloo"
  },
- "tg158": {
+ "alo-amir-tataloo": {
   "title": "الو",
   "artist": "Amir Tataloo"
  },
- "tg159": {
+ "gir-kardam-roo-to-amir-tataloo": {
   "title": "گیر کردم رو تو",
   "artist": "Amir Tataloo"
  },
- "tg160": {
+ "mesl-e-shir-amir-tataloo": {
   "title": "مثل شیر",
   "artist": "Amir Tataloo"
  },
- "tg161": {
+ "navazesh-amir-tataloo": {
   "title": "نوازش",
   "artist": "Amir Tataloo"
  },
- "tg162": {
+ "timar-amir-tataloo": {
   "title": "تیمار",
   "artist": "Amir Tataloo"
  },
- "tg163": {
+ "divoonegi-hamed-homayoun": {
   "title": "دیوونگی",
   "artist": "Hamed Homayoun"
  },
- "tg164": {
+ "dobare-eshgh-hamed-homayoun": {
   "title": "دوباره عشق",
   "artist": "Hamed Homayoun"
  },
- "tg165": {
+ "ghesmat-hamed-homayoun": {
   "title": "قسمت",
   "artist": "Hamed Homayoun"
  },
- "tg166": {
+ "hakem-e-ehsas-hamed-homayoun": {
   "title": "حاکم احساس",
   "artist": "Hamed Homayoun"
  },
- "tg167": {
+ "miravam-hamed-homayoun": {
   "title": "میروم",
   "artist": "Hamed Homayoun"
  },
- "tg168": {
+ "chatr-e-khis-hamed-homayoun": {
   "title": "چتر خیس",
   "artist": "Hamed Homayoun"
  },
- "tg169": {
+ "majnoon-hamed-homayoun": {
   "title": "مجنون",
   "artist": "Hamed Homayoun"
  },
- "tg170": {
+ "sheydayi-hamed-homayoun": {
   "title": "شیدایی",
   "artist": "Hamed Homayoun"
  },
- "tg171": {
+ "eshgh-e-to-hamid-askari": {
   "title": "عشق تو",
   "artist": "حمید عسکری"
  },
- "tg172": {
+ "age-be-to-nemiresam-hamid-askari": {
   "title": "اگه به تو نمیرسم",
   "artist": "حمید عسکری"
  },
- "tg173": {
+ "bezan-baroon-hamid-askari": {
   "title": "بزن بارون",
   "artist": "حمید عسکری"
  },
- "tg174": {
+ "ahangi-ke-doost-dashti-hamid-askari": {
   "title": "اهنگی که دوست داشتی",
   "artist": "حمید عسکری"
  },
- "tg175": {
+ "akhe-to-aziz-e-ghesse-hami-hamid-askari": {
   "title": "آخه تو عزیز قصه هامی",
   "artist": "حمید عسکری"
  },
- "tg176": {
+ "faz-e-faramooshi-hamid-askari": {
   "title": "فاز فراموشی",
   "artist": "حمید عسکری"
  },
- "tg177": {
+ "ghomar-hamid-askari": {
   "title": "قمار",
   "artist": "حمید عسکری"
  },
- "tg179": {
+ "khoone-khoobe-hamid-askari": {
   "title": "خونه خوبه",
   "artist": "حمید عسکری"
  },
- "tg180": {
+ "ideal-hamid-askari": {
   "title": "ایده آل",
   "artist": "حمید عسکری"
  },
- "tg181": {
+ "vay-az-eshgh-hamid-askari": {
   "title": "وای از عشق",
   "artist": "حمید عسکری"
  },
- "tg182": {
+ "avaz-e-pariha-dariush": {
   "title": "آواز پری ها",
   "artist": "داریوش"
  },
- "tg183": {
+ "chakavak-dariush": {
   "title": "چکاوک",
   "artist": "داریوش"
  },
- "tg184": {
+ "del-e-man-dariush": {
   "title": "دل من",
   "artist": "داریوش"
  },
- "tg185": {
+ "sellool-e-bi-marz-dariush": {
   "title": "سلول بی مرز",
   "artist": "داریوش"
  },
- "tg186": {
+ "taghat-dariush": {
   "title": "طاقت",
   "artist": "داریوش"
  },
- "tg187": {
+ "yani-dard-reza-sadeghi": {
   "title": "یعنی درد",
   "artist": "رضا صادقی"
  },
- "tg188": {
+ "sadetar-az-ooni-ke-fekr-mikardam-reza-sadeghi": {
   "title": "ساده تر از اونی که فکر میکردم",
   "artist": "رضا صادقی"
  },
- "tg189": {
+ "cheshmaye-royayi-zaniar": {
   "title": "چشمای رویایی",
   "artist": "Zaniar"
  },
- "tg190": {
+ "hess-e-kamyab-zaniar": {
   "title": "حس کمیاب",
   "artist": "Zaniar"
  },
- "tg191": {
+ "hey-to-zaniar": {
   "title": "هی تو",
   "artist": "Zaniar"
  },
- "tg192": {
+ "man-nemikham-avaz-besham-zaniar": {
   "title": "من نمی خوام عوض بشم",
   "artist": "Zaniar"
  },
- "tg193": {
+ "to-nabashi-zaniar": {
   "title": "تو نباشی",
   "artist": "Zaniar"
  },
- "tg194": {
+ "age-mimoondi-zaniar": {
   "title": "اگه میموندی",
   "artist": "Zaniar"
  },
- "tg195": {
+ "hasoodim-mishe-zaniar": {
   "title": "حسودیم میشه",
   "artist": "Zaniar"
  },
- "tg196": {
+ "ahang-e-ghamgin-alireza-talischi": {
   "title": "آهنگ غمگین",
   "artist": "Alireza Talischi"
  },
- "tg197": {
+ "be-khodam-bad-kardam-alireza-talischi": {
   "title": "به خودم بد کردم",
   "artist": "Alireza Talischi"
  },
- "tg198": {
+ "begoo-na-alireza-talischi": {
   "title": "بگو نه",
   "artist": "Alireza Talischi"
  },
- "tg199": {
+ "nafas-e-ki-boodi-to-alireza-talischi": {
   "title": "نفس کی بودی تو",
   "artist": "Alireza Talischi"
  },
- "tg200": {
+ "zakhmaye-man-alireza-talischi": {
   "title": "زخمای من",
   "artist": "Alireza Talischi"
  },
- "tg201": {
+ "delgiram-alireza-talischi": {
   "title": "دلگیرم",
   "artist": "Alireza Talischi"
  },
- "tg202": {
+ "rad-dade-boodi-alireza-talischi": {
   "title": "رد داده بودی",
   "artist": "Alireza Talischi"
  },
- "tg203": {
+ "delam-pish-e-toone-alireza-talischi": {
   "title": "دلم پیش تونه",
   "artist": "Alireza Talischi"
  },
- "tg204": {
+ "hame-dardamo-midoone-fatemeh": {
   "title": "همه دردامو میدونه",
   "artist": "Fatemeh"
  },
- "tg205": {
+ "delam-roshane-fatemeh": {
   "title": "دلم روشنه",
   "artist": "Fatemeh"
  },
- "tg207": {
+ "pisham-bekhand-macan-band": {
   "title": "پیشم بخند",
   "artist": "Macan Band"
  },
- "tg208": {
+ "vabaste-mehdi-ahmadvand": {
   "title": "وابسته",
   "artist": "Mehdi Ahmadvand"
  },
- "tg209": {
+ "tasvir-shadmehr-aghili": {
   "title": "تصویر",
   "artist": "شادمهر عقیلی"
  },
- "tg210": {
+ "forsat-shadmehr-aghili": {
   "title": "فرصت",
   "artist": "شادمهر عقیلی"
  },
- "tg211": {
+ "ye-ghafas-shadmehr-aghili": {
   "title": "یه قفس",
   "artist": "شادمهر عقیلی"
  },
- "tg212": {
+ "noghte-zaf-shadmehr-aghili": {
   "title": "نقطه ضعف",
   "artist": "شادمهر عقیلی"
  },
- "tg213": {
+ "sadam-bezan-shadmehr-aghili": {
   "title": "صدام بزن",
   "artist": "شادمهر عقیلی"
  },
- "tg214": {
+ "eteraf-shadmehr-aghili": {
   "title": "اعتراف",
   "artist": "شادمهر عقیلی"
  },
- "tg216": {
+ "khoone-kharab-amirali": {
   "title": "خونه خراب",
   "artist": "Amirali"
  }
 };
 export const TELEGRAM_SONGS: SongEntry[] = [
  {
-  "slug": "tg0",
+  "slug": "oghianous-farzad-farzin",
   "title": "اقیانوس",
   "artist": "فرزاد فرزین",
   "genre": "پاپ",
@@ -1153,7 +1153,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg1",
+  "slug": "age-donya-dast-e-man-bood-kamran-hooman",
   "title": "اگه دنیا دست من بود",
   "artist": "کامران و هومن",
   "genre": "پاپ",
@@ -1504,7 +1504,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg2",
+  "slug": "behtarini-kamran-hooman",
   "title": "بهترینی",
   "artist": "کامران و هومن",
   "genre": "پاپ",
@@ -1763,7 +1763,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg3",
+  "slug": "daram-divoone-misham-kamran-hooman",
   "title": "دارم دیوونه میشم",
   "artist": "کامران و هومن",
   "genre": "پاپ",
@@ -2219,7 +2219,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg4",
+  "slug": "fereshte-ye-nejat-kamran-hooman",
   "title": "فرشته نجات",
   "artist": "کامران و هومن",
   "genre": "پاپ",
@@ -2551,7 +2551,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg5",
+  "slug": "mantegh-nadaram-kamran-hooman",
   "title": "منطق ندارم",
   "artist": "کامران و هومن",
   "genre": "پاپ",
@@ -2826,7 +2826,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg6",
+  "slug": "mal-e-to-kamran-hooman",
   "title": "مال تو",
   "artist": "کامران و هومن",
   "genre": "پاپ",
@@ -3190,7 +3190,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg7",
+  "slug": "dire-seven-band",
   "title": "دیره",
   "artist": "سون بند",
   "genre": "پاپ",
@@ -3588,7 +3588,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg8",
+  "slug": "donyaye-bad-e-to-seven-band",
   "title": "دنیای بعد تو",
   "artist": "سون بند",
   "genre": "پاپ",
@@ -3856,7 +3856,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg9",
+  "slug": "havasam-be-toe-seven-band",
   "title": "حواسم به توئه",
   "artist": "سون بند",
   "genre": "پاپ",
@@ -4129,7 +4129,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg10",
+  "slug": "azat-moteshakeram-maziar-fallahi",
   "title": "ازت متشکرم",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -4498,7 +4498,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg11",
+  "slug": "miresam-be-to-maziar-fallahi",
   "title": "میرسم به تو",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -4709,7 +4709,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg12",
+  "slug": "del-e-divoonam-az-to-maziar-fallahi",
   "title": "دل دیوونم از تو",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -4917,7 +4917,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg13",
+  "slug": "delam-tange-maziar-fallahi",
   "title": "دلم تنگه",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -5235,7 +5235,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg14",
+  "slug": "havaset-be-mane-maziar-fallahi",
   "title": "حواست به منه",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -5624,7 +5624,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg15",
+  "slug": "nefrin-be-to-maziar-fallahi",
   "title": "نفرین به تو",
   "artist": "مازیار فلاحی",
   "genre": "پاپ",
@@ -5997,7 +5997,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg16",
+  "slug": "bist-hezar-arezoo-mohsen-chavoshi",
   "title": "بیست هزار آرزو",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -6184,7 +6184,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg17",
+  "slug": "fandak-e-tab-dar-mohsen-chavoshi",
   "title": "فندک تب دار",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -6461,7 +6461,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg18",
+  "slug": "zendan-mohsen-chavoshi",
   "title": "زندان",
   "artist": "محسن چاوشی",
   "genre": "پاپ",
@@ -6615,7 +6615,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg19",
+  "slug": "har-chi-to-bekhay-mohsen-yeganeh",
   "title": "هر چی تو بخوای",
   "artist": "محسن یگانه",
   "genre": "پاپ",
@@ -6870,7 +6870,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg20",
+  "slug": "man-mohsen-yeganeh",
   "title": "من",
   "artist": "محسن یگانه",
   "genre": "پاپ",
@@ -7130,7 +7130,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg22",
+  "slug": "pa-be-paye-to-mohsen-yeganeh",
   "title": "پا به پای تو",
   "artist": "محسن یگانه",
   "genre": "پاپ",
@@ -7305,7 +7305,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg23",
+  "slug": "vabastegi-mohsen-yeganeh",
   "title": "وابستگی",
   "artist": "محسن یگانه",
   "genre": "پاپ",
@@ -7713,7 +7713,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg24",
+  "slug": "bad-e-to-mohsen-yeganeh",
   "title": "بعد تو",
   "artist": "محسن یگانه",
   "genre": "پاپ",
@@ -7903,7 +7903,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg25",
+  "slug": "oboor-mohsen-yeganeh",
   "title": "عبور",
   "artist": "محسن یگانه",
   "genre": "پاپ",
@@ -8077,7 +8077,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg26",
+  "slug": "eshtebah-mohammad-alizadeh",
   "title": "اشتباه",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -8292,7 +8292,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg27",
+  "slug": "havato-kardam-mohammad-alizadeh",
   "title": "هواتو کردم",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -8484,7 +8484,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg28",
+  "slug": "mishe-negam-koni-mohammad-alizadeh",
   "title": "میشه نگام کنی",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -8633,7 +8633,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg29",
+  "slug": "mah-e-asal-mohammad-alizadeh",
   "title": "ماه عسل",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -8793,7 +8793,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg30",
+  "slug": "gahi-bekhand-mohammad-alizadeh",
   "title": "گاهی بخند",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -9040,7 +9040,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg31",
+  "slug": "40-daraje-mohammad-alizadeh",
   "title": "۴۰ درجه",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -9226,7 +9226,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg32",
+  "slug": "adam-e-digei-mohammad-alizadeh",
   "title": "آدم دیگه ای",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -9449,7 +9449,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg33",
+  "slug": "bi-marefat-mohammad-alizadeh",
   "title": "بی معرفت",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -9676,7 +9676,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg34",
+  "slug": "bimaram-mohammad-alizadeh",
   "title": "بیمارم",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -9939,7 +9939,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg35",
+  "slug": "eshgham-in-rooza-mohammad-alizadeh",
   "title": "عشقم این روزا",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -10172,7 +10172,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg36",
+  "slug": "eshgh-e-man-mohammad-alizadeh",
   "title": "عشق من",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -10379,7 +10379,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg37",
+  "slug": "khastam-mohammad-alizadeh",
   "title": "خستم",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -10613,7 +10613,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg38",
+  "slug": "khodanegahdar-mohammad-alizadeh",
   "title": "خدانگهدار",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -10906,7 +10906,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg39",
+  "slug": "tasmimeto-begir-mohammad-alizadeh",
   "title": "تصمیمتو بگیر",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -11084,7 +11084,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg40",
+  "slug": "shahr-e-baran-mohammad-alizadeh",
   "title": "شهر باران",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -11230,7 +11230,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg41",
+  "slug": "zakhm-mohammad-alizadeh",
   "title": "زخم",
   "artist": "محمد علیزاده",
   "genre": "پاپ",
@@ -11533,7 +11533,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg42",
+  "slug": "delam-shekast-mohammadreza-golzar",
   "title": "دلم شکست",
   "artist": "محمدرضا گلزار",
   "genre": "پاپ",
@@ -11691,7 +11691,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg43",
+  "slug": "lanati-mohammadreza-golzar",
   "title": "لعنتی",
   "artist": "محمدرضا گلزار",
   "genre": "پاپ",
@@ -11998,7 +11998,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg44",
+  "slug": "baroon-morteza-pashaei",
   "title": "بارون",
   "artist": "مرتضی پاشایی",
   "genre": "پاپ",
@@ -12441,7 +12441,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg45",
+  "slug": "boghz-morteza-pashaei",
   "title": "بغض",
   "artist": "مرتضی پاشایی",
   "genre": "پاپ",
@@ -12682,7 +12682,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg46",
+  "slug": "gerye-kon-morteza-pashaei",
   "title": "گریه کن",
   "artist": "مرتضی پاشایی",
   "genre": "پاپ",
@@ -12935,7 +12935,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg47",
+  "slug": "ghalbam-ro-tekrare-morteza-pashaei",
   "title": "قلبم رو تکراره",
   "artist": "مرتضی پاشایی",
   "genre": "پاپ",
@@ -13301,7 +13301,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg48",
+  "slug": "gheyr-e-momken-morteza-pashaei",
   "title": "غیر ممکن",
   "artist": "مرتضی پاشایی",
   "genre": "پاپ",
@@ -13635,7 +13635,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg49",
+  "slug": "hamnafas-morteza-pashaei",
   "title": "هم نفس",
   "artist": "مرتضی پاشایی",
   "genre": "پاپ",
@@ -13857,7 +13857,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg50",
+  "slug": "kojayi-morteza-pashaei",
   "title": "کجایی",
   "artist": "مرتضی پاشایی",
   "genre": "پاپ",
@@ -14180,7 +14180,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg51",
+  "slug": "seshanbe-ye-sard-morteza-pashaei",
   "title": "سه شنبه سرد",
   "artist": "مرتضی پاشایی",
   "genre": "پاپ",
@@ -14388,7 +14388,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg52",
+  "slug": "saret-ro-barnagardondi-morteza-pashaei",
   "title": "سرت رو برنگردوندی",
   "artist": "مرتضی پاشایی",
   "genre": "پاپ",
@@ -14548,7 +14548,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg53",
+  "slug": "akhar-e-shab-mehdi-hosseini",
   "title": "آخر شب",
   "artist": "مهدی حسینی",
   "genre": "پاپ",
@@ -14732,7 +14732,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg54",
+  "slug": "nime-ye-gomshode-masoud-sadeghloo",
   "title": "نیمه گمشده",
   "artist": "مسعود صادقلو",
   "genre": "پاپ",
@@ -14960,7 +14960,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg55",
+  "slug": "raft-masoud-sadeghloo",
   "title": "رفت",
   "artist": "مسعود صادقلو",
   "genre": "پاپ",
@@ -15265,7 +15265,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg56",
+  "slug": "havas-baz-masoud-sadeghloo",
   "title": "هوس باز",
   "artist": "مسعود صادقلو",
   "genre": "پاپ",
@@ -15559,7 +15559,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg57",
+  "slug": "hich-masoud-sadeghloo",
   "title": "هیچ",
   "artist": "مسعود صادقلو",
   "genre": "پاپ",
@@ -15939,7 +15939,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg58",
+  "slug": "bargard-dobare-masoud-sadeghloo",
   "title": "برگرد دوباره",
   "artist": "مسعود صادقلو",
   "genre": "پاپ",
@@ -16114,7 +16114,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg59",
+  "slug": "do-ta-chatr-mehdi-ahmadvand",
   "title": "دو تا چتر",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -16367,7 +16367,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg60",
+  "slug": "halam-bade-mehdi-ahmadvand",
   "title": "حالم بده",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -16641,7 +16641,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg61",
+  "slug": "na-nagoo-mehdi-ahmadvand",
   "title": "نه نگو",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -16899,7 +16899,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg62",
+  "slug": "saat-e-7-mehdi-ahmadvand",
   "title": "ساعت ۷",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -17199,7 +17199,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg63",
+  "slug": "del-nashkan-mehdi-ahmadvand",
   "title": "دل نشکن",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -17479,7 +17479,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg64",
+  "slug": "eshgh-e-avval-mehdi-ahmadvand",
   "title": "عشق اول",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -17876,7 +17876,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg65",
+  "slug": "khoone-ye-ghoroor-mehdi-ahmadvand",
   "title": "خونه‌ی غرور",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -17984,7 +17984,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg66",
+  "slug": "boghz-mehdi-ahmadvand",
   "title": "بغض",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -18230,7 +18230,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg67",
+  "slug": "age-baroon-bebare-mehdi-ahmadvand",
   "title": "اگه بارون بباره",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -18486,7 +18486,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg68",
+  "slug": "chejoori-mitooni-mehdi-ahmadvand",
   "title": "چجوری میتونی",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -18660,7 +18660,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg69",
+  "slug": "deltangi-mehdi-ahmadvand",
   "title": "دلتنگی",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -19029,7 +19029,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg70",
+  "slug": "adat-kardam-mehdi-jahani",
   "title": "عادت کردم",
   "artist": "مهدی جهانی",
   "genre": "پاپ",
@@ -19338,7 +19338,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg71",
+  "slug": "ashegh-shodam-mehdi-jahani",
   "title": "عاشق شدم",
   "artist": "مهدی جهانی",
   "genre": "پاپ",
@@ -19544,7 +19544,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg72",
+  "slug": "delkhor-mehdi-jahani",
   "title": "دلخور",
   "artist": "مهدی جهانی",
   "genre": "پاپ",
@@ -19819,7 +19819,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg73",
+  "slug": "ey-joonam-mehdi-jahani",
   "title": "ای جونم",
   "artist": "مهدی جهانی",
   "genre": "پاپ",
@@ -20019,7 +20019,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg74",
+  "slug": "ghorboonet-beram-elahi-mehdi-jahani",
   "title": "قربونت برم الهی",
   "artist": "مهدی جهانی",
   "genre": "پاپ",
@@ -20252,7 +20252,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg75",
+  "slug": "kooh-e-dard-mehdi-jahani",
   "title": "کوه درد",
   "artist": "مهدی جهانی",
   "genre": "پاپ",
@@ -20379,7 +20379,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg76",
+  "slug": "zibatar-az-to-mehdi-jahani",
   "title": "زیباتر از تو",
   "artist": "مهدی جهانی",
   "genre": "پاپ",
@@ -20544,7 +20544,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg77",
+  "slug": "nafas-mehdi-yarrahi",
   "title": "نفس",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -20946,7 +20946,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg78",
+  "slug": "ayene-ye-ghadi-mehdi-yarrahi",
   "title": "آینه ی قدی",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -21099,7 +21099,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg79",
+  "slug": "bi-sarzamin-mehdi-yarrahi",
   "title": "بی سرزمین",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -21350,7 +21350,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg80",
+  "slug": "hamin-saat-mehdi-yarrahi",
   "title": "همین ساعت",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -21540,7 +21540,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg81",
+  "slug": "sarma-nazdike-mehdi-yarrahi",
   "title": "سرما نزدیکه",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -21830,7 +21830,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg82",
+  "slug": "shal-gardan-mehdi-yarrahi",
   "title": "شال گردن",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -22035,7 +22035,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg83",
+  "slug": "to-ke-mirafti-mehdi-yarrahi",
   "title": "تو که میرفتی",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -22246,7 +22246,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg84",
+  "slug": "ashegh-naboodi-mehdi-yaghmaei",
   "title": "عاشق نبودی",
   "artist": "مهدی یغمایی",
   "genre": "پاپ",
@@ -22640,7 +22640,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg85",
+  "slug": "asheghetam-shayad-meysam-ebrahimi",
   "title": "عاشقتم شاید",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -22847,7 +22847,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg86",
+  "slug": "hess-e-to-meysam-ebrahimi",
   "title": "حس تو",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -23058,7 +23058,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg87",
+  "slug": "bi-ensaf-meysam-ebrahimi",
   "title": "بی انصاف",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -23298,7 +23298,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg88",
+  "slug": "donyaye-bi-rahm-meysam-ebrahimi",
   "title": "دنیای بی رحم",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -23622,7 +23622,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg89",
+  "slug": "gham-meysam-ebrahimi",
   "title": "غم",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -23873,7 +23873,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg90",
+  "slug": "yadete-meysam-ebrahimi",
   "title": "یادته",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -24151,7 +24151,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg91",
+  "slug": "nabz-meysam-ebrahimi",
   "title": "نبض",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -24339,7 +24339,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg92",
+  "slug": "ey-vay-babak-jahanbakhsh",
   "title": "ای وای",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -24588,7 +24588,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg93",
+  "slug": "cheshmanat-arezoost-ehaam",
   "title": "چشمانت آرزوست",
   "artist": "ایهام",
   "genre": "پاپ",
@@ -24792,7 +24792,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg94",
+  "slug": "khab-e-khoob-masih-arash",
   "title": "خواب خوب",
   "artist": "مسیح و آرش",
   "genre": "پاپ",
@@ -24992,7 +24992,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg95",
+  "slug": "saf-o-sade-puzzle-band",
   "title": "صاف و ساده",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -25215,7 +25215,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg96",
+  "slug": "sayyare-hamid-askari",
   "title": "سیاره",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -25377,7 +25377,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg97",
+  "slug": "adam-e-sangi-amin-ghobad",
   "title": "آدم سنگی",
   "artist": "امین قباد",
   "genre": "پاپ",
@@ -25639,7 +25639,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg98",
+  "slug": "ba-man-beman-ahmad-saeedi",
   "title": "با من بمان",
   "artist": "احمد سعیدی",
   "genre": "پاپ",
@@ -25830,7 +25830,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg99",
+  "slug": "bi-ghararam-meysam-ebrahimi",
   "title": "بی قرارم",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -26032,7 +26032,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg100",
+  "slug": "ravan-parish-mahan-bahramkhan",
   "title": "روان پریش",
   "artist": "ماهان بهرام خان",
   "genre": "پاپ",
@@ -26167,7 +26167,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg101",
+  "slug": "ghamar-dar-aghrab-shayan-shayegan",
   "title": "قمر در عقرب",
   "artist": "شایان شایگان",
   "genre": "پاپ",
@@ -26471,7 +26471,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg102",
+  "slug": "vay-vay-ali-yasini",
   "title": "وای وای",
   "artist": "علی یاسینی",
   "genre": "پاپ",
@@ -26616,7 +26616,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg103",
+  "slug": "alaghe-meysam-ebrahimi",
   "title": "علاقه",
   "artist": "میثم ابراهیمی",
   "genre": "پاپ",
@@ -26906,7 +26906,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg104",
+  "slug": "fekr-e-to-mohsen-yeganeh",
   "title": "فکر تو",
   "artist": "محسن یگانه",
   "genre": "پاپ",
@@ -27180,7 +27180,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg105",
+  "slug": "divar-mehdi-ahmadvand",
   "title": "دیوار",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -27444,7 +27444,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg106",
+  "slug": "hasrat-morteza-pashaei",
   "title": "حسرت",
   "artist": "مرتضی پاشایی",
   "genre": "پاپ",
@@ -27776,7 +27776,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg107",
+  "slug": "oon-manam-milad-babaei",
   "title": "اون منم",
   "artist": "میلاد بابایی",
   "genre": "پاپ",
@@ -28073,7 +28073,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg108",
+  "slug": "pir-shodam-milad-babaei",
   "title": "پیر شدم",
   "artist": "میلاد بابایی",
   "genre": "پاپ",
@@ -28275,7 +28275,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg109",
+  "slug": "be-ki-poz-midi-hoorosh-band",
   "title": "به کی پز میدی",
   "artist": "هوروش بند",
   "genre": "پاپ",
@@ -28432,7 +28432,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg110",
+  "slug": "yad-e-to-mioftam-hoorosh-band",
   "title": "یاد تو میفتم",
   "artist": "هوروش بند",
   "genre": "پاپ",
@@ -28556,7 +28556,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg111",
+  "slug": "deltangi-yousef-zamani",
   "title": "دلتنگی",
   "artist": "یوسف زمانی",
   "genre": "پاپ",
@@ -28856,7 +28856,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg112",
+  "slug": "zakhmaye-asheghi-yousef-zamani",
   "title": "زخمای عاشقی",
   "artist": "یوسف زمانی",
   "genre": "پاپ",
@@ -29121,7 +29121,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg113",
+  "slug": "ay-mehraboonam-yousef-zamani",
   "title": "آی مهربونم",
   "artist": "یوسف زمانی",
   "genre": "پاپ",
@@ -29318,7 +29318,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg114",
+  "slug": "name-yousef-zamani",
   "title": "نامه",
   "artist": "یوسف زمانی",
   "genre": "پاپ",
@@ -29543,7 +29543,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg115",
+  "slug": "talqin-mehdi-yarrahi",
   "title": "تلقین",
   "artist": "مهدی یراحی",
   "genre": "پاپ",
@@ -29759,7 +29759,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg116",
+  "slug": "narafiq-mohammad-lotfi",
   "title": "نارفیق",
   "artist": "محمد لطفی",
   "genre": "پاپ",
@@ -29972,7 +29972,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg117",
+  "slug": "ghalb-e-to-saman-jalili",
   "title": "قلب تو",
   "artist": "سامان جلیلی",
   "genre": "پاپ",
@@ -30141,7 +30141,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg118",
+  "slug": "man-delam-tange-mehdi-jahani",
   "title": "من دلم تنگه",
   "artist": "مهدی جهانی",
   "genre": "پاپ",
@@ -30325,7 +30325,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg119",
+  "slug": "esmesho-chi-bezaram-yousef-zamani",
   "title": "اسمشو چی بزارم",
   "artist": "یوسف زمانی",
   "genre": "پاپ",
@@ -30576,7 +30576,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg120",
+  "slug": "forsat-yousef-behrad",
   "title": "فرصت",
   "artist": "یوسف بهراد",
   "genre": "پاپ",
@@ -30753,7 +30753,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg121",
+  "slug": "zibayi-rastak",
   "title": "زیبایی",
   "artist": "رستاک",
   "genre": "پاپ",
@@ -30982,7 +30982,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg122",
+  "slug": "aks-e-yadegari-hamed-miran",
   "title": "عکس یادگاری",
   "artist": "حامد میران",
   "genre": "پاپ",
@@ -31318,7 +31318,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg123",
+  "slug": "hess-e-nab-ahmad-safaei",
   "title": "حس ناب",
   "artist": "احمد صفایی",
   "genre": "پاپ",
@@ -31542,7 +31542,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg124",
+  "slug": "si-salegi-ehsan-khajeh-amiri",
   "title": "سی سالگی",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -31881,7 +31881,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg126",
+  "slug": "kojayi-ehsan-khajeh-amiri",
   "title": "کجایی",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -32153,7 +32153,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg127",
+  "slug": "tamoum-e-ghalb-e-man-ehsan-khajeh-amiri",
   "title": "تموم قلب من",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -32426,7 +32426,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg128",
+  "slug": "tavan-ehsan-khajeh-amiri",
   "title": "تاوان",
   "artist": "احسان خواجه‌امیری",
   "genre": "پاپ",
@@ -32745,7 +32745,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg129",
+  "slug": "hesset-mikonam-ahmad-saeedi",
   "title": "حست میکنم",
   "artist": "احمد سعیدی",
   "genre": "پاپ",
@@ -32918,7 +32918,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg130",
+  "slug": "kenaretam-ahmad-saeedi",
   "title": "کنارتم",
   "artist": "احمد سعیدی",
   "genre": "پاپ",
@@ -33073,7 +33073,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg131",
+  "slug": "khoshbakhti-ahmad-saeedi",
   "title": "خوشبختی",
   "artist": "احمد سعیدی",
   "genre": "پاپ",
@@ -33466,7 +33466,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg132",
+  "slug": "man-adam-e-royaye-to-nistam-ashvan",
   "title": "من آدم رویای تو نیستم",
   "artist": "اشوان",
   "genre": "پاپ",
@@ -33601,7 +33601,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg133",
+  "slug": "shamharo-roshan-kon-ashvan",
   "title": "شمع هارو روشن کن",
   "artist": "اشوان",
   "genre": "پاپ",
@@ -33875,7 +33875,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg134",
+  "slug": "tanha-shodam-ashvan",
   "title": "تنها شدم",
   "artist": "اشوان",
   "genre": "پاپ",
@@ -34205,7 +34205,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg135",
+  "slug": "shabet-bekheyr-emo-band",
   "title": "شبت بخیر",
   "artist": "امو بند",
   "genre": "پاپ",
@@ -34421,7 +34421,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg136",
+  "slug": "nemiri-az-zehnam-biroon-emo-band",
   "title": "نمیری از ذهنم بیرون",
   "artist": "امو بند",
   "genre": "پاپ",
@@ -34679,7 +34679,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg137",
+  "slug": "arbab-amirabbas-golab",
   "title": "ارباب",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -34947,7 +34947,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg138",
+  "slug": "ezdevaj-amirabbas-golab",
   "title": "ازدواج",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -35243,7 +35243,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg139",
+  "slug": "tavassol-amirabbas-golab",
   "title": "توسل",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -35384,7 +35384,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg140",
+  "slug": "delfarib-amirabbas-golab",
   "title": "دلفریب",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -35592,7 +35592,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg141",
+  "slug": "banoo-jan-amirabbas-golab",
   "title": "بانو جان",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -35835,7 +35835,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg142",
+  "slug": "goone-amirabbas-golab",
   "title": "گونه",
   "artist": "امیرعباس گلاب",
   "genre": "پاپ",
@@ -36108,7 +36108,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg143",
+  "slug": "bahar-e-khakestari-amirali-bahadori",
   "title": "بهار خاکستری",
   "artist": "امیرعلی بهادری",
   "genre": "پاپ",
@@ -36446,7 +36446,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg144",
+  "slug": "khatere-amirali-bahadori",
   "title": "خاطره",
   "artist": "امیرعلی بهادری",
   "genre": "پاپ",
@@ -36699,7 +36699,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg145",
+  "slug": "mah-e-asal-amirali-bahadori",
   "title": "ماه عسل",
   "artist": "امیرعلی بهادری",
   "genre": "پاپ",
@@ -36973,7 +36973,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg146",
+  "slug": "deltangam-amin-rostami",
   "title": "دلتنگم",
   "artist": "امین رستمی",
   "genre": "پاپ",
@@ -37198,7 +37198,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg147",
+  "slug": "booy-e-eydi-babak-jahanbakhsh",
   "title": "بوی عیدی",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -37494,7 +37494,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg148",
+  "slug": "roozaye-abri-babak-jahanbakhsh",
   "title": "روزای ابری",
   "artist": "بابک جهانبخش",
   "genre": "پاپ",
@@ -37821,7 +37821,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg149",
+  "slug": "be-saram-zade-puzzle-band",
   "title": "به سرم زده",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -38008,7 +38008,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg150",
+  "slug": "darya-puzzle-band",
   "title": "دریا",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -38282,7 +38282,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg151",
+  "slug": "donyamia-puzzle-band",
   "title": "دنیامیا",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -38486,7 +38486,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg152",
+  "slug": "hagham-ine-puzzle-band",
   "title": "حقم اینه",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -38740,7 +38740,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg153",
+  "slug": "khoda-be-hamrat-puzzle-band",
   "title": "خدا به همرات",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -38861,7 +38861,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg154",
+  "slug": "nagham-barat-puzzle-band",
   "title": "نگم برات",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -39015,7 +39015,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg155",
+  "slug": "yadam-narafte-puzzle-band",
   "title": "یادم نرفته",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -39227,7 +39227,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg156",
+  "slug": "az-khodet-baram-begoo-puzzle-band",
   "title": "از خودت برام بگو",
   "artist": "پازل بند",
   "genre": "پاپ",
@@ -39484,7 +39484,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg157",
+  "slug": "ba-to-amir-tataloo",
   "title": "با تو",
   "artist": "امیر تتلو",
   "genre": "پاپ",
@@ -39664,7 +39664,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg158",
+  "slug": "alo-amir-tataloo",
   "title": "الو",
   "artist": "امیر تتلو",
   "genre": "پاپ",
@@ -39855,7 +39855,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg159",
+  "slug": "gir-kardam-roo-to-amir-tataloo",
   "title": "گیر کردم رو تو",
   "artist": "امیر تتلو",
   "genre": "پاپ",
@@ -40113,7 +40113,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg160",
+  "slug": "mesl-e-shir-amir-tataloo",
   "title": "مثل شیر",
   "artist": "امیر تتلو",
   "genre": "پاپ",
@@ -40413,7 +40413,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg161",
+  "slug": "navazesh-amir-tataloo",
   "title": "نوازش",
   "artist": "امیر تتلو",
   "genre": "پاپ",
@@ -40688,7 +40688,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg162",
+  "slug": "timar-amir-tataloo",
   "title": "تیمار",
   "artist": "امیر تتلو",
   "genre": "پاپ",
@@ -40861,7 +40861,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg163",
+  "slug": "divoonegi-hamed-homayoun",
   "title": "دیوونگی",
   "artist": "حامد همایون",
   "genre": "پاپ",
@@ -41049,7 +41049,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg164",
+  "slug": "dobare-eshgh-hamed-homayoun",
   "title": "دوباره عشق",
   "artist": "حامد همایون",
   "genre": "پاپ",
@@ -41193,7 +41193,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg165",
+  "slug": "ghesmat-hamed-homayoun",
   "title": "قسمت",
   "artist": "حامد همایون",
   "genre": "پاپ",
@@ -41402,7 +41402,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg166",
+  "slug": "hakem-e-ehsas-hamed-homayoun",
   "title": "حاکم احساس",
   "artist": "حامد همایون",
   "genre": "پاپ",
@@ -41554,7 +41554,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg167",
+  "slug": "miravam-hamed-homayoun",
   "title": "میروم",
   "artist": "حامد همایون",
   "genre": "پاپ",
@@ -41729,7 +41729,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg168",
+  "slug": "chatr-e-khis-hamed-homayoun",
   "title": "چتر خیس",
   "artist": "حامد همایون",
   "genre": "پاپ",
@@ -41844,7 +41844,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg169",
+  "slug": "majnoon-hamed-homayoun",
   "title": "مجنون",
   "artist": "حامد همایون",
   "genre": "پاپ",
@@ -42084,7 +42084,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg170",
+  "slug": "sheydayi-hamed-homayoun",
   "title": "شیدایی",
   "artist": "حامد همایون",
   "genre": "پاپ",
@@ -42250,7 +42250,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg171",
+  "slug": "eshgh-e-to-hamid-askari",
   "title": "عشق تو",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -42500,7 +42500,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg172",
+  "slug": "age-be-to-nemiresam-hamid-askari",
   "title": "اگه به تو نمیرسم",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -42657,7 +42657,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg173",
+  "slug": "bezan-baroon-hamid-askari",
   "title": "بزن بارون",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -42845,7 +42845,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg174",
+  "slug": "ahangi-ke-doost-dashti-hamid-askari",
   "title": "اهنگی که دوست داشتی",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -43245,7 +43245,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg175",
+  "slug": "akhe-to-aziz-e-ghesse-hami-hamid-askari",
   "title": "آخه تو عزیز قصه هامی",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -43362,7 +43362,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg176",
+  "slug": "faz-e-faramooshi-hamid-askari",
   "title": "فاز فراموشی",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -43572,7 +43572,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg177",
+  "slug": "ghomar-hamid-askari",
   "title": "قمار",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -43757,7 +43757,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg179",
+  "slug": "khoone-khoobe-hamid-askari",
   "title": "خونه خوبه",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -43944,7 +43944,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg180",
+  "slug": "ideal-hamid-askari",
   "title": "ایده آل",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -44227,7 +44227,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg181",
+  "slug": "vay-az-eshgh-hamid-askari",
   "title": "وای از عشق",
   "artist": "حمید عسکری",
   "genre": "پاپ",
@@ -44484,7 +44484,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg182",
+  "slug": "avaz-e-pariha-dariush",
   "title": "آواز پری ها",
   "artist": "داریوش",
   "genre": "پاپ",
@@ -44765,7 +44765,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg183",
+  "slug": "chakavak-dariush",
   "title": "چکاوک",
   "artist": "داریوش",
   "genre": "پاپ",
@@ -45215,7 +45215,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg184",
+  "slug": "del-e-man-dariush",
   "title": "دل من",
   "artist": "داریوش",
   "genre": "پاپ",
@@ -45567,7 +45567,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg185",
+  "slug": "sellool-e-bi-marz-dariush",
   "title": "سلول بی مرز",
   "artist": "داریوش",
   "genre": "پاپ",
@@ -45808,7 +45808,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg186",
+  "slug": "taghat-dariush",
   "title": "طاقت",
   "artist": "داریوش",
   "genre": "پاپ",
@@ -46100,7 +46100,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg187",
+  "slug": "yani-dard-reza-sadeghi",
   "title": "یعنی درد",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -46481,7 +46481,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg188",
+  "slug": "sadetar-az-ooni-ke-fekr-mikardam-reza-sadeghi",
   "title": "ساده تر از اونی که فکر میکردم",
   "artist": "رضا صادقی",
   "genre": "پاپ",
@@ -46857,7 +46857,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg189",
+  "slug": "cheshmaye-royayi-zaniar",
   "title": "چشمای رویایی",
   "artist": "زانیار",
   "genre": "پاپ",
@@ -47161,7 +47161,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg190",
+  "slug": "hess-e-kamyab-zaniar",
   "title": "حس کمیاب",
   "artist": "زانیار",
   "genre": "پاپ",
@@ -47426,7 +47426,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg191",
+  "slug": "hey-to-zaniar",
   "title": "هی تو",
   "artist": "زانیار",
   "genre": "پاپ",
@@ -47606,7 +47606,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg192",
+  "slug": "man-nemikham-avaz-besham-zaniar",
   "title": "من نمی خوام عوض بشم",
   "artist": "زانیار",
   "genre": "پاپ",
@@ -47814,7 +47814,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg193",
+  "slug": "to-nabashi-zaniar",
   "title": "تو نباشی",
   "artist": "زانیار",
   "genre": "پاپ",
@@ -48070,7 +48070,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg194",
+  "slug": "age-mimoondi-zaniar",
   "title": "اگه میموندی",
   "artist": "زانیار",
   "genre": "پاپ",
@@ -48448,7 +48448,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg195",
+  "slug": "hasoodim-mishe-zaniar",
   "title": "حسودیم میشه",
   "artist": "زانیار",
   "genre": "پاپ",
@@ -48718,7 +48718,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg196",
+  "slug": "ahang-e-ghamgin-alireza-talischi",
   "title": "آهنگ غمگین",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -48927,7 +48927,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg197",
+  "slug": "be-khodam-bad-kardam-alireza-talischi",
   "title": "به خودم بد کردم",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -49174,7 +49174,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg198",
+  "slug": "begoo-na-alireza-talischi",
   "title": "بگو نه",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -49409,7 +49409,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg199",
+  "slug": "nafas-e-ki-boodi-to-alireza-talischi",
   "title": "نفس کی بودی تو",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -49688,7 +49688,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg200",
+  "slug": "zakhmaye-man-alireza-talischi",
   "title": "زخمای من",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -49954,7 +49954,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg201",
+  "slug": "delgiram-alireza-talischi",
   "title": "دلگیرم",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -50356,7 +50356,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg202",
+  "slug": "rad-dade-boodi-alireza-talischi",
   "title": "رد داده بودی",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -50655,7 +50655,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg203",
+  "slug": "delam-pish-e-toone-alireza-talischi",
   "title": "دلم پیش تونه",
   "artist": "علیرضا طلیسچی",
   "genre": "پاپ",
@@ -50893,7 +50893,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg204",
+  "slug": "hame-dardamo-midoone-fatemeh",
   "title": "همه دردامو میدونه",
   "artist": "فاطمه",
   "genre": "پاپ",
@@ -51119,7 +51119,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg205",
+  "slug": "delam-roshane-fatemeh",
   "title": "دلم روشنه",
   "artist": "فاطمه",
   "genre": "پاپ",
@@ -51274,7 +51274,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg207",
+  "slug": "pisham-bekhand-macan-band",
   "title": "پیشم بخند",
   "artist": "ماکان بند",
   "genre": "پاپ",
@@ -51487,7 +51487,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg208",
+  "slug": "vabaste-mehdi-ahmadvand",
   "title": "وابسته",
   "artist": "مهدی احمدوند",
   "genre": "پاپ",
@@ -51721,7 +51721,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg209",
+  "slug": "tasvir-shadmehr-aghili",
   "title": "تصویر",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -51905,7 +51905,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg210",
+  "slug": "forsat-shadmehr-aghili",
   "title": "فرصت",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -52099,7 +52099,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg211",
+  "slug": "ye-ghafas-shadmehr-aghili",
   "title": "یه قفس",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -52286,7 +52286,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg212",
+  "slug": "noghte-zaf-shadmehr-aghili",
   "title": "نقطه ضعف",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -52490,7 +52490,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg213",
+  "slug": "sadam-bezan-shadmehr-aghili",
   "title": "صدام بزن",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -52679,7 +52679,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg214",
+  "slug": "eteraf-shadmehr-aghili",
   "title": "اعتراف",
   "artist": "شادمهر عقیلی",
   "genre": "پاپ",
@@ -52935,7 +52935,7 @@ export const TELEGRAM_SONGS: SongEntry[] = [
   ]
  },
  {
-  "slug": "tg216",
+  "slug": "khoone-kharab-amirali",
   "title": "خونه خراب",
   "artist": "امیرعلی",
   "genre": "پاپ",
