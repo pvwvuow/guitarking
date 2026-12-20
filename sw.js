@@ -2,7 +2,7 @@
    HTML is network-first so a new publish is never masked by cached
    markup pointing at deleted chunks; hashed _next assets and images
    are stale-while-revalidate. Bump VERSION to drop old caches. */
-const VERSION = "gk-v4";
+const VERSION = "gk-v5";
 const STATIC_CACHE = VERSION + "-static";
 const RUNTIME_CACHE = VERSION + "-runtime";
 
