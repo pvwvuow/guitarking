@@ -2155,7 +2155,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "D#m",
+      "chord": "D#7",
       "text": "تو از غم این ماجرا چه کشیدی",
       "t": 139.845,
       "ct": 139.297,
