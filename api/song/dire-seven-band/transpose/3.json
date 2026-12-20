@@ -1,0 +1,45 @@
+{
+ "slug": "dire-seven-band",
+ "title": "دیره",
+ "artist": "سون بند",
+ "key": "D#m",
+ "originalKey": "Cm",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "D#m",
+  "E",
+  "Dbm",
+  "G#m",
+  "Gb",
+  "B"
+ ],
+ "url": "https://gitarking.ir/song/seven-band/dire/",
+ "canonical": "https://gitarking.ir/song/seven-band/dire/",
+ "sheet": "https://gitarking.ir/#/song/seven-band/dire?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdire-seven-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/seven-band/dire/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دیره از سون بند: https://gitarking.ir/song/seven-band/dire/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nD#m  E  D#m  E  Dbm\nحسی که دارم اصلاً دوست ندارم همین احساس دوست نداشتنت رو\nD#m  E  D#m  E  Dbm\nهر کاری میکنم ببخشمت نمیشه نگو میشه بیا باز عاشقم شو\nG#m  D#m  G#m  Dbm  E  Gb\nمن که خاطرات تو خودم کشتم آخه چاری ای جز این دیگه نداشتم\nGb  Dbm  Gb  E  D#m  Dbm\nعاشق کسی نشدم اما جای خالی تو دلم واست نزاشتم\n\n[بند 2]\nG#m  D#m  G#m  Dbm  E  Gb\nگفتی زندگیم با تو دلگیره با هوای عشق کی ازم گذشتی\nGb  Dbm  Gb  E  D#m  Dbm  Gb  D#m  G#m\nبردی با خودت همه دنیاتو چیو جا گذاشتی که واسش برگشتی چیو جا گذاشتی که واسش برگشتی\nD#m  Gb  E\nدیره واسه برگشتنت دیره دیره برای داشتنت دیره\nE  Dbm  D#m  E-  Dbm  D#m  Gb  G#m\nتو دنیام صدایی  از تو نمیاد این عشق از یاد هر دومون میره\n\n[بند 3]\nB  Gb  Dbm  E  Dbm\nاونی که هر بار سر راهت رو میبست و میگفت نرو دوباره دل به تو میبست و میگفت نرو\nE  D#m  Dbm  D#m\nداره خاک میکنه یاد گذشته رو از زندگیش برو\nB  Gb  Dbm  E  Dbm\nاونی که حتی بی تو یه لحظه هم نفس نمیکشید تا دم مرگشم از تو دست نمیکشید\nE  D#m  Dbm  D#m\nحالا خسته شد و از همه چی برید ببین کجا رسید\n\n[بند 4]\nدیره واسه برگشتنت دیره دیره..."
+}

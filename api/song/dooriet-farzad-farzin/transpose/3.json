@@ -5,6 +5,7 @@
  "key": "Am",
  "originalKey": "F#m",
  "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Dm",
   "Am",
@@ -12,7 +13,32 @@
   "F",
   "G"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/dooriet-farzad-farzin/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/dooriet-farzad-farzin.svg",
+ "url": "https://gitarking.ir/song/farzad-farzin/dooriet/",
+ "canonical": "https://gitarking.ir/song/farzad-farzin/dooriet/",
+ "sheet": "https://gitarking.ir/#/song/farzad-farzin/dooriet?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdooriet-farzad-farzin.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/farzad-farzin/dooriet/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دوریت از فرزاد فرزین: https://gitarking.ir/song/farzad-farzin/dooriet/",
+  "site": "https://gitarking.ir/"
+ },
  "text": "[بند ۱]\nDm\nغصه نخور دل ساده‌ی من\nAm\nنمیذارم دیگه بازیچه شی\nDm\nتویی که همیشه با دلمی\nEm\nتنهاش گذاشتی به قیمت چی\nDm\nمیدونی از تو نمیشه گذشت\nAm\nتو لحظه لحظه‌ی بی‌کسی‌هام\nF\nجز تو کی پناه  قلب منه\nG\nتنهام نذار با دلواپسی‌هام\n\n[همخوان (بین بندها تکرار می‌شود)]\nAm\nدوریت این خونه رو  ویرونه‌تر کرد\nDm\nتنهام نذار منو دیوونه برگرد\nF\nچطور دلت میاد یادم نباشی\nEm  Am\nبی من کی قدرتو میدونه  برگرد\n\n[بند ۲ (سپس همخوان تکرار می‌شود)]\nDm\nباورم کن که به  یاد توام\nAm\nهر کجا باشی تو  قلب منی\nDm\nاز توی تموم خاطره‌هام\nEm\nچه جوری تونستی دل بکنی\nDm\nبی تو برام یه  دنیا قفسه\nAm\nپیشم که باشی همینا بسه\nF\nزنده‌ام با عطر نفسات\nG\nجز تو کی رفیق  و هم‌نفسه"
 }

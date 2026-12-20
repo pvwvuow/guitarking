@@ -20,9 +20,9 @@
   "G#m7",
   "G#m"
  ],
- "url": "https://gitarking.ir/song/donyaye-dige-asef-aria/",
- "canonical": "https://gitarking.ir/song/donyaye-dige-asef-aria/",
- "sheet": "https://gitarking.ir/#/song/donyaye-dige-asef-aria?transpose=3&sheet=1",
+ "url": "https://gitarking.ir/song/asef-aria/donyaye-dige/",
+ "canonical": "https://gitarking.ir/song/asef-aria/donyaye-dige/",
+ "sheet": "https://gitarking.ir/#/song/asef-aria/donyaye-dige?transpose=3&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
  "sheetImagesByTranspose": {
   "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdonyaye-dige-asef-aria.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
@@ -43,8 +43,8 @@
  "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
  "attribution": {
   "source": "GuitarKing — گیتارکینگ",
-  "canonical": "https://gitarking.ir/song/donyaye-dige-asef-aria/",
-  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دنیای دیگه از آصف آریا: https://gitarking.ir/song/donyaye-dige-asef-aria/",
+  "canonical": "https://gitarking.ir/song/asef-aria/donyaye-dige/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دنیای دیگه از آصف آریا: https://gitarking.ir/song/asef-aria/donyaye-dige/",
   "site": "https://gitarking.ir/"
  },
  "text": "[اینترو]\nA  Dbm  A  Gbm7  B7-  B  E  A  Gbm7  G#7\n— — — — — — — — — —\n\n[بند اول]\nDbm  Gbm-  Gbm7  B7\nتو فکرت بودم تا تو خوابم دیدمت —\nB7  B  E  A\nدلم تنگ شده بود برا خندیدنت —\nA  G#7  Dbm-  G#-  G#7-  Dbm7\nهمون بوی همیشگی بود رو تنت — — — —\nDbm7  Gbm7\nمنتظر بودم باز ببینمت —\nGbm7  G#m7  G#m7  Gbm7  B7  E  Dbm7\nدوباره گم بشم تو بغلت بگی همه چی مثل قبلنه — —\nDbm7  Dbm  Gbm7  Gbm7  G#m7\nشبیه بیداری بود حالمون به تو می‌گفتم کنارم بمون\nG#m7  Gbm7  G#7\nولی پریدم از خواب و تموم\n\n[همخوان]\nG#7  Dbm  Dbm  Gbm7  B\nدیدم یه خوابه رسیدن من به چشای قشنگ تو خیاله\nB  E  A\nچجوری رفت اون که فکر می‌کردم یه روز مثل چشامه\nA  Gbm7  G#7\nتو یه دنیای دیگه شاید عشق من شدی دوباره\n\n[همخوان (تکرار)]\nG#7  Dbm7  Dbm7  Gbm7  B\nدیدم یه خوابه رسیدن من به چشای قشنگ تو خیاله\nB  E  A\nچجوری رفت اون که فکر می‌کردم یه روز مثل چشامه\nA  Gbm7  G#7-  G#-  G#7\nتو یه دنیای دیگه شاید عشق من شدی دوباره — —\n\n[میان‌نوازی]\nDbm7  Gbm7  B  E  A  Gbm7  G#7\n— — — — — — —\n\n[بند دوم]\nG#7  Dbm  A\nالان همه چی دارم تو رو ندارم —\nA\nبا تو چه رویاها الکی ساختم\nB  E\nهمه چیو بردم ولی کم آوردم —\nE  Dbm7  Dbm-\nبعد تو هر چی داشتمو باختم —\nGbm  Gbm  G#  G#m\nدوباره دیشب خوابتو دیدم یعنی الان کجایی بی من —\n\n[همخوان دوم]\nG#m  Dbm  Dbm  Gbm7  B\nدیدم یه خوابه رسیدن من به چشای قشنگ تو خیاله\nB  E  A\nچجوری رفت اون که فکر می‌کردم یه روز مثل چشامه\nA  Gbm7  G#7\nتو یه دنیای دیگه شاید عشق من شدی دوباره\n\n[همخوان دوم (تکرار)]\nG#7  Dbm7  Dbm7  Gbm7  Gbm-  B\nدیدم یه خوابه رسیدن من به چشای قشنگ تو خیاله\nB  E  A\nچجوری رفت اون که فکر می‌کردم یه روز مثل چشامه\nA  Gbm7  G#  G#7  G#-  Dbm\nتو یه دنیای دیگه شاید عشق من شدی دوباره — — —\n\n[اوترو]\nGbm  B  E  A  Gbm  G#7  G#-  Dbm\n— — — — — — — —"

@@ -1,0 +1,43 @@
+{
+ "slug": "deltangi-yousef-zamani",
+ "title": "دلتنگی",
+ "artist": "یوسف زمانی",
+ "key": "Cm",
+ "originalKey": "D#m",
+ "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "Fm",
+  "G#",
+  "A#"
+ ],
+ "url": "https://gitarking.ir/song/yousef-zamani/deltangi/",
+ "canonical": "https://gitarking.ir/song/yousef-zamani/deltangi/",
+ "sheet": "https://gitarking.ir/#/song/yousef-zamani/deltangi?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/yousef-zamani/deltangi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلتنگی از یوسف زمانی: https://gitarking.ir/song/yousef-zamani/deltangi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm  Fm  Cm\nدلتنگی یعنی همین اشکایی که داره میریزه\nCm  Fm  Cm\nدلتنگمو نمیدونی چقد خاطرتو عزیزه\nFm  G#  Cm  A#  Fm  Cm\nدنیام شده تیره وو تاره واسه تو بیقراره دلی که چاره نداره\nFm  G#  Cm  A#  Fm  Cm\nمیخوای یادت بیارم اونروزی که هوا گرفته بود وقتی که گفتی عشق ما نزدیکه\n\n[بند 2]\nCm  G#  A#  Cm\nبارون وقتی دلم یکم غم زده بود تازه نم زده بود\nCm  A#  Fm  A#  Cm\nگفتی تا اخر باهاتم من خودمو خوب میشناسم نیستی تو قلب من درده اخه قلبم به تو عادت کرده\nCm  A#  Fm  A#  Cm\nقول دادی دلشورم اروم شه قلب تو با من عاشق شه تازه می فهمم قراره قلبم با دروغات اروم شه\nCm  Fm  Cm\nمی ترسیدم همیشه از اخر قصه و تنهایی\n\n[بند 3]\nCm  Fm  Cm\nبازم بیا بگو هستی بیا بگو هنوز اینجایی\nFm  A#  Fm  Cm\nهروقت دلم برات یکم تنگ میشه فقط عکسات که محرم میشه گریه هم دم من میشه\nFm  G#  Cm  A#  Fm  Cm\nمیخوای یادت بیارم اونروزی که هوا گرفته بود وقتی که گفتی عشق ما نزدیکه\nبارون وقتی دلم.."
+}

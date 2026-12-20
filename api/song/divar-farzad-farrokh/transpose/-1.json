@@ -1,0 +1,43 @@
+{
+ "slug": "divar-farzad-farrokh",
+ "title": "دیوار",
+ "artist": "فرزاد فرخ",
+ "key": "Em",
+ "originalKey": "Fm",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "Am",
+  "B",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/farzad-farrokh/divar/",
+ "canonical": "https://gitarking.ir/song/farzad-farrokh/divar/",
+ "sheet": "https://gitarking.ir/#/song/farzad-farrokh/divar?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/farzad-farrokh/divar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دیوار از فرزاد فرخ: https://gitarking.ir/song/farzad-farrokh/divar/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  Am\nعاقبت تقدیر بین ما دو تا دیوار ساخت از من آزرده‌دل دیوانه‌ی بیمار ساخت\nB  Am  Em\nعاقبت عشقت مرا رسوای این دنیا کرد دور شدم از چشم تو من ماندم و یک کوه درد\nAm  Em\nخاطراتت میزند آتش به قلب و جان من روح من را میبرد پیش تو ای مهربان من\nB  Am  Em\nمن هنوزم میپرستم چشم زیبای تو را عشق تو بر من جفا کرد بی‌وفا با من چرا\nAm  Em\nمن غرورم را شکستم تا من و تو ما شویم از خودم هر بار گذشتم تا ز هم شیدا شویم\n↻\n↻ تکرار «من هنوزم میپرستم...»\n\n[بند 2]\nEm  Am\nحال که از چشم تو و عشق تو من دور شدم آنقدر محو تو بودم دگر کور شدم\nB  Am  Em\nآن زمانی که نگاهت را به قلبم کاشتم کاش میفهمیدی عاشقانه دوستت داشتم\nAm  Em\nکاش میشد خاطراتت را فراموش کنم آتش عشق تو را هر لحظه خاموش کنم\nB  Am  Em\nآنقدر دیوانه‌وار دور تو میچرخیدم تازه فهمیدم چقدر بیهوده میچرخیدم\nB  Em\nبیهوده میچرخیدم بیهوده میچرخیدم"
+}

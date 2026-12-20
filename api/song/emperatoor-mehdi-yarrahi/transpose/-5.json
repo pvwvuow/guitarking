@@ -5,13 +5,39 @@
  "key": "Bm",
  "originalKey": "Em",
  "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Bm",
   "Em",
   "G",
   "F#m"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/emperatoor-mehdi-yarrahi/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/emperatoor-mehdi-yarrahi.svg",
- "text": "[بند ۱]\nBm\nناراحتت کردم دم رفتن\nEm\nخواستم که ناامید بشی  از من\nG\nاین عادلانه نیست میدونم\nF#m\nازم نپرس چطور میتونم\nBm\nیکم واست لازمه بی‌رحمی\nEm\nدلیلشو حالا نمیفهمی\nG\nبه بغض وادارم نکن انقدر\nF#m\nاین گریه‌ها باشه برای بعد\n\n[همخوان (بین بندها تکرار می‌شود)]\nBm\nتو قلب من یه امپراطوره\nEm\nتسلیم میشه چون که مجبوره\nG\nبرو نباید مال من باشی\nF#m  Bm\nخواهش نکردم، این یه  دستوره\n\n[بند ۲ (سپس همخوان تکرار می‌شود)]\nنفرین به این وجدان بیهودم\nEm\nای کاش من خودخواه‌تر بودم\nG\nغرور من این بار  حق داره\nF#m\nدنیا به من خیلی بدهکاره\nBm\nسکوت یعنی مرده فریادم\nEm\nباید تو رو از  دست میدادم\nG\nاز من به تو  پنجره‌ای وا نیست\nF#m\nوقتی که خوشبختیت اینجا نیست"
+ "url": "https://gitarking.ir/song/mehdi-yarrahi/emperatoor/",
+ "canonical": "https://gitarking.ir/song/mehdi-yarrahi/emperatoor/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-yarrahi/emperatoor?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Femperatoor-mehdi-yarrahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-yarrahi/emperatoor/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ امپراطور از مهدی یراحی: https://gitarking.ir/song/mehdi-yarrahi/emperatoor/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nBm\nناراحتت کردم دم رفتن\nEm\nخواستم که ناامید بشی  از من\nG\nاین عادلانه نیست میدونم\nF#m\nازم نپرس چطور میتونم\nBm\nیکم واست لازمه بی‌رحمی\nEm\nدلیلشو حالا نمیفهمی\nG\nبه بغض وادارم نکن انقدر\nF#m\nاین گریه‌ها باشه برای بعد\n\n[همخوان (بین بندها تکرار می‌شود)]\nBm\nتو قلب من یه امپراطوره\nEm\nتسلیم میشه چون که مجبوره\nG\nبرو نباید مال من باشی\nF#m  Bm\nخواهش نکردم، این یه  دستوره\n\n[بند ۲ (سپس همخوان تکرار می‌شود)]\nBm\nنفرین به این وجدان بیهودم\nEm\nای کاش من خودخواه‌تر بودم\nG\nغرور من این بار  حق داره\nF#m\nدنیا به من خیلی بدهکاره\nBm\nسکوت یعنی مرده فریادم\nEm\nباید تو رو از  دست میدادم\nG\nاز من به تو  پنجره‌ای وا نیست\nF#m\nوقتی که خوشبختیت اینجا نیست"
 }

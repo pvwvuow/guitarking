@@ -5,6 +5,7 @@
  "key": "Gbm",
  "originalKey": "Ebm",
  "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Gbm",
   "Bm",
@@ -12,7 +13,32 @@
   "E",
   "B"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/dokhtare-hamsayeh-kouros/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/dokhtare-hamsayeh-kouros.svg",
- "text": "[بند ۱]\nGbm  Bm  Gbm\nدختر همسایه،  شبای تابستون  گاهی می‌اومد روی  بوم\nBm  Gbm\nهر دفعه یک گلی  پرت می‌کرد میون  خونمون\nBm  Db  Gbm\nیعنی زود بیا روی بوم،  دلش نمی‌گرفت  آروم\nBm  Gbm\nطی می‌کردم با چابکی  پله‌ها رو ده تا  یکی\nBm  Db  Gbm\nتا می‌رسیدم اون بالا،  قائم می‌شد، می‌گفت  حالا\n\n[همخوان (بین بندها تکرار می‌شود)]\nE  B  Gbm\nاگه راستش مردی،  باید دنبالم  بگردی\nE  B  Gbm\nاگه راستش مردی،  باید دنبالم  بگردی\n\n[بند ۲ (سپس بند ۱ و همخوان تکرار می‌شود)]\nBm\nبازی قایم‌موشک  حالی داره\nGbm  Bm\nبا یه دختر بانمک  حالی داره\nDb\nموش‌موشک، آسه برو،  بازی کردی\nBm  Db  Gbm\nاگه پیداش بکنی،  خیلی  مردی\nBm  Gbm\nخلاصه آخر پیداش می‌کردم،  تو می‌تونستم نگاش  می‌کردم\nBm  Db  Gbm\nمی‌گفت دوره بگردم،  منم دورش  می‌گشتم\nBm  Db  Gbm\nمی‌گفت دوره بگردم،  منم دورش  می‌گشتم"
+ "url": "https://gitarking.ir/song/kouros/dokhtare-hamsayeh/",
+ "canonical": "https://gitarking.ir/song/kouros/dokhtare-hamsayeh/",
+ "sheet": "https://gitarking.ir/#/song/kouros/dokhtare-hamsayeh?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdokhtare-hamsayeh-kouros.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/kouros/dokhtare-hamsayeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دختر همسایه از کوروس: https://gitarking.ir/song/kouros/dokhtare-hamsayeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nGbm  Bm  Gbm\nدختر همسایه،  شبای تابستون  گاهی می‌اومد روی  بوم\nGbm  Bm  Gbm\nهر دفعه یک گلی  پرت می‌کرد میون  خونمون\nBm  Db  Gbm\nیعنی زود بیا روی بوم،  دلش نمی‌گرفت  آروم\nGbm  Bm  Gbm\nطی می‌کردم با چابکی  پله‌ها رو ده تا  یکی\nBm  Db  Gbm\nتا می‌رسیدم اون بالا،  قائم می‌شد، می‌گفت  حالا\n\n[همخوان (بین بندها تکرار می‌شود)]\nE  B  Gbm\nاگه راستش مردی،  باید دنبالم  بگردی\nE  B  Gbm\nاگه راستش مردی،  باید دنبالم  بگردی\n\n[بند ۲ (سپس بند ۱ و همخوان تکرار می‌شود)]\nGbm  Bm\nبازی قایم‌موشک  حالی داره\nGbm  Bm\nبا یه دختر بانمک  حالی داره\nBm  Db\nموش‌موشک، آسه برو،  بازی کردی\nBm  Db  Gbm\nاگه پیداش بکنی،  خیلی  مردی\nGbm  Bm  Gbm\nخلاصه آخر پیداش می‌کردم،  تو می‌تونستم نگاش  می‌کردم\nBm  Db  Gbm\nمی‌گفت دوره بگردم،  منم دورش  می‌گشتم\nBm  Db  Gbm\nمی‌گفت دوره بگردم،  منم دورش  می‌گشتم"
 }

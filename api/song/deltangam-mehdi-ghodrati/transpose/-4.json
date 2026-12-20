@@ -1,0 +1,44 @@
+{
+ "slug": "deltangam-mehdi-ghodrati",
+ "title": "دلتنگم",
+ "artist": "مهدی قدرتی",
+ "key": "Am",
+ "originalKey": "C#m",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Am",
+  "Em",
+  "G",
+  "Dm",
+  "F"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-ghodrati/deltangam/",
+ "canonical": "https://gitarking.ir/song/mehdi-ghodrati/deltangam/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-ghodrati/deltangam?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-ghodrati/deltangam/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلتنگم از مهدی قدرتی: https://gitarking.ir/song/mehdi-ghodrati/deltangam/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nAm  Em  Am  Em\nنمی‌تونم باور کنم که قلبمو شکستی نمی‌تونم باور کنم روی چشاتو بستی\nG  Dm  Em  Am\nتموم این ثانیه‌ها بی تو عذابه واسم هر جایی که پا میذارم سمتت میاد حواسم\nAm  Em  Am  Em\nهر جایی که پا میذارم یاد تو زنده میشه نه نمی‌خوام باور کنم رفتی واسه همیشه\nG  Dm  Em  Am\nسهم من از عشق تو شد یه عکس یادگاری نه نمی‌خوام باور کنم دیگه دوسم نداری\n\n[ترجیع‌بند]\nAm  Em  Dm  F\nدلتنگم واسه خنده‌ی روی لبام ببین اشک چشام میریزه روی گونه‌م\nEm  F  Dm  Em\nداغونم چرا اینجوری شد آخرش که مسیر باورش به من تنها نمونم\n\n[بند 2]\nAm  Em  Am  Em\nبا رفتنت شدم مثل دیوونه‌ها سرگردون بیا و خوشبختی رو باز به دلم برگردون\nG  Dm  G  Am\nکسی نمیتونه شبیه من باهات بسازه کسی نمیتونه قلبی بی یه عشق تازه"
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "divoonegi-ramin-bibak",
+ "title": "دیوونگی",
+ "artist": "رامین بی‌باک",
+ "key": "Dm",
+ "originalKey": "D#m",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "Am",
+  "C",
+  "Gm",
+  "A#",
+  "D"
+ ],
+ "url": "https://gitarking.ir/song/ramin-bibak/divoonegi/",
+ "canonical": "https://gitarking.ir/song/ramin-bibak/divoonegi/",
+ "sheet": "https://gitarking.ir/#/song/ramin-bibak/divoonegi?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-ramin-bibak.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ramin-bibak/divoonegi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دیوونگی از رامین بی‌باک: https://gitarking.ir/song/ramin-bibak/divoonegi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nDm  Am  C  Gm\nخوب بودی تو ذهنم نمیتونی بد باشی اونیکه حرفاشو به من نمیزد باشی\nA#  Am\nخوب میدونی قلبم به چی خوش این روزا\nDm  Am  C  Gm\nراحت تو دنیایه تو همیشه انکار میشم تو این خونه کم کم دارم به دیوار میشم\nA#  Gm  Am\nمیبندم چشمامو به یادت بیدار میشم\n\n[بند ۲]\nDm  Am  C  Gm\nمن اونم که هنوز خونش داره واسه تو میجوشه لباسی که تو دوست داشتی واسه کسی نمیپوشه\nA#  Gm  Am\nمن اونم که دلش میخواست تو دستای تو جادو شه\n\n[همخوان]\nDm  A#  Am  C  D  Gm\nتو که نباشی این دیوونگی میاد سراغم یه چند وقتیه که به یاد تو پریده خوابم\nA#  C  Gm  Am\nمن که چیزی نخواستم غیر موندن که دنیا جا بشه تویه اتاقم\nDm  Am  Dm  Am\nاشکی شدم که از چشمت افتاد اما ندیدی چه جوری میشکست\nA#  Am  A#  Am\nکجای راهی رو به بن بست میدونی راه نرفتم هست"
+}

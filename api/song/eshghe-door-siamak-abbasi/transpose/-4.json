@@ -1,0 +1,48 @@
+{
+ "slug": "eshghe-door-siamak-abbasi",
+ "title": "عشق دور",
+ "artist": "سیامک عباسی",
+ "key": "Fm",
+ "originalKey": "Am",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "F7",
+  "A#m",
+  "C#",
+  "Gb",
+  "D#",
+  "Cm",
+  "C",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/siamak-abbasi/eshghe-door/",
+ "canonical": "https://gitarking.ir/song/siamak-abbasi/eshghe-door/",
+ "sheet": "https://gitarking.ir/#/song/siamak-abbasi/eshghe-door?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshghe-door-siamak-abbasi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/siamak-abbasi/eshghe-door/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عشق دور از سیامک عباسی: https://gitarking.ir/song/siamak-abbasi/eshghe-door/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nFm  F7  A#m  C#  Gb  Fm\nعشق دورم تا تو هستی من صبورم ... کوهم اما پیش چشمات بی غرورم\nFm  F7  A#m  C#  Gb  Fm\nعشق دورم من یه راهه بی عبورم ... سوت و کورم با تو اما غرق نورم\n\n[همخوان]\nFm  A#m  D#  Cm\nعشق دورم هرجا باشی من خودم رو می رسونم\nD#  A#m  C#  A#m  C#  C\nتا کنارت زندگیمو بگذرونم با تو باشم با تو ای نامهربونم\nFm  A#m  D#  Cm  D#  C#\nای قراره بی قراری های نابم ماه من باش تا به این شبها بتابم\nA#m  C  C#\nمن کویری تشنه‌ی یک قطره آبم\n\n[بند 2]\nFm  A#m  Fm-  C#  A#m  D#  Fm-  C#\nدوری اما تو قلبم مهمونی حرفای ناگفته‌مو می دونی دونی\nFm  D#  A#m  D#  C#  Fm\nاین روزای تلخ از یادم میره تنها تویی که یادم می مونی\nD#  C#  Fm\nتو میای و کنارم میمونی\n\n[↻ تکرار «عشق دورم»]\n↻\nعشق دورم …"
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "eshgh-e-avval-mehdi-ahmadvand",
+ "title": "عشق اول",
+ "artist": "مهدی احمدوند",
+ "key": "A",
+ "originalKey": "B",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Bm",
+  "A",
+  "G",
+  "F#m"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-ahmadvand/eshgh-e-avval/",
+ "canonical": "https://gitarking.ir/song/mehdi-ahmadvand/eshgh-e-avval/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-ahmadvand/eshgh-e-avval?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgh-e-avval-mehdi-ahmadvand.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-ahmadvand/eshgh-e-avval/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عشق اول از مهدی احمدوند: https://gitarking.ir/song/mehdi-ahmadvand/eshgh-e-avval/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nBm  A  G  Bm  A  G  A  G  F#m  A  G  F#m\nمیگن هیچ عشقی تو دنیا مثل عشق اولی نیست میگذره یه عمری اما از خیالت رفتنی نیست\nBm  A  Bm  Bm  A  Bm  A  G  F#m  A  G  F#m\nداغ عشق هیشکی مثل اونکه پس میزنتت نیست چه بده تنها شی وقتی هیچکسی هم قدمت نیست\nBm  A  G  Bm  A  G  A  G  F#m  A  G  F#m\nمیگن هیچ عشقی تو دنیا مثل عشق اولی نیست میگذره یه عمری اما از خیالت رفتنی نیست\nBm  A  G  Bm  A  G  A  G  F#m  A  G  F#m\nداغ عشق هیشکی مثل اونکه پس میزنتت نیست چه بده تنها شی وقتی هیچکسی هم قدمت نیست\n\n[بند 2]\nBm  A  G  Bm  A  G  A  G  F#m  A  G  F#m\nچقده سخته بدونی اونکه میخوایش نمیمونه که دلش یه جای دیگستو همه وجودش مال اونه\nBm  A  G  Bm  A  G  A  G  F#m  A  G  F#m\nچه بده برای اونکه جون میدی غریبه باشی بگی میخوام با تو باشم بگه میخوام که نباشی"
+}
