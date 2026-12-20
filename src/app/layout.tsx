@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "گیتارکینگ | GuitarKing",
   description:
-    "آرشیو آماده‌ی آکورد ۷۹۸ آهنگ فارسی از ۱۹۲ خواننده؛ متن و آکورد هر آهنگ با تغییر گام و پخش همزمان، بدون نیاز به آپلود فایل.",
+    "آرشیو آماده‌ی آکورد ۸۰۰ آهنگ فارسی از ۱۹۲ خواننده؛ متن و آکورد هر آهنگ با تغییر گام و پخش همزمان، بدون نیاز به آپلود فایل.",
   keywords: [
     "گیتار",
     "اکورد",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   manifest: "manifest.webmanifest",
   openGraph: {
     title: "گیتارکینگ | GuitarKing",
-    description: "آرشیو آماده‌ی آکورد ۷۹۸ آهنگ فارسی از ۱۹۲ خواننده، با تغییر گام.",
+    description: "آرشیو آماده‌ی آکورد ۸۰۰ آهنگ فارسی از ۱۹۲ خواننده، با تغییر گام.",
     type: "website",
     locale: "fa_IR",
     siteName: "GuitarKing",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "گیتارکینگ | GuitarKing",
-    description: "آرشیو آماده‌ی آکورد ۷۹۸ آهنگ فارسی از ۱۹۲ خواننده، با تغییر گام.",
+    description: "آرشیو آماده‌ی آکورد ۸۰۰ آهنگ فارسی از ۱۹۲ خواننده، با تغییر گام.",
     images: ["emblem.png"],
   },
 };
@@ -90,7 +90,7 @@ const JSON_LD = {
       url: SITE_URL,
       inLanguage: "fa-IR",
       description:
-        "آرشیو آماده‌ی آکورد ۷۹۸ آهنگ فارسی از ۱۹۲ خواننده با تغییر گام و پخش همزمان؛ آپلودر فایل صوتی نیست.",
+        "آرشیو آماده‌ی آکورد ۸۰۰ آهنگ فارسی از ۱۹۲ خواننده با تغییر گام و پخش همزمان؛ آپلودر فایل صوتی نیست.",
       publisher: { "@id": SITE_URL + "#org" },
     },
     {
