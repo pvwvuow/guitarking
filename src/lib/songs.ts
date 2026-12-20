@@ -1072,7 +1072,7 @@ export const SONGS: SongEntry[] = [
  "genre": "پاپ",
  "dateFa": "۲۸ آذر ۱۴۰۵",
  "isNew": true,
- "key": "Bbm",
+ "key": "D#m",
  "tempo": 86,
  "difficulty": "متوسط",
  "poster": "posters/khoone-madarbozorghe-masih-arash-ap.svg",
@@ -1083,26 +1083,26 @@ export const SONGS: SongEntry[] = [
   "url": "https://musicsweb.ir/content/74998/"
  },
  "officialLyrics": true,
- "description": "«خونه مادربزرگه» مسیح و آرش AP (ترانه و آهنگ: مسیح و آرش AP، تنظیم: مسعود جهانی، منتشرشده ۲۸ آذر ۱۴۰۵)؛ کل آهنگ با موتور عمیق ChordNet شنیده شد (۱۱۰ سگمنت، quality=deep)، صدای خواننده با demucs جدا و متن روی همان هم‌تراز شد و چک متقابل روی stem بدون خواننده ۶۷٫۸٪ توافق داد. گام سی‌بمل مینور و چرخه‌ی اصلی Bbm – Ebm – B – Abm است؛ هر تکرار همخوان و بیت «از اون هزار تا قصه» جدا تحلیل و نوشته شده و آکوردهای تک‌ضرب و پایان مصرع روی همان خط آمده‌اند، نه خط بعد. متن و پوستر از موزیک وب و فایل صوتی از گیسوموزیک آمده (با ذکر منبع)؛ آکوردها از برگه‌ی آماده‌ای کپی نشده‌اند و گوش انسان مرجع نهایی است.",
+ "description": "«خونه مادربزرگه» مسیح و آرش AP (ترانه و آهنگ: مسیح و آرش AP، تنظیم: مسعود جهانی، منتشرشده ۲۸ آذر ۱۴۰۵)؛ کل آهنگ با موتور عمیق ChordNet شنیده شد (۱۱۰ سگمنت، quality=deep)، صدای خواننده با demucs جدا و متن روی همان هم‌تراز شد و چک متقابل روی stem بدون خواننده ۶۷٫۸٪ توافق داد. گام ر دیز مینور (D#m) و چرخه‌ی اصلی D#m – A#m – B – G#m است؛ همخوان با D#m روی «مادربزرگم» شروع می‌شود (اصلاح ۲۹ آذر: نام‌گذاری قبلی Bbm/Ebm هم‌صدا ولی غلط بود و D#m در برگه دیده نمی‌شد)؛ هر تکرار همخوان و بیت «از اون هزار تا قصه» جدا تحلیل و نوشته شده و آکوردهای تک‌ضرب و پایان مصرع روی همان خط آمده‌اند، نه خط بعد. متن و پوستر از موزیک وب و فایل صوتی از گیسوموزیک آمده (با ذکر منبع)؛ آکوردها از برگه‌ی آماده‌ای کپی نشده‌اند و گوش انسان مرجع نهایی است.",
  "sections": [
   {
    "label": "اینترو",
    "lines": [
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "—",
       "t": 0.0,
       "ct": 0.0
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "—",
       "t": 17.02,
       "ct": 17.02
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "—",
       "t": 28.305,
       "ct": 28.305
@@ -1115,7 +1115,7 @@ export const SONGS: SongEntry[] = [
    "lines": [
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "کنار خونه ی ما نه دیگه",
       "t": 33.155,
       "ct": 28.305,
@@ -1129,7 +1129,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ab",
+      "chord": "G#",
       "text": "سبزه زار نیست",
       "t": 36.739,
       "ct": 36.78,
@@ -1147,7 +1147,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Ab",
+      "chord": "G#",
       "text": "—",
       "t": 38.87,
       "ct": 38.87
@@ -1155,7 +1155,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Ab",
+      "chord": "G#",
       "text": "از وقتی که",
       "t": 38.881,
       "ct": 38.87,
@@ -1178,7 +1178,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "بهار نیست",
       "t": 42.745,
       "ct": 42.423,
@@ -1190,7 +1190,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "دیگه بارون با ترانه نمیاد",
       "t": 44.867,
       "ct": 42.423,
@@ -1203,7 +1203,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "حالی نداره",
       "t": 48.231,
       "ct": 48.065,
@@ -1215,7 +1215,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "دیگه از وقتی تو رفتی خونمون",
       "t": 49.792,
       "ct": 48.065,
@@ -1229,7 +1229,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "قصه نداره",
       "t": 53.656,
       "ct": 53.708,
@@ -1246,7 +1246,7 @@ export const SONGS: SongEntry[] = [
    "lines": [
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "خونه ی",
       "t": 55.959,
       "ct": 53.708,
@@ -1256,7 +1256,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "مادربزرگم با",
       "t": 56.499,
       "ct": 56.541,
@@ -1266,7 +1266,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "خودش",
       "t": 58.802,
       "ct": 57.957,
@@ -1285,7 +1285,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "خاک",
       "t": 60.524,
       "ct": 60.767,
@@ -1296,7 +1296,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "فقط از اون روزا",
       "t": 61.605,
       "ct": 60.767,
@@ -1308,7 +1308,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "مونده",
       "t": 63.246,
       "ct": 63.599,
@@ -1328,7 +1328,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "تصویر",
       "t": 64.988,
       "ct": 64.993,
@@ -1337,7 +1337,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "مات",
       "t": 66.21,
       "ct": 66.409,
@@ -1348,7 +1348,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "دیگه",
       "t": 67.291,
       "ct": 66.409,
@@ -1357,7 +1357,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "خنده نمیاد از",
       "t": 67.611,
       "ct": 67.825,
@@ -1368,7 +1368,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "ته دل",
       "t": 69.893,
       "ct": 69.59,
@@ -1388,7 +1388,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "—",
       "t": 72.075,
       "ct": 72.075
@@ -1396,7 +1396,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "حتی تو شهر خودم",
       "t": 72.917,
       "ct": 72.075,
@@ -1408,7 +1408,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "انگار تو",
       "t": 75.099,
       "ct": 74.884,
@@ -1444,7 +1444,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "اون هزار تا",
       "t": 79.343,
       "ct": 78.785,
@@ -1455,7 +1455,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "قصه حتی",
       "t": 80.705,
       "ct": 80.898,
@@ -1484,7 +1484,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "—",
       "t": 83.708,
       "ct": 83.708
@@ -1492,7 +1492,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "انگار یکی",
       "t": 84.809,
       "ct": 83.708,
@@ -1502,7 +1502,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "اون",
       "t": 86.151,
       "ct": 86.192,
@@ -1523,7 +1523,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "بیخ و بن",
       "t": 87.872,
       "ct": 87.586,
@@ -1534,7 +1534,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "سوزونده",
       "t": 88.974,
       "ct": 89.002,
@@ -1543,7 +1543,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "—",
       "t": 90.419,
       "ct": 90.419
@@ -1551,7 +1551,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "از اون هزار تا",
       "t": 90.435,
       "ct": 90.419,
@@ -1563,7 +1563,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "قصه حتی",
       "t": 91.997,
       "ct": 92.183,
@@ -1592,7 +1592,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "—",
       "t": 95.016,
       "ct": 95.016
@@ -1600,7 +1600,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "انگار یکی",
       "t": 96.121,
       "ct": 95.016,
@@ -1610,7 +1610,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "اون",
       "t": 97.462,
       "ct": 97.477,
@@ -1631,7 +1631,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "بیخ و بن",
       "t": 99.184,
       "ct": 98.894,
@@ -1642,7 +1642,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "سوزونده",
       "t": 99.965,
       "ct": 100.31,
@@ -1652,14 +1652,14 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Abm7",
+      "chord": "G#m7",
       "text": "—",
       "t": 100.659,
       "ct": 100.659,
       "one": true
      },
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "—",
       "t": 101.007,
       "ct": 101.007
@@ -1667,7 +1667,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "کف",
       "t": 104.85,
       "ct": 101.007,
@@ -1676,7 +1676,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "سینم جا خیلیا",
       "t": 105.231,
       "ct": 105.233,
@@ -1697,7 +1697,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "مثل طفلی که خیلی",
       "t": 107.713,
       "ct": 107.346,
@@ -1709,7 +1709,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "باباییه",
       "t": 109.315,
       "ct": 109.83,
@@ -1719,7 +1719,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "—",
       "t": 110.179,
       "ct": 110.179
@@ -1727,7 +1727,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "بی قرارم بی قرارم روی سینم غم عالم",
       "t": 110.536,
       "ct": 110.179,
@@ -1743,7 +1743,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "—",
       "t": 115.473,
       "ct": 115.473
@@ -1751,7 +1751,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "از اون شباست که",
       "t": 115.982,
       "ct": 115.473,
@@ -1763,7 +1763,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "خاطراتو",
       "t": 117.483,
       "ct": 117.238,
@@ -1781,7 +1781,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "—",
       "t": 120.07,
       "ct": 120.07
@@ -1789,7 +1789,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "چشای",
       "t": 121.428,
       "ct": 120.07,
@@ -1808,7 +1808,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "رو هم میذارم",
       "t": 124.351,
       "ct": 124.296,
@@ -1819,7 +1819,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Abm7",
+      "chord": "G#m7",
       "text": "—",
       "t": 125.713,
       "ct": 125.713
@@ -1832,7 +1832,7 @@ export const SONGS: SongEntry[] = [
    "lines": [
     [
      {
-      "chord": "Abm7",
+      "chord": "G#m7",
       "text": "—",
       "t": 125.713,
       "ct": 125.713
@@ -1858,7 +1858,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "—",
       "t": 128.894,
       "ct": 128.894
@@ -1886,7 +1886,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm7",
+      "chord": "D#m7",
       "text": "بومی نمونده واسه",
       "t": 132.719,
       "ct": 132.772,
@@ -1897,7 +1897,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "اون اشی مشیم",
       "t": 135.442,
       "ct": 135.581,
@@ -1910,7 +1910,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "دیگه",
       "t": 137.905,
       "ct": 135.581,
@@ -1919,7 +1919,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Abm7",
+      "chord": "G#m7",
       "text": "اینجا همه با هم خیلی",
       "t": 138.305,
       "ct": 138.414,
@@ -1932,7 +1932,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "وقته که غریبن",
       "t": 141.008,
       "ct": 141.247,
@@ -1943,7 +1943,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "—",
       "t": 142.64,
       "ct": 142.64
@@ -1951,7 +1951,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "منم",
       "t": 143.531,
       "ct": 142.64,
@@ -1960,7 +1960,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Abm7",
+      "chord": "G#m7",
       "text": "اینجور",
       "t": 143.971,
       "ct": 144.057,
@@ -1970,7 +1970,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "شده تنهایی نصیبم",
       "t": 144.712,
       "ct": 144.428,
@@ -1981,7 +1981,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "—",
       "t": 146.889,
       "ct": 146.889
@@ -1994,7 +1994,7 @@ export const SONGS: SongEntry[] = [
    "lines": [
     [
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "خونه ی",
       "t": 149.137,
       "ct": 146.889,
@@ -2004,7 +2004,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "مادربزرگم",
       "t": 149.697,
       "ct": 149.722,
@@ -2013,7 +2013,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "با",
       "t": 151.84,
       "ct": 151.162,
@@ -2022,7 +2022,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "خودش",
       "t": 152.0,
       "ct": 152.184,
@@ -2032,7 +2032,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "رفت",
       "t": 152.66,
       "ct": 152.555,
@@ -2049,7 +2049,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "زیر",
       "t": 153.201,
       "ct": 153.252,
@@ -2058,7 +2058,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "خاک",
       "t": 153.882,
       "ct": 153.948,
@@ -2069,7 +2069,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "فقط از اون روزا",
       "t": 154.803,
       "ct": 153.948,
@@ -2081,7 +2081,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "مونده",
       "t": 156.444,
       "ct": 156.781,
@@ -2101,7 +2101,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "تصویر",
       "t": 158.186,
       "ct": 158.174,
@@ -2110,7 +2110,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "مات",
       "t": 159.408,
       "ct": 159.591,
@@ -2121,7 +2121,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "دیگه",
       "t": 160.449,
       "ct": 159.591,
@@ -2130,7 +2130,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "خنده نمیاد از",
       "t": 160.789,
       "ct": 161.007,
@@ -2141,7 +2141,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "ته دل",
       "t": 163.272,
       "ct": 162.772,
@@ -2161,14 +2161,14 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "—",
       "t": 165.233,
       "ct": 165.233,
       "one": true
      },
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "—",
       "t": 165.581,
       "ct": 165.581
@@ -2176,7 +2176,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm7",
+      "chord": "A#m7",
       "text": "حتی تو شهر خودم",
       "t": 166.095,
       "ct": 165.581,
@@ -2188,7 +2188,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "انگار تو",
       "t": 168.277,
       "ct": 168.066,
@@ -2224,7 +2224,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "اون هزار تا",
       "t": 172.581,
       "ct": 171.967,
@@ -2235,7 +2235,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "قصه حتی",
       "t": 173.903,
       "ct": 174.057,
@@ -2264,7 +2264,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "—",
       "t": 176.89,
       "ct": 176.89
@@ -2272,7 +2272,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "انگار یکی اون خونه",
       "t": 177.0,
       "ct": 176.89,
@@ -2284,7 +2284,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "رو از",
       "t": 179.3,
       "ct": 179.351,
@@ -2305,7 +2305,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "بن سوزونده",
       "t": 180.7,
       "ct": 180.767,
@@ -2315,13 +2315,13 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "—",
       "t": 182.184,
       "ct": 182.184
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "—",
       "t": 183.6,
       "ct": 183.6
@@ -2329,7 +2329,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "از اون هزار تا",
       "t": 183.613,
       "ct": 183.6,
@@ -2341,7 +2341,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "قصه حتی",
       "t": 185.175,
       "ct": 185.365,
@@ -2370,7 +2370,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "—",
       "t": 188.175,
       "ct": 188.175
@@ -2378,7 +2378,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "انگار یکی",
       "t": 189.279,
       "ct": 188.175,
@@ -2388,7 +2388,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Ebm",
+      "chord": "D#m",
       "text": "اون",
       "t": 190.64,
       "ct": 190.659,
@@ -2409,7 +2409,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "بیخ و",
       "t": 192.362,
       "ct": 192.052,
@@ -2419,7 +2419,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "بن",
       "t": 192.943,
       "ct": 193.469,
@@ -2429,20 +2429,20 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "Abm7",
+      "chord": "G#m7",
       "text": "—",
       "t": 193.84,
       "ct": 193.84,
       "one": true
      },
      {
-      "chord": "Abm",
+      "chord": "G#m",
       "text": "—",
       "t": 194.188,
       "ct": 194.188
      },
      {
-      "chord": "Bbm",
+      "chord": "A#m",
       "text": "سوزونده",
       "t": 203.154,
       "ct": 197.718,
