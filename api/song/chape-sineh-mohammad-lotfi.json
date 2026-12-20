@@ -212,7 +212,7 @@
      ]
     },
     {
-     "text": "جات تو دلمه حالا بری — — — هرجا",
+     "text": "جات تو دلمه حالا بری هرجا",
      "segments": [
       {
        "chord": "Bmaj7",
@@ -221,18 +221,6 @@
       {
        "chord": "Emaj7",
        "text": "بری"
-      },
-      {
-       "chord": "C#m7",
-       "text": "—"
-      },
-      {
-       "chord": "F#7",
-       "text": "—"
-      },
-      {
-       "chord": "F#",
-       "text": "—"
       },
       {
        "chord": "Bmaj7",
@@ -245,27 +233,6 @@
   {
    "label": "میان‌نوازی",
    "lines": [
-    {
-     "text": "— — — —",
-     "segments": [
-      {
-       "chord": "C#m7",
-       "text": "—"
-      },
-      {
-       "chord": "F#7",
-       "text": "—"
-      },
-      {
-       "chord": "F#",
-       "text": "—"
-      },
-      {
-       "chord": "Bmaj7",
-       "text": "—"
-      }
-     ]
-    },
     {
      "text": "— — — —",
      "segments": [
@@ -516,28 +483,6 @@
       },
       {
        "chord": "Emaj7",
-       "text": "—"
-      }
-     ]
-    },
-    {
-     "text": "— — — —",
-     "segments": [
-      {
-       "chord": "C#m7",
-       "text": "—"
-      },
-      {
-       "chord": "F#7",
-       "text": "—"
-      },
-      {
-       "chord": "F#",
-       "text": "—",
-       "oneBeat": true
-      },
-      {
-       "chord": "B",
        "text": "—"
       }
      ]

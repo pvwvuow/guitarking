@@ -23,12 +23,10 @@ Bmaj7  Emaj7
 بری شبام بی تو میشه شب یلدا —
 C#m7  F#
 هوا پسه بیا لازممه دستات —
-Bmaj7  Emaj7  C#m7  F#  Bmaj7
-جات تو دلمه حالا بری — — — هرجا
+Bmaj7  Emaj7  Bmaj7
+جات تو دلمه حالا بری هرجا
 
 [میان‌نوازی]
-C#m7  F#  Bmaj7
-— — — —
 Emaj7  C#m7  -F#
 — — — —
 Bmaj7  Emaj7
@@ -62,7 +60,5 @@ Bmaj7  Emaj7
 C#m7  F#7  Bmaj7  E
 — — — —
 C#m7  F#  Bmaj7  Emaj7
-— — — —
-C#m7  F#  B
 — — — —
 ```
