@@ -21,7 +21,8 @@ import {
 } from "lucide-react";
 import type { AnalysisResult } from "@/lib/types";
 import dynamic from "next/dynamic";
-import { HomeSkeleton, SongSkeleton, ArtistSkeleton, BlogSkeleton, PostSkeleton, LibrarySkeleton, AccountSkeleton, AnalyzingSkeleton, ChordsSkeleton, TunerSkeleton, WriterSkeleton, StatsSkeleton, SourcesSkeleton } from "@/components/gk/skeleton";
+import { HomeSkeleton, SongSkeleton, ArtistSkeleton, BlogSkeleton, PostSkeleton, LibrarySkeleton, AccountSkeleton, AnalyzingSkeleton, ChordsSkeleton, SearchSkeleton, StateSkeleton, TunerSkeleton, WriterSkeleton, StatsSkeleton, SourcesSkeleton } from "@/components/gk/skeleton";
+import { StatePage, EmptyState, type StateKind } from "@/components/gk/state-view";
 const AnalyzingView = dynamic(() => import("@/components/gk/analyzing-view").then(m => m.AnalyzingView), { ssr: false, loading: () => <AnalyzingSkeleton /> });
 const ResultsView = dynamic(() => import("@/components/gk/results-view").then(m => m.ResultsView), { ssr: false, loading: () => <ChordsSkeleton /> });
 const SongSheet = dynamic(() => import("@/components/gk/song-sheet").then(m => m.SongSheet), { ssr: false, loading: () => <SongSkeleton /> });
@@ -171,6 +172,8 @@ export default function Home() {
   const [audioUrl, setAudioUrl] = useState("");
   const [file, setFile] = useState<File | null>(null);
   const [view, setView] = useState<string | null>(null);
+  const [offline, setOffline] = useState(false);
+  useEffect(() => { const sync = () => setOffline(!navigator.onLine); sync(); window.addEventListener("online", sync); window.addEventListener("offline", sync); return () => { window.removeEventListener("online", sync); window.removeEventListener("offline", sync); }; }, []);
   /* full song entry (lyrics/chords) loads lazily — the initial bundle
      only carries the lightweight catalog index (songs-meta) */
   const [fullSong, setFullSong] = useState<SongEntry | null>(null);
@@ -329,15 +332,15 @@ export default function Home() {
           window.history.replaceState(null, "", `#/song/${songPath(resolved)}${m[2] ?? ""}`);
           h = window.location.hash;
         }
-        v = resolved && getSong(resolved) ? `song:${resolved}` : "/notfound";
+        v = resolved && getSong(resolved) ? `song:${resolved}` : "/notfound:song";
       } else if ((m = h.match(/^#\/post\/([\w-]+)$/))) {
-        v = getPost(m[1]) ? `post:${m[1]}` : "/notfound";
+        v = getPost(m[1]) ? `post:${m[1]}` : "/notfound:post";
       } else if ((m = h.match(/^#\/artist\/(.+)$/))) {
         let name = m[1];
         try { name = decodeURIComponent(m[1]); } catch { /* malformed % escape: keep raw, no match */ }
         v = groupByArtist(SONGS).some((g) => g.name === name)
           ? `artist:${name}`
-          : "/notfound";
+          : "/notfound:artist";
       } else if (h === "#/search" || h.startsWith("#/search?")) { v = "/search";
         const q = new URLSearchParams(h.slice(h.indexOf("?") + 1)).get("q");
         if (q) setQuery(q);
@@ -348,13 +351,13 @@ export default function Home() {
       } else if (h === "#/writer") { v = "/writer";
       } else if (h === "#/stats") { v = "/stats";
       } else if (h === "#/sources") { v = "/sources";
-      } else if (h === "#/upload") { v = "/notfound"; /* upload temporarily removed (Mohammad 2026-12-18) */
+      } else if (h === "#/upload") { v = "/notfound:page"; /* upload temporarily removed (Mohammad 2026-12-18) */
       } else if (h === "#/guitareman") { v = "post:guitareman";
       } else if (h === "#/blog" || h === "#/artists") {
         /* artists are indexed inside the blog now — old links land there */
         v = "/blog";
       } else if (h.startsWith("#/")) {
-        v = "/notfound";
+        v = "/notfound:page";
       }
       if (h === "#main") { setMounted(true); return; }
       setView(v); setMounted(true);
@@ -403,7 +406,7 @@ export default function Home() {
             ? tx(enNames,"آمار بازدید | GuitarKing","Visit statistics | GuitarKing")
             : view === "/upload"
               ? tx(enNames,"آپلود آهنگ | GuitarKing","Upload a song | GuitarKing")
-            : view === "/notfound"
+            : view?.startsWith("/notfound")
               ? tx(enNames,"پیدا نشد | GuitarKing","Not found | GuitarKing")
           : view === "/blog" || view?.startsWith("post:")
             ? tx(enNames,"وبلاگ | GuitarKing","Blog | GuitarKing")
@@ -627,7 +630,9 @@ export default function Home() {
     : view === "/writer" ? <WriterSkeleton />
     : view === "/stats" ? <StatsSkeleton />
     : view === "/sources" ? <SourcesSkeleton />
-    : view === "/chords" || view === "/search" ? <ChordsSkeleton />
+    : view === "/search" ? <SearchSkeleton />
+    : view?.startsWith("/notfound") ? <StateSkeleton />
+    : view === "/chords" ? <ChordsSkeleton />
     : <HomeSkeleton />;
 
   return (
@@ -733,14 +738,10 @@ export default function Home() {
         )}
 
         {fontsReady && phase === "error" && (
-          <div className="w-full max-w-xl mx-auto py-14 px-4">
-            <div className="rounded-2xl border border-destructive/40 bg-card p-8 text-center">
-              <div className="mx-auto w-14 h-14 rounded-full bg-destructive/15 flex items-center justify-center mb-4">
-                <TriangleAlert className="w-7 h-7 text-destructive" aria-hidden />
-              </div>
-              <h2 className="text-lg font-extrabold mb-2">{tx(enNames,"تحلیل ناموفق بود","Analysis failed")}</h2>
-              <p className="text-sm text-muted-foreground mb-6 leading-7">{error}</p>
-              <div className="flex justify-center gap-2">
+          <div className="w-full max-w-xl mx-auto px-4">
+            <div className="text-center">
+              <EmptyState icon={TriangleAlert} title={tx(enNames,"تحلیل ناموفق بود","Analysis failed")} body={error} />
+              <div className="flex justify-center gap-2 -mt-6 pb-14">
                 {file && (
                   <Button onClick={() => startUpload(file)}>{tx(enNames,"تلاش دوباره","Try again")}</Button>
                 )}
@@ -756,7 +757,7 @@ export default function Home() {
         {fontsReady && phase === "idle" && view?.startsWith("song:") && (() => {
           const meta = getSong(view.slice(5));
           const song = fullSong?.slug === view.slice(5) ? fullSong : null;
-          return !meta ? null : !song ? <SongSkeleton /> : (<div className="gk-view">
+          return !meta ? <StatePage kind="song" en={enNames} onHome={onHomeClick} /> : !song ? <SongSkeleton /> : (<div className="gk-view">
             <SongSheet
               key={song.slug}
               song={song}
@@ -788,7 +789,7 @@ export default function Home() {
             {(()=>{const q=query.trim();const list=SONGS.filter(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,q));const singers=q?artistResults(q,genre):[];return (list.length||singers.length)?<>
               {singers.length>0&&<div className="mt-7"><h3 className="font-fantasy text-2xl">{tx(enNames,"خواننده‌ها","Singers")}</h3><div className="mt-2 grid gap-1 sm:grid-cols-2">{singers.map(g=><ArtistRow key={g.name} name={g.name} count={g.songs.length} poster={songPoster(g.songs[0])} onOpen={()=>openArtist(g.name)}/>)}</div></div>}
               {list.length>0&&<><h3 className="mt-7 font-fantasy text-2xl">{tx(enNames,"آهنگ‌ها","Songs")}</h3><div className="mt-2 space-y-1">{list.slice(0,searchShown).map(song=><SongRow key={song.slug} song={song} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>openSong(song.slug)} onOpenArtist={openArtist}/>)}</div>{list.length>searchShown&&<div className="mt-5 text-center"><button type="button" onClick={()=>setSearchShown(n=>n+24)} className="gk-btn gk-btn-red px-6 py-2.5 text-sm font-bold">{tx(enNames,`نمایش بیشتر (${list.length-searchShown} تای دیگه)`,`Show more (${list.length-searchShown} more)`)}</button></div>}</>}
-            </>:<p className="py-16 text-center text-muted-foreground">{tx(enNames,"چیزی پیدا نشد؛ یه اسم دیگه امتحان کن.","Nothing found; try another name.")}</p>;})()}
+            </>:<EmptyState title={tx(enNames,"چیزی پیدا نشد","Nothing found")} body={tx(enNames,"یه اسم دیگه امتحان کن؛ فینگلیش هم می‌تونی بنویسی.","Try another name — Finglish works too.")} />;})()}
             {!query.trim()&&<div className="mt-9"><h3 className="font-fantasy text-2xl">{tx(enNames,"خواننده‌های پرآکورد","Most-chorded singers")}</h3><div className="gk-shelf -mx-4 mt-3 flex gap-5 overflow-x-auto px-4 pb-2">{ARTISTS_BY_COUNT.slice(0,24).map(g=><ArtistOrb key={g.name} name={g.name} count={g.songs.length} poster={songPoster(g.songs[0])} onOpen={()=>openArtist(g.name)}/>)}</div></div>}
           </section>
         )}
@@ -888,7 +889,7 @@ export default function Home() {
               {catSongs.slice(0,chordsShown).map((song,i)=><SongCard key={song.slug} song={song} delay={Math.min(i,8)*0.05} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>openSong(song.slug)} onOpenArtist={openArtist}/>)}
             </div>
             {catSongs.length>chordsShown&&<div className="mt-8 text-center"><button onClick={()=>setChordsShown(n=>n+24)} className="gk-btn gk-btn-red px-6 py-2.5 text-sm font-bold">{tx(enNames,`نمایش بیشتر (${catSongs.length-chordsShown} تای دیگه)`,`Show more (${catSongs.length-chordsShown} more)`)}</button></div>}
-            {catSongs.length===0&&<p className="py-16 text-center text-muted-foreground">{tx(enNames,"در این دسته هنوز آکوردی منتشر نشده.","No chords published in this category yet.")}</p>}
+            {catSongs.length===0&&<EmptyState icon={Music2} title={tx(enNames,"در این دسته هنوز آکوردی نیست","No chords in this category yet")} body={tx(enNames,"دسته‌ی دیگه‌ای رو ببین؛ تازه‌ها زود میان اینجا.","Browse another category — new sheets land here soon.")} action={{label:tx(enNames,"همه‌ی آکوردها","All chords"),onClick:()=>{setChordsCat("all");setChordsShown(24);}}} />}
           </section>
           );
         })()}
@@ -898,7 +899,7 @@ export default function Home() {
         )}
         {fontsReady && phase === "idle" && view?.startsWith("post:") && (() => {
           const post = getPost(view.slice(5));
-          return post ? <PostView post={post} onBack={goBlog} /> : null;
+          return post ? <PostView post={post} onBack={goBlog} /> : <StatePage kind="post" en={enNames} onHome={onHomeClick} />;
         })()}
 
         {/* ── artist views (opened from the blog index) ── */}
@@ -907,18 +908,11 @@ export default function Home() {
           const group = groupByArtist(SONGS).find((g) => g.name === name);
           return group ? (
             <ArtistView group={group} onOpenSong={openSong} onBack={goArtists} onOpenKey={openKey} followed={followedArtists.includes(group.name)} onToggleFollow={followArtist} />
-          ) : null;
+          ) : <StatePage kind="artist" en={enNames} onHome={onHomeClick} />;
         })()}
 
-        {fontsReady && phase === "idle" && view === "/notfound" && (
-          <section className="gk-view mx-auto w-full max-w-2xl px-4 py-20 text-center">
-            <h1 className="font-fantasy text-5xl">{tx(enNames,"پیدا نشد","Not found")}</h1>
-            <p className="mt-3 leading-8 text-muted-foreground">{tx(enNames,"این لینک به جایی نمی‌رسه؛ شاید آهنگ یا خواننده جابه‌جا شده. از آکوردها پیداش کن.","This link leads nowhere — the song or artist may have moved. Find it in the chords.")}</p>
-            <div className="mt-6 flex flex-wrap justify-center gap-2">
-              <a href="#/chords" onClick={()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}} className="gk-btn gk-btn-red px-6 py-2.5 text-sm font-bold">{tx(enNames,"همه‌ی آکوردها","All chords")}</a>
-              <a href="./" onClick={onHomeClick} className="rounded-full px-6 py-2.5 text-sm font-bold ring-1 ring-foreground/20 transition hover:ring-primary/60">{tx(enNames,"خانه","Home")}</a>
-            </div>
-          </section>
+        {fontsReady && phase === "idle" && view?.startsWith("/notfound") && (
+          <StatePage kind={((view.split(":")[1] || "page") as StateKind)} en={enNames} onHome={onHomeClick} />
         )}
 
         {/* ── home ── */}
@@ -1019,7 +1013,7 @@ export default function Home() {
                 ))}
               </div>
               {filtered.length === 0 && (
-                <p className="py-16 text-center text-muted-foreground">{tx(enNames,"در این سبک هنوز آکوردی منتشر نشده.","No chords published in this genre yet.")}</p>
+                <EmptyState icon={Music2} title={tx(enNames,"در این سبک هنوز آکوردی نیست","No chords in this genre yet")} body={tx(enNames,"سبک دیگه‌ای رو امتحان کن.","Try another genre.")} />
               )}
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-8 mt-9">
                 {filtered.slice(0,8).map((song, i) => (
@@ -1127,7 +1121,7 @@ export default function Home() {
             {(()=>{const q=query.trim();const list=SONGS.filter(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,q));const singers=q?artistResults(q,genre):[];return (list.length||singers.length)?<>
               {singers.length>0&&<div className="mt-6"><h3 className="font-fantasy text-2xl">{tx(enNames,"خواننده‌ها","Singers")}</h3><div className="mt-2 space-y-1">{singers.map(g=><ArtistRow key={g.name} name={g.name} count={g.songs.length} poster={songPoster(g.songs[0])} onOpen={()=>{setSearchOpen(false);openArtist(g.name);}}/>)}</div></div>}
               {list.length>0&&<><h3 className="mt-6 font-fantasy text-2xl">{tx(enNames,"آهنگ‌ها","Songs")}</h3><div className="mt-2 space-y-1">{list.slice(0,searchShown).map(song=><SongRow key={song.slug} song={song} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>{setSearchOpen(false);openSong(song.slug);}} onOpenArtist={(n)=>{setSearchOpen(false);openArtist(n);}}/>)}</div>{list.length>searchShown&&<div className="mt-5 text-center"><button type="button" onClick={()=>setSearchShown(n=>n+24)} className="gk-btn gk-btn-red px-6 py-2.5 text-sm font-bold">{tx(enNames,`نمایش بیشتر (${list.length-searchShown} تای دیگه)`,`Show more (${list.length-searchShown} more)`)}</button></div>}</>}
-            </>:<p className="py-16 text-center text-muted-foreground">{tx(enNames,"چیزی پیدا نشد؛ یه اسم دیگه امتحان کن.","Nothing found; try another name.")}</p>;})()}
+            </>:<EmptyState title={tx(enNames,"چیزی پیدا نشد","Nothing found")} body={tx(enNames,"یه اسم دیگه امتحان کن؛ فینگلیش هم می‌تونی بنویسی.","Try another name — Finglish works too.")} />;})()}
           </div>
         </div>)}
       {keysOpen && (
@@ -1142,6 +1136,7 @@ export default function Home() {
           </div>
         </div>
       )}
+      {offline&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-foreground/[0.08] px-5 py-2.5 text-sm font-bold ring-1 ring-primary/40 backdrop-blur-xl shadow-2xl lg:bottom-8"><span className="h-1.5 w-1.5 rotate-45 bg-primary" aria-hidden />{tx(enNames,"اتصال قطع شد؛ وقتی وصل شدی ادامه بده","Offline — continue when you reconnect")}</div>}
       {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 gk-glass rounded-full px-5 py-2.5 font-bold shadow-2xl lg:bottom-8">{toast}</div>}
       {/* ── mobile bottom nav (app feel) ── */}
       <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-5 gk-playerbar backdrop-blur lg:hidden" aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>

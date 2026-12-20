@@ -1,6 +1,7 @@
 "use client";
 
-import { ArrowRight, Check, Plus } from "lucide-react";
+import { useEffect, useState } from "react";
+import { ArrowRight, Check, Music2, Plus } from "lucide-react";
 import { groupByArtist, type ArtistGroup } from "@/lib/artist-groups";
 export { groupByArtist, type ArtistGroup };
 import { SongCard } from "./song-card";
@@ -9,6 +10,7 @@ import { artistProfile } from "@/lib/artists";
 import { homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
+import { EmptyState } from "./state-view";
 
 
 /* ── single artist page (opened from the blog's artists index) ──────── */
@@ -31,6 +33,11 @@ export function ArtistView({
 }) {
   const profile = artistProfile(group.name);
   const enMode = useEnNames();
+  /* wallpaper skeleton: chunk/font skeletons vanish once cached, but
+     the singer photo itself still loads — shimmer in its exact shape
+     until it lands, then fade (Mohammad: artist had no skeleton) */
+  const [wallReady, setWallReady] = useState(false);
+  useEffect(() => { setWallReady(false); }, [profile?.background]);
   return (
     <div className="relative isolate overflow-x-clip pb-16">
       {/* singer wallpaper covers the whole profile page, like the chord
@@ -41,7 +48,8 @@ export function ArtistView({
           {/* wallpaper always stretches up behind the header/
               mini-player area, playing or idle, so no black strip
               ever sits above it (Mohammad 2026-12-18) */}
-          <img src={profile.background} alt="" aria-hidden className={"pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] opacity-95 -top-16 h-[calc(96vh+4rem)] min-h-[740px]"} />
+          {!wallReady && <div aria-hidden className="gk-skeleton pointer-events-none absolute inset-x-0 -top-16 -z-10 h-[calc(96vh+4rem)] min-h-[740px] w-full rounded-none [mask-image:linear-gradient(to_bottom,black_60%,transparent_100%)]" />}
+          <img src={profile.background} alt="" aria-hidden onLoad={() => setWallReady(true)} onError={() => setWallReady(true)} className={`pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] -top-16 h-[calc(96vh+4rem)] min-h-[740px] transition-opacity duration-700 ${wallReady ? "opacity-95" : "opacity-0"}`} />
           <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(96vh+4rem)] min-h-[740px]"} />
         </>
       )}
@@ -58,7 +66,7 @@ export function ArtistView({
       <header className="relative rv on">
         <div className="flex items-end gap-5 pb-2 pt-[38vh] sm:pt-[44vh]">
         {profile ? (
-          <img src={profile.avatar} alt={enMode ? `${homeArtistEn(group.name)} avatar` : `آواتار ${group.name}`} className="h-24 w-24 shrink-0 rounded-full object-cover ring-4 ring-black/30 shadow-2xl sm:h-32 sm:w-32" />
+          <span className="gk-skeleton relative h-24 w-24 shrink-0 overflow-hidden rounded-full ring-4 ring-black/30 shadow-2xl sm:h-32 sm:w-32"><img src={profile.avatar} alt={enMode ? `${homeArtistEn(group.name)} avatar` : `آواتار ${group.name}`} className="h-full w-full object-cover" /></span>
         ) : (
         <span className="relative w-20 h-20 sm:w-24 sm:h-24 shrink-0 rounded-full bg-gradient-to-br from-primary/15 via-primary/5 to-[oklch(0.72_0.1_62/0.15)] ring-2 ring-primary/25 flex items-center justify-center shadow-lg shadow-primary/10">
           <span className="font-fantasy text-3xl sm:text-4xl text-primary leading-none pb-3">
@@ -106,6 +114,9 @@ export function ArtistView({
 
       <Ornament className="mt-8" />
 
+      {group.songs.length === 0 && (
+        <EmptyState icon={Music2} title={tx(enMode, "از این خواننده هنوز آکوردی نداریم", "No chords by this singer yet")} body={tx(enMode, "تازه‌ها که بیان، همین‌جا می‌بینیشون.", "New sheets will show up right here.")} action={{ label: tx(enMode, "همه‌ی آکوردها", "All chords"), href: "#/chords" }} />
+      )}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-8 mt-10">
         {group.songs.map((song, i) => (
           <SongCard

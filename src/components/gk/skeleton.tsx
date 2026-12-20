@@ -93,7 +93,7 @@ export function ArtistSkeleton() {
     <div aria-busy="true" aria-label="در حال بارگذاری خواننده" className="relative overflow-hidden pb-16">
       <Sk className="absolute inset-x-0 top-0 h-[88vh] min-h-[620px] w-full rounded-none [mask-image:linear-gradient(to_bottom,black_60%,transparent_100%)]" />
       <div className="relative mx-auto w-full max-w-6xl px-4">
-        <Sk className="mt-6 h-4 w-40" />
+        <Sk className="mt-6 h-4 w-44" />
         <div className="flex items-end gap-5 pb-2 pt-[38vh] sm:pt-[44vh]">
           <Sk className="h-24 w-24 shrink-0 rounded-full sm:h-32 sm:w-32" />
           <div className="flex-1">
@@ -288,6 +288,38 @@ export function ChordsSkeleton() {
       </div>
       <div className="mt-8"><Cards n={8} /></div>
     </Shell>
+  );
+}
+export function SearchSkeleton() {
+  return (
+    <Shell label="در حال بارگذاری جستجو">
+      <Sk className="mt-8 h-10 w-36" />
+      <Sk className="mt-5 h-14 w-full rounded-full" />
+      <div className="mt-4 flex gap-2 overflow-hidden">
+        {Array.from({ length: 6 }).map((_, i) => <Sk key={i} className="h-9 w-20 shrink-0 rounded-full" />)}
+      </div>
+      <Sk className="mt-9 h-7 w-44" />
+      <div className="mt-4 flex gap-5 overflow-hidden">
+        {Array.from({ length: 6 }).map((_, i) => (
+          <div key={i} className="flex w-28 shrink-0 flex-col items-center">
+            <Sk className="h-24 w-24 rounded-full" /><Sk className="mt-3 h-4 w-20" />
+          </div>
+        ))}
+      </div>
+      <div className="mt-8"><Rows n={4} /></div>
+    </Shell>
+  );
+}
+export function StateSkeleton() {
+  return (
+    <section aria-busy="true" aria-label="در حال بارگذاری" className="mx-auto flex w-full max-w-2xl flex-col items-center px-4 py-16 sm:py-20">
+      <Sk className="h-16 w-16 rounded-full" />
+      <Sk className="mt-6 h-3 w-32" />
+      <Sk className="mt-3 h-11 w-72 max-w-full" />
+      <Sk className="mt-4 h-4 w-96 max-w-full" />
+      <Sk className="mt-2 h-4 w-64 max-w-full" />
+      <div className="mt-7 flex gap-2.5"><Sk className="h-11 w-36 rounded-full" /><Sk className="h-11 w-28 rounded-full" /></div>
+    </section>
   );
 }
 export function ViewSkeleton() { return <HomeSkeleton />; }

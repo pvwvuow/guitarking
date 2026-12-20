@@ -30,6 +30,7 @@ import { FolderCover } from "./folder-cover";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
+import { EmptyState } from "./state-view";
 
 const normQ = (v: string) =>
   v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/آ/g, "ا")
@@ -223,9 +224,7 @@ export function LibraryView(p: LibraryViewProps) {
             />
           ))}
           {p.folders.length === 0 && (
-            <p className="py-4 text-sm leading-7 text-muted-foreground">
-              {tx(enMode, "هنوز پوشه‌ای نداری. با «پوشه‌ی جدید» یه پلی‌لیست بساز و آکوردهایی که دوست داری رو توش بچین.", "You do not have any folders yet. Use \u201CNew Folder\u201D to make a playlist and arrange the chords you like in it.")}
-            </p>
+            <EmptyState compact icon={FolderPlus} title={tx(enMode, "هنوز پوشه‌ای نداری", "No folders yet")} body={tx(enMode, "با «پوشه‌ی جدید» یه پلی‌لیست بساز و آکوردهایی که دوست داری رو توش بچین.", "Use “New Folder” to make a playlist and arrange the chords you like in it.")} />
           )}
         </div>
       )}
@@ -270,9 +269,7 @@ export function LibraryView(p: LibraryViewProps) {
             );
           })}
           {p.followedArtists.length === 0 && (
-            <p className="py-4 text-sm leading-7 text-muted-foreground">
-              {tx(enMode, "هنوز خواننده‌ای به کتابخانه‌ت اضافه نکردی. اسمش رو با «افزودن خواننده» بزن تا اینجا بیاد.", "You have not added any singers to your library yet. Use \u201CAdd Singer\u201D and type a name to see them here.")}
-            </p>
+            <EmptyState compact icon={UserPlus} title={tx(enMode, "هنوز خواننده‌ای اضافه نکردی", "No singers added yet")} body={tx(enMode, "اسمش رو با «افزودن خواننده» بزن تا اینجا بیاد.", "Use “Add Singer” and type a name to see them here.")} />
           )}
         </div>
       )}
@@ -457,11 +454,12 @@ function FolderDetail(
             />
           ))
         ) : (
-          <p className="py-14 text-center leading-8 text-muted-foreground">
-            {isLiked
-              ? tx(enMode, "اینجا هنوز خالیه؛ روی قلب یه آکورد بزن تا بیاد اینجا.", "Nothing here yet — tap the heart on a chord and it will show up here.")
-              : tx(enMode, "این پوشه خالیه؛ با «افزودن آکورد» آهنگ‌هایی که دوست داری رو بچین توش.", "This folder is empty — use \u201CAdd chord\u201D to arrange the songs you like in it.")}
-          </p>
+          <EmptyState icon={isLiked ? Heart : ListMusic}
+            title={isLiked ? tx(enMode, "اینجا هنوز خالیه", "Nothing here yet") : tx(enMode, "این پوشه خالیه", "This folder is empty")}
+            body={isLiked
+              ? tx(enMode, "روی قلب یه آکورد بزن تا بیاد اینجا.", "Tap the heart on a chord and it will show up here.")
+              : tx(enMode, "با «افزودن آکورد» آهنگ‌هایی که دوست داری رو بچین توش.", "Use “Add chord” to arrange the songs you like in it.")}
+            action={{ label: tx(enMode, "همه‌ی آکوردها", "All chords"), href: "#/chords" }} />
         )}
       </div>
 
@@ -523,7 +521,7 @@ function SongList(
 ) {
   const enMode = useEnNames();
   if (!p.list.length)
-    return <p className="py-14 text-center text-muted-foreground">{p.empty}</p>;
+    return <EmptyState icon={ListMusic} title={p.empty} action={{ label: tx(enMode, "همه‌ی آکوردها", "All chords"), href: "#/chords" }} />;
   return (
     <div className="mt-4">
       {p.list.map((song) => (

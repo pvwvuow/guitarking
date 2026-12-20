@@ -11,6 +11,7 @@ import { SONGS, type SheetSection, type SongEntry } from "@/lib/songs";
 import { SheetEditor } from "./sheet-editor";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
+import { EmptyState } from "./state-view";
 import {
   effectiveWriterRole, hasWriterAccess, isPreviewAsWriter, levelOf, loadWriterState, newId,
   POINTS_PER_APPROVED, saveWriterState, setPreviewAsWriter, verifyCloudWriter,
@@ -466,7 +467,7 @@ export function WriterView() {
               <div>
                 <h2 className="font-fantasy text-3xl">{tx(en, "پیشنهادهای من", "My proposals")}</h2>
                 {myProp.length === 0
-                  ? <p className="mt-3 leading-8 text-muted-foreground">{tx(en, "هنوز پیشنهادی نفرستاده‌ای.", "No proposals yet.")}</p>
+                  ? <EmptyState compact icon={Send} title={tx(en, "هنوز پیشنهادی نفرستاده‌ای.", "No proposals yet.")} />
                   : <ul className="mt-4 space-y-2">
                       {myProp.map((p) => <li key={p.id} className="flex flex-wrap items-center gap-2 border-b border-foreground/[0.06] pb-2 text-sm last:border-0">
                         <span className="font-bold">{p.artist} / {p.songTitle}</span>
@@ -481,7 +482,7 @@ export function WriterView() {
               <div>
                 <h2 className="flex items-center gap-2 font-fantasy text-3xl"><ShieldCheck className="h-6 w-6 text-primary" />{tx(en, "بررسی مدیر", "Admin review")}</h2>
                 <h3 className="mt-6 text-sm font-black text-muted-foreground">{tx(en, "درخواست‌های نویسندگی", "Authorship requests")} ({pendingReq.length})</h3>
-                {pendingReq.length === 0 ? <p className="mt-1 text-sm text-muted-foreground">{tx(en, "درخواستی در انتظار نیست.", "No pending requests.")}</p>
+                {pendingReq.length === 0 ? <EmptyState compact icon={UserRound} title={tx(en, "درخواستی در انتظار نیست.", "No pending requests.")} />
                   : <ul className="mt-2 space-y-2">{pendingReq.map((r) => (
                       <li key={r.id} className="flex flex-wrap items-center gap-2 text-sm">
                         <b>{userName(r.userId)}</b><span className="text-muted-foreground">{r.note || "—"}</span>
@@ -490,7 +491,7 @@ export function WriterView() {
                           <button onClick={() => decideRequest(r.id, false)} className={pill}><X className="h-4 w-4" />{tx(en, "رد", "Reject")}</button>
                         </span></li>))}</ul>}
                 <h3 className="mt-7 text-sm font-black text-muted-foreground">{tx(en, "پیشنهادهای ویرایش و آهنگ تازه", "Edit & new-song proposals")} ({pendingProp.length})</h3>
-                {pendingProp.length === 0 ? <p className="mt-1 text-sm text-muted-foreground">{tx(en, "پیشنهادی در انتظار نیست.", "No pending proposals.")}</p>
+                {pendingProp.length === 0 ? <EmptyState compact icon={PenLine} title={tx(en, "پیشنهادی در انتظار نیست.", "No pending proposals.")} />
                   : <ul className="mt-2 space-y-3">{pendingProp.map((p) => (
                       <li key={p.id} className="text-sm">
                         <div className="flex flex-wrap items-center gap-2">
@@ -513,7 +514,7 @@ export function WriterView() {
             {page === "board" && (
               <div>
                 <h2 className="flex items-center gap-2 font-fantasy text-3xl"><Trophy className="h-6 w-6 text-primary" />{tx(en, "جدول برترین نویسنده‌ها", "Top writers")}</h2>
-                {board.length === 0 ? <p className="mt-3 text-sm text-muted-foreground">{tx(en, "هنوز نویسنده‌ای نیست؛ اولین نفر باش.", "No writers yet; be the first.")}</p>
+                {board.length === 0 ? <EmptyState compact icon={Trophy} title={tx(en, "هنوز نویسنده‌ای نیست؛ اولین نفر باش.", "No writers yet; be the first.")} />
                   : <ol className="mt-4 space-y-2">{board.map((u, i) => (
                       <li key={u.id} className="flex items-center gap-3 border-b border-foreground/[0.06] pb-2 text-sm last:border-0">
                         <span className={`w-6 font-black ${i === 0 ? "text-primary" : "text-muted-foreground"}`}>{i + 1}</span>
