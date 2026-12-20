@@ -522,7 +522,7 @@ function layoutSongRows(
               c2.textAlign = "center";
               c2.font = textFont(k);
               c2.fillStyle = INK_SOFT;
-              c2.fillText(sg.text === "—" ? "" : sg.text, cx, y + lyricOff);
+              c2.fillText(sg.text, cx, y + lyricOff);
               x -= sg.w + segGap;
             }
           },

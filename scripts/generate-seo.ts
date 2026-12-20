@@ -94,7 +94,7 @@ const attribution = (s: SongEntry) => ({
 });
 
 const lineText = (line: { chord: string; text: string }[]) =>
-  line.map((g) => (g.text === "—" ? "" : g.text)).join(" ").replace(/\s+/g, " ").trim();
+  line.map((g) => g.text).join(" ").trim();
 type Seg = { chord: string; text: string; carry?: boolean; one?: boolean };
 /* drawn chord labels: EVERY written chord is shown exactly as in
    the source — repeats across lines, same-chord repeats inside a
@@ -102,20 +102,17 @@ type Seg = { chord: string; text: string; carry?: boolean; one?: boolean };
    before the first written chord) have no label (Mohammad
    2026-12-18 evening, tg35; overrides no-duplicate display);
    one-beat chords get a trailing hyphen (B- A = B-A) */
-const fam = (c: string) => c.replace(/(maj7|m7|7)$/, "");
 const lineChords = (line: Seg[], semi = 0, prev?: string) => {
   const labels: string[] = [];
-  let last: string | undefined;
-  const sung = line.some((g) => g.text.trim() && g.text.trim() !== "—");
+  let last = prev;
   line.forEach((g) => {
-    const silent = !g.text.trim() || g.text.trim() === "—";
-    const hide = !!g.carry || (sung && silent) || (!!last && !!g.chord && fam(last) === fam(g.chord));
+    const hide = !!g.carry;
     if (!hide && g.chord) {
       labels.push(transposeChord(g.chord, semi) + (g.one ? "-" : ""));
       last = g.chord;
     }
   });
-  return { labels, last: last ?? prev };
+  return { labels, last };
 };
 
 function sheetText(s: SongEntry, semi = 0): string {
