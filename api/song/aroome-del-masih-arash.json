@@ -1,0 +1,216 @@
+{
+ "slug": "aroome-del-masih-arash",
+ "title": "آروم دل",
+ "artist": "مسیح و آرش",
+ "titleEn": "Aroome Del",
+ "artistEn": "Masih & Arash",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "F",
+  "Eb",
+  "Cm",
+  "Dm",
+  ""
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/aroome-del-masih-arash/",
+ "appUrl": "https://gitarking.ir/#/song/aroome-del-masih-arash",
+ "artistUrl": "https://gitarking.ir/artist/masih-arash/",
+ "sheet": "https://gitarking.ir/#/song/aroome-del-masih-arash?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroome-del-masih-arash.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/aroome-del-masih-arash/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/aroome-del-masih-arash/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آروم دل از مسیح و آرش: https://gitarking.ir/song/aroome-del-masih-arash/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "خیلی دلم تنگه گلای باغچه رو چیدم من ببین چه قشنگه لباس تو پوشیدم واست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خیلی دلم تنگه گلای باغچه رو چیدم من"
+      },
+      {
+       "chord": "F",
+       "text": "ببین چه قشنگه"
+      },
+      {
+       "chord": "Eb",
+       "text": "لباس تو پوشیدم واست"
+      }
+     ]
+    },
+    {
+     "text": "ببین چه خوش رنگه بهم میاد با نه بد نشدم من که",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "ببین چه خوش رنگه"
+      },
+      {
+       "chord": "Cm",
+       "text": "بهم میاد با نه"
+      },
+      {
+       "chord": "Dm",
+       "text": "بد نشدم من که"
+      }
+     ]
+    },
+    {
+     "text": "ببین چقدر آروم بغضمو قورت میدم نمیاد از این چشا اشک که",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "ببین چقدر آروم"
+      },
+      {
+       "chord": "F",
+       "text": "بغضمو قورت میدم نمیاد از این چشا اشک که"
+      }
+     ]
+    },
+    {
+     "text": "آروم بغل کردم عکسامونو بد نبودم من که",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "آروم بغل کردم"
+      },
+      {
+       "chord": "Eb",
+       "text": "عکسامونو بد نبودم من که"
+      }
+     ]
+    },
+    {
+     "text": "دلمو گم کردم اما باز خیلی دلم تنگه آروم شدم سنگدل",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "دلمو گم کردم اما باز خیلی دلم تنگه"
+      },
+      {
+       "chord": "Dm",
+       "text": "آروم شدم سنگدل"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "آروم به گل چه آسون نشست دلم ببین آروم دل دیگه بی تو من لیم؟ به کی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "آروم به گل چه آسون نشست دلم ببین"
+      },
+      {
+       "chord": "F",
+       "text": "آروم دل دیگه بی تو من لیم؟ به کی"
+      }
+     ]
+    },
+    {
+     "text": "خانوم بگه کی میتونه این دلو سر و سامون بده",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "خانوم بگه"
+      },
+      {
+       "chord": "Dm",
+       "text": "کی میتونه این دلو سر و سامون بده"
+      }
+     ]
+    },
+    {
+     "text": "(بار دوم: آسمون توهم یکم به من بارون بده)",
+     "segments": [
+      {
+       "chord": "",
+       "text": "(بار دوم: آسمون توهم یکم به من بارون بده)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "آروم کشیدی اون ورو اسم تو مونده رو منو",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "آروم کشیدی اون ورو اسم تو مونده رو منو"
+      }
+     ]
+    },
+    {
+     "text": "خوب یادمه تو میرفتی چشمام با گریه گفت نرو",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "خوب یادمه تو میرفتی"
+      },
+      {
+       "chord": "Eb",
+       "text": "چشمام با گریه گفت نرو"
+      }
+     ]
+    },
+    {
+     "text": "اما میخوام بیای بازم خیلی دلم تنگه واست",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "اما میخوام بیای بازم خیلی دلم تنگه واست"
+      }
+     ]
+    },
+    {
+     "text": "آروم به گل نشست قلبم هنو کلی حرف دارم واست",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آروم به گل نشست قلبم هنو کلی حرف دارم واست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

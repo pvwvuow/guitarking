@@ -1,0 +1,574 @@
+{
+ "slug": "bazi-valayar",
+ "title": "بازی",
+ "artist": "والایار",
+ "titleEn": "Bazi",
+ "artistEn": "Valayar",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": 118,
+ "genre": "پاپ",
+ "difficulty": "آسان",
+ "chords": [
+  "Em",
+  "F",
+  "G",
+  "Dm"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/bazi-valayar/",
+ "appUrl": "https://gitarking.ir/#/song/bazi-valayar",
+ "artistUrl": "https://gitarking.ir/artist/valayar/",
+ "sheet": "https://gitarking.ir/#/song/bazi-valayar?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazi-valayar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/bazi-valayar/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/bazi-valayar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بازی از والایار: https://gitarking.ir/song/bazi-valayar/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "اینترو",
+   "lines": [
+    {
+     "text": "بداهه‌ی گیتار — — — — — — — —",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بداهه‌ی گیتار"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند اول",
+   "lines": [
+    {
+     "text": "از خواب برگشتم به تنهایی پل میزنم از تو به زیبایی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "از",
+       "carry": true
+      },
+      {
+       "chord": "Em",
+       "text": "خواب برگشتم به"
+      },
+      {
+       "chord": "F",
+       "text": "تنهایی"
+      },
+      {
+       "chord": "F",
+       "text": "پل میزنم از تو به",
+       "carry": true
+      },
+      {
+       "chord": "G",
+       "text": "زیبایی"
+      }
+     ]
+    },
+    {
+     "text": "چشمامو میبندمو میبینم دنیارو با چشم تو میبینم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "چشمامو میبندمو"
+      },
+      {
+       "chord": "F",
+       "text": "میبینم"
+      },
+      {
+       "chord": "Dm",
+       "text": "دنیارو"
+      },
+      {
+       "chord": "G",
+       "text": "با"
+      },
+      {
+       "chord": "F",
+       "text": "چشم تو"
+      },
+      {
+       "chord": "Em",
+       "text": "میبینم"
+      }
+     ]
+    },
+    {
+     "text": "دنیای من با عشق درگیره عشقی که تو نباشی میمیره",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دنیای من با عشق"
+      },
+      {
+       "chord": "F",
+       "text": "درگیره"
+      },
+      {
+       "chord": "F",
+       "text": "عشقی که تو نباشی",
+       "carry": true
+      },
+      {
+       "chord": "G",
+       "text": "میمیره"
+      }
+     ]
+    },
+    {
+     "text": "عشقی که تو دست تو گل داده عشقی که به دست من افتاده",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "عشقی که تو دست تو"
+      },
+      {
+       "chord": "G",
+       "text": "گل",
+       "carry": true
+      },
+      {
+       "chord": "F",
+       "text": "داده"
+      },
+      {
+       "chord": "Dm",
+       "text": "عشقی که به"
+      },
+      {
+       "chord": "G",
+       "text": "دست"
+      },
+      {
+       "chord": "F",
+       "text": "من"
+      },
+      {
+       "chord": "Em",
+       "text": "افتاده"
+      }
+     ]
+    },
+    {
+     "text": "تو مثل من رویاتو میبافی با دست من موهاتو میبافی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو مثل من رویاتو"
+      },
+      {
+       "chord": "F",
+       "text": "میبافی"
+      },
+      {
+       "chord": "F",
+       "text": "با",
+       "carry": true
+      },
+      {
+       "chord": "Dm",
+       "text": "دست من موهاتو"
+      },
+      {
+       "chord": "Em",
+       "text": "میبافی"
+      }
+     ]
+    },
+    {
+     "text": "خورشید و با چشمات روشن کن یکبار ماهو قسمت من کن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خورشید و با چشمات روشن"
+      },
+      {
+       "chord": "F",
+       "text": "کن"
+      },
+      {
+       "chord": "Dm",
+       "text": "یکبار ماهو قسمت من"
+      },
+      {
+       "chord": "Em",
+       "text": "کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "تکرار بند اول",
+   "lines": [
+    {
+     "text": "تو مثل من رویاتو میبافی با دست من موهاتو میبافی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو مثل من رویاتو"
+      },
+      {
+       "chord": "F",
+       "text": "میبافی"
+      },
+      {
+       "chord": "F",
+       "text": "با",
+       "carry": true
+      },
+      {
+       "chord": "Dm",
+       "text": "دست من موهاتو"
+      },
+      {
+       "chord": "Em",
+       "text": "میبافی"
+      }
+     ]
+    },
+    {
+     "text": "خورشید و با چشمات روشن کن یکبار ماهو قسمت من کن",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خورشید و با چشمات روشن"
+      },
+      {
+       "chord": "F",
+       "text": "کن"
+      },
+      {
+       "chord": "Dm",
+       "text": "یکبار ماهو قسمت من"
+      },
+      {
+       "chord": "Em",
+       "text": "کن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند دوم",
+   "lines": [
+    {
+     "text": "من پشت این پنجره میشینم بارونو تو چشم تو میبینم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "من پشت این پنجره"
+      },
+      {
+       "chord": "F",
+       "text": "میشینم بارونو تو چشم تو"
+      },
+      {
+       "chord": "G",
+       "text": "میبینم"
+      }
+     ]
+    },
+    {
+     "text": "عیبی نداره چشمتو وا کن عیبی نداره باز غمگینم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "عیبی نداره چشمتو وا"
+      },
+      {
+       "chord": "F",
+       "text": "کن"
+      },
+      {
+       "chord": "Dm",
+       "text": "عیبی"
+      },
+      {
+       "chord": "G",
+       "text": "نداره"
+      },
+      {
+       "chord": "F",
+       "text": "باز"
+      },
+      {
+       "chord": "Em",
+       "text": "غمگینم"
+      }
+     ]
+    },
+    {
+     "text": "بازی نکن با قلب داغونم من آخر بازی رو میدونم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بازی نکن با قلب"
+      },
+      {
+       "chord": "F",
+       "text": "داغونم"
+      },
+      {
+       "chord": "F",
+       "text": "من آخر بازی رو",
+       "carry": true
+      },
+      {
+       "chord": "G",
+       "text": "میدونم"
+      }
+     ]
+    },
+    {
+     "text": "حیفه بخوایم از هم جدا باشیم من خیلی وقته با تو هم‌خونم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "حیفه بخوایم از هم جدا"
+      },
+      {
+       "chord": "F",
+       "text": "باشیم"
+      },
+      {
+       "chord": "Dm",
+       "text": "من خیلی"
+      },
+      {
+       "chord": "G",
+       "text": "وقته با"
+      },
+      {
+       "chord": "F",
+       "text": "تو"
+      },
+      {
+       "chord": "Em",
+       "text": "هم‌خونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "سلو",
+   "lines": [
+    {
+     "text": "بداهه‌ی گیتار — — — — — — — — — — — — — — —",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بداهه‌ی گیتار"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "Dm",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "G",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پایان",
+   "lines": [
+    {
+     "text": "عیبی نداره چشمتو وا کن عیبی نداره باز غمگینم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "عیبی نداره چشمتو وا"
+      },
+      {
+       "chord": "F",
+       "text": "کن"
+      },
+      {
+       "chord": "Dm",
+       "text": "عیبی"
+      },
+      {
+       "chord": "G",
+       "text": "نداره"
+      },
+      {
+       "chord": "F",
+       "text": "باز"
+      },
+      {
+       "chord": "Em",
+       "text": "غمگینم"
+      }
+     ]
+    },
+    {
+     "text": "بازی نکن با قلب داغونم من آخر بازی رو میدونم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بازی نکن با قلب"
+      },
+      {
+       "chord": "F",
+       "text": "داغونم"
+      },
+      {
+       "chord": "F",
+       "text": "من آخر بازی رو",
+       "carry": true
+      },
+      {
+       "chord": "G",
+       "text": "میدونم"
+      }
+     ]
+    },
+    {
+     "text": "حیفه بخوایم از هم جدا باشیم من خیلی وقته با تو هم‌خونم",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "حیفه بخوایم از هم جدا"
+      },
+      {
+       "chord": "F",
+       "text": "باشیم"
+      },
+      {
+       "chord": "Dm",
+       "text": "من خیلی"
+      },
+      {
+       "chord": "G",
+       "text": "وقته با"
+      },
+      {
+       "chord": "F",
+       "text": "تو"
+      },
+      {
+       "chord": "Em",
+       "text": "هم‌خونم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

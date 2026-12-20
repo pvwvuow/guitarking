@@ -1,0 +1,222 @@
+{
+ "slug": "dobare-to-ashvan",
+ "title": "دوباره تو",
+ "artist": "اشوان",
+ "titleEn": "Dobare To",
+ "artistEn": "Ashvan",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Am",
+  "Gm",
+  "Bb",
+  "C"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/dobare-to-ashvan/",
+ "appUrl": "https://gitarking.ir/#/song/dobare-to-ashvan",
+ "artistUrl": "https://gitarking.ir/artist/ashvan/",
+ "sheet": "https://gitarking.ir/#/song/dobare-to-ashvan?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-to-ashvan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/dobare-to-ashvan/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/dobare-to-ashvan/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دوباره تو از اشوان: https://gitarking.ir/song/dobare-to-ashvan/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه چند وقته حس میکنم نسبت بهم سردی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یه چند وقته"
+      },
+      {
+       "chord": "Am",
+       "text": "حس میکنم نسبت بهم سردی"
+      }
+     ]
+    },
+    {
+     "text": "تو بین راه دستامو ول کردی از اون همه خاطره دل کندی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "تو بین راه دستامو ول کردی"
+      },
+      {
+       "chord": "Am",
+       "text": "از اون همه خاطره دل کندی"
+      }
+     ]
+    },
+    {
+     "text": "یه چند وقته این رابطه به تار مو بنده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یه چند وقته"
+      },
+      {
+       "chord": "Am",
+       "text": "این رابطه به تار مو بنده"
+      }
+     ]
+    },
+    {
+     "text": "چشات تو عکسامون نمیخنده تاریکه دیگه با تو آینده",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "چشات تو عکسامون"
+      },
+      {
+       "chord": "Am",
+       "text": "نمیخنده تاریکه دیگه با تو آینده"
+      }
+     ]
+    },
+    {
+     "text": "بگو همش خوابه که عشقه من به یه غریبه دل داده",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بگو همش خوابه که عشقه من"
+      },
+      {
+       "chord": "Am",
+       "text": "به یه غریبه دل داده"
+      }
+     ]
+    },
+    {
+     "text": "میگی سو تفاهم بوده در واقع شاید باور کنم بازم منه ساده",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "میگی سو تفاهم بوده در واقع شاید"
+      },
+      {
+       "chord": "Am",
+       "text": "باور کنم بازم منه ساده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دوباره تو دوباره من حاله خرابه این روزای منو ببینو بخند",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دوباره تو"
+      },
+      {
+       "chord": "Am",
+       "text": "دوباره من حاله خرابه"
+      },
+      {
+       "chord": "Gm",
+       "text": "این روزای"
+      },
+      {
+       "chord": "Bb",
+       "text": "منو ببینو"
+      },
+      {
+       "chord": "C",
+       "text": "بخند"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "زل نزن تو چشم من که گریه داره حالم یه چند وقته یه بغضی تو گلومه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "زل نزن تو چشم من که گریه داره حالم"
+      },
+      {
+       "chord": "Am",
+       "text": "یه چند وقته یه بغضی تو گلومه"
+      }
+     ]
+    },
+    {
+     "text": "همش فراریم از جمع با خودم حرف میزنم یه شب خوابه راحت تنها آرزومه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "همش فراریم از جمع با خودم حرف میزنم"
+      },
+      {
+       "chord": "Am",
+       "text": "یه شب خوابه راحت تنها آرزومه"
+      }
+     ]
+    },
+    {
+     "text": "بی معرفت معلومه کجایی آماده نیستم هنوز واسه جدایی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بی معرفت معلومه کجایی آماده نیستم"
+      },
+      {
+       "chord": "Am",
+       "text": "هنوز واسه جدایی"
+      }
+     ]
+    },
+    {
+     "text": "واسه دیدنه تو با اون تنهایی تو بارون واسه اشکه چشامون",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "واسه دیدنه تو با اون تنهایی تو بارون"
+      },
+      {
+       "chord": "Am",
+       "text": "واسه اشکه چشامون"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "slug": "boghz-mehdi-ahmadvand",
+ "title": "بغض",
+ "artist": "مهدی احمدوند",
+ "titleEn": "بغض",
+ "artistEn": "Mehdi Ahmadvand",
+ "key": "Cm",
+ "originalKey": "Cm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Cm",
+  "Fm",
+  "C",
+  "C#m",
+  "Eb",
+  "C#",
+  "Bbm"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/boghz-mehdi-ahmadvand/",
+ "appUrl": "https://gitarking.ir/#/song/boghz-mehdi-ahmadvand",
+ "artistUrl": "https://gitarking.ir/artist/mehdi-ahmadvand/",
+ "sheet": "https://gitarking.ir/#/song/boghz-mehdi-ahmadvand?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/boghz-mehdi-ahmadvand/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/boghz-mehdi-ahmadvand/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بغض از مهدی احمدوند: https://gitarking.ir/song/boghz-mehdi-ahmadvand/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "حسرت دیدن گنبد طلا حرمت",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "حسرت دیدن گنبد"
+      },
+      {
+       "chord": "Fm",
+       "text": "طلا حرمت"
+      }
+     ]
+    },
+    {
+     "text": "داره مثل بغضی کهنه به دلم چنگ میزنه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "داره مثل بغضی کهنه"
+      },
+      {
+       "chord": "C#m",
+       "text": "به دلم چنگ میزنه"
+      }
+     ]
+    },
+    {
+     "text": "اونقدر از تو دور شدم که این روزا حس میکنم",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "اونقدر از تو دور شدم که"
+      },
+      {
+       "chord": "C#",
+       "text": "این روزا حس میکنم"
+      }
+     ]
+    },
+    {
+     "text": "غم غربت به دنیا روی شونه‌ی منه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "غم غربت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "به دنیا"
+      },
+      {
+       "chord": "Fm",
+       "text": "روی"
+      },
+      {
+       "chord": "Cm",
+       "text": "شونه‌ی منه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اونقدر از تو دور شدم",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "اونقدر از تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دور شدم"
+      }
+     ]
+    },
+    {
+     "text": "که این روزا حس میکنم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "که این روزا"
+      },
+      {
+       "chord": "Cm",
+       "text": "حس میکنم"
+      }
+     ]
+    },
+    {
+     "text": "همه‌ی جهان فقط قد یه زندونه برام",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "همه‌ی جهان فقط"
+      },
+      {
+       "chord": "C#",
+       "text": "قد یه زندونه"
+      },
+      {
+       "chord": "Cm",
+       "text": "برام"
+      }
+     ]
+    },
+    {
+     "text": "من که عمر به هواییه یه بار دیدنتم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من که عمر به هواییه"
+      },
+      {
+       "chord": "Cm",
+       "text": "یه بار دیدنتم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "بگو پس کی نوبت من میشه پابوست بیام",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "بگو پس"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کی نوبت"
+      },
+      {
+       "chord": "Cm",
+       "text": "من میشه پابوست"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بیام"
+      }
+     ]
+    },
+    {
+     "text": "میدونم پاتوق هرچی دل شکستس حرمه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "میدونم پاتوق هرچی"
+      },
+      {
+       "chord": "Eb",
+       "text": "دل شکستس"
+      },
+      {
+       "chord": "C#",
+       "text": "حرمه"
+      }
+     ]
+    },
+    {
+     "text": "هرکی از غربت این زمونه خستس حرمه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "هرکی از غربت این"
+      },
+      {
+       "chord": "Bbm",
+       "text": "زمونه"
+      },
+      {
+       "chord": "C#",
+       "text": "خستس"
+      },
+      {
+       "chord": "C#m",
+       "text": "حرمه"
+      }
+     ]
+    },
+    {
+     "text": "هر کی از دنیا بریده این روزا سمت تونه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "هر کی از دنیا بریده"
+      },
+      {
+       "chord": "Eb",
+       "text": "این روزا سمت"
+      },
+      {
+       "chord": "C#",
+       "text": "تونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "هرکی هرچی که دره به روش بستس حرمه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "هرکی هرچی که دره"
+      },
+      {
+       "chord": "Bbm",
+       "text": "به روش"
+      },
+      {
+       "chord": "C#",
+       "text": "بستس"
+      },
+      {
+       "chord": "C#m",
+       "text": "حرمه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

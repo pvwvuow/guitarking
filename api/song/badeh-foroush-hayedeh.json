@@ -1,0 +1,406 @@
+{
+ "slug": "badeh-foroush-hayedeh",
+ "title": "باده‌فروش",
+ "artist": "هایده",
+ "titleEn": "Badeh Foroush",
+ "artistEn": "Hayedeh",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "B",
+  "C",
+  "Am"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/badeh-foroush-hayedeh/",
+ "appUrl": "https://gitarking.ir/#/song/badeh-foroush-hayedeh",
+ "artistUrl": "https://gitarking.ir/artist/hayedeh/",
+ "sheet": "https://gitarking.ir/#/song/badeh-foroush-hayedeh?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/badeh-foroush-hayedeh/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/badeh-foroush-hayedeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ باده‌فروش از هایده: https://gitarking.ir/song/badeh-foroush-hayedeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "باده فروش می بده ... باده فروش می بده باده‌ی نابم بده ... درده شرابم بده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "باده فروش می بده ..."
+      },
+      {
+       "chord": "B",
+       "text": "باده فروش می بده"
+      },
+      {
+       "chord": "Em",
+       "text": "باده‌ی نابم بده ..."
+      },
+      {
+       "chord": "B",
+       "text": "درده شرابم بده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آفتاب از اون گوشه‌ی ایوون پرید ... عشق و بهار و همه چی پر کشید",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "آفتاب از اون گوشه‌ی"
+      },
+      {
+       "chord": "C",
+       "text": "ایوون پرید ..."
+      },
+      {
+       "chord": "B",
+       "text": "عشق و بهار و"
+      },
+      {
+       "chord": "Em",
+       "text": "همه چی"
+      },
+      {
+       "chord": "C",
+       "text": "پر"
+      },
+      {
+       "chord": "B",
+       "text": "کشید"
+      }
+     ]
+    },
+    {
+     "text": "خسته شدم از بد این سرگذشت ... غم نمی‌خوام اشک من از حد گذشت",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "خسته شدم از بد"
+      },
+      {
+       "chord": "C",
+       "text": "این سرگذشت ..."
+      },
+      {
+       "chord": "B",
+       "text": "غم نمی‌خوام"
+      },
+      {
+       "chord": "Em",
+       "text": "اشک من از"
+      },
+      {
+       "chord": "C",
+       "text": "حد"
+      },
+      {
+       "chord": "B",
+       "text": "گذشت"
+      }
+     ]
+    },
+    {
+     "text": "باده فروش می بده ... باده فروش می بده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "باده فروش می بده ..."
+      },
+      {
+       "chord": "B",
+       "text": "باده فروش می بده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دوست ندارم این همه بد دیدنو ... باز به حقیقت برسونین منو منو",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "دوست ندارم این همه"
+      },
+      {
+       "chord": "Am",
+       "text": "بد دیدنو ..."
+      },
+      {
+       "chord": "B",
+       "text": "باز",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "به",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "حقیقت"
+      },
+      {
+       "chord": "Am",
+       "text": "برسونین"
+      },
+      {
+       "chord": "B",
+       "text": "منو",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "منو"
+      }
+     ]
+    },
+    {
+     "text": "باده فروشان می و مستی می‌خوام ... عمرمو با باده پرستی می خوام  خوام",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "باده فروشان می و"
+      },
+      {
+       "chord": "Am",
+       "text": "مستی می‌خوام ..."
+      },
+      {
+       "chord": "B",
+       "text": "عمرمو",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "با",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "باده"
+      },
+      {
+       "chord": "Am",
+       "text": "پرستی می"
+      },
+      {
+       "chord": "B",
+       "text": "خوام",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "خوام"
+      }
+     ]
+    },
+    {
+     "text": "عاشق عشقم منو باور کنین ... باز دو سه جرعه می رو بیشتر کنین کنین",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "عاشق عشقم منو"
+      },
+      {
+       "chord": "Am",
+       "text": "باور کنین ..."
+      },
+      {
+       "chord": "B",
+       "text": "باز",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "دو",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "سه جرعه"
+      },
+      {
+       "chord": "Am",
+       "text": "می رو بیشتر"
+      },
+      {
+       "chord": "B",
+       "text": "کنین",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "کنین"
+      }
+     ]
+    },
+    {
+     "text": "عاشق و دیوونه بدونین منو ... باز به حقیقت برسونین منو  منو",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "عاشق و دیوونه"
+      },
+      {
+       "chord": "Am",
+       "text": "بدونین منو ..."
+      },
+      {
+       "chord": "B",
+       "text": "باز",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "به",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "حقیقت"
+      },
+      {
+       "chord": "Am",
+       "text": "برسونین"
+      },
+      {
+       "chord": "B",
+       "text": "منو",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "C",
+       "text": "منو"
+      }
+     ]
+    },
+    {
+     "text": "باده فروش می بده ... باده فروش می بده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "باده فروش می بده ..."
+      },
+      {
+       "chord": "B",
+       "text": "باده فروش می بده"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "دلم از غصه به درد اومده ... دنیا با من بر سر جنگ اومده اومده",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دلم از غصه به"
+      },
+      {
+       "chord": "C",
+       "text": "درد اومده ..."
+      },
+      {
+       "chord": "B",
+       "text": "دنیا با من بر"
+      },
+      {
+       "chord": "Em",
+       "text": "سر جنگ"
+      },
+      {
+       "chord": "C",
+       "text": "اومده",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "اومده"
+      }
+     ]
+    },
+    {
+     "text": "رحمی نداره دل صیاد من ... می بده تا غم بره از یاد من من",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "رحمی نداره دل"
+      },
+      {
+       "chord": "C",
+       "text": "صیاد من ..."
+      },
+      {
+       "chord": "B",
+       "text": "می بده تا غم"
+      },
+      {
+       "chord": "Em",
+       "text": "بره از یاد"
+      },
+      {
+       "chord": "C",
+       "text": "من",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "من"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

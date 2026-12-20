@@ -1,0 +1,241 @@
+{
+ "slug": "ashegh-shodam-mehdi-jahani",
+ "title": "عاشق شدم",
+ "artist": "مهدی جهانی",
+ "titleEn": "عاشق شدم",
+ "artistEn": "Mehdi Jahani",
+ "key": "G",
+ "originalKey": "G",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "F",
+  "Em"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/ashegh-shodam-mehdi-jahani/",
+ "appUrl": "https://gitarking.ir/#/song/ashegh-shodam-mehdi-jahani",
+ "artistUrl": "https://gitarking.ir/artist/mehdi-jahani/",
+ "sheet": "https://gitarking.ir/#/song/ashegh-shodam-mehdi-jahani?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/ashegh-shodam-mehdi-jahani/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ashegh-shodam-mehdi-jahani/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عاشق شدم از مهدی جهانی: https://gitarking.ir/song/ashegh-shodam-mehdi-jahani/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چشای تو صدای تو هوای تو شده زندگیم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چشای تو"
+      },
+      {
+       "chord": "G",
+       "text": "صدای تو"
+      },
+      {
+       "chord": "F",
+       "text": "هوای تو"
+      },
+      {
+       "chord": "G",
+       "text": "شده زندگیم"
+      }
+     ]
+    },
+    {
+     "text": "نگاهم کنو صدام کنو بذار همیشگی شه دلبستگیم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نگاهم کنو صدام کنو"
+      },
+      {
+       "chord": "G",
+       "text": "بذار همیشگی"
+      },
+      {
+       "chord": "F",
+       "text": "شه"
+      },
+      {
+       "chord": "G",
+       "text": "دلبستگیم"
+      }
+     ]
+    },
+    {
+     "text": "عاشق شدم به چشمونه سیاهت به دیوونه بازیات به خنده‌ی بی ربات",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عاشق شدم به چشمونه"
+      },
+      {
+       "chord": "G",
+       "text": "سیاهت به دیوونه"
+      },
+      {
+       "chord": "F",
+       "text": "بازیات به خنده‌ی بی"
+      },
+      {
+       "chord": "G",
+       "text": "ربات"
+      }
+     ]
+    },
+    {
+     "text": "عاشق شدم به چشمونه سیاهت به دیوونه بازیات به خنده‌ی بی ربات",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عاشق شدم به چشمونه"
+      },
+      {
+       "chord": "G",
+       "text": "سیاهت به دیوونه"
+      },
+      {
+       "chord": "F",
+       "text": "بازیات به خنده‌ی"
+      },
+      {
+       "chord": "Em",
+       "text": "بی"
+      },
+      {
+       "chord": "Am",
+       "text": "ربات"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "وقتی تو باشی انگار دنیا ماله منه میندازیم دور هر چی انرژی منفی و فاز غمه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی تو باشی انگار دنیا ماله"
+      },
+      {
+       "chord": "G",
+       "text": "منه میندازیم دور هر چی انرژی منفی و فاز غمه"
+      }
+     ]
+    },
+    {
+     "text": "دستات تو دست منه فرق داریم با همه میشمارم روزا رو تک به تک که ببینمت",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دستات تو دست منه فرق داریم با"
+      },
+      {
+       "chord": "Em",
+       "text": "همه میشمارم روزا رو تک به تک که"
+      },
+      {
+       "chord": "Am",
+       "text": "ببینمت"
+      }
+     ]
+    },
+    {
+     "text": "منو میخندونی با همه فرق داری انگار میخوام هر روز کنار تو باز بشه چشمام",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "منو میخندونی با همه فرق داری انگار"
+      },
+      {
+       "chord": "G",
+       "text": "میخوام هر روز کنار تو باز بشه چشمام"
+      }
+     ]
+    },
+    {
+     "text": "کنار من باش نذار بینمون فاصله بگیره نمیخوام کسی جز من خنده‌هاتو ببینه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "کنار من باش نذار بینمون فاصله"
+      },
+      {
+       "chord": "G",
+       "text": "بگیره نمیخوام کسی جز من خنده‌هاتو ببینه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "نوازشم کردی دلم رو به آسمون بردی منی که نداشتم همدردی غما رو از یادمون بردی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نوازشم کردی"
+      },
+      {
+       "chord": "G",
+       "text": "دلم رو به آسمون بردی"
+      },
+      {
+       "chord": "F",
+       "text": "منی که نداشتم همدردی غما رو از"
+      },
+      {
+       "chord": "G",
+       "text": "یادمون بردی"
+      }
+     ]
+    },
+    {
+     "text": "عاشق شدم...",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "عاشق شدم...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

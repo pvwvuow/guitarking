@@ -1,0 +1,195 @@
+{
+ "slug": "doroughe-mehdi-ahmadvand",
+ "title": "دروغه",
+ "artist": "مهدی احمدوند",
+ "titleEn": "Doroughe",
+ "artistEn": "Mehdi Ahmadvand",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Cm",
+  "Bbm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/doroughe-mehdi-ahmadvand/",
+ "appUrl": "https://gitarking.ir/#/song/doroughe-mehdi-ahmadvand",
+ "artistUrl": "https://gitarking.ir/artist/mehdi-ahmadvand/",
+ "sheet": "https://gitarking.ir/#/song/doroughe-mehdi-ahmadvand?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdoroughe-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/doroughe-mehdi-ahmadvand/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/doroughe-mehdi-ahmadvand/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دروغه از مهدی احمدوند: https://gitarking.ir/song/doroughe-mehdi-ahmadvand/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو تو رودرواسی قول دادی پشتم واستی تو منو نمیخواستی این یعنی اهانت",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو تو رودرواسی قول"
+      },
+      {
+       "chord": "Cm",
+       "text": "دادی پشتم واستی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تو منو نمیخواستی"
+      },
+      {
+       "chord": "Cm",
+       "text": "این یعنی اهانت"
+      }
+     ]
+    },
+    {
+     "text": "من به تو دل بستم چشم رو رفیقام بستم چی دادی آخر دستم این بارم خیانت",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "من به تو دل بستم"
+      },
+      {
+       "chord": "Cm",
+       "text": "چشم رو رفیقام"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بستم چی دادی"
+      },
+      {
+       "chord": "Cm",
+       "text": "آخر دستم این بارم خیانت"
+      }
+     ]
+    },
+    {
+     "text": "آره آره اینا دروغه دست کی تو موته حق من این نبود جوابش چرا سکوته",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "آره آره اینا"
+      },
+      {
+       "chord": "Cm",
+       "text": "دروغه دست کی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تو موته حق من"
+      },
+      {
+       "chord": "Cm",
+       "text": "این نبود جوابش چرا سکوته"
+      }
+     ]
+    },
+    {
+     "text": "دروغه عشقت دروغه دستت دیگه رو شد رفتنت از قلبم از امشب شروع شد",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دروغه عشقت"
+      },
+      {
+       "chord": "Cm",
+       "text": "دروغه دستت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دیگه رو شد رفتنت"
+      },
+      {
+       "chord": "Cm",
+       "text": "از قلبم از امشب شروع شد"
+      }
+     ]
+    },
+    {
+     "text": "میرسه آمارش قهره با من آرامش از شبی که آرایش کردی برا اون",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "میرسه آمارش"
+      },
+      {
+       "chord": "Cm",
+       "text": "قهره با من"
+      },
+      {
+       "chord": "Bbm",
+       "text": "آرامش از شبی که"
+      },
+      {
+       "chord": "Cm",
+       "text": "آرایش کردی برا اون"
+      }
+     ]
+    },
+    {
+     "text": "تو یهو دل کندی اصلا با خودت چندی آرزوی خوشبختی دارم براتون",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "تو یهو دل کندی"
+      },
+      {
+       "chord": "Cm",
+       "text": "اصلا با خودت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چندی آرزوی"
+      },
+      {
+       "chord": "Cm",
+       "text": "خوشبختی دارم براتون"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «آره آره اینا دروغه»",
+   "lines": [
+    {
+     "text": "آره آره اینا دروغه …",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "آره آره اینا دروغه …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

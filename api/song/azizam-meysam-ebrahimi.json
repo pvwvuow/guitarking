@@ -1,0 +1,338 @@
+{
+ "slug": "azizam-meysam-ebrahimi",
+ "title": "عزیزم",
+ "artist": "میثم ابراهیمی",
+ "titleEn": "Azizam",
+ "artistEn": "Meysam Ebrahimi",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Bbm",
+  "C",
+  "C#",
+  "Cm",
+  "Eb",
+  "Ab",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/azizam-meysam-ebrahimi/",
+ "appUrl": "https://gitarking.ir/#/song/azizam-meysam-ebrahimi",
+ "artistUrl": "https://gitarking.ir/artist/meysam-ebrahimi/",
+ "sheet": "https://gitarking.ir/#/song/azizam-meysam-ebrahimi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazizam-meysam-ebrahimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/azizam-meysam-ebrahimi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/azizam-meysam-ebrahimi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عزیزم از میثم ابراهیمی: https://gitarking.ir/song/azizam-meysam-ebrahimi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "عزیزم یه روز خوب شاید بازم همو ببینیم عزیزم ... یه غروب یه جای دنج شاید کنار هم بشینیم عزیزم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "عزیزم یه روز خوب"
+      },
+      {
+       "chord": "Bbm",
+       "text": "شاید بازم همو ببینیم عزیزم ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "یه غروب یه جای دنج"
+      },
+      {
+       "chord": "Bbm",
+       "text": "شاید کنار هم بشینیم عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "توی کافه آخرای کوچه های خیلی بن بست دل من شکستس",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "توی کافه آخرای"
+      },
+      {
+       "chord": "C#",
+       "text": "کوچه های خیلی"
+      },
+      {
+       "chord": "Cm",
+       "text": "بن بست دل من"
+      },
+      {
+       "chord": "Fm",
+       "text": "شکستس"
+      }
+     ]
+    },
+    {
+     "text": "عزیزم خدافظو یه جور نگو که برنگردی عزیزم ... تو که خط به خط زندگی مارو دوره کردی عزیزم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "عزیزم خدافظو یه جور"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نگو که برنگردی عزیزم ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "تو که خط به خط زندگی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "مارو دوره کردی عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "بزار این یه ذره دلخوشی بمونه توو دل من تو این بغض و نشکستن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بزار این یه ذره"
+      },
+      {
+       "chord": "C#",
+       "text": "دلخوشی بمونه توو"
+      },
+      {
+       "chord": "Cm",
+       "text": "دل من تو این"
+      },
+      {
+       "chord": "Fm",
+       "text": "بغض و نشکستن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "کاش جدا شدن یه راه دیگه ای داشت برو برو مواظب خودت باش ... دوسم داشت دل تو تموم شد فقط مونده ای کاش",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "کاش جدا شدن یه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "راه دیگه ای داشت"
+      },
+      {
+       "chord": "Fm",
+       "text": "برو برو مواظب"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خودت باش ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "دوسم داشت دل تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "تموم",
+       "oneBeat": true
+      },
+      {
+       "chord": "C#",
+       "text": "شد",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "فقط مونده"
+      },
+      {
+       "chord": "Fm",
+       "text": "ای کاش"
+      }
+     ]
+    },
+    {
+     "text": "باز قراره کوچه ها رفیق من شن قراره آدما بهم بخندن ... همه ساده میرن همیشه دلم رو شکستن",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "باز قراره کوچه ها"
+      },
+      {
+       "chord": "Bbm",
+       "text": "رفیق من شن قراره"
+      },
+      {
+       "chord": "Fm",
+       "text": "آدما بهم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بخندن ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "همه ساده میرن"
+      },
+      {
+       "chord": "Ab",
+       "text": "همیشه",
+       "oneBeat": true
+      },
+      {
+       "chord": "C#",
+       "text": "دلم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "رو"
+      },
+      {
+       "chord": "Fm",
+       "text": "شکستن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "عزیزم غصه نخور خدا بزرگ آسمونه عزیزم ... اگه هیشکی درک نکرد چی می کشی خدا می دونه عزیزم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "عزیزم غصه نخور خدا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بزرگ آسمونه عزیزم ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "اگه هیشکی درک نکرد چی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "می کشی خدا می دونه عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "کی می دونه شایدم یه روز خوب نوبت ما شه دل از درد رها شه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "کی می دونه شایدم"
+      },
+      {
+       "chord": "C#",
+       "text": "یه روز خوب نوبت"
+      },
+      {
+       "chord": "Cm",
+       "text": "ما شه دل از"
+      },
+      {
+       "chord": "Fm",
+       "text": "درد رها شه"
+      }
+     ]
+    },
+    {
+     "text": "عزیزم بخوای نخوای داری میری دیگه تمومه عزیزم ... تنها نیستم من همین بغض تا همیشه تو گلومه عزیزم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "عزیزم بخوای نخوای داری"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میری دیگه تمومه عزیزم ..."
+      },
+      {
+       "chord": "Fm",
+       "text": "تنها نیستم من همین بغض"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تا همیشه تو گلومه عزیزم"
+      }
+     ]
+    },
+    {
+     "text": "دیگه یادگاریات و من رفیق هم می مونیم دعا کن بتونیم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دیگه یادگاریات و"
+      },
+      {
+       "chord": "C#",
+       "text": "من رفیق هم"
+      },
+      {
+       "chord": "Cm",
+       "text": "می مونیم دعا کن"
+      },
+      {
+       "chord": "Fm",
+       "text": "بتونیم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «کاش جدا شدن»",
+   "lines": [
+    {
+     "text": "کاش جدا شدن …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "کاش جدا شدن …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

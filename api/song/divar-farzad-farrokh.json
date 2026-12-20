@@ -1,0 +1,216 @@
+{
+ "slug": "divar-farzad-farrokh",
+ "title": "دیوار",
+ "artist": "فرزاد فرخ",
+ "titleEn": "Divar",
+ "artistEn": "Farzad Farrokh",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "Fm",
+  "Bbm",
+  "C",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/divar-farzad-farrokh/",
+ "appUrl": "https://gitarking.ir/#/song/divar-farzad-farrokh",
+ "artistUrl": "https://gitarking.ir/artist/farzad-farrokh/",
+ "sheet": "https://gitarking.ir/#/song/divar-farzad-farrokh?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/divar-farzad-farrokh/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/divar-farzad-farrokh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دیوار از فرزاد فرخ: https://gitarking.ir/song/divar-farzad-farrokh/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "عاقبت تقدیر بین ما دو تا دیوار ساخت از من آزرده‌دل دیوانه‌ی بیمار ساخت",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "عاقبت تقدیر بین ما دو تا دیوار ساخت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "از من آزرده‌دل دیوانه‌ی بیمار ساخت"
+      }
+     ]
+    },
+    {
+     "text": "عاقبت عشقت مرا رسوای این دنیا کرد دور شدم از چشم تو من ماندم و یک کوه درد",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "عاقبت عشقت مرا رسوای این دنیا کرد"
+      },
+      {
+       "chord": "Bbm",
+       "text": "دور شدم از چشم تو من ماندم و یک کوه"
+      },
+      {
+       "chord": "Fm",
+       "text": "درد"
+      }
+     ]
+    },
+    {
+     "text": "خاطراتت میزند آتش به قلب و جان من روح من را میبرد پیش تو ای مهربان من",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "خاطراتت میزند آتش به قلب و جان من"
+      },
+      {
+       "chord": "Fm",
+       "text": "روح من را میبرد پیش تو ای مهربان من"
+      }
+     ]
+    },
+    {
+     "text": "من هنوزم میپرستم چشم زیبای تو را عشق تو بر من جفا کرد بی‌وفا با من چرا",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "من هنوزم میپرستم چشم زیبای تو را"
+      },
+      {
+       "chord": "Bbm",
+       "text": "عشق تو بر من جفا کرد بی‌وفا با من"
+      },
+      {
+       "chord": "Fm",
+       "text": "چرا"
+      }
+     ]
+    },
+    {
+     "text": "من غرورم را شکستم تا من و تو ما شویم از خودم هر بار گذشتم تا ز هم شیدا شویم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من غرورم را شکستم تا من و تو ما شویم"
+      },
+      {
+       "chord": "Fm",
+       "text": "از خودم هر بار گذشتم تا ز هم شیدا شویم"
+      }
+     ]
+    },
+    {
+     "text": "↻ تکرار «من هنوزم میپرستم...»",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «من هنوزم میپرستم...»"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "حال که از چشم تو و عشق تو من دور شدم آنقدر محو تو بودم دگر کور شدم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "حال که از چشم تو و عشق تو من دور شدم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "آنقدر محو تو بودم دگر کور شدم"
+      }
+     ]
+    },
+    {
+     "text": "آن زمانی که نگاهت را به قلبم کاشتم کاش میفهمیدی عاشقانه دوستت داشتم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "آن زمانی که نگاهت را به قلبم کاشتم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کاش میفهمیدی عاشقانه دوستت"
+      },
+      {
+       "chord": "Fm",
+       "text": "داشتم"
+      }
+     ]
+    },
+    {
+     "text": "کاش میشد خاطراتت را فراموش کنم آتش عشق تو را هر لحظه خاموش کنم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "کاش میشد خاطراتت را فراموش کنم"
+      },
+      {
+       "chord": "Fm",
+       "text": "آتش عشق تو را هر لحظه خاموش کنم"
+      }
+     ]
+    },
+    {
+     "text": "آنقدر دیوانه‌وار دور تو میچرخیدم تازه فهمیدم چقدر بیهوده میچرخیدم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "آنقدر دیوانه‌وار دور تو میچرخیدم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تازه فهمیدم چقدر بیهوده"
+      },
+      {
+       "chord": "Fm",
+       "text": "میچرخیدم"
+      }
+     ]
+    },
+    {
+     "text": "بیهوده میچرخیدم بیهوده میچرخیدم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بیهوده میچرخیدم بیهوده"
+      },
+      {
+       "chord": "Fm",
+       "text": "میچرخیدم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

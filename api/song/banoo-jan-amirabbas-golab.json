@@ -1,0 +1,273 @@
+{
+ "slug": "banoo-jan-amirabbas-golab",
+ "title": "بانو جان",
+ "artist": "امیرعباس گلاب",
+ "titleEn": "بانو جان",
+ "artistEn": "Amirabbas Golab",
+ "key": "F#",
+ "originalKey": "F#",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#",
+  "C#",
+  "D#m"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/banoo-jan-amirabbas-golab/",
+ "appUrl": "https://gitarking.ir/#/song/banoo-jan-amirabbas-golab",
+ "artistUrl": "https://gitarking.ir/artist/amirabbas-golab/",
+ "sheet": "https://gitarking.ir/#/song/banoo-jan-amirabbas-golab?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/banoo-jan-amirabbas-golab/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/banoo-jan-amirabbas-golab/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بانو جان از امیرعباس گلاب: https://gitarking.ir/song/banoo-jan-amirabbas-golab/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو اگر دست نجنبانی دلم پیر شود طفله نوپای غزل باز زمین گیر شود",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "تو اگر دست"
+      },
+      {
+       "chord": "C#",
+       "text": "نجنبانی دلم"
+      },
+      {
+       "chord": "F#",
+       "text": "پیر شود طفله"
+      },
+      {
+       "chord": "C#",
+       "text": "نوپای غزل باز"
+      },
+      {
+       "chord": "F#",
+       "text": "زمین گیر شود"
+      }
+     ]
+    },
+    {
+     "text": "بیقرارم که به دست آورمت من یا نه ترسم از دست روی و تا ابد دیر شود",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "بیقرارم که به دست"
+      },
+      {
+       "chord": "C#",
+       "text": "آورمت من یا نه ترسم از دست روی و تا ابد"
+      },
+      {
+       "chord": "F#",
+       "text": "دیر شود"
+      }
+     ]
+    },
+    {
+     "text": "همه تقدیر جهان بی تو نمی ارزد هیچ جز نگاه تو نگاهی که نمی ارزد هیچ",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "همه تقدیر"
+      },
+      {
+       "chord": "C#",
+       "text": "جهان بی تو"
+      },
+      {
+       "chord": "F#",
+       "text": "نمی ارزد هیچ"
+      },
+      {
+       "chord": "C#",
+       "text": "جز نگاه تو نگاهی که"
+      },
+      {
+       "chord": "F#",
+       "text": "نمی ارزد هیچ"
+      }
+     ]
+    },
+    {
+     "text": "اندکی فرصته شادی که در این دنیا هست بی تو این شادی و غمها و جهان یکجا هیچ",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "اندکی فرصته شادی که در این"
+      },
+      {
+       "chord": "C#",
+       "text": "دنیا هست بی تو این شادی و غمها و جهان"
+      },
+      {
+       "chord": "F#",
+       "text": "یکجا هیچ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بانو جان فرفری موی غزل ساز منی بانو جان عشقه خاموش غزلهای من",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "بانو جان"
+      },
+      {
+       "chord": "C#",
+       "text": "فرفری موی"
+      },
+      {
+       "chord": "F#",
+       "text": "غزل ساز منی"
+      },
+      {
+       "chord": "C#",
+       "text": "بانو جان عشقه"
+      },
+      {
+       "chord": "F#",
+       "text": "خاموش غزلهای من"
+      }
+     ]
+    },
+    {
+     "text": "بانو جان تو از این حاله دلم بی خبری بانو جان جز دله من به کسی دل ندهی",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "بانو جان تو از این"
+      },
+      {
+       "chord": "C#",
+       "text": "حاله دلم بی"
+      },
+      {
+       "chord": "F#",
+       "text": "خبری بانو جان"
+      },
+      {
+       "chord": "C#",
+       "text": "جز دله من به کسی"
+      },
+      {
+       "chord": "F#",
+       "text": "دل ندهی"
+      }
+     ]
+    },
+    {
+     "text": "دله من گرمای دست تو را میخواهد برقه اغواگر چشمان تورا میخواهد",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "دله من گرمای دست تو را"
+      },
+      {
+       "chord": "D#m",
+       "text": "میخواهد برقه"
+      },
+      {
+       "chord": "F#",
+       "text": "اغواگر چشمان تورا میخواهد"
+      }
+     ]
+    },
+    {
+     "text": "باد هم اغوایه این همه موی فر شد موی فردار غزل دار تو را میخواهد",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "باد هم اغوایه این همه موی"
+      },
+      {
+       "chord": "C#",
+       "text": "فر شد موی فردار غزل دار تو را"
+      },
+      {
+       "chord": "F#",
+       "text": "میخواهد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "من شدم در به در یک بله از لبهایت بس که یک عمر نشستم که بگویی شاید",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "من شدم در به در یک بله از"
+      },
+      {
+       "chord": "D#m",
+       "text": "لبهایت بس که یک عمر نشستم که بگویی"
+      },
+      {
+       "chord": "F#",
+       "text": "شاید"
+      }
+     ]
+    },
+    {
+     "text": "این همه ناز نکن من چه گناهی کردم که شدم عاشقه ان روی چو قرصه ماهت",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "این همه ناز نکن من چه گناهی کردم که شدم عاشقه ان"
+      },
+      {
+       "chord": "F#",
+       "text": "روی چو قرصه ماهت"
+      }
+     ]
+    },
+    {
+     "text": "بانو جان فرفری موی غزل ساز منی...",
+     "segments": [
+      {
+       "chord": "F#",
+       "text": "بانو جان فرفری موی غزل ساز منی...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,25 +1,3 @@
 آکورد آهنگ دیوونه جان از بابک جهانبخش
-گام: Dm
-منبع: گیتارکینگ https://gitarking.ir/song/gm1123/
-
-[بند 1]
-Am  Bb  Am  Bb  Am  Dm  Gm
-چشمام تورو دارن و فکرت فقط با من و با تو همیشه غرق رویام
-Bb  Am  Bb  Am  C  Bb  Am
-دستم اگه خالیه حسم ولی عالیه مگه من از خدا چی میخوام
-
-[همخوان]
-F  C  Bb  Am  Gm  C  Am
-دیوونه جان جنون من تموم نمیشه رسیده عشق تو به ریشه به ریشه
-Dm  C  Bb  C  Am  Bb  Gm  Am
-عشقم الان که بهت پناه آوردم خودم رو دست تو سپردم نترس که آخرش چی میشه
-Dm  C  Bb  C  Am  Bb  Gm  Am
-عشقم باور نمیکنم که اینجام کنار تو صاحب دنیام بگو که با منی همیشه
-
-[بند 2]
-Am  Bb  Am  Bb  Am  Dm  Gm
-تقدیر تو مشتمه مثل کوه پشتمه محاله که تورو بازم
-Bb  Am  Bb  Am  C  Bb  Am
-آرامش خندته این حس مثبته باز خودمو با تو میسازم
-
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm1123/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+نشانی تازه: https://gitarking.ir/song/divoone-jan-babak-jahanbakhsh/
+JSON: https://gitarking.ir/api/song/divoone-jan-babak-jahanbakhsh.json

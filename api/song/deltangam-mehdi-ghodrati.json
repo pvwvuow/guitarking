@@ -1,0 +1,235 @@
+{
+ "slug": "deltangam-mehdi-ghodrati",
+ "title": "دلتنگم",
+ "artist": "مهدی قدرتی",
+ "titleEn": "Deltangam",
+ "artistEn": "Mehdi Ghodrati",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "G#m",
+  "B",
+  "F#m",
+  "A"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/deltangam-mehdi-ghodrati/",
+ "appUrl": "https://gitarking.ir/#/song/deltangam-mehdi-ghodrati",
+ "artistUrl": "https://gitarking.ir/artist/mehdi-ghodrati/",
+ "sheet": "https://gitarking.ir/#/song/deltangam-mehdi-ghodrati?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/deltangam-mehdi-ghodrati/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/deltangam-mehdi-ghodrati/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلتنگم از مهدی قدرتی: https://gitarking.ir/song/deltangam-mehdi-ghodrati/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نمی‌تونم باور کنم که قلبمو شکستی نمی‌تونم باور کنم روی چشاتو بستی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "نمی‌تونم باور کنم که"
+      },
+      {
+       "chord": "G#m",
+       "text": "قلبمو شکستی"
+      },
+      {
+       "chord": "C#m",
+       "text": "نمی‌تونم باور کنم روی"
+      },
+      {
+       "chord": "G#m",
+       "text": "چشاتو بستی"
+      }
+     ]
+    },
+    {
+     "text": "تموم این ثانیه‌ها بی تو عذابه واسم هر جایی که پا میذارم سمتت میاد حواسم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "تموم این ثانیه‌ها"
+      },
+      {
+       "chord": "F#m",
+       "text": "بی تو عذابه واسم"
+      },
+      {
+       "chord": "G#m",
+       "text": "هر جایی که پا میذارم"
+      },
+      {
+       "chord": "C#m",
+       "text": "سمتت میاد حواسم"
+      }
+     ]
+    },
+    {
+     "text": "هر جایی که پا میذارم یاد تو زنده میشه نه نمی‌خوام باور کنم رفتی واسه همیشه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "هر جایی که پا میذارم"
+      },
+      {
+       "chord": "G#m",
+       "text": "یاد تو زنده میشه"
+      },
+      {
+       "chord": "C#m",
+       "text": "نه نمی‌خوام باور کنم"
+      },
+      {
+       "chord": "G#m",
+       "text": "رفتی واسه همیشه"
+      }
+     ]
+    },
+    {
+     "text": "سهم من از عشق تو شد یه عکس یادگاری نه نمی‌خوام باور کنم دیگه دوسم نداری",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "سهم من از عشق تو شد"
+      },
+      {
+       "chord": "F#m",
+       "text": "یه عکس یادگاری"
+      },
+      {
+       "chord": "G#m",
+       "text": "نه نمی‌خوام باور کنم"
+      },
+      {
+       "chord": "C#m",
+       "text": "دیگه دوسم نداری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ترجیع‌بند",
+   "lines": [
+    {
+     "text": "دلتنگم واسه خنده‌ی روی لبام ببین اشک چشام میریزه روی گونه‌م",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دلتنگم واسه خنده‌ی روی لبام"
+      },
+      {
+       "chord": "G#m",
+       "text": "ببین اشک"
+      },
+      {
+       "chord": "F#m",
+       "text": "چشام"
+      },
+      {
+       "chord": "A",
+       "text": "میریزه روی گونه‌م"
+      }
+     ]
+    },
+    {
+     "text": "داغونم چرا اینجوری شد آخرش که مسیر باورش به من تنها نمونم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "داغونم چرا اینجوری شد"
+      },
+      {
+       "chord": "A",
+       "text": "آخرش که"
+      },
+      {
+       "chord": "F#m",
+       "text": "مسیر باورش"
+      },
+      {
+       "chord": "G#m",
+       "text": "به من تنها نمونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "با رفتنت شدم مثل دیوونه‌ها سرگردون بیا و خوشبختی رو باز به دلم برگردون",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "با رفتنت شدم مثل"
+      },
+      {
+       "chord": "G#m",
+       "text": "دیوونه‌ها سرگردون"
+      },
+      {
+       "chord": "C#m",
+       "text": "بیا و خوشبختی رو باز"
+      },
+      {
+       "chord": "G#m",
+       "text": "به دلم برگردون"
+      }
+     ]
+    },
+    {
+     "text": "کسی نمیتونه شبیه من باهات بسازه کسی نمیتونه قلبی بی یه عشق تازه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "کسی نمیتونه شبیه"
+      },
+      {
+       "chord": "F#m",
+       "text": "من باهات بسازه"
+      },
+      {
+       "chord": "B",
+       "text": "کسی نمیتونه قلبی"
+      },
+      {
+       "chord": "C#m",
+       "text": "بی یه عشق تازه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

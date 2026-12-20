@@ -1,0 +1,202 @@
+{
+ "slug": "divoone-man-macan-band",
+ "title": "دیوونه من",
+ "artist": "ماکان بند",
+ "titleEn": "Divoone Man",
+ "artistEn": "Macan Band",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Em",
+  "F",
+  "E",
+  "G",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/divoone-man-macan-band/",
+ "appUrl": "https://gitarking.ir/#/song/divoone-man-macan-band",
+ "artistUrl": "https://gitarking.ir/artist/macan-band/",
+ "sheet": "https://gitarking.ir/#/song/divoone-man-macan-band?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-man-macan-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/divoone-man-macan-band/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/divoone-man-macan-band/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دیوونه من از ماکان بند: https://gitarking.ir/song/divoone-man-macan-band/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نمیبینی چجوری موندم تو تنهایی نمیدونی دلم میگیره یه وقتایی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نمیبینی چجوری موندم تو تنهایی"
+      },
+      {
+       "chord": "Em",
+       "text": "نمیدونی دلم میگیره یه وقتایی"
+      }
+     ]
+    },
+    {
+     "text": "یه وقتایی این بغضم بدجوری میگیره همون وقتا که معلوم نیست تو کجایی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "یه وقتایی این بغضم بدجوری میگیره"
+      },
+      {
+       "chord": "Em",
+       "text": "همون وقتا که معلوم نیست تو"
+      },
+      {
+       "chord": "E",
+       "text": "کجایی"
+      }
+     ]
+    },
+    {
+     "text": "نمیتونی انکار کنی خوب بودنمو باشه قبوله اصلا گوش بده به حرفم با تونمو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "نمیتونی انکار کنی خوب بودنمو"
+      },
+      {
+       "chord": "Em",
+       "text": "باشه قبوله اصلا گوش بده به حرفم با تونمو"
+      }
+     ]
+    },
+    {
+     "text": "برو تو گوشت بدهکار نیست هیچوقت به حرفام باشی نباشی دیگه فرقی نداره همون آدم تنهام",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "برو تو گوشت بدهکار نیست هیچوقت به حرفام"
+      },
+      {
+       "chord": "Em",
+       "text": "باشی نباشی دیگه فرقی نداره همون آدم"
+      },
+      {
+       "chord": "E",
+       "text": "تنهام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دیوونه من که عاشق شدم عاشق شدم دوباره این بغض من کاری کرد شب و روز بارون بباره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دیوونه من که عاشق شدم عاشق شدم دوباره"
+      },
+      {
+       "chord": "G",
+       "text": "این بغض من کاری کرد شب و روز بارون بباره"
+      }
+     ]
+    },
+    {
+     "text": "دیوونه من که باعث شدم عشق بره از این خونه اینجا فقط یه سلوله که یه دیوونه توش زندونه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دیوونه من که باعث شدم عشق بره از این خونه"
+      },
+      {
+       "chord": "G",
+       "text": "اینجا فقط یه سلوله که یه دیوونه توش"
+      },
+      {
+       "chord": "E",
+       "text": "زندونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دستم واست یه ذره نمک نداشت بی‌معرفت شدی مث بچه رفتی بی من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دستم واست یه ذره نمک نداشت"
+      },
+      {
+       "chord": "Em",
+       "text": "بی‌معرفت شدی مث بچه رفتی بی من"
+      }
+     ]
+    },
+    {
+     "text": "چقدر تو این عشق کوتاه فقط شدی واسه من یه سد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "چقدر تو این عشق کوتاه فقط شدی"
+      },
+      {
+       "chord": "Em",
+       "text": "واسه من یه"
+      },
+      {
+       "chord": "E",
+       "text": "سد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «دیوونه من که عاشق شدم»",
+   "lines": [
+    {
+     "text": "↻ تکرار «دیوونه من که عاشق شدم...»",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «دیوونه من که عاشق شدم...»"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

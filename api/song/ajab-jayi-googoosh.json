@@ -1,0 +1,312 @@
+{
+ "slug": "ajab-jayi-googoosh",
+ "title": "عجب جایی",
+ "artist": "گوگوش",
+ "titleEn": "Ajab Jayi",
+ "artistEn": "Googoosh",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Eb",
+  "Bbm",
+  "C#",
+  "C#7",
+  "F7",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/ajab-jayi-googoosh/",
+ "appUrl": "https://gitarking.ir/#/song/ajab-jayi-googoosh",
+ "artistUrl": "https://gitarking.ir/artist/googoosh/",
+ "sheet": "https://gitarking.ir/#/song/ajab-jayi-googoosh?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fajab-jayi-googoosh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/ajab-jayi-googoosh/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ajab-jayi-googoosh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عجب جایی از گوگوش: https://gitarking.ir/song/ajab-jayi-googoosh/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "عجب جایی به داد من رسیدی تا من دنیارو زیباتر ببینم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "عجب جایی به داد من"
+      },
+      {
+       "chord": "Eb",
+       "text": "رسیدی تا من"
+      },
+      {
+       "chord": "Fm",
+       "text": "دنیارو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "زیباتر"
+      },
+      {
+       "chord": "Eb",
+       "text": "ببینم"
+      }
+     ]
+    },
+    {
+     "text": "تا من اونقد بخوام زنده بمونم، باهات رویامو تا آخر آخر ببینم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تا من اونقد بخوام زنده بمونم، باهات رویامو تا"
+      },
+      {
+       "chord": "Eb",
+       "text": "آخر",
+       "oneBeat": true
+      },
+      {
+       "chord": "C#",
+       "text": "آخر"
+      },
+      {
+       "chord": "Fm",
+       "text": "ببینم"
+      }
+     ]
+    },
+    {
+     "text": "عجب جایی به داد من رسیدی تا من دنیارو تنهایی نگردم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "عجب جایی به داد من"
+      },
+      {
+       "chord": "Eb",
+       "text": "رسیدی تا من"
+      },
+      {
+       "chord": "Fm",
+       "text": "دنیارو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تنهایی"
+      },
+      {
+       "chord": "Eb",
+       "text": "نگردم"
+      }
+     ]
+    },
+    {
+     "text": "تو تنها آدمی هستی که هیچ وقت باهاش احساس تنهایی نکردم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تو تنها آدمی هستی که هیچ وقت"
+      },
+      {
+       "chord": "Eb",
+       "text": "باهاش",
+       "oneBeat": true
+      },
+      {
+       "chord": "C#",
+       "text": "احساس تنهایی"
+      },
+      {
+       "chord": "Fm",
+       "text": "نکردم"
+      }
+     ]
+    },
+    {
+     "text": "تا از پیشت میرم دلتنگ میشم، مرورت میکنن هُرم هُرم نفسهام",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "تا از پیشت میرم دلتنگ میشم،"
+      },
+      {
+       "chord": "Fm",
+       "text": "مرورت میکنن"
+      },
+      {
+       "chord": "Eb",
+       "text": "هُرم",
+       "oneBeat": true
+      },
+      {
+       "chord": "C#",
+       "text": "هُرم"
+      },
+      {
+       "chord": "Fm",
+       "text": "نفسهام"
+      }
+     ]
+    },
+    {
+     "text": "به هیشکی جز تو احساسی ندارم، به جز تو از خدا چیزی نمیخوام",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "به هیشکی جز تو"
+      },
+      {
+       "chord": "C#",
+       "text": "احساسی ندارم، به جز"
+      },
+      {
+       "chord": "C#7",
+       "text": "تو از خدا چیزی"
+      },
+      {
+       "chord": "Fm",
+       "text": "نمیخوام"
+      }
+     ]
+    },
+    {
+     "text": "تا وقتی که تورو دارم کنارم، چه فرقی میکنه کی هست و کی نیست",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "تا وقتی که تورو دارم کنارم،"
+      },
+      {
+       "chord": "Fm",
+       "text": "چه فرقی میکنه کی هست و"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کی"
+      },
+      {
+       "chord": "Fm",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "بگو داریم توو بیداری میبینیم، که بین دستامون هیچ مانعی نیست",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "بگو داریم توو بیداری"
+      },
+      {
+       "chord": "C#",
+       "text": "میبینیم، که بین"
+      },
+      {
+       "chord": "C#7",
+       "text": "دستامون هیچ مانعی"
+      },
+      {
+       "chord": "Fm",
+       "text": "نیست"
+      }
+     ]
+    },
+    {
+     "text": "پُر از خوشحالی بی وقفه میشم، تا دستام توی دستای تو میره",
+     "segments": [
+      {
+       "chord": "F7",
+       "text": "پُر از خوشحالی بی وقفه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میشم، تا دستام توی دستای تو"
+      },
+      {
+       "chord": "Fm",
+       "text": "میره"
+      }
+     ]
+    },
+    {
+     "text": "شاید این لحظه باور کردنی نیست، که از خوشحالی من گریه‌م میگیره",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "شاید این لحظه باور کردنی نیست، که از خوشحالی من گریه‌م"
+      },
+      {
+       "chord": "Fm",
+       "text": "میگیره"
+      }
+     ]
+    },
+    {
+     "text": "ببین تا پُر شدم از نا امیدی، غمو از توو دلم بیرون کشیدی",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "ببین تا پُر شدم از نا امیدی، غمو از توو دلم بیرون"
+      },
+      {
+       "chord": "Fm",
+       "text": "کشیدی"
+      }
+     ]
+    },
+    {
+     "text": "دارم دنیارو زیباتر میبینم، عجب جایی به داد من رسیدی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دارم دنیارو زیباتر میبینم، عجب جایی به داد من"
+      },
+      {
+       "chord": "Fm",
+       "text": "رسیدی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «عجب جایی»",
+   "lines": [
+    {
+     "text": "عجب جایی …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "عجب جایی …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

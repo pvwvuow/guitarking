@@ -1,0 +1,347 @@
+{
+ "slug": "fereshte-ye-nejat-kamran-hooman",
+ "title": "فرشته نجات",
+ "artist": "کامران و هومن",
+ "titleEn": "فرشته نجات",
+ "artistEn": "Kamran & Hooman",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "F",
+  "C",
+  "Dm",
+  "Em"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/fereshte-ye-nejat-kamran-hooman/",
+ "appUrl": "https://gitarking.ir/#/song/fereshte-ye-nejat-kamran-hooman",
+ "artistUrl": "https://gitarking.ir/artist/kamran-hooman/",
+ "sheet": "https://gitarking.ir/#/song/fereshte-ye-nejat-kamran-hooman?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffereshte-ye-nejat-kamran-hooman.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/fereshte-ye-nejat-kamran-hooman/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/fereshte-ye-nejat-kamran-hooman/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ فرشته نجات از کامران و هومن: https://gitarking.ir/song/fereshte-ye-nejat-kamran-hooman/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "وقتی رسیدی که شکسته بودم از همه‌ی آدما خسته بودم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی رسیدی که شکسته"
+      },
+      {
+       "chord": "G",
+       "text": "بودم از همه‌ی آدما"
+      },
+      {
+       "chord": "F",
+       "text": "خسته بودم"
+      }
+     ]
+    },
+    {
+     "text": "وقتی رسیدی که نبود امیدی اما تو مثل معجزه رسیدی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "وقتی رسیدی که"
+      },
+      {
+       "chord": "C",
+       "text": "نبود امیدی"
+      },
+      {
+       "chord": "Dm",
+       "text": "اما تو"
+      },
+      {
+       "chord": "Am",
+       "text": "مثل"
+      },
+      {
+       "chord": "G",
+       "text": "معجزه"
+      },
+      {
+       "chord": "Am",
+       "text": "رسیدی"
+      }
+     ]
+    },
+    {
+     "text": "وقتی رسیدی که شکسته بودم از همه‌ی آدما خسته بودم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی رسیدی که شکسته"
+      },
+      {
+       "chord": "G",
+       "text": "بودم از همه‌ی آدما"
+      },
+      {
+       "chord": "F",
+       "text": "خسته بودم"
+      }
+     ]
+    },
+    {
+     "text": "بعد یه عالم اشک و بغض و فریاد خدا تو رو برای من فرستاد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "بعد یه عالم"
+      },
+      {
+       "chord": "Dm",
+       "text": "اشک و بغض و"
+      },
+      {
+       "chord": "G",
+       "text": "فریاد خدا"
+      },
+      {
+       "chord": "Em",
+       "text": "تو رو برای"
+      },
+      {
+       "chord": "Am",
+       "text": "من فرستاد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "خوب می‌دونم جای تو رو زمین نیست خیلیه فرق تو فقط همین نیست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "خوب می‌دونم"
+      },
+      {
+       "chord": "F",
+       "text": "جای تو رو"
+      },
+      {
+       "chord": "G",
+       "text": "زمین نیست"
+      },
+      {
+       "chord": "Am",
+       "text": "خیلیه فرق"
+      },
+      {
+       "chord": "F",
+       "text": "تو فقط"
+      },
+      {
+       "chord": "G",
+       "text": "همین نیست"
+      }
+     ]
+    },
+    {
+     "text": "آدمای قصه‌های گذشته به کسی مثل تو میگن فرشته",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "آدمای قصه‌های"
+      },
+      {
+       "chord": "F",
+       "text": "گذشته به"
+      },
+      {
+       "chord": "G",
+       "text": "کسی مثل تو"
+      },
+      {
+       "chord": "Em",
+       "text": "میگن"
+      },
+      {
+       "chord": "Am",
+       "text": "فرشته"
+      }
+     ]
+    },
+    {
+     "text": "فرشته‌ی نجات، فرشته‌ی نجات تو جون ازم بخواه، اونم کمه برات... ۲",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "فرشته‌ی"
+      },
+      {
+       "chord": "Dm",
+       "text": "نجات، فرشته‌ی"
+      },
+      {
+       "chord": "G",
+       "text": "نجات تو"
+      },
+      {
+       "chord": "Am",
+       "text": "جون ازم"
+      },
+      {
+       "chord": "F",
+       "text": "بخواه، اونم"
+      },
+      {
+       "chord": "G",
+       "text": "کمه"
+      },
+      {
+       "chord": "Em",
+       "text": "برات..."
+      },
+      {
+       "chord": "Am",
+       "text": "۲"
+      }
+     ]
+    },
+    {
+     "text": "رسیدی از یه جا که آشنا بود شبیه تو فقط تو قصه‌ها بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "رسیدی از یه جا"
+      },
+      {
+       "chord": "Am",
+       "text": "که آشنا بود"
+      },
+      {
+       "chord": "Dm",
+       "text": "شبیه تو فقط"
+      },
+      {
+       "chord": "Am",
+       "text": "تو قصه‌ها بود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "تو از یه جای خیلی دور اومدی قفلو شکستی مثل نور اومدی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تو از یه جای"
+      },
+      {
+       "chord": "G",
+       "text": "خیلی دور"
+      },
+      {
+       "chord": "Am",
+       "text": "اومدی قفلو"
+      },
+      {
+       "chord": "F",
+       "text": "شکستی مثل"
+      },
+      {
+       "chord": "G",
+       "text": "نور"
+      },
+      {
+       "chord": "Am",
+       "text": "اومدی"
+      }
+     ]
+    },
+    {
+     "text": "تو همونی که آرزوی من بود همیشه هرجا روبروی من بود",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو همونی که"
+      },
+      {
+       "chord": "Am",
+       "text": "آرزوی من بود"
+      },
+      {
+       "chord": "Dm",
+       "text": "همیشه هرجا"
+      },
+      {
+       "chord": "Am",
+       "text": "روبروی من بود"
+      }
+     ]
+    },
+    {
+     "text": "شبا تو خوابم تو رو دیده بودم خیلی شبا بهت رسیده بودم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "شبا تو خوابم"
+      },
+      {
+       "chord": "G",
+       "text": "تو رو دیده"
+      },
+      {
+       "chord": "Am",
+       "text": "بودم خیلی"
+      },
+      {
+       "chord": "F",
+       "text": "شبا بهت"
+      },
+      {
+       "chord": "G",
+       "text": "رسیده"
+      },
+      {
+       "chord": "Am",
+       "text": "بودم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

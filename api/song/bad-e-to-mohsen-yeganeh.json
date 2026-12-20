@@ -1,0 +1,217 @@
+{
+ "slug": "bad-e-to-mohsen-yeganeh",
+ "title": "بعد تو",
+ "artist": "محسن یگانه",
+ "titleEn": "بعد تو",
+ "artistEn": "محسن یگانه",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "B",
+  "A",
+  "G#m"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/bad-e-to-mohsen-yeganeh/",
+ "appUrl": "https://gitarking.ir/#/song/bad-e-to-mohsen-yeganeh",
+ "artistUrl": "https://gitarking.ir/artist/mohsen-yeganeh/",
+ "sheet": "https://gitarking.ir/#/song/bad-e-to-mohsen-yeganeh?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/bad-e-to-mohsen-yeganeh/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/bad-e-to-mohsen-yeganeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بعد تو از محسن یگانه: https://gitarking.ir/song/bad-e-to-mohsen-yeganeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تمومه آدما رو بعد تو بخشیدم همه رو بخشیدم اما تو رو نه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "تمومه آدما رو"
+      },
+      {
+       "chord": "B",
+       "text": "بعد تو"
+      },
+      {
+       "chord": "A",
+       "text": "بخشیدم همه رو بخشیدم"
+      },
+      {
+       "chord": "C#m",
+       "text": "اما تو رو"
+      },
+      {
+       "chord": "A",
+       "text": "نه"
+      },
+      {
+       "chord": "G#m",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "دلیله دردامو بعد تو فهمیدم همه رو فهمیدم اما تو رو نه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دلیله دردامو"
+      },
+      {
+       "chord": "B",
+       "text": "بعد تو"
+      },
+      {
+       "chord": "A",
+       "text": "فهمیدم همه رو فهمیدم"
+      },
+      {
+       "chord": "C#m",
+       "text": "اما تو رو"
+      },
+      {
+       "chord": "A",
+       "text": "نه"
+      },
+      {
+       "chord": "G#m",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "چه زخمی جا مونده رو دله وامونده داره دیوونه میکنه منو یه عالم خاطره",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "چه زخمی جا"
+      },
+      {
+       "chord": "B",
+       "text": "مونده رو دله"
+      },
+      {
+       "chord": "A",
+       "text": "وامونده داره دیوونه میکنه"
+      },
+      {
+       "chord": "G#m",
+       "text": "منو یه عالم خاطره"
+      }
+     ]
+    },
+    {
+     "text": "میگم نمیدونست میگم نمیتونست خدا که میتونست چرا گذاشت بره",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "میگم نمیدونست"
+      },
+      {
+       "chord": "B",
+       "text": "میگم نمیتونست"
+      },
+      {
+       "chord": "A",
+       "text": "خدا که"
+      },
+      {
+       "chord": "G#m",
+       "text": "میتونست"
+      },
+      {
+       "chord": "C#m",
+       "text": "چرا گذاشت بره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دلیله دردامو بعد تو فهمیدم , بعد تو فهمیدم غمه عالم چیه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "دلیله دردامو"
+      },
+      {
+       "chord": "B",
+       "text": "بعد تو فهمیدم ,"
+      },
+      {
+       "chord": "A",
+       "text": "بعد تو فهمیدم"
+      },
+      {
+       "chord": "B",
+       "text": "غمه عالم چیه"
+      }
+     ]
+    },
+    {
+     "text": "کسی نمیدونه کسی چه میدونه شبایه دلتنگی تو خیالم کیه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "کسی نمیدونه"
+      },
+      {
+       "chord": "B",
+       "text": "کسی چه"
+      },
+      {
+       "chord": "A",
+       "text": "میدونه شبایه دلتنگی"
+      },
+      {
+       "chord": "B",
+       "text": "تو خیالم کیه"
+      }
+     ]
+    },
+    {
+     "text": "چه زخمی جا مونده رو دله وامونده ...",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "چه زخمی جا مونده رو دله وامونده ...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

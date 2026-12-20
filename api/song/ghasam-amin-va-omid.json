@@ -1,0 +1,291 @@
+{
+ "slug": "ghasam-amin-va-omid",
+ "title": "قسم",
+ "artist": "امین و امید",
+ "titleEn": "Ghasam",
+ "artistEn": "Amin va Omid",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Am",
+  "F",
+  "Bb",
+  "Gm",
+  "C"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/ghasam-amin-va-omid/",
+ "appUrl": "https://gitarking.ir/#/song/ghasam-amin-va-omid",
+ "artistUrl": "https://gitarking.ir/artist/amin-va-omid/",
+ "sheet": "https://gitarking.ir/#/song/ghasam-amin-va-omid?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghasam-amin-va-omid.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/ghasam-amin-va-omid/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ghasam-amin-va-omid/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ قسم از امین و امید: https://gitarking.ir/song/ghasam-amin-va-omid/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "حق میدم من بهت حق میدم/ تو یه عمری عاشقم بودی بهت بد کردم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "حق میدم من بهت"
+      },
+      {
+       "chord": "Am",
+       "text": "حق میدم/"
+      },
+      {
+       "chord": "F",
+       "text": "تو یه عمری"
+      },
+      {
+       "chord": "Bb",
+       "text": "عاشقم بودی"
+      },
+      {
+       "chord": "Gm",
+       "text": "بهت بد کردم"
+      }
+     ]
+    },
+    {
+     "text": "تو میخواستی بری اما راهتو سد کردم/ اما حالا که رفتی به تو عادت کردم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو میخواستی بری"
+      },
+      {
+       "chord": "Am",
+       "text": "اما راهتو"
+      },
+      {
+       "chord": "C",
+       "text": "سد کردم/"
+      },
+      {
+       "chord": "F",
+       "text": "اما حالا که"
+      },
+      {
+       "chord": "Gm",
+       "text": "رفتی به تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "عادت کردم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "تورو به هرکی میپرستی قسم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تورو به"
+      },
+      {
+       "chord": "C",
+       "text": "هرکی"
+      },
+      {
+       "chord": "Am",
+       "text": "میپرستی"
+      },
+      {
+       "chord": "F",
+       "text": "قسم"
+      }
+     ]
+    },
+    {
+     "text": "یه کاری کن فراموشت کنم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "یه کاری"
+      },
+      {
+       "chord": "Am",
+       "text": "کن"
+      },
+      {
+       "chord": "Gm",
+       "text": "فراموشت کنم"
+      }
+     ]
+    },
+    {
+     "text": "باید که ترک آغوشت کنم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "باید که"
+      },
+      {
+       "chord": "Gm",
+       "text": "ترک"
+      },
+      {
+       "chord": "Dm",
+       "text": "آغوشت کنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "میدونم خودم میدونم نه نمیتونی مثل قبل عاشق من باشی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "میدونم خودم"
+      },
+      {
+       "chord": "Am",
+       "text": "میدونم نه"
+      },
+      {
+       "chord": "F",
+       "text": "نمیتونی مثل"
+      },
+      {
+       "chord": "Bb",
+       "text": "قبل عاشق"
+      },
+      {
+       "chord": "Gm",
+       "text": "من باشی"
+      }
+     ]
+    },
+    {
+     "text": "شاید این حق تو باشه که بخوای تنهاشی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "شاید این"
+      },
+      {
+       "chord": "Am",
+       "text": "حق تو باشه که"
+      },
+      {
+       "chord": "C",
+       "text": "بخوای تنهاشی"
+      }
+     ]
+    },
+    {
+     "text": "پس یه کاری کن نتونی تو دل من جاشی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "پس یه کاری"
+      },
+      {
+       "chord": "Gm",
+       "text": "کن نتونی"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو دل من جاشی"
+      }
+     ]
+    },
+    {
+     "text": "ببین چه سخته دیدن یه مرد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "ببین چه"
+      },
+      {
+       "chord": "C",
+       "text": "سخته"
+      },
+      {
+       "chord": "Am",
+       "text": "دیدن"
+      },
+      {
+       "chord": "F",
+       "text": "یه مرد"
+      }
+     ]
+    },
+    {
+     "text": "که بغضشو شکسته گریه کرد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "که بغضشو"
+      },
+      {
+       "chord": "Am",
+       "text": "شکسته"
+      },
+      {
+       "chord": "Gm",
+       "text": "گریه کرد"
+      }
+     ]
+    },
+    {
+     "text": "بزار تموم شه این عذاب و درد",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "بزار تموم"
+      },
+      {
+       "chord": "Gm",
+       "text": "شه این"
+      },
+      {
+       "chord": "Dm",
+       "text": "عذاب و درد"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

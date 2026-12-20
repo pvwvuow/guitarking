@@ -1,0 +1,314 @@
+{
+ "slug": "darya-puzzle-band",
+ "title": "دریا",
+ "artist": "پازل بند",
+ "titleEn": "دریا",
+ "artistEn": "Puzzle Band",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "G#m",
+  "F#",
+  "Bb",
+  "C",
+  "B",
+  "Bbm",
+  "F"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/darya-puzzle-band/",
+ "appUrl": "https://gitarking.ir/#/song/darya-puzzle-band",
+ "artistUrl": "https://gitarking.ir/artist/puzzle-band/",
+ "sheet": "https://gitarking.ir/#/song/darya-puzzle-band?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdarya-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/darya-puzzle-band/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/darya-puzzle-band/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دریا از پازل بند: https://gitarking.ir/song/darya-puzzle-band/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "قدم زدم تو خاطره هات یادم اومد تموم حرفات",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "قدم زدم تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "خاطره هات"
+      },
+      {
+       "chord": "F#",
+       "text": "یادم اومد"
+      },
+      {
+       "chord": "Bb",
+       "text": "تموم حرفات"
+      }
+     ]
+    },
+    {
+     "text": "دلم میخواست دلتو بخواد کنار من عوض شه دنیات",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دلم میخواست"
+      },
+      {
+       "chord": "G#m",
+       "text": "دلتو بخواد"
+      },
+      {
+       "chord": "F#",
+       "text": "کنار من"
+      },
+      {
+       "chord": "Bb",
+       "text": "عوض شه دنیات"
+      }
+     ]
+    },
+    {
+     "text": "دم غروبه و تنگه دلم با خودمم میجنگه دلم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دم غروبه و"
+      },
+      {
+       "chord": "G#m",
+       "text": "تنگه دلم"
+      },
+      {
+       "chord": "C",
+       "text": "با خودمم"
+      },
+      {
+       "chord": "F#",
+       "text": "میجنگه دلم"
+      }
+     ]
+    },
+    {
+     "text": "تویی حس قشنگ دلم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "تویی"
+      },
+      {
+       "chord": "G#m",
+       "text": "حس"
+      },
+      {
+       "chord": "Bb",
+       "text": "قشنگ دلم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دریا دریا اشک تویه ساحل نگاهم بعد تو هنوز تو اشتباهم چیه نگاهم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دریا دریا اشک"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تویه ساحل"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نگاهم بعد تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "هنوز تو اشتباهم چیه نگاهم"
+      }
+     ]
+    },
+    {
+     "text": "ساحل ساحل بوش میریزه توی گلوی بغضم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "ساحل ساحل بوش"
+      },
+      {
+       "chord": "B",
+       "text": "میریزه توی گلوی بغضم"
+      }
+     ]
+    },
+    {
+     "text": "من شبیه تو باید عوض شم چقد شکستم چقد شکستم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "من شبیه تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "باید عوض شم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چقد شکستم چقد شکستم"
+      }
+     ]
+    },
+    {
+     "text": "دریا دریا اشک تویه ساحل نگاهم",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "دریا دریا اشک"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تویه ساحل نگاهم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "بعد تو هنوز تو اشتباهم چیه نگاهم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بعد تو هنوز"
+      },
+      {
+       "chord": "G#m",
+       "text": "تو اشتباهم چیه نگاهم"
+      }
+     ]
+    },
+    {
+     "text": "ساحل ساحل موج میریزه توی گلوی بغضم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "ساحل ساحل موج"
+      },
+      {
+       "chord": "B",
+       "text": "میریزه توی گلوی بغضم"
+      }
+     ]
+    },
+    {
+     "text": "من شبیه تو باید عوض شم چقد شکستم چقد شکستم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "من شبیه تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "باید عوض شم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چقد شکستم چقد شکستم"
+      }
+     ]
+    },
+    {
+     "text": "تو خلوتتی تو خاطره هام به قایق شکسته چشمام",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تو خلوتتی تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "خاطره هام به"
+      },
+      {
+       "chord": "F#",
+       "text": "قایق شکسته"
+      },
+      {
+       "chord": "Bb",
+       "text": "چشمام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "رفیق شدم دیگه با ساحل دلم برام دیگه نشد دل",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "رفیق شدم دیگه"
+      },
+      {
+       "chord": "G#m",
+       "text": "با ساحل دلم"
+      },
+      {
+       "chord": "F#",
+       "text": "برام دیگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "نشد دل"
+      }
+     ]
+    },
+    {
+     "text": "دم غروبه و..",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دم غروبه و..",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

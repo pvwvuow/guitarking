@@ -1,27 +1,3 @@
 آکورد آهنگ چه بگویم از سالار عقیلی
-گام: Cm
-منبع: گیتارکینگ https://gitarking.ir/song/gm-che-begooyam-salar/
-
-[برگه]
-Cm  Gm  Bb  Fm
-چه بگویم ، نگفته هم پیداست غم این دل مگر یکی و دوتاست
-Ab  Gm  Eb  Fm  Cm
-به هم ریخته است گیسوی به هم ریخته است مدت هاست
-Cm  Gm  Bb  Fm
-چه بگویم نگفته هم پیداست غم این دل مگر یکی و دوتاست
-Ab  Gm  Eb  Fm  Cm
-به هم ریخته است گیسوی به هم ریخته است مدت هاست
-Cm  Gm  Bb  Fm
-یا برگرد ، یا آن دل را برگردان یا بنشین یا این آتش را بنشان
-Ab  Gm  Fm  Cm  Gm
-آه ای جان ، آخر تا کی سرگردان ای زیبا ای رویا
-Cm  Gm  Bb  Fm
-یا برگرد ، یا آن دل را برگردان یا بنشین یا این آتش را بنشان
-Ab  Gm  Fm  Cm  Gm
-آه ای جان ، آخر تا کی سرگردان ای زیبا ای رویا
-Cm  Gm  Bb  Fm
-یا برگرد ، یا آن دل را برگردان یا بنشین یا این آتش را بنشان
-Ab  Gm  Fm  Gm
-آه ای جان ، آخر تا کی سرگردان ای آغاز ای پایان
-
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm-che-begooyam-salar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+نشانی تازه: https://gitarking.ir/song/che-begooyam-salar-aghili/
+JSON: https://gitarking.ir/api/song/che-begooyam-salar-aghili.json

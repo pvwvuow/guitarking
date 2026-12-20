@@ -1,0 +1,288 @@
+{
+ "slug": "arbab-amirabbas-golab",
+ "title": "ارباب",
+ "artist": "امیرعباس گلاب",
+ "titleEn": "ارباب",
+ "artistEn": "Amirabbas Golab",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "F#",
+  "Fm",
+  "G#"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/arbab-amirabbas-golab/",
+ "appUrl": "https://gitarking.ir/#/song/arbab-amirabbas-golab",
+ "artistUrl": "https://gitarking.ir/artist/amirabbas-golab/",
+ "sheet": "https://gitarking.ir/#/song/arbab-amirabbas-golab?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/arbab-amirabbas-golab/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/arbab-amirabbas-golab/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ارباب از امیرعباس گلاب: https://gitarking.ir/song/arbab-amirabbas-golab/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خون می چکید از لب های باباش که پیش چشماش رو نیزه ها رفت",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "خون می چکید از لب های"
+      },
+      {
+       "chord": "F#",
+       "text": "باباش که پیش"
+      },
+      {
+       "chord": "Fm",
+       "text": "چشماش رو نیزه"
+      },
+      {
+       "chord": "G#",
+       "text": "ها",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "رفت"
+      }
+     ]
+    },
+    {
+     "text": "بدون حتی یه قطره ی آب شنیدم ارباب رو نیزه ها رفت",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بدون حتی یه قطره ی آب"
+      },
+      {
+       "chord": "F#",
+       "text": "شنیدم ارباب رو"
+      },
+      {
+       "chord": "Fm",
+       "text": "نیزه ها"
+      },
+      {
+       "chord": "G#",
+       "text": "رفت",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "چجوری بعد تو بابا بگو آروم بگیرم نمی خوام زنده باشم کاش منم با تو بمیرم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "چجوری بعد تو بابا بگو"
+      },
+      {
+       "chord": "F#",
+       "text": "آروم بگیرم"
+      },
+      {
+       "chord": "G#",
+       "text": "نمی"
+      },
+      {
+       "chord": "Fm",
+       "text": "خوام زنده باشم"
+      },
+      {
+       "chord": "F#",
+       "text": "کاش منم با تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بمیرم"
+      }
+     ]
+    },
+    {
+     "text": "چجور طاقت بیارم دیدنت رو نیزه ها رو نمی تونم چجور پنهون کنم این گریه هارو",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "چجور طاقت بیارم دیدنت رو"
+      },
+      {
+       "chord": "F#",
+       "text": "نیزه ها رو"
+      },
+      {
+       "chord": "G#",
+       "text": "نمی"
+      },
+      {
+       "chord": "Fm",
+       "text": "تونم چجور"
+      },
+      {
+       "chord": "F#",
+       "text": "پنهون کنم این گریه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "هارو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "قلب سیامو ببخش خودخواهیمو ببخش درسته بد بودم ولی قبولم کن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "قلب سیامو ببخش خودخواهیمو"
+      },
+      {
+       "chord": "G#",
+       "text": "ببخش درسته"
+      },
+      {
+       "chord": "F#",
+       "text": "بد بودم ولی"
+      },
+      {
+       "chord": "Fm",
+       "text": "قبولم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "من دیگه خسته شدم از بدیای خودم درسته بد بودم ولی قبولم کن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "من دیگه خسته شدم از بدیای"
+      },
+      {
+       "chord": "G#",
+       "text": "خودم درسته"
+      },
+      {
+       "chord": "F#",
+       "text": "بد بودم ولی"
+      },
+      {
+       "chord": "Fm",
+       "text": "قبولم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "کن"
+      }
+     ]
+    },
+    {
+     "text": "تو جان من هستی جانان من هستی من بی کس و کارم خودت پناهم باش",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تو جان من هستی جانان من"
+      },
+      {
+       "chord": "F#",
+       "text": "هستی من بی"
+      },
+      {
+       "chord": "Fm",
+       "text": "کس و کارم خودت"
+      },
+      {
+       "chord": "G#",
+       "text": "پناهم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "باش"
+      }
+     ]
+    },
+    {
+     "text": "تو شاه شاهانی تسکین این جانی محتاج دستانم خودت پناهم باش",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تو شاه شاهانی تسکین این"
+      },
+      {
+       "chord": "F#",
+       "text": "جانی محتاج"
+      },
+      {
+       "chord": "Fm",
+       "text": "دستانم خودت"
+      },
+      {
+       "chord": "G#",
+       "text": "پناهم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "باش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "چجوری بعد تو بابا..",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "چجوری بعد تو بابا..",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

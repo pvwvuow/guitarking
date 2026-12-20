@@ -1,0 +1,253 @@
+{
+ "slug": "ay-eshgham-mansour",
+ "title": "آی عشقم",
+ "artist": "منصور",
+ "titleEn": "Ay Eshgham",
+ "artistEn": "Mansour",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "C",
+  "Bb",
+  "Gm",
+  "Am",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/ay-eshgham-mansour/",
+ "appUrl": "https://gitarking.ir/#/song/ay-eshgham-mansour",
+ "artistUrl": "https://gitarking.ir/artist/mansour/",
+ "sheet": "https://gitarking.ir/#/song/ay-eshgham-mansour?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/ay-eshgham-mansour/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ay-eshgham-mansour/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آی عشقم از منصور: https://gitarking.ir/song/ay-eshgham-mansour/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "آی عشقم مگه نمیدونی که تو همونی که واسه قلبم آروم جونی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آی عشقم مگه"
+      },
+      {
+       "chord": "C",
+       "text": "نمیدونی که تو همونی"
+      },
+      {
+       "chord": "Bb",
+       "text": "که واسه قلبم آروم جونی"
+      }
+     ]
+    },
+    {
+     "text": "آی عشقم کاشکی بدونی که تو میتونی به آرزوهام منو برسونی",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "آی عشقم"
+      },
+      {
+       "chord": "Bb",
+       "text": "کاشکی بدونی که تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "میتونی به آرزوهام"
+      },
+      {
+       "chord": "Dm",
+       "text": "منو برسونی"
+      }
+     ]
+    },
+    {
+     "text": "آی عشقم تو بیا کنارم که بیقرارم آروم ندارم ... آی عشقم تنها نذارم با تو همیشه فصل بهارم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آی"
+      },
+      {
+       "chord": "C",
+       "text": "عشقم تو بیا"
+      },
+      {
+       "chord": "Bb",
+       "text": "کنارم که بیقرارم"
+      },
+      {
+       "chord": "C",
+       "text": "آروم ندارم ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "آی عشقم تنها"
+      },
+      {
+       "chord": "Am",
+       "text": "نذارم با تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "همیشه فصل بهارم"
+      }
+     ]
+    },
+    {
+     "text": "خاطرت جمع عزیزم خودم هواتو دارم ... اگه باشی تو پیشم من دیگه هیچ غمی ندارم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "خاطرت"
+      },
+      {
+       "chord": "Gm",
+       "text": "جمع عزیزم خودم"
+      },
+      {
+       "chord": "C",
+       "text": "هواتو دارم ... اگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "باشی تو پیشم"
+      },
+      {
+       "chord": "Am",
+       "text": "من دیگه هیچ غمی ندارم"
+      }
+     ]
+    },
+    {
+     "text": "بودنت در کنارم برام مثل یه خوابه ... بذار واضح تر بگم عشق تو یک عشق نابه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بودنت"
+      },
+      {
+       "chord": "Gm",
+       "text": "در کنارم برام"
+      },
+      {
+       "chord": "C",
+       "text": "مثل یه خوابه ... بذار"
+      },
+      {
+       "chord": "Bb",
+       "text": "واضح تر بگم عشق"
+      },
+      {
+       "chord": "Am",
+       "text": "تو یک عشق نابه"
+      }
+     ]
+    },
+    {
+     "text": "↻ تکرار «آی عشقم...»",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "↻ تکرار «آی عشقم...»"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "مگه میشه مگه داریم تو کل دنیا کسی بتونه مثل تو باشه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "مگه میشه مگه داریم"
+      },
+      {
+       "chord": "C",
+       "text": "تو کل دنیا کسی بتونه مثل تو باشه"
+      }
+     ]
+    },
+    {
+     "text": "مگه میشه یه آدم از عشق گاهی شبیه دیوونه ها شه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مگه میشه یه آدم"
+      },
+      {
+       "chord": "Bb",
+       "text": "از عشق گاهی"
+      },
+      {
+       "chord": "Dm",
+       "text": "شبیه دیوونه ها شه"
+      }
+     ]
+    },
+    {
+     "text": "تورو من از همین دقیقه محاله دیگه تنها بذارم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تورو من از همین"
+      },
+      {
+       "chord": "C",
+       "text": "دقیقه محاله دیگه تنها بذارم"
+      }
+     ]
+    },
+    {
+     "text": "توی دنیا هیچ آرزویی به جز رسیدن به تو ندارم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "توی دنیا هیچ"
+      },
+      {
+       "chord": "Bb",
+       "text": "آرزویی به جز"
+      },
+      {
+       "chord": "Dm",
+       "text": "رسیدن به تو ندارم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "slug": "divoone-jan-babak-jahanbakhsh",
+ "title": "دیوونه جان",
+ "artist": "بابک جهانبخش",
+ "titleEn": "Divoone Jan",
+ "artistEn": "Babak Jahanbakhsh",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Bb",
+  "Dm",
+  "Gm",
+  "C",
+  "F"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/divoone-jan-babak-jahanbakhsh/",
+ "appUrl": "https://gitarking.ir/#/song/divoone-jan-babak-jahanbakhsh",
+ "artistUrl": "https://gitarking.ir/artist/babak-jahanbakhsh/",
+ "sheet": "https://gitarking.ir/#/song/divoone-jan-babak-jahanbakhsh?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/divoone-jan-babak-jahanbakhsh/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/divoone-jan-babak-jahanbakhsh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دیوونه جان از بابک جهانبخش: https://gitarking.ir/song/divoone-jan-babak-jahanbakhsh/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چشمام تورو دارن و فکرت فقط با من و با تو همیشه غرق رویام",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چشمام"
+      },
+      {
+       "chord": "Bb",
+       "text": "تورو"
+      },
+      {
+       "chord": "Am",
+       "text": "دارن و"
+      },
+      {
+       "chord": "Bb",
+       "text": "فکرت"
+      },
+      {
+       "chord": "Am",
+       "text": "فقط با من و"
+      },
+      {
+       "chord": "Dm",
+       "text": "با تو همیشه"
+      },
+      {
+       "chord": "Gm",
+       "text": "غرق رویام"
+      }
+     ]
+    },
+    {
+     "text": "دستم اگه خالیه حسم ولی عالیه مگه من از خدا چی میخوام",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "دستم"
+      },
+      {
+       "chord": "Am",
+       "text": "اگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "خالیه"
+      },
+      {
+       "chord": "Am",
+       "text": "حسم"
+      },
+      {
+       "chord": "C",
+       "text": "ولی عالیه"
+      },
+      {
+       "chord": "Bb",
+       "text": "مگه من از"
+      },
+      {
+       "chord": "Am",
+       "text": "خدا چی میخوام"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دیوونه جان جنون من تموم نمیشه رسیده عشق تو به ریشه به ریشه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دیوونه"
+      },
+      {
+       "chord": "C",
+       "text": "جان"
+      },
+      {
+       "chord": "Bb",
+       "text": "جنون"
+      },
+      {
+       "chord": "Am",
+       "text": "من تموم"
+      },
+      {
+       "chord": "Gm",
+       "text": "نمیشه رسیده"
+      },
+      {
+       "chord": "C",
+       "text": "عشق تو به ریشه به"
+      },
+      {
+       "chord": "Am",
+       "text": "ریشه"
+      }
+     ]
+    },
+    {
+     "text": "عشقم الان که بهت پناه آوردم خودم رو دست تو سپردم نترس که آخرش چی میشه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "عشقم"
+      },
+      {
+       "chord": "C",
+       "text": "الان که"
+      },
+      {
+       "chord": "Bb",
+       "text": "بهت"
+      },
+      {
+       "chord": "C",
+       "text": "پناه"
+      },
+      {
+       "chord": "Am",
+       "text": "آوردم خودم رو"
+      },
+      {
+       "chord": "Bb",
+       "text": "دست تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "سپردم نترس که"
+      },
+      {
+       "chord": "Am",
+       "text": "آخرش چی میشه"
+      }
+     ]
+    },
+    {
+     "text": "عشقم باور نمیکنم که اینجام کنار تو صاحب دنیام بگو که با منی همیشه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "عشقم"
+      },
+      {
+       "chord": "C",
+       "text": "باور"
+      },
+      {
+       "chord": "Bb",
+       "text": "نمیکنم که"
+      },
+      {
+       "chord": "C",
+       "text": "اینجام"
+      },
+      {
+       "chord": "Am",
+       "text": "کنار تو"
+      },
+      {
+       "chord": "Bb",
+       "text": "صاحب"
+      },
+      {
+       "chord": "Gm",
+       "text": "دنیام بگو که"
+      },
+      {
+       "chord": "Am",
+       "text": "با منی همیشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تقدیر تو مشتمه مثل کوه پشتمه محاله که تورو بازم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تقدیر"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو"
+      },
+      {
+       "chord": "Am",
+       "text": "مشتمه"
+      },
+      {
+       "chord": "Bb",
+       "text": "مثل"
+      },
+      {
+       "chord": "Am",
+       "text": "کوه"
+      },
+      {
+       "chord": "Dm",
+       "text": "پشتمه محاله که"
+      },
+      {
+       "chord": "Gm",
+       "text": "تورو بازم"
+      }
+     ]
+    },
+    {
+     "text": "آرامش خندته این حس مثبته باز خودمو با تو میسازم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "آرامش"
+      },
+      {
+       "chord": "Am",
+       "text": "خندته"
+      },
+      {
+       "chord": "Bb",
+       "text": "این"
+      },
+      {
+       "chord": "Am",
+       "text": "حس"
+      },
+      {
+       "chord": "C",
+       "text": "مثبته"
+      },
+      {
+       "chord": "Bb",
+       "text": "باز خودمو با تو"
+      },
+      {
+       "chord": "Am",
+       "text": "میسازم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

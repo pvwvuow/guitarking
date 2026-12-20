@@ -1,0 +1,359 @@
+{
+ "slug": "del-e-man-dariush",
+ "title": "دل من",
+ "artist": "داریوش",
+ "titleEn": "دل من",
+ "artistEn": "داریوش",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Gm",
+  "Dm"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/del-e-man-dariush/",
+ "appUrl": "https://gitarking.ir/#/song/del-e-man-dariush",
+ "artistUrl": "https://gitarking.ir/artist/dariush/",
+ "sheet": "https://gitarking.ir/#/song/del-e-man-dariush?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-man-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/del-e-man-dariush/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/del-e-man-dariush/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دل من از داریوش: https://gitarking.ir/song/del-e-man-dariush/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دل من دیگه خطا نکن ، با غریبه ها وفا نکن ... (زندگی رو باختی دل من مردمو شناختی دل من) ۲",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دل من"
+      },
+      {
+       "chord": "Am",
+       "text": "دیگه خطا نکن ،"
+      },
+      {
+       "chord": "Gm",
+       "text": "با",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "غریبه ها وفا نکن ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "(زندگی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
+       "text": "رو باختی دل من مردمو شناختی"
+      },
+      {
+       "chord": "Am",
+       "text": "دل",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "من) ۲"
+      }
+     ]
+    },
+    {
+     "text": "— — —",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "تا به کی سرا پا حقیقتی تا به کی خراب محبتی ... همنشین اینو اون میشی ، خسته و پریشو خون میشی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "تا"
+      },
+      {
+       "chord": "Dm",
+       "text": "به کی"
+      },
+      {
+       "chord": "Am",
+       "text": "سرا پا"
+      },
+      {
+       "chord": "Dm",
+       "text": "حقیقتی تا به کی"
+      },
+      {
+       "chord": "Am",
+       "text": "خراب محبتی ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "همنشین اینو"
+      },
+      {
+       "chord": "Am",
+       "text": "اون میشی ، خسته و پریشو خون"
+      },
+      {
+       "chord": "Gm",
+       "text": "میشی"
+      }
+     ]
+    },
+    {
+     "text": "دشت بخت تو کویر میشه ، مرغ آرزوت اسیر میشه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دشت بخت"
+      },
+      {
+       "chord": "Am",
+       "text": "تو کویر میشه ، مرغ آرزوت"
+      },
+      {
+       "chord": "Gm",
+       "text": "اسیر میشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "(روبروت سراب پشت سر خراب) ۲",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "(روبروت"
+      },
+      {
+       "chord": "Gm",
+       "text": "سراب"
+      },
+      {
+       "chord": "Gm",
+       "text": "پشت سر"
+      },
+      {
+       "chord": "Am",
+       "text": "خراب) ۲"
+      }
+     ]
+    },
+    {
+     "text": "ساکتو صبوری دل من مثل بوف کوری دل من ... زندگی رو باختی دل من مردمو شناختی دل من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ساکتو"
+      },
+      {
+       "chord": "Gm",
+       "text": "صبوری دل من مثل بوف کوری دل من ..."
+      },
+      {
+       "chord": "Am",
+       "text": "زندگی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "رو باختی"
+      },
+      {
+       "chord": "Gm",
+       "text": "دل من مردمو شناختی دل"
+      },
+      {
+       "chord": "Am",
+       "text": "من",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "— — —",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "Gm",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "دل من دیگه خطا نکن ، با غریبه ها وفا نکن ... زندگی رو باختی دل من مردمو شناختی دل من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "دل من"
+      },
+      {
+       "chord": "Am",
+       "text": "دیگه خطا نکن ،"
+      },
+      {
+       "chord": "Gm",
+       "text": "با",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "غریبه ها وفا نکن ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "زندگی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
+       "text": "رو باختی دل من مردمو شناختی دل"
+      },
+      {
+       "chord": "Am",
+       "text": "من",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "توی خون نشستی دل من بی صدا شکستی دل من ... زندگی رو باختی دل من مردمو شناختی دل من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "توی خون"
+      },
+      {
+       "chord": "Gm",
+       "text": "نشستی دل من بی صدا شکستی دل من ..."
+      },
+      {
+       "chord": "Am",
+       "text": "زندگی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "رو باختی"
+      },
+      {
+       "chord": "Gm",
+       "text": "دل من مردمو شناختی دل"
+      },
+      {
+       "chord": "Am",
+       "text": "من",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "ساکتو صبوری دل من مثل بوف کوری دل من ... زندگی رو باختی دل من مردمو شناختی دل من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "ساکتو"
+      },
+      {
+       "chord": "Gm",
+       "text": "صبوری دل من مثل بوف کوری دل من ..."
+      },
+      {
+       "chord": "Am",
+       "text": "زندگی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "رو باختی"
+      },
+      {
+       "chord": "Gm",
+       "text": "دل من مردمو شناختی دل"
+      },
+      {
+       "chord": "Am",
+       "text": "من",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

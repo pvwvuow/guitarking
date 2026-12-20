@@ -1,0 +1,221 @@
+{
+ "slug": "forsat-shadmehr-aghili",
+ "title": "فرصت",
+ "artist": "شادمهر عقیلی",
+ "titleEn": "فرصت",
+ "artistEn": "شادمهر عقیلی",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "Ab",
+  "F#",
+  "D#m",
+  "Fm"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/forsat-shadmehr-aghili/",
+ "appUrl": "https://gitarking.ir/#/song/forsat-shadmehr-aghili",
+ "artistUrl": "https://gitarking.ir/artist/shadmehr-aghili/",
+ "sheet": "https://gitarking.ir/#/song/forsat-shadmehr-aghili?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-shadmehr-aghili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/forsat-shadmehr-aghili/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/forsat-shadmehr-aghili/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ فرصت از شادمهر عقیلی: https://gitarking.ir/song/forsat-shadmehr-aghili/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "یه فرصت داره میمیره همین الانشم دیره یه لحظهست فرق باختن تا نباختن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "یه فرصت داره میمیره همین"
+      },
+      {
+       "chord": "Ab",
+       "text": "الانشم دیره یه لحظهست"
+      },
+      {
+       "chord": "F#",
+       "text": "فرق باختن تا نباختن"
+      }
+     ]
+    },
+    {
+     "text": "نمی دونی چرا اینجام بازم از تو تورو میخوام تو میشی فرق باختن با نباختن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نمی دونی چرا اینجام بازم از تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "تورو میخوام تو میشی"
+      },
+      {
+       "chord": "F#",
+       "text": "فرق باختن با نباختن"
+      }
+     ]
+    },
+    {
+     "text": "همینه فرق باختن تا نباختن",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "همینه"
+      },
+      {
+       "chord": "Ab",
+       "text": "فرق باختن"
+      },
+      {
+       "chord": "F#",
+       "text": "تا نباختن"
+      }
+     ]
+    },
+    {
+     "text": "میخوام با تو یکی باشم میخوای واسه تو کی باشم میخوای واسه تو کی باشم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "میخوام"
+      },
+      {
+       "chord": "D#m",
+       "text": "با تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "یکی باشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "میخوای واسه"
+      },
+      {
+       "chord": "F#",
+       "text": "تو کی باشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "میخوای واسه تو کی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "باشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اگه تا اخر باشی میخوام تا اخرش باشم میخوام تا اخرش باشم",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "اگه"
+      },
+      {
+       "chord": "D#m",
+       "text": "تا اخر"
+      },
+      {
+       "chord": "Bbm",
+       "text": "باشی"
+      },
+      {
+       "chord": "Fm",
+       "text": "میخوام تا"
+      },
+      {
+       "chord": "F#",
+       "text": "اخرش باشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "میخوام تا اخرش"
+      },
+      {
+       "chord": "Bbm",
+       "text": "باشم"
+      }
+     ]
+    },
+    {
+     "text": "یا من یا هیشکسه دیگه تو قلبت چی بهت میگه همینه فرق موندن با نموندن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "یا من یا هیشکسه دیگه تو"
+      },
+      {
+       "chord": "F#",
+       "text": "قلبت چی بهت"
+      },
+      {
+       "chord": "Ab",
+       "text": "میگه همینه فرق"
+      },
+      {
+       "chord": "F#",
+       "text": "موندن با نموندن"
+      }
+     ]
+    },
+    {
+     "text": "نگا کن من کمم یا تو به من باشه فقط با تو تو میشی فرق موندن یا نموندن",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "نگا کن من کمم یا تو به من"
+      },
+      {
+       "chord": "F#",
+       "text": "باشه فقط با تو"
+      },
+      {
+       "chord": "Ab",
+       "text": "تو میشی فرق"
+      },
+      {
+       "chord": "F#",
+       "text": "موندن یا نموندن"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

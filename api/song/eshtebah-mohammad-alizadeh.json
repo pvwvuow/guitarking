@@ -1,0 +1,264 @@
+{
+ "slug": "eshtebah-mohammad-alizadeh",
+ "title": "اشتباه",
+ "artist": "محمد علیزاده",
+ "titleEn": "اشتباه",
+ "artistEn": "Mohammad Alizadeh",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Gm",
+  "C",
+  "Am",
+  "Bb"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/eshtebah-mohammad-alizadeh/",
+ "appUrl": "https://gitarking.ir/#/song/eshtebah-mohammad-alizadeh",
+ "artistUrl": "https://gitarking.ir/artist/mohammad-alizadeh/",
+ "sheet": "https://gitarking.ir/#/song/eshtebah-mohammad-alizadeh?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshtebah-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/eshtebah-mohammad-alizadeh/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/eshtebah-mohammad-alizadeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ اشتباه از محمد علیزاده: https://gitarking.ir/song/eshtebah-mohammad-alizadeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دلم حال تو که دوباره همونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلم حال تو که دوباره همونه"
+      }
+     ]
+    },
+    {
+     "text": "قدر منو تو رو آخه کی می‌دونه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "قدر منو تو رو آخه کی می‌دونه"
+      }
+     ]
+    },
+    {
+     "text": "درست وقتی باید بمونه اون میره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "درست وقتی باید بمونه اون میره"
+      }
+     ]
+    },
+    {
+     "text": "غیر من کی می‌تونه دستتو بگیره",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "غیر من",
+       "carry": true
+      },
+      {
+       "chord": "Gm",
+       "text": "کی"
+      },
+      {
+       "chord": "Am",
+       "text": "می‌تونه دستتو بگیره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دلم آدما رو چجوری شناختی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلم آدما رو چجوری شناختی"
+      }
+     ]
+    },
+    {
+     "text": "خسته نباشی دلم این همه باختی",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "خسته نباشی دلم این همه باختی"
+      }
+     ]
+    },
+    {
+     "text": "بیا بغلم حالا دل دیونه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بیا بغلم حالا دل دیونه"
+      }
+     ]
+    },
+    {
+     "text": "اونم که مثل همه باهات نمی‌مونه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "اونم که",
+       "carry": true
+      },
+      {
+       "chord": "Gm",
+       "text": "مثل همه"
+      },
+      {
+       "chord": "Am",
+       "text": "باهات نمی‌مونه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "چی سرمون اومده باز درد من و تو اشتباست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "چی سرمون"
+      },
+      {
+       "chord": "Bb",
+       "text": "اومده باز"
+      },
+      {
+       "chord": "Gm",
+       "text": "درد من و"
+      },
+      {
+       "chord": "Am",
+       "text": "تو اشتباست"
+      }
+     ]
+    },
+    {
+     "text": "یکی دیگه تو دلشه دلم درست همونی که دل من می‌خواست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "یکی دیگه"
+      },
+      {
+       "chord": "Bb",
+       "text": "تو دلشه دلم"
+      },
+      {
+       "chord": "Gm",
+       "text": "درست همونی که"
+      },
+      {
+       "chord": "Am",
+       "text": "دل من می‌خواست"
+      }
+     ]
+    },
+    {
+     "text": "دلم الان وقت عاشق شدن نیست که این عاشقی واسه هر دوی ما ریسکه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلم الان وقت عاشق شدن نیست که این عاشقی واسه"
+      },
+      {
+       "chord": "Gm",
+       "text": "هر دوی ما ریسکه"
+      }
+     ]
+    },
+    {
+     "text": "همه باهم خودیم تو یکی غریبه این که از رو نمیری واسم عجیبه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "همه باهم خودیم تو یکی"
+      },
+      {
+       "chord": "Gm",
+       "text": "غریبه این که از"
+      },
+      {
+       "chord": "Am",
+       "text": "رو نمیری واسم عجیبه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "تیکه تیکه می‌شی نگی که نگفتی میری می‌شکنی میای به پام می‌افتی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تیکه تیکه می‌شی نگی که نگفتی میری می‌شکنی"
+      },
+      {
+       "chord": "Gm",
+       "text": "میای به پام می‌افتی"
+      }
+     ]
+    },
+    {
+     "text": "پر ترک تن من و تو بسه می‌مونم من و غم به دل شکسته",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "پر ترک تن من و تو"
+      },
+      {
+       "chord": "Gm",
+       "text": "بسه می‌مونم"
+      },
+      {
+       "chord": "Am",
+       "text": "من و غم به دل شکسته"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

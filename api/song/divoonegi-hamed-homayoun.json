@@ -1,0 +1,213 @@
+{
+ "slug": "divoonegi-hamed-homayoun",
+ "title": "دیوونگی",
+ "artist": "حامد همایون",
+ "titleEn": "دیوونگی",
+ "artistEn": "Hamed Homayoun",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Eb",
+  "C#",
+  "Bbm",
+  "Cm"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/divoonegi-hamed-homayoun/",
+ "appUrl": "https://gitarking.ir/#/song/divoonegi-hamed-homayoun",
+ "artistUrl": "https://gitarking.ir/artist/hamed-homayoun/",
+ "sheet": "https://gitarking.ir/#/song/divoonegi-hamed-homayoun?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoonegi-hamed-homayoun.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/divoonegi-hamed-homayoun/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/divoonegi-hamed-homayoun/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دیوونگی از حامد همایون: https://gitarking.ir/song/divoonegi-hamed-homayoun/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دیوونه ی چشمای مشکیتم دیوونگی هم عالمی داره چشمای تو افتاده به جونم دست از سر من بر نمی داره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دیوونه ی چشمای مشکیتم دیوونگی"
+      },
+      {
+       "chord": "Eb",
+       "text": "هم عالمی داره چشمای"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو افتاده به جونم"
+      },
+      {
+       "chord": "C#",
+       "text": "دست از سر"
+      },
+      {
+       "chord": "Eb",
+       "text": "من بر"
+      },
+      {
+       "chord": "Fm",
+       "text": "نمی داره"
+      }
+     ]
+    },
+    {
+     "text": "دور از تو قلبم خیلی آشوبه بودن کنارت خیلی جذابه اونقدر ماهی که شبا مهتاب وقتی که می خوابی نمی تابه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دور از تو قلبم خیلی آشوبه بودن"
+      },
+      {
+       "chord": "Fm",
+       "text": "کنارت خیلی جذابه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "اونقدر ماهی که شبا"
+      },
+      {
+       "chord": "Fm",
+       "text": "مهتاب وقتی که"
+      },
+      {
+       "chord": "Cm",
+       "text": "می خوابی"
+      },
+      {
+       "chord": "Eb",
+       "text": "نمی تابه"
+      }
+     ]
+    },
+    {
+     "text": "(خوشبو ترین عطری که می شناسم بوی نم بارون رو موهاته از چی بگم وقتی که می دونی دنیای من ما بین دستاته)۲",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "(خوشبو ترین عطری که می شناسم بوی نم بارون رو"
+      },
+      {
+       "chord": "Cm",
+       "text": "موهاته از چی بگم وقتی"
+      },
+      {
+       "chord": "C#",
+       "text": "که می دونی دنیای"
+      },
+      {
+       "chord": "Fm",
+       "text": "من ما بین"
+      },
+      {
+       "chord": "Eb",
+       "text": "دستاته)۲"
+      }
+     ]
+    },
+    {
+     "text": "دیوونه ی چشمای مشکیتم دیوونگی هم عالمی داره چشمای تو افتاده به جونم دست از سر من بر نمی داره",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دیوونه ی چشمای مشکیتم دیوونگی"
+      },
+      {
+       "chord": "Eb",
+       "text": "هم عالمی داره چشمای"
+      },
+      {
+       "chord": "Fm",
+       "text": "تو افتاده به جونم"
+      },
+      {
+       "chord": "C#",
+       "text": "دست از سر"
+      },
+      {
+       "chord": "Eb",
+       "text": "من بر"
+      },
+      {
+       "chord": "Fm",
+       "text": "نمی داره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "وقتی نگاهم میکنی انگار از کنج پلکت قند می ریزه من پیش تو آروم آرومم هر ثانیم از عشق لبریزه",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "وقتی نگاهم میکنی انگار از کنج"
+      },
+      {
+       "chord": "Fm",
+       "text": "پلکت قند می ریزه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "من پیش تو آروم"
+      },
+      {
+       "chord": "Fm",
+       "text": "آرومم هر ثانیم"
+      },
+      {
+       "chord": "Cm",
+       "text": "از عشق"
+      },
+      {
+       "chord": "Fm",
+       "text": "لبریزه"
+      }
+     ]
+    },
+    {
+     "text": "خوشبو ترین عطری که می شناسم ..",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "خوشبو ترین عطری که می شناسم ..",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

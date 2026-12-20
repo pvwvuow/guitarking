@@ -1,0 +1,241 @@
+{
+ "slug": "avareh-siavash-ghomayshi",
+ "title": "آواره",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Avareh",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Dm",
+  "Bb",
+  "Gm",
+  "A",
+  "C"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/avareh-siavash-ghomayshi/",
+ "appUrl": "https://gitarking.ir/#/song/avareh-siavash-ghomayshi",
+ "artistUrl": "https://gitarking.ir/artist/siavash-ghomayshi/",
+ "sheet": "https://gitarking.ir/#/song/avareh-siavash-ghomayshi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favareh-siavash-ghomayshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/avareh-siavash-ghomayshi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/avareh-siavash-ghomayshi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آواره از سیاوش قمیشی: https://gitarking.ir/song/avareh-siavash-ghomayshi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "سفرها رفتمو اما دلم راضی نشد هرگز",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "سفرها رفتمو اما دلم"
+      },
+      {
+       "chord": "Bb",
+       "text": "راضی نشد"
+      },
+      {
+       "chord": "Gm",
+       "text": "هرگز"
+      }
+     ]
+    },
+    {
+     "text": "پاهام میرفتن این راهو دلم راضی نشد هرگز",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "پاهام میرفتن این راهو دلم"
+      },
+      {
+       "chord": "Bb",
+       "text": "راضی نشد"
+      },
+      {
+       "chord": "Gm",
+       "text": "هرگز"
+      }
+     ]
+    },
+    {
+     "text": "نشد قانع که تنهایی تو کنج غصه میسوزه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "نشد قانع که تنهایی تو کنج غصه"
+      },
+      {
+       "chord": "C",
+       "text": "میسوزه"
+      }
+     ]
+    },
+    {
+     "text": "میره آروم یک گوشه میمونه تا که میپوسه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میره آروم"
+      },
+      {
+       "chord": "Gm",
+       "text": "یک گوشه"
+      },
+      {
+       "chord": "A",
+       "text": "میمونه تا که میپوسه"
+      }
+     ]
+    },
+    {
+     "text": "دلم موند و حواسم رفت پی این راه طولانی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلم موند و حواسم رفت پی این راه"
+      },
+      {
+       "chord": "Bb",
+       "text": "طولانی"
+      }
+     ]
+    },
+    {
+     "text": "همش غرق خودم بودم تو این دریای طوفانی",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "همش غرق خودم بودم تو این دریای"
+      },
+      {
+       "chord": "Bb",
+       "text": "طوفانی"
+      }
+     ]
+    },
+    {
+     "text": "منو میبرد تنهایی دلم هی دورتر میشد",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "منو میبرد تنهایی"
+      },
+      {
+       "chord": "A",
+       "text": "دلم هی دورتر میشد"
+      }
+     ]
+    },
+    {
+     "text": "همه دلتنگیام انگار فقط هی بیشتر میشد",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "همه دلتنگیام"
+      },
+      {
+       "chord": "Bb",
+       "text": "انگار فقط"
+      },
+      {
+       "chord": "Gm",
+       "text": "هی بیشتر"
+      },
+      {
+       "chord": "A",
+       "text": "میشد"
+      }
+     ]
+    },
+    {
+     "text": "دلم موند و خودم پوسید ته مرداب دلتنگی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دلم موند و خودم پوسید ته مرداب"
+      },
+      {
+       "chord": "C",
+       "text": "دلتنگی"
+      }
+     ]
+    },
+    {
+     "text": "همش حبس خودم بودم یه چار دیواری سنگی",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "همش حبس خودم"
+      },
+      {
+       "chord": "Gm",
+       "text": "بودم یه چار"
+      },
+      {
+       "chord": "A",
+       "text": "دیواری سنگی"
+      }
+     ]
+    },
+    {
+     "text": "یه زندونی یه آواره که تقدیرش خیابونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "یه زندونی یه آواره که تقدیرش"
+      },
+      {
+       "chord": "C",
+       "text": "خیابونه"
+      }
+     ]
+    },
+    {
+     "text": "یه چشم انداز تلخی که تا میبینی زمستونه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "یه چشم انداز"
+      },
+      {
+       "chord": "Gm",
+       "text": "تلخی که تا"
+      },
+      {
+       "chord": "A",
+       "text": "میبینی زمستونه"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "slug": "boghz-morteza-pashaei",
+ "title": "بغض",
+ "artist": "مرتضی پاشایی",
+ "titleEn": "بغض",
+ "artistEn": "Morteza Pashaei",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "A#m",
+  "C#",
+  "B",
+  "G#m",
+  "F#",
+  "G#"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/boghz-morteza-pashaei/",
+ "appUrl": "https://gitarking.ir/#/song/boghz-morteza-pashaei",
+ "artistUrl": "https://gitarking.ir/artist/morteza-pashaei/",
+ "sheet": "https://gitarking.ir/#/song/boghz-morteza-pashaei?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-morteza-pashaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/boghz-morteza-pashaei/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/boghz-morteza-pashaei/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بغض از مرتضی پاشایی: https://gitarking.ir/song/boghz-morteza-pashaei/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "بغضم گرفته وقتشه ببارم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "بغضم گرفته"
+      },
+      {
+       "chord": "A#m",
+       "text": "وقتشه"
+      },
+      {
+       "chord": "D#m",
+       "text": "ببارم"
+      }
+     ]
+    },
+    {
+     "text": "چه بی هوا هوای گریه دارم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "چه بی هوا هوای"
+      },
+      {
+       "chord": "A#m",
+       "text": "گریه"
+      },
+      {
+       "chord": "D#m",
+       "text": "دارم"
+      }
+     ]
+    },
+    {
+     "text": "باز کاغذام با تو خط خطی شد",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "باز کاغذام با تو"
+      },
+      {
+       "chord": "B",
+       "text": "خط خطی شد"
+      }
+     ]
+    },
+    {
+     "text": "خدا این حس و حال و دوست ندارم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "خدا این حس و حال و"
+      },
+      {
+       "chord": "D#m",
+       "text": "دوست ندارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "باز دور پنجره قفس کشیدم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "باز دور پنجره"
+      },
+      {
+       "chord": "A#m",
+       "text": "قفس"
+      },
+      {
+       "chord": "D#m",
+       "text": "کشیدم"
+      }
+     ]
+    },
+    {
+     "text": "دوباره عطرت و نفس کشیدم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دوباره عطرت و"
+      },
+      {
+       "chord": "A#m",
+       "text": "نفس"
+      },
+      {
+       "chord": "D#m",
+       "text": "کشیدم"
+      }
+     ]
+    },
+    {
+     "text": "قلم تو دست من پر از سکوته",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "قلم تو دست من پر از"
+      },
+      {
+       "chord": "B",
+       "text": "سکوته"
+      }
+     ]
+    },
+    {
+     "text": "دوباره از ترانه دست کشیدم",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "دوباره از ترانه دست"
+      },
+      {
+       "chord": "D#m",
+       "text": "کشیدم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "باز خاطرات تو همین حوالیه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "باز خاطرات تو"
+      },
+      {
+       "chord": "F#",
+       "text": "همین"
+      },
+      {
+       "chord": "G#",
+       "text": "حوالیه"
+      }
+     ]
+    },
+    {
+     "text": "حالم همینه و یه چند سالیه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "حالم همینه و"
+      },
+      {
+       "chord": "F#",
+       "text": "یه چند"
+      },
+      {
+       "chord": "G#",
+       "text": "سالیه"
+      }
+     ]
+    },
+    {
+     "text": "جای تو خالیه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "جای تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "خالیه"
+      }
+     ]
+    },
+    {
+     "text": "جز تو تمام شهر میدونن حالمو",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "جز تو تمام شهر"
+      },
+      {
+       "chord": "F#",
+       "text": "میدونن"
+      },
+      {
+       "chord": "G#",
+       "text": "حالمو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "مثل کبوترم که سنگ آدما شکسته بالمو",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "مثل کبوترم که"
+      },
+      {
+       "chord": "F#",
+       "text": "سنگ"
+      },
+      {
+       "chord": "G#",
+       "text": "آدما"
+      },
+      {
+       "chord": "G#m",
+       "text": "شکسته"
+      },
+      {
+       "chord": "D#m",
+       "text": "بالمو"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

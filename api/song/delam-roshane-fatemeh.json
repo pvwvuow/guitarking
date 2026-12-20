@@ -1,0 +1,189 @@
+{
+ "slug": "delam-roshane-fatemeh",
+ "title": "دلم روشنه",
+ "artist": "فاطمه",
+ "titleEn": "دلم روشنه",
+ "artistEn": "Fatemeh",
+ "key": "C#",
+ "originalKey": "C#",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Eb",
+  "C#",
+  "Cm"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/delam-roshane-fatemeh/",
+ "appUrl": "https://gitarking.ir/#/song/delam-roshane-fatemeh",
+ "artistUrl": "https://gitarking.ir/artist/fatemeh/",
+ "sheet": "https://gitarking.ir/#/song/delam-roshane-fatemeh?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-roshane-fatemeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/delam-roshane-fatemeh/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/delam-roshane-fatemeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلم روشنه از فاطمه: https://gitarking.ir/song/delam-roshane-fatemeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "چشام تار تارو دلم روشنه چون خدا با منه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "چشام تار تارو دلم"
+      },
+      {
+       "chord": "Eb",
+       "text": "روشنه چون خدا"
+      },
+      {
+       "chord": "C#",
+       "text": "با منه"
+      }
+     ]
+    },
+    {
+     "text": "اون هر چیزی میخواد منم راضیم یه عمره با یادش من هم بازیم",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "اون هر چیزی میخواد منم"
+      },
+      {
+       "chord": "Cm",
+       "text": "راضیم"
+      },
+      {
+       "chord": "C#",
+       "text": "یه عمره با یادش من هم"
+      },
+      {
+       "chord": "Fm",
+       "text": "بازیم"
+      }
+     ]
+    },
+    {
+     "text": "(میدونم یه کاری برام میکنه اونی که همیشه نگام میکنه",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "(میدونم یه کاری برام"
+      },
+      {
+       "chord": "Eb",
+       "text": "میکنه اونی که همیشه"
+      },
+      {
+       "chord": "C#",
+       "text": "نگام میکنه"
+      }
+     ]
+    },
+    {
+     "text": "میتونم ببینم چه نزدیکمه دوستش دارم هر چی بگم باز کمه)۲",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "میتونم ببینم چه"
+      },
+      {
+       "chord": "Eb",
+       "text": "نزدیکمه"
+      },
+      {
+       "chord": "C#",
+       "text": "دوستش دارم"
+      },
+      {
+       "chord": "Eb",
+       "text": "هر چی بگم باز"
+      },
+      {
+       "chord": "Cm",
+       "text": "کمه)۲"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "میبینم همه خوبیای تو رو به هیچکی نمیدم روزای تو رو",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "میبینم همه خوبیای تو رو به"
+      },
+      {
+       "chord": "Eb",
+       "text": "هیچکی نمیدم"
+      },
+      {
+       "chord": "C#",
+       "text": "روزای تو رو"
+      }
+     ]
+    },
+    {
+     "text": "چشام تارو تارو دلم روشنه خدا داره با من قدم میزنه",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "چشام تارو تارو دلم"
+      },
+      {
+       "chord": "Cm",
+       "text": "روشنه خدا داره"
+      },
+      {
+       "chord": "C#",
+       "text": "با من قدم"
+      },
+      {
+       "chord": "Cm",
+       "text": "میزنه"
+      }
+     ]
+    },
+    {
+     "text": "میدونم یه کاری برام میکنه ...",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "میدونم یه کاری برام میکنه ...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

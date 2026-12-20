@@ -1,0 +1,326 @@
+{
+ "slug": "cheshmaye-royayi-zaniar",
+ "title": "چشمای رویایی",
+ "artist": "زانیار",
+ "titleEn": "چشمای رویایی",
+ "artistEn": "Zaniar",
+ "key": "C",
+ "originalKey": "C",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bb",
+  "Dm",
+  "C",
+  "Am"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/cheshmaye-royayi-zaniar/",
+ "appUrl": "https://gitarking.ir/#/song/cheshmaye-royayi-zaniar",
+ "artistUrl": "https://gitarking.ir/artist/zaniar/",
+ "sheet": "https://gitarking.ir/#/song/cheshmaye-royayi-zaniar?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/cheshmaye-royayi-zaniar/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/cheshmaye-royayi-zaniar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چشمای رویایی از زانیار: https://gitarking.ir/song/cheshmaye-royayi-zaniar/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "اونکه حواسشو میده به تو اونکه دیوونه ی توئه منم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اونکه حواسشو میده به تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "اونکه دیوونه ی"
+      },
+      {
+       "chord": "C",
+       "text": "توئه"
+      },
+      {
+       "chord": "Dm",
+       "text": "منم"
+      }
+     ]
+    },
+    {
+     "text": "حتی جونمو بگیری ازم خوشحالمو حرفی نمیزنم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "حتی جونمو بگیری ازم"
+      },
+      {
+       "chord": "Dm",
+       "text": "خوشحالمو حرفی"
+      },
+      {
+       "chord": "C",
+       "text": "نمیزنم"
+      },
+      {
+       "chord": "Dm",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "یه جور حس نابی تو یه رویا و خوابی تو نیبم تو تابی تو بخند..",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "یه جور حس نابی تو یه"
+      },
+      {
+       "chord": "C",
+       "text": "رویا و خوابی تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "نیبم تو تابی"
+      },
+      {
+       "chord": "C",
+       "text": "تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "بخند.."
+      }
+     ]
+    },
+    {
+     "text": "نمیشه دنیا بی تو همه ی دنیامی تو چشمای رویایی تو نبند...",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نمیشه دنیا بی تو همه ی"
+      },
+      {
+       "chord": "C",
+       "text": "دنیامی تو چشمای"
+      },
+      {
+       "chord": "Dm",
+       "text": "رویایی تو"
+      },
+      {
+       "chord": "C",
+       "text": "نبند..."
+      },
+      {
+       "chord": "Dm",
+       "text": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اونی که عاشقته همیشه از عشق تو نمیشه خسته منم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اونی که عاشقته همیشه"
+      },
+      {
+       "chord": "C",
+       "text": "از عشق تو نمیشه"
+      },
+      {
+       "chord": "Am",
+       "text": "خسته"
+      },
+      {
+       "chord": "Dm",
+       "text": "منم"
+      }
+     ]
+    },
+    {
+     "text": "خودشو رسونده به دل تو به دل تو دلشو بسته منم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "خودشو رسونده به دل تو"
+      },
+      {
+       "chord": "C",
+       "text": "به دل تو دلشو"
+      },
+      {
+       "chord": "Am",
+       "text": "بسته"
+      },
+      {
+       "chord": "Dm",
+       "text": "منم"
+      }
+     ]
+    },
+    {
+     "text": "منم اونکه میمیره بی تو",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "منم اونکه"
+      },
+      {
+       "chord": "C",
+       "text": "میمیره بی"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "تحمل نداره دوری تو",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "تحمل نداره"
+      },
+      {
+       "chord": "C",
+       "text": "دوری"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "وقتی منتظر نگاهتم هر ثانیه اش واسم یه ساعته",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "وقتی منتظر نگاهتم هر"
+      },
+      {
+       "chord": "Dm",
+       "text": "ثانیه اش واسم یه"
+      },
+      {
+       "chord": "C",
+       "text": "ساعته"
+      },
+      {
+       "chord": "Dm",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "نیستی دنیا واسم جهنمه باشی همه چی خوبو راحته",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "نیستی دنیا واسم جهنمه"
+      },
+      {
+       "chord": "Dm",
+       "text": "باشی همه چی خوبو"
+      },
+      {
+       "chord": "C",
+       "text": "راحته"
+      },
+      {
+       "chord": "Dm",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "میخندی میشم فدات آره میمیرم برات همه دنیارو به پات می ریزم..",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میخندی میشم فدات آره"
+      },
+      {
+       "chord": "C",
+       "text": "میمیرم برات همه"
+      },
+      {
+       "chord": "Dm",
+       "text": "دنیارو به پات"
+      },
+      {
+       "chord": "C",
+       "text": "می"
+      },
+      {
+       "chord": "Dm",
+       "text": "ریزم.."
+      }
+     ]
+    },
+    {
+     "text": "ندارم توقعی تا وقتی عشقم تویی هنوز یه حس نوعی عزیزم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "ندارم توقعی تا وقتی"
+      },
+      {
+       "chord": "C",
+       "text": "عشقم تویی هنوز یه"
+      },
+      {
+       "chord": "Dm",
+       "text": "حس نوعی"
+      },
+      {
+       "chord": "C",
+       "text": "عزیزم"
+      },
+      {
+       "chord": "Dm",
+       "text": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

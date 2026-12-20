@@ -1,0 +1,307 @@
+{
+ "slug": "bazandeh-saren",
+ "title": "بازنده",
+ "artist": "سارن",
+ "titleEn": "Bazandeh",
+ "artistEn": "Saren",
+ "key": "Dm",
+ "originalKey": "Dm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Dm",
+  "Bb",
+  "C"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/bazandeh-saren/",
+ "appUrl": "https://gitarking.ir/#/song/bazandeh-saren",
+ "artistUrl": "https://gitarking.ir/artist/saren/",
+ "sheet": "https://gitarking.ir/#/song/bazandeh-saren?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbazandeh-saren.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/bazandeh-saren/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/bazandeh-saren/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بازنده از سارن: https://gitarking.ir/song/bazandeh-saren/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "بینمون اون که باید بره منم متاسفم که فکر کردی با تو دشمنم اااا",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بینمون اون که باید بره منم"
+      },
+      {
+       "chord": "Dm",
+       "text": "متاسفم که"
+      },
+      {
+       "chord": "Bb",
+       "text": "فکر کردی با تو"
+      },
+      {
+       "chord": "Am",
+       "text": "دشمنم"
+      },
+      {
+       "chord": "Bb",
+       "text": "اااا"
+      }
+     ]
+    },
+    {
+     "text": "تو از قصد یه کاری کردی که من بشکنم منم بهتره که این حرفارو کش ندم",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "تو از قصد یه کاری کردی که من بشکنم"
+      },
+      {
+       "chord": "C",
+       "text": "منم"
+      },
+      {
+       "chord": "Bb",
+       "text": "بهتره که"
+      },
+      {
+       "chord": "C",
+       "text": "این"
+      },
+      {
+       "chord": "Bb",
+       "text": "حرفارو"
+      },
+      {
+       "chord": "Am",
+       "text": "کش ندم"
+      }
+     ]
+    },
+    {
+     "text": "منم بهتره که این حرفارو کش ندم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "منم بهتره که"
+      },
+      {
+       "chord": "Bb",
+       "text": "این حرفارو"
+      },
+      {
+       "chord": "Am",
+       "text": "کش ندم"
+      }
+     ]
+    },
+    {
+     "text": "بازنده ی این رابطه کیه تو که داری میری یا چته چیه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بازنده ی این رابطه کیه"
+      },
+      {
+       "chord": "Am",
+       "text": "تو که داری میری یا چته چیه"
+      }
+     ]
+    },
+    {
+     "text": "اون کیه که میمونه با یه زخم عمیق تقصیر کیه که دوس دارمت",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اون کیه که میمونه با یه زخم عمیق"
+      },
+      {
+       "chord": "Dm",
+       "text": "تقصیر کیه که دوس دارمت"
+      }
+     ]
+    },
+    {
+     "text": "که نمیتونم به فراموشی بسپارمت",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "که نمیتونم به فراموشی بسپارمت"
+      }
+     ]
+    },
+    {
+     "text": "منم و روزای سخت جدید منم و روزای سخت جدید",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "منم و روزای سخت جدید"
+      },
+      {
+       "chord": "Am",
+       "text": "منم و روزای سخت جدید"
+      }
+     ]
+    },
+    {
+     "text": "چجوری میتونی آروم شی بری بی خیال دوتامون شی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "چجوری میتونی آروم شی بری"
+      },
+      {
+       "chord": "Am",
+       "text": "بی خیال"
+      },
+      {
+       "chord": "Dm",
+       "text": "دوتامون"
+      },
+      {
+       "chord": "Am",
+       "text": "شی"
+      }
+     ]
+    },
+    {
+     "text": "بیخیال خاطره هامون شی بیخیال خاطره هامون شی",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بیخیال خاطره هامون شی"
+      },
+      {
+       "chord": "Am",
+       "text": "بیخیال"
+      },
+      {
+       "chord": "Dm",
+       "text": "خاطره هامون"
+      },
+      {
+       "chord": "Am",
+       "text": "شی"
+      }
+     ]
+    },
+    {
+     "text": "چجوری میتونی دیوونه چطور منو یادت نمیمونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "چجوری میتونی دیوونه"
+      },
+      {
+       "chord": "Am",
+       "text": "چطور منو"
+      },
+      {
+       "chord": "Dm",
+       "text": "یادت"
+      },
+      {
+       "chord": "Am",
+       "text": "نمیمونه"
+      }
+     ]
+    },
+    {
+     "text": "آخه چطور دل تو میتونه آخه چطور دل تو می تونه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "آخه چطور دل تو میتونه"
+      },
+      {
+       "chord": "Am",
+       "text": "آخه"
+      },
+      {
+       "chord": "Dm",
+       "text": "چطور دل تو"
+      },
+      {
+       "chord": "Am",
+       "text": "می تونه"
+      }
+     ]
+    },
+    {
+     "text": "بازنده ی این رابطه کیه تو که داری میری یا چته چیه",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "بازنده ی این رابطه کیه"
+      },
+      {
+       "chord": "Am",
+       "text": "تو که داری میری یا چته چیه"
+      }
+     ]
+    },
+    {
+     "text": "اون کیه که میمونه با یه زخم عمیق تقصیر کیه که دوس دارمت",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اون کیه که میمونه با یه زخم عمیق"
+      },
+      {
+       "chord": "Dm",
+       "text": "تقصیر کیه که دوس دارمت"
+      }
+     ]
+    },
+    {
+     "text": "که نمیتونم به فراموشی بسپارمت",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "که نمیتونم به فراموشی بسپارمت"
+      }
+     ]
+    },
+    {
+     "text": "منم و روزای سخت جدید منم و روزای سخت جدید",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "منم و روزای سخت جدید"
+      },
+      {
+       "chord": "Am",
+       "text": "منم و روزای سخت جدید"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

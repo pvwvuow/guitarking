@@ -1,0 +1,253 @@
+{
+ "slug": "didar-ahmad-saeedi",
+ "title": "دیدار",
+ "artist": "احمد سعیدی",
+ "titleEn": "Didar",
+ "artistEn": "Ahmad Saeedi",
+ "key": "C#m",
+ "originalKey": "C#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "C#m",
+  "B",
+  "A",
+  "E",
+  "F#m",
+  "Ab",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/didar-ahmad-saeedi/",
+ "appUrl": "https://gitarking.ir/#/song/didar-ahmad-saeedi",
+ "artistUrl": "https://gitarking.ir/artist/ahmad-saeedi/",
+ "sheet": "https://gitarking.ir/#/song/didar-ahmad-saeedi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdidar-ahmad-saeedi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/didar-ahmad-saeedi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/didar-ahmad-saeedi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دیدار از احمد سعیدی: https://gitarking.ir/song/didar-ahmad-saeedi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "خوبه تمومه لحظه هام کنار من تو باشی... نبینم اون روز و که تو دوسم نداشته باشی",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "خوبه تمومه لحظه هام کنار من تو باشی..."
+      },
+      {
+       "chord": "B",
+       "text": "نبینم اون روز و که تو"
+      },
+      {
+       "chord": "C#m",
+       "text": "دوسم نداشته"
+      },
+      {
+       "chord": "B",
+       "text": "باشی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "واست میشم همونی که باید باشم واسه ی تو جونمو میدم عشقم... هر بار میگی خدانگهدار بازم واسه دیدار دلتنگت میشم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "واست میشم همونی که باید باشم واسه ی تو"
+      },
+      {
+       "chord": "B",
+       "text": "جونمو میدم عشقم..."
+      },
+      {
+       "chord": "E",
+       "text": "هر بار میگی"
+      },
+      {
+       "chord": "F#m",
+       "text": "خدانگهدار"
+      },
+      {
+       "chord": "Ab",
+       "text": "بازم واسه"
+      },
+      {
+       "chord": "A",
+       "text": "دیدار"
+      },
+      {
+       "chord": "B",
+       "text": "دلتنگت"
+      },
+      {
+       "chord": "E",
+       "text": "میشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "اینترلود",
+   "lines": [
+    {
+     "text": "… … … … … … … …",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "…"
+      },
+      {
+       "chord": "B",
+       "text": "…"
+      },
+      {
+       "chord": "A",
+       "text": "…"
+      },
+      {
+       "chord": "Ab",
+       "text": "…"
+      },
+      {
+       "chord": "C#m",
+       "text": "…"
+      },
+      {
+       "chord": "B",
+       "text": "…"
+      },
+      {
+       "chord": "A",
+       "text": "…"
+      },
+      {
+       "chord": "Ab",
+       "text": "…"
+      }
+     ]
+    },
+    {
+     "text": "… … … … … … … …",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "…"
+      },
+      {
+       "chord": "B",
+       "text": "…"
+      },
+      {
+       "chord": "A",
+       "text": "…"
+      },
+      {
+       "chord": "Ab",
+       "text": "…"
+      },
+      {
+       "chord": "F#m",
+       "text": "…"
+      },
+      {
+       "chord": "B",
+       "text": "…"
+      },
+      {
+       "chord": "A",
+       "text": "…"
+      },
+      {
+       "chord": "Ab",
+       "text": "…"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بدون این احساس فقط ماله ماست تا این اندازه من نبودم حساس... تو کاری کردی با این قلبم که تویه نگاهم همیشه عشق پیداس",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "بدون این احساس فقط ماله ماست"
+      },
+      {
+       "chord": "A",
+       "text": "تا این اندازه من نبودم حساس..."
+      },
+      {
+       "chord": "F#m",
+       "text": "تو کاری کردی با این قلبم"
+      },
+      {
+       "chord": "Ab",
+       "text": "که تویه"
+      },
+      {
+       "chord": "B",
+       "text": "نگاهم همیشه"
+      },
+      {
+       "chord": "A",
+       "text": "عشق"
+      },
+      {
+       "chord": "F#m",
+       "text": "پیداس"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «واست میشم همونی»",
+   "lines": [
+    {
+     "text": "واست میشم همونی که باید باشم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "واست میشم همونی که باید باشم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

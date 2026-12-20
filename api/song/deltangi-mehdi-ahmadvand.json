@@ -1,0 +1,384 @@
+{
+ "slug": "deltangi-mehdi-ahmadvand",
+ "title": "دلتنگی",
+ "artist": "مهدی احمدوند",
+ "titleEn": "دلتنگی",
+ "artistEn": "Mehdi Ahmadvand",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "C",
+  "Bm",
+  "Am"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/deltangi-mehdi-ahmadvand/",
+ "appUrl": "https://gitarking.ir/#/song/deltangi-mehdi-ahmadvand",
+ "artistUrl": "https://gitarking.ir/artist/mehdi-ahmadvand/",
+ "sheet": "https://gitarking.ir/#/song/deltangi-mehdi-ahmadvand?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/deltangi-mehdi-ahmadvand/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/deltangi-mehdi-ahmadvand/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلتنگی از مهدی احمدوند: https://gitarking.ir/song/deltangi-mehdi-ahmadvand/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تو خیابون زیر نور چراغا ساعت از نصفه شبم گذشته بود",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "تو خیابون زیر نور"
+      },
+      {
+       "chord": "D",
+       "text": "چراغا ساعت از"
+      },
+      {
+       "chord": "C",
+       "text": "نصفه شبم"
+      },
+      {
+       "chord": "Bm",
+       "text": "گذشته بود"
+      }
+     ]
+    },
+    {
+     "text": "جز من و تنهایی و پیاده رو خبر از عابر دیگه ای نبود",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "جز من و تنهایی و"
+      },
+      {
+       "chord": "Bm",
+       "text": "پیاده رو خبر از"
+      },
+      {
+       "chord": "C",
+       "text": "عابر دیگه"
+      },
+      {
+       "chord": "Bm",
+       "text": "ای"
+      },
+      {
+       "chord": "Am",
+       "text": "نبود"
+      }
+     ]
+    },
+    {
+     "text": "بادی که درختا رو تکون میداد روی سنگفرشا رو برگ پوشونده بود",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بادی که درختا رو"
+      },
+      {
+       "chord": "D",
+       "text": "تکون میداد روی"
+      },
+      {
+       "chord": "C",
+       "text": "سنگفرشا رو"
+      },
+      {
+       "chord": "Bm",
+       "text": "برگ پوشونده بود"
+      }
+     ]
+    },
+    {
+     "text": "مثل هر شب دوباره دلتنگی منو سمت خونه تون کشونده بود",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "مثل هر شب دوباره"
+      },
+      {
+       "chord": "Bm",
+       "text": "دلتنگی منو سمت"
+      },
+      {
+       "chord": "C",
+       "text": "خونه تون"
+      },
+      {
+       "chord": "Bm",
+       "text": "کشونده"
+      },
+      {
+       "chord": "Am",
+       "text": "بود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "هنوزم وقتی که نزدیکت میشم  نفسم حبس میشه توی سینه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "هنوزم وقتی که نزدیکت"
+      },
+      {
+       "chord": "D",
+       "text": "میشم"
+      },
+      {
+       "chord": "C",
+       "text": ""
+      },
+      {
+       "chord": "Bm",
+       "text": "نفسم",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
+       "text": "حبس میشه"
+      },
+      {
+       "chord": "C",
+       "text": "توی"
+      },
+      {
+       "chord": "Bm",
+       "text": "سینه"
+      }
+     ]
+    },
+    {
+     "text": "بی هوا زل می‌زنم به خونه تون آخه کار هر شب من اینه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "بی هوا زل می‌زنم به"
+      },
+      {
+       "chord": "Bm",
+       "text": "خونه تون آخه"
+      },
+      {
+       "chord": "C",
+       "text": "کار هر شب"
+      },
+      {
+       "chord": "Bm",
+       "text": "من"
+      },
+      {
+       "chord": "Em",
+       "text": "اینه"
+      }
+     ]
+    },
+    {
+     "text": "هنوزم وقتی که رد میشم از  اون کوچه‌ای که خاطراتم توشه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "هنوزم وقتی که رد میشم"
+      },
+      {
+       "chord": "D",
+       "text": "از"
+      },
+      {
+       "chord": "C",
+       "text": ""
+      },
+      {
+       "chord": "Bm",
+       "text": "اون",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
+       "text": "کوچه‌ای که"
+      },
+      {
+       "chord": "C",
+       "text": "خاطراتم"
+      },
+      {
+       "chord": "Bm",
+       "text": "توشه"
+      }
+     ]
+    },
+    {
+     "text": "بی هوا زل می‌زنم به خونه تون خونه‌ای که چراغاش خاموشه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "بی هوا زل می‌زنم به"
+      },
+      {
+       "chord": "Bm",
+       "text": "خونه تون خونه‌ای"
+      },
+      {
+       "chord": "C",
+       "text": "که"
+      },
+      {
+       "chord": "Bm",
+       "text": "چراغاش"
+      },
+      {
+       "chord": "Em",
+       "text": "خاموشه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "یاد اون شبا می‌افتادم که بوی عطرت می‌اومد با بارون",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "یاد اون شبا می‌افتادم که"
+      },
+      {
+       "chord": "D",
+       "text": "بوی عطرت می‌اومد"
+      },
+      {
+       "chord": "C",
+       "text": "با"
+      },
+      {
+       "chord": "Bm",
+       "text": "بارون"
+      }
+     ]
+    },
+    {
+     "text": "شبی که یه خرده سردت شده بود وقتی رد می‌شدیم از این خیابون",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "شبی که یه"
+      },
+      {
+       "chord": "Bm",
+       "text": "خرده سردت شده"
+      },
+      {
+       "chord": "C",
+       "text": "بود وقتی"
+      },
+      {
+       "chord": "Bm",
+       "text": "رد می‌شدیم از این"
+      },
+      {
+       "chord": "Am",
+       "text": "خیابون"
+      }
+     ]
+    },
+    {
+     "text": "چراغ اتاق تو روشن بود خیلی دیره تو چرا بیداری",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "چراغ اتاق تو روشن بود"
+      },
+      {
+       "chord": "D",
+       "text": "خیلی دیره تو"
+      },
+      {
+       "chord": "C",
+       "text": "چرا"
+      },
+      {
+       "chord": "Bm",
+       "text": "بیداری"
+      }
+     ]
+    },
+    {
+     "text": "روی خوش باوری دلواپستم شاید از دوری من بیماری",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "روی خوش باوری"
+      },
+      {
+       "chord": "Bm",
+       "text": "دلواپستم شاید از"
+      },
+      {
+       "chord": "C",
+       "text": "دوری"
+      },
+      {
+       "chord": "Bm",
+       "text": "من"
+      },
+      {
+       "chord": "Am",
+       "text": "بیماری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "هنوزم وقتی که نزدیکت میشم...",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "هنوزم وقتی که نزدیکت میشم...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

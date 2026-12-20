@@ -1,0 +1,403 @@
+{
+ "slug": "gheysar-dariush",
+ "title": "قیصر",
+ "artist": "داریوش",
+ "titleEn": "Gheysar",
+ "artistEn": "Dariush",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "Bb",
+  "Gm",
+  "C",
+  "A",
+  "Dm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/gheysar-dariush/",
+ "appUrl": "https://gitarking.ir/#/song/gheysar-dariush",
+ "artistUrl": "https://gitarking.ir/artist/dariush/",
+ "sheet": "https://gitarking.ir/#/song/gheysar-dariush?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/gheysar-dariush/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/gheysar-dariush/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ قیصر از داریوش: https://gitarking.ir/song/gheysar-dariush/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "این روزا گوزنو سر نمی برن میشکنن شاخشو میفرستن تو باغ",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "این روزا"
+      },
+      {
+       "chord": "Bb",
+       "text": "گوزنو سر نمی"
+      },
+      {
+       "chord": "Gm",
+       "text": "برن میشکنن شاخشو میفرستن"
+      },
+      {
+       "chord": "Am",
+       "text": "تو باغ"
+      }
+     ]
+    },
+    {
+     "text": "این روزا طاقو نمیریزن سرش سر گلشونو میکوبن به طاق",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "این روزا طاقو"
+      },
+      {
+       "chord": "C",
+       "text": "نمیریزن"
+      },
+      {
+       "chord": "Bb",
+       "text": "سرش"
+      },
+      {
+       "chord": "Gm",
+       "text": "سر گلشونو"
+      },
+      {
+       "chord": "C",
+       "text": "میکوبن"
+      },
+      {
+       "chord": "Am",
+       "text": "به طاق"
+      }
+     ]
+    },
+    {
+     "text": "آخر نمایشا عوض شده همه نقش همو بازی می کنن",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "آخر نمایشا"
+      },
+      {
+       "chord": "Bb",
+       "text": "عوض"
+      },
+      {
+       "chord": "Am",
+       "text": "شده"
+      },
+      {
+       "chord": "C",
+       "text": "همه نقش"
+      },
+      {
+       "chord": "A",
+       "text": "همو بازی"
+      },
+      {
+       "chord": "Dm",
+       "text": "می کنن"
+      }
+     ]
+    },
+    {
+     "text": "اونایی که چشمشون به قدرته هم پیاله هاشو راضی می کنن",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اونایی که"
+      },
+      {
+       "chord": "C",
+       "text": "چشمشون"
+      },
+      {
+       "chord": "Am",
+       "text": "به قدرته"
+      },
+      {
+       "chord": "Bb",
+       "text": "هم پیاله"
+      },
+      {
+       "chord": "C",
+       "text": "هاشو راضی"
+      },
+      {
+       "chord": "Dm",
+       "text": "می کنن"
+      }
+     ]
+    },
+    {
+     "text": "نمی دونم اگه برگردیم عقب دل طوقی واسه کی بر میزنه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نمی دونم اگه"
+      },
+      {
+       "chord": "C",
+       "text": "برگردیم"
+      },
+      {
+       "chord": "Am",
+       "text": "عقب"
+      },
+      {
+       "chord": "Bb",
+       "text": "دل طوقی"
+      },
+      {
+       "chord": "C",
+       "text": "واسه کی بر"
+      },
+      {
+       "chord": "Dm",
+       "text": "میزنه"
+      }
+     ]
+    },
+    {
+     "text": "اگه فرمونو یه شب دوره کنن چند تا چاقو پشت قیصر می زنه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اگه فرمونو یه"
+      },
+      {
+       "chord": "C",
+       "text": "شب دوره"
+      },
+      {
+       "chord": "Am",
+       "text": "کنن"
+      },
+      {
+       "chord": "Bb",
+       "text": "چند تا چاقو"
+      },
+      {
+       "chord": "C",
+       "text": "پشت قیصر"
+      },
+      {
+       "chord": "Dm",
+       "text": "می زنه"
+      }
+     ]
+    },
+    {
+     "text": "نمی دونم اگه برگردیم عقب داش آکل به عشق کی سر می کنه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "نمی دونم اگه"
+      },
+      {
+       "chord": "C",
+       "text": "برگردیم"
+      },
+      {
+       "chord": "Am",
+       "text": "عقب"
+      },
+      {
+       "chord": "Bb",
+       "text": "داش آکل"
+      },
+      {
+       "chord": "C",
+       "text": "به عشق کی سر"
+      },
+      {
+       "chord": "Dm",
+       "text": "می کنه"
+      }
+     ]
+    },
+    {
+     "text": "اگه رستمو بینه روی خاک پشتشو بازم به خنجر می کنه",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "اگه رستمو"
+      },
+      {
+       "chord": "C",
+       "text": "بینه"
+      },
+      {
+       "chord": "Am",
+       "text": "روی خاک"
+      },
+      {
+       "chord": "Bb",
+       "text": "پشتشو"
+      },
+      {
+       "chord": "C",
+       "text": "بازم به خنجر"
+      },
+      {
+       "chord": "Dm",
+       "text": "می کنه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "پای روضه ی خودت گریه نکن وقتی گریه ننگ مردون گیه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "پای روضه ی"
+      },
+      {
+       "chord": "Bb",
+       "text": "خودت"
+      },
+      {
+       "chord": "Am",
+       "text": "گریه نکن"
+      },
+      {
+       "chord": "C",
+       "text": "وقتی گریه"
+      },
+      {
+       "chord": "A",
+       "text": "ننگ مردون"
+      },
+      {
+       "chord": "Dm",
+       "text": "گیه"
+      }
+     ]
+    },
+    {
+     "text": "دوره ای که عاقلاش زنجیرین سوته دل شدن یه دیوون گیه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "دوره ای که"
+      },
+      {
+       "chord": "C",
+       "text": "عاقلاش"
+      },
+      {
+       "chord": "Am",
+       "text": "زنجیرین"
+      },
+      {
+       "chord": "Bb",
+       "text": "سوته دل"
+      },
+      {
+       "chord": "C",
+       "text": "شدن یه دیوون"
+      },
+      {
+       "chord": "Dm",
+       "text": "گیه"
+      }
+     ]
+    },
+    {
+     "text": "این روزا دوره ی غیرت کشیه کی می دونه قیصر این روزا کجاست",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "این روزا دوره ی"
+      },
+      {
+       "chord": "Bb",
+       "text": "غیرت"
+      },
+      {
+       "chord": "Am",
+       "text": "کشیه"
+      },
+      {
+       "chord": "C",
+       "text": "کی می دونه"
+      },
+      {
+       "chord": "A",
+       "text": "قیصر این روزا"
+      },
+      {
+       "chord": "Dm",
+       "text": "کجاست"
+      }
+     ]
+    },
+    {
+     "text": "بکشی و نکشی می کشنت این جا بازارچه ی آب منگلی است",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "بکشی و نکشی"
+      },
+      {
+       "chord": "C",
+       "text": "می کشنت"
+      },
+      {
+       "chord": "Am",
+       "text": "این جا"
+      },
+      {
+       "chord": "Bb",
+       "text": "بازارچه ی"
+      },
+      {
+       "chord": "C",
+       "text": "آب منگلی"
+      },
+      {
+       "chord": "Dm",
+       "text": "است"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

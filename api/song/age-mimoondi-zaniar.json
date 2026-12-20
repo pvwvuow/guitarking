@@ -1,0 +1,382 @@
+{
+ "slug": "age-mimoondi-zaniar",
+ "title": "اگه میموندی",
+ "artist": "زانیار",
+ "titleEn": "اگه میموندی",
+ "artistEn": "Zaniar",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "C#",
+  "B",
+  "Bb"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/age-mimoondi-zaniar/",
+ "appUrl": "https://gitarking.ir/#/song/age-mimoondi-zaniar",
+ "artistUrl": "https://gitarking.ir/artist/zaniar/",
+ "sheet": "https://gitarking.ir/#/song/age-mimoondi-zaniar?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-mimoondi-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/age-mimoondi-zaniar/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/age-mimoondi-zaniar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ اگه میموندی از زانیار: https://gitarking.ir/song/age-mimoondi-zaniar/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آروم آروم دارم نشونه هاتو از زندگیم کم میکنم حتی عکساتو دارم از رو دیوارای خونه جمع میکنم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "آروم آروم دارم"
+      },
+      {
+       "chord": "C#",
+       "text": "نشونه هاتو از"
+      },
+      {
+       "chord": "B",
+       "text": "زندگیم کم میکنم حتی"
+      },
+      {
+       "chord": "D#m",
+       "text": "عکساتو دارم از رو"
+      },
+      {
+       "chord": "C#",
+       "text": "دیوارای خونه جمع"
+      },
+      {
+       "chord": "B",
+       "text": "میکنم"
+      }
+     ]
+    },
+    {
+     "text": "دیوارا گریه میکننو منم باهاشون گریه میکنم دیگه خاطره هاتو واسه زخمای قلبم مرحم میکنم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دیوارا گریه میکننو"
+      },
+      {
+       "chord": "C#",
+       "text": "منم باهاشون گریه"
+      },
+      {
+       "chord": "B",
+       "text": "میکنم دیگه خاطره"
+      },
+      {
+       "chord": "D#m",
+       "text": "هاتو واسه زخمای"
+      },
+      {
+       "chord": "C#",
+       "text": "قلبم مرحم"
+      },
+      {
+       "chord": "B",
+       "text": "میکنم"
+      }
+     ]
+    },
+    {
+     "text": "چرا نمیگذره این ثانیه و ساعت های لعنتی بگو که عشق منو انقدر آسون فروختی به چه قیمتی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "چرا نمیگذره این"
+      },
+      {
+       "chord": "C#",
+       "text": "ثانیه و ساعت های"
+      },
+      {
+       "chord": "B",
+       "text": "لعنتی بگو که"
+      },
+      {
+       "chord": "D#m",
+       "text": "عشق منو انقدر آسون"
+      },
+      {
+       "chord": "C#",
+       "text": "فروختی به چه"
+      },
+      {
+       "chord": "B",
+       "text": "قیمتی"
+      }
+     ]
+    },
+    {
+     "text": "دیگه این فصل آخر غصه عاشقانه ی ما دوتاست آره عشق بی رحم ترین حس دنیاست",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دیگه این فصل"
+      },
+      {
+       "chord": "C#",
+       "text": "آخر غصه عاشقانه ی"
+      },
+      {
+       "chord": "B",
+       "text": "ما دوتاست آره"
+      },
+      {
+       "chord": "D#m",
+       "text": "عشق بی رحم"
+      },
+      {
+       "chord": "C#",
+       "text": "ترین حس"
+      },
+      {
+       "chord": "B",
+       "text": "دنیاست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اگه میموندی هنوز نفس داشتم واست میمردم تنهات نمیذاشتم واسه برگشتن تو تک تک لحظه هارو با گریه شمردم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "اگه میموندی"
+      },
+      {
+       "chord": "C#",
+       "text": "هنوز نفس"
+      },
+      {
+       "chord": "B",
+       "text": "داشتم واست"
+      },
+      {
+       "chord": "Bb",
+       "text": "میمردم تنهات"
+      },
+      {
+       "chord": "D#m",
+       "text": "نمیذاشتم واسه"
+      },
+      {
+       "chord": "C#",
+       "text": "برگشتن تو"
+      },
+      {
+       "chord": "B",
+       "text": "تک تک"
+      },
+      {
+       "chord": "Bb",
+       "text": "لحظه"
+      },
+      {
+       "chord": "D#m",
+       "text": "هارو با"
+      },
+      {
+       "chord": "C#",
+       "text": "گریه"
+      },
+      {
+       "chord": "B",
+       "text": "شمردم"
+      }
+     ]
+    },
+    {
+     "text": "اگه میموندی اگه می موندی اگه نمیمردم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "اگه میموندی"
+      },
+      {
+       "chord": "C#",
+       "text": "اگه"
+      },
+      {
+       "chord": "B",
+       "text": "می موندی"
+      },
+      {
+       "chord": "C#",
+       "text": "اگه"
+      },
+      {
+       "chord": "D#m",
+       "text": "نمیمردم"
+      }
+     ]
+    },
+    {
+     "text": "یادش بخیر اون روزا هر کار کوچیک من خوشحالت میکرد میگفتی وقتی دنبالم انگار خوشبختی دنبالت میکرد",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "یادش بخیر اون"
+      },
+      {
+       "chord": "C#",
+       "text": "روزا هر کار"
+      },
+      {
+       "chord": "B",
+       "text": "کوچیک من خوشحالت"
+      },
+      {
+       "chord": "D#m",
+       "text": "میکرد میگفتی وقتی"
+      },
+      {
+       "chord": "C#",
+       "text": "دنبالم انگار خوشبختی"
+      },
+      {
+       "chord": "B",
+       "text": "دنبالت میکرد"
+      }
+     ]
+    },
+    {
+     "text": "میگفتی دوستم داری تنهام نمیذاری بگو پس چی شد چی شد که انقدر راحت عشق من واست یه حس عادی شد",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "میگفتی دوستم داری"
+      },
+      {
+       "chord": "C#",
+       "text": "تنهام نمیذاری بگو"
+      },
+      {
+       "chord": "B",
+       "text": "پس چی شد چی"
+      },
+      {
+       "chord": "D#m",
+       "text": "شد که انقدر راحت"
+      },
+      {
+       "chord": "C#",
+       "text": "عشق من واست یه"
+      },
+      {
+       "chord": "B",
+       "text": "حس عادی شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "تو به من اینو نشون دادی که عشقم میتونه دروغ باشه تنهاییمونو نمیخواستی میخواستی دورت شلوغ باشه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تو به من اینو"
+      },
+      {
+       "chord": "C#",
+       "text": "نشون دادی که"
+      },
+      {
+       "chord": "B",
+       "text": "عشقم میتونه دروغ"
+      },
+      {
+       "chord": "D#m",
+       "text": "باشه تنهاییمونو نمیخواستی"
+      },
+      {
+       "chord": "C#",
+       "text": "میخواستی دورت شلوغ"
+      },
+      {
+       "chord": "B",
+       "text": "باشه"
+      }
+     ]
+    },
+    {
+     "text": "کاشکی میشد که عقربه ها یکم به عقب برگرده تنها رفیق این روزام فقط قرص خواب و سر درده",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "کاشکی میشد که"
+      },
+      {
+       "chord": "C#",
+       "text": "عقربه ها یکم به"
+      },
+      {
+       "chord": "B",
+       "text": "عقب برگرده تنها"
+      },
+      {
+       "chord": "D#m",
+       "text": "رفیق این روزام فقط"
+      },
+      {
+       "chord": "C#",
+       "text": "قرص خواب و سر"
+      },
+      {
+       "chord": "B",
+       "text": "درده"
+      }
+     ]
+    },
+    {
+     "text": "اگه میموندی هنوز نفس..",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "اگه میموندی هنوز نفس..",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

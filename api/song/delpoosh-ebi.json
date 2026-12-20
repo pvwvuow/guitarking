@@ -1,0 +1,423 @@
+{
+ "slug": "delpoosh-ebi",
+ "title": "دلپوش",
+ "artist": "ابی",
+ "titleEn": "Delpoosh",
+ "artistEn": "Ebi",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "F",
+  "E",
+  "G",
+  "F7",
+  "Dm",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/delpoosh-ebi/",
+ "appUrl": "https://gitarking.ir/#/song/delpoosh-ebi",
+ "artistUrl": "https://gitarking.ir/artist/ebi/",
+ "sheet": "https://gitarking.ir/#/song/delpoosh-ebi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelpoosh-ebi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/delpoosh-ebi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/delpoosh-ebi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلپوش از ابی: https://gitarking.ir/song/delpoosh-ebi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آهای بزار بپوشمت مثل لباس مهمونی ... تور سپیدی تور سپیدی دست باد یا مثل رخت زندونی رخت زندونی",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "آهای بزار بپوشمت"
+      },
+      {
+       "chord": "Am",
+       "text": "مثل",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "لباس",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "مهمونی ..."
+      },
+      {
+       "chord": "F",
+       "text": "تور",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "سپیدی",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "تور سپیدی"
+      },
+      {
+       "chord": "G",
+       "text": "دست باد"
+      },
+      {
+       "chord": "F7",
+       "text": "یا مثل"
+      },
+      {
+       "chord": "E",
+       "text": "رخت",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "زندونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
+       "text": "رخت زندونی"
+      }
+     ]
+    },
+    {
+     "text": "انگشتای کشیدتو کش بده تا آخر من ... بوسه ی داغمو بگیر تا که نیوفته از دهن از دهن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "انگشتای کشیدتو"
+      },
+      {
+       "chord": "Am",
+       "text": "کش",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "بده",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "تا آخر من ..."
+      },
+      {
+       "chord": "F",
+       "text": "بوسه",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "ی",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "داغمو"
+      },
+      {
+       "chord": "G",
+       "text": "بگیر تا"
+      },
+      {
+       "chord": "F7",
+       "text": "که نیوفته"
+      },
+      {
+       "chord": "E",
+       "text": "از",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "دهن",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
+       "text": "از دهن"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "شراب صد ساله ی من وقتشه که بنوشمت ... وقتشه عریان تر بشم وقتشه عریان تر بشم بپوشمت بپوشمت",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "شراب",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "صد",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "ساله",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "ی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "من"
+      },
+      {
+       "chord": "E",
+       "text": "وقتشه"
+      },
+      {
+       "chord": "Dm",
+       "text": "که"
+      },
+      {
+       "chord": "E",
+       "text": "بنوشمت ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "وقتشه",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "عریان",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "تر",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "بشم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "وقتشه عریان تر بشم"
+      },
+      {
+       "chord": "F",
+       "text": "بپوشمت"
+      },
+      {
+       "chord": "E",
+       "text": "بپوشمت"
+      }
+     ]
+    },
+    {
+     "text": "مزمزه کن زمزممو خانوم ... یک سره کن هر تکم خانوم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "مزمزه کن زمزممو خانوم ..."
+      },
+      {
+       "chord": "E",
+       "text": "یک سره کن"
+      },
+      {
+       "chord": "Am",
+       "text": "هر تکم"
+      },
+      {
+       "chord": "E",
+       "text": "خانوم"
+      }
+     ]
+    },
+    {
+     "text": "بزن بزن زخمه بزن خانوم ... خانوم ... ای مرحم زخمای من خانوم خانوم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "بزن",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "بزن",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "زخمه بزن"
+      },
+      {
+       "chord": "Am",
+       "text": "خانوم",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "...",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
+       "text": "خانوم ..."
+      },
+      {
+       "chord": "F",
+       "text": "ای",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "مرحم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "زخمای من"
+      },
+      {
+       "chord": "E",
+       "text": "خانوم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
+       "text": "خانوم"
+      }
+     ]
+    },
+    {
+     "text": "گیتار دل ساز خوشگل خانوم ... ای همه ام ای زن زن خانوم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "گیتار دل ساز خوشگل خانوم ..."
+      },
+      {
+       "chord": "E",
+       "text": "ای همه ام"
+      },
+      {
+       "chord": "Am",
+       "text": "ای زن زن"
+      },
+      {
+       "chord": "E",
+       "text": "خانوم"
+      }
+     ]
+    },
+    {
+     "text": "در بسترم ستاره شو خانوم ... خانوم ... از سرخوشی فواره شو خانوم خانوم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "در",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "بسترم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "ستاره شو"
+      },
+      {
+       "chord": "Am",
+       "text": "خانوم",
+       "oneBeat": true
+      },
+      {
+       "chord": "E",
+       "text": "...",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
+       "text": "خانوم ..."
+      },
+      {
+       "chord": "F",
+       "text": "از",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "سرخوشی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Am",
+       "text": "فواره شو"
+      },
+      {
+       "chord": "E",
+       "text": "خانوم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Dm",
+       "text": "خانوم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «آهای بزار بپوشمت»",
+   "lines": [
+    {
+     "text": "آهای بزار بپوشمت …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "آهای بزار بپوشمت …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "slug": "akharin-baroon-mehdi-babadoust",
+ "title": "آخرین بارون",
+ "artist": "مهدی بابادوست",
+ "titleEn": "Akharin Baroon",
+ "artistEn": "Mehdi Babadoost",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "G",
+  "Bm",
+  "A",
+  "Em",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/akharin-baroon-mehdi-babadoust/",
+ "appUrl": "https://gitarking.ir/#/song/akharin-baroon-mehdi-babadoust",
+ "artistUrl": "https://gitarking.ir/artist/mehdi-babadoust/",
+ "sheet": "https://gitarking.ir/#/song/akharin-baroon-mehdi-babadoust?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fakharin-baroon-mehdi-babadoust.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/akharin-baroon-mehdi-babadoust/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/akharin-baroon-mehdi-babadoust/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آخرین بارون از مهدی بابادوست: https://gitarking.ir/song/akharin-baroon-mehdi-babadoust/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "دوباره باز خیاله تو خیابونایه خیسه شهر ... فاصلمون خیلی شده این دفعه بیشتر از قهر",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دوباره باز"
+      },
+      {
+       "chord": "G",
+       "text": "خیاله تو خیابونایه"
+      },
+      {
+       "chord": "F#m",
+       "text": "خیسه شهر ... فاصلمون"
+      },
+      {
+       "chord": "G",
+       "text": "خیلی شده این دفعه"
+      },
+      {
+       "chord": "Bm",
+       "text": "بیشتر از قهر"
+      }
+     ]
+    },
+    {
+     "text": "دوباره دیوونه شدم تو این هوایه بارونی ... یه دنیا بغضه تو گلوم نمیشکنه به آسونی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دوباره دیوونه شدم تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "این هوایه بارونی ..."
+      },
+      {
+       "chord": "G",
+       "text": "یه دنیا بغضه تو"
+      },
+      {
+       "chord": "A",
+       "text": "گلوم نمیشکنه به"
+      },
+      {
+       "chord": "Bm",
+       "text": "آسونی"
+      }
+     ]
+    },
+    {
+     "text": "پاییزه دلگیری نموند اگه میموندی تا تهش ... کج نمیکردی راهتو میومدی تا آخرش",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "پاییزه دلگیری نموند اگه"
+      },
+      {
+       "chord": "G",
+       "text": "میموندی تا تهش ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "کج نمیکردی راهتو"
+      },
+      {
+       "chord": "G",
+       "text": "میومدی تا"
+      },
+      {
+       "chord": "Bm",
+       "text": "آخرش"
+      }
+     ]
+    },
+    {
+     "text": "قدم زدن تو این هوا یه حاله عاشقونه بود ... گرفتن دستایه من واست یه روز بهونه بود",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "قدم زدن تو این هوا یه"
+      },
+      {
+       "chord": "F#m",
+       "text": "حاله عاشقونه بود ..."
+      },
+      {
+       "chord": "G",
+       "text": "گرفتن دستایه من"
+      },
+      {
+       "chord": "A",
+       "text": "واست یه روز بهونه"
+      },
+      {
+       "chord": "Bm",
+       "text": "بود"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دلم هنوزم واسه تو یه جوره دیگه میزنه ... با اینکه ساده رد شدی ساده ازت نمیگذره",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "دلم هنوزم واسه تو یه"
+      },
+      {
+       "chord": "Bm",
+       "text": "جوره دیگه میزنه ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "با اینکه ساده رد شدی"
+      },
+      {
+       "chord": "Bm",
+       "text": "ساده ازت"
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیگذره"
+      }
+     ]
+    },
+    {
+     "text": "هنوز تو گوشم میپیچه صدای خنده های تو ... چطور فراموش بکنم یه دنیا خاطرات تو",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "هنوز تو"
+      },
+      {
+       "chord": "F#m",
+       "text": "گوشم میپیچه"
+      },
+      {
+       "chord": "Em",
+       "text": "صدای خنده"
+      },
+      {
+       "chord": "F#m",
+       "text": "های تو ..."
+      },
+      {
+       "chord": "G",
+       "text": "چطور فراموش"
+      },
+      {
+       "chord": "F#m",
+       "text": "بکنم یه دنیا"
+      },
+      {
+       "chord": "Em",
+       "text": "خاطرات"
+      },
+      {
+       "chord": "F#m",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "گذشتی از خیالمو حتی نکردی باورش ... پاییزه دلگیری نبود اگه میموندی تا تهش",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "گذشتی از"
+      },
+      {
+       "chord": "F#m",
+       "text": "خیالمو حتی"
+      },
+      {
+       "chord": "Em",
+       "text": "نکردی"
+      },
+      {
+       "chord": "F#m",
+       "text": "باورش ..."
+      },
+      {
+       "chord": "G",
+       "text": "پاییزه دلگیری"
+      },
+      {
+       "chord": "F#m",
+       "text": "نبود اگه"
+      },
+      {
+       "chord": "Em",
+       "text": "میموندی تا"
+      },
+      {
+       "chord": "F#m",
+       "text": "تهش"
+      }
+     ]
+    },
+    {
+     "text": "یادم میاد لحظه ای که داشتی میرفتی از پیشم ... گفتی تو این خزون واست بارون آخری میشم",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "یادم میاد"
+      },
+      {
+       "chord": "G",
+       "text": "لحظه ای که"
+      },
+      {
+       "chord": "Bm",
+       "text": "داشتی میرفتی"
+      },
+      {
+       "chord": "F#m",
+       "text": "از پیشم ..."
+      },
+      {
+       "chord": "A",
+       "text": "گفتی تو این"
+      },
+      {
+       "chord": "G",
+       "text": "خزون واست"
+      },
+      {
+       "chord": "Em",
+       "text": "بارون آخری"
+      },
+      {
+       "chord": "F#m",
+       "text": "میشم"
+      }
+     ]
+    },
+    {
+     "text": "تمومه یادگاریات هنوز واسم یه خاطره ست ... بازم خیابونای خیس لعنت به هر چی فاصله ست",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "تمومه یادگاریات"
+      },
+      {
+       "chord": "G",
+       "text": "هنوز واسم"
+      },
+      {
+       "chord": "Bm",
+       "text": "یه خاطره ست ..."
+      },
+      {
+       "chord": "F#m",
+       "text": "بازم خیابونای"
+      },
+      {
+       "chord": "A",
+       "text": "خیس لعنت"
+      },
+      {
+       "chord": "G",
+       "text": "به هر چی"
+      },
+      {
+       "chord": "Em",
+       "text": "فاصله"
+      },
+      {
+       "chord": "F#m",
+       "text": "ست"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «دلم هنوزم واسه تو»",
+   "lines": [
+    {
+     "text": "دلم هنوزم واسه تو …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "دلم هنوزم واسه تو …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

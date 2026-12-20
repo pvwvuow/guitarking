@@ -1,0 +1,334 @@
+{
+ "slug": "delkhoon-mohsen-chavoshi",
+ "title": "دلخون",
+ "artist": "محسن چاوشی",
+ "titleEn": "Delkhoon",
+ "artistEn": "Mohsen Chavoshi",
+ "key": "Em",
+ "originalKey": "Em",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "B",
+  "C",
+  "B7",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/delkhoon-mohsen-chavoshi/",
+ "appUrl": "https://gitarking.ir/#/song/delkhoon-mohsen-chavoshi",
+ "artistUrl": "https://gitarking.ir/artist/mohsen-chavoshi/",
+ "sheet": "https://gitarking.ir/#/song/delkhoon-mohsen-chavoshi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelkhoon-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/delkhoon-mohsen-chavoshi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/delkhoon-mohsen-chavoshi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلخون از محسن چاوشی: https://gitarking.ir/song/delkhoon-mohsen-chavoshi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "وقتی که شب حکم شبیخون داد ... صحرا پر از خون کبوتر شد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "وقتی که شب حکم"
+      },
+      {
+       "chord": "Am",
+       "text": "شبیخون داد ..."
+      },
+      {
+       "chord": "B",
+       "text": "صحرا پر از"
+      },
+      {
+       "chord": "Em",
+       "text": "خون کبوتر شد"
+      }
+     ]
+    },
+    {
+     "text": "توی چشام دریای بارونو ... توی گلوم بارون خنجر شد",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "توی چشام دریای"
+      },
+      {
+       "chord": "Am",
+       "text": "بارونو ..."
+      },
+      {
+       "chord": "B",
+       "text": "توی گلوم بارون"
+      },
+      {
+       "chord": "Em",
+       "text": "خنجر شد"
+      }
+     ]
+    },
+    {
+     "text": "از آب یاد مبهمی دارم ... چون تشنه ام سیراب میمیرم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "از آب یاد مبهمی"
+      },
+      {
+       "chord": "Am",
+       "text": "دارم ..."
+      },
+      {
+       "chord": "B",
+       "text": "چون تشنه ام"
+      },
+      {
+       "chord": "Em",
+       "text": "سیراب میمیرم"
+      }
+     ]
+    },
+    {
+     "text": "از مردم بزدل دلم خونه ... از کوفه دلگیر دلگیرم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "از مردم بزدل"
+      },
+      {
+       "chord": "Am",
+       "text": "دلم خونه ..."
+      },
+      {
+       "chord": "B",
+       "text": "از کوفه دلگیر"
+      },
+      {
+       "chord": "B7",
+       "text": "دلگیرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "ای کاش پیش خواهرم بودم ... تا باز مرهم رو برم میذاشت",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ای کاش پیش خواهرم"
+      },
+      {
+       "chord": "Am",
+       "text": "بودم ..."
+      },
+      {
+       "chord": "B",
+       "text": "تا باز مرهم رو"
+      },
+      {
+       "chord": "Em",
+       "text": "برم میذاشت"
+      }
+     ]
+    },
+    {
+     "text": "دستی بریده دست مظلومی ... گل روی قبر مادرم میذاشت",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "دستی بریده دست"
+      },
+      {
+       "chord": "Am",
+       "text": "مظلومی ..."
+      },
+      {
+       "chord": "B",
+       "text": "گل روی قبر مادرم"
+      },
+      {
+       "chord": "B7",
+       "text": "میذاشت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "ایمان من بی وقفه رنجم داد ... آزاده بودم بس جفا دیدم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "ایمان من بی وقفه"
+      },
+      {
+       "chord": "Am",
+       "text": "رنجم داد ..."
+      },
+      {
+       "chord": "B",
+       "text": "آزاده بودم بس"
+      },
+      {
+       "chord": "Em",
+       "text": "جفا دیدم"
+      }
+     ]
+    },
+    {
+     "text": "مکر و دو رنگی ظلم و بد قولی ... آه از اهل دنیا کی وفا دیدم",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "مکر و دو رنگی ظلم و"
+      },
+      {
+       "chord": "Am",
+       "text": "بد قولی ..."
+      },
+      {
+       "chord": "B",
+       "text": "آه از اهل دنیا کی"
+      },
+      {
+       "chord": "B7",
+       "text": "وفا دیدم"
+      }
+     ]
+    },
+    {
+     "text": "دنیای بی ارزش چه میدونه ... کی غصه داره کی دلش خونه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دنیای بی ارزش چه"
+      },
+      {
+       "chord": "Am",
+       "text": "میدونه ..."
+      },
+      {
+       "chord": "B",
+       "text": "کی غصه داره کی"
+      },
+      {
+       "chord": "Em",
+       "text": "دلش خونه"
+      }
+     ]
+    },
+    {
+     "text": "این درد که غمگین تر از درده ... این خونه که قرمز تر از خونه",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "این درد که غمگین تر"
+      },
+      {
+       "chord": "Am",
+       "text": "از درده ..."
+      },
+      {
+       "chord": "B",
+       "text": "این خونه که قرمز تر"
+      },
+      {
+       "chord": "B7",
+       "text": "از خونه"
+      }
+     ]
+    },
+    {
+     "text": "حس میکنم از دور از نزدیک ... عطر حرم عطر شهیدارو",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "حس میکنم از دور از"
+      },
+      {
+       "chord": "Am",
+       "text": "نزدیک ..."
+      },
+      {
+       "chord": "B",
+       "text": "عطر حرم عطر"
+      },
+      {
+       "chord": "Em",
+       "text": "شهیدارو"
+      }
+     ]
+    },
+    {
+     "text": "بیزارم از این خیل ابن الوقت ... پس میزنم ابن الیزیدارو",
+     "segments": [
+      {
+       "chord": "C",
+       "text": "بیزارم از این خیل ابن"
+      },
+      {
+       "chord": "Am",
+       "text": "الوقت ..."
+      },
+      {
+       "chord": "B",
+       "text": "پس میزنم ابن"
+      },
+      {
+       "chord": "B7",
+       "text": "الیزیدارو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار همخوان",
+   "lines": [
+    {
+     "text": "ای کاش پیش خواهرم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "ای کاش پیش خواهرم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "slug": "divoone-saman-jalili",
+ "title": "دیوونه",
+ "artist": "سامان جلیلی",
+ "titleEn": "Divoone",
+ "artistEn": "Saman Jalili",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F",
+  "Em",
+  "Am",
+  "G",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/divoone-saman-jalili/",
+ "appUrl": "https://gitarking.ir/#/song/divoone-saman-jalili",
+ "artistUrl": "https://gitarking.ir/artist/saman-jalili/",
+ "sheet": "https://gitarking.ir/#/song/divoone-saman-jalili?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-saman-jalili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/divoone-saman-jalili/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/divoone-saman-jalili/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دیوونه از سامان جلیلی: https://gitarking.ir/song/divoone-saman-jalili/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "آشوبی با مشتت به تخت میکوبی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "آشوبی با مشتت به تخت"
+      },
+      {
+       "chord": "Em",
+       "text": "میکوبی"
+      }
+     ]
+    },
+    {
+     "text": "اتاقتم تاریکه هیشکی نمیتونه بیاد نزدیکت",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "اتاقتم تاریکه هیشکی نمیتونه بیاد"
+      },
+      {
+       "chord": "Em",
+       "text": "نزدیکت"
+      }
+     ]
+    },
+    {
+     "text": "بیتابی شبارو با این گریه ها میخوابی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "بیتابی شبارو با این گریه ها"
+      },
+      {
+       "chord": "Em",
+       "text": "میخوابی"
+      }
+     ]
+    },
+    {
+     "text": "نگاهتم غمگینه حتی هوای خونه هم سنگینه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "نگاهتم غمگینه حتی هوای خونه هم"
+      },
+      {
+       "chord": "Em",
+       "text": "سنگینه"
+      }
+     ]
+    },
+    {
+     "text": "میپرسی اینو از خودت چرا تنهایی و این روزگار سهم منه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "میپرسی اینو از خودت چرا تنهایی و این"
+      },
+      {
+       "chord": "G",
+       "text": "روزگار"
+      },
+      {
+       "chord": "F",
+       "text": "سهم منه"
+      }
+     ]
+    },
+    {
+     "text": "بیزاری از این گریه های نیمه شب این درد تکراری و از همه",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "بیزاری از این گریه های"
+      },
+      {
+       "chord": "F",
+       "text": "نیمه شب این درد تکراری و از"
+      },
+      {
+       "chord": "Em",
+       "text": "همه"
+      }
+     ]
+    },
+    {
+     "text": "ترسیدی حتی از عکست که تو آینه دیدی",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "ترسیدی حتی از عکست که تو آینه"
+      },
+      {
+       "chord": "Em",
+       "text": "دیدی"
+      }
+     ]
+    },
+    {
+     "text": "انگار شدی دیوونه کی حال این دیوونه رو میدونه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "انگار شدی دیوونه کی حال این دیوونه رو"
+      },
+      {
+       "chord": "Em",
+       "text": "میدونه"
+      }
+     ]
+    },
+    {
+     "text": "دیوونه میمونی چون میدونی هیشکی نیس قدرتو بدونه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "دیوونه میمونی چون میدونی هیشکی نیس"
+      },
+      {
+       "chord": "Am",
+       "text": "قدرتو"
+      },
+      {
+       "chord": "F",
+       "text": "بدونه"
+      }
+     ]
+    },
+    {
+     "text": "میترسی از این خونه این خونه مثل یه زندونه",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "میترسی از این خونه این خونه مثل یه"
+      },
+      {
+       "chord": "F",
+       "text": "زندونه"
+      }
+     ]
+    },
+    {
+     "text": "بیداری بیزاری از هرکی که میخنده غمگینی",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "بیداری بیزاری از هرکی که"
+      },
+      {
+       "chord": "F",
+       "text": "میخنده"
+      },
+      {
+       "chord": "Em",
+       "text": "غمگینی"
+      }
+     ]
+    },
+    {
+     "text": "حتی هوای خونتم سنگینه سنگینه",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "حتی هوای خونتم سنگینه"
+      },
+      {
+       "chord": "Em",
+       "text": "سنگینه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «میپرسی اینو»",
+   "lines": [
+    {
+     "text": "میپرسی اینو …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "میپرسی اینو …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

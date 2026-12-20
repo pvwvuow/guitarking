@@ -1,17 +1,3 @@
 آکورد آهنگ Gül Bence از İlyas Yalçıntaş
-گام: Bm
-منبع: گیتارکینگ https://gitarking.ir/song/gmc101/
-
-[بند 1]
-Bm  F#m  G  F#m
-Bu aralar durgunum Nedensiz yorgunum
-Em-  F#m-  G  F#m  Em  D
-Üzgünüm adını Üzgünüm adını unuttum O yüzden bu kadar mutsuzum
-
-[ترجیع‌بند]
-Bm  F#m
-Ben giderken sen üzülme Hatalıydım ben sence
-Em  F#m-  G-  A
-Ağlanacak şu haline Yana yana gül bence
-
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gmc101/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+نشانی تازه: https://gitarking.ir/song/gul-bence-ilyas-yalcintas/
+JSON: https://gitarking.ir/api/song/gul-bence-ilyas-yalcintas.json

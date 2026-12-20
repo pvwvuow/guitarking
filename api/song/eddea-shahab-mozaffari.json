@@ -1,0 +1,544 @@
+{
+ "slug": "eddea-shahab-mozaffari",
+ "title": "ادعا",
+ "artist": "شهاب مظفری",
+ "titleEn": "Eddea",
+ "artistEn": "Shahab Mozaffari",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "F#m",
+  "G",
+  "Em",
+  "D",
+  "Bm",
+  "A",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/eddea-shahab-mozaffari/",
+ "appUrl": "https://gitarking.ir/#/song/eddea-shahab-mozaffari",
+ "artistUrl": "https://gitarking.ir/artist/shahab-mozaffari/",
+ "sheet": "https://gitarking.ir/#/song/eddea-shahab-mozaffari?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/eddea-shahab-mozaffari/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/eddea-shahab-mozaffari/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ادعا از شهاب مظفری: https://gitarking.ir/song/eddea-shahab-mozaffari/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "نباید بذاری عذابت بده یه مشت خاطره از یه بی‌معرفت ... یکی که حضورت براش بس نبود تو قلبت یه احساسو بی‌خونه کرد",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نباید بذاری عذابت بده یه مشت خاطره از یه بی‌معرفت ..."
+      },
+      {
+       "chord": "G",
+       "text": "یکی که حضورت براش بس نبود"
+      },
+      {
+       "chord": "Em",
+       "text": "تو قلبت یه احساسو"
+      },
+      {
+       "chord": "D",
+       "text": "بی‌خونه کرد"
+      }
+     ]
+    },
+    {
+     "text": "نباید بذاری بگیره دلت تو روزای برفی این شهر سرد ... دلش سنگ بود ندید حالتو چه راحت دلش رو از این خونه کند",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "نباید بذاری بگیره دلت تو روزای برفی این شهر سرد ..."
+      },
+      {
+       "chord": "G",
+       "text": "دلش سنگ بود ندید حالتو چه راحت"
+      },
+      {
+       "chord": "Em",
+       "text": "دلش رو از این"
+      },
+      {
+       "chord": "D",
+       "text": "خونه کند"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "دوباره با چشم گریون عکساشو می‌بینی ... دوباره با یاد حرفاش آروم نمی‌گیری",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دوباره",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "با",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "چشم",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "گریون",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "عکساشو می‌بینی ..."
+      },
+      {
+       "chord": "A",
+       "text": "دوباره",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "با",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "یاد",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "حرفاش",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "آروم نمی‌گیری"
+      }
+     ]
+    },
+    {
+     "text": "چشات همش به ساعته تا که برگرده کنارت ... میدونم دلت طاقت نداره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "چشات",
+       "oneBeat": true
+      },
+      {
+       "chord": "Em",
+       "text": "همش",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "به",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "ساعته",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "تا که برگرده کنارت ..."
+      },
+      {
+       "chord": "D",
+       "text": "میدونم"
+      },
+      {
+       "chord": "Em",
+       "text": "دلت طاقت"
+      },
+      {
+       "chord": "F#m",
+       "text": "نداره"
+      }
+     ]
+    },
+    {
+     "text": "اووووونی که اووووونی که ادعاش میشه هوای قلبتو داره ... میدوونی دیگه خاطرات تو میدوونی دیگه خاطرات تو یادش نمیاره نمیاره",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "اووووونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "که",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "اووووونی که"
+      },
+      {
+       "chord": "Bm",
+       "text": "ادعاش میشه هوای قلبتو داره ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "میدوونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "دیگه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "خاطرات",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "تو",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "میدوونی دیگه خاطرات تو"
+      },
+      {
+       "chord": "G",
+       "text": "یادش"
+      },
+      {
+       "chord": "F#m",
+       "text": "نمیاره",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "نمیاره"
+      }
+     ]
+    },
+    {
+     "text": "احساسات دیگه هر چی که باشه براش فرقی نداره ... باور کن توی عمق نگاهش میگه دوست ندارهههههه  ندارهههههه",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "احساسات",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "دیگه",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "هر چی که باشه"
+      },
+      {
+       "chord": "A",
+       "text": "براش فرقی نداره ..."
+      },
+      {
+       "chord": "Bm",
+       "text": "باور",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "کن",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "توی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "عمق",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "نگاهش میگه"
+      },
+      {
+       "chord": "G",
+       "text": "دوست"
+      },
+      {
+       "chord": "F#m",
+       "text": "ندارهههههه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Em",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
+       "text": "ندارهههههه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "نباید بذاری شکستت بده یه آدم که از جنس سنگه دلش ... می‌ذاشت پایه ضعفت همه عشقتو دوست‌دارمایی که گفتی بهش",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "نباید",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "بذاری",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "شکستت بده"
+      },
+      {
+       "chord": "A",
+       "text": "یه آدم که از"
+      },
+      {
+       "chord": "G",
+       "text": "جنس سنگه دلش ..."
+      },
+      {
+       "chord": "Em",
+       "text": "می‌ذاشت پایه ضعفت"
+      },
+      {
+       "chord": "A",
+       "text": "همه عشقتو دوست‌دارمایی"
+      },
+      {
+       "chord": "G",
+       "text": "که گفتی"
+      },
+      {
+       "chord": "F#m",
+       "text": "بهش"
+      }
+     ]
+    },
+    {
+     "text": "نباید که افسرده شی بعد اون مقصر نبودی واسه رفتنش ... یه جوره بدی رفتو تنهات گذاشت بفهمی دروغ بود دلبستنش",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "نباید",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "که",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "افسرده شی"
+      },
+      {
+       "chord": "Bm",
+       "text": "بعد اون مقصر نبودی"
+      },
+      {
+       "chord": "G",
+       "text": "واسه رفتنش ..."
+      },
+      {
+       "chord": "A",
+       "text": "یه جوره بدی رفتو تنهات گذاشت"
+      },
+      {
+       "chord": "D",
+       "text": "بفهمی دروغ بود"
+      },
+      {
+       "chord": "Em",
+       "text": "دلبستنش"
+      }
+     ]
+    },
+    {
+     "text": "بفهمی دروغ بود دلبستنش",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "بفهمی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "دروغ",
+       "oneBeat": true
+      },
+      {
+       "chord": "D",
+       "text": "بود دلبستنش"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان 2",
+   "lines": [
+    {
+     "text": "دوباره باز تنهایی قدم می‌زنی تو خیابون ... دیوونه می‌شی اگه ببینی یکی دیگه رو با اون",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "دوباره",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "باز",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "تنهایی",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "قدم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "می‌زنی تو خیابون ..."
+      },
+      {
+       "chord": "A",
+       "text": "دیوونه",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "می‌شی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "اگه",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "ببینی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bm",
+       "text": "یکی دیگه رو با اون"
+      }
+     ]
+    },
+    {
+     "text": "نمیتونی باور کنی یکی رو داره کنارش ... میدونم دلت طاقت نداره",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "نمیتونی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Em",
+       "text": "باور",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#m",
+       "text": "کنی",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "یکی",
+       "oneBeat": true
+      },
+      {
+       "chord": "A",
+       "text": "رو داره کنارش ..."
+      },
+      {
+       "chord": "D",
+       "text": "میدونم"
+      },
+      {
+       "chord": "Em",
+       "text": "دلت طاقت"
+      },
+      {
+       "chord": "F#m",
+       "text": "نداره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «اووووونی که»",
+   "lines": [
+    {
+     "text": "اووووونی که …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "اووووونی که …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,21 +1,3 @@
 آکورد آهنگ دیوونه ی دوست داشتنی از علیرضا طلیسچی
-گام: Bm
-منبع: گیتارکینگ https://gitarking.ir/song/gm35/
-
-[بند ۱]
-F#m  G  F#m  G  Bm  A  G  F#m  G  F#m  G  Bm  A  G  F#m
-رفت قلبم ضعف کردم واسه خندت عشقم بس که شیرینی میخندم دل کندم از همه از قلبم کاشکی ببینی
-Bm  F#m  G  F#m
-آخه چشمات دیوونه خونس آخه دیوونه دور از تو که نداریم اصلا نمیشه
-G  F#m  G  A  Bm
-تو نمیخوای جدا شی تو که یه دونه باشی بمونی واسه قلبم همیشه
-Bm  G  Em  F#m
-دیوونه ی دوست داشتنی از دلم کاش نری خواستی کم باش ولی باش
-A  F#m  D  Em
-دیوونه میخوادت دلم میوفته کارت به من راضی نشی کاش برم کاش
-Bm  F#m  G  F#m
-از دنیا برام عشق تو بسه بس هر چیش موند دیگه مال تو شه نفس
-G  F#m  G  F#m  Bm
-میمیرم که تو دیوونگی کنی آخر این دلو دیوووونه میکنی
-
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/gm35/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+نشانی تازه: https://gitarking.ir/song/divoone-ye-doost-dashtani-alireza-talischi/
+JSON: https://gitarking.ir/api/song/divoone-ye-doost-dashtani-alireza-talischi.json

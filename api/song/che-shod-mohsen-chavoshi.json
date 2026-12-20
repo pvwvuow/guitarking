@@ -1,0 +1,210 @@
+{
+ "slug": "che-shod-mohsen-chavoshi",
+ "title": "چه شد",
+ "artist": "محسن چاوشی",
+ "titleEn": "Che Shod",
+ "artistEn": "Mohsen Chavoshi",
+ "key": "Ab",
+ "originalKey": "Ab",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Ab",
+  "Fm",
+  "Bbm",
+  "Db",
+  "Ebm",
+  "Bb",
+  ""
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/che-shod-mohsen-chavoshi/",
+ "appUrl": "https://gitarking.ir/#/song/che-shod-mohsen-chavoshi",
+ "artistUrl": "https://gitarking.ir/artist/mohsen-chavoshi/",
+ "sheet": "https://gitarking.ir/#/song/che-shod-mohsen-chavoshi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-shod-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/che-shod-mohsen-chavoshi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/che-shod-mohsen-chavoshi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چه شد از محسن چاوشی: https://gitarking.ir/song/che-shod-mohsen-chavoshi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "برگه",
+   "lines": [
+    {
+     "text": "چه شد که بار دگر یاد آشنا کردی ... چه شد که شیوه ی بیگانگی رها کردی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "چه شد که بار دگر"
+      },
+      {
+       "chord": "Fm",
+       "text": "یاد آشنا کردی ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "چه شد که"
+      },
+      {
+       "chord": "Fm",
+       "text": "شیوه ی بیگانگی"
+      },
+      {
+       "chord": "Ab",
+       "text": "رها کردی"
+      }
+     ]
+    },
+    {
+     "text": "به قهر رفتن و جور و جفا شعار تو بود ... چه شد که بر سر مهر آمدی وفا کردی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "به قهر رفتن و جور و جفا"
+      },
+      {
+       "chord": "Db",
+       "text": "شعار تو بود ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "چه شد که بر سر مهر آمدی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "وفا کردی"
+      }
+     ]
+    },
+    {
+     "text": "منم که جور و جفا دیدم و وفا کردم ... تویی که مهر و وفا دیدی و جفا کردی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "منم که جور و جفا دیدم و"
+      },
+      {
+       "chord": "Fm",
+       "text": "وفا کردم ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "تویی که مهر و"
+      },
+      {
+       "chord": "Bb",
+       "text": "وفا دیدی و"
+      },
+      {
+       "chord": "Ebm",
+       "text": "جفا کردی"
+      }
+     ]
+    },
+    {
+     "text": "بیا که چشم تو تا شرم و ناز دارد کس ... نپرسد از تو که این ماجرا چرا کردی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بیا که چشم تو تا شرم و"
+      },
+      {
+       "chord": "Fm",
+       "text": "ناز دارد کس ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "نپرسد از تو که این"
+      },
+      {
+       "chord": "Ebm",
+       "text": "ماجرا چرا کردی"
+      }
+     ]
+    },
+    {
+     "text": "بیا که با همه نامهربانیت ای ماه ... خوش آمدی و گل آوردی و صفا کردی",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "بیا که با همه"
+      },
+      {
+       "chord": "Fm",
+       "text": "نامهربانیت ای ماه ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "خوش آمدی و"
+      },
+      {
+       "chord": "Fm",
+       "text": "گل آوردی و"
+      },
+      {
+       "chord": "Ab",
+       "text": "صفا کردی"
+      }
+     ]
+    },
+    {
+     "text": "اگرچه کار جهان بر مراد ما نشود ... بیا که کار جهان بر مراد ما کردی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "اگرچه کار جهان بر"
+      },
+      {
+       "chord": "Fm",
+       "text": "مراد ما نشود ..."
+      },
+      {
+       "chord": "Ab",
+       "text": "بیا که کار جهان بر"
+      },
+      {
+       "chord": "Bb",
+       "text": "مراد ما"
+      },
+      {
+       "chord": "Ebm",
+       "text": "کردی"
+      }
+     ]
+    },
+    {
+     "text": "بیا که چشم تو ...",
+     "segments": [
+      {
+       "chord": "",
+       "text": "بیا که چشم تو ..."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

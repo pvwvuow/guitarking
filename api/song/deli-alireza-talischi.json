@@ -1,0 +1,344 @@
+{
+ "slug": "deli-alireza-talischi",
+ "title": "دلی",
+ "artist": "علیرضا طلیسچی",
+ "titleEn": "Deli",
+ "artistEn": "Alireza Talischi",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "F",
+  "Em",
+  "Dm",
+  "C",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/deli-alireza-talischi/",
+ "appUrl": "https://gitarking.ir/#/song/deli-alireza-talischi",
+ "artistUrl": "https://gitarking.ir/artist/alireza-talischi/",
+ "sheet": "https://gitarking.ir/#/song/deli-alireza-talischi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeli-alireza-talischi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/deli-alireza-talischi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/deli-alireza-talischi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ دلی از علیرضا طلیسچی: https://gitarking.ir/song/deli-alireza-talischi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "این همه دیوونه داری خب یکیشم من ... یعنی تو قلبت یه لحظم جا نمیشم من",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "این همه دیوونه داری"
+      },
+      {
+       "chord": "G",
+       "text": "خب یکیشم من ..."
+      },
+      {
+       "chord": "F",
+       "text": "یعنی تو قلبت"
+      },
+      {
+       "chord": "Em",
+       "text": "یه لحظم جا نمیشم من"
+      }
+     ]
+    },
+    {
+     "text": "من نمیرم واسه تو پس واسه کی مردم ... من که با اسمت دل یه عالمو بردم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من نمیرم واسه تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "پس واسه کی مردم ..."
+      },
+      {
+       "chord": "F",
+       "text": "من که با اسمت"
+      },
+      {
+       "chord": "Em",
+       "text": "دل یه عالمو بردم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "من دلی دوست دارم به خدا خیلی دوست دارم به خدا از این علاقه قلبی هیچی کم نشدا نشدا",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من دلی دوست دارم"
+      },
+      {
+       "chord": "Dm",
+       "text": "به خدا خیلی دوست دارم"
+      },
+      {
+       "chord": "G",
+       "text": "به خدا از این"
+      },
+      {
+       "chord": "C",
+       "text": "علاقه"
+      },
+      {
+       "chord": "G",
+       "text": "قلبی"
+      },
+      {
+       "chord": "F",
+       "text": "هیچی"
+      },
+      {
+       "chord": "Dm",
+       "text": "کم"
+      },
+      {
+       "chord": "F",
+       "text": "نشدا",
+       "oneBeat": true
+      },
+      {
+       "chord": "Em",
+       "text": "نشدا"
+      }
+     ]
+    },
+    {
+     "text": "من بگم حرفامو جز تو به کی همه ی زندگیم خودتی منی که از تو خاک تو میرسم به خدا",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "من بگم حرفامو"
+      },
+      {
+       "chord": "Dm",
+       "text": "جز تو به کی"
+      },
+      {
+       "chord": "G",
+       "text": "همه ی زندگیم"
+      },
+      {
+       "chord": "C",
+       "text": "خودتی"
+      },
+      {
+       "chord": "G",
+       "text": "منی"
+      },
+      {
+       "chord": "F",
+       "text": "که از تو خاک"
+      },
+      {
+       "chord": "Dm",
+       "text": "تو"
+      },
+      {
+       "chord": "F",
+       "text": "میرسم"
+      },
+      {
+       "chord": "Em",
+       "text": "به خدا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "قصه ی مهر تو اونجور که بخوای دل بکنی نیست ... حس قلبم به تو انقدره که نابود شدنی نیست",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "قصه ی مهر تو"
+      },
+      {
+       "chord": "F",
+       "text": "اونجور که بخوای"
+      },
+      {
+       "chord": "Em",
+       "text": "دل بکنی نیست ..."
+      },
+      {
+       "chord": "G",
+       "text": "حس قلبم به تو"
+      },
+      {
+       "chord": "Em",
+       "text": "انقدره که"
+      },
+      {
+       "chord": "Am",
+       "text": "نابود شدنی نیست"
+      }
+     ]
+    },
+    {
+     "text": "بایدم نفس کشید تو آسمون پر ستارت ... ریشه های این دیوونه جون بگیره زیر سایت",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "بایدم نفس کشید"
+      },
+      {
+       "chord": "Em",
+       "text": "تو",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "آسمون",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "پر ستارت ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "ریشه های این"
+      },
+      {
+       "chord": "F",
+       "text": "دیوونه جون"
+      },
+      {
+       "chord": "G",
+       "text": "بگیره"
+      },
+      {
+       "chord": "Am",
+       "text": "زیر سایت"
+      }
+     ]
+    },
+    {
+     "text": "فرق تو با همه جاهای تو دنیا واسم اینه ... این که آغوش تو بی خطرترین جای زمینه",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "فرق تو با همه"
+      },
+      {
+       "chord": "F",
+       "text": "جاهای تو دنیا"
+      },
+      {
+       "chord": "Em",
+       "text": "واسم اینه ..."
+      },
+      {
+       "chord": "G",
+       "text": "این که آغوش"
+      },
+      {
+       "chord": "Em",
+       "text": "تو بی"
+      },
+      {
+       "chord": "C",
+       "text": "خطرترین جای زمینه"
+      }
+     ]
+    },
+    {
+     "text": "پای تو که در میون باشه من این جونو میذارم ... من که بالاتر از این زندگی چیزی رو ندارم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "پای تو که در میون"
+      },
+      {
+       "chord": "Em",
+       "text": "باشه",
+       "oneBeat": true
+      },
+      {
+       "chord": "F",
+       "text": "من",
+       "oneBeat": true
+      },
+      {
+       "chord": "G",
+       "text": "این جونو میذارم ..."
+      },
+      {
+       "chord": "Dm",
+       "text": "من که بالاتر از"
+      },
+      {
+       "chord": "F",
+       "text": "این زندگی"
+      },
+      {
+       "chord": "G",
+       "text": "چیزی"
+      },
+      {
+       "chord": "Am",
+       "text": "رو ندارم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «من دلی دوست دارم»",
+   "lines": [
+    {
+     "text": "من دلی دوست دارم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "من دلی دوست دارم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

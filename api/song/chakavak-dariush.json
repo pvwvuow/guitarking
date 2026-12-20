@@ -1,0 +1,450 @@
+{
+ "slug": "chakavak-dariush",
+ "title": "چکاوک",
+ "artist": "داریوش",
+ "titleEn": "چکاوک",
+ "artistEn": "داریوش",
+ "key": "D",
+ "originalKey": "D",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "D",
+  "Am",
+  "Bm",
+  "C",
+  "Gbm6",
+  "G",
+  "B7",
+  "B",
+  "E7",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/chakavak-dariush/",
+ "appUrl": "https://gitarking.ir/#/song/chakavak-dariush",
+ "artistUrl": "https://gitarking.ir/artist/dariush/",
+ "sheet": "https://gitarking.ir/#/song/chakavak-dariush?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchakavak-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/chakavak-dariush/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/chakavak-dariush/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چکاوک از داریوش: https://gitarking.ir/song/chakavak-dariush/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "کجای این جنگل شب پنهون میشی خورشیدکم ... پشت کدوم سدّ سکوت پر میکشی چکاوکم",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "کجای"
+      },
+      {
+       "chord": "D",
+       "text": "این جنگل"
+      },
+      {
+       "chord": "Em",
+       "text": "شب پنهون"
+      },
+      {
+       "chord": "Am",
+       "text": "میشی خورشیدکم ..."
+      },
+      {
+       "chord": "D",
+       "text": "پشت کدوم"
+      },
+      {
+       "chord": "Bm",
+       "text": "سدّ سکوت پر"
+      },
+      {
+       "chord": "Em",
+       "text": "میکشی چکاوکم"
+      }
+     ]
+    },
+    {
+     "text": "چرا به من شک میکنی من که منم برای تو ... لبریزم از عشق تو و سرشارم از هوای تو",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "چرا"
+      },
+      {
+       "chord": "Em",
+       "text": "به من شک"
+      },
+      {
+       "chord": "D",
+       "text": "میکنی من"
+      },
+      {
+       "chord": "Em",
+       "text": "که منم"
+      },
+      {
+       "chord": "Am",
+       "text": "برای تو ..."
+      },
+      {
+       "chord": "D",
+       "text": "لبریزم از عشق"
+      },
+      {
+       "chord": "Bm",
+       "text": "تو و سرشارم از هوای"
+      },
+      {
+       "chord": "Em",
+       "text": "تو"
+      }
+     ]
+    },
+    {
+     "text": "لبریزم از عشق تو و سرشارم از هوای تو",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "لبریزم از"
+      },
+      {
+       "chord": "D",
+       "text": "عشق تو و"
+      },
+      {
+       "chord": "Bm",
+       "text": "سرشارم از"
+      },
+      {
+       "chord": "Em",
+       "text": "هوای تو"
+      }
+     ]
+    },
+    {
+     "text": "دست کدوم غزل بدم نبض دل عاشقمو ... پشت کدوم بهانه باز پنهون کنم هق هقمو",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "دست کدوم"
+      },
+      {
+       "chord": "Am",
+       "text": "غزل بدم"
+      },
+      {
+       "chord": "C",
+       "text": "نبض دل عاشقمو ..."
+      },
+      {
+       "chord": "Am",
+       "text": "پشت کدوم"
+      },
+      {
+       "chord": "D",
+       "text": "بهانه باز پنهون کنم هق"
+      },
+      {
+       "chord": "Em",
+       "text": "هقمو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "گریه نمیکنم نرو آه نمیکشم بشین ... حرف نمیزنم بمون بغض نمیکنم ببین",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "گریه"
+      },
+      {
+       "chord": "Am",
+       "text": "نمیکنم"
+      },
+      {
+       "chord": "Gbm6",
+       "text": "نرو"
+      },
+      {
+       "chord": "G",
+       "text": "آه نمیکشم"
+      },
+      {
+       "chord": "C",
+       "text": "بشین ... حرف"
+      },
+      {
+       "chord": "Am",
+       "text": "نمیزنم بمون"
+      },
+      {
+       "chord": "Gbm6",
+       "text": "بغض"
+      },
+      {
+       "chord": "B7",
+       "text": "نمیکنم"
+      },
+      {
+       "chord": "B",
+       "text": "ببین"
+      }
+     ]
+    },
+    {
+     "text": "— — — — — — — —",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      },
+      {
+       "chord": "B7",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "سفر نکن خورشیدکم ترک نکن منو نرو ... نبودنت مرگ منه راهی این سفر نشو",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "سفر نکن"
+      },
+      {
+       "chord": "Am",
+       "text": "خورشیدکم ترک نکن منو نرو ..."
+      },
+      {
+       "chord": "D",
+       "text": "نبودنت مرگ منه راهی این سفر"
+      },
+      {
+       "chord": "Em",
+       "text": "نشو"
+      }
+     ]
+    },
+    {
+     "text": "نذار که عشق منو تو اینجا به آخر برسه ... بری تو و مرگ من از رفتن تو سر برسه",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "نذار که"
+      },
+      {
+       "chord": "C",
+       "text": "عشق منو تو اینجا به آخر برسه ..."
+      },
+      {
+       "chord": "D",
+       "text": "بری تو و مرگ من از"
+      },
+      {
+       "chord": "Bm",
+       "text": "رفتن تو سر"
+      },
+      {
+       "chord": "Em",
+       "text": "برسه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "گریه  نمیکنم  نرو آه نمیکشم بشین ... حرف نمیزنم بمون بغض نمیکنم ببین",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "گریه"
+      },
+      {
+       "chord": "E7",
+       "text": ""
+      },
+      {
+       "chord": "E",
+       "text": "نمیکنم",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gbm6",
+       "text": ""
+      },
+      {
+       "chord": "G",
+       "text": "نرو آه نمیکشم"
+      },
+      {
+       "chord": "C",
+       "text": "بشین ... حرف"
+      },
+      {
+       "chord": "Am",
+       "text": "نمیزنم بمون"
+      },
+      {
+       "chord": "Gbm6",
+       "text": "بغض"
+      },
+      {
+       "chord": "B7",
+       "text": "نمیکنم"
+      },
+      {
+       "chord": "B",
+       "text": "ببین"
+      }
+     ]
+    },
+    {
+     "text": "— — — — — — — —",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "C",
+       "text": "—"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      },
+      {
+       "chord": "Am",
+       "text": "—"
+      },
+      {
+       "chord": "Bm",
+       "text": "—"
+      },
+      {
+       "chord": "B7",
+       "text": "—"
+      },
+      {
+       "chord": "Em",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "نوازشم کنو ببین عشق میریزه از صدام ... صدام کنو ببین که باز غنچه میدن ترانه هام",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "نوازشم"
+      },
+      {
+       "chord": "Am",
+       "text": "کنو ببین عشق میریزه از صدام ..."
+      },
+      {
+       "chord": "D",
+       "text": "صدام کنو ببین که باز"
+      },
+      {
+       "chord": "Bm",
+       "text": "غنچه میدن ترانه"
+      },
+      {
+       "chord": "Em",
+       "text": "هام"
+      }
+     ]
+    },
+    {
+     "text": "اگرچه من به چشم تو کمم ، قدیمیم ، کمم ... آتشفشان عشقمو دریای پر تلاطمم",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "اگرچه من"
+      },
+      {
+       "chord": "C",
+       "text": "به چشم تو کمم ، قدیمیم ، کمم ..."
+      },
+      {
+       "chord": "D",
+       "text": "آتشفشان عشقمو"
+      },
+      {
+       "chord": "Bm",
+       "text": "دریای پر"
+      },
+      {
+       "chord": "Em",
+       "text": "تلاطمم"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

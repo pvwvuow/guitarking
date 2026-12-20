@@ -1,0 +1,267 @@
+{
+ "slug": "amda-sina-shabankhani",
+ "title": "عمدا",
+ "artist": "سینا شعبانخانی",
+ "titleEn": "Amda",
+ "artistEn": "Sina Shabankhani",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "G#m",
+  "Bb",
+  "C#",
+  "B",
+  "A#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/amda-sina-shabankhani/",
+ "appUrl": "https://gitarking.ir/#/song/amda-sina-shabankhani",
+ "artistUrl": "https://gitarking.ir/artist/sina-shabankhani/",
+ "sheet": "https://gitarking.ir/#/song/amda-sina-shabankhani?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/amda-sina-shabankhani/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amda-sina-shabankhani/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عمدا از سینا شعبانخانی: https://gitarking.ir/song/amda-sina-shabankhani/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "دنیا مال همه بیخیال همه من با تو حالم خوبه فقط",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دنیا مال همه"
+      },
+      {
+       "chord": "G#m",
+       "text": "بیخیال همه من با تو حالم خوبه فقط"
+      }
+     ]
+    },
+    {
+     "text": "بگو راحت چته من حواسم بهته کم نشه یک تار مو ازت",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "بگو راحت چته"
+      },
+      {
+       "chord": "C#",
+       "text": "من حواسم بهته"
+      },
+      {
+       "chord": "G#m",
+       "text": "کم نشه یک"
+      },
+      {
+       "chord": "B",
+       "text": "تار مو ازت"
+      }
+     ]
+    },
+    {
+     "text": "هر جای عالمی وقتی دلتنگمی من خودمو بهت میرسونم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "هر جای عالمی"
+      },
+      {
+       "chord": "G#m",
+       "text": "وقتی دلتنگمی من خودمو بهت میرسونم"
+      }
+     ]
+    },
+    {
+     "text": "میخوامت بی حساب من بیدارم تو بخواب سرد بشه روتو بپوشونم",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "میخوامت بی حساب"
+      },
+      {
+       "chord": "C#",
+       "text": "من بیدارم تو بخواب"
+      },
+      {
+       "chord": "G#m",
+       "text": "سرد بشه روتو"
+      },
+      {
+       "chord": "B",
+       "text": "بپوشونم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "عمدا از تو میپرسم کجا یعنی مثل دیوونه‌ها با من برو با من بیا از بس عاشقم رفتارم عجیبه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "عمدا از تو میپرسم"
+      },
+      {
+       "chord": "C#",
+       "text": "کجا یعنی"
+      },
+      {
+       "chord": "D#m",
+       "text": "مثل دیوونه‌ها"
+      },
+      {
+       "chord": "B",
+       "text": "با من برو"
+      },
+      {
+       "chord": "A#m",
+       "text": "با من بیا"
+      },
+      {
+       "chord": "C#",
+       "text": "از بس عاشقم"
+      },
+      {
+       "chord": "B",
+       "text": "رفتارم"
+      },
+      {
+       "chord": "D#m",
+       "text": "عجیبه"
+      }
+     ]
+    },
+    {
+     "text": "عمدا از تو میگیره دلم تو خودش میره دلم بفهمی گیره دلم جوری که تو رو دوست دارم عجیبه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "عمدا از تو میگیره"
+      },
+      {
+       "chord": "C#",
+       "text": "دلم تو"
+      },
+      {
+       "chord": "D#m",
+       "text": "خودش میره دلم"
+      },
+      {
+       "chord": "B",
+       "text": "بفهمی"
+      },
+      {
+       "chord": "A#m",
+       "text": "گیره دلم"
+      },
+      {
+       "chord": "C#",
+       "text": "جوری که تو رو"
+      },
+      {
+       "chord": "B",
+       "text": "دوست دارم"
+      },
+      {
+       "chord": "D#m",
+       "text": "عجیبه"
+      }
+     ]
+    },
+    {
+     "text": "عاشقتم یعنی بهت یه وقتایی بیلم یه روزایی رو تعطیلم من دست خودم نیست که",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "عاشقتم یعنی"
+      },
+      {
+       "chord": "C#",
+       "text": "بهت یه وقتایی"
+      },
+      {
+       "chord": "B",
+       "text": "بیلم یه روزایی"
+      },
+      {
+       "chord": "A#m",
+       "text": "رو تعطیلم"
+      },
+      {
+       "chord": "D#m",
+       "text": "من دست خودم نیست که"
+      }
+     ]
+    },
+    {
+     "text": "عاشقتم یعنی تو خیلی فرق داری واسم بدبینمو حساسم من دست خودم نیست که من دست خودم نیست که",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "عاشقتم یعنی"
+      },
+      {
+       "chord": "C#",
+       "text": "تو خیلی"
+      },
+      {
+       "chord": "B",
+       "text": "فرق داری واسم"
+      },
+      {
+       "chord": "A#m",
+       "text": "بدبینمو حساسم"
+      },
+      {
+       "chord": "D#m",
+       "text": "من دست خودم نیست که"
+      },
+      {
+       "chord": "C#",
+       "text": "من دست"
+      },
+      {
+       "chord": "B",
+       "text": "خودم نیست"
+      },
+      {
+       "chord": "D#m",
+       "text": "که"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
