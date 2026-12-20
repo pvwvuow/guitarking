@@ -211,6 +211,7 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "علیرضا بهلولی": p("alireza-bohlouli", "Alireza Bohlouli"),
   "شاهرخ": p("shahrokh", "Shahrokh"),
   "سامی بیگی": p("sami-beigi", "Sami Beigi", "sami-beigi-bg-v2"),
+  "مجید رضوی": p("majid-razavi", "Majid Razavi"),
   "شهریار": p("shahriar", "Shahriar"),
   "امیر تاجیک": p("amir-tajik", "Amir Tajik"),
   "سعید شهروز": p("saeed-shahrouz", "Saeed Shahrouz"),
