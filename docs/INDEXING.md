@@ -19,6 +19,9 @@ normal page; the safe stack is below.
 
 1. Add/update the song's date in `seo/song-dates.json` (`"slug": "YYYY-MM-DD"`,
    the day of the significant change — new song or real chord/lyric fix).
+   This date also feeds the homepage «آهنگ برتر هفته» pool
+   (`src/lib/featured.ts`): only songs dated in the current Persian week
+   (Saturday start, Tehran) can be that week's top song.
 2. Publish (main + gh-pages) and verify the song page is live.
 3. **IndexNow (Bing & partners, not Google):**
    `node scripts/indexnow.mjs --since <publish-date>`

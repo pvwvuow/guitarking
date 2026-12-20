@@ -596,7 +596,7 @@ export default function Home() {
     return () => window.removeEventListener("keydown", onKey);
   }, [toggleTheme, searchOpen, keysOpen]);
 
-  /* weekly featured chord: deterministic rotation over all songs
+  /* weekly top song: popular pick from chords published this Persian week
      (src/lib/featured.ts). Computed after mount so the static prerender
      never freezes one week's pick; the old hardcoded song is only the
      first-paint fallback. */
@@ -928,7 +928,7 @@ export default function Home() {
               {/* featured chord: compact app card, poster beside title */}
               {featured && (
               <div className="mx-auto max-w-6xl px-4 pb-2 pt-5 sm:pt-8">
-                <p className="text-xs font-black opacity-70">{new Date().getHours()<12?tx(enNames,"صبح بخیر","Good morning"):new Date().getHours()<18?tx(enNames,"ظهر بخیر","Good afternoon"):tx(enNames,"عصر بخیر","Good evening")} · {tx(enNames,"آکورد ویژه‌ی این هفته","This week's featured chord")}</p>
+                <p className="text-xs font-black opacity-70">{new Date().getHours()<12?tx(enNames,"صبح بخیر","Good morning"):new Date().getHours()<18?tx(enNames,"ظهر بخیر","Good afternoon"):tx(enNames,"عصر بخیر","Good evening")} · {featuredPick&&!featuredPick.isCurrentWeek?tx(enNames,"تازه‌ترین آهنگ‌ها","Latest songs"):tx(enNames,"آهنگ برتر هفته","This week's top song")}</p>
                 <div className="mt-3 flex items-center gap-4 sm:gap-7">
                   <button draggable onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:featured.slug})} title={tx(enNames,"بکش و بنداز تو کتابخانه","Drag into your library")} onClick={()=>openSong(featured.slug)} aria-label={tx(enNames,`آکورد ${featured.title}`,`${homeEn(featured).title} chord(s)`)} className="group relative w-28 shrink-0 cursor-grab sm:w-44 md:w-52">
                     <span aria-hidden className="absolute -inset-x-4 -bottom-5 top-1/3 rounded-full blur-2xl" style={{background:"radial-gradient(60% 60% at 50% 65%, oklch(0.545 0.212 26 / 0.35), transparent 78%)"}}/>
@@ -943,7 +943,7 @@ export default function Home() {
                       {featured.key&&featured.key!=="—"?<span className="gk-chip !px-3 !py-1 !text-[11px]">{tx(enNames,"کلید","Key")} <b className="chord-latin text-primary">{featured.key}</b></span>:null}
                       {featured.tempo?<span className="gk-chip chord-latin !px-3 !py-1 !text-[11px]">{featured.tempo} BPM</span>:null}
                     </div>
-                    {featuredPick&&<p className="mt-2 px-1 text-[11px] opacity-60">{tx(enNames,`انتخاب این هفته از میان ${featuredPick.poolSize.toLocaleString("fa-IR")} آهنگ گیتارکینگ`,`This week's pick from ${featuredPick.poolSize} GuitarKing songs`)}</p>}
+                    {featuredPick&&<p className="mt-2 px-1 text-[11px] opacity-60">{featuredPick.isCurrentWeek?tx(enNames,`محبوب‌ترین آکورد از میان ${featuredPick.poolSize.toLocaleString("fa-IR")} آهنگ منتشرشده‌ی این هفته`,`Most popular of the ${featuredPick.poolSize} songs published this week`):tx(enNames,"از تازه‌ترین آکوردهای منتشرشده در گیتارکینگ","From the latest chords published on GuitarKing")}</p>}
                     <div className="mt-4 flex flex-wrap gap-2 sm:mt-6 sm:gap-3">
                       <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red gap-2"><Play className="h-4 w-4 fill-current"/>{tx(enNames,"باز کردن آکورد","Open chords")}</Button>
                       <a href="#/chords"><Button variant="outline" className="gk-btn">{tx(enNames,"همه‌ی آکوردها","All chords")}</Button></a>
