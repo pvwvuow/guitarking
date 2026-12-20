@@ -212,7 +212,7 @@ export async function renderSheet(d,page=1){
   const segPad=4,segGap=Math.max(8,F*0.32),dividerW=F*0.9;
   const textW=(s,k=1)=>measure(s,"reg",Math.max(12,F*k)),chordW=(s,k=1)=>measure(s,"xbold",Math.max(13,(F+2)*k));
   const rows=[];
-  const segOf=sg=>({chord:sg.carry?"":(sg.chord?(transposeChord(sg.chord,t)+((sg.one||sg.oneBeat)?"-":"")):""),text:sg.text||""});
+  const segOf=sg=>({chord:sg.carry?"":(sg.chord?(((sg.one||sg.oneBeat)?"-":"")+transposeChord(sg.chord,t)):""),text:sg.text||""});
   const sections=d.sections&&d.sections.length?d.sections:null;
   if(!sections){ // fallback: plain text lines as lyric rows
    for(const ln of (d.text||"").split("\n")){if(!ln.trim()||ln.startsWith("["))continue;
@@ -788,7 +788,7 @@ async function makeSheetPdf(song,t,fonts,emblem){
   const textW=(s,k=1)=>layout(s,"reg",Math.max(12,F*k)).w;
   const chordW=(s,k=1)=>layout(s,"xbold",Math.max(13,(F+2)*k)).w;
   const rows=[];
-  const segOf=sg=>({chord:sg.carry?"":(sg.chord?(transposeChord(sg.chord,t)+((sg.one||sg.oneBeat)?"-":"")):""),
+  const segOf=sg=>({chord:sg.carry?"":(sg.chord?(((sg.one||sg.oneBeat)?"-":"")+transposeChord(sg.chord,t)):""),
    text:sg.text||""});
   const noteH=F*1.25;
   const noteRow=(label,chords)=>rows.push({h:noteH+rowGap*0.6,paint:y=>{

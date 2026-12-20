@@ -47,10 +47,13 @@ export function hidesChord(line: SheetSeg[], si: number, _prevChord?: string): b
   return !!seg.carry;
 }
 
-/** drawn label of a chord segment: one-beat chords carry a trailing
-    hyphen toward the next chord (B- … A reads B-A) */
+/** drawn label of a chord segment: one-beat chords carry a hyphen
+    toward the next chord. The sheet flows RTL (next chord sits to the
+    LEFT), so the hyphen is drawn on the chord's left side, between it
+    and the next chord: visually A -B (Mohammad 2026-12-20: the dash
+    was landing on the right, attached to the previous chord) */
 export function chordLabel(seg: SheetSeg, transposed: string): string {
-  return seg.one ? `${transposed}-` : transposed;
+  return seg.one ? `-${transposed}` : transposed;
 }
 
 /** last drawn chord of a line (for cross-line dedupe), given the
