@@ -1,0 +1,45 @@
+{
+ "slug": "be-chi-zel-mizani-ali-yasini",
+ "title": "به چی زل میزنی",
+ "artist": "علی یاسینی",
+ "key": "Cm",
+ "originalKey": "Gm",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "A#",
+  "Fm",
+  "Gm",
+  "Ab",
+  "C"
+ ],
+ "url": "https://gitarking.ir/song/ali-yasini/be-chi-zel-mizani/",
+ "canonical": "https://gitarking.ir/song/ali-yasini/be-chi-zel-mizani/",
+ "sheet": "https://gitarking.ir/#/song/ali-yasini/be-chi-zel-mizani?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-chi-zel-mizani-ali-yasini.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ali-yasini/be-chi-zel-mizani/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ به چی زل میزنی از علی یاسینی: https://gitarking.ir/song/ali-yasini/be-chi-zel-mizani/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm\nاین روانیو خودت ساختی به چی زل میزنی\nA#  Fm  Gm\nبریزش دور این همه عکسو به چی قفلی زدی گفتی بهم بمون کنارمو خودت رفتی ولی\nCm\nبسمه هر چی کشیدم گل گرفتم این دلو\nA#  Fm  Gm\nقید همه چی رو زدی بیخیال شدی یهو من که همپای تو بودم از کی میزدی جلو\n\n[همخوان]\nCm  Fm  A#  Ab  Gm\nاین شهر منو یاد تو میندازه کسی با تو نمیسازه جز من\nCm  A#  Ab  Gm\nرفتی منو پس میزدی از قصد بری ام بهت حواسم هست اینو صد بار گفتم\n\n[بند 2]\nCm\nاینجا نیستی و صدات میاد تو گوشم\nA#  Fm  Gm\nتوی هر جمعی برم تنها یه گوشم تو خودت خواستی همش تیره بپوشم\nCm  A#  Fm  C\nاین دلم دلتنگته دوباره تو نگاهم کنی اسممو دوست دارم اگه تو صدام کنی\nGm\nمیشه باز صدام کنی...."
+}

@@ -5,13 +5,39 @@
  "key": "Bm",
  "originalKey": "Dm",
  "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Bm",
   "Em",
   "D",
   "A"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/booy-e-gandom-dariush/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/booy-e-gandom-dariush.svg",
- "text": "[همخوان (بین بندها تکرار می‌شود)]\nBm  Em  Bm\nبوی گندم  مال من،  هر چی که دارم مال تو\nEm  Bm\nیه وجب خاک  مال من،  هر چی می‌کارم مال تو\n\n[بند ۱]\nEm  Bm\nاهل طاعونی این  قبیله‌ی مشرقی‌ام\nD  A\nتویی این مسافر شیشه‌ای  شهر فرنگ\nEm  Bm\nپوستم از جنس شبه،  پوست تو از مخمل سرخ\nEm  Bm\nرختم از تاوله،  تن‌پوش تو از پوست پلنگ\n\n[بند ۲]\nEm  Bm\nتو به فکر جنگل آهن و آسمون‌خراش\nD  A\nمن به فکر یه اتاق  اندازه‌ی تو واسه‌ی خواب\nEm  Bm\nتن من خاک منه،  ساقه‌ی گندم تن تو\nEm  Bm\nتن ما تشنه‌ترین،  تشنه‌ی یک قطره‌ی آب\n\n[بند ۳]\nEm  Bm\nشهر تو شهر فرنگ،  آدماش ترمه‌قبا\nD  A\nشهر من شهر دعا،  همه گنبداش طلا\nEm  Bm\nتن تو مثل تبر،  تن من ریشه‌ی سخت\nEm  Bm\nطپش عکس یه قلب  مونده اما رو درخت\n\n[پایان]\nEm  Bm\nنباید مرثیه‌گو باشم  واسه‌ی خاک تنم\nD  A\nتو آخه مسافری،  خون رگ اینجا منم\nEm  Bm\nحالا با هر کی که هست، هر کی که نیست داد می‌زنم\nEm  Bm\nبوی گندم  مال من،  هر چی که دارم مال من\nEm  Bm\nیه وجب خاک  مال من،  هر چی می‌کارم مال من"
+ "url": "https://gitarking.ir/song/dariush/booy-e-gandom/",
+ "canonical": "https://gitarking.ir/song/dariush/booy-e-gandom/",
+ "sheet": "https://gitarking.ir/#/song/dariush/booy-e-gandom?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-gandom-dariush.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/dariush/booy-e-gandom/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بوی گندم از داریوش: https://gitarking.ir/song/dariush/booy-e-gandom/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[همخوان (بین بندها تکرار می‌شود)]\nBm  Em  Bm\nبوی گندم  مال من،  هر چی که دارم مال تو\nBm  Em  Bm\nیه وجب خاک  مال من،  هر چی می‌کارم مال تو\n\n[بند ۱]\nEm  Bm\nاهل طاعونی این  قبیله‌ی مشرقی‌ام\nD  A\nتویی این مسافر شیشه‌ای  شهر فرنگ\nEm  Bm\nپوستم از جنس شبه،  پوست تو از مخمل سرخ\nEm  Bm\nرختم از تاوله،  تن‌پوش تو از پوست پلنگ\n\n[بند ۲]\nEm  Bm\nتو به فکر جنگل آهن و آسمون‌خراش\nD  A\nمن به فکر یه اتاق  اندازه‌ی تو واسه‌ی خواب\nEm  Bm\nتن من خاک منه،  ساقه‌ی گندم تن تو\nEm  Bm\nتن ما تشنه‌ترین،  تشنه‌ی یک قطره‌ی آب\n\n[بند ۳]\nEm  Bm\nشهر تو شهر فرنگ،  آدماش ترمه‌قبا\nD  A\nشهر من شهر دعا،  همه گنبداش طلا\nEm  Bm\nتن تو مثل تبر،  تن من ریشه‌ی سخت\nEm  Bm\nطپش عکس یه قلب  مونده اما رو درخت\n\n[پایان]\nEm  Bm\nنباید مرثیه‌گو باشم  واسه‌ی خاک تنم\nD  A\nتو آخه مسافری،  خون رگ اینجا منم\nEm  Bm\nحالا با هر کی که هست، هر کی که نیست داد می‌زنم\nBm  Em  Bm\nبوی گندم  مال من،  هر چی که دارم مال من\nBm  Em  Bm\nیه وجب خاک  مال من،  هر چی می‌کارم مال من"
 }

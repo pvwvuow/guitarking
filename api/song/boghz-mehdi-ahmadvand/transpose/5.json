@@ -1,0 +1,46 @@
+{
+ "slug": "boghz-mehdi-ahmadvand",
+ "title": "بغض",
+ "artist": "مهدی احمدوند",
+ "key": "Fm",
+ "originalKey": "Cm",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "A#m",
+  "F",
+  "F#m",
+  "Ab",
+  "F#",
+  "Ebm"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-ahmadvand/boghz/",
+ "canonical": "https://gitarking.ir/song/mehdi-ahmadvand/boghz/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-ahmadvand/boghz?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fboghz-mehdi-ahmadvand.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-ahmadvand/boghz/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بغض از مهدی احمدوند: https://gitarking.ir/song/mehdi-ahmadvand/boghz/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nFm  A#m\nحسرت دیدن گنبد طلا حرمت\nF  F#m\nداره مثل بغضی کهنه به دلم چنگ میزنه\nAb  F#\nاونقدر از تو دور شدم که این روزا حس میکنم\nFm  Ebm  A#m  Fm\nغم غربت به دنیا روی شونه‌ی منه\n\n[بند 2]\nFm  Ebm\nاونقدر از تو دور شدم\nA#m  Fm\nکه این روزا حس میکنم\nFm  F#  Fm\nهمه‌ی جهان فقط قد یه زندونه برام\nA#m  Fm\nمن که عمر به هواییه یه بار دیدنتم\n\n[بند 3]\nFm  Ebm  Fm  Ebm\nبگو پس کی نوبت من میشه پابوست بیام\nFm  Ab  F#\nمیدونم پاتوق هرچی دل شکستس حرمه\nF  Ebm  F#  F#m\nهرکی از غربت این زمونه خستس حرمه\nFm  Ab  F#\nهر کی از دنیا بریده این روزا سمت تونه\n\n[بند 4]\nF  Ebm  F#  F#m\nهرکی هرچی که دره به روش بستس حرمه"
+}

@@ -5,13 +5,39 @@
  "key": "D#m",
  "originalKey": "Dm",
  "transpose": 1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "D#m",
   "B",
   "A#",
   "G#m"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/bia-benevisim-mahasti/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/bia-benevisim-mahasti.svg",
- "text": "[همخوان]\nD#m\nبیا بنویسیم روی خاک رو درخت\nB  A#\nرو پر پرنده رو  ابرا\nD#m\nبیا بنویسیم روی برگ روی آب\nB  D#m\nتوی دفتر موج رو  دریا\nبیا بنویسیم که خدا ته قلب آینه‌ست\nG#m  A#\nمثل شور فریاد یا نفس  تو حصار سینه‌ست\nB\nبا همیشه موندن وقتی که هیچی موندنی نیست\nG#m  A#\nاوج هر صدای عاشقه که  شکستنی نیست\n\n[بند ۱]\nD#m\nبا صدام میام همه‌جا تو رو می‌نویسم\nB  A#\nروی آینه‌ی گریه‌هام  گونه‌های خیسم\nD#m\nای که معنی اسم تو آسمون پاکه\nG#m  D#m\nریشه‌ی صدا نبض عشق  زیر پوست خاکه\n\n[بند ۲]\nتوی خواب خاک ریشه‌ها موسم شکفتن\nB  A#\nهمصدای من می‌خونن  وقت از تو گفتن\nD#m\nچشم بستمو تو بیا به سپیده وا کن\nG#m  D#m\nبا ترانه‌ی نفسات  باغچه رو صدا کن\n\n[بند ۳]\nبا ترانه‌ی نفسات من ترانه می‌گم\nB  A#\nاسمتو مثل یه غزل  عاشقانه می‌گم\nD#m\nبیا که دیگه وقتشه وقت برگشتنه\nG#m  D#m\nبوی پیرهنت که بیاد  لحظه‌ی دیدنه"
+ "url": "https://gitarking.ir/song/mahasti/bia-benevisim/",
+ "canonical": "https://gitarking.ir/song/mahasti/bia-benevisim/",
+ "sheet": "https://gitarking.ir/#/song/mahasti/bia-benevisim?transpose=1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbia-benevisim-mahasti.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mahasti/bia-benevisim/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بیا بنویسیم از مهستی: https://gitarking.ir/song/mahasti/bia-benevisim/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[همخوان]\nD#m\nبیا بنویسیم روی خاک رو درخت\nB  A#\nرو پر پرنده رو  ابرا\nD#m\nبیا بنویسیم روی برگ روی آب\nB  D#m\nتوی دفتر موج رو  دریا\nD#m\nبیا بنویسیم که خدا ته قلب آینه‌ست\nG#m  A#\nمثل شور فریاد یا نفس  تو حصار سینه‌ست\nB\nبا همیشه موندن وقتی که هیچی موندنی نیست\nG#m  A#\nاوج هر صدای عاشقه که  شکستنی نیست\n\n[بند ۱]\nD#m\nبا صدام میام همه‌جا تو رو می‌نویسم\nB  A#\nروی آینه‌ی گریه‌هام  گونه‌های خیسم\nD#m\nای که معنی اسم تو آسمون پاکه\nG#m  D#m\nریشه‌ی صدا نبض عشق  زیر پوست خاکه\n\n[بند ۲]\nD#m\nتوی خواب خاک ریشه‌ها موسم شکفتن\nB  A#\nهمصدای من می‌خونن  وقت از تو گفتن\nD#m\nچشم بستمو تو بیا به سپیده وا کن\nG#m  D#m\nبا ترانه‌ی نفسات  باغچه رو صدا کن\n\n[بند ۳]\nD#m\nبا ترانه‌ی نفسات من ترانه می‌گم\nB  A#\nاسمتو مثل یه غزل  عاشقانه می‌گم\nD#m\nبیا که دیگه وقتشه وقت برگشتنه\nG#m  D#m\nبوی پیرهنت که بیاد  لحظه‌ی دیدنه"
 }

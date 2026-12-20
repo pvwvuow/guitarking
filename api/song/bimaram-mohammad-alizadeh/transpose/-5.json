@@ -1,0 +1,44 @@
+{
+ "slug": "bimaram-mohammad-alizadeh",
+ "title": "بیمارم",
+ "artist": "محمد علیزاده",
+ "key": "Bm",
+ "originalKey": "Em",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Bm",
+  "Em",
+  "A",
+  "G",
+  "F#"
+ ],
+ "url": "https://gitarking.ir/song/mohammad-alizadeh/bimaram/",
+ "canonical": "https://gitarking.ir/song/mohammad-alizadeh/bimaram/",
+ "sheet": "https://gitarking.ir/#/song/mohammad-alizadeh/bimaram?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbimaram-mohammad-alizadeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohammad-alizadeh/bimaram/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بیمارم از محمد علیزاده: https://gitarking.ir/song/mohammad-alizadeh/bimaram/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nBm  Em  Bm  A\nباز روبروی با چشمای خیس طرز نگاهت مثل همیشه نیست\nA  Em  G  F#\nدستاتو میگیرم آروم بشی با اینکه تو دلیل آرامشی\nBm  Em  Bm  A\nخلوت نکن عشقم اینجا با خودت من هستمو موندی تنها با خودت\nA  Em  G  F#\nکاشکی میدونستی توو چه حالیم تو با کی میجنگی من که دست خالیم\n\n[بند 2]\nBm  A  G  F#\nبیمارم دلیل درد قلب من اینه میبینم نگاهتو دوباره غمگینه چه سخته وقتی آدم انتهای زندگیشو میبینه\nBm  Em  A  G  F#\nمن هستم به من بگو تموم درداتو پاک کردم با اشک چشمم اشک چشماتو چه فرقی داره اینکه من مقصرم یا تو\nBm  Em  Bm  A\nحرف دلم عوض نمیشه عاشقم کارم همینه من همیشه عاشقم\nA  Em  G  F#\nیادت نره غمت غم ما دوتاست اشتباست همین که دست ما دوتا جداست\n\n[بند 3]\nBm  Em  Bm  A\nچی شد که اینجوری حالت بده بازم به ما زمونه پشت پا زده\nA  Em  G  F#\nمن میدونم بازم تو واسم بگو خیس شده از اشک تو لباسم بگو\nبیمارم دلیل درد قلب من..."
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "bi-defa-mehdi-yarrahi",
+ "title": "بی‌دفاع",
+ "artist": "مهدی یراحی",
+ "key": "Em",
+ "originalKey": "F#m",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "C",
+  "Am",
+  "D",
+  "Bm",
+  "G",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-yarrahi/bi-defa/",
+ "canonical": "https://gitarking.ir/song/mehdi-yarrahi/bi-defa/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-yarrahi/bi-defa?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-defa-mehdi-yarrahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-yarrahi/bi-defa/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بی‌دفاع از مهدی یراحی: https://gitarking.ir/song/mehdi-yarrahi/bi-defa/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  C  Em  Em-  C-  Am  D  Am  Em\nاین آخرین دفاعمه راضیم از جرم خودم از این لحظه فرار عاشق زندان‌بان شدم\nEm  C  Em  Em-  C-  Am  D  Am  Em\nاین آخرین دفاعمه پیش تو اقرار می‌کنم اگه گناه عشق من دوباره تکرار می‌کنم\nBm  C  D  Em  Bm  C  D  C  Am\nبا خبرم از آخر هر ضربه‌ی نگاه تو من پاک میشم تو تن آغوش بی‌گناه تو\nAm  C  Am-  C  C  Am  Bm\nدری که بستم رو خودم دوباره وا نمی‌کنم برای بخشیده شدن هرگز دعا نمی‌کنم\n\n[بند 2]\nAm  Em-  D-  C  D  G  C  Am  Em\nابد نوشتم رو تن این میله‌های انتظار تا روز آخر جرممو هر روز یاد من بیار\nC  Em-  D  D  G  C  Am-  Em\nآزاد نکن دلیله منو وقتی نمی‌تونم برم ازت فرار نمی‌کنم وقتی خودم مقصرم مقصرم\n\n[همخوان]\nBm  C  Am  Em  Bm  C  Am-  Em\nبرای احساسم به تو یک عمر زندونی کمه من بی‌دفاعم پیش تو این آخرین دفاعمه دفاعمه\n\n[↻ تکرار «دری که بستم رو خودم»]\n↻\nدری که بستم رو خودم …"
+}

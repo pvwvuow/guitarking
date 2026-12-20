@@ -1,0 +1,44 @@
+{
+ "slug": "behtarin-vaght-siamak-abbasi",
+ "title": "بهترین وقت",
+ "artist": "سیامک عباسی",
+ "key": "G#m",
+ "originalKey": "Am",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "C#m",
+  "D#m",
+  "E",
+  "F#"
+ ],
+ "url": "https://gitarking.ir/song/siamak-abbasi/behtarin-vaght/",
+ "canonical": "https://gitarking.ir/song/siamak-abbasi/behtarin-vaght/",
+ "sheet": "https://gitarking.ir/#/song/siamak-abbasi/behtarin-vaght?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehtarin-vaght-siamak-abbasi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/siamak-abbasi/behtarin-vaght/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بهترین وقت از سیامک عباسی: https://gitarking.ir/song/siamak-abbasi/behtarin-vaght/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nG#m  C#m  D#m  G#m\nتنهام و از همه دلسرد صدامو بشنو و برگرد فاصله دیوونه ترم کرد\nG#m  C#m  D#m  G#m\nآخه تو خود بهاری بیا تا عشقو بیاری واسه تو که نداره کاری\n\n[همخوان]\nG#m  E  F#  C#m  D#m  F#  D#m  E  F#  G#m\nحالا بهترین وقته واسه اینکه دوباره برگردی هرگز یادم نمیره لحظه ای رو که عاشقم کردی\n\n[↻ تکرار همخوان]\nG#m\nحالا بهترین وقته …\n\n[بند 2]\nG#m  F#  E  C#m  D#m  F#  D#m  E  F#  G#m\nخسته نشو از دست دلی که دل به تو و عشق تو بسته بازم با تو می سازم همه پل هایی که بینمون شکسته\nG#m  F#  E  C#m  D#m  F#  D#m  E  F#  G#m\nوقتی وسط سختی دستمو گرفتی راهمون یکی شه این غم دوری مون از هم نمیمونه میگذره خاطره میشه\n\n[↻ تکرار «حالا بهترین وقته»]\nG#m\nحالا بهترین وقته …"
+}

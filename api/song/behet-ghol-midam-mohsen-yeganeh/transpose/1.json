@@ -1,0 +1,43 @@
+{
+ "slug": "behet-ghol-midam-mohsen-yeganeh",
+ "title": "بهت قول میدم",
+ "artist": "محسن یگانه",
+ "key": "Dm",
+ "originalKey": "C#m",
+ "transpose": 1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "C",
+  "A#",
+  "A"
+ ],
+ "url": "https://gitarking.ir/song/mohsen-yeganeh/behet-ghol-midam/",
+ "canonical": "https://gitarking.ir/song/mohsen-yeganeh/behet-ghol-midam/",
+ "sheet": "https://gitarking.ir/#/song/mohsen-yeganeh/behet-ghol-midam?transpose=1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbehet-ghol-midam-mohsen-yeganeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohsen-yeganeh/behet-ghol-midam/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بهت قول میدم از محسن یگانه: https://gitarking.ir/song/mohsen-yeganeh/behet-ghol-midam/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[ورس ۱]\nDm  C\nخودت میخوای بری خاطره شی اما دلت میسوزه تظاهر میکنی عاشقمی این بازی هر روزه\nA#  A\nنترس آدم دم رفتن همش دلشوره میگیره دو روز بگذره این دلشوره‌ها از خاطرت میره\n\n[ترجیع‌بند]\nDm  C\nبهت قول میدم سخت نیست لااقل برای تو راحت باش دورم از تو و دنیای تو\nA#  A\nراحت باش هیچ کس نمیاد جای تو دلشوره دارم من واسه فردای تو\n\n[ورس ۲]\nDm  C\nاز عشق هر چیزی که میشناسمو از من گرفتی تو تو باقی مونده ی احساسمو از من گرفتی و\nA#  A\nمیخوای من باشی و یادت بره مایی وجود داره خودت آماده ی رفتنی و ترست نمیذاره\n\n[پل]\nDm  C\nاصلاً نترس راحت برو بی من هیچکی به جز تو منو یادش نیست\nA#  A\nفکر کردی کی از من خبر داره راحت برو هیچکی حواسش نیست\n\n[پایان]\nDm  C\nمسیرمون با هم یکی بود ولی مقصد جدا\nA#  A\nدل بی اون پره غم پره بغضم خدا"
+}

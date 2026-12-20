@@ -1,0 +1,46 @@
+{
+ "slug": "booye-eydi-farhad-mehrad",
+ "title": "بوی عیدی",
+ "artist": "فرهاد مهراد",
+ "key": "Fm",
+ "originalKey": "Am",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "C#",
+  "G#",
+  "D#",
+  "A#",
+  "A#m",
+  "Cm"
+ ],
+ "url": "https://gitarking.ir/song/farhad-mehrad/booye-eydi/",
+ "canonical": "https://gitarking.ir/song/farhad-mehrad/booye-eydi/",
+ "sheet": "https://gitarking.ir/#/song/farhad-mehrad/booye-eydi?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooye-eydi-farhad-mehrad.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/farhad-mehrad/booye-eydi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بوی عیدی از فرهاد مهراد: https://gitarking.ir/song/farhad-mehrad/booye-eydi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nFm  C#  G#  C#  D#  Fm  D#  A#  A#m  C#  D#  Fm\nبوی عیدی بوی توپ بوی کاغذ رنگی بوی تند ماهی دودی وسط سفره ی نو\nFm  D#  A#  A#m  C#  D#  Fm  C#  D#  Fm  G#  A#m  Fm\nبوی یاس جانماز ترمه ی مادربزرگ با اینا زمستونو سر می کنم با اینا خستگی مو در می کنم\nG#  D#  A#  Fm  D#  C#  Cm  A#m  Fm\nشادی شکستن قلک پول وحشت گم شدن سکه ی عیدی از شمردن زیاد\nCm  D#  A#  A#m  C#  D#  Fm  C#  D#  Fm  G#  A#m  Fm\nبوی اسکناس تا نخورده ی لای کتاب با اینا زمستون و سر می کنم با اینا خستگی مو در می کنم\n\n[بند 2]\nG#  Cm  Fm  D#  C#  G#  Fm  D#  C#\nفکر قاشق زدن یه دختر چادر سیاه شوق یک خیز بلند از روی بوته های نور\nFm  D#  C#  Fm  C#  D#  Fm  G#  A#m  Fm\nبرق کفش جفت شده تو گنجه ها با اینا زمستون و سر می کنم با اینا خستگی مو در می کنم\nG#  D#  A#  Fm  D#  C#  Cm  A#m  Fm\nعشق یک ستاره ساختن با دولک ترس ناتموم گذاشتن جریمه های عید مدرسه\nCm  D#  A#  A#m  C#  D#  Fm  C#  D#  Fm  G#  A#m  Fm\nبوی گل محمدی که خشک شده لای کتاب با اینا زمستون و سر می کنم با اینا خستگی مو در می کنم\n\n[بند 3]\nFm  C#  G#  C#  D#  Fm  D#  A#  A#m  C#  D#  Fm\nبوی باغچه بوی حوض عطر خوب نذری شب جمعه پی فانوس توی کوچه گم شدن\nFm  D#  A#  A#m  C#  D#  Fm  C#  D#  Fm  G#  A#m  Fm\nتوی جوی لاجوردی هوس یه آب تنی با اینا زمستون و سر می کنم با اینا خستگی مو در می کنم"
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "bi-marefat-reza-adeli",
+ "title": "بی معرفت",
+ "artist": "رضا عادلی",
+ "key": "F#m",
+ "originalKey": "Gm",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "G",
+  "Bm",
+  "A",
+  "Em",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/reza-adeli/bi-marefat/",
+ "canonical": "https://gitarking.ir/song/reza-adeli/bi-marefat/",
+ "sheet": "https://gitarking.ir/#/song/reza-adeli/bi-marefat?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/reza-adeli/bi-marefat/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بی معرفت از رضا عادلی: https://gitarking.ir/song/reza-adeli/bi-marefat/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  G  F#m  G\nدوباره دل هواتو کرده تو کجایی عشق من ... تو مال من بودی و نیستی این روزا تو فال من\nBm  A  G  F#m\nتو از دقیقه ای که رفتی حال خوش ندارمو جون ندارمو تو کجایی\nA  G  F#m  Em\nبعد تو نمیتونم که چشم رو هم بذارمو پایان بده به این جدایی\n\n[همخوان]\nBm  F#m  G  F#m\nبی معرفت واسه دل تو من غرورمو کشتم منم یه روزی خنده رو لبام داشتم تو کجایی\nA  G  Em  G  Em  A  G  Bm\nبی معرفت بگو مگه تو رو دوس نداشتم کم برداشتم ولی واست کم نذاشتم تو کجایی بی معرفت\nF#m  G  F#m  G  Em  A\nبگو کی دزدیده قلبتو عزیزم کی باعث شد اینجوری اشک بریزم کی مث من میخوادت\n\n[بند 2]\nBm  F#m  G  Em  F#m\nبعد از تو در به در شدم از هر عشقی سرد سرد شدم من از خدا هم این روزا طرد شدم\nBm  A  G  F#m\nدنیا سر سازش نداره باهام عاشق شدم با اختیار تام نامردیه که کسی بیاد بجام\n\n[↻ تکرار «بی معرفت واسه دل تو»]\n↻\nبی معرفت واسه دل تو …"
+}

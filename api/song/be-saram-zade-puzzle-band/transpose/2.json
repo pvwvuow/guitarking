@@ -1,0 +1,43 @@
+{
+ "slug": "be-saram-zade-puzzle-band",
+ "title": "به سرم زده",
+ "artist": "پازل بند",
+ "key": "G",
+ "originalKey": "F",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "Bb",
+  "G#",
+  "G"
+ ],
+ "url": "https://gitarking.ir/song/puzzle-band/be-saram-zade/",
+ "canonical": "https://gitarking.ir/song/puzzle-band/be-saram-zade/",
+ "sheet": "https://gitarking.ir/#/song/puzzle-band/be-saram-zade?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/puzzle-band/be-saram-zade/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ به سرم زده از پازل بند: https://gitarking.ir/song/puzzle-band/be-saram-zade/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm  Bb\nمنم اونکه یه تنه سر تو با همه در افتاد منم اونکه یه شب حالا دیگه میبریش از یاد\nG#  G\nمنم اون که تو دلش عاشقی قدغنه اونی که رفتو رفت دلتو پس داد\nCm  Bb\nمنم اونکه میتونه دیگه نخواد تو رو از فردا منم اون دیوونه ای که یسره با هزار سودا\nG#  G\nآره لاف زدی فقط دیگه حرفشو نزن نبودی اصلا ماله این حرفا\n\n[بند 2]\nCm  Bb\nبه سرم زده بکنم از تو بزنم زیر هر چی که هستو نمیخوا جلو راه تو سد شم بیخیال بذار آدم بد شم\nG#  G\nمنم مثله تو سرد و مریضم بردار عکساتو از رویه میزم تو گوش ام نگو عزیزم\nCm  Bb\nبه سرم زده بکنم از تو بیخیاله اون چشمای مست تو بیفتی نمیتونی پاشی برو بهتره خاطره باشی\nG#  G\nتو میگفتی که آدمش هستی یه دفعه دیگه چشماتو بستی که قلبع منو شکستی تو گوشم دیگه نگو عزیزم\n\n[بند 3]\nCm  Bb\nمنم اونکه به همه آرزو هاش تو رو ترجیح داد تویی اونکه میزدش دلو همه سر من فریاد\nG#  G\nسرم اومده بدش بدم اومده از عشق دلی که خستست تو رو نمیخواد\nCm  Bb\nکارت افتاده بهم برو ازم دیگه دست بردار حالو روزمو ببین دور و برم پر ته سیگار\nG#  G\nتو بهم زدی تنه حالا نوبته منه ولی تو انگار شدی طلبکار\n\n[بند 4]\nبه سرم زده بکنم از تو .."
+}

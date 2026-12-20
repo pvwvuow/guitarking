@@ -5,13 +5,39 @@
  "key": "Gm",
  "originalKey": "Em",
  "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Gm",
   "Cm",
   "G#",
   "A#"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/be-sooye-to-ali-zand-vakili/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/be-sooye-to-ali-zand-vakili.svg",
+ "url": "https://gitarking.ir/song/ali-zand-vakili/be-sooye-to/",
+ "canonical": "https://gitarking.ir/song/ali-zand-vakili/be-sooye-to/",
+ "sheet": "https://gitarking.ir/#/song/ali-zand-vakili/be-sooye-to?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-sooye-to-ali-zand-vakili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ali-zand-vakili/be-sooye-to/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ به سوی تو از علی زند وکیلی: https://gitarking.ir/song/ali-zand-vakili/be-sooye-to/",
+  "site": "https://gitarking.ir/"
+ },
  "text": "[بند ۱]\nGm  Cm  G#\nبه سوی تو به شوق  روی تو به طرف کوی تو\nGm  A#\nسپیده‌دم آیم مگر تو را  جویم، بگو کجایی\nGm  Cm\nنشان تو گه از  زمین گاهی ز آسمان جویم\nG#  A#\nببین چه بی‌پروا ره تو  می‌پویم، بگو کجایی\nCm  Gm\nکی رود رخ ماهت از  نظرم، نظرم\nG#  A#\nبه غیر نامت کی  نام دگر ببرم\n\n[همخوان (تکرار می‌شود)]\nGm  A#\nاگر تو را جویم  حدیث دل گویم، بگو کجایی\nCm  Gm\nبه دست تو دادم دل  پریشانم، دگر چه خواهی\nG#  A#\nفتاده‌ام از پا بگو  که از جانم، دگر چه خواهی\n\n[بند ۲]\nGm  Cm\nیک دم از خیال  من نمی‌روی ای غزال من\nG#  A#\nدگر چه پرسی ز  حال من\nCm  Gm\nتا هستم من اسیر  کوی توام\nG#  A#\nبه آرزوی  توام"
 }

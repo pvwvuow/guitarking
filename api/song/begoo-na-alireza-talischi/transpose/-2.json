@@ -1,0 +1,44 @@
+{
+ "slug": "begoo-na-alireza-talischi",
+ "title": "بگو نه",
+ "artist": "علیرضا طلیسچی",
+ "key": "Ab",
+ "originalKey": "Bb",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "Ab",
+  "Gm",
+  "A#",
+  "Fm"
+ ],
+ "url": "https://gitarking.ir/song/alireza-talischi/begoo-na/",
+ "canonical": "https://gitarking.ir/song/alireza-talischi/begoo-na/",
+ "sheet": "https://gitarking.ir/#/song/alireza-talischi/begoo-na?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbegoo-na-alireza-talischi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/alireza-talischi/begoo-na/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بگو نه از علیرضا طلیسچی: https://gitarking.ir/song/alireza-talischi/begoo-na/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm  Ab  Gm  A#  Ab  Cm\nترس از چی من کنارتم پس من چی نمی تونیم واسه کسی عوض شیم عوض شی عوض شی\nCm  Ab  Gm  A#  Ab  Cm\nیه نشون منو به هوای تو میکشوند بگو مال منی بگو بهشون بهشون بهشون\nCm  Ab  Gm  A#  Ab  Gm  A#\nبگو نه هواتو دارم بگو نه تنهات نمیزارم بگو نه بگو من دوستش دارم بگو نه\nCm  Ab  Gm  A#  Ab  Fm  A#\nبگو نه چرا چشمات بی روحه بگو نه پشتت به کوهه بگو نه آینده با شکوهه\n\n[بند 2]\nCm  Ab  Gm  A#  Ab  Gm\nتو رو دارم یعنی حالم با هوای تو جوره یعنی قلبم واس تو بی غروره یعنی دل وابسی از دنیام دوره\nCm  Ab  Gm  A#  Ab  Gm\nمنو داری توی قلبم همیشگی من باش بمونو معنی زندگی من باش با تو بودن داره حس میشه فرقاش\nبگو نه هواتو دارم بگو نه..."
+}

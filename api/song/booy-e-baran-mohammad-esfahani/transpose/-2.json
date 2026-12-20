@@ -1,0 +1,49 @@
+{
+ "slug": "booy-e-baran-mohammad-esfahani",
+ "title": "بوی باران",
+ "artist": "محمد اصفهانی",
+ "key": "Fm",
+ "originalKey": "Gm",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "Ab",
+  "Fm7",
+  "A#",
+  "A#m",
+  "Db",
+  "C",
+  "F",
+  "F7",
+  "D#"
+ ],
+ "url": "https://gitarking.ir/song/mohammad-esfahani/booy-e-baran/",
+ "canonical": "https://gitarking.ir/song/mohammad-esfahani/booy-e-baran/",
+ "sheet": "https://gitarking.ir/#/song/mohammad-esfahani/booy-e-baran?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohammad-esfahani/booy-e-baran/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بوی باران از محمد اصفهانی: https://gitarking.ir/song/mohammad-esfahani/booy-e-baran/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nFm  Ab  Fm7  A#  Fm  Ab  Fm7  A#\nای که بوی باران شکفته در هوایت یاد از آن بهاران که شد خزان به پایت\nA#m  Db  C  Fm\nشد خزان به پایت بهار باور من سایه‌بان مهرت نمانده بر سر من\nFm  Ab  Fm7  A#  Fm  Ab  Fm7  A#\nجز غمت ندارم به حال دل گواهی ای که نور چشمم در این شب سیاهی\nA#m  Db  C  Fm\nچشم من به راهت همیشه تا بیایی باغ من بهارم بهشت من کجایی\n\n[همخوان]\nFm  F  F7  A#m\nجان من کجایی کجایی که بی تو دل شکسته‌ام\nD#  Db  Ab  C\nسر به زانوی غم نهادم به گوشه‌ای نشسته‌ام\nFm  F  F7  A#m\nآتشم به جان و خموشم چو نای مانده از نوا\nD#  Db  Ab  C\nمانده با نگاهی به راهی که میرود به ناکجا\nFm  D#  Fm-  Ab\nای گل آشنا بیقرارم بیا وای از این غم جدایی"
+}
