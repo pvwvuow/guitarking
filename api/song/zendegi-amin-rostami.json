@@ -1,0 +1,191 @@
+{
+ "slug": "zendegi-amin-rostami",
+ "title": "زندگی",
+ "artist": "امین رستمی",
+ "titleEn": "Zendegi",
+ "artistEn": "Amin Rostami",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Am",
+  "G",
+  "F",
+  "E"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/zendegi-amin-rostami/",
+ "appUrl": "https://gitarking.ir/#/song/zendegi-amin-rostami",
+ "artistUrl": "https://gitarking.ir/artist/amin-rostami/",
+ "sheet": "https://gitarking.ir/#/song/zendegi-amin-rostami?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/zendegi-amin-rostami/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/zendegi-amin-rostami/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زندگی از امین رستمی: https://gitarking.ir/song/zendegi-amin-rostami/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "روی ساحل اسممو بازم ... بنویس با عشق گل نازم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "روی ساحل اسممو بازم ..."
+      },
+      {
+       "chord": "G",
+       "text": "بنویس با عشق گل نازم"
+      }
+     ]
+    },
+    {
+     "text": "بنویس تنگه دلت واسم ... بگو که هنوز واست خاصم",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "بنویس تنگه دلت واسم ..."
+      },
+      {
+       "chord": "E",
+       "text": "بگو که هنوز واست خاصم"
+      }
+     ]
+    },
+    {
+     "text": "بگو که تو هم هوات سرده ... بنویس کاشکی که برگرده",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بگو که تو هم هوات سرده ..."
+      },
+      {
+       "chord": "G",
+       "text": "بنویس کاشکی که برگرده"
+      }
+     ]
+    },
+    {
+     "text": "میدونم بین ما چیزی نیس ... منو تو دوریم با چشم خیس",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "میدونم بین ما چیزی نیس ..."
+      },
+      {
+       "chord": "E",
+       "text": "منو تو دوریم با چشم خیس"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "عزیزم دل دیوونه طاقت نداره ... نمیشه یکی بره خاطرشو جا بذاره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عزیزم دل دیوونه طاقت نداره ..."
+      },
+      {
+       "chord": "G",
+       "text": "نمیشه یکی بره خاطرشو جا بذاره"
+      }
+     ]
+    },
+    {
+     "text": "عزیزم میدونی بی تو خرابه حالم ... غروبا میریزه سرم غمای عالم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "عزیزم میدونی بی تو خرابه حالم ..."
+      },
+      {
+       "chord": "G",
+       "text": "غروبا میریزه سرم غمای عالم"
+      }
+     ]
+    },
+    {
+     "text": "اونکه عشقمه داره میره ... میره و غم جاشو میگیره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "اونکه عشقمه داره میره ..."
+      },
+      {
+       "chord": "G",
+       "text": "میره و غم جاشو میگیره"
+      }
+     ]
+    },
+    {
+     "text": "تو دلم یه عشق نیمه کاره ... خاطرش تنهام نمیذاره",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "تو دلم یه عشق نیمه کاره ..."
+      },
+      {
+       "chord": "E",
+       "text": "خاطرش تنهام نمیذاره"
+      }
+     ]
+    },
+    {
+     "text": "یه چیزی میریزه تو قلبم ... بی تو سخته زندگی قطعا",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "یه چیزی میریزه تو قلبم ..."
+      },
+      {
+       "chord": "G",
+       "text": "بی تو سخته زندگی قطعا"
+      }
+     ]
+    },
+    {
+     "text": "خوابشو دیده بودم قبلا ... تو داری میری بدون من",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "خوابشو دیده بودم قبلا ..."
+      },
+      {
+       "chord": "E",
+       "text": "تو داری میری بدون من"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

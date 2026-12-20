@@ -1,15 +1,3 @@
 آکورد آهنگ دل نشکن از مهدی احمدوند
-گام: Dm
-منبع: گیتارکینگ https://gitarking.ir/song/tg63/
-
-[بند 1]
-Dm  Eb  Dm-  Dm  Eb  F-  Eb  F  Cm-  F  Eb  Dm
-(دلتنگم  دل نکن  غمگینم   دل نشکن
-Dm  Eb  Dm-  Dm  Eb  F-  Eb  F  Cm-  F  Eb  Dm
-دلدارت  دل گیره  نباشی   میمیره ۲)
-Dm  Eb  Dm-  Dm  Eb  F-  Eb  F  Cm-  F  Eb  Dm
-(دلگیرم  یادم باش  نزدیکم   باشی کاش
-Dm  Eb  Dm-  Dm  Eb  F-  Eb  F  Cm-  F  Eb  Dm
-غمگینم  میدونم   از قلبت  بیرونم ۲)
-
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/tg63/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+نشانی تازه: https://gitarking.ir/song/del-nashkan-mehdi-ahmadvand/
+JSON: https://gitarking.ir/api/song/del-nashkan-mehdi-ahmadvand.json

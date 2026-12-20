@@ -1,0 +1,190 @@
+{
+ "slug": "yalda-aref-alizadeh",
+ "title": "یلدا",
+ "artist": "عارف علیزاده",
+ "titleEn": "Yalda",
+ "artistEn": "Aref Alizadeh",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Gm",
+  "D",
+  "Cm",
+  "Eb"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/yalda-aref-alizadeh/",
+ "appUrl": "https://gitarking.ir/#/song/yalda-aref-alizadeh",
+ "artistUrl": "https://gitarking.ir/artist/aref-alizadeh/",
+ "sheet": "https://gitarking.ir/#/song/yalda-aref-alizadeh?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyalda-aref-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/yalda-aref-alizadeh/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/yalda-aref-alizadeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ یلدا از عارف علیزاده: https://gitarking.ir/song/yalda-aref-alizadeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "برگه",
+   "lines": [
+    {
+     "text": "امشب بازم دور همیم گل میگیم و گل میشنویم",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "امشب بازم دور همیم"
+      },
+      {
+       "chord": "D",
+       "text": "گل میگیم و گل میشنویم"
+      }
+     ]
+    },
+    {
+     "text": "سرده بیرون و گرم خونه چمدون دی رو ایوونه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "سرده بیرون و گرم خونه"
+      },
+      {
+       "chord": "D",
+       "text": "چمدون دی رو ایوونه"
+      }
+     ]
+    },
+    {
+     "text": "قرمزه انار دونه دونه عشقمون مثه یلدا میمونه",
+     "segments": [
+      {
+       "chord": "Cm",
+       "text": "قرمزه انار دونه دونه"
+      },
+      {
+       "chord": "Gm",
+       "text": "عشقمون"
+      },
+      {
+       "chord": "Cm",
+       "text": "مثه یلدا"
+      },
+      {
+       "chord": "Gm",
+       "text": "میمونه"
+      }
+     ]
+    },
+    {
+     "text": "لبخندت ی قاچ هندوونه شیرینه سر سفرمونه",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "لبخندت ی قاچ"
+      },
+      {
+       "chord": "Cm",
+       "text": "هندوونه"
+      },
+      {
+       "chord": "D",
+       "text": "شیرینه سر"
+      },
+      {
+       "chord": "Gm",
+       "text": "سفرمونه"
+      }
+     ]
+    },
+    {
+     "text": "یلدا توی نگاته توو چشمای سیاته ... توو خنده ی لباته توو مشکی موهاته",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "یلدا"
+      },
+      {
+       "chord": "Cm",
+       "text": "توی نگاته"
+      },
+      {
+       "chord": "Gm",
+       "text": "توو چشمای سیاته ..."
+      },
+      {
+       "chord": "Eb",
+       "text": "توو خنده ی"
+      },
+      {
+       "chord": "D",
+       "text": "لباته"
+      },
+      {
+       "chord": "Cm",
+       "text": "توو مشکی"
+      },
+      {
+       "chord": "Gm",
+       "text": "موهاته"
+      }
+     ]
+    },
+    {
+     "text": "وای که دل از خداشه یلدا پیش تو باشه ... وقتیکه نیستی پیشش بهونه میتراشه",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "وای که دل از خداشه"
+      },
+      {
+       "chord": "Cm",
+       "text": "یلدا پیش تو باشه ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "وقتیکه نیستی"
+      },
+      {
+       "chord": "Eb",
+       "text": "پیشش"
+      },
+      {
+       "chord": "D",
+       "text": "بهونه"
+      },
+      {
+       "chord": "Cm",
+       "text": "میتراشه"
+      },
+      {
+       "chord": "Gm",
+       "text": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

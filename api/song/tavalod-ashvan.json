@@ -1,0 +1,334 @@
+{
+ "slug": "tavalod-ashvan",
+ "title": "تولد",
+ "artist": "اشوان",
+ "titleEn": "Tavalod",
+ "artistEn": "Ashvan",
+ "key": "F#m",
+ "originalKey": "F#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "سخت",
+ "chords": [
+  "B",
+  "A",
+  "F#m",
+  "E",
+  "C#m",
+  "G#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/tavalod-ashvan/",
+ "appUrl": "https://gitarking.ir/#/song/tavalod-ashvan",
+ "artistUrl": "https://gitarking.ir/artist/ashvan/",
+ "sheet": "https://gitarking.ir/#/song/tavalod-ashvan?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavalod-ashvan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/tavalod-ashvan/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/tavalod-ashvan/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ تولد از اشوان: https://gitarking.ir/song/tavalod-ashvan/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "شب تولد توئه همه‌ی آدما دورت ... امشب خوشحالی مثله قبل امشب منو دیوونه کرد",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "شب تولد توئه همه‌ی آدما"
+      },
+      {
+       "chord": "A",
+       "text": "دورت ... امشب خوشحالی مثله"
+      },
+      {
+       "chord": "B",
+       "text": "قبل امشب"
+      },
+      {
+       "chord": "F#m",
+       "text": "منو دیوونه"
+      },
+      {
+       "chord": "B",
+       "text": "کرد"
+      }
+     ]
+    },
+    {
+     "text": "شب تولد توئه تو که همیشه زیبایی ... من امشب جشن میگیرم بدون تو تنها یی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "شب تولد توئه تو که"
+      },
+      {
+       "chord": "A",
+       "text": "همیشه زیبایی ..."
+      },
+      {
+       "chord": "B",
+       "text": "من امشب جشن میگیرم"
+      },
+      {
+       "chord": "A",
+       "text": "بدون تو"
+      },
+      {
+       "chord": "B",
+       "text": "تنها"
+      },
+      {
+       "chord": "F#m",
+       "text": "یی"
+      }
+     ]
+    },
+    {
+     "text": "امشب تمومه دلخوشیم ازت یه مشت خاطره‌ست ... اونجا صدای سوت و دست چقدر بین ما فاصله ست",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "امشب تمومه دلخوشیم ازت"
+      },
+      {
+       "chord": "A",
+       "text": "یه مشت خاطره‌ست ..."
+      },
+      {
+       "chord": "B",
+       "text": "اونجا صدای سوت و دست"
+      },
+      {
+       "chord": "A",
+       "text": "چقدر بین ما"
+      },
+      {
+       "chord": "B",
+       "text": "فاصله"
+      },
+      {
+       "chord": "F#m",
+       "text": "ست"
+      }
+     ]
+    },
+    {
+     "text": "تولدت مبارک با اینکه من نیستم ... کنار عشق جدیدت خوشحالیو نیست غم",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "تولدت مبارک با اینکه من نیستم ..."
+      },
+      {
+       "chord": "B",
+       "text": "کنار عشق جدیدت"
+      },
+      {
+       "chord": "A",
+       "text": "خوشحالیو نیست غم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "موقع فوت کردن شمع دستشو محکم بگیر ... منم تا صبح گریه میکنم یه دل سیر",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "موقع فوت"
+      },
+      {
+       "chord": "B",
+       "text": "کردن شمع"
+      },
+      {
+       "chord": "A",
+       "text": "دستشو"
+      },
+      {
+       "chord": "B",
+       "text": "محکم بگیر ..."
+      },
+      {
+       "chord": "A",
+       "text": "منم تا"
+      },
+      {
+       "chord": "F#m",
+       "text": "صبح"
+      },
+      {
+       "chord": "A",
+       "text": "گریه"
+      },
+      {
+       "chord": "B",
+       "text": "میکنم یه"
+      },
+      {
+       "chord": "C#m",
+       "text": "دل سیر"
+      }
+     ]
+    },
+    {
+     "text": "هنوز کیکت روی میز روشنه ... هنوز کادوت همینجا پیش مه",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "هنوز کیکت"
+      },
+      {
+       "chord": "B",
+       "text": "روی میز"
+      },
+      {
+       "chord": "C#m",
+       "text": "روشنه ..."
+      },
+      {
+       "chord": "B",
+       "text": "هنوز"
+      },
+      {
+       "chord": "A",
+       "text": "کادوت"
+      },
+      {
+       "chord": "B",
+       "text": "همینجا"
+      },
+      {
+       "chord": "C#m",
+       "text": "پیش"
+      },
+      {
+       "chord": "B",
+       "text": "مه"
+      }
+     ]
+    },
+    {
+     "text": "حالا شمعارو فوت کن تا که با هم خوش باشید ... به فکر مردی نباش که یک شبه از هم پاشید",
+     "segments": [
+      {
+       "chord": "A",
+       "text": "حالا شمعارو"
+      },
+      {
+       "chord": "F#m",
+       "text": "فوت کن تا که"
+      },
+      {
+       "chord": "B",
+       "text": "با هم خوش باشید ..."
+      },
+      {
+       "chord": "A",
+       "text": "به فکر مردی"
+      },
+      {
+       "chord": "G#m",
+       "text": "نباش که یک"
+      },
+      {
+       "chord": "A",
+       "text": "شبه از هم"
+      },
+      {
+       "chord": "B",
+       "text": "پاشید"
+      }
+     ]
+    },
+    {
+     "text": "قسم میدم خدارو که تورو برگردونه ... نمیدونی چه سرده هوای این خونه",
+     "segments": [
+      {
+       "chord": "C#m",
+       "text": "قسم میدم خدارو که تورو"
+      },
+      {
+       "chord": "G#m",
+       "text": "برگردونه ..."
+      },
+      {
+       "chord": "A",
+       "text": "نمیدونی چه سرده"
+      },
+      {
+       "chord": "B",
+       "text": "هوای این خونه"
+      }
+     ]
+    },
+    {
+     "text": "چقدر دورشم از اینجا تا بخوره باد به سرم ... چقدر دیوونه شم گریه کنم داد بزنم",
+     "segments": [
+      {
+       "chord": "F#m",
+       "text": "چقدر دورشم از اینجا تا"
+      },
+      {
+       "chord": "B",
+       "text": "بخوره باد به سرم ..."
+      },
+      {
+       "chord": "A",
+       "text": "چقدر دیوونه شم"
+      },
+      {
+       "chord": "B",
+       "text": "گریه کنم داد"
+      },
+      {
+       "chord": "A",
+       "text": "بزنم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «تولدت مبارک»",
+   "lines": [
+    {
+     "text": "تولدت مبارک …",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "تولدت مبارک …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

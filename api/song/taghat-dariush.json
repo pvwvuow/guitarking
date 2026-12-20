@@ -1,0 +1,304 @@
+{
+ "slug": "taghat-dariush",
+ "title": "طاقت",
+ "artist": "داریوش",
+ "titleEn": "طاقت",
+ "artistEn": "داریوش",
+ "key": "Gm",
+ "originalKey": "Gm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D",
+  "Gm",
+  "F",
+  "Eb",
+  "Bb",
+  "Cm",
+  "D7",
+  "G",
+  "Bb7"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/taghat-dariush/",
+ "appUrl": "https://gitarking.ir/#/song/taghat-dariush",
+ "artistUrl": "https://gitarking.ir/artist/dariush/",
+ "sheet": "https://gitarking.ir/#/song/taghat-dariush?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/taghat-dariush/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/taghat-dariush/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ طاقت از داریوش: https://gitarking.ir/song/taghat-dariush/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "طاقت من طاقت دل طاقت سنگ غزل ، پریده رنگ است دل ترانه تنگ است",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "طاقت من"
+      },
+      {
+       "chord": "Gm",
+       "text": "طاقت دل"
+      },
+      {
+       "chord": "F",
+       "text": "طاقت سنگ"
+      },
+      {
+       "chord": "Gm",
+       "text": "غزل ، پریده"
+      },
+      {
+       "chord": "F",
+       "text": "رنگ است دل"
+      },
+      {
+       "chord": "Gm",
+       "text": "ترانه تنگ است"
+      }
+     ]
+    },
+    {
+     "text": "نه در زمین نه در زمان جای درنگ است بیا ، که وقت تنگ است (مرا حوصله تنگ است) ۲",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "نه در زمین"
+      },
+      {
+       "chord": "Gm",
+       "text": "نه در زمان"
+      },
+      {
+       "chord": "F",
+       "text": "جای درنگ است"
+      },
+      {
+       "chord": "Gm",
+       "text": "بیا ، که وقت"
+      },
+      {
+       "chord": "F",
+       "text": "تنگ است"
+      },
+      {
+       "chord": "F",
+       "text": "(مرا حوصله"
+      },
+      {
+       "chord": "Gm",
+       "text": "تنگ است) ۲"
+      }
+     ]
+    },
+    {
+     "text": "— — — — — — —",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "—"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "F",
+       "text": "—"
+      },
+      {
+       "chord": "Bb",
+       "text": "—"
+      },
+      {
+       "chord": "Eb",
+       "text": "—"
+      },
+      {
+       "chord": "Cm",
+       "text": "—"
+      },
+      {
+       "chord": "D",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "هرکسی هم نفسم شد دست آخر قفسم شد ... من ساده به خیالم که همه کارو کسم شد",
+     "segments": [
+      {
+       "chord": "D",
+       "text": "هرکسی"
+      },
+      {
+       "chord": "Gm",
+       "text": "هم نفسم"
+      },
+      {
+       "chord": "D7",
+       "text": "شد دست آخر قفسم شد ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "من ساده به خیالم"
+      },
+      {
+       "chord": "G",
+       "text": "که"
+      },
+      {
+       "chord": "Bb7",
+       "text": "همه",
+       "oneBeat": true
+      },
+      {
+       "chord": "D7",
+       "text": "کارو"
+      },
+      {
+       "chord": "F",
+       "text": "کسم"
+      },
+      {
+       "chord": "D",
+       "text": "شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "اون که عاشقانه خندید خنده های منو دزدید ... پشت پلک مهربونی خواب یک توطئه میدید",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "اون که عاشقانه"
+      },
+      {
+       "chord": "D7",
+       "text": "خندید خنده های منو دزدید ..."
+      },
+      {
+       "chord": "Cm",
+       "text": "پشت پلک"
+      },
+      {
+       "chord": "G",
+       "text": "مهربونی"
+      },
+      {
+       "chord": "Bb7",
+       "text": "خواب",
+       "oneBeat": true
+      },
+      {
+       "chord": "D7",
+       "text": "یک"
+      },
+      {
+       "chord": "F",
+       "text": "توطئه"
+      },
+      {
+       "chord": "D",
+       "text": "میدید"
+      }
+     ]
+    },
+    {
+     "text": "رسیده ام به ناکجا خسته از این حالو هوا ... حدیث تن نیست مرا طاقت من نیست",
+     "segments": [
+      {
+       "chord": "Gm",
+       "text": "رسیده ام"
+      },
+      {
+       "chord": "D",
+       "text": "به ناکجا"
+      },
+      {
+       "chord": "Gm",
+       "text": "خسته از این"
+      },
+      {
+       "chord": "D",
+       "text": "حالو هوا ..."
+      },
+      {
+       "chord": "Gm",
+       "text": "حدیث تن"
+      },
+      {
+       "chord": "D",
+       "text": "نیست مرا"
+      },
+      {
+       "chord": "Gm",
+       "text": "طاقت من نیست"
+      }
+     ]
+    },
+    {
+     "text": "مرا طاقت من نیست ، مرا طاقت من نیست",
+     "segments": [
+      {
+       "chord": "F",
+       "text": "مرا طاقت"
+      },
+      {
+       "chord": "Gm",
+       "text": "من نیست ،"
+      },
+      {
+       "chord": "D",
+       "text": "مرا طاقت"
+      },
+      {
+       "chord": "D7",
+       "text": "من"
+      },
+      {
+       "chord": "F",
+       "text": "نیست",
+       "oneBeat": true
+      },
+      {
+       "chord": "Gm",
+       "text": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

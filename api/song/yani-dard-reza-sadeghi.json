@@ -1,0 +1,384 @@
+{
+ "slug": "yani-dard-reza-sadeghi",
+ "title": "یعنی درد",
+ "artist": "رضا صادقی",
+ "titleEn": "یعنی درد",
+ "artistEn": "رضا صادقی",
+ "key": "G",
+ "originalKey": "G",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Em",
+  "Am",
+  "G",
+  "F",
+  "Dm",
+  "C",
+  "E"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/yani-dard-reza-sadeghi/",
+ "appUrl": "https://gitarking.ir/#/song/yani-dard-reza-sadeghi",
+ "artistUrl": "https://gitarking.ir/artist/reza-sadeghi/",
+ "sheet": "https://gitarking.ir/#/song/yani-dard-reza-sadeghi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/yani-dard-reza-sadeghi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/yani-dard-reza-sadeghi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ یعنی درد از رضا صادقی: https://gitarking.ir/song/yani-dard-reza-sadeghi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "درد یعنی غم داری بخندی به روت نیاری درد یعنی دورت شلوغه و کسی نداری درد یعنی تو خاک خودت غریب دیاری درد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "درد"
+      },
+      {
+       "chord": "Am",
+       "text": "یعنی"
+      },
+      {
+       "chord": "G",
+       "text": "غم داری"
+      },
+      {
+       "chord": "F",
+       "text": "بخندی"
+      },
+      {
+       "chord": "Dm",
+       "text": "به روت"
+      },
+      {
+       "chord": "Em",
+       "text": "نیاری"
+      },
+      {
+       "chord": "Am",
+       "text": "درد یعنی"
+      },
+      {
+       "chord": "G",
+       "text": "دورت"
+      },
+      {
+       "chord": "F",
+       "text": "شلوغه"
+      },
+      {
+       "chord": "G",
+       "text": "و کسی"
+      },
+      {
+       "chord": "Am",
+       "text": "نداری"
+      },
+      {
+       "chord": "G",
+       "text": "درد یعنی"
+      },
+      {
+       "chord": "F",
+       "text": "تو خاک"
+      },
+      {
+       "chord": "Em",
+       "text": "خودت غریب"
+      },
+      {
+       "chord": "Dm",
+       "text": "دیاری"
+      },
+      {
+       "chord": "G",
+       "text": "درد"
+      }
+     ]
+    },
+    {
+     "text": "درد یعنی شرمنده سفره بچه هاتی درد یعنی بدهکار عمر و لحظه هاتی درد یعنی دلتنگ دلیل خنده هاتی درد",
+     "segments": [
+      {
+       "chord": "Em",
+       "text": "درد"
+      },
+      {
+       "chord": "Am",
+       "text": "یعنی"
+      },
+      {
+       "chord": "G",
+       "text": "شرمنده"
+      },
+      {
+       "chord": "F",
+       "text": "سفره"
+      },
+      {
+       "chord": "Dm",
+       "text": "بچه"
+      },
+      {
+       "chord": "Em",
+       "text": "هاتی"
+      },
+      {
+       "chord": "Am",
+       "text": "درد یعنی"
+      },
+      {
+       "chord": "G",
+       "text": "بدهکار"
+      },
+      {
+       "chord": "F",
+       "text": "عمر و"
+      },
+      {
+       "chord": "Dm",
+       "text": "لحظه"
+      },
+      {
+       "chord": "Am",
+       "text": "هاتی"
+      },
+      {
+       "chord": "G",
+       "text": "درد یعنی"
+      },
+      {
+       "chord": "F",
+       "text": "دلتنگ دلیل"
+      },
+      {
+       "chord": "Em",
+       "text": "خنده"
+      },
+      {
+       "chord": "Dm",
+       "text": "هاتی"
+      },
+      {
+       "chord": "G",
+       "text": "درد"
+      }
+     ]
+    },
+    {
+     "text": "من درد مشترکم منو فریاد کن هم درد اگه نیستی گاهی ازم یاد کن",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من درد"
+      },
+      {
+       "chord": "F",
+       "text": "مشترکم"
+      },
+      {
+       "chord": "G",
+       "text": "منو فریاد"
+      },
+      {
+       "chord": "Em",
+       "text": "کن هم درد اگه"
+      },
+      {
+       "chord": "G",
+       "text": "نیستی گاهی ازم"
+      },
+      {
+       "chord": "Dm",
+       "text": "یاد کن"
+      }
+     ]
+    },
+    {
+     "text": "من از خودم بریدمو به انتها رسیدمو از هر غریب و آشنا پرم",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "من از"
+      },
+      {
+       "chord": "F",
+       "text": "خودم"
+      },
+      {
+       "chord": "G",
+       "text": "بریدمو"
+      },
+      {
+       "chord": "C",
+       "text": "به انتها رسیدمو"
+      },
+      {
+       "chord": "F",
+       "text": "از هر"
+      },
+      {
+       "chord": "G",
+       "text": "غریب و آشنا"
+      },
+      {
+       "chord": "E",
+       "text": "پرم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "درد نون و درد بی یاری دردی که از آشنا داری درد بیخوابی و بیداری واسه فردا...",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "درد نون و"
+      },
+      {
+       "chord": "F",
+       "text": "درد بی"
+      },
+      {
+       "chord": "Em",
+       "text": "یاری دردی که از آشنا داری درد بیخوابی و"
+      },
+      {
+       "chord": "Dm",
+       "text": "بیداری واسه"
+      },
+      {
+       "chord": "Em",
+       "text": "فردا..."
+      }
+     ]
+    },
+    {
+     "text": "باور اینکه خیلی تنهایی وصله ناجور دنیایی عمر به بیخودی تو رویایی خالیه دستات",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "باور اینکه"
+      },
+      {
+       "chord": "F",
+       "text": "خیلی"
+      },
+      {
+       "chord": "Em",
+       "text": "تنهایی وصله ناجور دنیایی عمر به"
+      },
+      {
+       "chord": "Dm",
+       "text": "بیخودی تو رویایی خالیه"
+      },
+      {
+       "chord": "E",
+       "text": "دستات"
+      }
+     ]
+    },
+    {
+     "text": "وقتی که دست بسته نشستی و خسته ای",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "وقتی که"
+      },
+      {
+       "chord": "G",
+       "text": "دست بسته"
+      },
+      {
+       "chord": "F",
+       "text": "نشستی و"
+      },
+      {
+       "chord": "Em",
+       "text": "خسته ای"
+      }
+     ]
+    },
+    {
+     "text": "حتی به غصه هات وابسته ای",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "حتی به"
+      },
+      {
+       "chord": "F",
+       "text": "غصه هات"
+      },
+      {
+       "chord": "Dm",
+       "text": "وابسته ای"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "زندگی تو این شرایط یعنی درد",
+     "segments": [
+      {
+       "chord": "G",
+       "text": "زندگی تو"
+      },
+      {
+       "chord": "Dm",
+       "text": "این شرایط یعنی"
+      },
+      {
+       "chord": "E",
+       "text": "درد"
+      }
+     ]
+    },
+    {
+     "text": "من درد مشترکم منو فریاد کن...",
+     "segments": [
+      {
+       "chord": "E",
+       "text": "من درد مشترکم منو فریاد کن...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

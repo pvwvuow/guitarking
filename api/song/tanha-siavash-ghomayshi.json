@@ -1,0 +1,162 @@
+{
+ "slug": "tanha-siavash-ghomayshi",
+ "title": "تنها",
+ "artist": "سیاوش قمیشی",
+ "titleEn": "Tanha",
+ "artistEn": "Siavash Ghomayshi",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "C#",
+  "B",
+  "Bb",
+  "G#m"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/tanha-siavash-ghomayshi/",
+ "appUrl": "https://gitarking.ir/#/song/tanha-siavash-ghomayshi",
+ "artistUrl": "https://gitarking.ir/artist/siavash-ghomayshi/",
+ "sheet": "https://gitarking.ir/#/song/tanha-siavash-ghomayshi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-siavash-ghomayshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/tanha-siavash-ghomayshi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/tanha-siavash-ghomayshi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ تنها از سیاوش قمیشی: https://gitarking.ir/song/tanha-siavash-ghomayshi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "اگه تنها موندی با این همه تنهایی و درد اگه هیشکی به دل ساده ی تو وفا نکرد",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "اگه تنها موندی با این همه"
+      },
+      {
+       "chord": "C#",
+       "text": "تنهایی و درد"
+      },
+      {
+       "chord": "B",
+       "text": "اگه هیشکی به دل ساده ی تو وفا نکرد"
+      }
+     ]
+    },
+    {
+     "text": "نذار تا غصه بشه ترانه خون زندگیت بگیره رنگ اسارت همه ی دلبستگیت",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "نذار تا غصه بشه"
+      },
+      {
+       "chord": "Bb",
+       "text": "ترانه خون"
+      },
+      {
+       "chord": "G#m",
+       "text": "زندگیت بگیره رنگ اسارت"
+      },
+      {
+       "chord": "Bb",
+       "text": "همه ی دلبستگیت"
+      }
+     ]
+    },
+    {
+     "text": "جون بکن تو تنهاییت اینجوری ساده خم نشو به دلت می ارزی تو بیشتر از اینا کم نشو",
+     "segments": [
+      {
+       "chord": "Bb",
+       "text": "جون بکن تو"
+      },
+      {
+       "chord": "B",
+       "text": "تنهاییت اینجوری ساده"
+      },
+      {
+       "chord": "G#m",
+       "text": "خم نشو به دلت می ارزی"
+      },
+      {
+       "chord": "B",
+       "text": "تو بیشتر از اینا"
+      },
+      {
+       "chord": "Bb",
+       "text": "کم نشو"
+      }
+     ]
+    },
+    {
+     "text": "کی میگه تنها شدن یه قصه ی پر از غمه کی میگه یه جون واسه پریدن از قفس کمه",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "کی میگه تنها شدن یه"
+      },
+      {
+       "chord": "C#",
+       "text": "قصه ی پر از غمه"
+      },
+      {
+       "chord": "B",
+       "text": "کی میگه یه جون واسه پریدن از قفس کمه"
+      }
+     ]
+    },
+    {
+     "text": "میشه باز ترانه شی رو مرز فریاد و سکوت یه پرنده شی که معنی نداره واسش سقوط",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "میشه"
+      },
+      {
+       "chord": "Bb",
+       "text": "باز ترانه شی رو مرز"
+      },
+      {
+       "chord": "B",
+       "text": "فریاد و سکوت"
+      },
+      {
+       "chord": "G#m",
+       "text": "یه پرنده شی که معنی"
+      },
+      {
+       "chord": "Bb",
+       "text": "نداره واسش سقوط"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

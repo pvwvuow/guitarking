@@ -1,0 +1,204 @@
+{
+ "slug": "zadi-par-masih-arash",
+ "title": "زدی پر",
+ "artist": "مسیح و آرش",
+ "titleEn": "Zadi Par",
+ "artistEn": "Masih & Arash",
+ "key": "Am",
+ "originalKey": "Am",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "آسان",
+ "chords": [
+  "Am",
+  "Em",
+  "Dm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/zadi-par-masih-arash/",
+ "appUrl": "https://gitarking.ir/#/song/zadi-par-masih-arash",
+ "artistUrl": "https://gitarking.ir/artist/masih-arash/",
+ "sheet": "https://gitarking.ir/#/song/zadi-par-masih-arash?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzadi-par-masih-arash.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/zadi-par-masih-arash/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/zadi-par-masih-arash/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ زدی پر از مسیح و آرش: https://gitarking.ir/song/zadi-par-masih-arash/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند ۱",
+   "lines": [
+    {
+     "text": "زدی پر فکر میکردم با منه واقعا دلت ... تو خواستی خاطرت راحت از یادم بره",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "زدی پر فکر میکردم با منه واقعا دلت ..."
+      },
+      {
+       "chord": "Em",
+       "text": "تو خواستی خاطرت راحت از یادم بره"
+      }
+     ]
+    },
+    {
+     "text": "من هنوز قلبم نمیشه باورش ... یادگاریاتو از دم دارمش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من هنوز قلبم نمیشه باورش ..."
+      },
+      {
+       "chord": "Em",
+       "text": "یادگاریاتو از دم دارمش"
+      }
+     ]
+    },
+    {
+     "text": "بد اومد پشت هم خونه برام زندون شدش ... من اونم اونکه پشت گریه‌هاش پنهون شده",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "بد اومد پشت هم خونه برام زندون شدش ..."
+      },
+      {
+       "chord": "Em",
+       "text": "من اونم اونکه پشت گریه‌هاش پنهون شده"
+      }
+     ]
+    },
+    {
+     "text": "من تموم خنده‌هامو جا گذاشتم ... پس چرا دستات منو تنها گذاشت رفت",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "من تموم خنده‌هامو جا گذاشتم ..."
+      },
+      {
+       "chord": "Em",
+       "text": "پس چرا دستات منو تنها گذاشت رفت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "رفتن تو این آدمو راحت عوض کرد ... تو بین راه یهو دلت چیو هوس کرد",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "رفتن تو این آدمو راحت عوض کرد ..."
+      },
+      {
+       "chord": "Em",
+       "text": "تو بین راه یهو دلت چیو هوس کرد"
+      }
+     ]
+    },
+    {
+     "text": "لبخند توام بعد تو با من طرف شد ... این آخرا رفتارتو واقعا عوض شد",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "لبخند توام بعد تو با من طرف شد ..."
+      },
+      {
+       "chord": "Em",
+       "text": "این آخرا رفتارتو واقعا"
+      },
+      {
+       "chord": "Am",
+       "text": "عوض شد"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند ۲",
+   "lines": [
+    {
+     "text": "چی مونده بود روی دلت که نگفتی میخواستی نیش بد بزنی بهم رو عکسات هشتگ بزنی عشق دیگه از سرت پریده",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چی مونده بود روی دلت که نگفتی میخواستی"
+      },
+      {
+       "chord": "Em",
+       "text": "نیش بد بزنی بهم رو عکسات هشتگ بزنی عشق دیگه از سرت"
+      },
+      {
+       "chord": "Dm",
+       "text": "پریده"
+      }
+     ]
+    },
+    {
+     "text": "دیدی بازم آخر شدی غریبه عوض شدم راحت تویی دلیلش",
+     "segments": [
+      {
+       "chord": "Dm",
+       "text": "دیدی بازم آخر شدی غریبه"
+      },
+      {
+       "chord": "Em",
+       "text": "عوض شدم راحت تویی دلیلش"
+      }
+     ]
+    },
+    {
+     "text": "چی مونده بود ثابت کنم بهت که تورو عاشق کنمت",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "چی مونده بود ثابت کنم بهت که"
+      },
+      {
+       "chord": "Em",
+       "text": "تورو عاشق کنمت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «رفتن تو»",
+   "lines": [
+    {
+     "text": "رفتن تو …",
+     "segments": [
+      {
+       "chord": "Am",
+       "text": "رفتن تو …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

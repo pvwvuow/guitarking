@@ -1,0 +1,240 @@
+{
+ "slug": "talqin-mehdi-yarrahi",
+ "title": "تلقین",
+ "artist": "مهدی یراحی",
+ "titleEn": "تلقین",
+ "artistEn": "مهدی یراحی",
+ "key": "G#m",
+ "originalKey": "G#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "Bbm",
+  "C#",
+  "G#m",
+  "B",
+  "F#"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/talqin-mehdi-yarrahi/",
+ "appUrl": "https://gitarking.ir/#/song/talqin-mehdi-yarrahi",
+ "artistUrl": "https://gitarking.ir/artist/mehdi-yarrahi/",
+ "sheet": "https://gitarking.ir/#/song/talqin-mehdi-yarrahi?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftalqin-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/talqin-mehdi-yarrahi/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/talqin-mehdi-yarrahi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ تلقین از مهدی یراحی: https://gitarking.ir/song/talqin-mehdi-yarrahi/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "تن دادم به این تنهایی نیستی اما حس میکنم اینجایی اینجایی",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تن دادم به این تنهایی نیستی اما حس"
+      },
+      {
+       "chord": "Bbm",
+       "text": "میکنم اینجایی"
+      },
+      {
+       "chord": "C#",
+       "text": "اینجایی"
+      }
+     ]
+    },
+    {
+     "text": "میخوام اما سختمه پاشم باید چن وقت تو حال خودم باشم تو حال خودم باشم",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "میخوام اما",
+       "carry": true
+      },
+      {
+       "chord": "D#m",
+       "text": "سختمه پاشم باید چن وقت تو حال خودم باشم تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "حال خودم باشم"
+      }
+     ]
+    },
+    {
+     "text": "صبرم کمه بگو این چندمین شبه تا کی باید تلقین کنم همه چی مرتبه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "صبرم کمه"
+      },
+      {
+       "chord": "C#",
+       "text": "بگو"
+      },
+      {
+       "chord": "G#m",
+       "text": "این"
+      },
+      {
+       "chord": "C#",
+       "text": "چندمین"
+      },
+      {
+       "chord": "G#m",
+       "text": "شبه تا"
+      },
+      {
+       "chord": "B",
+       "text": "کی"
+      },
+      {
+       "chord": "G#m",
+       "text": "باید تلقین کنم همه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چی مرتبه"
+      }
+     ]
+    },
+    {
+     "text": "تنها دلخوشیم اینه حالا که نیستی پیشم که با هر که نفس که میکشم بهت نزدیک تر میشم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تنها دلخوشیم اینه حالا"
+      },
+      {
+       "chord": "G#m",
+       "text": "که نیستی پیشم که با"
+      },
+      {
+       "chord": "C#",
+       "text": "هر که نفس که"
+      },
+      {
+       "chord": "F#",
+       "text": "میکشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "بهت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نزدیک تر میشم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "تنها دلخوشیم اینه حالا که نیستی پیشم که با هر که نفس که میکشم بهت نزدیک تر میشم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تنها دلخوشیم اینه حالا"
+      },
+      {
+       "chord": "G#m",
+       "text": "که نیستی پیشم که با"
+      },
+      {
+       "chord": "C#",
+       "text": "هر که نفس که"
+      },
+      {
+       "chord": "F#",
+       "text": "میکشم"
+      },
+      {
+       "chord": "G#m",
+       "text": "بهت"
+      },
+      {
+       "chord": "Bbm",
+       "text": "نزدیک تر میشم"
+      }
+     ]
+    },
+    {
+     "text": "صبرم کمه بگو این چندمین شبه تا کی باید تلقین کنم همه چی مرتبه",
+     "segments": [
+      {
+       "chord": "G#m",
+       "text": "صبرم کمه"
+      },
+      {
+       "chord": "C#",
+       "text": "بگو"
+      },
+      {
+       "chord": "G#m",
+       "text": "این"
+      },
+      {
+       "chord": "C#",
+       "text": "چندمین"
+      },
+      {
+       "chord": "G#m",
+       "text": "شبه تا"
+      },
+      {
+       "chord": "B",
+       "text": "کی"
+      },
+      {
+       "chord": "G#m",
+       "text": "باید تلقین کنم همه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "چی مرتبه"
+      }
+     ]
+    },
+    {
+     "text": "تنها دلخوشیم اینه...",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "تنها دلخوشیم اینه...",
+       "carry": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

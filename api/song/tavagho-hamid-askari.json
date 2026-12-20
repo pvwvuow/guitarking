@@ -1,0 +1,207 @@
+{
+ "slug": "tavagho-hamid-askari",
+ "title": "توقع",
+ "artist": "حمید عسکری",
+ "titleEn": "Tavagho",
+ "artistEn": "Hamid Askari",
+ "key": "Bm",
+ "originalKey": "Bm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bm",
+  "F#m",
+  "Em",
+  "G",
+  "↻"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/tavagho-hamid-askari/",
+ "appUrl": "https://gitarking.ir/#/song/tavagho-hamid-askari",
+ "artistUrl": "https://gitarking.ir/artist/hamid-askari/",
+ "sheet": "https://gitarking.ir/#/song/tavagho-hamid-askari?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavagho-hamid-askari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/tavagho-hamid-askari/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/tavagho-hamid-askari/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ توقع از حمید عسکری: https://gitarking.ir/song/tavagho-hamid-askari/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "من که تو دلم بجز تو واسه هیچی جا ندارم... جای خالیتو عزیزم کجای دلم بزارم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "من که تو دلم بجز تو واسه هیچی جا ندارم..."
+      },
+      {
+       "chord": "F#m",
+       "text": "جای خالیتو عزیزم"
+      },
+      {
+       "chord": "Em",
+       "text": "کجای دلم"
+      },
+      {
+       "chord": "F#m",
+       "text": "بزارم"
+      }
+     ]
+    },
+    {
+     "text": "نکنه توقع داری باورم شه داری میری... تصمیمت جدیه اما حالمو شوخی میگیری",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "نکنه توقع داری باورم شه داری میری..."
+      },
+      {
+       "chord": "F#m",
+       "text": "تصمیمت جدیه اما"
+      },
+      {
+       "chord": "Em",
+       "text": "حالمو شوخی"
+      },
+      {
+       "chord": "F#m",
+       "text": "میگیری"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "کم واست غصه نخوردم کم واسه تو جوون نکندم... نکنه توقع داری توی این لحظه بخندم",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "کم واست غصه نخوردم کم واسه تو جوون نکندم..."
+      },
+      {
+       "chord": "F#m",
+       "text": "نکنه توقع داری توی"
+      },
+      {
+       "chord": "G",
+       "text": "این لحظه"
+      },
+      {
+       "chord": "F#m",
+       "text": "بخندم"
+      }
+     ]
+    },
+    {
+     "text": "تو که می‌گفتی تموم آدما دیوونه هاتن... حالا این واسم سواله این همه آدم چرا من",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "تو که می‌گفتی تموم آدما دیوونه هاتن..."
+      },
+      {
+       "chord": "F#m",
+       "text": "حالا این واسم سواله"
+      },
+      {
+       "chord": "G",
+       "text": "این همه آدم"
+      },
+      {
+       "chord": "F#m",
+       "text": "چرا من"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "بگو کجای این احساس باید دنبال تو باشم... بگو کجای تنهایی بگو کجای دلتنگی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "بگو کجای این احساس باید دنبال تو باشم..."
+      },
+      {
+       "chord": "F#m",
+       "text": "بگو کجای تنهایی"
+      },
+      {
+       "chord": "Em",
+       "text": "بگو کجای"
+      },
+      {
+       "chord": "F#m",
+       "text": "دلتنگی"
+      }
+     ]
+    },
+    {
+     "text": "داره پشت سر هم اشک همش میاد روی گونه‌ام... چقد طوفانیه امشب ببین دریای دلتنگی",
+     "segments": [
+      {
+       "chord": "Bm",
+       "text": "داره پشت سر هم اشک همش میاد روی گونه‌ام..."
+      },
+      {
+       "chord": "F#m",
+       "text": "چقد طوفانیه امشب"
+      },
+      {
+       "chord": "Em",
+       "text": "ببین دریای"
+      },
+      {
+       "chord": "F#m",
+       "text": "دلتنگی"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "↻ تکرار «کم واست غصه نخوردم»",
+   "lines": [
+    {
+     "text": "کم واست غصه نخوردم …",
+     "segments": [
+      {
+       "chord": "↻",
+       "text": "کم واست غصه نخوردم …"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

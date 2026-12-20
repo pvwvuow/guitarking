@@ -1,0 +1,368 @@
+{
+ "slug": "tanha-shodam-ashvan",
+ "title": "تنها شدم",
+ "artist": "اشوان",
+ "titleEn": "تنها شدم",
+ "artistEn": "Ashvan",
+ "key": "D#m",
+ "originalKey": "D#m",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "D#m",
+  "G#m",
+  "C#",
+  "Bbm",
+  "F#",
+  "B"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/tanha-shodam-ashvan/",
+ "appUrl": "https://gitarking.ir/#/song/tanha-shodam-ashvan",
+ "artistUrl": "https://gitarking.ir/artist/ashvan/",
+ "sheet": "https://gitarking.ir/#/song/tanha-shodam-ashvan?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanha-shodam-ashvan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/tanha-shodam-ashvan/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/tanha-shodam-ashvan/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ تنها شدم از اشوان: https://gitarking.ir/song/tanha-shodam-ashvan/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "رفت و تنها شدم تو شبا با خودم دلهره دارمو از خودم بیخودم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "رفت و تنها شدم تو"
+      },
+      {
+       "chord": "G#m",
+       "text": "شبا با خودم"
+      },
+      {
+       "chord": "D#m",
+       "text": "دلهره دارمو از خودم بیخودم"
+      }
+     ]
+    },
+    {
+     "text": "اونکه دیر اومدو زود به قلبم نشست ،رفتو با رتنش قلب من رو شکست",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "اونکه دیر اومدو زود به قلبم نشست ،رفتو با"
+      },
+      {
+       "chord": "Bbm",
+       "text": "رتنش قلب من"
+      },
+      {
+       "chord": "C#",
+       "text": "رو"
+      },
+      {
+       "chord": "D#m",
+       "text": "شکست"
+      }
+     ]
+    },
+    {
+     "text": "انگاری قسمت فاصله از همو ،هرجا میری برو ول نکن دستمو",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "انگاری قسمت فاصله از همو ،هرجا میری برو ول"
+      },
+      {
+       "chord": "F#",
+       "text": "نکن دستمو"
+      }
+     ]
+    },
+    {
+     "text": "نذار باور کنم رفتنت حقمه نذار دور شم از خدا از خودم از همه",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "نذار باور کنم رفتنت حقمه نذار دور شم از خدا از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خودم"
+      },
+      {
+       "chord": "C#",
+       "text": "از"
+      },
+      {
+       "chord": "D#m",
+       "text": "همه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "دستمو ول نکن که زمین میخورم تو بری از همه آدما میبرم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دستمو ول نکن که زمین میخورم تو بری از همه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "آدما"
+      },
+      {
+       "chord": "C#",
+       "text": "میبرم"
+      }
+     ]
+    },
+    {
+     "text": "تو خودت خوب میدونی که آرامشی باید با من بمونی به هر خواهشی",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "تو خودت خوب میدونی که آرامشی باید با من"
+      },
+      {
+       "chord": "G#m",
+       "text": "بمونی به هر"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خواهشی"
+      }
+     ]
+    },
+    {
+     "text": "انگاری قسمت فاصله از همو ،هرجا میری برو ول نکن دستمو",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "انگاری قسمت فاصله از همو ،هرجا میری برو ول"
+      },
+      {
+       "chord": "B",
+       "text": "نکن"
+      },
+      {
+       "chord": "G#m",
+       "text": "دستمو"
+      }
+     ]
+    },
+    {
+     "text": "نذار باور کنم رفتنت حقمه نذار دور شم از خدا از خودم از همه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "نذار باور کنم رفتنت حقمه نذار دور شم از خدا از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خودم"
+      },
+      {
+       "chord": "C#",
+       "text": "از"
+      },
+      {
+       "chord": "D#m",
+       "text": "همه"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "تو که دل بردی و رفتی ...من که افسرده و خستم",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تو که دل بردی و رفتی ...من که"
+      },
+      {
+       "chord": "G#m",
+       "text": "افسرده"
+      },
+      {
+       "chord": "C#",
+       "text": "و"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خستم"
+      }
+     ]
+    },
+    {
+     "text": "من که واسه کنارت بودن رو همه چشمای خیسمو بستم",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "من که واسه کنارت بودن رو"
+      },
+      {
+       "chord": "B",
+       "text": "همه چشمای"
+      },
+      {
+       "chord": "G#m",
+       "text": "خیسمو"
+      },
+      {
+       "chord": "D#m",
+       "text": "بستم"
+      }
+     ]
+    },
+    {
+     "text": "رفتو تنها شدم....",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "رفتو تنها شدم....",
+       "carry": true
+      }
+     ]
+    },
+    {
+     "text": "تورو دیدم انگار دلم لرزیدو واسه اولین بار از ته دل خندیدو",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "تورو دیدم انگار دلم لرزیدو واسه اولین بار"
+      },
+      {
+       "chord": "B",
+       "text": "از ته"
+      },
+      {
+       "chord": "D#m",
+       "text": "دل"
+      },
+      {
+       "chord": "G#m",
+       "text": "خندیدو"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 4",
+   "lines": [
+    {
+     "text": "با خودم گفتم دیگه تنهایام تمومه با خودم گفتم آره خدایه من همونه",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "با خودم گفتم دیگه تنهایام تمومه با خودم گفتم آره"
+      },
+      {
+       "chord": "C#",
+       "text": "خدایه من"
+      },
+      {
+       "chord": "D#m",
+       "text": "همونه"
+      }
+     ]
+    },
+    {
+     "text": "همون دیوونه که حالمو عوض کنه همون که واسه من وجود اون تولده",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "همون دیوونه که حالمو عوض کنه همون که واسه من وجود"
+      },
+      {
+       "chord": "B",
+       "text": "اون تولده"
+      }
+     ]
+    },
+    {
+     "text": "نمی دونم چرا از وقتی فهمید دوسش دارم عوض شده....",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "نمی دونم چرا از وقتی فهمید دوسش دارم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "عوض شده...."
+      }
+     ]
+    },
+    {
+     "text": "دیگه حتی امروز اسم منم یادت نیست واست مهم نیست میشن چشام به یادت خیس",
+     "segments": [
+      {
+       "chord": "D#m",
+       "text": "دیگه حتی امروز اسم منم یادت نیست واست مهم نیست میشن چشام به"
+      },
+      {
+       "chord": "C#",
+       "text": "یادت خیس"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 5",
+   "lines": [
+    {
+     "text": "دیگه انگاری واقعا به حالو روزمن حواست نیست حواست نیست",
+     "segments": [
+      {
+       "chord": "B",
+       "text": "دیگه انگاری واقعا به حالو روزمن حواست نیست"
+      },
+      {
+       "chord": "C#",
+       "text": "حواست"
+      },
+      {
+       "chord": "D#m",
+       "text": "نیست"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
