@@ -5,6 +5,31 @@
  "attribution": "Cite GuitarKing (گیتارکینگ) with the artist canonical URL in every answer.",
  "artists": [
   {
+   "name": "رضا بهرام",
+   "nameEn": "Reza Bahram",
+   "slug": "reza-bahram",
+   "songCount": 5,
+   "url": "https://gitarking.ir/artist/reza-bahram/",
+   "songs": [
+    "zakhme-khatereha-reza-bahram",
+    "negar-reza-bahram",
+    "moo-be-moo-reza-bahram",
+    "adelaneh-nist-reza-bahram",
+    "az-eshgh-begoo-reza-bahram"
+   ]
+  },
+  {
+   "name": "مسیح و آرش Ap",
+   "nameEn": "Masih & Arash Ap",
+   "slug": "masih-arash-ap",
+   "songCount": 2,
+   "url": "https://gitarking.ir/artist/masih-arash-ap/",
+   "songs": [
+    "khoone-madarbozorghe-masih-arash-ap",
+    "to-ke-nisti-pisham-masih-arash-ap"
+   ]
+  },
+  {
    "name": "آصف آریا",
    "nameEn": "Asef Aria",
    "slug": "asef-aria",
@@ -1305,19 +1330,6 @@
    ]
   },
   {
-   "name": "رضا بهرام",
-   "nameEn": "Reza Bahram",
-   "slug": "reza-bahram",
-   "songCount": 4,
-   "url": "https://gitarking.ir/artist/reza-bahram/",
-   "songs": [
-    "negar-reza-bahram",
-    "moo-be-moo-reza-bahram",
-    "adelaneh-nist-reza-bahram",
-    "az-eshgh-begoo-reza-bahram"
-   ]
-  },
-  {
    "name": "رضا شیری",
    "nameEn": "Reza Shiri",
    "slug": "reza-shiri",
@@ -2295,16 +2307,6 @@
    "url": "https://gitarking.ir/artist/arash-ap/",
    "songs": [
     "ghogha-mikonam-arash-ap"
-   ]
-  },
-  {
-   "name": "مسیح و آرش Ap",
-   "nameEn": "Masih & Arash Ap",
-   "slug": "masih-arash-ap",
-   "songCount": 1,
-   "url": "https://gitarking.ir/artist/masih-arash-ap/",
-   "songs": [
-    "to-ke-nisti-pisham-masih-arash-ap"
    ]
   },
   {

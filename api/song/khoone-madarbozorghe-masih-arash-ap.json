@@ -1,0 +1,800 @@
+{
+ "slug": "khoone-madarbozorghe-masih-arash-ap",
+ "title": "خونه مادربزرگه",
+ "artist": "مسیح و آرش Ap",
+ "titleEn": "Khoone Madarbozorghe",
+ "artistEn": "Masih & Arash Ap",
+ "key": "Bbm",
+ "originalKey": "Bbm",
+ "transpose": 0,
+ "tempo": 86,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Bbm",
+  "Ebm",
+  "Ab",
+  "C#",
+  "B",
+  "Abm",
+  "Bbm7",
+  "Abm7",
+  "C#7",
+  "Ebm7"
+ ],
+ "credit": null,
+ "url": "https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
+ "appUrl": "https://gitarking.ir/#/song/khoone-madarbozorghe-masih-arash-ap",
+ "artistUrl": "https://gitarking.ir/artist/masih-arash-ap/",
+ "sheet": "https://gitarking.ir/#/song/khoone-madarbozorghe-masih-arash-ap?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خونه مادربزرگه از مسیح و آرش Ap: https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "اینترو",
+   "lines": [
+    {
+     "text": "— — —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "—"
+      },
+      {
+       "chord": "Ebm",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند اول",
+   "lines": [
+    {
+     "text": "کنار خونه ی ما نه دیگه سبزه زار نیست — —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "کنار خونه ی ما نه دیگه"
+      },
+      {
+       "chord": "Ab",
+       "text": "سبزه زار نیست"
+      },
+      {
+       "chord": "C#",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ab",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "از وقتی که تو رفتی خبری از بهار نیست",
+     "segments": [
+      {
+       "chord": "Ab",
+       "text": "از وقتی که"
+      },
+      {
+       "chord": "B",
+       "text": "تو رفتی خبری از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بهار نیست"
+      }
+     ]
+    },
+    {
+     "text": "دیگه بارون با ترانه نمیاد حالی نداره",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "دیگه بارون با ترانه نمیاد"
+      },
+      {
+       "chord": "Abm",
+       "text": "حالی نداره"
+      }
+     ]
+    },
+    {
+     "text": "دیگه از وقتی تو رفتی خونمون قصه نداره",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "دیگه از وقتی تو رفتی خونمون"
+      },
+      {
+       "chord": "Bbm",
+       "text": "قصه نداره"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان",
+   "lines": [
+    {
+     "text": "خونه ی مادربزرگم با خودش رفت زیر خاک",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "خونه ی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "مادربزرگم با"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خودش"
+      },
+      {
+       "chord": "B",
+       "text": "رفت زیر"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خاک"
+      }
+     ]
+    },
+    {
+     "text": "فقط از اون روزا مونده برام یه تصویر مات",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "فقط از اون روزا"
+      },
+      {
+       "chord": "Ebm",
+       "text": "مونده",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "برام یه"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "تصویر"
+      },
+      {
+       "chord": "Abm",
+       "text": "مات"
+      }
+     ]
+    },
+    {
+     "text": "دیگه خنده نمیاد از ته دل رو صورتم —",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "دیگه"
+      },
+      {
+       "chord": "Ebm",
+       "text": "خنده نمیاد از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "ته دل"
+      },
+      {
+       "chord": "B",
+       "text": "رو صورتم"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "حتی تو شهر خودم انگار تو قلب غربتم",
+     "segments": [
+      {
+       "chord": "Bbm7",
+       "text": "حتی تو شهر خودم"
+      },
+      {
+       "chord": "Ebm",
+       "text": "انگار تو"
+      },
+      {
+       "chord": "C#",
+       "text": "قلب غربتم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند دوم",
+   "lines": [
+    {
+     "text": "از اون هزار تا قصه حتی نصفشم نمونده —",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "از"
+      },
+      {
+       "chord": "Ebm",
+       "text": "اون هزار تا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "قصه حتی"
+      },
+      {
+       "chord": "B",
+       "text": "نصفشم"
+      },
+      {
+       "chord": "C#",
+       "text": "نمونده",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "انگار یکی اون خونه رو از بیخ و بن سوزونده —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "انگار یکی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "اون",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "خونه رو از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بیخ و بن"
+      },
+      {
+       "chord": "Abm",
+       "text": "سوزونده"
+      },
+      {
+       "chord": "Ebm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "از اون هزار تا قصه حتی نصفشم نمونده —",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "از اون هزار تا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "قصه حتی"
+      },
+      {
+       "chord": "B",
+       "text": "نصفشم"
+      },
+      {
+       "chord": "C#",
+       "text": "نمونده",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "انگار یکی اون خونه رو از بیخ و بن سوزونده — —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "انگار یکی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "اون",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "خونه رو از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بیخ و بن"
+      },
+      {
+       "chord": "Abm",
+       "text": "سوزونده",
+       "oneBeat": true
+      },
+      {
+       "chord": "Abm7",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Abm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "کف سینم جا خیلیا خالیه مثل طفلی که خیلی باباییه —",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "کف"
+      },
+      {
+       "chord": "Bbm",
+       "text": "سینم جا خیلیا"
+      },
+      {
+       "chord": "B",
+       "text": "خالیه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "مثل طفلی که خیلی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "باباییه",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "بی قرارم بی قرارم روی سینم غم عالم —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "بی قرارم بی قرارم روی سینم غم عالم"
+      },
+      {
+       "chord": "Ebm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "از اون شباست که خاطراتو برمیدارم —",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "از اون شباست که"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "خاطراتو"
+      },
+      {
+       "chord": "B",
+       "text": "برمیدارم"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "چشای خیسمو باهاش رو هم میذارم —",
+     "segments": [
+      {
+       "chord": "Bbm7",
+       "text": "چشای"
+      },
+      {
+       "chord": "B",
+       "text": "خیسمو باهاش"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "رو هم میذارم"
+      },
+      {
+       "chord": "Abm7",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پایان‌بندی",
+   "lines": [
+    {
+     "text": "— میبوسه این لبامو — نخ به نخ",
+     "segments": [
+      {
+       "chord": "Abm7",
+       "text": "—"
+      },
+      {
+       "chord": "B",
+       "text": "میبوسه این"
+      },
+      {
+       "chord": "C#",
+       "text": "لبامو",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      },
+      {
+       "chord": "C#7",
+       "text": "نخ به نخ"
+      }
+     ]
+    },
+    {
+     "text": "دیگه بومی نمونده واسه اون اشی مشیم",
+     "segments": [
+      {
+       "chord": "C#7",
+       "text": "دیگه"
+      },
+      {
+       "chord": "Ebm7",
+       "text": "بومی نمونده واسه"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "اون اشی مشیم"
+      }
+     ]
+    },
+    {
+     "text": "دیگه اینجا همه با هم خیلی وقته که غریبن —",
+     "segments": [
+      {
+       "chord": "Bbm7",
+       "text": "دیگه"
+      },
+      {
+       "chord": "Abm7",
+       "text": "اینجا همه با هم خیلی"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "وقته که غریبن"
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "منم اینجور شده تنهایی نصیبم —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "منم"
+      },
+      {
+       "chord": "Abm7",
+       "text": "اینجور",
+       "oneBeat": true
+      },
+      {
+       "chord": "Abm",
+       "text": "شده تنهایی نصیبم"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "همخوان (تکرار)",
+   "lines": [
+    {
+     "text": "خونه ی مادربزرگم با خودش رفت — زیر خاک",
+     "segments": [
+      {
+       "chord": "Bbm7",
+       "text": "خونه ی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "مادربزرگم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "با"
+      },
+      {
+       "chord": "Bbm7",
+       "text": "خودش",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ebm",
+       "text": "رفت",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Ebm",
+       "text": "زیر"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خاک"
+      }
+     ]
+    },
+    {
+     "text": "فقط از اون روزا مونده برام یه تصویر مات",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "فقط از اون روزا"
+      },
+      {
+       "chord": "Ebm",
+       "text": "مونده",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "برام یه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "تصویر"
+      },
+      {
+       "chord": "Abm",
+       "text": "مات"
+      }
+     ]
+    },
+    {
+     "text": "دیگه خنده نمیاد از ته دل رو صورتم — —",
+     "segments": [
+      {
+       "chord": "Abm",
+       "text": "دیگه"
+      },
+      {
+       "chord": "Ebm",
+       "text": "خنده نمیاد از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "ته دل"
+      },
+      {
+       "chord": "B",
+       "text": "رو صورتم"
+      },
+      {
+       "chord": "Bbm",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm7",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "حتی تو شهر خودم انگار تو قلب غربتم",
+     "segments": [
+      {
+       "chord": "Bbm7",
+       "text": "حتی تو شهر خودم"
+      },
+      {
+       "chord": "Ebm",
+       "text": "انگار تو"
+      },
+      {
+       "chord": "C#",
+       "text": "قلب غربتم"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "پایان‌بندی (تکرار)",
+   "lines": [
+    {
+     "text": "از اون هزار تا قصه حتی نصفشم نمونده —",
+     "segments": [
+      {
+       "chord": "C#",
+       "text": "از"
+      },
+      {
+       "chord": "Ebm",
+       "text": "اون هزار تا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "قصه حتی"
+      },
+      {
+       "chord": "B",
+       "text": "نصفشم"
+      },
+      {
+       "chord": "C#",
+       "text": "نمونده",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "انگار یکی اون خونه رو از بیخ و بن سوزونده — —",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "انگار یکی اون خونه"
+      },
+      {
+       "chord": "Ebm",
+       "text": "رو از",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "بیخ و"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بن سوزونده"
+      },
+      {
+       "chord": "Abm",
+       "text": "—"
+      },
+      {
+       "chord": "Ebm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "از اون هزار تا قصه حتی نصفشم نمونده —",
+     "segments": [
+      {
+       "chord": "Ebm",
+       "text": "از اون هزار تا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "قصه حتی"
+      },
+      {
+       "chord": "B",
+       "text": "نصفشم"
+      },
+      {
+       "chord": "C#",
+       "text": "نمونده",
+       "oneBeat": true
+      },
+      {
+       "chord": "Bbm",
+       "text": "—"
+      }
+     ]
+    },
+    {
+     "text": "انگار یکی اون خونه رو از بیخ و بن — — سوزونده",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "انگار یکی"
+      },
+      {
+       "chord": "Ebm",
+       "text": "اون",
+       "oneBeat": true
+      },
+      {
+       "chord": "B",
+       "text": "خونه رو از"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بیخ و"
+      },
+      {
+       "chord": "Abm",
+       "text": "بن",
+       "oneBeat": true
+      },
+      {
+       "chord": "Abm7",
+       "text": "—",
+       "oneBeat": true
+      },
+      {
+       "chord": "Abm",
+       "text": "—"
+      },
+      {
+       "chord": "Bbm",
+       "text": "سوزونده"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
