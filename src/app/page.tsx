@@ -47,6 +47,7 @@ import { groupByArtist } from "@/lib/artist-groups";
 import { getPost } from "@/lib/posts";
 import { Button } from "@/components/ui/button";
 import { SONGS_META as SONGS, FEATURED_SLUG, getSongMeta as getSong, resolveSlug, type SongMeta } from "@/lib/songs-meta";
+import { songPath, slugForPath } from "@/lib/song-paths";
 import { featuredForWeek, type FeaturedPick } from "@/lib/featured";
 import type { SongEntry } from "@/lib/songs";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
@@ -312,14 +313,15 @@ export default function Home() {
       }
       let v: string | null = null;
       let m: RegExpMatchArray | null;
-      if ((m = h.match(/^#\/song\/([\w-]+)(\?.*)?$/))) {
-        const resolved = resolveSlug(m[1]);
-        if (resolved !== m[1] && getSong(resolved)) {
-          /* legacy slug (pre-2026-12-20 restructuring): canonicalise URL */
-          window.history.replaceState(null, "", `#/song/${resolved}${m[2] ?? ""}`);
+      if ((m = h.match(/^#\/song\/([\w-]+(?:\/[\w-]+)?)(\?.*)?$/))) {
+        /* hierarchical song/<artist>/<title>; legacy single-segment
+           slugs (title-artist and opaque archive codes) canonicalise */
+        const resolved = m[1].includes("/") ? (slugForPath(m[1]) ?? "") : resolveSlug(m[1]);
+        if (resolved && getSong(resolved) && songPath(resolved) !== m[1]) {
+          window.history.replaceState(null, "", `#/song/${songPath(resolved)}${m[2] ?? ""}`);
           h = window.location.hash;
         }
-        v = getSong(resolved) ? `song:${resolved}` : "/notfound";
+        v = resolved && getSong(resolved) ? `song:${resolved}` : "/notfound";
       } else if ((m = h.match(/^#\/post\/([\w-]+)$/))) {
         v = getPost(m[1]) ? `post:${m[1]}` : "/notfound";
       } else if ((m = h.match(/^#\/artist\/(.+)$/))) {
@@ -528,7 +530,7 @@ export default function Home() {
 
   const openSong = useCallback((slug: string) => {
     setRecent(prev=>{const n=[slug,...prev.filter(x=>x!==slug)].slice(0,10);localStorage.setItem("gk-recent",JSON.stringify(n));return n;});
-    window.location.hash = `#/song/${slug}`;
+    window.location.hash = `#/song/${songPath(slug)}`;
   }, []);
 
   const openPost = useCallback((slug: string) => {

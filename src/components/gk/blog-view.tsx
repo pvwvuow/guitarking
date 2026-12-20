@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { songPath } from "@/lib/song-paths";
 import { ArrowLeft, ArrowRight, Clock3 } from "lucide-react";
 import { POSTS, type Post } from "@/lib/posts";
 import { SONGS, type SongEntry } from "@/lib/songs";
@@ -84,7 +85,7 @@ export function BlogView({
                     onOpenSong
                       ? () => onOpenSong(it.song.slug)
                       : () =>
-                          (window.location.hash = `#/song/${it.song.slug}`)
+                          (window.location.hash = `#/song/${songPath(it.song.slug)}`)
                   }
                 />
               ) : (

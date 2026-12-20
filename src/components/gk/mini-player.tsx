@@ -10,6 +10,7 @@
     carries play/pause; clicking the bar elsewhere opens the song. */
 
 import { useEffect, useRef, useState } from "react";
+import { songPath } from "@/lib/song-paths";
 import { Pause, Play, Volume1, Volume2, VolumeX, X } from "lucide-react";
 import {
   playerClose,
@@ -73,7 +74,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const onThisSong = currentSlug === song.slug;
   const openSong = () => {
-    if (!onThisSong) window.location.hash = `#/song/${song.slug}`;
+    if (!onThisSong) window.location.hash = `#/song/${songPath(song.slug)}`;
   };
 
   const clampTop = (y: number) => {

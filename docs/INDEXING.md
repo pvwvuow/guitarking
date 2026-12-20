@@ -59,3 +59,11 @@ After publishing, submit the renamed URLs once via IndexNow
 (`node scripts/indexnow.mjs <new-slugs...>`, batches of <=10000) and
 let Google recrawl via the sitemap; rankings transfer through the
 canonical signals but reindexing takes days, not minutes.
+
+## Hierarchy migration (2026-12-20)
+Song URLs moved again the same day to `song/<artist>/<title>`
+(e.g. `/song/reza-bahram/zakhme-khatereha/`). Sitemap/RSS/llms/API
+canonicals and internal links name only hierarchical URLs with
+lastmod 2026-12-20; both opaque and title-artist static pages
+canonicalise to them and app hash routes canonicalise too. Submit
+hierarchical URLs once via IndexNow after publish.

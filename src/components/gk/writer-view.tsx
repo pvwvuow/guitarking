@@ -4,6 +4,7 @@
    حالت فعلی محلی است (بدون کلید Supabase) و همین‌جا صادقانه گفته
    می‌شود؛ طرح ابری در docs/WRITER_PANEL.md است. */
 import { useEffect, useMemo, useState } from "react";
+import { songPath } from "@/lib/song-paths";
 import { ArrowLeft, ArrowRight, Award, Check, Crown, Eye, ImagePlus, LayoutDashboard, ListMusic, LogOut, PenLine, Plus, Search, Send, ShieldCheck, Trophy, UserRound, X } from "lucide-react";
 import { artistProfile } from "@/lib/artists";
 import { SONGS, type SheetSection, type SongEntry } from "@/lib/songs";
@@ -453,7 +454,7 @@ export function WriterView() {
                   {songHits.map((s) => <button key={s.slug} onClick={() => { setSlug(s.slug); setSongQ(`${s.artist} / ${s.title}`); }}
                     className={`${pill} ${slug === s.slug ? pillOn : ""}`}>{s.artist} / {s.title}</button>)}
                 </div>}
-                {slug && <a href={`#/song/${slug}`} className={`${pill} mt-3 inline-flex items-center gap-2`}>
+                {slug && <a href={`#/song/${songPath(slug)}`} className={`${pill} mt-3 inline-flex items-center gap-2`}>
                   <PenLine className="h-4 w-4" />{tx(en, "باز کردن صفحه آهنگ و ویرایش برگه", "Open song page & edit sheet")}</a>}
                 <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
                   {((effRole === "admin" ? ["chord", "lyric", "key", "tempo", "other"] : ["chord", "key", "tempo", "other"]) as ProposalField[]).map((f) => (

@@ -16,8 +16,10 @@ if (sinceIdx >= 0) {
   const since = args[sinceIdx + 1];
   if (!/^\d{4}-\d{2}-\d{2}$/.test(since ?? "")) { console.error("--since needs YYYY-MM-DD"); process.exit(1); }
   const dates = JSON.parse(readFileSync(new URL("../seo/song-dates.json", import.meta.url), "utf8"));
+  const paths = Object.fromEntries([...readFileSync(new URL("../src/lib/song-paths.ts", import.meta.url), "utf8")
+    .matchAll(/"([^"]+)": "([^"]+\/[^"]+)"/g)].map((m) => [m[1], m[2]]));
   urls = Object.entries(dates).filter(([, d]) => d >= since)
-    .map(([slug]) => `https://${HOST}/song/${slug}/`);
+    .map(([slug]) => `https://${HOST}/song/${paths[slug] ?? slug}/`);
   if (urls.length) urls.push(`https://${HOST}/`);
 } else {
   urls = args.filter((a) => !a.startsWith("--")).map((a) =>

@@ -26,12 +26,16 @@ sitemap, robots, structured data.
   script/style; a nonce-based policy needs a server/CDN.
 
 ## Slug structure (2026-12-20)
-- Every song URL is `title-artist` transliterated, lowercase,
-  hyphenated (e.g. `/song/bad-e-to-mohsen-yeganeh/`); no opaque
+- Every song URL is hierarchical `song/<artist>/<title>`
+  transliterated, lowercase, hyphenated (e.g.
+  `/song/mohsen-yeganeh/bad-e-to/`, app `#/song/mohsen-yeganeh/bad-e-to`);
+  internal slug stays `title-artist` for library/API identity and
+  `src/lib/song-paths.ts` (generated) maps slug to public path. No opaque
   archive codes (tg24/gm1313/gmc18) in any user-visible URL.
   New songs MUST follow this; English title/artist names are the
   slug source, so add them with the song.
-- Legacy slugs live in `src/lib/slug-aliases.ts` and keep working:
+- Legacy slugs (opaque codes and the brief title-artist URLs) live
+  in `src/lib/slug-aliases.ts` / alias pages and keep working:
   app hash routes canonicalise, static old pages canonical-link to
   the new URL and redirect visitors to the app, library/favourites
   stored slugs resolve, sheet Worker resolves old API/sheet slugs.
