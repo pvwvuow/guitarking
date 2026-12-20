@@ -41,10 +41,42 @@ export function isSilent(text: string | undefined) {
     one-beat chords included (Mohammad 2026-12-18 evening, tg35:
     hiding repeats made the sheet look like chords were missing;
     this overrides the earlier no-duplicate display rule) */
+/** chord family: same root+quality ignoring a 7 extension.
+    C#m7 -> C#m (NOT C#: stripping "m7" was the bug that let
+    C#m7 C#m C#m7 C#m C#m7 all print), G#7 -> G#, Cmaj7 -> C */
+export function chordFamily(c?: string): string {
+  return (c || "").replace(/(maj7|7)$/, "");
+}
+const is7 = (c?: string) => /(maj7|7)$/.test(c || "");
+
+/** the consecutive same-family run around si, when it mixes the plain
+    chord with its 7 form (C#m7 C#m C#m7 …): one plain label is
+    enough for the whole run (Mohammad 2026-12-20, Reza sheet:
+    «یه دونه کافیه… seven نمیخواد بنویسی وقتی این شکلی میشه» —
+    PERMANENT, every line of every song). A lone real 7th and exact
+    same-chord repeats stay written (detailed style). */
+export function sevenRun(line: SheetSeg[], si: number): { start: number; mixed: boolean } {
+  const seg = line[si];
+  if (!seg?.chord || seg.carry) return { start: si, mixed: false };
+  const fam = chordFamily(seg.chord);
+  let start = si;
+  while (start > 0 && line[start - 1].chord && !line[start - 1].carry &&
+         chordFamily(line[start - 1].chord) === fam) start--;
+  let end = si;
+  while (end + 1 < line.length && line[end + 1].chord && !line[end + 1].carry &&
+         chordFamily(line[end + 1].chord) === fam) end++;
+  const run = line.slice(start, end + 1);
+  const mixed = run.length > 1 && run.some((g) => is7(g.chord)) && run.some((g) => !is7(g.chord));
+  return { start, mixed };
+}
+
 export function hidesChord(line: SheetSeg[], si: number, _prevChord?: string, nextLine?: SheetSeg[]): boolean {
   const seg = line[si];
   if (!seg) return false;
   if (seg.carry) return true;
+  // same-family 7-toggle run: only its first label is drawn
+  const run = sevenRun(line, si);
+  if (run.mixed && si !== run.start) return true;
   // End-of-مصرع chord change (Mohammad 2026-12-20, Reza sheet,
   // green vs orange marks — PERMANENT): when the singer stops and the
   // chord changes in the gap, that chord MUST be written at the end of
@@ -55,16 +87,7 @@ export function hidesChord(line: SheetSeg[], si: number, _prevChord?: string, ne
   if (isSilent(seg.text) && line.some((g) => !isSilent(g.text)) &&
       line.slice(si).every((g) => isSilent(g.text))) {
     const nextFirst = nextLine?.find((g) => g.chord && !g.carry);
-    return !!nextFirst && nextFirst.chord === seg.chord;
-  }
-  // spurious 7th only (Mohammad 2026-12-20): G#m G#m7 G#m — the 7
-  // between two identical chords is fake colour, drop that label.
-  // Everything else detailed stays: gap chords, repeats, real 7ths.
-  const fam = (c?: string) => (c || "").replace(/(maj7|m7|7)$/, "");
-  if (/(maj7|m7|7)$/.test(seg.chord || "")) {
-    const prev = [...line.slice(0, si)].reverse().find((g) => g.chord && !g.carry);
-    const next = line.slice(si + 1).find((g) => g.chord && !g.carry);
-    if (prev && next && fam(prev.chord) === fam(seg.chord) && fam(next.chord) === fam(seg.chord)) return true;
+    return !!nextFirst && chordFamily(nextFirst.chord) === chordFamily(seg.chord);
   }
   return false;
 }
@@ -74,8 +97,11 @@ export function hidesChord(line: SheetSeg[], si: number, _prevChord?: string, ne
     LEFT), so the hyphen is drawn on the chord's left side, between it
     and the next chord: visually A -B (Mohammad 2026-12-20: the dash
     was landing on the right, attached to the previous chord) */
-export function chordLabel(seg: SheetSeg, transposed: string): string {
-  return seg.one ? `-${transposed}` : transposed;
+export function chordLabel(seg: SheetSeg, transposed: string, line?: SheetSeg[], si?: number): string {
+  // first label of a mixed plain/7 run is drawn plain (C#m, not C#m7)
+  let label = transposed;
+  if (line && si !== undefined && sevenRun(line, si).mixed) label = chordFamily(label);
+  return seg.one ? `-${label}` : label;
 }
 
 /** last drawn chord of a line (for cross-line dedupe), given the

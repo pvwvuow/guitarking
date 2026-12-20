@@ -870,7 +870,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                                 }
                                 aria-hidden={hide || undefined}
                               >
-                                {hide ? "\u00a0" : chordLabel(seg, t(seg.chord))}
+                                {hide ? "\u00a0" : chordLabel(seg, t(seg.chord), line, si)}
                                 {isChordNext && !hide && (
                                   <i
                                     aria-hidden

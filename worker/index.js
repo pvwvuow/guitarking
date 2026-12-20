@@ -44,6 +44,16 @@ const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;
 const MIN_WORDS=4;
 const isSilent=t=>{const x=(t||"").trim();return !x||x==="—"||x.includes("بداهه")||x.includes("سولو");};
 const segWords=sg=>isSilent(sg.text)?[]:(sg.text||"").split(/\s+/).filter(Boolean);
+// same-family plain/7 run (C#m7 C#m C#m7…): one plain label only
+// (Mohammad 2026-12-20 permanent; mirrors sheet-fold sevenRun)
+const chordFam=c=>(c||"").replace(/(maj7|7)$/,"");
+function sevenLabel(line,si){const g=line[si];if(!g||!g.chord||g.carry)return "";
+ let rs=si;while(rs>0&&line[rs-1].chord&&!line[rs-1].carry&&chordFam(line[rs-1].chord)===chordFam(g.chord))rs--;
+ let re=si;while(re+1<line.length&&line[re+1].chord&&!line[re+1].carry&&chordFam(line[re+1].chord)===chordFam(g.chord))re++;
+ const run=line.slice(rs,re+1);
+ const mixed=run.length>1&&run.some(x=>/(maj7|7)$/.test(x.chord))&&run.some(x=>!/(maj7|7)$/.test(x.chord));
+ if(mixed&&si!==rs)return "";
+ return mixed?chordFam(g.chord):g.chord;}
 const normWord=w=>w.replace(/[\u200c،,.!?؟:;«»"'()…]/g,"").trim();
 function apiSections(d){return (d.sections||[]).map(sec=>({label:sec.label||"",
  lines:(sec.lines||[]).map(ln=>(ln.segments||[]).map(sg=>({chord:sg.chord||"",text:sg.text||"",carry:!!sg.carry,one:!!(sg.one||sg.oneBeat)})))}));}
@@ -251,7 +261,7 @@ export async function renderSheet(d,page=1){
      if(n>=2&&rest.every((c,i)=>c===cyc[i])){prog=cyc;times=n;break;}}
     noteRow(`بداهه‌ی گیتار${times>1?` ↻ ×${faNum(times)}`:""}`,prog);
     continue;}
-   const lines=sec.lines.map(ln=>ln.map(sg=>({chord:sg.carry?"":(sg.chord?transposeChord(sg.chord,t)+(sg.one?"-":""):""),text:sg.text})));
+   const lines=sec.lines.map(ln=>ln.map((sg,si)=>{const c=sevenLabel(ln,si);return{chord:c?transposeChord(c,t)+(sg.one?"-":""):"",text:sg.text};}));
    const lineWidth=segs=>segs.reduce((w,sg)=>w+Math.max(textW(sg.text),sg.chord?chordW(sg.chord):0)+segPad*2+segGap,-segGap);
    const groups=[];
    for(let i=0;i<lines.length;i+=2){
@@ -823,7 +833,7 @@ async function makeSheetPdf(song,t,fonts,emblem){
      if(n>=2&&rest.every((c,i)=>c===cyc[i])){prog=cyc;times=n;break;}}
     noteRow(`بداهه‌ی گیتار${times>1?` ↻ ×${faNum(times)}`:""}`,prog);
     continue;}
-   const lines=sec.lines.map(ln=>ln.map(sg=>({chord:sg.carry?"":(sg.chord?transposeChord(sg.chord,t)+(sg.one?"-":""):""),text:sg.text})));
+   const lines=sec.lines.map(ln=>ln.map((sg,si)=>{const c=sevenLabel(ln,si);return{chord:c?transposeChord(c,t)+(sg.one?"-":""):"",text:sg.text};}));
    const lineWidth=segs=>segs.reduce((w,sg)=>w+Math.max(textW(sg.text),sg.chord?chordW(sg.chord):0)+segPad*2+segGap,-segGap);
    const groups=[];
    for(let i=0;i<lines.length;i+=2){

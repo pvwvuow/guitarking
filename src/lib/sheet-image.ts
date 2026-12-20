@@ -454,7 +454,7 @@ function layoutSongRows(
     const lineWidth = (i: number) => {
       let w = 0;
       sec.lines[i].forEach((sg, si) => {
-        const chord = hidesChord(sec.lines[i], si, prevOf[i], sec.lines[i + 1] ?? song.sections[view.s + 1]?.lines[0]) ? "" : chordLabel(sg, sg.chord);
+        const chord = hidesChord(sec.lines[i], si, prevOf[i], sec.lines[i + 1] ?? song.sections[view.s + 1]?.lines[0]) ? "" : chordLabel(sg, sg.chord, sec.lines[i], si);
         w += Math.max(textW(sg.text), chord ? chordW(t(chord)) : 0) + segPad * 2 + segGap;
       });
       return w - segGap;
@@ -479,7 +479,7 @@ function layoutSongRows(
           line.push(
             hidesChord(sec.lines[i], si, prevOf[i], sec.lines[i + 1] ?? song.sections[view.s + 1]?.lines[0])
               ? { ...sg, chord: "" }
-              : { ...sg, chord: chordLabel(sg, sg.chord) }
+              : { ...sg, chord: chordLabel(sg, sg.chord, sec.lines[i], si) }
           )
         );
       });
