@@ -28,9 +28,13 @@ const plainFirst = [seg("G#m", "تو لحظه پایان"), seg("G#m7", "دله�
 const shown2 = plainFirst.map((g, i) => hidesChord(plainFirst, i) ? null :
   chordLabel(g as never, (g as { chord: string }).chord, plainFirst, i)).filter(Boolean);
 if (shown2.join(" ") !== "G#m D#m7") throw new Error(`plain-first shown: ${shown2.join(" ")}`);
-// a lone real 7th stays; exact same-chord repeats stay (detailed style)
+// a lone real 7th stays; exact same-chord repeats in one line collapse to one
 const lone = [seg("G#m", "همیشه مرا"), seg("D#7", "بی بهانه شنیدی")];
 if (hidesChord(lone, 1)) throw new Error("lone real 7th hidden");
 const exact = [seg("G#m", "—"), seg("G#m", "—")];
-if (hidesChord(exact, 1)) throw new Error("exact repeat hidden");
+if (!hidesChord(exact, 1)) throw new Error("exact repeat shown twice");
+const exact7 = [seg("C#m7", "تو"), seg("C#m7", "خنده"), seg("G#m", "—")];
+const shown3 = exact7.map((g, i) => hidesChord(exact7, i) ? null :
+  chordLabel(g as never, (g as { chord: string }).chord, exact7, i)).filter(Boolean);
+if (shown3.join(" ") !== "C#m G#m") throw new Error(`exact-7 run shown: ${shown3.join(" ")}`);
 console.log("test-sheet-fold: green/orange + pointless-7 collapse (C#m7×5 -> C#m) — PASS");

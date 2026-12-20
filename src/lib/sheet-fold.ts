@@ -47,14 +47,14 @@ export function isSilent(text: string | undefined) {
 export function chordFamily(c?: string): string {
   return (c || "").replace(/(maj7|7)$/, "");
 }
-const is7 = (c?: string) => /(maj7|7)$/.test(c || "");
 
-/** the consecutive same-family run around si, when it mixes the plain
-    chord with its 7 form (C#m7 C#m C#m7 …): one plain label is
-    enough for the whole run (Mohammad 2026-12-20, Reza sheet:
-    «یه دونه کافیه… seven نمیخواد بنویسی وقتی این شکلی میشه» —
-    PERMANENT, every line of every song). A lone real 7th and exact
-    same-chord repeats stay written (detailed style). */
+/** the consecutive same-family run around si (C#m7 C#m C#m7 …,
+    G#m G#m7 G#m …, or exact repeats C#m C#m): ONE plain label is
+    enough for the whole run (Mohammad 2026-12-20, Reza sheet, twice:
+    «یه دونه کافیه… seven نمیخواد بنویسی وقتی این شکلی میشه» and
+    «پنج تا C#m نوشتی… چهار بار G#m نوشتی… درستش کن» — PERMANENT,
+    every line of every song, future songs included). Only a lone
+    real 7th (single segment, no same-family neighbour) stays 7. */
 export function sevenRun(line: SheetSeg[], si: number): { start: number; mixed: boolean } {
   const seg = line[si];
   if (!seg?.chord || seg.carry) return { start: si, mixed: false };
@@ -66,7 +66,7 @@ export function sevenRun(line: SheetSeg[], si: number): { start: number; mixed: 
   while (end + 1 < line.length && line[end + 1].chord && !line[end + 1].carry &&
          chordFamily(line[end + 1].chord) === fam) end++;
   const run = line.slice(start, end + 1);
-  const mixed = run.length > 1 && run.some((g) => is7(g.chord)) && run.some((g) => !is7(g.chord));
+  const mixed = run.length > 1;
   return { start, mixed };
 }
 
@@ -74,7 +74,7 @@ export function hidesChord(line: SheetSeg[], si: number, _prevChord?: string, ne
   const seg = line[si];
   if (!seg) return false;
   if (seg.carry) return true;
-  // same-family 7-toggle run: only its first label is drawn
+  // same-family run in one line: only its first label is drawn
   const run = sevenRun(line, si);
   if (run.mixed && si !== run.start) return true;
   // End-of-مصرع chord change (Mohammad 2026-12-20, Reza sheet,
@@ -98,7 +98,7 @@ export function hidesChord(line: SheetSeg[], si: number, _prevChord?: string, ne
     and the next chord: visually A -B (Mohammad 2026-12-20: the dash
     was landing on the right, attached to the previous chord) */
 export function chordLabel(seg: SheetSeg, transposed: string, line?: SheetSeg[], si?: number): string {
-  // first label of a mixed plain/7 run is drawn plain (C#m, not C#m7)
+  // first label of a same-family run is drawn plain (C#m, not C#m7)
   let label = transposed;
   if (line && si !== undefined && sevenRun(line, si).mixed) label = chordFamily(label);
   return seg.one ? `-${label}` : label;

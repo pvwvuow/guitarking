@@ -112,9 +112,19 @@ const lineChords = (line: Seg[], semi = 0, prev?: string, nextLine?: Seg[]) => {
     const trailing = silent && line.some((x) => (x.text || "").trim() && x.text.trim() !== "—") &&
       line.slice(si).every((x) => !(x.text || "").trim() || x.text.trim() === "—");
     const nextFirst = nextLine?.find((x) => x.chord && !x.carry);
-    const hide = !!g.carry || (trailing && !!nextFirst && nextFirst.chord === g.chord);
+    // same-family run in one line (C#m7 C#m C#m7…, G#m×4…): one plain label only
+    // (Mohammad 2026-12-20 permanent; mirrors sheet-fold sevenRun)
+    const fam = (c?: string) => (c || "").replace(/(maj7|7)$/, "");
+    let rs = si;
+    while (rs > 0 && line[rs - 1].chord && !line[rs - 1].carry && fam(line[rs - 1].chord) === fam(g.chord)) rs--;
+    let re = si;
+    while (re + 1 < line.length && line[re + 1].chord && !line[re + 1].carry && fam(line[re + 1].chord) === fam(g.chord)) re++;
+    const run = line.slice(rs, re + 1);
+    const mixed = run.length > 1; // any same-family run in a line = one plain label
+    const hide = !!g.carry || (mixed && si !== rs) ||
+      (trailing && !!nextFirst && fam(nextFirst.chord) === fam(g.chord));
     if (!hide && g.chord) {
-      labels.push(transposeChord(g.chord, semi) + (g.one ? "-" : ""));
+      labels.push(transposeChord(mixed ? fam(g.chord) : g.chord, semi) + (g.one ? "-" : ""));
       last = g.chord;
     }
   });
