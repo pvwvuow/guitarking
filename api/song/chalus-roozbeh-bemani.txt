@@ -3,11 +3,11 @@
 منبع: گیتارکینگ https://gitarking.ir/song/roozbeh-bemani/chalus/
 
 [بند 1]
-D#m-  Bb-  G#m-  D#m  B  G#m  A#m
+-D#m  -Bb  -G#m  D#m  B  G#m  A#m
 چشاتو بگیرم یه روز از خودم / صداتو صداتو چه باید کنم
-D#m  C#  B  C#-  G#m  Bb
+D#m  C#  B  -C#  G#m  Bb
 اصلا راه که میرم تو هرجای شهر / هواتو هواتو چه باید کنم
-D#m-  B-  G#m-  D#m  C#  B  Bb
+-D#m  -B  -G#m  D#m  C#  B  Bb
 هواتو بگیرم یه روز از خودم / دارم دور قلبم قفس میکشم
 D#m  B  C#  G#m  B  C#  A#m
 یقین دارم عطرت تو اون نقطه هست / تو هر جا که راحت نفس میکشم
