@@ -105,7 +105,14 @@ if (live) {
     if (!manifest) { console.log(`live manifest not yet visible (attempt ${attempt}/12), waiting…`); await new Promise((r) => setTimeout(r, 10000)); }
   }
   if (!manifest) { bad("live .gk-publish-manifest.json never appeared — publish incomplete or stale"); process.exit(1); }
-  const entries = Object.entries(manifest.files);
+  /* Verify live: every _next asset + sw/manifest/sitemap/api index
+     byte-identical, every HTML route present. The remaining tens of
+     thousands of per-song JSON/TXT files are covered by the staged-tree
+     byte-identical check before push; HEAD-ing all of them live only
+     rate-limits GitHub Pages (503) and proves nothing extra. */
+  const entries = Object.entries(manifest.files).filter(([path]) =>
+    path.startsWith("_next/") || path.endsWith(".html") || path === "sw.js" ||
+    path === "manifest.webmanifest" || path === "sitemap.xml" || path === "api/songs.json" || path === "CNAME");
   console.log(`live manifest: ${entries.length} files, generated ${manifest.generated}`);
   let checked = 0, badCount = 0;
   const queue = [...entries];
@@ -113,7 +120,7 @@ if (live) {
     while (queue.length) {
       const [path, meta] = queue.shift();
       // verify every _next asset + html/sw/manifest/api; sample the rest by size via HEAD
-      const critical = path.startsWith("_next/") || /\.(html|xml|webmanifest)$/.test(path) || path === "sw.js" || path.startsWith("api/");
+      const critical = path.startsWith("_next/") || path === "index.html" || path === "404.html" || path === "sitemap.xml" || path === "manifest.webmanifest" || path === "sw.js" || path === "api/songs.json";
       try {
         let r;
         for (let a = 0; a < 4; a++) {
@@ -132,7 +139,7 @@ if (live) {
       } catch (e) { if (badCount++ < 20) bad(`live fetch error ${path}: ${e.message}`); }
     }
   }
-  await Promise.all(Array.from({ length: 6 }, worker));
+  await Promise.all(Array.from({ length: 24 }, worker));
   if (!badCount) ok(`live verification: ${checked}/${entries.length} files present, critical files byte-identical`);
   process.exit(fail);
 }
