@@ -1,77 +1,77 @@
 آکورد آهنگ خونه مادربزرگه از مسیح و آرش Ap
-گام: Bbm
+گام: D#m
 منبع: گیتارکینگ https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/
 
 [اینترو]
-Bbm  Ebm  Bbm
+A#m  D#m  A#m
 — — —
 
 [بند اول]
-Bbm  Ab  C#-  Ab
+A#m  G#  C#-  G#
 کنار خونه ی ما نه دیگه سبزه زار نیست — —
-Ab  B  Bbm
+G#  B  A#m
 از وقتی که تو رفتی خبری از بهار نیست
-Bbm  Abm
+A#m  G#m
 دیگه بارون با ترانه نمیاد حالی نداره
-Abm  Bbm
+G#m  A#m
 دیگه از وقتی تو رفتی خونمون قصه نداره
 
 [همخوان]
-Bbm  Ebm  Bbm  B  Bbm
+A#m  D#m  A#m  B  A#m
 خونه ی مادربزرگم با خودش رفت زیر خاک
-Bbm  Ebm-  B  Bbm7  Abm
+A#m  D#m-  B  A#m7  G#m
 فقط از اون روزا مونده برام یه تصویر مات
-Abm  Ebm  Bbm  B  Bbm7
+G#m  D#m  A#m  B  A#m7
 دیگه خنده نمیاد از ته دل رو صورتم —
-Bbm7  Ebm  C#
+A#m7  D#m  C#
 حتی تو شهر خودم انگار تو قلب غربتم
 
 [بند دوم]
-C#  Ebm  Bbm  B  C#-  Bbm
+C#  D#m  A#m  B  C#-  A#m
 از اون هزار تا قصه حتی نصفشم نمونده —
-Bbm  Ebm-  B  Bbm  Abm  Ebm
+A#m  D#m-  B  A#m  G#m  D#m
 انگار یکی اون خونه رو از بیخ و بن سوزونده —
-Ebm  Bbm  B  C#-  Bbm
+D#m  A#m  B  C#-  A#m
 از اون هزار تا قصه حتی نصفشم نمونده —
-Bbm  Ebm-  B  Bbm  Abm-  Abm7-  Abm
+A#m  D#m-  B  A#m  G#m-  G#m7-  G#m
 انگار یکی اون خونه رو از بیخ و بن سوزونده — —
-Abm  Bbm  B-  Bbm  Ebm-  Bbm
+G#m  A#m  B-  A#m  D#m-  A#m
 کف سینم جا خیلیا خالیه مثل طفلی که خیلی باباییه —
-Bbm  Ebm
+A#m  D#m
 بی قرارم بی قرارم روی سینم غم عالم —
-Ebm  Bbm7  B  Bbm7
+D#m  A#m7  B  A#m7
 از اون شباست که خاطراتو برمیدارم —
-Bbm7  B  Bbm7  Abm7
+A#m7  B  A#m7  G#m7
 چشای خیسمو باهاش رو هم میذارم —
 
 [پایان‌بندی]
-Abm7  B  C#-  Bbm  C#7
+G#m7  B  C#-  A#m  C#7
 — میبوسه این لبامو — نخ به نخ
-C#7  Ebm7  Bbm7
+C#7  D#m7  A#m7
 دیگه بومی نمونده واسه اون اشی مشیم
-Bbm7  Abm7  Bbm7  Bbm
+A#m7  G#m7  A#m7  A#m
 دیگه اینجا همه با هم خیلی وقته که غریبن —
-Bbm  Abm7-  Abm  Bbm7
+A#m  G#m7-  G#m  A#m7
 منم اینجور شده تنهایی نصیبم —
 
 [همخوان (تکرار)]
-Bbm7  Ebm  Bbm  Bbm7-  Ebm-  B-  Ebm  Bbm
+A#m7  D#m  A#m  A#m7-  D#m-  B-  D#m  A#m
 خونه ی مادربزرگم با خودش رفت — زیر خاک
-Bbm  Ebm-  B  Bbm  Abm
+A#m  D#m-  B  A#m  G#m
 فقط از اون روزا مونده برام یه تصویر مات
-Abm  Ebm  Bbm  B  Bbm-  Bbm7
+G#m  D#m  A#m  B  A#m-  A#m7
 دیگه خنده نمیاد از ته دل رو صورتم — —
-Bbm7  Ebm  C#
+A#m7  D#m  C#
 حتی تو شهر خودم انگار تو قلب غربتم
 
 [پایان‌بندی (تکرار)]
-C#  Ebm  Bbm  B  C#-  Bbm
+C#  D#m  A#m  B  C#-  A#m
 از اون هزار تا قصه حتی نصفشم نمونده —
-Bbm  Ebm-  B  Bbm  Abm  Ebm
+A#m  D#m-  B  A#m  G#m  D#m
 انگار یکی اون خونه رو از بیخ و بن سوزونده — —
-Ebm  Bbm  B  C#-  Bbm
+D#m  A#m  B  C#-  A#m
 از اون هزار تا قصه حتی نصفشم نمونده —
-Bbm  Ebm-  B  Bbm  Abm-  Abm7-  Abm  Bbm
+A#m  D#m-  B  A#m  G#m-  G#m7-  G#m  A#m
 انگار یکی اون خونه رو از بیخ و بن — — سوزونده
 
 — منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

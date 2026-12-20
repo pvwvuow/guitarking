@@ -2,8 +2,8 @@
  "slug": "khoone-madarbozorghe-masih-arash-ap",
  "title": "خونه مادربزرگه",
  "artist": "مسیح و آرش Ap",
- "key": "Gm",
- "originalKey": "Bbm",
+ "key": "Cm",
+ "originalKey": "D#m",
  "transpose": -3,
  "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
@@ -18,9 +18,9 @@
   "A#7",
   "Cm7"
  ],
- "url": "https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
- "canonical": "https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
- "sheet": "https://gitarking.ir/#/song/khoone-madarbozorghe-masih-arash-ap?transpose=-3&sheet=1",
+ "url": "https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
+ "canonical": "https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
+ "sheet": "https://gitarking.ir/#/song/masih-arash-ap/khoone-madarbozorghe?transpose=-3&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
  "sheetImagesByTranspose": {
   "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
@@ -41,8 +41,8 @@
  "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
  "attribution": {
   "source": "GuitarKing — گیتارکینگ",
-  "canonical": "https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
-  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خونه مادربزرگه از مسیح و آرش Ap: https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
+  "canonical": "https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خونه مادربزرگه از مسیح و آرش Ap: https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
   "site": "https://gitarking.ir/"
  },
  "text": "[اینترو]\nGm  Cm  Gm\n— — —\n\n[بند اول]\nGm  F  A#-  F\nکنار خونه ی ما نه دیگه سبزه زار نیست — —\nF  G#  Gm\nاز وقتی که تو رفتی خبری از بهار نیست\nGm  Fm\nدیگه بارون با ترانه نمیاد حالی نداره\nFm  Gm\nدیگه از وقتی تو رفتی خونمون قصه نداره\n\n[همخوان]\nGm  Cm  Gm  G#  Gm\nخونه ی مادربزرگم با خودش رفت زیر خاک\nGm  Cm-  G#  Gm7  Fm\nفقط از اون روزا مونده برام یه تصویر مات\nFm  Cm  Gm  G#  Gm7\nدیگه خنده نمیاد از ته دل رو صورتم —\nGm7  Cm  A#\nحتی تو شهر خودم انگار تو قلب غربتم\n\n[بند دوم]\nA#  Cm  Gm  G#  A#-  Gm\nاز اون هزار تا قصه حتی نصفشم نمونده —\nGm  Cm-  G#  Gm  Fm  Cm\nانگار یکی اون خونه رو از بیخ و بن سوزونده —\nCm  Gm  G#  A#-  Gm\nاز اون هزار تا قصه حتی نصفشم نمونده —\nGm  Cm-  G#  Gm  Fm-  Fm7-  Fm\nانگار یکی اون خونه رو از بیخ و بن سوزونده — —\nFm  Gm  G#-  Gm  Cm-  Gm\nکف سینم جا خیلیا خالیه مثل طفلی که خیلی باباییه —\nGm  Cm\nبی قرارم بی قرارم روی سینم غم عالم —\nCm  Gm7  G#  Gm7\nاز اون شباست که خاطراتو برمیدارم —\nGm7  G#  Gm7  Fm7\nچشای خیسمو باهاش رو هم میذارم —\n\n[پایان‌بندی]\nFm7  G#  A#-  Gm  A#7\n— میبوسه این لبامو — نخ به نخ\nA#7  Cm7  Gm7\nدیگه بومی نمونده واسه اون اشی مشیم\nGm7  Fm7  Gm7  Gm\nدیگه اینجا همه با هم خیلی وقته که غریبن —\nGm  Fm7-  Fm  Gm7\nمنم اینجور شده تنهایی نصیبم —\n\n[همخوان (تکرار)]\nGm7  Cm  Gm  Gm7-  Cm-  G#-  Cm  Gm\nخونه ی مادربزرگم با خودش رفت — زیر خاک\nGm  Cm-  G#  Gm  Fm\nفقط از اون روزا مونده برام یه تصویر مات\nFm  Cm  Gm  G#  Gm-  Gm7\nدیگه خنده نمیاد از ته دل رو صورتم — —\nGm7  Cm  A#\nحتی تو شهر خودم انگار تو قلب غربتم\n\n[پایان‌بندی (تکرار)]\nA#  Cm  Gm  G#  A#-  Gm\nاز اون هزار تا قصه حتی نصفشم نمونده —\nGm  Cm-  G#  Gm  Fm  Cm\nانگار یکی اون خونه رو از بیخ و بن سوزونده — —\nCm  Gm  G#  A#-  Gm\nاز اون هزار تا قصه حتی نصفشم نمونده —\nGm  Cm-  G#  Gm  Fm-  Fm7-  Fm  Gm\nانگار یکی اون خونه رو از بیخ و بن — — سوزونده"

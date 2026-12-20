@@ -4,23 +4,23 @@
  "artist": "مسیح و آرش Ap",
  "titleEn": "Khoone Madarbozorghe",
  "artistEn": "Masih & Arash Ap",
- "key": "Bbm",
- "originalKey": "Bbm",
+ "key": "D#m",
+ "originalKey": "D#m",
  "transpose": 0,
  "tempo": 86,
  "genre": "پاپ",
  "difficulty": "متوسط",
  "chords": [
-  "Bbm",
-  "Ebm",
-  "Ab",
+  "A#m",
+  "D#m",
+  "G#",
   "C#",
   "B",
-  "Abm",
-  "Bbm7",
-  "Abm7",
+  "G#m",
+  "A#m7",
+  "G#m7",
   "C#7",
-  "Ebm7"
+  "D#m7"
  ],
  "credit": null,
  "url": "https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
@@ -60,15 +60,15 @@
      "text": "— — —",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "—"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "—"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "—"
       }
      ]
@@ -82,11 +82,11 @@
      "text": "کنار خونه ی ما نه دیگه سبزه زار نیست — —",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "کنار خونه ی ما نه دیگه"
       },
       {
-       "chord": "Ab",
+       "chord": "G#",
        "text": "سبزه زار نیست"
       },
       {
@@ -95,7 +95,7 @@
        "oneBeat": true
       },
       {
-       "chord": "Ab",
+       "chord": "G#",
        "text": "—"
       }
      ]
@@ -104,7 +104,7 @@
      "text": "از وقتی که تو رفتی خبری از بهار نیست",
      "segments": [
       {
-       "chord": "Ab",
+       "chord": "G#",
        "text": "از وقتی که"
       },
       {
@@ -112,7 +112,7 @@
        "text": "تو رفتی خبری از"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "بهار نیست"
       }
      ]
@@ -121,11 +121,11 @@
      "text": "دیگه بارون با ترانه نمیاد حالی نداره",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "دیگه بارون با ترانه نمیاد"
       },
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "حالی نداره"
       }
      ]
@@ -134,11 +134,11 @@
      "text": "دیگه از وقتی تو رفتی خونمون قصه نداره",
      "segments": [
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "دیگه از وقتی تو رفتی خونمون"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "قصه نداره"
       }
      ]
@@ -152,15 +152,15 @@
      "text": "خونه ی مادربزرگم با خودش رفت زیر خاک",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "خونه ی"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "مادربزرگم با"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "خودش"
       },
       {
@@ -168,7 +168,7 @@
        "text": "رفت زیر"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "خاک"
       }
      ]
@@ -177,11 +177,11 @@
      "text": "فقط از اون روزا مونده برام یه تصویر مات",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "فقط از اون روزا"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "مونده",
        "oneBeat": true
       },
@@ -190,11 +190,11 @@
        "text": "برام یه"
       },
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "تصویر"
       },
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "مات"
       }
      ]
@@ -203,15 +203,15 @@
      "text": "دیگه خنده نمیاد از ته دل رو صورتم —",
      "segments": [
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "دیگه"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "خنده نمیاد از"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "ته دل"
       },
       {
@@ -219,7 +219,7 @@
        "text": "رو صورتم"
       },
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "—"
       }
      ]
@@ -228,11 +228,11 @@
      "text": "حتی تو شهر خودم انگار تو قلب غربتم",
      "segments": [
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "حتی تو شهر خودم"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "انگار تو"
       },
       {
@@ -254,11 +254,11 @@
        "text": "از"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "اون هزار تا"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "قصه حتی"
       },
       {
@@ -271,7 +271,7 @@
        "oneBeat": true
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "—"
       }
      ]
@@ -280,11 +280,11 @@
      "text": "انگار یکی اون خونه رو از بیخ و بن سوزونده —",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "انگار یکی"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "اون",
        "oneBeat": true
       },
@@ -293,15 +293,15 @@
        "text": "خونه رو از"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "بیخ و بن"
       },
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "سوزونده"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "—"
       }
      ]
@@ -310,11 +310,11 @@
      "text": "از اون هزار تا قصه حتی نصفشم نمونده —",
      "segments": [
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "از اون هزار تا"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "قصه حتی"
       },
       {
@@ -327,7 +327,7 @@
        "oneBeat": true
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "—"
       }
      ]
@@ -336,11 +336,11 @@
      "text": "انگار یکی اون خونه رو از بیخ و بن سوزونده — —",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "انگار یکی"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "اون",
        "oneBeat": true
       },
@@ -349,21 +349,21 @@
        "text": "خونه رو از"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "بیخ و بن"
       },
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "سوزونده",
        "oneBeat": true
       },
       {
-       "chord": "Abm7",
+       "chord": "G#m7",
        "text": "—",
        "oneBeat": true
       },
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "—"
       }
      ]
@@ -372,11 +372,11 @@
      "text": "کف سینم جا خیلیا خالیه مثل طفلی که خیلی باباییه —",
      "segments": [
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "کف"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "سینم جا خیلیا"
       },
       {
@@ -385,16 +385,16 @@
        "oneBeat": true
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "مثل طفلی که خیلی"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "باباییه",
        "oneBeat": true
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "—"
       }
      ]
@@ -403,11 +403,11 @@
      "text": "بی قرارم بی قرارم روی سینم غم عالم —",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "بی قرارم بی قرارم روی سینم غم عالم"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "—"
       }
      ]
@@ -416,11 +416,11 @@
      "text": "از اون شباست که خاطراتو برمیدارم —",
      "segments": [
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "از اون شباست که"
       },
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "خاطراتو"
       },
       {
@@ -428,7 +428,7 @@
        "text": "برمیدارم"
       },
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "—"
       }
      ]
@@ -437,7 +437,7 @@
      "text": "چشای خیسمو باهاش رو هم میذارم —",
      "segments": [
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "چشای"
       },
       {
@@ -445,11 +445,11 @@
        "text": "خیسمو باهاش"
       },
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "رو هم میذارم"
       },
       {
-       "chord": "Abm7",
+       "chord": "G#m7",
        "text": "—"
       }
      ]
@@ -463,7 +463,7 @@
      "text": "— میبوسه این لبامو — نخ به نخ",
      "segments": [
       {
-       "chord": "Abm7",
+       "chord": "G#m7",
        "text": "—"
       },
       {
@@ -476,7 +476,7 @@
        "oneBeat": true
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "—"
       },
       {
@@ -493,11 +493,11 @@
        "text": "دیگه"
       },
       {
-       "chord": "Ebm7",
+       "chord": "D#m7",
        "text": "بومی نمونده واسه"
       },
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "اون اشی مشیم"
       }
      ]
@@ -506,19 +506,19 @@
      "text": "دیگه اینجا همه با هم خیلی وقته که غریبن —",
      "segments": [
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "دیگه"
       },
       {
-       "chord": "Abm7",
+       "chord": "G#m7",
        "text": "اینجا همه با هم خیلی"
       },
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "وقته که غریبن"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "—"
       }
      ]
@@ -527,20 +527,20 @@
      "text": "منم اینجور شده تنهایی نصیبم —",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "منم"
       },
       {
-       "chord": "Abm7",
+       "chord": "G#m7",
        "text": "اینجور",
        "oneBeat": true
       },
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "شده تنهایی نصیبم"
       },
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "—"
       }
      ]
@@ -554,24 +554,24 @@
      "text": "خونه ی مادربزرگم با خودش رفت — زیر خاک",
      "segments": [
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "خونه ی"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "مادربزرگم"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "با"
       },
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "خودش",
        "oneBeat": true
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "رفت",
        "oneBeat": true
       },
@@ -581,11 +581,11 @@
        "oneBeat": true
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "زیر"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "خاک"
       }
      ]
@@ -594,11 +594,11 @@
      "text": "فقط از اون روزا مونده برام یه تصویر مات",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "فقط از اون روزا"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "مونده",
        "oneBeat": true
       },
@@ -607,11 +607,11 @@
        "text": "برام یه"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "تصویر"
       },
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "مات"
       }
      ]
@@ -620,15 +620,15 @@
      "text": "دیگه خنده نمیاد از ته دل رو صورتم — —",
      "segments": [
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "دیگه"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "خنده نمیاد از"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "ته دل"
       },
       {
@@ -636,12 +636,12 @@
        "text": "رو صورتم"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "—",
        "oneBeat": true
       },
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "—"
       }
      ]
@@ -650,11 +650,11 @@
      "text": "حتی تو شهر خودم انگار تو قلب غربتم",
      "segments": [
       {
-       "chord": "Bbm7",
+       "chord": "A#m7",
        "text": "حتی تو شهر خودم"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "انگار تو"
       },
       {
@@ -676,11 +676,11 @@
        "text": "از"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "اون هزار تا"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "قصه حتی"
       },
       {
@@ -693,7 +693,7 @@
        "oneBeat": true
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "—"
       }
      ]
@@ -702,11 +702,11 @@
      "text": "انگار یکی اون خونه رو از بیخ و بن سوزونده — —",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "انگار یکی اون خونه"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "رو از",
        "oneBeat": true
       },
@@ -715,15 +715,15 @@
        "text": "بیخ و"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "بن سوزونده"
       },
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "—"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "—"
       }
      ]
@@ -732,11 +732,11 @@
      "text": "از اون هزار تا قصه حتی نصفشم نمونده —",
      "segments": [
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "از اون هزار تا"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "قصه حتی"
       },
       {
@@ -749,7 +749,7 @@
        "oneBeat": true
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "—"
       }
      ]
@@ -758,11 +758,11 @@
      "text": "انگار یکی اون خونه رو از بیخ و بن — — سوزونده",
      "segments": [
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "انگار یکی"
       },
       {
-       "chord": "Ebm",
+       "chord": "D#m",
        "text": "اون",
        "oneBeat": true
       },
@@ -771,25 +771,25 @@
        "text": "خونه رو از"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "بیخ و"
       },
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "بن",
        "oneBeat": true
       },
       {
-       "chord": "Abm7",
+       "chord": "G#m7",
        "text": "—",
        "oneBeat": true
       },
       {
-       "chord": "Abm",
+       "chord": "G#m",
        "text": "—"
       },
       {
-       "chord": "Bbm",
+       "chord": "A#m",
        "text": "سوزونده"
       }
      ]

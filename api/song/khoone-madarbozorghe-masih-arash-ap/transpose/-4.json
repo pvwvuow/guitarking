@@ -2,25 +2,25 @@
  "slug": "khoone-madarbozorghe-masih-arash-ap",
  "title": "خونه مادربزرگه",
  "artist": "مسیح و آرش Ap",
- "key": "Gbm",
- "originalKey": "Bbm",
+ "key": "Bm",
+ "originalKey": "D#m",
  "transpose": -4,
  "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
-  "Gbm",
+  "F#m",
   "Bm",
   "E",
   "A",
   "G",
   "Em",
-  "Gbm7",
+  "F#m7",
   "Em7",
   "A7",
   "Bm7"
  ],
- "url": "https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
- "canonical": "https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
- "sheet": "https://gitarking.ir/#/song/khoone-madarbozorghe-masih-arash-ap?transpose=-4&sheet=1",
+ "url": "https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
+ "canonical": "https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
+ "sheet": "https://gitarking.ir/#/song/masih-arash-ap/khoone-madarbozorghe?transpose=-4&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
  "sheetImagesByTranspose": {
   "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
@@ -41,9 +41,9 @@
  "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
  "attribution": {
   "source": "GuitarKing — گیتارکینگ",
-  "canonical": "https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
-  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خونه مادربزرگه از مسیح و آرش Ap: https://gitarking.ir/song/khoone-madarbozorghe-masih-arash-ap/",
+  "canonical": "https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خونه مادربزرگه از مسیح و آرش Ap: https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
   "site": "https://gitarking.ir/"
  },
- "text": "[اینترو]\nGbm  Bm  Gbm\n— — —\n\n[بند اول]\nGbm  E  A-  E\nکنار خونه ی ما نه دیگه سبزه زار نیست — —\nE  G  Gbm\nاز وقتی که تو رفتی خبری از بهار نیست\nGbm  Em\nدیگه بارون با ترانه نمیاد حالی نداره\nEm  Gbm\nدیگه از وقتی تو رفتی خونمون قصه نداره\n\n[همخوان]\nGbm  Bm  Gbm  G  Gbm\nخونه ی مادربزرگم با خودش رفت زیر خاک\nGbm  Bm-  G  Gbm7  Em\nفقط از اون روزا مونده برام یه تصویر مات\nEm  Bm  Gbm  G  Gbm7\nدیگه خنده نمیاد از ته دل رو صورتم —\nGbm7  Bm  A\nحتی تو شهر خودم انگار تو قلب غربتم\n\n[بند دوم]\nA  Bm  Gbm  G  A-  Gbm\nاز اون هزار تا قصه حتی نصفشم نمونده —\nGbm  Bm-  G  Gbm  Em  Bm\nانگار یکی اون خونه رو از بیخ و بن سوزونده —\nBm  Gbm  G  A-  Gbm\nاز اون هزار تا قصه حتی نصفشم نمونده —\nGbm  Bm-  G  Gbm  Em-  Em7-  Em\nانگار یکی اون خونه رو از بیخ و بن سوزونده — —\nEm  Gbm  G-  Gbm  Bm-  Gbm\nکف سینم جا خیلیا خالیه مثل طفلی که خیلی باباییه —\nGbm  Bm\nبی قرارم بی قرارم روی سینم غم عالم —\nBm  Gbm7  G  Gbm7\nاز اون شباست که خاطراتو برمیدارم —\nGbm7  G  Gbm7  Em7\nچشای خیسمو باهاش رو هم میذارم —\n\n[پایان‌بندی]\nEm7  G  A-  Gbm  A7\n— میبوسه این لبامو — نخ به نخ\nA7  Bm7  Gbm7\nدیگه بومی نمونده واسه اون اشی مشیم\nGbm7  Em7  Gbm7  Gbm\nدیگه اینجا همه با هم خیلی وقته که غریبن —\nGbm  Em7-  Em  Gbm7\nمنم اینجور شده تنهایی نصیبم —\n\n[همخوان (تکرار)]\nGbm7  Bm  Gbm  Gbm7-  Bm-  G-  Bm  Gbm\nخونه ی مادربزرگم با خودش رفت — زیر خاک\nGbm  Bm-  G  Gbm  Em\nفقط از اون روزا مونده برام یه تصویر مات\nEm  Bm  Gbm  G  Gbm-  Gbm7\nدیگه خنده نمیاد از ته دل رو صورتم — —\nGbm7  Bm  A\nحتی تو شهر خودم انگار تو قلب غربتم\n\n[پایان‌بندی (تکرار)]\nA  Bm  Gbm  G  A-  Gbm\nاز اون هزار تا قصه حتی نصفشم نمونده —\nGbm  Bm-  G  Gbm  Em  Bm\nانگار یکی اون خونه رو از بیخ و بن سوزونده — —\nBm  Gbm  G  A-  Gbm\nاز اون هزار تا قصه حتی نصفشم نمونده —\nGbm  Bm-  G  Gbm  Em-  Em7-  Em  Gbm\nانگار یکی اون خونه رو از بیخ و بن — — سوزونده"
+ "text": "[اینترو]\nF#m  Bm  F#m\n— — —\n\n[بند اول]\nF#m  E  A-  E\nکنار خونه ی ما نه دیگه سبزه زار نیست — —\nE  G  F#m\nاز وقتی که تو رفتی خبری از بهار نیست\nF#m  Em\nدیگه بارون با ترانه نمیاد حالی نداره\nEm  F#m\nدیگه از وقتی تو رفتی خونمون قصه نداره\n\n[همخوان]\nF#m  Bm  F#m  G  F#m\nخونه ی مادربزرگم با خودش رفت زیر خاک\nF#m  Bm-  G  F#m7  Em\nفقط از اون روزا مونده برام یه تصویر مات\nEm  Bm  F#m  G  F#m7\nدیگه خنده نمیاد از ته دل رو صورتم —\nF#m7  Bm  A\nحتی تو شهر خودم انگار تو قلب غربتم\n\n[بند دوم]\nA  Bm  F#m  G  A-  F#m\nاز اون هزار تا قصه حتی نصفشم نمونده —\nF#m  Bm-  G  F#m  Em  Bm\nانگار یکی اون خونه رو از بیخ و بن سوزونده —\nBm  F#m  G  A-  F#m\nاز اون هزار تا قصه حتی نصفشم نمونده —\nF#m  Bm-  G  F#m  Em-  Em7-  Em\nانگار یکی اون خونه رو از بیخ و بن سوزونده — —\nEm  F#m  G-  F#m  Bm-  F#m\nکف سینم جا خیلیا خالیه مثل طفلی که خیلی باباییه —\nF#m  Bm\nبی قرارم بی قرارم روی سینم غم عالم —\nBm  F#m7  G  F#m7\nاز اون شباست که خاطراتو برمیدارم —\nF#m7  G  F#m7  Em7\nچشای خیسمو باهاش رو هم میذارم —\n\n[پایان‌بندی]\nEm7  G  A-  F#m  A7\n— میبوسه این لبامو — نخ به نخ\nA7  Bm7  F#m7\nدیگه بومی نمونده واسه اون اشی مشیم\nF#m7  Em7  F#m7  F#m\nدیگه اینجا همه با هم خیلی وقته که غریبن —\nF#m  Em7-  Em  F#m7\nمنم اینجور شده تنهایی نصیبم —\n\n[همخوان (تکرار)]\nF#m7  Bm  F#m  F#m7-  Bm-  G-  Bm  F#m\nخونه ی مادربزرگم با خودش رفت — زیر خاک\nF#m  Bm-  G  F#m  Em\nفقط از اون روزا مونده برام یه تصویر مات\nEm  Bm  F#m  G  F#m-  F#m7\nدیگه خنده نمیاد از ته دل رو صورتم — —\nF#m7  Bm  A\nحتی تو شهر خودم انگار تو قلب غربتم\n\n[پایان‌بندی (تکرار)]\nA  Bm  F#m  G  A-  F#m\nاز اون هزار تا قصه حتی نصفشم نمونده —\nF#m  Bm-  G  F#m  Em  Bm\nانگار یکی اون خونه رو از بیخ و بن سوزونده — —\nBm  F#m  G  A-  F#m\nاز اون هزار تا قصه حتی نصفشم نمونده —\nF#m  Bm-  G  F#m  Em-  Em7-  Em  F#m\nانگار یکی اون خونه رو از بیخ و بن — — سوزونده"
 }
