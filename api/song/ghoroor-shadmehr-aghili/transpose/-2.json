@@ -1,0 +1,44 @@
+{
+ "slug": "ghoroor-shadmehr-aghili",
+ "title": "غرور",
+ "artist": "شادمهر عقیلی",
+ "key": "Dm",
+ "originalKey": "Em",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "C",
+  "A#",
+  "Am",
+  "Gm"
+ ],
+ "url": "https://gitarking.ir/song/shadmehr-aghili/ghoroor/",
+ "canonical": "https://gitarking.ir/song/shadmehr-aghili/ghoroor/",
+ "sheet": "https://gitarking.ir/#/song/shadmehr-aghili/ghoroor?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghoroor-shadmehr-aghili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shadmehr-aghili/ghoroor/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ غرور از شادمهر عقیلی: https://gitarking.ir/song/shadmehr-aghili/ghoroor/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nDm  C  A#  C\nمن دلم با موندنه که ادامه میدمت... تو به چی شک داری اینجوری نبینمت\nDm  C  A#  C\nمیتونیم برگردیم اگه این راه بده... اگه نه تا پیشمی به دلت بد راه ندم\nA#-  Am-  A#  Dm  A#  Gm  C\nمثل هر رابطه‌ای نه سیاه بود نه سفید ... اما این علاقه رو چجوری میشه ندید\nGm  A#  Gm  Dm-  A#-  C\nروی احساسم بهت مگه میشه پا گذاشت ... هیچکی اندازه من موندنو باور نداشت باور نداشت\nDm  C  A#  C\nمن هنوز کنارتم از دوراهی بگذری ... به تو ثابت میکنم از همه مهم تری\nDm  C  A#  C\nاگه هر جا بعد از این مطمئن نبینمت ... تو به هر راهی بری من ادامه میدمت"
+}

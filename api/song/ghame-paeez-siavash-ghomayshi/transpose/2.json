@@ -1,0 +1,44 @@
+{
+ "slug": "ghame-paeez-siavash-ghomayshi",
+ "title": "غم پاییز",
+ "artist": "سیاوش قمیشی",
+ "key": "Gm",
+ "originalKey": "Fm",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "D",
+  "Eb",
+  "F",
+  "Gm",
+  "Bb"
+ ],
+ "url": "https://gitarking.ir/song/siavash-ghomayshi/ghame-paeez/",
+ "canonical": "https://gitarking.ir/song/siavash-ghomayshi/ghame-paeez/",
+ "sheet": "https://gitarking.ir/#/song/siavash-ghomayshi/ghame-paeez?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghame-paeez-siavash-ghomayshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/siavash-ghomayshi/ghame-paeez/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ غم پاییز از سیاوش قمیشی: https://gitarking.ir/song/siavash-ghomayshi/ghame-paeez/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[اینترو]\nD\nبداهه‌ی گیتار\n\n[بند]\nD\nبعد از تو گذشته همه عمر و هنوزم\nEb\nاز حافظه من غم پاییز نرفته\nF\nسردرگم اینم که چرا از دل تقویم\nGm  F\nسنگینی این فصل غم‌انگیز نرفته\nGm\n—\nD\nاز نم‌نم بارون توی هر کوچه گرفته\nEb\nتا زردی برگای زمین خاطره دارم\nF\nبا یاد تو هر گوشه این شهر به سمت\nGm  F\nپاییزی ترین خاطره‌ها پنجره دارم\n\n[میان‌نوازی]\nGm\n—\n\n[همخوان]\nBb\nمن موندم و این آه عمیق رفتی که رفتی\nF\nمن موندم و این چشمای خیس رفتی که رفتی\nEb\nدور منو یه عالمه تنهایی گرفته\nEb\nمن موندم و آغوشی که نیست رفتی که رفتی\nF\n—\n\n[همخوان (تکرار)]\nBb\nمن موندم و این آه عمیق رفتی که رفتی\nF\nمن موندم و این چشمای خیس رفتی که رفتی\nEb\nدور منو یه عالمه تنهایی گرفته\nEb\nمن موندم و آغوشی که نیست رفتی که رفتی\n\n[اوترو]\nF  D  Eb  D\n— — — —"
+}

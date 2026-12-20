@@ -1,0 +1,46 @@
+{
+ "slug": "gerye-kon-morteza-pashaei",
+ "title": "گریه کن",
+ "artist": "مرتضی پاشایی",
+ "key": "G#",
+ "originalKey": "C#",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "A#m",
+  "F#",
+  "G#",
+  "Fm",
+  "D#m",
+  "C#",
+  "A#7"
+ ],
+ "url": "https://gitarking.ir/song/morteza-pashaei/gerye-kon/",
+ "canonical": "https://gitarking.ir/song/morteza-pashaei/gerye-kon/",
+ "sheet": "https://gitarking.ir/#/song/morteza-pashaei/gerye-kon?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-kon-morteza-pashaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/morteza-pashaei/gerye-kon/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ گریه کن از مرتضی پاشایی: https://gitarking.ir/song/morteza-pashaei/gerye-kon/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nA#m  F#  G#  Fm\nگریه کن، تو میتونی، پیش اون نمیمونی اون دیگه رفته، بسه تمومش کن\nF#  G#\nگریه کن، ته خطه، عشق تو، دیگه رفته\nD#m  G#  F#  A#m\nتو دلش یکی دیگه نشسته، تمومش کن\nA#m  F#  G#  Fm\nچشم به راه نشین اینجا، میمونی دیگه تنها گریه نکن دیگه اون نمیاد خونه\n\n[بند 2]\nF#  G#\nدست بکش، دیگه از اون، طفلکی، دل داغون\nD#m  G#  F#  A#m\nاون دیگه خوشه، فکر نکن، حالتو میدونه\nA#m  C#\nتنها میمونی، آخه اینو میدونی،\nA#7  D#m\nمثل اون پیدا نمیشه\n\n[بند 3]\nG#  D#m\nاشکات میریزه، آخه اون واست عزیزه\nG#  F#  A#m\nتوی قلبته همیشه\nA#m  C#\nیادش میوفتی، دلت آتیش میگیره\nA#7  D#m\nمیگی کاش برگرده پیشم\n\n[بند 4]\nG#  D#m\nراهی نداری، تو باید طاقت بیاری\nG#  F#  A#m\nآخه میدونی نمیشه"
+}

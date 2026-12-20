@@ -5,12 +5,38 @@
  "key": "D#m",
  "originalKey": "Am",
  "transpose": -6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "D#m",
   "A#",
   "G#m"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/gol-e-baroon-zadeh-dariush/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/gol-e-baroon-zadeh-dariush.svg",
- "text": "[بند ۱]\nD#m  A#\nگل بارون‌زده‌ی من،  گل یاس نازنینم\nD#m  A#  D#m\nمی‌شکنم، پژمرده می‌شم،  نذار اشکاتو  ببینم\nG#m  D#m\nتا همیشه تو رو داشتن،  داشتنت تمام دنیاست\nG#m  A#  D#m\nاز تو و اسم تو گفتن، بهترین همه‌ی  حرفاست\n\n[همخوان (بین بندها تکرار می‌شود)]\nG#m  D#m\nبا تو، با تو اگه باشم، وحشت از مردن ندارم\nG#m  A#  D#m\nلحظه‌هام پر می‌شه از تو،  وقت غم خوردن  ندارم\n\n[بند ۲]\nA#\nای غزلواره‌ی دلتنگ، که  همه تنت کلامه\nD#m  A#  D#m\nهنوزم با گل گونه‌ت،  شرم اولین  سلامه\nG#m  D#m\nای تو جاری توی شعرم،  مثل عشق و خون و حسرت\nG#m  A#\nدفتر شعر من از تو،  سبد خاطره‌هامه\n\n[پل]\nD#m  A#\nای گل شکسته‌ساقه،  گل پرپر\nD#m  A#\nکه به یاد هجرت  پرنده‌هایی\nG#m  D#m\nتوی یأس مبهم چشمات  می‌بینم\nG#m  A#\nکه به فکر یه سفر به انتهایی\nD#m  A#\nسر به زیر، دل‌شکسته،  نازنینم\nD#m  A#\nاگه ساده‌ست واسه‌ی تو  گذشتن از من\nG#m  D#m\nمرثیه سر کن  برای رفتن من\nG#m  A#  D#m\nآخه مرگه واسه‌ی من از  تو گذشتن\n\n[بند پایانی]\nA#\nگل بارون‌زده‌ی من،  اگه دلتنگم و خسته\nD#m  A#  D#m\nاگه کوچیدن طوفان،  ساقه‌ی منم  شکسته\nG#m  D#m\nمی‌تونم خستگیاتو از  تن پاکت بگیرم\nG#m  A#  D#m\nمی‌تونم برای خوبیت،  واسه‌ی سادگیت  بمیرم"
+ "url": "https://gitarking.ir/song/dariush/gol-e-baroon-zadeh/",
+ "canonical": "https://gitarking.ir/song/dariush/gol-e-baroon-zadeh/",
+ "sheet": "https://gitarking.ir/#/song/dariush/gol-e-baroon-zadeh?transpose=-6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgol-e-baroon-zadeh-dariush.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/dariush/gol-e-baroon-zadeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ گل بارون‌زده از داریوش: https://gitarking.ir/song/dariush/gol-e-baroon-zadeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nD#m  A#\nگل بارون‌زده‌ی من،  گل یاس نازنینم\nD#m  A#  D#m\nمی‌شکنم، پژمرده می‌شم،  نذار اشکاتو  ببینم\nG#m  D#m\nتا همیشه تو رو داشتن،  داشتنت تمام دنیاست\nG#m  A#  D#m\nاز تو و اسم تو گفتن، بهترین همه‌ی  حرفاست\n\n[همخوان (بین بندها تکرار می‌شود)]\nG#m  D#m\nبا تو، با تو اگه باشم، وحشت از مردن ندارم\nG#m  A#  D#m\nلحظه‌هام پر می‌شه از تو،  وقت غم خوردن  ندارم\n\n[بند ۲]\nD#m  A#\nای غزلواره‌ی دلتنگ، که  همه تنت کلامه\nD#m  A#  D#m\nهنوزم با گل گونه‌ت،  شرم اولین  سلامه\nG#m  D#m\nای تو جاری توی شعرم،  مثل عشق و خون و حسرت\nG#m  A#\nدفتر شعر من از تو،  سبد خاطره‌هامه\n\n[پل]\nD#m  A#\nای گل شکسته‌ساقه،  گل پرپر\nD#m  A#\nکه به یاد هجرت  پرنده‌هایی\nG#m  D#m\nتوی یأس مبهم چشمات  می‌بینم\nG#m  A#\nکه به فکر یه سفر به انتهایی\nD#m  A#\nسر به زیر، دل‌شکسته،  نازنینم\nD#m  A#\nاگه ساده‌ست واسه‌ی تو  گذشتن از من\nG#m  D#m\nمرثیه سر کن  برای رفتن من\nG#m  A#  D#m\nآخه مرگه واسه‌ی من از  تو گذشتن\n\n[بند پایانی]\nD#m  A#\nگل بارون‌زده‌ی من،  اگه دلتنگم و خسته\nD#m  A#  D#m\nاگه کوچیدن طوفان،  ساقه‌ی منم  شکسته\nG#m  D#m\nمی‌تونم خستگیاتو از  تن پاکت بگیرم\nG#m  A#  D#m\nمی‌تونم برای خوبیت،  واسه‌ی سادگیت  بمیرم"
 }

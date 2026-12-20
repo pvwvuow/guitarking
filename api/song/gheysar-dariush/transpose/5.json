@@ -1,0 +1,45 @@
+{
+ "slug": "gheysar-dariush",
+ "title": "قیصر",
+ "artist": "داریوش",
+ "key": "Dm",
+ "originalKey": "Am",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "Eb",
+  "Cm",
+  "F",
+  "D",
+  "Gm"
+ ],
+ "url": "https://gitarking.ir/song/dariush/gheysar/",
+ "canonical": "https://gitarking.ir/song/dariush/gheysar/",
+ "sheet": "https://gitarking.ir/#/song/dariush/gheysar?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgheysar-dariush.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/dariush/gheysar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ قیصر از داریوش: https://gitarking.ir/song/dariush/gheysar/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nDm  Eb  Cm  Dm\nاین روزا گوزنو سر نمی برن میشکنن شاخشو میفرستن تو باغ\nDm  F  Eb  Cm  F  Dm\nاین روزا طاقو نمیریزن سرش سر گلشونو میکوبن به طاق\nF  Eb  Dm  F  D  Gm\nآخر نمایشا عوض شده همه نقش همو بازی می کنن\nCm  F  Dm  Eb  F  Gm\nاونایی که چشمشون به قدرته هم پیاله هاشو راضی می کنن\nCm  F  Dm  Eb  F  Gm\nنمی دونم اگه برگردیم عقب دل طوقی واسه کی بر میزنه\nEb  F  Dm  Eb  F  Gm\nاگه فرمونو یه شب دوره کنن چند تا چاقو پشت قیصر می زنه\nCm  F  Dm  Eb  F  Gm\nنمی دونم اگه برگردیم عقب داش آکل به عشق کی سر می کنه\nEb  F  Dm  Eb  F  Gm\nاگه رستمو بینه روی خاک پشتشو بازم به خنجر می کنه\n\n[بند 2]\nF  Eb  Dm  F  D  Gm\nپای روضه ی خودت گریه نکن وقتی گریه ننگ مردون گیه\nCm  F  Dm  Eb  F  Gm\nدوره ای که عاقلاش زنجیرین سوته دل شدن یه دیوون گیه\nF  Eb  Dm  F  D  Gm\nاین روزا دوره ی غیرت کشیه کی می دونه قیصر این روزا کجاست\nCm  F  Dm  Eb  F  Gm\nبکشی و نکشی می کشنت این جا بازارچه ی آب منگلی است"
+}

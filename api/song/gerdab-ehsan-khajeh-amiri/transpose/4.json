@@ -1,0 +1,45 @@
+{
+ "slug": "gerdab-ehsan-khajeh-amiri",
+ "title": "گرداب",
+ "artist": "احسان خواجه‌امیری",
+ "key": "Em",
+ "originalKey": "Cm",
+ "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "Am",
+  "F",
+  "G",
+  "Dm",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/ehsan-khajeh-amiri/gerdab/",
+ "canonical": "https://gitarking.ir/song/ehsan-khajeh-amiri/gerdab/",
+ "sheet": "https://gitarking.ir/#/song/ehsan-khajeh-amiri/gerdab?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerdab-ehsan-khajeh-amiri.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ehsan-khajeh-amiri/gerdab/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ گرداب از احسان خواجه‌امیری: https://gitarking.ir/song/ehsan-khajeh-amiri/gerdab/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  Am  F  Em  F  Am  Em\nتو آمده‌ای جان به لب من برسانی من پای تو یک عمر بمانم تو نمانی\nAm  F  G  F  Dm  Em\nمن عشق به تو دادم و عمری تو به من درد این عشق چرا این همه بی‌رحم ترت کرد\nAm  F  G  F  Dm  Em\nمن خوب شدم عشق تو پروانگی‌ام بود این خوب شدن هدیه‌ی دیوانگی‌ام بود\nG  F  Em  G  F  Em\nاز آن نفسی که به دلم عشق تو کم شد چرخیدن من دور تو گرداب خودم شد\nG  F  Em  G  F  Em\nبا اینکه همه عمر مرا کشت خیالت هر آنچه گرفتی ز من و عشق حلالت\n\n[سلو]\nAm  Dm  G  Am  F  Em\n— — — — — —\n\n[بند 2]\nAm  F  G  Em  F  Am\nتو دورترین ساحل قلب من بی‌دل در غربت پارو زدن کشتی در گل\nAm  F  G  F  Dm  Em\nاز داغ بزرگی که نگاهت به دلم دوخت یک شهر به حال من دیوانه دلش سوخت (×۲)\n\n[↻ تکرار «از آن نفسی که»]\n↻\n↻ تکرار «از آن نفسی که...»"
+}

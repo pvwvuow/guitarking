@@ -5,6 +5,7 @@
  "key": "F#m",
  "originalKey": "Dm",
  "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "C#",
   "F#m",
@@ -13,7 +14,32 @@
   "F#",
   "E"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/ghesse-ye-eshgh-ebi/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/ghesse-ye-eshgh-ebi.svg",
- "text": "[بند ۱]\nC#  F#m\nشب به اون چشمات  خواب نرسه\nC#  F#m\nبه تو می‌خوام  مهتاب نرسه\nC#\nبریم اونجا، اونجا که دیگه\nF#m\nبه تو دست  آفتاب نرسه\nC#  F#m\nعاشقت بودن  عشق منه\nC#  F#m\nاینو قلبم  فریاد می‌زنه\nC#  F#m\nگریه‌ی مستی  داره صدام\nC#  F#m\nاین صدای  عاشق شدنه\n\n[همخوان]\nC#  D  F#m\nقصه‌ی عشقت  باز تو  صدامه\nC#\nیه شب مستی  باز سر رامه\nD\nیه نفس بیشتر  فاصله‌مون نیست\nF#m  C#\nچه تب و تابی  باز تو شبامه\n\n[پل (سپس بند ۱ و همخوان تکرار می‌شود)]\nBm  F#  F#m\nتو که مهتابی  تو شب  من\nD  E\nتو که آوازی رو  لب من\nBm  F#  F#m\nاومدی موندی  شکل  دعا\nD  E\nتوی هر یارب،  یارب من"
+ "url": "https://gitarking.ir/song/ebi/ghesse-ye-eshgh/",
+ "canonical": "https://gitarking.ir/song/ebi/ghesse-ye-eshgh/",
+ "sheet": "https://gitarking.ir/#/song/ebi/ghesse-ye-eshgh?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ebi/ghesse-ye-eshgh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ قصه‌ی عشق از ابی: https://gitarking.ir/song/ebi/ghesse-ye-eshgh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nC#  F#m\nشب به اون چشمات  خواب نرسه\nC#  F#m\nبه تو می‌خوام  مهتاب نرسه\nC#\nبریم اونجا، اونجا که دیگه\nC#  F#m\nبه تو دست  آفتاب نرسه\nC#  F#m\nعاشقت بودن  عشق منه\nC#  F#m\nاینو قلبم  فریاد می‌زنه\nC#  F#m\nگریه‌ی مستی  داره صدام\nC#  F#m\nاین صدای  عاشق شدنه\n\n[همخوان]\nC#  D  F#m\nقصه‌ی عشقت  باز تو  صدامه\nF#m  C#\nیه شب مستی  باز سر رامه\nC#  D\nیه نفس بیشتر  فاصله‌مون نیست\nF#m  C#\nچه تب و تابی  باز تو شبامه\n\n[پل (سپس بند ۱ و همخوان تکرار می‌شود)]\nBm  F#  F#m\nتو که مهتابی  تو شب  من\nD  E\nتو که آوازی رو  لب من\nBm  F#  F#m\nاومدی موندی  شکل  دعا\nD  E\nتوی هر یارب،  یارب من"
 }

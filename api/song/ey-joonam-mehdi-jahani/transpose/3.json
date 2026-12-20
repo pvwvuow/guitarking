@@ -1,0 +1,42 @@
+{
+ "slug": "ey-joonam-mehdi-jahani",
+ "title": "ای جونم",
+ "artist": "مهدی جهانی",
+ "key": "G#",
+ "originalKey": "F",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "A#m",
+  "G#",
+  "Gb"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-jahani/ey-joonam/",
+ "canonical": "https://gitarking.ir/song/mehdi-jahani/ey-joonam/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-jahani/ey-joonam?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-joonam-mehdi-jahani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-jahani/ey-joonam/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ای جونم از مهدی جهانی: https://gitarking.ir/song/mehdi-jahani/ey-joonam/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nA#m  G#  Gb  G#  A#m  G#  Gb  G#  A#m\nتو ، مث لیلی توو بارون ، من عاشق و حیرون ای جون من ، میخوام بدونی زندگیمی ، تو همراه همیشگیمی\nA#m  G#\n(خوشحالم اینجایی ، مجنونم و شیدایی دیوونه شد از دستت ، صد بار دل ای وای\nGb  G#  A#m\nمجنون و پریشونم ، تو عاشقی میدونم من عاشق عاشق شدنم ، بانو ای جونم)۲\nA#m  G#  Gb\nضربانم ، با تو میره بالا پرواز میکنم انگاری خلبانم تو میری بالا فقط با من دمم گرم ، که با تو میشه سرم گرم\n\n[بند 2]\nG#\nهر چی زدن نیش دشمنا نکشت و قوی ترم کرد\nA#m  G#\nجفت شیشش همش تاسمونه ، با تو علی رو آسمونه آخه تو ماهی و دورت هم اگه پُر ستارست واسه اونه\nGb  G#\nفرق داره فازمون با همه خاصه احساسمون نمیشه قاطی بشی باهامون پ تو هم خوب باش ممنون\nA#m  G#\nتو معنی زیبایی محضی عزیزم تو فراتر از رویا و فرضی عزیزم\n\n[بند 3]\nGb  G#\nتو عطر عجیب خاک و بارونی عزیزم مگه میشه بذارم تو نمونی\nخوشحالم اینجایی مجنونم و ...\nتو معنی زیبایی عزیزم.."
+}

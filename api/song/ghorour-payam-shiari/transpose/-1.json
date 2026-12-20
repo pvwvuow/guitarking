@@ -1,0 +1,45 @@
+{
+ "slug": "ghorour-payam-shiari",
+ "title": "غرور",
+ "artist": "پیام شیاری",
+ "key": "C#m",
+ "originalKey": "Dm",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "C#m",
+  "G#m/A/B",
+  "B",
+  "G#m",
+  "A",
+  "G#m/A"
+ ],
+ "url": "https://gitarking.ir/song/payam-shiari/ghorour/",
+ "canonical": "https://gitarking.ir/song/payam-shiari/ghorour/",
+ "sheet": "https://gitarking.ir/#/song/payam-shiari/ghorour?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghorour-payam-shiari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/payam-shiari/ghorour/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ غرور از پیام شیاری: https://gitarking.ir/song/payam-shiari/ghorour/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nC#m  G#m/A/B  B\nقسمت نشد بهت بگم که من چقدر دوستت دارم\nG#m  A  B  C#m\nنشد برای داشتنت رو این غرور پا بذارم\nC#m  G#m/A/B  B\nحسمو پنهون کردم از نگاه مهربون تو\nG#m  A  B  C#m\nنخواستم اینو بدونی که می‌میرم بدون تو\n\n[همخوان]\nC#m  A  B  G#m\nحالا می‌گم که خاطرت واسم عزیز بوده و هست\nB  G#m  G#m/A  C#m\nرفتم و تو سکوت شب بغض ترانه‌هام شکست\nC#m  A  B  G#m\nشده یه آرزو واسم لمس دوباره‌ی تنت\nB  G#m  G#m/A  C#m\nتو اینقدر خوبی که منم خوبم کنار خواستنت\n\n[بند 2]\nC#m  G#m/A/B  B\nبگو چطور نبینمت اونم حالا که عاشقم\nG#m  A  B  C#m\nتو داری رخنه می‌کنی به همه‌ی دقایقم\nC#m  G#m/A/B  B\nیه روزی برمی‌گردم و زل می‌زنم توی چشات\nG#m  A  B\nبهت می‌گم دوستت دارم تموم هستی‌مه نگات"
+}
