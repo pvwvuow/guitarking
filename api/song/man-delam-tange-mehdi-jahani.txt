@@ -3,9 +3,9 @@
 منبع: گیتارکینگ https://gitarking.ir/song/mehdi-jahani/man-delam-tange/
 
 [بند 1]
-Am  G-  Bm  F  Em  C  Am
+Am  -G  Bm  F  Em  C  Am
 دلتنگه چشماتم  هیچ وقت اینقد تو زندگیم نمیخواستمت
-F  Bm-  G  Am
+F  -Bm  G  Am
 حسرت تو دنیامه کاش هیچ وقت من تو رو از دست نمیدادمت
 G
 من دلم تنگه بوی بارونه اونکه ترکت کرد الان پشیمونه
