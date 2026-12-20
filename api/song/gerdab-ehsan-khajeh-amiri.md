@@ -20,7 +20,6 @@ Eb  C#  Cm  Eb  C#  Cm
 
 [سلو]
 Fm  Bbm  Eb  Fm  C#  Cm
-— — — — — —
 
 [بند 2]
 Fm  C#  Eb  Cm  C#  Fm

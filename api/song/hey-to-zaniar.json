@@ -198,23 +198,23 @@
      ]
     },
     {
-     "text": "— — — —",
+     "text": "",
      "segments": [
       {
        "chord": "A#m",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "A#m",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       }
      ]
     }

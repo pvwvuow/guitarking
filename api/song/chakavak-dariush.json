@@ -223,39 +223,39 @@
      ]
     },
     {
-     "text": "— — — — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "C",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "B7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       }
      ]
     },
@@ -311,7 +311,7 @@
    "label": "بند 3",
    "lines": [
     {
-     "text": "گریه  نمیکنم  نرو آه نمیکشم بشین ... حرف نمیزنم بمون بغض نمیکنم ببین",
+     "text": "گریه نمیکنم نرو آه نمیکشم بشین ... حرف نمیزنم بمون بغض نمیکنم ببین",
      "segments": [
       {
        "chord": "Am",
@@ -357,39 +357,39 @@
      ]
     },
     {
-     "text": "— — — — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "C",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "B7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       }
      ]
     },

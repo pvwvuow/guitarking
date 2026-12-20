@@ -206,31 +206,31 @@
    "label": "سلو",
    "lines": [
     {
-     "text": "— — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "C#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm",
-       "text": "—"
+       "text": ""
       }
      ]
     }

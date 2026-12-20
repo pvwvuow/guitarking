@@ -55,55 +55,55 @@
    "label": "اینترو",
    "lines": [
     {
-     "text": "— — — — — — — — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Db",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Eb7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -151,7 +151,7 @@
      ]
     },
     {
-     "text": "بی رحم ترین آدم دنیامی مربوط ترین عاشق چشماتم —",
+     "text": "بی رحم ترین آدم دنیامی مربوط ترین عاشق چشماتم",
      "segments": [
       {
        "chord": "Cm",
@@ -163,7 +163,7 @@
       },
       {
        "chord": "Fm7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
@@ -194,31 +194,31 @@
    "label": "میان‌نوازی",
    "lines": [
     {
-     "text": "— — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Db",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -228,7 +228,7 @@
    "label": "همخوان",
    "lines": [
     {
-     "text": "از خونه ی من تا تو چقدر راهه — دیوار من انقد کوتاهه —",
+     "text": "از خونه ی من تا تو چقدر راهه دیوار من انقد کوتاهه",
      "segments": [
       {
        "chord": "Db",
@@ -265,7 +265,7 @@
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm7",
@@ -277,7 +277,7 @@
       },
       {
        "chord": "Fm7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
@@ -307,7 +307,7 @@
      ]
     },
     {
-     "text": "تو نقطه پیوند شب و روزی خوش میبری و خوب نمیدوزی —",
+     "text": "تو نقطه پیوند شب و روزی خوش میبری و خوب نمیدوزی",
      "segments": [
       {
        "chord": "Cm7",
@@ -323,12 +323,12 @@
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "روزم به شبم دوخته شد با عشق تا صبح بهم پلک نمیذارم —",
+     "text": "روزم به شبم دوخته شد با عشق تا صبح بهم پلک نمیذارم",
      "segments": [
       {
        "chord": "Bbm7",
@@ -352,12 +352,12 @@
       },
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "تا صبح بهم پلک نمیذارم — —",
+     "text": "تا صبح بهم پلک نمیذارم",
      "segments": [
       {
        "chord": "Cm7",
@@ -377,11 +377,11 @@
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -391,85 +391,85 @@
    "label": "اوترو",
    "lines": [
     {
-     "text": "— — — — — — — — — — — — — — — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Db",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Eb7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Ab",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Db",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Eb7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Ab",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Cm",
-       "text": "—"
+       "text": ""
       }
      ]
     }

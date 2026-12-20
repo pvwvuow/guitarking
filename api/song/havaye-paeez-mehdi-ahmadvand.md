@@ -20,7 +20,7 @@ Dm  Bb  Dm  Bb  Dm  C  Am  -Bb  Fm
 
 [میان‌نوازی]
 -Dm  -Am  -Gm  Am
-×۲   — ×۲
+×۲ — ×۲
 
 [بند 2]
 Bb  Dm  Bb  Dm  Gm  Am
