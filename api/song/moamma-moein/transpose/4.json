@@ -1,0 +1,45 @@
+{
+ "slug": "moamma-moein",
+ "title": "معما",
+ "artist": "معین",
+ "key": "Gm",
+ "originalKey": "D#m",
+ "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Gm",
+  "Cm",
+  "F",
+  "A#",
+  "D#",
+  "Dm"
+ ],
+ "url": "https://gitarking.ir/song/moein/moamma/",
+ "canonical": "https://gitarking.ir/song/moein/moamma/",
+ "sheet": "https://gitarking.ir/#/song/moein/moamma?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoamma-moein.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/moein/moamma/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ معما از معین: https://gitarking.ir/song/moein/moamma/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nGm  Cm  F  A#  Gm\nتن رود همهمه‌ی آب من پر از وسوسه‌ی خواب واسه رویای رسیدن منه بی‌حوصله بی‌تاب\nGm  Cm  F  A#  Gm\nمیونه باور و تردید میونه عشق و معما با تو هر نفس غنیمت با تو هر لحظه یه دنیا\nGm  D#  Cm  F  A#  Gm\nبا تو پر شور و نشاطم تو هیاهوی نگاتم تو یه آوازه قشنگی من تو آهنگه صداتم\nGm  D#  Cm  F  A#  Gm\nمثله خنده رو لباتم مثله اشک رو گونه هاتم تو رو می‌بوسم و انگار شاعره شعره چشاتم\n\n[همخوان]\nGm  D#  F  Dm  D#  Gm\nدشت پونه‌های وحشی رنگ التماس و خواهش موج خاکستری باد شعله‌ی گرم نوازش\nGm  D#  F  Dm  D#  Gm\nبیا گلواژه‌ی عشقو با تو همصدا بخونم تو رو دوس دارم و ای کاش تا ابد با تو بمونم"
+}

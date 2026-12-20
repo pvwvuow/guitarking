@@ -5,6 +5,7 @@
  "key": "D#m",
  "originalKey": "Dm",
  "transpose": 1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "D#m",
   "C#",
@@ -13,7 +14,32 @@
   "A#",
   "F#"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/mosafer-shahram-shabpareh/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/mosafer-shahram-shabpareh.svg",
+ "url": "https://gitarking.ir/song/shahram-shabpareh/mosafer/",
+ "canonical": "https://gitarking.ir/song/shahram-shabpareh/mosafer/",
+ "sheet": "https://gitarking.ir/#/song/shahram-shabpareh/mosafer?transpose=1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmosafer-shahram-shabpareh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shahram-shabpareh/mosafer/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ مسافر از شهرام شب‌پره: https://gitarking.ir/song/shahram-shabpareh/mosafer/",
+  "site": "https://gitarking.ir/"
+ },
  "text": "[همخوان]\nD#m\nآهای آهای خبر خبر\nC#\nداره میادش از سفر\nD#m\nاون که هزار هزار نفر\nB\nبراش نشستن شب تا سحر\nG#m\nاون که تو جاده‌های عشق\nA#\nهیچکی نداشت ازش خبر\n\n[بند ۱]\nD#m\nاون که یه روزی بی‌خبر\nC#\nاز پیش من رفته سفر\nG#m\nاون که تو جاده‌های عشق\nA#\nهیچکی نداشت ازش خبر\nF#\nخدا کنه دیر نکنه\nC#\nتو جاده‌ها گیر نکنه\nF#\nخدا کنه که زود بیاد\nB\nاز هر جا که هست و بود بیاد\nG#m\nاز راه مهر و عاطفه\nA#\nبا همه‌ی وجود بیاد\n\n[بند ۲]\nD#m\nوقتی که می‌خنده اون لباش\nC#\nوقتی می‌فته چشام تو چشاش\nB\nصدای تاپ‌تاپ قلب من\nA#\nتند تند می‌شه هی یواش یواش\nD#m\nوقتی می‌فته نگام تو نگاش\nC#\nوقتی می‌خوام باشم باهاش\nG#m\nمی‌میرم و زنده می‌شم\nA#\nروزی هزار دفه براش"
 }

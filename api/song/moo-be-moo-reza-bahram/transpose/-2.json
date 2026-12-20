@@ -1,0 +1,45 @@
+{
+ "slug": "moo-be-moo-reza-bahram",
+ "title": "مو به مو",
+ "artist": "رضا بهرام",
+ "key": "Dm",
+ "originalKey": "Em",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "A#",
+  "Am",
+  "C",
+  "Gm",
+  "A7"
+ ],
+ "url": "https://gitarking.ir/song/reza-bahram/moo-be-moo/",
+ "canonical": "https://gitarking.ir/song/reza-bahram/moo-be-moo/",
+ "sheet": "https://gitarking.ir/#/song/reza-bahram/moo-be-moo?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoo-be-moo-reza-bahram.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/reza-bahram/moo-be-moo/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ مو به مو از رضا بهرام: https://gitarking.ir/song/reza-bahram/moo-be-moo/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nDm  A#  Am  C  Dm\nمو به مو قدم قدم به زلفه تو قسم قسم رسیده عشقه تو به جان من\nDm  A#  Am  C  Dm\nبه یاد تو نفس نفس بریده‌ام از این قفس زندان است جهان من\nC  Gm  Dm  Gm  Dm\nعشقت چرا تاوان من شد رفیق غمت پایان من شد\nGm  Dm  Gm  A7\nاز هر گناهی توبه کردم چشمان تو ایمان من شد\n\n[همخوان]\nDm  C  Gm  Dm\nتو را چون جان خود میدانمت تو را چون سایه میپندارمت هر چه تو دوری من صبورم\nDm  C  Gm  Dm\nمرا از غم جدا نمیکنی مرا یک دم صدا نمیکنی من که گذشتم از غرورم\nGm  Dm\nقبل از تو من عاشق نبودم\n\n[بند 2]\nGm  Dm  Gm  Dm\nتو آمدی با هر نگاه مرا گرفتارم کنی این قرارمان نبود از عشق بیزارم کنی\nGm  Am  Dm  Gm  Am  Dm\nبه یاد تو من بیقرارم ای وای هنوز چشم انتظارم\n\n[همخوان (تکرار در برگه)]\nDm  C  Gm  Dm\nتو را چون جان خود میدانمت تو را چون سایه میپندارمت هر چه تو دوری من صبورم\nDm  C  Gm  Dm\nمرا از غم جدا نمیکنی مرا یک دم صدا نمیکنی من که گذشتم از غرورم\nGm  Dm\nقبل از تو من عاشق نبودم"
+}

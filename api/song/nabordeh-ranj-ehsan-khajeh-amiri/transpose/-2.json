@@ -5,6 +5,7 @@
  "key": "D#m",
  "originalKey": "Fm",
  "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "D#m",
   "A#m",
@@ -13,7 +14,32 @@
   "D#",
   "Abm"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/nabordeh-ranj-ehsan-khajeh-amiri/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/nabordeh-ranj-ehsan-khajeh-amiri.svg",
- "text": "[بند ۱]\nD#m  A#m\nبرام هیچ حسی  شبیه تو نیست\nDb  B\nکنار تو درگیر  آرامشم\nD#  A#m\nهمین از تمام  جهان کافیه\nB  Db\nهمین که کنارت  نفس  می‌کشم\nD#m\nبرام هیچ حسی  شبیه تو نیست\nDb  B\nتو پایان هر  جستجوی منی\nD#m  A#m\nتماشای تو  عین آرامشه\nB  Db\nتو زیباترین  آرزوی  منی\n\n[همخوان (بین بندها تکرار می‌شود)]\nA#m  D#m  Abm  D#m\nمنو از  این عذاب  رها  نمی‌کنی\nDb  B  D#m  Abm\nکنارمی، به  من نگاه  نمی‌کنی\nB\nتمام قلب تو  به من نمی‌رسه\nA#m  Abm\nهمین که فکرمی  برای من بسه\n\n[بند ۲]\nاز این عادت  با تو بودن هنوز\nD#m\nببین لحظه‌لحظه‌م کنارت خوشه\nDb  Abm\nهمین عادت با  تو بودن یه روز\nD#m  A#m\nاگه بی‌تو باشم  منو می‌کشه\nیه وقتایی انقدر حالم بده\nAbm\nکه می‌پرسم از  هر کسی حالتو\nDb\nیه روزایی حس  می‌کنم پشت من\nA#m  B  Db\nهمه‌ی شهر می‌گرده  دنبال  تو"
+ "url": "https://gitarking.ir/song/ehsan-khajeh-amiri/nabordeh-ranj/",
+ "canonical": "https://gitarking.ir/song/ehsan-khajeh-amiri/nabordeh-ranj/",
+ "sheet": "https://gitarking.ir/#/song/ehsan-khajeh-amiri/nabordeh-ranj?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnabordeh-ranj-ehsan-khajeh-amiri.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ehsan-khajeh-amiri/nabordeh-ranj/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نابرده رنج از احسان خواجه‌امیری: https://gitarking.ir/song/ehsan-khajeh-amiri/nabordeh-ranj/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nD#m  A#m\nبرام هیچ حسی  شبیه تو نیست\nDb  B\nکنار تو درگیر  آرامشم\nD#  A#m\nهمین از تمام  جهان کافیه\nA#m  B  Db\nهمین که کنارت  نفس  می‌کشم\nD#m\nبرام هیچ حسی  شبیه تو نیست\nDb  B\nتو پایان هر  جستجوی منی\nD#m  A#m\nتماشای تو  عین آرامشه\nA#m  B  Db\nتو زیباترین  آرزوی  منی\n\n[همخوان (بین بندها تکرار می‌شود)]\nA#m  D#m  Abm  D#m\nمنو از  این عذاب  رها  نمی‌کنی\nDb  B  D#m  Abm\nکنارمی، به  من نگاه  نمی‌کنی\nB\nتمام قلب تو  به من نمی‌رسه\nA#m  Abm\nهمین که فکرمی  برای من بسه\n\n[بند ۲]\nAbm\nاز این عادت  با تو بودن هنوز\nD#m\nببین لحظه‌لحظه‌م کنارت خوشه\nDb  Abm\nهمین عادت با  تو بودن یه روز\nD#m  A#m\nاگه بی‌تو باشم  منو می‌کشه\nA#m\nیه وقتایی انقدر حالم بده\nAbm\nکه می‌پرسم از  هر کسی حالتو\nDb\nیه روزایی حس  می‌کنم پشت من\nA#m  B  Db\nهمه‌ی شهر می‌گرده  دنبال  تو"
 }

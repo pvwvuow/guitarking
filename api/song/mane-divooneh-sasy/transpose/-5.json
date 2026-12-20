@@ -1,0 +1,44 @@
+{
+ "slug": "mane-divooneh-sasy",
+ "title": "منه دیوونه",
+ "artist": "ساسی",
+ "key": "F#m",
+ "originalKey": "Bm",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "E",
+  "D",
+  "C#m",
+  "C#"
+ ],
+ "url": "https://gitarking.ir/song/sasy/mane-divooneh/",
+ "canonical": "https://gitarking.ir/song/sasy/mane-divooneh/",
+ "sheet": "https://gitarking.ir/#/song/sasy/mane-divooneh?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmane-divooneh-sasy.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/sasy/mane-divooneh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ منه دیوونه از ساسی: https://gitarking.ir/song/sasy/mane-divooneh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  E  D\nنمه بارون زد / جای موهام چشام خیس شدن / راستشو بخوای منم گیج شدم\nC#m\nبس که با این قلب گلاویز شدم\nF#m  E\nنمه بارون زد این قلبه آروم زد / این کارو با من نکن با منه داغون نه\nD  C#\nهر دفعه گفتی میری پای تو موندم / من این دفعه از چشات عشقتو خوندم\n\n[همخوان]\nF#m  D  C#m  E\nدوباره بارون منه دیوونه / دوباره موهاتو میزنی شونه\nD  C#m\nما به هم قول دادیم / پای هم میمونیم / معلومه آره معلومه\n\n[بند 2]\nF#m  E\nتو چشمات گیره منه و همیشه دلت پیشه منه / عاشقت شدم از همون اولین روزی که دیدمت\nD  C#\nهمیشه تو حال و هواتم شدم عاشق اون نگات / چقد خوب شد دیدمت\nF#m  E\nدلو به تو باختم الان فکر کنم یه چند ماهی میشه / تا ته دنیام بری عشقت باهات راهی میشه\nD  C#\nتو که کنارمی و نگام میکنی دلم چه حالی میشه / اگه کنارم بمونی عالی میشه"
+}

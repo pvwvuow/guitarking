@@ -1,0 +1,47 @@
+{
+ "slug": "mazerat-shahab-mozaffari",
+ "title": "معذرت",
+ "artist": "شهاب مظفری",
+ "key": "D#m",
+ "originalKey": "C#m",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "D#m",
+  "C#7",
+  "A#",
+  "B",
+  "A#m",
+  "G#m",
+  "C#",
+  "F#"
+ ],
+ "url": "https://gitarking.ir/song/shahab-mozaffari/mazerat/",
+ "canonical": "https://gitarking.ir/song/shahab-mozaffari/mazerat/",
+ "sheet": "https://gitarking.ir/#/song/shahab-mozaffari/mazerat?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmazerat-shahab-mozaffari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shahab-mozaffari/mazerat/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ معذرت از شهاب مظفری: https://gitarking.ir/song/shahab-mozaffari/mazerat/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nD#m  C#7\nمعذرت اگه کمم واسه دلت نگفتم حرفامو بهت گذاشتم عاشقم بشی\nA#  B  A#m  B\nشدم تمام عامل سرگیجه های دائمت نفهمیدی که عشق من تو زندگیت مزاحمه\nD#m  G#m\nمعذرت اگه داد میزدم سرت اگه چشمات همش تره اگه بعد از این بازیات میگفتم بار آخره\nC#7  B  A#m  B  D#m\nشکستنت جلو چشام منو از رو نمیبره دروغام میشد باورت منو ببخش\nD#m  D#m  C#  B  B  A#m  G#m  C#  A#m\nمعذرت اگه مجبور شدی بری حق داری هرچی که بگی کاری کردم که دائما بگی لعنت به زندگی\nB  A#m  D#m\nترسیدم خیانت کنم بهت از روی بچگی\nD#m  D#m  C#  B  B  A#m  G#m  C#\nمعذرت واسه قرصای هر شبت که هرکدومشم کمه واسه آروم گرفتنت\nF#  F#  A#m  B  A#m  G#m  A#m  D#m  C#  B\nمیدونم هرچی میکشی همش به خاطر منه پشیمونم ببین منو معذرت تنها حرفمه\nD#m  B  F#\nمعذرت واسه اون همه خاطره که کرده بازی با دلت\nC#  F#  A#  D#m\nمعذرت اگه همش مرددم گفته بودم که قید احساسمو دیگه زدم\nD#m  G#m  B  A#m  G#m  F#  D#m\nتو لیاقتت این نبود نمیدونستی من بدم هی بهونه کردم چطور دیگه جوابتو ندم منو ببخش"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "mojezeh-shahriar",
+ "title": "معجزه",
+ "artist": "شهریار",
+ "key": "Bm",
+ "originalKey": "Em",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Bm",
+  "A",
+  "G",
+  "Em",
+  "F#m",
+  "E7",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/shahriar/mojezeh/",
+ "canonical": "https://gitarking.ir/song/shahriar/mojezeh/",
+ "sheet": "https://gitarking.ir/#/song/shahriar/mojezeh?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmojezeh-shahriar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shahriar/mojezeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ معجزه از شهریار: https://gitarking.ir/song/shahriar/mojezeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nBm  A  G  Em  Bm\nخدا منو آفرید که عاشق تو باشم... جز عاشق تو بودن کاری نداشته باشم\nBm  A  G  Em  Bm\nخدا به من نفس داد تا از تو شعر ببافم... تا که بینی هردم دور تو در طوافم\nBm  A  Bm  A  F#m  Bm\nیه حسی داد تا زنده‌م صدات باشه تو گوشم... به شوق داشتن تو تن پوش عشق بپوشم\nBm  A  Em  Bm  G  A  Bm\nخدا چشامو وا کرد تا تو رو خوب ببینم... از دشت دلخوشیها برات شادی بچینم\n\n[همخوان]\nBm  A  G  A  Bm\nخدا دلو به من داد تا به تو مبتلا شم... که روز میلاد عشق دست خالی نباشم\nBm  E7  A  G  A  Bm  A  Bm\nخدا تو رو به من داد تا تو قلب تو جا شم... تو مروارید احساس من صدف تو باشم... من صدف تو باشم\n\n[بند 2]\nBm  A  G  Em  Bm\nخدا تو رو آفرید که من تنها نمونم... که اسمتو شب و روز شه ورد زبونم\nBm  A  G  Em  Bm\nخدا نگاه تو رو گره زد به نجاتت... تا من عاصی از بند راضی شم به اسارت\nBm  A  Bm  A  F#m  Bm\nخدا با مهربونی دلتو آشنا کرد... تو قلب سوت و کورم چه محشری به پا کرد\nBm  A  Em  Bm  G  A  Bm\nخدا تو رو آفرید که معجزه سینم... تا وقتی که تو باشی منم عاشق ترینم\n\n[↻ تکرار «خدا دلو به من داد»]\n↻\nخدا دلو به من داد …"
+}
