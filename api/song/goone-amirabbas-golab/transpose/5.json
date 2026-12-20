@@ -1,0 +1,43 @@
+{
+ "slug": "goone-amirabbas-golab",
+ "title": "گونه",
+ "artist": "امیرعباس گلاب",
+ "key": "Ebm",
+ "originalKey": "Bbm",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Ebm",
+  "C#",
+  "B",
+  "A#m"
+ ],
+ "url": "https://gitarking.ir/song/amirabbas-golab/goone/",
+ "canonical": "https://gitarking.ir/song/amirabbas-golab/goone/",
+ "sheet": "https://gitarking.ir/#/song/amirabbas-golab/goone?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoone-amirabbas-golab.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amirabbas-golab/goone/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ گونه از امیرعباس گلاب: https://gitarking.ir/song/amirabbas-golab/goone/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEbm  C#  Ebm  C#\nتو زندگیم به جز تو خیلی فرصتا بود که بی تفاوت از کنارشون گذشتم\nEbm  C#  B  C#\nنه اینکه منتی سر تو باشه اما برای پیدا کردنت دنیارو گشتم\nEbm  C#  Ebm  C#\nچه آرزوهای قشنگی که تمامش فقط برای داشتن تو نا تموم موند\nEbm  C#  Ebm  C#\nولی تو نیمه های راه ازم بریدی واسه همیشه موندن تو آرزوم موند\n\n[بند 2]\nEbm  A#m  B  A#m\nسرد شدی درد شدی سوخت دلم باختم دور شدی کور شدی سوختم و ساختم\nEbm  A#m  B  A#m\nتو سیاه چاله ی گونه ت دل من حبس شد عشقای یک طرفه دیگه برام درس شد\nEbm  A#m  B  A#m\nسرد شدی درد شدی سوخت دلم باختم دور شدی کور شدی سوختم و ساختم\nEbm  A#m  B  A#m  Ebm\nسهمم از عشق به تو حسرت و فریاد شد از خدا خواستمو قلب من آزاد شد\n\n[بند 3]\nEbm  C#  B  A#m  Ebm\nمن مغرورو ببین فاصله ی دورو ببین چنتا آهنگو یه شعر از تو برام مونده همین\nEbm  C#  B  A#m  Ebm\nچی بهت داده خدا لشگر موهای سیاه دیگه عاشق نمیشم من به این سادگیا\nسرد شدی درد شدی سوخت دلم.."
+}

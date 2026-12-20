@@ -1,0 +1,46 @@
+{
+ "slug": "hagh-midam-ali-montazeri",
+ "title": "حق میدم",
+ "artist": "علی منتظری",
+ "key": "Cm",
+ "originalKey": "C#m",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "Gm",
+  "A#",
+  "G#",
+  "Fm",
+  "D#",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/ali-montazeri/hagh-midam/",
+ "canonical": "https://gitarking.ir/song/ali-montazeri/hagh-midam/",
+ "sheet": "https://gitarking.ir/#/song/ali-montazeri/hagh-midam?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ali-montazeri/hagh-midam/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حق میدم از علی منتظری: https://gitarking.ir/song/ali-montazeri/hagh-midam/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm  Gm  A#  G#  Fm\nحق میدم من بهت حق میدم تو یه عمری عاشقم بودی بهت بد کردم\nCm  A#  G#  Gm  D#  Fm  Cm\nتو میخواستی بری اما راهت و سد کردم اما حالا که تو رفتی بهت عادت کردم\n\n[همخوان]\nG#  Fm  A#  D#  G#  Gm  Fm\nتو رو... به هرکی میپرستی قسم یه کاری کن فراموشت کنم\nD#  Fm  Gm\nباید که ترک آغوشت کنم\nG#  Fm  A#  D#  G#  Gm  Fm\nتو رو... به خاطرات تلخمون قسم یه کاری کن فراموشت کنم\nD#  Fm  Gm\nباید که ترک آغوشت کنم\n\n[بند 2]\nCm  Gm  A#  G#  Fm\nحق میدم من بهت حق میدم تو یه عمری پای حرفای دروغم موندی\nCm  A#  G#  Gm  D#  Fm  Cm\nتو که حتی یه دفعه قلب منو نشکوندی تو که توی خاطرات لعنتیم جا موندی\n\n[↻ تکرار همخوان]\n↻\nتو رو... به هرکی میپرستی قسم..."
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "hagham-ine-puzzle-band",
+ "title": "حقم اینه",
+ "artist": "پازل بند",
+ "key": "Am",
+ "originalKey": "Bm",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "Am",
+  "A#",
+  "C"
+ ],
+ "url": "https://gitarking.ir/song/puzzle-band/hagham-ine/",
+ "canonical": "https://gitarking.ir/song/puzzle-band/hagham-ine/",
+ "sheet": "https://gitarking.ir/#/song/puzzle-band/hagham-ine?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagham-ine-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/puzzle-band/hagham-ine/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حقم اینه از پازل بند: https://gitarking.ir/song/puzzle-band/hagham-ine/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nDm  Am\nنه قراره بیای سراغم نه تو فکر یه اتفاقم\nA#  Am\nنفسم گرفت تو رو شکستم این تاوانشه\nDm  Am\nداره میره چشم و چراغم گم شدم تو کنج اتاقم\nA#  Am  Dm\nنفسم گرفت، باید حالم از این بدتر بشه\n\n[بند 2]\nای وای از این همه عذاب و درد از اینکه نشه جبران کرد\nAm  Dm  Am  A#  C\nحقم اینه تنها بی تو توی این روزا مرگمو بخوام، در نیاد صدام\nAm  Dm  Am  A#  C  Dm\nحقم اینه اینجا بی تو بین این اشکا بشکنم ولی به چشم تو نیام\nDm  Am\nعادت دادم و بریدم، بودی و اشکو ندیدم\n\n[بند 3]\nA#  Am\nنفسم گرفت، تو دیگه به دادم نمیرسی\nنیستی و سر تو نا امیدم دیگه به بد حالی رسیدم\nA#  Am  Dm\nنفسم گرفت آخه نداشتنت یعنی بی کسی\n(حقم اینه تنها بی تو..)\n\n[بند 4]\nAm  A#\nدوریت منو از پا در آورد آبرومو پیش خودم برد\nA#  C  Am  Dm\nرفتی اما عشق تو، تو قلبم نمرد نمرررد\n(حقم اینه تنها بی تو ...)"
+}

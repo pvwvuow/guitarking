@@ -1,0 +1,45 @@
+{
+ "slug": "havvaye-man-babak-jahanbakhsh",
+ "title": "حوای من",
+ "artist": "بابک جهانبخش",
+ "key": "D#m",
+ "originalKey": "A#m",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "D#m",
+  "C#m",
+  "E",
+  "F#",
+  "B"
+ ],
+ "url": "https://gitarking.ir/song/babak-jahanbakhsh/havvaye-man/",
+ "canonical": "https://gitarking.ir/song/babak-jahanbakhsh/havvaye-man/",
+ "sheet": "https://gitarking.ir/#/song/babak-jahanbakhsh/havvaye-man?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavvaye-man-babak-jahanbakhsh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/babak-jahanbakhsh/havvaye-man/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حوای من از بابک جهانبخش: https://gitarking.ir/song/babak-jahanbakhsh/havvaye-man/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nG#m  D#m  C#m  E  D#m  G#m  D#m  C#m  E  D#m\nاز عطر تو حوای من تموم زندگیم بره / حسم بهت فراتر از تصوره تصوره\nG#m  F#  C#m  E  F#\nجنگیدم با دنیا جنگیدم سر کسی که حقمه که حقمه\nG#m  F#  C#m  E  D#m  E  F#\nحقمه به عشق تو به عشق تو بریدم از بریدم از همه\nG#m  D#m  C#m  D#m  F#  B\nدنیا  عوض شده برام از اون شبی که دیدمت\nC#m  E  F#  E  D#m\nبی خستگی یه عمره که دارم با عشق ادامه میدمت\nG#m  D#m  C#m  D#m  F#  B\nتنها  برای تو بسم با عشق شدی همه کسم\nC#m  F#  C#m  D#m\nخوبم با تو خوبم به خنده های تو قسم\n\n[همخوان]\nD#m  G#m  E\nبرای هم شدیم دنیا چیکاره بوده که دلش نخواد دلش نخواد\nD#m  G#m  E\nخدا کنه تا جون دارم اون روزی که تو نیستی نیاد نیستی نیاد\nG#m  E  G#m  E\nچه حال خوبیه حال هردومون / فقط تا آخرش همینجوری بمون\nG#m  E  F#  C#m\nچه حال خوبیه این که کنارمی / دار و ندارتم دار و ندارمی"
+}

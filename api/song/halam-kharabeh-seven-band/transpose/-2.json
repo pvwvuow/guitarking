@@ -1,0 +1,46 @@
+{
+ "slug": "halam-kharabeh-seven-band",
+ "title": "حالم خرابه",
+ "artist": "سون بند",
+ "key": "Am",
+ "originalKey": "Bm",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Am",
+  "Em",
+  "F",
+  "Dm",
+  "G",
+  "C",
+  "E"
+ ],
+ "url": "https://gitarking.ir/song/seven-band/halam-kharabeh/",
+ "canonical": "https://gitarking.ir/song/seven-band/halam-kharabeh/",
+ "sheet": "https://gitarking.ir/#/song/seven-band/halam-kharabeh?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-kharabeh-seven-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/seven-band/halam-kharabeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حالم خرابه از سون بند: https://gitarking.ir/song/seven-band/halam-kharabeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nAm  Em  Am  Em\nیه کاری کن دلم آروم بگیره باز طاقت بیار بمون دنیامون و بساز\nAm  F  Em  Am  F  Em\nفکرت داره من و دیوونه میکنه ترس نبودنت ولم نمیکنه\nAm  Em  Am  Em\nبه این جدایی من عادت نمیکنم ازم نخواه برم جرات نمیکنم\nAm  F  Em  Am  F  Em\nخواستم ازت یه روز دل بکنم نشد از عشقت تو دلم یه ذره کم نشد\nAm  F  Dm  F  Dm  G\nعشق با تو شده یه دلخوشی تو زندگیم من بی تو حالم خرابه\nG  F  G\nحرفات و با گریه هات به من میفهمونی این اشکات واسم عذابه\nAm  F  Dm  F  Dm  G\nیه کاری کن نزار همه بگن دیوونه ام دلتنگم حالم خرابه\nG  F  Em  Dm  G  Am\nتا وقتی دلی نخوای کنار من باشی این خونه انگار رو آبه انگار رو آبه\nDm  Em  C  F\nمگه دلم میاد بگم دوست ندارم ببینمت داری میری به روت نیارم\nDm  G  F  Dm  G  F  G\nاگه بهونه گیر شدم دست خودم نیست این همه من عاشقتم این همه کم نیست\nAm  F  Dm  G\nدنیام عوض میشه همه خوبیا بد میشه هر بار که ما فاصله میگیریم\nG  Em  Dm  E  F  Em\nدیدی که نتونستم دیدی که نمیتونی ما هر دو از این فاصله می میریم میمیریم"
+}

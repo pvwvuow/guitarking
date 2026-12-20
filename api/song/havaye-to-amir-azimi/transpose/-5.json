@@ -1,0 +1,45 @@
+{
+ "slug": "havaye-to-amir-azimi",
+ "title": "هوای تو",
+ "artist": "امیر عظیمی",
+ "key": "G#m",
+ "originalKey": "C#m",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "F#",
+  "C#m",
+  "D#m",
+  "E",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/amir-azimi/havaye-to/",
+ "canonical": "https://gitarking.ir/song/amir-azimi/havaye-to/",
+ "sheet": "https://gitarking.ir/#/song/amir-azimi/havaye-to?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-to-amir-azimi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amir-azimi/havaye-to/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ هوای تو از امیر عظیمی: https://gitarking.ir/song/amir-azimi/havaye-to/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nG#m  F#  C#m  D#m\nیه عکس خالی با یادت هوای تو هنوز اینجاست ... میخوام راهی بشم بازم با حسی که برام زیباست\nG#m  F#  C#m  E  D#m\nتویه راهی شدن حالم منو راهیه برگشت کرد ... نشد عاشق بمونیم ما بیا خوبی کن و برگرد\n\n[همخوان]\nC#m  G#m  C#m  G#m  E  C#m  D#m\nنشد حرفی بگم از عشق تو باید زود میرفتی ... یه حرفی موند میونه ما نه من گفتم نه تو گفتی\nC#m  G#m  C#m  G#m  E  C#m  D#m\nواست بیتابه بیتابم ندارم از تو هیچ سهمی ... تو حالم رو نمیفهمی چرا اینقدر بی رحمی\n\n[بند 2]\nC#m  G#m  C#m  G#m  D#m  C#m  E  G#m\nمن از عشقه تو اینطور سرد به این جاده نگاه کردم ... باید بودیو میدیدی چقدر من اشتباه کردم\nC#m  G#m  C#m  G#m  E  C#m  D#m\nنمیشه یاد تو برد از همین روزایه پر حسرت ... یه راز ناتمومی موند از این عشق یا از این عادت\n\n[↻ تکرار «نشد حرفی بگم از عشق»]\n↻\nنشد حرفی بگم از عشق …"
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "hale-baroon-reza-sadeghi",
+ "title": "حال بارون",
+ "artist": "رضا صادقی",
+ "key": "C#m",
+ "originalKey": "Fm",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "C#m",
+  "B",
+  "A",
+  "G#",
+  "G#m",
+  "Gbm",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/reza-sadeghi/hale-baroon/",
+ "canonical": "https://gitarking.ir/song/reza-sadeghi/hale-baroon/",
+ "sheet": "https://gitarking.ir/#/song/reza-sadeghi/hale-baroon?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-baroon-reza-sadeghi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/reza-sadeghi/hale-baroon/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حال بارون از رضا صادقی: https://gitarking.ir/song/reza-sadeghi/hale-baroon/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nC#m  B  A  G#\nدلم آروم نمیگیره اصلا حتما پیش تو گیره\nC#m  B  A  G#\nجهانم با تو زیباتره حکما عمرا بی تو نمیره\nC#m  B  A  G#\nهمش بارونو دوست دارم با تو دستاتو بگیرم\nC#m  B  A  G#  A\nالهی غم نبینی عمرم حاضرم برات بمیرم\n\n[همخوان]\nC#m  A  B  G#m\nبارون حالمو عاشق‌تر میکنه قلب عاشقو لایق‌تر میکنه\nGbm  A  B  G#  A\nاین بارون و من دریایی بشیم دلتنگی بسه رویایی بشیم\n\n[بند ۲]\nC#m  B  A  G#\nچشات دنیامه دنیامو واکن غوغا کن میتونی\nC#m  B  A  G#\nحضورت حس امنه با من باش آه ای کاش بدونی\nC#m  B  A  G#\nتو حتی رو به رومی آشوبم دلتنگم دیوونه\nC#m  B  A  G#-  A\nببین اینقد دوست دارم جونم بارونم میدونه میدونه\n\n[↻ تکرار «بارون حالمو»]\n↻\nبارون حالمو…"
+}

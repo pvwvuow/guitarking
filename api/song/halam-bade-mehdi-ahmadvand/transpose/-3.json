@@ -1,0 +1,44 @@
+{
+ "slug": "halam-bade-mehdi-ahmadvand",
+ "title": "حالم بده",
+ "artist": "مهدی احمدوند",
+ "key": "Bm",
+ "originalKey": "Dm",
+ "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Bm",
+  "G",
+  "F#m",
+  "Em",
+  "A"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-ahmadvand/halam-bade/",
+ "canonical": "https://gitarking.ir/song/mehdi-ahmadvand/halam-bade/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-ahmadvand/halam-bade?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhalam-bade-mehdi-ahmadvand.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-ahmadvand/halam-bade/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حالم بده از مهدی احمدوند: https://gitarking.ir/song/mehdi-ahmadvand/halam-bade/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nBm  G  Bm\nحالم بده خونه شد بی تو ماتم‌کده به جای خالیت ماتم زده\nF#m  Em  Bm\nبا رفتنت منو عذابم نده هرکی میرسه میگه خدا بد نده\nBm  G\nبه شیشه بارون زده دوباره حالم بده\nA  F#m  G  Bm\nنرو با رفتنت به من غم نده خدا به کاری کن نره خدا بد نده\n\n[بند 2]\nBm  A  G  Bm  A  G  Bm\nحالم بده تنهایی رو یادم نده به این جدایی عادتم نده\nA  G  Bm  A  G\nبرات می‌میرم کارمم بده هی بد میارم این روزا\nF#m  G  Bm  Em  Bm\nخدا تو بد نده قبول، من آدم بده تو کوچه نم زده\nA  G  Bm\nدر این خونه رو دوباره غم زده\n\n[بند 3]\nF#m  G  A  G  F#m  Em  Bm\nچشمامو ببین انگار بارون به صورتم زده خدا بد نده\nF#m  Em\nخدا بد نده\nBm\nخدا بد نده..."
+}

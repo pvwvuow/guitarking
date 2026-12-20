@@ -1,0 +1,46 @@
+{
+ "slug": "hast-o-nist-sina-shabankhani",
+ "title": "هست و نیست",
+ "artist": "سینا شعبانخانی",
+ "key": "Gm",
+ "originalKey": "Em",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Gm",
+  "Dm",
+  "Cm",
+  "D",
+  "D#",
+  "F",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/sina-shabankhani/hast-o-nist/",
+ "canonical": "https://gitarking.ir/song/sina-shabankhani/hast-o-nist/",
+ "sheet": "https://gitarking.ir/#/song/sina-shabankhani/hast-o-nist?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhast-o-nist-sina-shabankhani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/sina-shabankhani/hast-o-nist/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ هست و نیست از سینا شعبانخانی: https://gitarking.ir/song/sina-shabankhani/hast-o-nist/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nGm  Dm  Cm  Dm\nتو این خونه اثری از بودن تو نیست ... تو این خونه خبری از موندن تو نیست\nGm  Dm  Cm  D\nخونه‌ای که تو توش نباشی کنج غمه ... همیشه هم تو خونه باشی بازم کمه\nD#  Gm  F  D#  Gm\nثانیه‌ها دقیقه‌ها میگذررررن ... من و تورو با خودشون میبرن\n\n[همخوان]\nGm  Dm  D#  Dm\nتو این خونه یه رازیه ... یه رازی که شبیه یه بازیه\nGm  Dm  D#  Dm  Gm\nمیون ما چقدر کینه ... چه قهرا که نداریم توی سینه\nDm  Gm  Dm  Cm\nوقتی با اشکای غم سراغتو میگیرم ... وقتی دارم از دوریت میمیرم\nGm  Dm  Cm  D\nهمیشه هستی یادم میمونه یاد آدم مهربونی های ناتمومت\n\n[↻ تکرار «تو این خونه»]\n↻\nتو این خونه ..."
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "hamsayeh-sina-parsian",
+ "title": "همسایه",
+ "artist": "سینا پارسیان",
+ "key": "Dm",
+ "originalKey": "Cm",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm7",
+  "Cm7",
+  "Eb",
+  "F7",
+  "Gm",
+  "Dm",
+  "F",
+  "Gm7",
+  "Bb"
+ ],
+ "url": "https://gitarking.ir/song/sina-parsian/hamsayeh/",
+ "canonical": "https://gitarking.ir/song/sina-parsian/hamsayeh/",
+ "sheet": "https://gitarking.ir/#/song/sina-parsian/hamsayeh?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/sina-parsian/hamsayeh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ همسایه از سینا پارسیان: https://gitarking.ir/song/sina-parsian/hamsayeh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[اینترو]\nDm7  Cm7  Dm7  Cm7  Dm7  Eb  Cm7  F7  Dm7  Gm  Cm7  Dm\n— — — — — — — — — — — —\n\n[بند اول]\nDm  F  Gm7\nهمسایه ی دیوار به دیوارم خوابیدی و من هنوز بیدارم\nGm7  Cm7  Eb  Dm\nتو ماه سپیدی که نمی تابی من ابر سیاهم که نمیبارم\nDm  F  Gm7\nبی رحم ترین آدم دنیامی مربوط ترین عاشق چشماتم —\nGm7  Cm7  Eb  Dm7\nمن عاشقتم منی که معمولا از آدم بی عاطفه بیزارم\n\n[میان‌نوازی]\nDm7  Cm7  Dm7  Cm7  Dm7  Eb\n— — — — — —\n\n[همخوان]\nEb  Cm7  F7  Dm7  Gm-  Bb  Cm7  Dm7  Cm7  Dm7  Cm7  Gm7\nاز خونه ی من تا تو چقدر راهه — دیوار من انقد کوتاهه —\nGm7  Dm7  Bb  Cm7  Dm7\nانقد که وقتی که تو خوابیدی معلومه که من هنوز بیدارم\nDm7  Cm7  Dm7  Cm7\nتو نقطه پیوند شب و روزی خوش میبری و خوب نمیدوزی —\nCm7  Gm7  Dm7  Bb  Cm7  Dm7\nروزم به شبم دوخته شد با عشق تا صبح بهم پلک نمیذارم —\nDm7  Bb  Cm7  Dm7  Cm7  Dm7\nتا صبح بهم پلک نمیذارم — —\n\n[اوترو]\nDm7  Cm7  Dm7  Eb  Cm7  F7  Dm7  Bb  Gm-  Cm7  Dm7  Eb  Cm7  F7  Dm7  Bb  Gm-  Cm7  Dm\n— — — — — — — — — — — — — — — — — — —"
+}

@@ -1,0 +1,44 @@
+{
+ "slug": "har-ja-ke-bashi-emo-band",
+ "title": "هر جا که باشی",
+ "artist": "امو بند",
+ "key": "Cm",
+ "originalKey": "Bm",
+ "transpose": 1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "Gm",
+  "G#",
+  "A#",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/emo-band/har-ja-ke-bashi/",
+ "canonical": "https://gitarking.ir/song/emo-band/har-ja-ke-bashi/",
+ "sheet": "https://gitarking.ir/#/song/emo-band/har-ja-ke-bashi?transpose=1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/emo-band/har-ja-ke-bashi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ هر جا که باشی از امو بند: https://gitarking.ir/song/emo-band/har-ja-ke-bashi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm  Gm\nدرگیر عشق تو شدم تو که خواب و خیال شبامی / قید همه چیز و زدم واسه این که الان تو باهامی\nG#  Gm\nهرچی تو دنیاس به کنار تو تموم چیزی که میخوامی\nCm  Gm\nوقتی به تو خیره میشم چشام از تو سیر نمیشن / رویای شب های منی تو همونی که عاشقشم\nG#  Gm\nزندگی بی تو واسه من خیلی سخته حتی تصورشم\n\n[همخوان]\nCm  Gm  G#  A#  G#  Gm\nهرجا که باشی تو فکر توام حس میکنم پیشه منی / باور قلب من اینه که ما تا آخرش ماله همیم\nG#  Gm\nماه قشنگ شبام مثل یه خوابی برام\nCm  Gm  G#  A#  G#  Gm\nلحظه به لحظه زندگیمو با تو فقط سر میکنم / وقتی تو چشام زل میزنی عشقتو باور میکنم\nG#  Gm\nهرجوری باشی باهام دنیا رو با تو میخوام\n\n[بند 2]\nCm  Gm\nبذار دستتو توی دستم که بدون تو از همه خستم / تو که بهتر از هرکی میدونی تو خیالی هرجا که هستم\nG#  Gm\nتو چیکار کردی با دلم که تو نگاه اول به تو دل بستم\n\n[↻ تکرار «هرجا که باشی»]\n↻\nهرجا که باشی …"
+}

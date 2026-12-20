@@ -5,6 +5,7 @@
  "key": "C#m",
  "originalKey": "Em",
  "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "C#m",
   "F#m",
@@ -13,7 +14,32 @@
   "B",
   "A"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/golab-shahram-shabpareh/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/golab-shahram-shabpareh.svg",
- "text": "[بند ۱]\nC#m\nتو که بی‌وفا نبودی\nF#m\nرفیق نیمه‌راه نبودی\nD\nمنو دنبالت کشوندی\nG#\nدلمو کلی سوزوندی\nC#m\nمنو به چه روزی نشوندی\nF#m\nبس که غصه‌ی تو رو خوردم\nD\nبس که هی اسمتو بردم\nG#\nبه هر جایی که رسیدم\nC#m\nیادگاری از تو دیدم\nG#\nدیگه راستی‌راستی بریدم\n\n[همخوان]\nB\nتویی همه دار و ندارم\nA\nمونس و یاور و یارم\nF#m\nهمه دلخوشیم همینه\nG#\nکه تو برگردی کنارم\n\n[بند ۲]\nC#m\nتا که تنهاییمو دیدی\nF#m\nتا که قصه‌مو شنیدی\nD\nنذاشتی برم از دست\nG#\nتو به داد من رسیدی\nC#m\nتو که هر جا هستم هستی\nF#m\nمن تو، تو تو دلم هستی\nD\nجون هر کی که عزیزه\nG#\nذره‌ذره، ریزه‌ریزه\nC#m\nنذار آبروم بریزه\n\n[بند ۳]\nعکستو رو طاقچه می‌ذارم\nF#m\nاز تو چشم برنمی‌دارم\nD\nتو همه برگم و بارم\nG#\nتویی گل یاس بهارم\nC#m\nاسم تو رو گلاب می‌ذارم"
+ "url": "https://gitarking.ir/song/shahram-shabpareh/golab/",
+ "canonical": "https://gitarking.ir/song/shahram-shabpareh/golab/",
+ "sheet": "https://gitarking.ir/#/song/shahram-shabpareh/golab?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shahram-shabpareh/golab/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ گلاب از شهرام شب‌پره: https://gitarking.ir/song/shahram-shabpareh/golab/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nC#m\nتو که بی‌وفا نبودی\nF#m\nرفیق نیمه‌راه نبودی\nD\nمنو دنبالت کشوندی\nG#\nدلمو کلی سوزوندی\nC#m\nمنو به چه روزی نشوندی\nF#m\nبس که غصه‌ی تو رو خوردم\nD\nبس که هی اسمتو بردم\nG#\nبه هر جایی که رسیدم\nC#m\nیادگاری از تو دیدم\nG#\nدیگه راستی‌راستی بریدم\n\n[همخوان]\nB\nتویی همه دار و ندارم\nA\nمونس و یاور و یارم\nF#m\nهمه دلخوشیم همینه\nG#\nکه تو برگردی کنارم\n\n[بند ۲]\nC#m\nتا که تنهاییمو دیدی\nF#m\nتا که قصه‌مو شنیدی\nD\nنذاشتی برم از دست\nG#\nتو به داد من رسیدی\nC#m\nتو که هر جا هستم هستی\nF#m\nمن تو، تو تو دلم هستی\nD\nجون هر کی که عزیزه\nG#\nذره‌ذره، ریزه‌ریزه\nC#m\nنذار آبروم بریزه\n\n[بند ۳]\nC#m\nعکستو رو طاقچه می‌ذارم\nF#m\nاز تو چشم برنمی‌دارم\nD\nتو همه برگم و بارم\nG#\nتویی گل یاس بهارم\nC#m\nاسم تو رو گلاب می‌ذارم"
 }

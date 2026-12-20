@@ -1,0 +1,45 @@
+{
+ "slug": "hemaghat-saman-jalili",
+ "title": "حماقت",
+ "artist": "سامان جلیلی",
+ "key": "F#m",
+ "originalKey": "A#m",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "Bm",
+  "Em",
+  "A",
+  "G",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/saman-jalili/hemaghat/",
+ "canonical": "https://gitarking.ir/song/saman-jalili/hemaghat/",
+ "sheet": "https://gitarking.ir/#/song/saman-jalili/hemaghat?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhemaghat-saman-jalili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/saman-jalili/hemaghat/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حماقت از سامان جلیلی: https://gitarking.ir/song/saman-jalili/hemaghat/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  F#m-  Bm\nهزار و یک قسم به پام میخورد میگفت بمون برام\nEm-  A  G  A  F#m  A  G  Bm\nمیگفت که تا روز ابد نذار کسی بیاد به جام ... نذار کسی بیاد به جام\nF#m  F#m-  Bm\nهزار و یک قسم به پاش بخور که چی تنهاش نذار\nEm-  A  G  A  F#m  A  G  Bm\nحالا طرف بهت بگه کدوم قول و کدوم قرار ... کدوم قول و کدوم قرار\n\n[همخوان]\nF#m-  Bm  F#m-  Bm  Bm  F#m  A  G-  A  G-  A  A  G  Bm\nحماقت حماقت منو منو ببین که به کی دل دل داده بودم ... خدای من دیدی براش یه شوخی ساده بودم\nF#m-  Bm  F#m-  Bm  Bm  F#m  A  G-  A  G-  A  A  G  Bm\nگفتم اینا توهمه توهمه که از نبودن تو میترسم ... تهش دیدم که اونی که میباره این بارو منم\n\n[بند 2]\nBm  F#m  A  G  Em  G  A  Bm\nیادت میاد حرفایی که چه راحت زدی تو زیرش ... منو کشید به مات عشق با ظاهر سر به زیرش\nF#m  A  G  A  G  Bm-  F#m-  A\nداری پلاک برگشتی و یکی یکی خراب میکنی ... بی معرفت بگو به من رو قلب کی حساب میکنی\n\n[↻ تکرار «حماقت منو ببین»]\n↻\nحماقت منو ببین …"
+}

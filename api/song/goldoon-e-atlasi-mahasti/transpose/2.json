@@ -5,6 +5,7 @@
  "key": "C#m",
  "originalKey": "Bm",
  "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "C#m",
   "F#m",
@@ -12,7 +13,32 @@
   "E",
   "D"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/goldoon-e-atlasi-mahasti/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/goldoon-e-atlasi-mahasti.svg",
- "text": "[بند ۱]\nC#m\nشاید اگر دائم بودی کنارم\nF#m  C#m\nیه روز می‌دیدم که  دوست ندارم\nBm\nمی‌خوام برم که تا ابد بمونم\nC#m\nسخته برای هر دومون می‌دونم\n\n[بند ۲]\nفکر نکنی دوری و اینجا نیستی\nE  C#m\nقلب من اونجاست  تو تنها نیستی\nF#m\nخودم می‌رم عکسم ولی تو قابه\nD  C#m\nمی‌شنوه حرفو ولی  بی‌جوابه\n\n[بند ۳]\nرفتن من شاید یه امتحانه\nE  C#m\nواسه شناخت تو  تو این زمونه\nF#m\nغصه نخور زندگی رنگارنگه\nD  C#m\nیه وقتایی دور شدنم  قشنگه\n\n[همخوان]\nF#m\nمراقب گلدون اطلسی باش\nE  C#m\nیه وقتایی منتظر  کسی باش\nD\nکسی که چشماش یه کمی روشنه\nE  C#m\nشاید یه قدری هم  شبیه منه"
+ "url": "https://gitarking.ir/song/mahasti/goldoon-e-atlasi/",
+ "canonical": "https://gitarking.ir/song/mahasti/goldoon-e-atlasi/",
+ "sheet": "https://gitarking.ir/#/song/mahasti/goldoon-e-atlasi?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-e-atlasi-mahasti.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mahasti/goldoon-e-atlasi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ گلدون اطلسی از مهستی: https://gitarking.ir/song/mahasti/goldoon-e-atlasi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nC#m\nشاید اگر دائم بودی کنارم\nF#m  C#m\nیه روز می‌دیدم که  دوست ندارم\nBm\nمی‌خوام برم که تا ابد بمونم\nC#m\nسخته برای هر دومون می‌دونم\n\n[بند ۲]\nC#m\nفکر نکنی دوری و اینجا نیستی\nE  C#m\nقلب من اونجاست  تو تنها نیستی\nF#m\nخودم می‌رم عکسم ولی تو قابه\nD  C#m\nمی‌شنوه حرفو ولی  بی‌جوابه\n\n[بند ۳]\nC#m\nرفتن من شاید یه امتحانه\nE  C#m\nواسه شناخت تو  تو این زمونه\nF#m\nغصه نخور زندگی رنگارنگه\nD  C#m\nیه وقتایی دور شدنم  قشنگه\n\n[همخوان]\nF#m\nمراقب گلدون اطلسی باش\nE  C#m\nیه وقتایی منتظر  کسی باش\nD\nکسی که چشماش یه کمی روشنه\nE  C#m\nشاید یه قدری هم  شبیه منه"
 }

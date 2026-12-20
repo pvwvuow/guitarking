@@ -1,0 +1,45 @@
+{
+ "slug": "hale-man-alireza-roozegar",
+ "title": "حال من",
+ "artist": "علیرضا روزگار",
+ "key": "C#m",
+ "originalKey": "Dm",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "C#m",
+  "E",
+  "F#m",
+  "B",
+  "A"
+ ],
+ "url": "https://gitarking.ir/song/alireza-roozegar/hale-man/",
+ "canonical": "https://gitarking.ir/song/alireza-roozegar/hale-man/",
+ "sheet": "https://gitarking.ir/#/song/alireza-roozegar/hale-man?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/alireza-roozegar/hale-man/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ حال من از علیرضا روزگار: https://gitarking.ir/song/alireza-roozegar/hale-man/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nG#m  C#m  G#m\nبه چشمام نگاه کرده باشی میگی این اشکا و این گریه آشوب نیست\nE  F#m  B  F#m\nچی باید بگم تا که توجیه شی بلند شو برو حاله من خوب نیست\nC#m  A\nمیدونم کنارم نشستی ولی تو دلت پیشه من تنگ و ناراحته\nF#m  B  F#m\nپر از اضطرابم پر از استرس تو اما خیالت یه جا راحته\n\n[بند 2]\nC#m  A\nبازم سد راهت شدم تا نری شاید مشکل از این دله ساده‌مه\nB  G#m  A  B\nتو با خاطراتت به من میرسی من از آرزوهام تو رو یادمه\nC#m  A  F#m  G#m\nمیدونم که از دست من خسته ای تو میبینی این حال افسردمو\nG#m  B  F#m  B  C#m\nبه دردت نخوردم فقط چند سال رو دوشت کشیدی تن مردمو\n\n[همخوان]\nA  F#m  G#m  A  G#m\nبه اونم بگو اون که جای منه بگو بودنش از دعای منه\nG#m  E  F#m  B\nبگو چند ساله به پایه منه بگو عاشق خنده های منه\nF#m  C#m  F#m  C#m\nبگو چشمامو اشک اون سیر کرد پاهامو شکستو زمین گیر کرد\nE  G#m  F#m  A  G#m\nبگو چند سالی منو پیر کرد بگو منتظر بودمو دیر کرد دیر کرد"
+}

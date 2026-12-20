@@ -1,0 +1,46 @@
+{
+ "slug": "goldoon-mohsen-chavoshi",
+ "title": "گلدون",
+ "artist": "محسن چاوشی",
+ "key": "F#m",
+ "originalKey": "Am",
+ "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "E",
+  "D",
+  "F#m",
+  "Bm",
+  "C#",
+  "C#m",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/mohsen-chavoshi/goldoon/",
+ "canonical": "https://gitarking.ir/song/mohsen-chavoshi/goldoon/",
+ "sheet": "https://gitarking.ir/#/song/mohsen-chavoshi/goldoon?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgoldoon-mohsen-chavoshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohsen-chavoshi/goldoon/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ گلدون از محسن چاوشی: https://gitarking.ir/song/mohsen-chavoshi/goldoon/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nE  D  E  D  F#m  D  Bm  C#\nمن یه گلدون پر از گل بودم وزش چشم تو پاییزم کرد ... عشق من عشق به دست آوردنت با همه دنیا گلاویزم کرد\nE  D  E  D  F#m  D  Bm  C#\nمردم از تشنگی اما لب تو یه عطش به خنده دعوتم نکرد ... بین این اومده‌ها و رفته‌ها هیچکس مثل تو اذیتم نکرد\n\n[همخوان]\nD  Bm  E  C#m  D  E\nسر این سفره هنوزم یه نفر روز و شب منتظر مهمونه ... مطمئن باش کسی قادر نیست منو از عشق تو برگردونه\nD  Bm\nسر این سفره هنوزم یه نفر\n\n[بند 2]\nE  D  E  D  F#m  D  Bm  C#\nمگه دوست نداشتی رنجوندنمو هیچ وقت از تو نمی رنجیدم ... اگه زندگی می‌کردی با من زندگیمو به تو می بخشیدم\nE  D  E  D  F#m  D  Bm  C#\nنبین امروز دارم به خاطرت دردم و توی خودم میریزم ... تو فقط اشاره کن ببین چطور همه دنیا رو بهم میریزم\n\n[↻ تکرار «سر این سفره هنوزم یه نفر»]\n↻\nسر این سفره هنوزم یه نفر …"
+}

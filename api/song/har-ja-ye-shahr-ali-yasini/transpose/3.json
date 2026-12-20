@@ -5,13 +5,39 @@
  "key": "A#m",
  "originalKey": "Gm",
  "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "A#m",
   "Db",
   "D#m",
   "Fm"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/har-ja-ye-shahr-ali-yasini/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/har-ja-ye-shahr-ali-yasini.svg",
+ "url": "https://gitarking.ir/song/ali-yasini/har-ja-ye-shahr/",
+ "canonical": "https://gitarking.ir/song/ali-yasini/har-ja-ye-shahr/",
+ "sheet": "https://gitarking.ir/#/song/ali-yasini/har-ja-ye-shahr?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ye-shahr-ali-yasini.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ali-yasini/har-ja-ye-shahr/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ هر جای شهر از علی یاسینی: https://gitarking.ir/song/ali-yasini/har-ja-ye-shahr/",
+  "site": "https://gitarking.ir/"
+ },
  "text": "[بند ۱]\nA#m  Db\nهر جای شهرو  می‌گردم\nD#m  Fm\nما با هم  خاطره داریم\nA#m  Db\nآخر عمرمه اون  روز\nD#m  Fm\nکه ازم  چشم برداری\nA#m  Db\nالان تو همون  خیابونم\nD#m  Fm\nکه با هم  راه می‌رفتیم\n\n[همخوان (تکرار می‌شود)]\nA#m  Db\nمنو هیشکی نمی‌فهمه  جز تو یه نفر\nD#m  Fm\nدلو بردار هر جایی ببر،  نگهش دار پیش خودت\nA#m  Db\nمی‌دونی من فقط  دلم می‌خواست خودتو\nD#m  Fm\nنبینم هیچ‌کسیو  دورت\n\n[بند ۲]\nA#m  Db\nنباشی خوابم  نمی‌بره شب\nD#m  Fm\nچشم باز بیا تو  دستات بچه شم باز\nA#m  Db\nهمه بهم می‌گن  دستت انداخت"
 }
