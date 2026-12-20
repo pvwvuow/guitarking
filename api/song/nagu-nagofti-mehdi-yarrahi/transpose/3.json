@@ -1,0 +1,45 @@
+{
+ "slug": "nagu-nagofti-mehdi-yarrahi",
+ "title": "نگو نگفتی",
+ "artist": "مهدی یراحی",
+ "key": "Em",
+ "originalKey": "C#m",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "Bm",
+  "D",
+  "Am",
+  "C",
+  "G"
+ ],
+ "url": "https://gitarking.ir/song/mehdi-yarrahi/nagu-nagofti/",
+ "canonical": "https://gitarking.ir/song/mehdi-yarrahi/nagu-nagofti/",
+ "sheet": "https://gitarking.ir/#/song/mehdi-yarrahi/nagu-nagofti?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagu-nagofti-mehdi-yarrahi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mehdi-yarrahi/nagu-nagofti/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نگو نگفتی از مهدی یراحی: https://gitarking.ir/song/mehdi-yarrahi/nagu-nagofti/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  Bm  D  Bm  Am  Em\nمن گفته بودم ازم جدا شی دیوونه میشم نگو نگفتی نگو نگفتی نگو نگفتی\nEm  Bm  D  C  Am  Em\nگفتم تو غربت با درد و حسرت هم خونه میشم نگو نگفتی نگو نگفتی نگو نگفتی\nEm  C  G  C  Bm\nبغضت دلیله دیوونگیمه گفتم نباشی این زندگیمه نگو نگفتی\nBm  D  Bm  Am  Em\nگفتی بسازم با روزگارم گفتم محاله طاقت بیارم نگو نگفتی\n\n[بند 2]\nEm  Am  D  Am  Em\nدیگه با گریه هم خالی نمیشم ... نگاه کن با غرور من چه کردی\nEm  Am  D  Am  Em\nیکاری با دلم کردی که حتی ... به حاله من خودت هم گریه کردی\n\n[↻ تکرار «بغضت دلیله»]\nEm\nبغضت دلیله..."
+}

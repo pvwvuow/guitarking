@@ -1,0 +1,45 @@
+{
+ "slug": "ordibehesht-kian-darat",
+ "title": "اردیبهشت",
+ "artist": "کیان دارات",
+ "key": "Bm",
+ "originalKey": "C#m",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "G",
+  "Bm",
+  "A",
+  "Em",
+  "D"
+ ],
+ "url": "https://gitarking.ir/song/kian-darat/ordibehesht/",
+ "canonical": "https://gitarking.ir/song/kian-darat/ordibehesht/",
+ "sheet": "https://gitarking.ir/#/song/kian-darat/ordibehesht?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fordibehesht-kian-darat.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/kian-darat/ordibehesht/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ اردیبهشت از کیان دارات: https://gitarking.ir/song/kian-darat/ordibehesht/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  G  F#m  G\nما که تو بهار با هم آشنا شدیم/ ما که بی نهایت شبیه همیم\nBm  A  G  F#m\nما که تو یه ماه دنیا اومدیم\nF#m  G  F#m  G  Bm  A  G  F#m\nمن الان یه ساله دور از توام/ تو الان یه ساله که دور از منی/ کی میخوای تو قفل این سکوتو بشکنی\nF#m  Bm  F#m  A  G  F#m  Em\nاردیبهشت امسالو توی خونمون نشستم/ سرزده شاید بیای و مطمئن بشی که هستم\nG  F#m  A  G  F#m  Em\nسرزده شاید بیای و با خنده هات سال من شروع شه/ تو گذشته هاش غرقه مردی که حضورت آرزوشه\n\n[همخوان]\nBm  F#m  Em  G  D-  Em-  F#m\nعشقم کل سالو هر جای دنیایی ماه تولدم رو اردیبهشت و برگرد  برگرد\n\n[بند 2]\nD  Bm  Em  A  Bm  A  G  F#m  Em  F#m\nیک ساله چشام به در خیره مونده تا تو برگردی/ بگو چجوری تو با این همه سکوت و درد سر کردی\nD  Bm  F#m-  Em-  F#m  A  Bm  F#m  Em\nیک ساله که روی هر چی عشقه پا گذاشتم/ پا گذاشتم/ قلبمو آخه تو کفشای تو جا گذاشتم\nA  Bm\nجا گذاشتم"
+}

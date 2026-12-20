@@ -1,0 +1,44 @@
+{
+ "slug": "narenj-o-toranj-hamid-hami",
+ "title": "نارنج و ترنج",
+ "artist": "حمید حامی",
+ "key": "D#m",
+ "originalKey": "Cm",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "D#m",
+  "B",
+  "A#",
+  "A#7",
+  "G#m"
+ ],
+ "url": "https://gitarking.ir/song/hamid-hami/narenj-o-toranj/",
+ "canonical": "https://gitarking.ir/song/hamid-hami/narenj-o-toranj/",
+ "sheet": "https://gitarking.ir/#/song/hamid-hami/narenj-o-toranj?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnarenj-o-toranj-hamid-hami.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hamid-hami/narenj-o-toranj/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نارنج و ترنج از حمید حامی: https://gitarking.ir/song/hamid-hami/narenj-o-toranj/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nD#m  B  A#  A#7  B\nما قرار بود قلب دنیا رو بلرزونیم با چشم روزگار آتش بسوزونیم\nG#m  B  A#\nما قرار بود هیچ تقدیرو نخوابونیم\nD#m  B  A#  A#7  B\nعمره از جاده‌ها چشم برنمی‌دارم سرمو رو سینه‌ی دلی نمی‌ذارم\nG#m  B  A#\nهنوز اندازه‌ی اول روزا دوست دارم\nB-  G#m  A#  G#m-  B  A#\nدوست دارم دوست دارم دوست دارم دوست دارم\n\n[همخوان]\nA#  A#-  G#m  A#  A#-  G#m  G#m  A#-  B\nهرجا دلت لرزید غم تو چشمات لغزید می‌تونی برگردی می‌تونی برگردی برگردی\nA#  A#-  G#m  A#  A#-  G#m  G#m\nتنها آسمون دنیا تو سوزوند می‌تونی برگردی می‌تونی می‌تونی برگردی\nA#  A#  D#m-  A#7-  A#  B  A#-  G#m\nهر وقت که ترسید از غصه خشکید می‌تونی برگردی می‌تونی برگردی می‌تونی برگردی برگردی\nA#  A#  D#m-  A#7-  A#  B  A#-  G#m\nهرجا که بارون شد دلت یهو خجل شد می‌تونی برگردی می‌تونی برگردی می‌تونی برگردی برگردی\nG#m  B  A#  G#m  B  A#\nگل نارنج و ترنجم من که از تو نمی‌رنجم گل نارنج و ترنجم من که از تو نمی‌ رنجم"
+}

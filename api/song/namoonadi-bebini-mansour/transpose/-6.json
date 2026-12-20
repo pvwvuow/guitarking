@@ -1,0 +1,43 @@
+{
+ "slug": "namoonadi-bebini-mansour",
+ "title": "نموندی ببینی",
+ "artist": "منصور",
+ "key": "G#m",
+ "originalKey": "Dm",
+ "transpose": -6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "F#",
+  "E",
+  "C#m"
+ ],
+ "url": "https://gitarking.ir/song/mansour/namoonadi-bebini/",
+ "canonical": "https://gitarking.ir/song/mansour/namoonadi-bebini/",
+ "sheet": "https://gitarking.ir/#/song/mansour/namoonadi-bebini?transpose=-6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoonadi-bebini-mansour.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mansour/namoonadi-bebini/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نموندی ببینی از منصور: https://gitarking.ir/song/mansour/namoonadi-bebini/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nG#m  F#  E  G#m\nپر از خواب سیب شکوفه رو شاخه... نموندی بگفتی دلم تنگ میشه آخه\nG#m  F#  E  G#m\nدو دستامو دیگه نمیگیره دستات... چقد سخته نیستی چقد خالیه جان\n\n[همخوان]\nG#m  F#  E  G#m  F#  E  G#m\nنموندی ببینی... نموندی ببینی... نموندی ببینی... غمت موندگاره تمومی نداره تمومی نداره\n\n[بند 2]\nG#m  F#  E  G#m\nیه ابری گرفته چشامو همیشه... میدونم نمیای میدونم نمیشه\nG#m  F#  E  G#m\nتو هر لحظه‌ی من غمت موندگاره... دوست داشتن تو تمومی نداره\n\n[همخوان 2]\nG#m  F#  E  G#m  F#  E  G#m\nنموندی ببینی... نموندی ببینی... نموندی ببینی... چه لبخند سردی چه شادی سختی نموندی ببینی\n\n[بند 3]\nG#m  F#  E  G#m\nنموندی ببینی که عشق سر به راه شد... که این خونه روشن به خورشید و ماه شد\nG#m  C#m  F#  E  G#m\nنموندی ببینی که قصه ورق خورد... کنارم نشسته اونکه قلبمو برد\nG#m  F#  E  G#m\nمیدونم نمیای میدونم نمیشه... واسم این حقیقت چه تلخه همیشه\nG#m\nنموندی ببینی..."
+}

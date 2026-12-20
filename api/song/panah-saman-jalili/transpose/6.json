@@ -1,0 +1,45 @@
+{
+ "slug": "panah-saman-jalili",
+ "title": "پناه",
+ "artist": "سامان جلیلی",
+ "key": "Em",
+ "originalKey": "Bbm",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "F",
+  "G",
+  "Dm",
+  "C",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/saman-jalili/panah/",
+ "canonical": "https://gitarking.ir/song/saman-jalili/panah/",
+ "sheet": "https://gitarking.ir/#/song/saman-jalili/panah?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpanah-saman-jalili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/saman-jalili/panah/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ پناه از سامان جلیلی: https://gitarking.ir/song/saman-jalili/panah/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[همخوان]\nEm  F  Em  F  Em\nپناه آخر من باش ، شده رویات همه چیزم ... دارم ترسامو هر لحظه تو آغوش تو میریزم\nG  F  Em  Dm  G  F  Em  Em-  C\nیه باور جهان من با احساس تو درگیره ... به عمق باورم میرم چقدر حست نفس گیره گیره\n\n[بند 1]\nEm  F  G  Em\nنمی خوام دل بسوزونه کسی از بین آدم ها ... تو که ناجیم نباشی من همون بهتر بشم تنها\nEm  F  G  Em\nهمیشه درد تنهایی یه باری شد روی دوشت ... تو این دنیای بی رحمی نذار کم شم از آغوشت\nF  G  Em\nنذار کم شم از آغوشت نذار کم شم از آغوشت\n\n[بند 2]\nEm  F  Em  F  Em\nکنار اومد دلت هر بار با تکرار گناه من ... چقد عشق تو بی مرزه بازم شد جون پناه من\nG  F  Em  Dm  G  F  Dm  Em\nتموم توبه هایی که شکستم مونده تو یادم ... یه پرسش توی ذهنم هست کی آدم میشه این آدم\n\n[↻ تکرار «نمی خوام دل بسوزونه»]\n↻\nنمی خوام دل بسوزونه …"
+}

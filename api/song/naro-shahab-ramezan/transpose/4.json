@@ -1,0 +1,44 @@
+{
+ "slug": "naro-shahab-ramezan",
+ "title": "نرو",
+ "artist": "شهاب رمضان",
+ "key": "Am",
+ "originalKey": "Fm",
+ "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Am",
+  "G",
+  "F",
+  "Em",
+  "Dm"
+ ],
+ "url": "https://gitarking.ir/song/shahab-ramezan/naro/",
+ "canonical": "https://gitarking.ir/song/shahab-ramezan/naro/",
+ "sheet": "https://gitarking.ir/#/song/shahab-ramezan/naro?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaro-shahab-ramezan.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shahab-ramezan/naro/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نرو از شهاب رمضان: https://gitarking.ir/song/shahab-ramezan/naro/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nAm  G  F  Em\nخاطراتو مرور میکنم توی ذهنمو دلم میگیره\nAm  G  F  Em\nدوباره نم نم بارون حسی که توی دلم نمیمیره\nAm  G  F  Am-  G  Am-  G\nخودمو از همه دور میکنم کسی نیست که بهم بگه گریه نکن گریه نکن\n\n[همخوان]\nAm  Em  Am  Em  F  Dm  G\nنرو تو که شدی آرامشم تو که شدی همه خواهشم نذار که بی خاطره بشم\nAm  Em  Am  Em  F  Dm  G\nنرو دونه دونه اشکامو ببین تو رو میخوام از خدا همین آسمونو نیار به زمین\nAm  G  Dm  Em\nبی معرفت چجوری دلت اومد بری کسی دلمو نبرد تو اولین نفری\nAm  G  Dm  Em\nبی معرفت چجوری دلت اومد بری چجوری میخوای این احساسو از بین ببری\n\n[بند ۲]\nAm  G  F  Em\nلب پنجره خیره به شهری که بعد تو حسی نداره\nAm  G  F  Em\nدوباره بغضی که میشکنه خونه‌ای که تو رو یادم میاره\nAm  G  F  Am-  G  Am-  G\nدلمو باختمو و حال من اینه میخوای مثل من نشی عاشق نشو عاشق نشو"
+}

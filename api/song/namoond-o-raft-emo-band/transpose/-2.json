@@ -1,0 +1,45 @@
+{
+ "slug": "namoond-o-raft-emo-band",
+ "title": "نموند و رفت",
+ "artist": "امو بند",
+ "key": "Em",
+ "originalKey": "F#m",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "G",
+  "F",
+  "Dm",
+  "C",
+  "Am"
+ ],
+ "url": "https://gitarking.ir/song/emo-band/namoond-o-raft/",
+ "canonical": "https://gitarking.ir/song/emo-band/namoond-o-raft/",
+ "sheet": "https://gitarking.ir/#/song/emo-band/namoond-o-raft?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnamoond-o-raft-emo-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/emo-band/namoond-o-raft/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نموند و رفت از امو بند: https://gitarking.ir/song/emo-band/namoond-o-raft/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nEm  G  F\nنموند و رفت تو روزای سخت منو تنهام گذاشت با خیال تخت\nDm  F  Em\nچند روزه که حال من بده به قلب عاشقم خوشی نیومده\nEm  G  F\nشکسته بازم بغض تو گلوم آخه یه چندتا عکسش افتاده پهلوم\nDm  F  Em\nرفت اونی که میگفت دوسم داره همون که میگفت تنهام نمیذاره\nF  Em\nتنهام نمیذاره تنهام نمیذاره..\n\n[بند ۲]\nF  Em  Dm  Dm  Em\nیه گوشه از اتاق میشینمو همش یه خاطره میاد تو ذهنم ازش\nG  F  Em  F  Em  C  G  Dm\nاون روز   آخرو میاد به خاطرم که داد زدم نرو بمون به خاطرم\nEm\nبمون به خاطرم..\nF  Dm  Em  G  F  Em  C  G  Dm\nبا اینکه رفت با اینکه تنهام گذاشت تو سختیا دلم میخواد دوباره بهش بگم که برگرد بیا\nEm\nبرگرد بیا..\nEm  G  Dm  Em  F\nیادش میوفتمو یه بغضی میگیره گلومو خود به خود\nDm  Em\nاز یه جا به بعد میخواستم هی فراموشش کنم نشد\nEm  G  F  Dm  Em  F  Em\nهمه بهم میگن اون دیگه رفته دل زده شده ازت گریه کن ولی به فکر برگشتنش نباش فقط\nEm  Am  Dm\nبه فکر برگشتنش نباش فقط.."
+}

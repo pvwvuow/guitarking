@@ -5,13 +5,39 @@
  "key": "Cm",
  "originalKey": "Dm",
  "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Cm",
   "Ab",
   "A#",
   "D#"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/naz-nakon-kouros/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/naz-nakon-kouros.svg",
- "text": "[همخوان (بین بندها تکرار می‌شود)]\nCm\nناز نکن، ناز نکن،  ناز نکن، ناز نکن\nAb  A#  Cm\nبا دل عاشقوم  قهرو آغاز  نکن\nA#\nتا ببوسم لبات  وقتی خوابه  چشات\nAb  A#  Cm\nتا کشوم شانه‌ای  سر زلف  سیات\n\n[بند ۱]\nD#\nدختر بندری،  خوشگل و دلبری\nAb  A#  Cm\nتو با ناز و ادات  دلمو  می‌بری\nD#\nزیر نخل‌های شوق،  لب رود کارون\nAb  A#  Cm\nبا دل عاشقوم  بستی عهد و  پیمون\n\n[بند ۲]\nD#\nابروکمون، بالا بلندی،  ای یار بندر، خیلی قشنگی\nAb  A#  Cm\nکاشکی بیای با  ما بمونی، با دل زارم عهدی  ببندی\nD#\nچشمات به دل آتیش کشیده،  سیدم رویت، رنگم پریده\nAb  A#  Cm\nبیا بزن آتیش به جانم،  جون ز فراغت بر لب  رسیده\n\n[بند ۳ (سپس همخوان تکرار می‌شود)]\nD#\nای دلبرم، قدت بلنده،  چشمات سیاه و موهات کمنده\nAb  A#  Cm\nوقتی میای با صد کرشمه،  ناز و اداتو دل  می‌پسنده\nD#\nای یار دل،  بنشین کنارم تا روی سینت مو سر بزارم\nAb  A#  Cm\nاز سر نگیر نامهربونی،  دختر بندر، باز  بی‌قرارم"
+ "url": "https://gitarking.ir/song/kouros/naz-nakon/",
+ "canonical": "https://gitarking.ir/song/kouros/naz-nakon/",
+ "sheet": "https://gitarking.ir/#/song/kouros/naz-nakon?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnaz-nakon-kouros.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/kouros/naz-nakon/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ناز نکن از کوروس: https://gitarking.ir/song/kouros/naz-nakon/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[همخوان (بین بندها تکرار می‌شود)]\nCm\nناز نکن، ناز نکن،  ناز نکن، ناز نکن\nAb  A#  Cm\nبا دل عاشقوم  قهرو آغاز  نکن\nCm  A#\nتا ببوسم لبات  وقتی خوابه  چشات\nAb  A#  Cm\nتا کشوم شانه‌ای  سر زلف  سیات\n\n[بند ۱]\nCm  D#\nدختر بندری،  خوشگل و دلبری\nAb  A#  Cm\nتو با ناز و ادات  دلمو  می‌بری\nCm  D#\nزیر نخل‌های شوق،  لب رود کارون\nAb  A#  Cm\nبا دل عاشقوم  بستی عهد و  پیمون\n\n[بند ۲]\nCm  D#\nابروکمون، بالا بلندی،  ای یار بندر، خیلی قشنگی\nAb  A#  Cm\nکاشکی بیای با  ما بمونی، با دل زارم عهدی  ببندی\nCm  D#\nچشمات به دل آتیش کشیده،  سیدم رویت، رنگم پریده\nAb  A#  Cm\nبیا بزن آتیش به جانم،  جون ز فراغت بر لب  رسیده\n\n[بند ۳ (سپس همخوان تکرار می‌شود)]\nCm  D#\nای دلبرم، قدت بلنده،  چشمات سیاه و موهات کمنده\nAb  A#  Cm\nوقتی میای با صد کرشمه،  ناز و اداتو دل  می‌پسنده\nCm  D#\nای یار دل،  بنشین کنارم تا روی سینت مو سر بزارم\nAb  A#  Cm\nاز سر نگیر نامهربونی،  دختر بندر، باز  بی‌قرارم"
 }

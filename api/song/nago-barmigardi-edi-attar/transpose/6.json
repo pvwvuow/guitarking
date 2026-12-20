@@ -1,0 +1,44 @@
+{
+ "slug": "nago-barmigardi-edi-attar",
+ "title": "نگو بر میگردی",
+ "artist": "ادی عطار",
+ "key": "Dm",
+ "originalKey": "G#m",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "Am",
+  "Gm",
+  "F",
+  "A"
+ ],
+ "url": "https://gitarking.ir/song/edi-attar/nago-barmigardi/",
+ "canonical": "https://gitarking.ir/song/edi-attar/nago-barmigardi/",
+ "sheet": "https://gitarking.ir/#/song/edi-attar/nago-barmigardi?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnago-barmigardi-edi-attar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/edi-attar/nago-barmigardi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نگو بر میگردی از ادی عطار: https://gitarking.ir/song/edi-attar/nago-barmigardi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nDm  Am  Gm  Am\nتو آسون زدی شکستی قلبی که یه روز مرهمی بوده واست چقدر راحت سریع گذاشتی رفتی تو ندیدی بدی\nDm  Am  Gm  Am\nاز منی که واسه تو حتی کمی نذاشتم که تو دلت راه بد بری میگی به همه تو که دورم زدی فکر کن که تو دورم زدی\n\n[همخوان]\nDm  Am  Gm  Am\nنگو برمیگردی نه دیگه نیست واسه من دردی فراموش شدی تو با هر حرفی که زدی خراب شد همه چی وقتی رفتی\nDm  Am  Gm  Am\nدیگه برنگرد که فرصتی نداری واست بسه چرا باید شب تر شه چشای من به خاطرت\n\n[بند ۲]\nDm  Am  Gm  F\nوقتی که رفت دلم شکست چشاشو بست رو حسمو دست به هیچی نزد خیلی ساده درد داد به دنیای من\nDm  Am\nفکر نمیکردم که روز دور شه از من اون زندگیم بود و تنها شدم یه چند وقت\nGm  A\nالان نیستم تو فکرش بگید دور شه از من دور شه از من"
+}

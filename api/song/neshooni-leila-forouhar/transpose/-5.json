@@ -5,13 +5,39 @@
  "key": "Am",
  "originalKey": "Dm",
  "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Am",
   "G",
   "F",
   "Dm"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/neshooni-leila-forouhar/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/neshooni-leila-forouhar.svg",
- "text": "[بند ۱]\nAm\nنمی‌دونم کدوم حس\nG\nنشونیتو به من داد\nF\nگذار من عاشق\nAm\nبه خونه‌ی تو افتاد\nنمی‌دونم کدوم یاد\nDm\nعطر تن کدوم باد\nG\nعکس تو رو تو قاب\nF\nخاطره‌هام نشون داد\nAm\nنمی‌دونم کدوم دست\nDm\nکتاب غصه رو بست\nG\nنگاه من عاشق\nF\nبه چشمای تو دل بست\n\n[بند ۲]\nAm\nنمی‌دونم کدوم شوق\nG\nراه گلومو بسته\nF\nخنده به جای گریه\nAm\nروی لبام نشسته\nنیاز هر نگاهم\nDm\nسایه و تکیه‌گاهم\nG\nبرای با تو بودن\nAm\nهمیشه چشم به راهم\nبیا تو فصل گلریز\nDm\nاز عشق من نپرهیز\nG\nبیا با من بهار شو\nDm\nبزن به قلب پاییز"
+ "url": "https://gitarking.ir/song/leila-forouhar/neshooni/",
+ "canonical": "https://gitarking.ir/song/leila-forouhar/neshooni/",
+ "sheet": "https://gitarking.ir/#/song/leila-forouhar/neshooni?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/leila-forouhar/neshooni/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نشونی از لیلا فروهر: https://gitarking.ir/song/leila-forouhar/neshooni/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nAm\nنمی‌دونم کدوم حس\nG\nنشونیتو به من داد\nF\nگذار من عاشق\nAm\nبه خونه‌ی تو افتاد\nAm\nنمی‌دونم کدوم یاد\nDm\nعطر تن کدوم باد\nG\nعکس تو رو تو قاب\nF\nخاطره‌هام نشون داد\nAm\nنمی‌دونم کدوم دست\nDm\nکتاب غصه رو بست\nG\nنگاه من عاشق\nF\nبه چشمای تو دل بست\n\n[بند ۲]\nAm\nنمی‌دونم کدوم شوق\nG\nراه گلومو بسته\nF\nخنده به جای گریه\nAm\nروی لبام نشسته\nAm\nنیاز هر نگاهم\nDm\nسایه و تکیه‌گاهم\nG\nبرای با تو بودن\nAm\nهمیشه چشم به راهم\nAm\nبیا تو فصل گلریز\nDm\nاز عشق من نپرهیز\nG\nبیا با من بهار شو\nDm\nبزن به قلب پاییز"
 }

@@ -1,0 +1,41 @@
+{
+ "slug": "oboor-mohsen-yeganeh",
+ "title": "عبور",
+ "artist": "محسن یگانه",
+ "key": "D#m",
+ "originalKey": "Cm",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "D#m",
+  "A#m"
+ ],
+ "url": "https://gitarking.ir/song/mohsen-yeganeh/oboor/",
+ "canonical": "https://gitarking.ir/song/mohsen-yeganeh/oboor/",
+ "sheet": "https://gitarking.ir/#/song/mohsen-yeganeh/oboor?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Foboor-mohsen-yeganeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohsen-yeganeh/oboor/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عبور از محسن یگانه: https://gitarking.ir/song/mohsen-yeganeh/oboor/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nD#m  A#m  D#m\nمن یه خونه روی آب طرد و سرد و بی پناه من یه مقصدم ولی همیشه اشتباه\nD#m  A#m  D#m\nمن یه ابر بی بخار یه غریرو زیر پا آدمای زندگیمو اعتماد نا به جا\nD#m  A#m  D#m\nآدما بیان برن که رد بشم به زور رهگذر شدن همه هی عبور و هی عبور\nD#m  A#m  D#m\nسرنوشتمو ببین مهربون ترینشون غصه هاش به من رسید شادیاش به دیگرون\n\n[بند 2]\nD#m  A#m  D#m\nپا گذاشت تو زندگیم پاشو پس کشید و رفت دور شد صبر کرد سوختنمو دید و رفت\nD#m  A#m  D#m\nوعده های رو هوا وعده های رو هوس از یه جا به بعد دلو باورای من شکست\nD#m  A#m  D#m\nهی شکست و هی شکست اعتماد نیمه جون از سکوت تو سرم زخم حرفا این و اون\nD#m  A#m  D#m\nترسم از غریبه هاست وقتی آشنا بشن حسرت و یه رد پاست آخرش برای من\n\n[بند 3]\nسرنوشتمو ببین مهربون ترینشون...."
+}

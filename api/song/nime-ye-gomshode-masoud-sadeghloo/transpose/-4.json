@@ -1,0 +1,43 @@
+{
+ "slug": "nime-ye-gomshode-masoud-sadeghloo",
+ "title": "نیمه گمشده",
+ "artist": "مسعود صادقلو",
+ "key": "Fm",
+ "originalKey": "Am",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "D#",
+  "Cm",
+  "C#"
+ ],
+ "url": "https://gitarking.ir/song/masoud-sadeghloo/nime-ye-gomshode/",
+ "canonical": "https://gitarking.ir/song/masoud-sadeghloo/nime-ye-gomshode/",
+ "sheet": "https://gitarking.ir/#/song/masoud-sadeghloo/nime-ye-gomshode?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnime-ye-gomshode-masoud-sadeghloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/masoud-sadeghloo/nime-ye-gomshode/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نیمه گمشده از مسعود صادقلو: https://gitarking.ir/song/masoud-sadeghloo/nime-ye-gomshode/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nFm  D#\nدستات به من حس خوبی میده چشمات قصه خوب میگه صبح تا شبا بیست و چهاری من و تو قفل همیم توام قطب منی\nCm  C#\nبی تو کل دنیا بدن عمرا خندتو به یه دنیا ندم خسته نمیشم حتی اگر با تو بزنم تا ته دنیا قدم\nFm  D#\nکل شب قدمامون وقتی میای تو بغلم آروم با تو میشه فقط آسون این دنیا تا وصله این نفسامون\nCm  C#\nزندگیم با تو تغییر کرده منه آرومو به چی تبدیل کرد ببین تا کجا رفتیم که مردت واسه تو غرورو تعطیل کرد\n\n[بند 2]\nFm  D#  C#  Cm  Fm\nآخه قلبم همیشه به عشق تو می‌تپه صدات برام اوج آرامشه نیمه‌ی گمشده منی\nFm  D#  C#  Cm  Fm\nبا اینکه میدونی مهمه غرورم همیشه سعی کردم پای حرفم بمونم\nFm  D#  C#  Cm  Fm\nبا اینکه میدونی حرف حرف من بود باز همه تلاشم پای دلت رفتن بود\nآخه قلبم همیشه به عشق تو..\n\n[بند 3]\nFm  D#\nبا تو خوب میگذره بینمون جفت هم عینمون پیدا نمیشه غیر اون که من علاقه دارم بهش عین اون\nCm  C#\nاز بقیه تا خسته شدم تو رو دیدم یهو وابسته شدم یجوری نگات جذبم کرد انرژی گرفتم خسته نشدم\nFm  D#\nتو قلبت میخوام گم بشم بپیچه کل شهر من و تو کل شب میشنون خنده هامون عشقت دلو کنده آروم\nCm  C#\nنذار من تنها شم آخه فکرت تو سرم صبح تا شب\n\n[بند 4]\nآخه قلبم همیشه به عشق تو.."
+}

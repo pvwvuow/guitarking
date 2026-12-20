@@ -1,0 +1,43 @@
+{
+ "slug": "navazesh-amir-tataloo",
+ "title": "نوازش",
+ "artist": "امیر تتلو",
+ "key": "Am",
+ "originalKey": "Em",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Am",
+  "Em",
+  "G",
+  "F"
+ ],
+ "url": "https://gitarking.ir/song/amir-tataloo/navazesh/",
+ "canonical": "https://gitarking.ir/song/amir-tataloo/navazesh/",
+ "sheet": "https://gitarking.ir/#/song/amir-tataloo/navazesh?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnavazesh-amir-tataloo.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amir-tataloo/navazesh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ نوازش از امیر تتلو: https://gitarking.ir/song/amir-tataloo/navazesh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nAm  Em  Am  G  Em\nرو به راه نیست احوالم شبا بد روزا درگیر کارم حالم خوش نیست تو منو کشتی پشت پنجره میشینم خنده این پشت نیست\nAm  Em  Am  G  Em\nاخما توهم غصه ها کوهن انگار مجبورم که ازت دورم بی تو این شب ها چقده شومن چقده رفتارت تاثیر داره رو من\nAm  G  Em\n(نه میتونم جلو تو این بخته رو بازش کنم نه میتونم با غم تنهایی سازش کنم\nAm  G  Em  Am\nنه غرور اجازه میده که به تو خواهش کنم ولی من دلم پر میزنه موهاتو نوازش کنم)۲\n\n[بند 2]\nAm  Em\nیه چیزی میگم بت شاید بخندی بهم شاید اصلا چشاتو باز ببندی بره\nF  Em  Am\nیه چیزی میگم فقط در حد کله اذیت میشم بس که چشمات خوشگله\nAm  Em\nیه چیزی میگم یه چیزی میشنوی ما تو هر زمینه ای میکنیم پیشروی\nAm  G  Am\nحالام که حرف دل حرفشو میشنویم تو میخوای بشکونی خب باشه میشکنیم\n\n[بند 3]\nنه نمی تونم جلو تو...\nAm  G  Am\nما که این حرفا رو نداریم تو چقد ناز داری ما شاه و بی بی بودیم چیکار سرباز داریم\nAm  G  Am\nما که دلمونو پای هرچی دلت خواست دادیم پاس دادی به اونی که بلد نیست پاسکاری\nAm  G  Em\nفقط بلدی که دل منو بشکنی اونی که گفتی واسشنی حقشو بش ندی\n\n[بند 4]\nAm  G  Em  Am\nفقط میدونی که همه چیو عشقمی ولی نمیتونی یه چیزیو انقده کش ندی\nنه نمی تونم جلو تو..."
+}
