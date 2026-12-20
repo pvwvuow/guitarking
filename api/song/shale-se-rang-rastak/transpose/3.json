@@ -1,0 +1,45 @@
+{
+ "slug": "shale-se-rang-rastak",
+ "title": "شال سه رنگ",
+ "artist": "رستاک",
+ "key": "Cm",
+ "originalKey": "Am",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "G",
+  "Fm",
+  "C7",
+  "G#",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/rastak/shale-se-rang/",
+ "canonical": "https://gitarking.ir/song/rastak/shale-se-rang/",
+ "sheet": "https://gitarking.ir/#/song/rastak/shale-se-rang?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshale-se-rang-rastak.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/rastak/shale-se-rang/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ شال سه رنگ از رستاک: https://gitarking.ir/song/rastak/shale-se-rang/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm  G  Fm  Cm\nاسمه تو که رومه یجوره خوبی آرومم... احساس میکنم یه دنیا امنیت دارم\nC7  Fm  G#  G\nهرجای دنیام منو با اسمه تو میشناسن... ترکم نکن من پیشه تو اهمیت دارم\nCm  G  Fm  Cm\nببین چیکار کردی با قلب این همه عاشق... هرکی ازت دوره دلش میخواد برگرده\nC7  Fm  G#  G\nتاریخه قبل از عشق یا تاریخه بعد از عشق... کشف تو سرنوشت تاریخو عوض کرده\n\n[همخوان]\nCm  G#  G  Cm\nهوات هوایی میکنه خاکت مثه خون میکشه... عشق که کار پسرات به دشت مجنون و میکشه\nCm  G#  G  Cm\nایران خانم مادر من شال ۳ رنگت گفتم... اسمت میاد دلم میخواد به سیم آخر بزنم\n\n[بند 2]\nC7  Fm  G#  Cm\nآغوشتو واکن بزار احساس آرامش کنم... اونقدر زیبایی که میتونم ازت خواهش کنم\nC7  Fm  G#  G\nاگه به جایی میرسم از روی خاکت پا شدم... اونقدر جذابی که بیخیال یه دنیا شدم\n\n[↻ تکرار همخوان (×۲)]\n↻\nهوات هوایی میکنه خاکت …"
+}

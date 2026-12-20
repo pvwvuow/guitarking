@@ -1,0 +1,45 @@
+{
+ "slug": "to-bekhand-shahab-mozaffari",
+ "title": "تو بخند",
+ "artist": "شهاب مظفری",
+ "key": "Am",
+ "originalKey": "G#m",
+ "transpose": 1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Am",
+  "G",
+  "F",
+  "Dm",
+  "E",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/shahab-mozaffari/to-bekhand/",
+ "canonical": "https://gitarking.ir/song/shahab-mozaffari/to-bekhand/",
+ "sheet": "https://gitarking.ir/#/song/shahab-mozaffari/to-bekhand?transpose=1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-bekhand-shahab-mozaffari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/shahab-mozaffari/to-bekhand/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ تو بخند از شهاب مظفری: https://gitarking.ir/song/shahab-mozaffari/to-bekhand/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nAm  G  F  Am-  G-  F  Am  G  F\nعکست رو رو دیوار میکشم ... سیگار  سیگار پشت سیگار میکشم\nAm  G  F  Am-  G-  F  Am  G  F  G-  F\nاون چشمای نابت خیرست به من ... حال و روزمو ببین و بخند بخند\nAm  Dm  F  Dm\nیه لیوان چند تا قرص ... حاله من خوب نی نپرس ... دیگه خستم از این همه درد اووووو\nAm  Dm  F\nترکای دلم بغضمو قورت میدم ... بعد این همه درد شدم یه مرد\n\n[همخوان]\nAm  Dm-  F  G  F  Dm  E\nگریه نمیکنم تو بخند ... دیگه بغض نمیکنم تو بخند ... نگران من نباش تو بخند برام تو بخند\nAm  Dm-  F  G  F  Dm  E\nتنها موندم برات تو بخند ... من مرد این شبام تو بخند ... نگران من نباش تو بخند برام تو بخند\n\n[بند 2]\nAm  E  Am  E\nمن ازت دارم یه چهار دیواری خاطره ... لعنتی چطور از یادم بره خاطرت\nDm  Am  Dm  Am\nیادمه چشامو میگرفتی تا بگم ... اسمتو آغوش تو میکردی مال من\nF  E  Dm  E\nنیستی و میکشم عکستو گل من\n\n[↻ تکرار «گریه نمیکنم تو بخند»]\n↻\nگریه نمیکنم تو بخند …"
+}

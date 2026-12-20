@@ -5,6 +5,7 @@
  "key": "Fm",
  "originalKey": "C#m",
  "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Fm",
   "G#",
@@ -14,7 +15,32 @@
   "F",
   "F#"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/soghati-hayedeh/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/soghati-hayedeh.svg",
- "text": "[بند ۱ (در پایان تکرار می‌شود)]\nFm  G#\nوقتی میای  صدای پات\nA#m  C  Fm\nاز همه  جاده‌ها  میاد\nA#m  C\nانگار نه از یه  شهر دور\nA#m  Fm\nکه از همه‌ی  دنیا میاد\nG#\nتا وقتی که در  وا می‌شه\nA#m  C  Fm\nلحظه‌ی  دیدن  می‌رسه\nA#m  C\nهر چی که جاده‌ست رو  زمین\nA#m  Fm\nبه سینه‌ی من  می‌رسه\n\n[همخوان (بین بندها تکرار می‌شود)]\nA#m  Fm  C#\nای که تویی  همه کسم،  بی‌تو می‌گیره نفسم\nA#m  Fm  C#  C\nاگه تو رو  داشته باشم، به  هر چی می‌خوام می‌رسم\n\n[بند ۲]\nG#  F\nوقتی تو نیستی  قلبمو\nA#m  Fm\nواسه‌ی کی  تکرار بکنم\nF#\nگل‌های خواب‌آلوده رو\nA#m  Fm\nواسه‌ی کی  بیدار بکنم\nG#  F\nدست کبوترای  عشق\nA#m  Fm\nواسه‌ی کی  دونه بپاشه\nF#  A#m\nمگه تن من  می‌تونه\nFm  C  A#m\nبدون تو  زنده  باشه\n\n[بند ۳]\nG#  F\nعزیزترین  سوغاتیه\nA#m  Fm\nغبار  پیراهن تو\nF#  A#m\nعمر دوباره‌ی  منه\nFm  G#\nدیدن و  بوییدن تو\nF\nنه من تو رو  واسه‌ی خودم\nA#m  Fm\nنه از سر  هوس می‌خوام\nF#  A#m\nعمر دوباره‌ی  منی\nFm  C  A#m\nتو رو واسه‌ی  نفس  می‌خوام"
+ "url": "https://gitarking.ir/song/hayedeh/soghati/",
+ "canonical": "https://gitarking.ir/song/hayedeh/soghati/",
+ "sheet": "https://gitarking.ir/#/song/hayedeh/soghati?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsoghati-hayedeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hayedeh/soghati/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ سوغاتی از هایده: https://gitarking.ir/song/hayedeh/soghati/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱ (در پایان تکرار می‌شود)]\nFm  G#\nوقتی میای  صدای پات\nA#m  C  Fm\nاز همه  جاده‌ها  میاد\nA#m  C\nانگار نه از یه  شهر دور\nA#m  Fm\nکه از همه‌ی  دنیا میاد\nFm  G#\nتا وقتی که در  وا می‌شه\nA#m  C  Fm\nلحظه‌ی  دیدن  می‌رسه\nA#m  C\nهر چی که جاده‌ست رو  زمین\nA#m  Fm\nبه سینه‌ی من  می‌رسه\n\n[همخوان (بین بندها تکرار می‌شود)]\nA#m  Fm  C#\nای که تویی  همه کسم،  بی‌تو می‌گیره نفسم\nA#m  Fm  C#  C\nاگه تو رو  داشته باشم، به  هر چی می‌خوام می‌رسم\n\n[بند ۲]\nG#  F\nوقتی تو نیستی  قلبمو\nA#m  Fm\nواسه‌ی کی  تکرار بکنم\nF#\nگل‌های خواب‌آلوده رو\nA#m  Fm\nواسه‌ی کی  بیدار بکنم\nG#  F\nدست کبوترای  عشق\nA#m  Fm\nواسه‌ی کی  دونه بپاشه\nF#  A#m\nمگه تن من  می‌تونه\nFm  C  A#m\nبدون تو  زنده  باشه\n\n[بند ۳]\nG#  F\nعزیزترین  سوغاتیه\nA#m  Fm\nغبار  پیراهن تو\nF#  A#m\nعمر دوباره‌ی  منه\nFm  G#\nدیدن و  بوییدن تو\nG#  F\nنه من تو رو  واسه‌ی خودم\nA#m  Fm\nنه از سر  هوس می‌خوام\nF#  A#m\nعمر دوباره‌ی  منی\nFm  C  A#m\nتو رو واسه‌ی  نفس  می‌خوام"
 }

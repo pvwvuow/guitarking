@@ -1,0 +1,42 @@
+{
+ "slug": "si-salegi-ehsan-khajeh-amiri",
+ "title": "سی سالگی",
+ "artist": "احسان خواجه‌امیری",
+ "key": "Am",
+ "originalKey": "Fm",
+ "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Am",
+  "Em",
+  "Dm"
+ ],
+ "url": "https://gitarking.ir/song/ehsan-khajeh-amiri/si-salegi/",
+ "canonical": "https://gitarking.ir/song/ehsan-khajeh-amiri/si-salegi/",
+ "sheet": "https://gitarking.ir/#/song/ehsan-khajeh-amiri/si-salegi?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsi-salegi-ehsan-khajeh-amiri.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ehsan-khajeh-amiri/si-salegi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ سی سالگی از احسان خواجه‌امیری: https://gitarking.ir/song/ehsan-khajeh-amiri/si-salegi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nAm  Em  Am  Em  Am\nچه چیزی تو عمقه چشاته که من یک نگاهه تو رو به یه دنیا نمیدم\nDm  Em  Am  Em  Dm\nکه بعد از تماشای چشمای تو از زمینو زمان عاشقانه بریدم\nAm  Em  Am  Em  Am\nتو با کل رویای من اومدی تا تو سی سالگی باورم زیر و رو شه\nDm  Em  Am  Em  Am\nکه زیباترین خط شعرهای من از تماشای چشم تو هر شب شروع شه\n\n[بند 2]\nAm  Em  Am  Em  Am  Em  Am  Dm\nاومدی تا بره فاصله دیوونگی شدی آرامشه کل این زندگی\nDm  Em  Dm  Em\nبا تو هر ثانیه عاشقانست برام آرزوهامو از کی به جز تو بخوام\nAm  Em  Am  Em  Am  Em  Am  Em\nاومدی تا بره فاصله دیوونگی شدی آرامشه کل این زندگی\nDm  Em  Dm  Am\nبا تو هر ثانیه عاشقانست برام آرزوهامو از کی به جز تو بخوام\n\n[بند 3]\nAm  Em  Dm\nدلم از تماشای چشمای تو یه حسی مثه پر گرفتن گرفت\nDm  Em  Dm  Am\nچشای تو تا پیشه چشم منه مگه میشه این حالو از من گرفت\nAm  Em  Dm\nتمام وجودم رو هر ثانیه تو دریای فکر تو حل میکنم\nAm  Em  Dm\nنگاه کن واسه این که تو با منی چه جوری خدا رو بغل میکنم"
+}

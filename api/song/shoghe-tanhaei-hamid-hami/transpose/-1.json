@@ -1,0 +1,46 @@
+{
+ "slug": "shoghe-tanhaei-hamid-hami",
+ "title": "شوق تنهایی",
+ "artist": "حمید حامی",
+ "key": "Em",
+ "originalKey": "Fm",
+ "transpose": -1,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "B",
+  "B7",
+  "C",
+  "Am",
+  "D",
+  "Bm"
+ ],
+ "url": "https://gitarking.ir/song/hamid-hami/shoghe-tanhaei/",
+ "canonical": "https://gitarking.ir/song/hamid-hami/shoghe-tanhaei/",
+ "sheet": "https://gitarking.ir/#/song/hamid-hami/shoghe-tanhaei?transpose=-1&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshoghe-tanhaei-hamid-hami.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hamid-hami/shoghe-tanhaei/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ شوق تنهایی از حمید حامی: https://gitarking.ir/song/hamid-hami/shoghe-tanhaei/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nEm  B  B7  Em-  C-  Am\nنمیدونم عاشقم یا دیوونه ... هر چی هست دیگه عذابت نمیدم  نمیدم\nB  B7  C  Am  C  Em\nدیگه شوقی تویه چشمای تو نیست ... حالا که به مرز گریه رسیدم\nD  C  Em  D  B  Em\nبه همین سادگی ترکم میکنی ... نمیذاری سر رو شونت بذارم\nD  Am  C  D  C  Em\nاینطوری بی حوصله نگام نکن ... برو من هم دیگه دوست ندارم\n\n[بند ۲]\nAm  Em  Am  C  D\nتو قشنگ ترین دروغی هستی که ... عاشقونه باورت کرده بودم\nD  Am  C  D  Em-  C-  Bm\nکاش همون لحظه ی اول عزیزم ... توی دستام پرپرت کرده بودم\nAm  Em-  C  Am  C  D\nتو با من به به آرزوهات رسیدی ... من کنارت تلخو نیمه جون شدم\nD  Am  C  D  Em-  C-  Bm\nاین همه دلهره حق من نبود ... من با تو شکسته و ویرون شدم  شدم\n\n[همخوان]\nD  Bm  Em  D  C  Em\nبرو من هم دیگه دوست ندارم ... حالا که میتونی تنهام بذاری\nD  Am  C  D  Em-  C-  Bm  D  B  Em\nدیگه حتی گریه هم نمیکنی ... تو شباهتی به خوابم نداری ... تو شباهتی به خوابم نداری"
+}

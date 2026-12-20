@@ -5,6 +5,7 @@
  "key": "Bm",
  "originalKey": "Gm",
  "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Bm",
   "Am",
@@ -12,7 +13,32 @@
   "D",
   "C"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/taghat-mahasti/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/taghat-mahasti.svg",
- "text": "[بند ۱]\nBm\nمن هنوز چیزی نگفتم\nAm  Bm\nکه تو طاقتت  تموم شد\nEm\nباقیشو بگم می‌بینی\nD  Bm\nگریه‌هات کلی  حروم شد\nمن که آسمون نبودم\nAm  Bm\nاما عشق تو یه  ماهه\nEm\nسرزنش نکن دلم رو\nD  Bm\nبه خدا اون  بی‌گناهه\n\n[بند ۲]\nD\nباز که ابری شد نگاهت\nBm\nبغضتم واسم عزیزه\nC\nاما اشکاتو نگه دار\nEm  Bm\nنذار اینجوری  بریزه\nD\nحال من خیلی عجیبه\nBm\nدوست دارم پیشم بشینی\nC\nمن نگاهت بکنم تا\nEm  Bm\nتو چشام عشقو  ببینی\n\n[بند ۳]\nبدجوری دیوونتم من\nAm  Bm\nفکر نکن این  اعتراضه\nEm\nهمیشه نبودن تو\nD  Bm\nکرده این دلو  کلافه\nمی‌دونم فرقی نداره\nAm  Bm\nواسه‌ت عاشق  بودن من\nEm\nمی‌دونم واسه‌ت یکی شد\nD  Bm\nبودن و نبودن  من\n\n[بند ۴]\nاولش گفتم یه حسه\nAm  Bm\nیا یه احترام  ساده\nEm\nاما بعد دیدم یه عشقه\nD  Bm\nآخه اندازه‌ش  زیاده\nAm\nبیا و مثل گذشته\nEm\nجز به من به همه شک کن\nD\nمن بدون تو می‌میرم\nBm\nبیا و بهم کمک کن"
+ "url": "https://gitarking.ir/song/mahasti/taghat/",
+ "canonical": "https://gitarking.ir/song/mahasti/taghat/",
+ "sheet": "https://gitarking.ir/#/song/mahasti/taghat?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaghat-mahasti.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mahasti/taghat/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ طاقت از مهستی: https://gitarking.ir/song/mahasti/taghat/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nBm\nمن هنوز چیزی نگفتم\nAm  Bm\nکه تو طاقتت  تموم شد\nEm\nباقیشو بگم می‌بینی\nD  Bm\nگریه‌هات کلی  حروم شد\nBm\nمن که آسمون نبودم\nAm  Bm\nاما عشق تو یه  ماهه\nEm\nسرزنش نکن دلم رو\nD  Bm\nبه خدا اون  بی‌گناهه\n\n[بند ۲]\nD\nباز که ابری شد نگاهت\nBm\nبغضتم واسم عزیزه\nC\nاما اشکاتو نگه دار\nEm  Bm\nنذار اینجوری  بریزه\nD\nحال من خیلی عجیبه\nBm\nدوست دارم پیشم بشینی\nC\nمن نگاهت بکنم تا\nEm  Bm\nتو چشام عشقو  ببینی\n\n[بند ۳]\nBm\nبدجوری دیوونتم من\nAm  Bm\nفکر نکن این  اعتراضه\nEm\nهمیشه نبودن تو\nD  Bm\nکرده این دلو  کلافه\nBm\nمی‌دونم فرقی نداره\nAm  Bm\nواسه‌ت عاشق  بودن من\nEm\nمی‌دونم واسه‌ت یکی شد\nD  Bm\nبودن و نبودن  من\n\n[بند ۴]\nBm\nاولش گفتم یه حسه\nAm  Bm\nیا یه احترام  ساده\nEm\nاما بعد دیدم یه عشقه\nD  Bm\nآخه اندازه‌ش  زیاده\nAm\nبیا و مثل گذشته\nEm\nجز به من به همه شک کن\nD\nمن بدون تو می‌میرم\nBm\nبیا و بهم کمک کن"
 }

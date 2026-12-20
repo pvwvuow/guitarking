@@ -1,0 +1,45 @@
+{
+ "slug": "tanhaterin-reza-sadeghi",
+ "title": "تنهاترین",
+ "artist": "رضا صادقی",
+ "key": "Fm",
+ "originalKey": "Cm",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "Eb",
+  "Db",
+  "A#m",
+  "Ab",
+  "Cm"
+ ],
+ "url": "https://gitarking.ir/song/reza-sadeghi/tanhaterin/",
+ "canonical": "https://gitarking.ir/song/reza-sadeghi/tanhaterin/",
+ "sheet": "https://gitarking.ir/#/song/reza-sadeghi/tanhaterin?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftanhaterin-reza-sadeghi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/reza-sadeghi/tanhaterin/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ تنهاترین از رضا صادقی: https://gitarking.ir/song/reza-sadeghi/tanhaterin/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nFm  Eb\nنخواستم بفهمی چقدر بی قرارم نداشتم تو اون حال بمونی کنارم\nDb  Eb  Fm  Eb  Db  Fm\nچجوری آخه باورت شد که دوست ندارم چرا دردمو تو نگاه ندیدی\nFm  Eb\nندیدی که تو حسرت تو میسوزم یه روزی میفهمی چی اومد به روزم\nDb  Eb  Fm  Eb  Db  A#m  Fm\nنموندی ولی چشم به راه تو موندم هنوزم میتونم بفهمم بی من چی کشیدی\n\n[همخوان]\nFm  Ab  Cm  Eb  A#m  Db\nنخواستم نخواستم که توی دلت غم بشینه نذاشتم نذاشتم کسی گریه هامو ببینه\nCm  Fm  Eb  Cm  A#m\nکسی که ازت خواست بری بی تو تنهاترینه\nDb  Ab  Cm  Eb  A#m  Db\nچه جوری میذاشتم بمونی و پرپر شی پیشم یه جوری شکستم شکسته تر از این نمیشم\nCm  Fm  Eb  Cm  A#m\nعزیزم دارم از نبود تو دیوونه میشم\nDb  Cm  A#m\nدارم از نبود تو دیوونه میشم"
+}

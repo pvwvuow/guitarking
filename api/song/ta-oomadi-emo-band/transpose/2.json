@@ -1,0 +1,44 @@
+{
+ "slug": "ta-oomadi-emo-band",
+ "title": "تا اومدی",
+ "artist": "امو بند",
+ "key": "C#m",
+ "originalKey": "Bm",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "C#m",
+  "G#m",
+  "A",
+  "F#m",
+  "B"
+ ],
+ "url": "https://gitarking.ir/song/emo-band/ta-oomadi/",
+ "canonical": "https://gitarking.ir/song/emo-band/ta-oomadi/",
+ "sheet": "https://gitarking.ir/#/song/emo-band/ta-oomadi?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-oomadi-emo-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/emo-band/ta-oomadi/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ تا اومدی از امو بند: https://gitarking.ir/song/emo-band/ta-oomadi/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nC#m  G#m\nتا اومدی تو زندگیم همه چی عوض شد انگار ... واسم عشق معنی نداشت تا عاشق شدم اینبار\nA  F#m  G#m\nتا تو رو دیدمت انگار به تو شدم گرفتار\nC#m  G#m\nتا اومدی تو زندگیم وقتی چشاتو دیدم ... جز تو از دنیا و همه آدما دست کشیدم\nA  F#m  G#m\nتو رو از روزی که دیدم دیگه یه آدم دیگم\nC#m  G#m\nدارم هواتو نمیگیره هیشکی جاتو ... چی بگم از علاقم بیا دلو جونم برا تو\nA  F#m  G#m  F#m  G#m\nشاید اینو ندونی که تو دلیله زندگیمی ... بذار اینو بگم بهت یا هیچکسه دیگه یا تو\nC#m  G#m\nبه تو حس دارمو حسم به تو ته نداره ... عشقه تو دار و نداره منه بیقراره\nA  F#m  G#m  B\nتو که جام نیستی بفهمی من چه حالی دارم ... فکر تو نمیشه یه لحظه از سرم درآرم\nC#m  G#m\nغیر تو از همه دنیا دیگه سیره قلبم ... واسه تو داره میره هر ثانیه دیگه قلبم\nA  F#m  G#m  B\nدست من نیست اگه میزنه به سرم هی هواتو ... نمیدونی که چه خوابایی دیدم براتو"
+}

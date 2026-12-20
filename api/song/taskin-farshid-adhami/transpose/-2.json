@@ -1,0 +1,45 @@
+{
+ "slug": "taskin-farshid-adhami",
+ "title": "تسکین",
+ "artist": "فرشید ادهمی",
+ "key": "D#m",
+ "originalKey": "Fm",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "D#m",
+  "C#m",
+  "E",
+  "Abm",
+  "Gb",
+  "B"
+ ],
+ "url": "https://gitarking.ir/song/farshid-adhami/taskin/",
+ "canonical": "https://gitarking.ir/song/farshid-adhami/taskin/",
+ "sheet": "https://gitarking.ir/#/song/farshid-adhami/taskin?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftaskin-farshid-adhami.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/farshid-adhami/taskin/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ تسکین از فرشید ادهمی: https://gitarking.ir/song/farshid-adhami/taskin/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nD#m  C#m  D#m  E  C#m\nباید عشقو ببازی تا بفهمی بدونه عشق نمیشه زندگی کرد\nD#m  C#m  D#m  C#m\nچشامو رو دلم میبستم اما نمیتونستم از فکرت جدا شم\nAbm  Gb  Abm  E  Gb  D#m\nچرا درد منو تسکین نمیدی مگه تو مثه من تنها نبودی\nAbm  Gb  Abm  E  Gb  D#m\nهواک تو منو از پا در آورد چرا از فکر من بیرون نمیری\nC#m  D#m  C#m  Abm\nدارم تاوان اون روزا رو میدم تمومه گریه هاتو مونده یادم\nC#m  D#m  C#m  Abm\nچقدر دیر باورم شد زندگیمی چقدر از بی تو بودن ضربه خوردم\nAbm  E  Gb  B  C#m  D#m\nمن اونقدر بعد تو داغون شدم که کسی به عمق دردم شک نمیکرد\nAbm  E  Gb  B  C#m  D#m\nیه جایی از کنارم رد شدی که تمومه عمر تو فکر تو باشم\nE  C#m  Abm  E  D#m\nچرا تنها نشستم رو به دریا مگه تو عاشقه دریا نبودی\nE  Gb  D#m  C#m  B\nبیا برگرد من ترسی ندارم تو باید حقتو از من بگیری\nE  Gb  D#m  B  C#m  D#m\nتا وقتی حالمو بی تو ندیدم نفهمیدم کیو از دست دادم\nE  Gb  D#m  E  C#m  D#m\nمن انگار از تو و اون خونه و عشق به جز حسرت دیگه چیزی نبردم"
+}

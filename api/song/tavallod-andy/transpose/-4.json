@@ -5,6 +5,7 @@
  "key": "G#",
  "originalKey": "C",
  "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Fm",
   "C",
@@ -12,7 +13,32 @@
   "F",
   "A#m"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/tavallod-andy/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/tavallod-andy.svg",
- "text": "[همخوان (بین بندها تکرار می‌شود)]\nFm  C  Fm\nجشن تو جشن  تولد  تموم خوبی‌هاست\nC  Fm\nجشن تو شروع  زیبای  تموم شادی‌هاست\nG#\nتولدت مبارک،  تولدت مبارک\nتولدت مبارک،  تولدت مبارک\n\n[بند ۱]\nF\nامشب شب ما  غرق گل و شادی و  شوره\nA#m  C  Fm\nاز جشن ستاره  آسمون یه پارچه  نوره\nG#  F\nامشب خونمون  پر از طنین  دلنوازه\nA#m  C  Fm\nتو کوچه پر از  نوای دلنشین  سازه\nC  Fm\nعزیزم هدیه‌ی من  برات یه دنیا  عشقه\nC  Fm\nزندگیم با بودنت  درست مثل  بهشته\nG#  F  A#m\nتو خونه سبدسبد  گل‌های سرخ و  میخک\nFm  C  Fm\nعزیزم دوستت دارم  تولدت  مبارک\n\n[بند ۲]\nC  Fm\nجشن تو جشن  تولد  تموم خوبی‌هاست\nC  Fm\nجشن تو شروع  زیبای  تموم شادی‌هاست\nG#  F  A#m\nجشن تو طلوع  یک روز مقدسه  برام\nFm  C  Fm\nوقت شکرگزاریه به سوی  درگاه  خداست\nC  Fm\nعزیزم هدیه‌ی من  برات یه دنیا  عشقه\nC  Fm\nزندگیم با بودنت  درست مثل  بهشته\nG#  F  A#m\nتو خونه سبدسبد  گل‌های سرخ و  میخک\nFm  C  Fm\nعزیزم دوستت دارم  تولدت  مبارک\n\n[بند ۳ (سپس همخوان تکرار می‌شود)]\nG#  F\nامشب تو ببین  چه شور و حالی و  صفایی\nA#m  C  Fm\nراستی که گل  سرسبد محفل  مایی\nG#  F\nامشب رو لبا  گل‌های خنده  واسه‌ی توست\nA#m  C  Fm\nآرزوی ما  بخت بلند در  طالع توست"
+ "url": "https://gitarking.ir/song/andy/tavallod/",
+ "canonical": "https://gitarking.ir/song/andy/tavallod/",
+ "sheet": "https://gitarking.ir/#/song/andy/tavallod?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftavallod-andy.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/andy/tavallod/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ تولد از اندی: https://gitarking.ir/song/andy/tavallod/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[همخوان (بین بندها تکرار می‌شود)]\nFm  C  Fm\nجشن تو جشن  تولد  تموم خوبی‌هاست\nFm  C  Fm\nجشن تو شروع  زیبای  تموم شادی‌هاست\nG#\nتولدت مبارک،  تولدت مبارک\nG#\nتولدت مبارک،  تولدت مبارک\n\n[بند ۱]\nG#  F\nامشب شب ما  غرق گل و شادی و  شوره\nA#m  C  Fm\nاز جشن ستاره  آسمون یه پارچه  نوره\nG#  F\nامشب خونمون  پر از طنین  دلنوازه\nA#m  C  Fm\nتو کوچه پر از  نوای دلنشین  سازه\nFm  C  Fm\nعزیزم هدیه‌ی من  برات یه دنیا  عشقه\nFm  C  Fm\nزندگیم با بودنت  درست مثل  بهشته\nG#  F  A#m\nتو خونه سبدسبد  گل‌های سرخ و  میخک\nFm  C  Fm\nعزیزم دوستت دارم  تولدت  مبارک\n\n[بند ۲]\nFm  C  Fm\nجشن تو جشن  تولد  تموم خوبی‌هاست\nFm  C  Fm\nجشن تو شروع  زیبای  تموم شادی‌هاست\nG#  F  A#m\nجشن تو طلوع  یک روز مقدسه  برام\nFm  C  Fm\nوقت شکرگزاریه به سوی  درگاه  خداست\nFm  C  Fm\nعزیزم هدیه‌ی من  برات یه دنیا  عشقه\nFm  C  Fm\nزندگیم با بودنت  درست مثل  بهشته\nG#  F  A#m\nتو خونه سبدسبد  گل‌های سرخ و  میخک\nFm  C  Fm\nعزیزم دوستت دارم  تولدت  مبارک\n\n[بند ۳ (سپس همخوان تکرار می‌شود)]\nG#  F\nامشب تو ببین  چه شور و حالی و  صفایی\nA#m  C  Fm\nراستی که گل  سرسبد محفل  مایی\nG#  F\nامشب رو لبا  گل‌های خنده  واسه‌ی توست\nA#m  C  Fm\nآرزوی ما  بخت بلند در  طالع توست"
 }
