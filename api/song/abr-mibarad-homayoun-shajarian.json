@@ -1,0 +1,283 @@
+{
+ "slug": "abr-mibarad-homayoun-shajarian",
+ "title": "ابر می‌بارد",
+ "artist": "همایون شجریان",
+ "titleEn": "Abr Mibarad",
+ "artistEn": "Homayoun Shajarian",
+ "key": "Fm",
+ "originalKey": "Fm",
+ "transpose": 0,
+ "tempo": null,
+ "genre": "پاپ",
+ "difficulty": "متوسط",
+ "chords": [
+  "Fm",
+  "Bbm",
+  "Eb",
+  "Db",
+  "Cm"
+ ],
+ "credit": "گیتارمن",
+ "url": "https://gitarking.ir/song/abr-mibarad-homayoun-shajarian/",
+ "appUrl": "https://gitarking.ir/#/song/abr-mibarad-homayoun-shajarian",
+ "artistUrl": "https://gitarking.ir/artist/homayoun-shajarian/",
+ "sheet": "https://gitarking.ir/#/song/abr-mibarad-homayoun-shajarian?transpose=0&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "canonical": "https://gitarking.ir/song/abr-mibarad-homayoun-shajarian/",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/abr-mibarad-homayoun-shajarian/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ابر می‌بارد از همایون شجریان: https://gitarking.ir/song/abr-mibarad-homayoun-shajarian/",
+  "site": "https://gitarking.ir/"
+ },
+ "sections": [
+  {
+   "label": "بند 1",
+   "lines": [
+    {
+     "text": "ابر می‌بارد و من می‌شوم از یار جدا یار جدا چون کنم دل به چنین روز ز دلدار جدا",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "ابر می‌بارد و من"
+      },
+      {
+       "chord": "Bbm",
+       "text": "می‌شوم از"
+      },
+      {
+       "chord": "Fm",
+       "text": "یار",
+       "oneBeat": true
+      },
+      {
+       "chord": "Eb",
+       "text": "جدا",
+       "oneBeat": true
+      },
+      {
+       "chord": "Db",
+       "text": "یار جدا"
+      },
+      {
+       "chord": "Db",
+       "text": "چون کنم دل"
+      },
+      {
+       "chord": "Eb",
+       "text": "به چنین روز"
+      },
+      {
+       "chord": "Cm",
+       "text": "ز دلدار"
+      },
+      {
+       "chord": "Fm",
+       "text": "جدا"
+      }
+     ]
+    },
+    {
+     "text": "ابر و باران و من و یار ستاده به وداع من جدا گریه‌کنان ابر جدا یار جدا",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "ابر و باران و من و"
+      },
+      {
+       "chord": "Eb",
+       "text": "یار ستاده"
+      },
+      {
+       "chord": "Cm",
+       "text": "به وداع"
+      },
+      {
+       "chord": "Eb",
+       "text": "من جدا گریه‌کنان"
+      },
+      {
+       "chord": "Fm",
+       "text": "ابر",
+       "oneBeat": true
+      },
+      {
+       "chord": "Eb",
+       "text": "جدا",
+       "oneBeat": true
+      },
+      {
+       "chord": "Db",
+       "text": "یار جدا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 2",
+   "lines": [
+    {
+     "text": "ای مرا در سر هر مویی به زلفت بندی ای مرا در سر هر مویی به زلفت بندی",
+     "segments": [
+      {
+       "chord": "Bbm",
+       "text": "ای مرا در سر هر"
+      },
+      {
+       "chord": "Eb",
+       "text": "مویی به"
+      },
+      {
+       "chord": "Db",
+       "text": "زلفت"
+      },
+      {
+       "chord": "Fm",
+       "text": "بندی"
+      },
+      {
+       "chord": "Bbm",
+       "text": "ای مرا در سر هر"
+      },
+      {
+       "chord": "Eb",
+       "text": "مویی به"
+      },
+      {
+       "chord": "Db",
+       "text": "زلفت"
+      },
+      {
+       "chord": "Fm",
+       "text": "بندی"
+      }
+     ]
+    },
+    {
+     "text": "چه کنی بند ز بندم همه یکبار جدا همه یکبار جدا",
+     "segments": [
+      {
+       "chord": "Eb",
+       "text": "چه کنی بند"
+      },
+      {
+       "chord": "Db",
+       "text": "ز بندم همه"
+      },
+      {
+       "chord": "Cm",
+       "text": "یکبار"
+      },
+      {
+       "chord": "Fm",
+       "text": "جدا"
+      },
+      {
+       "chord": "Bbm",
+       "text": "همه یکبار"
+      },
+      {
+       "chord": "Fm",
+       "text": "جدا"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "بند 3",
+   "lines": [
+    {
+     "text": "دیده از بهر تو خونبار شد ای مردم چشم دیده از بهر تو خونبار شد ای مردم چشم",
+     "segments": [
+      {
+       "chord": "Fm",
+       "text": "دیده از بهر تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خونبار"
+      },
+      {
+       "chord": "Eb",
+       "text": "شد ای مردم"
+      },
+      {
+       "chord": "Fm",
+       "text": "چشم"
+      },
+      {
+       "chord": "Fm",
+       "text": "دیده از بهر تو"
+      },
+      {
+       "chord": "Bbm",
+       "text": "خونبار"
+      },
+      {
+       "chord": "Eb",
+       "text": "شد ای مردم"
+      },
+      {
+       "chord": "Fm",
+       "text": "چشم"
+      }
+     ]
+    },
+    {
+     "text": "مردمی کن، مشو از مردمی کن، مشو از دیده‌ی خونبار جدا",
+     "segments": [
+      {
+       "chord": "Db",
+       "text": "مردمی کن،"
+      },
+      {
+       "chord": "Bbm",
+       "text": "مشو از"
+      },
+      {
+       "chord": "Eb",
+       "text": "مردمی کن،"
+      },
+      {
+       "chord": "Cm",
+       "text": "مشو از"
+      },
+      {
+       "chord": "Fm",
+       "text": "دیده‌ی",
+       "oneBeat": true
+      },
+      {
+       "chord": "Eb",
+       "text": "خونبار",
+       "oneBeat": true
+      },
+      {
+       "chord": "Db",
+       "text": "جدا"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
