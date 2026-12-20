@@ -5,6 +5,7 @@
  "key": "A#m",
  "originalKey": "C#m",
  "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "A#m",
   "G#m",
@@ -13,7 +14,32 @@
   "B",
   "D#m"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/lalaei-ali-zand-vakili/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/lalaei-ali-zand-vakili.svg",
+ "url": "https://gitarking.ir/song/ali-zand-vakili/lalaei/",
+ "canonical": "https://gitarking.ir/song/ali-zand-vakili/lalaei/",
+ "sheet": "https://gitarking.ir/#/song/ali-zand-vakili/lalaei?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flalaei-ali-zand-vakili.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/ali-zand-vakili/lalaei/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ لالایی از علی زند وکیلی: https://gitarking.ir/song/ali-zand-vakili/lalaei/",
+  "site": "https://gitarking.ir/"
+ },
  "text": "[بند ۱]\nA#m  G#m\nلالا کن دختر زیبای  شبنم\nA#m  G#m\nلالا کن روی زانوی  شقایق\nF#  C#\nبخواب تا رنگ بی‌مهری  نبینی\nA#m  G#m\nتو بیداریه که تلخه  حقایق\n\n[همخوان (در پایان تکرار می‌شود)]\nA#m  B\nتو مثل التماس من  می‌مونی\nG#m  C#\nکه یک شب روی شونه‌هاش  چکیدم\nD#m  G#m\nسرم گرم نوازش‌های  اون بود\nA#m  G#m\nکه خوابم برد و  کوچش رو ندیدم\n\n[بند ۲]\nF#  C#\nحالا من موندم و  یه کنج خلوت\nA#m  G#m\nکه از سقفش غریبی چکه  کرده\nF#  C#\nتلاطم‌های امواج  جدایی\nA#m  G#m\nزده کاشونمو صد تکه  کرده\nA#m  B\nدلم می‌خواست پس از  اون خواب شیرین\nG#m  C#\nدیگه چشمم به دنیا وا  نمی‌شد\nD#m  G#m\nمیون قلب متروکم  نشونی\nA#m  G#m\nدیگه از خاطره پیدا  نمی‌شد\n\n[بند ۳]\nA#m  B\nصدام غمگینه از بس گریه  کردم\nG#m  C#\nازم هیچ اسم و  هیچ آوازه‌ای نیست\nD#m  G#m\nنمی‌پرسه کسی هی در چه  حالی\nA#m  B\nخبر از آشنای تازه‌ای  نیست\nA#m  B\nبه پروانه‌صفت‌ها گفته  بودم\nG#m  C#\nکه شمعم میل خاموشی من  نیست\nD#m  G#m\nپرنده رو درختم آشیون  کن\nA#m  B\nحالا وقت فراموشی من  نیست"
 }

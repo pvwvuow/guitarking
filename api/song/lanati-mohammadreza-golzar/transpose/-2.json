@@ -1,0 +1,44 @@
+{
+ "slug": "lanati-mohammadreza-golzar",
+ "title": "لعنتی",
+ "artist": "محمدرضا گلزار",
+ "key": "Bm",
+ "originalKey": "C#m",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Bm",
+  "F#m",
+  "A",
+  "Em",
+  "D"
+ ],
+ "url": "https://gitarking.ir/song/mohammadreza-golzar/lanati/",
+ "canonical": "https://gitarking.ir/song/mohammadreza-golzar/lanati/",
+ "sheet": "https://gitarking.ir/#/song/mohammadreza-golzar/lanati?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-mohammadreza-golzar.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohammadreza-golzar/lanati/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ لعنتی از محمدرضا گلزار: https://gitarking.ir/song/mohammadreza-golzar/lanati/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nBm  F#m  A\nبرو بین منو تو دیگه چیزی نیست برو با یکی که دلتو نزنه یا وابسته نشه\nEm  F#m  Bm\nبرو بازی دیگه تمومه اما عکس تو رو به رومه برو با کسی که ازت خسته نشه\nBm  F#m\nهمه چی واسه تو دروغه سرت این روزا چه شلوغه واسه من نه واسه هر کی که بخوای\nA  Em  F#m  Bm\nتو شدی مثل یه غریبه ولی خیلی واسم عجیبه چرا تنها میری و تنها نمیای\n\n[بند 2]\nBm  D  F#m  Em\nخاطره هاتو وقتی نیستی زنده میکنم با چه امیدی بی تو آخه زندگی کنم\nBm  F#m  Em  A\nهمه ی دلخوشیمو بردی منو دسته کی سپردی سر من چی آوردی لعنتی\nEm  D  A  Em\nخواب و چجور گرفتی از چشای من باعث گریه های بی صدای من\nBm  F#m  Em  A\nگفتی تا آخرش میمونی ولی رفتی بی نشونی پیرم کردی تو جوونی لعنتی\n\n[بند 3]\nBm  F#m  A  Em\nعلاقه هات دروغ و صحنه سازیه شکستن همه برات یه بازیه\nBm  F#m  Em  F#m  A  Bm\nکلافه میشی از محبت زیاد برو راحت که دل من دیگه سمتت نمیاد\nBm  F#m  A  Em\nبرات مهم نباشه حال و روز من برو واسه همیشه قیدمو بزن\nBm  F#m  Em  F#m  A  Bm\nببخش اگه محبتم زیادیه برو راحت که شکستن دیگه واسم عادیه\n\n[بند 4]\nخاطره هاتو وقتی نیستی زنده میکنم..."
+}

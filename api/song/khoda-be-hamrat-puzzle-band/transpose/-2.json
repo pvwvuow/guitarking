@@ -1,0 +1,44 @@
+{
+ "slug": "khoda-be-hamrat-puzzle-band",
+ "title": "خدا به همرات",
+ "artist": "پازل بند",
+ "key": "Cm",
+ "originalKey": "Dm",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "Fm",
+  "Ab",
+  "Gm",
+  "A#"
+ ],
+ "url": "https://gitarking.ir/song/puzzle-band/khoda-be-hamrat/",
+ "canonical": "https://gitarking.ir/song/puzzle-band/khoda-be-hamrat/",
+ "sheet": "https://gitarking.ir/#/song/puzzle-band/khoda-be-hamrat?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-be-hamrat-puzzle-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/puzzle-band/khoda-be-hamrat/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خدا به همرات از پازل بند: https://gitarking.ir/song/puzzle-band/khoda-be-hamrat/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm\nصدات میکردم جوابمو دادی با نگات\nFm  Cm\nصدات میکردم میگفتی جونم بشه فدات دورت بگردم\nCm\nبا بی کسی هام نگفتی باید چیکار کنم\nFm  Cm\nخوابیدی آروم تو رو نباید بیدار کنم دورت بگردم\n\n[بند 2]\nAb  Gm\nخدا به همرات تنهایی رفتی رسیدی آخر به رویات\nA#  Fm\nخدا به همرات یه بار دیگه خدا رو دیدم تو چشمات\nCm  Gm\nخدا به همرات نمیشه باشه دوباره دستام تو دستات\nA#  Fm  Gm  Cm\nمیریزه اشکام بگو بیارم واسه یه لحظه کیو جات خدا به همرات"
+}

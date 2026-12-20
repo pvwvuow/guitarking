@@ -1,0 +1,43 @@
+{
+ "slug": "ki-mese-maneh-meysam-ebrahimi",
+ "title": "کی مثه منه",
+ "artist": "میثم ابراهیمی",
+ "key": "C#m",
+ "originalKey": "Bm",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "C#m",
+  "A",
+  "B",
+  "G#m"
+ ],
+ "url": "https://gitarking.ir/song/meysam-ebrahimi/ki-mese-maneh/",
+ "canonical": "https://gitarking.ir/song/meysam-ebrahimi/ki-mese-maneh/",
+ "sheet": "https://gitarking.ir/#/song/meysam-ebrahimi/ki-mese-maneh?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fki-mese-maneh-meysam-ebrahimi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/meysam-ebrahimi/ki-mese-maneh/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ کی مثه منه از میثم ابراهیمی: https://gitarking.ir/song/meysam-ebrahimi/ki-mese-maneh/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nC#m  A\nکی مثه منه دلش برات پر بکشه جلو چشات بچه بشم نیادش اصلا به چشت\nB  A  G#m\nکی مثه تو ته بی معرف میشه که از رو همه چی رد میشه که دوستیمون این شکلی بشه\nC#m  A\nشدم بال و پر تو من بگیری بالا سر تو من کیف کنم به همه بگم من برا توام\nB  A  B  C#m\nگفتی بذار صدتو حله نباشه غم تو هر کاری کردم که فقط بره بالا پرچمتو\n\n[↻ تکرار «کی مثه منه»]\nC#m\nکی مثه منه …\n\n[بند 2]\nC#m  B  A  B  A  G#m\nمن هرچی که بوده رو از وقتی که تو درو بستی بخشیدم من توئه دیوونه رو انقد دوست دارمو تازه فهمیدم\nC#m  B  A  B  A  G#m  C#m\nکاشکی یادت بمونه این آدرس و نشونه خواستی برگردی به هیشکی نمیگم که رفتی و رابطتو با من قطع کردی\n\n[↻ تکرار «کی مثه منه»]\nC#m\nکی مثه منه …"
+}

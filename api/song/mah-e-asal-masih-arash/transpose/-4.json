@@ -1,0 +1,44 @@
+{
+ "slug": "mah-e-asal-masih-arash",
+ "title": "ماه عسل",
+ "artist": "مسیح و آرش",
+ "key": "Fm",
+ "originalKey": "Am",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "C#",
+  "A#m",
+  "Fm",
+  "D#"
+ ],
+ "url": "https://gitarking.ir/song/masih-arash/mah-e-asal/",
+ "canonical": "https://gitarking.ir/song/masih-arash/mah-e-asal/",
+ "sheet": "https://gitarking.ir/#/song/masih-arash/mah-e-asal?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-asal-masih-arash.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/masih-arash/mah-e-asal/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ماه عسل از مسیح و آرش: https://gitarking.ir/song/masih-arash/mah-e-asal/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nCm  C#  A#m  C#  Cm\nحس میکنم عشق دردی که دنیامو بغل کرده حال و هوای من تا برنگردی بر نمیگرده\nCm  C#  A#m  C#  Cm\nوقتی ازم دوری دلتنگی رو قلب من آواره هر جا برم فکرت حتی یه شب تنهام نمیذاره\n\n[همخوان]\nFm  C#  A#m-  D#-  C#\nحال دلم با تو خوشه بغضت صدامو میکشه این عشقه این عشقه\nD#  Cm-  C#-  D#\nهر جا که میرم مقصدی با من به دنیا اومدی این عشقه این عشقه\nFm  C#  A#m-  D#-  C#\nوقتی بهت فکر میکنم حس میکنم عطر تو رو می‌گیرم  می‌گیرم\nD#  Cm-  C#-  D#\nحتی من از تصور اینکه به من فکر میکنی می‌میرم  می‌میرم\n\n[بند 2]\nCm  D#  C#  A#m\nوقتی ازم دوری دنیام جهنمه حس میکنم هوا کمه\nA#m  C#  D#  Cm-  A#m\nهر جا برم دورم هرجا بری دوری غربت تمومه عالمه عالمه\nCm  D#  C#  A#m\nوقتی ازت دورم قلبم نمیزنه این حال هر شب منه\nA#m  C#  D#  Cm-  A#m\nدنیا بدون تو زندون بی دره بغضه که گریه میشه بسره بسره"
+}

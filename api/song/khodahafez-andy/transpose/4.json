@@ -5,13 +5,39 @@
  "key": "D#m",
  "originalKey": "Bm",
  "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "D#m",
   "G#m",
   "A#",
   "B"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/khodahafez-andy/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/khodahafez-andy.svg",
- "text": "[بند ۱]\nD#m  G#m\nاگر زندگیم شد  سراپا حدیثت\nD#m  A#\nترحم نمی‌خوام  تو چشمای خیست\nD#m  G#m\nتو و عشق خوبت  اگر قسمتم نیست\nD#m  A#  D#m\nبه زانو نیفتم که  این خصلتم  نیست\nG#m\nنمی‌خوام تو چشمام  بخونی احساسم\nD#m  A#\nنمی‌خوام ببینی که در  التماسم\nD#m  G#m\nاگر عاشق هستم  هنوز که هنوزه\nD#m  A#  D#m\nمی‌خوام دل تو  واسه‌ی من  بسوزه\n\n[همخوان (بین بندها تکرار می‌شود)]\nG#m  D#m\nخداحافظ ای عشق،  خداحافظ ای گل\nB  A#  D#m\nواسه‌ی دل شکستن  نداری  تحمل\nG#m  D#m\nخداحافظ ای عشق،  برو به سلامت\nB  A#  D#m\nمثل من به غصه  نداری تو  عادت\n\n[بند ۲]\nG#m\nمن از تو نمی‌خوام  دلیل و بهونه\nD#m  A#\nگناهی نداری،  همینه زمونه\nD#m  G#m\nتو نیستی به قلبم  جوابی بدهکار\nD#m  A#  D#m\nمنم که اسیرم،  تو نیستی  گرفتار\nG#m\nبرو، موندنت رو به  اصرار نمی‌خوام\nD#m  A#\nنه هرگز من عشقو به  اجبار نمی‌خوام\nD#m  G#m\nهنوزم عزیزم  دلت نازنینه\nD#m  A#  D#m\nدیگه نیستی عاشق،  حقیقت  همینه"
+ "url": "https://gitarking.ir/song/andy/khodahafez/",
+ "canonical": "https://gitarking.ir/song/andy/khodahafez/",
+ "sheet": "https://gitarking.ir/#/song/andy/khodahafez?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhodahafez-andy.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/andy/khodahafez/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خداحافظ از اندی: https://gitarking.ir/song/andy/khodahafez/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nD#m  G#m\nاگر زندگیم شد  سراپا حدیثت\nD#m  A#\nترحم نمی‌خوام  تو چشمای خیست\nD#m  G#m\nتو و عشق خوبت  اگر قسمتم نیست\nD#m  A#  D#m\nبه زانو نیفتم که  این خصلتم  نیست\nD#m  G#m\nنمی‌خوام تو چشمام  بخونی احساسم\nD#m  A#\nنمی‌خوام ببینی که در  التماسم\nD#m  G#m\nاگر عاشق هستم  هنوز که هنوزه\nD#m  A#  D#m\nمی‌خوام دل تو  واسه‌ی من  بسوزه\n\n[همخوان (بین بندها تکرار می‌شود)]\nG#m  D#m\nخداحافظ ای عشق،  خداحافظ ای گل\nB  A#  D#m\nواسه‌ی دل شکستن  نداری  تحمل\nG#m  D#m\nخداحافظ ای عشق،  برو به سلامت\nB  A#  D#m\nمثل من به غصه  نداری تو  عادت\n\n[بند ۲]\nD#m  G#m\nمن از تو نمی‌خوام  دلیل و بهونه\nD#m  A#\nگناهی نداری،  همینه زمونه\nD#m  G#m\nتو نیستی به قلبم  جوابی بدهکار\nD#m  A#  D#m\nمنم که اسیرم،  تو نیستی  گرفتار\nD#m  G#m\nبرو، موندنت رو به  اصرار نمی‌خوام\nD#m  A#\nنه هرگز من عشقو به  اجبار نمی‌خوام\nD#m  G#m\nهنوزم عزیزم  دلت نازنینه\nD#m  A#  D#m\nدیگه نیستی عاشق،  حقیقت  همینه"
 }

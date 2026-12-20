@@ -1,0 +1,48 @@
+{
+ "slug": "khoda-amin-rostami",
+ "title": "خدا",
+ "artist": "امین رستمی",
+ "key": "Am",
+ "originalKey": "D#m",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "Bm",
+  "G",
+  "C",
+  "F",
+  "A",
+  "Am",
+  "Dm",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/amin-rostami/khoda/",
+ "canonical": "https://gitarking.ir/song/amin-rostami/khoda/",
+ "sheet": "https://gitarking.ir/#/song/amin-rostami/khoda?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoda-amin-rostami.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amin-rostami/khoda/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خدا از امین رستمی: https://gitarking.ir/song/amin-rostami/khoda/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  Bm  Em-  G-  C  Bm  Em-  G-  C\nهنوزم به یه معجزه دلخوشم گره های کور منو باز کن ... منو نه به چشم گناه های من به چشم خدایی برنداز کن\nEm  F  Em  G  A  Am-  G-  F\nدوباره پریشون و تنها شدم تموم در ها به روم بسته شد ... کم آوردم از بنده هاتو دلم از این بی خدایی خدا خسته شد\n\n[همخوان]\nAm  Dm  G  G  A  Dm  F  Em  F  G  Am\nشبیه تو دستی ندیدم هنوز که دلتنگیام و نوازش کنه ... خدا پاک کن اشکم و حالم و نذار گریه انقدر خرابش کنه\n\n[بند 2]\nF  Dm  Em  Am  Dm  F  Dm  Am\nدعا کن بتونم باهات جور شم میخوام عمری باهات رفاقت کنم ... میخوام کل دنیا رو با خوبیا به دنیای خوب تو دعوت کنم\nAm  Em  Dm  F  Am  Em  Am\nخدا من به هر چی بدی قانعم ازم هر چی رو دوست داری بگیر ... فقط لحظه هایی که دلتنگتم باهام عکس یادگاری بگیر\n\n[↻ تکرار «شبیه تو دستی ندیدم»]\n↻\nشبیه تو دستی ندیدم …"
+}

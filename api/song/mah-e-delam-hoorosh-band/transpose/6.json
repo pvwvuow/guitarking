@@ -1,0 +1,44 @@
+{
+ "slug": "mah-e-delam-hoorosh-band",
+ "title": "ماه دلم",
+ "artist": "هوروش بند",
+ "key": "Gm",
+ "originalKey": "C#m",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Gm",
+  "A#",
+  "Fm",
+  "G#",
+  "D#"
+ ],
+ "url": "https://gitarking.ir/song/hoorosh-band/mah-e-delam/",
+ "canonical": "https://gitarking.ir/song/hoorosh-band/mah-e-delam/",
+ "sheet": "https://gitarking.ir/#/song/hoorosh-band/mah-e-delam?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-e-delam-hoorosh-band.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hoorosh-band/mah-e-delam/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ماه دلم از هوروش بند: https://gitarking.ir/song/hoorosh-band/mah-e-delam/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nGm  A#  Gm  A#  Fm  G#  A#  Gm-  Fm-  D#\nای ماه دلم اشکامو ببین ببین که از توو سینه پر میزنه به هر دری در میزنه تو رو خدا ببین\nGm  A#  Gm  A#  Fm  G#  A#  Gm-  Fm-  D#\nدرمونه دلم، دیدار توئه چجوری آرومشم کنم دلی رو که اینجوری گرفتاره توئه\n\n[همخوان]\nGm  Fm  Gm\nبیا پیشه دلم؛ باش یکم / یا بیا و نیفت از چشمم / یا که این دل و از جاش بکن ماه من\nFm-  Gm-  G#-  A#  Gm\nبیا پیشه دلم بیا پیشه دلم باش یکم\nFm-  Gm-  G#-  A#\nیا بیا و نیفت از چشمم\nFm  A#-  Fm-  Gm-  G#  Fm-  Gm  A#\nیا که این دل و از جاش بکن بکن ماه من\nA#\nهیــــ\n\n[بند 2]\nGm  A#-  D#  Gm  A#-  G#  Fm  Gm\nتموم این شبا رو با یادت قدم زدم این کوچه ها شاهد بپرس چجوره حال این عاشق\nGm  A#-  D#  Gm  A#-  G#  Fm  Gm\nهمه درا رو بستی روم آخر چجور بیام سراغ تو تا که بشینم این گوشه دری واشه"
+}

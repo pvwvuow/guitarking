@@ -1,0 +1,45 @@
+{
+ "slug": "khoone-kharab-amirali",
+ "title": "خونه خراب",
+ "artist": "امیرعلی",
+ "key": "E",
+ "originalKey": "F#",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Am",
+  "Dm",
+  "F",
+  "E",
+  "Em",
+  "G"
+ ],
+ "url": "https://gitarking.ir/song/amirali/khoone-kharab/",
+ "canonical": "https://gitarking.ir/song/amirali/khoone-kharab/",
+ "sheet": "https://gitarking.ir/#/song/amirali/khoone-kharab?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-kharab-amirali.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amirali/khoone-kharab/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خونه خراب از امیرعلی: https://gitarking.ir/song/amirali/khoone-kharab/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nAm  Dm\nحاله مرا که بداند جز تو تو که درد مرا افزون کردی\nF  E\nرفتی و بی خبر از تو چه کنم چشم مرا گریون کردی\nAm  Dm\nداغم از این کوچه به آن کوچه دنباله تو میگردمو حیرانم\nF  E\nاز دله من تو خبر داری حاله تو را من که نمیدانم\n\n[بند 2]\nAm  Em  G\nخسته شدم از این همه درد این عشق با من چه کارا کرد\nF  E\nاین عشق از من عروسک ساخت نفرین به تو ای دنیای نامرد\nAm  Dm\nای وای از این حاله خرابو فکری که شد نقش بر آب ای وای از دنیایی که میساختمو یه روز شده خراب\nF  E\nای وای از دست تونه بی احساس ای وای ای وای از دست تونه لجباز یه دنده ی خونه خراب\n\n[بند 3]\nAm  Dm\nعقلم رو گرفتی از منو از خودم چقدر دور شدم بدیهای تو رو ندیدم عاشق شدم کور شدم\nF  E\nاگه میبینی که دلم درگیر تونه بی احساسه نذار پای خودت کار دله لامصبه مجبور شدم\nخسته شدم از این همه درد ..."
+}

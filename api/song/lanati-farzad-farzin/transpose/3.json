@@ -1,0 +1,47 @@
+{
+ "slug": "lanati-farzad-farzin",
+ "title": "لعنتی",
+ "artist": "فرزاد فرزین",
+ "key": "Fm",
+ "originalKey": "Dm",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "A#m",
+  "Cm",
+  "Db",
+  "C",
+  "D#",
+  "G#",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/farzad-farzin/lanati/",
+ "canonical": "https://gitarking.ir/song/farzad-farzin/lanati/",
+ "sheet": "https://gitarking.ir/#/song/farzad-farzin/lanati?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanati-farzad-farzin.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/farzad-farzin/lanati/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ لعنتی از فرزاد فرزین: https://gitarking.ir/song/farzad-farzin/lanati/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nFm  A#m  Cm  Db  Fm  A#m  Cm  Db\nبدون تو کجا برم وقتی با هم این کوچه رو قدم زدیم دیگه باید باور کنم رفتنتو تو نیستی و به هم زدیم\nA#m  Cm  Db  C\nمگه میشه یادم بره عشق از ذهن آدم بره مگه میشه بدون تو تو این شبا خوابم بره\n\n[همخوان]\nFm  Db  D#  G#  C\nلعنتی مگه بهت بد کرده بودم لعنتی من که بهت وابسته بودم لعنتی الان کجایی لعنتی\nFm  A#m  C\nلعنتی مگه بهت بد کرده بودم لعنتی من که بهت وابسته بودم لعنتی الان چجوری راحتی\n\n[بند 2]\nDb  D#  A#m  Fm  Db  Fm\nهر کجا نشستم از تو میگفتم تو که دنیامو بهم ریختی غریبه\nCm  Db  D#  Fm  D#  Fm\nیه روز سردی میاد که مث من میشکنه دلت رو یه آدم دیگه\nA#m  D#  Db  Fm  Db  A#m\nتو که احساس منو باور نکردی منی که یه عمری عاشق تو بودم\nCm  Db  D#  Db  A#m  C\nاون روزی میفهمی از مردم این شهر من تو زندگیت یه اشتباه نبودم\n\n[↻ تکرار «لعنتی مگه بهت بد کرده»]\n↻\n↻ تکرار «لعنتی مگه بهت بد کرده...»"
+}

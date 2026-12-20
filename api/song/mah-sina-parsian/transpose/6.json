@@ -1,0 +1,43 @@
+{
+ "slug": "mah-sina-parsian",
+ "title": "ماه",
+ "artist": "سینا پارسیان",
+ "key": "F#m",
+ "originalKey": "Cm",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "C#m",
+  "D",
+  "E"
+ ],
+ "url": "https://gitarking.ir/song/sina-parsian/mah/",
+ "canonical": "https://gitarking.ir/song/sina-parsian/mah/",
+ "sheet": "https://gitarking.ir/#/song/sina-parsian/mah?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmah-sina-parsian.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/sina-parsian/mah/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ ماه از سینا پارسیان: https://gitarking.ir/song/sina-parsian/mah/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  C#m\nبی آن که چیزی یادمان باشد بی آنکه حرفی در میان باشد\nD  E  F#m  D  C#m\nبگذر ز من بگذار تا تنها یک ماه در این آسمان باشد\nF#m  C#m\nتقدیر من این است راهی نیست عشقی که گاهی هست گاهی نیست\nD  E  F#m  D  C#m\nشکی در این که بی گناهی نیست اما ز من دوری کن و بگذر\nE  F#m\nبی آنکه حرفی در میان باشد\n\n[بند 2]\nF#m  C#m  E  D\nتو را میبوسم از دور ولی با نا امیدی تو حق داری از این عشق به جز دوری چه دیدی\nF#m  C#m  E  D\nتو را از دست دادم تو پایم ایستادی نبودم آن که دیدی غلط تشخیص دادی\n\n[همخوان]\nF#m  D  C#m\nدوری کن از دیوانه ای چون من این بهترین راه است دیوانه\nE  C#m  E  F#m\nدر آسمان من فقط جای مهتاب یک ماه است دیوانه\nF#m  D  C#m\nاز هر چه میگفتم پشیمانم مانند موهایت پریشانم\nE  C#m  D  F#m\nاما خودم هم خوب میدانم این آخرین راه است دیوانه"
+}

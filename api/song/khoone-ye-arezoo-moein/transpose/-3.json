@@ -1,0 +1,46 @@
+{
+ "slug": "khoone-ye-arezoo-moein",
+ "title": "خونه ی آرزو",
+ "artist": "معین",
+ "key": "Gm",
+ "originalKey": "Bbm",
+ "transpose": -3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Gm",
+  "G7",
+  "Cm",
+  "F",
+  "D#",
+  "Dm",
+  ""
+ ],
+ "url": "https://gitarking.ir/song/moein/khoone-ye-arezoo/",
+ "canonical": "https://gitarking.ir/song/moein/khoone-ye-arezoo/",
+ "sheet": "https://gitarking.ir/#/song/moein/khoone-ye-arezoo?transpose=-3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-ye-arezoo-moein.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/moein/khoone-ye-arezoo/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خونه ی آرزو از معین: https://gitarking.ir/song/moein/khoone-ye-arezoo/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[برگه]\nGm  G7  Cm\nداری میری از خونه ی آرزو جدا میشم از تو چه آواره\nF  D#  F  Dm\nکنارت نمیزارم از زندگیم برو زندگی کن بزارم کنار\nD#  Gm  G7  Cm\nپی آرزوهای بد از منی منم غصه هام رو به دوش میکشم\nF  Cm  D#  Dm\nمیتونیم از عشقت بمیرم ولی نمیتونم عشق یکی دیگه شم\nD#  Cm  F  Dm\nواست بهترین ها میخوام جون واسه اولین بار فهمیدمت\nD#  Cm  F  Dm\nواسه آخرین بار عاشق شدم واسه اولین بار بخشیدمت\nD#  Cm  F  Dm\nبه امید رویای بوسیدنت به عشق تو چشمام رو خواب میکنم\nD#  Cm  F  Dm\nاگه صد دفعه باز به دنیا بیام میدونم تو رو انتخاب میکنم\nDm  Gm\nاگه بعضی وقتا دلت تنگ شد یه گوشه مثل من فقط گریه کن\nCm  F  D#  Dm\nرو اون نامه که تشنه ی حرفته به جای نوشتن فقط گریه کن\nF  D#  Dm  F  D#  Dm\nهمین که دلم با توئه کافیه نمیخوام بدونم دلت با کیه\nCm  Gm  D#  Dm\nمن آلودم اما نجاتم نده که آلوده بودن به تو باکیه\nواست بهترین ها میخوام جون ..."
+}

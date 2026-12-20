@@ -1,0 +1,45 @@
+{
+ "slug": "khuzestan-mohsen-chavoshi",
+ "title": "خوزستان",
+ "artist": "محسن چاوشی",
+ "key": "Em",
+ "originalKey": "C#m",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Em",
+  "G",
+  "Am",
+  "D",
+  "C",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/mohsen-chavoshi/khuzestan/",
+ "canonical": "https://gitarking.ir/song/mohsen-chavoshi/khuzestan/",
+ "sheet": "https://gitarking.ir/#/song/mohsen-chavoshi/khuzestan?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhuzestan-mohsen-chavoshi.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohsen-chavoshi/khuzestan/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خوزستان از محسن چاوشی: https://gitarking.ir/song/mohsen-chavoshi/khuzestan/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nEm  G\nتنهای تنهای تنهایی مظلوم مظلوم مظلومی\nAm  G  D\nبی یار بی یار بی یاری خوزستان خوزستان خوزستان\nEm  G\nبی دردا خوابیدن خوابیدن نامردا خوابیدن خوابیدن\nAm  G  D\nاما تو بیداره بیداری خوزستان خوزستان خوزستان\nEm\nای مردم ای مردم ای مردم بارون کو بارون کو بارون کو\nAm  G  D\nای بارون ای بارون ای بارون کارون کو کارون کو کارون کو\nEm\nاز خاکت از نفتت از خون ات شب دستش رنگینه رنگینه\nAm  G  D\nای قاضی ای قاضی ای قاضی شب جرمش سنگینه سنگینه\nC  D\nبمب بارون بمب بارون بمب بارون طیاره طیاره طیاره\nC  D\nنارنجک نارنجک نارنجک خمپاره خمپاره خمپاره\nEm\nاین ظلمه وقتی که زالوها تو جیب این مردم میلولن\nAm  G  D\nوقتی که خیلی از این مردم بی پوله بی پوله بی پولن\nEm\nای قاضی این مردم چی میگن آبادی آبادی آبادی\nAm  G  D\nای قاضی این مردم چی میخوان آزادی آزادی آزادی\nEm\nجان آرا جان آرا جان آرا خوزستان تنهای تنها شد\nAm  G  D\nخوزستان از اشکه این مردم دریا شد دریا شد دریا شد\n\n[↻ تکرار «ای قاضی مردم چی میگن آبادی»]\n↻\nای قاضی مردم چی میگن آبادی …"
+}

@@ -1,0 +1,44 @@
+{
+ "slug": "kojaei-babak-jahanbakhsh",
+ "title": "کجایی",
+ "artist": "بابک جهانبخش",
+ "key": "Am",
+ "originalKey": "Gm",
+ "transpose": 2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "C",
+  "Bb",
+  "Am",
+  "Gm",
+  "Dm"
+ ],
+ "url": "https://gitarking.ir/song/babak-jahanbakhsh/kojaei/",
+ "canonical": "https://gitarking.ir/song/babak-jahanbakhsh/kojaei/",
+ "sheet": "https://gitarking.ir/#/song/babak-jahanbakhsh/kojaei?transpose=2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkojaei-babak-jahanbakhsh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/babak-jahanbakhsh/kojaei/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ کجایی از بابک جهانبخش: https://gitarking.ir/song/babak-jahanbakhsh/kojaei/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nC  Bb  Am  C  Bb  Am\nاز این سخت‌تر نمیشه دوریه ما ... شکسته‌تر نمیشه قلب خستم\nC  Bb  C  Bb  Gm  Am\nنذار باور کنم توی نگاهت ... مثل بازیچه‌ای ساده شکستم\n\n[همخوان]\nC  Am  C  Am  Dm  Am  Dm  Am\nکجایی کجایی کجایی ... نزار تنها بمونم نزار تنها بمونم\nC  Am  C  Am  Dm  Am  Dm  Am\nنمیخوام نمیخوام نمیخوام ... از این دوری بخونم از این دوری بخونم\n\n[بند 2]\nGm  Am  Gm  Am  C  Bb  Gm  Am\nچرا چشماتو بستی بریدی دل بریدی ... چرا اشکهای سردم رو ندیدی ندیدی\nGm  Am  Gm  Am  C  Bb  Gm  Am\nچرا ساده گذشتی گذشتی از من و ما ... چرا به این همه تلخی رسیدی رسیدی"
+}
