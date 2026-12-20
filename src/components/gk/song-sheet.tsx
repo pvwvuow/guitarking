@@ -56,6 +56,7 @@ import {
   wordOffsets,
   type SectionView,
 } from "@/lib/sheet-fold";
+import { pickChordHighlight } from "@/lib/follower-chord";
 import { ChordDiagram } from "./chord-diagram";
 import { SheetEditor } from "./sheet-editor";
 import { hasWriterAccess, verifyCloudWriter } from "@/lib/writer-db";
@@ -447,7 +448,15 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
     const li = fold.alias[e.li] ?? e.li;
     return { li, si: mapChord(flatLines[e.li], e.si, flatLines[li]) };
   };
-  const chordAt = drawnChord(chordNow);
+  // sheet highlight = exact segment instance, never chord-label
+  // identity: a continuing chord written again on the next مصرع (same
+  // ct) must not light early while the sung word's own label stays
+  // dark (Sami Beigi «هوامو», Mohammad 2026-12-20). chordNow above
+  // still drives the player card's sounding/next chord by the beat.
+  const chordLit = hasSync
+    ? pickChordHighlight(timed, { time, active, inGap })
+    : null;
+  const chordAt = drawnChord(chordLit);
   const nextAt = drawnChord(chordNext);
   const toNext = chordNext ? chordNext.ct - time : Infinity;
   const nextP =
