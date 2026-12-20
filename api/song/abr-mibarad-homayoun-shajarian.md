@@ -7,9 +7,9 @@
 
 ```
 [بند 1]
-Fm  Bbm  Fm-  Eb-  Db  Eb  Cm  Fm
+Fm  Bbm  -Fm  -Eb  Db  Eb  Cm  Fm
 ابر می‌بارد و من می‌شوم از یار جدا یار جدا چون کنم دل به چنین روز ز دلدار جدا
-Db  Eb  Cm  Eb  Fm-  Eb-  Db
+Db  Eb  Cm  Eb  -Fm  -Eb  Db
 ابر و باران و من و یار ستاده به وداع من جدا گریه‌کنان ابر جدا یار جدا
 
 [بند 2]
@@ -21,6 +21,6 @@ Eb  Db  Cm  Fm  Bbm  Fm
 [بند 3]
 Fm  Bbm  Eb  Fm  Bbm  Eb  Fm
 دیده از بهر تو خونبار شد ای مردم چشم دیده از بهر تو خونبار شد ای مردم چشم
-Db  Bbm  Eb  Cm  Fm-  Eb-  Db
+Db  Bbm  Eb  Cm  -Fm  -Eb  Db
 مردمی کن، مشو از مردمی کن، مشو از دیده‌ی خونبار جدا
 ```
