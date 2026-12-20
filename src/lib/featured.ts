@@ -2,8 +2,8 @@
    «علکی فقط یک عکس نباشه», a special song with sensible logic behind it).
 
    How it works:
-   - Eligible pool: complete-data songs only — real poster, known key,
-     tempo and difficulty set.
+   - Eligible pool: every song in the catalogue (Mohammad 2026-12-20:
+     «همه آکوردهایی که داریم همشون کاملن» — no song is second-class).
    - The pool is put in a fixed shuffled order (stable hash of the slug),
      with new additions interleaved through the order instead of buried at
      the end, so a fresh song can surface soon after release.
@@ -34,9 +34,7 @@ function hashSlug(slug: string): number {
 }
 
 export function featuredPool(songs: SongMeta[]): SongMeta[] {
-  const eligible = songs.filter(
-    (s) => s.poster && s.key && s.key !== "—" && (s.tempo ?? 0) > 0 && s.difficulty,
-  );
+  const eligible = songs.filter((s) => s.title && s.artist);
   const byHash = (a: SongMeta, b: SongMeta) =>
     hashSlug(a.slug) - hashSlug(b.slug) || a.slug.localeCompare(b.slug);
   const fresh = eligible.filter((s) => s.isNew).sort(byHash);

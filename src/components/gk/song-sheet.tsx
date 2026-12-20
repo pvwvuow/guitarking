@@ -23,6 +23,7 @@ import type { SheetSeg, SongEntry } from "@/lib/songs";
 import { songChords } from "@/lib/songs";
 import { EN_NAMES } from "@/lib/songs-meta";
 import { artistProfile, songPoster } from "@/lib/artists";
+import { setGkDrag } from "@/lib/library";
 import { transposeChord } from "@/lib/transpose";
 import { downloadSongSheetImage } from "@/lib/sheet-image";
 import { VISUAL_LEAD } from "@/lib/use-audio-clock";
@@ -654,21 +655,21 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
         <ArrowRight className="w-4 h-4 shrink-0" aria-hidden />
         <button type="button" onClick={onBack} className="transition-colors hover:text-white hover:underline">{tx(enMode, "آکوردها", "Chords")}</button>
         <span aria-hidden className="opacity-50">/</span>
-        <a href={`#/artist/${encodeURIComponent(song.artist)}`} className={(enMode?"font-magazine-artist text-[10px] ":"")+"transition-colors hover:text-white hover:underline"}>{enMode?en.artist:song.artist}</a>
+        <a href={`#/artist/${encodeURIComponent(song.artist)}`} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})} className={(enMode?"font-magazine-artist text-[10px] ":"")+"cursor-grab transition-colors hover:text-white hover:underline"}>{enMode?en.artist:song.artist}</a>
         <span aria-hidden className="opacity-50">/</span>
-        <span aria-current="page" className="font-bold text-white">{enMode?en.title:song.title}</span>
+        <span aria-current="page" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="cursor-grab font-bold text-white">{enMode?en.title:song.title}</span>
       </nav>
 
       <header className="relative mt-6 text-white">
         {/* corner header (Mohammad 2026-12-17): poster at the side,
             English artist / title / key beside it, actions underneath */}
         <div dir={enMode?"ltr":"rtl"} className="flex items-end gap-5 sm:gap-7">
-          <div className="relative aspect-square h-28 w-28 shrink-0 sm:h-32 sm:w-32">
-            <img src={songPoster(song)} alt={tx(enMode, `پوستر ${song.title}`, `Poster for ${en.title}`)} className="relative block h-full w-full rounded-xl object-cover ring-1 ring-white/25" />
+          <div draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="relative aspect-square h-28 w-28 shrink-0 cursor-grab active:cursor-grabbing sm:h-32 sm:w-32">
+            <img draggable={false} src={songPoster(song)} alt={tx(enMode, `پوستر ${song.title}`, `Poster for ${en.title}`)} className="relative block h-full w-full rounded-xl object-cover ring-1 ring-white/25" />
           </div>
           <div className="min-w-0 pb-1 text-start">
-            <a href={`#/artist/${encodeURIComponent(song.artist)}`} title={enMode ? en.artist : song.artist} className={(enMode?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline"}>{enMode ? en.artist : song.artist}</a>
-            <h1 className={(enMode?"font-magazine italic ":"")+"mt-1 break-words text-[1.7rem] font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl"}>{enMode ? en.title : song.title}</h1>
+            <a href={`#/artist/${encodeURIComponent(song.artist)}`} draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})} title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} className={(enMode?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline cursor-grab"}>{enMode ? en.artist : song.artist}</a>
+            <h1 draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className={(enMode?"font-magazine italic ":"")+"mt-1 cursor-grab break-words text-[1.7rem] font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl"}>{enMode ? en.title : song.title}</h1>
             <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] text-white/70">
               <span>{tx(enMode,"کلید","Key")} <b className="chord-latin text-sm normal-case tracking-normal text-white">{currentKey}</b></span>
               {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className="chord-latin text-sm tracking-normal text-white">{song.tempo}</b> BPM</span></> : null}
