@@ -1,5 +1,6 @@
 1:"$Sreact.fragment"
-2:I[97367,["/_next/static/chunks/195c216f52dae3f8.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/7af9277229f1a2c2.js"],"OutletBoundary"]
-3:"$Sreact.suspense"
-0:{"buildId":"Za3ezOWjdSzG1Y0aY83xw","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"flex min-h-screen flex-col items-center justify-center gap-4 px-4 text-center","children":[["$","p",null,{"className":"text-6xl font-black text-primary","children":"۴۰۴"}],["$","h1",null,{"className":"text-xl font-bold","children":"این صفحه پیدا نشد"}],["$","p",null,{"className":"text-sm text-muted-foreground","children":"شاید آدرس اشتباه تایپ شده یا برگه جابه‌جا شده باشد."}],["$","a",null,{"href":"./","className":"rounded-full border border-primary/40 px-5 py-2 text-sm font-bold text-primary transition hover:bg-primary/10","children":"برگشت به گیتارکینگ"}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"loading":null,"isPartial":false}
-4:null
+2:I[95585,["/_next/static/chunks/195c216f52dae3f8.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/7af9277229f1a2c2.js","/_next/static/chunks/72a2abc69f796ef4.js"],"StatePage"]
+3:I[97367,["/_next/static/chunks/195c216f52dae3f8.js","/_next/static/chunks/2f236954d6a65e12.js","/_next/static/chunks/7af9277229f1a2c2.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"zoWWNtXQ9oh795nPK2KB2","rsc":["$","$1","c",{"children":[["$","main",null,{"dir":"rtl","lang":"fa","className":"relative isolate flex min-h-[100dvh] flex-col overflow-hidden","children":[["$","div",null,{"aria-hidden":true,"className":"gk-ambient pointer-events-none absolute inset-x-0 top-0 -z-10 h-[440px]"}],["$","div",null,{"className":"m-auto w-full","children":["$","$L2",null,{"kind":"page"}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/72a2abc69f796ef4.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
