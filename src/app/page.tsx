@@ -947,16 +947,16 @@ export default function Home() {
                   <div className="min-w-0 flex-1 py-1">
                     <p className="px-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:featured.artist})} onClick={()=>openArtist(featured.artist)} className={(enNames?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.22em] opacity-75 transition hover:text-primary hover:underline sm:text-xs"}>{enNames?homeEn(featured).artist:featured.artist}</button></p>
                     <h2 className={(enNames?"font-magazine italic ":"")+"px-1 text-start text-[1.55rem] font-black leading-tight sm:text-5xl"}><button type="button" onClick={()=>openSong(featured.slug)} className="text-start transition hover:text-primary">{enNames?homeEn(featured).title:featured.title}</button></h2>
-                    <div className="mt-2.5 flex flex-wrap gap-1.5 px-1">
-                      {featured.genre?<span className="gk-chip !px-3 !py-1 !text-[11px]">{enNames?genreEn(featured.genre):featured.genre}</span>:null}
-                      {featured.difficulty?<span className="gk-chip !px-3 !py-1 !text-[11px]">{tx(enNames,featured.difficulty,featured.difficulty==="آسان"?"Easy":featured.difficulty==="متوسط"?"Medium":"Hard")}</span>:null}
-                      {featured.key&&featured.key!=="—"?<span className="gk-chip !px-3 !py-1 !text-[11px]">{tx(enNames,"کلید","Key")} <b className="chord-latin text-primary">{featured.key}</b></span>:null}
-                      {featured.tempo?<span className="gk-chip chord-latin !px-3 !py-1 !text-[11px]">{featured.tempo} BPM</span>:null}
+                    <div className="mt-2.5 grid grid-cols-2 gap-1.5 px-1 min-[520px]:flex min-[520px]:flex-wrap">
+                      {featured.genre?<span className="gk-chip whitespace-nowrap text-center !px-2 !py-1 !text-[11px] min-[520px]:!px-3">{enNames?genreEn(featured.genre):featured.genre}</span>:null}
+                      {featured.difficulty?<span className="gk-chip whitespace-nowrap text-center !px-2 !py-1 !text-[11px] min-[520px]:!px-3">{tx(enNames,featured.difficulty,featured.difficulty==="آسان"?"Easy":featured.difficulty==="متوسط"?"Medium":"Hard")}</span>:null}
+                      {featured.key&&featured.key!=="—"?<span className="gk-chip whitespace-nowrap text-center !px-2 !py-1 !text-[11px] min-[520px]:!px-3">{tx(enNames,"کلید","Key")} <b className="chord-latin text-primary">{featured.key}</b></span>:null}
+                      {featured.tempo?<span className="gk-chip chord-latin whitespace-nowrap text-center !px-2 !py-1 !text-[11px] min-[520px]:!px-3">{featured.tempo} BPM</span>:null}
                     </div>
                     {featuredPick&&<p className="mt-2 px-1 text-[11px] opacity-60">{featuredPick.isCurrentWeek?tx(enNames,`محبوب‌ترین آکورد از میان ${featuredPick.poolSize.toLocaleString("fa-IR")} آهنگ منتشرشده‌ی این هفته`,`Most popular of the ${featuredPick.poolSize} songs published this week`):tx(enNames,"از تازه‌ترین آکوردهای منتشرشده در گیتارکینگ","From the latest chords published on GuitarKing")}</p>}
-                    <div className="mt-4 flex flex-wrap gap-2 sm:mt-6 sm:gap-3">
-                      <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red gap-2"><Play className="h-4 w-4 fill-current"/>{tx(enNames,"باز کردن آکورد","Open chords")}</Button>
-                      <a href="#/chords"><Button variant="outline" className="gk-btn">{tx(enNames,"همه‌ی آکوردها","All chords")}</Button></a>
+                    <div className="mt-4 grid grid-cols-2 gap-2 sm:mt-6 sm:flex sm:gap-3">
+                      <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red w-full gap-1.5 whitespace-nowrap px-2 text-[13px] sm:w-auto sm:gap-2 sm:px-5 sm:text-sm"><Play className="h-4 w-4 fill-current"/>{tx(enNames,"باز کردن آکورد","Open chords")}</Button>
+                      <a href="#/chords" className="min-w-0"><Button variant="outline" className="gk-btn w-full whitespace-nowrap px-2 text-[13px] sm:w-auto sm:px-5 sm:text-sm">{tx(enNames,"همه‌ی آکوردها","All chords")}</Button></a>
                     </div>
                   </div>
                 </div>

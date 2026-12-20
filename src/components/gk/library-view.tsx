@@ -147,7 +147,8 @@ export function LibraryView(p: LibraryViewProps) {
       </div>
 
       {/* filter chips + search */}
-      <div className="mt-7 flex flex-wrap items-center gap-2">
+      <div className="mt-7 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
+        <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0">
         {FILTERS.map((f) => (
           <button
             key={f}
@@ -159,7 +160,8 @@ export function LibraryView(p: LibraryViewProps) {
             {tx(enMode, f, FILTER_EN[f] ?? f)}
           </button>
         ))}
-        <label className="flex basis-full items-center sm:ms-auto sm:min-w-52 sm:flex-1 sm:basis-auto gap-2 rounded-full bg-foreground/[0.07] px-4 py-2 ring-1 ring-foreground/10 focus-within:ring-primary sm:max-w-xs">
+        </div>
+        <label className="flex w-full basis-full items-center sm:ms-auto sm:min-w-52 sm:flex-1 sm:basis-auto gap-2 rounded-full bg-foreground/[0.07] px-4 py-2 ring-1 ring-foreground/10 focus-within:ring-primary sm:max-w-xs">
           <Search className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
           <input
             value={query}
