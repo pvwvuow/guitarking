@@ -7,11 +7,11 @@
 
 ```
 [بند 1]
-Dm  Eb  Dm-  Dm  Eb  F-  Eb  F  Cm-  F  Eb  Dm
+Dm  Eb  Dm-  Dm  Eb  F-  Eb  F  Cm-  F  Eb
 (دلتنگم  دل نکن  غمگینم   دل نشکن
-Dm  Eb  Dm-  Dm  Eb  F-  Eb  F  Cm-  F  Eb  Dm
+Dm  Eb  Dm-  Dm  Eb  F-  Eb  F  Cm-  F  Eb
 دلدارت  دل گیره  نباشی   میمیره ۲)
-Dm  Eb  Dm-  Dm  Eb  F-  Eb  F  Cm-  F  Eb  Dm
+Dm  Eb  Dm-  Dm  Eb  F-  Eb  F  Cm-  F  Eb
 (دلگیرم  یادم باش  نزدیکم   باشی کاش
 Dm  Eb  Dm-  Dm  Eb  F-  Eb  F  Cm-  F  Eb  Dm
 غمگینم  میدونم   از قلبت  بیرونم ۲)

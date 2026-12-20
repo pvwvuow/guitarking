@@ -7,7 +7,7 @@
 
 ```
 [اینترو]
-Em  F  G  Dm  F  G  F  Em  Em
+Em  F  G  Dm  F  G  F
 بداهه‌ی گیتار — — — — — — — —
 
 [بند اول]
@@ -41,7 +41,7 @@ G  F  Dm  G  F  Em
 حیفه بخوایم از هم جدا باشیم من خیلی وقته با تو هم‌خونم
 
 [سلو]
-Em  F  G  Dm  F  G  F  Em  Em  F  G  Dm  F  G  F  Em
+Em  F  Dm  F  F  Em  Em  F  Dm  F  F  Em
 بداهه‌ی گیتار — — — — — — — — — — — — — — —
 
 [پایان]
