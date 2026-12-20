@@ -5,7 +5,7 @@ const API = process.env.NEXT_PUBLIC_GK_API || "https://guitarking-auth.pvwvuow.w
    writer flag and demote/end the local writer session, so a stale
    gk-cloud-writer / gk-writer-v1 cannot keep the editor open. */
 export function clearWriterAccess(){
- try{sessionStorage.removeItem("gk-cloud-writer");sessionStorage.removeItem("gk-preview-as-writer");}catch{}
+ try{sessionStorage.removeItem("gk-cloud-writer");localStorage.removeItem("gk-cloud-writer");sessionStorage.removeItem("gk-preview-as-writer");}catch{}
  try{const st=JSON.parse(localStorage.getItem("gk-writer-v1")||"null");
   if(st&&Array.isArray(st.users)){for(const u of st.users)u.role="user";st.sessionUserId=null;
    localStorage.setItem("gk-writer-v1",JSON.stringify(st));}}catch{}
@@ -13,11 +13,11 @@ export function clearWriterAccess(){
 }
 async function call(path:string,body?:unknown){const t=localStorage.getItem("gk-token");
  const r=await fetch(API+path,{method:body?"POST":"GET",headers:{"content-type":"application/json",...(t?{authorization:"Bearer "+t}:{})},body:body?JSON.stringify(body):undefined});
- const d=await r.json().catch(()=>({})); if(!r.ok) throw new Error(d.error||"network"); return d;}
+ const d=await r.json().catch(()=>({})); if(!r.ok){const e:any=new Error(d.error||"network");e.status=r.status;throw e;} return d;}
 export const gkAuth={
  async register(name:string,email:string,password:string){const d=await call("/auth/register",{name,email,password});localStorage.setItem("gk-token",d.token);return d.user;},
  async login(email:string,password:string){const d=await call("/auth/login",{email,password});localStorage.setItem("gk-token",d.token);return d.user;},
- async me(){try{const d=await call("/auth/me");return d.user;}catch(e){clearWriterAccess();throw e;}},
+ async me(){try{const d=await call("/auth/me");return d.user;}catch(e:any){/* transient network/5xx must not erase a valid role cache (random disappearance); only auth rejection does */if(e?.status===401||e?.status===403)clearWriterAccess();throw e;}},
  async logout(){try{await call("/auth/logout",{});}finally{localStorage.removeItem("gk-token");clearWriterAccess();}},
  setRole:(email:string,role:string)=>call("/auth/admin/role",{email,role}),
  pull:()=>call("/auth/data").then(d=>d.data),

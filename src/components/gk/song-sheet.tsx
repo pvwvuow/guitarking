@@ -224,6 +224,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
   useEffect(() => {
     const check = () => setCanEdit(hasWriterAccess());
     check();
+    if (localStorage.getItem("gk-token")) verifyCloudWriter().then(check).catch(() => {});
     window.addEventListener("gk-writer-change", check);
     return () => window.removeEventListener("gk-writer-change", check);
   }, []);

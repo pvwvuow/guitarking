@@ -58,14 +58,21 @@ const CLOUD_WRITER_KEY = "gk-cloud-writer";
 const OWNER_EMAIL = "pvwvuow@gmail.com";
 interface CloudWriter { email: string; role: "writer" | "admin"; exp: number }
 export function cloudWriter(): CloudWriter | null {
+  /* Role cache lives in localStorage, same lifetime as the cloud
+     token: sessionStorage made writer features vanish in a new tab /
+     hard refresh until the writer panel was opened (random-looking).
+     Server /auth/me remains the authority and refreshes this cache
+     on every app load; logout / 401 clears it. */
   try {
-    const c = JSON.parse(sessionStorage.getItem(CLOUD_WRITER_KEY) || "null");
+    if (!localStorage.getItem("gk-token")) return null;
+    const raw = localStorage.getItem(CLOUD_WRITER_KEY) || sessionStorage.getItem(CLOUD_WRITER_KEY);
+    const c = JSON.parse(raw || "null");
     if (c && (c.role === "writer" || c.role === "admin") && typeof c.email === "string" && c.exp > Date.now()) return c;
   } catch {}
   return null;
 }
 function clearCloudWriter() {
-  try { sessionStorage.removeItem(CLOUD_WRITER_KEY); } catch {}
+  try { sessionStorage.removeItem(CLOUD_WRITER_KEY); localStorage.removeItem(CLOUD_WRITER_KEY); } catch {}
   /* نقش‌های محلی قدیمی (مدیر خودساخته مرورگر) باطل‌اند */
   const st = loadWriterState();
   let changed = false;
@@ -75,16 +82,26 @@ function clearCloudWriter() {
 }
 /* تأیید نقش از سرور؛ در صورت موفقیت کاربر محلی هم‌نام ساخته/به‌روز
    می‌شود تا پیشنهادها و امتیازهای قبلی‌اش سر جایش بماند. */
-export async function verifyCloudWriter(): Promise<WriterUser | null> {
+let verifyInFlight: Promise<WriterUser | null> | null = null;
+export function verifyCloudWriter(): Promise<WriterUser | null> {
+  if (!verifyInFlight) verifyInFlight = verifyCloudWriterOnce().finally(() => { verifyInFlight = null; });
+  return verifyInFlight;
+}
+async function verifyCloudWriterOnce(): Promise<WriterUser | null> {
   let me: { id: string; name: string; email: string; role: string };
-  try { me = await gkAuth.me(); } catch { clearCloudWriter(); return null; }
+  try { me = await gkAuth.me(); } catch (e: any) {
+    /* Network/5xx: keep the cached role so features do not flicker
+       away; only a real auth rejection ends writer access. */
+    if (e?.status === 401 || e?.status === 403) { clearCloudWriter(); return null; }
+    return hasWriterAccess() ? currentWriterUser() : null;
+  }
   const email = (me.email || "").toLowerCase();
   const role = me.role === "admin" || me.role === "writer" ? me.role
     : email === OWNER_EMAIL ? "admin" : null;
   if (!role) { clearCloudWriter(); return null; }
   try {
-    sessionStorage.setItem(CLOUD_WRITER_KEY,
-      JSON.stringify({ email, role, exp: Date.now() + 12 * 3600e3 } satisfies CloudWriter));
+    localStorage.setItem(CLOUD_WRITER_KEY,
+      JSON.stringify({ email, role, exp: Date.now() + 30 * 24 * 3600e3 } satisfies CloudWriter));
   } catch {}
   const st = loadWriterState();
   let user = st.users.find((u) => u.email === email);
@@ -97,6 +114,7 @@ export async function verifyCloudWriter(): Promise<WriterUser | null> {
   for (const u of st.users) if (u.id !== user.id && u.role !== "user") u.role = "user";
   st.sessionUserId = user.id;
   saveWriterState(st);
+  try { window.dispatchEvent(new Event("gk-writer-change")); } catch {}
   return user;
 }
 export function hasWriterAccess(): boolean {

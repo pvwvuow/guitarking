@@ -53,7 +53,7 @@ import type { SongEntry } from "@/lib/songs";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames, setEnNames } from "@/lib/name-mode";
 import { tx, genreEn } from "@/lib/ui-text";
-import { hasWriterAccess } from "@/lib/writer-db";
+import { hasWriterAccess, verifyCloudWriter } from "@/lib/writer-db";
 import demoAnalysis from "@/data/demo-song.json";
 import { cn } from "@/lib/utils";
 
@@ -150,6 +150,9 @@ export default function Home() {
   useEffect(() => {
     const check = () => setWriterAccess(hasWriterAccess());
     check();
+    /* Deterministic role on every load: cached role shows instantly,
+       server /auth/me refreshes it in background (deduped). */
+    if (localStorage.getItem("gk-token")) verifyCloudWriter().then(check).catch(() => {});
     window.addEventListener("hashchange", check);
     window.addEventListener("focus", check);
     window.addEventListener("storage", check);

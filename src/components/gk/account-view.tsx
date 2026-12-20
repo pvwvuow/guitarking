@@ -7,7 +7,7 @@ import { Check, Cloud, Download, Eye, EyeOff, FolderOpen, Heart, History, Lock, 
 import { loadProfile, saveProfile, exportUserData, importUserData, wipeUserData, userDataBytes } from "@/lib/user-db";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
-import { hasWriterAccess } from "@/lib/writer-db";
+import { cloudWriter, hasWriterAccess, verifyCloudWriter } from "@/lib/writer-db";
 import { gkAuth } from "@/lib/auth-api";
 import { AccountSkeleton } from "./skeleton";
 
@@ -45,7 +45,10 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
     } catch(e:any){ setMsg(e.message==="email_exists"?tx(enMode,"این ایمیل قبلاً ثبت شده؛ وارد شو","Email already registered; sign in"):e.message==="bad_credentials"?tx(enMode,"ایمیل یا رمز اشتباه است","Wrong email or password"):tx(enMode,"خطا؛ رمز حداقل ۸ حرف و ایمیل درست باشد","Error; password at least 8 chars, valid email")); }
     setBusy(false); };
   const doLogout = async () => { await syncUp(); await gkAuth.logout(); setCloudUser(null); setMsg(tx(enMode,"خارج شدی","Signed out")); };
-  useEffect(() => { setWriterAccess(hasWriterAccess()); }, []);
+  useEffect(() => { const check=()=>setWriterAccess(hasWriterAccess()); check();
+    window.addEventListener("gk-writer-change",check);
+    if(localStorage.getItem("gk-token")) verifyCloudWriter().then(check).catch(()=>{});
+    return ()=>window.removeEventListener("gk-writer-change",check); }, []);
   const fileRef = useRef<HTMLInputElement>(null);
   useEffect(() => { const pr = loadProfile(); setName(pr.name); setEmail(pr.email); setBytes(userDataBytes()); }, []);
   const save = () => { saveProfile({ name: name.trim(), email: email.trim(), createdAt: loadProfile().createdAt }); setMsg(tx(enMode, "پروفایل ذخیره شد ✓", "Profile saved ✓")); };
@@ -125,6 +128,8 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
               <div className="min-w-0">
                 <h1 id="account-h" className="truncate font-display text-lg font-bold leading-tight tracking-wide">{cloudUser.name}</h1>
                 <p dir="ltr" className="truncate text-left text-xs text-muted-foreground">{cloudUser.email}</p>
+                {(()=>{const role=cloudUser.role==="admin"||cloudUser.role==="writer"?cloudUser.role:cloudWriter()?.email===cloudUser.email.toLowerCase()?cloudWriter()?.role:cloudUser.email.toLowerCase()==="pvwvuow@gmail.com"?"admin":null;
+                  return role?<span className="mt-1 inline-flex rounded-full bg-primary/15 px-2 py-0.5 text-[10px] font-black text-primary ring-1 ring-primary/40">{role==="admin"?tx(enMode,"مدیر","Admin"):tx(enMode,"نویسنده","Writer")}</span>:null;})()}
               </div>
             </div>
             <span className={circle} title={tx(enMode,"حساب ابری فعال است","Cloud account active")}><Cloud className="h-5 w-5 text-primary" /></span>
