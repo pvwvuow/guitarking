@@ -13,7 +13,7 @@ Cm  Eb  Ab  G
 [بند اول]
 G  Cm
 من آن ابر خشکم که باران که باران ندارد
-Cm  G7  G-  G7  G
+Cm  G7  G-  G7
 که در بارش باورش — جان —
 G-  G7  Cm
 که در بارش باورش جان ندارد
@@ -27,11 +27,11 @@ G  G7  Gm7-  Gm-  Eb-  Gm-  G
 — — — — — — —
 
 [همخوان]
-G  Gm-  Cm  Bb-  Cm-  Ab  G7  Fm7  Fm  Dm7b5  G7  Cm
+G  Gm-  Cm  Bb-  Cm-  Ab  G7  Fm7  Fm  Dm7b5  G7
 زمستان — زمستان — — — زمین را به سرمای نامت نلرزان — —
-Cm  Eb  Ab  G7
+Cm  Eb  Ab
 نلرزان زمستان زمستان — —
-G7  Fm7  Fm  Dm7b5  G7  Cm
+G7  Fm7  Fm  Dm7b5  G7
 چه می‌خواهی از جان این ابر بی‌جان زمستان —
 
 [میان‌نواز]
@@ -41,7 +41,7 @@ Cm  Eb  Ab  G7  Fm7  Fm  Dm7b5  G7  Cm  Bb  Ab  G7  Gm7-  Fm7  Fm  Dm7b5  G7  Cm
 [بند دوم]
 Cm  Gm  Fm
 ببین پوششی بر تن شاخه‌ها نیست
-Fm  Bb7  Cm  Bb-  Ab
+Fm  Bb7  Cm  Bb-
 ببین بر لب هیچ برگی صدا نیست — —
 Ab-  Gm  Bb
 ببین یخ در این راه لغزان چه کرده
@@ -49,11 +49,11 @@ Bb  Cm  Ab  G
 ببین برف با جان انسان چه کرده
 
 [همخوان دوم]
-G  Cm  Ab  G7  Fm7  Fm  Dm7b5  G  Cm
+G  Cm  Ab  G7  Fm7  Fm  Dm7b5  G
 زمستان زمستان — زمین را به سرمای نامت نلرزان — —
-Cm  Bb  Ab  G7
+Cm  Bb  Ab
 نلرزان زمستان زمستان — —
-G7  Fm7  Fm  Dm7b5  G7  Cm
+G7  Fm7  Fm  Dm7b5  G7
 چه می‌خواهی از جان این ابر بی‌جان زمستان —
 
 [اوترو]
