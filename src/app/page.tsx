@@ -174,7 +174,7 @@ export default function Home() {
     const slug = view.slice(5);
     if (fullSong?.slug === slug) return;
     let live = true;
-    import("@/lib/songs").then((m) => { if (live) setFullSong(m.getSong(slug) ?? null); });
+    import("@/lib/songs").then((m) => { if (live) setFullSong(m.getSong(slug) ?? null); }).catch(() => { if (live && !sessionStorage.getItem("gk-chunk-retry")) { sessionStorage.setItem("gk-chunk-retry","1"); location.reload(); } });
     return () => { live = false; };
   }, [view, fullSong?.slug]);
   const [genre, setGenre] = useState<(typeof GENRES)[number]>("همه");
