@@ -51,7 +51,7 @@
    "label": "اینترو",
    "lines": [
     {
-     "text": "بداهه‌ی گیتار — — — — — — —",
+     "text": "بداهه‌ی گیتار",
      "segments": [
       {
        "chord": "Am",
@@ -59,31 +59,31 @@
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "E",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "E",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -361,7 +361,7 @@
    "label": "سلو",
    "lines": [
     {
-     "text": "سولوی گیتار — — — — — — — — —",
+     "text": "سولوی گیتار",
      "segments": [
       {
        "chord": "Am",
@@ -369,39 +369,39 @@
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "E",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "E",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -679,7 +679,7 @@
    "label": "پایان",
    "lines": [
     {
-     "text": "تو قلبم یکی جاتو می گیره —",
+     "text": "تو قلبم یکی جاتو می گیره",
      "segments": [
       {
        "chord": "Dm",
@@ -701,7 +701,7 @@
       },
       {
        "chord": "E",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -711,7 +711,7 @@
    "label": "اوترو",
    "lines": [
     {
-     "text": "بداهه‌ی گیتار — — — — —",
+     "text": "بداهه‌ی گیتار",
      "segments": [
       {
        "chord": "Am",
@@ -719,23 +719,23 @@
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "E",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       }
      ]
     }

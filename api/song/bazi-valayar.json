@@ -50,7 +50,7 @@
    "label": "اینترو",
    "lines": [
     {
-     "text": "بداهه‌ی گیتار — — — — — — — —",
+     "text": "بداهه‌ی گیتار",
      "segments": [
       {
        "chord": "Em",
@@ -58,35 +58,35 @@
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -414,7 +414,7 @@
    "label": "سلو",
    "lines": [
     {
-     "text": "بداهه‌ی گیتار — — — — — — — — — — — — — — —",
+     "text": "بداهه‌ی گیتار",
      "segments": [
       {
        "chord": "Em",
@@ -422,63 +422,63 @@
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       }
      ]
     }

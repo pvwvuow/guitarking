@@ -58,48 +58,48 @@
    "label": "اینترو",
    "lines": [
     {
-     "text": "— — — — — — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Ebm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Ab7",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       },
       {
        "chord": "Ab",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "C#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Ebm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F7",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -109,7 +109,7 @@
    "label": "بند اول",
    "lines": [
     {
-     "text": "تو فکرت بودم تا تو خوابم دیدمت —",
+     "text": "تو فکرت بودم تا تو خوابم دیدمت",
      "segments": [
       {
        "chord": "Bbm",
@@ -126,12 +126,12 @@
       },
       {
        "chord": "Ab7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "دلم تنگ شده بود برا خندیدنت —",
+     "text": "دلم تنگ شده بود برا خندیدنت",
      "segments": [
       {
        "chord": "Ab7",
@@ -147,12 +147,12 @@
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "همون بوی همیشگی بود رو تنت — — — —",
+     "text": "همون بوی همیشگی بود رو تنت",
      "segments": [
       {
        "chord": "F#",
@@ -164,27 +164,27 @@
       },
       {
        "chord": "Bbm",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       },
       {
        "chord": "F",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       },
       {
        "chord": "F7",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "منتظر بودم باز ببینمت —",
+     "text": "منتظر بودم باز ببینمت",
      "segments": [
       {
        "chord": "Bbm7",
@@ -192,12 +192,12 @@
       },
       {
        "chord": "Ebm7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "دوباره گم بشم تو بغلت بگی همه چی مثل قبلنه — —",
+     "text": "دوباره گم بشم تو بغلت بگی همه چی مثل قبلنه",
      "segments": [
       {
        "chord": "Ebm7",
@@ -221,11 +221,11 @@
       },
       {
        "chord": "C#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
@@ -383,7 +383,7 @@
      ]
     },
     {
-     "text": "تو یه دنیای دیگه شاید عشق من شدی دوباره — —",
+     "text": "تو یه دنیای دیگه شاید عشق من شدی دوباره",
      "segments": [
       {
        "chord": "F#",
@@ -400,12 +400,12 @@
       },
       {
        "chord": "F",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       },
       {
        "chord": "F7",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -415,35 +415,35 @@
    "label": "میان‌نوازی",
    "lines": [
     {
-     "text": "— — — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Bbm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Ebm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Ab",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "C#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Ebm7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F7",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -453,7 +453,7 @@
    "label": "بند دوم",
    "lines": [
     {
-     "text": "الان همه چی دارم تو رو ندارم —",
+     "text": "الان همه چی دارم تو رو ندارم",
      "segments": [
       {
        "chord": "F7",
@@ -465,7 +465,7 @@
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       }
      ]
     },
@@ -484,7 +484,7 @@
      ]
     },
     {
-     "text": "همه چیو بردم ولی کم آوردم —",
+     "text": "همه چیو بردم ولی کم آوردم",
      "segments": [
       {
        "chord": "Ab",
@@ -492,12 +492,12 @@
       },
       {
        "chord": "C#",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "بعد تو هر چی داشتمو باختم —",
+     "text": "بعد تو هر چی داشتمو باختم",
      "segments": [
       {
        "chord": "C#",
@@ -509,13 +509,13 @@
       },
       {
        "chord": "Bbm",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       }
      ]
     },
     {
-     "text": "دوباره دیشب خوابتو دیدم یعنی الان کجایی بی من —",
+     "text": "دوباره دیشب خوابتو دیدم یعنی الان کجایی بی من",
      "segments": [
       {
        "chord": "Ebm",
@@ -531,7 +531,7 @@
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -652,7 +652,7 @@
      ]
     },
     {
-     "text": "تو یه دنیای دیگه شاید عشق من شدی دوباره — — —",
+     "text": "تو یه دنیای دیگه شاید عشق من شدی دوباره",
      "segments": [
       {
        "chord": "F#",
@@ -668,16 +668,16 @@
       },
       {
        "chord": "F7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -687,40 +687,40 @@
    "label": "اوترو",
    "lines": [
     {
-     "text": "— — — — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Ebm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Ab",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "C#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Ebm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       }
      ]
     }

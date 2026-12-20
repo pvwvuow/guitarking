@@ -120,11 +120,11 @@
      ]
     },
     {
-     "text": "—",
+     "text": "",
      "segments": [
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       }
      ]
     },
@@ -189,11 +189,11 @@
    "label": "میان‌نوازی",
    "lines": [
     {
-     "text": "—",
+     "text": "",
      "segments": [
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -259,11 +259,11 @@
      ]
     },
     {
-     "text": "—",
+     "text": "",
      "segments": [
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -334,23 +334,23 @@
    "label": "اوترو",
    "lines": [
     {
-     "text": "— — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Eb",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "C",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Db",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "C",
-       "text": "—"
+       "text": ""
       }
      ]
     }

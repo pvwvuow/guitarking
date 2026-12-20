@@ -53,7 +53,7 @@
    "label": "اینترو",
    "lines": [
     {
-     "text": "بداهه تا ورود صدا —",
+     "text": "بداهه تا ورود صدا",
      "segments": [
       {
        "chord": "Am",
@@ -65,7 +65,7 @@
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -201,7 +201,7 @@
    "label": "سولو",
    "lines": [
     {
-     "text": "سولو — — — — — — — — تا ورود بند دوم",
+     "text": "سولو تا ورود بند دوم",
      "segments": [
       {
        "chord": "Am",
@@ -209,35 +209,35 @@
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
@@ -389,7 +389,7 @@
    "label": "پایان",
    "lines": [
     {
-     "text": "فید اوت — — — — — — — — — — تا آخر",
+     "text": "فید اوت تا آخر",
      "segments": [
       {
        "chord": "G",
@@ -397,43 +397,43 @@
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Dm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Em",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Am",

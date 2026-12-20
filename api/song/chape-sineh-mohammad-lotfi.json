@@ -55,7 +55,7 @@
    "label": "بند اول",
    "lines": [
     {
-     "text": "بغل — کی مث تو منو خوشبو میکنه —",
+     "text": "بغل کی مث تو منو خوشبو میکنه",
      "segments": [
       {
        "chord": "D#m",
@@ -63,7 +63,7 @@
       },
       {
        "chord": "D#m7",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       },
       {
@@ -80,12 +80,12 @@
       },
       {
        "chord": "D#m7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "کی واسه حال تو هرچی بلده — رو میکنه —",
+     "text": "کی واسه حال تو هرچی بلده رو میکنه",
      "segments": [
       {
        "chord": "D#m7",
@@ -98,7 +98,7 @@
       },
       {
        "chord": "Emaj7",
-       "text": "—",
+       "text": "",
        "oneBeat": true
       },
       {
@@ -107,12 +107,12 @@
       },
       {
        "chord": "C#m7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "تو بگو چیکار کنم کم کنی دل دلتو —",
+     "text": "تو بگو چیکار کنم کم کنی دل دلتو",
      "segments": [
       {
        "chord": "C#m7",
@@ -124,7 +124,7 @@
       },
       {
        "chord": "Bmaj7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
@@ -156,7 +156,7 @@
    "label": "همخوان",
    "lines": [
     {
-     "text": "هنوز جات چپ سینمه به والله —",
+     "text": "هنوز جات چپ سینمه به والله",
      "segments": [
       {
        "chord": "C#m7",
@@ -173,12 +173,12 @@
       },
       {
        "chord": "Bmaj7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "بری شبام بی تو میشه شب یلدا —",
+     "text": "بری شبام بی تو میشه شب یلدا",
      "segments": [
       {
        "chord": "Bmaj7",
@@ -190,12 +190,12 @@
       },
       {
        "chord": "C#m7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "هوا پسه بیا لازممه دستات —",
+     "text": "هوا پسه بیا لازممه دستات",
      "segments": [
       {
        "chord": "C#m7",
@@ -207,7 +207,7 @@
       },
       {
        "chord": "Bmaj7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
@@ -234,37 +234,58 @@
    "label": "میان‌نوازی",
    "lines": [
     {
-     "text": "— — — —",
+     "text": "",
      "segments": [
       {
-       "chord": "Emaj7",
-       "text": "—"
-      },
-      {
        "chord": "C#m7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F#7",
-       "text": "—",
-       "oneBeat": true
+       "text": ""
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
+      },
+      {
+       "chord": "Bmaj7",
+       "text": ""
       }
      ]
     },
     {
-     "text": "— —",
+     "text": "",
+     "segments": [
+      {
+       "chord": "Emaj7",
+       "text": ""
+      },
+      {
+       "chord": "C#m7",
+       "text": ""
+      },
+      {
+       "chord": "F#7",
+       "text": "",
+       "oneBeat": true
+      },
+      {
+       "chord": "F#",
+       "text": ""
+      }
+     ]
+    },
+    {
+     "text": "",
      "segments": [
       {
        "chord": "Bmaj7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Emaj7",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -274,7 +295,7 @@
    "label": "بند دوم",
    "lines": [
     {
-     "text": "سلامتی جفت چشمات —",
+     "text": "سلامتی جفت چشمات",
      "segments": [
       {
        "chord": "C#m7",
@@ -286,12 +307,12 @@
       },
       {
        "chord": "Bmaj7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "دو تا ماه پشت پلکات —",
+     "text": "دو تا ماه پشت پلکات",
      "segments": [
       {
        "chord": "Bmaj7",
@@ -303,12 +324,12 @@
       },
       {
        "chord": "C#m7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "سلامتی دلت که صافه —",
+     "text": "سلامتی دلت که صافه",
      "segments": [
       {
        "chord": "C#m7",
@@ -320,12 +341,12 @@
       },
       {
        "chord": "Bmaj7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "همه دل میشکنن آخه —",
+     "text": "همه دل میشکنن آخه",
      "segments": [
       {
        "chord": "Bmaj7",
@@ -337,12 +358,12 @@
       },
       {
        "chord": "C#m7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "دل من تنگته دلتنگتم آ —",
+     "text": "دل من تنگته دلتنگتم آ",
      "segments": [
       {
        "chord": "C#m7",
@@ -354,7 +375,7 @@
       },
       {
        "chord": "Bmaj7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
@@ -377,7 +398,7 @@
    "label": "همخوان",
    "lines": [
     {
-     "text": "هنوز جات چپ سینمه به والله —",
+     "text": "هنوز جات چپ سینمه به والله",
      "segments": [
       {
        "chord": "E",
@@ -389,12 +410,12 @@
       },
       {
        "chord": "Bmaj7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "بری شبام بی تو میشه شب یلدا —",
+     "text": "بری شبام بی تو میشه شب یلدا",
      "segments": [
       {
        "chord": "Bmaj7",
@@ -406,12 +427,12 @@
       },
       {
        "chord": "C#m7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "هوا پسه بیا لازممه دستات —",
+     "text": "هوا پسه بیا لازممه دستات",
      "segments": [
       {
        "chord": "C#m7",
@@ -423,7 +444,7 @@
       },
       {
        "chord": "Bmaj7",
-       "text": "—"
+       "text": ""
       }
      ]
     },
@@ -446,44 +467,44 @@
    "label": "اوترو",
    "lines": [
     {
-     "text": "— — — —",
+     "text": "",
      "segments": [
       {
        "chord": "C#m7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F#7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bmaj7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "E",
-       "text": "—"
+       "text": ""
       }
      ]
     },
     {
-     "text": "— — — —",
+     "text": "",
      "segments": [
       {
        "chord": "C#m7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F#",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bmaj7",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Emaj7",
-       "text": "—"
+       "text": ""
       }
      ]
     }

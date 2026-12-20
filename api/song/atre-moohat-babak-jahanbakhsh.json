@@ -52,23 +52,23 @@
    "label": "اینترو",
    "lines": [
     {
-     "text": "— — — —",
+     "text": "",
      "segments": [
       {
        "chord": "G#m",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "E",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G#m",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "E",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -301,35 +301,35 @@
    "label": "میان‌نوازی",
    "lines": [
     {
-     "text": "— — — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "G#m",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "C#m",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F#m",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G#m",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "E",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "G#m",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "A",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -478,15 +478,15 @@
    "label": "میان‌نوازی",
    "lines": [
     {
-     "text": "— —",
+     "text": "",
      "segments": [
       {
        "chord": "B",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "F#m",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -596,11 +596,11 @@
    "label": "اوترو",
    "lines": [
     {
-     "text": "—",
+     "text": "",
      "segments": [
       {
        "chord": "G#m",
-       "text": "—"
+       "text": ""
       }
      ]
     }

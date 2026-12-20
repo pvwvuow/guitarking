@@ -48,31 +48,31 @@
    "label": "اینترو",
    "lines": [
     {
-     "text": "— — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -236,31 +236,31 @@
    "label": "میان‌نوازی",
    "lines": [
     {
-     "text": "— — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -459,31 +459,31 @@
    "label": "میان‌نوازی",
    "lines": [
     {
-     "text": "— — — — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       }
      ]
     }
@@ -555,23 +555,23 @@
    "label": "اوترو",
    "lines": [
     {
-     "text": "— — — —",
+     "text": "",
      "segments": [
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Bbm",
-       "text": "—"
+       "text": ""
       },
       {
        "chord": "Fm",
-       "text": "—"
+       "text": ""
       }
      ]
     }

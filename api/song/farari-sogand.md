@@ -8,7 +8,6 @@
 ```
 [اینترو]
 Bbm  Fm  Bbm  Fm  Bbm  Fm
-— — — — — —
 
 [بند]
 Bbm  Fm
@@ -28,7 +27,6 @@ Bbm  Fm  Bbm  Fm
 
 [میان‌نوازی]
 Bbm  Fm  Bbm  Fm  Bbm  Fm
-— — — — — —
 
 [همخوان]
 Bbm  Fm
@@ -48,7 +46,6 @@ Bbm  Fm  Bbm  Fm
 
 [میان‌نوازی]
 Bbm  Fm  Bbm  Fm  Bbm  Fm
-— — — — — —
 
 [پایان]
 Bbm  Fm  Bbm  Fm
@@ -58,5 +55,4 @@ Bbm  Fm  Bbm  Fm
 
 [اوترو]
 Bbm  Fm  Bbm  Fm
-— — — —
 ```

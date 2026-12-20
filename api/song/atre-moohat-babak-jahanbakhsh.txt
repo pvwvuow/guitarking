@@ -4,7 +4,6 @@
 
 [اینترو]
 G#m  E  G#m  E
-— — — —
 
 [بند اول]
 G#m  C#m  -B  A
@@ -26,7 +25,6 @@ B  -C#m  B  A  E  F#m
 
 [میان‌نوازی]
 G#m  C#m  F#m  G#m  E  G#m  A
-— — — — — — —
 
 [بند دوم]
 G#m  F#m  -A  C#m  B  A  G#m
@@ -40,7 +38,6 @@ E  B  A  G#m  F#m
 
 [میان‌نوازی]
 B  F#m
-— —
 
 [همخوان (تکرار)]
 G#m  C#m  G#m
@@ -52,6 +49,5 @@ B  C#m  B  A  E  F#m
 
 [اوترو]
 G#m
-—
 
 — منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/babak-jahanbakhsh/atre-moohat/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
