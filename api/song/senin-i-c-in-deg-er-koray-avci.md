@@ -21,10 +21,10 @@ G  Em
 Bekliyor kalbim, inan
 Em  F
 Her mevsim bu hasretin hazin hikayesi
-Dm  G-  F-  Em
+Dm  -G  -F  Em
 Yalansız gönlümle sabır taşı, içi keder
 Em  F
 Masal değil vadettiğim bir aşk efsanesi
-Dm  G-  F-  Em
+Dm  -G  -F  Em
 Neyim varsa al götür, senin için değer
 ```
