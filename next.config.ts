@@ -14,7 +14,7 @@ const nextConfig: NextConfig = {
   basePath: undefined, /* custom domain gitarking.ir serves at root */
   images: { unoptimized: isStatic },
   typescript: {
-    ignoreBuildErrors: true,
+    ignoreBuildErrors: false,
   },
   reactStrictMode: false,
 };
