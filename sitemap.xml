@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://gitarking.ir/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://gitarking.ir/song/moein-z/delam-tange/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://gitarking.ir/song/reza-bahram/zakhme-khatereha/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://gitarking.ir/song/asef-aria/donyaye-dige/</loc><lastmod>2026-12-20</lastmod></url>
@@ -801,6 +802,7 @@
 <url><loc>https://gitarking.ir/song/siavash-ghomayshi/masir/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://gitarking.ir/song/yousef-zamani/khabe-jodaei/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://gitarking.ir/song/fereydoun-asraei-farzad-farzin/komak-kon/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://gitarking.ir/artist/moein-z/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://gitarking.ir/artist/reza-bahram/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://gitarking.ir/artist/masih-arash-ap/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://gitarking.ir/artist/asef-aria/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1008,5 +1010,6 @@
 <url><loc>https://gitarking.ir/songs/page/6/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://gitarking.ir/songs/page/7/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://gitarking.ir/songs/page/8/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://gitarking.ir/songs/page/9/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://gitarking.ir/artists/</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>
