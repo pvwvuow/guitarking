@@ -19,7 +19,7 @@ const p = (slug: string, en: string, bg?: string): ArtistProfile => ({
 });
 
 export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
-  "معین زد": p("moein-z", "Moein Z"),
+  "معین زد": p("moein-z", "Moein Z", "moein-z-bg-v2"),
   "آصف آریا": p("asef-aria", "Asef Aria"),
   "سوگند": p("sogand", "Sogand"),
   "شروین حاجی‌پور": p("shervin-hajipour", "Shervin Hajipour"),
