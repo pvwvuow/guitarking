@@ -1,7 +1,7 @@
 # آکورد آهنگ زخم خاطره‌ها از رضا بهرام
 
 - گام: G#m
-- آکوردها: G#m، D#، C#m، E، C#m7، D#7، G#7، G#m7، F#، D#m7
+- آکوردها: G#m، D#، C#m، E، C#m7، D#7، G#7، G#m7، F#، D#m
 - صفحه: https://gitarking.ir/song/reza-bahram/zakhme-khatereha/
 - ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-bahram/zakhme-khatereha?transpose=0&sheet=1
 
@@ -49,13 +49,13 @@ C#m7
 به درد دلم عاشقانه رسیدی —
 G#m7
 همیشه مرا بی بهانه شنیدی —
-D#m7  G#m7
+D#m  G#m7
 تو از غم این ماجرا چه کشیدی — —
 C#m
 تو خنده ی محبوب — خاطره هایی —
 G#m
 تو لحظه پایان دلهره هایی — —
-D#m7  D#7  C#m7
+D#m  D#7  C#m7
 در این شب گیسو بریده کجایی —
 G#m  E  D#  G#m  C#m  G#m
 در این شب گیسو بریده کجایی — — — —
