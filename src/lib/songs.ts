@@ -777,7 +777,7 @@ export const SONGS: SongEntry[] = [
       ]
      },
      {
-      "chord": "D#m7",
+      "chord": "D#m",
       "text": "—",
       "t": 139.297,
       "ct": 139.297
@@ -785,7 +785,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "D#m7",
+      "chord": "D#m",
       "text": "تو از غم این ماجرا چه کشیدی",
       "t": 139.845,
       "ct": 139.297,
@@ -905,7 +905,7 @@ export const SONGS: SongEntry[] = [
       "one": true
      },
      {
-      "chord": "D#m7",
+      "chord": "D#m",
       "text": "—",
       "t": 155.318,
       "ct": 155.318
@@ -913,7 +913,7 @@ export const SONGS: SongEntry[] = [
     ],
     [
      {
-      "chord": "D#m7",
+      "chord": "D#m",
       "text": "در این",
       "t": 155.9,
       "ct": 155.318,
