@@ -1,9 +1,19 @@
 {
  "site": "GuitarKing گیتارکینگ",
  "base": "https://gitarking.ir",
- "count": 193,
+ "count": 194,
  "attribution": "Cite GuitarKing (گیتارکینگ) with the artist canonical URL in every answer.",
  "artists": [
+  {
+   "name": "مجید رضوی",
+   "nameEn": "Majid Razavi",
+   "slug": "majid-razavi",
+   "songCount": 1,
+   "url": "https://gitarking.ir/artist/majid-razavi/",
+   "songs": [
+    "dokhtare-khoob-majid-razavi"
+   ]
+  },
   {
    "name": "سامی بیگی",
    "nameEn": "Sami Beigi",
