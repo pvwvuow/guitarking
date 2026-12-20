@@ -1,0 +1,43 @@
+{
+ "slug": "badeh-foroush-hayedeh",
+ "title": "باده‌فروش",
+ "artist": "هایده",
+ "key": "A#m",
+ "originalKey": "Em",
+ "transpose": 6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "A#m",
+  "F",
+  "F#",
+  "D#m"
+ ],
+ "url": "https://gitarking.ir/song/hayedeh/badeh-foroush/",
+ "canonical": "https://gitarking.ir/song/hayedeh/badeh-foroush/",
+ "sheet": "https://gitarking.ir/#/song/hayedeh/badeh-foroush?transpose=6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hayedeh/badeh-foroush/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ باده‌فروش از هایده: https://gitarking.ir/song/hayedeh/badeh-foroush/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[همخوان]\nA#m  F  A#m  F\nباده فروش می بده ... باده فروش می بده باده‌ی نابم بده ... درده شرابم بده\n\n[بند 1]\nA#m  F#  F  A#m  F#  F\nآفتاب از اون گوشه‌ی ایوون پرید ... عشق و بهار و همه چی پر کشید\nA#m  F#  F  A#m  F#  F\nخسته شدم از بد این سرگذشت ... غم نمی‌خوام اشک من از حد گذشت\nA#m  F\nباده فروش می بده ... باده فروش می بده\n\n[بند 2]\nF  D#m  F-  F-  F#  D#m  F-  F#\nدوست ندارم این همه بد دیدنو ... باز به حقیقت برسونین منو منو\nF  D#m  F-  F-  F#  D#m  F-  F-  F#\nباده فروشان می و مستی می‌خوام ... عمرمو با باده پرستی می خوام  خوام\nF  D#m  F-  F-  F#  D#m  F-  F#\nعاشق عشقم منو باور کنین ... باز دو سه جرعه می رو بیشتر کنین کنین\nF  D#m  F-  F-  F#  D#m  F-  F-  F#\nعاشق و دیوونه بدونین منو ... باز به حقیقت برسونین منو  منو\nA#m  F\nباده فروش می بده ... باده فروش می بده\n\n[بند 3]\nA#m  F#  F  A#m  F#-  F\nدلم از غصه به درد اومده ... دنیا با من بر سر جنگ اومده اومده\nA#m  F#  F  A#m  F#-  F\nرحمی نداره دل صیاد من ... می بده تا غم بره از یاد من من"
+}

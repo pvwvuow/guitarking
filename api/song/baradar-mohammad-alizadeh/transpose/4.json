@@ -1,0 +1,44 @@
+{
+ "slug": "baradar-mohammad-alizadeh",
+ "title": "برادر",
+ "artist": "محمد علیزاده",
+ "key": "Bm",
+ "originalKey": "Gm",
+ "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "Em",
+  "Bm",
+  "G",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/mohammad-alizadeh/baradar/",
+ "canonical": "https://gitarking.ir/song/mohammad-alizadeh/baradar/",
+ "sheet": "https://gitarking.ir/#/song/mohammad-alizadeh/baradar?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaradar-mohammad-alizadeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohammad-alizadeh/baradar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ برادر از محمد علیزاده: https://gitarking.ir/song/mohammad-alizadeh/baradar/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  Em  F#m  Em\nبدون تو چیا کشیدم من ... خوشی ولی خوشی ندیدم من\nBm  F#m  G  F#m\nتو اول مسیر خوشبختی ... ته دنیا رسیدم من\nF#m  Em  F#m  Em\nبدون من سرت چقدر گرمه ... که حال این روزامو می فهمه\nBm  F#m  G  F#m  Em  F#m\nقبول دارم گناه نکردی تو ... کار دنیای بی رحمه ... کار دنیای بی رحمه\n\n[همخوان]\nEm  Bm  G  Em  F#m\nزمونه عمر ما رو می گیره ... برادر از برادرش سیره ... تو دیر رسیدی خیلی دیره\nEm  Bm  G  Em  F#m\nبخاطر تو هرکاری کردم ... تو رفتی من چجوری برگردم ... خودت بیا دورت بگردم\n\n[بند 2]\nBm  F#m\nصدام کن ... صدای تو لالایی بچگیمه ... صدام کن دیگه خسته م از عشقای نصفه نیمه\nEm  G  F#m  Bm\nنگام کن ... به جون چشات دیگه جوون ندارم که بگم\nBm  F#m  Em\nنمیشه مگه میگذره آدم از اونی که زندگیشه... مگه ریشه از زردی ساقه هاش خسته میشه\nG  F#m  Bm\nبه جون چشات دیگه جوون ندارم که بگم\n\n[↻ تکرار «زمونه عمر ما رو می گیره»]\n↻\nزمونه عمر ما رو می گیره …"
+}

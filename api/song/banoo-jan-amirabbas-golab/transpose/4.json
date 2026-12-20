@@ -1,0 +1,42 @@
+{
+ "slug": "banoo-jan-amirabbas-golab",
+ "title": "بانو جان",
+ "artist": "امیرعباس گلاب",
+ "key": "A#",
+ "originalKey": "F#",
+ "transpose": 4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "A#",
+  "F",
+  "Gm"
+ ],
+ "url": "https://gitarking.ir/song/amirabbas-golab/banoo-jan/",
+ "canonical": "https://gitarking.ir/song/amirabbas-golab/banoo-jan/",
+ "sheet": "https://gitarking.ir/#/song/amirabbas-golab/banoo-jan?transpose=4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbanoo-jan-amirabbas-golab.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amirabbas-golab/banoo-jan/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بانو جان از امیرعباس گلاب: https://gitarking.ir/song/amirabbas-golab/banoo-jan/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nA#  F  A#  F  A#\nتو اگر دست نجنبانی دلم پیر شود طفله نوپای غزل باز زمین گیر شود\nA#  F  A#\nبیقرارم که به دست آورمت من یا نه ترسم از دست روی و تا ابد دیر شود\nA#  F  A#  F  A#\nهمه تقدیر جهان بی تو نمی ارزد هیچ جز نگاه تو نگاهی که نمی ارزد هیچ\nA#  F  A#\nاندکی فرصته شادی که در این دنیا هست بی تو این شادی و غمها و جهان یکجا هیچ\n\n[بند 2]\nA#  F  A#  F  A#\nبانو جان فرفری موی غزل ساز منی بانو جان عشقه خاموش غزلهای من\nA#  F  A#  F  A#\nبانو جان تو از این حاله دلم بی خبری بانو جان جز دله من به کسی دل ندهی\nA#  Gm  A#\nدله من گرمای دست تو را میخواهد برقه اغواگر چشمان تورا میخواهد\nA#  F  A#\nباد هم اغوایه این همه موی فر شد موی فردار غزل دار تو را میخواهد\n\n[بند 3]\nA#  Gm  A#\nمن شدم در به در یک بله از لبهایت بس که یک عمر نشستم که بگویی شاید\nF  A#\nاین همه ناز نکن من چه گناهی کردم که شدم عاشقه ان روی چو قرصه ماهت\nبانو جان فرفری موی غزل ساز منی..."
+}

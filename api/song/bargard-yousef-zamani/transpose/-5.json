@@ -1,0 +1,46 @@
+{
+ "slug": "bargard-yousef-zamani",
+ "title": "برگرد",
+ "artist": "یوسف زمانی",
+ "key": "A#m",
+ "originalKey": "D#m",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "A#m",
+  "D#m",
+  "C#",
+  "F#",
+  "G#",
+  "Fm",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/yousef-zamani/bargard/",
+ "canonical": "https://gitarking.ir/song/yousef-zamani/bargard/",
+ "sheet": "https://gitarking.ir/#/song/yousef-zamani/bargard?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/yousef-zamani/bargard/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ برگرد از یوسف زمانی: https://gitarking.ir/song/yousef-zamani/bargard/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nA#m  D#m\nخدا خدا میکردم تو رو از من نگیره روزگار ... حالا نیستی کنارمو بدون تو، من شدم یه بیقرار\nA#m  C#  F#  G#  A#m-  G#-  F#\nنم نم بارون تو رو به یاد من میاره ... باورش سخته نداشته باشم دیگه ستاره  ستاره\n\n[همخوان]\nA#m  F#  G#  Fm  G#  C#\nدوست دارم برگرد تو که گفتی یه عاشقی عاشق میمونی ... دوست دارم برگرد تو که گفتی بدون من نمیتونی\nF#  D#m  Fm  F#  G#  Fm  A#m-  G#-  F#\nببین حالو روزم تعریفی نداره وقتی نباشی ... دوباره برگرد تا واسه زخمای من مثه مرهم باشی\n\n[میان‌نوازی]\nA#m-  F#-  G#-  Fm-  G#-  F#-  D#m-  Fm\n—       —\n\n[بند 2]\nFm  F#  Fm  F#  Fm\nیادت بیار که میگفتی شدی برام مثله همنفس ... زل زدی تو چشام گفتی زمانه عاشقیت این دفست\nD#m  F#  C#  F#  D#m  Fm\nنبضای عشقی که واسه تو هی میزد واضح شنیدی ... مهم نبود بری یا که بمونی به آتیشم کشیدی\nF#  D#m  Fm  G#  F#  D#m  Fm  G#\nسردرگم شدیم این منو قلبی که بدجوری داغونه ... این قلبی که به روزی میگفتی خیلی مهربونه\nFm  G#  Fm  A#m-  G#-  F#\nبیا برگرد نزار که از تپش بیفته بزار زنده بمونه زنده بمونه\n\n[↻ تکرار «دوست دارم برگرد»]\n↻\nدوست دارم برگرد …"
+}

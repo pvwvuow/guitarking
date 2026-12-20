@@ -1,0 +1,45 @@
+{
+ "slug": "ay-eshgham-mansour",
+ "title": "آی عشقم",
+ "artist": "منصور",
+ "key": "G#m",
+ "originalKey": "Dm",
+ "transpose": -6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "F#",
+  "E",
+  "C#m",
+  "D#m",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/mansour/ay-eshgham/",
+ "canonical": "https://gitarking.ir/song/mansour/ay-eshgham/",
+ "sheet": "https://gitarking.ir/#/song/mansour/ay-eshgham?transpose=-6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fay-eshgham-mansour.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mansour/ay-eshgham/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ آی عشقم از منصور: https://gitarking.ir/song/mansour/ay-eshgham/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nG#m  F#  E\nآی عشقم مگه نمیدونی که تو همونی که واسه قلبم آروم جونی\nF#  E  C#m  G#m\nآی عشقم کاشکی بدونی که تو میتونی به آرزوهام منو برسونی\nG#m  F#  E  F#  C#m  D#m  G#m\nآی عشقم تو بیا کنارم که بیقرارم آروم ندارم ... آی عشقم تنها نذارم با تو همیشه فصل بهارم\nG#m  C#m  F#  E  D#m\nخاطرت جمع عزیزم خودم هواتو دارم ... اگه باشی تو پیشم من دیگه هیچ غمی ندارم\nG#m  C#m  F#  E  D#m\nبودنت در کنارم برام مثل یه خوابه ... بذار واضح تر بگم عشق تو یک عشق نابه\n↻\n↻ تکرار «آی عشقم...»\n\n[بند ۲]\nG#m  F#\nمگه میشه مگه داریم تو کل دنیا کسی بتونه مثل تو باشه\nF#  E  G#m\nمگه میشه یه آدم از عشق گاهی شبیه دیوونه ها شه\nG#m  F#\nتورو من از همین دقیقه محاله دیگه تنها بذارم\nF#  E  G#m\nتوی دنیا هیچ آرزویی به جز رسیدن به تو ندارم"
+}

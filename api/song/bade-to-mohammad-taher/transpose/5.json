@@ -1,0 +1,45 @@
+{
+ "slug": "bade-to-mohammad-taher",
+ "title": "بعد تو",
+ "artist": "محمد طاهر",
+ "key": "Cm",
+ "originalKey": "Gm",
+ "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Cm",
+  "Gm",
+  "Fm",
+  "Eb",
+  "Ab",
+  "A#"
+ ],
+ "url": "https://gitarking.ir/song/mohammad-taher/bade-to/",
+ "canonical": "https://gitarking.ir/song/mohammad-taher/bade-to/",
+ "sheet": "https://gitarking.ir/#/song/mohammad-taher/bade-to?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbade-to-mohammad-taher.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohammad-taher/bade-to/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بعد تو از محمد طاهر: https://gitarking.ir/song/mohammad-taher/bade-to/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nCm\nقبل تو همه چی سرد بود/نگاهم به دنیا بد بود\nGm  Fm\nاومدی شدی زندگیم/همه چی تغییر کرد زود\nEb  Fm  Ab  Gm\nبعد تو هنوز تنهام\n\n[همخوان]\nCm\nمن هنوز حالم بده یه درد عمیق به قلبم زده\nGm\nمنو به دوریت عادت نده که این دل هنوز وابستته\nFm\nمن هنوز حالم بده یه درد عمیق به قلبم زده\nGm  Cm-  A#\nمنو به دوریت عادت نده که این دل هنوز وابستته وابستته\n\n[بند ۲]\nCm\nدرد تو کل جونم پیچیده نمیتونم آروم بمونم\nGm  Gm-  Fm\nبگو چی شد تو زندگیمون که تو عوض شدی و من همونم همونم\nAb  Fm  A#\nخاطراتمونو چطور فراموش میکنی بگو بدونم\nGm  Cm\nآره هنوز همون دیوونتم جهنمه برام حتی خونم"
+}

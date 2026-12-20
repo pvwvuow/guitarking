@@ -1,0 +1,44 @@
+{
+ "slug": "asheghoune-payam-shiari",
+ "title": "عاشقونه",
+ "artist": "پیام شیاری",
+ "key": "D#m",
+ "originalKey": "Cm",
+ "transpose": 3,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "D#m",
+  "Db",
+  "B",
+  "A#",
+  "G#m"
+ ],
+ "url": "https://gitarking.ir/song/payam-shiari/asheghoune/",
+ "canonical": "https://gitarking.ir/song/payam-shiari/asheghoune/",
+ "sheet": "https://gitarking.ir/#/song/payam-shiari/asheghoune?transpose=3&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghoune-payam-shiari.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/payam-shiari/asheghoune/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عاشقونه از پیام شیاری: https://gitarking.ir/song/payam-shiari/asheghoune/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nD#m\nعشق می‌تونه ساده باشه مثل تو\nDb\nعاشقونه اتفاق بیفته و\nB  A#\nمثل چشمات واسه من زندگی باشه\nD#m\nحس چشمات خود عشقه که منو\nDb\nمی‌بره تا ته عاشق شدن و\nB  A#\nاز نگاهم همه حرفامو می‌خونه\n\n[همخوان]\nD#m  B  G#m  Db\nدو تا دیوونه یکی مجنونه عاشقی سهم دوتامونه\nDb  B  Db  D#m\nدو تا وابسته دو تا دلبسته عشقا از هم نمی‌شن خسته\nD#m  B  G#m  Db\nدو تا دیوونه لیلی و مجنونه عاشقی سهم دوتامونه\nDb  B  Db  D#m\nدو تا وابسته یکی من دلبسته عشقا از هم نمی‌شن خسته\n\n[بند 2]\nDb  D#m\nآره عشق یه حس سادست\nDb  D#m\nتب چشمات فوق‌العادست\nDb  B\nوقتی نزدیکمی بدجور\nDb  D#m\nریتم قلبم بی‌ارادست"
+}

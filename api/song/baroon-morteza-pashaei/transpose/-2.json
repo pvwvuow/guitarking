@@ -1,0 +1,46 @@
+{
+ "slug": "baroon-morteza-pashaei",
+ "title": "بارون",
+ "artist": "مرتضی پاشایی",
+ "key": "Dm",
+ "originalKey": "Em",
+ "transpose": -2,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "C",
+  "A#",
+  "F",
+  "Am",
+  "Gm",
+  "A"
+ ],
+ "url": "https://gitarking.ir/song/morteza-pashaei/baroon/",
+ "canonical": "https://gitarking.ir/song/morteza-pashaei/baroon/",
+ "sheet": "https://gitarking.ir/#/song/morteza-pashaei/baroon?transpose=-2&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbaroon-morteza-pashaei.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/morteza-pashaei/baroon/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بارون از مرتضی پاشایی: https://gitarking.ir/song/morteza-pashaei/baroon/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nDm  C  A#\nمن به تو حق میدم از من دلخوری\nA#  C  Dm\nمسئولی پیش اونکه بودی دنیاش\nF  Am  Gm\nمن به تو حق میدم اینجوری بری\nA#  C  Gm\nاونکه نمیخواد زیر بارون باشی\n\n[بند 2]\nA  C  Gm\nامشب و پیشم بمون طاقت بیار\nF  Gm  A\nبارون گرفته تو هوای چشماش\nA  Dm\nزیر این بارون که سرما میخوری\nDm  C  A#\nحق داری ترکم کنی اما بمون\n\n[بند 3]\nDm  C  A#\nاز تمام آدمای روزگار\nF  Am  Gm\nتو نباید توی این ساعت بری\nF  Am  Gm\nمن پناه آورده بودم سمت تو\nA  C  Gm\nمن زیادی عاشقت بودم همین\n\n[بند 4]\nA  C  Gm\nمن تورو از دست دادم عشق من\nA  Dm\nشد دلیل اینکه تو راحت بری\nA  Dm\nجا نداره واسه من قلب تو\nDm  C  A#\nدل سپردم تا بمونی پیش من\n\n[بند 5]\nDm  C  A#  Dm\nدل تو زدم و دل بریدی از من\nF  Am  Gm\nواسه هرچی غیر من دل زدی\nA#  C  Dm\nاشکامو دیدی دست کشیدی از من\nA  C  Gm\nمشکلت من بودم انگار عشق من\n\n[بند 6]\nA#  C  Gm\nاین آخرین حرف منو قانع کن\nA  Dm\nیک تنه تو قلب این مشکل زدی\nF  Gm  A\nغیر از علاقه تو چی دیدی از من\nDm  C  A#  Dm\nنمیشه بری من حرف دارم آروم باش"
+}

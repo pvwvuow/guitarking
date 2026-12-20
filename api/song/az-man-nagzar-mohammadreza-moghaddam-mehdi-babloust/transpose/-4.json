@@ -1,0 +1,46 @@
+{
+ "slug": "az-man-nagzar-mohammadreza-moghaddam-mehdi-babloust",
+ "title": "از من نگذر",
+ "artist": "محمدرضا مقدم و مهدی بابلوست",
+ "key": "Fm",
+ "originalKey": "Am",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Fm",
+  "Gb",
+  "G#",
+  "A#m",
+  "D#m",
+  "FmC",
+  "↻"
+ ],
+ "url": "https://gitarking.ir/song/mohammadreza-moghaddam-mehdi-babloust/az-man-nagzar/",
+ "canonical": "https://gitarking.ir/song/mohammadreza-moghaddam-mehdi-babloust/az-man-nagzar/",
+ "sheet": "https://gitarking.ir/#/song/mohammadreza-moghaddam-mehdi-babloust/az-man-nagzar?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohammadreza-moghaddam-mehdi-babloust/az-man-nagzar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ از من نگذر از محمدرضا مقدم و مهدی بابلوست: https://gitarking.ir/song/mohammadreza-moghaddam-mehdi-babloust/az-man-nagzar/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند ۱]\nFm  Gb  G#  Gb\nمیری به روت نمیاری که من اینجا / بد جوری انگاری دلم گیره نفسم میره\nFm  Gb  G#  Gb  G#\nبودنم واست خیلی نفس گیره / میدونم بعد تو حالم خیلی دلگیره\n\n[همخوان]\nG#-  Gb-  Fm  A#m  D#m  FmC  Gb-  G#-  Fm\nاز من نگذر که من این روزا رو با یاد تو میگذرونم  میگذرونم\nG#  A#m  D#m  G#  Fm-  A#m\nوقتی رفتی انتظار یه خبر از تو از این و اونم اونم\nG#-  Gb-  Fm  D#m-  A#m  FmC  Gb  G#-  Fm\nمن این حال و هوا رو خیلی وقته بی تو دارم طاقت میارم میارم\nG#  D#m-  A#m  G#  Fm  A#m\nبرگرد به من مثل گذشته تو مهربون باش بمون کنارم\n\n[بند ۲]\nA#m  G#  A#m  G#  A#m\nمن، با این قلب دیوونه، که آروم نمیمونه\nGb  G#  Fm\nتو سینه باز هوای تو رو کرده و خوب میدونه\nG#  Gb  Fm-  D#m\nکه دیگه بی تو باید عمری و تنها بمونه ، دله دیوونه دیوونه\nA#m  G#  A#m  G#  A#m\nمن، با این حال دیوونم که آروم نمیمونم\nGb  G#  Fm\nنباشی حال و روزم بد تر از این میشه میدونم\nG#  Gb  Fm-  D#m\nتو اونقدر مهربونی نمیذاری تنها بمونم ، عشق دیوونم دیوونم\n↻\nاز من نگذر..."
+}

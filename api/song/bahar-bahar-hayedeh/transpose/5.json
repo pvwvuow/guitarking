@@ -5,6 +5,7 @@
  "key": "Gm",
  "originalKey": "Dm",
  "transpose": 5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
  "chords": [
   "Gm",
   "F",
@@ -12,7 +13,32 @@
   "Dm",
   "C"
  ],
- "url": "https://pvwvuow.github.io/guitarking/song/bahar-bahar-hayedeh/",
- "image": "https://pvwvuow.github.io/guitarking/api/song/bahar-bahar-hayedeh.svg",
- "text": "[همخوان (بین بندها تکرار می‌شود)]\nGm  F\nبهار بهار،  باز اومده دوباره\nEb  Dm\nباز تموم دل‌ها  چه بی‌قراره\nGm  F\nاما برای من،  دور ز خونه\nEb  Dm  Gm\nبهارا هم مثل  خزون  می‌مونه\n\n[بند ۱]\nF\nبهار خونه  بوی دیگه داره\nEb  Dm\nهوای خونه  همیشه بهاره\nGm  F\nاما برای من،  دور ز خونه\nEb  Dm  Gm\nبهارا هم مثل  خزون  می‌مونه\n\n[بند ۲]\nC  Gm\nخونه هزار هزارتا  یاد و یادگاری داره\nF  Eb  Dm\nبچگی و قلک و عیدی به یادم میاره\nC  Gm\nگلدون یاس رازقی،  بنفشه‌های باغچه\nF  Eb  Gm\nآیینه و شمعدون جهاز مادرو  تو  طاقچه"
+ "url": "https://gitarking.ir/song/hayedeh/bahar-bahar/",
+ "canonical": "https://gitarking.ir/song/hayedeh/bahar-bahar/",
+ "sheet": "https://gitarking.ir/#/song/hayedeh/bahar-bahar?transpose=5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahar-bahar-hayedeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/hayedeh/bahar-bahar/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بهار بهار از هایده: https://gitarking.ir/song/hayedeh/bahar-bahar/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[همخوان (بین بندها تکرار می‌شود)]\nGm  F\nبهار بهار،  باز اومده دوباره\nEb  Dm\nباز تموم دل‌ها  چه بی‌قراره\nGm  F\nاما برای من،  دور ز خونه\nEb  Dm  Gm\nبهارا هم مثل  خزون  می‌مونه\n\n[بند ۱]\nGm  F\nبهار خونه  بوی دیگه داره\nEb  Dm\nهوای خونه  همیشه بهاره\nGm  F\nاما برای من،  دور ز خونه\nEb  Dm  Gm\nبهارا هم مثل  خزون  می‌مونه\n\n[بند ۲]\nC  Gm\nخونه هزار هزارتا  یاد و یادگاری داره\nF  Eb  Dm\nبچگی و قلک و عیدی به یادم میاره\nC  Gm\nگلدون یاس رازقی،  بنفشه‌های باغچه\nF  Eb  Gm\nآیینه و شمعدون جهاز مادرو  تو  طاقچه"
 }

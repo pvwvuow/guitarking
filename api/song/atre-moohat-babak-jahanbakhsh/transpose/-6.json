@@ -1,0 +1,45 @@
+{
+ "slug": "atre-moohat-babak-jahanbakhsh",
+ "title": "عطر موهات",
+ "artist": "بابک جهانبخش",
+ "key": "Dm",
+ "originalKey": "G#m",
+ "transpose": -6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Dm",
+  "A#",
+  "Gm",
+  "F",
+  "D#",
+  "Cm"
+ ],
+ "url": "https://gitarking.ir/song/babak-jahanbakhsh/atre-moohat/",
+ "canonical": "https://gitarking.ir/song/babak-jahanbakhsh/atre-moohat/",
+ "sheet": "https://gitarking.ir/#/song/babak-jahanbakhsh/atre-moohat?transpose=-6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-moohat-babak-jahanbakhsh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/babak-jahanbakhsh/atre-moohat/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ عطر موهات از بابک جهانبخش: https://gitarking.ir/song/babak-jahanbakhsh/atre-moohat/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[اینترو]\nDm  A#  Dm  A#\n— — — —\n\n[بند اول]\nDm  Gm  F-  D#\nزندگیمو با خودت بردی ولی تا می‌شد خاطره جا گذاشتی\nGm  F  D#\nرو تموم لحظه‌های خوبمون چشماتو بستی و پا گذاشتی\nDm  A#  Gm  F-  D#\nتنهایی سهم من از عشق توئه منی که زیاده خواهی کردم\nGm  F  D#  Dm\nوقتی ساکتو می‌بستی ندیدی قبل تو قلبمو راهی کردم\n\n[همخوان]\nGm  Dm  A#-\nغم دوری تو از کنار من حتی وقتایی که شادم نمیره\nD#  F  Gm-  F  D#  Dm  Cm\nهرچقد دور شده باشی بازم عطر موهاتو که یادم نمیره\nF  Gm-  F  D#  A#  Cm\nساده دل کندی از این عشق ولی دل من اگه بخوادم نمیره\n\n[میان‌نوازی]\nDm  Gm  Cm  Dm  A#  Dm  D#\n— — — — — — —\n\n[بند دوم]\nDm  Cm  D#-  Gm  F  D#  Dm\nاین همه عکسی که جا مونده ازت شک ندارم عمرمو میده به باد\nA#  F  D#  Dm-  D#-  Cm\nیقه‌مو می‌گیره پرت می‌کنه سمت هر خاطره که دلش بخواد\nD#  F  Gm  F  D#  Dm\nهنوز آروم‌ترین جای جهان واسه من میون آغوش توئه\nA#  F  D#  Dm  Cm\nمقصد هر شب دلتنگی‌هام گوشی همیشه خاموش توئه\n\n[میان‌نوازی]\nF  Cm\n— —\n\n[همخوان (تکرار)]\nDm  Gm  Dm\nغم دوری تو از کنار من حتی وقتایی که شادم نمیره\nCm  F  Gm-  F  D#  Dm  Cm\nهرچقد دور شده باشی بازم عطر موهاتو که یادم نمیره\nF  Gm  F  D#  A#  Cm\nساده دل کندی از این عشق ولی دل من اگه بخوادم نمیره\n\n[اوترو]\nDm\n—"
+}

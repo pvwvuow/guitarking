@@ -1,0 +1,44 @@
+{
+ "slug": "basame-behnam-bani",
+ "title": "بسمه",
+ "artist": "بهنام بانی",
+ "key": "G#m",
+ "originalKey": "Cm",
+ "transpose": -4,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "G#m",
+  "D#m",
+  "C#m",
+  "E",
+  "Gb"
+ ],
+ "url": "https://gitarking.ir/song/behnam-bani/basame/",
+ "canonical": "https://gitarking.ir/song/behnam-bani/basame/",
+ "sheet": "https://gitarking.ir/#/song/behnam-bani/basame?transpose=-4&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbasame-behnam-bani.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/behnam-bani/basame/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بسمه از بهنام بانی: https://gitarking.ir/song/behnam-bani/basame/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nG#m  D#m  G#m  D#m\nبسمه هرچی تنها شدم شکستم دیگه بسمه / دلمو بازی نمیدم\nG#m  C#m  E  D#m\nدیگه بسمه تنهایی / بزار حس کنم اینجایی / تو که میدونی هنوزم زخمه دلم\nG#m  C#m  E  D#m\nتو بری همه چی داغونه / همه چیه منی دیوونه / چجوری جداییتو بفهمه دلم\n\n[همخوان]\nG#m  Gb  E  D#m\nنرو رد نشو از دله سادم / نرو من که اجازه ندادم / نرو لعنتی اشک یه مرد و نریز\nG#m  Gb  E  D#m\nنرو بسه غرورم و نشکن / نگو خسته شدی دیگه از من / نرو لعنتی هیچکی شبیه تو نیس\n\n[بند 2]\nG#m  E-  Gb-  G#m  C#m-  D#m-  E  E  D#m\nچی به روز تو اومده آخه بگو / پس علاقه و عشق تو کو / چرا انقد چرا انقد سردی باهام\nG#m  E-  Gb-  G#m  C#m-  D#m-  E  E  D#m\nبخاطر من بگو اون که دل تو رو برده کیه / بگو فرقی که داره چیه / تو چرا تو چرا بد کردی باهام"
+}

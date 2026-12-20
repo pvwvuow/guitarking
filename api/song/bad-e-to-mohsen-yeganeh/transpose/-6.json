@@ -1,0 +1,43 @@
+{
+ "slug": "bad-e-to-mohsen-yeganeh",
+ "title": "بعد تو",
+ "artist": "محسن یگانه",
+ "key": "Gm",
+ "originalKey": "C#m",
+ "transpose": -6,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "Gm",
+  "F",
+  "D#",
+  "Dm"
+ ],
+ "url": "https://gitarking.ir/song/mohsen-yeganeh/bad-e-to/",
+ "canonical": "https://gitarking.ir/song/mohsen-yeganeh/bad-e-to/",
+ "sheet": "https://gitarking.ir/#/song/mohsen-yeganeh/bad-e-to?transpose=-6&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbad-e-to-mohsen-yeganeh.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/mohsen-yeganeh/bad-e-to/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ بعد تو از محسن یگانه: https://gitarking.ir/song/mohsen-yeganeh/bad-e-to/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nGm  F  D#  Gm  D#  Dm\nتمومه آدما رو بعد تو بخشیدم همه رو بخشیدم اما تو رو نه\nGm  F  D#  Gm  D#  Dm\nدلیله دردامو بعد تو فهمیدم همه رو فهمیدم اما تو رو نه\nGm  F  D#  Dm\nچه زخمی جا مونده رو دله وامونده داره دیوونه میکنه منو یه عالم خاطره\nGm  F  D#  Dm  Gm\nمیگم نمیدونست میگم نمیتونست خدا که میتونست چرا گذاشت بره\n\n[بند 2]\nGm  F  D#  F\nدلیله دردامو بعد تو فهمیدم , بعد تو فهمیدم غمه عالم چیه\nGm  F  D#  F\nکسی نمیدونه کسی چه میدونه شبایه دلتنگی تو خیالم کیه\nچه زخمی جا مونده رو دله وامونده ..."
+}

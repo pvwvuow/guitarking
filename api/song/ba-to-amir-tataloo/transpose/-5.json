@@ -1,0 +1,46 @@
+{
+ "slug": "ba-to-amir-tataloo",
+ "title": "با تو",
+ "artist": "امیر تتلو",
+ "key": "F#m",
+ "originalKey": "Bm",
+ "transpose": -5,
+ "transposeUnit": "semitone (نیم‌پرده / one fret)",
+ "chords": [
+  "F#m",
+  "C#m",
+  "E",
+  "Bm",
+  "B",
+  "D",
+  "C#"
+ ],
+ "url": "https://gitarking.ir/song/amir-tataloo/ba-to/",
+ "canonical": "https://gitarking.ir/song/amir-tataloo/ba-to/",
+ "sheet": "https://gitarking.ir/#/song/amir-tataloo/ba-to?transpose=-5&sheet=1",
+ "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+ "sheetImagesByTranspose": {
+  "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-6": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D-6%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-5": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-4": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D-4%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-3": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D-3%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-2": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D-2%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
+  "-1": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D-1%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480"
+ },
+ "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fba-to-amir-tataloo.svg%3Ftranspose%3D-5%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
+ "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
+ "attribution": {
+  "source": "GuitarKing — گیتارکینگ",
+  "canonical": "https://gitarking.ir/song/amir-tataloo/ba-to/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ با تو از امیر تتلو: https://gitarking.ir/song/amir-tataloo/ba-to/",
+  "site": "https://gitarking.ir/"
+ },
+ "text": "[بند 1]\nF#m  C#m  F#m  C#m\nتو بهم دادی آرامش و حالا که ... دل من باهات شکر با تو انگار همه چی آماده شد نمی خواد ... که بگیری آمارشو\nE  Bm  B\nبدنت رو جفت تنم غیر بغلت که شبا خوابم نمیبره\nD  C#\nیکی رو دارم که فقط مال منه می خواد با من بمیره\nF#m  C#m  Bm  E\nبا تو... نمیبرم با حتی یه آدم ناتو ... نمیدم دسته احدی آتو ... نمیگیره هیچکسی جاتو\n\n[بند 2]\nF#m  C#m\nنمیدونم برا چی با تو خوبه همه چی ... میشه که ساعتا باهم تنها بیخیال همه شیم اصلا\nBm  E\nپیشه همه بده شیم از شلوغیا زده شیم ... نفسامون وصله جدا ممکنه که خفه شیم\nF#m  C#m\nبا تو انگار همه چی مطلوبه ببین ... چه قدر مرام و معرفت خوبه\nF#m  C#m\nهر چقدر گذشته ها بد بوده ولی ... باز نیست مثل ما توی این محدوده\n\n[بند 3]\nE  Bm  B\nهمه چیزو واسه اینکه دلت کناره دلم باشه من ساختم\nD  C#\nکی گفته اونایی که مال همن اونایی که عاشقن باختن"
+}
