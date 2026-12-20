@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: Bm، F#m، G، A
-- صفحه: https://gitarking.ir/song/ay-mehraboonam-yousef-zamani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ay-mehraboonam-yousef-zamani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/yousef-zamani/ay-mehraboonam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yousef-zamani/ay-mehraboonam?transpose=0&sheet=1
 
 ```
 [بند 1]

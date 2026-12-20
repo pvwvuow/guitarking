@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Em، Bm، F#، G، A، F#m
-- صفحه: https://gitarking.ir/song/alo-amir-tataloo/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alo-amir-tataloo?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amir-tataloo/alo/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-tataloo/alo?transpose=0&sheet=1
 
 ```
 [بند 1]

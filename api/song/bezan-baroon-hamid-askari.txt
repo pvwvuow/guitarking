@@ -1,6 +1,6 @@
 آکورد آهنگ بزن بارون از حمید عسکری
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/bezan-baroon-hamid-askari/
+منبع: گیتارکینگ https://gitarking.ir/song/hamid-askari/bezan-baroon/
 
 [بند 1]
 F#m  D  F#m  F#m6  F#m
@@ -26,4 +26,4 @@ F#m  F#  Bm
 C  F#m
 چقد غمگینم و تنهام چقد میخوام که باز بارون بباره
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/bezan-baroon-hamid-askari/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hamid-askari/bezan-baroon/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

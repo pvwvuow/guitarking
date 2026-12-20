@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، A، Gm
-- صفحه: https://gitarking.ir/song/bia-benevisim-mahasti/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bia-benevisim-mahasti?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mahasti/bia-benevisim/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mahasti/bia-benevisim?transpose=0&sheet=1
 
 ```
 [همخوان]

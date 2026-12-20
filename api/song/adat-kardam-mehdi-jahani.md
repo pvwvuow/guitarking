@@ -2,8 +2,8 @@
 
 - گام: B
 - آکوردها: C#m، G#m، A، B
-- صفحه: https://gitarking.ir/song/adat-kardam-mehdi-jahani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/adat-kardam-mehdi-jahani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-jahani/adat-kardam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-jahani/adat-kardam?transpose=0&sheet=1
 
 ```
 [بند 1]

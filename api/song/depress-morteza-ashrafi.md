@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Dm، Cm، Eb، F، D
-- صفحه: https://gitarking.ir/song/depress-morteza-ashrafi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/depress-morteza-ashrafi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/morteza-ashrafi/depress/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/morteza-ashrafi/depress?transpose=0&sheet=1
 
 ```
 [بند 1]

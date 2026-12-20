@@ -1,6 +1,6 @@
 آکورد آهنگ بهترین اتفاق از امو بند
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/behtarin-etefagh-emo-band/
+منبع: گیتارکینگ https://gitarking.ir/song/emo-band/behtarin-etefagh/
 
 [بند 1]
 C#m  G#m  A  G#m
@@ -16,4 +16,4 @@ C#m  G#m  A  G#m
 C#m  G#m  A  G#m
 چشمات اخه تمومه زندگیم شده از تو حسی تو دلم کم نشده باید تو بمونی فقط مال خود من
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/behtarin-etefagh-emo-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/emo-band/behtarin-etefagh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

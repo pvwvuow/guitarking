@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Gm، Ab، Fm، Bb
-- صفحه: https://gitarking.ir/song/bi-to-boodan-roozbeh-bemani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bi-to-boodan-roozbeh-bemani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/roozbeh-bemani/bi-to-boodan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roozbeh-bemani/bi-to-boodan?transpose=0&sheet=1
 
 ```
 [بند ۱]

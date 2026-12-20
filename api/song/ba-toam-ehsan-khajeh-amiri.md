@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Ab، Gb، Fm، Bb، Bb7، Ebm، ↻
-- صفحه: https://gitarking.ir/song/ba-toam-ehsan-khajeh-amiri/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ba-toam-ehsan-khajeh-amiri?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ehsan-khajeh-amiri/ba-toam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ehsan-khajeh-amiri/ba-toam?transpose=0&sheet=1
 
 ```
 [بند 1]

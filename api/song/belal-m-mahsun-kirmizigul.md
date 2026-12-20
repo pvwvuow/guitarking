@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، C، ، D، Bm
-- صفحه: https://gitarking.ir/song/belal-m-mahsun-kirmizigul/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/belal-m-mahsun-kirmizigul?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mahsun-kirmizigul/belal-m/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mahsun-kirmizigul/belal-m?transpose=0&sheet=1
 
 ```
 [بند 1]

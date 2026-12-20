@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، A، G، F#
-- صفحه: https://gitarking.ir/song/age-ye-rooz-beri-safar-faramarz-aslani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/age-ye-rooz-beri-safar-faramarz-aslani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/faramarz-aslani/age-ye-rooz-beri-safar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/faramarz-aslani/age-ye-rooz-beri-safar?transpose=0&sheet=1
 
 ```
 [بند ۱]

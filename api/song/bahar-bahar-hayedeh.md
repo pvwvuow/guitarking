@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Bb، Am، G
-- صفحه: https://gitarking.ir/song/bahar-bahar-hayedeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bahar-bahar-hayedeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hayedeh/bahar-bahar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hayedeh/bahar-bahar?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]

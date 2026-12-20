@@ -2,8 +2,8 @@
 
 - گام: Ab
 - آکوردها: Bbm، Ab، F#، Fm، D#m، C#
-- صفحه: https://gitarking.ir/song/40-daraje-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/40-daraje-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/40-daraje/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/40-daraje?transpose=0&sheet=1
 
 ```
 [بند 1]

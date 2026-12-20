@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، Em، A، Bm، G
-- صفحه: https://gitarking.ir/song/bilmece-ilyas-yalcintas/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bilmece-ilyas-yalcintas?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ilyas-yalcintas/bilmece/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ilyas-yalcintas/bilmece?transpose=0&sheet=1
 
 ```
 [برگه]

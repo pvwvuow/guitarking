@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: E، G#m، Bm، Am، C#m، A، B، ↻
-- صفحه: https://gitarking.ir/song/baad-to-ehsan-khajeh-amiri/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/baad-to-ehsan-khajeh-amiri?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ehsan-khajeh-amiri/baad-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ehsan-khajeh-amiri/baad-to?transpose=0&sheet=1
 
 ```
 [بند 1]

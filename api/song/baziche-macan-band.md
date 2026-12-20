@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، F، G، E
-- صفحه: https://gitarking.ir/song/baziche-macan-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/baziche-macan-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/macan-band/baziche/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/macan-band/baziche?transpose=0&sheet=1
 
 ```
 [بند 1]

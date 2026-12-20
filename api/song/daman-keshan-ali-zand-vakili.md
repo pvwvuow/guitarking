@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، A، Em
-- صفحه: https://gitarking.ir/song/daman-keshan-ali-zand-vakili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/daman-keshan-ali-zand-vakili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-zand-vakili/daman-keshan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-zand-vakili/daman-keshan?transpose=0&sheet=1
 
 ```
 [بند ۱]

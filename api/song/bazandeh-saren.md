@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Am، Dm، Bb، C
-- صفحه: https://gitarking.ir/song/bazandeh-saren/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bazandeh-saren?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/saren/bazandeh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saren/bazandeh?transpose=0&sheet=1
 
 ```
 [بند ۱]

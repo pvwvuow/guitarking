@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، Em، G، F#، 
-- صفحه: https://gitarking.ir/song/chamedoon-rastak/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/chamedoon-rastak?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/rastak/chamedoon/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/rastak/chamedoon?transpose=0&sheet=1
 
 ```
 [بند ۱]

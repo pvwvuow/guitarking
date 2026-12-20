@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، A#m، C#، B، G#m، F#، G#
-- صفحه: https://gitarking.ir/song/boghz-morteza-pashaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/boghz-morteza-pashaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/morteza-pashaei/boghz/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/morteza-pashaei/boghz?transpose=0&sheet=1
 
 ```
 [بند 1]

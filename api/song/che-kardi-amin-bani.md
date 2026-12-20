@@ -2,8 +2,8 @@
 
 - گام: A#m
 - آکوردها: D#m، C#، A#m، B، G#m، ↻
-- صفحه: https://gitarking.ir/song/che-kardi-amin-bani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/che-kardi-amin-bani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amin-bani/che-kardi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amin-bani/che-kardi?transpose=0&sheet=1
 
 ```
 [بند 1]

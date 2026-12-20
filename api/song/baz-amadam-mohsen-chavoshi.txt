@@ -1,6 +1,6 @@
 آکورد آهنگ باز آمدم از محسن چاوشی
 گام: Bm
-منبع: گیتارکینگ https://gitarking.ir/song/baz-amadam-mohsen-chavoshi/
+منبع: گیتارکینگ https://gitarking.ir/song/mohsen-chavoshi/baz-amadam/
 
 [بند ۱]
 C#  Bm  C#  Bm
@@ -22,4 +22,4 @@ C#  D  Bm  C#
 C#  F#m  D  Bm  D  C#
 یارم به بازار آمده‌ست چالاک و هشیار آمده‌ست ور نه به بازارم چه کار وی را طلبکار آمدم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/baz-amadam-mohsen-chavoshi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mohsen-chavoshi/baz-amadam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

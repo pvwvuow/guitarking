@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، Bb، G#m، B، A#m، C#
-- صفحه: https://gitarking.ir/song/chalus-roozbeh-bemani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/chalus-roozbeh-bemani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/roozbeh-bemani/chalus/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roozbeh-bemani/chalus?transpose=0&sheet=1
 
 ```
 [بند 1]

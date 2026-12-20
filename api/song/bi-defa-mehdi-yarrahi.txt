@@ -1,6 +1,6 @@
 آکورد آهنگ بی‌دفاع از مهدی یراحی
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/bi-defa-mehdi-yarrahi/
+منبع: گیتارکینگ https://gitarking.ir/song/mehdi-yarrahi/bi-defa/
 
 [بند 1]
 F#m  D  F#m  F#m-  D-  Bm  E  Bm  F#m
@@ -26,4 +26,4 @@ C#m  D  Bm  F#m  C#m  D  Bm-  F#m
 ↻
 دری که بستم رو خودم …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/bi-defa-mehdi-yarrahi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mehdi-yarrahi/bi-defa/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

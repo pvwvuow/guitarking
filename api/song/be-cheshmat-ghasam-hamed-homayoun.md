@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، G#m، F#m، A، B
-- صفحه: https://gitarking.ir/song/be-cheshmat-ghasam-hamed-homayoun/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/be-cheshmat-ghasam-hamed-homayoun?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamed-homayoun/be-cheshmat-ghasam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamed-homayoun/be-cheshmat-ghasam?transpose=0&sheet=1
 
 ```
 [بند 1]

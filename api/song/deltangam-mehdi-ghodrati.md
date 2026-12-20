@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، G#m، B، F#m، A
-- صفحه: https://gitarking.ir/song/deltangam-mehdi-ghodrati/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/deltangam-mehdi-ghodrati?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ghodrati/deltangam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ghodrati/deltangam?transpose=0&sheet=1
 
 ```
 [بند 1]

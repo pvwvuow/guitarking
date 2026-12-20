@@ -1,6 +1,6 @@
 آکورد آهنگ آی مهربونم از یوسف زمانی
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/ay-mehraboonam-yousef-zamani/
+منبع: گیتارکینگ https://gitarking.ir/song/yousef-zamani/ay-mehraboonam/
 
 [بند 1]
 Bm  F#m
@@ -27,4 +27,4 @@ F#m  G  A
 خودت که بهتر از همه اینو میدونی تو همه فرق داری تو عزیز جونی
 هرچی دارم از وجودت سهممه دنیای من...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ay-mehraboonam-yousef-zamani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/yousef-zamani/ay-mehraboonam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

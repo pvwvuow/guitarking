@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: G#m، C#m، F#، Eb، E، D#m
-- صفحه: https://gitarking.ir/song/dele-gharib-amirabbas-golab-siamak-abbasi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dele-gharib-amirabbas-golab-siamak-abbasi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amirabbas-golab-siamak-abbasi/dele-gharib/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirabbas-golab-siamak-abbasi/dele-gharib?transpose=0&sheet=1
 
 ```
 [بند 1]

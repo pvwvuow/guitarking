@@ -1,6 +1,6 @@
 آکورد آهنگ دیدار از احمد سعیدی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/didar-ahmad-saeedi/
+منبع: گیتارکینگ https://gitarking.ir/song/ahmad-saeedi/didar/
 
 [بند 1]
 C#m  B  C#m  B
@@ -24,4 +24,4 @@ C#m  A  F#m  Ab  B  A  F#m
 ↻
 واست میشم همونی که باید باشم …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/didar-ahmad-saeedi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ahmad-saeedi/didar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

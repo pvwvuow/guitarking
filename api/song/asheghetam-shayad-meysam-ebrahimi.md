@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، Am6، C، D، Bm، E
-- صفحه: https://gitarking.ir/song/asheghetam-shayad-meysam-ebrahimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/asheghetam-shayad-meysam-ebrahimi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/meysam-ebrahimi/asheghetam-shayad/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/asheghetam-shayad?transpose=0&sheet=1
 
 ```
 [بند 1]

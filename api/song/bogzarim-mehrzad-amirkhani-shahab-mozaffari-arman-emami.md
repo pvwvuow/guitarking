@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Eb، Fm، Cm، Bb، Ab
-- صفحه: https://gitarking.ir/song/bogzarim-mehrzad-amirkhani-shahab-mozaffari-arman-emami/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bogzarim-mehrzad-amirkhani-shahab-mozaffari-arman-emami?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehrzad-amirkhani-shahab-mozaffari-arman-emami/bogzarim/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehrzad-amirkhani-shahab-mozaffari-arman-emami/bogzarim?transpose=0&sheet=1
 
 ```
 [بند 1]

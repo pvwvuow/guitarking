@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Gm، Am، C، Bb، F، ↻
-- صفحه: https://gitarking.ir/song/ashegh-shodan-mohsen-ebrahimzadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ashegh-shodan-mohsen-ebrahimzadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-ebrahimzadeh/ashegh-shodan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-ebrahimzadeh/ashegh-shodan?transpose=0&sheet=1
 
 ```
 [بند 1]

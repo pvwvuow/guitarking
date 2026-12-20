@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، F، G
-- صفحه: https://gitarking.ir/song/be-sooye-to-ali-zand-vakili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/be-sooye-to-ali-zand-vakili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-zand-vakili/be-sooye-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-zand-vakili/be-sooye-to?transpose=0&sheet=1
 
 ```
 [بند ۱]

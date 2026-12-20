@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، C#، B، Bb
-- صفحه: https://gitarking.ir/song/age-mimoondi-zaniar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/age-mimoondi-zaniar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/zaniar/age-mimoondi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zaniar/age-mimoondi?transpose=0&sheet=1
 
 ```
 [بند 1]

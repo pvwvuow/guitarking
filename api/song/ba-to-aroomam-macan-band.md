@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Am، Bb، C، ↻
-- صفحه: https://gitarking.ir/song/ba-to-aroomam-macan-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ba-to-aroomam-macan-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/macan-band/ba-to-aroomam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/macan-band/ba-to-aroomam?transpose=0&sheet=1
 
 ```
 [بند 1]

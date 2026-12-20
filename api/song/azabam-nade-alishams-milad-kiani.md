@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Fm، Cm، Bbm، Db، Eb، ↻
-- صفحه: https://gitarking.ir/song/azabam-nade-alishams-milad-kiani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/azabam-nade-alishams-milad-kiani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/alishams-milad-kiani/azabam-nade/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alishams-milad-kiani/azabam-nade?transpose=0&sheet=1
 
 ```
 [بند 1]

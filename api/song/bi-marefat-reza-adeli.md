@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Ab، Cm، Bb، Fm، ↻
-- صفحه: https://gitarking.ir/song/bi-marefat-reza-adeli/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bi-marefat-reza-adeli?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-adeli/bi-marefat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-adeli/bi-marefat?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، Gm، Am، C، F، A، ↻
-- صفحه: https://gitarking.ir/song/divoone-bazi-macan-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/divoone-bazi-macan-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/macan-band/divoone-bazi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/macan-band/divoone-bazi?transpose=0&sheet=1
 
 ```
 [بند 1]

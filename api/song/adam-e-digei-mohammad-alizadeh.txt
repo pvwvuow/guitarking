@@ -1,6 +1,6 @@
 آکورد آهنگ آدم دیگه ای از محمد علیزاده
 گام: F#
-منبع: گیتارکینگ https://gitarking.ir/song/adam-e-digei-mohammad-alizadeh/
+منبع: گیتارکینگ https://gitarking.ir/song/mohammad-alizadeh/adam-e-digei/
 
 [بند 1]
 A#m  F#  Ab  Fm  Bbm
@@ -20,4 +20,4 @@ A#m  F#  Ab  Fm  Bbm
 بیشتر از من کی میتونست...
 هر بار یه آدم دیگه ای انگار
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/adam-e-digei-mohammad-alizadeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mohammad-alizadeh/adam-e-digei/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

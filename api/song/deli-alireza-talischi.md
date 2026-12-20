@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، G، F، Em، Dm، C، ↻
-- صفحه: https://gitarking.ir/song/deli-alireza-talischi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/deli-alireza-talischi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/alireza-talischi/deli/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-talischi/deli?transpose=0&sheet=1
 
 ```
 [بند 1]

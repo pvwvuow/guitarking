@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، F، Eb، Cm، Dm، Bb، ↻
-- صفحه: https://gitarking.ir/song/baz-dareh-baroon-migireh-ali-hyper/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/baz-dareh-baroon-migireh-ali-hyper?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-hyper/baz-dareh-baroon-migireh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-hyper/baz-dareh-baroon-migireh?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، A، B، G#m، C#m
-- صفحه: https://gitarking.ir/song/del-nadaram-garsha-rezaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/del-nadaram-garsha-rezaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/garsha-rezaei/del-nadaram/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/garsha-rezaei/del-nadaram?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: F#m، Bm، Em، A، G، ↻
-- صفحه: https://gitarking.ir/song/adelaneh-nist-reza-bahram/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/adelaneh-nist-reza-bahram?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-bahram/adelaneh-nist/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-bahram/adelaneh-nist?transpose=0&sheet=1
 
 ```
 [بند 1]

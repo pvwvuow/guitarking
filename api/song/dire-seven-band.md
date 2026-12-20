@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، C#، Bbm، Fm، Eb، Ab
-- صفحه: https://gitarking.ir/song/dire-seven-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dire-seven-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/seven-band/dire/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/seven-band/dire?transpose=0&sheet=1
 
 ```
 [بند 1]

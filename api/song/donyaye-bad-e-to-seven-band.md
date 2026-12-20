@@ -2,8 +2,8 @@
 
 - گام: C#
 - آکوردها: D#m، G#m، F#، C#، B، Bbm
-- صفحه: https://gitarking.ir/song/donyaye-bad-e-to-seven-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/donyaye-bad-e-to-seven-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/seven-band/donyaye-bad-e-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/seven-band/donyaye-bad-e-to?transpose=0&sheet=1
 
 ```
 [بند 1]

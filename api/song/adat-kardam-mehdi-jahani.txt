@@ -1,6 +1,6 @@
 آکورد آهنگ عادت کردم از مهدی جهانی
 گام: B
-منبع: گیتارکینگ https://gitarking.ir/song/adat-kardam-mehdi-jahani/
+منبع: گیتارکینگ https://gitarking.ir/song/mehdi-jahani/adat-kardam/
 
 [بند 1]
 C#m  G#m  A  B  C#m  G#m  A  B
@@ -37,4 +37,4 @@ C#m  G#m  A  B
 دیوونم دیوونتم به خدا نمیشم از تو جدا همراهمی
 عادت کردم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/adat-kardam-mehdi-jahani/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mehdi-jahani/adat-kardam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

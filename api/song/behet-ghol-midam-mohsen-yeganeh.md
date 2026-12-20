@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، B، A، G#
-- صفحه: https://gitarking.ir/song/behet-ghol-midam-mohsen-yeganeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behet-ghol-midam-mohsen-yeganeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-yeganeh/behet-ghol-midam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-yeganeh/behet-ghol-midam?transpose=0&sheet=1
 
 ```
 [ورس ۱]

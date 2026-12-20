@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، Em، A، Bm، G، F#
-- صفحه: https://gitarking.ir/song/atesle-oynama-erol-evgin-sila/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/atesle-oynama-erol-evgin-sila?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/erol-evgin-sila/atesle-oynama/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/erol-evgin-sila/atesle-oynama?transpose=0&sheet=1
 
 ```
 [بند 1]

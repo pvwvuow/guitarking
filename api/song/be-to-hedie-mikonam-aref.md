@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، A، Em، F#، G، F#7، ↻
-- صفحه: https://gitarking.ir/song/be-to-hedie-mikonam-aref/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/be-to-hedie-mikonam-aref?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/aref/be-to-hedie-mikonam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aref/be-to-hedie-mikonam?transpose=0&sheet=1
 
 ```
 [بند 1]

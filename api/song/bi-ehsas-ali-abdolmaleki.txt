@@ -1,6 +1,6 @@
 آکورد آهنگ بی احساس از علی عبدالمالکی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/bi-ehsas-ali-abdolmaleki/
+منبع: گیتارکینگ https://gitarking.ir/song/ali-abdolmaleki/bi-ehsas/
 
 [بند 1]
 C#m  G#m  A  F#m  E
@@ -24,4 +24,4 @@ A  G#m  F#m  G#m  E-  B
 ↻
 بی احساس …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/bi-ehsas-ali-abdolmaleki/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ali-abdolmaleki/bi-ehsas/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

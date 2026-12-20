@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، G#m، F#m، A، B، ↻
-- صفحه: https://gitarking.ir/song/delbar-jan-shahab-mozaffari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/delbar-jan-shahab-mozaffari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shahab-mozaffari/delbar-jan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/delbar-jan?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Gm، Bb، C، Cm، Ab، Fm
-- صفحه: https://gitarking.ir/song/bia-inja-behnam-bani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bia-inja-behnam-bani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/behnam-bani/bia-inja/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behnam-bani/bia-inja?transpose=0&sheet=1
 
 ```
 [بند ۱]

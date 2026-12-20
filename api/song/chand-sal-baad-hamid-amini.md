@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، C، Am، F، Gm
-- صفحه: https://gitarking.ir/song/chand-sal-baad-hamid-amini/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/chand-sal-baad-hamid-amini?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-amini/chand-sal-baad/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-amini/chand-sal-baad?transpose=0&sheet=1
 
 ```
 [بند 1]

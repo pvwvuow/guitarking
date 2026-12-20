@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، F، G، Em، C، A، E، Dm، ↻
-- صفحه: https://gitarking.ir/song/asheghane-hamed-homayoun/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/asheghane-hamed-homayoun?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamed-homayoun/asheghane/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamed-homayoun/asheghane?transpose=0&sheet=1
 
 ```
 [بند 1]

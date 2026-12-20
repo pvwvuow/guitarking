@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، F، G، Dm، A7
-- صفحه: https://gitarking.ir/song/bara-ye-akharin-bar-ehsan-khajeh-amiri/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bara-ye-akharin-bar-ehsan-khajeh-amiri?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ehsan-khajeh-amiri/bara-ye-akharin-bar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ehsan-khajeh-amiri/bara-ye-akharin-bar?transpose=0&sheet=1
 
 ```
 [بند ۱]

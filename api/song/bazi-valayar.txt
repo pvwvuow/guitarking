@@ -1,6 +1,6 @@
 آکورد آهنگ بازی از والایار
 گام: Em
-منبع: گیتارکینگ https://gitarking.ir/song/bazi-valayar/
+منبع: گیتارکینگ https://gitarking.ir/song/valayar/bazi/
 
 [اینترو]
 Em  F  G  Dm  F  G  F  Em  Em
@@ -48,4 +48,4 @@ Em  F  G
 G  F  Dm  G  F  Em
 حیفه بخوایم از هم جدا باشیم من خیلی وقته با تو هم‌خونم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/bazi-valayar/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/valayar/bazi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -2,8 +2,8 @@
 
 - گام: A
 - آکوردها: C#m، A، G#m، B، F#
-- صفحه: https://gitarking.ir/song/cheshmanat-arezoost-ehaam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/cheshmanat-arezoost-ehaam?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ehaam/cheshmanat-arezoost/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ehaam/cheshmanat-arezoost?transpose=0&sheet=1
 
 ```
 [بند 1]

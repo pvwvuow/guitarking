@@ -1,6 +1,6 @@
 آکورد آهنگ دنیای بعد تو از سون بند
 گام: C#
-منبع: گیتارکینگ https://gitarking.ir/song/donyaye-bad-e-to-seven-band/
+منبع: گیتارکینگ https://gitarking.ir/song/seven-band/donyaye-bad-e-to/
 
 [بند 1]
 D#m  G#m
@@ -29,4 +29,4 @@ D#m  Bbm  C#  G#m  D#m  B  C#
 تنهایی منو دنیای بعد تو فکر همشگیت اشکای بی هوام وقتی که خستم از دست نبودنت چی از دنیا بخوام
 برای تو بمیرمو زنده بشم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/donyaye-bad-e-to-seven-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/seven-band/donyaye-bad-e-to/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

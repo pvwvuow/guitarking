@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Eb، F، Cm
-- صفحه: https://gitarking.ir/song/del-nashkan-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/del-nashkan-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/del-nashkan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/del-nashkan?transpose=0&sheet=1
 
 ```
 [بند 1]

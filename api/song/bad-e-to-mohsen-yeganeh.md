@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، B، A، G#m
-- صفحه: https://gitarking.ir/song/bad-e-to-mohsen-yeganeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bad-e-to-mohsen-yeganeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-yeganeh/bad-e-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-yeganeh/bad-e-to?transpose=0&sheet=1
 
 ```
 [بند 1]

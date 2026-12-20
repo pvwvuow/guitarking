@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، F، Cm، Dm، Eb، G
-- صفحه: https://gitarking.ir/song/be-chi-zel-mizani-ali-yasini/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/be-chi-zel-mizani-ali-yasini?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-yasini/be-chi-zel-mizani/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-yasini/be-chi-zel-mizani?transpose=0&sheet=1
 
 ```
 [بند 1]

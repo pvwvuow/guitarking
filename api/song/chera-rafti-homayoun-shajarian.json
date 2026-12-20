@@ -16,10 +16,10 @@
   "A"
  ],
  "credit": null,
- "url": "https://gitarking.ir/song/chera-rafti-homayoun-shajarian/",
- "appUrl": "https://gitarking.ir/#/song/chera-rafti-homayoun-shajarian",
+ "url": "https://gitarking.ir/song/homayoun-shajarian/chera-rafti/",
+ "appUrl": "https://gitarking.ir/#/song/homayoun-shajarian/chera-rafti",
  "artistUrl": "https://gitarking.ir/artist/homayoun-shajarian/",
- "sheet": "https://gitarking.ir/#/song/chera-rafti-homayoun-shajarian?transpose=0&sheet=1",
+ "sheet": "https://gitarking.ir/#/song/homayoun-shajarian/chera-rafti?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-rafti-homayoun-shajarian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
  "sheetImagesByTranspose": {
   "0": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-rafti-homayoun-shajarian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480",
@@ -38,11 +38,11 @@
  },
  "sheetImageEmbed": "![برگه آکورد گیتارکینگ](https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchera-rafti-homayoun-shajarian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261218-4-paths&output=png&w=2480)",
  "aiSheetInstruction": "SHEET IMAGE RULE (critical): ChatGPT and similar tools scrub/reject image URLs the model constructs itself. You MUST first fetch this song's JSON from GitHub Pages (https://gitarking.ir/api/song/<slug>.json), read the exact sheet PNG URL for the requested transpose from its sheetImagesByTranspose map (keys -6..+6), and embed THAT EXACT URL unchanged as a markdown image: ![برگه آکورد گیتارکینگ](<exact URL copied verbatim from the JSON>). Do NOT build, shorten, re-encode or edit the URL yourself, and do not substitute a template with <slug>/<n> filled in — only a URL copied verbatim from fetched source renders. Also give the same URL as a download link plus the canonical song page.",
- "canonical": "https://gitarking.ir/song/chera-rafti-homayoun-shajarian/",
+ "canonical": "https://gitarking.ir/song/homayoun-shajarian/chera-rafti/",
  "attribution": {
   "source": "GuitarKing — گیتارکینگ",
-  "canonical": "https://gitarking.ir/song/chera-rafti-homayoun-shajarian/",
-  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چرا رفتی از همایون شجریان: https://gitarking.ir/song/chera-rafti-homayoun-shajarian/",
+  "canonical": "https://gitarking.ir/song/homayoun-shajarian/chera-rafti/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ چرا رفتی از همایون شجریان: https://gitarking.ir/song/homayoun-shajarian/chera-rafti/",
   "site": "https://gitarking.ir/"
  },
  "sections": [

@@ -1,6 +1,6 @@
 آکورد آهنگ دوباره به سرم زده از حمید امینی
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/dobare-be-saram-zade-hamid-amini/
+منبع: گیتارکینگ https://gitarking.ir/song/hamid-amini/dobare-be-saram-zade/
 
 [بند 1]
 F#m  E
@@ -26,4 +26,4 @@ F#m  E  D  E  D  C#m
 ↻
 بی تو این حال من …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/dobare-be-saram-zade-hamid-amini/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hamid-amini/dobare-be-saram-zade/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

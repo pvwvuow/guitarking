@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، F، Dm، Cm، Bb
-- صفحه: https://gitarking.ir/song/donyamo-emo-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/donyamo-emo-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/emo-band/donyamo/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/emo-band/donyamo?transpose=0&sheet=1
 
 ```
 [بند 1]

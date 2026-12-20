@@ -2,8 +2,8 @@
 
 - گام: D
 - آکوردها: Em، D، Am، Bm، C، Gbm6، G، B7، B، E7، E
-- صفحه: https://gitarking.ir/song/chakavak-dariush/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/chakavak-dariush?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/dariush/chakavak/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dariush/chakavak?transpose=0&sheet=1
 
 ```
 [بند 1]

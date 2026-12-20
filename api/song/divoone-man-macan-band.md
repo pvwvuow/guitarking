@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Em، F، E، G، ↻
-- صفحه: https://gitarking.ir/song/divoone-man-macan-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/divoone-man-macan-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/macan-band/divoone-man/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/macan-band/divoone-man?transpose=0&sheet=1
 
 ```
 [بند 1]

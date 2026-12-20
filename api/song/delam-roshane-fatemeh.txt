@@ -1,6 +1,6 @@
 آکورد آهنگ دلم روشنه از فاطمه
 گام: C#
-منبع: گیتارکینگ https://gitarking.ir/song/delam-roshane-fatemeh/
+منبع: گیتارکینگ https://gitarking.ir/song/fatemeh/delam-roshane/
 
 [بند 1]
 Fm  Eb  C#
@@ -19,4 +19,4 @@ C#  Cm  C#  Cm
 چشام تارو تارو دلم روشنه خدا داره با من قدم میزنه
 میدونم یه کاری برام میکنه ...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/delam-roshane-fatemeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/fatemeh/delam-roshane/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

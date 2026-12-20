@@ -1,6 +1,6 @@
 آکورد آهنگ چمدون از رستاک
 گام: Bm
-منبع: گیتارکینگ https://gitarking.ir/song/chamedoon-rastak/
+منبع: گیتارکینگ https://gitarking.ir/song/rastak/chamedoon/
 
 [بند ۱]
 Bm  Em  Bm  G  F#
@@ -17,4 +17,4 @@ Em  Bm  Em  Bm  G  F#
 [↻ تکرار «دست بردار»]
 دست بردار …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/chamedoon-rastak/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/rastak/chamedoon/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

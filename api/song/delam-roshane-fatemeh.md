@@ -2,8 +2,8 @@
 
 - گام: C#
 - آکوردها: Fm، Eb، C#، Cm
-- صفحه: https://gitarking.ir/song/delam-roshane-fatemeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/delam-roshane-fatemeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/fatemeh/delam-roshane/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/fatemeh/delam-roshane?transpose=0&sheet=1
 
 ```
 [بند 1]

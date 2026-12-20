@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Am، Gm، Cm، Ab، Bb، Fm، Eb
-- صفحه: https://gitarking.ir/song/divar-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/divar-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/divar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/divar?transpose=0&sheet=1
 
 ```
 [بند 1]

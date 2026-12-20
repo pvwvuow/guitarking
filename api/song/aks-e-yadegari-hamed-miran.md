@@ -2,8 +2,8 @@
 
 - گام: Bb
 - آکوردها: Dm، Am، Gm، C، Bb، F
-- صفحه: https://gitarking.ir/song/aks-e-yadegari-hamed-miran/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aks-e-yadegari-hamed-miran?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamed-miran/aks-e-yadegari/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamed-miran/aks-e-yadegari?transpose=0&sheet=1
 
 ```
 [بند 1]

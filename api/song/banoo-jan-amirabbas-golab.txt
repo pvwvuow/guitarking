@@ -1,6 +1,6 @@
 آکورد آهنگ بانو جان از امیرعباس گلاب
 گام: F#
-منبع: گیتارکینگ https://gitarking.ir/song/banoo-jan-amirabbas-golab/
+منبع: گیتارکینگ https://gitarking.ir/song/amirabbas-golab/banoo-jan/
 
 [بند 1]
 F#  C#  F#  C#  F#
@@ -29,4 +29,4 @@ C#  F#
 این همه ناز نکن من چه گناهی کردم که شدم عاشقه ان روی چو قرصه ماهت
 بانو جان فرفری موی غزل ساز منی...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/banoo-jan-amirabbas-golab/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/amirabbas-golab/banoo-jan/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

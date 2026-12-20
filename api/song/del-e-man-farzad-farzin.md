@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Dm، Eb، F، Bb
-- صفحه: https://gitarking.ir/song/del-e-man-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/del-e-man-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/del-e-man/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/del-e-man?transpose=0&sheet=1
 
 ```
 [بند 1]

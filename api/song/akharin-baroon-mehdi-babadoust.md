@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: F#m، G، Bm، A، Em، ↻
-- صفحه: https://gitarking.ir/song/akharin-baroon-mehdi-babadoust/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/akharin-baroon-mehdi-babadoust?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-babadoust/akharin-baroon/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-babadoust/akharin-baroon?transpose=0&sheet=1
 
 ```
 [بند 1]

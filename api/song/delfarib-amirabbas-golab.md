@@ -2,8 +2,8 @@
 
 - گام: E
 - آکوردها: G#m، F#، E، D#m
-- صفحه: https://gitarking.ir/song/delfarib-amirabbas-golab/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/delfarib-amirabbas-golab?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amirabbas-golab/delfarib/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirabbas-golab/delfarib?transpose=0&sheet=1
 
 ```
 [بند 1]

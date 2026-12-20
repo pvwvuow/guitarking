@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، F#m، E، B، G#m، A، G#، ↻
-- صفحه: https://gitarking.ir/song/berim-darya-amirabbas-golab/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/berim-darya-amirabbas-golab?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amirabbas-golab/berim-darya/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirabbas-golab/berim-darya?transpose=0&sheet=1
 
 ```
 [بند 1]

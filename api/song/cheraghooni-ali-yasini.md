@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، F، G
-- صفحه: https://gitarking.ir/song/cheraghooni-ali-yasini/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/cheraghooni-ali-yasini?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-yasini/cheraghooni/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-yasini/cheraghooni?transpose=0&sheet=1
 
 ```
 [بند ۱]

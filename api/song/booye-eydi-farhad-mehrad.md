@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، F، C، G، D، Dm، Em
-- صفحه: https://gitarking.ir/song/booye-eydi-farhad-mehrad/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/booye-eydi-farhad-mehrad?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farhad-mehrad/booye-eydi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farhad-mehrad/booye-eydi?transpose=0&sheet=1
 
 ```
 [بند 1]

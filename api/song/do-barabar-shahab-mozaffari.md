@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: G، F، Dm، Em، Am، C
-- صفحه: https://gitarking.ir/song/do-barabar-shahab-mozaffari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/do-barabar-shahab-mozaffari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shahab-mozaffari/do-barabar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/do-barabar?transpose=0&sheet=1
 
 ```
 [بند 1]

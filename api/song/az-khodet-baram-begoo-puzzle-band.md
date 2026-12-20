@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Fm، Bb، Ab، Gm، Eb
-- صفحه: https://gitarking.ir/song/az-khodet-baram-begoo-puzzle-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/az-khodet-baram-begoo-puzzle-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/puzzle-band/az-khodet-baram-begoo/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/az-khodet-baram-begoo?transpose=0&sheet=1
 
 ```
 [بند 1]

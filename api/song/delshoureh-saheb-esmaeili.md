@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Gm، Ab، Bb
-- صفحه: https://gitarking.ir/song/delshoureh-saheb-esmaeili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/delshoureh-saheb-esmaeili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/saheb-esmaeili/delshoureh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saheb-esmaeili/delshoureh?transpose=0&sheet=1
 
 ```
 [بند 1]

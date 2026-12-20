@@ -1,6 +1,6 @@
 آکورد آهنگ چشم تو از مهدی یراحی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/cheshme-to-mehdi-yarrahi/
+منبع: گیتارکینگ https://gitarking.ir/song/mehdi-yarrahi/cheshme-to/
 
 [بند ۱]
 C#m  B
@@ -25,4 +25,4 @@ G#m  A  B  F#m  G#
 [↻ تکرار «چشم تو»]
 چشم تو …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/cheshme-to-mehdi-yarrahi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mehdi-yarrahi/cheshme-to/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

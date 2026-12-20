@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: B، G#m، D#m، C#، F#، G#
-- صفحه: https://gitarking.ir/song/amoo-zanjir-baf-mohsen-chavoshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amoo-zanjir-baf-mohsen-chavoshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-chavoshi/amoo-zanjir-baf/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi/amoo-zanjir-baf?transpose=0&sheet=1
 
 ```
 [بند ۱]

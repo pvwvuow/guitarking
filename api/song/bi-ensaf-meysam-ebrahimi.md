@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Am، Bb، Gm، C
-- صفحه: https://gitarking.ir/song/bi-ensaf-meysam-ebrahimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bi-ensaf-meysam-ebrahimi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/meysam-ebrahimi/bi-ensaf/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/bi-ensaf?transpose=0&sheet=1
 
 ```
 [بند 1]

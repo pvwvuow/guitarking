@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Bb، Am، Gm، F
-- صفحه: https://gitarking.ir/song/adat-shadmehr-aghili/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/adat-shadmehr-aghili?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shadmehr-aghili/adat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/adat?transpose=0&sheet=1
 
 ```
 [ورس ۱]

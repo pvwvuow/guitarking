@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، Fm، ↻
-- صفحه: https://gitarking.ir/song/bego-ey-yar-bego-ebi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bego-ey-yar-bego-ebi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ebi/bego-ey-yar-bego/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ebi/bego-ey-yar-bego?transpose=0&sheet=1
 
 ```
 [همخوان]

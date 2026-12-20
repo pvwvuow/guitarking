@@ -2,8 +2,8 @@
 
 - گام: A
 - آکوردها: Bm، G، A، F#m، Em
-- صفحه: https://gitarking.ir/song/ahangi-ke-doost-dashti-hamid-askari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ahangi-ke-doost-dashti-hamid-askari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-askari/ahangi-ke-doost-dashti/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/ahangi-ke-doost-dashti?transpose=0&sheet=1
 
 ```
 [بند 1]

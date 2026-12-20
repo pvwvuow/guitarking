@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Gm، Bb، A7، Am، ↻
-- صفحه: https://gitarking.ir/song/ashegham-bash-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ashegham-bash-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/ashegham-bash/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/ashegham-bash?transpose=0&sheet=1
 
 ```
 [بند 1]

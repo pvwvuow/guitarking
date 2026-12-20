@@ -1,6 +1,6 @@
 آکورد آهنگ برف از بابک جهانبخش
 گام: Em
-منبع: گیتارکینگ https://gitarking.ir/song/barf-babak-jahanbakhsh/
+منبع: گیتارکینگ https://gitarking.ir/song/babak-jahanbakhsh/barf/
 
 [همخوان]
 Em  Am  G  B7  Em  Am  G  B7  Em  Am  G  B7  Em
@@ -28,4 +28,4 @@ G  G7  E  E7  Am
 F  Am  Dm  Em  F7  Em  F7  Em
 یخ زده دستای بی گناهم ... چشم به راهم فقط چشم به راهم، چشم به راهم، چشم به راهم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/barf-babak-jahanbakhsh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/babak-jahanbakhsh/barf/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

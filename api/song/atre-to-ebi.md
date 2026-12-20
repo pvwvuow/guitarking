@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، F، Bbm، C، C7، Db، Eb، Cm
-- صفحه: https://gitarking.ir/song/atre-to-ebi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/atre-to-ebi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ebi/atre-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ebi/atre-to?transpose=0&sheet=1
 
 ```
 [بند ۱]

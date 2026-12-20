@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، F، Eb، Cm، D
-- صفحه: https://gitarking.ir/song/do-panjereh-googoosh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/do-panjereh-googoosh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/googoosh/do-panjereh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/googoosh/do-panjereh?transpose=0&sheet=1
 
 ```
 [بند ۱]

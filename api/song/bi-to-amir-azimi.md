@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Gm، Dm، Cm، Am، Bb
-- صفحه: https://gitarking.ir/song/bi-to-amir-azimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bi-to-amir-azimi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amir-azimi/bi-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-azimi/bi-to?transpose=0&sheet=1
 
 ```
 [بند 1]

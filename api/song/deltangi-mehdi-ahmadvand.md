@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Em، D، C، Bm، Am
-- صفحه: https://gitarking.ir/song/deltangi-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/deltangi-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/deltangi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/deltangi?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، F#m، A، G، Em، ↻
-- صفحه: https://gitarking.ir/song/daram-ashegh-misham-ashvan/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/daram-ashegh-misham-ashvan?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ashvan/daram-ashegh-misham/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ashvan/daram-ashegh-misham?transpose=0&sheet=1
 
 ```
 [بند 1]

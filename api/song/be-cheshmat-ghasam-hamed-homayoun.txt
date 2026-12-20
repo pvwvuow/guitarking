@@ -1,6 +1,6 @@
 آکورد آهنگ به چشمات قسم از حامد همایون
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/be-cheshmat-ghasam-hamed-homayoun/
+منبع: گیتارکینگ https://gitarking.ir/song/hamed-homayoun/be-cheshmat-ghasam/
 
 [بند 1]
 C#m  G#m  C#m
@@ -28,4 +28,4 @@ C#m  F#m  C#m
 B  C#m-  G#m-  A
 نمیدونم هوا ابره یا تو موهاتو وا کردی
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/be-cheshmat-ghasam-hamed-homayoun/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/hamed-homayoun/be-cheshmat-ghasam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، G، Bm، Em، A
-- صفحه: https://gitarking.ir/song/age-bad-shod-mehdi-yaghmaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/age-bad-shod-mehdi-yaghmaei?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-yaghmaei/age-bad-shod/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yaghmaei/age-bad-shod?transpose=0&sheet=1
 
 ```
 [بند 1]

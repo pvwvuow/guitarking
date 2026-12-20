@@ -2,8 +2,8 @@
 
 - گام: A#m
 - آکوردها: A#m، Fm، F#، G#، D#m، ↻
-- صفحه: https://gitarking.ir/song/adamaye-bade-to-farzad-farzin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/adamaye-bade-to-farzad-farzin?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farzad-farzin/adamaye-bade-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/adamaye-bade-to?transpose=0&sheet=1
 
 ```
 [بند 1]

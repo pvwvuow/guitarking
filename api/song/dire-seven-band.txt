@@ -1,6 +1,6 @@
 آکورد آهنگ دیره از سون بند
 گام: Cm
-منبع: گیتارکینگ https://gitarking.ir/song/dire-seven-band/
+منبع: گیتارکینگ https://gitarking.ir/song/seven-band/dire/
 
 [بند 1]
 Cm  C#  Cm  C#  Bbm
@@ -35,4 +35,4 @@ C#  Cm  Bbm  Cm
 [بند 4]
 دیره واسه برگشتنت دیره دیره...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/dire-seven-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/seven-band/dire/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

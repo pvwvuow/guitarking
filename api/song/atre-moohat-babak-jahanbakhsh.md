@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: G#m، E، C#m، B، A، F#m
-- صفحه: https://gitarking.ir/song/atre-moohat-babak-jahanbakhsh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/atre-moohat-babak-jahanbakhsh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/babak-jahanbakhsh/atre-moohat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/atre-moohat?transpose=0&sheet=1
 
 ```
 [اینترو]

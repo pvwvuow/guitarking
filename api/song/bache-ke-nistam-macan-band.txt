@@ -1,6 +1,6 @@
 آکورد آهنگ بچه که نیستم از ماکان بند
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/bache-ke-nistam-macan-band/
+منبع: گیتارکینگ https://gitarking.ir/song/macan-band/bache-ke-nistam/
 
 [بند 1]
 F#m  C#m  Bm
@@ -22,4 +22,4 @@ F#m  Bm-  C#m  C#m
 ↻
 سر به راه بودم ولی …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/bache-ke-nistam-macan-band/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/macan-band/bache-ke-nistam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

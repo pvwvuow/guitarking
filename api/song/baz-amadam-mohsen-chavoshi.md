@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: C#، Bm، D، F#m
-- صفحه: https://gitarking.ir/song/baz-amadam-mohsen-chavoshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/baz-amadam-mohsen-chavoshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-chavoshi/baz-amadam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi/baz-amadam?transpose=0&sheet=1
 
 ```
 [بند ۱]

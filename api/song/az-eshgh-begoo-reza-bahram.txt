@@ -1,6 +1,6 @@
 آکورد آهنگ از عشق بگو از رضا بهرام
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/az-eshgh-begoo-reza-bahram/
+منبع: گیتارکینگ https://gitarking.ir/song/reza-bahram/az-eshgh-begoo/
 
 [بند 1]
 F#m  D  F#m  D  E  D
@@ -22,4 +22,4 @@ F#m  E  F#m
 F#m  E  D  F#m  E  Db-  D
 چشمات دار و ندارم بود دار و ندارم گو من دل بستم به آنکه دلدارم بود دلبر نازم گووووو گووووو
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/az-eshgh-begoo-reza-bahram/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/reza-bahram/az-eshgh-begoo/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

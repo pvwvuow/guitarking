@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، F، G، Dm
-- صفحه: https://gitarking.ir/song/bazi-valayar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bazi-valayar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/valayar/bazi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/valayar/bazi?transpose=0&sheet=1
 
 ```
 [اینترو]

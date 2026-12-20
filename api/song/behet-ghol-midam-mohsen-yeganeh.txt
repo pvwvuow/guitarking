@@ -1,6 +1,6 @@
 آکورد آهنگ بهت قول میدم از محسن یگانه
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/behet-ghol-midam-mohsen-yeganeh/
+منبع: گیتارکینگ https://gitarking.ir/song/mohsen-yeganeh/behet-ghol-midam/
 
 [ورس ۱]
 C#m  B
@@ -32,4 +32,4 @@ C#m  B
 A  G#
 دل بی اون پره غم پره بغضم خدا
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/behet-ghol-midam-mohsen-yeganeh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mohsen-yeganeh/behet-ghol-midam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

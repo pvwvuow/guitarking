@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Bbm
-- صفحه: https://gitarking.ir/song/be-ki-poz-midi-hoorosh-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/be-ki-poz-midi-hoorosh-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hoorosh-band/be-ki-poz-midi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hoorosh-band/be-ki-poz-midi?transpose=0&sheet=1
 
 ```
 [بند 1]

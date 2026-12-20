@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: F#m، G، Bm، A، Em، D
-- صفحه: https://gitarking.ir/song/divoone-ye-doost-dashtani-alireza-talischi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/divoone-ye-doost-dashtani-alireza-talischi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/alireza-talischi/divoone-ye-doost-dashtani/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-talischi/divoone-ye-doost-dashtani?transpose=0&sheet=1
 
 ```
 [بند ۱]

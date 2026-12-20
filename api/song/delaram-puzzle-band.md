@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، F، Eb، Dm، D، Cm، ↻
-- صفحه: https://gitarking.ir/song/delaram-puzzle-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/delaram-puzzle-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/puzzle-band/delaram/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/delaram?transpose=0&sheet=1
 
 ```
 [بند 1]

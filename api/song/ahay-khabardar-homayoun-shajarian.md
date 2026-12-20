@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Eb، Ab، Bb، Fm، Gm
-- صفحه: https://gitarking.ir/song/ahay-khabardar-homayoun-shajarian/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ahay-khabardar-homayoun-shajarian?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/homayoun-shajarian/ahay-khabardar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/homayoun-shajarian/ahay-khabardar?transpose=0&sheet=1
 
 ```
 [بند 1]

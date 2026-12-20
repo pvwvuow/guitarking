@@ -1,6 +1,6 @@
 آکورد آهنگ بعد تو از احسان خواجه‌امیری
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/baad-to-ehsan-khajeh-amiri/
+منبع: گیتارکینگ https://gitarking.ir/song/ehsan-khajeh-amiri/baad-to/
 
 [بند 1]
 E  G#m  Bm  Am  E
@@ -24,4 +24,4 @@ C#m  A  G#m  B  C#m
 ↻
 گریه‌ی هر شب من …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/baad-to-ehsan-khajeh-amiri/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/ehsan-khajeh-amiri/baad-to/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، C، Bb، Gm، Am، ↻
-- صفحه: https://gitarking.ir/song/adat-ali-arshadi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/adat-ali-arshadi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ali-arshadi/adat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-arshadi/adat?transpose=0&sheet=1
 
 ```
 [بند 1]

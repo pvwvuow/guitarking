@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: ، D#m، B، Bb، C#
-- صفحه: https://gitarking.ir/song/bebar-be-nam-e-khodavandat-mohsen-chavoshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bebar-be-nam-e-khodavandat-mohsen-chavoshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-chavoshi/bebar-be-nam-e-khodavandat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi/bebar-be-nam-e-khodavandat?transpose=0&sheet=1
 
 ```
 [بند ۱]

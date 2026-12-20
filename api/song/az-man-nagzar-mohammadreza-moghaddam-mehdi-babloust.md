@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Bb، C، Dm، Gm، AmC، ↻
-- صفحه: https://gitarking.ir/song/az-man-nagzar-mohammadreza-moghaddam-mehdi-babloust/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/az-man-nagzar-mohammadreza-moghaddam-mehdi-babloust?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammadreza-moghaddam-mehdi-babloust/az-man-nagzar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammadreza-moghaddam-mehdi-babloust/az-man-nagzar?transpose=0&sheet=1
 
 ```
 [بند ۱]

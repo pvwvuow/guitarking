@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: G#m، Ab، F#m، A، B، C#m، ↻
-- صفحه: https://gitarking.ir/song/boghz-e-darya-aref/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/boghz-e-darya-aref?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/aref/boghz-e-darya/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aref/boghz-e-darya?transpose=0&sheet=1
 
 ```
 [بند 1]

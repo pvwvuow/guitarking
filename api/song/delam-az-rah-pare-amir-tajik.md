@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، A#m، B، G#m، C#، ↻
-- صفحه: https://gitarking.ir/song/delam-az-rah-pare-amir-tajik/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/delam-az-rah-pare-amir-tajik?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amir-tajik/delam-az-rah-pare/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-tajik/delam-az-rah-pare?transpose=0&sheet=1
 
 ```
 [بند 1]

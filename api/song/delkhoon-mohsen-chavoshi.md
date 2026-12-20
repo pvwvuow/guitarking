@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، B، C، B7، ↻
-- صفحه: https://gitarking.ir/song/delkhoon-mohsen-chavoshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/delkhoon-mohsen-chavoshi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohsen-chavoshi/delkhoon/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi/delkhoon?transpose=0&sheet=1
 
 ```
 [بند 1]

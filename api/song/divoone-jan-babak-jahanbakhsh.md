@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Am، Bb، Dm، Gm، C، F
-- صفحه: https://gitarking.ir/song/divoone-jan-babak-jahanbakhsh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/divoone-jan-babak-jahanbakhsh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/babak-jahanbakhsh/divoone-jan/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/divoone-jan?transpose=0&sheet=1
 
 ```
 [بند 1]

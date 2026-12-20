@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Eb، C#، Bbm، Cm
-- صفحه: https://gitarking.ir/song/divoonegi-hamed-homayoun/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/divoonegi-hamed-homayoun?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamed-homayoun/divoonegi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamed-homayoun/divoonegi?transpose=0&sheet=1
 
 ```
 [بند 1]

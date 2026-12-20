@@ -2,8 +2,8 @@
 
 - گام: Bm
 - آکوردها: Bm، G، Em، A، F#m، D، ↻
-- صفحه: https://gitarking.ir/song/bighararatam-reza-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bighararatam-reza-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-sadeghi/bighararatam/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/bighararatam?transpose=0&sheet=1
 
 ```
 [بند 1]

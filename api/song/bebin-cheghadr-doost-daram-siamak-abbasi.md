@@ -2,8 +2,8 @@
 
 - گام: A#m
 - آکوردها: A#m، F#، G#، Fm، D#m، Bb
-- صفحه: https://gitarking.ir/song/bebin-cheghadr-doost-daram-siamak-abbasi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bebin-cheghadr-doost-daram-siamak-abbasi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/siamak-abbasi/bebin-cheghadr-doost-daram/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siamak-abbasi/bebin-cheghadr-doost-daram?transpose=0&sheet=1
 
 ```
 [بند 1]

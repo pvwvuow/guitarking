@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، Bb، C، Am، Gm
-- صفحه: https://gitarking.ir/song/dobare-eshgh-hamed-homayoun/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dobare-eshgh-hamed-homayoun?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamed-homayoun/dobare-eshgh/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamed-homayoun/dobare-eshgh?transpose=0&sheet=1
 
 ```
 [بند 1]

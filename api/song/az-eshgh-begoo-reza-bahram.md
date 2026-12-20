@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، D، E، Db، Bm
-- صفحه: https://gitarking.ir/song/az-eshgh-begoo-reza-bahram/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/az-eshgh-begoo-reza-bahram?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-bahram/az-eshgh-begoo/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-bahram/az-eshgh-begoo?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، B، A، G#m، E، F#m
-- صفحه: https://gitarking.ir/song/aspirin-mohammadreza-moghaddam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aspirin-mohammadreza-moghaddam?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammadreza-moghaddam/aspirin/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammadreza-moghaddam/aspirin?transpose=0&sheet=1
 
 ```
 [بند 1]

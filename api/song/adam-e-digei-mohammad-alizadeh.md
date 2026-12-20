@@ -2,8 +2,8 @@
 
 - گام: F#
 - آکوردها: A#m، F#، Ab، Fm، Bbm، C#
-- صفحه: https://gitarking.ir/song/adam-e-digei-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/adam-e-digei-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/adam-e-digei/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/adam-e-digei?transpose=0&sheet=1
 
 ```
 [بند 1]

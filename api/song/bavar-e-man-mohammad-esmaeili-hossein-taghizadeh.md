@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، C#، B، Bb، G#m، Bbm
-- صفحه: https://gitarking.ir/song/bavar-e-man-mohammad-esmaeili-hossein-taghizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bavar-e-man-mohammad-esmaeili-hossein-taghizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-esmaeili-hossein-taghizadeh/bavar-e-man/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-esmaeili-hossein-taghizadeh/bavar-e-man?transpose=0&sheet=1
 
 ```
 [بند 1]

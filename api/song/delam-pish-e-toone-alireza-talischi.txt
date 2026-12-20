@@ -1,6 +1,6 @@
 آکورد آهنگ دلم پیش تونه از علیرضا طلیسچی
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/delam-pish-e-toone-alireza-talischi/
+منبع: گیتارکینگ https://gitarking.ir/song/alireza-talischi/delam-pish-e-toone/
 
 [بند 1]
 C#m  F#m
@@ -38,4 +38,4 @@ C#m  G#m  C#m
 C#m  G#m  C#m
 همیشه بمون کنارم خب دلم پیش توعه
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/delam-pish-e-toone-alireza-talischi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/alireza-talischi/delam-pish-e-toone/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -2,8 +2,8 @@
 
 - گام: F
 - آکوردها: Bbm، Ab، F#، F
-- صفحه: https://gitarking.ir/song/be-saram-zade-puzzle-band/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/be-saram-zade-puzzle-band?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/puzzle-band/be-saram-zade/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/be-saram-zade?transpose=0&sheet=1
 
 ```
 [بند 1]

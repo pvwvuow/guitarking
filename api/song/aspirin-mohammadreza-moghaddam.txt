@@ -1,6 +1,6 @@
 آکورد آهنگ اسپیرین از محمدرضا مقدم
 گام: C#m
-منبع: گیتارکینگ https://gitarking.ir/song/aspirin-mohammadreza-moghaddam/
+منبع: گیتارکینگ https://gitarking.ir/song/mohammadreza-moghaddam/aspirin/
 
 [بند 1]
 C#m  B  A  G#m  B  E  A  F#m
@@ -20,4 +20,4 @@ A  B  F#m  G#m
 C#m  B  A  G#m  B  E  A-  F#m
 هنوزم دلم واسه هیچکی نمیره ... الهی برات این غریبه بمیره بمیره
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/aspirin-mohammadreza-moghaddam/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mohammadreza-moghaddam/aspirin/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

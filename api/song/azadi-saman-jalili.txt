@@ -1,6 +1,6 @@
 آکورد آهنگ آزادی از سامان جلیلی
 گام: Cm
-منبع: گیتارکینگ https://gitarking.ir/song/azadi-saman-jalili/
+منبع: گیتارکینگ https://gitarking.ir/song/saman-jalili/azadi/
 
 [بند 1]
 Cm  C#  Cm  C#
@@ -36,4 +36,4 @@ Cm  C#  Cm  C#
 ↻
 از اولم دل تو واسه من نبود …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/azadi-saman-jalili/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/saman-jalili/azadi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

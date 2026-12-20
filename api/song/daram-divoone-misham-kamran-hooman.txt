@@ -1,6 +1,6 @@
 آکورد آهنگ دارم دیوونه میشم از کامران و هومن
 گام: A
-منبع: گیتارکینگ https://gitarking.ir/song/daram-divoone-misham-kamran-hooman/
+منبع: گیتارکینگ https://gitarking.ir/song/kamran-hooman/daram-divoone-misham/
 
 [بند 1]
 C#m  A  B  C#m  A  B  C#m
@@ -28,4 +28,4 @@ B  A  B  A  B  A  B  B  Bb  A
 A  B  A  B  C#m  B  C#m
 ببین چجوری آسون، منو دیوونه کردی ... این دل بیچاره، میکشه چه دردی
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/daram-divoone-misham-kamran-hooman/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/kamran-hooman/daram-divoone-misham/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

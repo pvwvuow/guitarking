@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، F، Cm، Eb، Bb، ↻
-- صفحه: https://gitarking.ir/song/avaz-nasho-amirali-bahadori/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/avaz-nasho-amirali-bahadori?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amirali-bahadori/avaz-nasho/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirali-bahadori/avaz-nasho?transpose=0&sheet=1
 
 ```
 [بند 1]

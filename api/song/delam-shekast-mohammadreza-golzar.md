@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، Ab، F#m
-- صفحه: https://gitarking.ir/song/delam-shekast-mohammadreza-golzar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/delam-shekast-mohammadreza-golzar?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammadreza-golzar/delam-shekast/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammadreza-golzar/delam-shekast?transpose=0&sheet=1
 
 ```
 [بند 1]

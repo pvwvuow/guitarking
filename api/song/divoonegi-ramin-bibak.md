@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، Bbm، C#، G#m، B، D#
-- صفحه: https://gitarking.ir/song/divoonegi-ramin-bibak/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/divoonegi-ramin-bibak?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ramin-bibak/divoonegi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ramin-bibak/divoonegi?transpose=0&sheet=1
 
 ```
 [بند ۱]

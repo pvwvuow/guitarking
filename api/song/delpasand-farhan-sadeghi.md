@@ -2,8 +2,8 @@
 
 - گام: Bbm
 - آکوردها: Bbm، Gb، Ab، Fm، ↻
-- صفحه: https://gitarking.ir/song/delpasand-farhan-sadeghi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/delpasand-farhan-sadeghi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farhan-sadeghi/delpasand/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farhan-sadeghi/delpasand?transpose=0&sheet=1
 
 ```
 [بند 1]

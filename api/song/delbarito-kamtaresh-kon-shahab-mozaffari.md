@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: D#m، G#m، F#، E، C#m، ↻
-- صفحه: https://gitarking.ir/song/delbarito-kamtaresh-kon-shahab-mozaffari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/delbarito-kamtaresh-kon-shahab-mozaffari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/shahab-mozaffari/delbarito-kamtaresh-kon/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/delbarito-kamtaresh-kon?transpose=0&sheet=1
 
 ```
 [بند 1]

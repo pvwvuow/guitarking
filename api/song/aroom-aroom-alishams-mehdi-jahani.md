@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، F، Eb، Dm، ↻
-- صفحه: https://gitarking.ir/song/aroom-aroom-alishams-mehdi-jahani/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aroom-aroom-alishams-mehdi-jahani?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/alishams-mehdi-jahani/aroom-aroom/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alishams-mehdi-jahani/aroom-aroom?transpose=0&sheet=1
 
 ```
 [بند 1]

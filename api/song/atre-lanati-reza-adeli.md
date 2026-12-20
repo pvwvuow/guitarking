@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، G، Bm، A، Em، ↻
-- صفحه: https://gitarking.ir/song/atre-lanati-reza-adeli/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/atre-lanati-reza-adeli?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/reza-adeli/atre-lanati/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-adeli/atre-lanati?transpose=0&sheet=1
 
 ```
 [بند 1]

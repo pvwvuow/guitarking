@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، D، F#m6، Bm، C، F#
-- صفحه: https://gitarking.ir/song/bezan-baroon-hamid-askari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bezan-baroon-hamid-askari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/hamid-askari/bezan-baroon/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/bezan-baroon?transpose=0&sheet=1
 
 ```
 [بند 1]

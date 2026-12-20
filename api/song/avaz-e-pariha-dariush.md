@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Cm، Fm، Bb، G، C، Gm
-- صفحه: https://gitarking.ir/song/avaz-e-pariha-dariush/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/avaz-e-pariha-dariush?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/dariush/avaz-e-pariha/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dariush/avaz-e-pariha?transpose=0&sheet=1
 
 ```
 [بند 1]

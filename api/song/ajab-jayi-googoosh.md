@@ -2,8 +2,8 @@
 
 - گام: Fm
 - آکوردها: Fm، Eb، Bbm، C#، C#7، F7، ↻
-- صفحه: https://gitarking.ir/song/ajab-jayi-googoosh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ajab-jayi-googoosh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/googoosh/ajab-jayi/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/googoosh/ajab-jayi?transpose=0&sheet=1
 
 ```
 [بند 1]

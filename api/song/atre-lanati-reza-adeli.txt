@@ -1,6 +1,6 @@
 آکورد آهنگ عطر لعنتی از رضا عادلی
 گام: F#m
-منبع: گیتارکینگ https://gitarking.ir/song/atre-lanati-reza-adeli/
+منبع: گیتارکینگ https://gitarking.ir/song/reza-adeli/atre-lanati/
 
 [بند 1]
 F#m  G  Bm  A
@@ -28,4 +28,4 @@ Bm  F#m  Bm  F#m  A  G  Em  F#m
 ↻
 برگرددددد …
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/atre-lanati-reza-adeli/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/reza-adeli/atre-lanati/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

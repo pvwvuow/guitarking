@@ -1,6 +1,6 @@
 آکورد آهنگ علاقه از میثم ابراهیمی
 گام: F#
-منبع: گیتارکینگ https://gitarking.ir/song/alaghe-meysam-ebrahimi/
+منبع: گیتارکینگ https://gitarking.ir/song/meysam-ebrahimi/alaghe/
 
 [بند 1]
 G#m  F#  E
@@ -27,4 +27,4 @@ G#m  B  F#  E  D#m
 تو مثه جونی برام عشقه تو تویه قلبمه من هر چی بگم از اون چشات گلم بازم کمه
 علاقم جلو چشمو بست ........
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/alaghe-meysam-ebrahimi/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/meysam-ebrahimi/alaghe/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

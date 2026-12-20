@@ -2,8 +2,8 @@
 
 - گام: Am
 - آکوردها: Am، Em، Bm
-- صفحه: https://gitarking.ir/song/chejoori-mitooni-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/chejoori-mitooni-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/chejoori-mitooni/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/chejoori-mitooni?transpose=0&sheet=1
 
 ```
 [بند 1]

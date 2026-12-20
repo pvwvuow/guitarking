@@ -2,8 +2,8 @@
 
 - گام: Em
 - آکوردها: Em، Am، D، C، B
-- صفحه: https://gitarking.ir/song/bimaram-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bimaram-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/bimaram/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/bimaram?transpose=0&sheet=1
 
 ```
 [بند 1]

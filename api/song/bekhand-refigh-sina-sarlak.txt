@@ -1,6 +1,6 @@
 آکورد آهنگ بخند رفیق از سینا سرلک
 گام: E
-منبع: گیتارکینگ https://gitarking.ir/song/bekhand-refigh-sina-sarlak/
+منبع: گیتارکینگ https://gitarking.ir/song/sina-sarlak/bekhand-refigh/
 
 [بند ۱]
 E  C#m
@@ -40,4 +40,4 @@ E  C#m
 A  B
 هنوز دور نشده ازت  دارم دیوونه می‌شم
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/bekhand-refigh-sina-sarlak/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/sina-sarlak/bekhand-refigh/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

@@ -2,8 +2,8 @@
 
 - گام: Gm
 - آکوردها: Gm، Cm، Dm، Eb، F، D، Bb
-- صفحه: https://gitarking.ir/song/donya-ba-to-nima-masiha/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/donya-ba-to-nima-masiha?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/nima-masiha/donya-ba-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/nima-masiha/donya-ba-to?transpose=0&sheet=1
 
 ```
 [بند 1]

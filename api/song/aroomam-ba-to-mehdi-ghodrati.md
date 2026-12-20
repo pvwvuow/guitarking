@@ -2,8 +2,8 @@
 
 - گام: Dm
 - آکوردها: Dm، F، C، Gm، Am، Bb، ↻
-- صفحه: https://gitarking.ir/song/aroomam-ba-to-mehdi-ghodrati/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aroomam-ba-to-mehdi-ghodrati?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ghodrati/aroomam-ba-to/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ghodrati/aroomam-ba-to?transpose=0&sheet=1
 
 ```
 [بند 1]

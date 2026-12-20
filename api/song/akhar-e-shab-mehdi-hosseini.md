@@ -2,8 +2,8 @@
 
 - گام: F#
 - آکوردها: G#m، F#، E، D#m
-- صفحه: https://gitarking.ir/song/akhar-e-shab-mehdi-hosseini/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/akhar-e-shab-mehdi-hosseini?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-hosseini/akhar-e-shab/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-hosseini/akhar-e-shab?transpose=0&sheet=1
 
 ```
 [بند 1]

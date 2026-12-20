@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: Bm، F#m، Em، A، G، D
-- صفحه: https://gitarking.ir/song/age-baroon-bebare-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/age-baroon-bebare-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/age-baroon-bebare/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/age-baroon-bebare?transpose=0&sheet=1
 
 ```
 [بند 1]

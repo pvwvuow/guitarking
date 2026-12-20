@@ -2,8 +2,8 @@
 
 - گام: G#m
 - آکوردها: G#m، A، C#m، B، F#m، E، ↻
-- صفحه: https://gitarking.ir/song/del-e-divoone-farshid-adhami/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/del-e-divoone-farshid-adhami?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/farshid-adhami/del-e-divoone/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farshid-adhami/del-e-divoone?transpose=0&sheet=1
 
 ```
 [بند 1]

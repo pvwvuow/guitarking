@@ -2,8 +2,8 @@
 
 - گام: B
 - آکوردها: E، G#m، A، B، F#m، C#m
-- صفحه: https://gitarking.ir/song/do-ta-chatr-mehdi-ahmadvand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/do-ta-chatr-mehdi-ahmadvand?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mehdi-ahmadvand/do-ta-chatr/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/do-ta-chatr?transpose=0&sheet=1
 
 ```
 [بند 1]

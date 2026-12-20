@@ -2,8 +2,8 @@
 
 - گام: E
 - آکوردها: G#m، E، F#، C#m، D#m
-- صفحه: https://gitarking.ir/song/bi-marefat-mohammad-alizadeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/bi-marefat-mohammad-alizadeh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/mohammad-alizadeh/bi-marefat/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/bi-marefat?transpose=0&sheet=1
 
 ```
 [بند 1]

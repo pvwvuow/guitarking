@@ -2,8 +2,8 @@
 
 - گام: C#m
 - آکوردها: C#m، B، A، E، F#m، Ab، ↻
-- صفحه: https://gitarking.ir/song/didar-ahmad-saeedi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/didar-ahmad-saeedi?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/ahmad-saeedi/didar/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ahmad-saeedi/didar?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -2,8 +2,8 @@
 
 - گام: F#m
 - آکوردها: F#m، E، A، C#m، D، Bm، ↻
-- صفحه: https://gitarking.ir/song/dari-be-chi-fekr-mikoni-amir-tataloo/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dari-be-chi-fekr-mikoni-amir-tataloo?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/amir-tataloo/dari-be-chi-fekr-mikoni/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-tataloo/dari-be-chi-fekr-mikoni?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -1,6 +1,6 @@
 آکورد آهنگ آخر شب از مهدی حسینی
 گام: F#
-منبع: گیتارکینگ https://gitarking.ir/song/akhar-e-shab-mehdi-hosseini/
+منبع: گیتارکینگ https://gitarking.ir/song/mehdi-hosseini/akhar-e-shab/
 
 [بند 1]
 G#m  F#
@@ -33,4 +33,4 @@ E  F#
 [بند 4]
 آخرشم تا آخر شب...
 
-— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/akhar-e-shab-mehdi-hosseini/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت
+— منبع: گیتارکینگ (GuitarKing) https://gitarking.ir/song/mehdi-hosseini/akhar-e-shab/ — پخش هم‌زمان، کتابخانه و برگه A4 در سایت

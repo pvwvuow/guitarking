@@ -2,8 +2,8 @@
 
 - گام: D#m
 - آکوردها: D#m، B، C#، Bbm، G#m، ↻
-- صفحه: https://gitarking.ir/song/aziztarin-fataneh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aziztarin-fataneh?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/fataneh/aziztarin/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/fataneh/aziztarin?transpose=0&sheet=1
 
 ```
 [بند 1]

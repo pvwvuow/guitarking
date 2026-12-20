@@ -2,8 +2,8 @@
 
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، G، Fm
-- صفحه: https://gitarking.ir/song/asheghoune-payam-shiari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/asheghoune-payam-shiari?transpose=0&sheet=1
+- صفحه: https://gitarking.ir/song/payam-shiari/asheghoune/
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/payam-shiari/asheghoune?transpose=0&sheet=1
 
 ```
 [بند 1]
