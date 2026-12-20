@@ -11,11 +11,11 @@ export interface ArtistProfile {
   background: string;
 }
 
-const p = (slug: string, en: string): ArtistProfile => ({
+const p = (slug: string, en: string, bg?: string): ArtistProfile => ({
   slug,
   en,
   avatar: `artists/${slug}-avatar.svg`,
-  background: `artists/${slug}-bg.svg`,
+  background: `artists/${bg ?? `${slug}-bg`}.svg`,
 });
 
 export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
@@ -210,7 +210,7 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   /* GuitareMan channel batch 7 (2026-12-18) */
   "علیرضا بهلولی": p("alireza-bohlouli", "Alireza Bohlouli"),
   "شاهرخ": p("shahrokh", "Shahrokh"),
-  "سامی بیگی": p("sami-beigi", "Sami Beigi"),
+  "سامی بیگی": p("sami-beigi", "Sami Beigi", "sami-beigi-bg-v2"),
   "شهریار": p("shahriar", "Shahriar"),
   "امیر تاجیک": p("amir-tajik", "Amir Tajik"),
   "سعید شهروز": p("saeed-shahrouz", "Saeed Shahrouz"),
