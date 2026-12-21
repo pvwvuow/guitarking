@@ -15,3 +15,23 @@ DEPLOYED 2026-12-18 on Mohammad's Cloudflare account.
    /song/<slug>/, /artist/<slug>/, /songs/, /artists/ from GitHub Pages,
    rewriting API/llms links to workers.dev. Root / serves the mirror guide,
    including: embed the sheet PNG markdown WITHOUT fetching it first.
+
+## Auth Worker (`auth.js`) — email verification, password recovery, Turnstile
+Deploy: `npx wrangler deploy -c wrangler.auth.toml` (D1 bound as DB).
+The Worker migrates the existing D1 itself (auth_tokens table +
+users.email_verified; existing accounts grandfathered as verified).
+
+Optional configuration — each feature is gracefully OFF until set,
+nothing breaks and the UI says so honestly:
+- Email sending (verification + reset links): create a Resend account,
+  verify the gitarking.ir domain there, then
+  `wrangler secret put RESEND_API_KEY` and set vars
+  `EMAIL_FROM="GuitarKing <no-reply@gitarking.ir>"`, `APP_URL="https://gitarking.ir"`
+  in the dashboard. Until then tokens are issued/hashed in D1 but no
+  mail leaves and the API reports `emailConfigured:false`.
+- Turnstile: create a widget for gitarking.ir in Cloudflare, then
+  `wrangler secret put TURNSTILE_SECRET` and set var
+  `TURNSTILE_SITE_KEY`. Register/login/forgot then require a valid
+  captcha token (fail closed); the frontend reads the site key from
+  GET /auth/config.
+Tests: `node --test worker/auth.test.mjs` (in-memory D1 shim).

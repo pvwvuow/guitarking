@@ -11,13 +11,13 @@ import { SONGS, type SheetSection, type SongEntry } from "@/lib/songs";
 import { SheetEditor } from "./sheet-editor";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
-import { EmptyState } from "./state-view";
 import {
   effectiveWriterRole, hasWriterAccess, isPreviewAsWriter, levelOf, loadWriterState, newId,
   POINTS_PER_APPROVED, saveWriterState, setPreviewAsWriter, verifyCloudWriter,
   type ChordProposal, type ProposalField, type WriterState,
 } from "@/lib/writer-db";
 import { gkAuth } from "@/lib/auth-api";
+import { Turnstile } from "./turnstile";
 
 /* مینیمال و تخت، مثل تیونر نهایی و کنترل‌های صفحه آهنگ:
    بدون کارت مستطیلی و دکمه کروی؛ متن ساده، خط مویی و
@@ -34,6 +34,9 @@ export function WriterView() {
   const [email, setEmail] = useState(""); const [pass, setPass] = useState("");
   const [cloudChecked, setCloudChecked] = useState(false);
   const [msg, setMsg] = useState("");
+  const [siteKey, setSiteKey] = useState<string|null>(null);
+  const [captchaToken, setCaptchaToken] = useState<string|null>(null);
+  const [captchaReset, setCaptchaReset] = useState(0);
   const [songQ, setSongQ] = useState(""); const [slug, setSlug] = useState("");
   const [field, setField] = useState<ProposalField>("chord");
   const [current, setCurrent] = useState(""); const [proposed, setProposed] = useState(""); const [reason, setReason] = useState("");
@@ -51,6 +54,7 @@ export function WriterView() {
     sync(); window.addEventListener("gk-writer-change", sync);
     /* نقش فقط از سرور ابری؛ نشست محلی قدیمی به‌تنهایی کافی نیست */
     verifyCloudWriter().finally(() => setCloudChecked(true));
+    gkAuth.config().then(c => setSiteKey(c.turnstileSiteKey)).catch(() => {});
     return () => window.removeEventListener("gk-writer-change", sync);
   }, []);
   const update = (fn: (s: WriterState) => WriterState) => setSt((prev) => {
@@ -80,8 +84,11 @@ export function WriterView() {
     const em = email.trim().toLowerCase();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em) || !pass)
       return say("ایمیل و رمز حساب ابری‌ات را وارد کن.", "Enter your cloud account email and password.");
-    try { await gkAuth.login(em, pass); }
-    catch { return say("ایمیل یا رمز درست نیست.", "Wrong email or password."); }
+    try { await gkAuth.login(em, pass, captchaToken); }
+    catch (e:any) { setCaptchaReset(v => v + 1);
+      return say(e?.message === "captcha_failed" ? "تأیید امنیتی کامل نشد؛ دوباره تلاش کن." : "ایمیل یا رمز درست نیست.",
+                 e?.message === "captcha_failed" ? "Security check failed; try again." : "Wrong email or password."); }
+    setCaptchaReset(v => v + 1);
     const user = await verifyCloudWriter();
     if (!user) return say("وارد شدی، ولی دسترسی نویسندگی برای حسابت فعال نیست؛ فقط مدیر و نویسنده تأییدشده وارد پنل می‌شوند.",
                            "You are logged in, but writer access is not enabled for your account.");
@@ -201,6 +208,7 @@ export function WriterView() {
           <div className="mt-4 grid gap-3">
             <input value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" dir="ltr" className={`${input} text-left`} />
             <input value={pass} onChange={(e) => setPass(e.target.value)} type="password" placeholder={tx(en, "رمز عبور", "Password")} dir="ltr" className={`${input} text-left`} />
+            {siteKey && <Turnstile siteKey={siteKey} lang={en ? "en" : "fa"} resetSignal={captchaReset} onToken={setCaptchaToken} />}
           </div>
           <button onClick={login} className={`${pillRed} mt-5`}>
             <PenLine className="h-4 w-4" />{tx(en, "ورود", "Log in")}
@@ -467,7 +475,7 @@ export function WriterView() {
               <div>
                 <h2 className="font-fantasy text-3xl">{tx(en, "پیشنهادهای من", "My proposals")}</h2>
                 {myProp.length === 0
-                  ? <EmptyState compact icon={Send} title={tx(en, "هنوز پیشنهادی نفرستاده‌ای.", "No proposals yet.")} />
+                  ? <p className="mt-3 leading-8 text-muted-foreground">{tx(en, "هنوز پیشنهادی نفرستاده‌ای.", "No proposals yet.")}</p>
                   : <ul className="mt-4 space-y-2">
                       {myProp.map((p) => <li key={p.id} className="flex flex-wrap items-center gap-2 border-b border-foreground/[0.06] pb-2 text-sm last:border-0">
                         <span className="font-bold">{p.artist} / {p.songTitle}</span>
@@ -482,7 +490,7 @@ export function WriterView() {
               <div>
                 <h2 className="flex items-center gap-2 font-fantasy text-3xl"><ShieldCheck className="h-6 w-6 text-primary" />{tx(en, "بررسی مدیر", "Admin review")}</h2>
                 <h3 className="mt-6 text-sm font-black text-muted-foreground">{tx(en, "درخواست‌های نویسندگی", "Authorship requests")} ({pendingReq.length})</h3>
-                {pendingReq.length === 0 ? <EmptyState compact icon={UserRound} title={tx(en, "درخواستی در انتظار نیست.", "No pending requests.")} />
+                {pendingReq.length === 0 ? <p className="mt-1 text-sm text-muted-foreground">{tx(en, "درخواستی در انتظار نیست.", "No pending requests.")}</p>
                   : <ul className="mt-2 space-y-2">{pendingReq.map((r) => (
                       <li key={r.id} className="flex flex-wrap items-center gap-2 text-sm">
                         <b>{userName(r.userId)}</b><span className="text-muted-foreground">{r.note || "—"}</span>
@@ -491,7 +499,7 @@ export function WriterView() {
                           <button onClick={() => decideRequest(r.id, false)} className={pill}><X className="h-4 w-4" />{tx(en, "رد", "Reject")}</button>
                         </span></li>))}</ul>}
                 <h3 className="mt-7 text-sm font-black text-muted-foreground">{tx(en, "پیشنهادهای ویرایش و آهنگ تازه", "Edit & new-song proposals")} ({pendingProp.length})</h3>
-                {pendingProp.length === 0 ? <EmptyState compact icon={PenLine} title={tx(en, "پیشنهادی در انتظار نیست.", "No pending proposals.")} />
+                {pendingProp.length === 0 ? <p className="mt-1 text-sm text-muted-foreground">{tx(en, "پیشنهادی در انتظار نیست.", "No pending proposals.")}</p>
                   : <ul className="mt-2 space-y-3">{pendingProp.map((p) => (
                       <li key={p.id} className="text-sm">
                         <div className="flex flex-wrap items-center gap-2">
@@ -514,7 +522,7 @@ export function WriterView() {
             {page === "board" && (
               <div>
                 <h2 className="flex items-center gap-2 font-fantasy text-3xl"><Trophy className="h-6 w-6 text-primary" />{tx(en, "جدول برترین نویسنده‌ها", "Top writers")}</h2>
-                {board.length === 0 ? <EmptyState compact icon={Trophy} title={tx(en, "هنوز نویسنده‌ای نیست؛ اولین نفر باش.", "No writers yet; be the first.")} />
+                {board.length === 0 ? <p className="mt-3 text-sm text-muted-foreground">{tx(en, "هنوز نویسنده‌ای نیست؛ اولین نفر باش.", "No writers yet; be the first.")}</p>
                   : <ol className="mt-4 space-y-2">{board.map((u, i) => (
                       <li key={u.id} className="flex items-center gap-3 border-b border-foreground/[0.06] pb-2 text-sm last:border-0">
                         <span className={`w-6 font-black ${i === 0 ? "text-primary" : "text-muted-foreground"}`}>{i + 1}</span>

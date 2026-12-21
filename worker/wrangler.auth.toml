@@ -15,3 +15,14 @@ compatibility_date = "2026-01-01"
 binding = "DB"
 database_name = "guitarking"
 database_id = "64d77022-fcd9-455a-afa3-b17bba6d104b"
+
+# Email verification / password recovery / Turnstile (all optional;
+# unset = feature gracefully off, see auth.js header):
+#   wrangler secret put RESEND_API_KEY      # Resend API key (secret)
+#   wrangler secret put TURNSTILE_SECRET    # Turnstile secret key (secret)
+# Plain vars below are set in the dashboard like OWNER_EMAIL; values
+# are intentionally NOT committed (empty values would override them):
+# [vars]
+# EMAIL_FROM = "GuitarKing <no-reply@gitarking.ir>"  # verified Resend sender
+# TURNSTILE_SITE_KEY = "<public site key>"
+# APP_URL = "https://gitarking.ir"

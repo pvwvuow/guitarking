@@ -3,13 +3,14 @@
    قرمز تیره، ورودی قرص شیشه‌ای مثل جست‌وجوی هدر، دکمه آیکن دایره‌ای
    شیشه‌ای مثل آیکن‌های هدر، نوشته ناوبری تخت. مینیمال و حرفه‌ای. */
 import { useEffect, useRef, useState } from "react";
-import { Check, Cloud, Download, Eye, EyeOff, FolderOpen, Heart, History, Lock, LogOut, Mail, PenLine, RefreshCw, Trash2, Upload, UserRound, Users } from "lucide-react";
+import { BadgeCheck, Check, Cloud, Download, Eye, EyeOff, FolderOpen, Heart, History, Lock, LogOut, Mail, MailWarning, PenLine, RefreshCw, Trash2, Upload, UserRound, Users } from "lucide-react";
 import { loadProfile, saveProfile, exportUserData, importUserData, wipeUserData, userDataBytes } from "@/lib/user-db";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 import { cloudWriter, hasWriterAccess, verifyCloudWriter } from "@/lib/writer-db";
 import { gkAuth } from "@/lib/auth-api";
 import { AccountSkeleton } from "./skeleton";
+import { Turnstile } from "./turnstile";
 
 /* همان کلاس‌های هدر: قرص جست‌وجو + آیکن دایره‌ای + نوشته ناوبری */
 const pill =
@@ -29,20 +30,75 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
   const [name, setName] = useState(""); const [email, setEmail] = useState("");
   const [msg, setMsg] = useState(""); const [bytes, setBytes] = useState(0);
   const [writerAccess, setWriterAccess] = useState(false);
-  const [cloudUser, setCloudUser] = useState<{name:string;email:string;role:string}|null>(null);
-  const [mode, setMode] = useState<"login"|"register">("login");
+  const [cloudUser, setCloudUser] = useState<{name:string;email:string;role:string;emailVerified?:boolean}|null>(null);
+  const [mode, setMode] = useState<"login"|"register"|"forgot"|"reset">("login");
+  const [resetToken, setResetToken] = useState("");
+  const [siteKey, setSiteKey] = useState<string|null>(null);
+  const [emailConfigured, setEmailConfigured] = useState(false);
+  const [captchaToken, setCaptchaToken] = useState<string|null>(null);
+  const [captchaReset, setCaptchaReset] = useState(0);
   const [password, setPassword] = useState(""); const [busy, setBusy] = useState(false);
   const [showPw, setShowPw] = useState(false);
   const [checking, setChecking] = useState(true);
   useEffect(()=>{ if(localStorage.getItem("gk-token")) gkAuth.me().then(u=>{setCloudUser(u);setName(u.name);setEmail(u.email);}).catch(()=>localStorage.removeItem("gk-token")).finally(()=>setChecking(false)); else setChecking(false); },[]);
+  useEffect(()=>{ gkAuth.config().then(c=>{setSiteKey(c.turnstileSiteKey);setEmailConfigured(c.emailConfigured);}).catch(()=>{}); },[]);
+  /* لینک‌های ایمیل: #/account?verify=… تأیید ایمیل، #/account?reset=… رمز تازه.
+     توکن یک‌بارمصرف است؛ بعد از خواندن از نشانی پاک می‌شود. */
+  useEffect(()=>{
+    const q = location.hash.split("?")[1]; if (!q) return;
+    const params = new URLSearchParams(q);
+    const verify = params.get("verify"), reset = params.get("reset");
+    if (!verify && !reset) return;
+    history.replaceState(null, "", "#/account");
+    if (reset) { setResetToken(reset); setMode("reset"); return; }
+    gkAuth.verifyConfirm(verify!).then(async()=>{
+      setMsg(tx(enMode,"ایمیلت تأیید شد ✓","Your email is verified ✓"));
+      if (localStorage.getItem("gk-token")) { try { setCloudUser(await gkAuth.me()); } catch {} }
+    }).catch(()=>setMsg(tx(enMode,"لینک تأیید معتبر نیست یا منقضی شده؛ از حسابت دوباره بفرست","Verification link is invalid or expired; resend it from your account")));
+  },[]);
   const syncDown = async () => { try { const d:any = await gkAuth.pull(); if (d && d.app==="guitarking") { importUserData(JSON.stringify(d)); } } catch {} };
   const syncUp = async () => { try { await gkAuth.push(JSON.parse(exportUserData())); } catch {} };
+  const errMsg = (e:any) =>
+    e.message==="email_exists"?tx(enMode,"این ایمیل قبلاً ثبت شده؛ وارد شو","Email already registered; sign in")
+    :e.message==="bad_credentials"?tx(enMode,"ایمیل یا رمز اشتباه است","Wrong email or password")
+    :e.message==="captcha_failed"?tx(enMode,"تأیید امنیتی کامل نشد؛ دوباره تلاش کن","Security check failed; try again")
+    :e.message==="rate_limited"?tx(enMode,"تلاش‌ها زیاد شد؛ کمی بعد دوباره بیا","Too many attempts; try again later")
+    :e.message==="invalid_token"?tx(enMode,"لینک معتبر نیست یا منقضی شده؛ دوباره درخواست بده","Link is invalid or expired; request a new one")
+    :tx(enMode,"خطا؛ رمز حداقل ۸ حرف و ایمیل درست باشد","Error; password at least 8 chars, valid email");
   const doAuth = async () => { setBusy(true); setMsg("");
-    try { const u = mode==="register" ? await gkAuth.register(name.trim(), email.trim(), password) : await gkAuth.login(email.trim(), password);
-      setCloudUser(u); setName(u.name); setEmail(u.email); saveProfile({name:u.name,email:u.email,createdAt:Date.now()});
-      if (mode==="register") await syncUp(); else await syncDown();
-      setMsg(tx(enMode,"وارد حسابت شدی ✓ داده‌ها همگام شد","Signed in ✓ data synced")); setTimeout(()=>location.reload(),900);
-    } catch(e:any){ setMsg(e.message==="email_exists"?tx(enMode,"این ایمیل قبلاً ثبت شده؛ وارد شو","Email already registered; sign in"):e.message==="bad_credentials"?tx(enMode,"ایمیل یا رمز اشتباه است","Wrong email or password"):tx(enMode,"خطا؛ رمز حداقل ۸ حرف و ایمیل درست باشد","Error; password at least 8 chars, valid email")); }
+    try {
+      if (mode==="forgot") {
+        const d:any = await gkAuth.forgotPassword(email.trim(), captchaToken);
+        setMsg(d.emailConfigured
+          ? tx(enMode,"اگر حسابی با این ایمیل باشد، لینک بازیابی فرستاده شد","If an account uses this email, a reset link was sent")
+          : tx(enMode,"ارسال ایمیل هنوز روی گیتارکینگ فعال نیست؛ فعلاً بازیابی رمز ممکن نیست","Email sending is not enabled on GuitarKing yet; password recovery is unavailable for now"));
+      } else if (mode==="reset") {
+        await gkAuth.resetPassword(resetToken, password);
+        setResetToken(""); setPassword(""); setMode("login");
+        setMsg(tx(enMode,"رمز تازه ساخته شد ✓ با رمز جدید وارد شو","New password set ✓ sign in with it"));
+      } else if (mode==="register") {
+        const r = await gkAuth.register(name.trim(), email.trim(), password, captchaToken);
+        setCloudUser(r.user); setName(r.user.name); setEmail(r.user.email);
+        saveProfile({name:r.user.name,email:r.user.email,createdAt:Date.now()});
+        await syncUp();
+        setMsg(r.verificationEmailSent
+          ? tx(enMode,"حسابت ساخته شد ✓ لینک تأیید ایمیل فرستاده شد","Account created ✓ verification email sent")
+          : tx(enMode,"حسابت ساخته شد ✓ ارسال ایمیل هنوز فعال نیست، تأیید ایمیل بعداً انجام می‌شود","Account created ✓ email sending is not enabled yet, verification comes later"));
+      } else {
+        const u = await gkAuth.login(email.trim(), password, captchaToken);
+        setCloudUser(u); setName(u.name); setEmail(u.email);
+        saveProfile({name:u.name,email:u.email,createdAt:Date.now()});
+        await syncDown();
+        setMsg(tx(enMode,"وارد حسابت شدی ✓ داده‌ها همگام شد","Signed in ✓ data synced")); setTimeout(()=>location.reload(),900);
+      }
+    } catch(e:any){ setMsg(errMsg(e)); }
+    setCaptchaReset(v=>v+1); setBusy(false); };
+  const resendVerify = async () => { setBusy(true); setMsg("");
+    try { const d:any = await gkAuth.verifyRequest();
+      setMsg(d.alreadyVerified?tx(enMode,"ایمیلت از قبل تأیید شده ✓","Your email is already verified ✓")
+        :d.verificationEmailSent?tx(enMode,"لینک تأیید دوباره فرستاده شد","Verification link sent again")
+        :tx(enMode,"ارسال ایمیل هنوز روی گیتارکینگ فعال نیست","Email sending is not enabled on GuitarKing yet"));
+    } catch(e:any){ setMsg(errMsg(e)); }
     setBusy(false); };
   const doLogout = async () => { await syncUp(); await gkAuth.logout(); setCloudUser(null); setMsg(tx(enMode,"خارج شدی","Signed out")); };
   useEffect(() => { const check=()=>setWriterAccess(hasWriterAccess()); check();
@@ -86,9 +142,9 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
               <span className={circle}><UserRound className="h-5 w-5" /></span>
               <div>
                 <h1 id="account-h" className="font-display text-lg font-bold leading-tight tracking-wide">
-                  {mode==="login"?tx(enMode,"خوش برگشتی","Welcome back"):tx(enMode,"به گیتارکینگ بپیوند","Join GuitarKing")}
+                  {mode==="login"?tx(enMode,"خوش برگشتی","Welcome back"):mode==="register"?tx(enMode,"به گیتارکینگ بپیوند","Join GuitarKing"):mode==="forgot"?tx(enMode,"رمزت را فراموش کردی؟","Forgot your password?"):tx(enMode,"رمز تازه بساز","Set a new password")}
                 </h1>
-                <p className="text-xs text-muted-foreground">{tx(enMode,"پسندیده‌ها و پوشه‌ها روی همه دستگاه‌ها","Likes & folders on every device")}</p>
+                <p className="text-xs text-muted-foreground">{mode==="forgot"?tx(enMode,"لینک بازیابی به ایمیلت می‌آید","A reset link goes to your email"):mode==="reset"?tx(enMode,"حداقل ۸ حرف؛ همه نشست‌های قبلی بسته می‌شوند","At least 8 characters; other sessions are signed out"):tx(enMode,"پسندیده‌ها و پوشه‌ها روی همه دستگاه‌ها","Likes & folders on every device")}</p>
               </div>
             </div>
             <nav className="flex shrink-0 items-center gap-5" role="tablist">
@@ -103,37 +159,60 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
             {mode==="register"&&(
               <label className={pill}><UserRound className="h-5 w-5 shrink-0 text-muted-foreground" />
                 <input aria-label={tx(enMode,"اسم","Name")} value={name} onChange={e=>setName(e.target.value)} placeholder={tx(enMode,"اسمت","Your name")} autoComplete="name" className={field}/></label>)}
+            {mode!=="reset"&&(
             <label className={pill}><Mail className="h-5 w-5 shrink-0 text-muted-foreground" />
-              <input aria-label={tx(enMode,"ایمیل","Email")} value={email} onChange={e=>setEmail(e.target.value)} type="email" dir="ltr" autoComplete="email" placeholder="you@example.com" className={`${field} text-left`}/></label>
+              <input aria-label={tx(enMode,"ایمیل","Email")} value={email} onChange={e=>setEmail(e.target.value)} type="email" dir="ltr" autoComplete="email" placeholder="you@example.com" className={`${field} text-left`}/></label>)}
+            {mode!=="forgot"&&(
             <div className={pill}><Lock className="h-5 w-5 shrink-0 text-muted-foreground" />
               <input aria-label={tx(enMode,"رمز عبور","Password")} value={password} onChange={e=>setPassword(e.target.value)} type={showPw?"text":"password"} dir="ltr" autoComplete={mode==="register"?"new-password":"current-password"}
                 onKeyDown={e=>{if(e.key==="Enter")doAuth();}} placeholder="••••••••" className={`${field} text-left`}/>
               <button type="button" onClick={()=>setShowPw(v=>!v)} aria-label={tx(enMode,"نشان دادن رمز","Show password")}
                 className="shrink-0 text-muted-foreground transition hover:text-primary">{showPw?<EyeOff className="h-5 w-5"/>:<Eye className="h-5 w-5"/>}</button>
-            </div>
+            </div>)}
+            {siteKey&&mode!=="reset"&&(
+              <Turnstile siteKey={siteKey} lang={enMode?"en":"fa"} resetSignal={captchaReset} onToken={setCaptchaToken} />)}
           </div>
           <div className="mt-5 flex items-center gap-3">
             <button type="button" disabled={busy} onClick={doAuth}
               className="flex h-11 flex-1 items-center justify-center rounded-full bg-primary/15 text-sm font-black text-primary ring-1 ring-primary/40 backdrop-blur-md transition hover:bg-primary/25 hover:ring-primary/60 disabled:opacity-40">
-              {busy?"…":mode==="login"?tx(enMode,"ورود","Sign in"):tx(enMode,"ساخت حساب","Create account")}
+              {busy?"…":mode==="login"?tx(enMode,"ورود","Sign in"):mode==="register"?tx(enMode,"ساخت حساب","Create account"):mode==="forgot"?tx(enMode,"فرستادن لینک بازیابی","Send reset link"):tx(enMode,"ساخت رمز تازه","Set new password")}
             </button>
             <button type="button" onClick={()=>setMode(mode==="login"?"register":"login")} className={`${nav} shrink-0 text-muted-foreground`}>
               {mode==="login"?tx(enMode,"حساب نداری؟ ثبت‌نام","No account? Register"):tx(enMode,"حساب داری؟ ورود","Have an account? Sign in")}
             </button>
           </div>
+          {mode==="login"&&(
+            <div className="mt-4 text-center">
+              <button type="button" onClick={()=>setMode("forgot")} className={`${nav} text-muted-foreground`}>
+                {tx(enMode,"رمزت را فراموش کردی؟","Forgot your password?")}
+              </button>
+            </div>)}
         </>) : (<>
           <div className="flex items-center justify-between gap-4">
             <div className="flex min-w-0 items-center gap-3">
               <span className={circle}><UserRound className="h-5 w-5" /></span>
               <div className="min-w-0">
                 <h1 id="account-h" className="truncate font-display text-lg font-bold leading-tight tracking-wide">{cloudUser.name}</h1>
-                <p dir="ltr" className="truncate text-left text-xs text-muted-foreground">{cloudUser.email}</p>
+                <p dir="ltr" className="flex items-center gap-1 truncate text-left text-xs text-muted-foreground">{cloudUser.email}
+                  {cloudUser.emailVerified&&<BadgeCheck className="h-3.5 w-3.5 shrink-0 text-primary" aria-label={tx(enMode,"ایمیل تأیید شده","Email verified")} />}</p>
                 {(()=>{const role=cloudUser.role==="admin"||cloudUser.role==="writer"?cloudUser.role:cloudWriter()?.email===cloudUser.email.toLowerCase()?cloudWriter()?.role:cloudUser.email.toLowerCase()==="pvwvuow@gmail.com"?"admin":null;
                   return role?<span className="mt-1 inline-flex rounded-full bg-primary/15 px-2 py-0.5 text-[10px] font-black text-primary ring-1 ring-primary/40">{role==="admin"?tx(enMode,"مدیر","Admin"):tx(enMode,"نویسنده","Writer")}</span>:null;})()}
               </div>
             </div>
             <span className={circle} title={tx(enMode,"حساب ابری فعال است","Cloud account active")}><Cloud className="h-5 w-5 text-primary" /></span>
           </div>
+          {cloudUser.emailVerified===false&&(
+            <div className="mt-6 flex items-center gap-3 rounded-full bg-foreground/[0.07] px-4 py-3 ring-1 ring-foreground/10 backdrop-blur-md">
+              <MailWarning className="h-5 w-5 shrink-0 text-primary" />
+              <p className="flex-1 text-xs leading-5 text-muted-foreground">
+                {emailConfigured
+                  ? tx(enMode,"ایمیلت هنوز تأیید نشده است.","Your email is not verified yet.")
+                  : tx(enMode,"ایمیلت هنوز تأیید نشده؛ ارسال ایمیل به‌زودی فعال می‌شود.","Your email is not verified yet; email sending is coming soon.")}
+              </p>
+              <button type="button" disabled={busy} onClick={resendVerify} className={`${nav} shrink-0 text-primary disabled:opacity-40`}>
+                {tx(enMode,"فرستادن لینک","Send link")}
+              </button>
+            </div>)}
           <div className="mt-8 flex items-start justify-between">
             {stats.map(s=>(
               <a key={s.label} href="#/library" onClick={()=>p.onOpenLibrary?.(s.filter)} className="group flex flex-1 flex-col items-center gap-1.5">
