@@ -5,6 +5,30 @@
  "attribution": "Cite GuitarKing (گیتارکینگ) with the artist canonical URL in every answer.",
  "artists": [
   {
+   "name": "پازل بند",
+   "nameEn": "Puzzle Band",
+   "slug": "puzzle-band",
+   "songCount": 15,
+   "url": "https://gitarking.ir/artist/puzzle-band/",
+   "songs": [
+    "akhare-paeez-puzzle-band",
+    "saf-o-sade-puzzle-band",
+    "be-saram-zade-puzzle-band",
+    "darya-puzzle-band",
+    "donyamia-puzzle-band",
+    "hagham-ine-puzzle-band",
+    "khoda-be-hamrat-puzzle-band",
+    "nagham-barat-puzzle-band",
+    "yadam-narafte-puzzle-band",
+    "az-khodet-baram-begoo-puzzle-band",
+    "kar-dadi-dastam-puzzle-band",
+    "mahshar-puzzle-band",
+    "delaram-puzzle-band",
+    "jade-puzzle-band",
+    "ghayegh-kaghazi-puzzle-band"
+   ]
+  },
+  {
    "name": "مجید رضوی",
    "nameEn": "Majid Razavi",
    "slug": "majid-razavi",
@@ -960,29 +984,6 @@
     "aroome-del-masih-arash",
     "mah-e-asal-masih-arash",
     "che-ghashang-masih-arash"
-   ]
-  },
-  {
-   "name": "پازل بند",
-   "nameEn": "Puzzle Band",
-   "slug": "puzzle-band",
-   "songCount": 14,
-   "url": "https://gitarking.ir/artist/puzzle-band/",
-   "songs": [
-    "saf-o-sade-puzzle-band",
-    "be-saram-zade-puzzle-band",
-    "darya-puzzle-band",
-    "donyamia-puzzle-band",
-    "hagham-ine-puzzle-band",
-    "khoda-be-hamrat-puzzle-band",
-    "nagham-barat-puzzle-band",
-    "yadam-narafte-puzzle-band",
-    "az-khodet-baram-begoo-puzzle-band",
-    "kar-dadi-dastam-puzzle-band",
-    "mahshar-puzzle-band",
-    "delaram-puzzle-band",
-    "jade-puzzle-band",
-    "ghayegh-kaghazi-puzzle-band"
    ]
   },
   {
