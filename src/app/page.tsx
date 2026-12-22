@@ -349,7 +349,9 @@ export default function Home() {
         if (q) setQuery(q);
       } else if (h === "#/library") { v = "/library";
       } else if (h === "#/account") { v = "/account";
-      } else if (h === "#/chords") { v = "/chords";
+      } else if (h === "#/chords" || h.startsWith("#/chords?")) { v = "/chords";
+        const cat = new URLSearchParams(h.slice(h.indexOf("?") + 1)).get("cat");
+        if (cat && CHORD_CATS.some((c) => c.id === cat)) setChordsCat(cat);
       } else if (h === "#/tuner") { v = "/tuner";
       } else if (h === "#/writer") { v = "/writer";
       } else if (h === "#/stats") { v = "/stats";

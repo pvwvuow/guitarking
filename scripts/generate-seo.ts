@@ -8,8 +8,10 @@
    Hash routing alone is not indexable; these static pages are what
    Google / AI search bots read. Song pages keep their full indexable
    prerender (title/meta/canonical/JSON-LD/lyrics+chords in the HTML) and
-   immediately open the same song in the main app (/#/song/<slug>,
-   preserving ?transpose=) for human visitors (Mohammad 2026-12-19). */
+   open the corresponding view in the main app behind a short glass
+   loading transition for human visitors — song, artist, category,
+   index and sources pages alike (Mohammad 2026-12-22). The full
+   indexable prerender stays in the HTML for crawlers/no-JS. */
 import { SONGS, EN_NAMES, songChords, type SongEntry } from "../src/lib/songs";
 import { ARTIST_PROFILES } from "../src/lib/artists";
 import { transposeChord } from "../src/lib/transpose";
@@ -208,13 +210,25 @@ h1{font-size:28px;line-height:1.6}.meta{color:#b9b9c4}.btn{display:inline-block;
 padding:10px 22px;border-radius:999px;margin:14px 0}.sheet{background:#14141b;border:1px solid #26262f;
 border-radius:16px;padding:20px}.sec{color:#ff5a5a;font-weight:700;margin-top:18px}
 .line{margin:10px 0}.chords{color:#ffb3b3;font-weight:700;direction:ltr;text-align:right;unicode-bidi:embed}
-img.poster{width:180px;border-radius:14px}li{margin:6px 0}code{direction:ltr;unicode-bidi:embed}`;
+img.poster{width:180px;border-radius:14px}li{margin:6px 0}code{direction:ltr;unicode-bidi:embed}
+.gk-loading{position:fixed;inset:0;z-index:99;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(8,8,12,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.gk-loading-card{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:340px;width:100%;text-align:center;padding:30px 26px;border-radius:28px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 70px rgba(0,0,0,.45)}
+.gk-loading img{width:74px;height:74px;border-radius:50%}
+.gk-spinner{width:38px;height:38px;border-radius:50%;border:3px solid rgba(255,255,255,.16);border-top-color:#e11;animation:gkspin .8s linear infinite}
+@keyframes gkspin{to{transform:rotate(360deg)}}
+.gk-loading-title{font-size:20px;font-weight:800;line-height:1.7}
+.gk-loading-sub{color:#b9b9c4;font-size:14px;line-height:1.9}
+.gk-loading a{color:#fff;background:#e11;border-radius:999px;padding:8px 22px;font-weight:700}
+@media (prefers-color-scheme:light){body{background:#f7f5f2;color:#17171c}.meta{color:#5c5c66}.sheet{background:#fff;border-color:#e7e2dc}.gk-loading{background:rgba(247,245,242,.72)}.gk-loading-card{background:rgba(255,255,255,.66);border-color:rgba(20,20,28,.1);box-shadow:0 24px 70px rgba(60,40,40,.18)}.gk-spinner{border-color:rgba(20,20,28,.14);border-top-color:#e11}.gk-loading-sub{color:#5c5c66}}
+@media (prefers-reduced-motion:reduce){.gk-spinner{animation:none}}`;
 
 function page(opts: {
   title: string; desc: string; canonical: string; body: string;
   jsonld: object; keywords?: string; image?: string; ogType?: string;
-  appRedirect?: string;
+  appRedirect?: string; appLabel?: string;
 }): string {
+  const appUrl = opts.appRedirect ? `${BASE}/${opts.appRedirect}` : "";
+  const loading = opts.appRedirect ? `<div class="gk-loading" role="status" aria-live="polite"><div class="gk-loading-card"><img src="${BASE}/emblem.png" alt="گیتارکینگ"><div class="gk-spinner" aria-hidden="true"></div><div class="gk-loading-title">گیتارکینگ</div><div class="gk-loading-sub">${esc(opts.appLabel ?? "در حال باز کردن صفحه در گیتارکینگ…")}</div><a href="${appUrl}">ورود به گیتارکینگ</a></div></div><script>(function(){var u=${JSON.stringify(appUrl)};var t=new URLSearchParams(location.search).get("transpose");if(t&&u.indexOf("#/song/")>-1)u+="?transpose="+encodeURIComponent(t);setTimeout(function(){location.replace(u)},700);})();</script>` : "";
   return `<!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="${STATIC_CSP}">
@@ -241,8 +255,7 @@ ${opts.image ? `<meta name="twitter:image" content="${opts.image}"><meta propert
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(opts.jsonld)}</script>${ANALYTICS_SNIPPET}
-${opts.appRedirect ? `<script>(function(){var t=new URLSearchParams(location.search).get("transpose");location.replace("${BASE}/#/song/${opts.appRedirect}"+(t?"?transpose="+encodeURIComponent(t):""));})();</script>` : ""}
-</head><body><main>${opts.body}
+</head><body>${loading}<main>${opts.body}
 <footer class="meta"><hr><a href="${BASE}/">گیتارکینگ</a> — مرجع آکورد گیتار آهنگ‌های فارسی</footer>
 </main></body></html>`;
 }
@@ -292,7 +305,7 @@ ${s.credit ? `<p class="meta">منبع برگه آکورد: ${esc(s.credit.name)
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), page({
     title, desc, keywords, canonical: `${BASE}/song/${songPath(s.slug)}/`, body,
-    image: `${BASE}/${s.poster}`, ogType: "music.song", appRedirect: songPath(s.slug),
+    image: `${BASE}/${s.poster}`, ogType: "music.song", appRedirect: `#/song/${songPath(s.slug)}`, appLabel: `در حال باز کردن آکورد «${s.title}» از ${s.artist}…`,
     jsonld: {
       "@context": "https://schema.org",
       "@graph": [
@@ -357,7 +370,7 @@ for (const [oldSlug, newSlug] of Object.entries(SLUG_ALIASES)) {
     title: `آکورد آهنگ ${s.title} از ${s.artist} | گیتارکینگ`,
     desc: `آکورد گیتار آهنگ «${s.title}» از ${s.artist} در گیتارکینگ.`,
     canonical: `${BASE}/song/${songPath(newSlug)}/`,
-    appRedirect: songPath(newSlug),
+    appRedirect: `#/song/${songPath(newSlug)}`, appLabel: `در حال باز کردن آکورد «${s.title}» از ${s.artist}…`,
     body: `<h1>آکورد آهنگ ${esc(s.title)} از ${esc(s.artist)}</h1><p>این آهنگ به نشانی تازه منتقل شده است: <a href="${BASE}/song/${songPath(newSlug)}/">آکورد آهنگ ${esc(s.title)} از ${esc(s.artist)}</a></p>`,
     jsonld: { "@context": "https://schema.org", "@type": "MusicRecording", name: s.title, url: `${BASE}/song/${songPath(newSlug)}/` },
   }));
@@ -386,7 +399,7 @@ for (const s of SONGS) {
     title: `آکورد آهنگ ${s.title} از ${s.artist} | گیتارکینگ`,
     desc: `آکورد گیتار آهنگ «${s.title}» از ${s.artist} در گیتارکینگ.`,
     canonical: `${BASE}/song/${songPath(s.slug)}/`,
-    appRedirect: songPath(s.slug),
+    appRedirect: `#/song/${songPath(s.slug)}`, appLabel: `در حال باز کردن آکورد «${s.title}» از ${s.artist}…`,
     body: `<h1>آکورد آهنگ ${esc(s.title)} از ${esc(s.artist)}</h1><p>این آهنگ به نشانی تازه منتقل شده است: <a href="${BASE}/song/${songPath(s.slug)}/">آکورد آهنگ ${esc(s.title)} از ${esc(s.artist)}</a></p>`,
     jsonld: { "@context": "https://schema.org", "@type": "MusicRecording", name: s.title, url: `${BASE}/song/${songPath(s.slug)}/` },
   }));
@@ -410,6 +423,7 @@ for (const a of artists.values()) {
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), page({
     title, desc, canonical: `${BASE}/artist/${a.slug}/`, body,
+    appRedirect: `#/artist/${encodeURIComponent(a.name)}`, appLabel: `در حال باز کردن پروفایل ${a.name}…`,
     keywords: `آکوردهای ${a.name}، آکورد گیتار ${a.name}، ${a.en} chords`, ogType: "profile",
     image: ARTIST_PROFILES[a.name] ? `${BASE}/${ARTIST_PROFILES[a.name].avatar}` : undefined,
     jsonld: {
@@ -447,18 +461,18 @@ const genreSlug = (g:string)=>GENRE_SLUGS[g] ?? slugify(g);
   const cats=[...genreMap.entries()].sort((a,b)=>b[1].length-a[1].length);
   const body=`\n<h1>دسته‌بندی آکوردها بر اساس ژانر | گیتارکینگ</h1>\n<p class="meta">آکورد گیتار آهنگ‌های فارسی در ${cats.length} دسته‌بندی.</p>\n<ul>${cats.map(([g,ss])=>`<li><a href="${BASE}/category/${genreSlug(g)}/">آکوردهای ${esc(g)}</a> <span class="meta">(${ss.length} آهنگ)</span></li>`).join("")}</ul>`;
   mkdirSync(join(OUT,"categories"),{recursive:true});
-  writeFileSync(join(OUT,"categories","index.html"),page({title:"دسته‌بندی آکوردها بر اساس ژانر | گیتارکینگ",desc:`دسته‌بندی آکورد گیتار ${SONGS.length} آهنگ فارسی بر اساس ژانر در گیتارکینگ.`,canonical:`${BASE}/categories/`,body,keywords:"دسته‌بندی آکورد، آکورد پاپ، آکورد فولک، آکورد راک، گیتارکینگ",jsonld:{"@context":"https://schema.org","@type":"ItemList",name:"دسته‌بندی آکوردهای گیتارکینگ",url:`${BASE}/categories/`,itemListElement:cats.map(([g],i)=>({"@type":"ListItem",position:i+1,name:`آکوردهای ${g}`,url:`${BASE}/category/${genreSlug(g)}/`}))}}));
+  writeFileSync(join(OUT,"categories","index.html"),page({title:"دسته‌بندی آکوردها بر اساس ژانر | گیتارکینگ",desc:`دسته‌بندی آکورد گیتار ${SONGS.length} آهنگ فارسی بر اساس ژانر در گیتارکینگ.`,canonical:`${BASE}/categories/`,body,appRedirect:"#/chords",appLabel:"در حال باز کردن دسته‌بندی آکوردها…",keywords:"دسته‌بندی آکورد، آکورد پاپ، آکورد فولک، آکورد راک، گیتارکینگ",jsonld:{"@context":"https://schema.org","@type":"ItemList",name:"دسته‌بندی آکوردهای گیتارکینگ",url:`${BASE}/categories/`,itemListElement:cats.map(([g],i)=>({"@type":"ListItem",position:i+1,name:`آکوردهای ${g}`,url:`${BASE}/category/${genreSlug(g)}/`}))}}));
   sitemap.push(`${BASE}/categories/`);
   for (const [g,ss] of cats) {
     const slug=genreSlug(g); const sorted=[...ss].sort((x,y)=>x.artist.localeCompare(y.artist,"fa")||x.title.localeCompare(y.title,"fa"));
     const body=`\n<nav class="meta"><a href="${BASE}/">گیتارکینگ</a> ← <a href="${BASE}/categories/">دسته‌بندی‌ها</a> ← ${esc(g)}</nav>\n<h1>آکورد آهنگ‌های ${esc(g)} | گیتارکینگ</h1>\n<p class="meta">${ss.length} آهنگ ${esc(g)} با آکورد گیتار، متن کامل و تغییر گام.</p>\n<ul>${sorted.map(s=>`<li><a href="${BASE}/song/${songPath(s.slug)}/">آکورد آهنگ ${esc(s.title)} از ${esc(s.artist)}</a> <span class="meta">(گام ${esc(s.key)})</span></li>`).join("")}</ul>`;
     mkdirSync(join(OUT,"category",slug),{recursive:true});
-    writeFileSync(join(OUT,"category",slug,"index.html"),page({title:`آکورد آهنگ‌های ${g} | گیتارکینگ`,desc:`مجموعه آکورد گیتار ${ss.length} آهنگ ${g} فارسی با متن کامل ترانه و تغییر گام در گیتارکینگ.`,canonical:`${BASE}/category/${slug}/`,body,keywords:`آکورد ${g}، آکورد آهنگ ${g}، آکورد گیتار ${g}، گیتارکینگ`,jsonld:{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage",name:`آکورد آهنگ‌های ${g}`,url:`${BASE}/category/${slug}/`,inLanguage:"fa-IR"},{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"گیتارکینگ",item:`${BASE}/`},{"@type":"ListItem",position:2,name:"دسته‌بندی‌ها",item:`${BASE}/categories/`},{"@type":"ListItem",position:3,name:g,item:`${BASE}/category/${slug}/`}]}]}}));
+    writeFileSync(join(OUT,"category",slug,"index.html"),page({title:`آکورد آهنگ‌های ${g} | گیتارکینگ`,desc:`مجموعه آکورد گیتار ${ss.length} آهنگ ${g} فارسی با متن کامل ترانه و تغییر گام در گیتارکینگ.`,canonical:`${BASE}/category/${slug}/`,body,appRedirect:`#/chords?cat=${slug}`,appLabel:`در حال باز کردن آکوردهای ${g}…`,keywords:`آکورد ${g}، آکورد آهنگ ${g}، آکورد گیتار ${g}، گیتارکینگ`,jsonld:{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage",name:`آکورد آهنگ‌های ${g}`,url:`${BASE}/category/${slug}/`,inLanguage:"fa-IR"},{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"گیتارکینگ",item:`${BASE}/`},{"@type":"ListItem",position:2,name:"دسته‌بندی‌ها",item:`${BASE}/categories/`},{"@type":"ListItem",position:3,name:g,item:`${BASE}/category/${slug}/`}]}]}}));
     sitemap.push(`${BASE}/category/${slug}/`);
   }
   const sbody=`\n<h1>منابع و حقوق | گیتارکینگ</h1>\n<p>منابع پوسترها، والپیپرها، فایل‌های صوتی، متن ترانه‌ها و برگه‌های آکورد گیتارکینگ و راه درخواست حذف یا اصلاح در صفحه منابع سایت آمده است.</p>\n<a class="btn" href="${BASE}/#/sources">مشاهده منابع و حقوق</a>`;
   mkdirSync(join(OUT,"sources"),{recursive:true});
-  writeFileSync(join(OUT,"sources","index.html"),page({title:"منابع و حقوق | گیتارکینگ",desc:"منابع و حقوق پوسترها، والپیپرها، فایل‌های صوتی، متن‌ها و آکوردهای گیتارکینگ و راه درخواست حذف یا اصلاح.",canonical:`${BASE}/sources/`,body:sbody,keywords:"منابع گیتارکینگ، حقوق، کپی‌رایت",jsonld:{"@context":"https://schema.org","@type":"WebPage",name:"منابع و حقوق گیتارکینگ",url:`${BASE}/sources/`,inLanguage:"fa-IR"}}));
+  writeFileSync(join(OUT,"sources","index.html"),page({title:"منابع و حقوق | گیتارکینگ",desc:"منابع و حقوق پوسترها، والپیپرها، فایل‌های صوتی، متن‌ها و آکوردهای گیتارکینگ و راه درخواست حذف یا اصلاح.",canonical:`${BASE}/sources/`,body:sbody,appRedirect:"#/sources",appLabel:"در حال باز کردن منابع و حقوق…",keywords:"منابع گیتارکینگ، حقوق، کپی‌رایت",jsonld:{"@context":"https://schema.org","@type":"WebPage",name:"منابع و حقوق گیتارکینگ",url:`${BASE}/sources/`,inLanguage:"fa-IR"}}));
   sitemap.push(`${BASE}/sources/`);
 }
 
@@ -518,7 +532,7 @@ for (let p = 0; p < songIndexPages; p++) {
   writeFileSync(join(dir, "index.html"), page({
     title: `فهرست آکورد آهنگ‌های فارسی${p ? ` — صفحه ${p + 1}` : ""} | گیتارکینگ`,
     desc: `فهرست کامل آکورد گیتار ${SONGS.length} آهنگ فارسی از ${artists.size} خواننده در گیتارکینگ، با متن کامل و تغییر گام.`,
-    canonical: url, body,
+    canonical: url, body, appRedirect: "#/chords", appLabel: "در حال باز کردن همه‌ی آکوردها…",
     keywords: "فهرست آکورد آهنگ فارسی، آکورد گیتار، گیتارکینگ",
     jsonld: {
       "@context": "https://schema.org", "@type": "ItemList",
@@ -541,7 +555,7 @@ for (let p = 0; p < songIndexPages; p++) {
   writeFileSync(join(OUT, "artists", "index.html"), page({
     title: "فهرست خواننده‌ها و آکوردهایشان | گیتارکینگ",
     desc: `آکورد گیتار آهنگ‌های ${artists.size} خواننده فارسی در گیتارکینگ.`,
-    canonical: `${BASE}/artists/`, body,
+    canonical: `${BASE}/artists/`, body, appRedirect: "#/artists", appLabel: "در حال باز کردن خواننده‌ها…",
     keywords: "آکورد خواننده‌های فارسی، گیتارکینگ",
     jsonld: {
       "@context": "https://schema.org", "@type": "ItemList",
