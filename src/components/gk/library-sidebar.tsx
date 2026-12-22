@@ -7,6 +7,7 @@
    localStorage. The … button mirrors right-click for touch/keyboard. */
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import {
   ArrowDown, ArrowDownWideNarrow, ArrowUp, Check, FolderPlus, GripVertical, Heart, Library,
   MoreHorizontal, Pencil, Pin, PinOff, Plus, Trash2, UserMinus, UserPlus, X,
@@ -204,7 +205,7 @@ export function LibrarySidebar(p: {
             <ArrowDownWideNarrow className="w-5 h-5" />
           </button>
           <button type="button" aria-label={tx(enMode,"افزودن به کتابخانه","Add to library")} title={tx(enMode,"افزودن","Add")}
-            onClick={(e) => { const r = (e.currentTarget as HTMLElement).getBoundingClientRect(); setMenu({ x: r.left, y: r.bottom + 4, item: null }); setSortOpen(false); }}
+            onClick={(e) => { const r = (e.currentTarget as HTMLElement).getBoundingClientRect(); setMenu({ x: r.right - 224, y: r.bottom + 4, item: null }); setSortOpen(false); }}
             className="rounded-full p-1.5 text-muted-foreground transition hover:bg-foreground/[0.08] hover:text-foreground">
             <Plus className="w-5 h-5" />
           </button>
@@ -344,10 +345,10 @@ export function LibrarySidebar(p: {
         )}
       </div>
 
-      {menu && (
+      {menu && typeof document !== "undefined" && createPortal(
         <div data-gk-menu role="menu"
-          style={{ left: Math.max(8, Math.min(menu.x, (typeof window !== "undefined" ? window.innerWidth : 1200) - 232)), top: Math.max(8, Math.min(menu.y, (typeof window !== "undefined" ? window.innerHeight : 800) - 330)) }}
-          className="fixed z-[90] w-56 rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
+          style={{ left: Math.max(8, Math.min(menu.x, window.innerWidth - Math.min(224, window.innerWidth - 16) - 8)), top: Math.max(8, Math.min(menu.y, window.innerHeight - 330)), width: Math.min(224, window.innerWidth - 16) }}
+          className="fixed z-[90] rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
           {menu.item ? (
             <>
               <button type="button" role="menuitem" className={menuBtn} onClick={() => openItem(menu.item!)}>{tx(enMode,"باز کردن","Open")}</button>
@@ -386,7 +387,8 @@ export function LibrarySidebar(p: {
             onClick={() => { setAdding("artist"); setDraft(""); setMenu(null); }}>
             <UserPlus className="h-4 w-4" />{tx(enMode,"افزودن خواننده","Add artist")}
           </button>
-        </div>
+        </div>,
+        document.body,
       )}
     </div>
   );
