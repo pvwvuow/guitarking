@@ -5,7 +5,7 @@
    old caches. Audit 2026-12-22: range requests bypass the worker,
    runtime/static caches are bounded, and offline fallbacks only
    ever read the CURRENT version's caches. */
-const VERSION = "gk-v36";
+const VERSION = "gk-v37";
 const STATIC_CACHE = VERSION + "-static";
 const RUNTIME_CACHE = VERSION + "-runtime";
 const MAX_RUNTIME_ENTRIES = 80;
