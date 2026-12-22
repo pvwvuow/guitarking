@@ -58,3 +58,8 @@ docs/INDEXING.md
 docs/ANALYTICS.md
 docs/STANDARDS.md
 docs/WRITER_PANEL.md
+
+# generated manifest PNG icons (scripts/generate-icons.mjs)
+public/icon-192.png
+public/icon-512.png
+public/icon-maskable-512.png

@@ -54,7 +54,7 @@ import type { SongEntry } from "@/lib/songs";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames, setEnNames } from "@/lib/name-mode";
 import { tx, genreEn } from "@/lib/ui-text";
-import { hasWriterAccess, verifyCloudWriter } from "@/lib/writer-db";
+import { cloudWriter, hasWriterAccess, verifyCloudWriter } from "@/lib/writer-db";
 import demoAnalysis from "@/data/demo-song.json";
 import { cn } from "@/lib/utils";
 
@@ -153,11 +153,14 @@ export default function Home() {
   const [phase, setPhase] = useState<Phase>("idle");
   /* پنل نویسندگی عمومی نیست: لینکش فقط برای مدیر/نویسنده تأییدشده */
   const [writerAccess, setWriterAccess] = useState(false);
+  /* Stats are never public (Mohammad): #/stats renders only for a
+     server-verified admin; everyone else gets the not-found page. */
+  const [isAdmin, setIsAdmin] = useState(false);
   useEffect(() => {
-    const check = () => setWriterAccess(hasWriterAccess());
+    const check = () => { setWriterAccess(hasWriterAccess()); setIsAdmin(hasWriterAccess() && cloudWriter()?.role === "admin"); };
     check();
-    /* Deterministic role on every load: cached role shows instantly,
-       server /auth/me refreshes it in background (deduped). */
+    /* Role comes only from server /auth/me (deduped); nothing
+       forgeable in localStorage is trusted for writer/admin UI. */
     if (localStorage.getItem("gk-token")) verifyCloudWriter().then(check).catch(() => {});
     window.addEventListener("hashchange", check);
     window.addEventListener("focus", check);
@@ -800,7 +803,7 @@ export default function Home() {
           <WriterView />
         )}
         {fontsReady && phase === "idle" && view === "/stats" && (
-          <StatsView />
+          isAdmin ? <StatsView /> : <StatePage kind="page" en={enNames} onHome={onHomeClick} />
         )}
         {fontsReady && phase === "idle" && view === "/sources" && (
           <SourcesView />

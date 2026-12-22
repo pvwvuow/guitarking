@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 /* Semi-English (Finglish magazine) name mode — Mohammad 2026-12-17.
    New users default to Persian names. A returning user who already
    has library data (Mohammad) defaults to Finglish until he switches.
@@ -22,14 +22,14 @@ export function setEnNames(en: boolean) {
   try { localStorage.setItem(KEY, en ? "en" : "fa"); } catch {}
   window.dispatchEvent(new CustomEvent("gk-name-mode", { detail: en }));
 }
+function subscribeEnNames(onChange: () => void): () => void {
+  window.addEventListener("gk-name-mode", onChange);
+  window.addEventListener("storage", onChange);
+  return () => {
+    window.removeEventListener("gk-name-mode", onChange);
+    window.removeEventListener("storage", onChange);
+  };
+}
 export function useEnNames(): boolean {
-  const [en, setEn] = useState(false);
-  useEffect(() => {
-    setEn(readEnNames());
-    const on = (e: Event) => setEn((e as CustomEvent).detail ?? readEnNames());
-    window.addEventListener("gk-name-mode", on);
-    window.addEventListener("storage", on);
-    return () => { window.removeEventListener("gk-name-mode", on); window.removeEventListener("storage", on); };
-  }, []);
-  return en;
+  return useSyncExternalStore(subscribeEnNames, readEnNames, () => false);
 }

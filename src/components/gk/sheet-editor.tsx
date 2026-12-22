@@ -19,7 +19,7 @@ import { createPortal } from "react-dom";
 import { Check, ChevronDown, ChevronUp, Copy, GripHorizontal, Pencil, Redo2, Save, Trash2, Undo2, X } from "lucide-react";
 import type { SheetSection, SheetSeg, SongEntry } from "@/lib/songs";
 import { tx } from "@/lib/ui-text";
-import { effectiveWriterRole, loadWriterState, newId, saveWriterState } from "@/lib/writer-db";
+import { cloudWriter, effectiveWriterRole, hasWriterAccess, loadWriterState, newId, saveWriterState } from "@/lib/writer-db";
 
 type Pos = { s: number; l: number; wi: number };
 type LinePos = { s: number; l: number };
@@ -153,10 +153,14 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
   /* متن آهنگ فقط دست مدیر است تا دنبال‌کننده همگام به هم نریزد؛
      نویسنده فقط آکوردها و جای مصرع (بالا/پایین) را عوض می‌کند. */
   const [canEditText] = useState(() => {
-    if (canEditTextProp !== undefined) return canEditTextProp;
+    /* Lyric text is admin-only, and only for a server-verified
+       admin in this page load (audit 2026-12-22): localStorage
+       role flags alone never unlock lyric editing. In writer
+       preview the text stays locked for the admin too. */
+    const verifiedAdmin = hasWriterAccess() && cloudWriter()?.role === "admin";
+    if (canEditTextProp !== undefined) return canEditTextProp && verifiedAdmin;
     const st = loadWriterState();
-    /* در پیش‌نمایش «به‌عنوان نویسنده» متن برای مدیر هم قفل است */
-    return effectiveWriterRole(st.users.find((u) => u.id === st.sessionUserId) ?? null) === "admin";
+    return verifiedAdmin && effectiveWriterRole(st.users.find((u) => u.id === st.sessionUserId) ?? null) === "admin";
   });
   const draftKey = song.slug && song.slug !== "new-song" ? `gk-editor-draft-${song.slug}` : null;
   const [restoredDraft] = useState(() => {
@@ -271,10 +275,16 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
         return;
       }
     }
+    if (!hasWriterAccess() || !cloudWriter()) {
+      setMsg(tx(en, "برای فرستادن ویرایش اول در پنل نویسندگی ثبت‌نام کن و دسترسی نویسندگی بگیر.",
+                   "Register in the writer panel and get authorship before sending edits."));
+      return;
+    }
     if (onSubmitSections) { setMsg(onSubmitSections(secs)); setSaved(true); savedSnapshotRef.current = JSON.stringify(secs); if (draftKey) try { window.localStorage.removeItem(draftKey); } catch {} return; }
     const st = loadWriterState();
     const me = st.users.find((u) => u.id === st.sessionUserId);
-    if (!me || (me.role !== "writer" && me.role !== "admin")) {
+    const verified = cloudWriter();
+    if (!me || !hasWriterAccess() || !verified || verified.email !== me.email || verified.role !== me.role) {
       setMsg(tx(en, "برای فرستادن ویرایش اول در پنل نویسندگی ثبت‌نام کن و دسترسی نویسندگی بگیر.",
                    "Register in the writer panel and get authorship before sending edits."));
       return;
@@ -287,7 +297,7 @@ export function SheetEditor({ song, en, onClose, onSubmitSections, canEditText: 
     saveWriterState(st);
     savedSnapshotRef.current = JSON.stringify(secs);
     if (draftKey) try { window.localStorage.removeItem(draftKey); } catch {}
-    if (me.role === "admin") {
+    if (verified.role === "admin" && canEditText) {
       try { const raw = window.localStorage.getItem("gk-sheet-overrides"); const all = raw ? JSON.parse(raw) : {};
         all[song.slug] = secs; window.localStorage.setItem("gk-sheet-overrides", JSON.stringify(all));
         window.dispatchEvent(new Event("gk-sheet-saved")); } catch {}

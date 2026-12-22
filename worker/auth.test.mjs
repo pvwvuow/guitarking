@@ -174,3 +174,26 @@ test("existing deployed DB (no email_verified column) migrates, users grandfathe
   const cols = db.prepare("PRAGMA table_info(users)").all().map(c => c.name);
   assert.ok(cols.includes("email_verified"));
 });
+
+test("owner promotion requires verified email; 429 carries Retry-After", async () => {
+  const env = { DB: d1(), OWNER_EMAIL: "owner@x.ir" };
+  // fresh registration of the owner email is unverified: no promotion
+  await call(env, "/auth/register", { name: "O", email: "owner@x.ir", password: "password1" });
+  const login1 = await call(env, "/auth/login", { email: "owner@x.ir", password: "password1" });
+  assert.equal(login1.data.user.role, "user");
+  // once verified (or grandfathered pre-existing), promotion applies
+  env.DB._db.prepare("UPDATE users SET email_verified=1 WHERE email='owner@x.ir'").run();
+  const login2 = await call(env, "/auth/login", { email: "owner@x.ir", password: "password1" });
+  assert.equal(login2.data.user.role, "admin");
+  // per IP+email login cap: 10 attempts recorded, next is 429 + Retry-After
+  let last;
+  for (let i = 0; i < 12; i++) {
+    last = await worker.fetch(new Request("https://gitarking.ir/auth/login", {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ email: "victim@x.ir", password: "wrongwrong" }),
+    }), env);
+    await last.text();
+  }
+  assert.equal(last.status, 429);
+  assert.ok(Number(last.headers.get("retry-after")) >= 1);
+});

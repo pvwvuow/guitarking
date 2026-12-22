@@ -50,29 +50,26 @@ export function currentWriterUser(): WriterUser | null {
    (GET /auth/me روی D1) و فقط role=writer|admin وارد پنل می‌شود.
    داده‌های پنل (پیشنهادها/امتیاز) هنوز محلی‌اند و خودکار منتشر
    نمی‌شوند؛ نقش محلی به‌تنهایی هیچ دسترسی‌ای نمی‌دهد. */
-const CLOUD_WRITER_KEY = "gk-cloud-writer";
-/* حساب مالک سایت: تا وقتی نقش admin در D1 تنظیم و ورکر تازه
-   منتشر شود، ورود ابریِ همین حساب (با رمز خودش، تأیید سرور)
-   مدیر است تا محمد قفل نشود. بعد از تنظیم نقش در D1 این خط
-   قابل حذف است؛ نقش سروری در هر حال مقدم است. */
-const OWNER_EMAIL = "pvwvuow@gmail.com";
+/* Audit fix 2026-12-22: the verified role lives ONLY in memory,
+   set exclusively from the server's /auth/me answer in this page
+   load. The old localStorage flags (gk-cloud-writer + gk-writer-v1
+   role) were forgeable in devtools and unlocked the panel/editor
+   UI for any signed-in user; they are now ignored and cleared.
+   No hardcoded owner-email fallback either: the owner's admin role
+   lives in D1 and /auth/me returns it, so the role tag stays
+   deterministic without publishing the email in the bundle. */
 interface CloudWriter { email: string; role: "writer" | "admin"; exp: number }
+let verifiedWriter: CloudWriter | null = null;
 export function cloudWriter(): CloudWriter | null {
-  /* Role cache lives in localStorage, same lifetime as the cloud
-     token: sessionStorage made writer features vanish in a new tab /
-     hard refresh until the writer panel was opened (random-looking).
-     Server /auth/me remains the authority and refreshes this cache
-     on every app load; logout / 401 clears it. */
   try {
     if (!localStorage.getItem("gk-token")) return null;
-    const raw = localStorage.getItem(CLOUD_WRITER_KEY) || sessionStorage.getItem(CLOUD_WRITER_KEY);
-    const c = JSON.parse(raw || "null");
-    if (c && (c.role === "writer" || c.role === "admin") && typeof c.email === "string" && c.exp > Date.now()) return c;
-  } catch {}
+  } catch { return null; }
+  if (verifiedWriter && verifiedWriter.exp > Date.now()) return verifiedWriter;
   return null;
 }
 function clearCloudWriter() {
-  try { sessionStorage.removeItem(CLOUD_WRITER_KEY); localStorage.removeItem(CLOUD_WRITER_KEY); } catch {}
+  verifiedWriter = null;
+  try { sessionStorage.removeItem("gk-cloud-writer"); localStorage.removeItem("gk-cloud-writer"); } catch {}
   /* نقش‌های محلی قدیمی (مدیر خودساخته مرورگر) باطل‌اند */
   const st = loadWriterState();
   let changed = false;
@@ -90,19 +87,17 @@ export function verifyCloudWriter(): Promise<WriterUser | null> {
 async function verifyCloudWriterOnce(): Promise<WriterUser | null> {
   let me: { id: string; name: string; email: string; role: string };
   try { me = await gkAuth.me(); } catch (e: any) {
-    /* Network/5xx: keep the cached role so features do not flicker
-       away; only a real auth rejection ends writer access. */
+    /* Network/5xx: keep this page load's already-verified role so
+       features do not flicker away; only a real auth rejection
+       ends writer access. Nothing is trusted from storage. */
     if (e?.status === 401 || e?.status === 403) { clearCloudWriter(); return null; }
     return hasWriterAccess() ? currentWriterUser() : null;
   }
   const email = (me.email || "").toLowerCase();
-  const role = me.role === "admin" || me.role === "writer" ? me.role
-    : email === OWNER_EMAIL ? "admin" : null;
+  const role = me.role === "admin" || me.role === "writer" ? me.role : null;
   if (!role) { clearCloudWriter(); return null; }
-  try {
-    localStorage.setItem(CLOUD_WRITER_KEY,
-      JSON.stringify({ email, role, exp: Date.now() + 30 * 24 * 3600e3 } satisfies CloudWriter));
-  } catch {}
+  verifiedWriter = { email, role, exp: Date.now() + 30 * 24 * 3600e3 };
+  try { sessionStorage.removeItem("gk-cloud-writer"); localStorage.removeItem("gk-cloud-writer"); } catch {}
   const st = loadWriterState();
   let user = st.users.find((u) => u.email === email);
   if (!user) {

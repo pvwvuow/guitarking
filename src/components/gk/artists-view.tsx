@@ -36,8 +36,8 @@ export function ArtistView({
   /* wallpaper skeleton: chunk/font skeletons vanish once cached, but
      the singer photo itself still loads — shimmer in its exact shape
      until it lands, then fade (Mohammad: artist had no skeleton) */
-  const [wallReady, setWallReady] = useState(false);
-  useEffect(() => { setWallReady(false); }, [profile?.background]);
+  const [wallLoadedFor, setWallLoadedFor] = useState<string | null>(null);
+  const wallReady = !!profile && wallLoadedFor === profile.background;
   return (
     <div className="relative isolate overflow-x-clip pb-16">
       {/* singer wallpaper covers the whole profile page, like the chord
@@ -49,7 +49,7 @@ export function ArtistView({
               mini-player area, playing or idle, so no black strip
               ever sits above it (Mohammad 2026-12-18) */}
           {!wallReady && <div aria-hidden className="gk-skeleton pointer-events-none absolute inset-x-0 -top-16 -z-10 h-[calc(96vh+4rem)] min-h-[740px] w-full rounded-none [mask-image:linear-gradient(to_bottom,black_60%,transparent_100%)]" />}
-          <img src={profile.background} alt="" aria-hidden onLoad={() => setWallReady(true)} onError={() => setWallReady(true)} className={`pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] -top-16 h-[calc(96vh+4rem)] min-h-[740px] transition-opacity duration-700 ${wallReady ? "opacity-95" : "opacity-0"}`} />
+          <img src={profile.background} alt="" aria-hidden onLoad={() => setWallLoadedFor(profile.background)} onError={() => setWallLoadedFor(profile.background)} className={`pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] -top-16 h-[calc(96vh+4rem)] min-h-[740px] transition-opacity duration-700 ${wallReady ? "opacity-95" : "opacity-0"}`} />
           <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(96vh+4rem)] min-h-[740px]"} />
         </>
       )}

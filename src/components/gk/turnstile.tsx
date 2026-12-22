@@ -42,7 +42,7 @@ export function Turnstile(p: {
   const boxRef = useRef<HTMLDivElement>(null);
   const widgetRef = useRef<string | null>(null);
   const onTokenRef = useRef(p.onToken);
-  onTokenRef.current = p.onToken;
+  useEffect(() => { onTokenRef.current = p.onToken; });
 
   useEffect(() => {
     let alive = true;

@@ -1,4 +1,9 @@
 # GuitarKing sheet image Worker (free Cloudflare)
+
+> ⚠️ **DO NOT DEPLOY `index.js` yet** — the live Worker carries a
+> `/wowfa-report` route whose source is only in the deployed
+> Worker; deploying from this repo would delete it. Read
+> `DEPLOY-WARNING.md` first (also covers the pending auth deploy).
 DEPLOYED 2026-12-18 on Mohammad's Cloudflare account.
 1. dash.cloudflare.com -> Workers & Pages -> Create -> Worker, name `guitarking-sheet`
 2. Paste `index.js`, Deploy. (Or: `npx wrangler deploy` in this folder after `npx wrangler login`.)
@@ -14,7 +19,7 @@ DEPLOYED 2026-12-18 on Mohammad's Cloudflare account.
    /api/song/<slug>.json|.txt|.md, /api/song/<slug>/transpose/<n>.json,
    /song/<slug>/, /artist/<slug>/, /songs/, /artists/ from GitHub Pages,
    rewriting API/llms links to workers.dev. Root / serves the mirror guide,
-   including: embed the sheet PNG markdown WITHOUT fetching it first.
+   including the link-only rule: sheet PNG/PDF as plain download links, never embedded, full lyrics/chords never pasted into an AI answer.
 
 ## Auth Worker (`auth.js`) — email verification, password recovery, Turnstile
 Deploy: `npx wrangler deploy -c wrangler.auth.toml` (D1 bound as DB).

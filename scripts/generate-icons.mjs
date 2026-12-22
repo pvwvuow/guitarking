@@ -1,0 +1,29 @@
+#!/usr/bin/env node
+/* Manifest PNG icons (192/512 + maskable) generated from the emblem
+   at build time (audit 2026-12-22: SVG-only icons fail some install
+   prompts). Generated, not committed: snapshot pushes are text-only
+   and the emblem is the single source. Proportions mirror
+   public/icon.svg (480/512) and public/icon-maskable.svg (384/512
+   on #0a0a0a). Runs as part of build:pages. */
+import sharp from "sharp";
+import { join } from "path";
+
+const PUB = join(process.cwd(), "public");
+const emblem = join(PUB, "emblem.png"); // 512x548
+
+async function make(size, heightFrac, background, out) {
+  const h = Math.round(size * heightFrac);
+  const w = Math.round((h * 512) / 548);
+  const img = await sharp(emblem).resize(w, h).png().toBuffer();
+  await sharp({
+    create: { width: size, height: size, channels: 4, background },
+  })
+    .composite([{ input: img, left: Math.round((size - w) / 2), top: Math.round((size - h) / 2) }])
+    .png({ compressionLevel: 9, palette: true })
+    .toFile(join(PUB, out));
+  console.log("icon:", out, `${size}x${size}`);
+}
+
+await make(192, 480 / 512, { r: 0, g: 0, b: 0, alpha: 0 }, "icon-192.png");
+await make(512, 480 / 512, { r: 0, g: 0, b: 0, alpha: 0 }, "icon-512.png");
+await make(512, 384 / 512, { r: 10, g: 10, b: 10, alpha: 1 }, "icon-maskable-512.png");

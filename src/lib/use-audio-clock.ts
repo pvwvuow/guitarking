@@ -16,12 +16,19 @@ export function useAudioClock(
   const [time, setTime] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [duration, setDuration] = useState(0);
+  const [prevSrc, setPrevSrc] = useState(src);
+  if (src !== prevSrc) {
+    setPrevSrc(src);
+    setTime(0);
+    setDuration(0);
+    setPlaying(false);
+  }
 
   useEffect(() => {
     const a = audioRef.current;
     if (!a) return;
-    if (src && a.getAttribute("src") !== src) { a.src = src; setTime(0); setDuration(0); setPlaying(false); }
-    if (!src && a.getAttribute("src")) { a.pause(); a.removeAttribute("src"); a.load(); setTime(0); setDuration(0); setPlaying(false); }
+    if (src && a.getAttribute("src") !== src) { a.src = src; }
+    if (!src && a.getAttribute("src")) { a.pause(); a.removeAttribute("src"); a.load(); }
     let raf = 0;
     const read = () => setTime(a.currentTime);
     const loop = () => {

@@ -62,9 +62,13 @@ export function LibrarySidebar(p: {
   onDropArtist?: (name: string) => void;
 }) {
   const enMode = useEnNames();
-  const [sort, setSort] = useState<SortMode>("custom");
-  const [order, setOrder] = useState<string[]>([]);
-  const [pins, setPins] = useState<string[]>([]);
+  const [sort, setSort] = useState<SortMode>(() => {
+    const v = load<string>(SORT_KEY, "custom");
+    return (["custom", "name", "recent", "type"] as string[]).includes(v) ? (v as SortMode) : "custom";
+  });
+  const loadIds = (k: string) => { const v = load<unknown>(k, []); return Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : []; };
+  const [order, setOrder] = useState<string[]>(() => loadIds(ORDER_KEY));
+  const [pins, setPins] = useState<string[]>(() => loadIds(PINS_KEY));
   const [menu, setMenu] = useState<{ x: number; y: number; item: Item | null } | null>(null);
   const [sortOpen, setSortOpen] = useState(false);
   const [adding, setAdding] = useState<null | "folder" | "artist">(null);
@@ -77,13 +81,6 @@ export function LibrarySidebar(p: {
   const listRef = useRef<HTMLDivElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    const s = load<string>(SORT_KEY, "custom");
-    setSort((["custom", "name", "recent", "type"] as string[]).includes(s) ? (s as SortMode) : "custom");
-    const arr = (k: string) => { const v = load<unknown>(k, []); return Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : []; };
-    setOrder(arr(ORDER_KEY));
-    setPins(arr(PINS_KEY));
-  }, []);
   /* Dragging a song/artist in from outside the column: the source is not
      one of these items, so no onDragEnd fires here — without this the red
      drop highlight (overId/overEnd) stayed on after drop/cancel. Clear on
@@ -137,15 +134,16 @@ export function LibrarySidebar(p: {
   const dropOn = (targetId: string, transferId?: string, after = false) => {
     const sourceId = transferId || dragId;
     if (!sourceId || sourceId === targetId) return;
-    const ids = items.map((i) => i.id);
-    const from = ids.indexOf(sourceId);
-    if (from < 0) return;
-    const [moved] = ids.splice(from, 1);
-    if (targetId === "__end") ids.push(moved);
+    const allIds = items.map((i) => i.id);
+    if (!allIds.includes(sourceId)) return;
+    const without = allIds.filter((x) => x !== sourceId);
+    let ids: string[];
+    if (targetId === "__end") ids = [...without, sourceId];
     else {
-      const to = ids.indexOf(targetId);
+      const to = without.indexOf(targetId);
       if (to < 0) return;
-      ids.splice(after ? to + 1 : to, 0, moved);
+      const at = after ? to + 1 : to;
+      ids = [...without.slice(0, at), sourceId, ...without.slice(at)];
     }
     /* keep ids hidden by the current filter after the visible ones */
     const rest = order.filter((id) => !ids.includes(id));
@@ -157,21 +155,21 @@ export function LibrarySidebar(p: {
   const moveItem = (id: string, dir: -1 | 1) => {
     const ids = items.map((i) => i.id); const i = ids.indexOf(id); const j = i + dir;
     if (i < 0 || j < 0 || j >= ids.length) return;
-    [ids[i], ids[j]] = [ids[j], ids[i]];
-    const next = [...ids, ...order.filter((x) => !ids.includes(x))];
+    const swapped = ids.map((x, k) => (k === i ? ids[j] : k === j ? ids[i] : x));
+    const next = [...swapped, ...order.filter((x) => !swapped.includes(x))];
     setOrder(next); save(ORDER_KEY, next); if (sort !== "custom") applySort("custom"); setMenu(null);
   };
   const autoScroll = (clientY: number) => {
-    const el = listRef.current; if (!el) return;
+    const el: HTMLDivElement | null = listRef.current; if (!el) return;
     const r = el.getBoundingClientRect();
-    if (clientY < r.top + 56) el.scrollTop -= 14;
-    else if (clientY > r.bottom - 56) el.scrollTop += 14;
+    if (clientY < r.top + 56) el.scrollTo({ top: el.scrollTop - 14 });
+    else if (clientY > r.bottom - 56) el.scrollTo({ top: el.scrollTop + 14 });
   };
   const openItem = (it: Item) => {
     setMenu(null);
-    if (it.kind === "folder") { p.onOpenFolder(it.folder.id); window.location.hash = "#/library"; }
+    if (it.kind === "folder") { p.onOpenFolder(it.folder.id); window.location.assign("#/library"); }
     else if (SONGS.some((s) => s.artist === it.name)) p.onOpenArtist(it.name);
-    else { p.onFilter("خواننده‌ها"); window.location.hash = "#/library"; }
+    else { p.onFilter("خواننده‌ها"); window.location.assign("#/library"); }
   };
   const submitAdd = () => {
     const v = draft.trim(); if (!v) return;
@@ -226,7 +224,7 @@ export function LibrarySidebar(p: {
 
       <div className="mt-2 flex gap-2 px-1">
         {(["همه", "پلی‌لیست‌ها", "خواننده‌ها"] as const).map((f) => (
-          <button key={f} type="button" onClick={() => { p.onFilter(f); window.location.hash = "#/library"; }}
+          <button key={f} type="button" onClick={() => { p.onFilter(f); window.location.assign("#/library"); }}
             className={cn("gk-chip !px-3 !py-1.5 text-xs", p.libFilter === f && "gk-chip-on")}>{tx(enMode,f,f==="همه"?"All":f==="پلی‌لیست‌ها"?"Playlists":"Artists")}</button>
         ))}
       </div>

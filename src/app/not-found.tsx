@@ -1,4 +1,13 @@
+import type { Metadata } from "next";
 import { StatePage } from "@/components/gk/state-view";
+
+/* Single noindex robots meta + slash-consistent canonical; the SEO
+   generator also normalises out/404.html after export. */
+export const metadata: Metadata = {
+  title: "پیدا نشد | گیتارکینگ",
+  alternates: { canonical: "https://gitarking.ir/" },
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function NotFound() {
   return (

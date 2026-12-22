@@ -27,20 +27,23 @@ const label = "text-[10px] font-bold uppercase tracking-[0.28em] text-muted-fore
 
 export function AccountView(p: { likes: number; recent: number; folders: number; artists: number; folderSongs: number; onOpenLibrary?: (filter: string) => void }) {
   const enMode = useEnNames();
-  const [name, setName] = useState(""); const [email, setEmail] = useState("");
-  const [msg, setMsg] = useState(""); const [bytes, setBytes] = useState(0);
-  const [writerAccess, setWriterAccess] = useState(false);
+  const [name, setName] = useState(() => loadProfile().name);
+  const [email, setEmail] = useState(() => loadProfile().email);
+  const [msg, setMsg] = useState(""); const [bytes] = useState(() => userDataBytes());
+  const [writerAccess, setWriterAccess] = useState(() => hasWriterAccess());
   const [cloudUser, setCloudUser] = useState<{name:string;email:string;role:string;emailVerified?:boolean}|null>(null);
-  const [mode, setMode] = useState<"login"|"register"|"forgot"|"reset">("login");
-  const [resetToken, setResetToken] = useState("");
+  const [mode, setMode] = useState<"login"|"register"|"forgot"|"reset">(() =>
+    new URLSearchParams(location.hash.split("?")[1] || "").get("reset") ? "reset" : "login");
+  const [resetToken, setResetToken] = useState(() =>
+    new URLSearchParams(location.hash.split("?")[1] || "").get("reset") || "");
   const [siteKey, setSiteKey] = useState<string|null>(null);
   const [emailConfigured, setEmailConfigured] = useState(false);
   const [captchaToken, setCaptchaToken] = useState<string|null>(null);
   const [captchaReset, setCaptchaReset] = useState(0);
   const [password, setPassword] = useState(""); const [busy, setBusy] = useState(false);
   const [showPw, setShowPw] = useState(false);
-  const [checking, setChecking] = useState(true);
-  useEffect(()=>{ if(localStorage.getItem("gk-token")) gkAuth.me().then(u=>{setCloudUser(u);setName(u.name);setEmail(u.email);}).catch(()=>localStorage.removeItem("gk-token")).finally(()=>setChecking(false)); else setChecking(false); },[]);
+  const [checking, setChecking] = useState(() => !!localStorage.getItem("gk-token"));
+  useEffect(()=>{ if(localStorage.getItem("gk-token")) gkAuth.me().then(u=>{setCloudUser(u);setName(u.name);setEmail(u.email);}).catch(()=>localStorage.removeItem("gk-token")).finally(()=>setChecking(false)); },[]);
   useEffect(()=>{ gkAuth.config().then(c=>{setSiteKey(c.turnstileSiteKey);setEmailConfigured(c.emailConfigured);}).catch(()=>{}); },[]);
   /* لینک‌های ایمیل: #/account?verify=… تأیید ایمیل، #/account?reset=… رمز تازه.
      توکن یک‌بارمصرف است؛ بعد از خواندن از نشانی پاک می‌شود. */
@@ -50,7 +53,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
     const verify = params.get("verify"), reset = params.get("reset");
     if (!verify && !reset) return;
     history.replaceState(null, "", "#/account");
-    if (reset) { setResetToken(reset); setMode("reset"); return; }
+    if (reset) return; /* mode/token already initialised from the hash */
     gkAuth.verifyConfirm(verify!).then(async()=>{
       setMsg(tx(enMode,"ایمیلت تأیید شد ✓","Your email is verified ✓"));
       if (localStorage.getItem("gk-token")) { try { setCloudUser(await gkAuth.me()); } catch {} }
@@ -101,12 +104,11 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
     } catch(e:any){ setMsg(errMsg(e)); }
     setBusy(false); };
   const doLogout = async () => { await syncUp(); await gkAuth.logout(); setCloudUser(null); setMsg(tx(enMode,"خارج شدی","Signed out")); };
-  useEffect(() => { const check=()=>setWriterAccess(hasWriterAccess()); check();
+  useEffect(() => { const check=()=>setWriterAccess(hasWriterAccess());
     window.addEventListener("gk-writer-change",check);
     if(localStorage.getItem("gk-token")) verifyCloudWriter().then(check).catch(()=>{});
     return ()=>window.removeEventListener("gk-writer-change",check); }, []);
   const fileRef = useRef<HTMLInputElement>(null);
-  useEffect(() => { const pr = loadProfile(); setName(pr.name); setEmail(pr.email); setBytes(userDataBytes()); }, []);
   const save = () => { saveProfile({ name: name.trim(), email: email.trim(), createdAt: loadProfile().createdAt }); setMsg(tx(enMode, "پروفایل ذخیره شد ✓", "Profile saved ✓")); };
   const download = () => {
     const a = document.createElement("a");
@@ -195,7 +197,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
                 <h1 id="account-h" className="truncate font-display text-lg font-bold leading-tight tracking-wide">{cloudUser.name}</h1>
                 <p dir="ltr" className="flex items-center gap-1 truncate text-left text-xs text-muted-foreground">{cloudUser.email}
                   {cloudUser.emailVerified&&<BadgeCheck className="h-3.5 w-3.5 shrink-0 text-primary" aria-label={tx(enMode,"ایمیل تأیید شده","Email verified")} />}</p>
-                {(()=>{const role=cloudUser.role==="admin"||cloudUser.role==="writer"?cloudUser.role:cloudWriter()?.email===cloudUser.email.toLowerCase()?cloudWriter()?.role:cloudUser.email.toLowerCase()==="pvwvuow@gmail.com"?"admin":null;
+                {(()=>{const role=cloudUser.role==="admin"||cloudUser.role==="writer"?cloudUser.role:cloudWriter()?.email===cloudUser.email.toLowerCase()?cloudWriter()?.role:null;
                   return role?<span className="mt-1 inline-flex rounded-full bg-primary/15 px-2 py-0.5 text-[10px] font-black text-primary ring-1 ring-primary/40">{role==="admin"?tx(enMode,"مدیر","Admin"):tx(enMode,"نویسنده","Writer")}</span>:null;})()}
               </div>
             </div>
@@ -238,7 +240,16 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
               {[
                 { icon: RefreshCw, text: tx(enMode,"همگام‌سازی","Sync"), fn: async()=>{await syncUp();setMsg(tx(enMode,"ذخیره شد ✓","Saved ✓"));} },
                 { icon: Download, text: tx(enMode,"پشتیبان","Backup"), fn: download },
-                { icon: Upload, text: tx(enMode,"برگرداندن","Restore"), fn: ()=>fileRef.current?.click() },
+              ].map(a=>(
+                <button key={a.text} type="button" onClick={a.fn} className="group flex flex-col items-center gap-1.5">
+                  <span className={`${circle} group-hover:text-primary group-hover:ring-primary/50`}><a.icon className="h-5 w-5" /></span>
+                  <span className="text-[11px] font-medium text-muted-foreground transition group-hover:text-primary">{a.text}</span>
+                </button>))}
+              <button type="button" onClick={() => fileRef.current?.click()} className="group flex flex-col items-center gap-1.5">
+                <span className={`${circle} group-hover:text-primary group-hover:ring-primary/50`}><Upload className="h-5 w-5" /></span>
+                <span className="text-[11px] font-medium text-muted-foreground transition group-hover:text-primary">{tx(enMode,"برگرداندن","Restore")}</span>
+              </button>
+              {[
                 { icon: LogOut, text: tx(enMode,"خروج","Sign out"), fn: doLogout },
                 { icon: Trash2, text: tx(enMode,"پاک کردن","Erase"), fn: ()=>{ if(confirm(tx(enMode,"همه داده‌های این مرورگر پاک شود؟","Erase all data in this browser?"))) { wipeUserData(); location.reload(); } } },
               ].map(a=>(

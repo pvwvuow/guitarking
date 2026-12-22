@@ -16,7 +16,10 @@
    --live: fetch .gk-publish-manifest.json from the live site and verify
           EVERY listed file returns 200 with matching size; also every
           _next asset referenced by live index.html. Retries for Pages
-          propagation. This is the only acceptable "published" proof. */
+          propagation. With --expect-manifest <path> (the just-built
+          out/.gk-publish-manifest.json) the live manifest must EQUAL
+          it — a previous publish's manifest never verifies as live
+          (audit 2026-12-22). This is the only acceptable proof. */
 import { createHash } from "crypto";
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from "fs";
 import { join, relative, sep } from "path";
@@ -85,7 +88,10 @@ function checkOut(outDir) {
   if (!smMissing) ok(`${urls.length} sitemap URLs all map to files`);
   // 3) manifest of every file (path,size,sha256) for staged/live proof
   const manifest = { generated: new Date().toISOString(), files: {} };
-  for (const f of files) manifest.files[f] = { size: statSync(join(outDir, f)).size, sha256: sha(join(outDir, f)) };
+  for (const f of files) {
+    if (f === ".gk-publish-manifest.json") continue; // never list itself
+    manifest.files[f] = { size: statSync(join(outDir, f)).size, sha256: sha(join(outDir, f)) };
+  }
   ok(`out manifest: ${files.length} files`);
   return manifest;
 }
@@ -96,20 +102,29 @@ const live = opt("--live", null);
 
 if (live) {
   const base = live.replace(/\/$/, "");
+  const expectPath = opt("--expect-manifest", null);
+  const expected = expectPath ? JSON.parse(readFileSync(expectPath, "utf8")) : null;
+  const canon = (m) => JSON.stringify({ generated: m.generated, files: Object.fromEntries(Object.entries(m.files).sort(([a], [b]) => a.localeCompare(b))) });
   let manifest = null;
-  for (let attempt = 1; attempt <= 12 && !manifest; attempt++) {
+  for (let attempt = 1; attempt <= 18 && !manifest; attempt++) {
     try {
       const r = await fetch(`${base}/.gk-publish-manifest.json?gk=${Date.now()}`, { cache: "no-store" });
-      if (r.ok) manifest = await r.json();
+      if (r.ok) {
+        const got = await r.json();
+        if (!expected || canon(got) === canon(expected)) manifest = got;
+        else console.log(`live manifest is a PREVIOUS publish (generated ${got.generated}, expected ${expected.generated}), waiting for propagation…`);
+      }
     } catch {}
-    if (!manifest) { console.log(`live manifest not yet visible (attempt ${attempt}/12), waiting…`); await new Promise((r) => setTimeout(r, 10000)); }
+    if (!manifest) { console.log(`live manifest not yet matching (attempt ${attempt}/18), waiting…`); await new Promise((r) => setTimeout(r, 10000)); }
   }
-  if (!manifest) { bad("live .gk-publish-manifest.json never appeared — publish incomplete or stale"); process.exit(1); }
+  if (!manifest) { bad("live .gk-publish-manifest.json never matched the just-built manifest — publish incomplete or stale"); process.exit(1); }
+  if (expected) ok("live manifest equals the just-built manifest");
   /* Verify live: every _next asset + sw/manifest/sitemap/api index
      byte-identical, every HTML route present. The remaining tens of
      thousands of per-song JSON/TXT files are covered by the staged-tree
      byte-identical check before push; HEAD-ing all of them live only
-     rate-limits GitHub Pages (503) and proves nothing extra. */
+     rate-limits GitHub Pages (503) and proves nothing extra.
+     (Remote-main refinement, merged 2026-12-22.) */
   const entries = Object.entries(manifest.files).filter(([path]) =>
     path.startsWith("_next/") || path.endsWith(".html") || path === "sw.js" ||
     path === "manifest.webmanifest" || path === "sitemap.xml" || path === "api/songs.json" || path === "CNAME");
@@ -162,7 +177,7 @@ if (staged && manifest) {
   const prevFile = join(staged, ".gk-chunks.json");
   if (existsSync(prevFile)) {
     const names = JSON.parse(readFileSync(prevFile, "utf8"));
-    const gone = names.filter((n) => !existsSync(join(staged, "_next/static/chunks", n)) && !existsSync(join(staged, "_next/static/css", n)));
+    const gone = names.filter((n) => !["chunks", "css", "media"].some((sub) => existsSync(join(staged, "_next/static", sub, n))));
     if (gone.length) bad(`retained chunk list names missing files: ${gone.slice(0, 10).join(", ")}`);
     else ok(`retained previous-generation list: ${names.length} files present`);
   }

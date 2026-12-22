@@ -1,10 +1,53 @@
 /* GuitarKing service worker.
    HTML is network-first so a new publish is never masked by cached
    markup pointing at deleted chunks; hashed _next/static assets are
-   cache-first; everything else network-first (no-cache). Bump VERSION to drop old caches. */
-const VERSION = "gk-v35";
+   cache-first; everything else network-first. Bump VERSION to drop
+   old caches. Audit 2026-12-22: range requests bypass the worker,
+   runtime/static caches are bounded, and offline fallbacks only
+   ever read the CURRENT version's caches. */
+const VERSION = "gk-v36";
 const STATIC_CACHE = VERSION + "-static";
 const RUNTIME_CACHE = VERSION + "-runtime";
+const MAX_RUNTIME_ENTRIES = 80;
+const MAX_STATIC_ENTRIES = 160;
+
+async function trimCache(name, max) {
+  try {
+    const cache = await caches.open(name);
+    const keys = await cache.keys();
+    for (let i = 0; i < keys.length - max; i++) await cache.delete(keys[i]);
+  } catch {}
+}
+
+async function putBounded(name, max, request, response) {
+  if (!response || response.status !== 200) return;
+  try {
+    const cache = await caches.open(name);
+    await cache.put(request, response);
+    await trimCache(name, max);
+  } catch {}
+}
+
+/* Version-scoped match: caches.match() searches old versions too
+   and could serve previous-generation HTML/chunks after a publish. */
+async function matchCurrent(request) {
+  for (const name of [STATIC_CACHE, RUNTIME_CACHE]) {
+    try {
+      const hit = await (await caches.open(name)).match(request);
+      if (hit) return hit;
+    } catch {}
+  }
+  return undefined;
+}
+
+/* Cache key without the one-off gk-reload cache-buster, so reload
+   variants do not pile up as separate runtime entries. */
+function cacheKey(request) {
+  const url = new URL(request.url);
+  if (!url.searchParams.has("gk-reload")) return request;
+  url.searchParams.delete("gk-reload");
+  return new Request(url.toString(), { headers: request.headers });
+}
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -26,21 +69,23 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET") return;
+  /* Range requests (audio seeking / media): never intercept —
+     cache.put on a 206 rejects and full-file media caching is
+     wasteful. Let the network answer them directly. */
+  if (request.headers.has("range")) return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  const key = cacheKey(request);
 
   const isHTML = request.mode === "navigate" || (request.headers.get("accept") || "").includes("text/html");
   if (isHTML) {
     event.respondWith(
       fetch(request, { cache: "no-cache" })
         .then((res) => {
-          if (res.ok) {
-            const copy = res.clone();
-            caches.open(RUNTIME_CACHE).then((c) => c.put(request, copy));
-          }
+          if (res.ok) putBounded(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES, key, res.clone());
           return res;
         })
-        .catch(() => caches.match(request).then((hit) => hit || caches.match("./")))
+        .catch(async () => (await matchCurrent(key)) || (await matchCurrent("./")))
     );
     return;
   }
@@ -52,32 +97,25 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(
       fetch(request)
         .then((res) => {
-          if (res.ok) {
-            const copy = res.clone();
-            caches.open(RUNTIME_CACHE).then((c) => c.put(request, copy));
-          }
+          if (res.ok) putBounded(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES, key, res.clone());
           return res;
         })
-        .catch(() => caches.match(request))
+        .catch(() => matchCurrent(key))
     );
     return;
   }
 
   /* Cache-first ONLY for hashed _next/static assets (immutable by
-     name). Everything else (images, manifest, icons replaced in
-     place at the same URL) is network-first so a normal refresh
-     always shows the latest publish; cache is offline fallback. */
+     name), matched in the current version's static cache only.
+     Everything else (images, manifest, icons replaced in place at
+     the same URL) is network-first so a normal refresh always
+     shows the latest publish; cache is offline fallback. */
   if (url.pathname.includes("/_next/static/")) {
     event.respondWith(
-      /* match ONLY current-version caches: caches.match() searches old
-         versions too and could serve a stale chunk set after publish */
-      caches.open(RUNTIME_CACHE).then((cache) => cache.match(request)).then((hit) => {
+      caches.open(STATIC_CACHE).then((cache) => cache.match(key)).then((hit) => {
         if (hit) return hit;
         return fetch(request).then((res) => {
-          if (res.ok) {
-            const copy = res.clone();
-            caches.open(RUNTIME_CACHE).then((c) => c.put(request, copy));
-          }
+          if (res.ok) putBounded(STATIC_CACHE, MAX_STATIC_ENTRIES, key, res.clone());
           return res;
         });
       })
@@ -87,12 +125,9 @@ self.addEventListener("fetch", (event) => {
   event.respondWith(
     fetch(request, { cache: "no-cache" })
       .then((res) => {
-        if (res.ok) {
-          const copy = res.clone();
-          caches.open(RUNTIME_CACHE).then((c) => c.put(request, copy));
-        }
+        if (res.ok) putBounded(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES, key, res.clone());
         return res;
       })
-      .catch(() => caches.match(request))
+      .catch(() => matchCurrent(key))
   );
 });

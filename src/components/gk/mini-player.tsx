@@ -33,19 +33,15 @@ const TOP_OFFSET = 72; // just under the 64px header
 export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const enMode = useEnNames();
   const { song, playing, time, duration, volume, muted, error } = usePlayer();
-  const [dock, setDock] = useState<Dock>("top");
+  const [dock, setDock] = useState<Dock>(() => {
+    try { return window.localStorage.getItem(DOCK_KEY) === "bottom" ? "bottom" : "top"; }
+    catch { return "top"; }
+  });
   const [dragY, setDragY] = useState<number | null>(null); // live top px while dragging
   const [bounds, setBounds] = useState<{ left: number; width: number; top: number } | null>(null);
   const wrapRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<{ startClientY: number; startTop: number; moved: boolean } | null>(null);
   const suppressClickRef = useRef(false);
-
-  // restore persisted dock
-  useEffect(() => {
-    try {
-      if (window.localStorage.getItem(DOCK_KEY) === "bottom") setDock("bottom");
-    } catch {}
-  }, []);
 
   // keep the floating bar aligned with the app panel (not the sidebar)
   // and recompute its docked top on resize

@@ -25,6 +25,7 @@
 const CORS={"Access-Control-Allow-Origin":"https://gitarking.ir","Access-Control-Allow-Headers":"content-type,authorization","Access-Control-Allow-Methods":"GET,POST,OPTIONS"};
 const SEC={"x-content-type-options":"nosniff","cache-control":"no-store","referrer-policy":"no-referrer"};
 const j=(o,s=200)=>new Response(JSON.stringify(o),{status:s,headers:{"content-type":"application/json",...CORS,...SEC}});
+const j429=retryAfter=>new Response(JSON.stringify({error:"rate_limited"}),{status:429,headers:{"content-type":"application/json",...CORS,...SEC,"retry-after":String(Math.max(1,retryAfter||60))}});
 const enc=new TextEncoder();
 async function hash(pw,salt){const k=await crypto.subtle.importKey("raw",enc.encode(pw),"PBKDF2",false,["deriveBits"]);const b=await crypto.subtle.deriveBits({name:"PBKDF2",salt,iterations:100000,hash:"SHA-256"},k,256);return btoa(String.fromCharCode(...new Uint8Array(b)));}
 async function sha(s){const b=await crypto.subtle.digest("SHA-256",enc.encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");}
@@ -50,19 +51,22 @@ function ensureSchema(db){
  if(!schemaReady.has(db))schemaReady.set(db,(async()=>{
   await db.prepare("CREATE TABLE IF NOT EXISTS auth_tokens(token_hash TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),purpose TEXT NOT NULL,expires INTEGER NOT NULL,created INTEGER NOT NULL)").run();
   await db.prepare("CREATE INDEX IF NOT EXISTS idx_auth_tokens_user ON auth_tokens(user_id,purpose)").run();
+  await db.prepare("CREATE TABLE IF NOT EXISTS auth_attempts(k TEXT NOT NULL,ts INTEGER NOT NULL)").run();
+  await db.prepare("CREATE INDEX IF NOT EXISTS idx_auth_attempts ON auth_attempts(k,ts)").run();
   try{await db.prepare("ALTER TABLE users ADD COLUMN email_verified INTEGER NOT NULL DEFAULT 1").run();}catch{/* column already exists */}
  })().catch(e=>{schemaReady.delete(db);throw e;}));
  return schemaReady.get(db);
 }
-/* Rate limit in D1: returns true when the caller is over the limit. */
+/* Rate limit in D1: returns 0 when allowed, otherwise the
+   Retry-After seconds until the oldest attempt leaves the window.
+   Table+index are created once in ensureSchema(), not per call. */
 async function limited(db,key,max,windowMs){
- await db.prepare("CREATE TABLE IF NOT EXISTS auth_attempts(k TEXT NOT NULL,ts INTEGER NOT NULL)").run();
  const now=Date.now();
  await db.prepare("DELETE FROM auth_attempts WHERE ts<?").bind(now-864e5).run();
- const r=await db.prepare("SELECT COUNT(*) AS n FROM auth_attempts WHERE k=? AND ts>?").bind(key,now-windowMs).first();
- if(r&&r.n>=max)return true;
+ const r=await db.prepare("SELECT COUNT(*) AS n, MIN(ts) AS oldest FROM auth_attempts WHERE k=? AND ts>?").bind(key,now-windowMs).first();
+ if(r&&r.n>=max)return Math.max(1,Math.ceil(((r.oldest||now)+windowMs-now)/1000));
  await db.prepare("INSERT INTO auth_attempts(k,ts) VALUES(?,?)").bind(key,now).run();
- return false;
+ return 0;
 }
 /* --- Turnstile ---------------------------------------------------- */
 const turnstileConfigured=env=>!!env.TURNSTILE_SECRET;
@@ -109,9 +113,10 @@ async function issueToken(db,env,user,purpose){
  const subject=purpose==="verify"
   ?"تأیید ایمیل گیتارکینگ / Verify your GuitarKing email"
   :"بازیابی رمز گیتارکینگ / Reset your GuitarKing password";
+ const safeName=String(user.name||"").replace(/[\r\n]+/g," ").slice(0,80);
  const text=purpose==="verify"
-  ?"سلام "+user.name+"،\nبرای تأیید ایمیل حسابت در گیتارکینگ روی لینک زیر بزن (تا ۲۴ ساعت معتبر است):\n"+link+"\nاگر این حساب را نساخته‌ای، این ایمیل را نادیده بگیر.\n\nHi "+user.name+",\nVerify your GuitarKing email (link valid for 24 hours):\n"+link+"\nIf you did not create this account, ignore this email."
-  :"سلام "+user.name+"،\nبرای ساخت رمز جدید حسابت در گیتارکینگ روی لینک زیر بزن (تا ۱ ساعت معتبر است):\n"+link+"\nاگر درخواست بازیابی نداده‌ای، این ایمیل را نادیده بگیر؛ رمزت عوض نمی‌شود.\n\nHi "+user.name+",\nReset your GuitarKing password (link valid for 1 hour):\n"+link+"\nIf you did not request this, ignore this email; your password stays unchanged.";
+  ?"سلام "+safeName+"،\nبرای تأیید ایمیل حسابت در گیتارکینگ روی لینک زیر بزن (تا ۲۴ ساعت معتبر است):\n"+link+"\nاگر این حساب را نساخته‌ای، این ایمیل را نادیده بگیر.\n\nHi "+user.name+",\nVerify your GuitarKing email (link valid for 24 hours):\n"+link+"\nIf you did not create this account, ignore this email."
+  :"سلام "+safeName+"،\nبرای ساخت رمز جدید حسابت در گیتارکینگ روی لینک زیر بزن (تا ۱ ساعت معتبر است):\n"+link+"\nاگر درخواست بازیابی نداده‌ای، این ایمیل را نادیده بگیر؛ رمزت عوض نمی‌شود.\n\nHi "+user.name+",\nReset your GuitarKing password (link valid for 1 hour):\n"+link+"\nIf you did not request this, ignore this email; your password stays unchanged.";
  return sendEmail(env,user.email,subject,text);
 }
 /* Consume a token exactly once: it is deleted whether or not it turns
@@ -119,9 +124,10 @@ async function issueToken(db,env,user,purpose){
 async function consumeToken(db,token,purpose){
  if(typeof token!=="string"||!/^[A-Za-z0-9_-]{16,200}$/.test(token))return null;
  const h=await sha(token);
- const row=await db.prepare("SELECT user_id,expires FROM auth_tokens WHERE token_hash=? AND purpose=?").bind(h,purpose).first();
+ /* Atomic single-use: one DELETE..RETURNING, so two parallel
+    requests with the same token cannot both pass. */
+ const row=await db.prepare("DELETE FROM auth_tokens WHERE token_hash=? AND purpose=? RETURNING user_id,expires").bind(h,purpose).first();
  if(!row)return null;
- await db.prepare("DELETE FROM auth_tokens WHERE token_hash=?").bind(h).run();
  return row.expires>Date.now()?row.user_id:null;
 }
 /* Exact path+method routing (re-audit 2026-12-20): only these
@@ -142,7 +148,7 @@ export default{async fetch(req,env){const db=env.DB,u=new URL(req.url);
  try{
   await ensureSchema(db);
   if(path==="/auth/register"){
-   if(await limited(db,"reg:"+ip,5,3600e3))return j({error:"rate_limited"},429);
+   const regRa=await limited(db,"reg:"+ip,5,3600e3);if(regRa)return j429(regRa);
    const d=await body(req);if(!d)return j({error:"invalid"},400);
    if(!await turnstileOk(env,d.turnstileToken,ip))return j({error:"captcha_failed"},403);
    const name=str(d.name,80),email=str(d.email,254),password=str(d.password,200);
@@ -156,7 +162,10 @@ export default{async fetch(req,env){const db=env.DB,u=new URL(req.url);
   if(path==="/auth/login"){
    const d=await body(req);if(!d)return j({error:"invalid"},400);
    const email=(str(d.email,254)||"").toLowerCase(),password=str(d.password,200)||"";
-   if(await limited(db,"login:"+ip+":"+email,10,900e3))return j({error:"rate_limited"},429);
+   /* Per IP+email AND per-email caps: rotating IPs cannot stuff
+      one account without bound (audit 2026-12-22). */
+   const loginRa=await limited(db,"login:"+ip+":"+email,10,900e3)||await limited(db,"login-email:"+email,30,900e3);
+   if(loginRa)return j429(loginRa);
    if(!await turnstileOk(env,d.turnstileToken,ip))return j({error:"captcha_failed"},403);
    const row=await db.prepare("SELECT * FROM users WHERE email=?").bind(email).first();
    /* Dummy hash for unknown users: same cost, no account enumeration by timing. */
@@ -164,8 +173,12 @@ export default{async fetch(req,env){const db=env.DB,u=new URL(req.url);
    const ok=row&&eq(await hash(password,salt),row.pass_hash);
    if(!ok)return j({error:"bad_credentials"},401);
    let role=row.role;
-   /* Owner promotion only on login to the pre-existing account, via Worker var. */
-   if(env.OWNER_EMAIL&&email===String(env.OWNER_EMAIL).toLowerCase()&&role!=="admin"){
+   /* Owner promotion only on login to a VERIFIED account matching
+      OWNER_EMAIL. Pre-existing accounts are grandfathered verified
+      by ensureSchema's DEFAULT 1; a fresh registration of the owner
+      email inserts email_verified=0 and can never self-promote
+      before proving mailbox ownership (audit 2026-12-22). */
+   if(env.OWNER_EMAIL&&email===String(env.OWNER_EMAIL).toLowerCase()&&role!=="admin"&&row.email_verified){
     await db.prepare("UPDATE users SET role='admin' WHERE id=?").bind(row.id).run();role="admin";}
    await db.prepare("DELETE FROM sessions WHERE user_id=? AND expires<?").bind(row.id,Date.now()).run();
    return j({token:await session(db,row.id),user:pubUser({...row,role})});}
@@ -174,7 +187,7 @@ export default{async fetch(req,env){const db=env.DB,u=new URL(req.url);
   if(path==="/auth/password/forgot"){
    const d=await body(req);if(!d)return j({error:"invalid"},400);
    const email=(str(d.email,254)||"").toLowerCase();
-   if(await limited(db,"forgot:"+ip,5,3600e3)||await limited(db,"forgot:"+email,3,3600e3))return j({error:"rate_limited"},429);
+   const forgotRa=await limited(db,"forgot:"+ip,5,3600e3)||await limited(db,"forgot:"+email,3,3600e3);if(forgotRa)return j429(forgotRa);
    if(!await turnstileOk(env,d.turnstileToken,ip))return j({error:"captcha_failed"},403);
    const row=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)
     ?await db.prepare("SELECT id,name,email FROM users WHERE email=?").bind(email).first():null;
@@ -182,7 +195,7 @@ export default{async fetch(req,env){const db=env.DB,u=new URL(req.url);
    return j({ok:true,emailConfigured:emailConfigured(env)});}
   if(path==="/auth/password/reset"){
    const d=await body(req);if(!d)return j({error:"invalid"},400);
-   if(await limited(db,"reset:"+ip,10,3600e3))return j({error:"rate_limited"},429);
+   const resetRa=await limited(db,"reset:"+ip,10,3600e3);if(resetRa)return j429(resetRa);
    const password=str(d.password,200);
    if(!password||password.length<8)return j({error:"invalid"},400);
    const uid=await consumeToken(db,d.token,"reset");
@@ -196,7 +209,7 @@ export default{async fetch(req,env){const db=env.DB,u=new URL(req.url);
    return j({ok:true});}
   if(path==="/auth/verify/confirm"){
    const d=await body(req);if(!d)return j({error:"invalid"},400);
-   if(await limited(db,"verify:"+ip,10,3600e3))return j({error:"rate_limited"},429);
+   const verifyRa=await limited(db,"verify:"+ip,10,3600e3);if(verifyRa)return j429(verifyRa);
    const uid=await consumeToken(db,d.token,"verify");
    if(!uid)return j({error:"invalid_token"},400);
    await db.prepare("UPDATE users SET email_verified=1 WHERE id=?").bind(uid).run();
@@ -205,7 +218,7 @@ export default{async fetch(req,env){const db=env.DB,u=new URL(req.url);
   if(path==="/auth/me")return j({user:me});
   if(path==="/auth/verify/request"){
    if(me.emailVerified)return j({ok:true,alreadyVerified:true,emailConfigured:emailConfigured(env),verificationEmailSent:false});
-   if(await limited(db,"verify-req:"+me.id,3,3600e3))return j({error:"rate_limited"},429);
+   const verifyReqRa=await limited(db,"verify-req:"+me.id,3,3600e3);if(verifyReqRa)return j429(verifyReqRa);
    const sent=await issueToken(db,env,me,"verify");
    return j({ok:true,emailConfigured:emailConfigured(env),verificationEmailSent:sent});}
   if(path==="/auth/logout"){const t=tokenOf(req);if(t)await db.prepare("DELETE FROM sessions WHERE token_hash=?").bind(await sha(t)).run();return j({ok:true});}
