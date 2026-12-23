@@ -2,6 +2,9 @@
  "slug": "ay-mehraboonam-yousef-zamani",
  "title": "آی مهربونم",
  "artist": "یوسف زمانی",
+ "artists": [
+  "یوسف زمانی"
+ ],
  "key": "Fm",
  "originalKey": "F#m",
  "transpose": -1,

@@ -2,6 +2,9 @@
  "slug": "janjal-hamid-hirad",
  "title": "جنجال",
  "artist": "حمید هیراد",
+ "artists": [
+  "حمید هیراد"
+ ],
  "titleEn": "Janjal",
  "artistEn": "Hamid Hirad",
  "key": "Cm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/hamid-hirad/janjal/",
  "appUrl": "https://gitarking.ir/#/song/hamid-hirad/janjal",
  "artistUrl": "https://gitarking.ir/artist/hamid-hirad/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hamid-hirad/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hamid-hirad/janjal?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjanjal-hamid-hirad.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

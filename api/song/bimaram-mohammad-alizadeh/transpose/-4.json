@@ -2,6 +2,9 @@
  "slug": "bimaram-mohammad-alizadeh",
  "title": "بیمارم",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "key": "Cm",
  "originalKey": "Em",
  "transpose": -4,

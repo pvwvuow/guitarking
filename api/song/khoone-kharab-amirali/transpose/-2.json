@@ -2,6 +2,9 @@
  "slug": "khoone-kharab-amirali",
  "title": "خونه خراب",
  "artist": "امیرعلی",
+ "artists": [
+  "امیرعلی"
+ ],
  "key": "E",
  "originalKey": "F#",
  "transpose": -2,

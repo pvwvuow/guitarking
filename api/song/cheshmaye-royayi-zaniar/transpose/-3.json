@@ -2,6 +2,9 @@
  "slug": "cheshmaye-royayi-zaniar",
  "title": "چشمای رویایی",
  "artist": "زانیار",
+ "artists": [
+  "زانیار"
+ ],
  "key": "A",
  "originalKey": "C",
  "transpose": -3,

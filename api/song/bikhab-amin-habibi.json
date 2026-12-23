@@ -2,6 +2,9 @@
  "slug": "bikhab-amin-habibi",
  "title": "بی خواب",
  "artist": "امین حبیبی",
+ "artists": [
+  "امین حبیبی"
+ ],
  "titleEn": "Bikhab",
  "artistEn": "Amin Habibi",
  "key": "Fm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/amin-habibi/bikhab/",
  "appUrl": "https://gitarking.ir/#/song/amin-habibi/bikhab",
  "artistUrl": "https://gitarking.ir/artist/amin-habibi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amin-habibi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amin-habibi/bikhab?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbikhab-amin-habibi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

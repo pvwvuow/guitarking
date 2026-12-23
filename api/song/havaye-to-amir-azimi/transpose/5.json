@@ -2,6 +2,9 @@
  "slug": "havaye-to-amir-azimi",
  "title": "هوای تو",
  "artist": "امیر عظیمی",
+ "artists": [
+  "امیر عظیمی"
+ ],
  "key": "F#m",
  "originalKey": "C#m",
  "transpose": 5,

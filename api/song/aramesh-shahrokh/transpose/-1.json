@@ -2,6 +2,9 @@
  "slug": "aramesh-shahrokh",
  "title": "آرامش",
  "artist": "شاهرخ",
+ "artists": [
+  "شاهرخ"
+ ],
  "key": "D#m",
  "originalKey": "Em",
  "transpose": -1,

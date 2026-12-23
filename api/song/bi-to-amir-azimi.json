@@ -2,6 +2,9 @@
  "slug": "bi-to-amir-azimi",
  "title": "بی تو",
  "artist": "امیر عظیمی",
+ "artists": [
+  "امیر عظیمی"
+ ],
  "titleEn": "Bi To",
  "artistEn": "Amir Azimi",
  "key": "Dm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/amir-azimi/bi-to/",
  "appUrl": "https://gitarking.ir/#/song/amir-azimi/bi-to",
  "artistUrl": "https://gitarking.ir/artist/amir-azimi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amir-azimi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amir-azimi/bi-to?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-to-amir-azimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

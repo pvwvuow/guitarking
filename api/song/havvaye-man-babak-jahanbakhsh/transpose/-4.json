@@ -2,6 +2,9 @@
  "slug": "havvaye-man-babak-jahanbakhsh",
  "title": "حوای من",
  "artist": "بابک جهانبخش",
+ "artists": [
+  "بابک جهانبخش"
+ ],
  "key": "F#m",
  "originalKey": "A#m",
  "transpose": -4,

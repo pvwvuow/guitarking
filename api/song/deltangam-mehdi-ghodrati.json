@@ -2,6 +2,9 @@
  "slug": "deltangam-mehdi-ghodrati",
  "title": "دلتنگم",
  "artist": "مهدی قدرتی",
+ "artists": [
+  "مهدی قدرتی"
+ ],
  "titleEn": "Deltangam",
  "artistEn": "Mehdi Ghodrati",
  "key": "C#m",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/mehdi-ghodrati/deltangam/",
  "appUrl": "https://gitarking.ir/#/song/mehdi-ghodrati/deltangam",
  "artistUrl": "https://gitarking.ir/artist/mehdi-ghodrati/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mehdi-ghodrati/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mehdi-ghodrati/deltangam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangam-mehdi-ghodrati.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

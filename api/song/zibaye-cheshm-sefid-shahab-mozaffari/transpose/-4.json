@@ -2,6 +2,9 @@
  "slug": "zibaye-cheshm-sefid-shahab-mozaffari",
  "title": "زیبای چشم سفید",
  "artist": "شهاب مظفری",
+ "artists": [
+  "شهاب مظفری"
+ ],
  "key": "C#m",
  "originalKey": "Fm",
  "transpose": -4,

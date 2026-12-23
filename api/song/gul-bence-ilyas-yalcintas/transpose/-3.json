@@ -2,6 +2,9 @@
  "slug": "gul-bence-ilyas-yalcintas",
  "title": "Gül Bence",
  "artist": "İlyas Yalçıntaş",
+ "artists": [
+  "İlyas Yalçıntaş"
+ ],
  "key": "G#m",
  "originalKey": "Bm",
  "transpose": -3,

@@ -2,6 +2,9 @@
  "slug": "shabihe-to-pouria-ebrahimi",
  "title": "شبیه تو",
  "artist": "پوریا ابراهیمی",
+ "artists": [
+  "پوریا ابراهیمی"
+ ],
  "titleEn": "Shabihe To",
  "artistEn": "Pouria Ebrahimi",
  "key": "Cm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/pouria-ebrahimi/shabihe-to/",
  "appUrl": "https://gitarking.ir/#/song/pouria-ebrahimi/shabihe-to",
  "artistUrl": "https://gitarking.ir/artist/pouria-ebrahimi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/pouria-ebrahimi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/pouria-ebrahimi/shabihe-to?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshabihe-to-pouria-ebrahimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

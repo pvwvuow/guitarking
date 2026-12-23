@@ -2,6 +2,9 @@
  "slug": "fereshte-ye-nejat-kamran-hooman",
  "title": "فرشته نجات",
  "artist": "کامران و هومن",
+ "artists": [
+  "کامران و هومن"
+ ],
  "key": "Bm",
  "originalKey": "Am",
  "transpose": 2,

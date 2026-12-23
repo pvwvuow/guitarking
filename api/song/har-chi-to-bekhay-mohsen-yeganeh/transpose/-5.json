@@ -2,6 +2,9 @@
  "slug": "har-chi-to-bekhay-mohsen-yeganeh",
  "title": "هر چی تو بخوای",
  "artist": "محسن یگانه",
+ "artists": [
+  "محسن یگانه"
+ ],
  "key": "Dm",
  "originalKey": "Gm",
  "transpose": -5,

@@ -2,6 +2,9 @@
  "slug": "mosafer-shahram-shabpareh",
  "title": "مسافر",
  "artist": "شهرام شب‌پره",
+ "artists": [
+  "شهرام شب‌پره"
+ ],
  "key": "G#m",
  "originalKey": "Dm",
  "transpose": 6,

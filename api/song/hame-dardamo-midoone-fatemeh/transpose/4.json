@@ -2,6 +2,9 @@
  "slug": "hame-dardamo-midoone-fatemeh",
  "title": "همه دردامو میدونه",
  "artist": "فاطمه",
+ "artists": [
+  "فاطمه"
+ ],
  "key": "F#",
  "originalKey": "D",
  "transpose": 4,

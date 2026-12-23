@@ -2,6 +2,9 @@
  "slug": "midoonestam-miri-zaniar",
  "title": "میدونستم میری",
  "artist": "زانیار",
+ "artists": [
+  "زانیار"
+ ],
  "key": "Am",
  "originalKey": "F#m",
  "transpose": 3,

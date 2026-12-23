@@ -2,6 +2,9 @@
  "slug": "hale-baroon-reza-sadeghi",
  "title": "حال بارون",
  "artist": "رضا صادقی",
+ "artists": [
+  "رضا صادقی"
+ ],
  "key": "G#m",
  "originalKey": "Fm",
  "transpose": 3,

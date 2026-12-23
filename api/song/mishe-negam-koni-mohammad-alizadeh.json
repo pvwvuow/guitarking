@@ -2,6 +2,9 @@
  "slug": "mishe-negam-koni-mohammad-alizadeh",
  "title": "میشه نگام کنی",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "titleEn": "میشه نگام کنی",
  "artistEn": "Mohammad Alizadeh",
  "key": "Ab",
@@ -24,6 +27,9 @@
  "url": "https://gitarking.ir/song/mohammad-alizadeh/mishe-negam-koni/",
  "appUrl": "https://gitarking.ir/#/song/mohammad-alizadeh/mishe-negam-koni",
  "artistUrl": "https://gitarking.ir/artist/mohammad-alizadeh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohammad-alizadeh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohammad-alizadeh/mishe-negam-koni?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmishe-negam-koni-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

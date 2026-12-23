@@ -2,6 +2,9 @@
  "slug": "cheshme-to-mehdi-yarrahi",
  "title": "چشم تو",
  "artist": "مهدی یراحی",
+ "artists": [
+  "مهدی یراحی"
+ ],
  "key": "Em",
  "originalKey": "C#m",
  "transpose": 3,

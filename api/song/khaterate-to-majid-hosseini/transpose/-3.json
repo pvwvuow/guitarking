@@ -2,6 +2,9 @@
  "slug": "khaterate-to-majid-hosseini",
  "title": "خاطرات تو",
  "artist": "مجید حسینی",
+ "artists": [
+  "مجید حسینی"
+ ],
  "key": "Bm",
  "originalKey": "Dm",
  "transpose": -3,

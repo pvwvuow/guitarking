@@ -2,6 +2,9 @@
  "slug": "dokhtare-khoob-majid-razavi",
  "title": "دختر خوب",
  "artist": "مجید رضوی",
+ "artists": [
+  "مجید رضوی"
+ ],
  "key": "C#m",
  "originalKey": "F#m",
  "transpose": -5,

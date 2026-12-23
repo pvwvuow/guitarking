@@ -2,6 +2,9 @@
  "slug": "pir-shodam-milad-babaei",
  "title": "پیر شدم",
  "artist": "میلاد بابایی",
+ "artists": [
+  "میلاد بابایی"
+ ],
  "key": "C",
  "originalKey": "Bb",
  "transpose": 2,

@@ -2,6 +2,9 @@
  "slug": "hame-ye-donyam-behnam-bani",
  "title": "همه دنیام",
  "artist": "بهنام بانی",
+ "artists": [
+  "بهنام بانی"
+ ],
  "key": "D#m",
  "originalKey": "Am",
  "transpose": -6,

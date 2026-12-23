@@ -2,6 +2,9 @@
  "slug": "dobare-to-ashvan",
  "title": "دوباره تو",
  "artist": "اشوان",
+ "artists": [
+  "اشوان"
+ ],
  "key": "Bm",
  "originalKey": "Dm",
  "transpose": -3,

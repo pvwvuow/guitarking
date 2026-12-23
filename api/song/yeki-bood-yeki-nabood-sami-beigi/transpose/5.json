@@ -2,6 +2,9 @@
  "slug": "yeki-bood-yeki-nabood-sami-beigi",
  "title": "یکی بود یکی نبود",
  "artist": "سامی بیگی",
+ "artists": [
+  "سامی بیگی"
+ ],
  "key": "F#m",
  "originalKey": "C#m",
  "transpose": 5,

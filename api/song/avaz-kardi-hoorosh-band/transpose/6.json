@@ -2,6 +2,9 @@
  "slug": "avaz-kardi-hoorosh-band",
  "title": "عوض کردی",
  "artist": "هوروش بند",
+ "artists": [
+  "هوروش بند"
+ ],
  "key": "Fm",
  "originalKey": "Bm",
  "transpose": 6,

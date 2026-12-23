@@ -2,6 +2,9 @@
  "slug": "kar-dadi-dastam-puzzle-band",
  "title": "کار دادی دستم",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "Fm",
  "originalKey": "G#m",
  "transpose": -3,

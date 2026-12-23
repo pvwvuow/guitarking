@@ -2,6 +2,9 @@
  "slug": "adat-shadmehr-aghili",
  "title": "عادت",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "Gm",
  "originalKey": "Dm",
  "transpose": 5,

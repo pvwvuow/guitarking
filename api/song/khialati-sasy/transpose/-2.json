@@ -2,6 +2,9 @@
  "slug": "khialati-sasy",
  "title": "خیالاتی",
  "artist": "ساسی مانکن",
+ "artists": [
+  "ساسی مانکن"
+ ],
  "key": "Dbm",
  "originalKey": "Ebm",
  "transpose": -2,

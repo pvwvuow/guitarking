@@ -2,6 +2,9 @@
  "slug": "mah-e-asal-masih-arash",
  "title": "ماه عسل",
  "artist": "مسیح و آرش",
+ "artists": [
+  "مسیح و آرش"
+ ],
  "key": "F#m",
  "originalKey": "Am",
  "transpose": -3,

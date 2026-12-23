@@ -2,6 +2,9 @@
  "slug": "eshghe-penhan-saheb-esmaeili",
  "title": "عشق پنهان",
  "artist": "صاحب اسماعیلی",
+ "artists": [
+  "صاحب اسماعیلی"
+ ],
  "key": "C#m",
  "originalKey": "Am",
  "transpose": 4,

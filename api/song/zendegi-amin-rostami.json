@@ -2,6 +2,9 @@
  "slug": "zendegi-amin-rostami",
  "title": "زندگی",
  "artist": "امین رستمی",
+ "artists": [
+  "امین رستمی"
+ ],
  "titleEn": "Zendegi",
  "artistEn": "Amin Rostami",
  "key": "Am",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/amin-rostami/zendegi/",
  "appUrl": "https://gitarking.ir/#/song/amin-rostami/zendegi",
  "artistUrl": "https://gitarking.ir/artist/amin-rostami/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amin-rostami/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amin-rostami/zendegi?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzendegi-amin-rostami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

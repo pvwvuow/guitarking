@@ -2,6 +2,9 @@
  "slug": "zemestoon-hamid-hami",
  "title": "زمستون",
  "artist": "حمید حامی",
+ "artists": [
+  "حمید حامی"
+ ],
  "key": "Fm",
  "originalKey": "Em",
  "transpose": 1,

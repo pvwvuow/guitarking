@@ -2,6 +2,9 @@
  "slug": "taskin-farshid-adhami",
  "title": "تسکین",
  "artist": "فرشید ادهمی",
+ "artists": [
+  "فرشید ادهمی"
+ ],
  "key": "C#m",
  "originalKey": "Fm",
  "transpose": -4,

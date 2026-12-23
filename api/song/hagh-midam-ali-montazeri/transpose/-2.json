@@ -2,6 +2,9 @@
  "slug": "hagh-midam-ali-montazeri",
  "title": "حق میدم",
  "artist": "علی منتظری",
+ "artists": [
+  "علی منتظری"
+ ],
  "key": "Bm",
  "originalKey": "C#m",
  "transpose": -2,

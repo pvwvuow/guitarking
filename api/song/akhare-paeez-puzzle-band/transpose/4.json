@@ -2,6 +2,9 @@
  "slug": "akhare-paeez-puzzle-band",
  "title": "آخر پاییز",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "Am",
  "originalKey": "Fm",
  "transpose": 4,

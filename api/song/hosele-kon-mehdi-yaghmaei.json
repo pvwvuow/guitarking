@@ -2,6 +2,9 @@
  "slug": "hosele-kon-mehdi-yaghmaei",
  "title": "حوصله کن",
  "artist": "مهدی یغمایی",
+ "artists": [
+  "مهدی یغمایی"
+ ],
  "titleEn": "Hosele Kon",
  "artistEn": "Mehdi Yaghmaei",
  "key": "Bm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/mehdi-yaghmaei/hosele-kon/",
  "appUrl": "https://gitarking.ir/#/song/mehdi-yaghmaei/hosele-kon",
  "artistUrl": "https://gitarking.ir/artist/mehdi-yaghmaei/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mehdi-yaghmaei/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mehdi-yaghmaei/hosele-kon?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhosele-kon-mehdi-yaghmaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

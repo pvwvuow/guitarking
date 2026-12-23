@@ -2,6 +2,9 @@
  "slug": "chejoori-mitooni-mehdi-ahmadvand",
  "title": "چجوری میتونی",
  "artist": "مهدی احمدوند",
+ "artists": [
+  "مهدی احمدوند"
+ ],
  "key": "Em",
  "originalKey": "Am",
  "transpose": -5,

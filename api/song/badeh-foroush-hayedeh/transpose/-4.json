@@ -2,6 +2,9 @@
  "slug": "badeh-foroush-hayedeh",
  "title": "باده‌فروش",
  "artist": "هایده",
+ "artists": [
+  "هایده"
+ ],
  "key": "Cm",
  "originalKey": "Em",
  "transpose": -4,

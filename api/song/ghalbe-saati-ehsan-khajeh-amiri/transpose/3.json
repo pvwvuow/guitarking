@@ -2,6 +2,9 @@
  "slug": "ghalbe-saati-ehsan-khajeh-amiri",
  "title": "قلب ساعتی",
  "artist": "احسان خواجه‌امیری",
+ "artists": [
+  "احسان خواجه‌امیری"
+ ],
  "key": "Em",
  "originalKey": "C#m",
  "transpose": 3,

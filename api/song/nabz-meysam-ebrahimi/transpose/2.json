@@ -2,6 +2,9 @@
  "slug": "nabz-meysam-ebrahimi",
  "title": "نبض",
  "artist": "میثم ابراهیمی",
+ "artists": [
+  "میثم ابراهیمی"
+ ],
  "key": "C#m",
  "originalKey": "Bm",
  "transpose": 2,

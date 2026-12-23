@@ -2,6 +2,9 @@
  "slug": "behtarini-kamran-hooman",
  "title": "بهترینی",
  "artist": "کامران و هومن",
+ "artists": [
+  "کامران و هومن"
+ ],
  "key": "E",
  "originalKey": "B",
  "transpose": 5,

@@ -2,6 +2,9 @@
  "slug": "del-nadaram-garsha-rezaei",
  "title": "دل ندارم",
  "artist": "گرشا رضایی",
+ "artists": [
+  "گرشا رضایی"
+ ],
  "key": "Cm",
  "originalKey": "F#m",
  "transpose": -6,

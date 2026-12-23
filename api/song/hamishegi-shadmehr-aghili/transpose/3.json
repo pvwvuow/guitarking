@@ -2,6 +2,9 @@
  "slug": "hamishegi-shadmehr-aghili",
  "title": "همیشگی",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "F#m",
  "originalKey": "D#m",
  "transpose": 3,

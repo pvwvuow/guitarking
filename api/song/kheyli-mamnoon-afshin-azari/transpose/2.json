@@ -2,6 +2,9 @@
  "slug": "kheyli-mamnoon-afshin-azari",
  "title": "خیلی ممنون",
  "artist": "افشین آذری",
+ "artists": [
+  "افشین آذری"
+ ],
  "key": "F",
  "originalKey": "Eb",
  "transpose": 2,

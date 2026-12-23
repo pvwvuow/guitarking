@@ -2,6 +2,9 @@
  "slug": "eddea-seven-band",
  "title": "ادعا",
  "artist": "سون بند",
+ "artists": [
+  "سون بند"
+ ],
  "key": "F#m",
  "originalKey": "Cm",
  "transpose": -6,

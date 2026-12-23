@@ -2,6 +2,9 @@
  "slug": "tavallod-andy",
  "title": "تولد",
  "artist": "اندی",
+ "artists": [
+  "اندی"
+ ],
  "key": "G",
  "originalKey": "C",
  "transpose": -5,

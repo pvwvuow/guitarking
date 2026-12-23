@@ -2,6 +2,9 @@
  "slug": "delkhor-mehdi-jahani",
  "title": "دلخور",
  "artist": "مهدی جهانی",
+ "artists": [
+  "مهدی جهانی"
+ ],
  "key": "D#",
  "originalKey": "F",
  "transpose": -2,

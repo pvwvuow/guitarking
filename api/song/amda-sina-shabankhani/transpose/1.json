@@ -2,6 +2,9 @@
  "slug": "amda-sina-shabankhani",
  "title": "عمدا",
  "artist": "سینا شعبانخانی",
+ "artists": [
+  "سینا شعبانخانی"
+ ],
  "key": "Em",
  "originalKey": "D#m",
  "transpose": 1,

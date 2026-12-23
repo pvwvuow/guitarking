@@ -2,6 +2,9 @@
  "slug": "monzavi-rastak",
  "title": "منزوی",
  "artist": "رستاک",
+ "artists": [
+  "رستاک"
+ ],
  "key": "Fm",
  "originalKey": "Am",
  "transpose": -4,

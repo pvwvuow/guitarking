@@ -2,6 +2,9 @@
  "slug": "del-e-divooneh-ahmad-saeedi",
  "title": "دل دیوونه",
  "artist": "احمد سعیدی",
+ "artists": [
+  "احمد سعیدی"
+ ],
  "titleEn": "Del-e Divooneh",
  "artistEn": "Ahmad Saeedi",
  "key": "Cm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/ahmad-saeedi/del-e-divooneh/",
  "appUrl": "https://gitarking.ir/#/song/ahmad-saeedi/del-e-divooneh",
  "artistUrl": "https://gitarking.ir/artist/ahmad-saeedi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ahmad-saeedi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ahmad-saeedi/del-e-divooneh?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-divooneh-ahmad-saeedi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

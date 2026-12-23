@@ -2,6 +2,9 @@
  "slug": "ghors-e-ghamar-behnam-bani",
  "title": "قرص قمر",
  "artist": "بهنام بانی",
+ "artists": [
+  "بهنام بانی"
+ ],
  "titleEn": "Ghors-e Ghamar",
  "artistEn": "Behnam Bani",
  "key": "Bbm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/behnam-bani/ghors-e-ghamar/",
  "appUrl": "https://gitarking.ir/#/song/behnam-bani/ghors-e-ghamar",
  "artistUrl": "https://gitarking.ir/artist/behnam-bani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/behnam-bani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/behnam-bani/ghors-e-ghamar?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghors-e-ghamar-behnam-bani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

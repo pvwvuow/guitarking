@@ -2,6 +2,9 @@
  "slug": "bargard-dobare-masoud-sadeghloo",
  "title": "برگرد دوباره",
  "artist": "مسعود صادقلو",
+ "artists": [
+  "مسعود صادقلو"
+ ],
  "key": "A",
  "originalKey": "G",
  "transpose": 2,

@@ -2,6 +2,9 @@
  "slug": "senin-i-c-in-deg-er-koray-avci",
  "title": "Senin İçin Değer",
  "artist": "Koray Avcı",
+ "artists": [
+  "Koray Avcı"
+ ],
  "titleEn": "Senin İçin Değer",
  "artistEn": "Koray Avcı",
  "key": "Em",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/koray-avci/senin-i-c-in-deg-er/",
  "appUrl": "https://gitarking.ir/#/song/koray-avci/senin-i-c-in-deg-er",
  "artistUrl": "https://gitarking.ir/artist/koray-avci/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/koray-avci/"
+ ],
  "sheet": "https://gitarking.ir/#/song/koray-avci/senin-i-c-in-deg-er?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsenin-i-c-in-deg-er-koray-avci.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "negar-reza-bahram",
  "title": "نگار",
  "artist": "رضا بهرام",
+ "artists": [
+  "رضا بهرام"
+ ],
  "key": "C#m",
  "originalKey": "G#m",
  "transpose": 5,

@@ -2,6 +2,9 @@
  "slug": "havaye-asheghone-pouya-bayati",
  "title": "هوای عاشقونه",
  "artist": "پویا بیاتی",
+ "artists": [
+  "پویا بیاتی"
+ ],
  "key": "Cm",
  "originalKey": "Gm",
  "transpose": 5,

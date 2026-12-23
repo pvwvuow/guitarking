@@ -2,6 +2,9 @@
  "slug": "berim-darya-amirabbas-golab",
  "title": "بریم دریا",
  "artist": "امیرعباس گلاب",
+ "artists": [
+  "امیرعباس گلاب"
+ ],
  "titleEn": "Berim Darya",
  "artistEn": "Amirabbas Golab",
  "key": "C#m",
@@ -24,6 +27,9 @@
  "url": "https://gitarking.ir/song/amirabbas-golab/berim-darya/",
  "appUrl": "https://gitarking.ir/#/song/amirabbas-golab/berim-darya",
  "artistUrl": "https://gitarking.ir/artist/amirabbas-golab/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amirabbas-golab/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amirabbas-golab/berim-darya?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fberim-darya-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

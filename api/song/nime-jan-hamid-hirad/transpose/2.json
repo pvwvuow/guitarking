@@ -2,6 +2,9 @@
  "slug": "nime-jan-hamid-hirad",
  "title": "نیمه جان",
  "artist": "حمید هیراد",
+ "artists": [
+  "حمید هیراد"
+ ],
  "key": "Gm",
  "originalKey": "Fm",
  "transpose": 2,

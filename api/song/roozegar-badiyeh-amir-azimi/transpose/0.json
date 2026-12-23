@@ -2,6 +2,9 @@
  "slug": "roozegar-badiyeh-amir-azimi",
  "title": "روزگار بدیه",
  "artist": "امیر عظیمی",
+ "artists": [
+  "امیر عظیمی"
+ ],
  "key": "C#m",
  "originalKey": "C#m",
  "transpose": 0,

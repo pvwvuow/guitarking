@@ -2,6 +2,9 @@
  "slug": "azadi-saman-jalili",
  "title": "آزادی",
  "artist": "سامان جلیلی",
+ "artists": [
+  "سامان جلیلی"
+ ],
  "key": "Fm",
  "originalKey": "Cm",
  "transpose": 5,

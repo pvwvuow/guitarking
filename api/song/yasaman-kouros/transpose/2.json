@@ -2,6 +2,9 @@
  "slug": "yasaman-kouros",
  "title": "یاسمن",
  "artist": "کوروس",
+ "artists": [
+  "کوروس"
+ ],
  "key": "Em",
  "originalKey": "Dm",
  "transpose": 2,

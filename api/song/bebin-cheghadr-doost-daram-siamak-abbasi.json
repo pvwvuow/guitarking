@@ -2,6 +2,9 @@
  "slug": "bebin-cheghadr-doost-daram-siamak-abbasi",
  "title": "ببین چقدر دوست دارم",
  "artist": "سیامک عباسی",
+ "artists": [
+  "سیامک عباسی"
+ ],
  "titleEn": "Bebin Cheghadr Doost Daram",
  "artistEn": "Siamak Abbasi",
  "key": "A#m",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/siamak-abbasi/bebin-cheghadr-doost-daram/",
  "appUrl": "https://gitarking.ir/#/song/siamak-abbasi/bebin-cheghadr-doost-daram",
  "artistUrl": "https://gitarking.ir/artist/siamak-abbasi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/siamak-abbasi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/siamak-abbasi/bebin-cheghadr-doost-daram?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbebin-cheghadr-doost-daram-siamak-abbasi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

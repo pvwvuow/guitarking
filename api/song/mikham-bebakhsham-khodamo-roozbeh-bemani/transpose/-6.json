@@ -2,6 +2,9 @@
  "slug": "mikham-bebakhsham-khodamo-roozbeh-bemani",
  "title": "می‌خوام ببخشم خودمو",
  "artist": "روزبه بمانی",
+ "artists": [
+  "روزبه بمانی"
+ ],
  "key": "Gm",
  "originalKey": "C#m",
  "transpose": -6,

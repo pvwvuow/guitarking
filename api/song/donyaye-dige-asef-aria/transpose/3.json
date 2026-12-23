@@ -2,6 +2,9 @@
  "slug": "donyaye-dige-asef-aria",
  "title": "دنیای دیگه",
  "artist": "آصف آریا",
+ "artists": [
+  "آصف آریا"
+ ],
  "key": "Dbm",
  "originalKey": "Bbm",
  "transpose": 3,

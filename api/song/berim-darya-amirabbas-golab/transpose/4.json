@@ -2,6 +2,9 @@
  "slug": "berim-darya-amirabbas-golab",
  "title": "بریم دریا",
  "artist": "امیرعباس گلاب",
+ "artists": [
+  "امیرعباس گلاب"
+ ],
  "key": "Fm",
  "originalKey": "C#m",
  "transpose": 4,

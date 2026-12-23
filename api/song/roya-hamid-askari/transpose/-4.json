@@ -2,6 +2,9 @@
  "slug": "roya-hamid-askari",
  "title": "رویا",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "Gm",
  "originalKey": "Bm",
  "transpose": -4,

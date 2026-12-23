@@ -2,6 +2,9 @@
  "slug": "havas-baz-masoud-sadeghloo",
  "title": "هوس باز",
  "artist": "مسعود صادقلو",
+ "artists": [
+  "مسعود صادقلو"
+ ],
  "key": "C#m",
  "originalKey": "Dm",
  "transpose": -1,

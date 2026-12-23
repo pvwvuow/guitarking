@@ -2,6 +2,9 @@
  "slug": "halam-kharabeh-seven-band",
  "title": "حالم خرابه",
  "artist": "سون بند",
+ "artists": [
+  "سون بند"
+ ],
  "key": "Fm",
  "originalKey": "Bm",
  "transpose": -6,

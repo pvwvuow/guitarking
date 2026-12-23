@@ -2,6 +2,9 @@
  "slug": "divoone-farzad-farzin",
  "title": "دیوونه",
  "artist": "فرزاد فرزین",
+ "artists": [
+  "فرزاد فرزین"
+ ],
  "key": "G#m",
  "originalKey": "Cm",
  "transpose": -4,

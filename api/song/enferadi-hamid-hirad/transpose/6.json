@@ -2,6 +2,9 @@
  "slug": "enferadi-hamid-hirad",
  "title": "انفرادی",
  "artist": "حمید هیراد",
+ "artists": [
+  "حمید هیراد"
+ ],
  "key": "Gm",
  "originalKey": "C#m",
  "transpose": 6,

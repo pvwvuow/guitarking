@@ -2,6 +2,9 @@
  "slug": "ravan-parish-mahan-bahramkhan",
  "title": "روان پریش",
  "artist": "ماهان بهرام خان",
+ "artists": [
+  "ماهان بهرام خان"
+ ],
  "key": "Dm",
  "originalKey": "Am",
  "transpose": 5,

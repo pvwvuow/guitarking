@@ -2,6 +2,9 @@
  "slug": "yad-e-to-mioftam-hoorosh-band",
  "title": "یاد تو میفتم",
  "artist": "هوروش بند",
+ "artists": [
+  "هوروش بند"
+ ],
  "key": "D#m",
  "originalKey": "Dm",
  "transpose": 1,

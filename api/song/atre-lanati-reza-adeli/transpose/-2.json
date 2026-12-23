@@ -2,6 +2,9 @@
  "slug": "atre-lanati-reza-adeli",
  "title": "عطر لعنتی",
  "artist": "رضا عادلی",
+ "artists": [
+  "رضا عادلی"
+ ],
  "key": "Em",
  "originalKey": "F#m",
  "transpose": -2,

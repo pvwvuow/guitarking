@@ -2,6 +2,9 @@
  "slug": "natarsoonam-shahab-mozaffari",
  "title": "نترسونم",
  "artist": "شهاب مظفری",
+ "artists": [
+  "شهاب مظفری"
+ ],
  "key": "C#m",
  "originalKey": "C#m",
  "transpose": 0,

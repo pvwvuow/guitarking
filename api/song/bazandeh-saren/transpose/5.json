@@ -2,6 +2,9 @@
  "slug": "bazandeh-saren",
  "title": "بازنده",
  "artist": "سارن",
+ "artists": [
+  "سارن"
+ ],
  "key": "Gm",
  "originalKey": "Dm",
  "transpose": 5,

@@ -2,6 +2,9 @@
  "slug": "fekr-e-to-mohsen-yeganeh",
  "title": "فکر تو",
  "artist": "محسن یگانه",
+ "artists": [
+  "محسن یگانه"
+ ],
  "key": "Gm",
  "originalKey": "Cm",
  "transpose": -5,

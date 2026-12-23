@@ -2,6 +2,9 @@
  "slug": "amoo-zanjir-baf-mohsen-chavoshi",
  "title": "عمو زنجیر باف",
  "artist": "محسن چاوشی",
+ "artists": [
+  "محسن چاوشی"
+ ],
  "key": "Bm",
  "originalKey": "D#m",
  "transpose": -4,

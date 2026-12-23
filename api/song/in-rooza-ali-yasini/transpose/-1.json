@@ -2,6 +2,9 @@
  "slug": "in-rooza-ali-yasini",
  "title": "این روزا",
  "artist": "علی یاسینی",
+ "artists": [
+  "علی یاسینی"
+ ],
  "key": "F#m",
  "originalKey": "Gm",
  "transpose": -1,

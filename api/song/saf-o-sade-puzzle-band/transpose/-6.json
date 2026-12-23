@@ -2,6 +2,9 @@
  "slug": "saf-o-sade-puzzle-band",
  "title": "صاف و ساده",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "C#m",
  "originalKey": "Gm",
  "transpose": -6,

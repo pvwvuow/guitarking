@@ -2,6 +2,9 @@
  "slug": "paeez-amin-bani",
  "title": "پاییز",
  "artist": "امین بانی",
+ "artists": [
+  "امین بانی"
+ ],
  "key": "Em",
  "originalKey": "D#m",
  "transpose": 1,

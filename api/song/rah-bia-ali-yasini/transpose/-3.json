@@ -2,6 +2,9 @@
  "slug": "rah-bia-ali-yasini",
  "title": "راه بیا",
  "artist": "علی یاسینی",
+ "artists": [
+  "علی یاسینی"
+ ],
  "key": "F#m",
  "originalKey": "Am",
  "transpose": -3,

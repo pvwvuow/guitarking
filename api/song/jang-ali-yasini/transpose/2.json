@@ -2,6 +2,9 @@
  "slug": "jang-ali-yasini",
  "title": "جنگ",
  "artist": "علی یاسینی",
+ "artists": [
+  "علی یاسینی"
+ ],
  "key": "D#m",
  "originalKey": "C#m",
  "transpose": 2,

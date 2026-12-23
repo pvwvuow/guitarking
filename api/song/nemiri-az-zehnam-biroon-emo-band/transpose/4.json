@@ -2,6 +2,9 @@
  "slug": "nemiri-az-zehnam-biroon-emo-band",
  "title": "نمیری از ذهنم بیرون",
  "artist": "امو بند",
+ "artists": [
+  "امو بند"
+ ],
  "key": "A#m",
  "originalKey": "F#m",
  "transpose": 4,

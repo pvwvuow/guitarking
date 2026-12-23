@@ -2,6 +2,9 @@
  "slug": "havas-baz-masoud-sadeghloo",
  "title": "هوس باز",
  "artist": "مسعود صادقلو",
+ "artists": [
+  "مسعود صادقلو"
+ ],
  "titleEn": "هوس باز",
  "artistEn": "Masoud Sadeghloo",
  "key": "Dm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/masoud-sadeghloo/havas-baz/",
  "appUrl": "https://gitarking.ir/#/song/masoud-sadeghloo/havas-baz",
  "artistUrl": "https://gitarking.ir/artist/masoud-sadeghloo/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/masoud-sadeghloo/"
+ ],
  "sheet": "https://gitarking.ir/#/song/masoud-sadeghloo/havas-baz?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavas-baz-masoud-sadeghloo.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

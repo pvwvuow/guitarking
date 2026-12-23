@@ -2,6 +2,9 @@
  "slug": "age-baroon-bebare-mehdi-ahmadvand",
  "title": "اگه بارون بباره",
  "artist": "مهدی احمدوند",
+ "artists": [
+  "مهدی احمدوند"
+ ],
  "key": "C#m",
  "originalKey": "F#m",
  "transpose": -5,

@@ -2,6 +2,9 @@
  "slug": "bekhand-refigh-sina-sarlak",
  "title": "بخند رفیق",
  "artist": "سینا سرلک",
+ "artists": [
+  "سینا سرلک"
+ ],
  "titleEn": "Bekhand Refigh",
  "artistEn": "Sina Sarlak",
  "key": "E",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/sina-sarlak/bekhand-refigh/",
  "appUrl": "https://gitarking.ir/#/song/sina-sarlak/bekhand-refigh",
  "artistUrl": "https://gitarking.ir/artist/sina-sarlak/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/sina-sarlak/"
+ ],
  "sheet": "https://gitarking.ir/#/song/sina-sarlak/bekhand-refigh?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbekhand-refigh-sina-sarlak.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

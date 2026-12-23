@@ -2,6 +2,9 @@
  "slug": "sakhte-ali-abdolmaleki",
  "title": "سخته",
  "artist": "علی عبدالمالکی",
+ "artists": [
+  "علی عبدالمالکی"
+ ],
  "key": "Gm",
  "originalKey": "C#m",
  "transpose": -6,

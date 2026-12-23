@@ -2,6 +2,9 @@
  "slug": "che-begooyam-salar-aghili",
  "title": "چه بگویم",
  "artist": "سالار عقیلی",
+ "artists": [
+  "سالار عقیلی"
+ ],
  "titleEn": "Che Begooyam",
  "artistEn": "Salar Aghili",
  "key": "Cm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/salar-aghili/che-begooyam/",
  "appUrl": "https://gitarking.ir/#/song/salar-aghili/che-begooyam",
  "artistUrl": "https://gitarking.ir/artist/salar-aghili/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/salar-aghili/"
+ ],
  "sheet": "https://gitarking.ir/#/song/salar-aghili/che-begooyam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-begooyam-salar-aghili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "bazi-valayar",
  "title": "بازی",
  "artist": "والایار",
+ "artists": [
+  "والایار"
+ ],
  "key": "Gm",
  "originalKey": "Em",
  "transpose": 3,

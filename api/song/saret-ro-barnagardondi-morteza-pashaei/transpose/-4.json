@@ -2,6 +2,9 @@
  "slug": "saret-ro-barnagardondi-morteza-pashaei",
  "title": "سرت رو برنگردوندی",
  "artist": "مرتضی پاشایی",
+ "artists": [
+  "مرتضی پاشایی"
+ ],
  "key": "A",
  "originalKey": "C#",
  "transpose": -4,

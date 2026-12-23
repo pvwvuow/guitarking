@@ -2,6 +2,9 @@
  "slug": "farari-sogand",
  "title": "فراری",
  "artist": "سوگند",
+ "artists": [
+  "سوگند"
+ ],
  "key": "Fm",
  "originalKey": "Fm",
  "transpose": 0,

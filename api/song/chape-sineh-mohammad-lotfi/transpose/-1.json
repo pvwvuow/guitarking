@@ -2,6 +2,9 @@
  "slug": "chape-sineh-mohammad-lotfi",
  "title": "چپ سینه",
  "artist": "محمد لطفی",
+ "artists": [
+  "محمد لطفی"
+ ],
  "key": "A#",
  "originalKey": "B",
  "transpose": -1,

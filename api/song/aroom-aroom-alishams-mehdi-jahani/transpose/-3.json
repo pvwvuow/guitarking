@@ -2,6 +2,10 @@
  "slug": "aroom-aroom-alishams-mehdi-jahani",
  "title": "آروم آروم",
  "artist": "علیشمس و مهدی جهانی",
+ "artists": [
+  "علیشمس",
+  "مهدی جهانی"
+ ],
  "key": "Em",
  "originalKey": "Gm",
  "transpose": -3,

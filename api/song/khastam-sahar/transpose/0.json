@@ -2,6 +2,9 @@
  "slug": "khastam-sahar",
  "title": "خستم",
  "artist": "سحر",
+ "artists": [
+  "سحر"
+ ],
  "key": "Gm",
  "originalKey": "Gm",
  "transpose": 0,

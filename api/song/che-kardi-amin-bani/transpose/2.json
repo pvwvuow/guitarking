@@ -2,6 +2,9 @@
  "slug": "che-kardi-amin-bani",
  "title": "چه کردی",
  "artist": "امین بانی",
+ "artists": [
+  "امین بانی"
+ ],
  "key": "Cm",
  "originalKey": "A#m",
  "transpose": 2,

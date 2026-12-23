@@ -2,6 +2,9 @@
  "slug": "doorit-adat-mishe-mehdi-jahani",
  "title": "دوریت عادت میشه",
  "artist": "مهدی جهانی",
+ "artists": [
+  "مهدی جهانی"
+ ],
  "key": "G#m",
  "originalKey": "Bm",
  "transpose": -3,

@@ -2,6 +2,9 @@
  "slug": "badeh-foroush-hayedeh",
  "title": "باده‌فروش",
  "artist": "هایده",
+ "artists": [
+  "هایده"
+ ],
  "titleEn": "Badeh Foroush",
  "artistEn": "Hayedeh",
  "key": "Em",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/hayedeh/badeh-foroush/",
  "appUrl": "https://gitarking.ir/#/song/hayedeh/badeh-foroush",
  "artistUrl": "https://gitarking.ir/artist/hayedeh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hayedeh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hayedeh/badeh-foroush?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbadeh-foroush-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

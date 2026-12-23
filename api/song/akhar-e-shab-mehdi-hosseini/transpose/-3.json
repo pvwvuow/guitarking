@@ -2,6 +2,9 @@
  "slug": "akhar-e-shab-mehdi-hosseini",
  "title": "آخر شب",
  "artist": "مهدی حسینی",
+ "artists": [
+  "مهدی حسینی"
+ ],
  "key": "D#",
  "originalKey": "F#",
  "transpose": -3,

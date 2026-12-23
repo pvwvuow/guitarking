@@ -2,6 +2,9 @@
  "slug": "ama-delam-vasat-tang-mishe-zaniar",
  "title": "اما دلم واست تنگ میشه",
  "artist": "زانیار",
+ "artists": [
+  "زانیار"
+ ],
  "key": "Dm",
  "originalKey": "Am",
  "transpose": 5,

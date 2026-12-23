@@ -2,6 +2,9 @@
  "slug": "emrooz-o-farda-shadmehr-aghili",
  "title": "امروز و فردا",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "Bm",
  "originalKey": "Am",
  "transpose": 2,

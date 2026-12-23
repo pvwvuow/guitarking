@@ -2,6 +2,9 @@
  "slug": "delam-tange-maziar-fallahi",
  "title": "دلم تنگه",
  "artist": "مازیار فلاحی",
+ "artists": [
+  "مازیار فلاحی"
+ ],
  "key": "A#m",
  "originalKey": "Am",
  "transpose": 1,

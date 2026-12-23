@@ -2,6 +2,9 @@
  "slug": "zibatar-az-to-mehdi-jahani",
  "title": "زیباتر از تو",
  "artist": "مهدی جهانی",
+ "artists": [
+  "مهدی جهانی"
+ ],
  "titleEn": "زیباتر از تو",
  "artistEn": "Mehdi Jahani",
  "key": "Fm",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/mehdi-jahani/zibatar-az-to/",
  "appUrl": "https://gitarking.ir/#/song/mehdi-jahani/zibatar-az-to",
  "artistUrl": "https://gitarking.ir/artist/mehdi-jahani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mehdi-jahani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mehdi-jahani/zibatar-az-to?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fzibatar-az-to-mehdi-jahani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

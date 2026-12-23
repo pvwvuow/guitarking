@@ -2,6 +2,9 @@
  "slug": "cheraghooni-ali-yasini",
  "title": "چراغونی",
  "artist": "علی یاسینی",
+ "artists": [
+  "علی یاسینی"
+ ],
  "key": "Bm",
  "originalKey": "Em",
  "transpose": -5,

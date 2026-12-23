@@ -2,6 +2,9 @@
  "slug": "salam-e-asheghooneh-andy",
  "title": "سلام عاشقونه",
  "artist": "اندی",
+ "artists": [
+  "اندی"
+ ],
  "key": "D#m",
  "originalKey": "Em",
  "transpose": -1,

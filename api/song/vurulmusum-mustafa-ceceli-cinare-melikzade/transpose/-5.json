@@ -2,6 +2,10 @@
  "slug": "vurulmusum-mustafa-ceceli-cinare-melikzade",
  "title": "Vurulmuşum",
  "artist": "Mustafa Ceceli, Cinare Melikzade",
+ "artists": [
+  "Mustafa Ceceli",
+  "Cinare Melikzade"
+ ],
  "key": "C#m",
  "originalKey": "F#m",
  "transpose": -5,

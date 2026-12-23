@@ -2,6 +2,9 @@
  "slug": "gol-e-pooneh-sattar",
  "title": "گل پونه",
  "artist": "ستار",
+ "artists": [
+  "ستار"
+ ],
  "key": "G",
  "originalKey": "Db",
  "transpose": -6,

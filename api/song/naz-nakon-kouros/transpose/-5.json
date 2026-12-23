@@ -2,6 +2,9 @@
  "slug": "naz-nakon-kouros",
  "title": "ناز نکن",
  "artist": "کوروس",
+ "artists": [
+  "کوروس"
+ ],
  "key": "Am",
  "originalKey": "Dm",
  "transpose": -5,

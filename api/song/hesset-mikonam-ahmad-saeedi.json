@@ -2,6 +2,9 @@
  "slug": "hesset-mikonam-ahmad-saeedi",
  "title": "حست میکنم",
  "artist": "احمد سعیدی",
+ "artists": [
+  "احمد سعیدی"
+ ],
  "titleEn": "حست میکنم",
  "artistEn": "Ahmad Saeedi",
  "key": "G#m",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/ahmad-saeedi/hesset-mikonam/",
  "appUrl": "https://gitarking.ir/#/song/ahmad-saeedi/hesset-mikonam",
  "artistUrl": "https://gitarking.ir/artist/ahmad-saeedi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ahmad-saeedi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ahmad-saeedi/hesset-mikonam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhesset-mikonam-ahmad-saeedi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "eshgh-e-to-hamid-askari",
  "title": "عشق تو",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "A#m",
  "originalKey": "F#m",
  "transpose": 4,

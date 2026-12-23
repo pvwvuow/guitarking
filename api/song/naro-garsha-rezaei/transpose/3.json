@@ -2,6 +2,9 @@
  "slug": "naro-garsha-rezaei",
  "title": "نرو",
  "artist": "گرشا رضایی",
+ "artists": [
+  "گرشا رضایی"
+ ],
  "key": "Dbm",
  "originalKey": "Bbm",
  "transpose": 3,

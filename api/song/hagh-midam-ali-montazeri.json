@@ -2,6 +2,9 @@
  "slug": "hagh-midam-ali-montazeri",
  "title": "حق میدم",
  "artist": "علی منتظری",
+ "artists": [
+  "علی منتظری"
+ ],
  "titleEn": "Hagh Midam",
  "artistEn": "Ali Montazeri",
  "key": "C#m",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/ali-montazeri/hagh-midam/",
  "appUrl": "https://gitarking.ir/#/song/ali-montazeri/hagh-midam",
  "artistUrl": "https://gitarking.ir/artist/ali-montazeri/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ali-montazeri/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ali-montazeri/hagh-midam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhagh-midam-ali-montazeri.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

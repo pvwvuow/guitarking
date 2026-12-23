@@ -2,6 +2,9 @@
  "slug": "man-amadeh-am-googoosh",
  "title": "من آمده‌ام",
  "artist": "گوگوش",
+ "artists": [
+  "گوگوش"
+ ],
  "key": "Gm",
  "originalKey": "F#m",
  "transpose": 1,

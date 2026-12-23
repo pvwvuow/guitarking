@@ -2,6 +2,9 @@
  "slug": "ba-to-aroomam-macan-band",
  "title": "با تو آرومم",
  "artist": "ماکان بند",
+ "artists": [
+  "ماکان بند"
+ ],
  "key": "G#m",
  "originalKey": "Dm",
  "transpose": 6,

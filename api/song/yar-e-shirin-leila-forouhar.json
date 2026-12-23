@@ -2,6 +2,9 @@
  "slug": "yar-e-shirin-leila-forouhar",
  "title": "یار شیرین",
  "artist": "لیلا فروهر",
+ "artists": [
+  "لیلا فروهر"
+ ],
  "titleEn": "Yar-e Shirin",
  "artistEn": "Leila Forouhar",
  "key": "Am",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/leila-forouhar/yar-e-shirin/",
  "appUrl": "https://gitarking.ir/#/song/leila-forouhar/yar-e-shirin",
  "artistUrl": "https://gitarking.ir/artist/leila-forouhar/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/leila-forouhar/"
+ ],
  "sheet": "https://gitarking.ir/#/song/leila-forouhar/yar-e-shirin?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-shirin-leila-forouhar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

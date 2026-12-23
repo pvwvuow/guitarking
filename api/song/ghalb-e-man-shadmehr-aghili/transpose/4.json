@@ -2,6 +2,9 @@
  "slug": "ghalb-e-man-shadmehr-aghili",
  "title": "قلب من",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "F#m",
  "originalKey": "Dm",
  "transpose": 4,

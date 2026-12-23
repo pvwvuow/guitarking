@@ -2,6 +2,9 @@
  "slug": "chatr-e-khis-hamed-homayoun",
  "title": "چتر خیس",
  "artist": "حامد همایون",
+ "artists": [
+  "حامد همایون"
+ ],
  "key": "Em",
  "originalKey": "Am",
  "transpose": -5,

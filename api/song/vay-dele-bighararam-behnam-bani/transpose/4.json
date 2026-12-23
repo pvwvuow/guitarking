@@ -2,6 +2,9 @@
  "slug": "vay-dele-bighararam-behnam-bani",
  "title": "وای دل بی قرارم",
  "artist": "بهنام بانی",
+ "artists": [
+  "بهنام بانی"
+ ],
  "key": "D#m",
  "originalKey": "Bm",
  "transpose": 4,

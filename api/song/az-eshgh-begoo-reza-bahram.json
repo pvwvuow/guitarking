@@ -2,6 +2,9 @@
  "slug": "az-eshgh-begoo-reza-bahram",
  "title": "از عشق بگو",
  "artist": "رضا بهرام",
+ "artists": [
+  "رضا بهرام"
+ ],
  "titleEn": "Az Eshgh Begoo",
  "artistEn": "Reza Bahram",
  "key": "F#m",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/reza-bahram/az-eshgh-begoo/",
  "appUrl": "https://gitarking.ir/#/song/reza-bahram/az-eshgh-begoo",
  "artistUrl": "https://gitarking.ir/artist/reza-bahram/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/reza-bahram/"
+ ],
  "sheet": "https://gitarking.ir/#/song/reza-bahram/az-eshgh-begoo?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-eshgh-begoo-reza-bahram.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "shabet-bekheyr-emo-band",
  "title": "شبت بخیر",
  "artist": "امو بند",
+ "artists": [
+  "امو بند"
+ ],
  "key": "Cm",
  "originalKey": "F#m",
  "transpose": -6,

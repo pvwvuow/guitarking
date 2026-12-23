@@ -2,6 +2,9 @@
  "slug": "moje-manfi-mehdi-ahmadvand",
  "title": "موج منفی",
  "artist": "مهدی احمدوند",
+ "artists": [
+  "مهدی احمدوند"
+ ],
  "titleEn": "Moje Manfi",
  "artistEn": "Mehdi Ahmadvand",
  "key": "Bm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/mehdi-ahmadvand/moje-manfi/",
  "appUrl": "https://gitarking.ir/#/song/mehdi-ahmadvand/moje-manfi",
  "artistUrl": "https://gitarking.ir/artist/mehdi-ahmadvand/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mehdi-ahmadvand/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mehdi-ahmadvand/moje-manfi?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmoje-manfi-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "khoob-ya-bad-sina-shabankhani",
  "title": "خوب یا بد",
  "artist": "سینا شعبانخانی",
+ "artists": [
+  "سینا شعبانخانی"
+ ],
  "key": "A#m",
  "originalKey": "Cm",
  "transpose": -2,

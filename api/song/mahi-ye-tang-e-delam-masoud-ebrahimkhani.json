@@ -2,6 +2,9 @@
  "slug": "mahi-ye-tang-e-delam-masoud-ebrahimkhani",
  "title": "ماهی تنگ دلم",
  "artist": "مسعود ابراهیم خانی",
+ "artists": [
+  "مسعود ابراهیم خانی"
+ ],
  "titleEn": "Mahi-ye Tang-e Delam",
  "artistEn": "Masoud Ebrahimkhani",
  "key": "Am",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/masoud-ebrahimkhani/mahi-ye-tang-e-delam/",
  "appUrl": "https://gitarking.ir/#/song/masoud-ebrahimkhani/mahi-ye-tang-e-delam",
  "artistUrl": "https://gitarking.ir/artist/masoud-ebrahimkhani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/masoud-ebrahimkhani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/masoud-ebrahimkhani/mahi-ye-tang-e-delam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahi-ye-tang-e-delam-masoud-ebrahimkhani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

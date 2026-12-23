@@ -2,6 +2,9 @@
  "slug": "shookhiye-mage-hamid-hirad",
  "title": "شوخیه مگه",
  "artist": "حمید هیراد",
+ "artists": [
+  "حمید هیراد"
+ ],
  "key": "Fm",
  "originalKey": "Am",
  "transpose": -4,

@@ -2,6 +2,9 @@
  "slug": "cheshme-to-mehdi-yarrahi",
  "title": "چشم تو",
  "artist": "مهدی یراحی",
+ "artists": [
+  "مهدی یراحی"
+ ],
  "titleEn": "Cheshme To",
  "artistEn": "Mehdi Yarrahi",
  "key": "C#m",
@@ -24,6 +27,9 @@
  "url": "https://gitarking.ir/song/mehdi-yarrahi/cheshme-to/",
  "appUrl": "https://gitarking.ir/#/song/mehdi-yarrahi/cheshme-to",
  "artistUrl": "https://gitarking.ir/artist/mehdi-yarrahi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mehdi-yarrahi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mehdi-yarrahi/cheshme-to?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshme-to-mehdi-yarrahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "booy-e-baran-mohammad-esfahani",
  "title": "بوی باران",
  "artist": "محمد اصفهانی",
+ "artists": [
+  "محمد اصفهانی"
+ ],
  "key": "G#m",
  "originalKey": "Gm",
  "transpose": 1,

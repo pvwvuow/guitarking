@@ -2,6 +2,9 @@
  "slug": "arezoo-siavash-ghomayshi",
  "title": "آرزو",
  "artist": "سیاوش قمیشی",
+ "artists": [
+  "سیاوش قمیشی"
+ ],
  "key": "C#m",
  "originalKey": "Bm",
  "transpose": 2,

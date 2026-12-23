@@ -2,6 +2,9 @@
  "slug": "zendegi-amin-rostami",
  "title": "زندگی",
  "artist": "امین رستمی",
+ "artists": [
+  "امین رستمی"
+ ],
  "key": "C#m",
  "originalKey": "Am",
  "transpose": 4,

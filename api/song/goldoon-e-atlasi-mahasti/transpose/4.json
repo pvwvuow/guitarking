@@ -2,6 +2,9 @@
  "slug": "goldoon-e-atlasi-mahasti",
  "title": "گلدون اطلسی",
  "artist": "مهستی",
+ "artists": [
+  "مهستی"
+ ],
  "key": "D#m",
  "originalKey": "Bm",
  "transpose": 4,

@@ -2,6 +2,9 @@
  "slug": "khergheh-roozbeh-bemani",
  "title": "خرقه",
  "artist": "روزبه بمانی",
+ "artists": [
+  "روزبه بمانی"
+ ],
  "key": "Bm",
  "originalKey": "Dm",
  "transpose": -3,

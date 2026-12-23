@@ -2,6 +2,10 @@
  "slug": "azabam-nade-alishams-milad-kiani",
  "title": "عذابم نده",
  "artist": "علیشمس و میلاد کیانی",
+ "artists": [
+  "علیشمس",
+  "میلاد کیانی"
+ ],
  "key": "Cm",
  "originalKey": "Cm",
  "transpose": 0,

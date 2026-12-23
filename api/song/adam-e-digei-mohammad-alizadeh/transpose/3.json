@@ -2,6 +2,9 @@
  "slug": "adam-e-digei-mohammad-alizadeh",
  "title": "آدم دیگه ای",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "key": "A",
  "originalKey": "F#",
  "transpose": 3,

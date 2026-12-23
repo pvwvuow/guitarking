@@ -2,6 +2,9 @@
  "slug": "kashki-zemestoon-naboodam-mohammadreza-hedayati",
  "title": "کاشکی زمستون نبودم",
  "artist": "محمدرضا هدایتی",
+ "artists": [
+  "محمدرضا هدایتی"
+ ],
  "titleEn": "Kashki Zemestoon Naboodam",
  "artistEn": "Mohammadreza Hedayati",
  "key": "Bm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/mohammadreza-hedayati/kashki-zemestoon-naboodam/",
  "appUrl": "https://gitarking.ir/#/song/mohammadreza-hedayati/kashki-zemestoon-naboodam",
  "artistUrl": "https://gitarking.ir/artist/mohammadreza-hedayati/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohammadreza-hedayati/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohammadreza-hedayati/kashki-zemestoon-naboodam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkashki-zemestoon-naboodam-mohammadreza-hedayati.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

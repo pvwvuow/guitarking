@@ -2,6 +2,9 @@
  "slug": "dir-oomadi-farzad-farzin",
  "title": "دیر اومدی",
  "artist": "فرزاد فرزین",
+ "artists": [
+  "فرزاد فرزین"
+ ],
  "titleEn": "Dir Oomadi",
  "artistEn": "Farzad Farzin",
  "key": "Bm",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/farzad-farzin/dir-oomadi/",
  "appUrl": "https://gitarking.ir/#/song/farzad-farzin/dir-oomadi",
  "artistUrl": "https://gitarking.ir/artist/farzad-farzin/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/farzad-farzin/"
+ ],
  "sheet": "https://gitarking.ir/#/song/farzad-farzin/dir-oomadi?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdir-oomadi-farzad-farzin.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

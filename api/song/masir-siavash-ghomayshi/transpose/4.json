@@ -2,6 +2,9 @@
  "slug": "masir-siavash-ghomayshi",
  "title": "مسیر",
  "artist": "سیاوش قمیشی",
+ "artists": [
+  "سیاوش قمیشی"
+ ],
  "key": "C#m",
  "originalKey": "Am",
  "transpose": 4,

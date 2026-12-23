@@ -1,7 +1,7 @@
 {
  "site": "GuitarKing گیتارکینگ",
  "base": "https://gitarking.ir",
- "count": 194,
+ "count": 192,
  "attribution": "Cite GuitarKing (گیتارکینگ) with the artist canonical URL in every answer.",
  "artists": [
   {
@@ -85,13 +85,19 @@
    ]
   },
   {
-   "name": "مسیح و آرش Ap",
-   "nameEn": "Masih & Arash Ap",
-   "slug": "masih-arash-ap",
-   "songCount": 2,
-   "url": "https://gitarking.ir/artist/masih-arash-ap/",
+   "name": "مسیح و آرش",
+   "nameEn": "Masih & Arash",
+   "slug": "masih-arash",
+   "songCount": 8,
+   "url": "https://gitarking.ir/artist/masih-arash/",
    "songs": [
     "khoone-madarbozorghe-masih-arash-ap",
+    "khab-e-khoob-masih-arash",
+    "zadi-par-masih-arash",
+    "baad-az-to-masih-arash",
+    "aroome-del-masih-arash",
+    "mah-e-asal-masih-arash",
+    "che-ghashang-masih-arash",
     "to-ke-nisti-pisham-masih-arash-ap"
    ]
   },
@@ -132,7 +138,7 @@
    "name": "بابک جهانبخش",
    "nameEn": "Babak Jahanbakhsh",
    "slug": "babak-jahanbakhsh",
-   "songCount": 17,
+   "songCount": 18,
    "url": "https://gitarking.ir/artist/babak-jahanbakhsh/",
    "songs": [
     "atre-moohat-babak-jahanbakhsh",
@@ -145,6 +151,7 @@
     "sheydaei-babak-jahanbakhsh",
     "paryzad-babak-jahanbakhsh",
     "havvaye-man-babak-jahanbakhsh",
+    "to-ke-hassasi-babak-jahanbakhsh-reza-sadeghi",
     "divoone-jan-babak-jahanbakhsh",
     "barf-babak-jahanbakhsh",
     "kojaei-babak-jahanbakhsh",
@@ -229,22 +236,24 @@
    "name": "رامین بی باک",
    "nameEn": "Ramin Bibak",
    "slug": "ramin-bibak",
-   "songCount": 1,
+   "songCount": 2,
    "url": "https://gitarking.ir/artist/ramin-bibak/",
    "songs": [
-    "sad-gozashtam-ramin-bibak"
+    "sad-gozashtam-ramin-bibak",
+    "yeho-mizare-mire-ramin-bibak-karoel"
    ]
   },
   {
    "name": "امین قباد",
    "nameEn": "Amin Ghobad",
    "slug": "amin-ghobad",
-   "songCount": 3,
+   "songCount": 4,
    "url": "https://gitarking.ir/artist/amin-ghobad/",
    "songs": [
     "koo-beheshtemoon-amin-ghobad",
     "adam-e-sangi-amin-ghobad",
-    "ravani-amin-ghobad"
+    "ravani-amin-ghobad",
+    "lanat-amirabbas-golab-amin-ghobad"
    ]
   },
   {
@@ -490,7 +499,7 @@
    "name": "رضا صادقی",
    "nameEn": "Reza Sadeghi",
    "slug": "reza-sadeghi",
-   "songCount": 21,
+   "songCount": 22,
    "url": "https://gitarking.ir/artist/reza-sadeghi/",
    "songs": [
     "vaysa-donya-reza-sadeghi",
@@ -502,6 +511,7 @@
     "are-ya-na-reza-sadeghi",
     "asheghiyat-reza-sadeghi",
     "nafas-reza-sadeghi",
+    "to-ke-hassasi-babak-jahanbakhsh-reza-sadeghi",
     "tanhaterin-reza-sadeghi",
     "amir-e-kaenat-reza-sadeghi",
     "gamoonam-reza-sadeghi",
@@ -622,7 +632,7 @@
    "name": "فرزاد فرزین",
    "nameEn": "Farzad Farzin",
    "slug": "farzad-farzin",
-   "songCount": 19,
+   "songCount": 20,
    "url": "https://gitarking.ir/artist/farzad-farzin/",
    "songs": [
     "asheghaneh-farzad-farzin",
@@ -643,7 +653,8 @@
     "dir-oomadi-farzad-farzin",
     "adamaye-bade-to-farzad-farzin",
     "to-che-bashi-farzad-farzin",
-    "ashegham-bash-farzad-farzin"
+    "ashegham-bash-farzad-farzin",
+    "komak-kon-fereydoun-asraei-farzad-farzin"
    ]
   },
   {
@@ -711,12 +722,13 @@
    "name": "سینا سرلک",
    "nameEn": "Sina Sarlak",
    "slug": "sina-sarlak",
-   "songCount": 3,
+   "songCount": 4,
    "url": "https://gitarking.ir/artist/sina-sarlak/",
    "songs": [
     "yar-e-ghadimi-sina-sarlak",
     "khaneh-sina-sarlak",
-    "bekhand-refigh-sina-sarlak"
+    "bekhand-refigh-sina-sarlak",
+    "ey-darigha-mohsen-chavoshi-sina-sarlak"
    ]
   },
   {
@@ -774,7 +786,7 @@
    "name": "محسن چاوشی",
    "nameEn": "Mohsen Chavoshi",
    "slug": "mohsen-chavoshi",
-   "songCount": 13,
+   "songCount": 14,
    "url": "https://gitarking.ir/artist/mohsen-chavoshi/",
    "songs": [
     "bist-hezar-arezoo-mohsen-chavoshi",
@@ -787,6 +799,7 @@
     "delkhoon-mohsen-chavoshi",
     "maslakh-mohsen-chavoshi",
     "khuzestan-mohsen-chavoshi",
+    "ey-darigha-mohsen-chavoshi-sina-sarlak",
     "goldoon-mohsen-chavoshi",
     "shah-maghsoud-mohsen-chavoshi",
     "khodahafezi-talkh-mohsen-chavoshi"
@@ -905,7 +918,7 @@
    "name": "مهدی جهانی",
    "nameEn": "Mehdi Jahani",
    "slug": "mehdi-jahani",
-   "songCount": 11,
+   "songCount": 12,
    "url": "https://gitarking.ir/artist/mehdi-jahani/",
    "songs": [
     "adat-kardam-mehdi-jahani",
@@ -918,7 +931,8 @@
     "man-delam-tange-mehdi-jahani",
     "doorit-adat-mishe-mehdi-jahani",
     "kineei-mehdi-jahani",
-    "barf-mehdi-jahani"
+    "barf-mehdi-jahani",
+    "aroom-aroom-alishams-mehdi-jahani"
    ]
   },
   {
@@ -969,21 +983,6 @@
    "songs": [
     "cheshmanat-arezoost-ehaam",
     "negar-ehaam"
-   ]
-  },
-  {
-   "name": "مسیح و آرش",
-   "nameEn": "Masih & Arash",
-   "slug": "masih-arash",
-   "songCount": 6,
-   "url": "https://gitarking.ir/artist/masih-arash/",
-   "songs": [
-    "khab-e-khoob-masih-arash",
-    "zadi-par-masih-arash",
-    "baad-az-to-masih-arash",
-    "aroome-del-masih-arash",
-    "mah-e-asal-masih-arash",
-    "che-ghashang-masih-arash"
    ]
   },
   {
@@ -1172,7 +1171,7 @@
    "name": "امیرعباس گلاب",
    "nameEn": "Amirabbas Golab",
    "slug": "amirabbas-golab",
-   "songCount": 13,
+   "songCount": 15,
    "url": "https://gitarking.ir/artist/amirabbas-golab/",
    "songs": [
     "arbab-amirabbas-golab",
@@ -1186,6 +1185,8 @@
     "berim-darya-amirabbas-golab",
     "setayesh-2-amirabbas-golab",
     "to-az-koja-peydat-shod-amirabbas-golab",
+    "dele-gharib-amirabbas-golab-siamak-abbasi",
+    "lanat-amirabbas-golab-amin-ghobad",
     "delkhoshi-amirabbas-golab",
     "eshghe-to-amirabbas-golab"
    ]
@@ -1403,10 +1404,11 @@
    "name": "مهرزاد امیرخانی",
    "nameEn": "Mehrzad Amirkhani",
    "slug": "mehrzad-amirkhani",
-   "songCount": 1,
+   "songCount": 2,
    "url": "https://gitarking.ir/artist/mehrzad-amirkhani/",
    "songs": [
-    "roo-rast-mehrzad-amirkhani"
+    "roo-rast-mehrzad-amirkhani",
+    "bogzarim-mehrzad-amirkhani-shahab-mozaffari-arman-emami"
    ]
   },
   {
@@ -1511,12 +1513,13 @@
    "name": "فریدون آسرایی",
    "nameEn": "Fereydoun Asraei",
    "slug": "fereydoun-asraei",
-   "songCount": 3,
+   "songCount": 4,
    "url": "https://gitarking.ir/artist/fereydoun-asraei/",
    "songs": [
     "etefaghi-nist-fereydoun-asraei",
     "gisoo-fereydoun-asraei",
-    "sangdel-fereydoun-asraei"
+    "sangdel-fereydoun-asraei",
+    "komak-kon-fereydoun-asraei-farzad-farzin"
    ]
   },
   {
@@ -1533,7 +1536,7 @@
    "name": "شهاب مظفری",
    "nameEn": "Shahab Mozaffari",
    "slug": "shahab-mozaffari",
-   "songCount": 15,
+   "songCount": 16,
    "url": "https://gitarking.ir/artist/shahab-mozaffari/",
    "songs": [
     "delbar-jan-shahab-mozaffari",
@@ -1543,6 +1546,7 @@
     "zibaye-cheshm-sefid-shahab-mozaffari",
     "do-barabar-shahab-mozaffari",
     "mano-tarkam-nakon-shahab-mozaffari",
+    "bogzarim-mehrzad-amirkhani-shahab-mozaffari-arman-emami",
     "akse-ghadimi-shahab-mozaffari",
     "eddea-shahab-mozaffari",
     "to-bekhand-shahab-mozaffari",
@@ -1597,7 +1601,7 @@
    "name": "سیامک عباسی",
    "nameEn": "Siamak Abbasi",
    "slug": "siamak-abbasi",
-   "songCount": 7,
+   "songCount": 8,
    "url": "https://gitarking.ir/artist/siamak-abbasi/",
    "songs": [
     "behtarin-vaght-siamak-abbasi",
@@ -1606,6 +1610,7 @@
     "man-divane-nistam-siamak-abbasi",
     "bebin-cheghadr-doost-daram-siamak-abbasi",
     "oon-manam-siamak-abbasi",
+    "dele-gharib-amirabbas-golab-siamak-abbasi",
     "eshghe-door-siamak-abbasi"
    ]
   },
@@ -1816,21 +1821,11 @@
    ]
   },
   {
-   "name": "بابک جهانبخش و رضا صادقی",
-   "nameEn": "Babak Jahanbakhsh & Reza Sadeghi",
-   "slug": "babak-jahanbakhsh-reza-sadeghi",
+   "name": "کاروئل",
+   "nameEn": "Karoel",
+   "slug": "karoel",
    "songCount": 1,
-   "url": "https://gitarking.ir/artist/babak-jahanbakhsh-reza-sadeghi/",
-   "songs": [
-    "to-ke-hassasi-babak-jahanbakhsh-reza-sadeghi"
-   ]
-  },
-  {
-   "name": "رامین بی باک و کاروئل",
-   "nameEn": "Ramin Bibak & Karoel",
-   "slug": "ramin-bibak-karoel",
-   "songCount": 1,
-   "url": "https://gitarking.ir/artist/ramin-bibak-karoel/",
+   "url": "https://gitarking.ir/artist/karoel/",
    "songs": [
     "yeho-mizare-mire-ramin-bibak-karoel"
    ]
@@ -1933,11 +1928,21 @@
    ]
   },
   {
-   "name": "محمد اسماعیلی و حسین تقی زاده",
-   "nameEn": "Mohammad Esmaeili & Hossein Taghizadeh",
-   "slug": "mohammad-esmaeili-hossein-taghizadeh",
+   "name": "محمد اسماعیلی",
+   "nameEn": "Mohammad Esmaeili",
+   "slug": "mohammad-esmaeili",
    "songCount": 1,
-   "url": "https://gitarking.ir/artist/mohammad-esmaeili-hossein-taghizadeh/",
+   "url": "https://gitarking.ir/artist/mohammad-esmaeili/",
+   "songs": [
+    "bavar-e-man-mohammad-esmaeili-hossein-taghizadeh"
+   ]
+  },
+  {
+   "name": "حسین تقی زاده",
+   "nameEn": "Hossein Taghizadeh",
+   "slug": "hossein-taghizadeh",
+   "songCount": 1,
+   "url": "https://gitarking.ir/artist/hossein-taghizadeh/",
    "songs": [
     "bavar-e-man-mohammad-esmaeili-hossein-taghizadeh"
    ]
@@ -1985,21 +1990,41 @@
    ]
   },
   {
-   "name": "Mustafa Ceceli, Cinare Melikzade",
-   "nameEn": "Mustafa Ceceli & Cinare Melikzade",
-   "slug": "mustafa-ceceli-cinare-melikzade",
+   "name": "Mustafa Ceceli",
+   "nameEn": "Mustafa Ceceli",
+   "slug": "mustafa-ceceli",
    "songCount": 1,
-   "url": "https://gitarking.ir/artist/mustafa-ceceli-cinare-melikzade/",
+   "url": "https://gitarking.ir/artist/mustafa-ceceli/",
    "songs": [
     "vurulmusum-mustafa-ceceli-cinare-melikzade"
    ]
   },
   {
-   "name": "Erol Evgin ft Sıla",
-   "nameEn": "Erol Evgin & Sıla",
-   "slug": "erol-evgin-sila",
+   "name": "Cinare Melikzade",
+   "nameEn": "Cinare Melikzade",
+   "slug": "cinare-melikzade",
    "songCount": 1,
-   "url": "https://gitarking.ir/artist/erol-evgin-sila/",
+   "url": "https://gitarking.ir/artist/cinare-melikzade/",
+   "songs": [
+    "vurulmusum-mustafa-ceceli-cinare-melikzade"
+   ]
+  },
+  {
+   "name": "Erol Evgin",
+   "nameEn": "Erol Evgin",
+   "slug": "erol-evgin",
+   "songCount": 1,
+   "url": "https://gitarking.ir/artist/erol-evgin/",
+   "songs": [
+    "atesle-oynama-erol-evgin-sila"
+   ]
+  },
+  {
+   "name": "Sıla",
+   "nameEn": "Sıla",
+   "slug": "sila",
+   "songCount": 1,
+   "url": "https://gitarking.ir/artist/sila/",
    "songs": [
     "atesle-oynama-erol-evgin-sila"
    ]
@@ -2131,11 +2156,21 @@
    ]
   },
   {
-   "name": "امین و امید",
-   "nameEn": "Amin & Omid",
-   "slug": "amin-va-omid",
+   "name": "امین",
+   "nameEn": "Amin",
+   "slug": "amin",
    "songCount": 1,
-   "url": "https://gitarking.ir/artist/amin-va-omid/",
+   "url": "https://gitarking.ir/artist/amin/",
+   "songs": [
+    "ghasam-amin-va-omid"
+   ]
+  },
+  {
+   "name": "امید",
+   "nameEn": "Omid",
+   "slug": "omid",
+   "songCount": 1,
+   "url": "https://gitarking.ir/artist/omid/",
    "songs": [
     "ghasam-amin-va-omid"
    ]
@@ -2202,16 +2237,6 @@
    ]
   },
   {
-   "name": "محسن چاوشی و سینا سرلک",
-   "nameEn": "Mohsen Chavoshi & Sina Sarlak",
-   "slug": "mohsen-chavoshi-sina-sarlak",
-   "songCount": 1,
-   "url": "https://gitarking.ir/artist/mohsen-chavoshi-sina-sarlak/",
-   "songs": [
-    "ey-darigha-mohsen-chavoshi-sina-sarlak"
-   ]
-  },
-  {
    "name": "میلاد فرهودی",
    "nameEn": "Milad Farhoudi",
    "slug": "milad-farhoodi",
@@ -2253,21 +2278,32 @@
    ]
   },
   {
-   "name": "علیشمس و میلاد کیانی",
-   "nameEn": "Alishams & Milad Kiani",
-   "slug": "alishams-milad-kiani",
+   "name": "علیشمس",
+   "nameEn": "Alishams",
+   "slug": "alishams",
+   "songCount": 2,
+   "url": "https://gitarking.ir/artist/alishams/",
+   "songs": [
+    "azabam-nade-alishams-milad-kiani",
+    "aroom-aroom-alishams-mehdi-jahani"
+   ]
+  },
+  {
+   "name": "میلاد کیانی",
+   "nameEn": "Milad Kiani",
+   "slug": "milad-kiani",
    "songCount": 1,
-   "url": "https://gitarking.ir/artist/alishams-milad-kiani/",
+   "url": "https://gitarking.ir/artist/milad-kiani/",
    "songs": [
     "azabam-nade-alishams-milad-kiani"
    ]
   },
   {
-   "name": "مهرزاد امیرخانی و شهاب مظفری و آرمان امامی",
-   "nameEn": "Mehrzad Amirkhani, Shahab Mozaffari & Arman Emami",
-   "slug": "mehrzad-amirkhani-shahab-mozaffari-arman-emami",
+   "name": "آرمان امامی",
+   "nameEn": "Arman Emami",
+   "slug": "arman-emami",
    "songCount": 1,
-   "url": "https://gitarking.ir/artist/mehrzad-amirkhani-shahab-mozaffari-arman-emami/",
+   "url": "https://gitarking.ir/artist/arman-emami/",
    "songs": [
     "bogzarim-mehrzad-amirkhani-shahab-mozaffari-arman-emami"
    ]
@@ -2303,11 +2339,22 @@
    ]
   },
   {
-   "name": "محمدرضا مقدم و مهدی بابلوست",
-   "nameEn": "Mohammadreza Moghaddam & Mehdi Babloust",
-   "slug": "mohammadreza-moghaddam-mehdi-babloust",
+   "name": "محمدرضا مقدم",
+   "nameEn": "Mohammadreza Moghadam",
+   "slug": "mohammadreza-moghaddam",
+   "songCount": 2,
+   "url": "https://gitarking.ir/artist/mohammadreza-moghaddam/",
+   "songs": [
+    "az-man-nagzar-mohammadreza-moghaddam-mehdi-babloust",
+    "aspirin-mohammadreza-moghaddam"
+   ]
+  },
+  {
+   "name": "مهدی بابلوست",
+   "nameEn": "Mehdi Babloust",
+   "slug": "mehdi-babloust",
    "songCount": 1,
-   "url": "https://gitarking.ir/artist/mohammadreza-moghaddam-mehdi-babloust/",
+   "url": "https://gitarking.ir/artist/mehdi-babloust/",
    "songs": [
     "az-man-nagzar-mohammadreza-moghaddam-mehdi-babloust"
    ]
@@ -2381,36 +2428,6 @@
    "url": "https://gitarking.ir/artist/fataneh/",
    "songs": [
     "aziztarin-fataneh"
-   ]
-  },
-  {
-   "name": "امیرعباس گلاب و سیامک عباسی",
-   "nameEn": "Amirabbas Golab & Siamak Abbasi",
-   "slug": "amirabbas-golab-siamak-abbasi",
-   "songCount": 1,
-   "url": "https://gitarking.ir/artist/amirabbas-golab-siamak-abbasi/",
-   "songs": [
-    "dele-gharib-amirabbas-golab-siamak-abbasi"
-   ]
-  },
-  {
-   "name": "محمدرضا مقدم",
-   "nameEn": "Mohammadreza Moghadam",
-   "slug": "mohammadreza-moghaddam",
-   "songCount": 1,
-   "url": "https://gitarking.ir/artist/mohammadreza-moghaddam/",
-   "songs": [
-    "aspirin-mohammadreza-moghaddam"
-   ]
-  },
-  {
-   "name": "امیرعباس گلاب و امین قباد",
-   "nameEn": "Amirabbas Golab & Amin Ghobad",
-   "slug": "amirabbas-golab-amin-ghobad",
-   "songCount": 1,
-   "url": "https://gitarking.ir/artist/amirabbas-golab-amin-ghobad/",
-   "songs": [
-    "lanat-amirabbas-golab-amin-ghobad"
    ]
   },
   {
@@ -2533,26 +2550,6 @@
    "url": "https://gitarking.ir/artist/naser-abdollahi/",
    "songs": [
     "yembo-sahne-naser-abdollahi"
-   ]
-  },
-  {
-   "name": "علیشمس و مهدی جهانی",
-   "nameEn": "Alishams & Mehdi Jahani",
-   "slug": "alishams-mehdi-jahani",
-   "songCount": 1,
-   "url": "https://gitarking.ir/artist/alishams-mehdi-jahani/",
-   "songs": [
-    "aroom-aroom-alishams-mehdi-jahani"
-   ]
-  },
-  {
-   "name": "فریدون آسرایی و فرزاد فرزین",
-   "nameEn": "Fereydoun Asraei & Farzad Farzin",
-   "slug": "fereydoun-asraei-farzad-farzin",
-   "songCount": 1,
-   "url": "https://gitarking.ir/artist/fereydoun-asraei-farzad-farzin/",
-   "songs": [
-    "komak-kon-fereydoun-asraei-farzad-farzin"
    ]
   }
  ]

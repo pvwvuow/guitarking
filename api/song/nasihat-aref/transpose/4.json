@@ -2,6 +2,9 @@
  "slug": "nasihat-aref",
  "title": "نصیحت",
  "artist": "عارف",
+ "artists": [
+  "عارف"
+ ],
  "key": "Am",
  "originalKey": "Fm",
  "transpose": 4,

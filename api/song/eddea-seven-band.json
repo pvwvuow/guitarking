@@ -2,6 +2,9 @@
  "slug": "eddea-seven-band",
  "title": "ادعا",
  "artist": "سون بند",
+ "artists": [
+  "سون بند"
+ ],
  "titleEn": "Eddea",
  "artistEn": "Seven Band",
  "key": "Cm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/seven-band/eddea/",
  "appUrl": "https://gitarking.ir/#/song/seven-band/eddea",
  "artistUrl": "https://gitarking.ir/artist/seven-band/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/seven-band/"
+ ],
  "sheet": "https://gitarking.ir/#/song/seven-band/eddea?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feddea-seven-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

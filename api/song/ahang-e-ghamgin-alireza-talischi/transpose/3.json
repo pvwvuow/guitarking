@@ -2,6 +2,9 @@
  "slug": "ahang-e-ghamgin-alireza-talischi",
  "title": "آهنگ غمگین",
  "artist": "علیرضا طلیسچی",
+ "artists": [
+  "علیرضا طلیسچی"
+ ],
  "key": "Cm",
  "originalKey": "Am",
  "transpose": 3,

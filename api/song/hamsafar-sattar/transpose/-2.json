@@ -2,6 +2,9 @@
  "slug": "hamsafar-sattar",
  "title": "همسفر",
  "artist": "ستار",
+ "artists": [
+  "ستار"
+ ],
  "key": "Fm",
  "originalKey": "Gm",
  "transpose": -2,

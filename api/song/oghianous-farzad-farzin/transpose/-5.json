@@ -2,6 +2,9 @@
  "slug": "oghianous-farzad-farzin",
  "title": "اقیانوس",
  "artist": "فرزاد فرزین",
+ "artists": [
+  "فرزاد فرزین"
+ ],
  "key": "Eb",
  "originalKey": "Ab",
  "transpose": -5,

@@ -2,6 +2,9 @@
  "slug": "eshgheh-ali-lohrasbi",
  "title": "عشقه",
  "artist": "علی لهراسبی",
+ "artists": [
+  "علی لهراسبی"
+ ],
  "key": "Gm",
  "originalKey": "C#m",
  "transpose": 6,

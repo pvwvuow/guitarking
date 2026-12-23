@@ -2,6 +2,9 @@
  "slug": "vaysa-donya-reza-sadeghi",
  "title": "وایسا دنیا",
  "artist": "رضا صادقی",
+ "artists": [
+  "رضا صادقی"
+ ],
  "key": "Em",
  "originalKey": "C#m",
  "transpose": 3,

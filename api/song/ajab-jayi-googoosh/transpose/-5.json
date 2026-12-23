@@ -2,6 +2,9 @@
  "slug": "ajab-jayi-googoosh",
  "title": "عجب جایی",
  "artist": "گوگوش",
+ "artists": [
+  "گوگوش"
+ ],
  "key": "Cm",
  "originalKey": "Fm",
  "transpose": -5,

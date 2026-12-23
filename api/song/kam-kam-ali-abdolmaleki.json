@@ -2,6 +2,9 @@
  "slug": "kam-kam-ali-abdolmaleki",
  "title": "کم‌کم",
  "artist": "علی عبدالمالکی",
+ "artists": [
+  "علی عبدالمالکی"
+ ],
  "titleEn": "Kam Kam",
  "artistEn": "Ali Abdolmaleki",
  "key": "Am",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/ali-abdolmaleki/kam-kam/",
  "appUrl": "https://gitarking.ir/#/song/ali-abdolmaleki/kam-kam",
  "artistUrl": "https://gitarking.ir/artist/ali-abdolmaleki/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ali-abdolmaleki/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ali-abdolmaleki/kam-kam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkam-kam-ali-abdolmaleki.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

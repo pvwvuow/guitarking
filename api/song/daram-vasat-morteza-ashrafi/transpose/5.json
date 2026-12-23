@@ -2,6 +2,9 @@
  "slug": "daram-vasat-morteza-ashrafi",
  "title": "دارم واست",
  "artist": "مرتضی اشرفی",
+ "artists": [
+  "مرتضی اشرفی"
+ ],
  "key": "Cm",
  "originalKey": "Gm",
  "transpose": 5,

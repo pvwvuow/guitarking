@@ -2,6 +2,9 @@
  "slug": "shoghe-tanhaei-hamid-hami",
  "title": "شوق تنهایی",
  "artist": "حمید حامی",
+ "artists": [
+  "حمید حامی"
+ ],
  "key": "Em",
  "originalKey": "Fm",
  "transpose": -1,

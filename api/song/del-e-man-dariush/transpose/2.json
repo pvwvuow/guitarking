@@ -2,6 +2,9 @@
  "slug": "del-e-man-dariush",
  "title": "دل من",
  "artist": "داریوش",
+ "artists": [
+  "داریوش"
+ ],
  "key": "Bm",
  "originalKey": "Am",
  "transpose": 2,

@@ -2,6 +2,9 @@
  "slug": "shazdeh-khanoom-sattar",
  "title": "شازده خانوم",
  "artist": "ستار",
+ "artists": [
+  "ستار"
+ ],
  "key": "Bm",
  "originalKey": "Em",
  "transpose": -5,

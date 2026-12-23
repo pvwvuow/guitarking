@@ -2,6 +2,9 @@
  "slug": "cheshmanat-arezoost-ehaam",
  "title": "چشمانت آرزوست",
  "artist": "ایهام",
+ "artists": [
+  "ایهام"
+ ],
  "key": "C",
  "originalKey": "A",
  "transpose": 3,

@@ -2,6 +2,9 @@
  "slug": "cheshmaye-royayi-zaniar",
  "title": "چشمای رویایی",
  "artist": "زانیار",
+ "artists": [
+  "زانیار"
+ ],
  "titleEn": "چشمای رویایی",
  "artistEn": "Zaniar",
  "key": "C",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/zaniar/cheshmaye-royayi/",
  "appUrl": "https://gitarking.ir/#/song/zaniar/cheshmaye-royayi",
  "artistUrl": "https://gitarking.ir/artist/zaniar/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/zaniar/"
+ ],
  "sheet": "https://gitarking.ir/#/song/zaniar/cheshmaye-royayi?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fcheshmaye-royayi-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

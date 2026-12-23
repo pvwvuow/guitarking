@@ -2,6 +2,10 @@
  "slug": "dele-gharib-amirabbas-golab-siamak-abbasi",
  "title": "دل غریب",
  "artist": "امیرعباس گلاب و سیامک عباسی",
+ "artists": [
+  "امیرعباس گلاب",
+  "سیامک عباسی"
+ ],
  "key": "Cm",
  "originalKey": "G#m",
  "transpose": 4,

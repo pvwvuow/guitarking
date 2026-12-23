@@ -2,6 +2,9 @@
  "slug": "belal-m-mahsun-kirmizigul",
  "title": "Belalım",
  "artist": "Mahsun Kırmızıgül",
+ "artists": [
+  "Mahsun Kırmızıgül"
+ ],
  "key": "Fm",
  "originalKey": "Em",
  "transpose": 1,

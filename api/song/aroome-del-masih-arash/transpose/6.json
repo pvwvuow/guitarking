@@ -2,6 +2,9 @@
  "slug": "aroome-del-masih-arash",
  "title": "آروم دل",
  "artist": "مسیح و آرش",
+ "artists": [
+  "مسیح و آرش"
+ ],
  "key": "C#m",
  "originalKey": "Gm",
  "transpose": 6,

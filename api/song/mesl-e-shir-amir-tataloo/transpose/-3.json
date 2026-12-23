@@ -2,6 +2,9 @@
  "slug": "mesl-e-shir-amir-tataloo",
  "title": "مثل شیر",
  "artist": "امیر تتلو",
+ "artists": [
+  "امیر تتلو"
+ ],
  "key": "C#",
  "originalKey": "E",
  "transpose": -3,

@@ -2,6 +2,9 @@
  "slug": "mahi-ghermez-amir-azimi",
  "title": "ماهی قرمز",
  "artist": "امیر عظیمی",
+ "artists": [
+  "امیر عظیمی"
+ ],
  "key": "F#m",
  "originalKey": "Cm",
  "transpose": -6,

@@ -2,6 +2,9 @@
  "slug": "delam-roshane-fatemeh",
  "title": "دلم روشنه",
  "artist": "فاطمه",
+ "artists": [
+  "فاطمه"
+ ],
  "key": "D",
  "originalKey": "C#",
  "transpose": 1,

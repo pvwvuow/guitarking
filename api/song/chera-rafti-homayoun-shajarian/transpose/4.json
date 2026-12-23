@@ -2,6 +2,9 @@
  "slug": "chera-rafti-homayoun-shajarian",
  "title": "چرا رفتی",
  "artist": "همایون شجریان",
+ "artists": [
+  "همایون شجریان"
+ ],
  "key": "F#m",
  "originalKey": "Dm",
  "transpose": 4,

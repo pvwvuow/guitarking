@@ -2,6 +2,9 @@
  "slug": "paryzad-babak-jahanbakhsh",
  "title": "پریزاد",
  "artist": "بابک جهانبخش",
+ "artists": [
+  "بابک جهانبخش"
+ ],
  "titleEn": "Paryzad",
  "artistEn": "Babak Jahanbakhsh",
  "key": "C#m",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/babak-jahanbakhsh/paryzad/",
  "appUrl": "https://gitarking.ir/#/song/babak-jahanbakhsh/paryzad",
  "artistUrl": "https://gitarking.ir/artist/babak-jahanbakhsh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/babak-jahanbakhsh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/babak-jahanbakhsh/paryzad?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fparyzad-babak-jahanbakhsh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

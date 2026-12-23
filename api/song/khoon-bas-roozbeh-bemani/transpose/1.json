@@ -2,6 +2,9 @@
  "slug": "khoon-bas-roozbeh-bemani",
  "title": "خون بس",
  "artist": "روزبه بمانی",
+ "artists": [
+  "روزبه بمانی"
+ ],
  "key": "Em",
  "originalKey": "D#m",
  "transpose": 1,

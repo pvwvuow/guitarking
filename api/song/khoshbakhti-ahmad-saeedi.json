@@ -2,6 +2,9 @@
  "slug": "khoshbakhti-ahmad-saeedi",
  "title": "خوشبختی",
  "artist": "احمد سعیدی",
+ "artists": [
+  "احمد سعیدی"
+ ],
  "titleEn": "خوشبختی",
  "artistEn": "Ahmad Saeedi",
  "key": "Dm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/ahmad-saeedi/khoshbakhti/",
  "appUrl": "https://gitarking.ir/#/song/ahmad-saeedi/khoshbakhti",
  "artistUrl": "https://gitarking.ir/artist/ahmad-saeedi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ahmad-saeedi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ahmad-saeedi/khoshbakhti?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoshbakhti-ahmad-saeedi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

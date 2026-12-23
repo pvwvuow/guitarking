@@ -2,6 +2,9 @@
  "slug": "shirin-mansour",
  "title": "شیرین",
  "artist": "منصور",
+ "artists": [
+  "منصور"
+ ],
  "titleEn": "Shirin",
  "artistEn": "Mansour",
  "key": "Dm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/mansour/shirin/",
  "appUrl": "https://gitarking.ir/#/song/mansour/shirin",
  "artistUrl": "https://gitarking.ir/artist/mansour/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mansour/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mansour/shirin?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshirin-mansour.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

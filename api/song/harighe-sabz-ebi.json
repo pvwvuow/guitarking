@@ -2,6 +2,9 @@
  "slug": "harighe-sabz-ebi",
  "title": "حریق سبز",
  "artist": "ابی",
+ "artists": [
+  "ابی"
+ ],
  "titleEn": "Harighe Sabz",
  "artistEn": "Ebi",
  "key": "Cm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/ebi/harighe-sabz/",
  "appUrl": "https://gitarking.ir/#/song/ebi/harighe-sabz",
  "artistUrl": "https://gitarking.ir/artist/ebi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ebi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ebi/harighe-sabz?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharighe-sabz-ebi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

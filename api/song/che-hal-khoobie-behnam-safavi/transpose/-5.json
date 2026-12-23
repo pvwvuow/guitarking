@@ -2,6 +2,9 @@
  "slug": "che-hal-khoobie-behnam-safavi",
  "title": "چه حال خوبیه",
  "artist": "بهنام صفوی",
+ "artists": [
+  "بهنام صفوی"
+ ],
  "key": "Gm",
  "originalKey": "Cm",
  "transpose": -5,

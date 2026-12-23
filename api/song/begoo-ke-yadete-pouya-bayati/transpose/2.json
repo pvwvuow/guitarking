@@ -2,6 +2,9 @@
  "slug": "begoo-ke-yadete-pouya-bayati",
  "title": "بگو که یادته",
  "artist": "پویا بیاتی",
+ "artists": [
+  "پویا بیاتی"
+ ],
  "key": "C#m",
  "originalKey": "Bm",
  "transpose": 2,

@@ -2,6 +2,9 @@
  "slug": "boghz-mehdi-ahmadvand",
  "title": "بغض",
  "artist": "مهدی احمدوند",
+ "artists": [
+  "مهدی احمدوند"
+ ],
  "key": "Fm",
  "originalKey": "Cm",
  "transpose": 5,

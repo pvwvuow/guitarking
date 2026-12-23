@@ -2,6 +2,9 @@
  "slug": "banooye-moo-boland-valayar",
  "title": "بانوی مو بلند",
  "artist": "والایار",
+ "artists": [
+  "والایار"
+ ],
  "key": "G#m",
  "originalKey": "Gm",
  "transpose": 1,

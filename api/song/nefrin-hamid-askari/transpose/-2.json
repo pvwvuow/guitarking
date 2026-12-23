@@ -2,6 +2,9 @@
  "slug": "nefrin-hamid-askari",
  "title": "نفرین",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "Em",
  "originalKey": "F#m",
  "transpose": -2,

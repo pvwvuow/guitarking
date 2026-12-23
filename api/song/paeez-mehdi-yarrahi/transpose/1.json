@@ -2,6 +2,9 @@
  "slug": "paeez-mehdi-yarrahi",
  "title": "پاییز",
  "artist": "مهدی یراحی",
+ "artists": [
+  "مهدی یراحی"
+ ],
  "key": "Dm",
  "originalKey": "C#m",
  "transpose": 1,

@@ -2,6 +2,9 @@
  "slug": "divoone-saman-jalili",
  "title": "دیوونه",
  "artist": "سامان جلیلی",
+ "artists": [
+  "سامان جلیلی"
+ ],
  "key": "C#m",
  "originalKey": "Am",
  "transpose": 4,

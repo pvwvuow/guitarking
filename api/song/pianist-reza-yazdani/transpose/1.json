@@ -2,6 +2,9 @@
  "slug": "pianist-reza-yazdani",
  "title": "پیانیست",
  "artist": "رضا یزدانی",
+ "artists": [
+  "رضا یزدانی"
+ ],
  "key": "D#m",
  "originalKey": "Dm",
  "transpose": 1,

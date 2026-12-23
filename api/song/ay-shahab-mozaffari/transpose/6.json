@@ -2,6 +2,9 @@
  "slug": "ay-shahab-mozaffari",
  "title": "آی",
  "artist": "شهاب مظفری",
+ "artists": [
+  "شهاب مظفری"
+ ],
  "key": "Dm",
  "originalKey": "G#m",
  "transpose": 6,

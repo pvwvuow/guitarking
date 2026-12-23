@@ -2,6 +2,9 @@
  "slug": "sarnevesht-shadmehr-aghili",
  "title": "سرنوشت",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "A#m",
  "originalKey": "Em",
  "transpose": -6,

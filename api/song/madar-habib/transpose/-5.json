@@ -2,6 +2,9 @@
  "slug": "madar-habib",
  "title": "مادر",
  "artist": "حبیب",
+ "artists": [
+  "حبیب"
+ ],
  "key": "Bm",
  "originalKey": "Em",
  "transpose": -5,

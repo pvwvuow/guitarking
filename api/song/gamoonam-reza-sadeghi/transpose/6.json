@@ -2,6 +2,9 @@
  "slug": "gamoonam-reza-sadeghi",
  "title": "گمونم",
  "artist": "رضا صادقی",
+ "artists": [
+  "رضا صادقی"
+ ],
  "key": "F#m",
  "originalKey": "Cm",
  "transpose": 6,

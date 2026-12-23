@@ -2,6 +2,9 @@
  "slug": "bi-ensaf-meysam-ebrahimi",
  "title": "بی انصاف",
  "artist": "میثم ابراهیمی",
+ "artists": [
+  "میثم ابراهیمی"
+ ],
  "titleEn": "بی انصاف",
  "artistEn": "Meysam Ebrahimi",
  "key": "Dm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/meysam-ebrahimi/bi-ensaf/",
  "appUrl": "https://gitarking.ir/#/song/meysam-ebrahimi/bi-ensaf",
  "artistUrl": "https://gitarking.ir/artist/meysam-ebrahimi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/meysam-ebrahimi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/meysam-ebrahimi/bi-ensaf?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-ensaf-meysam-ebrahimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

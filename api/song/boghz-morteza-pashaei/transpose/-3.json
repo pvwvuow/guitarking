@@ -2,6 +2,9 @@
  "slug": "boghz-morteza-pashaei",
  "title": "بغض",
  "artist": "مرتضی پاشایی",
+ "artists": [
+  "مرتضی پاشایی"
+ ],
  "key": "Cm",
  "originalKey": "D#m",
  "transpose": -3,

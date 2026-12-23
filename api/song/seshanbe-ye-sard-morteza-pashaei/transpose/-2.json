@@ -2,6 +2,9 @@
  "slug": "seshanbe-ye-sard-morteza-pashaei",
  "title": "سه شنبه سرد",
  "artist": "مرتضی پاشایی",
+ "artists": [
+  "مرتضی پاشایی"
+ ],
  "key": "Gm",
  "originalKey": "Am",
  "transpose": -2,

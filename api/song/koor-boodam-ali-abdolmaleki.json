@@ -2,6 +2,9 @@
  "slug": "koor-boodam-ali-abdolmaleki",
  "title": "کور بودم",
  "artist": "علی عبدالمالکی",
+ "artists": [
+  "علی عبدالمالکی"
+ ],
  "titleEn": "Koor Boodam",
  "artistEn": "Ali Abdolmaleki",
  "key": "Em",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/ali-abdolmaleki/koor-boodam/",
  "appUrl": "https://gitarking.ir/#/song/ali-abdolmaleki/koor-boodam",
  "artistUrl": "https://gitarking.ir/artist/ali-abdolmaleki/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ali-abdolmaleki/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ali-abdolmaleki/koor-boodam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkoor-boodam-ali-abdolmaleki.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

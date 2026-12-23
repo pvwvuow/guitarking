@@ -2,6 +2,9 @@
  "slug": "sarnevesht-saheb-esmaeili",
  "title": "سرنوشت",
  "artist": "صاحب اسماعیلی",
+ "artists": [
+  "صاحب اسماعیلی"
+ ],
  "key": "Gm",
  "originalKey": "Dm",
  "transpose": 5,

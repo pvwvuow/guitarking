@@ -2,6 +2,9 @@
  "slug": "ki-behtar-az-to-aref",
  "title": "کی بهتر از تو",
  "artist": "عارف",
+ "artists": [
+  "عارف"
+ ],
  "key": "Em",
  "originalKey": "Bbm",
  "transpose": 6,

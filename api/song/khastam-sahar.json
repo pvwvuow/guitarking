@@ -2,6 +2,9 @@
  "slug": "khastam-sahar",
  "title": "خستم",
  "artist": "سحر",
+ "artists": [
+  "سحر"
+ ],
  "titleEn": "Khastam",
  "artistEn": "Sahar",
  "key": "Gm",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/sahar/khastam/",
  "appUrl": "https://gitarking.ir/#/song/sahar/khastam",
  "artistUrl": "https://gitarking.ir/artist/sahar/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/sahar/"
+ ],
  "sheet": "https://gitarking.ir/#/song/sahar/khastam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhastam-sahar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "delam-shekast-mohammadreza-golzar",
  "title": "دلم شکست",
  "artist": "محمدرضا گلزار",
+ "artists": [
+  "محمدرضا گلزار"
+ ],
  "titleEn": "دلم شکست",
  "artistEn": "Mohammadreza Golzar",
  "key": "C#m",
@@ -19,6 +22,9 @@
  "url": "https://gitarking.ir/song/mohammadreza-golzar/delam-shekast/",
  "appUrl": "https://gitarking.ir/#/song/mohammadreza-golzar/delam-shekast",
  "artistUrl": "https://gitarking.ir/artist/mohammadreza-golzar/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohammadreza-golzar/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohammadreza-golzar/delam-shekast?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-shekast-mohammadreza-golzar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "shomal-amin-rostami",
  "title": "شمال",
  "artist": "امین رستمی",
+ "artists": [
+  "امین رستمی"
+ ],
  "key": "Am",
  "originalKey": "Em",
  "transpose": 5,

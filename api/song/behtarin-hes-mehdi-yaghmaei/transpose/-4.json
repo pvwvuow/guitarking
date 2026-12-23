@@ -2,6 +2,9 @@
  "slug": "behtarin-hes-mehdi-yaghmaei",
  "title": "بهترین حس",
  "artist": "مهدی یغمایی",
+ "artists": [
+  "مهدی یغمایی"
+ ],
  "key": "Em",
  "originalKey": "G#m",
  "transpose": -4,

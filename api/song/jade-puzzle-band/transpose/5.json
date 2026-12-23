@@ -2,6 +2,9 @@
  "slug": "jade-puzzle-band",
  "title": "جاده",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "Cm",
  "originalKey": "Gm",
  "transpose": 5,

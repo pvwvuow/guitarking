@@ -2,6 +2,9 @@
  "slug": "be-ki-poz-midi-hoorosh-band",
  "title": "به کی پز میدی",
  "artist": "هوروش بند",
+ "artists": [
+  "هوروش بند"
+ ],
  "key": "Gm",
  "originalKey": "Fm",
  "transpose": 2,

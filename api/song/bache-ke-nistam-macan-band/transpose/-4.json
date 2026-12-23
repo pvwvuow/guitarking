@@ -2,6 +2,9 @@
  "slug": "bache-ke-nistam-macan-band",
  "title": "بچه که نیستم",
  "artist": "ماکان بند",
+ "artists": [
+  "ماکان بند"
+ ],
  "key": "Dm",
  "originalKey": "F#m",
  "transpose": -4,

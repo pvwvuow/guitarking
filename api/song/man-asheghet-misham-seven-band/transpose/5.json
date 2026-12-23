@@ -2,6 +2,9 @@
  "slug": "man-asheghet-misham-seven-band",
  "title": "من عاشقت میشم",
  "artist": "سون بند",
+ "artists": [
+  "سون بند"
+ ],
  "key": "Cm",
  "originalKey": "Gm",
  "transpose": 5,

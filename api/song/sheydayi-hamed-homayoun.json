@@ -2,6 +2,9 @@
  "slug": "sheydayi-hamed-homayoun",
  "title": "شیدایی",
  "artist": "حامد همایون",
+ "artists": [
+  "حامد همایون"
+ ],
  "titleEn": "شیدایی",
  "artistEn": "Hamed Homayoun",
  "key": "C",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/hamed-homayoun/sheydayi/",
  "appUrl": "https://gitarking.ir/#/song/hamed-homayoun/sheydayi",
  "artistUrl": "https://gitarking.ir/artist/hamed-homayoun/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hamed-homayoun/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hamed-homayoun/sheydayi?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsheydayi-hamed-homayoun.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

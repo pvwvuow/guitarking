@@ -2,6 +2,9 @@
  "slug": "harfaye-tekrari-saman-jalili",
  "title": "حرفای تکراری",
  "artist": "سامان جلیلی",
+ "artists": [
+  "سامان جلیلی"
+ ],
  "key": "F#m",
  "originalKey": "Bm",
  "transpose": -5,

@@ -2,6 +2,9 @@
  "slug": "bad-e-to-mohsen-yeganeh",
  "title": "بعد تو",
  "artist": "محسن یگانه",
+ "artists": [
+  "محسن یگانه"
+ ],
  "key": "F#m",
  "originalKey": "C#m",
  "transpose": 5,

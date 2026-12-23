@@ -2,6 +2,9 @@
  "slug": "yadam-narafte-puzzle-band",
  "title": "یادم نرفته",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "Dbm",
  "originalKey": "Bbm",
  "transpose": 3,

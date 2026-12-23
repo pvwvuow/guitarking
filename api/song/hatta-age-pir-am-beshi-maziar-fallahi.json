@@ -2,6 +2,9 @@
  "slug": "hatta-age-pir-am-beshi-maziar-fallahi",
  "title": "حتی اگه پیرم بشی",
  "artist": "مازیار فلاحی",
+ "artists": [
+  "مازیار فلاحی"
+ ],
  "titleEn": "Hatta Age Pir-am Beshi",
  "artistEn": "Maziar Fallahi",
  "key": "Am",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/maziar-fallahi/hatta-age-pir-am-beshi/",
  "appUrl": "https://gitarking.ir/#/song/maziar-fallahi/hatta-age-pir-am-beshi",
  "artistUrl": "https://gitarking.ir/artist/maziar-fallahi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/maziar-fallahi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/maziar-fallahi/hatta-age-pir-am-beshi?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhatta-age-pir-am-beshi-maziar-fallahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

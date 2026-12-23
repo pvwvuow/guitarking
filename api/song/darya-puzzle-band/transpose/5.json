@@ -2,6 +2,9 @@
  "slug": "darya-puzzle-band",
  "title": "دریا",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "C#m",
  "originalKey": "G#m",
  "transpose": 5,

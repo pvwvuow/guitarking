@@ -2,6 +2,9 @@
  "slug": "delshoureh-saheb-esmaeili",
  "title": "دلشوره",
  "artist": "صاحب اسماعیلی",
+ "artists": [
+  "صاحب اسماعیلی"
+ ],
  "key": "Em",
  "originalKey": "Cm",
  "transpose": 4,

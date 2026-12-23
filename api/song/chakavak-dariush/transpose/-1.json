@@ -2,6 +2,9 @@
  "slug": "chakavak-dariush",
  "title": "چکاوک",
  "artist": "داریوش",
+ "artists": [
+  "داریوش"
+ ],
  "key": "C#",
  "originalKey": "D",
  "transpose": -1,

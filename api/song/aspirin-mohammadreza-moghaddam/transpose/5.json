@@ -2,6 +2,9 @@
  "slug": "aspirin-mohammadreza-moghaddam",
  "title": "اسپیرین",
  "artist": "محمدرضا مقدم",
+ "artists": [
+  "محمدرضا مقدم"
+ ],
  "key": "F#m",
  "originalKey": "C#m",
  "transpose": 5,

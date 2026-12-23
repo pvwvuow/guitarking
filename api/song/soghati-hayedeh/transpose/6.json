@@ -2,6 +2,9 @@
  "slug": "soghati-hayedeh",
  "title": "سوغاتی",
  "artist": "هایده",
+ "artists": [
+  "هایده"
+ ],
  "key": "Gm",
  "originalKey": "C#m",
  "transpose": 6,

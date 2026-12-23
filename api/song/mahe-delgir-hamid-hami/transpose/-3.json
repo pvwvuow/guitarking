@@ -2,6 +2,9 @@
  "slug": "mahe-delgir-hamid-hami",
  "title": "ماه دلگیر",
  "artist": "حمید حامی",
+ "artists": [
+  "حمید حامی"
+ ],
  "key": "G#m",
  "originalKey": "Bm",
  "transpose": -3,

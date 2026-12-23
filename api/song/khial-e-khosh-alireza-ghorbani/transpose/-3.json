@@ -2,6 +2,9 @@
  "slug": "khial-e-khosh-alireza-ghorbani",
  "title": "خیال خوش",
  "artist": "علیرضا قربانی",
+ "artists": [
+  "علیرضا قربانی"
+ ],
  "key": "Bm",
  "originalKey": "Dm",
  "transpose": -3,

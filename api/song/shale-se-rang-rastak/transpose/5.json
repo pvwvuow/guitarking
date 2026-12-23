@@ -2,6 +2,9 @@
  "slug": "shale-se-rang-rastak",
  "title": "شال سه رنگ",
  "artist": "رستاک",
+ "artists": [
+  "رستاک"
+ ],
  "key": "Dm",
  "originalKey": "Am",
  "transpose": 5,

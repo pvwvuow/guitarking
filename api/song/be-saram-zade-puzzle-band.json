@@ -2,6 +2,9 @@
  "slug": "be-saram-zade-puzzle-band",
  "title": "به سرم زده",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "titleEn": "به سرم زده",
  "artistEn": "Puzzle Band",
  "key": "F",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/puzzle-band/be-saram-zade/",
  "appUrl": "https://gitarking.ir/#/song/puzzle-band/be-saram-zade",
  "artistUrl": "https://gitarking.ir/artist/puzzle-band/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/puzzle-band/"
+ ],
  "sheet": "https://gitarking.ir/#/song/puzzle-band/be-saram-zade?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbe-saram-zade-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

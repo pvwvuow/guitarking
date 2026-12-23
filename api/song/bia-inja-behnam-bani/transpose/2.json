@@ -2,6 +2,9 @@
  "slug": "bia-inja-behnam-bani",
  "title": "بیا اینجا",
  "artist": "بهنام بانی",
+ "artists": [
+  "بهنام بانی"
+ ],
  "key": "Dm",
  "originalKey": "Cm",
  "transpose": 2,

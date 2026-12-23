@@ -2,6 +2,9 @@
  "slug": "kook-e-halam-sina-derakhshandeh",
  "title": "کوک حالم",
  "artist": "سینا درخشنده",
+ "artists": [
+  "سینا درخشنده"
+ ],
  "titleEn": "Kook-e Halam",
  "artistEn": "Sina Derakhshandeh",
  "key": "Bbm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/sina-derakhshandeh/kook-e-halam/",
  "appUrl": "https://gitarking.ir/#/song/sina-derakhshandeh/kook-e-halam",
  "artistUrl": "https://gitarking.ir/artist/sina-derakhshandeh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/sina-derakhshandeh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/sina-derakhshandeh/kook-e-halam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkook-e-halam-sina-derakhshandeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

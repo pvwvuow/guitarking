@@ -2,6 +2,9 @@
  "slug": "man-ye-divonam-behnam-bani",
  "title": "من یه دیوونم",
  "artist": "بهنام بانی",
+ "artists": [
+  "بهنام بانی"
+ ],
  "key": "Em",
  "originalKey": "A#m",
  "transpose": 6,

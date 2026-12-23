@@ -2,6 +2,9 @@
  "slug": "ashegham-bash-farzad-farzin",
  "title": "عاشقم باش",
  "artist": "فرزاد فرزین",
+ "artists": [
+  "فرزاد فرزین"
+ ],
  "key": "C#m",
  "originalKey": "Dm",
  "transpose": -1,

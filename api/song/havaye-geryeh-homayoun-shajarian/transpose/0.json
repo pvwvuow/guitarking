@@ -2,6 +2,9 @@
  "slug": "havaye-geryeh-homayoun-shajarian",
  "title": "هوای گریه",
  "artist": "همایون شجریان",
+ "artists": [
+  "همایون شجریان"
+ ],
  "key": "C#m",
  "originalKey": "C#m",
  "transpose": 0,

@@ -2,6 +2,9 @@
  "slug": "vay-az-eshgh-hamid-askari",
  "title": "وای از عشق",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "C#",
  "originalKey": "A",
  "transpose": 4,

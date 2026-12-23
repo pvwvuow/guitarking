@@ -2,6 +2,9 @@
  "slug": "del-e-divooneh-ahmad-saeedi",
  "title": "دل دیوونه",
  "artist": "احمد سعیدی",
+ "artists": [
+  "احمد سعیدی"
+ ],
  "key": "Gm",
  "originalKey": "Cm",
  "transpose": -5,

@@ -8,6 +8,9 @@
    "slug": "akhare-paeez-puzzle-band",
    "title": "آخر پاییز",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "Akhare Paeez",
    "artistEn": "Puzzle Band",
    "key": "Fm",
@@ -28,6 +31,9 @@
    "slug": "dokhtare-khoob-majid-razavi",
    "title": "دختر خوب",
    "artist": "مجید رضوی",
+   "artists": [
+    "مجید رضوی"
+   ],
    "titleEn": "Dokhtare Khoob",
    "artistEn": "Majid Razavi",
    "key": "F#m",
@@ -53,6 +59,9 @@
    "slug": "to-baladi-mano-sami-beigi",
    "title": "تو بلدی منو",
    "artist": "سامی بیگی",
+   "artists": [
+    "سامی بیگی"
+   ],
    "titleEn": "To Baladi Mano",
    "artistEn": "Sami Beigi",
    "key": "C#m",
@@ -80,6 +89,9 @@
    "slug": "chape-sineh-mohammad-lotfi",
    "title": "چپ سینه",
    "artist": "محمد لطفی",
+   "artists": [
+    "محمد لطفی"
+   ],
    "titleEn": "Chape Sineh",
    "artistEn": "Mohammad Lotfi",
    "key": "B",
@@ -104,6 +116,9 @@
    "slug": "delam-tange-moein-z",
    "title": "دلم تنگه",
    "artist": "معین زد",
+   "artists": [
+    "معین زد"
+   ],
    "titleEn": "Delam Tange",
    "artistEn": "Moein Z",
    "key": "Em",
@@ -127,6 +142,9 @@
    "slug": "zakhme-khatereha-reza-bahram",
    "title": "زخم خاطره‌ها",
    "artist": "رضا بهرام",
+   "artists": [
+    "رضا بهرام"
+   ],
    "titleEn": "Zakhme Khatereha",
    "artistEn": "Reza Bahram",
    "key": "G#m",
@@ -151,9 +169,12 @@
   {
    "slug": "khoone-madarbozorghe-masih-arash-ap",
    "title": "خونه مادربزرگه",
-   "artist": "مسیح و آرش Ap",
+   "artist": "مسیح و آرش",
+   "artists": [
+    "مسیح و آرش"
+   ],
    "titleEn": "Khoone Madarbozorghe",
-   "artistEn": "Masih & Arash Ap",
+   "artistEn": "Masih & Arash",
    "key": "D#m",
    "chords": [
     "A#m",
@@ -177,6 +198,9 @@
    "slug": "donyaye-dige-asef-aria",
    "title": "دنیای دیگه",
    "artist": "آصف آریا",
+   "artists": [
+    "آصف آریا"
+   ],
    "titleEn": "Donyaye Dige",
    "artistEn": "Asef Aria",
    "key": "Bbm",
@@ -204,6 +228,9 @@
    "slug": "zemestan-alireza-ghorbani",
    "title": "زمستان",
    "artist": "علیرضا قربانی",
+   "artists": [
+    "علیرضا قربانی"
+   ],
    "titleEn": "Zemestan",
    "artistEn": "Alireza Ghorbani",
    "key": "Cm",
@@ -231,6 +258,9 @@
    "slug": "farari-sogand",
    "title": "فراری",
    "artist": "سوگند",
+   "artists": [
+    "سوگند"
+   ],
    "titleEn": "Farari",
    "artistEn": "Sogand",
    "key": "Fm",
@@ -248,6 +278,9 @@
    "slug": "atre-moohat-babak-jahanbakhsh",
    "title": "عطر موهات",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Atre Moohat",
    "artistEn": "Babak Jahanbakhsh",
    "key": "G#m",
@@ -269,6 +302,9 @@
    "slug": "ghame-paeez-siavash-ghomayshi",
    "title": "غم پاییز",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Ghame Paeez",
    "artistEn": "Siavash Ghomayshi",
    "key": "Fm",
@@ -289,6 +325,9 @@
    "slug": "vali-man-shervin-hajipour",
    "title": "ولی من",
    "artist": "شروین حاجی‌پور",
+   "artists": [
+    "شروین حاجی‌پور"
+   ],
    "titleEn": "Vali Man",
    "artistEn": "Shervin Hajipour",
    "key": "G#m",
@@ -313,6 +352,9 @@
    "slug": "bazi-valayar",
    "title": "بازی",
    "artist": "والایار",
+   "artists": [
+    "والایار"
+   ],
    "titleEn": "Bazi",
    "artistEn": "Valayar",
    "key": "Em",
@@ -332,6 +374,9 @@
    "slug": "taghas-hamid-askari",
    "title": "تقاص",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "Taghas",
    "artistEn": "Hamid Askari",
    "key": "Am",
@@ -352,6 +397,9 @@
    "slug": "sad-gozashtam-ramin-bibak",
    "title": "صد گذاشتم",
    "artist": "رامین بی باک",
+   "artists": [
+    "رامین بی باک"
+   ],
    "titleEn": "Sad Gozashtam",
    "artistEn": "Ramin Bibak",
    "key": "Fm",
@@ -372,6 +420,9 @@
    "slug": "koo-beheshtemoon-amin-ghobad",
    "title": "کو بهشتمون",
    "artist": "امین قباد",
+   "artists": [
+    "امین قباد"
+   ],
    "titleEn": "Koo Beheshtemoon",
    "artistEn": "Amin Ghobad",
    "key": "Am",
@@ -394,6 +445,9 @@
    "slug": "dehati-shadmehr-aghili",
    "title": "دهاتی",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Dehati",
    "artistEn": "Shadmehr Aghili",
    "key": "G#m",
@@ -413,6 +467,9 @@
    "slug": "taghdir-shadmehr-aghili",
    "title": "تقدیر",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Taghdir",
    "artistEn": "Shadmehr Aghili",
    "key": "Cm",
@@ -434,6 +491,9 @@
    "slug": "adat-shadmehr-aghili",
    "title": "عادت",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Adat",
    "artistEn": "Shadmehr Aghili",
    "key": "Dm",
@@ -455,6 +515,9 @@
    "slug": "nashkan-delamo-mohsen-yeganeh",
    "title": "نشکن دلمو",
    "artist": "محسن یگانه",
+   "artists": [
+    "محسن یگانه"
+   ],
    "titleEn": "Nashkan Delamo",
    "artistEn": "Mohsen Yeganeh",
    "key": "Bm",
@@ -474,6 +537,9 @@
    "slug": "sokoot-mohsen-yeganeh",
    "title": "سکوت",
    "artist": "محسن یگانه",
+   "artists": [
+    "محسن یگانه"
+   ],
    "titleEn": "Sokoot",
    "artistEn": "Mohsen Yeganeh",
    "key": "A#m",
@@ -495,6 +561,9 @@
    "slug": "behet-ghol-midam-mohsen-yeganeh",
    "title": "بهت قول میدم",
    "artist": "محسن یگانه",
+   "artists": [
+    "محسن یگانه"
+   ],
    "titleEn": "Behet Ghol Midam",
    "artistEn": "Mohsen Yeganeh",
    "key": "C#m",
@@ -514,6 +583,9 @@
    "slug": "man-amadeh-am-googoosh",
    "title": "من آمده‌ام",
    "artist": "گوگوش",
+   "artists": [
+    "گوگوش"
+   ],
    "titleEn": "Man Amadeh Am",
    "artistEn": "Googoosh",
    "key": "F#m",
@@ -535,6 +607,9 @@
    "slug": "do-panjereh-googoosh",
    "title": "دو پنجره",
    "artist": "گوگوش",
+   "artists": [
+    "گوگوش"
+   ],
    "titleEn": "Do Panjereh",
    "artistEn": "Googoosh",
    "key": "Gm",
@@ -555,6 +630,9 @@
    "slug": "pol-googoosh",
    "title": "پل",
    "artist": "گوگوش",
+   "artists": [
+    "گوگوش"
+   ],
    "titleEn": "Pol",
    "artistEn": "Googoosh",
    "key": "F#m",
@@ -577,6 +655,9 @@
    "slug": "gol-e-baroon-zadeh-dariush",
    "title": "گل بارون‌زده",
    "artist": "داریوش",
+   "artists": [
+    "داریوش"
+   ],
    "titleEn": "Gol E Baroon Zadeh",
    "artistEn": "Dariush",
    "key": "Am",
@@ -595,6 +676,9 @@
    "slug": "booy-e-gandom-dariush",
    "title": "بوی گندم",
    "artist": "داریوش",
+   "artists": [
+    "داریوش"
+   ],
    "titleEn": "Booy E Gandom",
    "artistEn": "Dariush",
    "key": "Dm",
@@ -614,6 +698,9 @@
    "slug": "cheshm-e-man-dariush",
    "title": "چشم من",
    "artist": "داریوش",
+   "artists": [
+    "داریوش"
+   ],
    "titleEn": "Cheshm E Man",
    "artistEn": "Dariush",
    "key": "Bm",
@@ -635,6 +722,9 @@
    "slug": "khalij-e-fars-ebi",
    "title": "خلیج فارس",
    "artist": "ابی",
+   "artists": [
+    "ابی"
+   ],
    "titleEn": "Khalij E Fars",
    "artistEn": "Ebi",
    "key": "Cm",
@@ -655,6 +745,9 @@
    "slug": "setareha-ye-sorbi-ebi",
    "title": "ستاره‌های سربی",
    "artist": "ابی",
+   "artists": [
+    "ابی"
+   ],
    "titleEn": "Setareha Ye Sorbi",
    "artistEn": "Ebi",
    "key": "Cm",
@@ -674,6 +767,9 @@
    "slug": "ghesse-ye-eshgh-ebi",
    "title": "قصه‌ی عشق",
    "artist": "ابی",
+   "artists": [
+    "ابی"
+   ],
    "titleEn": "Ghesse Ye Eshgh",
    "artistEn": "Ebi",
    "key": "Dm",
@@ -695,6 +791,9 @@
    "slug": "soghati-hayedeh",
    "title": "سوغاتی",
    "artist": "هایده",
+   "artists": [
+    "هایده"
+   ],
    "titleEn": "Soghati",
    "artistEn": "Hayedeh",
    "key": "C#m",
@@ -717,6 +816,9 @@
    "slug": "roozha-ye-roshan-hayedeh",
    "title": "روزای روشن",
    "artist": "هایده",
+   "artists": [
+    "هایده"
+   ],
    "titleEn": "Roozha Ye Roshan",
    "artistEn": "Hayedeh",
    "key": "Dm",
@@ -737,6 +839,9 @@
    "slug": "bahar-bahar-hayedeh",
    "title": "بهار بهار",
    "artist": "هایده",
+   "artists": [
+    "هایده"
+   ],
    "titleEn": "Bahar Bahar",
    "artistEn": "Hayedeh",
    "key": "Dm",
@@ -757,6 +862,9 @@
    "slug": "bia-benevisim-mahasti",
    "title": "بیا بنویسیم",
    "artist": "مهستی",
+   "artists": [
+    "مهستی"
+   ],
    "titleEn": "Bia Benevisim",
    "artistEn": "Mahasti",
    "key": "Dm",
@@ -776,6 +884,9 @@
    "slug": "goldoon-e-atlasi-mahasti",
    "title": "گلدون اطلسی",
    "artist": "مهستی",
+   "artists": [
+    "مهستی"
+   ],
    "titleEn": "Goldoon E Atlasi",
    "artistEn": "Mahasti",
    "key": "Bm",
@@ -796,6 +907,9 @@
    "slug": "taghat-mahasti",
    "title": "طاقت",
    "artist": "مهستی",
+   "artists": [
+    "مهستی"
+   ],
    "titleEn": "Taghat",
    "artistEn": "Mahasti",
    "key": "Gm",
@@ -816,6 +930,9 @@
    "slug": "shazdeh-khanoom-sattar",
    "title": "شازده خانوم",
    "artist": "ستار",
+   "artists": [
+    "ستار"
+   ],
    "titleEn": "Shazdeh Khanoom",
    "artistEn": "Sattar",
    "key": "Em",
@@ -834,6 +951,9 @@
    "slug": "gol-e-pooneh-sattar",
    "title": "گل پونه",
    "artist": "ستار",
+   "artists": [
+    "ستار"
+   ],
    "titleEn": "Gol E Pooneh",
    "artistEn": "Sattar",
    "key": "Db",
@@ -854,6 +974,9 @@
    "slug": "hamsafar-sattar",
    "title": "همسفر",
    "artist": "ستار",
+   "artists": [
+    "ستار"
+   ],
    "titleEn": "Hamsafar",
    "artistEn": "Sattar",
    "key": "Gm",
@@ -874,6 +997,9 @@
    "slug": "kaftar-e-kakol-besar-moein",
    "title": "کفتر کاکل به سر",
    "artist": "معین",
+   "artists": [
+    "معین"
+   ],
    "titleEn": "Kaftar E Kakol Besar",
    "artistEn": "Moein",
    "key": "Gm",
@@ -892,6 +1018,9 @@
    "slug": "khalegh-moein",
    "title": "خالق",
    "artist": "معین",
+   "artists": [
+    "معین"
+   ],
    "titleEn": "Khalegh",
    "artistEn": "Moein",
    "key": "Cm",
@@ -913,6 +1042,9 @@
    "slug": "bahaneh-moein",
    "title": "بهانه",
    "artist": "معین",
+   "artists": [
+    "معین"
+   ],
    "titleEn": "Bahaneh",
    "artistEn": "Moein",
    "key": "Em",
@@ -933,6 +1065,9 @@
    "slug": "panjereh-siavash-ghomayshi",
    "title": "پنجره",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Panjereh",
    "artistEn": "Siavash Ghomayshi",
    "key": "Am",
@@ -953,6 +1088,9 @@
    "slug": "jazireh-siavash-ghomayshi",
    "title": "جزیره",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Jazireh",
    "artistEn": "Siavash Ghomayshi",
    "key": "Bbm",
@@ -972,6 +1110,9 @@
    "slug": "yadegari-siavash-ghomayshi",
    "title": "یادگاری",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Yadegari",
    "artistEn": "Siavash Ghomayshi",
    "key": "Bm",
@@ -992,6 +1133,9 @@
    "slug": "del-ey-del-leila-forouhar",
    "title": "دل ای دل",
    "artist": "لیلا فروهر",
+   "artists": [
+    "لیلا فروهر"
+   ],
    "titleEn": "Del Ey Del",
    "artistEn": "Leila Forouhar",
    "key": "D#m",
@@ -1012,6 +1156,9 @@
    "slug": "bahaneh-leila-forouhar",
    "title": "بهانه",
    "artist": "لیلا فروهر",
+   "artists": [
+    "لیلا فروهر"
+   ],
    "titleEn": "Bahaneh",
    "artistEn": "Leila Forouhar",
    "key": "Fm",
@@ -1031,6 +1178,9 @@
    "slug": "neshooni-leila-forouhar",
    "title": "نشونی",
    "artist": "لیلا فروهر",
+   "artists": [
+    "لیلا فروهر"
+   ],
    "titleEn": "Neshooni",
    "artistEn": "Leila Forouhar",
    "key": "Dm",
@@ -1050,6 +1200,9 @@
    "slug": "diar-shahram-shabpareh",
    "title": "دیار",
    "artist": "شهرام شب‌پره",
+   "artists": [
+    "شهرام شب‌پره"
+   ],
    "titleEn": "Diar",
    "artistEn": "Shahram Shabpareh",
    "key": "Bm",
@@ -1069,6 +1222,9 @@
    "slug": "mosafer-shahram-shabpareh",
    "title": "مسافر",
    "artist": "شهرام شب‌پره",
+   "artists": [
+    "شهرام شب‌پره"
+   ],
    "titleEn": "Mosafer",
    "artistEn": "Shahram Shabpareh",
    "key": "Dm",
@@ -1090,6 +1246,9 @@
    "slug": "golab-shahram-shabpareh",
    "title": "گلاب",
    "artist": "شهرام شب‌پره",
+   "artists": [
+    "شهرام شب‌پره"
+   ],
    "titleEn": "Golab",
    "artistEn": "Shahram Shabpareh",
    "key": "Em",
@@ -1111,6 +1270,9 @@
    "slug": "tavallod-andy",
    "title": "تولد",
    "artist": "اندی",
+   "artists": [
+    "اندی"
+   ],
    "titleEn": "Tavallod",
    "artistEn": "Andy",
    "key": "C",
@@ -1131,6 +1293,9 @@
    "slug": "salam-e-asheghooneh-andy",
    "title": "سلام عاشقونه",
    "artist": "اندی",
+   "artists": [
+    "اندی"
+   ],
    "titleEn": "Salam E Asheghooneh",
    "artistEn": "Andy",
    "key": "Em",
@@ -1150,6 +1315,9 @@
    "slug": "khodahafez-andy",
    "title": "خداحافظ",
    "artist": "اندی",
+   "artists": [
+    "اندی"
+   ],
    "titleEn": "Khodahafez",
    "artistEn": "Andy",
    "key": "Bm",
@@ -1169,6 +1337,9 @@
    "slug": "naz-nakon-kouros",
    "title": "ناز نکن",
    "artist": "کوروس",
+   "artists": [
+    "کوروس"
+   ],
    "titleEn": "Naz Nakon",
    "artistEn": "Kouros",
    "key": "Dm",
@@ -1188,6 +1359,9 @@
    "slug": "yasaman-kouros",
    "title": "یاسمن",
    "artist": "کوروس",
+   "artists": [
+    "کوروس"
+   ],
    "titleEn": "Yasaman",
    "artistEn": "Kouros",
    "key": "Dm",
@@ -1209,6 +1383,9 @@
    "slug": "dokhtare-hamsayeh-kouros",
    "title": "دختر همسایه",
    "artist": "کوروس",
+   "artists": [
+    "کوروس"
+   ],
    "titleEn": "Dokhtare Hamsayeh",
    "artistEn": "Kouros",
    "key": "Ebm",
@@ -1229,6 +1406,9 @@
    "slug": "age-ye-rooz-beri-safar-faramarz-aslani",
    "title": "اگه یه روز بری سفر",
    "artist": "فرامرز اصلانی",
+   "artists": [
+    "فرامرز اصلانی"
+   ],
    "titleEn": "Age Ye Rooz Beri Safar",
    "artistEn": "Faramarz Aslani",
    "key": "Bm",
@@ -1248,6 +1428,9 @@
    "slug": "ahoo-ye-vahshi-faramarz-aslani",
    "title": "آهوی وحشی",
    "artist": "فرامرز اصلانی",
+   "artists": [
+    "فرامرز اصلانی"
+   ],
    "titleEn": "Ahoo Ye Vahshi",
    "artistEn": "Faramarz Aslani",
    "key": "Em",
@@ -1267,6 +1450,9 @@
    "slug": "del-asireh-faramarz-aslani",
    "title": "دل اسیره",
    "artist": "فرامرز اصلانی",
+   "artists": [
+    "فرامرز اصلانی"
+   ],
    "titleEn": "Del Asireh",
    "artistEn": "Faramarz Aslani",
    "key": "Am",
@@ -1288,6 +1474,9 @@
    "slug": "mard-e-tanha-ye-shab-habib",
    "title": "مرد تنهای شب",
    "artist": "حبیب",
+   "artists": [
+    "حبیب"
+   ],
    "titleEn": "Mard E Tanha Ye Shab",
    "artistEn": "Habib",
    "key": "Em",
@@ -1307,6 +1496,9 @@
    "slug": "madar-habib",
    "title": "مادر",
    "artist": "حبیب",
+   "artists": [
+    "حبیب"
+   ],
    "titleEn": "Madar",
    "artistEn": "Habib",
    "key": "Em",
@@ -1326,6 +1518,9 @@
    "slug": "kharchangha-ye-mordabi-habib",
    "title": "خرچنگ‌های مردابی",
    "artist": "حبیب",
+   "artists": [
+    "حبیب"
+   ],
    "titleEn": "Kharchangha Ye Mordabi",
    "artistEn": "Habib",
    "key": "Bm",
@@ -1345,6 +1540,9 @@
    "slug": "jomeh-farhad-mehrad",
    "title": "جمعه",
    "artist": "فرهاد مهراد",
+   "artists": [
+    "فرهاد مهراد"
+   ],
    "titleEn": "Jomeh",
    "artistEn": "Farhad Mehrad",
    "key": "Em",
@@ -1365,6 +1563,9 @@
    "slug": "mard-e-tanha-farhad-mehrad",
    "title": "مرد تنها",
    "artist": "فرهاد مهراد",
+   "artists": [
+    "فرهاد مهراد"
+   ],
    "titleEn": "Mard E Tanha",
    "artistEn": "Farhad Mehrad",
    "key": "Dm",
@@ -1386,6 +1587,9 @@
    "slug": "gonjeshkak-e-ashi-mashi-farhad-mehrad",
    "title": "گنجشکک اشی‌مشی",
    "artist": "فرهاد مهراد",
+   "artists": [
+    "فرهاد مهراد"
+   ],
    "titleEn": "Gonjeshkak E Ashi Mashi",
    "artistEn": "Farhad Mehrad",
    "key": "Bm",
@@ -1405,6 +1609,9 @@
    "slug": "vaysa-donya-reza-sadeghi",
    "title": "وایسا دنیا",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Vaysa Donya",
    "artistEn": "Reza Sadeghi",
    "key": "C#m",
@@ -1424,6 +1631,9 @@
    "slug": "meshki-rang-e-eshghe-reza-sadeghi",
    "title": "مشکی رنگ عشقه",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Meshki Rang E Eshghe",
    "artistEn": "Reza Sadeghi",
    "key": "Em",
@@ -1444,6 +1654,9 @@
    "slug": "mamnoonam-reza-sadeghi",
    "title": "ممنونم",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Mamnoonam",
    "artistEn": "Reza Sadeghi",
    "key": "Am",
@@ -1464,6 +1677,9 @@
    "slug": "salam-e-akhar-ehsan-khajeh-amiri",
    "title": "سلام آخر",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Salam E Akhar",
    "artistEn": "Ehsan Khajeh Amiri",
    "key": "Fm",
@@ -1485,6 +1701,9 @@
    "slug": "nabordeh-ranj-ehsan-khajeh-amiri",
    "title": "نابرده رنج",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Nabordeh Ranj",
    "artistEn": "Ehsan Khajeh Amiri",
    "key": "Fm",
@@ -1506,6 +1725,9 @@
    "slug": "bara-ye-akharin-bar-ehsan-khajeh-amiri",
    "title": "برای آخرین بار",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Bara Ye Akharin Bar",
    "artistEn": "Ehsan Khajeh Amiri",
    "key": "Am",
@@ -1526,6 +1748,9 @@
    "slug": "madar-e-sefr-darajeh-alireza-ghorbani",
    "title": "مدار صفر درجه",
    "artist": "علیرضا قربانی",
+   "artists": [
+    "علیرضا قربانی"
+   ],
    "titleEn": "Madar E Sefr Darajeh",
    "artistEn": "Alireza Ghorbani",
    "key": "Abm",
@@ -1543,6 +1768,9 @@
    "slug": "khial-e-khosh-alireza-ghorbani",
    "title": "خیال خوش",
    "artist": "علیرضا قربانی",
+   "artists": [
+    "علیرضا قربانی"
+   ],
    "titleEn": "Khial E Khosh",
    "artistEn": "Alireza Ghorbani",
    "key": "Dm",
@@ -1564,6 +1792,9 @@
    "slug": "shab-e-dahom-alireza-ghorbani",
    "title": "شب دهم",
    "artist": "علیرضا قربانی",
+   "artists": [
+    "علیرضا قربانی"
+   ],
    "titleEn": "Shab E Dahom",
    "artistEn": "Alireza Ghorbani",
    "key": "Em",
@@ -1584,6 +1815,9 @@
    "slug": "chera-rafti-homayoun-shajarian",
    "title": "چرا رفتی",
    "artist": "همایون شجریان",
+   "artists": [
+    "همایون شجریان"
+   ],
    "titleEn": "Chera Rafti",
    "artistEn": "Homayoun Shajarian",
    "key": "Dm",
@@ -1602,6 +1836,9 @@
    "slug": "havaye-geryeh-homayoun-shajarian",
    "title": "هوای گریه",
    "artist": "همایون شجریان",
+   "artists": [
+    "همایون شجریان"
+   ],
    "titleEn": "Havaye Geryeh",
    "artistEn": "Homayoun Shajarian",
    "key": "C#m",
@@ -1621,6 +1858,9 @@
    "slug": "iran-e-man-homayoun-shajarian",
    "title": "ایران من",
    "artist": "همایون شجریان",
+   "artists": [
+    "همایون شجریان"
+   ],
    "titleEn": "Iran E Man",
    "artistEn": "Homayoun Shajarian",
    "key": "Em",
@@ -1640,6 +1880,9 @@
    "slug": "morgh-e-sahar-mohammadreza-shajarian",
    "title": "مرغ سحر",
    "artist": "محمدرضا شجریان",
+   "artists": [
+    "محمدرضا شجریان"
+   ],
    "titleEn": "Morgh-e Sahar",
    "artistEn": "Mohammad Reza Shajarian",
    "key": "F#",
@@ -1659,6 +1902,9 @@
    "slug": "bebaar-ey-baaroon-mohammadreza-shajarian",
    "title": "ببار ای بارون",
    "artist": "محمدرضا شجریان",
+   "artists": [
+    "محمدرضا شجریان"
+   ],
    "titleEn": "Bebaar Ey Baaroon",
    "artistEn": "Mohammad Reza Shajarian",
    "key": "Dm",
@@ -1677,6 +1923,9 @@
    "slug": "iran-ey-saraye-omid-mohammadreza-shajarian",
    "title": "ایران ای سرای امید",
    "artist": "محمدرضا شجریان",
+   "artists": [
+    "محمدرضا شجریان"
+   ],
    "titleEn": "Iran Ey Saraye Omid",
    "artistEn": "Mohammad Reza Shajarian",
    "key": "Dm",
@@ -1696,6 +1945,9 @@
    "slug": "ghors-e-ghamar-behnam-bani",
    "title": "قرص قمر",
    "artist": "بهنام بانی",
+   "artists": [
+    "بهنام بانی"
+   ],
    "titleEn": "Ghors-e Ghamar",
    "artistEn": "Behnam Bani",
    "key": "Bbm",
@@ -1716,6 +1968,9 @@
    "slug": "akhmato-va-kon-behnam-bani",
    "title": "اخماتو وا کن",
    "artist": "بهنام بانی",
+   "artists": [
+    "بهنام بانی"
+   ],
    "titleEn": "Akhmato Va Kon",
    "artistEn": "Behnam Bani",
    "key": "Dm",
@@ -1736,6 +1991,9 @@
    "slug": "hame-ye-donyam-behnam-bani",
    "title": "همه دنیام",
    "artist": "بهنام بانی",
+   "artists": [
+    "بهنام بانی"
+   ],
    "titleEn": "Hame-ye Donyam",
    "artistEn": "Behnam Bani",
    "key": "Am",
@@ -1756,6 +2014,9 @@
    "slug": "cheraghooni-ali-yasini",
    "title": "چراغونی",
    "artist": "علی یاسینی",
+   "artists": [
+    "علی یاسینی"
+   ],
    "titleEn": "Cheraghooni",
    "artistEn": "Ali Yasini",
    "key": "Em",
@@ -1775,6 +2036,9 @@
    "slug": "har-ja-ye-shahr-ali-yasini",
    "title": "هر جای شهر",
    "artist": "علی یاسینی",
+   "artists": [
+    "علی یاسینی"
+   ],
    "titleEn": "Har Ja-ye Shahr",
    "artistEn": "Ali Yasini",
    "key": "Gm",
@@ -1794,6 +2058,9 @@
    "slug": "jang-ali-yasini",
    "title": "جنگ",
    "artist": "علی یاسینی",
+   "artists": [
+    "علی یاسینی"
+   ],
    "titleEn": "Jang",
    "artistEn": "Ali Yasini",
    "key": "C#m",
@@ -1813,6 +2080,9 @@
    "slug": "janam-bash-aron-afshar",
    "title": "جانم باش",
    "artist": "آرون افشار",
+   "artists": [
+    "آرون افشار"
+   ],
    "titleEn": "Janam Bash",
    "artistEn": "Aron Afshar",
    "key": "C#m",
@@ -1834,6 +2104,9 @@
    "slug": "shab-e-royayi-aron-afshar",
    "title": "شب رویایی",
    "artist": "آرون افشار",
+   "artists": [
+    "آرون افشار"
+   ],
    "titleEn": "Shab-e Royayi",
    "artistEn": "Aron Afshar",
    "key": "C#m",
@@ -1855,6 +2128,9 @@
    "slug": "tabib-e-maher-aron-afshar",
    "title": "طبیب ماهر",
    "artist": "آرون افشار",
+   "artists": [
+    "آرون افشار"
+   ],
    "titleEn": "Tabib-e Maher",
    "artistEn": "Aron Afshar",
    "key": "C#m",
@@ -1874,6 +2150,9 @@
    "slug": "asheghaneh-farzad-farzin",
    "title": "عاشقانه",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Asheghaneh",
    "artistEn": "Farzad Farzin",
    "key": "Bm",
@@ -1896,6 +2175,9 @@
    "slug": "mankan-farzad-farzin",
    "title": "مانکن",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Mankan",
    "artistEn": "Farzad Farzin",
    "key": "Dm",
@@ -1917,6 +2199,9 @@
    "slug": "dooriet-farzad-farzin",
    "title": "دوریت",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Dooriet",
    "artistEn": "Farzad Farzin",
    "key": "F#m",
@@ -1937,6 +2222,9 @@
    "slug": "man-o-baroon-babak-jahanbakhsh",
    "title": "من و بارون",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Man o Baroon",
    "artistEn": "Babak Jahanbakhsh",
    "key": "Em",
@@ -1957,6 +2245,9 @@
    "slug": "eghrar-babak-jahanbakhsh",
    "title": "اقرار",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Eghrar",
    "artistEn": "Babak Jahanbakhsh",
    "key": "Gm",
@@ -1977,6 +2268,9 @@
    "slug": "dooset-daram-babak-jahanbakhsh",
    "title": "دوست دارم",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Dooset Daram",
    "artistEn": "Babak Jahanbakhsh",
    "key": "Em",
@@ -1998,6 +2292,9 @@
    "slug": "emperatoor-mehdi-yarrahi",
    "title": "امپراطور",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "Emperatoor",
    "artistEn": "Mehdi Yarrahi",
    "key": "Em",
@@ -2017,6 +2314,9 @@
    "slug": "mesl-e-mojasameh-mehdi-yarrahi",
    "title": "مثل مجسمه",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "Mesl-e Mojasameh",
    "artistEn": "Mehdi Yarrahi",
    "key": "Dm",
@@ -2037,6 +2337,9 @@
    "slug": "ashoob-mehdi-yarrahi",
    "title": "آشوب",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "Ashoob",
    "artistEn": "Mehdi Yarrahi",
    "key": "Cm",
@@ -2058,6 +2361,9 @@
    "slug": "esmet-ke-miad-roozbeh-bemani",
    "title": "اسمت که میاد",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Esmet Ke Miad",
    "artistEn": "Roozbeh Bemani",
    "key": "Am",
@@ -2078,6 +2384,9 @@
    "slug": "bi-to-boodan-roozbeh-bemani",
    "title": "بی تو بودن",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Bi To Boodan",
    "artistEn": "Roozbeh Bemani",
    "key": "Cm",
@@ -2098,6 +2407,9 @@
    "slug": "mikham-bebakhsham-khodamo-roozbeh-bemani",
    "title": "می‌خوام ببخشم خودمو",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Mikham Bebakhsham Khodamo",
    "artistEn": "Roozbeh Bemani",
    "key": "C#m",
@@ -2116,6 +2428,9 @@
    "slug": "lalaei-ali-zand-vakili",
    "title": "لالایی",
    "artist": "علی زند وکیلی",
+   "artists": [
+    "علی زند وکیلی"
+   ],
    "titleEn": "Lalaei",
    "artistEn": "Ali Zand Vakili",
    "key": "C#m",
@@ -2137,6 +2452,9 @@
    "slug": "be-sooye-to-ali-zand-vakili",
    "title": "به سوی تو",
    "artist": "علی زند وکیلی",
+   "artists": [
+    "علی زند وکیلی"
+   ],
    "titleEn": "Be Sooye To",
    "artistEn": "Ali Zand Vakili",
    "key": "Em",
@@ -2156,6 +2474,9 @@
    "slug": "daman-keshan-ali-zand-vakili",
    "title": "دامن‌کشان",
    "artist": "علی زند وکیلی",
+   "artists": [
+    "علی زند وکیلی"
+   ],
    "titleEn": "Daman Keshan",
    "artistEn": "Ali Zand Vakili",
    "key": "Bm",
@@ -2174,6 +2495,9 @@
    "slug": "yar-e-ghadimi-sina-sarlak",
    "title": "یار قدیمی",
    "artist": "سینا سرلک",
+   "artists": [
+    "سینا سرلک"
+   ],
    "titleEn": "Yar-e Ghadimi",
    "artistEn": "Sina Sarlak",
    "key": "C#m",
@@ -2194,6 +2518,9 @@
    "slug": "khaneh-sina-sarlak",
    "title": "خانه",
    "artist": "سینا سرلک",
+   "artists": [
+    "سینا سرلک"
+   ],
    "titleEn": "Khaneh",
    "artistEn": "Sina Sarlak",
    "key": "D",
@@ -2213,6 +2540,9 @@
    "slug": "bekhand-refigh-sina-sarlak",
    "title": "بخند رفیق",
    "artist": "سینا سرلک",
+   "artists": [
+    "سینا سرلک"
+   ],
    "titleEn": "Bekhand Refigh",
    "artistEn": "Sina Sarlak",
    "key": "E",
@@ -2232,6 +2562,9 @@
    "slug": "oghianous-farzad-farzin",
    "title": "اقیانوس",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "اقیانوس",
    "artistEn": "فرزاد فرزین",
    "key": "Ab",
@@ -2254,6 +2587,9 @@
    "slug": "age-donya-dast-e-man-bood-kamran-hooman",
    "title": "اگه دنیا دست من بود",
    "artist": "کامران و هومن",
+   "artists": [
+    "کامران و هومن"
+   ],
    "titleEn": "اگه دنیا دست من بود",
    "artistEn": "Kamran & Hooman",
    "key": "Cm",
@@ -2275,6 +2611,9 @@
    "slug": "behtarini-kamran-hooman",
    "title": "بهترینی",
    "artist": "کامران و هومن",
+   "artists": [
+    "کامران و هومن"
+   ],
    "titleEn": "بهترینی",
    "artistEn": "Kamran & Hooman",
    "key": "B",
@@ -2295,6 +2634,9 @@
    "slug": "daram-divoone-misham-kamran-hooman",
    "title": "دارم دیوونه میشم",
    "artist": "کامران و هومن",
+   "artists": [
+    "کامران و هومن"
+   ],
    "titleEn": "دارم دیوونه میشم",
    "artistEn": "Kamran & Hooman",
    "key": "A",
@@ -2318,6 +2660,9 @@
    "slug": "fereshte-ye-nejat-kamran-hooman",
    "title": "فرشته نجات",
    "artist": "کامران و هومن",
+   "artists": [
+    "کامران و هومن"
+   ],
    "titleEn": "فرشته نجات",
    "artistEn": "Kamran & Hooman",
    "key": "Am",
@@ -2339,6 +2684,9 @@
    "slug": "mantegh-nadaram-kamran-hooman",
    "title": "منطق ندارم",
    "artist": "کامران و هومن",
+   "artists": [
+    "کامران و هومن"
+   ],
    "titleEn": "منطق ندارم",
    "artistEn": "Kamran & Hooman",
    "key": "Cm",
@@ -2358,6 +2706,9 @@
    "slug": "mal-e-to-kamran-hooman",
    "title": "مال تو",
    "artist": "کامران و هومن",
+   "artists": [
+    "کامران و هومن"
+   ],
    "titleEn": "مال تو",
    "artistEn": "Kamran & Hooman",
    "key": "E",
@@ -2377,6 +2728,9 @@
    "slug": "dire-seven-band",
    "title": "دیره",
    "artist": "سون بند",
+   "artists": [
+    "سون بند"
+   ],
    "titleEn": "دیره",
    "artistEn": "Seven Band",
    "key": "Cm",
@@ -2398,6 +2752,9 @@
    "slug": "donyaye-bad-e-to-seven-band",
    "title": "دنیای بعد تو",
    "artist": "سون بند",
+   "artists": [
+    "سون بند"
+   ],
    "titleEn": "دنیای بعد تو",
    "artistEn": "Seven Band",
    "key": "C#",
@@ -2419,6 +2776,9 @@
    "slug": "havasam-be-toe-seven-band",
    "title": "حواسم به توئه",
    "artist": "سون بند",
+   "artists": [
+    "سون بند"
+   ],
    "titleEn": "حواسم به توئه",
    "artistEn": "Seven Band",
    "key": "Dm",
@@ -2440,6 +2800,9 @@
    "slug": "azat-moteshakeram-maziar-fallahi",
    "title": "ازت متشکرم",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "ازت متشکرم",
    "artistEn": "Maziar Fallahi",
    "key": "Em",
@@ -2461,6 +2824,9 @@
    "slug": "miresam-be-to-maziar-fallahi",
    "title": "میرسم به تو",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "میرسم به تو",
    "artistEn": "Maziar Fallahi",
    "key": "D",
@@ -2484,6 +2850,9 @@
    "slug": "del-e-divoonam-az-to-maziar-fallahi",
    "title": "دل دیوونم از تو",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "دل دیوونم از تو",
    "artistEn": "Maziar Fallahi",
    "key": "F#m",
@@ -2505,6 +2874,9 @@
    "slug": "delam-tange-maziar-fallahi",
    "title": "دلم تنگه",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "دلم تنگه",
    "artistEn": "Maziar Fallahi",
    "key": "Am",
@@ -2525,6 +2897,9 @@
    "slug": "havaset-be-mane-maziar-fallahi",
    "title": "حواست به منه",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "حواست به منه",
    "artistEn": "Maziar Fallahi",
    "key": "Bbm",
@@ -2547,6 +2922,9 @@
    "slug": "nefrin-be-to-maziar-fallahi",
    "title": "نفرین به تو",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "نفرین به تو",
    "artistEn": "Maziar Fallahi",
    "key": "Fm",
@@ -2570,6 +2948,9 @@
    "slug": "bist-hezar-arezoo-mohsen-chavoshi",
    "title": "بیست هزار آرزو",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "بیست هزار آرزو",
    "artistEn": "Mohsen Chavoshi",
    "key": "A",
@@ -2590,6 +2971,9 @@
    "slug": "fandak-e-tab-dar-mohsen-chavoshi",
    "title": "فندک تب دار",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "فندک تب دار",
    "artistEn": "Mohsen Chavoshi",
    "key": "Bb",
@@ -2609,6 +2993,9 @@
    "slug": "zendan-mohsen-chavoshi",
    "title": "زندان",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "زندان",
    "artistEn": "Mohsen Chavoshi",
    "key": "Em",
@@ -2628,6 +3015,9 @@
    "slug": "har-chi-to-bekhay-mohsen-yeganeh",
    "title": "هر چی تو بخوای",
    "artist": "محسن یگانه",
+   "artists": [
+    "محسن یگانه"
+   ],
    "titleEn": "هر چی تو بخوای",
    "artistEn": "محسن یگانه",
    "key": "Gm",
@@ -2648,6 +3038,9 @@
    "slug": "man-mohsen-yeganeh",
    "title": "من",
    "artist": "محسن یگانه",
+   "artists": [
+    "محسن یگانه"
+   ],
    "titleEn": "من",
    "artistEn": "محسن یگانه",
    "key": "Dm",
@@ -2668,6 +3061,9 @@
    "slug": "pa-be-paye-to-mohsen-yeganeh",
    "title": "پا به پای تو",
    "artist": "محسن یگانه",
+   "artists": [
+    "محسن یگانه"
+   ],
    "titleEn": "پا به پای تو",
    "artistEn": "محسن یگانه",
    "key": "Em",
@@ -2685,6 +3081,9 @@
    "slug": "vabastegi-mohsen-yeganeh",
    "title": "وابستگی",
    "artist": "محسن یگانه",
+   "artists": [
+    "محسن یگانه"
+   ],
    "titleEn": "وابستگی",
    "artistEn": "محسن یگانه",
    "key": "Bm",
@@ -2704,6 +3103,9 @@
    "slug": "bad-e-to-mohsen-yeganeh",
    "title": "بعد تو",
    "artist": "محسن یگانه",
+   "artists": [
+    "محسن یگانه"
+   ],
    "titleEn": "بعد تو",
    "artistEn": "محسن یگانه",
    "key": "C#m",
@@ -2723,6 +3125,9 @@
    "slug": "oboor-mohsen-yeganeh",
    "title": "عبور",
    "artist": "محسن یگانه",
+   "artists": [
+    "محسن یگانه"
+   ],
    "titleEn": "عبور",
    "artistEn": "محسن یگانه",
    "key": "Cm",
@@ -2740,6 +3145,9 @@
    "slug": "eshtebah-mohammad-alizadeh",
    "title": "اشتباه",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "اشتباه",
    "artistEn": "Mohammad Alizadeh",
    "key": "Gm",
@@ -2760,6 +3168,9 @@
    "slug": "havato-kardam-mohammad-alizadeh",
    "title": "هواتو کردم",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "هواتو کردم",
    "artistEn": "Mohammad Alizadeh",
    "key": "Cm",
@@ -2781,6 +3192,9 @@
    "slug": "mishe-negam-koni-mohammad-alizadeh",
    "title": "میشه نگام کنی",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "میشه نگام کنی",
    "artistEn": "Mohammad Alizadeh",
    "key": "Ab",
@@ -2804,6 +3218,9 @@
    "slug": "mah-e-asal-mohammad-alizadeh",
    "title": "ماه عسل",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "ماه عسل",
    "artistEn": "Mohammad Alizadeh",
    "key": "C#m",
@@ -2824,6 +3241,9 @@
    "slug": "gahi-bekhand-mohammad-alizadeh",
    "title": "گاهی بخند",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "گاهی بخند",
    "artistEn": "Mohammad Alizadeh",
    "key": "Bb",
@@ -2845,6 +3265,9 @@
    "slug": "40-daraje-mohammad-alizadeh",
    "title": "۴۰ درجه",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "۴۰ درجه",
    "artistEn": "Mohammad Alizadeh",
    "key": "Ab",
@@ -2866,6 +3289,9 @@
    "slug": "adam-e-digei-mohammad-alizadeh",
    "title": "آدم دیگه ای",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "آدم دیگه ای",
    "artistEn": "Mohammad Alizadeh",
    "key": "F#",
@@ -2887,6 +3313,9 @@
    "slug": "bi-marefat-mohammad-alizadeh",
    "title": "بی معرفت",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "بی معرفت",
    "artistEn": "Mohammad Alizadeh",
    "key": "E",
@@ -2907,6 +3336,9 @@
    "slug": "bimaram-mohammad-alizadeh",
    "title": "بیمارم",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "بیمارم",
    "artistEn": "Mohammad Alizadeh",
    "key": "Em",
@@ -2927,6 +3359,9 @@
    "slug": "eshgham-in-rooza-mohammad-alizadeh",
    "title": "عشقم این روزا",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "عشقم این روزا",
    "artistEn": "Mohammad Alizadeh",
    "key": "F#",
@@ -2947,6 +3382,9 @@
    "slug": "eshgh-e-man-mohammad-alizadeh",
    "title": "عشق من",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "عشق من",
    "artistEn": "Mohammad Alizadeh",
    "key": "Cm",
@@ -2970,6 +3408,9 @@
    "slug": "khastam-mohammad-alizadeh",
    "title": "خستم",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "خستم",
    "artistEn": "Mohammad Alizadeh",
    "key": "Dm",
@@ -2991,6 +3432,9 @@
    "slug": "khodanegahdar-mohammad-alizadeh",
    "title": "خدانگهدار",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "خدانگهدار",
    "artistEn": "Mohammad Alizadeh",
    "key": "Dm",
@@ -3011,6 +3455,9 @@
    "slug": "tasmimeto-begir-mohammad-alizadeh",
    "title": "تصمیمتو بگیر",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "تصمیمتو بگیر",
    "artistEn": "Mohammad Alizadeh",
    "key": "F#m",
@@ -3031,6 +3478,9 @@
    "slug": "shahr-e-baran-mohammad-alizadeh",
    "title": "شهر باران",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "شهر باران",
    "artistEn": "Mohammad Alizadeh",
    "key": "C",
@@ -3052,6 +3502,9 @@
    "slug": "zakhm-mohammad-alizadeh",
    "title": "زخم",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "زخم",
    "artistEn": "Mohammad Alizadeh",
    "key": "A#m",
@@ -3075,6 +3528,9 @@
    "slug": "delam-shekast-mohammadreza-golzar",
    "title": "دلم شکست",
    "artist": "محمدرضا گلزار",
+   "artists": [
+    "محمدرضا گلزار"
+   ],
    "titleEn": "دلم شکست",
    "artistEn": "Mohammadreza Golzar",
    "key": "C#m",
@@ -3093,6 +3549,9 @@
    "slug": "lanati-mohammadreza-golzar",
    "title": "لعنتی",
    "artist": "محمدرضا گلزار",
+   "artists": [
+    "محمدرضا گلزار"
+   ],
    "titleEn": "لعنتی",
    "artistEn": "Mohammadreza Golzar",
    "key": "C#m",
@@ -3113,6 +3572,9 @@
    "slug": "baroon-morteza-pashaei",
    "title": "بارون",
    "artist": "مرتضی پاشایی",
+   "artists": [
+    "مرتضی پاشایی"
+   ],
    "titleEn": "بارون",
    "artistEn": "Morteza Pashaei",
    "key": "Em",
@@ -3135,6 +3597,9 @@
    "slug": "boghz-morteza-pashaei",
    "title": "بغض",
    "artist": "مرتضی پاشایی",
+   "artists": [
+    "مرتضی پاشایی"
+   ],
    "titleEn": "بغض",
    "artistEn": "Morteza Pashaei",
    "key": "D#m",
@@ -3157,6 +3622,9 @@
    "slug": "gerye-kon-morteza-pashaei",
    "title": "گریه کن",
    "artist": "مرتضی پاشایی",
+   "artists": [
+    "مرتضی پاشایی"
+   ],
    "titleEn": "گریه کن",
    "artistEn": "Morteza Pashaei",
    "key": "C#",
@@ -3179,6 +3647,9 @@
    "slug": "ghalbam-ro-tekrare-morteza-pashaei",
    "title": "قلبم رو تکراره",
    "artist": "مرتضی پاشایی",
+   "artists": [
+    "مرتضی پاشایی"
+   ],
    "titleEn": "قلبم رو تکراره",
    "artistEn": "Morteza Pashaei",
    "key": "Gm",
@@ -3199,6 +3670,9 @@
    "slug": "gheyr-e-momken-morteza-pashaei",
    "title": "غیر ممکن",
    "artist": "مرتضی پاشایی",
+   "artists": [
+    "مرتضی پاشایی"
+   ],
    "titleEn": "غیر ممکن",
    "artistEn": "Morteza Pashaei",
    "key": "Dm",
@@ -3222,6 +3696,9 @@
    "slug": "hamnafas-morteza-pashaei",
    "title": "هم نفس",
    "artist": "مرتضی پاشایی",
+   "artists": [
+    "مرتضی پاشایی"
+   ],
    "titleEn": "هم نفس",
    "artistEn": "Morteza Pashaei",
    "key": "Ebm",
@@ -3245,6 +3722,9 @@
    "slug": "kojayi-morteza-pashaei",
    "title": "کجایی",
    "artist": "مرتضی پاشایی",
+   "artists": [
+    "مرتضی پاشایی"
+   ],
    "titleEn": "کجایی",
    "artistEn": "Morteza Pashaei",
    "key": "Em",
@@ -3266,6 +3746,9 @@
    "slug": "seshanbe-ye-sard-morteza-pashaei",
    "title": "سه شنبه سرد",
    "artist": "مرتضی پاشایی",
+   "artists": [
+    "مرتضی پاشایی"
+   ],
    "titleEn": "سه شنبه سرد",
    "artistEn": "Morteza Pashaei",
    "key": "Am",
@@ -3287,6 +3770,9 @@
    "slug": "saret-ro-barnagardondi-morteza-pashaei",
    "title": "سرت رو برنگردوندی",
    "artist": "مرتضی پاشایی",
+   "artists": [
+    "مرتضی پاشایی"
+   ],
    "titleEn": "سرت رو برنگردوندی",
    "artistEn": "Morteza Pashaei",
    "key": "C#",
@@ -3309,6 +3795,9 @@
    "slug": "akhar-e-shab-mehdi-hosseini",
    "title": "آخر شب",
    "artist": "مهدی حسینی",
+   "artists": [
+    "مهدی حسینی"
+   ],
    "titleEn": "آخر شب",
    "artistEn": "Mehdi Hosseini",
    "key": "F#",
@@ -3328,6 +3817,9 @@
    "slug": "nime-ye-gomshode-masoud-sadeghloo",
    "title": "نیمه گمشده",
    "artist": "مسعود صادقلو",
+   "artists": [
+    "مسعود صادقلو"
+   ],
    "titleEn": "نیمه گمشده",
    "artistEn": "Masoud Sadeghloo",
    "key": "Am",
@@ -3347,6 +3839,9 @@
    "slug": "raft-masoud-sadeghloo",
    "title": "رفت",
    "artist": "مسعود صادقلو",
+   "artists": [
+    "مسعود صادقلو"
+   ],
    "titleEn": "رفت",
    "artistEn": "Masoud Sadeghloo",
    "key": "Gm",
@@ -3367,6 +3862,9 @@
    "slug": "havas-baz-masoud-sadeghloo",
    "title": "هوس باز",
    "artist": "مسعود صادقلو",
+   "artists": [
+    "مسعود صادقلو"
+   ],
    "titleEn": "هوس باز",
    "artistEn": "Masoud Sadeghloo",
    "key": "Dm",
@@ -3387,6 +3885,9 @@
    "slug": "hich-masoud-sadeghloo",
    "title": "هیچ",
    "artist": "مسعود صادقلو",
+   "artists": [
+    "مسعود صادقلو"
+   ],
    "titleEn": "هیچ",
    "artistEn": "Masoud Sadeghloo",
    "key": "G",
@@ -3406,6 +3907,9 @@
    "slug": "bargard-dobare-masoud-sadeghloo",
    "title": "برگرد دوباره",
    "artist": "مسعود صادقلو",
+   "artists": [
+    "مسعود صادقلو"
+   ],
    "titleEn": "برگرد دوباره",
    "artistEn": "Masoud Sadeghloo",
    "key": "G",
@@ -3427,6 +3931,9 @@
    "slug": "do-ta-chatr-mehdi-ahmadvand",
    "title": "دو تا چتر",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "دو تا چتر",
    "artistEn": "Mehdi Ahmadvand",
    "key": "B",
@@ -3448,6 +3955,9 @@
    "slug": "halam-bade-mehdi-ahmadvand",
    "title": "حالم بده",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "حالم بده",
    "artistEn": "Mehdi Ahmadvand",
    "key": "Dm",
@@ -3468,6 +3978,9 @@
    "slug": "na-nagoo-mehdi-ahmadvand",
    "title": "نه نگو",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "نه نگو",
    "artistEn": "Mehdi Ahmadvand",
    "key": "C#m",
@@ -3486,6 +3999,9 @@
    "slug": "saat-e-7-mehdi-ahmadvand",
    "title": "ساعت ۷",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "ساعت ۷",
    "artistEn": "Mehdi Ahmadvand",
    "key": "Dm",
@@ -3507,6 +4023,9 @@
    "slug": "del-nashkan-mehdi-ahmadvand",
    "title": "دل نشکن",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "دل نشکن",
    "artistEn": "Mehdi Ahmadvand",
    "key": "Dm",
@@ -3526,6 +4045,9 @@
    "slug": "eshgh-e-avval-mehdi-ahmadvand",
    "title": "عشق اول",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "عشق اول",
    "artistEn": "Mehdi Ahmadvand",
    "key": "B",
@@ -3545,6 +4067,9 @@
    "slug": "khoone-ye-ghoroor-mehdi-ahmadvand",
    "title": "خونه‌ی غرور",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "خونه‌ی غرور",
    "artistEn": "Mehdi Ahmadvand",
    "key": "A#m",
@@ -3563,6 +4088,9 @@
    "slug": "boghz-mehdi-ahmadvand",
    "title": "بغض",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "بغض",
    "artistEn": "Mehdi Ahmadvand",
    "key": "Cm",
@@ -3585,6 +4113,9 @@
    "slug": "age-baroon-bebare-mehdi-ahmadvand",
    "title": "اگه بارون بباره",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "اگه بارون بباره",
    "artistEn": "Mehdi Ahmadvand",
    "key": "F#m",
@@ -3606,6 +4137,9 @@
    "slug": "chejoori-mitooni-mehdi-ahmadvand",
    "title": "چجوری میتونی",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "چجوری میتونی",
    "artistEn": "Mehdi Ahmadvand",
    "key": "Am",
@@ -3624,6 +4158,9 @@
    "slug": "deltangi-mehdi-ahmadvand",
    "title": "دلتنگی",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "دلتنگی",
    "artistEn": "Mehdi Ahmadvand",
    "key": "Bm",
@@ -3644,6 +4181,9 @@
    "slug": "adat-kardam-mehdi-jahani",
    "title": "عادت کردم",
    "artist": "مهدی جهانی",
+   "artists": [
+    "مهدی جهانی"
+   ],
    "titleEn": "عادت کردم",
    "artistEn": "Mehdi Jahani",
    "key": "B",
@@ -3663,6 +4203,9 @@
    "slug": "ashegh-shodam-mehdi-jahani",
    "title": "عاشق شدم",
    "artist": "مهدی جهانی",
+   "artists": [
+    "مهدی جهانی"
+   ],
    "titleEn": "عاشق شدم",
    "artistEn": "Mehdi Jahani",
    "key": "G",
@@ -3682,6 +4225,9 @@
    "slug": "delkhor-mehdi-jahani",
    "title": "دلخور",
    "artist": "مهدی جهانی",
+   "artists": [
+    "مهدی جهانی"
+   ],
    "titleEn": "دلخور",
    "artistEn": "Mehdi Jahani",
    "key": "F",
@@ -3700,6 +4246,9 @@
    "slug": "ey-joonam-mehdi-jahani",
    "title": "ای جونم",
    "artist": "مهدی جهانی",
+   "artists": [
+    "مهدی جهانی"
+   ],
    "titleEn": "ای جونم",
    "artistEn": "Mehdi Jahani",
    "key": "F",
@@ -3718,6 +4267,9 @@
    "slug": "ghorboonet-beram-elahi-mehdi-jahani",
    "title": "قربونت برم الهی",
    "artist": "مهدی جهانی",
+   "artists": [
+    "مهدی جهانی"
+   ],
    "titleEn": "قربونت برم الهی",
    "artistEn": "Mehdi Jahani",
    "key": "Dm",
@@ -3738,6 +4290,9 @@
    "slug": "kooh-e-dard-mehdi-jahani",
    "title": "کوه درد",
    "artist": "مهدی جهانی",
+   "artists": [
+    "مهدی جهانی"
+   ],
    "titleEn": "کوه درد",
    "artistEn": "Mehdi Jahani",
    "key": "Fm",
@@ -3757,6 +4312,9 @@
    "slug": "zibatar-az-to-mehdi-jahani",
    "title": "زیباتر از تو",
    "artist": "مهدی جهانی",
+   "artists": [
+    "مهدی جهانی"
+   ],
    "titleEn": "زیباتر از تو",
    "artistEn": "Mehdi Jahani",
    "key": "Fm",
@@ -3776,6 +4334,9 @@
    "slug": "nafas-mehdi-yarrahi",
    "title": "نفس",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "نفس",
    "artistEn": "مهدی یراحی",
    "key": "G#m",
@@ -3797,6 +4358,9 @@
    "slug": "ayene-ye-ghadi-mehdi-yarrahi",
    "title": "آینه ی قدی",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "آینه ی قدی",
    "artistEn": "مهدی یراحی",
    "key": "Gm",
@@ -3816,6 +4380,9 @@
    "slug": "bi-sarzamin-mehdi-yarrahi",
    "title": "بی سرزمین",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "بی سرزمین",
    "artistEn": "مهدی یراحی",
    "key": "Am",
@@ -3835,6 +4402,9 @@
    "slug": "hamin-saat-mehdi-yarrahi",
    "title": "همین ساعت",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "همین ساعت",
    "artistEn": "مهدی یراحی",
    "key": "A",
@@ -3857,6 +4427,9 @@
    "slug": "sarma-nazdike-mehdi-yarrahi",
    "title": "سرما نزدیکه",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "سرما نزدیکه",
    "artistEn": "مهدی یراحی",
    "key": "Cm",
@@ -3880,6 +4453,9 @@
    "slug": "shal-gardan-mehdi-yarrahi",
    "title": "شال گردن",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "شال گردن",
    "artistEn": "مهدی یراحی",
    "key": "G",
@@ -3901,6 +4477,9 @@
    "slug": "to-ke-mirafti-mehdi-yarrahi",
    "title": "تو که میرفتی",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "تو که میرفتی",
    "artistEn": "مهدی یراحی",
    "key": "Dm",
@@ -3922,6 +4501,9 @@
    "slug": "ashegh-naboodi-mehdi-yaghmaei",
    "title": "عاشق نبودی",
    "artist": "مهدی یغمایی",
+   "artists": [
+    "مهدی یغمایی"
+   ],
    "titleEn": "عاشق نبودی",
    "artistEn": "Mehdi Yaghmaei",
    "key": "D",
@@ -3942,6 +4524,9 @@
    "slug": "asheghetam-shayad-meysam-ebrahimi",
    "title": "عاشقتم شاید",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "عاشقتم شاید",
    "artistEn": "Meysam Ebrahimi",
    "key": "Em",
@@ -3964,6 +4549,9 @@
    "slug": "hess-e-to-meysam-ebrahimi",
    "title": "حس تو",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "حس تو",
    "artistEn": "Meysam Ebrahimi",
    "key": "Em",
@@ -3985,6 +4573,9 @@
    "slug": "bi-ensaf-meysam-ebrahimi",
    "title": "بی انصاف",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "بی انصاف",
    "artistEn": "Meysam Ebrahimi",
    "key": "Dm",
@@ -4005,6 +4596,9 @@
    "slug": "donyaye-bi-rahm-meysam-ebrahimi",
    "title": "دنیای بی رحم",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "دنیای بی رحم",
    "artistEn": "Meysam Ebrahimi",
    "key": "E",
@@ -4026,6 +4620,9 @@
    "slug": "gham-meysam-ebrahimi",
    "title": "غم",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "غم",
    "artistEn": "Meysam Ebrahimi",
    "key": "Bm",
@@ -4048,6 +4645,9 @@
    "slug": "yadete-meysam-ebrahimi",
    "title": "یادته",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "یادته",
    "artistEn": "Meysam Ebrahimi",
    "key": "D#m",
@@ -4068,6 +4668,9 @@
    "slug": "nabz-meysam-ebrahimi",
    "title": "نبض",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "نبض",
    "artistEn": "Meysam Ebrahimi",
    "key": "Bm",
@@ -4088,6 +4691,9 @@
    "slug": "ey-vay-babak-jahanbakhsh",
    "title": "ای وای",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "ای وای",
    "artistEn": "بابک جهانبخش",
    "key": "B",
@@ -4109,6 +4715,9 @@
    "slug": "cheshmanat-arezoost-ehaam",
    "title": "چشمانت آرزوست",
    "artist": "ایهام",
+   "artists": [
+    "ایهام"
+   ],
    "titleEn": "چشمانت آرزوست",
    "artistEn": "Ehaam",
    "key": "A",
@@ -4129,6 +4738,9 @@
    "slug": "khab-e-khoob-masih-arash",
    "title": "خواب خوب",
    "artist": "مسیح و آرش",
+   "artists": [
+    "مسیح و آرش"
+   ],
    "titleEn": "خواب خوب",
    "artistEn": "Masih & Arash",
    "key": "Bbm",
@@ -4149,6 +4761,9 @@
    "slug": "saf-o-sade-puzzle-band",
    "title": "صاف و ساده",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "صاف و ساده",
    "artistEn": "Puzzle Band",
    "key": "Gm",
@@ -4170,6 +4785,9 @@
    "slug": "sayyare-hamid-askari",
    "title": "سیاره",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "سیاره",
    "artistEn": "حمید عسکری",
    "key": "G",
@@ -4189,6 +4807,9 @@
    "slug": "adam-e-sangi-amin-ghobad",
    "title": "آدم سنگی",
    "artist": "امین قباد",
+   "artists": [
+    "امین قباد"
+   ],
    "titleEn": "آدم سنگی",
    "artistEn": "امین قباد",
    "key": "Bb",
@@ -4209,6 +4830,9 @@
    "slug": "ba-man-beman-ahmad-saeedi",
    "title": "با من بمان",
    "artist": "احمد سعیدی",
+   "artists": [
+    "احمد سعیدی"
+   ],
    "titleEn": "با من بمان",
    "artistEn": "Ahmad Saeedi",
    "key": "Bm",
@@ -4228,6 +4852,9 @@
    "slug": "bi-ghararam-meysam-ebrahimi",
    "title": "بی قرارم",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "بی قرارم",
    "artistEn": "Meysam Ebrahimi",
    "key": "Bb",
@@ -4250,6 +4877,9 @@
    "slug": "ravan-parish-mahan-bahramkhan",
    "title": "روان پریش",
    "artist": "ماهان بهرام خان",
+   "artists": [
+    "ماهان بهرام خان"
+   ],
    "titleEn": "روان پریش",
    "artistEn": "Mahan Bahramkhan",
    "key": "Am",
@@ -4270,6 +4900,9 @@
    "slug": "ghamar-dar-aghrab-shayan-shayegan",
    "title": "قمر در عقرب",
    "artist": "شایان شایگان",
+   "artists": [
+    "شایان شایگان"
+   ],
    "titleEn": "قمر در عقرب",
    "artistEn": "Shayan Shayegan",
    "key": "A",
@@ -4291,6 +4924,9 @@
    "slug": "vay-vay-ali-yasini",
    "title": "وای وای",
    "artist": "علی یاسینی",
+   "artists": [
+    "علی یاسینی"
+   ],
    "titleEn": "وای وای",
    "artistEn": "علی یاسینی",
    "key": "E",
@@ -4309,6 +4945,9 @@
    "slug": "alaghe-meysam-ebrahimi",
    "title": "علاقه",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "علاقه",
    "artistEn": "Meysam Ebrahimi",
    "key": "F#",
@@ -4331,6 +4970,9 @@
    "slug": "fekr-e-to-mohsen-yeganeh",
    "title": "فکر تو",
    "artist": "محسن یگانه",
+   "artists": [
+    "محسن یگانه"
+   ],
    "titleEn": "فکر تو",
    "artistEn": "محسن یگانه",
    "key": "Cm",
@@ -4352,6 +4994,9 @@
    "slug": "divar-mehdi-ahmadvand",
    "title": "دیوار",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "دیوار",
    "artistEn": "Mehdi Ahmadvand",
    "key": "Gm",
@@ -4374,6 +5019,9 @@
    "slug": "hasrat-morteza-pashaei",
    "title": "حسرت",
    "artist": "مرتضی پاشایی",
+   "artists": [
+    "مرتضی پاشایی"
+   ],
    "titleEn": "حسرت",
    "artistEn": "Morteza Pashaei",
    "key": "Am",
@@ -4394,6 +5042,9 @@
    "slug": "oon-manam-milad-babaei",
    "title": "اون منم",
    "artist": "میلاد بابایی",
+   "artists": [
+    "میلاد بابایی"
+   ],
    "titleEn": "اون منم",
    "artistEn": "Milad Babaei",
    "key": "A",
@@ -4415,6 +5066,9 @@
    "slug": "pir-shodam-milad-babaei",
    "title": "پیر شدم",
    "artist": "میلاد بابایی",
+   "artists": [
+    "میلاد بابایی"
+   ],
    "titleEn": "پیر شدم",
    "artistEn": "Milad Babaei",
    "key": "Bb",
@@ -4436,6 +5090,9 @@
    "slug": "be-ki-poz-midi-hoorosh-band",
    "title": "به کی پز میدی",
    "artist": "هوروش بند",
+   "artists": [
+    "هوروش بند"
+   ],
    "titleEn": "به کی پز میدی",
    "artistEn": "Hoorosh Band",
    "key": "Fm",
@@ -4453,6 +5110,9 @@
    "slug": "yad-e-to-mioftam-hoorosh-band",
    "title": "یاد تو میفتم",
    "artist": "هوروش بند",
+   "artists": [
+    "هوروش بند"
+   ],
    "titleEn": "یاد تو میفتم",
    "artistEn": "Hoorosh Band",
    "key": "Dm",
@@ -4471,6 +5131,9 @@
    "slug": "deltangi-yousef-zamani",
    "title": "دلتنگی",
    "artist": "یوسف زمانی",
+   "artists": [
+    "یوسف زمانی"
+   ],
    "titleEn": "دلتنگی",
    "artistEn": "Yousef Zamani",
    "key": "D#m",
@@ -4490,6 +5153,9 @@
    "slug": "zakhmaye-asheghi-yousef-zamani",
    "title": "زخمای عاشقی",
    "artist": "یوسف زمانی",
+   "artists": [
+    "یوسف زمانی"
+   ],
    "titleEn": "زخمای عاشقی",
    "artistEn": "Yousef Zamani",
    "key": "G#m",
@@ -4510,6 +5176,9 @@
    "slug": "ay-mehraboonam-yousef-zamani",
    "title": "آی مهربونم",
    "artist": "یوسف زمانی",
+   "artists": [
+    "یوسف زمانی"
+   ],
    "titleEn": "آی مهربونم",
    "artistEn": "Yousef Zamani",
    "key": "F#m",
@@ -4529,6 +5198,9 @@
    "slug": "name-yousef-zamani",
    "title": "نامه",
    "artist": "یوسف زمانی",
+   "artists": [
+    "یوسف زمانی"
+   ],
    "titleEn": "نامه",
    "artistEn": "Yousef Zamani",
    "key": "Bb",
@@ -4550,6 +5222,9 @@
    "slug": "talqin-mehdi-yarrahi",
    "title": "تلقین",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "تلقین",
    "artistEn": "مهدی یراحی",
    "key": "G#m",
@@ -4571,6 +5246,9 @@
    "slug": "narafiq-mohammad-lotfi",
    "title": "نارفیق",
    "artist": "محمد لطفی",
+   "artists": [
+    "محمد لطفی"
+   ],
    "titleEn": "نارفیق",
    "artistEn": "Mohammad Lotfi",
    "key": "G",
@@ -4592,6 +5270,9 @@
    "slug": "ghalb-e-to-saman-jalili",
    "title": "قلب تو",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "قلب تو",
    "artistEn": "Saman Jalili",
    "key": "Dm",
@@ -4612,6 +5293,9 @@
    "slug": "man-delam-tange-mehdi-jahani",
    "title": "من دلم تنگه",
    "artist": "مهدی جهانی",
+   "artists": [
+    "مهدی جهانی"
+   ],
    "titleEn": "من دلم تنگه",
    "artistEn": "Mehdi Jahani",
    "key": "F",
@@ -4633,6 +5317,9 @@
    "slug": "esmesho-chi-bezaram-yousef-zamani",
    "title": "اسمشو چی بزارم",
    "artist": "یوسف زمانی",
+   "artists": [
+    "یوسف زمانی"
+   ],
    "titleEn": "اسمشو چی بزارم",
    "artistEn": "Yousef Zamani",
    "key": "Bm",
@@ -4653,6 +5340,9 @@
    "slug": "forsat-yousef-behrad",
    "title": "فرصت",
    "artist": "یوسف بهراد",
+   "artists": [
+    "یوسف بهراد"
+   ],
    "titleEn": "فرصت",
    "artistEn": "Yousef Behrad",
    "key": "Bbm",
@@ -4673,6 +5363,9 @@
    "slug": "zibayi-rastak",
    "title": "زیبایی",
    "artist": "رستاک",
+   "artists": [
+    "رستاک"
+   ],
    "titleEn": "زیبایی",
    "artistEn": "Rastak",
    "key": "C#",
@@ -4694,6 +5387,9 @@
    "slug": "aks-e-yadegari-hamed-miran",
    "title": "عکس یادگاری",
    "artist": "حامد میران",
+   "artists": [
+    "حامد میران"
+   ],
    "titleEn": "عکس یادگاری",
    "artistEn": "Hamed Miran",
    "key": "Bb",
@@ -4715,6 +5411,9 @@
    "slug": "hess-e-nab-ahmad-safaei",
    "title": "حس ناب",
    "artist": "احمد صفایی",
+   "artists": [
+    "احمد صفایی"
+   ],
    "titleEn": "حس ناب",
    "artistEn": "Ahmad Safaei",
    "key": "Am",
@@ -4736,6 +5435,9 @@
    "slug": "si-salegi-ehsan-khajeh-amiri",
    "title": "سی سالگی",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "سی سالگی",
    "artistEn": "احسان خواجه‌امیری",
    "key": "Fm",
@@ -4754,6 +5456,9 @@
    "slug": "kojayi-ehsan-khajeh-amiri",
    "title": "کجایی",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "کجایی",
    "artistEn": "احسان خواجه‌امیری",
    "key": "E",
@@ -4775,6 +5480,9 @@
    "slug": "tamoum-e-ghalb-e-man-ehsan-khajeh-amiri",
    "title": "تموم قلب من",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "تموم قلب من",
    "artistEn": "احسان خواجه‌امیری",
    "key": "Bb",
@@ -4797,6 +5505,9 @@
    "slug": "tavan-ehsan-khajeh-amiri",
    "title": "تاوان",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "تاوان",
    "artistEn": "احسان خواجه‌امیری",
    "key": "Em",
@@ -4817,6 +5528,9 @@
    "slug": "hesset-mikonam-ahmad-saeedi",
    "title": "حست میکنم",
    "artist": "احمد سعیدی",
+   "artists": [
+    "احمد سعیدی"
+   ],
    "titleEn": "حست میکنم",
    "artistEn": "Ahmad Saeedi",
    "key": "G#m",
@@ -4837,6 +5551,9 @@
    "slug": "kenaretam-ahmad-saeedi",
    "title": "کنارتم",
    "artist": "احمد سعیدی",
+   "artists": [
+    "احمد سعیدی"
+   ],
    "titleEn": "کنارتم",
    "artistEn": "Ahmad Saeedi",
    "key": "Fm",
@@ -4857,6 +5574,9 @@
    "slug": "khoshbakhti-ahmad-saeedi",
    "title": "خوشبختی",
    "artist": "احمد سعیدی",
+   "artists": [
+    "احمد سعیدی"
+   ],
    "titleEn": "خوشبختی",
    "artistEn": "Ahmad Saeedi",
    "key": "Dm",
@@ -4878,6 +5598,9 @@
    "slug": "man-adam-e-royaye-to-nistam-ashvan",
    "title": "من آدم رویای تو نیستم",
    "artist": "اشوان",
+   "artists": [
+    "اشوان"
+   ],
    "titleEn": "من آدم رویای تو نیستم",
    "artistEn": "Ashvan",
    "key": "Bm",
@@ -4896,6 +5619,9 @@
    "slug": "shamharo-roshan-kon-ashvan",
    "title": "شمع هارو روشن کن",
    "artist": "اشوان",
+   "artists": [
+    "اشوان"
+   ],
    "titleEn": "شمع هارو روشن کن",
    "artistEn": "Ashvan",
    "key": "G#m",
@@ -4917,6 +5643,9 @@
    "slug": "tanha-shodam-ashvan",
    "title": "تنها شدم",
    "artist": "اشوان",
+   "artists": [
+    "اشوان"
+   ],
    "titleEn": "تنها شدم",
    "artistEn": "Ashvan",
    "key": "D#m",
@@ -4938,6 +5667,9 @@
    "slug": "shabet-bekheyr-emo-band",
    "title": "شبت بخیر",
    "artist": "امو بند",
+   "artists": [
+    "امو بند"
+   ],
    "titleEn": "شبت بخیر",
    "artistEn": "Emo Band",
    "key": "F#m",
@@ -4956,6 +5688,9 @@
    "slug": "nemiri-az-zehnam-biroon-emo-band",
    "title": "نمیری از ذهنم بیرون",
    "artist": "امو بند",
+   "artists": [
+    "امو بند"
+   ],
    "titleEn": "نمیری از ذهنم بیرون",
    "artistEn": "Emo Band",
    "key": "F#m",
@@ -4975,6 +5710,9 @@
    "slug": "arbab-amirabbas-golab",
    "title": "ارباب",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "ارباب",
    "artistEn": "Amirabbas Golab",
    "key": "Bbm",
@@ -4994,6 +5732,9 @@
    "slug": "ezdevaj-amirabbas-golab",
    "title": "ازدواج",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "ازدواج",
    "artistEn": "Amirabbas Golab",
    "key": "F",
@@ -5015,6 +5756,9 @@
    "slug": "tavassol-amirabbas-golab",
    "title": "توسل",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "توسل",
    "artistEn": "Amirabbas Golab",
    "key": "Cm",
@@ -5033,6 +5777,9 @@
    "slug": "delfarib-amirabbas-golab",
    "title": "دلفریب",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "دلفریب",
    "artistEn": "Amirabbas Golab",
    "key": "E",
@@ -5052,6 +5799,9 @@
    "slug": "banoo-jan-amirabbas-golab",
    "title": "بانو جان",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "بانو جان",
    "artistEn": "Amirabbas Golab",
    "key": "F#",
@@ -5070,6 +5820,9 @@
    "slug": "goone-amirabbas-golab",
    "title": "گونه",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "گونه",
    "artistEn": "Amirabbas Golab",
    "key": "Bbm",
@@ -5089,6 +5842,9 @@
    "slug": "bahar-e-khakestari-amirali-bahadori",
    "title": "بهار خاکستری",
    "artist": "امیرعلی بهادری",
+   "artists": [
+    "امیرعلی بهادری"
+   ],
    "titleEn": "بهار خاکستری",
    "artistEn": "Amirali Bahadori",
    "key": "F",
@@ -5110,6 +5866,9 @@
    "slug": "khatere-amirali-bahadori",
    "title": "خاطره",
    "artist": "امیرعلی بهادری",
+   "artists": [
+    "امیرعلی بهادری"
+   ],
    "titleEn": "خاطره",
    "artistEn": "Amirali Bahadori",
    "key": "Fm",
@@ -5133,6 +5892,9 @@
    "slug": "mah-e-asal-amirali-bahadori",
    "title": "ماه عسل",
    "artist": "امیرعلی بهادری",
+   "artists": [
+    "امیرعلی بهادری"
+   ],
    "titleEn": "ماه عسل",
    "artistEn": "Amirali Bahadori",
    "key": "A",
@@ -5156,6 +5918,9 @@
    "slug": "deltangam-amin-rostami",
    "title": "دلتنگم",
    "artist": "امین رستمی",
+   "artists": [
+    "امین رستمی"
+   ],
    "titleEn": "دلتنگم",
    "artistEn": "Amin Rostami",
    "key": "Gm",
@@ -5176,6 +5941,9 @@
    "slug": "booy-e-eydi-babak-jahanbakhsh",
    "title": "بوی عیدی",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "بوی عیدی",
    "artistEn": "بابک جهانبخش",
    "key": "Dm",
@@ -5198,6 +5966,9 @@
    "slug": "roozaye-abri-babak-jahanbakhsh",
    "title": "روزای ابری",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "روزای ابری",
    "artistEn": "بابک جهانبخش",
    "key": "Gm",
@@ -5218,6 +5989,9 @@
    "slug": "be-saram-zade-puzzle-band",
    "title": "به سرم زده",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "به سرم زده",
    "artistEn": "Puzzle Band",
    "key": "F",
@@ -5237,6 +6011,9 @@
    "slug": "darya-puzzle-band",
    "title": "دریا",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "دریا",
    "artistEn": "Puzzle Band",
    "key": "G#m",
@@ -5260,6 +6037,9 @@
    "slug": "donyamia-puzzle-band",
    "title": "دنیامیا",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "دنیامیا",
    "artistEn": "Puzzle Band",
    "key": "G#m",
@@ -5279,6 +6059,9 @@
    "slug": "hagham-ine-puzzle-band",
    "title": "حقم اینه",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "حقم اینه",
    "artistEn": "Puzzle Band",
    "key": "Bm",
@@ -5298,6 +6081,9 @@
    "slug": "khoda-be-hamrat-puzzle-band",
    "title": "خدا به همرات",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "خدا به همرات",
    "artistEn": "Puzzle Band",
    "key": "Dm",
@@ -5318,6 +6104,9 @@
    "slug": "nagham-barat-puzzle-band",
    "title": "نگم برات",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "نگم برات",
    "artistEn": "Puzzle Band",
    "key": "F#",
@@ -5337,6 +6126,9 @@
    "slug": "yadam-narafte-puzzle-band",
    "title": "یادم نرفته",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "یادم نرفته",
    "artistEn": "Puzzle Band",
    "key": "Bbm",
@@ -5356,6 +6148,9 @@
    "slug": "az-khodet-baram-begoo-puzzle-band",
    "title": "از خودت برام بگو",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "از خودت برام بگو",
    "artistEn": "Puzzle Band",
    "key": "Cm",
@@ -5377,6 +6172,9 @@
    "slug": "ba-to-amir-tataloo",
    "title": "با تو",
    "artist": "امیر تتلو",
+   "artists": [
+    "امیر تتلو"
+   ],
    "titleEn": "با تو",
    "artistEn": "Amir Tataloo",
    "key": "Bm",
@@ -5399,6 +6197,9 @@
    "slug": "alo-amir-tataloo",
    "title": "الو",
    "artist": "امیر تتلو",
+   "artists": [
+    "امیر تتلو"
+   ],
    "titleEn": "الو",
    "artistEn": "Amir Tataloo",
    "key": "Bm",
@@ -5420,6 +6221,9 @@
    "slug": "gir-kardam-roo-to-amir-tataloo",
    "title": "گیر کردم رو تو",
    "artist": "امیر تتلو",
+   "artists": [
+    "امیر تتلو"
+   ],
    "titleEn": "گیر کردم رو تو",
    "artistEn": "Amir Tataloo",
    "key": "F#",
@@ -5439,6 +6243,9 @@
    "slug": "mesl-e-shir-amir-tataloo",
    "title": "مثل شیر",
    "artist": "امیر تتلو",
+   "artists": [
+    "امیر تتلو"
+   ],
    "titleEn": "مثل شیر",
    "artistEn": "Amir Tataloo",
    "key": "E",
@@ -5460,6 +6267,9 @@
    "slug": "navazesh-amir-tataloo",
    "title": "نوازش",
    "artist": "امیر تتلو",
+   "artists": [
+    "امیر تتلو"
+   ],
    "titleEn": "نوازش",
    "artistEn": "Amir Tataloo",
    "key": "Em",
@@ -5479,6 +6289,9 @@
    "slug": "timar-amir-tataloo",
    "title": "تیمار",
    "artist": "امیر تتلو",
+   "artists": [
+    "امیر تتلو"
+   ],
    "titleEn": "تیمار",
    "artistEn": "Amir Tataloo",
    "key": "F#m",
@@ -5497,6 +6310,9 @@
    "slug": "divoonegi-hamed-homayoun",
    "title": "دیوونگی",
    "artist": "حامد همایون",
+   "artists": [
+    "حامد همایون"
+   ],
    "titleEn": "دیوونگی",
    "artistEn": "Hamed Homayoun",
    "key": "Fm",
@@ -5517,6 +6333,9 @@
    "slug": "dobare-eshgh-hamed-homayoun",
    "title": "دوباره عشق",
    "artist": "حامد همایون",
+   "artists": [
+    "حامد همایون"
+   ],
    "titleEn": "دوباره عشق",
    "artistEn": "Hamed Homayoun",
    "key": "Dm",
@@ -5537,6 +6356,9 @@
    "slug": "ghesmat-hamed-homayoun",
    "title": "قسمت",
    "artist": "حامد همایون",
+   "artists": [
+    "حامد همایون"
+   ],
    "titleEn": "قسمت",
    "artistEn": "Hamed Homayoun",
    "key": "A",
@@ -5557,6 +6379,9 @@
    "slug": "hakem-e-ehsas-hamed-homayoun",
    "title": "حاکم احساس",
    "artist": "حامد همایون",
+   "artists": [
+    "حامد همایون"
+   ],
    "titleEn": "حاکم احساس",
    "artistEn": "Hamed Homayoun",
    "key": "Em",
@@ -5577,6 +6402,9 @@
    "slug": "miravam-hamed-homayoun",
    "title": "میروم",
    "artist": "حامد همایون",
+   "artists": [
+    "حامد همایون"
+   ],
    "titleEn": "میروم",
    "artistEn": "Hamed Homayoun",
    "key": "Cm",
@@ -5597,6 +6425,9 @@
    "slug": "chatr-e-khis-hamed-homayoun",
    "title": "چتر خیس",
    "artist": "حامد همایون",
+   "artists": [
+    "حامد همایون"
+   ],
    "titleEn": "چتر خیس",
    "artistEn": "Hamed Homayoun",
    "key": "Am",
@@ -5617,6 +6448,9 @@
    "slug": "majnoon-hamed-homayoun",
    "title": "مجنون",
    "artist": "حامد همایون",
+   "artists": [
+    "حامد همایون"
+   ],
    "titleEn": "مجنون",
    "artistEn": "Hamed Homayoun",
    "key": "Dm",
@@ -5636,6 +6470,9 @@
    "slug": "sheydayi-hamed-homayoun",
    "title": "شیدایی",
    "artist": "حامد همایون",
+   "artists": [
+    "حامد همایون"
+   ],
    "titleEn": "شیدایی",
    "artistEn": "Hamed Homayoun",
    "key": "C",
@@ -5656,6 +6493,9 @@
    "slug": "eshgh-e-to-hamid-askari",
    "title": "عشق تو",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "عشق تو",
    "artistEn": "حمید عسکری",
    "key": "F#m",
@@ -5676,6 +6516,9 @@
    "slug": "age-be-to-nemiresam-hamid-askari",
    "title": "اگه به تو نمیرسم",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "اگه به تو نمیرسم",
    "artistEn": "حمید عسکری",
    "key": "F#m",
@@ -5695,6 +6538,9 @@
    "slug": "bezan-baroon-hamid-askari",
    "title": "بزن بارون",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "بزن بارون",
    "artistEn": "حمید عسکری",
    "key": "F#m",
@@ -5716,6 +6562,9 @@
    "slug": "ahangi-ke-doost-dashti-hamid-askari",
    "title": "اهنگی که دوست داشتی",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "اهنگی که دوست داشتی",
    "artistEn": "حمید عسکری",
    "key": "A",
@@ -5736,6 +6585,9 @@
    "slug": "akhe-to-aziz-e-ghesse-hami-hamid-askari",
    "title": "آخه تو عزیز قصه هامی",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "آخه تو عزیز قصه هامی",
    "artistEn": "حمید عسکری",
    "key": "G",
@@ -5754,6 +6606,9 @@
    "slug": "faz-e-faramooshi-hamid-askari",
    "title": "فاز فراموشی",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "فاز فراموشی",
    "artistEn": "حمید عسکری",
    "key": "C#m",
@@ -5772,6 +6627,9 @@
    "slug": "ghomar-hamid-askari",
    "title": "قمار",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "قمار",
    "artistEn": "حمید عسکری",
    "key": "Dm",
@@ -5792,6 +6650,9 @@
    "slug": "khoone-khoobe-hamid-askari",
    "title": "خونه خوبه",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "خونه خوبه",
    "artistEn": "حمید عسکری",
    "key": "F#",
@@ -5813,6 +6674,9 @@
    "slug": "ideal-hamid-askari",
    "title": "ایده آل",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "ایده آل",
    "artistEn": "حمید عسکری",
    "key": "Dm",
@@ -5834,6 +6698,9 @@
    "slug": "vay-az-eshgh-hamid-askari",
    "title": "وای از عشق",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "وای از عشق",
    "artistEn": "حمید عسکری",
    "key": "A",
@@ -5855,6 +6722,9 @@
    "slug": "avaz-e-pariha-dariush",
    "title": "آواز پری ها",
    "artist": "داریوش",
+   "artists": [
+    "داریوش"
+   ],
    "titleEn": "آواز پری ها",
    "artistEn": "داریوش",
    "key": "Fm",
@@ -5876,6 +6746,9 @@
    "slug": "chakavak-dariush",
    "title": "چکاوک",
    "artist": "داریوش",
+   "artists": [
+    "داریوش"
+   ],
    "titleEn": "چکاوک",
    "artistEn": "داریوش",
    "key": "D",
@@ -5902,6 +6775,9 @@
    "slug": "del-e-man-dariush",
    "title": "دل من",
    "artist": "داریوش",
+   "artists": [
+    "داریوش"
+   ],
    "titleEn": "دل من",
    "artistEn": "داریوش",
    "key": "Am",
@@ -5920,6 +6796,9 @@
    "slug": "sellool-e-bi-marz-dariush",
    "title": "سلول بی مرز",
    "artist": "داریوش",
+   "artists": [
+    "داریوش"
+   ],
    "titleEn": "سلول بی مرز",
    "artistEn": "داریوش",
    "key": "C",
@@ -5940,6 +6819,9 @@
    "slug": "taghat-dariush",
    "title": "طاقت",
    "artist": "داریوش",
+   "artists": [
+    "داریوش"
+   ],
    "titleEn": "طاقت",
    "artistEn": "داریوش",
    "key": "Gm",
@@ -5964,6 +6846,9 @@
    "slug": "yani-dard-reza-sadeghi",
    "title": "یعنی درد",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "یعنی درد",
    "artistEn": "رضا صادقی",
    "key": "G",
@@ -5986,6 +6871,9 @@
    "slug": "sadetar-az-ooni-ke-fekr-mikardam-reza-sadeghi",
    "title": "ساده تر از اونی که فکر میکردم",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "ساده تر از اونی که فکر میکردم",
    "artistEn": "رضا صادقی",
    "key": "Dm",
@@ -6005,6 +6893,9 @@
    "slug": "cheshmaye-royayi-zaniar",
    "title": "چشمای رویایی",
    "artist": "زانیار",
+   "artists": [
+    "زانیار"
+   ],
    "titleEn": "چشمای رویایی",
    "artistEn": "Zaniar",
    "key": "C",
@@ -6024,6 +6915,9 @@
    "slug": "hess-e-kamyab-zaniar",
    "title": "حس کمیاب",
    "artist": "زانیار",
+   "artists": [
+    "زانیار"
+   ],
    "titleEn": "حس کمیاب",
    "artistEn": "Zaniar",
    "key": "Em",
@@ -6048,6 +6942,9 @@
    "slug": "hey-to-zaniar",
    "title": "هی تو",
    "artist": "زانیار",
+   "artists": [
+    "زانیار"
+   ],
    "titleEn": "هی تو",
    "artistEn": "Zaniar",
    "key": "Fm",
@@ -6065,6 +6962,9 @@
    "slug": "man-nemikham-avaz-besham-zaniar",
    "title": "من نمی خوام عوض بشم",
    "artist": "زانیار",
+   "artists": [
+    "زانیار"
+   ],
    "titleEn": "من نمی خوام عوض بشم",
    "artistEn": "Zaniar",
    "key": "Ab",
@@ -6087,6 +6987,9 @@
    "slug": "to-nabashi-zaniar",
    "title": "تو نباشی",
    "artist": "زانیار",
+   "artists": [
+    "زانیار"
+   ],
    "titleEn": "تو نباشی",
    "artistEn": "Zaniar",
    "key": "Cm",
@@ -6107,6 +7010,9 @@
    "slug": "age-mimoondi-zaniar",
    "title": "اگه میموندی",
    "artist": "زانیار",
+   "artists": [
+    "زانیار"
+   ],
    "titleEn": "اگه میموندی",
    "artistEn": "Zaniar",
    "key": "D#m",
@@ -6126,6 +7032,9 @@
    "slug": "hasoodim-mishe-zaniar",
    "title": "حسودیم میشه",
    "artist": "زانیار",
+   "artists": [
+    "زانیار"
+   ],
    "titleEn": "حسودیم میشه",
    "artistEn": "Zaniar",
    "key": "F#m",
@@ -6145,6 +7054,9 @@
    "slug": "ahang-e-ghamgin-alireza-talischi",
    "title": "آهنگ غمگین",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "آهنگ غمگین",
    "artistEn": "Alireza Talischi",
    "key": "Am",
@@ -6165,6 +7077,9 @@
    "slug": "be-khodam-bad-kardam-alireza-talischi",
    "title": "به خودم بد کردم",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "به خودم بد کردم",
    "artistEn": "Alireza Talischi",
    "key": "Fm",
@@ -6185,6 +7100,9 @@
    "slug": "begoo-na-alireza-talischi",
    "title": "بگو نه",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "بگو نه",
    "artistEn": "Alireza Talischi",
    "key": "Bb",
@@ -6205,6 +7123,9 @@
    "slug": "nafas-e-ki-boodi-to-alireza-talischi",
    "title": "نفس کی بودی تو",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "نفس کی بودی تو",
    "artistEn": "Alireza Talischi",
    "key": "Fm",
@@ -6225,6 +7146,9 @@
    "slug": "zakhmaye-man-alireza-talischi",
    "title": "زخمای من",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "زخمای من",
    "artistEn": "Alireza Talischi",
    "key": "Am",
@@ -6245,6 +7169,9 @@
    "slug": "delgiram-alireza-talischi",
    "title": "دلگیرم",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "دلگیرم",
    "artistEn": "Alireza Talischi",
    "key": "A#",
@@ -6266,6 +7193,9 @@
    "slug": "rad-dade-boodi-alireza-talischi",
    "title": "رد داده بودی",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "رد داده بودی",
    "artistEn": "Alireza Talischi",
    "key": "A#",
@@ -6285,6 +7215,9 @@
    "slug": "delam-pish-e-toone-alireza-talischi",
    "title": "دلم پیش تونه",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "دلم پیش تونه",
    "artistEn": "Alireza Talischi",
    "key": "C#m",
@@ -6304,6 +7237,9 @@
    "slug": "hame-dardamo-midoone-fatemeh",
    "title": "همه دردامو میدونه",
    "artist": "فاطمه",
+   "artists": [
+    "فاطمه"
+   ],
    "titleEn": "همه دردامو میدونه",
    "artistEn": "Fatemeh",
    "key": "D",
@@ -6324,6 +7260,9 @@
    "slug": "delam-roshane-fatemeh",
    "title": "دلم روشنه",
    "artist": "فاطمه",
+   "artists": [
+    "فاطمه"
+   ],
    "titleEn": "دلم روشنه",
    "artistEn": "Fatemeh",
    "key": "C#",
@@ -6343,6 +7282,9 @@
    "slug": "pisham-bekhand-macan-band",
    "title": "پیشم بخند",
    "artist": "ماکان بند",
+   "artists": [
+    "ماکان بند"
+   ],
    "titleEn": "پیشم بخند",
    "artistEn": "Macan Band",
    "key": "Fm",
@@ -6364,6 +7306,9 @@
    "slug": "vabaste-mehdi-ahmadvand",
    "title": "وابسته",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "وابسته",
    "artistEn": "Mehdi Ahmadvand",
    "key": "Em",
@@ -6384,6 +7329,9 @@
    "slug": "tasvir-shadmehr-aghili",
    "title": "تصویر",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "تصویر",
    "artistEn": "شادمهر عقیلی",
    "key": "Ab",
@@ -6404,6 +7352,9 @@
    "slug": "forsat-shadmehr-aghili",
    "title": "فرصت",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "فرصت",
    "artistEn": "شادمهر عقیلی",
    "key": "Bbm",
@@ -6424,6 +7375,9 @@
    "slug": "ye-ghafas-shadmehr-aghili",
    "title": "یه قفس",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "یه قفس",
    "artistEn": "شادمهر عقیلی",
    "key": "D#m",
@@ -6445,6 +7399,9 @@
    "slug": "noghte-zaf-shadmehr-aghili",
    "title": "نقطه ضعف",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "نقطه ضعف",
    "artistEn": "شادمهر عقیلی",
    "key": "Cm",
@@ -6464,6 +7421,9 @@
    "slug": "sadam-bezan-shadmehr-aghili",
    "title": "صدام بزن",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "صدام بزن",
    "artistEn": "شادمهر عقیلی",
    "key": "E",
@@ -6483,6 +7443,9 @@
    "slug": "eteraf-shadmehr-aghili",
    "title": "اعتراف",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "اعتراف",
    "artistEn": "شادمهر عقیلی",
    "key": "C#",
@@ -6503,6 +7466,9 @@
    "slug": "khoone-kharab-amirali",
    "title": "خونه خراب",
    "artist": "امیرعلی",
+   "artists": [
+    "امیرعلی"
+   ],
    "titleEn": "خونه خراب",
    "artistEn": "Amirali",
    "key": "F#",
@@ -6524,6 +7490,9 @@
    "slug": "rad-e-pa-reza-sadeghi",
    "title": "رد پا",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Rad-e Pa",
    "artistEn": "Reza Sadeghi",
    "key": "Am",
@@ -6546,6 +7515,9 @@
    "slug": "jegar-goosheh-farshid-adhami",
    "title": "جگر گوشه",
    "artist": "فرشید ادهمی",
+   "artists": [
+    "فرشید ادهمی"
+   ],
    "titleEn": "Jegar Goosheh",
    "artistEn": "Farshid Adhami",
    "key": "A#m",
@@ -6566,6 +7538,9 @@
    "slug": "taskin-farshid-adhami",
    "title": "تسکین",
    "artist": "فرشید ادهمی",
+   "artists": [
+    "فرشید ادهمی"
+   ],
    "titleEn": "Taskin",
    "artistEn": "Farshid Adhami",
    "key": "Fm",
@@ -6587,6 +7562,9 @@
    "slug": "eshgheh-ali-lohrasbi",
    "title": "عشقه",
    "artist": "علی لهراسبی",
+   "artists": [
+    "علی لهراسبی"
+   ],
    "titleEn": "Eshgheh",
    "artistEn": "Ali Lohrasbi",
    "key": "C#m",
@@ -6608,6 +7586,9 @@
    "slug": "negar-reza-bahram",
    "title": "نگار",
    "artist": "رضا بهرام",
+   "artists": [
+    "رضا بهرام"
+   ],
    "titleEn": "Negar",
    "artistEn": "Reza Bahram",
    "key": "G#m",
@@ -6630,6 +7611,9 @@
    "slug": "ki-mese-maneh-meysam-ebrahimi",
    "title": "کی مثه منه",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "Ki Mese Maneh",
    "artistEn": "Meysam Ebrahimi",
    "key": "Bm",
@@ -6649,6 +7633,9 @@
    "slug": "soorat-ali-lohrasbi",
    "title": "صورت",
    "artist": "علی لهراسبی",
+   "artists": [
+    "علی لهراسبی"
+   ],
    "titleEn": "Soorat",
    "artistEn": "Ali Lohrasbi",
    "key": "Bbm",
@@ -6670,6 +7657,9 @@
    "slug": "tamoom-e-donyam-reza-shiri",
    "title": "تموم دنیام",
    "artist": "رضا شیری",
+   "artists": [
+    "رضا شیری"
+   ],
    "titleEn": "Tamoom-e Donyam",
    "artistEn": "Reza Shiri",
    "key": "Gm",
@@ -6688,6 +7678,9 @@
    "slug": "del-nadaram-garsha-rezaei",
    "title": "دل ندارم",
    "artist": "گرشا رضایی",
+   "artists": [
+    "گرشا رضایی"
+   ],
    "titleEn": "Del Nadaram",
    "artistEn": "Garsha Rezaei",
    "key": "F#m",
@@ -6708,6 +7701,9 @@
    "slug": "yeki-haleto-bad-koneh-yousef-zamani",
    "title": "یکی حالتو بد کنه",
    "artist": "یوسف زمانی",
+   "artists": [
+    "یوسف زمانی"
+   ],
    "titleEn": "Yeki Haleto Bad Koneh",
    "artistEn": "Yousef Zamani",
    "key": "Dm",
@@ -6727,6 +7723,9 @@
    "slug": "moo-be-moo-reza-bahram",
    "title": "مو به مو",
    "artist": "رضا بهرام",
+   "artists": [
+    "رضا بهرام"
+   ],
    "titleEn": "Moo be Moo",
    "artistEn": "Reza Bahram",
    "key": "Em",
@@ -6748,6 +7747,9 @@
    "slug": "royaye-man-farzad-farrokh",
    "title": "رویای من",
    "artist": "فرزاد فرخ",
+   "artists": [
+    "فرزاد فرخ"
+   ],
    "titleEn": "Royaye Man",
    "artistEn": "Farzad Farrokh",
    "key": "Em",
@@ -6768,6 +7770,9 @@
    "slug": "in-rooza-ali-yasini",
    "title": "این روزا",
    "artist": "علی یاسینی",
+   "artists": [
+    "علی یاسینی"
+   ],
    "titleEn": "In Rooza",
    "artistEn": "Ali Yasini",
    "key": "Gm",
@@ -6787,6 +7792,9 @@
    "slug": "roo-rast-mehrzad-amirkhani",
    "title": "رو راست",
    "artist": "مهرزاد امیرخانی",
+   "artists": [
+    "مهرزاد امیرخانی"
+   ],
    "titleEn": "Roo Rast",
    "artistEn": "Mehrzad Amirkhani",
    "key": "Bbm",
@@ -6807,6 +7815,9 @@
    "slug": "hatta-age-pir-am-beshi-maziar-fallahi",
    "title": "حتی اگه پیرم بشی",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "Hatta Age Pir-am Beshi",
    "artistEn": "Maziar Fallahi",
    "key": "Am",
@@ -6829,6 +7840,9 @@
    "slug": "are-ya-na-reza-sadeghi",
    "title": "آره یا نه",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Are Ya Na",
    "artistEn": "Reza Sadeghi",
    "key": "Bm",
@@ -6851,6 +7865,9 @@
    "slug": "shayad-oonam-babak-mafi",
    "title": "شاید اونم",
    "artist": "بابک مافی",
+   "artists": [
+    "بابک مافی"
+   ],
    "titleEn": "Shayad Oonam",
    "artistEn": "Babak Mafi",
    "key": "F#m",
@@ -6872,6 +7889,9 @@
    "slug": "sheydaei-babak-jahanbakhsh",
    "title": "شیدایی",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Sheydaei",
    "artistEn": "Babak Jahanbakhsh",
    "key": "Bm",
@@ -6895,6 +7915,9 @@
    "slug": "yek-eshgh-o-nesf-masih",
    "title": "یک عشق و نصف",
    "artist": "مسیح",
+   "artists": [
+    "مسیح"
+   ],
    "titleEn": "Yek Eshgh-o Nesf",
    "artistEn": "Masih",
    "key": "Cm",
@@ -6915,6 +7938,9 @@
    "slug": "che-shod-mohsen-chavoshi",
    "title": "چه شد",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "Che Shod",
    "artistEn": "Mohsen Chavoshi",
    "key": "Ab",
@@ -6937,6 +7963,9 @@
    "slug": "yalda-aref-alizadeh",
    "title": "یلدا",
    "artist": "عارف علیزاده",
+   "artists": [
+    "عارف علیزاده"
+   ],
    "titleEn": "Yalda",
    "artistEn": "Aref Alizadeh",
    "key": "Gm",
@@ -6956,6 +7985,9 @@
    "slug": "padshah-e-ghalbam-ali-lohrasbi",
    "title": "پادشاه قلبم",
    "artist": "علی لهراسبی",
+   "artists": [
+    "علی لهراسبی"
+   ],
    "titleEn": "Padshah-e Ghalbam",
    "artistEn": "Ali Lohrasbi",
    "key": "Em",
@@ -6978,6 +8010,9 @@
    "slug": "aroosak-meysam-ebrahimi",
    "title": "عروسک",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "Aroosak",
    "artistEn": "Meysam Ebrahimi",
    "key": "D#m",
@@ -6999,6 +8034,9 @@
    "slug": "bilmece-ilyas-yalcintas",
    "title": "Bilmece",
    "artist": "İlyas Yalçıntaş",
+   "artists": [
+    "İlyas Yalçıntaş"
+   ],
    "titleEn": "Bilmece",
    "artistEn": "İlyas Yalçıntaş",
    "key": "F#m",
@@ -7019,6 +8057,9 @@
    "slug": "khoone-ye-arezoo-moein",
    "title": "خونه ی آرزو",
    "artist": "معین",
+   "artists": [
+    "معین"
+   ],
    "titleEn": "Khoone-ye Arezoo",
    "artistEn": "Moein",
    "key": "Bbm",
@@ -7041,6 +8082,9 @@
    "slug": "kooh-shadmehr-aghili",
    "title": "کوه",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Kooh",
    "artistEn": "Shadmehr Aghili",
    "key": "Gm",
@@ -7063,6 +8107,9 @@
    "slug": "che-begooyam-salar-aghili",
    "title": "چه بگویم",
    "artist": "سالار عقیلی",
+   "artists": [
+    "سالار عقیلی"
+   ],
    "titleEn": "Che Begooyam",
    "artistEn": "Salar Aghili",
    "key": "Cm",
@@ -7084,6 +8131,9 @@
    "slug": "negar-ehaam",
    "title": "نگار",
    "artist": "ایهام",
+   "artists": [
+    "ایهام"
+   ],
    "titleEn": "Negar",
    "artistEn": "Ehaam",
    "key": "Bbm",
@@ -7106,6 +8156,9 @@
    "slug": "janjal-hamid-hirad",
    "title": "جنجال",
    "artist": "حمید هیراد",
+   "artists": [
+    "حمید هیراد"
+   ],
    "titleEn": "Janjal",
    "artistEn": "Hamid Hirad",
    "key": "Cm",
@@ -7126,6 +8179,9 @@
    "slug": "bazandeh-saren",
    "title": "بازنده",
    "artist": "سارن",
+   "artists": [
+    "سارن"
+   ],
    "titleEn": "Bazandeh",
    "artistEn": "Saren",
    "key": "Dm",
@@ -7145,6 +8201,9 @@
    "slug": "bebar-be-nam-e-khodavandat-mohsen-chavoshi",
    "title": "ببر به نام خداوندت",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "Bebar be Nam-e Khodavandat",
    "artistEn": "Mohsen Chavoshi",
    "key": "D#m",
@@ -7165,6 +8224,9 @@
    "slug": "historia-de-un-amor-faramarz-aslani",
    "title": "Historia De Un Amor",
    "artist": "فرامرز اصلانی",
+   "artists": [
+    "فرامرز اصلانی"
+   ],
    "titleEn": "Historia De Un Amor",
    "artistEn": "Faramarz Aslani",
    "key": "Em",
@@ -7187,6 +8249,9 @@
    "slug": "deltangi-hani-mojtahedi",
    "title": "دلتنگی",
    "artist": "هانی مجتهدی",
+   "artists": [
+    "هانی مجتهدی"
+   ],
    "titleEn": "Deltangi",
    "artistEn": "Hani Mojtahedi",
    "key": "Cm",
@@ -7207,6 +8272,9 @@
    "slug": "divoone-ye-doost-dashtani-alireza-talischi",
    "title": "دیوونه ی دوست داشتنی",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "Divoone-ye Doost Dashtani",
    "artistEn": "Alireza Talischi",
    "key": "Bm",
@@ -7228,6 +8296,9 @@
    "slug": "khatereh-masoud-sadeghloo",
    "title": "خاطره",
    "artist": "مسعود صادقلو",
+   "artists": [
+    "مسعود صادقلو"
+   ],
    "titleEn": "Khatereh",
    "artistEn": "Masoud Sadeghloo",
    "key": "Am",
@@ -7248,6 +8319,9 @@
    "slug": "roo-to-hassasam-maziar-fallahi",
    "title": "رو تو حساسم",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "Roo To Hassasam",
    "artistEn": "Maziar Fallahi",
    "key": "Bbm",
@@ -7270,6 +8344,9 @@
    "slug": "ye-khooneh-omid-afkham",
    "title": "یه خونه",
    "artist": "امید افخم",
+   "artists": [
+    "امید افخم"
+   ],
    "titleEn": "Ye Khooneh",
    "artistEn": "Omid Afkham",
    "key": "Bbm",
@@ -7294,6 +8371,9 @@
    "slug": "ta-oomadi-emo-band",
    "title": "تا اومدی",
    "artist": "امو بند",
+   "artists": [
+    "امو بند"
+   ],
    "titleEn": "Ta Oomadi",
    "artistEn": "Emo Band",
    "key": "Bm",
@@ -7314,6 +8394,9 @@
    "slug": "asheghiyat-reza-sadeghi",
    "title": "عاشقیت",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Asheghiyat",
    "artistEn": "Reza Sadeghi",
    "key": "Fm",
@@ -7336,6 +8419,9 @@
    "slug": "etefaghi-nist-fereydoun-asraei",
    "title": "اتفاقی نیست",
    "artist": "فریدون آسرایی",
+   "artists": [
+    "فریدون آسرایی"
+   ],
    "titleEn": "Etefaghi Nist",
    "artistEn": "Fereydoun Asraei",
    "key": "Bm",
@@ -7357,6 +8443,9 @@
    "slug": "donya-ba-to-nima-masiha",
    "title": "دنیا با تو",
    "artist": "نیما مسیحا",
+   "artists": [
+    "نیما مسیحا"
+   ],
    "titleEn": "Donya Ba To",
    "artistEn": "Nima Masiha",
    "key": "Gm",
@@ -7379,6 +8468,9 @@
    "slug": "delbar-jan-shahab-mozaffari",
    "title": "دلبر جان",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Delbar Jan",
    "artistEn": "Shahab Mozaffari",
    "key": "C#m",
@@ -7400,6 +8492,9 @@
    "slug": "baz-dareh-baroon-migireh-ali-hyper",
    "title": "باز داره بارون میگیره",
    "artist": "علی هایپر",
+   "artists": [
+    "علی هایپر"
+   ],
    "titleEn": "Baz Dareh Baroon Migireh",
    "artistEn": "Ali Hyper",
    "key": "Gm",
@@ -7422,6 +8517,9 @@
    "slug": "gol-e-ghermez-farzad-farrokh",
    "title": "گل قرمز",
    "artist": "فرزاد فرخ",
+   "artists": [
+    "فرزاد فرخ"
+   ],
    "titleEn": "Gol-e Ghermez",
    "artistEn": "Farzad Farrokh",
    "key": "Bbm",
@@ -7443,6 +8541,9 @@
    "slug": "daram-ashegh-misham-ashvan",
    "title": "دارم عاشق میشم",
    "artist": "اشوان",
+   "artists": [
+    "اشوان"
+   ],
    "titleEn": "Daram Ashegh Misham",
    "artistEn": "Ashvan",
    "key": "Bm",
@@ -7464,6 +8565,9 @@
    "slug": "ta-key-farshid-adhami",
    "title": "تا کی",
    "artist": "فرشید ادهمی",
+   "artists": [
+    "فرشید ادهمی"
+   ],
    "titleEn": "Ta Key",
    "artistEn": "Farshid Adhami",
    "key": "Bbm",
@@ -7485,6 +8589,9 @@
    "slug": "mishi-fadaash-mohsen-ebrahimzadeh",
    "title": "میشی فداش",
    "artist": "محسن ابراهیم‌زاده",
+   "artists": [
+    "محسن ابراهیم‌زاده"
+   ],
    "titleEn": "Mishi Fadaash",
    "artistEn": "Mohsen Ebrahimzadeh",
    "key": "Fm",
@@ -7505,6 +8612,9 @@
    "slug": "koja-donbalet-begardam-farzad-farzin",
    "title": "کجا دنبالت بگردم",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Koja Donbalet Begardam",
    "artistEn": "Farzad Farzin",
    "key": "C#m",
@@ -7528,6 +8638,9 @@
    "slug": "man-be-jahannam-farzad-farzin",
    "title": "من به جهنم",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Man Be Jahannam",
    "artistEn": "Farzad Farzin",
    "key": "Bm",
@@ -7550,6 +8663,9 @@
    "slug": "roozegar-badiyeh-amir-azimi",
    "title": "روزگار بدیه",
    "artist": "امیر عظیمی",
+   "artists": [
+    "امیر عظیمی"
+   ],
    "titleEn": "Roozegar Badiyeh",
    "artistEn": "Amir Azimi",
    "key": "C#m",
@@ -7572,6 +8688,9 @@
    "slug": "del-e-man-farzad-farzin",
    "title": "دل من",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Del-e Man",
    "artistEn": "Farzad Farzin",
    "key": "Gm",
@@ -7592,6 +8711,9 @@
    "slug": "shomal-farzad-farzin",
    "title": "شمال",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Shomal",
    "artistEn": "Farzad Farzin",
    "key": "Bbm",
@@ -7615,6 +8737,9 @@
    "slug": "khandehaye-to-farzad-farzin",
    "title": "خنده‌های تو",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Khandehaye To",
    "artistEn": "Farzad Farzin",
    "key": "Fm",
@@ -7637,6 +8762,9 @@
    "slug": "zendegi-mohammad-alizadeh",
    "title": "زندگی",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "Zendegi",
    "artistEn": "Mohammad Alizadeh",
    "key": "Fm",
@@ -7658,6 +8786,9 @@
    "slug": "delet-nakhad-garsha-rezaei",
    "title": "دلت نخواد",
    "artist": "گرشا رضایی",
+   "artists": [
+    "گرشا رضایی"
+   ],
    "titleEn": "Delet Nakhad",
    "artistEn": "Garsha Rezaei",
    "key": "G#m",
@@ -7679,6 +8810,9 @@
    "slug": "ye-khahesh-farzad-farzin",
    "title": "یه خواهش",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Ye Khahesh",
    "artistEn": "Farzad Farzin",
    "key": "Em",
@@ -7700,6 +8834,9 @@
    "slug": "behtarin-vaght-siamak-abbasi",
    "title": "بهترین وقت",
    "artist": "سیامک عباسی",
+   "artists": [
+    "سیامک عباسی"
+   ],
    "titleEn": "Behtarin Vaght",
    "artistEn": "Siamak Abbasi",
    "key": "Am",
@@ -7720,6 +8857,9 @@
    "slug": "pianist-reza-yazdani",
    "title": "پیانیست",
    "artist": "رضا یزدانی",
+   "artists": [
+    "رضا یزدانی"
+   ],
    "titleEn": "Pianist",
    "artistEn": "Reza Yazdani",
    "key": "Dm",
@@ -7741,6 +8881,9 @@
    "slug": "eshgh-e-bachegi-ahmad-safaei",
    "title": "عشق بچگی",
    "artist": "احمد صفایی",
+   "artists": [
+    "احمد صفایی"
+   ],
    "titleEn": "Eshgh-e Bachegi",
    "artistEn": "Ahmad Safaei",
    "key": "D#m",
@@ -7760,6 +8903,9 @@
    "slug": "nafas-reza-sadeghi",
    "title": "نفس",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Nafas",
    "artistEn": "Reza Sadeghi",
    "key": "Am",
@@ -7781,6 +8927,9 @@
    "slug": "miram-pey-e-karam-alireza-talischi",
    "title": "میرم پی کارم",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "Miram Pey-e Karam",
    "artistEn": "Alireza Talischi",
    "key": "Bm",
@@ -7801,6 +8950,9 @@
    "slug": "halam-kharabeh-seven-band",
    "title": "حالم خرابه",
    "artist": "سون بند",
+   "artists": [
+    "سون بند"
+   ],
    "titleEn": "Halam Kharabeh",
    "artistEn": "Seven Band",
    "key": "Bm",
@@ -7823,6 +8975,9 @@
    "slug": "naro-garsha-rezaei",
    "title": "نرو",
    "artist": "گرشا رضایی",
+   "artists": [
+    "گرشا رضایی"
+   ],
    "titleEn": "Naro",
    "artistEn": "Garsha Rezaei",
    "key": "Bbm",
@@ -7843,6 +8998,9 @@
    "slug": "rah-bia-ali-yasini",
    "title": "راه بیا",
    "artist": "علی یاسینی",
+   "artists": [
+    "علی یاسینی"
+   ],
    "titleEn": "Rah Bia",
    "artistEn": "Ali Yasini",
    "key": "Am",
@@ -7863,6 +9021,9 @@
    "slug": "depress-morteza-ashrafi",
    "title": "دپرس",
    "artist": "مرتضی اشرفی",
+   "artists": [
+    "مرتضی اشرفی"
+   ],
    "titleEn": "Depress",
    "artistEn": "Morteza Ashrafi",
    "key": "Gm",
@@ -7884,6 +9045,9 @@
    "slug": "kheyli-mamnoon-afshin-azari",
    "title": "خیلی ممنون",
    "artist": "افشین آذری",
+   "artists": [
+    "افشین آذری"
+   ],
    "titleEn": "Kheyli Mamnoon",
    "artistEn": "Afshin Azari",
    "key": "Eb",
@@ -7905,6 +9069,9 @@
    "slug": "enferadi-hamid-hirad",
    "title": "انفرادی",
    "artist": "حمید هیراد",
+   "artists": [
+    "حمید هیراد"
+   ],
    "titleEn": "Enferadi",
    "artistEn": "Hamid Hiraad",
    "key": "C#m",
@@ -7925,6 +9092,9 @@
    "slug": "doroughe-mehdi-ahmadvand",
    "title": "دروغه",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "Doroughe",
    "artistEn": "Mehdi Ahmadvand",
    "key": "Fm",
@@ -7943,6 +9113,9 @@
    "slug": "gerdab-ehsan-khajeh-amiri",
    "title": "گرداب",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Gerdab",
    "artistEn": "Ehsan Khajeh Amiri",
    "key": "Cm",
@@ -7964,6 +9137,9 @@
    "slug": "kook-e-halam-sina-derakhshandeh",
    "title": "کوک حالم",
    "artist": "سینا درخشنده",
+   "artists": [
+    "سینا درخشنده"
+   ],
    "titleEn": "Kook-e Halam",
    "artistEn": "Sina Derakhshandeh",
    "key": "Bbm",
@@ -7985,6 +9161,9 @@
    "slug": "divoone-man-macan-band",
    "title": "دیوونه من",
    "artist": "ماکان بند",
+   "artists": [
+    "ماکان بند"
+   ],
    "titleEn": "Divoone Man",
    "artistEn": "Macan Band",
    "key": "Am",
@@ -8006,6 +9185,9 @@
    "slug": "molaghati-rastak",
    "title": "ملاقاتی",
    "artist": "رستاک",
+   "artists": [
+    "رستاک"
+   ],
    "titleEn": "Molaghati",
    "artistEn": "Rastaak",
    "key": "Bm",
@@ -8026,6 +9208,9 @@
    "slug": "kooch-hamid-hami",
    "title": "کوچ",
    "artist": "حمید حامی",
+   "artists": [
+    "حمید حامی"
+   ],
    "titleEn": "Kooch",
    "artistEn": "Hamid Hami",
    "key": "Em",
@@ -8049,6 +9234,9 @@
    "slug": "divar-farzad-farrokh",
    "title": "دیوار",
    "artist": "فرزاد فرخ",
+   "artists": [
+    "فرزاد فرخ"
+   ],
    "titleEn": "Divar",
    "artistEn": "Farzad Farrokh",
    "key": "Fm",
@@ -8068,6 +9256,9 @@
    "slug": "leyli-bi-eshgh-hoorosh-band",
    "title": "لیلی بی عشق",
    "artist": "هوروش بند",
+   "artists": [
+    "هوروش بند"
+   ],
    "titleEn": "Leyli Bi Eshgh",
    "artistEn": "Hoorosh Band",
    "key": "Em",
@@ -8089,6 +9280,9 @@
    "slug": "lanati-farzad-farzin",
    "title": "لعنتی",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Lanati",
    "artistEn": "Farzad Farzin",
    "key": "Dm",
@@ -8112,6 +9306,9 @@
    "slug": "kooh-siamak-abbasi",
    "title": "کوه",
    "artist": "سیامک عباسی",
+   "artists": [
+    "سیامک عباسی"
+   ],
    "titleEn": "Kooh",
    "artistEn": "Siamak Abbasi",
    "key": "Dm",
@@ -8134,6 +9331,9 @@
    "slug": "zadi-par-masih-arash",
    "title": "زدی پر",
    "artist": "مسیح و آرش",
+   "artists": [
+    "مسیح و آرش"
+   ],
    "titleEn": "Zadi Par",
    "artistEn": "Masih & Arash",
    "key": "Am",
@@ -8152,6 +9352,9 @@
    "slug": "tavalod-ashvan",
    "title": "تولد",
    "artist": "اشوان",
+   "artists": [
+    "اشوان"
+   ],
    "titleEn": "Tavalod",
    "artistEn": "Ashvan",
    "key": "F#m",
@@ -8173,6 +9376,9 @@
    "slug": "amoo-zanjir-baf-mohsen-chavoshi",
    "title": "عمو زنجیر باف",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "Amoo Zanjir Baf",
    "artistEn": "Mohsen Chavoshi",
    "key": "D#m",
@@ -8194,6 +9400,9 @@
    "slug": "banooye-moo-boland-valayar",
    "title": "بانوی مو بلند",
    "artist": "والایار",
+   "artists": [
+    "والایار"
+   ],
    "titleEn": "Banooye Moo Boland",
    "artistEn": "Valayar",
    "key": "Gm",
@@ -8213,6 +9422,9 @@
    "slug": "oomadi-pisham-milad-babaei",
    "title": "اومدی پیشم",
    "artist": "میلاد بابایی",
+   "artists": [
+    "میلاد بابایی"
+   ],
    "titleEn": "Oomadi Pisham",
    "artistEn": "Milad Babaei",
    "key": "Am",
@@ -8233,6 +9445,9 @@
    "slug": "nasihat-aref",
    "title": "نصیحت",
    "artist": "عارف",
+   "artists": [
+    "عارف"
+   ],
    "titleEn": "Nasihat",
    "artistEn": "Aref",
    "key": "Fm",
@@ -8253,6 +9468,9 @@
    "slug": "khastam-sahar",
    "title": "خستم",
    "artist": "سحر",
+   "artists": [
+    "سحر"
+   ],
    "titleEn": "Khastam",
    "artistEn": "Sahar",
    "key": "Gm",
@@ -8275,6 +9493,9 @@
    "slug": "begoo-ke-yadete-pouya-bayati",
    "title": "بگو که یادته",
    "artist": "پویا بیاتی",
+   "artists": [
+    "پویا بیاتی"
+   ],
    "titleEn": "Begoo Ke Yadete",
    "artistEn": "Pouya Bayati",
    "key": "Bm",
@@ -8295,6 +9516,9 @@
    "slug": "khandehamo-doost-dasht-ali-yasini",
    "title": "خنده هامو دوست داشت",
    "artist": "علی یاسینی",
+   "artists": [
+    "علی یاسینی"
+   ],
    "titleEn": "Khandehamo Doost Dasht",
    "artistEn": "Ali Yasini",
    "key": "Bbm",
@@ -8315,6 +9539,9 @@
    "slug": "doorit-adat-mishe-mehdi-jahani",
    "title": "دوریت عادت میشه",
    "artist": "مهدی جهانی",
+   "artists": [
+    "مهدی جهانی"
+   ],
    "titleEn": "Doorit Adat Mishe",
    "artistEn": "Mehdi Jahani",
    "key": "Bm",
@@ -8337,6 +9564,9 @@
    "slug": "dard-e-del-mohsen-ebrahimzadeh",
    "title": "درد دل",
    "artist": "محسن ابراهیم‌زاده",
+   "artists": [
+    "محسن ابراهیم‌زاده"
+   ],
    "titleEn": "Dard-e Del",
    "artistEn": "Mohsen Ebrahimzadeh",
    "key": "G#m",
@@ -8357,6 +9587,9 @@
    "slug": "paryzad-babak-jahanbakhsh",
    "title": "پریزاد",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Paryzad",
    "artistEn": "Babak Jahanbakhsh",
    "key": "C#m",
@@ -8379,6 +9612,9 @@
    "slug": "nime-jan-hamid-hirad",
    "title": "نیمه جان",
    "artist": "حمید هیراد",
+   "artists": [
+    "حمید هیراد"
+   ],
    "titleEn": "Nime Jan",
    "artistEn": "Hamid Hiraad",
    "key": "Fm",
@@ -8401,6 +9637,9 @@
    "slug": "to-bi-man-shadmehr-aghili",
    "title": "تو بی من",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "To Bi Man",
    "artistEn": "Shadmehr Aghili",
    "key": "Am",
@@ -8423,6 +9662,9 @@
    "slug": "delbarito-kamtaresh-kon-shahab-mozaffari",
    "title": "دلبریتو کمترش کن",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Delbarito Kamtaresh Kon",
    "artistEn": "Shahab Mozaffari",
    "key": "G#m",
@@ -8444,6 +9686,9 @@
    "slug": "havvaye-man-babak-jahanbakhsh",
    "title": "حوای من",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Havvaye Man",
    "artistEn": "Babak Jahanbakhsh",
    "key": "A#m",
@@ -8465,6 +9710,9 @@
    "slug": "sedaye-baroon-amirabbas-golab",
    "title": "صدای بارون",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "Sedaye Baroon",
    "artistEn": "Amirabbas Golab",
    "key": "Em",
@@ -8485,6 +9733,9 @@
    "slug": "baad-az-to-masih-arash",
    "title": "بعد از تو",
    "artist": "مسیح و آرش",
+   "artists": [
+    "مسیح و آرش"
+   ],
    "titleEn": "Baad Az To",
    "artistEn": "Masih & Arash",
    "key": "Bbm",
@@ -8505,6 +9756,9 @@
    "slug": "ghol-siavash-ghomayshi",
    "title": "قول",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Ghol",
    "artistEn": "Siavash Ghomayshi",
    "key": "Bbm",
@@ -8524,6 +9778,9 @@
    "slug": "nazdikaye-paeez-sina-shabankhani",
    "title": "نزدیکای پاییز",
    "artist": "سینا شعبانخانی",
+   "artists": [
+    "سینا شعبانخانی"
+   ],
    "titleEn": "Nazdikaye Paeez",
    "artistEn": "Sina Shabankhani",
    "key": "Gm",
@@ -8545,6 +9802,9 @@
    "slug": "monzavi-rastak",
    "title": "منزوی",
    "artist": "رستاک",
+   "artists": [
+    "رستاک"
+   ],
    "titleEn": "Monzavi",
    "artistEn": "Rastaak",
    "key": "Am",
@@ -8567,6 +9827,9 @@
    "slug": "ravani-amin-ghobad",
    "title": "روانی",
    "artist": "امین قباد",
+   "artists": [
+    "امین قباد"
+   ],
    "titleEn": "Ravani",
    "artistEn": "Amin Ghobad",
    "key": "Bbm",
@@ -8588,6 +9851,9 @@
    "slug": "eshgh-siamak-abbasi",
    "title": "عشق",
    "artist": "سیامک عباسی",
+   "artists": [
+    "سیامک عباسی"
+   ],
    "titleEn": "Eshgh",
    "artistEn": "Siamak Abbasi",
    "key": "Fm",
@@ -8610,6 +9876,9 @@
    "slug": "ye-lahze-negam-kon-macan-band",
    "title": "یه لحظه نگام کن",
    "artist": "ماکان بند",
+   "artists": [
+    "ماکان بند"
+   ],
    "titleEn": "Ye Lahze Negam Kon",
    "artistEn": "Macan Band",
    "key": "Bbm",
@@ -8630,6 +9899,9 @@
    "slug": "daram-vasat-morteza-ashrafi",
    "title": "دارم واست",
    "artist": "مرتضی اشرفی",
+   "artists": [
+    "مرتضی اشرفی"
+   ],
    "titleEn": "Daram Vasat",
    "artistEn": "Morteza Ashrafi",
    "key": "Gm",
@@ -8652,6 +9924,9 @@
    "slug": "namoond-o-raft-emo-band",
    "title": "نموند و رفت",
    "artist": "امو بند",
+   "artists": [
+    "امو بند"
+   ],
    "titleEn": "Namoond o Raft",
    "artistEn": "Emo Band",
    "key": "F#m",
@@ -8673,6 +9948,9 @@
    "slug": "baad-e-to-ali-yasini",
    "title": "بعد تو",
    "artist": "علی یاسینی",
+   "artists": [
+    "علی یاسینی"
+   ],
    "titleEn": "Baad-e To",
    "artistEn": "Ali Yasini",
    "key": "Bbm",
@@ -8694,6 +9972,9 @@
    "slug": "shookhiye-mage-hamid-hirad",
    "title": "شوخیه مگه",
    "artist": "حمید هیراد",
+   "artists": [
+    "حمید هیراد"
+   ],
    "titleEn": "Shookhiye Mage",
    "artistEn": "Hamid Hiraad",
    "key": "Am",
@@ -8715,6 +9996,9 @@
    "slug": "sarnevesht-shadmehr-aghili",
    "title": "سرنوشت",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Sarnevesht",
    "artistEn": "Shadmehr Aghili",
    "key": "Em",
@@ -8736,6 +10020,9 @@
    "slug": "etefaghi-didamet-alireza-talischi",
    "title": "اتفاقی دیدمت",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "Etefaghi Didamet",
    "artistEn": "Alireza Talischi",
    "key": "Cm",
@@ -8757,6 +10044,9 @@
    "slug": "aroome-del-masih-arash",
    "title": "آروم دل",
    "artist": "مسیح و آرش",
+   "artists": [
+    "مسیح و آرش"
+   ],
    "titleEn": "Aroome Del",
    "artistEn": "Masih & Arash",
    "key": "Gm",
@@ -8778,6 +10068,9 @@
    "slug": "ay-eshgham-mansour",
    "title": "آی عشقم",
    "artist": "منصور",
+   "artists": [
+    "منصور"
+   ],
    "titleEn": "Ay Eshgham",
    "artistEn": "Mansour",
    "key": "Dm",
@@ -8799,6 +10092,9 @@
    "slug": "khalie-jaye-to-hoorosh-band",
    "title": "خالیه جای تو",
    "artist": "هوروش بند",
+   "artists": [
+    "هوروش بند"
+   ],
    "titleEn": "Khalie Jaye To",
    "artistEn": "Hoorosh Band",
    "key": "Cm",
@@ -8819,6 +10115,9 @@
    "slug": "agha-komak-kon-amir-tataloo",
    "title": "آقا کمک کن",
    "artist": "امیر تتلو",
+   "artists": [
+    "امیر تتلو"
+   ],
    "titleEn": "Agha Komak Kon",
    "artistEn": "Amir Tataloo",
    "key": "Gm",
@@ -8839,6 +10138,9 @@
    "slug": "in-khiaboona-macan-band",
    "title": "این خیابونا",
    "artist": "ماکان بند",
+   "artists": [
+    "ماکان بند"
+   ],
    "titleEn": "In Khiaboona",
    "artistEn": "Macan Band",
    "key": "F#m",
@@ -8859,6 +10161,9 @@
    "slug": "ye-fekri-kon-baram-hossein-tavakoli",
    "title": "یه فکری کن برام",
    "artist": "حسین توکلی",
+   "artists": [
+    "حسین توکلی"
+   ],
    "titleEn": "Ye Fekri Kon Baram",
    "artistEn": "Hossein Tavakoli",
    "key": "Cm",
@@ -8881,6 +10186,9 @@
    "slug": "nazar-beram-ali-abdolmaleki",
    "title": "نذار برم",
    "artist": "علی عبدالمالکی",
+   "artists": [
+    "علی عبدالمالکی"
+   ],
    "titleEn": "Nazar Beram",
    "artistEn": "Ali Abdolmaleki",
    "key": "Bm",
@@ -8902,6 +10210,9 @@
    "slug": "chamedoon-rastak",
    "title": "چمدون",
    "artist": "رستاک",
+   "artists": [
+    "رستاک"
+   ],
    "titleEn": "Chamedoon",
    "artistEn": "Rastaak",
    "key": "Bm",
@@ -8922,6 +10233,9 @@
    "slug": "nago-barmigardi-edi-attar",
    "title": "نگو بر میگردی",
    "artist": "ادی عطار",
+   "artists": [
+    "ادی عطار"
+   ],
    "titleEn": "Nago Barmigardi",
    "artistEn": "Edi Attar",
    "key": "G#m",
@@ -8942,6 +10256,9 @@
    "slug": "cheshme-to-mehdi-yarrahi",
    "title": "چشم تو",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "Cheshme To",
    "artistEn": "Mehdi Yarrahi",
    "key": "C#m",
@@ -8965,6 +10282,9 @@
    "slug": "sadas-amirabbas-golab",
    "title": "سادس",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "Sadas",
    "artistEn": "Amirabbas Golab",
    "key": "Bm",
@@ -8986,6 +10306,9 @@
    "slug": "behtarin-etefagh-emo-band",
    "title": "بهترین اتفاق",
    "artist": "امو بند",
+   "artists": [
+    "امو بند"
+   ],
    "titleEn": "Behtarin Etefagh",
    "artistEn": "Emo Band",
    "key": "C#m",
@@ -9006,6 +10329,9 @@
    "slug": "ghose-nakhor-moein-rahbar",
    "title": "غصه نخور",
    "artist": "معین راهبر",
+   "artists": [
+    "معین راهبر"
+   ],
    "titleEn": "Ghose Nakhor",
    "artistEn": "Moein Rahbar",
    "key": "Cm",
@@ -9027,6 +10353,9 @@
    "slug": "shomal-amin-rostami",
    "title": "شمال",
    "artist": "امین رستمی",
+   "artists": [
+    "امین رستمی"
+   ],
    "titleEn": "Shomal",
    "artistEn": "Amin Rostami",
    "key": "Em",
@@ -9047,6 +10376,9 @@
    "slug": "mazerat-shahab-mozaffari",
    "title": "معذرت",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Mazerat",
    "artistEn": "Shahab Mozaffari",
    "key": "C#m",
@@ -9070,6 +10402,9 @@
    "slug": "vay-dele-bighararam-behnam-bani",
    "title": "وای دل بی قرارم",
    "artist": "بهنام بانی",
+   "artists": [
+    "بهنام بانی"
+   ],
    "titleEn": "Vay Dele Bighararam",
    "artistEn": "Behnam Bani",
    "key": "Bm",
@@ -9090,6 +10425,9 @@
    "slug": "paeez-amin-bani",
    "title": "پاییز",
    "artist": "امین بانی",
+   "artists": [
+    "امین بانی"
+   ],
    "titleEn": "Paeez",
    "artistEn": "Amin Bani",
    "key": "D#m",
@@ -9110,6 +10448,9 @@
    "slug": "kar-dadi-dastam-puzzle-band",
    "title": "کار دادی دستم",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "Kar Dadi Dastam",
    "artistEn": "Puzzle Band",
    "key": "G#m",
@@ -9130,6 +10471,9 @@
    "slug": "ghalb-e-man-shadmehr-aghili",
    "title": "قلب من",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Ghalb-e Man",
    "artistEn": "Shadmehr Aghili",
    "key": "Dm",
@@ -9151,6 +10495,9 @@
    "slug": "baziche-macan-band",
    "title": "بازیچه",
    "artist": "ماکان بند",
+   "artists": [
+    "ماکان بند"
+   ],
    "titleEn": "Baziche",
    "artistEn": "Macan Band",
    "key": "Am",
@@ -9170,6 +10517,9 @@
    "slug": "ba-to-aroomam-macan-band",
    "title": "با تو آرومم",
    "artist": "ماکان بند",
+   "artists": [
+    "ماکان بند"
+   ],
    "titleEn": "Ba To Aroomam",
    "artistEn": "Macan Band",
    "key": "Dm",
@@ -9190,6 +10540,9 @@
    "slug": "divoone-bazi-macan-band",
    "title": "دیوونه بازی",
    "artist": "ماکان بند",
+   "artists": [
+    "ماکان بند"
+   ],
    "titleEn": "Divoone Bazi",
    "artistEn": "Macan Band",
    "key": "Dm",
@@ -9213,6 +10566,9 @@
    "slug": "deli-alireza-talischi",
    "title": "دلی",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "Deli",
    "artistEn": "Alireza Talischi",
    "key": "Am",
@@ -9235,6 +10591,9 @@
    "slug": "shik-macan-band",
    "title": "شیک",
    "artist": "ماکان بند",
+   "artists": [
+    "ماکان بند"
+   ],
    "titleEn": "Shik",
    "artistEn": "Macan Band",
    "key": "Em",
@@ -9256,6 +10615,9 @@
    "slug": "asheghane-hamed-homayoun",
    "title": "عاشقانه",
    "artist": "حامد همایون",
+   "artists": [
+    "حامد همایون"
+   ],
    "titleEn": "Asheghane",
    "artistEn": "Hamed Homayoun",
    "key": "Am",
@@ -9280,6 +10642,9 @@
    "slug": "negah-e-to-meysam-ebrahimi",
    "title": "نگاه تو",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "Negah-e To",
    "artistEn": "Meysam Ebrahimi",
    "key": "C#m",
@@ -9301,6 +10666,9 @@
    "slug": "divoone-farzad-farzin",
    "title": "دیوونه",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Divoone",
    "artistEn": "Farzad Farzin",
    "key": "Cm",
@@ -9323,6 +10691,9 @@
    "slug": "leylaye-man-koo-hamid-hami",
    "title": "لیلای من کو",
    "artist": "حمید حامی",
+   "artists": [
+    "حمید حامی"
+   ],
    "titleEn": "Leylaye Man Koo",
    "artistEn": "Hamid Hami",
    "key": "Bm",
@@ -9343,6 +10714,9 @@
    "slug": "akharin-baroon-mehdi-babadoust",
    "title": "آخرین بارون",
    "artist": "مهدی بابادوست",
+   "artists": [
+    "مهدی بابادوست"
+   ],
    "titleEn": "Akharin Baroon",
    "artistEn": "Mehdi Babadoost",
    "key": "Bm",
@@ -9364,6 +10738,9 @@
    "slug": "gerye-nakon-hamed-mahzarnia",
    "title": "گریه نکن",
    "artist": "حامد محضرنیا",
+   "artists": [
+    "حامد محضرنیا"
+   ],
    "titleEn": "Gerye Nakon",
    "artistEn": "Hamed Mahzarnia",
    "key": "Cm",
@@ -9386,6 +10763,10 @@
    "slug": "to-ke-hassasi-babak-jahanbakhsh-reza-sadeghi",
    "title": "تو که حساسی",
    "artist": "بابک جهانبخش و رضا صادقی",
+   "artists": [
+    "بابک جهانبخش",
+    "رضا صادقی"
+   ],
    "titleEn": "To Ke Hassasi",
    "artistEn": "Babak Jahanbakhsh & Reza Sadeghi",
    "key": "Am",
@@ -9408,6 +10789,9 @@
    "slug": "bist-o-yek-rooz-baad-mehdi-yarrahi",
    "title": "بیست و یک روز بعد",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "Bist o Yek Rooz Baad",
    "artistEn": "Mehdi Yarrahi",
    "key": "Em",
@@ -9429,6 +10813,9 @@
    "slug": "midoonestam-miri-zaniar",
    "title": "میدونستم میری",
    "artist": "زانیار",
+   "artists": [
+    "زانیار"
+   ],
    "titleEn": "Midoonestam Miri",
    "artistEn": "Xaniar Khosravi",
    "key": "F#m",
@@ -9451,6 +10838,9 @@
    "slug": "jodaei-shahab-mozaffari",
    "title": "جدایی",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Jodaei",
    "artistEn": "Shahab Mozaffari",
    "key": "Am",
@@ -9471,6 +10861,9 @@
    "slug": "del-e-divoone-farshid-adhami",
    "title": "دل دیوونه",
    "artist": "فرشید ادهمی",
+   "artists": [
+    "فرشید ادهمی"
+   ],
    "titleEn": "Del-e Divoone",
    "artistEn": "Farshid Adhami",
    "key": "G#m",
@@ -9493,6 +10886,9 @@
    "slug": "gisoo-fereydoun-asraei",
    "title": "گیسو",
    "artist": "فریدون آسرایی",
+   "artists": [
+    "فریدون آسرایی"
+   ],
    "titleEn": "Gisoo",
    "artistEn": "Fereydoun Asraei",
    "key": "Dm",
@@ -9514,6 +10910,10 @@
    "slug": "yeho-mizare-mire-ramin-bibak-karoel",
    "title": "یهو میذاره میره",
    "artist": "رامین بی باک و کاروئل",
+   "artists": [
+    "رامین بی باک",
+    "کاروئل"
+   ],
    "titleEn": "Yeho Mizare Mire",
    "artistEn": "Ramin Bibak & Karoel",
    "key": "Am",
@@ -9534,6 +10934,9 @@
    "slug": "noosh-daroo-ehsan-khajeh-amiri",
    "title": "نوش دارو",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Noosh Daroo",
    "artistEn": "Ehsan Khajeh Amiri",
    "key": "Dm",
@@ -9556,6 +10959,9 @@
    "slug": "khoob-ya-bad-sina-shabankhani",
    "title": "خوب یا بد",
    "artist": "سینا شعبانخانی",
+   "artists": [
+    "سینا شعبانخانی"
+   ],
    "titleEn": "Khoob Ya Bad",
    "artistEn": "Sina Shabankhani",
    "key": "Cm",
@@ -9578,6 +10984,9 @@
    "slug": "bi-to-amir-azimi",
    "title": "بی تو",
    "artist": "امیر عظیمی",
+   "artists": [
+    "امیر عظیمی"
+   ],
    "titleEn": "Bi To",
    "artistEn": "Amir Azimi",
    "key": "Dm",
@@ -9598,6 +11007,9 @@
    "slug": "dobare-be-saram-zade-hamid-amini",
    "title": "دوباره به سرم زده",
    "artist": "حمید امینی",
+   "artists": [
+    "حمید امینی"
+   ],
    "titleEn": "Dobare Be Saram Zade",
    "artistEn": "Hamid Amini",
    "key": "F#m",
@@ -9618,6 +11030,9 @@
    "slug": "berim-darya-amirabbas-golab",
    "title": "بریم دریا",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "Berim Darya",
    "artistEn": "Amirabbas Golab",
    "key": "C#m",
@@ -9641,6 +11056,9 @@
    "slug": "khoda-mano-bebin-farzad-farzin",
    "title": "خدا منو ببین",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Khoda Mano Bebin",
    "artistEn": "Farzad Farzin",
    "key": "Bm",
@@ -9664,6 +11082,9 @@
    "slug": "to-fekretem-baz-alireza-mahdavi",
    "title": "تو فکرتم باز",
    "artist": "علیرضا مهدوی",
+   "artists": [
+    "علیرضا مهدوی"
+   ],
    "titleEn": "To Fekretem Baz",
    "artistEn": "Alireza Mahdavi",
    "key": "Cm",
@@ -9683,6 +11104,9 @@
    "slug": "to-divoone-boodi-ali-yasini",
    "title": "تو دیوونه بودی",
    "artist": "علی یاسینی",
+   "artists": [
+    "علی یاسینی"
+   ],
    "titleEn": "To Divoone Boodi",
    "artistEn": "Ali Yasini",
    "key": "G#m",
@@ -9702,6 +11126,9 @@
    "slug": "delgiri-macan-band",
    "title": "دلگیری",
    "artist": "ماکان بند",
+   "artists": [
+    "ماکان بند"
+   ],
    "titleEn": "Delgiri",
    "artistEn": "Macan Band",
    "key": "Gm",
@@ -9722,6 +11149,9 @@
    "slug": "eshgh-e-to-sedam-maziar-fallahi",
    "title": "عشق تو صدام",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "Eshgh-e To Sedam",
    "artistEn": "Maziar Fallahi",
    "key": "Am",
@@ -9742,6 +11172,9 @@
    "slug": "hamkhoone-hamid-amini",
    "title": "همخونه",
    "artist": "حمید امینی",
+   "artists": [
+    "حمید امینی"
+   ],
    "titleEn": "Hamkhoone",
    "artistEn": "Hamid Amini",
    "key": "Em",
@@ -9764,6 +11197,9 @@
    "slug": "bardasht-raft-mohsen-ebrahimzadeh",
    "title": "برداشت رفت",
    "artist": "محسن ابراهیم‌زاده",
+   "artists": [
+    "محسن ابراهیم‌زاده"
+   ],
    "titleEn": "Bardasht Raft",
    "artistEn": "Mohsen Ebrahimzadeh",
    "key": "C#m",
@@ -9785,6 +11221,9 @@
    "slug": "har-ja-ke-bashi-emo-band",
    "title": "هر جا که باشی",
    "artist": "امو بند",
+   "artists": [
+    "امو بند"
+   ],
    "titleEn": "Har Ja Ke Bashi",
    "artistEn": "Emo Band",
    "key": "Bm",
@@ -9805,6 +11244,9 @@
    "slug": "ye-adam-e-jadid-reza-shiri",
    "title": "یه آدم جدید",
    "artist": "رضا شیری",
+   "artists": [
+    "رضا شیری"
+   ],
    "titleEn": "Ye Adam-e Jadid",
    "artistEn": "Reza Shiri",
    "key": "Gm",
@@ -9825,6 +11267,9 @@
    "slug": "mah-e-delam-hoorosh-band",
    "title": "ماه دلم",
    "artist": "هوروش بند",
+   "artists": [
+    "هوروش بند"
+   ],
    "titleEn": "Mah-e Delam",
    "artistEn": "Hoorosh Band",
    "key": "C#m",
@@ -9845,6 +11290,9 @@
    "slug": "divoone-jan-babak-jahanbakhsh",
    "title": "دیوونه جان",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Divoone Jan",
    "artistEn": "Babak Jahanbakhsh",
    "key": "Dm",
@@ -9866,6 +11314,9 @@
    "slug": "heyf-2-saman-jalili",
    "title": "حیف 2",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "Heyf 2",
    "artistEn": "Saman Jalili",
    "key": "Bm",
@@ -9887,6 +11338,9 @@
    "slug": "harfaye-tekrari-saman-jalili",
    "title": "حرفای تکراری",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "Harfaye Tekrari",
    "artistEn": "Saman Jalili",
    "key": "Bm",
@@ -9906,6 +11360,9 @@
    "slug": "hemaghat-saman-jalili",
    "title": "حماقت",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "Hemaghat",
    "artistEn": "Saman Jalili",
    "key": "A#m",
@@ -9927,6 +11384,9 @@
    "slug": "basame-behnam-bani",
    "title": "بسمه",
    "artist": "بهنام بانی",
+   "artists": [
+    "بهنام بانی"
+   ],
    "titleEn": "Basame",
    "artistEn": "Behnam Bani",
    "key": "Cm",
@@ -9947,6 +11407,9 @@
    "slug": "ghatar-sina-parsian",
    "title": "قطار",
    "artist": "سینا پارسیان",
+   "artists": [
+    "سینا پارسیان"
+   ],
    "titleEn": "Ghatar",
    "artistEn": "Sina Parsian",
    "key": "Am",
@@ -9969,6 +11432,9 @@
    "slug": "setareh-ramin-bibak",
    "title": "ستاره",
    "artist": "رامین بی‌باک",
+   "artists": [
+    "رامین بی‌باک"
+   ],
    "titleEn": "Setareh",
    "artistEn": "Ramin Bibak",
    "key": "Bm",
@@ -9990,6 +11456,9 @@
    "slug": "azadi-saman-jalili",
    "title": "آزادی",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "Azadi",
    "artistEn": "Saman Jalili",
    "key": "Cm",
@@ -10012,6 +11481,9 @@
    "slug": "baroon-nam-nam-mohammad-alizadeh",
    "title": "بارون نم نم",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "Baroon Nam Nam",
    "artistEn": "Mohammad Alizadeh",
    "key": "Am",
@@ -10032,6 +11504,9 @@
    "slug": "tanhaterin-reza-sadeghi",
    "title": "تنهاترین",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Tanhaterin",
    "artistEn": "Reza Sadeghi",
    "key": "Cm",
@@ -10053,6 +11528,9 @@
    "slug": "mah-sina-parsian",
    "title": "ماه",
    "artist": "سینا پارسیان",
+   "artists": [
+    "سینا پارسیان"
+   ],
    "titleEn": "Mah",
    "artistEn": "Sina Parsian",
    "key": "Cm",
@@ -10072,6 +11550,9 @@
    "slug": "adelaneh-nist-reza-bahram",
    "title": "عادلانه نیست",
    "artist": "رضا بهرام",
+   "artists": [
+    "رضا بهرام"
+   ],
    "titleEn": "Adelaneh Nist",
    "artistEn": "Reza Bahram",
    "key": "Bm",
@@ -10093,6 +11574,9 @@
    "slug": "hamsayeh-sina-parsian",
    "title": "همسایه",
    "artist": "سینا پارسیان",
+   "artists": [
+    "سینا پارسیان"
+   ],
    "titleEn": "Hamsayeh",
    "artistEn": "Sina Parsian",
    "key": "Cm",
@@ -10117,6 +11601,9 @@
    "slug": "navazesh-meysam-ebrahimi",
    "title": "نوازش",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "Navazesh",
    "artistEn": "Meysam Ebrahimi",
    "key": "Bbm",
@@ -10137,6 +11624,9 @@
    "slug": "zibaye-cheshm-sefid-shahab-mozaffari",
    "title": "زیبای چشم سفید",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Zibaye Cheshm Sefid",
    "artistEn": "Shahab Mozaffari",
    "key": "Fm",
@@ -10158,6 +11648,9 @@
    "slug": "baz-amadam-mohsen-chavoshi",
    "title": "باز آمدم",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "Baz Amadam",
    "artistEn": "Mohsen Chavoshi",
    "key": "Bm",
@@ -10177,6 +11670,9 @@
    "slug": "divoonegi-ramin-bibak",
    "title": "دیوونگی",
    "artist": "رامین بی‌باک",
+   "artists": [
+    "رامین بی‌باک"
+   ],
    "titleEn": "Divoonegi",
    "artistEn": "Ramin Bibak",
    "key": "D#m",
@@ -10198,6 +11694,9 @@
    "slug": "holam-nakon-sina-shabankhani",
    "title": "هولم نکن",
    "artist": "سینا شعبانخانی",
+   "artists": [
+    "سینا شعبانخانی"
+   ],
    "titleEn": "Holam Nakon",
    "artistEn": "Sina Shabankhani",
    "key": "G#m",
@@ -10218,6 +11717,9 @@
    "slug": "yar-e-roozaye-roshan-sara-naeini",
    "title": "یار روزای روشن",
    "artist": "سارا نائینی",
+   "artists": [
+    "سارا نائینی"
+   ],
    "titleEn": "Yar-e Roozaye Roshan",
    "artistEn": "Sara Naeini",
    "key": "Bbm",
@@ -10239,6 +11741,9 @@
    "slug": "nafasam-babak-mafi",
    "title": "نفسم",
    "artist": "بابک مافی",
+   "artists": [
+    "بابک مافی"
+   ],
    "titleEn": "Nafasam",
    "artistEn": "Babak Mafi",
    "key": "Fm",
@@ -10260,6 +11765,9 @@
    "slug": "khodahafez-mohammad-setayesh",
    "title": "خداحافظ",
    "artist": "محمد ستایش",
+   "artists": [
+    "محمد ستایش"
+   ],
    "titleEn": "Khodahafez",
    "artistEn": "Mohammad Setayesh",
    "key": "Dm",
@@ -10280,6 +11788,9 @@
    "slug": "khat-e-khamoosh-reza-adeli",
    "title": "خط خاموش",
    "artist": "رضا عادلی",
+   "artists": [
+    "رضا عادلی"
+   ],
    "titleEn": "Khat-e Khamoosh",
    "artistEn": "Reza Adeli",
    "key": "Dm",
@@ -10301,6 +11812,9 @@
    "slug": "khodam-khastam-roozbeh-bemani",
    "title": "خودم خواستم",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Khodam Khastam",
    "artistEn": "Roozbeh Bemani",
    "key": "Bbm",
@@ -10323,6 +11837,9 @@
    "slug": "tamrin-e-tanhaei-roozbeh-bemani",
    "title": "تمرین تنهایی",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Tamrin-e Tanhaei",
    "artistEn": "Roozbeh Bemani",
    "key": "Cm",
@@ -10344,6 +11861,9 @@
    "slug": "havaset-nist-sajjad-fallahi",
    "title": "حواست نیست",
    "artist": "سجاد فلاحی",
+   "artists": [
+    "سجاد فلاحی"
+   ],
    "titleEn": "Havaset Nist",
    "artistEn": "Sajjad Fallahi",
    "key": "Bbm",
@@ -10364,6 +11884,9 @@
    "slug": "hagh-midam-ali-montazeri",
    "title": "حق میدم",
    "artist": "علی منتظری",
+   "artists": [
+    "علی منتظری"
+   ],
    "titleEn": "Hagh Midam",
    "artistEn": "Ali Montazeri",
    "key": "C#m",
@@ -10386,6 +11909,9 @@
    "slug": "do-barabar-shahab-mozaffari",
    "title": "دو برابر",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Do Barabar",
    "artistEn": "Shahab Mozaffari",
    "key": "Am",
@@ -10407,6 +11933,9 @@
    "slug": "mara-divaneh-kardi-hoorosh-band",
    "title": "مرا دیوانه کردی",
    "artist": "هوروش بند",
+   "artists": [
+    "هوروش بند"
+   ],
    "titleEn": "Mara Divaneh Kardi",
    "artistEn": "Hoorosh Band",
    "key": "Dm",
@@ -10430,6 +11959,9 @@
    "slug": "shelik-roozbeh-bemani",
    "title": "شلیک",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Shelik",
    "artistEn": "Roozbeh Bemani",
    "key": "Gm",
@@ -10452,6 +11984,9 @@
    "slug": "khak-mehdi-yarrahi",
    "title": "خاک",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "Khak",
    "artistEn": "Mehdi Yarrahi",
    "key": "Bm",
@@ -10474,6 +12009,9 @@
    "slug": "amir-e-kaenat-reza-sadeghi",
    "title": "امیر کائنات",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Amir-e Kaenat",
    "artistEn": "Reza Sadeghi",
    "key": "Gm",
@@ -10494,6 +12032,9 @@
    "slug": "delkhoon-mohsen-chavoshi",
    "title": "دلخون",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "Delkhoon",
    "artistEn": "Mohsen Chavoshi",
    "key": "Em",
@@ -10515,6 +12056,10 @@
    "slug": "bavar-e-man-mohammad-esmaeili-hossein-taghizadeh",
    "title": "باور من",
    "artist": "محمد اسماعیلی و حسین تقی زاده",
+   "artists": [
+    "محمد اسماعیلی",
+    "حسین تقی زاده"
+   ],
    "titleEn": "Bavar-e Man",
    "artistEn": "Mohammad Esmaeili & Hossein Taghizadeh",
    "key": "D#m",
@@ -10536,6 +12081,9 @@
    "slug": "koor-boodam-ali-abdolmaleki",
    "title": "کور بودم",
    "artist": "علی عبدالمالکی",
+   "artists": [
+    "علی عبدالمالکی"
+   ],
    "titleEn": "Koor Boodam",
    "artistEn": "Ali Abdolmaleki",
    "key": "Em",
@@ -10557,6 +12105,9 @@
    "slug": "maslakh-mohsen-chavoshi",
    "title": "مسلخ",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "Maslakh",
    "artistEn": "Mohsen Chavoshi",
    "key": "Am",
@@ -10576,6 +12127,9 @@
    "slug": "labkhandat-alireza-adib",
    "title": "لبخندت",
    "artist": "علیرضا ادیب",
+   "artists": [
+    "علیرضا ادیب"
+   ],
    "titleEn": "Labkhandat",
    "artistEn": "Alireza Adib",
    "key": "Bm",
@@ -10597,6 +12151,9 @@
    "slug": "parvaz-farhan-sadeghi",
    "title": "پرواز",
    "artist": "فرهان صادقی",
+   "artists": [
+    "فرهان صادقی"
+   ],
    "titleEn": "Parvaz",
    "artistEn": "Farhan Sadeghi",
    "key": "Fm",
@@ -10618,6 +12175,9 @@
    "slug": "az-eshgh-begoo-reza-bahram",
    "title": "از عشق بگو",
    "artist": "رضا بهرام",
+   "artists": [
+    "رضا بهرام"
+   ],
    "titleEn": "Az Eshgh Begoo",
    "artistEn": "Reza Bahram",
    "key": "F#m",
@@ -10638,6 +12198,9 @@
    "slug": "man-divane-nistam-siamak-abbasi",
    "title": "من دیوانه نیستم",
    "artist": "سیامک عباسی",
+   "artists": [
+    "سیامک عباسی"
+   ],
    "titleEn": "Man Divane Nistam",
    "artistEn": "Siamak Abbasi",
    "key": "Bm",
@@ -10658,6 +12221,9 @@
    "slug": "ashegh-shodan-mohsen-ebrahimzadeh",
    "title": "عاشق شدن",
    "artist": "محسن ابراهیم‌زاده",
+   "artists": [
+    "محسن ابراهیم‌زاده"
+   ],
    "titleEn": "Ashegh Shodan",
    "artistEn": "Mohsen Ebrahimzadeh",
    "key": "Dm",
@@ -10680,6 +12246,9 @@
    "slug": "atre-lanati-reza-adeli",
    "title": "عطر لعنتی",
    "artist": "رضا عادلی",
+   "artists": [
+    "رضا عادلی"
+   ],
    "titleEn": "Atre Lanati",
    "artistEn": "Reza Adeli",
    "key": "F#m",
@@ -10701,6 +12270,9 @@
    "slug": "belal-m-mahsun-kirmizigul",
    "title": "Belalım",
    "artist": "Mahsun Kırmızıgül",
+   "artists": [
+    "Mahsun Kırmızıgül"
+   ],
    "titleEn": "Belalım",
    "artistEn": "Mahsun Kırmızıgül",
    "key": "Em",
@@ -10721,6 +12293,9 @@
    "slug": "be-to-hedie-mikonam-aref",
    "title": "به تو هدیه میکنم",
    "artist": "عارف",
+   "artists": [
+    "عارف"
+   ],
    "titleEn": "Be To Hedie Mikonam",
    "artistEn": "Aref",
    "key": "Bm",
@@ -10743,6 +12318,9 @@
    "slug": "delpasand-farhan-sadeghi",
    "title": "دلپسند",
    "artist": "فرهان صادقی",
+   "artists": [
+    "فرهان صادقی"
+   ],
    "titleEn": "Delpasand",
    "artistEn": "Farhan Sadeghi",
    "key": "Bbm",
@@ -10763,6 +12341,9 @@
    "slug": "rabete-afshin-azari",
    "title": "رابطه",
    "artist": "افشین آذری",
+   "artists": [
+    "افشین آذری"
+   ],
    "titleEn": "Rabete",
    "artistEn": "Afshin Azari",
    "key": "G#m",
@@ -10785,6 +12366,9 @@
    "slug": "divoone-saman-jalili",
    "title": "دیوونه",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "Divoone",
    "artistEn": "Saman Jalili",
    "key": "Am",
@@ -10805,6 +12389,9 @@
    "slug": "rasme-majnooni-farhan-sadeghi",
    "title": "رسم مجنونی",
    "artist": "فرهان صادقی",
+   "artists": [
+    "فرهان صادقی"
+   ],
    "titleEn": "Rasme Majnooni",
    "artistEn": "Farhan Sadeghi",
    "key": "Cm",
@@ -10827,6 +12414,9 @@
    "slug": "khuzestan-mohsen-chavoshi",
    "title": "خوزستان",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "Khuzestan",
    "artistEn": "Mohsen Chavoshi",
    "key": "C#m",
@@ -10848,6 +12438,9 @@
    "slug": "avaz-kardi-hoorosh-band",
    "title": "عوض کردی",
    "artist": "هوروش بند",
+   "artists": [
+    "هوروش بند"
+   ],
    "titleEn": "Avaz Kardi",
    "artistEn": "Hoorosh Band",
    "key": "Bm",
@@ -10867,6 +12460,9 @@
    "slug": "ajab-jayi-googoosh",
    "title": "عجب جایی",
    "artist": "گوگوش",
+   "artists": [
+    "گوگوش"
+   ],
    "titleEn": "Ajab Jayi",
    "artistEn": "Googoosh",
    "key": "Fm",
@@ -10889,6 +12485,9 @@
    "slug": "senin-i-c-in-deg-er-koray-avci",
    "title": "Senin İçin Değer",
    "artist": "Koray Avcı",
+   "artists": [
+    "Koray Avcı"
+   ],
    "titleEn": "Senin İçin Değer",
    "artistEn": "Koray Avcı",
    "key": "Em",
@@ -10909,6 +12508,9 @@
    "slug": "bache-ke-nistam-macan-band",
    "title": "بچه که نیستم",
    "artist": "ماکان بند",
+   "artists": [
+    "ماکان بند"
+   ],
    "titleEn": "Bache Ke Nistam",
    "artistEn": "Macan Band",
    "key": "F#m",
@@ -10928,6 +12530,9 @@
    "slug": "havasam-nist-babak-mafi",
    "title": "حواسم نیست",
    "artist": "بابک مافی",
+   "artists": [
+    "بابک مافی"
+   ],
    "titleEn": "Havasam Nist",
    "artistEn": "Babak Mafi",
    "key": "Am",
@@ -10950,6 +12555,9 @@
    "slug": "nashod-amin-bani",
    "title": "نشد",
    "artist": "امین بانی",
+   "artists": [
+    "امین بانی"
+   ],
    "titleEn": "Nashod",
    "artistEn": "Amin Bani",
    "key": "Dm",
@@ -10971,6 +12579,9 @@
    "slug": "che-kardi-amin-bani",
    "title": "چه کردی",
    "artist": "امین بانی",
+   "artists": [
+    "امین بانی"
+   ],
    "titleEn": "Che Kardi",
    "artistEn": "Amin Bani",
    "key": "A#m",
@@ -10992,6 +12603,10 @@
    "slug": "vurulmusum-mustafa-ceceli-cinare-melikzade",
    "title": "Vurulmuşum",
    "artist": "Mustafa Ceceli, Cinare Melikzade",
+   "artists": [
+    "Mustafa Ceceli",
+    "Cinare Melikzade"
+   ],
    "titleEn": "Vurulmusum",
    "artistEn": "Mustafa Ceceli, Cinare Melikzade",
    "key": "F#m",
@@ -11017,6 +12632,10 @@
    "slug": "atesle-oynama-erol-evgin-sila",
    "title": "Ateşle Oynama",
    "artist": "Erol Evgin ft Sıla",
+   "artists": [
+    "Erol Evgin",
+    "Sıla"
+   ],
    "titleEn": "Atesle Oynama",
    "artistEn": "Erol Evgin ft Sila",
    "key": "F#m",
@@ -11038,6 +12657,9 @@
    "slug": "gul-bence-ilyas-yalcintas",
    "title": "Gül Bence",
    "artist": "İlyas Yalçıntaş",
+   "artists": [
+    "İlyas Yalçıntaş"
+   ],
    "titleEn": "Gul Bence",
    "artistEn": "Ilyas Yalcintas",
    "key": "Bm",
@@ -11059,6 +12681,9 @@
    "slug": "sehrin-yolu-ilyas-yalcintas",
    "title": "Şehrin Yolu",
    "artist": "İlyas Yalçıntaş",
+   "artists": [
+    "İlyas Yalçıntaş"
+   ],
    "titleEn": "Sehrin Yolu",
    "artistEn": "Ilyas Yalcintas",
    "key": "Gm",
@@ -11079,6 +12704,9 @@
    "slug": "gheysar-dariush",
    "title": "قیصر",
    "artist": "داریوش",
+   "artists": [
+    "داریوش"
+   ],
    "titleEn": "Gheysar",
    "artistEn": "Dariush",
    "key": "Am",
@@ -11100,6 +12728,9 @@
    "slug": "yade-to-mani-rahnama",
    "title": "یاد تو",
    "artist": "مانی رهنما",
+   "artists": [
+    "مانی رهنما"
+   ],
    "titleEn": "Yade To",
    "artistEn": "Mani Rahnama",
    "key": "Dm",
@@ -11125,6 +12756,9 @@
    "slug": "ye-eshtebah-hoorosh-band",
    "title": "یه اشتباه",
    "artist": "هوروش بند",
+   "artists": [
+    "هوروش بند"
+   ],
    "titleEn": "Ye Eshtebah",
    "artistEn": "Hoorosh Band",
    "key": "C#m",
@@ -11145,6 +12779,9 @@
    "slug": "hesse-man-sina-shabankhani",
    "title": "حس من",
    "artist": "سینا شعبانخانی",
+   "artists": [
+    "سینا شعبانخانی"
+   ],
    "titleEn": "Hesse Man",
    "artistEn": "Sina Shabankhani",
    "key": "Am",
@@ -11166,6 +12803,9 @@
    "slug": "joon-o-delam-meysam-ebrahimi",
    "title": "جون و دلم",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "Joon o Delam",
    "artistEn": "Meysam Ebrahimi",
    "key": "Cm",
@@ -11186,6 +12826,9 @@
    "slug": "man-ye-divonam-behnam-bani",
    "title": "من یه دیوونم",
    "artist": "بهنام بانی",
+   "artists": [
+    "بهنام بانی"
+   ],
    "titleEn": "Man Ye Divonam",
    "artistEn": "Behnam Bani",
    "key": "A#m",
@@ -11206,6 +12849,9 @@
    "slug": "del-e-divooneh-ahmad-saeedi",
    "title": "دل دیوونه",
    "artist": "احمد سعیدی",
+   "artists": [
+    "احمد سعیدی"
+   ],
    "titleEn": "Del-e Divooneh",
    "artistEn": "Ahmad Saeedi",
    "key": "Cm",
@@ -11226,6 +12872,9 @@
    "slug": "bebin-cheghadr-doost-daram-siamak-abbasi",
    "title": "ببین چقدر دوست دارم",
    "artist": "سیامک عباسی",
+   "artists": [
+    "سیامک عباسی"
+   ],
    "titleEn": "Bebin Cheghadr Doost Daram",
    "artistEn": "Siamak Abbasi",
    "key": "A#m",
@@ -11247,6 +12896,9 @@
    "slug": "ahay-khabardar-homayoun-shajarian",
    "title": "آهای خبردار",
    "artist": "همایون شجریان",
+   "artists": [
+    "همایون شجریان"
+   ],
    "titleEn": "Ahay Khabardar",
    "artistEn": "Homayoun Shajarian",
    "key": "Cm",
@@ -11268,6 +12920,9 @@
    "slug": "abr-mibarad-homayoun-shajarian",
    "title": "ابر می‌بارد",
    "artist": "همایون شجریان",
+   "artists": [
+    "همایون شجریان"
+   ],
    "titleEn": "Abr Mibarad",
    "artistEn": "Homayoun Shajarian",
    "key": "Fm",
@@ -11288,6 +12943,9 @@
    "slug": "khergheh-roozbeh-bemani",
    "title": "خرقه",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Khergheh",
    "artistEn": "Roozbeh Bemani",
    "key": "Dm",
@@ -11308,6 +12966,9 @@
    "slug": "gamoonam-reza-sadeghi",
    "title": "گمونم",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Gamoonam",
    "artistEn": "Reza Sadeghi",
    "key": "Cm",
@@ -11330,6 +12991,9 @@
    "slug": "mah-e-asal-masih-arash",
    "title": "ماه عسل",
    "artist": "مسیح و آرش",
+   "artists": [
+    "مسیح و آرش"
+   ],
    "titleEn": "Mah-e Asal",
    "artistEn": "Masih & Arash",
    "key": "Am",
@@ -11350,6 +13014,9 @@
    "slug": "mah-e-asal-behnam-bani",
    "title": "ماه عسل",
    "artist": "بهنام بانی",
+   "artists": [
+    "بهنام بانی"
+   ],
    "titleEn": "Mah-e Asal",
    "artistEn": "Behnam Bani",
    "key": "A#m",
@@ -11370,6 +13037,9 @@
    "slug": "baroon-saman-jalili",
    "title": "بارون",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "Baroon",
    "artistEn": "Saman Jalili",
    "key": "Cm",
@@ -11390,6 +13060,9 @@
    "slug": "mahi-ye-tang-e-delam-masoud-ebrahimkhani",
    "title": "ماهی تنگ دلم",
    "artist": "مسعود ابراهیم خانی",
+   "artists": [
+    "مسعود ابراهیم خانی"
+   ],
    "titleEn": "Mahi-ye Tang-e Delam",
    "artistEn": "Masoud Ebrahimkhani",
    "key": "Am",
@@ -11411,6 +13084,9 @@
    "slug": "ghorour-payam-shiari",
    "title": "غرور",
    "artist": "پیام شیاری",
+   "artists": [
+    "پیام شیاری"
+   ],
    "titleEn": "Ghorour",
    "artistEn": "Payam Shiari",
    "key": "Dm",
@@ -11432,6 +13108,9 @@
    "slug": "asheghoune-payam-shiari",
    "title": "عاشقونه",
    "artist": "پیام شیاری",
+   "artists": [
+    "پیام شیاری"
+   ],
    "titleEn": "Asheghoune",
    "artistEn": "Payam Shiari",
    "key": "Cm",
@@ -11452,6 +13131,9 @@
    "slug": "sad-sal-behnam-bani",
    "title": "صد سال",
    "artist": "بهنام بانی",
+   "artists": [
+    "بهنام بانی"
+   ],
    "titleEn": "Sad Sal",
    "artistEn": "Behnam Bani",
    "key": "A#m",
@@ -11471,6 +13153,9 @@
    "slug": "akharin-roya-ali-zand-vakili",
    "title": "آخرین رؤیا",
    "artist": "علی زند وکیلی",
+   "artists": [
+    "علی زند وکیلی"
+   ],
    "titleEn": "Akharin Roya",
    "artistEn": "Ali Zand Vakili",
    "key": "Fm",
@@ -11491,6 +13176,9 @@
    "slug": "yar-e-shirin-leila-forouhar",
    "title": "یار شیرین",
    "artist": "لیلا فروهر",
+   "artists": [
+    "لیلا فروهر"
+   ],
    "titleEn": "Yar-e Shirin",
    "artistEn": "Leila Forouhar",
    "key": "Am",
@@ -11511,6 +13199,9 @@
    "slug": "minay-e-del-hayedeh",
    "title": "مینای دل",
    "artist": "هایده",
+   "artists": [
+    "هایده"
+   ],
    "titleEn": "Minay-e Del",
    "artistEn": "Hayedeh",
    "key": "Cm",
@@ -11532,6 +13223,9 @@
    "slug": "sarnevesht-saheb-esmaeili",
    "title": "سرنوشت",
    "artist": "صاحب اسماعیلی",
+   "artists": [
+    "صاحب اسماعیلی"
+   ],
    "titleEn": "Sarnevesht",
    "artistEn": "Saheb Esmaeili",
    "key": "Dm",
@@ -11553,6 +13247,9 @@
    "slug": "in-ghararemoun-naboud-hoorosh-band",
    "title": "این قرارمون نبود",
    "artist": "هوروش",
+   "artists": [
+    "هوروش"
+   ],
    "titleEn": "In Ghararemoun Naboud",
    "artistEn": "Hoorosh",
    "key": "Cm",
@@ -11576,6 +13273,9 @@
    "slug": "delshoureh-saheb-esmaeili",
    "title": "دلشوره",
    "artist": "صاحب اسماعیلی",
+   "artists": [
+    "صاحب اسماعیلی"
+   ],
    "titleEn": "Delshoureh",
    "artistEn": "Saheb Esmaeili",
    "key": "Cm",
@@ -11595,6 +13295,9 @@
    "slug": "narenj-o-toranj-hamid-hami",
    "title": "نارنج و ترنج",
    "artist": "حمید حامی",
+   "artists": [
+    "حمید حامی"
+   ],
    "titleEn": "Narenj o Toranj",
    "artistEn": "Hamid Hami",
    "key": "Cm",
@@ -11615,6 +13318,9 @@
    "slug": "khaterate-to-majid-hosseini",
    "title": "خاطرات تو",
    "artist": "مجید حسینی",
+   "artists": [
+    "مجید حسینی"
+   ],
    "titleEn": "Khaterate To",
    "artistEn": "Majid Hosseini",
    "key": "Dm",
@@ -11638,6 +13344,9 @@
    "slug": "havaye-yar-saheb-esmaeili",
    "title": "هوای یار",
    "artist": "صاحب اسماعیلی",
+   "artists": [
+    "صاحب اسماعیلی"
+   ],
    "titleEn": "Havaye Yar",
    "artistEn": "Saheb Esmaeili",
    "key": "C#m",
@@ -11658,6 +13367,9 @@
    "slug": "deltangi-va-baroon-saheb-esmaeili",
    "title": "دلتنگی و بارون",
    "artist": "صاحب اسماعیلی",
+   "artists": [
+    "صاحب اسماعیلی"
+   ],
    "titleEn": "Deltangi va Baroon",
    "artistEn": "Saheb Esmaeili",
    "key": "Cm",
@@ -11682,6 +13394,9 @@
    "slug": "eshghe-ghadimi-milad-masoumi",
    "title": "عشق قدیمی",
    "artist": "میلاد معصومی",
+   "artists": [
+    "میلاد معصومی"
+   ],
    "titleEn": "Eshghe Ghadimi",
    "artistEn": "Milad Masoumi",
    "key": "Gm",
@@ -11704,6 +13419,9 @@
    "slug": "eshghe-penhan-saheb-esmaeili",
    "title": "عشق پنهان",
    "artist": "صاحب اسماعیلی",
+   "artists": [
+    "صاحب اسماعیلی"
+   ],
    "titleEn": "Eshghe Penhan",
    "artistEn": "Saheb Esmaeili",
    "key": "Am",
@@ -11726,6 +13444,9 @@
    "slug": "bi-marefat-reza-adeli",
    "title": "بی معرفت",
    "artist": "رضا عادلی",
+   "artists": [
+    "رضا عادلی"
+   ],
    "titleEn": "Bi Marefat",
    "artistEn": "Reza Adeli",
    "key": "Gm",
@@ -11747,6 +13468,9 @@
    "slug": "bedoone-tarikh-bedoone-emza-roozbeh-bemani",
    "title": "بدون تاریخ بدون امضا",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Bedoone Tarikh Bedoone Emza",
    "artistEn": "Roozbeh Bemani",
    "key": "Em",
@@ -11770,6 +13494,9 @@
    "slug": "booye-eydi-farhad-mehrad",
    "title": "بوی عیدی",
    "artist": "فرهاد مهراد",
+   "artists": [
+    "فرهاد مهراد"
+   ],
    "titleEn": "Booye Eydi",
    "artistEn": "Farhad Mehrad",
    "key": "Am",
@@ -11792,6 +13519,9 @@
    "slug": "leyli-va-farhad-saheb-esmaeili",
    "title": "لیلی و فرهاد",
    "artist": "صاحب اسماعیلی",
+   "artists": [
+    "صاحب اسماعیلی"
+   ],
    "titleEn": "Leyli va Farhad",
    "artistEn": "Saheb Esmaeili",
    "key": "Dm",
@@ -11813,6 +13543,9 @@
    "slug": "zendegi-amin-rostami",
    "title": "زندگی",
    "artist": "امین رستمی",
+   "artists": [
+    "امین رستمی"
+   ],
    "titleEn": "Zendegi",
    "artistEn": "Amin Rostami",
    "key": "Am",
@@ -11832,6 +13565,9 @@
    "slug": "mahshar-puzzle-band",
    "title": "محشر",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "Mahshar",
    "artistEn": "Puzzle Band",
    "key": "D#m",
@@ -11852,6 +13588,9 @@
    "slug": "madar-e-man-khosro-shakibai",
    "title": "مادر من",
    "artist": "خسرو شکیبایی",
+   "artists": [
+    "خسرو شکیبایی"
+   ],
    "titleEn": "Madar-e Man",
    "artistEn": "Khosro Shakibai",
    "key": "Am",
@@ -11871,6 +13610,9 @@
    "slug": "mim-mesl-e-madar-mahyar-fazeli",
    "title": "میم مثل مادر",
    "artist": "مهیار فاضلی",
+   "artists": [
+    "مهیار فاضلی"
+   ],
    "titleEn": "Mim Mesl-e Madar",
    "artistEn": "Mahyar Fazeli",
    "key": "Dbm",
@@ -11890,6 +13632,9 @@
    "slug": "mitooni-mibari-del-e-mano-hamid-askari",
    "title": "میتونی میبری دل منو",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "Mitooni Mibari Del-e Mano",
    "artistEn": "Hamid Askari",
    "key": "G#m",
@@ -11909,6 +13654,9 @@
    "slug": "age-be-man-bood-ali-yasini",
    "title": "اگه به من بود",
    "artist": "علی یاسینی",
+   "artists": [
+    "علی یاسینی"
+   ],
    "titleEn": "Age Be Man Bood",
    "artistEn": "Ali Yasini",
    "key": "Em",
@@ -11928,6 +13676,9 @@
    "slug": "to-bayad-jaye-man-bashi-farham",
    "title": "تو باید جای من باشی",
    "artist": "فرهام",
+   "artists": [
+    "فرهام"
+   ],
    "titleEn": "To Bayad Jaye Man Bashi",
    "artistEn": "Farham",
    "key": "Cm",
@@ -11951,6 +13702,9 @@
    "slug": "hast-o-nist-sina-shabankhani",
    "title": "هست و نیست",
    "artist": "سینا شعبانخانی",
+   "artists": [
+    "سینا شعبانخانی"
+   ],
    "titleEn": "Hast o Nist",
    "artistEn": "Sina Shabankhani",
    "key": "Em",
@@ -11973,6 +13727,9 @@
    "slug": "mane-divooneh-sasy",
    "title": "منه دیوونه",
    "artist": "ساسی",
+   "artists": [
+    "ساسی"
+   ],
    "titleEn": "Mane Divooneh",
    "artistEn": "Sasy",
    "key": "Bm",
@@ -11993,6 +13750,9 @@
    "slug": "shabihe-to-pouria-ebrahimi",
    "title": "شبیه تو",
    "artist": "پوریا ابراهیمی",
+   "artists": [
+    "پوریا ابراهیمی"
+   ],
    "titleEn": "Shabihe To",
    "artistEn": "Pouria Ebrahimi",
    "key": "Cm",
@@ -12014,6 +13774,9 @@
    "slug": "nardoon-maziar-fallahi",
    "title": "ناردون",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "Nardoon",
    "artistEn": "Maziar Fallahi",
    "key": "Bbm",
@@ -12035,6 +13798,9 @@
    "slug": "barf-babak-jahanbakhsh",
    "title": "برف",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Barf",
    "artistEn": "Babak Jahanbakhsh",
    "key": "Em",
@@ -12062,6 +13828,9 @@
    "slug": "kineei-mehdi-jahani",
    "title": "کینه ای",
    "artist": "مهدی جهانی",
+   "artists": [
+    "مهدی جهانی"
+   ],
    "titleEn": "Kineei",
    "artistEn": "Mehdi Jahani",
    "key": "Bm",
@@ -12082,6 +13851,9 @@
    "slug": "shahide-abo-atash-ehsan-khajeh-amiri",
    "title": "شهید آب و آتش",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Shahide Abo Atash",
    "artistEn": "Ehsan Khajeh Amiri",
    "key": "Em",
@@ -12101,6 +13873,9 @@
    "slug": "be-chi-zel-mizani-ali-yasini",
    "title": "به چی زل میزنی",
    "artist": "علی یاسینی",
+   "artists": [
+    "علی یاسینی"
+   ],
    "titleEn": "Be Chi Zel Mizani",
    "artistEn": "Ali Yasini",
    "key": "Gm",
@@ -12122,6 +13897,10 @@
    "slug": "ghasam-amin-va-omid",
    "title": "قسم",
    "artist": "امین و امید",
+   "artists": [
+    "امین",
+    "امید"
+   ],
    "titleEn": "Ghasam",
    "artistEn": "Amin va Omid",
    "key": "Dm",
@@ -12143,6 +13922,9 @@
    "slug": "shabhay-divanegi-mohsen-ebrahimzadeh",
    "title": "شب‌های دیوونگی",
    "artist": "محسن ابراهیم‌زاده",
+   "artists": [
+    "محسن ابراهیم‌زاده"
+   ],
    "titleEn": "Shabhay Divanegi",
    "artistEn": "Mohsen Ebrahimzadeh",
    "key": "G#m",
@@ -12163,6 +13945,9 @@
    "slug": "mahe-delgir-hamid-hami",
    "title": "ماه دلگیر",
    "artist": "حمید حامی",
+   "artists": [
+    "حمید حامی"
+   ],
    "titleEn": "Mahe Delgir",
    "artistEn": "Hamid Hami",
    "key": "Bm",
@@ -12184,6 +13969,9 @@
    "slug": "barf-mehdi-jahani",
    "title": "برف",
    "artist": "مهدی جهانی",
+   "artists": [
+    "مهدی جهانی"
+   ],
    "titleEn": "Barf",
    "artistEn": "Mehdi Jahani",
    "key": "Bm",
@@ -12204,6 +13992,9 @@
    "slug": "masti-esfandiar",
    "title": "مستی",
    "artist": "اسفندیار",
+   "artists": [
+    "اسفندیار"
+   ],
    "titleEn": "Masti",
    "artistEn": "Esfandiar",
    "key": "Cm",
@@ -12225,6 +14016,9 @@
    "slug": "chera-nemiresi-mehdi-yarrahi",
    "title": "چرا نمیرسی",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "Chera Nemiresi",
    "artistEn": "Mehdi Yarrahi",
    "key": "G#m",
@@ -12247,6 +14041,9 @@
    "slug": "shabe-yalda-hamed-mahzarnia",
    "title": "شب یلدا",
    "artist": "حامد محضرنیا",
+   "artists": [
+    "حامد محضرنیا"
+   ],
    "titleEn": "Shabe Yalda",
    "artistEn": "Hamed Mahzarnia",
    "key": "G#m",
@@ -12269,6 +14066,9 @@
    "slug": "zemestoon-hamid-hami",
    "title": "زمستون",
    "artist": "حمید حامی",
+   "artists": [
+    "حمید حامی"
+   ],
    "titleEn": "Zemestoon",
    "artistEn": "Hamid Hami",
    "key": "Em",
@@ -12291,6 +14091,9 @@
    "slug": "paeez-mehdi-yarrahi",
    "title": "پاییز",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "Paeez",
    "artistEn": "Mehdi Yarrahi",
    "key": "C#m",
@@ -12311,6 +14114,9 @@
    "slug": "safar-ali-lohrasbi",
    "title": "سفر",
    "artist": "علی لهراسبی",
+   "artists": [
+    "علی لهراسبی"
+   ],
    "titleEn": "Safar",
    "artistEn": "Ali Lohrasbi",
    "key": "Cm",
@@ -12332,6 +14138,9 @@
    "slug": "ghadam-bezan-saman-jalili",
    "title": "قدم بزن",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "Ghadam Bezan",
    "artistEn": "Saman Jalili",
    "key": "Dm",
@@ -12350,6 +14159,9 @@
    "slug": "chalus-roozbeh-bemani",
    "title": "چالوس",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Chalus",
    "artistEn": "Rouzbeh Bemani",
    "key": "D#m",
@@ -12371,6 +14183,9 @@
    "slug": "roozaye-tarik-farzad-farzin",
    "title": "روزای تاریک",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Roozaye Tarik",
    "artistEn": "Farzad Farzin",
    "key": "Dm",
@@ -12391,6 +14206,9 @@
    "slug": "shabgardi-mohsen-ebrahimzadeh",
    "title": "شب گردی",
    "artist": "محسن ابراهیم‌زاده",
+   "artists": [
+    "محسن ابراهیم‌زاده"
+   ],
    "titleEn": "Shabgardi",
    "artistEn": "Mohsen Ebrahimzadeh",
    "key": "F#m",
@@ -12409,6 +14227,9 @@
    "slug": "khoon-bas-roozbeh-bemani",
    "title": "خون بس",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Khoon Bas",
    "artistEn": "Rouzbeh Bemani",
    "key": "D#m",
@@ -12429,6 +14250,9 @@
    "slug": "pileh-siavash-ghomayshi",
    "title": "پیله",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Pileh",
    "artistEn": "Siavash Ghomayshi",
    "key": "Fm",
@@ -12452,6 +14276,9 @@
    "slug": "setareh-siavash-ghomayshi",
    "title": "ستاره",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Setareh",
    "artistEn": "Siavash Ghomayshi",
    "key": "Dm",
@@ -12473,6 +14300,9 @@
    "slug": "tabiat-siavash-ghomayshi",
    "title": "طبیعت",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Tabiat",
    "artistEn": "Siavash Ghomayshi",
    "key": "Dm",
@@ -12493,6 +14323,9 @@
    "slug": "avareh-siavash-ghomayshi",
    "title": "آواره",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Avareh",
    "artistEn": "Siavash Ghomayshi",
    "key": "Dm",
@@ -12513,6 +14346,9 @@
    "slug": "miras-siavash-ghomayshi",
    "title": "میراث",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Miras",
    "artistEn": "Siavash Ghomayshi",
    "key": "Dm",
@@ -12534,6 +14370,9 @@
    "slug": "yade-man-bash-hamid-hami",
    "title": "یاد من باش",
    "artist": "حمید حامی",
+   "artists": [
+    "حمید حامی"
+   ],
    "titleEn": "Yade Man Bash",
    "artistEn": "Hamid Hami",
    "key": "Gm",
@@ -12555,6 +14394,9 @@
    "slug": "ye-tikke-zamin-mohammad-esfahani",
    "title": "یه تیکه زمین",
    "artist": "محمد اصفهانی",
+   "artists": [
+    "محمد اصفهانی"
+   ],
    "titleEn": "Ye Tikke Zamin",
    "artistEn": "Mohammad Esfahani",
    "key": "Cm",
@@ -12575,6 +14417,9 @@
    "slug": "havaye-to-farzad-farrokh",
    "title": "هوای تو",
    "artist": "فرزاد فرخ",
+   "artists": [
+    "فرزاد فرخ"
+   ],
    "titleEn": "Havaye To",
    "artistEn": "Farzad Farrokh",
    "key": "Fm",
@@ -12594,6 +14439,9 @@
    "slug": "tanha-siavash-ghomayshi",
    "title": "تنها",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Tanha",
    "artistEn": "Siavash Ghomayshi",
    "key": "D#m",
@@ -12614,6 +14462,9 @@
    "slug": "arezoo-siavash-ghomayshi",
    "title": "آرزو",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Arezoo",
    "artistEn": "Siavash Ghomayshi",
    "key": "Bm",
@@ -12636,6 +14487,9 @@
    "slug": "taame-jonoon-masoud-saberi",
    "title": "طعم جنون",
    "artist": "مسعود صابری",
+   "artists": [
+    "مسعود صابری"
+   ],
    "titleEn": "Taame Jonoon",
    "artistEn": "Masoud Saberi",
    "key": "Bm",
@@ -12655,6 +14509,9 @@
    "slug": "paeez-e-jari-reza-sadeghi",
    "title": "پاییز جاری",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Paeez-e Jari",
    "artistEn": "Reza Sadeghi",
    "key": "Dm",
@@ -12679,6 +14536,9 @@
    "slug": "dorough-e-mahz-farshid-adhami",
    "title": "دروغ محض",
    "artist": "فرشید ادهمی",
+   "artists": [
+    "فرشید ادهمی"
+   ],
    "titleEn": "Dorough-e Mahz",
    "artistEn": "Farshid Adhami",
    "key": "C#m",
@@ -12701,6 +14561,9 @@
    "slug": "booy-e-baran-mohammad-esfahani",
    "title": "بوی باران",
    "artist": "محمد اصفهانی",
+   "artists": [
+    "محمد اصفهانی"
+   ],
    "titleEn": "Booy-e Baran",
    "artistEn": "Mohammad Esfahani",
    "key": "Gm",
@@ -12726,6 +14589,9 @@
    "slug": "ashegh-ke-beshi-ehsan-khajeh-amiri",
    "title": "عاشق که بشی",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Ashegh Ke Beshi",
    "artistEn": "Ehsan Khajeh Amiri",
    "key": "Cm",
@@ -12747,6 +14613,9 @@
    "slug": "che-ghashang-masih-arash",
    "title": "چه قشنگ",
    "artist": "مسیح و آرش",
+   "artists": [
+    "مسیح و آرش"
+   ],
    "titleEn": "Che Ghashang",
    "artistEn": "Masih & Arash",
    "key": "F#m",
@@ -12766,6 +14635,9 @@
    "slug": "man-nemibakhshamet-melanie",
    "title": "من نمی بخشمت",
    "artist": "ملانی",
+   "artists": [
+    "ملانی"
+   ],
    "titleEn": "Man Nemibakhshamet",
    "artistEn": "Melani",
    "key": "G#m",
@@ -12785,6 +14657,9 @@
    "slug": "bikhab-amin-habibi",
    "title": "بی خواب",
    "artist": "امین حبیبی",
+   "artists": [
+    "امین حبیبی"
+   ],
    "titleEn": "Bikhab",
    "artistEn": "Amin Habibi",
    "key": "Fm",
@@ -12805,6 +14680,9 @@
    "slug": "setayesh-2-amirabbas-golab",
    "title": "ستایش ۲",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "Setayesh 2",
    "artistEn": "Amirabbas Golab",
    "key": "A#m",
@@ -12826,6 +14704,9 @@
    "slug": "beham-kheili-bad-kardi-mohammadreza-golzar",
    "title": "بهم خیلی بد کردی",
    "artist": "محمدرضا گلزار",
+   "artists": [
+    "محمدرضا گلزار"
+   ],
    "titleEn": "Beham Kheili Bad Kardi",
    "artistEn": "Mohammad Reza Golzar",
    "key": "Am",
@@ -12848,6 +14729,9 @@
    "slug": "bi-asemoon-babak-mafi",
    "title": "بی آسمون",
    "artist": "بابک مافی",
+   "artists": [
+    "بابک مافی"
+   ],
    "titleEn": "Bi Asemoon",
    "artistEn": "Babak Mafi",
    "key": "F#m",
@@ -12869,6 +14753,9 @@
    "slug": "harighe-sabz-ebi",
    "title": "حریق سبز",
    "artist": "ابی",
+   "artists": [
+    "ابی"
+   ],
    "titleEn": "Harighe Sabz",
    "artistEn": "Ebi",
    "key": "Cm",
@@ -12890,6 +14777,9 @@
    "slug": "film-sigar-khab-amir-azimi",
    "title": "فیلم سیگار خواب",
    "artist": "امیر عظیمی",
+   "artists": [
+    "امیر عظیمی"
+   ],
    "titleEn": "Film Sigar Khab",
    "artistEn": "Amir Azimi",
    "key": "A#m",
@@ -12909,6 +14799,9 @@
    "slug": "khialati-sasy",
    "title": "خیالاتی",
    "artist": "ساسی مانکن",
+   "artists": [
+    "ساسی مانکن"
+   ],
    "titleEn": "Khialati",
    "artistEn": "Sasy Mankan",
    "key": "Ebm",
@@ -12929,6 +14822,9 @@
    "slug": "to-az-koja-peydat-shod-amirabbas-golab",
    "title": "تو از کجا پیدات شد",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "To Az Koja Peydat Shod",
    "artistEn": "Amirabbas Golab",
    "key": "A#m",
@@ -12949,6 +14845,9 @@
    "slug": "cheshmaneto-beband-sina-shabankhani",
    "title": "چشمانتو ببند",
    "artist": "سینا شعبانخانی",
+   "artists": [
+    "سینا شعبانخانی"
+   ],
    "titleEn": "Cheshmaneto Beband",
    "artistEn": "Sina Shabankhani",
    "key": "Em",
@@ -12970,6 +14869,9 @@
    "slug": "delaram-puzzle-band",
    "title": "دل آرام",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "Delaram",
    "artistEn": "Puzzle Band",
    "key": "Gm",
@@ -12992,6 +14894,9 @@
    "slug": "dobare-to-ashvan",
    "title": "دوباره تو",
    "artist": "اشوان",
+   "artists": [
+    "اشوان"
+   ],
    "titleEn": "Dobare To",
    "artistEn": "Ashvan",
    "key": "Dm",
@@ -13012,6 +14917,9 @@
    "slug": "mano-tarkam-nakon-shahab-mozaffari",
    "title": "منو ترکم نکن",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Mano Tarkam Nakon",
    "artistEn": "Shahab Mozaffari",
    "key": "F#m",
@@ -13031,6 +14939,9 @@
    "slug": "ghalbe-saati-ehsan-khajeh-amiri",
    "title": "قلب ساعتی",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Ghalbe Saati",
    "artistEn": "Ehsan Khajeh Amiri",
    "key": "C#m",
@@ -13053,6 +14964,10 @@
    "slug": "ey-darigha-mohsen-chavoshi-sina-sarlak",
    "title": "ای دریغا",
    "artist": "محسن چاوشی و سینا سرلک",
+   "artists": [
+    "محسن چاوشی",
+    "سینا سرلک"
+   ],
    "titleEn": "Ey Darigha",
    "artistEn": "Mohsen Chavoshi, Sina Sarlak",
    "key": "G#m",
@@ -13073,6 +14988,9 @@
    "slug": "hamash-yadet-mioftam-milad-farhoodi",
    "title": "همش یادت میفتم",
    "artist": "میلاد فرهودی",
+   "artists": [
+    "میلاد فرهودی"
+   ],
    "titleEn": "Hamash Yadet Mioftam",
    "artistEn": "Milad Farhoudi",
    "key": "Cm",
@@ -13094,6 +15012,9 @@
    "slug": "har-bar-in-daro-macan-band",
    "title": "هر بار این درو",
    "artist": "ماکان بند",
+   "artists": [
+    "ماکان بند"
+   ],
    "titleEn": "Har Bar In Daro",
    "artistEn": "Macan Band",
    "key": "F#m",
@@ -13113,6 +15034,9 @@
    "slug": "velam-kard-hamid-askari",
    "title": "ولم کرد",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "Velam Kard",
    "artistEn": "Hamid Askari",
    "key": "F#m",
@@ -13135,6 +15059,9 @@
    "slug": "ordibehesht-kian-darat",
    "title": "اردیبهشت",
    "artist": "کیان دارات",
+   "artists": [
+    "کیان دارات"
+   ],
    "titleEn": "Ordibehesht",
    "artistEn": "Kian Darat",
    "key": "C#m",
@@ -13156,6 +15083,9 @@
    "slug": "eshgh-e-man-kojast-mehran-fahmi",
    "title": "عشق من کجاست",
    "artist": "مهران فهمی",
+   "artists": [
+    "مهران فهمی"
+   ],
    "titleEn": "Eshgh-e Man Kojast",
    "artistEn": "Mehran Fahimi",
    "key": "C#m",
@@ -13177,6 +15107,9 @@
    "slug": "shahr-e-ghargh-e-baroone-mohammad-taher",
    "title": "شهر غرق بارونه",
    "artist": "محمد طاهر",
+   "artists": [
+    "محمد طاهر"
+   ],
    "titleEn": "Shahr-e Ghargh-e Baroone",
    "artistEn": "Mohammad Taher",
    "key": "Gm",
@@ -13197,6 +15130,9 @@
    "slug": "ghorbat-ebi",
    "title": "غربت",
    "artist": "ابی",
+   "artists": [
+    "ابی"
+   ],
    "titleEn": "Ghorbat",
    "artistEn": "Ebi",
    "key": "D",
@@ -13218,6 +15154,10 @@
    "slug": "azabam-nade-alishams-milad-kiani",
    "title": "عذابم نده",
    "artist": "علیشمس و میلاد کیانی",
+   "artists": [
+    "علیشمس",
+    "میلاد کیانی"
+   ],
    "titleEn": "Azabam Nade",
    "artistEn": "Alishams & Milad Kiani",
    "key": "Cm",
@@ -13239,6 +15179,9 @@
    "slug": "age-bad-shod-mehdi-yaghmaei",
    "title": "اگه بد شد",
    "artist": "مهدی یغمایی",
+   "artists": [
+    "مهدی یغمایی"
+   ],
    "titleEn": "Age Bad Shod",
    "artistEn": "Mehdi Yaghmaei",
    "key": "F#m",
@@ -13259,6 +15202,11 @@
    "slug": "bogzarim-mehrzad-amirkhani-shahab-mozaffari-arman-emami",
    "title": "بگذریم",
    "artist": "مهرزاد امیرخانی و شهاب مظفری و آرمان امامی",
+   "artists": [
+    "مهرزاد امیرخانی",
+    "شهاب مظفری",
+    "آرمان امامی"
+   ],
    "titleEn": "Bogzarim",
    "artistEn": "Mehrzad Amirkhani, Shahab Mozaffari & Arman Emami",
    "key": "Gm",
@@ -13280,6 +15228,9 @@
    "slug": "paeez-sirvan-khosravi",
    "title": "پاییز",
    "artist": "سیروان خسروی",
+   "artists": [
+    "سیروان خسروی"
+   ],
    "titleEn": "Paeez",
    "artistEn": "Sirvan Khosravi",
    "key": "F#m",
@@ -13300,6 +15251,9 @@
    "slug": "aroom-boro-reza-sadeghi",
    "title": "آروم برو",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Aroom Boro",
    "artistEn": "Reza Sadeghi",
    "key": "Ebm",
@@ -13321,6 +15275,9 @@
    "slug": "hale-baroon-reza-sadeghi",
    "title": "حال بارون",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Hale Baroon",
    "artistEn": "Reza Sadeghi",
    "key": "Fm",
@@ -13343,6 +15300,9 @@
    "slug": "mahe-asal-sina-shabankhani",
    "title": "ماه عسل",
    "artist": "سینا شعبانخانی",
+   "artists": [
+    "سینا شعبانخانی"
+   ],
    "titleEn": "Mahe Asal",
    "artistEn": "Sina Shabankhani",
    "key": "Bm",
@@ -13363,6 +15323,9 @@
    "slug": "hame-oon-rooza-reza-sadeghi",
    "title": "همه اون روزا",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Hame Oon Rooza",
    "artistEn": "Reza Sadeghi",
    "key": "F#m",
@@ -13385,6 +15348,9 @@
    "slug": "amda-sina-shabankhani",
    "title": "عمدا",
    "artist": "سینا شعبانخانی",
+   "artists": [
+    "سینا شعبانخانی"
+   ],
    "titleEn": "Amda",
    "artistEn": "Sina Shabankhani",
    "key": "D#m",
@@ -13406,6 +15372,9 @@
    "slug": "kashki-zemestoon-naboodam-mohammadreza-hedayati",
    "title": "کاشکی زمستون نبودم",
    "artist": "محمدرضا هدایتی",
+   "artists": [
+    "محمدرضا هدایتی"
+   ],
    "titleEn": "Kashki Zemestoon Naboodam",
    "artistEn": "Mohammadreza Hedayati",
    "key": "Bm",
@@ -13426,6 +15395,9 @@
    "slug": "akse-ghadimi-shahab-mozaffari",
    "title": "عکس قدیمی",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Akse Ghadimi",
    "artistEn": "Shahab Mozaffari",
    "key": "Bbm",
@@ -13447,6 +15419,9 @@
    "slug": "man-doost-daram-reza-sadeghi",
    "title": "من دوست دارم",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Man Doost Daram",
    "artistEn": "Reza Sadeghi",
    "key": "Fm",
@@ -13468,6 +15443,9 @@
    "slug": "naro-shahab-ramezan",
    "title": "نرو",
    "artist": "شهاب رمضان",
+   "artists": [
+    "شهاب رمضان"
+   ],
    "titleEn": "Naro",
    "artistEn": "Shahab Ramezan",
    "key": "Fm",
@@ -13488,6 +15466,9 @@
    "slug": "eddea-seven-band",
    "title": "ادعا",
    "artist": "سون بند",
+   "artists": [
+    "سون بند"
+   ],
    "titleEn": "Eddea",
    "artistEn": "Seven Band",
    "key": "Cm",
@@ -13508,6 +15489,9 @@
    "slug": "shoghe-tanhaei-hamid-hami",
    "title": "شوق تنهایی",
    "artist": "حمید حامی",
+   "artists": [
+    "حمید حامی"
+   ],
    "titleEn": "Shoghe Tanhaei",
    "artistEn": "Hamid Hami",
    "key": "Fm",
@@ -13530,6 +15514,9 @@
    "slug": "man-asheghet-misham-seven-band",
    "title": "من عاشقت میشم",
    "artist": "سون بند",
+   "artists": [
+    "سون بند"
+   ],
    "titleEn": "Man Asheghet Misham",
    "artistEn": "Seven Band",
    "key": "Gm",
@@ -13552,6 +15539,9 @@
    "slug": "hale-dele-man-emo-band",
    "title": "حال دل من",
    "artist": "امو بند",
+   "artists": [
+    "امو بند"
+   ],
    "titleEn": "Hale Dele Man",
    "artistEn": "Emo Band",
    "key": "Dm",
@@ -13573,6 +15563,10 @@
    "slug": "az-man-nagzar-mohammadreza-moghaddam-mehdi-babloust",
    "title": "از من نگذر",
    "artist": "محمدرضا مقدم و مهدی بابلوست",
+   "artists": [
+    "محمدرضا مقدم",
+    "مهدی بابلوست"
+   ],
    "titleEn": "Az Man Nagzar",
    "artistEn": "Mohammadreza Moghaddam & Mehdi Babloust",
    "key": "Am",
@@ -13595,6 +15589,9 @@
    "slug": "atre-to-ebi",
    "title": "عطر تو",
    "artist": "ابی",
+   "artists": [
+    "ابی"
+   ],
    "titleEn": "Atre To",
    "artistEn": "Ebi",
    "key": "Fm",
@@ -13618,6 +15615,9 @@
    "slug": "gahi-vaghta-mohsen-abtahi",
    "title": "گاهی وقتا",
    "artist": "محسن ابطحی",
+   "artists": [
+    "محسن ابطحی"
+   ],
    "titleEn": "Gahi Vaghta",
    "artistEn": "Mohsen Abtahi",
    "key": "Am",
@@ -13637,6 +15637,9 @@
    "slug": "bade-to-mohammad-taher",
    "title": "بعد تو",
    "artist": "محمد طاهر",
+   "artists": [
+    "محمد طاهر"
+   ],
    "titleEn": "Ba'de To",
    "artistEn": "Mohammad Taher",
    "key": "Gm",
@@ -13658,6 +15661,9 @@
    "slug": "bia-inja-behnam-bani",
    "title": "بیا اینجا",
    "artist": "بهنام بانی",
+   "artists": [
+    "بهنام بانی"
+   ],
    "titleEn": "Bia Inja",
    "artistEn": "Behnam Bani",
    "key": "Cm",
@@ -13679,6 +15685,9 @@
    "slug": "ashegham-karde-behnam-bani",
    "title": "عاشقم کرده",
    "artist": "بهنام بانی",
+   "artists": [
+    "بهنام بانی"
+   ],
    "titleEn": "Ashegham Karde",
    "artistEn": "Behnam Bani",
    "key": "Cm",
@@ -13702,6 +15711,9 @@
    "slug": "chand-sal-baad-hamid-amini",
    "title": "چند سال بعد",
    "artist": "حمید امینی",
+   "artists": [
+    "حمید امینی"
+   ],
    "titleEn": "Chand Sal Baad",
    "artistEn": "Hamid Amini",
    "key": "Dm",
@@ -13723,6 +15735,9 @@
    "slug": "khatereh-yani-masiha-mohseni",
    "title": "خاطره یعنی",
    "artist": "مسیحا محسنی",
+   "artists": [
+    "مسیحا محسنی"
+   ],
    "titleEn": "Khatereh Yani",
    "artistEn": "Masiha Mohseni",
    "key": "Em",
@@ -13744,6 +15759,9 @@
    "slug": "yavashaki-saman-jalili",
    "title": "یواشکی",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "Yavashaki",
    "artistEn": "Saman Jalili",
    "key": "Dm",
@@ -13764,6 +15782,9 @@
    "slug": "ghogha-mikonam-arash-ap",
    "title": "غوغا میکنم",
    "artist": "آرش Ap",
+   "artists": [
+    "آرش Ap"
+   ],
    "titleEn": "Ghogha Mikonam",
    "artistEn": "Arash Ap",
    "key": "Fm",
@@ -13784,6 +15805,9 @@
    "slug": "behtarin-hes-mehdi-yaghmaei",
    "title": "بهترین حس",
    "artist": "مهدی یغمایی",
+   "artists": [
+    "مهدی یغمایی"
+   ],
    "titleEn": "Behtarin Hes",
    "artistEn": "Mehdi Yaghmaei",
    "key": "G#m",
@@ -13807,7 +15831,10 @@
   {
    "slug": "to-ke-nisti-pisham-masih-arash-ap",
    "title": "تو که نیستی پیشم",
-   "artist": "مسیح و آرش Ap",
+   "artist": "مسیح و آرش",
+   "artists": [
+    "مسیح و آرش"
+   ],
    "titleEn": "To Ke Nisti Pisham",
    "artistEn": "Masih & Arash Ap",
    "key": "Gm",
@@ -13829,6 +15856,9 @@
    "slug": "oon-manam-siamak-abbasi",
    "title": "اون منم",
    "artist": "سیامک عباسی",
+   "artists": [
+    "سیامک عباسی"
+   ],
    "titleEn": "Oon Manam",
    "artistEn": "Siamak Abbasi",
    "key": "Em",
@@ -13850,6 +15880,9 @@
    "slug": "azizam-meysam-ebrahimi",
    "title": "عزیزم",
    "artist": "میثم ابراهیمی",
+   "artists": [
+    "میثم ابراهیمی"
+   ],
    "titleEn": "Azizam",
    "artistEn": "Meysam Ebrahimi",
    "key": "Fm",
@@ -13873,6 +15906,9 @@
    "slug": "mahi-ghermez-amir-azimi",
    "title": "ماهی قرمز",
    "artist": "امیر عظیمی",
+   "artists": [
+    "امیر عظیمی"
+   ],
    "titleEn": "Mahi Ghermez",
    "artistEn": "Amir Azimi",
    "key": "Cm",
@@ -13896,6 +15932,9 @@
    "slug": "refigh-ghadimi-reza-sadeghi",
    "title": "رفیق قدیمی",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Refigh Ghadimi",
    "artistEn": "Reza Sadeghi",
    "key": "G#m",
@@ -13921,6 +15960,9 @@
    "slug": "goldoon-mohsen-chavoshi",
    "title": "گلدون",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "Goldoon",
    "artistEn": "Mohsen Chavoshi",
    "key": "Am",
@@ -13943,6 +15985,9 @@
    "slug": "panjereh-majid-kharatha",
    "title": "پنجره",
    "artist": "مجید خراطها",
+   "artists": [
+    "مجید خراطها"
+   ],
    "titleEn": "Panjereh",
    "artistEn": "Majid Kharatha",
    "key": "Am",
@@ -13964,6 +16009,9 @@
    "slug": "nadidanat-reza-sadeghi",
    "title": "ندیدنت",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Nadidanat",
    "artistEn": "Reza Sadeghi",
    "key": "F#m",
@@ -13988,6 +16036,9 @@
    "slug": "sangdel-fereydoun-asraei",
    "title": "سنگدل",
    "artist": "فریدون آسرایی",
+   "artists": [
+    "فریدون آسرایی"
+   ],
    "titleEn": "Sangdel",
    "artistEn": "Fereydoun Asraei",
    "key": "Dm",
@@ -14012,6 +16063,9 @@
    "slug": "bi-defa-mehdi-yarrahi",
    "title": "بی‌دفاع",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "Bi Defa",
    "artistEn": "Mehdi Yarrahi",
    "key": "F#m",
@@ -14034,6 +16088,9 @@
    "slug": "badeh-foroush-hayedeh",
    "title": "باده‌فروش",
    "artist": "هایده",
+   "artists": [
+    "هایده"
+   ],
    "titleEn": "Badeh Foroush",
    "artistEn": "Hayedeh",
    "key": "Em",
@@ -14053,6 +16110,9 @@
    "slug": "koja-bayad-beram-roozbeh-bemani",
    "title": "کجا باید برم",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Koja Bayad Beram",
    "artistEn": "Roozbeh Bemani",
    "key": "Cm",
@@ -14076,6 +16136,9 @@
    "slug": "yeki-shabihe-to-mojtaba-kabiri",
    "title": "یکی شبیه تو",
    "artist": "مجتبی کبیری",
+   "artists": [
+    "مجتبی کبیری"
+   ],
    "titleEn": "Yeki Shabihe To",
    "artistEn": "Mojtaba Kabiri",
    "key": "C#m",
@@ -14099,6 +16162,9 @@
    "slug": "hanooz-siavash-ghomayshi",
    "title": "هنوز",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Hanooz",
    "artistEn": "Siavash Ghomayshi",
    "key": "Cm",
@@ -14119,6 +16185,9 @@
    "slug": "be-cheshmat-ghasam-hamed-homayoun",
    "title": "به چشمات قسم",
    "artist": "حامد همایون",
+   "artists": [
+    "حامد همایون"
+   ],
    "titleEn": "Be Cheshmat Ghasam",
    "artistEn": "Hamed Homayoun",
    "key": "C#m",
@@ -14139,6 +16208,9 @@
    "slug": "tekraram-nakon-shadmehr-aghili",
    "title": "تکرارم نکن",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Tekraram Nakon",
    "artistEn": "Shadmehr Aghili",
    "key": "Em",
@@ -14161,6 +16233,9 @@
    "slug": "bego-ey-yar-bego-ebi",
    "title": "بگو ای یار بگو",
    "artist": "ابی",
+   "artists": [
+    "ابی"
+   ],
    "titleEn": "Bego Ey Yar Bego",
    "artistEn": "Ebi",
    "key": "Cm",
@@ -14181,6 +16256,9 @@
    "slug": "zemestoon-amir-azimi",
    "title": "زمستون",
    "artist": "امیر عظیمی",
+   "artists": [
+    "امیر عظیمی"
+   ],
    "titleEn": "Zemestoon",
    "artistEn": "Amir Azimi",
    "key": "Dm",
@@ -14203,6 +16281,9 @@
    "slug": "mardome-shahr-hamed-homayoun",
    "title": "مردم شهر",
    "artist": "حامد همایون",
+   "artists": [
+    "حامد همایون"
+   ],
    "titleEn": "Mardome Shahr",
    "artistEn": "Hamed Homayoun",
    "key": "Dm",
@@ -14224,6 +16305,9 @@
    "slug": "eddea-shahab-mozaffari",
    "title": "ادعا",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Eddea",
    "artistEn": "Shahab Mozaffari",
    "key": "F#m",
@@ -14246,6 +16330,9 @@
    "slug": "ghoroor-shadmehr-aghili",
    "title": "غرور",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Ghoroor",
    "artistEn": "Shadmehr Aghili",
    "key": "Em",
@@ -14266,6 +16353,9 @@
    "slug": "hanooz-baram-hamooni-arian-band",
    "title": "هنوز برام همونی",
    "artist": "گروه آریان",
+   "artists": [
+    "گروه آریان"
+   ],
    "titleEn": "Hanooz Baram Hamooni",
    "artistEn": "Arian Band",
    "key": "Bm",
@@ -14290,6 +16380,9 @@
    "slug": "aghl-o-eshgh-shadmehr-aghili",
    "title": "عقل و عشق",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Aghl o Eshgh",
    "artistEn": "Shadmehr Aghili",
    "key": "Bm",
@@ -14312,6 +16405,9 @@
    "slug": "rooze-sard-shadmehr-aghili",
    "title": "روز سرد",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Rooze Sard",
    "artistEn": "Shadmehr Aghili",
    "key": "D#m",
@@ -14334,6 +16430,9 @@
    "slug": "hamishegi-shadmehr-aghili",
    "title": "همیشگی",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Hamishegi",
    "artistEn": "Shadmehr Aghili",
    "key": "D#m",
@@ -14354,6 +16453,9 @@
    "slug": "aziztarin-fataneh",
    "title": "عزیزترین",
    "artist": "فتانه",
+   "artists": [
+    "فتانه"
+   ],
    "titleEn": "Aziztarin",
    "artistEn": "Fataneh",
    "key": "D#m",
@@ -14375,6 +16477,9 @@
    "slug": "khoda-amin-rostami",
    "title": "خدا",
    "artist": "امین رستمی",
+   "artists": [
+    "امین رستمی"
+   ],
    "titleEn": "Khoda",
    "artistEn": "Amin Rostami",
    "key": "D#m",
@@ -14399,6 +16504,9 @@
    "slug": "tajrobe-kon-shadmehr-aghili",
    "title": "تجربه کن",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Tajrobe Kon",
    "artistEn": "Shadmehr Aghili",
    "key": "Dm",
@@ -14420,6 +16528,9 @@
    "slug": "to-bekhand-shahab-mozaffari",
    "title": "تو بخند",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "To Bekhand",
    "artistEn": "Shahab Mozafari",
    "key": "G#m",
@@ -14441,6 +16552,9 @@
    "slug": "delpoosh-ebi",
    "title": "دلپوش",
    "artist": "ابی",
+   "artists": [
+    "ابی"
+   ],
    "titleEn": "Delpoosh",
    "artistEn": "Ebi",
    "key": "Am",
@@ -14463,6 +16577,9 @@
    "slug": "ki-behtar-az-to-aref",
    "title": "کی بهتر از تو",
    "artist": "عارف",
+   "artists": [
+    "عارف"
+   ],
    "titleEn": "Ki Behtar Az To",
    "artistEn": "Aref",
    "key": "Bbm",
@@ -14485,6 +16602,9 @@
    "slug": "ba-toam-ehsan-khajeh-amiri",
    "title": "با توام",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Ba Toam",
    "artistEn": "Ehsan Khaje Amiri",
    "key": "Bbm",
@@ -14508,6 +16628,9 @@
    "slug": "khaste-shodam-roozbeh-bemani",
    "title": "خسته شدم",
    "artist": "روزبه بمانی",
+   "artists": [
+    "روزبه بمانی"
+   ],
    "titleEn": "Khaste Shodam",
    "artistEn": "Roozbeh Bemani",
    "key": "D#m",
@@ -14531,6 +16654,9 @@
    "slug": "panah-saman-jalili",
    "title": "پناه",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "Panah",
    "artistEn": "Saman Jalili",
    "key": "Bbm",
@@ -14552,6 +16678,9 @@
    "slug": "ay-shahab-mozaffari",
    "title": "آی",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Ay",
    "artistEn": "Shahab Mozafari",
    "key": "G#m",
@@ -14572,6 +16701,9 @@
    "slug": "vares-shadmehr-aghili",
    "title": "وارث",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Vares",
    "artistEn": "Shadmehr Aghili",
    "key": "Fm",
@@ -14594,6 +16726,9 @@
    "slug": "jade-puzzle-band",
    "title": "جاده",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "Jade",
    "artistEn": "Puzzle Band",
    "key": "Gm",
@@ -14615,6 +16750,9 @@
    "slug": "kam-kam-ali-abdolmaleki",
    "title": "کم‌کم",
    "artist": "علی عبدالمالکی",
+   "artists": [
+    "علی عبدالمالکی"
+   ],
    "titleEn": "Kam Kam",
    "artistEn": "Ali Abdolmaleki",
    "key": "Am",
@@ -14637,6 +16775,9 @@
    "slug": "kavir-mohsen-yeganeh",
    "title": "کویر",
    "artist": "محسن یگانه",
+   "artists": [
+    "محسن یگانه"
+   ],
    "titleEn": "Kavir",
    "artistEn": "Mohsen Yeganeh",
    "key": "Bm",
@@ -14656,6 +16797,10 @@
    "slug": "dele-gharib-amirabbas-golab-siamak-abbasi",
    "title": "دل غریب",
    "artist": "امیرعباس گلاب و سیامک عباسی",
+   "artists": [
+    "امیرعباس گلاب",
+    "سیامک عباسی"
+   ],
    "titleEn": "Dele Gharib",
    "artistEn": "Amirabbas Golab va Siamak Abbasi",
    "key": "G#m",
@@ -14677,6 +16822,9 @@
    "slug": "koma-reza-sadeghi",
    "title": "کما",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Koma",
    "artistEn": "Reza Sadeghi",
    "key": "Am",
@@ -14700,6 +16848,9 @@
    "slug": "ye-roozi-miad-ehsan-khajeh-amiri",
    "title": "یه روزی میاد",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Ye Roozi Miad",
    "artistEn": "Ehsan Khajeh Amiri",
    "key": "Fm",
@@ -14721,6 +16872,9 @@
    "slug": "eshghe-door-siamak-abbasi",
    "title": "عشق دور",
    "artist": "سیامک عباسی",
+   "artists": [
+    "سیامک عباسی"
+   ],
    "titleEn": "Eshghe Door",
    "artistEn": "Siamak Abbasi",
    "key": "Am",
@@ -14745,6 +16899,9 @@
    "slug": "tighe-eshgh-maziar-fallahi",
    "title": "تیغ عشق",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "Tighe Eshgh",
    "artistEn": "Mazyar Fallahi",
    "key": "Bm",
@@ -14766,6 +16923,9 @@
    "slug": "baad-to-ehsan-khajeh-amiri",
    "title": "بعد تو",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Baad To",
    "artistEn": "Ehsan Khajeh Amiri",
    "key": "C#m",
@@ -14789,6 +16949,9 @@
    "slug": "arezoo-kon-ehsan-khajeh-amiri",
    "title": "آرزو کن",
    "artist": "احسان خواجه‌امیری",
+   "artists": [
+    "احسان خواجه‌امیری"
+   ],
    "titleEn": "Arezoo Kon",
    "artistEn": "Ehsan Khaje Amiri",
    "key": "Em",
@@ -14810,6 +16973,9 @@
    "slug": "moamma-moein",
    "title": "معما",
    "artist": "معین",
+   "artists": [
+    "معین"
+   ],
    "titleEn": "Moamma",
    "artistEn": "Moein",
    "key": "D#m",
@@ -14831,6 +16997,9 @@
    "slug": "aspirin-mohammadreza-moghaddam",
    "title": "اسپیرین",
    "artist": "محمدرضا مقدم",
+   "artists": [
+    "محمدرضا مقدم"
+   ],
    "titleEn": "Aspirin",
    "artistEn": "Mohammad Reza Moghadam",
    "key": "C#m",
@@ -14852,6 +17021,9 @@
    "slug": "dige-dire-shahab-mozaffari",
    "title": "دیگه دیره",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Dige Dire",
    "artistEn": "Shahab Mozaffari",
    "key": "Gm",
@@ -14871,6 +17043,9 @@
    "slug": "ghayegh-kaghazi-puzzle-band",
    "title": "قایق کاغذی",
    "artist": "پازل بند",
+   "artists": [
+    "پازل بند"
+   ],
    "titleEn": "Ghayegh Kaghazi",
    "artistEn": "Puzzle Band",
    "key": "D#m",
@@ -14892,6 +17067,10 @@
    "slug": "lanat-amirabbas-golab-amin-ghobad",
    "title": "لعنت",
    "artist": "امیرعباس گلاب و امین قباد",
+   "artists": [
+    "امیرعباس گلاب",
+    "امین قباد"
+   ],
    "titleEn": "Lanat",
    "artistEn": "Amir Abbas Golab & Amin Ghobad",
    "key": "Am",
@@ -14914,6 +17093,9 @@
    "slug": "kojaei-babak-jahanbakhsh",
    "title": "کجایی",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Kojaei",
    "artistEn": "Babak Jahanbakhsh",
    "key": "Gm",
@@ -14934,6 +17116,9 @@
    "slug": "mojazat-masoud-saeedi",
    "title": "مجازات",
    "artist": "مسعود سعیدی",
+   "artists": [
+    "مسعود سعیدی"
+   ],
    "titleEn": "Mojazat",
    "artistEn": "Masoud Saeedi",
    "key": "C#m",
@@ -14955,6 +17140,9 @@
    "slug": "sakhte-ali-abdolmaleki",
    "title": "سخته",
    "artist": "علی عبدالمالکی",
+   "artists": [
+    "علی عبدالمالکی"
+   ],
    "titleEn": "Sakhte",
    "artistEn": "Ali Abdolmaleki",
    "key": "C#m",
@@ -14976,6 +17164,9 @@
    "slug": "hasoud-behnam-safavi",
    "title": "حسود",
    "artist": "بهنام صفوی",
+   "artists": [
+    "بهنام صفوی"
+   ],
    "titleEn": "Hasoud",
    "artistEn": "Behnam Safavi",
    "key": "Am",
@@ -14998,6 +17189,9 @@
    "slug": "tanhaei-birahme-mehdi-yaghmaei",
    "title": "تنهایی بی‌رحمه",
    "artist": "مهدی یغمایی",
+   "artists": [
+    "مهدی یغمایی"
+   ],
    "titleEn": "Tanhaei Birahme",
    "artistEn": "Mehdi Yaghmaei",
    "key": "Gm",
@@ -15019,6 +17213,9 @@
    "slug": "nadidi-to-khabam-mansour",
    "title": "ندیدی تو خوابم",
    "artist": "منصور",
+   "artists": [
+    "منصور"
+   ],
    "titleEn": "Nadidi To Khabam",
    "artistEn": "Mansour",
    "key": "Am",
@@ -15041,6 +17238,9 @@
    "slug": "omre-lanati-pouya-bayati",
    "title": "عمر لعنتی",
    "artist": "پویا بیاتی",
+   "artists": [
+    "پویا بیاتی"
+   ],
    "titleEn": "Omre Lanati",
    "artistEn": "Pouya Bayati",
    "key": "Bm",
@@ -15063,6 +17263,9 @@
    "slug": "havaye-to-amir-azimi",
    "title": "هوای تو",
    "artist": "امیر عظیمی",
+   "artists": [
+    "امیر عظیمی"
+   ],
    "titleEn": "Havaye To",
    "artistEn": "Amir Azimi",
    "key": "C#m",
@@ -15084,6 +17287,9 @@
    "slug": "heyf-saman-jalili",
    "title": "حیف",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "Heyf",
    "artistEn": "Saman Jalili",
    "key": "G#m",
@@ -15105,6 +17311,9 @@
    "slug": "delkhoshi-amirabbas-golab",
    "title": "دلخوشی",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "Delkhoshi",
    "artistEn": "Amirabbas Golab",
    "key": "Bbm",
@@ -15126,6 +17335,9 @@
    "slug": "havaye-asheghone-pouya-bayati",
    "title": "هوای عاشقونه",
    "artist": "پویا بیاتی",
+   "artists": [
+    "پویا بیاتی"
+   ],
    "titleEn": "Havaye Asheghone",
    "artistEn": "Pouya Bayati",
    "key": "Gm",
@@ -15148,6 +17360,9 @@
    "slug": "che-hes-khoobe-alireza-bohlouli",
    "title": "چه حس خوبه",
    "artist": "علیرضا بهلولی",
+   "artists": [
+    "علیرضا بهلولی"
+   ],
    "titleEn": "Che Hes Khoobe",
    "artistEn": "Alireza Bohlouli",
    "key": "Cm",
@@ -15169,6 +17384,9 @@
    "slug": "bighararatam-reza-sadeghi",
    "title": "بی قرارتم",
    "artist": "رضا صادقی",
+   "artists": [
+    "رضا صادقی"
+   ],
    "titleEn": "Bighararatam",
    "artistEn": "Reza Sadeghi",
    "key": "Bm",
@@ -15191,6 +17409,9 @@
    "slug": "che-hal-khoobie-behnam-safavi",
    "title": "چه حال خوبیه",
    "artist": "بهنام صفوی",
+   "artists": [
+    "بهنام صفوی"
+   ],
    "titleEn": "Che Hal Khoobie",
    "artistEn": "Behnam Safavi",
    "key": "Cm",
@@ -15213,6 +17434,9 @@
    "slug": "aramesh-shahrokh",
    "title": "آرامش",
    "artist": "شاهرخ",
+   "artists": [
+    "شاهرخ"
+   ],
    "titleEn": "Aramesh",
    "artistEn": "Shahrokh",
    "key": "Em",
@@ -15233,6 +17457,9 @@
    "slug": "faghat-ba-to-eshgham-shadmehr-aghili",
    "title": "فقط با تو عشقم",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Faghat Ba To Eshgham",
    "artistEn": "Shadmehr Aghili",
    "key": "Bbm",
@@ -15253,6 +17480,9 @@
    "slug": "paeez-babak-jahanbakhsh",
    "title": "پاییز",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Paeez",
    "artistEn": "Babak Jahanbakhsh",
    "key": "Cm",
@@ -15274,6 +17504,9 @@
    "slug": "khab-e-siah-hamid-hami",
    "title": "خواب سیاه",
    "artist": "حمید حامی",
+   "artists": [
+    "حمید حامی"
+   ],
    "titleEn": "Khab-e Siah",
    "artistEn": "Hamid Hami",
    "key": "Bm",
@@ -15295,6 +17528,9 @@
    "slug": "bargard-khooneh-shahab-mozaffari",
    "title": "برگرد خونه",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Bargard Khooneh",
    "artistEn": "Shahab Mozaffari",
    "key": "Bm",
@@ -15317,6 +17553,9 @@
    "slug": "eshgh-ye-talghineh-shahab-mozaffari",
    "title": "عشق یه تلقینه",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Eshgh Ye Talghineh",
    "artistEn": "Shahab Mozaffari",
    "key": "Dm",
@@ -15337,6 +17576,9 @@
    "slug": "natarsoonam-shahab-mozaffari",
    "title": "نترسونم",
    "artist": "شهاب مظفری",
+   "artists": [
+    "شهاب مظفری"
+   ],
    "titleEn": "Natarsoonam",
    "artistEn": "Shahab Mozaffari",
    "key": "C#m",
@@ -15357,6 +17599,9 @@
    "slug": "nagu-nagofti-mehdi-yarrahi",
    "title": "نگو نگفتی",
    "artist": "مهدی یراحی",
+   "artists": [
+    "مهدی یراحی"
+   ],
    "titleEn": "Nagu Nagofti",
    "artistEn": "Mehdi Yarrahi",
    "key": "C#m",
@@ -15378,6 +17623,9 @@
    "slug": "kasi-ke-dige-raft-alireza-talischi",
    "title": "کسی که دیگه رفت",
    "artist": "علیرضا طلیسچی",
+   "artists": [
+    "علیرضا طلیسچی"
+   ],
    "titleEn": "Kasi Ke Dige Raft",
    "artistEn": "Alireza Talischi",
    "key": "A#m",
@@ -15399,6 +17647,9 @@
    "slug": "chand-vaghteh-ahmad-saeedi",
    "title": "چند وقته",
    "artist": "احمد سعیدی",
+   "artists": [
+    "احمد سعیدی"
+   ],
    "titleEn": "Chand Vaghteh",
    "artistEn": "Ahmad Saeedi",
    "key": "Bbm",
@@ -15418,6 +17669,9 @@
    "slug": "bi-ehsas-ali-abdolmaleki",
    "title": "بی احساس",
    "artist": "علی عبدالمالکی",
+   "artists": [
+    "علی عبدالمالکی"
+   ],
    "titleEn": "Bi Ehsas",
    "artistEn": "Ali Abdolmaleki",
    "key": "C#m",
@@ -15440,6 +17694,9 @@
    "slug": "shah-maghsoud-mohsen-chavoshi",
    "title": "شاه مقصود",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "Shah Maghsoud",
    "artistEn": "Mohsen Chavoshi",
    "key": "Bm",
@@ -15459,6 +17716,9 @@
    "slug": "baradar-mohammad-alizadeh",
    "title": "برادر",
    "artist": "محمد علیزاده",
+   "artists": [
+    "محمد علیزاده"
+   ],
    "titleEn": "Baradar",
    "artistEn": "Mohammad Alizadeh",
    "key": "Gm",
@@ -15479,6 +17739,9 @@
    "slug": "yeki-bood-yeki-nabood-sami-beigi",
    "title": "یکی بود یکی نبود",
    "artist": "سامی بیگی",
+   "artists": [
+    "سامی بیگی"
+   ],
    "titleEn": "Yeki Bood Yeki Nabood",
    "artistEn": "Sami Beigi",
    "key": "C#m",
@@ -15499,6 +17762,9 @@
    "slug": "roya-hamid-askari",
    "title": "رویا",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "Roya",
    "artistEn": "Hamid Askari",
    "key": "Bm",
@@ -15518,6 +17784,9 @@
    "slug": "hargez-babak-jahanbakhsh",
    "title": "هرگز",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Hargez",
    "artistEn": "Babak Jahanbakhsh",
    "key": "Bm",
@@ -15541,6 +17810,9 @@
    "slug": "khas-babak-jahanbakhsh",
    "title": "خاص",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Khas",
    "artistEn": "Babak Jahanbakhsh",
    "key": "Bbm",
@@ -15564,6 +17836,9 @@
    "slug": "nescafe-rastak",
    "title": "نسکافه",
    "artist": "رستاک",
+   "artists": [
+    "رستاک"
+   ],
    "titleEn": "Nescafe",
    "artistEn": "Rastak",
    "key": "Bm",
@@ -15587,6 +17862,9 @@
    "slug": "shayad-babak-jahanbakhsh",
    "title": "شاید",
    "artist": "بابک جهانبخش",
+   "artists": [
+    "بابک جهانبخش"
+   ],
    "titleEn": "Shayad",
    "artistEn": "Babak Jahanbakhsh",
    "key": "Em",
@@ -15610,6 +17888,9 @@
    "slug": "nefrin-hamid-askari",
    "title": "نفرین",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "Nefrin",
    "artistEn": "Hamid Askari",
    "key": "F#m",
@@ -15631,6 +17912,9 @@
    "slug": "dari-be-chi-fekr-mikoni-amir-tataloo",
    "title": "داری به چی فکر میکنی",
    "artist": "امیر تتلو",
+   "artists": [
+    "امیر تتلو"
+   ],
    "titleEn": "Dari Be Chi Fekr Mikoni",
    "artistEn": "Amir Tataloo",
    "key": "F#m",
@@ -15653,6 +17937,9 @@
    "slug": "mojezeh-shahriar",
    "title": "معجزه",
    "artist": "شهریار",
+   "artists": [
+    "شهریار"
+   ],
    "titleEn": "Mojezeh",
    "artistEn": "Shahriar",
    "key": "Em",
@@ -15675,6 +17962,9 @@
    "slug": "chera-to-farzad-farzin",
    "title": "چرا تو",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Chera To",
    "artistEn": "Farzad Farzin",
    "key": "Cm",
@@ -15697,6 +17987,9 @@
    "slug": "otaghe-khab-hamid-askari",
    "title": "اتاق خواب",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "Otaghe Khab",
    "artistEn": "Hamid Askari",
    "key": "F#m",
@@ -15713,6 +18006,9 @@
    "slug": "ama-delam-vasat-tang-mishe-zaniar",
    "title": "اما دلم واست تنگ میشه",
    "artist": "زانیار",
+   "artists": [
+    "زانیار"
+   ],
    "titleEn": "Ama Delam Vasat Tang Mishe",
    "artistEn": "Xaniar",
    "key": "Am",
@@ -15734,6 +18030,9 @@
    "slug": "tavagho-hamid-askari",
    "title": "توقع",
    "artist": "حمید عسکری",
+   "artists": [
+    "حمید عسکری"
+   ],
    "titleEn": "Tavagho",
    "artistEn": "Hamid Askari",
    "key": "Bm",
@@ -15754,6 +18053,9 @@
    "slug": "khodahafezi-talkh-mohsen-chavoshi",
    "title": "خداحافظی تلخ",
    "artist": "محسن چاوشی",
+   "artists": [
+    "محسن چاوشی"
+   ],
    "titleEn": "Khodahafezi Talkh",
    "artistEn": "Mohsen Chavoshi",
    "key": "Dm",
@@ -15777,6 +18079,9 @@
    "slug": "delam-az-rah-pare-amir-tajik",
    "title": "دلم از راه پره",
    "artist": "امیر تاجیک",
+   "artists": [
+    "امیر تاجیک"
+   ],
    "titleEn": "Delam Az Rah Pare",
    "artistEn": "Amir Tajik",
    "key": "D#m",
@@ -15798,6 +18103,9 @@
    "slug": "are-asheghetam-saeed-shahrouz",
    "title": "آره عاشقتم",
    "artist": "سعید شهروز",
+   "artists": [
+    "سعید شهروز"
+   ],
    "titleEn": "Are Asheghetam",
    "artistEn": "Saeed Shahrouz",
    "key": "D#m",
@@ -15819,6 +18127,9 @@
    "slug": "to-residi-mehdi-yaghmaei",
    "title": "تو رسیدی",
    "artist": "مهدی یغمایی",
+   "artists": [
+    "مهدی یغمایی"
+   ],
    "titleEn": "To Residi",
    "artistEn": "Mehdi Yaghmaei",
    "key": "Am",
@@ -15841,6 +18152,9 @@
    "slug": "adat-ali-arshadi",
    "title": "عادت",
    "artist": "علی ارشدی",
+   "artists": [
+    "علی ارشدی"
+   ],
    "titleEn": "Adat",
    "artistEn": "Ali Arshadi",
    "key": "Dm",
@@ -15862,6 +18176,9 @@
    "slug": "man-o-to-saman-jalili",
    "title": "من و تو",
    "artist": "سامان جلیلی",
+   "artists": [
+    "سامان جلیلی"
+   ],
    "titleEn": "Man o To",
    "artistEn": "Saman Jalili",
    "key": "Em",
@@ -15884,6 +18201,9 @@
    "slug": "dir-oomadi-farzad-farzin",
    "title": "دیر اومدی",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Dir Oomadi",
    "artistEn": "Farzad Farzin",
    "key": "Bm",
@@ -15906,6 +18226,9 @@
    "slug": "hale-man-alireza-roozegar",
    "title": "حال من",
    "artist": "علیرضا روزگار",
+   "artists": [
+    "علیرضا روزگار"
+   ],
    "titleEn": "Hale Man",
    "artistEn": "Alireza Roozegar",
    "key": "Dm",
@@ -15927,6 +18250,9 @@
    "slug": "shirin-mansour",
    "title": "شیرین",
    "artist": "منصور",
+   "artists": [
+    "منصور"
+   ],
    "titleEn": "Shirin",
    "artistEn": "Mansour",
    "key": "Dm",
@@ -15948,6 +18274,9 @@
    "slug": "aroomam-ba-to-mehdi-ghodrati",
    "title": "آرومم با تو",
    "artist": "مهدی قدرتی",
+   "artists": [
+    "مهدی قدرتی"
+   ],
    "titleEn": "Aroomam Ba To",
    "artistEn": "Mehdi Ghodrati",
    "key": "Dm",
@@ -15970,6 +18299,9 @@
    "slug": "adamaye-bade-to-farzad-farzin",
    "title": "آدمای بعد تو",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Adamaye Bade To",
    "artistEn": "Farzad Farzin",
    "key": "A#m",
@@ -15991,6 +18323,9 @@
    "slug": "to-che-bashi-farzad-farzin",
    "title": "تو چه باشی",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "To Che Bashi",
    "artistEn": "Farzad Farzin",
    "key": "Fm",
@@ -16012,6 +18347,9 @@
    "slug": "didar-ahmad-saeedi",
    "title": "دیدار",
    "artist": "احمد سعیدی",
+   "artists": [
+    "احمد سعیدی"
+   ],
    "titleEn": "Didar",
    "artistEn": "Ahmad Saeedi",
    "key": "C#m",
@@ -16034,6 +18372,9 @@
    "slug": "boghz-e-darya-aref",
    "title": "بغض دریا",
    "artist": "عارف",
+   "artists": [
+    "عارف"
+   ],
    "titleEn": "Boghz-e Darya",
    "artistEn": "Aref",
    "key": "G#m",
@@ -16056,6 +18397,9 @@
    "slug": "noghteye-kour-amirali-bahadori",
    "title": "نقطه ی کور",
    "artist": "امیرعلی بهادری",
+   "artists": [
+    "امیرعلی بهادری"
+   ],
    "titleEn": "Noghteye Kour",
    "artistEn": "Amirali Bahadori",
    "key": "Cm",
@@ -16076,6 +18420,9 @@
    "slug": "avaz-nasho-amirali-bahadori",
    "title": "عوض نشو",
    "artist": "امیرعلی بهادری",
+   "artists": [
+    "امیرعلی بهادری"
+   ],
    "titleEn": "Avaz Nasho",
    "artistEn": "Amirali Bahadori",
    "key": "Gm",
@@ -16097,6 +18444,9 @@
    "slug": "khabe-setare-aref",
    "title": "خواب ستاره",
    "artist": "عارف",
+   "artists": [
+    "عارف"
+   ],
    "titleEn": "Khabe Setare",
    "artistEn": "Aref",
    "key": "—",
@@ -16113,6 +18463,9 @@
    "slug": "donyamo-emo-band",
    "title": "دنیامو",
    "artist": "امو بند",
+   "artists": [
+    "امو بند"
+   ],
    "titleEn": "Donyamo",
    "artistEn": "Emo Band",
    "key": "Gm",
@@ -16133,6 +18486,9 @@
    "slug": "hosele-kon-mehdi-yaghmaei",
    "title": "حوصله کن",
    "artist": "مهدی یغمایی",
+   "artists": [
+    "مهدی یغمایی"
+   ],
    "titleEn": "Hosele Kon",
    "artistEn": "Mehdi Yaghmaei",
    "key": "Bm",
@@ -16154,6 +18510,9 @@
    "slug": "namoonadi-bebini-mansour",
    "title": "نموندی ببینی",
    "artist": "منصور",
+   "artists": [
+    "منصور"
+   ],
    "titleEn": "Namoonadi Bebini",
    "artistEn": "Mansour",
    "key": "Dm",
@@ -16173,6 +18532,9 @@
    "slug": "oon-shab-ali-abdolmaleki",
    "title": "اون شب",
    "artist": "علی عبدالمالکی",
+   "artists": [
+    "علی عبدالمالکی"
+   ],
    "titleEn": "Oon Shab",
    "artistEn": "Ali Abdolmaleki",
    "key": "Bm",
@@ -16195,6 +18557,9 @@
    "slug": "deltangam-mehdi-ghodrati",
    "title": "دلتنگم",
    "artist": "مهدی قدرتی",
+   "artists": [
+    "مهدی قدرتی"
+   ],
    "titleEn": "Deltangam",
    "artistEn": "Mehdi Ghodrati",
    "key": "C#m",
@@ -16215,6 +18580,9 @@
    "slug": "ye-hali-daram-in-rooza-alireza-gharaei-manesh",
    "title": "یه حالی دارم این روزا",
    "artist": "علیرضا قرایی‌منش",
+   "artists": [
+    "علیرضا قرایی‌منش"
+   ],
    "titleEn": "Ye Hali Daram In Rooza",
    "artistEn": "Alireza Gharaei Manesh",
    "key": "A#m",
@@ -16236,6 +18604,9 @@
    "slug": "yembo-sahne-naser-abdollahi",
    "title": "یمبو صحنه",
    "artist": "ناصر عبداللهی",
+   "artists": [
+    "ناصر عبداللهی"
+   ],
    "titleEn": "Yembo Sahne",
    "artistEn": "Naser Abdollahi",
    "key": "Gm",
@@ -16256,6 +18627,9 @@
    "slug": "an-shab-ke-to-bi-man-boodi-aref",
    "title": "آن شب که تو بی من بودی",
    "artist": "عارف",
+   "artists": [
+    "عارف"
+   ],
    "titleEn": "An Shab Ke To Bi Man Boodi",
    "artistEn": "Aref",
    "key": "Em",
@@ -16278,6 +18652,9 @@
    "slug": "ashegham-bash-farzad-farzin",
    "title": "عاشقم باش",
    "artist": "فرزاد فرزین",
+   "artists": [
+    "فرزاد فرزین"
+   ],
    "titleEn": "Ashegham Bash",
    "artistEn": "Farzad Farzin",
    "key": "Dm",
@@ -16300,6 +18677,9 @@
    "slug": "shale-se-rang-rastak",
    "title": "شال سه رنگ",
    "artist": "رستاک",
+   "artists": [
+    "رستاک"
+   ],
    "titleEn": "Shale Se Rang",
    "artistEn": "Rastak",
    "key": "Am",
@@ -16321,6 +18701,9 @@
    "slug": "emrooz-o-farda-shadmehr-aghili",
    "title": "امروز و فردا",
    "artist": "شادمهر عقیلی",
+   "artists": [
+    "شادمهر عقیلی"
+   ],
    "titleEn": "Emrooz o Farda",
    "artistEn": "Shadmehr Aghili",
    "key": "Am",
@@ -16342,6 +18725,9 @@
    "slug": "hamkhoone-sina-shabankhani",
    "title": "همخونه",
    "artist": "سینا شعبانخانی",
+   "artists": [
+    "سینا شعبانخانی"
+   ],
    "titleEn": "Hamkhoone",
    "artistEn": "Sina Shabankhani",
    "key": "F#m",
@@ -16363,6 +18749,9 @@
    "slug": "in-rooza-reza-yazdani",
    "title": "این روزا",
    "artist": "رضا یزدانی",
+   "artists": [
+    "رضا یزدانی"
+   ],
    "titleEn": "In Rooza",
    "artistEn": "Reza Yazdani",
    "key": "Am",
@@ -16383,6 +18772,9 @@
    "slug": "boghz-o-baroon-ebi",
    "title": "بغض و بارون",
    "artist": "ابی",
+   "artists": [
+    "ابی"
+   ],
    "titleEn": "Boghz o Baroon",
    "artistEn": "Ebi",
    "key": "Cm",
@@ -16403,6 +18795,9 @@
    "slug": "madar-garsha-rezaei",
    "title": "مادر",
    "artist": "گرشا رضایی",
+   "artists": [
+    "گرشا رضایی"
+   ],
    "titleEn": "Madar",
    "artistEn": "Garsha Rezaei",
    "key": "Bbm",
@@ -16424,6 +18819,9 @@
    "slug": "eshghe-to-amirabbas-golab",
    "title": "عشق تو",
    "artist": "امیرعباس گلاب",
+   "artists": [
+    "امیرعباس گلاب"
+   ],
    "titleEn": "Eshghe To",
    "artistEn": "Amir Abbas Golab",
    "key": "—",
@@ -16440,6 +18838,9 @@
    "slug": "moje-manfi-mehdi-ahmadvand",
    "title": "موج منفی",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "Moje Manfi",
    "artistEn": "Mehdi Ahmadvand",
    "key": "Bm",
@@ -16460,6 +18861,9 @@
    "slug": "gerye-kon-yousef-zamani",
    "title": "گریه کن",
    "artist": "یوسف زمانی",
+   "artists": [
+    "یوسف زمانی"
+   ],
    "titleEn": "Gerye Kon",
    "artistEn": "Yousef Zamani",
    "key": "Cm",
@@ -16481,6 +18885,9 @@
    "slug": "bargard-yousef-zamani",
    "title": "برگرد",
    "artist": "یوسف زمانی",
+   "artists": [
+    "یوسف زمانی"
+   ],
    "titleEn": "Bargard",
    "artistEn": "Yousef Zamani",
    "key": "D#m",
@@ -16503,6 +18910,10 @@
    "slug": "aroom-aroom-alishams-mehdi-jahani",
    "title": "آروم آروم",
    "artist": "علیشمس و مهدی جهانی",
+   "artists": [
+    "علیشمس",
+    "مهدی جهانی"
+   ],
    "titleEn": "Aroom Aroom",
    "artistEn": "Alishams & Mehdi Jahani",
    "key": "Gm",
@@ -16523,6 +18934,9 @@
    "slug": "havaye-paeez-mehdi-ahmadvand",
    "title": "هوای پاییز",
    "artist": "مهدی احمدوند",
+   "artists": [
+    "مهدی احمدوند"
+   ],
    "titleEn": "Havaye Paeez",
    "artistEn": "Mehdi Ahmadvand",
    "key": "Dm",
@@ -16545,6 +18959,9 @@
    "slug": "taghir-kardi-majid-kharatha",
    "title": "تغییر کردی",
    "artist": "مجید خراطها",
+   "artists": [
+    "مجید خراطها"
+   ],
    "titleEn": "Taghir Kardi",
    "artistEn": "Majid Kharatha",
    "key": "D#m",
@@ -16564,6 +18981,9 @@
    "slug": "bi-gharar-maziar-fallahi",
    "title": "بی قرار",
    "artist": "مازیار فلاحی",
+   "artists": [
+    "مازیار فلاحی"
+   ],
    "titleEn": "Bi Gharar",
    "artistEn": "Maziar Fallahi",
    "key": "G#m",
@@ -16580,6 +19000,9 @@
    "slug": "masir-siavash-ghomayshi",
    "title": "مسیر",
    "artist": "سیاوش قمیشی",
+   "artists": [
+    "سیاوش قمیشی"
+   ],
    "titleEn": "Masir",
    "artistEn": "Siavash Ghomeyshi",
    "key": "Am",
@@ -16598,6 +19021,9 @@
    "slug": "khabe-jodaei-yousef-zamani",
    "title": "خواب جدایی",
    "artist": "یوسف زمانی",
+   "artists": [
+    "یوسف زمانی"
+   ],
    "titleEn": "Khabe Jodaei",
    "artistEn": "Yousef Zamani",
    "key": "Dm",
@@ -16619,6 +19045,10 @@
    "slug": "komak-kon-fereydoun-asraei-farzad-farzin",
    "title": "کمک کن",
    "artist": "فریدون آسرایی و فرزاد فرزین",
+   "artists": [
+    "فریدون آسرایی",
+    "فرزاد فرزین"
+   ],
    "titleEn": "Komak Kon",
    "artistEn": "Fereydoun Asraei & Farzad Farzin",
    "key": "Am",

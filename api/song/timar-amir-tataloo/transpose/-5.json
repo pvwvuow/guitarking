@@ -2,6 +2,9 @@
  "slug": "timar-amir-tataloo",
  "title": "تیمار",
  "artist": "امیر تتلو",
+ "artists": [
+  "امیر تتلو"
+ ],
  "key": "C#m",
  "originalKey": "F#m",
  "transpose": -5,

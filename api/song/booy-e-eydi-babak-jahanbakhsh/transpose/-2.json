@@ -2,6 +2,9 @@
  "slug": "booy-e-eydi-babak-jahanbakhsh",
  "title": "بوی عیدی",
  "artist": "بابک جهانبخش",
+ "artists": [
+  "بابک جهانبخش"
+ ],
  "key": "Cm",
  "originalKey": "Dm",
  "transpose": -2,

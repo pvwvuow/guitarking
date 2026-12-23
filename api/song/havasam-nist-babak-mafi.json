@@ -2,6 +2,9 @@
  "slug": "havasam-nist-babak-mafi",
  "title": "حواسم نیست",
  "artist": "بابک مافی",
+ "artists": [
+  "بابک مافی"
+ ],
  "titleEn": "Havasam Nist",
  "artistEn": "Babak Mafi",
  "key": "Am",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/babak-mafi/havasam-nist/",
  "appUrl": "https://gitarking.ir/#/song/babak-mafi/havasam-nist",
  "artistUrl": "https://gitarking.ir/artist/babak-mafi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/babak-mafi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/babak-mafi/havasam-nist?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavasam-nist-babak-mafi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

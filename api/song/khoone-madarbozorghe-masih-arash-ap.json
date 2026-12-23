@@ -1,9 +1,12 @@
 {
  "slug": "khoone-madarbozorghe-masih-arash-ap",
  "title": "خونه مادربزرگه",
- "artist": "مسیح و آرش Ap",
+ "artist": "مسیح و آرش",
+ "artists": [
+  "مسیح و آرش"
+ ],
  "titleEn": "Khoone Madarbozorghe",
- "artistEn": "Masih & Arash Ap",
+ "artistEn": "Masih & Arash",
  "key": "D#m",
  "originalKey": "D#m",
  "transpose": 0,
@@ -25,7 +28,10 @@
  "credit": null,
  "url": "https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
  "appUrl": "https://gitarking.ir/#/song/masih-arash-ap/khoone-madarbozorghe",
- "artistUrl": "https://gitarking.ir/artist/masih-arash-ap/",
+ "artistUrl": "https://gitarking.ir/artist/masih-arash/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/masih-arash/"
+ ],
  "sheet": "https://gitarking.ir/#/song/masih-arash-ap/khoone-madarbozorghe?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhoone-madarbozorghe-masih-arash-ap.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {
@@ -48,7 +54,7 @@
  "attribution": {
   "source": "GuitarKing — گیتارکینگ",
   "canonical": "https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
-  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خونه مادربزرگه از مسیح و آرش Ap: https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
+  "creditLine": "منبع: گیتارکینگ — آکورد آهنگ خونه مادربزرگه از مسیح و آرش: https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/",
   "site": "https://gitarking.ir/"
  },
  "sections": [

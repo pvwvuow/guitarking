@@ -2,6 +2,9 @@
  "slug": "ta-key-farshid-adhami",
  "title": "تا کی",
  "artist": "فرشید ادهمی",
+ "artists": [
+  "فرشید ادهمی"
+ ],
  "key": "Gbm",
  "originalKey": "Bbm",
  "transpose": -4,

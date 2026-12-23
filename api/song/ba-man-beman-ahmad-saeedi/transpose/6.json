@@ -2,6 +2,9 @@
  "slug": "ba-man-beman-ahmad-saeedi",
  "title": "با من بمان",
  "artist": "احمد سعیدی",
+ "artists": [
+  "احمد سعیدی"
+ ],
  "key": "Fm",
  "originalKey": "Bm",
  "transpose": 6,

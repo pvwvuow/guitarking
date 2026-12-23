@@ -2,6 +2,9 @@
  "slug": "ravan-parish-mahan-bahramkhan",
  "title": "روان پریش",
  "artist": "ماهان بهرام خان",
+ "artists": [
+  "ماهان بهرام خان"
+ ],
  "titleEn": "روان پریش",
  "artistEn": "Mahan Bahramkhan",
  "key": "Am",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/mahan-bahramkhan/ravan-parish/",
  "appUrl": "https://gitarking.ir/#/song/mahan-bahramkhan/ravan-parish",
  "artistUrl": "https://gitarking.ir/artist/mahan-bahramkhan/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mahan-bahramkhan/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mahan-bahramkhan/ravan-parish?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fravan-parish-mahan-bahramkhan.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

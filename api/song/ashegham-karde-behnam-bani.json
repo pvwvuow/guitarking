@@ -2,6 +2,9 @@
  "slug": "ashegham-karde-behnam-bani",
  "title": "عاشقم کرده",
  "artist": "بهنام بانی",
+ "artists": [
+  "بهنام بانی"
+ ],
  "titleEn": "Ashegham Karde",
  "artistEn": "Behnam Bani",
  "key": "Cm",
@@ -24,6 +27,9 @@
  "url": "https://gitarking.ir/song/behnam-bani/ashegham-karde/",
  "appUrl": "https://gitarking.ir/#/song/behnam-bani/ashegham-karde",
  "artistUrl": "https://gitarking.ir/artist/behnam-bani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/behnam-bani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/behnam-bani/ashegham-karde?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegham-karde-behnam-bani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

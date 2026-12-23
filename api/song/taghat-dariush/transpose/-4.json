@@ -2,6 +2,9 @@
  "slug": "taghat-dariush",
  "title": "طاقت",
  "artist": "داریوش",
+ "artists": [
+  "داریوش"
+ ],
  "key": "D#m",
  "originalKey": "Gm",
  "transpose": -4,

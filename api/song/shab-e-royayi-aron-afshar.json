@@ -2,6 +2,9 @@
  "slug": "shab-e-royayi-aron-afshar",
  "title": "شب رویایی",
  "artist": "آرون افشار",
+ "artists": [
+  "آرون افشار"
+ ],
  "titleEn": "Shab-e Royayi",
  "artistEn": "Aron Afshar",
  "key": "C#m",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/aron-afshar/shab-e-royayi/",
  "appUrl": "https://gitarking.ir/#/song/aron-afshar/shab-e-royayi",
  "artistUrl": "https://gitarking.ir/artist/aron-afshar/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/aron-afshar/"
+ ],
  "sheet": "https://gitarking.ir/#/song/aron-afshar/shab-e-royayi?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshab-e-royayi-aron-afshar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

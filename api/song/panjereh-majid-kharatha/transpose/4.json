@@ -2,6 +2,9 @@
  "slug": "panjereh-majid-kharatha",
  "title": "پنجره",
  "artist": "مجید خراطها",
+ "artists": [
+  "مجید خراطها"
+ ],
  "key": "C#m",
  "originalKey": "Am",
  "transpose": 4,

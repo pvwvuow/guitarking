@@ -2,6 +2,9 @@
  "slug": "hamkhoone-sina-shabankhani",
  "title": "همخونه",
  "artist": "سینا شعبانخانی",
+ "artists": [
+  "سینا شعبانخانی"
+ ],
  "key": "D#m",
  "originalKey": "F#m",
  "transpose": -3,

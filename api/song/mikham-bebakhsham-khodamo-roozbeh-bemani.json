@@ -2,6 +2,9 @@
  "slug": "mikham-bebakhsham-khodamo-roozbeh-bemani",
  "title": "می‌خوام ببخشم خودمو",
  "artist": "روزبه بمانی",
+ "artists": [
+  "روزبه بمانی"
+ ],
  "titleEn": "Mikham Bebakhsham Khodamo",
  "artistEn": "Roozbeh Bemani",
  "key": "C#m",
@@ -19,6 +22,9 @@
  "url": "https://gitarking.ir/song/roozbeh-bemani/mikham-bebakhsham-khodamo/",
  "appUrl": "https://gitarking.ir/#/song/roozbeh-bemani/mikham-bebakhsham-khodamo",
  "artistUrl": "https://gitarking.ir/artist/roozbeh-bemani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/roozbeh-bemani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/roozbeh-bemani/mikham-bebakhsham-khodamo?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmikham-bebakhsham-khodamo-roozbeh-bemani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

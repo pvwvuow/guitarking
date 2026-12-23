@@ -2,6 +2,9 @@
  "slug": "saat-e-7-mehdi-ahmadvand",
  "title": "ساعت ۷",
  "artist": "مهدی احمدوند",
+ "artists": [
+  "مهدی احمدوند"
+ ],
  "key": "C#m",
  "originalKey": "Dm",
  "transpose": -1,

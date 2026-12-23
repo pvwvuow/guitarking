@@ -2,6 +2,9 @@
  "slug": "delpoosh-ebi",
  "title": "دلپوش",
  "artist": "ابی",
+ "artists": [
+  "ابی"
+ ],
  "key": "Gm",
  "originalKey": "Am",
  "transpose": -2,

@@ -2,6 +2,9 @@
  "slug": "madar-garsha-rezaei",
  "title": "مادر",
  "artist": "گرشا رضایی",
+ "artists": [
+  "گرشا رضایی"
+ ],
  "titleEn": "Madar",
  "artistEn": "Garsha Rezaei",
  "key": "Bbm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/garsha-rezaei/madar/",
  "appUrl": "https://gitarking.ir/#/song/garsha-rezaei/madar",
  "artistUrl": "https://gitarking.ir/artist/garsha-rezaei/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/garsha-rezaei/"
+ ],
  "sheet": "https://gitarking.ir/#/song/garsha-rezaei/madar?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmadar-garsha-rezaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

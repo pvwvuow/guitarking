@@ -2,6 +2,9 @@
  "slug": "bahaneh-moein",
  "title": "بهانه",
  "artist": "معین",
+ "artists": [
+  "معین"
+ ],
  "titleEn": "Bahaneh",
  "artistEn": "Moein",
  "key": "Em",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/moein/bahaneh/",
  "appUrl": "https://gitarking.ir/#/song/moein/bahaneh",
  "artistUrl": "https://gitarking.ir/artist/moein/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/moein/"
+ ],
  "sheet": "https://gitarking.ir/#/song/moein/bahaneh?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbahaneh-moein.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

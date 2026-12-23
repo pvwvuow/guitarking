@@ -2,6 +2,9 @@
  "slug": "asheghaneh-farzad-farzin",
  "title": "عاشقانه",
  "artist": "فرزاد فرزین",
+ "artists": [
+  "فرزاد فرزین"
+ ],
  "titleEn": "Asheghaneh",
  "artistEn": "Farzad Farzin",
  "key": "Bm",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/farzad-farzin/asheghaneh/",
  "appUrl": "https://gitarking.ir/#/song/farzad-farzin/asheghaneh",
  "artistUrl": "https://gitarking.ir/artist/farzad-farzin/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/farzad-farzin/"
+ ],
  "sheet": "https://gitarking.ir/#/song/farzad-farzin/asheghaneh?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fasheghaneh-farzad-farzin.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

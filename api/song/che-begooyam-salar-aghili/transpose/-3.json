@@ -2,6 +2,9 @@
  "slug": "che-begooyam-salar-aghili",
  "title": "چه بگویم",
  "artist": "سالار عقیلی",
+ "artists": [
+  "سالار عقیلی"
+ ],
  "key": "Am",
  "originalKey": "Cm",
  "transpose": -3,

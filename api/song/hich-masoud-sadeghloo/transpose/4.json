@@ -2,6 +2,9 @@
  "slug": "hich-masoud-sadeghloo",
  "title": "هیچ",
  "artist": "مسعود صادقلو",
+ "artists": [
+  "مسعود صادقلو"
+ ],
  "key": "B",
  "originalKey": "G",
  "transpose": 4,

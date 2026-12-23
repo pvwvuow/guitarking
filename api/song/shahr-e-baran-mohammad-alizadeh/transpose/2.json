@@ -2,6 +2,9 @@
  "slug": "shahr-e-baran-mohammad-alizadeh",
  "title": "شهر باران",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "key": "D",
  "originalKey": "C",
  "transpose": 2,

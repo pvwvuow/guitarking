@@ -2,6 +2,9 @@
  "slug": "depress-morteza-ashrafi",
  "title": "دپرس",
  "artist": "مرتضی اشرفی",
+ "artists": [
+  "مرتضی اشرفی"
+ ],
  "key": "Em",
  "originalKey": "Gm",
  "transpose": -3,

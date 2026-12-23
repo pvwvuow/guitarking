@@ -2,6 +2,9 @@
  "slug": "aroomam-ba-to-mehdi-ghodrati",
  "title": "آرومم با تو",
  "artist": "مهدی قدرتی",
+ "artists": [
+  "مهدی قدرتی"
+ ],
  "titleEn": "Aroomam Ba To",
  "artistEn": "Mehdi Ghodrati",
  "key": "Dm",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/mehdi-ghodrati/aroomam-ba-to/",
  "appUrl": "https://gitarking.ir/#/song/mehdi-ghodrati/aroomam-ba-to",
  "artistUrl": "https://gitarking.ir/artist/mehdi-ghodrati/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mehdi-ghodrati/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mehdi-ghodrati/aroomam-ba-to?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroomam-ba-to-mehdi-ghodrati.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

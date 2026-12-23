@@ -2,6 +2,9 @@
  "slug": "ahoo-ye-vahshi-faramarz-aslani",
  "title": "آهوی وحشی",
  "artist": "فرامرز اصلانی",
+ "artists": [
+  "فرامرز اصلانی"
+ ],
  "key": "A#m",
  "originalKey": "Em",
  "transpose": -6,

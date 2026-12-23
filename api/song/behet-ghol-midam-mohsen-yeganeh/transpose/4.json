@@ -2,6 +2,9 @@
  "slug": "behet-ghol-midam-mohsen-yeganeh",
  "title": "بهت قول میدم",
  "artist": "محسن یگانه",
+ "artists": [
+  "محسن یگانه"
+ ],
  "key": "Fm",
  "originalKey": "C#m",
  "transpose": 4,

@@ -2,6 +2,9 @@
  "slug": "asheghoune-payam-shiari",
  "title": "عاشقونه",
  "artist": "پیام شیاری",
+ "artists": [
+  "پیام شیاری"
+ ],
  "key": "F#m",
  "originalKey": "Cm",
  "transpose": 6,

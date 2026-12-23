@@ -2,6 +2,9 @@
  "slug": "mahshar-puzzle-band",
  "title": "محشر",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "Am",
  "originalKey": "D#m",
  "transpose": 6,

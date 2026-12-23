@@ -2,6 +2,9 @@
  "slug": "moamma-moein",
  "title": "معما",
  "artist": "معین",
+ "artists": [
+  "معین"
+ ],
  "key": "Fm",
  "originalKey": "D#m",
  "transpose": 2,

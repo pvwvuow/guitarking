@@ -2,6 +2,9 @@
  "slug": "deltangi-yousef-zamani",
  "title": "دلتنگی",
  "artist": "یوسف زمانی",
+ "artists": [
+  "یوسف زمانی"
+ ],
  "titleEn": "دلتنگی",
  "artistEn": "Yousef Zamani",
  "key": "D#m",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/yousef-zamani/deltangi/",
  "appUrl": "https://gitarking.ir/#/song/yousef-zamani/deltangi",
  "artistUrl": "https://gitarking.ir/artist/yousef-zamani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/yousef-zamani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/yousef-zamani/deltangi?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdeltangi-yousef-zamani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

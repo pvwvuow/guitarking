@@ -2,6 +2,9 @@
  "slug": "adat-ali-arshadi",
  "title": "عادت",
  "artist": "علی ارشدی",
+ "artists": [
+  "علی ارشدی"
+ ],
  "key": "D#m",
  "originalKey": "Dm",
  "transpose": 1,

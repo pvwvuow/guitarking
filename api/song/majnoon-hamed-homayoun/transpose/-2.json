@@ -2,6 +2,9 @@
  "slug": "majnoon-hamed-homayoun",
  "title": "مجنون",
  "artist": "حامد همایون",
+ "artists": [
+  "حامد همایون"
+ ],
  "key": "Cm",
  "originalKey": "Dm",
  "transpose": -2,

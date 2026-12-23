@@ -2,6 +2,9 @@
  "slug": "kavir-mohsen-yeganeh",
  "title": "کویر",
  "artist": "محسن یگانه",
+ "artists": [
+  "محسن یگانه"
+ ],
  "key": "Bm",
  "originalKey": "Bm",
  "transpose": 0,

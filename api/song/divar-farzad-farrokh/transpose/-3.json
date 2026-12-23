@@ -2,6 +2,9 @@
  "slug": "divar-farzad-farrokh",
  "title": "دیوار",
  "artist": "فرزاد فرخ",
+ "artists": [
+  "فرزاد فرخ"
+ ],
  "key": "Dm",
  "originalKey": "Fm",
  "transpose": -3,

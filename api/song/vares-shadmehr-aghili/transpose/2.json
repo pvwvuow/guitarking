@@ -2,6 +2,9 @@
  "slug": "vares-shadmehr-aghili",
  "title": "وارث",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "Gm",
  "originalKey": "Fm",
  "transpose": 2,

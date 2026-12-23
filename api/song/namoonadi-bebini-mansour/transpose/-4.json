@@ -2,6 +2,9 @@
  "slug": "namoonadi-bebini-mansour",
  "title": "نموندی ببینی",
  "artist": "منصور",
+ "artists": [
+  "منصور"
+ ],
  "key": "A#m",
  "originalKey": "Dm",
  "transpose": -4,

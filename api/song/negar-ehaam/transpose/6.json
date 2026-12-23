@@ -2,6 +2,9 @@
  "slug": "negar-ehaam",
  "title": "نگار",
  "artist": "ایهام",
+ "artists": [
+  "ایهام"
+ ],
  "key": "Em",
  "originalKey": "Bbm",
  "transpose": 6,

@@ -2,6 +2,9 @@
  "slug": "shik-macan-band",
  "title": "شیک",
  "artist": "ماکان بند",
+ "artists": [
+  "ماکان بند"
+ ],
  "key": "G#m",
  "originalKey": "Em",
  "transpose": 4,

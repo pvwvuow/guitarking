@@ -2,6 +2,9 @@
  "slug": "mardome-shahr-hamed-homayoun",
  "title": "مردم شهر",
  "artist": "حامد همایون",
+ "artists": [
+  "حامد همایون"
+ ],
  "key": "Am",
  "originalKey": "Dm",
  "transpose": -5,

@@ -2,6 +2,9 @@
  "slug": "daram-ashegh-misham-ashvan",
  "title": "دارم عاشق میشم",
  "artist": "اشوان",
+ "artists": [
+  "اشوان"
+ ],
  "key": "Fm",
  "originalKey": "Bm",
  "transpose": -6,

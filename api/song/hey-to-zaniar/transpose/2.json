@@ -2,6 +2,9 @@
  "slug": "hey-to-zaniar",
  "title": "هی تو",
  "artist": "زانیار",
+ "artists": [
+  "زانیار"
+ ],
  "key": "Gm",
  "originalKey": "Fm",
  "transpose": 2,

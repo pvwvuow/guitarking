@@ -2,6 +2,9 @@
  "slug": "parvaz-farhan-sadeghi",
  "title": "پرواز",
  "artist": "فرهان صادقی",
+ "artists": [
+  "فرهان صادقی"
+ ],
  "key": "A#m",
  "originalKey": "Fm",
  "transpose": 5,

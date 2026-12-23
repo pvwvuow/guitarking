@@ -2,6 +2,9 @@
  "slug": "baroon-nam-nam-mohammad-alizadeh",
  "title": "بارون نم نم",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "key": "F#m",
  "originalKey": "Am",
  "transpose": -3,

@@ -2,6 +2,9 @@
  "slug": "narafiq-mohammad-lotfi",
  "title": "نارفیق",
  "artist": "محمد لطفی",
+ "artists": [
+  "محمد لطفی"
+ ],
  "key": "F#",
  "originalKey": "G",
  "transpose": -1,

@@ -2,6 +2,10 @@
  "slug": "komak-kon-fereydoun-asraei-farzad-farzin",
  "title": "کمک کن",
  "artist": "فریدون آسرایی و فرزاد فرزین",
+ "artists": [
+  "فریدون آسرایی",
+  "فرزاد فرزین"
+ ],
  "titleEn": "Komak Kon",
  "artistEn": "Fereydoun Asraei & Farzad Farzin",
  "key": "Am",
@@ -21,7 +25,11 @@
  "credit": "گیتارمن",
  "url": "https://gitarking.ir/song/fereydoun-asraei-farzad-farzin/komak-kon/",
  "appUrl": "https://gitarking.ir/#/song/fereydoun-asraei-farzad-farzin/komak-kon",
- "artistUrl": "https://gitarking.ir/artist/fereydoun-asraei-farzad-farzin/",
+ "artistUrl": "https://gitarking.ir/artist/fereydoun-asraei/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/fereydoun-asraei/",
+  "https://gitarking.ir/artist/farzad-farzin/"
+ ],
  "sheet": "https://gitarking.ir/#/song/fereydoun-asraei-farzad-farzin/komak-kon?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkomak-kon-fereydoun-asraei-farzad-farzin.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

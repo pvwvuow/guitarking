@@ -2,6 +2,9 @@
  "slug": "nashkan-delamo-mohsen-yeganeh",
  "title": "نشکن دلمو",
  "artist": "محسن یگانه",
+ "artists": [
+  "محسن یگانه"
+ ],
  "key": "A#m",
  "originalKey": "Bm",
  "transpose": -1,

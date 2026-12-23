@@ -2,6 +2,9 @@
  "slug": "setareh-siavash-ghomayshi",
  "title": "ستاره",
  "artist": "سیاوش قمیشی",
+ "artists": [
+  "سیاوش قمیشی"
+ ],
  "key": "C#m",
  "originalKey": "Dm",
  "transpose": -1,

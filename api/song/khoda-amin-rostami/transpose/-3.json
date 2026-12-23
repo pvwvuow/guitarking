@@ -2,6 +2,9 @@
  "slug": "khoda-amin-rostami",
  "title": "خدا",
  "artist": "امین رستمی",
+ "artists": [
+  "امین رستمی"
+ ],
  "key": "Cm",
  "originalKey": "D#m",
  "transpose": -3,

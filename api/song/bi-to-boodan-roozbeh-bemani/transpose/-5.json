@@ -2,6 +2,9 @@
  "slug": "bi-to-boodan-roozbeh-bemani",
  "title": "بی تو بودن",
  "artist": "روزبه بمانی",
+ "artists": [
+  "روزبه بمانی"
+ ],
  "key": "Gm",
  "originalKey": "Cm",
  "transpose": -5,

@@ -2,6 +2,9 @@
  "slug": "kooch-hamid-hami",
  "title": "کوچ",
  "artist": "حمید حامی",
+ "artists": [
+  "حمید حامی"
+ ],
  "key": "Fm",
  "originalKey": "Em",
  "transpose": 1,

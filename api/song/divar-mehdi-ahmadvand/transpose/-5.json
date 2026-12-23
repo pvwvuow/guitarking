@@ -2,6 +2,9 @@
  "slug": "divar-mehdi-ahmadvand",
  "title": "دیوار",
  "artist": "مهدی احمدوند",
+ "artists": [
+  "مهدی احمدوند"
+ ],
  "key": "Dm",
  "originalKey": "Gm",
  "transpose": -5,

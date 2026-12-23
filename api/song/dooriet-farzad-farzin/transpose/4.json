@@ -2,6 +2,9 @@
  "slug": "dooriet-farzad-farzin",
  "title": "دوریت",
  "artist": "فرزاد فرزین",
+ "artists": [
+  "فرزاد فرزین"
+ ],
  "key": "A#m",
  "originalKey": "F#m",
  "transpose": 4,

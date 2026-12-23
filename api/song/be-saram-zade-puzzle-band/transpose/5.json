@@ -2,6 +2,9 @@
  "slug": "be-saram-zade-puzzle-band",
  "title": "به سرم زده",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "A#",
  "originalKey": "F",
  "transpose": 5,

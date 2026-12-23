@@ -2,6 +2,9 @@
  "slug": "yar-e-roozaye-roshan-sara-naeini",
  "title": "یار روزای روشن",
  "artist": "سارا نائینی",
+ "artists": [
+  "سارا نائینی"
+ ],
  "titleEn": "Yar-e Roozaye Roshan",
  "artistEn": "Sara Naeini",
  "key": "Bbm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/sara-naeini/yar-e-roozaye-roshan/",
  "appUrl": "https://gitarking.ir/#/song/sara-naeini/yar-e-roozaye-roshan",
  "artistUrl": "https://gitarking.ir/artist/sara-naeini/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/sara-naeini/"
+ ],
  "sheet": "https://gitarking.ir/#/song/sara-naeini/yar-e-roozaye-roshan?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyar-e-roozaye-roshan-sara-naeini.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

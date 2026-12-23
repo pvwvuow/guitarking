@@ -2,6 +2,9 @@
  "slug": "nafas-reza-sadeghi",
  "title": "نفس",
  "artist": "رضا صادقی",
+ "artists": [
+  "رضا صادقی"
+ ],
  "key": "C#m",
  "originalKey": "Am",
  "transpose": 4,

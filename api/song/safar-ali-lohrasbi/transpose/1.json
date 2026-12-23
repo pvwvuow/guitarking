@@ -2,6 +2,9 @@
  "slug": "safar-ali-lohrasbi",
  "title": "سفر",
  "artist": "علی لهراسبی",
+ "artists": [
+  "علی لهراسبی"
+ ],
  "key": "C#m",
  "originalKey": "Cm",
  "transpose": 1,

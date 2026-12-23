@@ -2,6 +2,9 @@
  "slug": "to-bayad-jaye-man-bashi-farham",
  "title": "تو باید جای من باشی",
  "artist": "فرهام",
+ "artists": [
+  "فرهام"
+ ],
  "key": "C#m",
  "originalKey": "Cm",
  "transpose": 1,

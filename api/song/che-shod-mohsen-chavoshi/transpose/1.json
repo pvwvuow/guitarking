@@ -2,6 +2,9 @@
  "slug": "che-shod-mohsen-chavoshi",
  "title": "چه شد",
  "artist": "محسن چاوشی",
+ "artists": [
+  "محسن چاوشی"
+ ],
  "key": "A",
  "originalKey": "Ab",
  "transpose": 1,

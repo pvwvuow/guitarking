@@ -2,6 +2,9 @@
  "slug": "ye-adam-e-jadid-reza-shiri",
  "title": "یه آدم جدید",
  "artist": "رضا شیری",
+ "artists": [
+  "رضا شیری"
+ ],
  "key": "Bm",
  "originalKey": "Gm",
  "transpose": 4,

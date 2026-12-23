@@ -2,6 +2,9 @@
  "slug": "fandak-e-tab-dar-mohsen-chavoshi",
  "title": "فندک تب دار",
  "artist": "محسن چاوشی",
+ "artists": [
+  "محسن چاوشی"
+ ],
  "titleEn": "فندک تب دار",
  "artistEn": "Mohsen Chavoshi",
  "key": "Bb",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/mohsen-chavoshi/fandak-e-tab-dar/",
  "appUrl": "https://gitarking.ir/#/song/mohsen-chavoshi/fandak-e-tab-dar",
  "artistUrl": "https://gitarking.ir/artist/mohsen-chavoshi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohsen-chavoshi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohsen-chavoshi/fandak-e-tab-dar?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffandak-e-tab-dar-mohsen-chavoshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "bego-ey-yar-bego-ebi",
  "title": "بگو ای یار بگو",
  "artist": "ابی",
+ "artists": [
+  "ابی"
+ ],
  "key": "G#m",
  "originalKey": "Cm",
  "transpose": -4,

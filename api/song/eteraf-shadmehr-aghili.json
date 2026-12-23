@@ -2,6 +2,9 @@
  "slug": "eteraf-shadmehr-aghili",
  "title": "اعتراف",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "titleEn": "اعتراف",
  "artistEn": "شادمهر عقیلی",
  "key": "C#",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/shadmehr-aghili/eteraf/",
  "appUrl": "https://gitarking.ir/#/song/shadmehr-aghili/eteraf",
  "artistUrl": "https://gitarking.ir/artist/shadmehr-aghili/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/shadmehr-aghili/"
+ ],
  "sheet": "https://gitarking.ir/#/song/shadmehr-aghili/eteraf?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feteraf-shadmehr-aghili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

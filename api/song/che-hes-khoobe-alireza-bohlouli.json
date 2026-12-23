@@ -2,6 +2,9 @@
  "slug": "che-hes-khoobe-alireza-bohlouli",
  "title": "چه حس خوبه",
  "artist": "علیرضا بهلولی",
+ "artists": [
+  "علیرضا بهلولی"
+ ],
  "titleEn": "Che Hes Khoobe",
  "artistEn": "Alireza Bohlouli",
  "key": "Cm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/alireza-bohlouli/che-hes-khoobe/",
  "appUrl": "https://gitarking.ir/#/song/alireza-bohlouli/che-hes-khoobe",
  "artistUrl": "https://gitarking.ir/artist/alireza-bohlouli/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/alireza-bohlouli/"
+ ],
  "sheet": "https://gitarking.ir/#/song/alireza-bohlouli/che-hes-khoobe?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fche-hes-khoobe-alireza-bohlouli.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

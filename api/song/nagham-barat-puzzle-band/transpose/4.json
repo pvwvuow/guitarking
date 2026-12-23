@@ -2,6 +2,9 @@
  "slug": "nagham-barat-puzzle-band",
  "title": "نگم برات",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "A#",
  "originalKey": "F#",
  "transpose": 4,

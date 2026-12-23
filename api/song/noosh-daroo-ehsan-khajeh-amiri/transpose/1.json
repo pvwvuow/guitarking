@@ -2,6 +2,9 @@
  "slug": "noosh-daroo-ehsan-khajeh-amiri",
  "title": "نوش دارو",
  "artist": "احسان خواجه‌امیری",
+ "artists": [
+  "احسان خواجه‌امیری"
+ ],
  "key": "D#m",
  "originalKey": "Dm",
  "transpose": 1,

@@ -2,6 +2,9 @@
  "slug": "nime-ye-gomshode-masoud-sadeghloo",
  "title": "نیمه گمشده",
  "artist": "مسعود صادقلو",
+ "artists": [
+  "مسعود صادقلو"
+ ],
  "key": "Gm",
  "originalKey": "Am",
  "transpose": -2,

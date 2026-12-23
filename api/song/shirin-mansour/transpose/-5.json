@@ -2,6 +2,9 @@
  "slug": "shirin-mansour",
  "title": "شیرین",
  "artist": "منصور",
+ "artists": [
+  "منصور"
+ ],
  "key": "Am",
  "originalKey": "Dm",
  "transpose": -5,

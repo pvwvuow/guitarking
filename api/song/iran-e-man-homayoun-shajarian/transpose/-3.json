@@ -2,6 +2,9 @@
  "slug": "iran-e-man-homayoun-shajarian",
  "title": "ایران من",
  "artist": "همایون شجریان",
+ "artists": [
+  "همایون شجریان"
+ ],
  "key": "C#m",
  "originalKey": "Em",
  "transpose": -3,

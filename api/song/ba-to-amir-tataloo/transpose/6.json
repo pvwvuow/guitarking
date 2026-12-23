@@ -2,6 +2,9 @@
  "slug": "ba-to-amir-tataloo",
  "title": "با تو",
  "artist": "امیر تتلو",
+ "artists": [
+  "امیر تتلو"
+ ],
  "key": "Fm",
  "originalKey": "Bm",
  "transpose": 6,

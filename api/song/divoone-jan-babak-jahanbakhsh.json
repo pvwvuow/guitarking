@@ -2,6 +2,9 @@
  "slug": "divoone-jan-babak-jahanbakhsh",
  "title": "دیوونه جان",
  "artist": "بابک جهانبخش",
+ "artists": [
+  "بابک جهانبخش"
+ ],
  "titleEn": "Divoone Jan",
  "artistEn": "Babak Jahanbakhsh",
  "key": "Dm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/babak-jahanbakhsh/divoone-jan/",
  "appUrl": "https://gitarking.ir/#/song/babak-jahanbakhsh/divoone-jan",
  "artistUrl": "https://gitarking.ir/artist/babak-jahanbakhsh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/babak-jahanbakhsh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/babak-jahanbakhsh/divoone-jan?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivoone-jan-babak-jahanbakhsh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "kooch-hamid-hami",
  "title": "کوچ",
  "artist": "حمید حامی",
+ "artists": [
+  "حمید حامی"
+ ],
  "titleEn": "Kooch",
  "artistEn": "Hamid Hami",
  "key": "Em",
@@ -24,6 +27,9 @@
  "url": "https://gitarking.ir/song/hamid-hami/kooch/",
  "appUrl": "https://gitarking.ir/#/song/hamid-hami/kooch",
  "artistUrl": "https://gitarking.ir/artist/hamid-hami/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hamid-hami/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hamid-hami/kooch?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkooch-hamid-hami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "roozha-ye-roshan-hayedeh",
  "title": "روزای روشن",
  "artist": "هایده",
+ "artists": [
+  "هایده"
+ ],
  "key": "G#m",
  "originalKey": "Dm",
  "transpose": -6,

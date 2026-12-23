@@ -2,6 +2,10 @@
  "slug": "komak-kon-fereydoun-asraei-farzad-farzin",
  "title": "کمک کن",
  "artist": "فریدون آسرایی و فرزاد فرزین",
+ "artists": [
+  "فریدون آسرایی",
+  "فرزاد فرزین"
+ ],
  "key": "C#m",
  "originalKey": "Am",
  "transpose": 4,

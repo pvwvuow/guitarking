@@ -2,6 +2,9 @@
  "slug": "del-e-man-farzad-farzin",
  "title": "دل من",
  "artist": "فرزاد فرزین",
+ "artists": [
+  "فرزاد فرزین"
+ ],
  "key": "C#m",
  "originalKey": "Gm",
  "transpose": -6,

@@ -2,6 +2,9 @@
  "slug": "oon-manam-milad-babaei",
  "title": "اون منم",
  "artist": "میلاد بابایی",
+ "artists": [
+  "میلاد بابایی"
+ ],
  "key": "C",
  "originalKey": "A",
  "transpose": 3,

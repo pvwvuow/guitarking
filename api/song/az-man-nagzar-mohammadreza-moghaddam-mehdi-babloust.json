@@ -2,6 +2,10 @@
  "slug": "az-man-nagzar-mohammadreza-moghaddam-mehdi-babloust",
  "title": "از من نگذر",
  "artist": "محمدرضا مقدم و مهدی بابلوست",
+ "artists": [
+  "محمدرضا مقدم",
+  "مهدی بابلوست"
+ ],
  "titleEn": "Az Man Nagzar",
  "artistEn": "Mohammadreza Moghaddam & Mehdi Babloust",
  "key": "Am",
@@ -22,7 +26,11 @@
  "credit": "گیتارمن",
  "url": "https://gitarking.ir/song/mohammadreza-moghaddam-mehdi-babloust/az-man-nagzar/",
  "appUrl": "https://gitarking.ir/#/song/mohammadreza-moghaddam-mehdi-babloust/az-man-nagzar",
- "artistUrl": "https://gitarking.ir/artist/mohammadreza-moghaddam-mehdi-babloust/",
+ "artistUrl": "https://gitarking.ir/artist/mohammadreza-moghaddam/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohammadreza-moghaddam/",
+  "https://gitarking.ir/artist/mehdi-babloust/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohammadreza-moghaddam-mehdi-babloust/az-man-nagzar?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faz-man-nagzar-mohammadreza-moghaddam-mehdi-babloust.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

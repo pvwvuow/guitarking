@@ -2,6 +2,9 @@
  "slug": "padshah-e-ghalbam-ali-lohrasbi",
  "title": "پادشاه قلبم",
  "artist": "علی لهراسبی",
+ "artists": [
+  "علی لهراسبی"
+ ],
  "titleEn": "Padshah-e Ghalbam",
  "artistEn": "Ali Lohrasbi",
  "key": "Em",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/ali-lohrasbi/padshah-e-ghalbam/",
  "appUrl": "https://gitarking.ir/#/song/ali-lohrasbi/padshah-e-ghalbam",
  "artistUrl": "https://gitarking.ir/artist/ali-lohrasbi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ali-lohrasbi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ali-lohrasbi/padshah-e-ghalbam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpadshah-e-ghalbam-ali-lohrasbi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

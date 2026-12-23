@@ -2,6 +2,9 @@
  "slug": "ahay-khabardar-homayoun-shajarian",
  "title": "آهای خبردار",
  "artist": "همایون شجریان",
+ "artists": [
+  "همایون شجریان"
+ ],
  "key": "C#m",
  "originalKey": "Cm",
  "transpose": 1,

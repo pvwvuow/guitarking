@@ -2,6 +2,9 @@
  "slug": "morgh-e-sahar-mohammadreza-shajarian",
  "title": "مرغ سحر",
  "artist": "محمدرضا شجریان",
+ "artists": [
+  "محمدرضا شجریان"
+ ],
  "key": "B",
  "originalKey": "F#",
  "transpose": 5,

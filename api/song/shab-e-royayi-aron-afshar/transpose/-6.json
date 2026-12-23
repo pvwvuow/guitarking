@@ -2,6 +2,9 @@
  "slug": "shab-e-royayi-aron-afshar",
  "title": "شب رویایی",
  "artist": "آرون افشار",
+ "artists": [
+  "آرون افشار"
+ ],
  "key": "Gm",
  "originalKey": "C#m",
  "transpose": -6,

@@ -2,6 +2,9 @@
  "slug": "khalij-e-fars-ebi",
  "title": "خلیج فارس",
  "artist": "ابی",
+ "artists": [
+  "ابی"
+ ],
  "key": "D#m",
  "originalKey": "Cm",
  "transpose": 3,

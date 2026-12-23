@@ -2,6 +2,9 @@
  "slug": "arbab-amirabbas-golab",
  "title": "ارباب",
  "artist": "امیرعباس گلاب",
+ "artists": [
+  "امیرعباس گلاب"
+ ],
  "titleEn": "ارباب",
  "artistEn": "Amirabbas Golab",
  "key": "Bbm",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/amirabbas-golab/arbab/",
  "appUrl": "https://gitarking.ir/#/song/amirabbas-golab/arbab",
  "artistUrl": "https://gitarking.ir/artist/amirabbas-golab/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amirabbas-golab/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amirabbas-golab/arbab?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Farbab-amirabbas-golab.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

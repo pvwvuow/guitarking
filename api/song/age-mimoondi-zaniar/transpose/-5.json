@@ -2,6 +2,9 @@
  "slug": "age-mimoondi-zaniar",
  "title": "اگه میموندی",
  "artist": "زانیار",
+ "artists": [
+  "زانیار"
+ ],
  "key": "A#m",
  "originalKey": "D#m",
  "transpose": -5,

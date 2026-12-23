@@ -2,6 +2,9 @@
  "slug": "halam-bade-mehdi-ahmadvand",
  "title": "حالم بده",
  "artist": "مهدی احمدوند",
+ "artists": [
+  "مهدی احمدوند"
+ ],
  "key": "A#m",
  "originalKey": "Dm",
  "transpose": -4,

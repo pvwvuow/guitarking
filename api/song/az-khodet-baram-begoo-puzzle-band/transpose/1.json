@@ -2,6 +2,9 @@
  "slug": "az-khodet-baram-begoo-puzzle-band",
  "title": "از خودت برام بگو",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "C#m",
  "originalKey": "Cm",
  "transpose": 1,

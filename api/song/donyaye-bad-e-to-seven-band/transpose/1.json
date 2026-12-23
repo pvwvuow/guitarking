@@ -2,6 +2,9 @@
  "slug": "donyaye-bad-e-to-seven-band",
  "title": "دنیای بعد تو",
  "artist": "سون بند",
+ "artists": [
+  "سون بند"
+ ],
  "key": "D",
  "originalKey": "C#",
  "transpose": 1,

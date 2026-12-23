@@ -2,6 +2,9 @@
  "slug": "yeki-shabihe-to-mojtaba-kabiri",
  "title": "یکی شبیه تو",
  "artist": "مجتبی کبیری",
+ "artists": [
+  "مجتبی کبیری"
+ ],
  "key": "Gm",
  "originalKey": "C#m",
  "transpose": -6,

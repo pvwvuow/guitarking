@@ -2,6 +2,9 @@
  "slug": "to-baladi-mano-sami-beigi",
  "title": "تو بلدی منو",
  "artist": "سامی بیگی",
+ "artists": [
+  "سامی بیگی"
+ ],
  "key": "G#m",
  "originalKey": "C#m",
  "transpose": -5,

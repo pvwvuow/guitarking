@@ -2,6 +2,9 @@
  "slug": "che-ghashang-masih-arash",
  "title": "چه قشنگ",
  "artist": "مسیح و آرش",
+ "artists": [
+  "مسیح و آرش"
+ ],
  "key": "C#m",
  "originalKey": "F#m",
  "transpose": -5,

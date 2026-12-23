@@ -2,6 +2,9 @@
  "slug": "paeez-sirvan-khosravi",
  "title": "پاییز",
  "artist": "سیروان خسروی",
+ "artists": [
+  "سیروان خسروی"
+ ],
  "key": "A#m",
  "originalKey": "F#m",
  "transpose": 4,

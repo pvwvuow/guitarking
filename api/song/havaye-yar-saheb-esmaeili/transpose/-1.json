@@ -2,6 +2,9 @@
  "slug": "havaye-yar-saheb-esmaeili",
  "title": "هوای یار",
  "artist": "صاحب اسماعیلی",
+ "artists": [
+  "صاحب اسماعیلی"
+ ],
  "key": "Cm",
  "originalKey": "C#m",
  "transpose": -1,

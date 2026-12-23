@@ -2,6 +2,9 @@
  "slug": "tabib-e-maher-aron-afshar",
  "title": "طبیب ماهر",
  "artist": "آرون افشار",
+ "artists": [
+  "آرون افشار"
+ ],
  "key": "C#m",
  "originalKey": "C#m",
  "transpose": 0,

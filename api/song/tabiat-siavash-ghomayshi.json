@@ -2,6 +2,9 @@
  "slug": "tabiat-siavash-ghomayshi",
  "title": "طبیعت",
  "artist": "سیاوش قمیشی",
+ "artists": [
+  "سیاوش قمیشی"
+ ],
  "titleEn": "Tabiat",
  "artistEn": "Siavash Ghomayshi",
  "key": "Dm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/siavash-ghomayshi/tabiat/",
  "appUrl": "https://gitarking.ir/#/song/siavash-ghomayshi/tabiat",
  "artistUrl": "https://gitarking.ir/artist/siavash-ghomayshi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/siavash-ghomayshi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/siavash-ghomayshi/tabiat?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftabiat-siavash-ghomayshi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

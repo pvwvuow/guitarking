@@ -2,6 +2,9 @@
  "slug": "mah-e-asal-amirali-bahadori",
  "title": "ماه عسل",
  "artist": "امیرعلی بهادری",
+ "artists": [
+  "امیرعلی بهادری"
+ ],
  "key": "F#",
  "originalKey": "A",
  "transpose": -3,

@@ -2,6 +2,9 @@
  "slug": "zendegi-mohammad-alizadeh",
  "title": "زندگی",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "key": "C#m",
  "originalKey": "Fm",
  "transpose": -4,

@@ -2,6 +2,9 @@
  "slug": "baz-amadam-mohsen-chavoshi",
  "title": "باز آمدم",
  "artist": "محسن چاوشی",
+ "artists": [
+  "محسن چاوشی"
+ ],
  "key": "Fm",
  "originalKey": "Bm",
  "transpose": 6,

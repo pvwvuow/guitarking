@@ -2,6 +2,9 @@
  "slug": "mara-divaneh-kardi-hoorosh-band",
  "title": "مرا دیوانه کردی",
  "artist": "هوروش بند",
+ "artists": [
+  "هوروش بند"
+ ],
  "key": "C#m",
  "originalKey": "Dm",
  "transpose": -1,

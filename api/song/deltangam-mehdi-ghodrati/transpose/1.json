@@ -2,6 +2,9 @@
  "slug": "deltangam-mehdi-ghodrati",
  "title": "دلتنگم",
  "artist": "مهدی قدرتی",
+ "artists": [
+  "مهدی قدرتی"
+ ],
  "key": "Dm",
  "originalKey": "C#m",
  "transpose": 1,

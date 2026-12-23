@@ -2,6 +2,9 @@
  "slug": "sarma-nazdike-mehdi-yarrahi",
  "title": "سرما نزدیکه",
  "artist": "مهدی یراحی",
+ "artists": [
+  "مهدی یراحی"
+ ],
  "key": "F#m",
  "originalKey": "Cm",
  "transpose": 6,

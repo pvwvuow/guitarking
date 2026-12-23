@@ -2,6 +2,9 @@
  "slug": "age-be-to-nemiresam-hamid-askari",
  "title": "اگه به تو نمیرسم",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "D#m",
  "originalKey": "F#m",
  "transpose": -3,

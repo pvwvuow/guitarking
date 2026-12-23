@@ -2,6 +2,9 @@
  "slug": "roozaye-abri-babak-jahanbakhsh",
  "title": "روزای ابری",
  "artist": "بابک جهانبخش",
+ "artists": [
+  "بابک جهانبخش"
+ ],
  "key": "Em",
  "originalKey": "Gm",
  "transpose": -3,

@@ -2,6 +2,9 @@
  "slug": "hasoud-behnam-safavi",
  "title": "حسود",
  "artist": "بهنام صفوی",
+ "artists": [
+  "بهنام صفوی"
+ ],
  "titleEn": "Hasoud",
  "artistEn": "Behnam Safavi",
  "key": "Am",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/behnam-safavi/hasoud/",
  "appUrl": "https://gitarking.ir/#/song/behnam-safavi/hasoud",
  "artistUrl": "https://gitarking.ir/artist/behnam-safavi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/behnam-safavi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/behnam-safavi/hasoud?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhasoud-behnam-safavi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

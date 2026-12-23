@@ -2,6 +2,9 @@
  "slug": "vay-vay-ali-yasini",
  "title": "وای وای",
  "artist": "علی یاسینی",
+ "artists": [
+  "علی یاسینی"
+ ],
  "key": "F",
  "originalKey": "E",
  "transpose": 1,

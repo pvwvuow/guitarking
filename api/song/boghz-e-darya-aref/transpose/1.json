@@ -2,6 +2,9 @@
  "slug": "boghz-e-darya-aref",
  "title": "بغض دریا",
  "artist": "عارف",
+ "artists": [
+  "عارف"
+ ],
  "key": "Am",
  "originalKey": "G#m",
  "transpose": 1,

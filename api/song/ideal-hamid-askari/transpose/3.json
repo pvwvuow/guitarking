@@ -2,6 +2,9 @@
  "slug": "ideal-hamid-askari",
  "title": "ایده آل",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "Fm",
  "originalKey": "Dm",
  "transpose": 3,

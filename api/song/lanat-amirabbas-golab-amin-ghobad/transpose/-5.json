@@ -2,6 +2,10 @@
  "slug": "lanat-amirabbas-golab-amin-ghobad",
  "title": "لعنت",
  "artist": "امیرعباس گلاب و امین قباد",
+ "artists": [
+  "امیرعباس گلاب",
+  "امین قباد"
+ ],
  "key": "Em",
  "originalKey": "Am",
  "transpose": -5,

@@ -2,6 +2,9 @@
  "slug": "janjal-hamid-hirad",
  "title": "جنجال",
  "artist": "حمید هیراد",
+ "artists": [
+  "حمید هیراد"
+ ],
  "key": "F#m",
  "originalKey": "Cm",
  "transpose": -6,

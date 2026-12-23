@@ -2,6 +2,9 @@
  "slug": "ashegham-karde-behnam-bani",
  "title": "عاشقم کرده",
  "artist": "بهنام بانی",
+ "artists": [
+  "بهنام بانی"
+ ],
  "key": "F#m",
  "originalKey": "Cm",
  "transpose": -6,

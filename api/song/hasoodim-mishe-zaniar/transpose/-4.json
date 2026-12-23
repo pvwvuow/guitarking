@@ -2,6 +2,9 @@
  "slug": "hasoodim-mishe-zaniar",
  "title": "حسودیم میشه",
  "artist": "زانیار",
+ "artists": [
+  "زانیار"
+ ],
  "key": "Dm",
  "originalKey": "F#m",
  "transpose": -4,

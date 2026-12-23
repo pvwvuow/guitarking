@@ -2,6 +2,9 @@
  "slug": "bighararatam-reza-sadeghi",
  "title": "بی قرارتم",
  "artist": "رضا صادقی",
+ "artists": [
+  "رضا صادقی"
+ ],
  "key": "Em",
  "originalKey": "Bm",
  "transpose": 5,

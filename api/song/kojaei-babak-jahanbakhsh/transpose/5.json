@@ -2,6 +2,9 @@
  "slug": "kojaei-babak-jahanbakhsh",
  "title": "کجایی",
  "artist": "بابک جهانبخش",
+ "artists": [
+  "بابک جهانبخش"
+ ],
  "key": "Cm",
  "originalKey": "Gm",
  "transpose": 5,

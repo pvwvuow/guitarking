@@ -2,6 +2,9 @@
  "slug": "har-ja-ye-shahr-ali-yasini",
  "title": "هر جای شهر",
  "artist": "علی یاسینی",
+ "artists": [
+  "علی یاسینی"
+ ],
  "key": "Em",
  "originalKey": "Gm",
  "transpose": -3,

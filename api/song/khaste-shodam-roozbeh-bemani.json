@@ -2,6 +2,9 @@
  "slug": "khaste-shodam-roozbeh-bemani",
  "title": "خسته شدم",
  "artist": "روزبه بمانی",
+ "artists": [
+  "روزبه بمانی"
+ ],
  "titleEn": "Khaste Shodam",
  "artistEn": "Roozbeh Bemani",
  "key": "D#m",
@@ -24,6 +27,9 @@
  "url": "https://gitarking.ir/song/roozbeh-bemani/khaste-shodam/",
  "appUrl": "https://gitarking.ir/#/song/roozbeh-bemani/khaste-shodam",
  "artistUrl": "https://gitarking.ir/artist/roozbeh-bemani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/roozbeh-bemani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/roozbeh-bemani/khaste-shodam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhaste-shodam-roozbeh-bemani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

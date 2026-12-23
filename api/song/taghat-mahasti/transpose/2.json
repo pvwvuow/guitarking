@@ -2,6 +2,9 @@
  "slug": "taghat-mahasti",
  "title": "طاقت",
  "artist": "مهستی",
+ "artists": [
+  "مهستی"
+ ],
  "key": "Am",
  "originalKey": "Gm",
  "transpose": 2,

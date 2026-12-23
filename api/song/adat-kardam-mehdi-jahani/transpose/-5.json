@@ -2,6 +2,9 @@
  "slug": "adat-kardam-mehdi-jahani",
  "title": "عادت کردم",
  "artist": "مهدی جهانی",
+ "artists": [
+  "مهدی جهانی"
+ ],
  "key": "F#",
  "originalKey": "B",
  "transpose": -5,

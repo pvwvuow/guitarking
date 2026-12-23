@@ -2,6 +2,9 @@
  "slug": "hess-e-nab-ahmad-safaei",
  "title": "حس ناب",
  "artist": "احمد صفایی",
+ "artists": [
+  "احمد صفایی"
+ ],
  "key": "G#m",
  "originalKey": "Am",
  "transpose": -1,

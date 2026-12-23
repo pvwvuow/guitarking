@@ -2,6 +2,9 @@
  "slug": "taghas-hamid-askari",
  "title": "تقاص",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "F#m",
  "originalKey": "Am",
  "transpose": -3,

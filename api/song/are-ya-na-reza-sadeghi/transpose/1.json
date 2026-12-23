@@ -2,6 +2,9 @@
  "slug": "are-ya-na-reza-sadeghi",
  "title": "آره یا نه",
  "artist": "رضا صادقی",
+ "artists": [
+  "رضا صادقی"
+ ],
  "key": "Cm",
  "originalKey": "Bm",
  "transpose": 1,

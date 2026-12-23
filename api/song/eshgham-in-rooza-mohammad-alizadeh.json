@@ -2,6 +2,9 @@
  "slug": "eshgham-in-rooza-mohammad-alizadeh",
  "title": "عشقم این روزا",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "titleEn": "عشقم این روزا",
  "artistEn": "Mohammad Alizadeh",
  "key": "F#",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/mohammad-alizadeh/eshgham-in-rooza/",
  "appUrl": "https://gitarking.ir/#/song/mohammad-alizadeh/eshgham-in-rooza",
  "artistUrl": "https://gitarking.ir/artist/mohammad-alizadeh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohammad-alizadeh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohammad-alizadeh/eshgham-in-rooza?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Feshgham-in-rooza-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

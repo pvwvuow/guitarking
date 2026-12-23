@@ -2,6 +2,9 @@
  "slug": "namoond-o-raft-emo-band",
  "title": "نموند و رفت",
  "artist": "امو بند",
+ "artists": [
+  "امو بند"
+ ],
  "key": "Dm",
  "originalKey": "F#m",
  "transpose": -4,

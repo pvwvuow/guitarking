@@ -2,6 +2,9 @@
  "slug": "azat-moteshakeram-maziar-fallahi",
  "title": "ازت متشکرم",
  "artist": "مازیار فلاحی",
+ "artists": [
+  "مازیار فلاحی"
+ ],
  "titleEn": "ازت متشکرم",
  "artistEn": "Maziar Fallahi",
  "key": "Em",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/maziar-fallahi/azat-moteshakeram/",
  "appUrl": "https://gitarking.ir/#/song/maziar-fallahi/azat-moteshakeram",
  "artistUrl": "https://gitarking.ir/artist/maziar-fallahi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/maziar-fallahi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/maziar-fallahi/azat-moteshakeram?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fazat-moteshakeram-maziar-fallahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

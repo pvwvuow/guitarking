@@ -2,6 +2,9 @@
  "slug": "tamrin-e-tanhaei-roozbeh-bemani",
  "title": "تمرین تنهایی",
  "artist": "روزبه بمانی",
+ "artists": [
+  "روزبه بمانی"
+ ],
  "titleEn": "Tamrin-e Tanhaei",
  "artistEn": "Roozbeh Bemani",
  "key": "Cm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/roozbeh-bemani/tamrin-e-tanhaei/",
  "appUrl": "https://gitarking.ir/#/song/roozbeh-bemani/tamrin-e-tanhaei",
  "artistUrl": "https://gitarking.ir/artist/roozbeh-bemani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/roozbeh-bemani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/roozbeh-bemani/tamrin-e-tanhaei?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ftamrin-e-tanhaei-roozbeh-bemani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

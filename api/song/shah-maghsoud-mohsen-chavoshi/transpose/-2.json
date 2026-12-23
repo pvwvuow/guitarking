@@ -2,6 +2,9 @@
  "slug": "shah-maghsoud-mohsen-chavoshi",
  "title": "شاه مقصود",
  "artist": "محسن چاوشی",
+ "artists": [
+  "محسن چاوشی"
+ ],
  "key": "Am",
  "originalKey": "Bm",
  "transpose": -2,

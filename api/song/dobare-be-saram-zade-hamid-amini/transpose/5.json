@@ -2,6 +2,9 @@
  "slug": "dobare-be-saram-zade-hamid-amini",
  "title": "دوباره به سرم زده",
  "artist": "حمید امینی",
+ "artists": [
+  "حمید امینی"
+ ],
  "key": "Bm",
  "originalKey": "F#m",
  "transpose": 5,

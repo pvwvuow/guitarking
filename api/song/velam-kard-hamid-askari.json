@@ -2,6 +2,9 @@
  "slug": "velam-kard-hamid-askari",
  "title": "ولم کرد",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "titleEn": "Velam Kard",
  "artistEn": "Hamid Askari",
  "key": "F#m",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/hamid-askari/velam-kard/",
  "appUrl": "https://gitarking.ir/#/song/hamid-askari/velam-kard",
  "artistUrl": "https://gitarking.ir/artist/hamid-askari/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hamid-askari/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hamid-askari/velam-kard?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fvelam-kard-hamid-askari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

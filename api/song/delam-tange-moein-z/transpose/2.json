@@ -2,6 +2,9 @@
  "slug": "delam-tange-moein-z",
  "title": "دلم تنگه",
  "artist": "معین زد",
+ "artists": [
+  "معین زد"
+ ],
  "key": "F#m",
  "originalKey": "Em",
  "transpose": 2,

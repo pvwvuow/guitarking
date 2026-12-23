@@ -2,6 +2,9 @@
  "slug": "sokoot-mohsen-yeganeh",
  "title": "سکوت",
  "artist": "محسن یگانه",
+ "artists": [
+  "محسن یگانه"
+ ],
  "key": "A#m",
  "originalKey": "A#m",
  "transpose": 0,

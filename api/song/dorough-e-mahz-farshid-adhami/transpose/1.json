@@ -2,6 +2,9 @@
  "slug": "dorough-e-mahz-farshid-adhami",
  "title": "دروغ محض",
  "artist": "فرشید ادهمی",
+ "artists": [
+  "فرشید ادهمی"
+ ],
  "key": "Dm",
  "originalKey": "C#m",
  "transpose": 1,

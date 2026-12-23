@@ -2,6 +2,9 @@
  "slug": "dige-dire-shahab-mozaffari",
  "title": "دیگه دیره",
  "artist": "شهاب مظفری",
+ "artists": [
+  "شهاب مظفری"
+ ],
  "key": "G#m",
  "originalKey": "Gm",
  "transpose": 1,

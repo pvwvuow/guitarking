@@ -2,6 +2,9 @@
  "slug": "hale-dele-man-emo-band",
  "title": "حال دل من",
  "artist": "امو بند",
+ "artists": [
+  "امو بند"
+ ],
  "key": "C#m",
  "originalKey": "Dm",
  "transpose": -1,

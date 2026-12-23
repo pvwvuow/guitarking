@@ -2,6 +2,9 @@
  "slug": "narenj-o-toranj-hamid-hami",
  "title": "نارنج و ترنج",
  "artist": "حمید حامی",
+ "artists": [
+  "حمید حامی"
+ ],
  "key": "G#m",
  "originalKey": "Cm",
  "transpose": -4,

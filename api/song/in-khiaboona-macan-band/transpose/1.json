@@ -2,6 +2,9 @@
  "slug": "in-khiaboona-macan-band",
  "title": "این خیابونا",
  "artist": "ماکان بند",
+ "artists": [
+  "ماکان بند"
+ ],
  "key": "Gm",
  "originalKey": "F#m",
  "transpose": 1,

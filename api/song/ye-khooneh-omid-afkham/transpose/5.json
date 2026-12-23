@@ -2,6 +2,9 @@
  "slug": "ye-khooneh-omid-afkham",
  "title": "یه خونه",
  "artist": "امید افخم",
+ "artists": [
+  "امید افخم"
+ ],
  "key": "Ebm",
  "originalKey": "Bbm",
  "transpose": 5,

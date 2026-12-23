@@ -2,6 +2,9 @@
  "slug": "leyli-bi-eshgh-hoorosh-band",
  "title": "لیلی بی عشق",
  "artist": "هوروش بند",
+ "artists": [
+  "هوروش بند"
+ ],
  "titleEn": "Leyli Bi Eshgh",
  "artistEn": "Hoorosh Band",
  "key": "Em",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/hoorosh-band/leyli-bi-eshgh/",
  "appUrl": "https://gitarking.ir/#/song/hoorosh-band/leyli-bi-eshgh",
  "artistUrl": "https://gitarking.ir/artist/hoorosh-band/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hoorosh-band/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hoorosh-band/leyli-bi-eshgh?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fleyli-bi-eshgh-hoorosh-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

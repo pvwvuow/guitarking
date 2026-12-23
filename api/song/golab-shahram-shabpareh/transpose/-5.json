@@ -2,6 +2,9 @@
  "slug": "golab-shahram-shabpareh",
  "title": "گلاب",
  "artist": "شهرام شب‌پره",
+ "artists": [
+  "شهرام شب‌پره"
+ ],
  "key": "Bm",
  "originalKey": "Em",
  "transpose": -5,

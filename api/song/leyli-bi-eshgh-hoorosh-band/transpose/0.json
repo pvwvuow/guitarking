@@ -2,6 +2,9 @@
  "slug": "leyli-bi-eshgh-hoorosh-band",
  "title": "لیلی بی عشق",
  "artist": "هوروش بند",
+ "artists": [
+  "هوروش بند"
+ ],
  "key": "Em",
  "originalKey": "Em",
  "transpose": 0,

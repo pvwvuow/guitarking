@@ -2,6 +2,9 @@
  "slug": "ye-eshtebah-hoorosh-band",
  "title": "یه اشتباه",
  "artist": "هوروش بند",
+ "artists": [
+  "هوروش بند"
+ ],
  "key": "F#m",
  "originalKey": "C#m",
  "transpose": 5,

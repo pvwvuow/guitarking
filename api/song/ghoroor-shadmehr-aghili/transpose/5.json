@@ -2,6 +2,9 @@
  "slug": "ghoroor-shadmehr-aghili",
  "title": "غرور",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "Am",
  "originalKey": "Em",
  "transpose": 5,

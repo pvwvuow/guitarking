@@ -2,6 +2,9 @@
  "slug": "man-mohsen-yeganeh",
  "title": "من",
  "artist": "محسن یگانه",
+ "artists": [
+  "محسن یگانه"
+ ],
  "key": "Cm",
  "originalKey": "Dm",
  "transpose": -2,

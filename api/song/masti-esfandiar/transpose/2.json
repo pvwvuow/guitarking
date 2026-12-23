@@ -2,6 +2,9 @@
  "slug": "masti-esfandiar",
  "title": "مستی",
  "artist": "اسفندیار",
+ "artists": [
+  "اسفندیار"
+ ],
  "key": "Dm",
  "originalKey": "Cm",
  "transpose": 2,

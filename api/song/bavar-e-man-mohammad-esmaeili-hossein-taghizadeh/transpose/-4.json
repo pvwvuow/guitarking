@@ -2,6 +2,10 @@
  "slug": "bavar-e-man-mohammad-esmaeili-hossein-taghizadeh",
  "title": "باور من",
  "artist": "محمد اسماعیلی و حسین تقی زاده",
+ "artists": [
+  "محمد اسماعیلی",
+  "حسین تقی زاده"
+ ],
  "key": "Bm",
  "originalKey": "D#m",
  "transpose": -4,

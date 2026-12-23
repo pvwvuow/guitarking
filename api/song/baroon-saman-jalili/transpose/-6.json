@@ -2,6 +2,9 @@
  "slug": "baroon-saman-jalili",
  "title": "بارون",
  "artist": "سامان جلیلی",
+ "artists": [
+  "سامان جلیلی"
+ ],
  "key": "F#m",
  "originalKey": "Cm",
  "transpose": -6,

@@ -2,6 +2,9 @@
  "slug": "nagu-nagofti-mehdi-yarrahi",
  "title": "نگو نگفتی",
  "artist": "مهدی یراحی",
+ "artists": [
+  "مهدی یراحی"
+ ],
  "key": "Fm",
  "originalKey": "C#m",
  "transpose": 4,

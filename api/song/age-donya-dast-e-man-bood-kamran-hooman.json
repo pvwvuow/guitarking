@@ -2,6 +2,9 @@
  "slug": "age-donya-dast-e-man-bood-kamran-hooman",
  "title": "اگه دنیا دست من بود",
  "artist": "کامران و هومن",
+ "artists": [
+  "کامران و هومن"
+ ],
  "titleEn": "اگه دنیا دست من بود",
  "artistEn": "Kamran & Hooman",
  "key": "Cm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/kamran-hooman/age-donya-dast-e-man-bood/",
  "appUrl": "https://gitarking.ir/#/song/kamran-hooman/age-donya-dast-e-man-bood",
  "artistUrl": "https://gitarking.ir/artist/kamran-hooman/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/kamran-hooman/"
+ ],
  "sheet": "https://gitarking.ir/#/song/kamran-hooman/age-donya-dast-e-man-bood?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-donya-dast-e-man-bood-kamran-hooman.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

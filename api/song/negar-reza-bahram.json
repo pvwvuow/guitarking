@@ -2,6 +2,9 @@
  "slug": "negar-reza-bahram",
  "title": "نگار",
  "artist": "رضا بهرام",
+ "artists": [
+  "رضا بهرام"
+ ],
  "titleEn": "Negar",
  "artistEn": "Reza Bahram",
  "key": "G#m",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/reza-bahram/negar/",
  "appUrl": "https://gitarking.ir/#/song/reza-bahram/negar",
  "artistUrl": "https://gitarking.ir/artist/reza-bahram/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/reza-bahram/"
+ ],
  "sheet": "https://gitarking.ir/#/song/reza-bahram/negar?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnegar-reza-bahram.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

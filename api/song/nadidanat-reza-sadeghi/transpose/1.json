@@ -2,6 +2,9 @@
  "slug": "nadidanat-reza-sadeghi",
  "title": "ندیدنت",
  "artist": "رضا صادقی",
+ "artists": [
+  "رضا صادقی"
+ ],
  "key": "Gm",
  "originalKey": "F#m",
  "transpose": 1,

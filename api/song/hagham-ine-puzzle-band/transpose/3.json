@@ -2,6 +2,9 @@
  "slug": "hagham-ine-puzzle-band",
  "title": "حقم اینه",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "Dm",
  "originalKey": "Bm",
  "transpose": 3,

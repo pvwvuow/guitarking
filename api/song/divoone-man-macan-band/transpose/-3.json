@@ -2,6 +2,9 @@
  "slug": "divoone-man-macan-band",
  "title": "دیوونه من",
  "artist": "ماکان بند",
+ "artists": [
+  "ماکان بند"
+ ],
  "key": "F#m",
  "originalKey": "Am",
  "transpose": -3,

@@ -2,6 +2,9 @@
  "slug": "bade-to-mohammad-taher",
  "title": "بعد تو",
  "artist": "محمد طاهر",
+ "artists": [
+  "محمد طاهر"
+ ],
  "key": "D#m",
  "originalKey": "Gm",
  "transpose": -4,

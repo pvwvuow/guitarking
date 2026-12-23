@@ -2,6 +2,9 @@
  "slug": "to-bi-man-shadmehr-aghili",
  "title": "تو بی من",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "D#m",
  "originalKey": "Am",
  "transpose": 6,

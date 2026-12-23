@@ -2,6 +2,9 @@
  "slug": "tavalod-ashvan",
  "title": "تولد",
  "artist": "اشوان",
+ "artists": [
+  "اشوان"
+ ],
  "key": "Gm",
  "originalKey": "F#m",
  "transpose": 1,

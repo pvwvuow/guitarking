@@ -2,6 +2,9 @@
  "slug": "hamsayeh-sina-parsian",
  "title": "همسایه",
  "artist": "سینا پارسیان",
+ "artists": [
+  "سینا پارسیان"
+ ],
  "key": "Em",
  "originalKey": "Cm",
  "transpose": 4,

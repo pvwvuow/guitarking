@@ -2,6 +2,9 @@
  "slug": "mojazat-masoud-saeedi",
  "title": "مجازات",
  "artist": "مسعود سعیدی",
+ "artists": [
+  "مسعود سعیدی"
+ ],
  "key": "C#m",
  "originalKey": "C#m",
  "transpose": 0,

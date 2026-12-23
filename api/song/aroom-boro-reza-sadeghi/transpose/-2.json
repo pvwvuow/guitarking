@@ -2,6 +2,9 @@
  "slug": "aroom-boro-reza-sadeghi",
  "title": "آروم برو",
  "artist": "رضا صادقی",
+ "artists": [
+  "رضا صادقی"
+ ],
  "key": "Dbm",
  "originalKey": "Ebm",
  "transpose": -2,

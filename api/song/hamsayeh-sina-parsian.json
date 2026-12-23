@@ -2,6 +2,9 @@
  "slug": "hamsayeh-sina-parsian",
  "title": "همسایه",
  "artist": "سینا پارسیان",
+ "artists": [
+  "سینا پارسیان"
+ ],
  "titleEn": "Hamsayeh",
  "artistEn": "Sina Parsian",
  "key": "Cm",
@@ -25,6 +28,9 @@
  "url": "https://gitarking.ir/song/sina-parsian/hamsayeh/",
  "appUrl": "https://gitarking.ir/#/song/sina-parsian/hamsayeh",
  "artistUrl": "https://gitarking.ir/artist/sina-parsian/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/sina-parsian/"
+ ],
  "sheet": "https://gitarking.ir/#/song/sina-parsian/hamsayeh?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamsayeh-sina-parsian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

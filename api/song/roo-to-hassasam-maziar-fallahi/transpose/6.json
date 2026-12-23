@@ -2,6 +2,9 @@
  "slug": "roo-to-hassasam-maziar-fallahi",
  "title": "رو تو حساسم",
  "artist": "مازیار فلاحی",
+ "artists": [
+  "مازیار فلاحی"
+ ],
  "key": "Em",
  "originalKey": "Bbm",
  "transpose": 6,

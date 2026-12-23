@@ -2,6 +2,9 @@
  "slug": "ahangi-ke-doost-dashti-hamid-askari",
  "title": "اهنگی که دوست داشتی",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "G",
  "originalKey": "A",
  "transpose": -2,

@@ -2,6 +2,10 @@
  "slug": "to-ke-hassasi-babak-jahanbakhsh-reza-sadeghi",
  "title": "تو که حساسی",
  "artist": "بابک جهانبخش و رضا صادقی",
+ "artists": [
+  "بابک جهانبخش",
+  "رضا صادقی"
+ ],
  "key": "Fm",
  "originalKey": "Am",
  "transpose": -4,

@@ -2,6 +2,9 @@
  "slug": "mane-divooneh-sasy",
  "title": "منه دیوونه",
  "artist": "ساسی",
+ "artists": [
+  "ساسی"
+ ],
  "key": "Am",
  "originalKey": "Bm",
  "transpose": -2,

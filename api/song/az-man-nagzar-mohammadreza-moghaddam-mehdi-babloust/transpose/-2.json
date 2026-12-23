@@ -2,6 +2,10 @@
  "slug": "az-man-nagzar-mohammadreza-moghaddam-mehdi-babloust",
  "title": "از من نگذر",
  "artist": "محمدرضا مقدم و مهدی بابلوست",
+ "artists": [
+  "محمدرضا مقدم",
+  "مهدی بابلوست"
+ ],
  "key": "Gm",
  "originalKey": "Am",
  "transpose": -2,

@@ -2,6 +2,9 @@
  "slug": "bilmece-ilyas-yalcintas",
  "title": "Bilmece",
  "artist": "İlyas Yalçıntaş",
+ "artists": [
+  "İlyas Yalçıntaş"
+ ],
  "key": "Am",
  "originalKey": "F#m",
  "transpose": 3,

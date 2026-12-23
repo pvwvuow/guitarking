@@ -2,6 +2,9 @@
  "slug": "bia-benevisim-mahasti",
  "title": "بیا بنویسیم",
  "artist": "مهستی",
+ "artists": [
+  "مهستی"
+ ],
  "key": "D#m",
  "originalKey": "Dm",
  "transpose": 1,

@@ -2,6 +2,9 @@
  "slug": "shab-e-dahom-alireza-ghorbani",
  "title": "شب دهم",
  "artist": "علیرضا قربانی",
+ "artists": [
+  "علیرضا قربانی"
+ ],
  "key": "Am",
  "originalKey": "Em",
  "transpose": 5,

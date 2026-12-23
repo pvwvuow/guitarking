@@ -2,6 +2,9 @@
  "slug": "tasmimeto-begir-mohammad-alizadeh",
  "title": "تصمیمتو بگیر",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "key": "Cm",
  "originalKey": "F#m",
  "transpose": 6,

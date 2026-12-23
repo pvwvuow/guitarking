@@ -2,6 +2,9 @@
  "slug": "ghatar-sina-parsian",
  "title": "قطار",
  "artist": "سینا پارسیان",
+ "artists": [
+  "سینا پارسیان"
+ ],
  "key": "Bm",
  "originalKey": "Am",
  "transpose": 2,

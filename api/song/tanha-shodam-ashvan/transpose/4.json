@@ -2,6 +2,9 @@
  "slug": "tanha-shodam-ashvan",
  "title": "تنها شدم",
  "artist": "اشوان",
+ "artists": [
+  "اشوان"
+ ],
  "key": "Gm",
  "originalKey": "D#m",
  "transpose": 4,

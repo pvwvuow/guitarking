@@ -2,6 +2,9 @@
  "slug": "ay-eshgham-mansour",
  "title": "آی عشقم",
  "artist": "منصور",
+ "artists": [
+  "منصور"
+ ],
  "key": "D#m",
  "originalKey": "Dm",
  "transpose": 1,

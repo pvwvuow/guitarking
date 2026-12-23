@@ -2,6 +2,9 @@
  "slug": "bi-defa-mehdi-yarrahi",
  "title": "بی‌دفاع",
  "artist": "مهدی یراحی",
+ "artists": [
+  "مهدی یراحی"
+ ],
  "key": "Cm",
  "originalKey": "F#m",
  "transpose": -6,

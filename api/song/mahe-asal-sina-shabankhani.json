@@ -2,6 +2,9 @@
  "slug": "mahe-asal-sina-shabankhani",
  "title": "ماه عسل",
  "artist": "سینا شعبانخانی",
+ "artists": [
+  "سینا شعبانخانی"
+ ],
  "titleEn": "Mahe Asal",
  "artistEn": "Sina Shabankhani",
  "key": "Bm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/sina-shabankhani/mahe-asal/",
  "appUrl": "https://gitarking.ir/#/song/sina-shabankhani/mahe-asal",
  "artistUrl": "https://gitarking.ir/artist/sina-shabankhani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/sina-shabankhani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/sina-shabankhani/mahe-asal?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahe-asal-sina-shabankhani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

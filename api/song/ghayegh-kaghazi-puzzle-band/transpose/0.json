@@ -2,6 +2,9 @@
  "slug": "ghayegh-kaghazi-puzzle-band",
  "title": "قایق کاغذی",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "D#m",
  "originalKey": "D#m",
  "transpose": 0,

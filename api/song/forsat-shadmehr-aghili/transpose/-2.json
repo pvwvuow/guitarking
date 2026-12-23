@@ -2,6 +2,9 @@
  "slug": "forsat-shadmehr-aghili",
  "title": "فرصت",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "Abm",
  "originalKey": "Bbm",
  "transpose": -2,

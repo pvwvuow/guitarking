@@ -2,6 +2,9 @@
  "slug": "khatereh-masoud-sadeghloo",
  "title": "خاطره",
  "artist": "مسعود صادقلو",
+ "artists": [
+  "مسعود صادقلو"
+ ],
  "key": "Bm",
  "originalKey": "Am",
  "transpose": 2,

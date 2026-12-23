@@ -2,6 +2,10 @@
  "slug": "ey-darigha-mohsen-chavoshi-sina-sarlak",
  "title": "ای دریغا",
  "artist": "محسن چاوشی و سینا سرلک",
+ "artists": [
+  "محسن چاوشی",
+  "سینا سرلک"
+ ],
  "titleEn": "Ey Darigha",
  "artistEn": "Mohsen Chavoshi, Sina Sarlak",
  "key": "G#m",
@@ -20,7 +24,11 @@
  "credit": "گیتارمن",
  "url": "https://gitarking.ir/song/mohsen-chavoshi-sina-sarlak/ey-darigha/",
  "appUrl": "https://gitarking.ir/#/song/mohsen-chavoshi-sina-sarlak/ey-darigha",
- "artistUrl": "https://gitarking.ir/artist/mohsen-chavoshi-sina-sarlak/",
+ "artistUrl": "https://gitarking.ir/artist/mohsen-chavoshi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohsen-chavoshi/",
+  "https://gitarking.ir/artist/sina-sarlak/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohsen-chavoshi-sina-sarlak/ey-darigha?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fey-darigha-mohsen-chavoshi-sina-sarlak.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

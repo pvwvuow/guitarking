@@ -2,6 +2,9 @@
  "slug": "senin-i-c-in-deg-er-koray-avci",
  "title": "Senin İçin Değer",
  "artist": "Koray Avcı",
+ "artists": [
+  "Koray Avcı"
+ ],
  "key": "C#m",
  "originalKey": "Em",
  "transpose": -3,

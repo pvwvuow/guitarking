@@ -2,6 +2,9 @@
  "slug": "delpasand-farhan-sadeghi",
  "title": "دلپسند",
  "artist": "فرهان صادقی",
+ "artists": [
+  "فرهان صادقی"
+ ],
  "key": "Dbm",
  "originalKey": "Bbm",
  "transpose": 3,

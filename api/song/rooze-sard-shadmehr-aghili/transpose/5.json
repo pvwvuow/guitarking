@@ -2,6 +2,9 @@
  "slug": "rooze-sard-shadmehr-aghili",
  "title": "روز سرد",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "G#m",
  "originalKey": "D#m",
  "transpose": 5,

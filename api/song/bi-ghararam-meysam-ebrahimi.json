@@ -2,6 +2,9 @@
  "slug": "bi-ghararam-meysam-ebrahimi",
  "title": "بی قرارم",
  "artist": "میثم ابراهیمی",
+ "artists": [
+  "میثم ابراهیمی"
+ ],
  "titleEn": "بی قرارم",
  "artistEn": "Meysam Ebrahimi",
  "key": "Bb",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/meysam-ebrahimi/bi-ghararam/",
  "appUrl": "https://gitarking.ir/#/song/meysam-ebrahimi/bi-ghararam",
  "artistUrl": "https://gitarking.ir/artist/meysam-ebrahimi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/meysam-ebrahimi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/meysam-ebrahimi/bi-ghararam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-ghararam-meysam-ebrahimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,10 @@
  "slug": "dele-gharib-amirabbas-golab-siamak-abbasi",
  "title": "دل غریب",
  "artist": "امیرعباس گلاب و سیامک عباسی",
+ "artists": [
+  "امیرعباس گلاب",
+  "سیامک عباسی"
+ ],
  "titleEn": "Dele Gharib",
  "artistEn": "Amirabbas Golab va Siamak Abbasi",
  "key": "G#m",
@@ -21,7 +25,11 @@
  "credit": "گیتارمن",
  "url": "https://gitarking.ir/song/amirabbas-golab-siamak-abbasi/dele-gharib/",
  "appUrl": "https://gitarking.ir/#/song/amirabbas-golab-siamak-abbasi/dele-gharib",
- "artistUrl": "https://gitarking.ir/artist/amirabbas-golab-siamak-abbasi/",
+ "artistUrl": "https://gitarking.ir/artist/amirabbas-golab/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amirabbas-golab/",
+  "https://gitarking.ir/artist/siamak-abbasi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amirabbas-golab-siamak-abbasi/dele-gharib?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdele-gharib-amirabbas-golab-siamak-abbasi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

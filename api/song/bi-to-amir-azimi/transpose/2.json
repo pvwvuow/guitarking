@@ -2,6 +2,9 @@
  "slug": "bi-to-amir-azimi",
  "title": "بی تو",
  "artist": "امیر عظیمی",
+ "artists": [
+  "امیر عظیمی"
+ ],
  "key": "Em",
  "originalKey": "Dm",
  "transpose": 2,

@@ -2,6 +2,9 @@
  "slug": "man-ye-divonam-behnam-bani",
  "title": "من یه دیوونم",
  "artist": "بهنام بانی",
+ "artists": [
+  "بهنام بانی"
+ ],
  "titleEn": "Man Ye Divonam",
  "artistEn": "Behnam Bani",
  "key": "A#m",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/behnam-bani/man-ye-divonam/",
  "appUrl": "https://gitarking.ir/#/song/behnam-bani/man-ye-divonam",
  "artistUrl": "https://gitarking.ir/artist/behnam-bani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/behnam-bani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/behnam-bani/man-ye-divonam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fman-ye-divonam-behnam-bani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

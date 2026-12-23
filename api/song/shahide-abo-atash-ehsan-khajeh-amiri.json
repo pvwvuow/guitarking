@@ -2,6 +2,9 @@
  "slug": "shahide-abo-atash-ehsan-khajeh-amiri",
  "title": "شهید آب و آتش",
  "artist": "احسان خواجه‌امیری",
+ "artists": [
+  "احسان خواجه‌امیری"
+ ],
  "titleEn": "Shahide Abo Atash",
  "artistEn": "Ehsan Khajeh Amiri",
  "key": "Em",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/ehsan-khajeh-amiri/shahide-abo-atash/",
  "appUrl": "https://gitarking.ir/#/song/ehsan-khajeh-amiri/shahide-abo-atash",
  "artistUrl": "https://gitarking.ir/artist/ehsan-khajeh-amiri/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ehsan-khajeh-amiri/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ehsan-khajeh-amiri/shahide-abo-atash?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahide-abo-atash-ehsan-khajeh-amiri.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

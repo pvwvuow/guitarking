@@ -2,6 +2,9 @@
  "slug": "velam-kard-hamid-askari",
  "title": "ولم کرد",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "Dm",
  "originalKey": "F#m",
  "transpose": -4,

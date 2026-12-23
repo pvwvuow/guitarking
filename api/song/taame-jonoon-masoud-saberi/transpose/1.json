@@ -2,6 +2,9 @@
  "slug": "taame-jonoon-masoud-saberi",
  "title": "طعم جنون",
  "artist": "مسعود صابری",
+ "artists": [
+  "مسعود صابری"
+ ],
  "key": "Cm",
  "originalKey": "Bm",
  "transpose": 1,

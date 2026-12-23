@@ -2,6 +2,9 @@
  "slug": "ghorour-payam-shiari",
  "title": "غرور",
  "artist": "پیام شیاری",
+ "artists": [
+  "پیام شیاری"
+ ],
  "key": "C#m",
  "originalKey": "Dm",
  "transpose": -1,

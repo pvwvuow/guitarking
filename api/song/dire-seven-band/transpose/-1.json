@@ -2,6 +2,9 @@
  "slug": "dire-seven-band",
  "title": "دیره",
  "artist": "سون بند",
+ "artists": [
+  "سون بند"
+ ],
  "key": "Bm",
  "originalKey": "Cm",
  "transpose": -1,

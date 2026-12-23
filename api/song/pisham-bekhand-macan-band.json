@@ -2,6 +2,9 @@
  "slug": "pisham-bekhand-macan-band",
  "title": "پیشم بخند",
  "artist": "ماکان بند",
+ "artists": [
+  "ماکان بند"
+ ],
  "titleEn": "پیشم بخند",
  "artistEn": "Macan Band",
  "key": "Fm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/macan-band/pisham-bekhand/",
  "appUrl": "https://gitarking.ir/#/song/macan-band/pisham-bekhand",
  "artistUrl": "https://gitarking.ir/artist/macan-band/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/macan-band/"
+ ],
  "sheet": "https://gitarking.ir/#/song/macan-band/pisham-bekhand?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpisham-bekhand-macan-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

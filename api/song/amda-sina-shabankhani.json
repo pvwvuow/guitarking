@@ -2,6 +2,9 @@
  "slug": "amda-sina-shabankhani",
  "title": "عمدا",
  "artist": "سینا شعبانخانی",
+ "artists": [
+  "سینا شعبانخانی"
+ ],
  "titleEn": "Amda",
  "artistEn": "Sina Shabankhani",
  "key": "D#m",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/sina-shabankhani/amda/",
  "appUrl": "https://gitarking.ir/#/song/sina-shabankhani/amda",
  "artistUrl": "https://gitarking.ir/artist/sina-shabankhani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/sina-shabankhani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/sina-shabankhani/amda?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Famda-sina-shabankhani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

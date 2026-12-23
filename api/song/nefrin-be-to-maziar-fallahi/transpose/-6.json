@@ -2,6 +2,9 @@
  "slug": "nefrin-be-to-maziar-fallahi",
  "title": "نفرین به تو",
  "artist": "مازیار فلاحی",
+ "artists": [
+  "مازیار فلاحی"
+ ],
  "key": "Bm",
  "originalKey": "Fm",
  "transpose": -6,

@@ -2,6 +2,9 @@
  "slug": "rad-dade-boodi-alireza-talischi",
  "title": "رد داده بودی",
  "artist": "علیرضا طلیسچی",
+ "artists": [
+  "علیرضا طلیسچی"
+ ],
  "key": "C#",
  "originalKey": "A#",
  "transpose": 3,

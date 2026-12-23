@@ -2,6 +2,9 @@
  "slug": "havaset-be-mane-maziar-fallahi",
  "title": "حواست به منه",
  "artist": "مازیار فلاحی",
+ "artists": [
+  "مازیار فلاحی"
+ ],
  "key": "Bm",
  "originalKey": "Bbm",
  "transpose": 1,

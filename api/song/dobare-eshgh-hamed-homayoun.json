@@ -2,6 +2,9 @@
  "slug": "dobare-eshgh-hamed-homayoun",
  "title": "دوباره عشق",
  "artist": "حامد همایون",
+ "artists": [
+  "حامد همایون"
+ ],
  "titleEn": "دوباره عشق",
  "artistEn": "Hamed Homayoun",
  "key": "Dm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/hamed-homayoun/dobare-eshgh/",
  "appUrl": "https://gitarking.ir/#/song/hamed-homayoun/dobare-eshgh",
  "artistUrl": "https://gitarking.ir/artist/hamed-homayoun/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hamed-homayoun/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hamed-homayoun/dobare-eshgh?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdobare-eshgh-hamed-homayoun.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

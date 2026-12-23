@@ -2,6 +2,9 @@
  "slug": "eshgh-e-man-mohammad-alizadeh",
  "title": "عشق من",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "key": "F#m",
  "originalKey": "Cm",
  "transpose": -6,

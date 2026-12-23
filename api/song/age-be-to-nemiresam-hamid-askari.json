@@ -2,6 +2,9 @@
  "slug": "age-be-to-nemiresam-hamid-askari",
  "title": "اگه به تو نمیرسم",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "titleEn": "اگه به تو نمیرسم",
  "artistEn": "حمید عسکری",
  "key": "F#m",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/hamid-askari/age-be-to-nemiresam/",
  "appUrl": "https://gitarking.ir/#/song/hamid-askari/age-be-to-nemiresam",
  "artistUrl": "https://gitarking.ir/artist/hamid-askari/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hamid-askari/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hamid-askari/age-be-to-nemiresam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fage-be-to-nemiresam-hamid-askari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

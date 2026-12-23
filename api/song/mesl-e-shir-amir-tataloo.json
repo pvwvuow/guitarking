@@ -2,6 +2,9 @@
  "slug": "mesl-e-shir-amir-tataloo",
  "title": "مثل شیر",
  "artist": "امیر تتلو",
+ "artists": [
+  "امیر تتلو"
+ ],
  "titleEn": "مثل شیر",
  "artistEn": "Amir Tataloo",
  "key": "E",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/amir-tataloo/mesl-e-shir/",
  "appUrl": "https://gitarking.ir/#/song/amir-tataloo/mesl-e-shir",
  "artistUrl": "https://gitarking.ir/artist/amir-tataloo/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amir-tataloo/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amir-tataloo/mesl-e-shir?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmesl-e-shir-amir-tataloo.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "mankan-farzad-farzin",
  "title": "مانکن",
  "artist": "فرزاد فرزین",
+ "artists": [
+  "فرزاد فرزین"
+ ],
  "key": "Em",
  "originalKey": "Dm",
  "transpose": 2,

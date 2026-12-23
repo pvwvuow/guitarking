@@ -2,6 +2,9 @@
  "slug": "ye-tikke-zamin-mohammad-esfahani",
  "title": "یه تیکه زمین",
  "artist": "محمد اصفهانی",
+ "artists": [
+  "محمد اصفهانی"
+ ],
  "titleEn": "Ye Tikke Zamin",
  "artistEn": "Mohammad Esfahani",
  "key": "Cm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/mohammad-esfahani/ye-tikke-zamin/",
  "appUrl": "https://gitarking.ir/#/song/mohammad-esfahani/ye-tikke-zamin",
  "artistUrl": "https://gitarking.ir/artist/mohammad-esfahani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohammad-esfahani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohammad-esfahani/ye-tikke-zamin?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fye-tikke-zamin-mohammad-esfahani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

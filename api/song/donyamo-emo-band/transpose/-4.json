@@ -2,6 +2,9 @@
  "slug": "donyamo-emo-band",
  "title": "دنیامو",
  "artist": "امو بند",
+ "artists": [
+  "امو بند"
+ ],
  "key": "D#m",
  "originalKey": "Gm",
  "transpose": -4,

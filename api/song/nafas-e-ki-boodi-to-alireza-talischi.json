@@ -2,6 +2,9 @@
  "slug": "nafas-e-ki-boodi-to-alireza-talischi",
  "title": "نفس کی بودی تو",
  "artist": "علیرضا طلیسچی",
+ "artists": [
+  "علیرضا طلیسچی"
+ ],
  "titleEn": "نفس کی بودی تو",
  "artistEn": "Alireza Talischi",
  "key": "Fm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/alireza-talischi/nafas-e-ki-boodi-to/",
  "appUrl": "https://gitarking.ir/#/song/alireza-talischi/nafas-e-ki-boodi-to",
  "artistUrl": "https://gitarking.ir/artist/alireza-talischi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/alireza-talischi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/alireza-talischi/nafas-e-ki-boodi-to?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnafas-e-ki-boodi-to-alireza-talischi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

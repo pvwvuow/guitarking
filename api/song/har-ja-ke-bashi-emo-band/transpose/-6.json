@@ -2,6 +2,9 @@
  "slug": "har-ja-ke-bashi-emo-band",
  "title": "هر جا که باشی",
  "artist": "امو بند",
+ "artists": [
+  "امو بند"
+ ],
  "key": "Fm",
  "originalKey": "Bm",
  "transpose": -6,

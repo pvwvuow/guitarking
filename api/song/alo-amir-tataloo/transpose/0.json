@@ -2,6 +2,9 @@
  "slug": "alo-amir-tataloo",
  "title": "الو",
  "artist": "امیر تتلو",
+ "artists": [
+  "امیر تتلو"
+ ],
  "key": "Bm",
  "originalKey": "Bm",
  "transpose": 0,

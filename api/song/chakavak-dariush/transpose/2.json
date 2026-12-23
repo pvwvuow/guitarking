@@ -2,6 +2,9 @@
  "slug": "chakavak-dariush",
  "title": "چکاوک",
  "artist": "داریوش",
+ "artists": [
+  "داریوش"
+ ],
  "key": "E",
  "originalKey": "D",
  "transpose": 2,

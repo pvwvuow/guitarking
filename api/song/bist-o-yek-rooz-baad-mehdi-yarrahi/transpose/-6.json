@@ -2,6 +2,9 @@
  "slug": "bist-o-yek-rooz-baad-mehdi-yarrahi",
  "title": "بیست و یک روز بعد",
  "artist": "مهدی یراحی",
+ "artists": [
+  "مهدی یراحی"
+ ],
  "key": "A#m",
  "originalKey": "Em",
  "transpose": -6,

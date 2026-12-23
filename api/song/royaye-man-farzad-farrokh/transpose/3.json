@@ -2,6 +2,9 @@
  "slug": "royaye-man-farzad-farrokh",
  "title": "رویای من",
  "artist": "فرزاد فرخ",
+ "artists": [
+  "فرزاد فرخ"
+ ],
  "key": "Gm",
  "originalKey": "Em",
  "transpose": 3,

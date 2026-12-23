@@ -2,6 +2,9 @@
  "slug": "chand-sal-baad-hamid-amini",
  "title": "چند سال بعد",
  "artist": "حمید امینی",
+ "artists": [
+  "حمید امینی"
+ ],
  "key": "G#m",
  "originalKey": "Dm",
  "transpose": -6,

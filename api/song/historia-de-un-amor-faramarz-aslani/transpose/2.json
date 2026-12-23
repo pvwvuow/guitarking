@@ -2,6 +2,9 @@
  "slug": "historia-de-un-amor-faramarz-aslani",
  "title": "Historia De Un Amor",
  "artist": "فرامرز اصلانی",
+ "artists": [
+  "فرامرز اصلانی"
+ ],
  "key": "F#m",
  "originalKey": "Em",
  "transpose": 2,

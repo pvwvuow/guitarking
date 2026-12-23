@@ -2,6 +2,9 @@
  "slug": "miram-pey-e-karam-alireza-talischi",
  "title": "میرم پی کارم",
  "artist": "علیرضا طلیسچی",
+ "artists": [
+  "علیرضا طلیسچی"
+ ],
  "titleEn": "Miram Pey-e Karam",
  "artistEn": "Alireza Talischi",
  "key": "Bm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/alireza-talischi/miram-pey-e-karam/",
  "appUrl": "https://gitarking.ir/#/song/alireza-talischi/miram-pey-e-karam",
  "artistUrl": "https://gitarking.ir/artist/alireza-talischi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/alireza-talischi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/alireza-talischi/miram-pey-e-karam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiram-pey-e-karam-alireza-talischi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

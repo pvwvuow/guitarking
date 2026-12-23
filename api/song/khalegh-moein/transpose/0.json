@@ -2,6 +2,9 @@
  "slug": "khalegh-moein",
  "title": "خالق",
  "artist": "معین",
+ "artists": [
+  "معین"
+ ],
  "key": "Cm",
  "originalKey": "Cm",
  "transpose": 0,

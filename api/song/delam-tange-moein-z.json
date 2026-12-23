@@ -2,6 +2,9 @@
  "slug": "delam-tange-moein-z",
  "title": "دلم تنگه",
  "artist": "معین زد",
+ "artists": [
+  "معین زد"
+ ],
  "titleEn": "Delam Tange",
  "artistEn": "Moein Z",
  "key": "Em",
@@ -24,6 +27,9 @@
  "url": "https://gitarking.ir/song/moein-z/delam-tange/",
  "appUrl": "https://gitarking.ir/#/song/moein-z/delam-tange",
  "artistUrl": "https://gitarking.ir/artist/moein-z/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/moein-z/"
+ ],
  "sheet": "https://gitarking.ir/#/song/moein-z/delam-tange?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-tange-moein-z.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

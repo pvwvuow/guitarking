@@ -2,6 +2,9 @@
  "slug": "khoda-be-hamrat-puzzle-band",
  "title": "خدا به همرات",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "Em",
  "originalKey": "Dm",
  "transpose": 2,

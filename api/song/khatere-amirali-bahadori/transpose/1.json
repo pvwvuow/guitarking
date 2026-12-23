@@ -2,6 +2,9 @@
  "slug": "khatere-amirali-bahadori",
  "title": "خاطره",
  "artist": "امیرعلی بهادری",
+ "artists": [
+  "امیرعلی بهادری"
+ ],
  "key": "F#m",
  "originalKey": "Fm",
  "transpose": 1,

@@ -2,6 +2,9 @@
  "slug": "delam-az-rah-pare-amir-tajik",
  "title": "دلم از راه پره",
  "artist": "امیر تاجیک",
+ "artists": [
+  "امیر تاجیک"
+ ],
  "titleEn": "Delam Az Rah Pare",
  "artistEn": "Amir Tajik",
  "key": "D#m",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/amir-tajik/delam-az-rah-pare/",
  "appUrl": "https://gitarking.ir/#/song/amir-tajik/delam-az-rah-pare",
  "artistUrl": "https://gitarking.ir/artist/amir-tajik/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amir-tajik/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amir-tajik/delam-az-rah-pare?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdelam-az-rah-pare-amir-tajik.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

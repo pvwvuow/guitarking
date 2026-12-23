@@ -2,6 +2,9 @@
  "slug": "aks-e-yadegari-hamed-miran",
  "title": "عکس یادگاری",
  "artist": "حامد میران",
+ "artists": [
+  "حامد میران"
+ ],
  "titleEn": "عکس یادگاری",
  "artistEn": "Hamed Miran",
  "key": "Bb",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/hamed-miran/aks-e-yadegari/",
  "appUrl": "https://gitarking.ir/#/song/hamed-miran/aks-e-yadegari",
  "artistUrl": "https://gitarking.ir/artist/hamed-miran/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hamed-miran/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hamed-miran/aks-e-yadegari?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faks-e-yadegari-hamed-miran.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

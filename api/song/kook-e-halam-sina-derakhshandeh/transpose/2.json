@@ -2,6 +2,9 @@
  "slug": "kook-e-halam-sina-derakhshandeh",
  "title": "کوک حالم",
  "artist": "سینا درخشنده",
+ "artists": [
+  "سینا درخشنده"
+ ],
  "key": "Cm",
  "originalKey": "Bbm",
  "transpose": 2,

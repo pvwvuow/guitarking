@@ -2,6 +2,9 @@
  "slug": "bist-hezar-arezoo-mohsen-chavoshi",
  "title": "بیست هزار آرزو",
  "artist": "محسن چاوشی",
+ "artists": [
+  "محسن چاوشی"
+ ],
  "key": "F",
  "originalKey": "A",
  "transpose": -4,

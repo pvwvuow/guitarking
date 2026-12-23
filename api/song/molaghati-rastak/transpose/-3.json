@@ -2,6 +2,9 @@
  "slug": "molaghati-rastak",
  "title": "ملاقاتی",
  "artist": "رستاک",
+ "artists": [
+  "رستاک"
+ ],
  "key": "G#m",
  "originalKey": "Bm",
  "transpose": -3,

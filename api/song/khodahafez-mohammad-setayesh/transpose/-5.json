@@ -2,6 +2,9 @@
  "slug": "khodahafez-mohammad-setayesh",
  "title": "خداحافظ",
  "artist": "محمد ستایش",
+ "artists": [
+  "محمد ستایش"
+ ],
  "key": "Am",
  "originalKey": "Dm",
  "transpose": -5,

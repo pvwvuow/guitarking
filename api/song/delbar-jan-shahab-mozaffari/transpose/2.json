@@ -2,6 +2,9 @@
  "slug": "delbar-jan-shahab-mozaffari",
  "title": "دلبر جان",
  "artist": "شهاب مظفری",
+ "artists": [
+  "شهاب مظفری"
+ ],
  "key": "D#m",
  "originalKey": "C#m",
  "transpose": 2,

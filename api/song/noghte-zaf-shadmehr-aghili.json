@@ -2,6 +2,9 @@
  "slug": "noghte-zaf-shadmehr-aghili",
  "title": "نقطه ضعف",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "titleEn": "نقطه ضعف",
  "artistEn": "شادمهر عقیلی",
  "key": "Cm",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/shadmehr-aghili/noghte-zaf/",
  "appUrl": "https://gitarking.ir/#/song/shadmehr-aghili/noghte-zaf",
  "artistUrl": "https://gitarking.ir/artist/shadmehr-aghili/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/shadmehr-aghili/"
+ ],
  "sheet": "https://gitarking.ir/#/song/shadmehr-aghili/noghte-zaf?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnoghte-zaf-shadmehr-aghili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

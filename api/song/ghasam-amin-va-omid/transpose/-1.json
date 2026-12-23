@@ -2,6 +2,10 @@
  "slug": "ghasam-amin-va-omid",
  "title": "قسم",
  "artist": "امین و امید",
+ "artists": [
+  "امین",
+  "امید"
+ ],
  "key": "C#m",
  "originalKey": "Dm",
  "transpose": -1,

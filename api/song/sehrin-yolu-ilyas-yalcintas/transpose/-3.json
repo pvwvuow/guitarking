@@ -2,6 +2,9 @@
  "slug": "sehrin-yolu-ilyas-yalcintas",
  "title": "Şehrin Yolu",
  "artist": "İlyas Yalçıntaş",
+ "artists": [
+  "İlyas Yalçıntaş"
+ ],
  "key": "Em",
  "originalKey": "Gm",
  "transpose": -3,

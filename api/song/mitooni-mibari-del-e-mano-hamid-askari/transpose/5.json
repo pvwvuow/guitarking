@@ -2,6 +2,9 @@
  "slug": "mitooni-mibari-del-e-mano-hamid-askari",
  "title": "میتونی میبری دل منو",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "C#m",
  "originalKey": "G#m",
  "transpose": 5,

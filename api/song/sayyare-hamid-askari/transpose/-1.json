@@ -2,6 +2,9 @@
  "slug": "sayyare-hamid-askari",
  "title": "سیاره",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "F#",
  "originalKey": "G",
  "transpose": -1,

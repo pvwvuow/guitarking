@@ -2,6 +2,9 @@
  "slug": "kineei-mehdi-jahani",
  "title": "کینه ای",
  "artist": "مهدی جهانی",
+ "artists": [
+  "مهدی جهانی"
+ ],
  "key": "C#m",
  "originalKey": "Bm",
  "transpose": 2,

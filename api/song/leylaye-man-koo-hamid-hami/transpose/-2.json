@@ -2,6 +2,9 @@
  "slug": "leylaye-man-koo-hamid-hami",
  "title": "لیلای من کو",
  "artist": "حمید حامی",
+ "artists": [
+  "حمید حامی"
+ ],
  "key": "Am",
  "originalKey": "Bm",
  "transpose": -2,

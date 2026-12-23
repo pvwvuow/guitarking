@@ -2,6 +2,9 @@
  "slug": "paryzad-babak-jahanbakhsh",
  "title": "پریزاد",
  "artist": "بابک جهانبخش",
+ "artists": [
+  "بابک جهانبخش"
+ ],
  "key": "Cm",
  "originalKey": "C#m",
  "transpose": -1,

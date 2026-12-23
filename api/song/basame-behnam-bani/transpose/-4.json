@@ -2,6 +2,9 @@
  "slug": "basame-behnam-bani",
  "title": "بسمه",
  "artist": "بهنام بانی",
+ "artists": [
+  "بهنام بانی"
+ ],
  "key": "G#m",
  "originalKey": "Cm",
  "transpose": -4,

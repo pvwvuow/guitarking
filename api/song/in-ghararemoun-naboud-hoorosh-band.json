@@ -2,6 +2,9 @@
  "slug": "in-ghararemoun-naboud-hoorosh-band",
  "title": "این قرارمون نبود",
  "artist": "هوروش",
+ "artists": [
+  "هوروش"
+ ],
  "titleEn": "In Ghararemoun Naboud",
  "artistEn": "Hoorosh",
  "key": "Cm",
@@ -24,6 +27,9 @@
  "url": "https://gitarking.ir/song/hoorosh-band/in-ghararemoun-naboud/",
  "appUrl": "https://gitarking.ir/#/song/hoorosh-band/in-ghararemoun-naboud",
  "artistUrl": "https://gitarking.ir/artist/hoorosh-band-in-ghararemoun-naboud-hoorosh-band/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hoorosh-band-in-ghararemoun-naboud-hoorosh-band/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hoorosh-band/in-ghararemoun-naboud?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fin-ghararemoun-naboud-hoorosh-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "avaz-nasho-amirali-bahadori",
  "title": "عوض نشو",
  "artist": "امیرعلی بهادری",
+ "artists": [
+  "امیرعلی بهادری"
+ ],
  "titleEn": "Avaz Nasho",
  "artistEn": "Amirali Bahadori",
  "key": "Gm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/amirali-bahadori/avaz-nasho/",
  "appUrl": "https://gitarking.ir/#/song/amirali-bahadori/avaz-nasho",
  "artistUrl": "https://gitarking.ir/artist/amirali-bahadori/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amirali-bahadori/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amirali-bahadori/avaz-nasho?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Favaz-nasho-amirali-bahadori.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

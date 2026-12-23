@@ -2,6 +2,9 @@
  "slug": "man-asheghet-misham-seven-band",
  "title": "من عاشقت میشم",
  "artist": "سون بند",
+ "artists": [
+  "سون بند"
+ ],
  "titleEn": "Man Asheghet Misham",
  "artistEn": "Seven Band",
  "key": "Gm",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/seven-band/man-asheghet-misham/",
  "appUrl": "https://gitarking.ir/#/song/seven-band/man-asheghet-misham",
  "artistUrl": "https://gitarking.ir/artist/seven-band/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/seven-band/"
+ ],
  "sheet": "https://gitarking.ir/#/song/seven-band/man-asheghet-misham?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fman-asheghet-misham-seven-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

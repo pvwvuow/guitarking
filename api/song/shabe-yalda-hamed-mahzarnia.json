@@ -2,6 +2,9 @@
  "slug": "shabe-yalda-hamed-mahzarnia",
  "title": "شب یلدا",
  "artist": "حامد محضرنیا",
+ "artists": [
+  "حامد محضرنیا"
+ ],
  "titleEn": "Shabe Yalda",
  "artistEn": "Hamed Mahzarnia",
  "key": "G#m",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/hamed-mahzarnia/shabe-yalda/",
  "appUrl": "https://gitarking.ir/#/song/hamed-mahzarnia/shabe-yalda",
  "artistUrl": "https://gitarking.ir/artist/hamed-mahzarnia/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hamed-mahzarnia/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hamed-mahzarnia/shabe-yalda?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshabe-yalda-hamed-mahzarnia.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

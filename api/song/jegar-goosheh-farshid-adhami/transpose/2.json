@@ -2,6 +2,9 @@
  "slug": "jegar-goosheh-farshid-adhami",
  "title": "جگر گوشه",
  "artist": "فرشید ادهمی",
+ "artists": [
+  "فرشید ادهمی"
+ ],
  "key": "Cm",
  "originalKey": "A#m",
  "transpose": 2,

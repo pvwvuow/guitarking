@@ -2,6 +2,9 @@
  "slug": "yar-e-ghadimi-sina-sarlak",
  "title": "یار قدیمی",
  "artist": "سینا سرلک",
+ "artists": [
+  "سینا سرلک"
+ ],
  "key": "Gm",
  "originalKey": "C#m",
  "transpose": 6,

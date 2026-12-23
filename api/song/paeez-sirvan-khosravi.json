@@ -2,6 +2,9 @@
  "slug": "paeez-sirvan-khosravi",
  "title": "پاییز",
  "artist": "سیروان خسروی",
+ "artists": [
+  "سیروان خسروی"
+ ],
  "titleEn": "Paeez",
  "artistEn": "Sirvan Khosravi",
  "key": "F#m",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/sirvan-khosravi/paeez/",
  "appUrl": "https://gitarking.ir/#/song/sirvan-khosravi/paeez",
  "artistUrl": "https://gitarking.ir/artist/sirvan-khosravi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/sirvan-khosravi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/sirvan-khosravi/paeez?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fpaeez-sirvan-khosravi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "zemestan-alireza-ghorbani",
  "title": "زمستان",
  "artist": "علیرضا قربانی",
+ "artists": [
+  "علیرضا قربانی"
+ ],
  "key": "C#m",
  "originalKey": "Cm",
  "transpose": 1,

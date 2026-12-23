@@ -2,6 +2,9 @@
  "slug": "tighe-eshgh-maziar-fallahi",
  "title": "تیغ عشق",
  "artist": "مازیار فلاحی",
+ "artists": [
+  "مازیار فلاحی"
+ ],
  "key": "C#m",
  "originalKey": "Bm",
  "transpose": 2,

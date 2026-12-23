@@ -2,6 +2,9 @@
  "slug": "khastam-mohammad-alizadeh",
  "title": "خستم",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "key": "G#m",
  "originalKey": "Dm",
  "transpose": 6,

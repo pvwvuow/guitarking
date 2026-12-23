@@ -2,6 +2,9 @@
  "slug": "atre-to-ebi",
  "title": "عطر تو",
  "artist": "ابی",
+ "artists": [
+  "ابی"
+ ],
  "key": "D#m",
  "originalKey": "Fm",
  "transpose": -2,

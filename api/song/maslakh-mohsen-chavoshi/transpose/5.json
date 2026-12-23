@@ -2,6 +2,9 @@
  "slug": "maslakh-mohsen-chavoshi",
  "title": "مسلخ",
  "artist": "محسن چاوشی",
+ "artists": [
+  "محسن چاوشی"
+ ],
  "key": "Dm",
  "originalKey": "Am",
  "transpose": 5,

@@ -2,6 +2,9 @@
  "slug": "donyamia-puzzle-band",
  "title": "دنیامیا",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "G#m",
  "originalKey": "G#m",
  "transpose": 0,

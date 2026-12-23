@@ -2,6 +2,9 @@
  "slug": "akhmato-va-kon-behnam-bani",
  "title": "اخماتو وا کن",
  "artist": "بهنام بانی",
+ "artists": [
+  "بهنام بانی"
+ ],
  "key": "Em",
  "originalKey": "Dm",
  "transpose": 2,

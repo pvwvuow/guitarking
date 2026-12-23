@@ -2,6 +2,9 @@
  "slug": "leylaye-man-koo-hamid-hami",
  "title": "لیلای من کو",
  "artist": "حمید حامی",
+ "artists": [
+  "حمید حامی"
+ ],
  "titleEn": "Leylaye Man Koo",
  "artistEn": "Hamid Hami",
  "key": "Bm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/hamid-hami/leylaye-man-koo/",
  "appUrl": "https://gitarking.ir/#/song/hamid-hami/leylaye-man-koo",
  "artistUrl": "https://gitarking.ir/artist/hamid-hami/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hamid-hami/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hamid-hami/leylaye-man-koo?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fleylaye-man-koo-hamid-hami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

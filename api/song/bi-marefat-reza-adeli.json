@@ -2,6 +2,9 @@
  "slug": "bi-marefat-reza-adeli",
  "title": "بی معرفت",
  "artist": "رضا عادلی",
+ "artists": [
+  "رضا عادلی"
+ ],
  "titleEn": "Bi Marefat",
  "artistEn": "Reza Adeli",
  "key": "Gm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/reza-adeli/bi-marefat/",
  "appUrl": "https://gitarking.ir/#/song/reza-adeli/bi-marefat",
  "artistUrl": "https://gitarking.ir/artist/reza-adeli/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/reza-adeli/"
+ ],
  "sheet": "https://gitarking.ir/#/song/reza-adeli/bi-marefat?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbi-marefat-reza-adeli.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

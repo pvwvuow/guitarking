@@ -2,6 +2,9 @@
  "slug": "chalus-roozbeh-bemani",
  "title": "چالوس",
  "artist": "روزبه بمانی",
+ "artists": [
+  "روزبه بمانی"
+ ],
  "key": "A#m",
  "originalKey": "D#m",
  "transpose": -5,

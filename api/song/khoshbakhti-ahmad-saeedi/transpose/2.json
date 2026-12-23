@@ -2,6 +2,9 @@
  "slug": "khoshbakhti-ahmad-saeedi",
  "title": "خوشبختی",
  "artist": "احمد سعیدی",
+ "artists": [
+  "احمد سعیدی"
+ ],
  "key": "Em",
  "originalKey": "Dm",
  "transpose": 2,

@@ -2,6 +2,9 @@
  "slug": "abr-mibarad-homayoun-shajarian",
  "title": "ابر می‌بارد",
  "artist": "همایون شجریان",
+ "artists": [
+  "همایون شجریان"
+ ],
  "titleEn": "Abr Mibarad",
  "artistEn": "Homayoun Shajarian",
  "key": "Fm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/homayoun-shajarian/abr-mibarad/",
  "appUrl": "https://gitarking.ir/#/song/homayoun-shajarian/abr-mibarad",
  "artistUrl": "https://gitarking.ir/artist/homayoun-shajarian/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/homayoun-shajarian/"
+ ],
  "sheet": "https://gitarking.ir/#/song/homayoun-shajarian/abr-mibarad?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fabr-mibarad-homayoun-shajarian.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

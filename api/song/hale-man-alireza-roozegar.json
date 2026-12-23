@@ -2,6 +2,9 @@
  "slug": "hale-man-alireza-roozegar",
  "title": "حال من",
  "artist": "علیرضا روزگار",
+ "artists": [
+  "علیرضا روزگار"
+ ],
  "titleEn": "Hale Man",
  "artistEn": "Alireza Roozegar",
  "key": "Dm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/alireza-roozegar/hale-man/",
  "appUrl": "https://gitarking.ir/#/song/alireza-roozegar/hale-man",
  "artistUrl": "https://gitarking.ir/artist/alireza-roozegar/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/alireza-roozegar/"
+ ],
  "sheet": "https://gitarking.ir/#/song/alireza-roozegar/hale-man?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhale-man-alireza-roozegar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

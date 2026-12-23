@@ -2,6 +2,9 @@
  "slug": "nardoon-maziar-fallahi",
  "title": "ناردون",
  "artist": "مازیار فلاحی",
+ "artists": [
+  "مازیار فلاحی"
+ ],
  "key": "Abm",
  "originalKey": "Bbm",
  "transpose": -2,

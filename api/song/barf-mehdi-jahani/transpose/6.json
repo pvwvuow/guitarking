@@ -2,6 +2,9 @@
  "slug": "barf-mehdi-jahani",
  "title": "برف",
  "artist": "مهدی جهانی",
+ "artists": [
+  "مهدی جهانی"
+ ],
  "key": "Fm",
  "originalKey": "Bm",
  "transpose": 6,

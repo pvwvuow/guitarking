@@ -2,6 +2,9 @@
  "slug": "che-hes-khoobe-alireza-bohlouli",
  "title": "چه حس خوبه",
  "artist": "علیرضا بهلولی",
+ "artists": [
+  "علیرضا بهلولی"
+ ],
  "key": "Gm",
  "originalKey": "Cm",
  "transpose": -5,

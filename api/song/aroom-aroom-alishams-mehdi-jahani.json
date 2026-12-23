@@ -2,6 +2,10 @@
  "slug": "aroom-aroom-alishams-mehdi-jahani",
  "title": "آروم آروم",
  "artist": "علیشمس و مهدی جهانی",
+ "artists": [
+  "علیشمس",
+  "مهدی جهانی"
+ ],
  "titleEn": "Aroom Aroom",
  "artistEn": "Alishams & Mehdi Jahani",
  "key": "Gm",
@@ -20,7 +24,11 @@
  "credit": "گیتارمن",
  "url": "https://gitarking.ir/song/alishams-mehdi-jahani/aroom-aroom/",
  "appUrl": "https://gitarking.ir/#/song/alishams-mehdi-jahani/aroom-aroom",
- "artistUrl": "https://gitarking.ir/artist/alishams-mehdi-jahani/",
+ "artistUrl": "https://gitarking.ir/artist/alishams/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/alishams/",
+  "https://gitarking.ir/artist/mehdi-jahani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/alishams-mehdi-jahani/aroom-aroom?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroom-aroom-alishams-mehdi-jahani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

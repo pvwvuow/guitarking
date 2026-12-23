@@ -2,6 +2,9 @@
  "slug": "havasam-be-toe-seven-band",
  "title": "حواسم به توئه",
  "artist": "سون بند",
+ "artists": [
+  "سون بند"
+ ],
  "key": "F#m",
  "originalKey": "Dm",
  "transpose": 4,

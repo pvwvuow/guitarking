@@ -2,6 +2,9 @@
  "slug": "sheydayi-hamed-homayoun",
  "title": "شیدایی",
  "artist": "حامد همایون",
+ "artists": [
+  "حامد همایون"
+ ],
  "key": "F#",
  "originalKey": "C",
  "transpose": 6,

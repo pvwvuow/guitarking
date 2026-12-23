@@ -2,6 +2,9 @@
  "slug": "yalda-aref-alizadeh",
  "title": "یلدا",
  "artist": "عارف علیزاده",
+ "artists": [
+  "عارف علیزاده"
+ ],
  "key": "A#m",
  "originalKey": "Gm",
  "transpose": 3,

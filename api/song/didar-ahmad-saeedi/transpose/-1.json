@@ -2,6 +2,9 @@
  "slug": "didar-ahmad-saeedi",
  "title": "دیدار",
  "artist": "احمد سعیدی",
+ "artists": [
+  "احمد سعیدی"
+ ],
  "key": "Cm",
  "originalKey": "C#m",
  "transpose": -1,

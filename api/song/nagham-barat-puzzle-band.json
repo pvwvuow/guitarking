@@ -2,6 +2,9 @@
  "slug": "nagham-barat-puzzle-band",
  "title": "نگم برات",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "titleEn": "نگم برات",
  "artistEn": "Puzzle Band",
  "key": "F#",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/puzzle-band/nagham-barat/",
  "appUrl": "https://gitarking.ir/#/song/puzzle-band/nagham-barat",
  "artistUrl": "https://gitarking.ir/artist/puzzle-band/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/puzzle-band/"
+ ],
  "sheet": "https://gitarking.ir/#/song/puzzle-band/nagham-barat?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fnagham-barat-puzzle-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

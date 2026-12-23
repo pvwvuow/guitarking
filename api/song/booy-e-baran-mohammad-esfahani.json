@@ -2,6 +2,9 @@
  "slug": "booy-e-baran-mohammad-esfahani",
  "title": "بوی باران",
  "artist": "محمد اصفهانی",
+ "artists": [
+  "محمد اصفهانی"
+ ],
  "titleEn": "Booy-e Baran",
  "artistEn": "Mohammad Esfahani",
  "key": "Gm",
@@ -26,6 +29,9 @@
  "url": "https://gitarking.ir/song/mohammad-esfahani/booy-e-baran/",
  "appUrl": "https://gitarking.ir/#/song/mohammad-esfahani/booy-e-baran",
  "artistUrl": "https://gitarking.ir/artist/mohammad-esfahani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohammad-esfahani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohammad-esfahani/booy-e-baran?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbooy-e-baran-mohammad-esfahani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

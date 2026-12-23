@@ -2,6 +2,9 @@
  "slug": "avaz-nasho-amirali-bahadori",
  "title": "عوض نشو",
  "artist": "امیرعلی بهادری",
+ "artists": [
+  "امیرعلی بهادری"
+ ],
  "key": "Dm",
  "originalKey": "Gm",
  "transpose": -5,

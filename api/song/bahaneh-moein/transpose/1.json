@@ -2,6 +2,9 @@
  "slug": "bahaneh-moein",
  "title": "بهانه",
  "artist": "معین",
+ "artists": [
+  "معین"
+ ],
  "key": "Fm",
  "originalKey": "Em",
  "transpose": 1,

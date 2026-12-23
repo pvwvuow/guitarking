@@ -2,6 +2,9 @@
  "slug": "cheshm-e-man-dariush",
  "title": "چشم من",
  "artist": "داریوش",
+ "artists": [
+  "داریوش"
+ ],
  "key": "Cm",
  "originalKey": "Bm",
  "transpose": 1,

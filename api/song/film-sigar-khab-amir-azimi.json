@@ -2,6 +2,9 @@
  "slug": "film-sigar-khab-amir-azimi",
  "title": "فیلم سیگار خواب",
  "artist": "امیر عظیمی",
+ "artists": [
+  "امیر عظیمی"
+ ],
  "titleEn": "Film Sigar Khab",
  "artistEn": "Amir Azimi",
  "key": "A#m",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/amir-azimi/film-sigar-khab/",
  "appUrl": "https://gitarking.ir/#/song/amir-azimi/film-sigar-khab",
  "artistUrl": "https://gitarking.ir/artist/amir-azimi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amir-azimi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amir-azimi/film-sigar-khab?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Ffilm-sigar-khab-amir-azimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

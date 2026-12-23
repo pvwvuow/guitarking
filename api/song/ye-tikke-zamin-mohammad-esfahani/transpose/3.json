@@ -2,6 +2,9 @@
  "slug": "ye-tikke-zamin-mohammad-esfahani",
  "title": "یه تیکه زمین",
  "artist": "محمد اصفهانی",
+ "artists": [
+  "محمد اصفهانی"
+ ],
  "key": "D#m",
  "originalKey": "Cm",
  "transpose": 3,

@@ -2,6 +2,9 @@
  "slug": "khab-e-khoob-masih-arash",
  "title": "خواب خوب",
  "artist": "مسیح و آرش",
+ "artists": [
+  "مسیح و آرش"
+ ],
  "key": "Dbm",
  "originalKey": "Bbm",
  "transpose": 3,

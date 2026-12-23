@@ -2,6 +2,10 @@
  "slug": "yeho-mizare-mire-ramin-bibak-karoel",
  "title": "یهو میذاره میره",
  "artist": "رامین بی باک و کاروئل",
+ "artists": [
+  "رامین بی باک",
+  "کاروئل"
+ ],
  "key": "C#m",
  "originalKey": "Am",
  "transpose": 4,

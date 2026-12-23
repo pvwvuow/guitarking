@@ -2,6 +2,9 @@
  "slug": "mah-sina-parsian",
  "title": "ماه",
  "artist": "سینا پارسیان",
+ "artists": [
+  "سینا پارسیان"
+ ],
  "key": "Gm",
  "originalKey": "Cm",
  "transpose": -5,

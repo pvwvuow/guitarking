@@ -2,6 +2,9 @@
  "slug": "delkhoon-mohsen-chavoshi",
  "title": "دلخون",
  "artist": "محسن چاوشی",
+ "artists": [
+  "محسن چاوشی"
+ ],
  "key": "C#m",
  "originalKey": "Em",
  "transpose": -3,

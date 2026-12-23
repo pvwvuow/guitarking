@@ -2,6 +2,9 @@
  "slug": "bikhab-amin-habibi",
  "title": "بی خواب",
  "artist": "امین حبیبی",
+ "artists": [
+  "امین حبیبی"
+ ],
  "key": "Em",
  "originalKey": "Fm",
  "transpose": -1,

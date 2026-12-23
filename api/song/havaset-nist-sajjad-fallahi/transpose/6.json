@@ -2,6 +2,9 @@
  "slug": "havaset-nist-sajjad-fallahi",
  "title": "حواست نیست",
  "artist": "سجاد فلاحی",
+ "artists": [
+  "سجاد فلاحی"
+ ],
  "key": "Em",
  "originalKey": "Bbm",
  "transpose": 6,

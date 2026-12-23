@@ -2,6 +2,9 @@
  "slug": "bahar-bahar-hayedeh",
  "title": "بهار بهار",
  "artist": "هایده",
+ "artists": [
+  "هایده"
+ ],
  "key": "Fm",
  "originalKey": "Dm",
  "transpose": 3,

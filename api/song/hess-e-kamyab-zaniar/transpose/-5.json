@@ -2,6 +2,9 @@
  "slug": "hess-e-kamyab-zaniar",
  "title": "حس کمیاب",
  "artist": "زانیار",
+ "artists": [
+  "زانیار"
+ ],
  "key": "Bm",
  "originalKey": "Em",
  "transpose": -5,

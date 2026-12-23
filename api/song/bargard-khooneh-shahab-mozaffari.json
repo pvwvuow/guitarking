@@ -2,6 +2,9 @@
  "slug": "bargard-khooneh-shahab-mozaffari",
  "title": "برگرد خونه",
  "artist": "شهاب مظفری",
+ "artists": [
+  "شهاب مظفری"
+ ],
  "titleEn": "Bargard Khooneh",
  "artistEn": "Shahab Mozaffari",
  "key": "Bm",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/shahab-mozaffari/bargard-khooneh/",
  "appUrl": "https://gitarking.ir/#/song/shahab-mozaffari/bargard-khooneh",
  "artistUrl": "https://gitarking.ir/artist/shahab-mozaffari/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/shahab-mozaffari/"
+ ],
  "sheet": "https://gitarking.ir/#/song/shahab-mozaffari/bargard-khooneh?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-khooneh-shahab-mozaffari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

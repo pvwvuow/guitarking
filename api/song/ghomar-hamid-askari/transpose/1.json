@@ -2,6 +2,9 @@
  "slug": "ghomar-hamid-askari",
  "title": "قمار",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "D#m",
  "originalKey": "Dm",
  "transpose": 1,

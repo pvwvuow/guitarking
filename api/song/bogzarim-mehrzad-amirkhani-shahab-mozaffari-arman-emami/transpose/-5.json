@@ -2,6 +2,11 @@
  "slug": "bogzarim-mehrzad-amirkhani-shahab-mozaffari-arman-emami",
  "title": "بگذریم",
  "artist": "مهرزاد امیرخانی و شهاب مظفری و آرمان امامی",
+ "artists": [
+  "مهرزاد امیرخانی",
+  "شهاب مظفری",
+  "آرمان امامی"
+ ],
  "key": "Dm",
  "originalKey": "Gm",
  "transpose": -5,

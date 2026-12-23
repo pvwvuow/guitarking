@@ -2,6 +2,9 @@
  "slug": "baz-dareh-baroon-migireh-ali-hyper",
  "title": "باز داره بارون میگیره",
  "artist": "علی هایپر",
+ "artists": [
+  "علی هایپر"
+ ],
  "key": "Gm",
  "originalKey": "Gm",
  "transpose": 0,

@@ -2,6 +2,9 @@
  "slug": "deli-alireza-talischi",
  "title": "دلی",
  "artist": "علیرضا طلیسچی",
+ "artists": [
+  "علیرضا طلیسچی"
+ ],
  "key": "Bm",
  "originalKey": "Am",
  "transpose": 2,

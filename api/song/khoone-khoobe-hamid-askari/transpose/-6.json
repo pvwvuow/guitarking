@@ -2,6 +2,9 @@
  "slug": "khoone-khoobe-hamid-askari",
  "title": "خونه خوبه",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "C",
  "originalKey": "F#",
  "transpose": -6,

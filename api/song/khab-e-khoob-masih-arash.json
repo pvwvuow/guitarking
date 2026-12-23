@@ -2,6 +2,9 @@
  "slug": "khab-e-khoob-masih-arash",
  "title": "خواب خوب",
  "artist": "مسیح و آرش",
+ "artists": [
+  "مسیح و آرش"
+ ],
  "titleEn": "خواب خوب",
  "artistEn": "Masih & Arash",
  "key": "Bbm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/masih-arash/khab-e-khoob/",
  "appUrl": "https://gitarking.ir/#/song/masih-arash/khab-e-khoob",
  "artistUrl": "https://gitarking.ir/artist/masih-arash/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/masih-arash/"
+ ],
  "sheet": "https://gitarking.ir/#/song/masih-arash/khab-e-khoob?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhab-e-khoob-masih-arash.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

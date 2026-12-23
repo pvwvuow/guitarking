@@ -2,6 +2,9 @@
  "slug": "booy-e-gandom-dariush",
  "title": "بوی گندم",
  "artist": "داریوش",
+ "artists": [
+  "داریوش"
+ ],
  "key": "Am",
  "originalKey": "Dm",
  "transpose": -5,

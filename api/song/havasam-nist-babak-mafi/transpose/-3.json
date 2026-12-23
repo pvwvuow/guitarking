@@ -2,6 +2,9 @@
  "slug": "havasam-nist-babak-mafi",
  "title": "حواسم نیست",
  "artist": "بابک مافی",
+ "artists": [
+  "بابک مافی"
+ ],
  "key": "F#m",
  "originalKey": "Am",
  "transpose": -3,

@@ -2,6 +2,9 @@
  "slug": "mah-e-asal-mohammad-alizadeh",
  "title": "ماه عسل",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "key": "Dm",
  "originalKey": "C#m",
  "transpose": 1,

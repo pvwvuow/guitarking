@@ -2,6 +2,9 @@
  "slug": "miresam-be-to-maziar-fallahi",
  "title": "میرسم به تو",
  "artist": "مازیار فلاحی",
+ "artists": [
+  "مازیار فلاحی"
+ ],
  "titleEn": "میرسم به تو",
  "artistEn": "Maziar Fallahi",
  "key": "D",
@@ -24,6 +27,9 @@
  "url": "https://gitarking.ir/song/maziar-fallahi/miresam-be-to/",
  "appUrl": "https://gitarking.ir/#/song/maziar-fallahi/miresam-be-to",
  "artistUrl": "https://gitarking.ir/artist/maziar-fallahi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/maziar-fallahi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/maziar-fallahi/miresam-be-to?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmiresam-be-to-maziar-fallahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

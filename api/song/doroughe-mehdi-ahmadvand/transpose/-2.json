@@ -2,6 +2,9 @@
  "slug": "doroughe-mehdi-ahmadvand",
  "title": "دروغه",
  "artist": "مهدی احمدوند",
+ "artists": [
+  "مهدی احمدوند"
+ ],
  "key": "D#m",
  "originalKey": "Fm",
  "transpose": -2,

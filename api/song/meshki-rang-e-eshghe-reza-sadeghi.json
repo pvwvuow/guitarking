@@ -2,6 +2,9 @@
  "slug": "meshki-rang-e-eshghe-reza-sadeghi",
  "title": "مشکی رنگ عشقه",
  "artist": "رضا صادقی",
+ "artists": [
+  "رضا صادقی"
+ ],
  "titleEn": "Meshki Rang E Eshghe",
  "artistEn": "Reza Sadeghi",
  "key": "Em",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/reza-sadeghi/meshki-rang-e-eshghe/",
  "appUrl": "https://gitarking.ir/#/song/reza-sadeghi/meshki-rang-e-eshghe",
  "artistUrl": "https://gitarking.ir/artist/reza-sadeghi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/reza-sadeghi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/reza-sadeghi/meshki-rang-e-eshghe?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmeshki-rang-e-eshghe-reza-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

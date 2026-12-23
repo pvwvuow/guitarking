@@ -2,6 +2,9 @@
  "slug": "boghz-o-baroon-ebi",
  "title": "بغض و بارون",
  "artist": "ابی",
+ "artists": [
+  "ابی"
+ ],
  "key": "Em",
  "originalKey": "Cm",
  "transpose": 4,

@@ -2,6 +2,9 @@
  "slug": "bargard-khooneh-shahab-mozaffari",
  "title": "برگرد خونه",
  "artist": "شهاب مظفری",
+ "artists": [
+  "شهاب مظفری"
+ ],
  "key": "Am",
  "originalKey": "Bm",
  "transpose": -2,

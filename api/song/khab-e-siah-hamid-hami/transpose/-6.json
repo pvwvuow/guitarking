@@ -2,6 +2,9 @@
  "slug": "khab-e-siah-hamid-hami",
  "title": "خواب سیاه",
  "artist": "حمید حامی",
+ "artists": [
+  "حمید حامی"
+ ],
  "key": "Fm",
  "originalKey": "Bm",
  "transpose": -6,

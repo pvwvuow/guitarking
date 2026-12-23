@@ -2,6 +2,9 @@
  "slug": "harighe-sabz-ebi",
  "title": "حریق سبز",
  "artist": "ابی",
+ "artists": [
+  "ابی"
+ ],
  "key": "Em",
  "originalKey": "Cm",
  "transpose": 4,

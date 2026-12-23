@@ -2,6 +2,9 @@
  "slug": "to-residi-mehdi-yaghmaei",
  "title": "تو رسیدی",
  "artist": "مهدی یغمایی",
+ "artists": [
+  "مهدی یغمایی"
+ ],
  "key": "C#m",
  "originalKey": "Am",
  "transpose": 4,

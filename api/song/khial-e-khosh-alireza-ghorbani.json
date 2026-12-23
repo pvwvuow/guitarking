@@ -2,6 +2,9 @@
  "slug": "khial-e-khosh-alireza-ghorbani",
  "title": "خیال خوش",
  "artist": "علیرضا قربانی",
+ "artists": [
+  "علیرضا قربانی"
+ ],
  "titleEn": "Khial E Khosh",
  "artistEn": "Alireza Ghorbani",
  "key": "Dm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/alireza-ghorbani/khial-e-khosh/",
  "appUrl": "https://gitarking.ir/#/song/alireza-ghorbani/khial-e-khosh",
  "artistUrl": "https://gitarking.ir/artist/alireza-ghorbani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/alireza-ghorbani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/alireza-ghorbani/khial-e-khosh?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fkhial-e-khosh-alireza-ghorbani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

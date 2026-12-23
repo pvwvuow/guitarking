@@ -2,6 +2,9 @@
  "slug": "zemestoon-amir-azimi",
  "title": "زمستون",
  "artist": "امیر عظیمی",
+ "artists": [
+  "امیر عظیمی"
+ ],
  "key": "C#m",
  "originalKey": "Dm",
  "transpose": -1,

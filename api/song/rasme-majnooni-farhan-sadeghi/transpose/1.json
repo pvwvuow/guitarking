@@ -2,6 +2,9 @@
  "slug": "rasme-majnooni-farhan-sadeghi",
  "title": "رسم مجنونی",
  "artist": "فرهان صادقی",
+ "artists": [
+  "فرهان صادقی"
+ ],
  "key": "C#m",
  "originalKey": "Cm",
  "transpose": 1,

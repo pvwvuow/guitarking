@@ -2,6 +2,9 @@
  "slug": "ey-vay-babak-jahanbakhsh",
  "title": "ای وای",
  "artist": "بابک جهانبخش",
+ "artists": [
+  "بابک جهانبخش"
+ ],
  "key": "A#",
  "originalKey": "B",
  "transpose": -1,

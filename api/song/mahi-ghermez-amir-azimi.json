@@ -2,6 +2,9 @@
  "slug": "mahi-ghermez-amir-azimi",
  "title": "ماهی قرمز",
  "artist": "امیر عظیمی",
+ "artists": [
+  "امیر عظیمی"
+ ],
  "titleEn": "Mahi Ghermez",
  "artistEn": "Amir Azimi",
  "key": "Cm",
@@ -24,6 +27,9 @@
  "url": "https://gitarking.ir/song/amir-azimi/mahi-ghermez/",
  "appUrl": "https://gitarking.ir/#/song/amir-azimi/mahi-ghermez",
  "artistUrl": "https://gitarking.ir/artist/amir-azimi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amir-azimi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amir-azimi/mahi-ghermez?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmahi-ghermez-amir-azimi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

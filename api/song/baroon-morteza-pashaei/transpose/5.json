@@ -2,6 +2,9 @@
  "slug": "baroon-morteza-pashaei",
  "title": "بارون",
  "artist": "مرتضی پاشایی",
+ "artists": [
+  "مرتضی پاشایی"
+ ],
  "key": "Am",
  "originalKey": "Em",
  "transpose": 5,

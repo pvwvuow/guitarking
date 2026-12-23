@@ -2,6 +2,9 @@
  "slug": "khaneh-sina-sarlak",
  "title": "خانه",
  "artist": "سینا سرلک",
+ "artists": [
+  "سینا سرلک"
+ ],
  "key": "D",
  "originalKey": "D",
  "transpose": 0,

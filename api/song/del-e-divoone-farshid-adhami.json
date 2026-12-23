@@ -2,6 +2,9 @@
  "slug": "del-e-divoone-farshid-adhami",
  "title": "دل دیوونه",
  "artist": "فرشید ادهمی",
+ "artists": [
+  "فرشید ادهمی"
+ ],
  "titleEn": "Del-e Divoone",
  "artistEn": "Farshid Adhami",
  "key": "G#m",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/farshid-adhami/del-e-divoone/",
  "appUrl": "https://gitarking.ir/#/song/farshid-adhami/del-e-divoone",
  "artistUrl": "https://gitarking.ir/artist/farshid-adhami/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/farshid-adhami/"
+ ],
  "sheet": "https://gitarking.ir/#/song/farshid-adhami/del-e-divoone?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdel-e-divoone-farshid-adhami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

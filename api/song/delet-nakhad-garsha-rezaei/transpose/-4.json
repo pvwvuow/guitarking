@@ -2,6 +2,9 @@
  "slug": "delet-nakhad-garsha-rezaei",
  "title": "دلت نخواد",
  "artist": "گرشا رضایی",
+ "artists": [
+  "گرشا رضایی"
+ ],
  "key": "Em",
  "originalKey": "G#m",
  "transpose": -4,

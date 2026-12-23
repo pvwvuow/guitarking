@@ -2,6 +2,9 @@
  "slug": "noghte-zaf-shadmehr-aghili",
  "title": "نقطه ضعف",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "C#m",
  "originalKey": "Cm",
  "transpose": 1,

@@ -2,6 +2,9 @@
  "slug": "faz-e-faramooshi-hamid-askari",
  "title": "فاز فراموشی",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "A#m",
  "originalKey": "C#m",
  "transpose": -3,

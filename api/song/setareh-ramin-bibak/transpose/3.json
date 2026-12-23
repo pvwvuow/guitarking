@@ -2,6 +2,9 @@
  "slug": "setareh-ramin-bibak",
  "title": "ستاره",
  "artist": "رامین بی‌باک",
+ "artists": [
+  "رامین بی‌باک"
+ ],
  "key": "Dm",
  "originalKey": "Bm",
  "transpose": 3,

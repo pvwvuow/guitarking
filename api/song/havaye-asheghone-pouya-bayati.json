@@ -2,6 +2,9 @@
  "slug": "havaye-asheghone-pouya-bayati",
  "title": "هوای عاشقونه",
  "artist": "پویا بیاتی",
+ "artists": [
+  "پویا بیاتی"
+ ],
  "titleEn": "Havaye Asheghone",
  "artistEn": "Pouya Bayati",
  "key": "Gm",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/pouya-bayati/havaye-asheghone/",
  "appUrl": "https://gitarking.ir/#/song/pouya-bayati/havaye-asheghone",
  "artistUrl": "https://gitarking.ir/artist/pouya-bayati/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/pouya-bayati/"
+ ],
  "sheet": "https://gitarking.ir/#/song/pouya-bayati/havaye-asheghone?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhavaye-asheghone-pouya-bayati.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

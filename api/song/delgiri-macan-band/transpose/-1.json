@@ -2,6 +2,9 @@
  "slug": "delgiri-macan-band",
  "title": "دلگیری",
  "artist": "ماکان بند",
+ "artists": [
+  "ماکان بند"
+ ],
  "key": "F#m",
  "originalKey": "Gm",
  "transpose": -1,

@@ -2,6 +2,9 @@
  "slug": "bargard-yousef-zamani",
  "title": "برگرد",
  "artist": "یوسف زمانی",
+ "artists": [
+  "یوسف زمانی"
+ ],
  "titleEn": "Bargard",
  "artistEn": "Yousef Zamani",
  "key": "D#m",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/yousef-zamani/bargard/",
  "appUrl": "https://gitarking.ir/#/song/yousef-zamani/bargard",
  "artistUrl": "https://gitarking.ir/artist/yousef-zamani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/yousef-zamani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/yousef-zamani/bargard?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fbargard-yousef-zamani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

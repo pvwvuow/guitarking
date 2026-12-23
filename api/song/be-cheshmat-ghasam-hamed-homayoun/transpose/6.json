@@ -2,6 +2,9 @@
  "slug": "be-cheshmat-ghasam-hamed-homayoun",
  "title": "به چشمات قسم",
  "artist": "حامد همایون",
+ "artists": [
+  "حامد همایون"
+ ],
  "key": "Gm",
  "originalKey": "C#m",
  "transpose": 6,

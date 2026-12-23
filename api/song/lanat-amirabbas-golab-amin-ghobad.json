@@ -2,6 +2,10 @@
  "slug": "lanat-amirabbas-golab-amin-ghobad",
  "title": "لعنت",
  "artist": "امیرعباس گلاب و امین قباد",
+ "artists": [
+  "امیرعباس گلاب",
+  "امین قباد"
+ ],
  "titleEn": "Lanat",
  "artistEn": "Amir Abbas Golab & Amin Ghobad",
  "key": "Am",
@@ -22,7 +26,11 @@
  "credit": "گیتارمن",
  "url": "https://gitarking.ir/song/amirabbas-golab-amin-ghobad/lanat/",
  "appUrl": "https://gitarking.ir/#/song/amirabbas-golab-amin-ghobad/lanat",
- "artistUrl": "https://gitarking.ir/artist/amirabbas-golab-amin-ghobad/",
+ "artistUrl": "https://gitarking.ir/artist/amirabbas-golab/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/amirabbas-golab/",
+  "https://gitarking.ir/artist/amin-ghobad/"
+ ],
  "sheet": "https://gitarking.ir/#/song/amirabbas-golab-amin-ghobad/lanat?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Flanat-amirabbas-golab-amin-ghobad.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

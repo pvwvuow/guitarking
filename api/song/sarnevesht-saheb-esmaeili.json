@@ -2,6 +2,9 @@
  "slug": "sarnevesht-saheb-esmaeili",
  "title": "سرنوشت",
  "artist": "صاحب اسماعیلی",
+ "artists": [
+  "صاحب اسماعیلی"
+ ],
  "titleEn": "Sarnevesht",
  "artistEn": "Saheb Esmaeili",
  "key": "Dm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/saheb-esmaeili/sarnevesht/",
  "appUrl": "https://gitarking.ir/#/song/saheb-esmaeili/sarnevesht",
  "artistUrl": "https://gitarking.ir/artist/saheb-esmaeili/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/saheb-esmaeili/"
+ ],
  "sheet": "https://gitarking.ir/#/song/saheb-esmaeili/sarnevesht?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fsarnevesht-saheb-esmaeili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

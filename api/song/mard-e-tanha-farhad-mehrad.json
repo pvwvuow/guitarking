@@ -2,6 +2,9 @@
  "slug": "mard-e-tanha-farhad-mehrad",
  "title": "مرد تنها",
  "artist": "فرهاد مهراد",
+ "artists": [
+  "فرهاد مهراد"
+ ],
  "titleEn": "Mard E Tanha",
  "artistEn": "Farhad Mehrad",
  "key": "Dm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/farhad-mehrad/mard-e-tanha/",
  "appUrl": "https://gitarking.ir/#/song/farhad-mehrad/mard-e-tanha",
  "artistUrl": "https://gitarking.ir/artist/farhad-mehrad/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/farhad-mehrad/"
+ ],
  "sheet": "https://gitarking.ir/#/song/farhad-mehrad/mard-e-tanha?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fmard-e-tanha-farhad-mehrad.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

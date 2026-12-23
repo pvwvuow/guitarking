@@ -2,6 +2,9 @@
  "slug": "shahr-e-baran-mohammad-alizadeh",
  "title": "شهر باران",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "titleEn": "شهر باران",
  "artistEn": "Mohammad Alizadeh",
  "key": "C",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/mohammad-alizadeh/shahr-e-baran/",
  "appUrl": "https://gitarking.ir/#/song/mohammad-alizadeh/shahr-e-baran",
  "artistUrl": "https://gitarking.ir/artist/mohammad-alizadeh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohammad-alizadeh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohammad-alizadeh/shahr-e-baran?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fshahr-e-baran-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

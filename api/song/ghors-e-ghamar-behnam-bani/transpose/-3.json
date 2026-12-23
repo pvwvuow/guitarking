@@ -2,6 +2,9 @@
  "slug": "ghors-e-ghamar-behnam-bani",
  "title": "قرص قمر",
  "artist": "بهنام بانی",
+ "artists": [
+  "بهنام بانی"
+ ],
  "key": "Gm",
  "originalKey": "Bbm",
  "transpose": -3,

@@ -2,6 +2,9 @@
  "slug": "ghalbam-ro-tekrare-morteza-pashaei",
  "title": "قلبم رو تکراره",
  "artist": "مرتضی پاشایی",
+ "artists": [
+  "مرتضی پاشایی"
+ ],
  "key": "Em",
  "originalKey": "Gm",
  "transpose": -3,

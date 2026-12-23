@@ -2,6 +2,9 @@
  "slug": "man-nemikham-avaz-besham-zaniar",
  "title": "من نمی خوام عوض بشم",
  "artist": "زانیار",
+ "artists": [
+  "زانیار"
+ ],
  "titleEn": "من نمی خوام عوض بشم",
  "artistEn": "Zaniar",
  "key": "Ab",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/zaniar/man-nemikham-avaz-besham/",
  "appUrl": "https://gitarking.ir/#/song/zaniar/man-nemikham-avaz-besham",
  "artistUrl": "https://gitarking.ir/artist/zaniar/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/zaniar/"
+ ],
  "sheet": "https://gitarking.ir/#/song/zaniar/man-nemikham-avaz-besham?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fman-nemikham-avaz-besham-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "ama-delam-vasat-tang-mishe-zaniar",
  "title": "اما دلم واست تنگ میشه",
  "artist": "زانیار",
+ "artists": [
+  "زانیار"
+ ],
  "titleEn": "Ama Delam Vasat Tang Mishe",
  "artistEn": "Xaniar",
  "key": "Am",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/zaniar/ama-delam-vasat-tang-mishe/",
  "appUrl": "https://gitarking.ir/#/song/zaniar/ama-delam-vasat-tang-mishe",
  "artistUrl": "https://gitarking.ir/artist/zaniar/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/zaniar/"
+ ],
  "sheet": "https://gitarking.ir/#/song/zaniar/ama-delam-vasat-tang-mishe?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fama-delam-vasat-tang-mishe-zaniar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

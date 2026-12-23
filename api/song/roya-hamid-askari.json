@@ -2,6 +2,9 @@
  "slug": "roya-hamid-askari",
  "title": "رویا",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "titleEn": "Roya",
  "artistEn": "Hamid Askari",
  "key": "Bm",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/hamid-askari/roya/",
  "appUrl": "https://gitarking.ir/#/song/hamid-askari/roya",
  "artistUrl": "https://gitarking.ir/artist/hamid-askari/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hamid-askari/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hamid-askari/roya?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froya-hamid-askari.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

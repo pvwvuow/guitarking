@@ -2,6 +2,9 @@
  "slug": "gahi-vaghta-mohsen-abtahi",
  "title": "گاهی وقتا",
  "artist": "محسن ابطحی",
+ "artists": [
+  "محسن ابطحی"
+ ],
  "key": "Em",
  "originalKey": "Am",
  "transpose": -5,

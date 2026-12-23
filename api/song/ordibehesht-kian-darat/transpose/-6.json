@@ -2,6 +2,9 @@
  "slug": "ordibehesht-kian-darat",
  "title": "اردیبهشت",
  "artist": "کیان دارات",
+ "artists": [
+  "کیان دارات"
+ ],
  "key": "Gm",
  "originalKey": "C#m",
  "transpose": -6,

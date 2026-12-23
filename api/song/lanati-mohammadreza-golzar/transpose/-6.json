@@ -2,6 +2,9 @@
  "slug": "lanati-mohammadreza-golzar",
  "title": "لعنتی",
  "artist": "محمدرضا گلزار",
+ "artists": [
+  "محمدرضا گلزار"
+ ],
  "key": "Gm",
  "originalKey": "C#m",
  "transpose": -6,

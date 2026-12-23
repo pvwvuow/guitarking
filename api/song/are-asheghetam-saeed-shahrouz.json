@@ -2,6 +2,9 @@
  "slug": "are-asheghetam-saeed-shahrouz",
  "title": "آره عاشقتم",
  "artist": "سعید شهروز",
+ "artists": [
+  "سعید شهروز"
+ ],
  "titleEn": "Are Asheghetam",
  "artistEn": "Saeed Shahrouz",
  "key": "D#m",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/saeed-shahrouz/are-asheghetam/",
  "appUrl": "https://gitarking.ir/#/song/saeed-shahrouz/are-asheghetam",
  "artistUrl": "https://gitarking.ir/artist/saeed-shahrouz/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/saeed-shahrouz/"
+ ],
  "sheet": "https://gitarking.ir/#/song/saeed-shahrouz/are-asheghetam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fare-asheghetam-saeed-shahrouz.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

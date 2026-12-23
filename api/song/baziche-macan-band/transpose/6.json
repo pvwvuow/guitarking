@@ -2,6 +2,9 @@
  "slug": "baziche-macan-band",
  "title": "بازیچه",
  "artist": "ماکان بند",
+ "artists": [
+  "ماکان بند"
+ ],
  "key": "D#m",
  "originalKey": "Am",
  "transpose": 6,

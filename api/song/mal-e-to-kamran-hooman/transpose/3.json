@@ -2,6 +2,9 @@
  "slug": "mal-e-to-kamran-hooman",
  "title": "مال تو",
  "artist": "کامران و هومن",
+ "artists": [
+  "کامران و هومن"
+ ],
  "key": "G",
  "originalKey": "E",
  "transpose": 3,

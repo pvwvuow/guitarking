@@ -2,6 +2,9 @@
  "slug": "tamoom-e-donyam-reza-shiri",
  "title": "تموم دنیام",
  "artist": "رضا شیری",
+ "artists": [
+  "رضا شیری"
+ ],
  "key": "G#m",
  "originalKey": "Gm",
  "transpose": 1,

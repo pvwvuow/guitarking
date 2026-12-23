@@ -2,6 +2,9 @@
  "slug": "divar-farzad-farrokh",
  "title": "دیوار",
  "artist": "فرزاد فرخ",
+ "artists": [
+  "فرزاد فرخ"
+ ],
  "titleEn": "Divar",
  "artistEn": "Farzad Farrokh",
  "key": "Fm",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/farzad-farrokh/divar/",
  "appUrl": "https://gitarking.ir/#/song/farzad-farrokh/divar",
  "artistUrl": "https://gitarking.ir/artist/farzad-farrokh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/farzad-farrokh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/farzad-farrokh/divar?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fdivar-farzad-farrokh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

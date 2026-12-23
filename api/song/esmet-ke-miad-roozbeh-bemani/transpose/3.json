@@ -2,6 +2,9 @@
  "slug": "esmet-ke-miad-roozbeh-bemani",
  "title": "اسمت که میاد",
  "artist": "روزبه بمانی",
+ "artists": [
+  "روزبه بمانی"
+ ],
  "key": "Cm",
  "originalKey": "Am",
  "transpose": 3,

@@ -2,6 +2,9 @@
  "slug": "golab-shahram-shabpareh",
  "title": "گلاب",
  "artist": "شهرام شب‌پره",
+ "artists": [
+  "شهرام شب‌پره"
+ ],
  "titleEn": "Golab",
  "artistEn": "Shahram Shabpareh",
  "key": "Em",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/shahram-shabpareh/golab/",
  "appUrl": "https://gitarking.ir/#/song/shahram-shabpareh/golab",
  "artistUrl": "https://gitarking.ir/artist/shahram-shabpareh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/shahram-shabpareh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/shahram-shabpareh/golab?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgolab-shahram-shabpareh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

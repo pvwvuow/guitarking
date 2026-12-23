@@ -2,6 +2,9 @@
  "slug": "tasvir-shadmehr-aghili",
  "title": "تصویر",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "Bb",
  "originalKey": "Ab",
  "transpose": 2,

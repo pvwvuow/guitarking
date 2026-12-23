@@ -2,6 +2,9 @@
  "slug": "atre-to-ebi",
  "title": "عطر تو",
  "artist": "ابی",
+ "artists": [
+  "ابی"
+ ],
  "key": "C#m",
  "originalKey": "Fm",
  "transpose": -4,

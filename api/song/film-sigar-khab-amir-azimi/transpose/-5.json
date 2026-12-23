@@ -2,6 +2,9 @@
  "slug": "film-sigar-khab-amir-azimi",
  "title": "فیلم سیگار خواب",
  "artist": "امیر عظیمی",
+ "artists": [
+  "امیر عظیمی"
+ ],
  "key": "Fm",
  "originalKey": "A#m",
  "transpose": -5,

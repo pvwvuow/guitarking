@@ -2,6 +2,9 @@
  "slug": "hamkhoone-hamid-amini",
  "title": "همخونه",
  "artist": "حمید امینی",
+ "artists": [
+  "حمید امینی"
+ ],
  "key": "Cm",
  "originalKey": "Em",
  "transpose": -4,

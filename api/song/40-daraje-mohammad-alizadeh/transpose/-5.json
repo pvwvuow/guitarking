@@ -2,6 +2,9 @@
  "slug": "40-daraje-mohammad-alizadeh",
  "title": "۴۰ درجه",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "key": "Eb",
  "originalKey": "Ab",
  "transpose": -5,

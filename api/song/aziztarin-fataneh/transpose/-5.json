@@ -2,6 +2,9 @@
  "slug": "aziztarin-fataneh",
  "title": "عزیزترین",
  "artist": "فتانه",
+ "artists": [
+  "فتانه"
+ ],
  "key": "A#m",
  "originalKey": "D#m",
  "transpose": -5,

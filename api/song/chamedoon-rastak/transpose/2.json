@@ -2,6 +2,9 @@
  "slug": "chamedoon-rastak",
  "title": "چمدون",
  "artist": "رستاک",
+ "artists": [
+  "رستاک"
+ ],
  "key": "C#m",
  "originalKey": "Bm",
  "transpose": 2,

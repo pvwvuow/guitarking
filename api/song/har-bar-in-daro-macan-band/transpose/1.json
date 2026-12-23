@@ -2,6 +2,9 @@
  "slug": "har-bar-in-daro-macan-band",
  "title": "هر بار این درو",
  "artist": "ماکان بند",
+ "artists": [
+  "ماکان بند"
+ ],
  "key": "Gm",
  "originalKey": "F#m",
  "transpose": 1,

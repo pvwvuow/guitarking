@@ -2,6 +2,9 @@
  "slug": "zendan-mohsen-chavoshi",
  "title": "زندان",
  "artist": "محسن چاوشی",
+ "artists": [
+  "محسن چاوشی"
+ ],
  "key": "A#m",
  "originalKey": "Em",
  "transpose": -6,

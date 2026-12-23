@@ -2,6 +2,9 @@
  "slug": "ghesse-ye-eshgh-ebi",
  "title": "قصه‌ی عشق",
  "artist": "ابی",
+ "artists": [
+  "ابی"
+ ],
  "key": "G#m",
  "originalKey": "Dm",
  "transpose": -6,

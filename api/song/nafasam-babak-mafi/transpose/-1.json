@@ -2,6 +2,9 @@
  "slug": "nafasam-babak-mafi",
  "title": "نفسم",
  "artist": "بابک مافی",
+ "artists": [
+  "بابک مافی"
+ ],
  "key": "Em",
  "originalKey": "Fm",
  "transpose": -1,

@@ -2,6 +2,9 @@
  "slug": "ta-key-farshid-adhami",
  "title": "تا کی",
  "artist": "فرشید ادهمی",
+ "artists": [
+  "فرشید ادهمی"
+ ],
  "titleEn": "Ta Key",
  "artistEn": "Farshid Adhami",
  "key": "Bbm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/farshid-adhami/ta-key/",
  "appUrl": "https://gitarking.ir/#/song/farshid-adhami/ta-key",
  "artistUrl": "https://gitarking.ir/artist/farshid-adhami/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/farshid-adhami/"
+ ],
  "sheet": "https://gitarking.ir/#/song/farshid-adhami/ta-key?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fta-key-farshid-adhami.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

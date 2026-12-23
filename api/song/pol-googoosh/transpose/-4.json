@@ -2,6 +2,9 @@
  "slug": "pol-googoosh",
  "title": "پل",
  "artist": "گوگوش",
+ "artists": [
+  "گوگوش"
+ ],
  "key": "Dm",
  "originalKey": "F#m",
  "transpose": -4,

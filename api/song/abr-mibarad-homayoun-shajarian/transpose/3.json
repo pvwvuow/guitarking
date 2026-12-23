@@ -2,6 +2,9 @@
  "slug": "abr-mibarad-homayoun-shajarian",
  "title": "ابر می‌بارد",
  "artist": "همایون شجریان",
+ "artists": [
+  "همایون شجریان"
+ ],
  "key": "G#m",
  "originalKey": "Fm",
  "transpose": 3,

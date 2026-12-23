@@ -2,6 +2,9 @@
  "slug": "har-ja-ke-bashi-emo-band",
  "title": "هر جا که باشی",
  "artist": "امو بند",
+ "artists": [
+  "امو بند"
+ ],
  "titleEn": "Har Ja Ke Bashi",
  "artistEn": "Emo Band",
  "key": "Bm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/emo-band/har-ja-ke-bashi/",
  "appUrl": "https://gitarking.ir/#/song/emo-band/har-ja-ke-bashi",
  "artistUrl": "https://gitarking.ir/artist/emo-band/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/emo-band/"
+ ],
  "sheet": "https://gitarking.ir/#/song/emo-band/har-ja-ke-bashi?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-ja-ke-bashi-emo-band.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

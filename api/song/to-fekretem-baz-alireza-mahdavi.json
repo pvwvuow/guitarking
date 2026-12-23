@@ -2,6 +2,9 @@
  "slug": "to-fekretem-baz-alireza-mahdavi",
  "title": "تو فکرتم باز",
  "artist": "علیرضا مهدوی",
+ "artists": [
+  "علیرضا مهدوی"
+ ],
  "titleEn": "To Fekretem Baz",
  "artistEn": "Alireza Mahdavi",
  "key": "Cm",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/alireza-mahdavi/to-fekretem-baz/",
  "appUrl": "https://gitarking.ir/#/song/alireza-mahdavi/to-fekretem-baz",
  "artistUrl": "https://gitarking.ir/artist/alireza-mahdavi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/alireza-mahdavi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/alireza-mahdavi/to-fekretem-baz?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-fekretem-baz-alireza-mahdavi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

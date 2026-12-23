@@ -2,6 +2,9 @@
  "slug": "zibayi-rastak",
  "title": "زیبایی",
  "artist": "رستاک",
+ "artists": [
+  "رستاک"
+ ],
  "key": "A#",
  "originalKey": "C#",
  "transpose": -3,

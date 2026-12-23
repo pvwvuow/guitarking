@@ -2,6 +2,10 @@
  "slug": "yeho-mizare-mire-ramin-bibak-karoel",
  "title": "یهو میذاره میره",
  "artist": "رامین بی باک و کاروئل",
+ "artists": [
+  "رامین بی باک",
+  "کاروئل"
+ ],
  "titleEn": "Yeho Mizare Mire",
  "artistEn": "Ramin Bibak & Karoel",
  "key": "Am",
@@ -20,7 +24,11 @@
  "credit": "گیتارمن",
  "url": "https://gitarking.ir/song/ramin-bibak-karoel/yeho-mizare-mire/",
  "appUrl": "https://gitarking.ir/#/song/ramin-bibak-karoel/yeho-mizare-mire",
- "artistUrl": "https://gitarking.ir/artist/ramin-bibak-karoel/",
+ "artistUrl": "https://gitarking.ir/artist/ramin-bibak/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ramin-bibak/",
+  "https://gitarking.ir/artist/karoel/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ramin-bibak-karoel/yeho-mizare-mire?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyeho-mizare-mire-ramin-bibak-karoel.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

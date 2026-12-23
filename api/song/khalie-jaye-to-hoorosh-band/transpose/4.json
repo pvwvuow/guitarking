@@ -2,6 +2,9 @@
  "slug": "khalie-jaye-to-hoorosh-band",
  "title": "خالیه جای تو",
  "artist": "هوروش بند",
+ "artists": [
+  "هوروش بند"
+ ],
  "key": "Em",
  "originalKey": "Cm",
  "transpose": 4,

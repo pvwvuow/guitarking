@@ -2,6 +2,9 @@
  "slug": "delaram-puzzle-band",
  "title": "دل آرام",
  "artist": "پازل بند",
+ "artists": [
+  "پازل بند"
+ ],
  "key": "Bm",
  "originalKey": "Gm",
  "transpose": 4,

@@ -2,6 +2,9 @@
  "slug": "miresam-be-to-maziar-fallahi",
  "title": "میرسم به تو",
  "artist": "مازیار فلاحی",
+ "artists": [
+  "مازیار فلاحی"
+ ],
  "key": "F#",
  "originalKey": "D",
  "transpose": 4,

@@ -2,6 +2,9 @@
  "slug": "oomadi-pisham-milad-babaei",
  "title": "اومدی پیشم",
  "artist": "میلاد بابایی",
+ "artists": [
+  "میلاد بابایی"
+ ],
  "key": "C#m",
  "originalKey": "Am",
  "transpose": 4,

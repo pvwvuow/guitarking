@@ -2,6 +2,9 @@
  "slug": "gahi-vaghta-mohsen-abtahi",
  "title": "گاهی وقتا",
  "artist": "محسن ابطحی",
+ "artists": [
+  "محسن ابطحی"
+ ],
  "titleEn": "Gahi Vaghta",
  "artistEn": "Mohsen Abtahi",
  "key": "Am",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/mohsen-abtahi/gahi-vaghta/",
  "appUrl": "https://gitarking.ir/#/song/mohsen-abtahi/gahi-vaghta",
  "artistUrl": "https://gitarking.ir/artist/mohsen-abtahi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohsen-abtahi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohsen-abtahi/gahi-vaghta?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgahi-vaghta-mohsen-abtahi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

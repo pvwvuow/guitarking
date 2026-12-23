@@ -2,6 +2,9 @@
  "slug": "adam-e-digei-mohammad-alizadeh",
  "title": "آدم دیگه ای",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "titleEn": "آدم دیگه ای",
  "artistEn": "Mohammad Alizadeh",
  "key": "F#",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/mohammad-alizadeh/adam-e-digei/",
  "appUrl": "https://gitarking.ir/#/song/mohammad-alizadeh/adam-e-digei",
  "artistUrl": "https://gitarking.ir/artist/mohammad-alizadeh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohammad-alizadeh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohammad-alizadeh/adam-e-digei?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fadam-e-digei-mohammad-alizadeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

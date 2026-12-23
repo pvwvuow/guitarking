@@ -2,6 +2,9 @@
  "slug": "avareh-siavash-ghomayshi",
  "title": "آواره",
  "artist": "سیاوش قمیشی",
+ "artists": [
+  "سیاوش قمیشی"
+ ],
  "key": "Fm",
  "originalKey": "Dm",
  "transpose": 3,

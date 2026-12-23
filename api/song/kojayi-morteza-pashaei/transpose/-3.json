@@ -2,6 +2,9 @@
  "slug": "kojayi-morteza-pashaei",
  "title": "کجایی",
  "artist": "مرتضی پاشایی",
+ "artists": [
+  "مرتضی پاشایی"
+ ],
  "key": "C#m",
  "originalKey": "Em",
  "transpose": -3,

@@ -2,6 +2,9 @@
  "slug": "roozha-ye-roshan-hayedeh",
  "title": "روزای روشن",
  "artist": "هایده",
+ "artists": [
+  "هایده"
+ ],
  "titleEn": "Roozha Ye Roshan",
  "artistEn": "Hayedeh",
  "key": "Dm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/hayedeh/roozha-ye-roshan/",
  "appUrl": "https://gitarking.ir/#/song/hayedeh/roozha-ye-roshan",
  "artistUrl": "https://gitarking.ir/artist/hayedeh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hayedeh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hayedeh/roozha-ye-roshan?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Froozha-ye-roshan-hayedeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

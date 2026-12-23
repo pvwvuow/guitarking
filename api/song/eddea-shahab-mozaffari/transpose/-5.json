@@ -2,6 +2,9 @@
  "slug": "eddea-shahab-mozaffari",
  "title": "ادعا",
  "artist": "شهاب مظفری",
+ "artists": [
+  "شهاب مظفری"
+ ],
  "key": "C#m",
  "originalKey": "F#m",
  "transpose": -5,

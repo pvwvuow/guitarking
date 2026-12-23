@@ -2,6 +2,9 @@
  "slug": "harfaye-tekrari-saman-jalili",
  "title": "حرفای تکراری",
  "artist": "سامان جلیلی",
+ "artists": [
+  "سامان جلیلی"
+ ],
  "titleEn": "Harfaye Tekrari",
  "artistEn": "Saman Jalili",
  "key": "Bm",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/saman-jalili/harfaye-tekrari/",
  "appUrl": "https://gitarking.ir/#/song/saman-jalili/harfaye-tekrari",
  "artistUrl": "https://gitarking.ir/artist/saman-jalili/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/saman-jalili/"
+ ],
  "sheet": "https://gitarking.ir/#/song/saman-jalili/harfaye-tekrari?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fharfaye-tekrari-saman-jalili.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

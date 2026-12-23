@@ -2,6 +2,9 @@
  "slug": "sangdel-fereydoun-asraei",
  "title": "سنگدل",
  "artist": "فریدون آسرایی",
+ "artists": [
+  "فریدون آسرایی"
+ ],
  "key": "Em",
  "originalKey": "Dm",
  "transpose": 2,

@@ -2,6 +2,9 @@
  "slug": "hasoud-behnam-safavi",
  "title": "حسود",
  "artist": "بهنام صفوی",
+ "artists": [
+  "بهنام صفوی"
+ ],
  "key": "G#m",
  "originalKey": "Am",
  "transpose": -1,

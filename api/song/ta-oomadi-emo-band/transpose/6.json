@@ -2,6 +2,9 @@
  "slug": "ta-oomadi-emo-band",
  "title": "تا اومدی",
  "artist": "امو بند",
+ "artists": [
+  "امو بند"
+ ],
  "key": "Fm",
  "originalKey": "Bm",
  "transpose": 6,

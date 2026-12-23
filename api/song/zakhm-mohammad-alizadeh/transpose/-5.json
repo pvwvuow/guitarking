@@ -2,6 +2,9 @@
  "slug": "zakhm-mohammad-alizadeh",
  "title": "زخم",
  "artist": "محمد علیزاده",
+ "artists": [
+  "محمد علیزاده"
+ ],
  "key": "Fm",
  "originalKey": "A#m",
  "transpose": -5,

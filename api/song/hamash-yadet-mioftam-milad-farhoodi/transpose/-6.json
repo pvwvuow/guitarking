@@ -2,6 +2,9 @@
  "slug": "hamash-yadet-mioftam-milad-farhoodi",
  "title": "همش یادت میفتم",
  "artist": "میلاد فرهودی",
+ "artists": [
+  "میلاد فرهودی"
+ ],
  "key": "F#m",
  "originalKey": "Cm",
  "transpose": -6,

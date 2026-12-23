@@ -2,6 +2,9 @@
  "slug": "do-panjereh-googoosh",
  "title": "دو پنجره",
  "artist": "گوگوش",
+ "artists": [
+  "گوگوش"
+ ],
  "key": "Am",
  "originalKey": "Gm",
  "transpose": 2,

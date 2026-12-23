@@ -2,6 +2,9 @@
  "slug": "har-chi-to-bekhay-mohsen-yeganeh",
  "title": "هر چی تو بخوای",
  "artist": "محسن یگانه",
+ "artists": [
+  "محسن یگانه"
+ ],
  "titleEn": "هر چی تو بخوای",
  "artistEn": "محسن یگانه",
  "key": "Gm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/mohsen-yeganeh/har-chi-to-bekhay/",
  "appUrl": "https://gitarking.ir/#/song/mohsen-yeganeh/har-chi-to-bekhay",
  "artistUrl": "https://gitarking.ir/artist/mohsen-yeganeh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mohsen-yeganeh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mohsen-yeganeh/har-chi-to-bekhay?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhar-chi-to-bekhay-mohsen-yeganeh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

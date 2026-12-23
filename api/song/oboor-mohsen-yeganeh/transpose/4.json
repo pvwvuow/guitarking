@@ -2,6 +2,9 @@
  "slug": "oboor-mohsen-yeganeh",
  "title": "عبور",
  "artist": "محسن یگانه",
+ "artists": [
+  "محسن یگانه"
+ ],
  "key": "Em",
  "originalKey": "Cm",
  "transpose": 4,

@@ -2,6 +2,9 @@
  "slug": "ghorbat-ebi",
  "title": "غربت",
  "artist": "ابی",
+ "artists": [
+  "ابی"
+ ],
  "key": "E",
  "originalKey": "D",
  "transpose": 2,

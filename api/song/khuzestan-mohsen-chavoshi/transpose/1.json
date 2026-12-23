@@ -2,6 +2,9 @@
  "slug": "khuzestan-mohsen-chavoshi",
  "title": "خوزستان",
  "artist": "محسن چاوشی",
+ "artists": [
+  "محسن چاوشی"
+ ],
  "key": "Dm",
  "originalKey": "C#m",
  "transpose": 1,

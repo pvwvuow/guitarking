@@ -2,6 +2,9 @@
  "slug": "ye-ghafas-shadmehr-aghili",
  "title": "یه قفس",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "Em",
  "originalKey": "D#m",
  "transpose": 1,

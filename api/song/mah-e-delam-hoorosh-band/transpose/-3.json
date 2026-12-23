@@ -2,6 +2,9 @@
  "slug": "mah-e-delam-hoorosh-band",
  "title": "ماه دلم",
  "artist": "هوروش بند",
+ "artists": [
+  "هوروش بند"
+ ],
  "key": "A#m",
  "originalKey": "C#m",
  "transpose": -3,

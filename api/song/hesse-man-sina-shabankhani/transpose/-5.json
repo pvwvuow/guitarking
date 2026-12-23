@@ -2,6 +2,9 @@
  "slug": "hesse-man-sina-shabankhani",
  "title": "حس من",
  "artist": "سینا شعبانخانی",
+ "artists": [
+  "سینا شعبانخانی"
+ ],
  "key": "Em",
  "originalKey": "Am",
  "transpose": -5,

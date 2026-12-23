@@ -2,6 +2,9 @@
  "slug": "ey-joonam-mehdi-jahani",
  "title": "ای جونم",
  "artist": "مهدی جهانی",
+ "artists": [
+  "مهدی جهانی"
+ ],
  "key": "A",
  "originalKey": "F",
  "transpose": 4,

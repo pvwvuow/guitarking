@@ -2,6 +2,9 @@
  "slug": "forsat-yousef-behrad",
  "title": "فرصت",
  "artist": "یوسف بهراد",
+ "artists": [
+  "یوسف بهراد"
+ ],
  "titleEn": "فرصت",
  "artistEn": "Yousef Behrad",
  "key": "Bbm",
@@ -21,6 +24,9 @@
  "url": "https://gitarking.ir/song/yousef-behrad/forsat/",
  "appUrl": "https://gitarking.ir/#/song/yousef-behrad/forsat",
  "artistUrl": "https://gitarking.ir/artist/yousef-behrad/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/yousef-behrad/"
+ ],
  "sheet": "https://gitarking.ir/#/song/yousef-behrad/forsat?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fforsat-yousef-behrad.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

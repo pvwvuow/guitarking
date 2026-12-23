@@ -2,6 +2,9 @@
  "slug": "goldoon-mohsen-chavoshi",
  "title": "گلدون",
  "artist": "محسن چاوشی",
+ "artists": [
+  "محسن چاوشی"
+ ],
  "key": "Dm",
  "originalKey": "Am",
  "transpose": 5,

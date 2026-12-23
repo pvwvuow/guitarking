@@ -2,6 +2,9 @@
  "slug": "jang-ali-yasini",
  "title": "جنگ",
  "artist": "علی یاسینی",
+ "artists": [
+  "علی یاسینی"
+ ],
  "titleEn": "Jang",
  "artistEn": "Ali Yasini",
  "key": "C#m",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/ali-yasini/jang/",
  "appUrl": "https://gitarking.ir/#/song/ali-yasini/jang",
  "artistUrl": "https://gitarking.ir/artist/ali-yasini/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ali-yasini/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ali-yasini/jang?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fjang-ali-yasini.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

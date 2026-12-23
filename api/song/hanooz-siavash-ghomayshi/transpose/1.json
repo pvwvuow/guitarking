@@ -2,6 +2,9 @@
  "slug": "hanooz-siavash-ghomayshi",
  "title": "هنوز",
  "artist": "سیاوش قمیشی",
+ "artists": [
+  "سیاوش قمیشی"
+ ],
  "key": "C#m",
  "originalKey": "Cm",
  "transpose": 1,

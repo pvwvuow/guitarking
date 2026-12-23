@@ -2,6 +2,9 @@
  "slug": "ashegh-shodam-mehdi-jahani",
  "title": "عاشق شدم",
  "artist": "مهدی جهانی",
+ "artists": [
+  "مهدی جهانی"
+ ],
  "titleEn": "عاشق شدم",
  "artistEn": "Mehdi Jahani",
  "key": "G",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/mehdi-jahani/ashegh-shodam/",
  "appUrl": "https://gitarking.ir/#/song/mehdi-jahani/ashegh-shodam",
  "artistUrl": "https://gitarking.ir/artist/mehdi-jahani/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mehdi-jahani/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mehdi-jahani/ashegh-shodam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fashegh-shodam-mehdi-jahani.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

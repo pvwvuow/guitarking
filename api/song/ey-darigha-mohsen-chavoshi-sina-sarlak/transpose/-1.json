@@ -2,6 +2,10 @@
  "slug": "ey-darigha-mohsen-chavoshi-sina-sarlak",
  "title": "ای دریغا",
  "artist": "محسن چاوشی و سینا سرلک",
+ "artists": [
+  "محسن چاوشی",
+  "سینا سرلک"
+ ],
  "key": "Gm",
  "originalKey": "G#m",
  "transpose": -1,

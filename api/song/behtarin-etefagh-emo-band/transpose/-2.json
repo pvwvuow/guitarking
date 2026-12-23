@@ -2,6 +2,9 @@
  "slug": "behtarin-etefagh-emo-band",
  "title": "بهترین اتفاق",
  "artist": "امو بند",
+ "artists": [
+  "امو بند"
+ ],
  "key": "Bm",
  "originalKey": "C#m",
  "transpose": -2,

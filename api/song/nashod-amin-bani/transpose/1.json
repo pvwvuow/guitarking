@@ -2,6 +2,9 @@
  "slug": "nashod-amin-bani",
  "title": "نشد",
  "artist": "امین بانی",
+ "artists": [
+  "امین بانی"
+ ],
  "key": "D#m",
  "originalKey": "Dm",
  "transpose": 1,

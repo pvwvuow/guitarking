@@ -2,6 +2,9 @@
  "slug": "minay-e-del-hayedeh",
  "title": "مینای دل",
  "artist": "هایده",
+ "artists": [
+  "هایده"
+ ],
  "key": "F#m",
  "originalKey": "Cm",
  "transpose": -6,

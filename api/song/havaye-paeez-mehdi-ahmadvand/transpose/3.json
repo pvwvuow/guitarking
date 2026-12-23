@@ -2,6 +2,9 @@
  "slug": "havaye-paeez-mehdi-ahmadvand",
  "title": "هوای پاییز",
  "artist": "مهدی احمدوند",
+ "artists": [
+  "مهدی احمدوند"
+ ],
  "key": "Fm",
  "originalKey": "Dm",
  "transpose": 3,

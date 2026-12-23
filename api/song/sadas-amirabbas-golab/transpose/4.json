@@ -2,6 +2,9 @@
  "slug": "sadas-amirabbas-golab",
  "title": "سادس",
  "artist": "امیرعباس گلاب",
+ "artists": [
+  "امیرعباس گلاب"
+ ],
  "key": "D#m",
  "originalKey": "Bm",
  "transpose": 4,

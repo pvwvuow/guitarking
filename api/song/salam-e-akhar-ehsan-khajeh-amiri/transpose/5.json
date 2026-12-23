@@ -2,6 +2,9 @@
  "slug": "salam-e-akhar-ehsan-khajeh-amiri",
  "title": "سلام آخر",
  "artist": "احسان خواجه‌امیری",
+ "artists": [
+  "احسان خواجه‌امیری"
+ ],
  "key": "A#m",
  "originalKey": "Fm",
  "transpose": 5,

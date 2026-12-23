@@ -2,6 +2,9 @@
  "slug": "to-nabashi-zaniar",
  "title": "تو نباشی",
  "artist": "زانیار",
+ "artists": [
+  "زانیار"
+ ],
  "key": "Gm",
  "originalKey": "Cm",
  "transpose": -5,

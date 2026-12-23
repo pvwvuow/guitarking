@@ -2,6 +2,9 @@
  "slug": "seshanbe-ye-sard-morteza-pashaei",
  "title": "سه شنبه سرد",
  "artist": "مرتضی پاشایی",
+ "artists": [
+  "مرتضی پاشایی"
+ ],
  "titleEn": "سه شنبه سرد",
  "artistEn": "Morteza Pashaei",
  "key": "Am",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/morteza-pashaei/seshanbe-ye-sard/",
  "appUrl": "https://gitarking.ir/#/song/morteza-pashaei/seshanbe-ye-sard",
  "artistUrl": "https://gitarking.ir/artist/morteza-pashaei/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/morteza-pashaei/"
+ ],
  "sheet": "https://gitarking.ir/#/song/morteza-pashaei/seshanbe-ye-sard?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fseshanbe-ye-sard-morteza-pashaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

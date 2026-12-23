@@ -2,6 +2,9 @@
  "slug": "neshooni-leila-forouhar",
  "title": "نشونی",
  "artist": "لیلا فروهر",
+ "artists": [
+  "لیلا فروهر"
+ ],
  "titleEn": "Neshooni",
  "artistEn": "Leila Forouhar",
  "key": "Dm",
@@ -20,6 +23,9 @@
  "url": "https://gitarking.ir/song/leila-forouhar/neshooni/",
  "appUrl": "https://gitarking.ir/#/song/leila-forouhar/neshooni",
  "artistUrl": "https://gitarking.ir/artist/leila-forouhar/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/leila-forouhar/"
+ ],
  "sheet": "https://gitarking.ir/#/song/leila-forouhar/neshooni?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fneshooni-leila-forouhar.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,9 @@
  "slug": "naro-shahab-ramezan",
  "title": "نرو",
  "artist": "شهاب رمضان",
+ "artists": [
+  "شهاب رمضان"
+ ],
  "key": "D#m",
  "originalKey": "Fm",
  "transpose": -2,

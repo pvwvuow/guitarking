@@ -2,6 +2,9 @@
  "slug": "pa-be-paye-to-mohsen-yeganeh",
  "title": "پا به پای تو",
  "artist": "محسن یگانه",
+ "artists": [
+  "محسن یگانه"
+ ],
  "key": "Am",
  "originalKey": "Em",
  "transpose": 5,

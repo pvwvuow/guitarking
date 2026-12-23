@@ -2,6 +2,9 @@
  "slug": "divoone-bazi-macan-band",
  "title": "دیوونه بازی",
  "artist": "ماکان بند",
+ "artists": [
+  "ماکان بند"
+ ],
  "key": "Gm",
  "originalKey": "Dm",
  "transpose": 5,

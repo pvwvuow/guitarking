@@ -2,6 +2,9 @@
  "slug": "aroom-boro-reza-sadeghi",
  "title": "آروم برو",
  "artist": "رضا صادقی",
+ "artists": [
+  "رضا صادقی"
+ ],
  "titleEn": "Aroom Boro",
  "artistEn": "Reza Sadeghi",
  "key": "Ebm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/reza-sadeghi/aroom-boro/",
  "appUrl": "https://gitarking.ir/#/song/reza-sadeghi/aroom-boro",
  "artistUrl": "https://gitarking.ir/artist/reza-sadeghi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/reza-sadeghi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/reza-sadeghi/aroom-boro?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faroom-boro-reza-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

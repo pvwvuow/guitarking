@@ -2,6 +2,9 @@
  "slug": "shayad-oonam-babak-mafi",
  "title": "شاید اونم",
  "artist": "بابک مافی",
+ "artists": [
+  "بابک مافی"
+ ],
  "key": "C#m",
  "originalKey": "F#m",
  "transpose": -5,

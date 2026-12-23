@@ -2,6 +2,9 @@
  "slug": "pisham-bekhand-macan-band",
  "title": "پیشم بخند",
  "artist": "ماکان بند",
+ "artists": [
+  "ماکان بند"
+ ],
  "key": "F#m",
  "originalKey": "Fm",
  "transpose": 1,

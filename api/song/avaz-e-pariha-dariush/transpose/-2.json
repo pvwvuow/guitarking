@@ -2,6 +2,9 @@
  "slug": "avaz-e-pariha-dariush",
  "title": "آواز پری ها",
  "artist": "داریوش",
+ "artists": [
+  "داریوش"
+ ],
  "key": "D#m",
  "originalKey": "Fm",
  "transpose": -2,

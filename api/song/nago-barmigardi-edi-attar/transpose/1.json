@@ -2,6 +2,9 @@
  "slug": "nago-barmigardi-edi-attar",
  "title": "نگو بر میگردی",
  "artist": "ادی عطار",
+ "artists": [
+  "ادی عطار"
+ ],
  "key": "Am",
  "originalKey": "G#m",
  "transpose": 1,

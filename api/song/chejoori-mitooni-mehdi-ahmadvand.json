@@ -2,6 +2,9 @@
  "slug": "chejoori-mitooni-mehdi-ahmadvand",
  "title": "چجوری میتونی",
  "artist": "مهدی احمدوند",
+ "artists": [
+  "مهدی احمدوند"
+ ],
  "titleEn": "چجوری میتونی",
  "artistEn": "Mehdi Ahmadvand",
  "key": "Am",
@@ -19,6 +22,9 @@
  "url": "https://gitarking.ir/song/mehdi-ahmadvand/chejoori-mitooni/",
  "appUrl": "https://gitarking.ir/#/song/mehdi-ahmadvand/chejoori-mitooni",
  "artistUrl": "https://gitarking.ir/artist/mehdi-ahmadvand/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mehdi-ahmadvand/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mehdi-ahmadvand/chejoori-mitooni?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fchejoori-mitooni-mehdi-ahmadvand.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

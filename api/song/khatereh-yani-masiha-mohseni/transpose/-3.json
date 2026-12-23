@@ -2,6 +2,9 @@
  "slug": "khatereh-yani-masiha-mohseni",
  "title": "خاطره یعنی",
  "artist": "مسیحا محسنی",
+ "artists": [
+  "مسیحا محسنی"
+ ],
  "key": "C#m",
  "originalKey": "Em",
  "transpose": -3,

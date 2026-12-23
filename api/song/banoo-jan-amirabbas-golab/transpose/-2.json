@@ -2,6 +2,9 @@
  "slug": "banoo-jan-amirabbas-golab",
  "title": "بانو جان",
  "artist": "امیرعباس گلاب",
+ "artists": [
+  "امیرعباس گلاب"
+ ],
  "key": "E",
  "originalKey": "F#",
  "transpose": -2,

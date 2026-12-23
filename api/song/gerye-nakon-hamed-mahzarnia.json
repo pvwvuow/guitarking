@@ -2,6 +2,9 @@
  "slug": "gerye-nakon-hamed-mahzarnia",
  "title": "گریه نکن",
  "artist": "حامد محضرنیا",
+ "artists": [
+  "حامد محضرنیا"
+ ],
  "titleEn": "Gerye Nakon",
  "artistEn": "Hamed Mahzarnia",
  "key": "Cm",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/hamed-mahzarnia/gerye-nakon/",
  "appUrl": "https://gitarking.ir/#/song/hamed-mahzarnia/gerye-nakon",
  "artistUrl": "https://gitarking.ir/artist/hamed-mahzarnia/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/hamed-mahzarnia/"
+ ],
  "sheet": "https://gitarking.ir/#/song/hamed-mahzarnia/gerye-nakon?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fgerye-nakon-hamed-mahzarnia.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

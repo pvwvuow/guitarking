@@ -2,6 +2,9 @@
  "slug": "hanooz-baram-hamooni-arian-band",
  "title": "هنوز برام همونی",
  "artist": "گروه آریان",
+ "artists": [
+  "گروه آریان"
+ ],
  "key": "Gm",
  "originalKey": "Bm",
  "transpose": -4,

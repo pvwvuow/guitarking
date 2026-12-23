@@ -2,6 +2,9 @@
  "slug": "moje-manfi-mehdi-ahmadvand",
  "title": "موج منفی",
  "artist": "مهدی احمدوند",
+ "artists": [
+  "مهدی احمدوند"
+ ],
  "key": "A#m",
  "originalKey": "Bm",
  "transpose": -1,

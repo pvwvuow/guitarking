@@ -2,6 +2,9 @@
  "slug": "otaghe-khab-hamid-askari",
  "title": "اتاق خواب",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "D#m",
  "originalKey": "F#m",
  "transpose": -3,

@@ -2,6 +2,9 @@
  "slug": "kooh-e-dard-mehdi-jahani",
  "title": "کوه درد",
  "artist": "مهدی جهانی",
+ "artists": [
+  "مهدی جهانی"
+ ],
  "key": "A#m",
  "originalKey": "Fm",
  "transpose": 5,

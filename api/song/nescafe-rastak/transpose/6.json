@@ -2,6 +2,9 @@
  "slug": "nescafe-rastak",
  "title": "نسکافه",
  "artist": "رستاک",
+ "artists": [
+  "رستاک"
+ ],
  "key": "Fm",
  "originalKey": "Bm",
  "transpose": 6,

@@ -2,6 +2,9 @@
  "slug": "ghesse-ye-eshgh-ebi",
  "title": "قصه‌ی عشق",
  "artist": "ابی",
+ "artists": [
+  "ابی"
+ ],
  "titleEn": "Ghesse Ye Eshgh",
  "artistEn": "Ebi",
  "key": "Dm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/ebi/ghesse-ye-eshgh/",
  "appUrl": "https://gitarking.ir/#/song/ebi/ghesse-ye-eshgh",
  "artistUrl": "https://gitarking.ir/artist/ebi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/ebi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/ebi/ghesse-ye-eshgh?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fghesse-ye-eshgh-ebi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

@@ -2,6 +2,10 @@
  "slug": "atesle-oynama-erol-evgin-sila",
  "title": "Ateşle Oynama",
  "artist": "Erol Evgin ft Sıla",
+ "artists": [
+  "Erol Evgin",
+  "Sıla"
+ ],
  "key": "F#m",
  "originalKey": "F#m",
  "transpose": 0,

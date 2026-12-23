@@ -2,6 +2,9 @@
  "slug": "mojezeh-shahriar",
  "title": "معجزه",
  "artist": "شهریار",
+ "artists": [
+  "شهریار"
+ ],
  "key": "Cm",
  "originalKey": "Em",
  "transpose": -4,

@@ -2,6 +2,9 @@
  "slug": "eteraf-shadmehr-aghili",
  "title": "اعتراف",
  "artist": "شادمهر عقیلی",
+ "artists": [
+  "شادمهر عقیلی"
+ ],
  "key": "D",
  "originalKey": "C#",
  "transpose": 1,

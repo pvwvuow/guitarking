@@ -2,6 +2,9 @@
  "slug": "in-rooza-reza-yazdani",
  "title": "این روزا",
  "artist": "رضا یزدانی",
+ "artists": [
+  "رضا یزدانی"
+ ],
  "key": "F#m",
  "originalKey": "Am",
  "transpose": -3,

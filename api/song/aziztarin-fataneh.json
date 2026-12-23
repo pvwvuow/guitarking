@@ -2,6 +2,9 @@
  "slug": "aziztarin-fataneh",
  "title": "عزیزترین",
  "artist": "فتانه",
+ "artists": [
+  "فتانه"
+ ],
  "titleEn": "Aziztarin",
  "artistEn": "Fataneh",
  "key": "D#m",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/fataneh/aziztarin/",
  "appUrl": "https://gitarking.ir/#/song/fataneh/aziztarin",
  "artistUrl": "https://gitarking.ir/artist/fataneh/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/fataneh/"
+ ],
  "sheet": "https://gitarking.ir/#/song/fataneh/aziztarin?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Faziztarin-fataneh.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

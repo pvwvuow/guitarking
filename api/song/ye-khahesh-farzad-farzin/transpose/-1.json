@@ -2,6 +2,9 @@
  "slug": "ye-khahesh-farzad-farzin",
  "title": "یه خواهش",
  "artist": "فرزاد فرزین",
+ "artists": [
+  "فرزاد فرزین"
+ ],
  "key": "D#m",
  "originalKey": "Em",
  "transpose": -1,

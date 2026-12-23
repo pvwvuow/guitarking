@@ -2,6 +2,9 @@
  "slug": "gheysar-dariush",
  "title": "قیصر",
  "artist": "داریوش",
+ "artists": [
+  "داریوش"
+ ],
  "key": "A#m",
  "originalKey": "Am",
  "transpose": 1,

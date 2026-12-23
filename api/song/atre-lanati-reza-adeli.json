@@ -2,6 +2,9 @@
  "slug": "atre-lanati-reza-adeli",
  "title": "عطر لعنتی",
  "artist": "رضا عادلی",
+ "artists": [
+  "رضا عادلی"
+ ],
  "titleEn": "Atre Lanati",
  "artistEn": "Reza Adeli",
  "key": "F#m",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/reza-adeli/atre-lanati/",
  "appUrl": "https://gitarking.ir/#/song/reza-adeli/atre-lanati",
  "artistUrl": "https://gitarking.ir/artist/reza-adeli/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/reza-adeli/"
+ ],
  "sheet": "https://gitarking.ir/#/song/reza-adeli/atre-lanati?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fatre-lanati-reza-adeli.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

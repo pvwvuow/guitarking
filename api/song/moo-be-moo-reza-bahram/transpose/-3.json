@@ -2,6 +2,9 @@
  "slug": "moo-be-moo-reza-bahram",
  "title": "مو به مو",
  "artist": "رضا بهرام",
+ "artists": [
+  "رضا بهرام"
+ ],
  "key": "C#m",
  "originalKey": "Em",
  "transpose": -3,

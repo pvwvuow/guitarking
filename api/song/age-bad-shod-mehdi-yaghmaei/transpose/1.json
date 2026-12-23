@@ -2,6 +2,9 @@
  "slug": "age-bad-shod-mehdi-yaghmaei",
  "title": "اگه بد شد",
  "artist": "مهدی یغمایی",
+ "artists": [
+  "مهدی یغمایی"
+ ],
  "key": "Gm",
  "originalKey": "F#m",
  "transpose": 1,

@@ -2,6 +2,9 @@
  "slug": "to-residi-mehdi-yaghmaei",
  "title": "تو رسیدی",
  "artist": "مهدی یغمایی",
+ "artists": [
+  "مهدی یغمایی"
+ ],
  "titleEn": "To Residi",
  "artistEn": "Mehdi Yaghmaei",
  "key": "Am",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/mehdi-yaghmaei/to-residi/",
  "appUrl": "https://gitarking.ir/#/song/mehdi-yaghmaei/to-residi",
  "artistUrl": "https://gitarking.ir/artist/mehdi-yaghmaei/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/mehdi-yaghmaei/"
+ ],
  "sheet": "https://gitarking.ir/#/song/mehdi-yaghmaei/to-residi?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fto-residi-mehdi-yaghmaei.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

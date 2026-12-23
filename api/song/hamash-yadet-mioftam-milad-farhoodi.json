@@ -2,6 +2,9 @@
  "slug": "hamash-yadet-mioftam-milad-farhoodi",
  "title": "همش یادت میفتم",
  "artist": "میلاد فرهودی",
+ "artists": [
+  "میلاد فرهودی"
+ ],
  "titleEn": "Hamash Yadet Mioftam",
  "artistEn": "Milad Farhoudi",
  "key": "Cm",
@@ -22,6 +25,9 @@
  "url": "https://gitarking.ir/song/milad-farhoodi/hamash-yadet-mioftam/",
  "appUrl": "https://gitarking.ir/#/song/milad-farhoodi/hamash-yadet-mioftam",
  "artistUrl": "https://gitarking.ir/artist/milad-farhoodi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/milad-farhoodi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/milad-farhoodi/hamash-yadet-mioftam?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fhamash-yadet-mioftam-milad-farhoodi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

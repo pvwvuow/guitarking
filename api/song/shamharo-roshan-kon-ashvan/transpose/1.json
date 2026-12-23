@@ -2,6 +2,9 @@
  "slug": "shamharo-roshan-kon-ashvan",
  "title": "شمع هارو روشن کن",
  "artist": "اشوان",
+ "artists": [
+  "اشوان"
+ ],
  "key": "Am",
  "originalKey": "G#m",
  "transpose": 1,

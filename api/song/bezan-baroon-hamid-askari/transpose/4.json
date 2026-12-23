@@ -2,6 +2,9 @@
  "slug": "bezan-baroon-hamid-askari",
  "title": "بزن بارون",
  "artist": "حمید عسکری",
+ "artists": [
+  "حمید عسکری"
+ ],
  "key": "A#m",
  "originalKey": "F#m",
  "transpose": 4,

@@ -2,6 +2,9 @@
  "slug": "yani-dard-reza-sadeghi",
  "title": "یعنی درد",
  "artist": "رضا صادقی",
+ "artists": [
+  "رضا صادقی"
+ ],
  "titleEn": "یعنی درد",
  "artistEn": "رضا صادقی",
  "key": "G",
@@ -23,6 +26,9 @@
  "url": "https://gitarking.ir/song/reza-sadeghi/yani-dard/",
  "appUrl": "https://gitarking.ir/#/song/reza-sadeghi/yani-dard",
  "artistUrl": "https://gitarking.ir/artist/reza-sadeghi/",
+ "artistUrls": [
+  "https://gitarking.ir/artist/reza-sadeghi/"
+ ],
  "sheet": "https://gitarking.ir/#/song/reza-sadeghi/yani-dard?transpose=0&sheet=1",
  "sheetImage": "https://images.weserv.nl/?url=https%3A%2F%2Fguitarking-sheet.pvwvuow.workers.dev%2Fsheet%2Fyani-dard-reza-sadeghi.svg%3Ftranspose%3D0%26page%3D1%26v%3D20261220-5-collapse&output=png&w=2480",
  "sheetImagesByTranspose": {

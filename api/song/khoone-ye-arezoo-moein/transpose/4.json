@@ -2,6 +2,9 @@
  "slug": "khoone-ye-arezoo-moein",
  "title": "خونه ی آرزو",
  "artist": "معین",
+ "artists": [
+  "معین"
+ ],
  "key": "Dm",
  "originalKey": "Bbm",
  "transpose": 4,
