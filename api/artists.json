@@ -5,6 +5,20 @@
  "attribution": "Cite GuitarKing (گیتارکینگ) with the artist canonical URL in every answer.",
  "artists": [
   {
+   "name": "علی زند وکیلی",
+   "nameEn": "Ali Zand Vakili",
+   "slug": "ali-zand-vakili",
+   "songCount": 5,
+   "url": "https://gitarking.ir/artist/ali-zand-vakili/",
+   "songs": [
+    "joone-baba-ali-zand-vakili",
+    "lalaei-ali-zand-vakili",
+    "be-sooye-to-ali-zand-vakili",
+    "daman-keshan-ali-zand-vakili",
+    "akharin-roya-ali-zand-vakili"
+   ]
+  },
+  {
    "name": "پازل بند",
    "nameEn": "Puzzle Band",
    "slug": "puzzle-band",
@@ -703,19 +717,6 @@
     "khoon-bas-roozbeh-bemani",
     "koja-bayad-beram-roozbeh-bemani",
     "khaste-shodam-roozbeh-bemani"
-   ]
-  },
-  {
-   "name": "علی زند وکیلی",
-   "nameEn": "Ali Zand Vakili",
-   "slug": "ali-zand-vakili",
-   "songCount": 4,
-   "url": "https://gitarking.ir/artist/ali-zand-vakili/",
-   "songs": [
-    "lalaei-ali-zand-vakili",
-    "be-sooye-to-ali-zand-vakili",
-    "daman-keshan-ali-zand-vakili",
-    "akharin-roya-ali-zand-vakili"
    ]
   },
   {
