@@ -73,9 +73,9 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
 
           {song.isNew && (
             <>
-              <span aria-hidden className="pointer-events-none absolute left-0 top-0 h-28 w-28 bg-[radial-gradient(115%_115%_at_0%_0%,color-mix(in_oklab,var(--primary)_92%,transparent)_0%,color-mix(in_oklab,var(--primary)_55%,transparent)_38%,transparent_72%)]" />
-              <span dir="ltr" className="absolute left-9 top-1.5 text-[10px] font-bold text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.55)]">
-                {en ? "new" : "جدید"}
+              <span aria-hidden className="pointer-events-none absolute left-0 top-0 h-28 w-28 bg-[radial-gradient(115%_115%_at_0%_0%,color-mix(in_oklab,var(--primary)_96%,transparent)_0%,color-mix(in_oklab,var(--primary)_62%,transparent)_42%,transparent_74%)]" />
+              <span dir="ltr" className="gk-overline absolute left-3.5 top-3 text-[9px] font-bold leading-none text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.65),0_0_10px_rgba(0,0,0,0.35)]">
+                New
               </span>
             </>
           )}
@@ -101,7 +101,7 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
         className={(en ? "font-magazine-artist text-[10px] font-bold" : "text-xs") + " w-full text-center text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline"}>{en ? en.artist : song.artist}</a>
     </p>
     <a href={songUrl(song.slug)} onClick={(e)=>{e.preventDefault();onOpen();}} dir={en ? "ltr" : "rtl"} className="px-1 text-center"><h3 className={(en ? "font-magazine font-extrabold text-[19px]" : "font-extrabold text-[17px]") + " w-full text-center leading-7 line-clamp-1 group-hover:text-primary transition-colors"}>{en ? en.title : song.title}</h3></a>
-    {onLike&&<button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} aria-pressed={!!liked} onClick={onLike} className="absolute end-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/45 backdrop-blur transition hover:scale-110"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-white")}/></button>}
+    {onLike&&<button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} aria-pressed={!!liked} onClick={onLike} className="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/45 backdrop-blur transition hover:scale-110"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-white")}/></button>}
     </div>
   );
 }
