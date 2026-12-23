@@ -34,22 +34,16 @@ export function StatePage({ kind, en = false, onRetry, onHome, compact = false }
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-5 flex flex-col gap-[6px]">
           {[1, 1.4, 1.8, 2.2, 2.7, 3.2].map((h, i) => <span key={i} className="gk-string w-full" style={{ height: h }} />)}
         </div>
-        <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-foreground/[0.05] ring-1 ring-foreground/15 backdrop-blur-md shadow-[inset_0_1px_0_color-mix(in_oklab,var(--foreground)_12%,transparent),0_0_36px_-10px_oklch(0.545_0.212_26/.65)]">
-          <img src="/emblem.svg" alt="" aria-hidden className="w-8" />
-          <span className="absolute -bottom-1 -end-1 flex h-6 w-6 items-center justify-center rounded-full bg-primary text-white shadow-[0_6px_18px_oklch(0.545_0.212_26/.5)]">
+        <span className="relative flex h-14 w-14 items-center justify-center rounded-full bg-foreground/[0.06] ring-1 ring-foreground/10">
+          <img src="/emblem.svg" alt="" aria-hidden className="w-7" />
+          <span className="absolute -bottom-1 -end-1 flex h-6 w-6 items-center justify-center rounded-full bg-primary text-white">
             <Icon className="h-3.5 w-3.5" aria-hidden />
           </span>
         </span>
       </div>
-      <p className="gk-overline mt-6 text-[10px] text-[oklch(0.72_0.1_62)]">{c.over}</p>
-      <h1 id="gk-state-h" className={(en ? "font-magazine italic " : "font-fantasy ") + "mt-1 text-4xl leading-[1.9] sm:text-5xl"}>{en ? c.en : c.fa}</h1>
-      <span aria-hidden className="mt-2 flex items-center gap-2.5">
-        <span className="h-px w-10 bg-gradient-to-l from-primary/70 to-transparent" />
-        <span className="h-1.5 w-1.5 rotate-45 bg-primary" />
-        <span className="h-px w-10 bg-gradient-to-r from-primary/70 to-transparent" />
-      </span>
-      <p className="mt-4 max-w-md leading-8 text-muted-foreground">{en ? c.enBody : c.faBody}</p>
-      <div className="mt-7 flex flex-wrap items-center justify-center gap-2.5">
+      <h1 id="gk-state-h" className={(en ? "font-magazine italic " : "font-fantasy ") + "mt-5 text-3xl leading-[1.8] sm:text-4xl"}>{en ? c.en : c.fa}</h1>
+      <p className="mt-2 max-w-md text-sm leading-7 text-muted-foreground">{en ? c.enBody : c.faBody}</p>
+      <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5">
         {kind === "error" && onRetry ? (
           <button type="button" onClick={onRetry} className={pillRed}>{tx(en, "بارگذاری دوباره", "Reload")}</button>
         ) : kind === "artist" ? (
@@ -74,16 +68,15 @@ export function EmptyState({ icon: Icon = SearchX, title, body, action, compact 
   action?: { label: string; href?: string; onClick?: () => void }; compact?: boolean;
 }) {
   return (
-    <div className={`flex flex-col items-center px-4 text-center ${compact ? "py-8" : "py-14"}`}>
-      <span className="relative flex h-14 w-14 items-center justify-center rounded-full bg-foreground/[0.05] ring-1 ring-foreground/12 backdrop-blur-md shadow-[inset_0_1px_0_color-mix(in_oklab,var(--foreground)_10%,transparent),0_0_30px_-12px_oklch(0.545_0.212_26/.6)]">
-        <Icon className="h-6 w-6 text-primary" aria-hidden />
-        <span aria-hidden className="absolute -bottom-0.5 left-1/2 h-1 w-1 -translate-x-1/2 rotate-45 bg-primary" />
+    <div className={`flex flex-col items-center px-4 text-center ${compact ? "py-6" : "py-10"}`}>
+      <span className="flex h-11 w-11 items-center justify-center rounded-full bg-foreground/[0.06]">
+        <Icon className="h-5 w-5 text-muted-foreground" aria-hidden />
       </span>
-      <p className="mt-4 font-black leading-8">{title}</p>
-      {body && <p className="mt-1 max-w-md text-sm leading-7 text-muted-foreground">{body}</p>}
+      <p className="mt-3 text-[15px] font-bold leading-7">{title}</p>
+      {body && <p className="mt-0.5 max-w-sm text-[13px] leading-6 text-muted-foreground">{body}</p>}
       {action && (action.href
-        ? <a href={action.href} className={`${pillGlass} mt-5 px-5 py-2`}><Library className="h-4 w-4" aria-hidden />{action.label}</a>
-        : <button type="button" onClick={action.onClick} className={`${pillGlass} mt-5 px-5 py-2`}>{action.label}</button>)}
+        ? <a href={action.href} className="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-foreground px-5 py-2 text-sm font-bold text-background transition hover:scale-[1.03] active:scale-95"><Library className="h-4 w-4" aria-hidden />{action.label}</a>
+        : <button type="button" onClick={action.onClick} className="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-foreground px-5 py-2 text-sm font-bold text-background transition hover:scale-[1.03] active:scale-95">{action.label}</button>)}
     </div>
   );
 }

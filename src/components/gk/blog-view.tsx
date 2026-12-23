@@ -67,7 +67,7 @@ export function BlogView({
       {/* posts + singers index — the list lives on the right, sticks while scrolling */}
       <div className="mt-8 flex flex-col gap-8 lg:mt-10 lg:flex-row-reverse lg:items-start lg:gap-10">
         <div className="min-w-0 flex-1 rv on">
-          <a href="#/post/guitareman" className="group mb-4 flex items-center gap-4 rounded-2xl border border-primary/30 bg-card p-5 shadow-sm transition hover:border-primary/60">
+          <a href="#/post/guitareman" className="group mb-4 flex items-center gap-4 rounded-2xl bg-foreground/[0.04] p-5 transition hover:bg-foreground/[0.07]">
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xl" aria-hidden>🎸</span>
             <span className="min-w-0">
               <span className="block text-[11px] font-bold text-primary">{tx(enMode, "یادبود", "Tribute")}</span>
@@ -123,7 +123,7 @@ export function ArtistsSidebar({
   return (
     <nav
       aria-label={tx(enMode, "فهرست خواننده‌ها", "Artists index")}
-      className="rounded-2xl border border-border/70 bg-card p-4 shadow-sm sm:p-5"
+      className="rounded-2xl bg-foreground/[0.04] p-4 sm:p-5"
     >
       <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">
         Artists Index
@@ -179,7 +179,7 @@ export function SongPostRow({
   return (
     <article
       onClick={onOpen}
-      className="group w-full cursor-pointer text-start rounded-2xl border border-border/70 bg-card p-5 sm:p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-foreground/10 hover:border-primary/40"
+      className="group w-full cursor-pointer text-start rounded-2xl bg-foreground/[0.04] p-5 sm:p-6 transition hover:bg-foreground/[0.07]"
     >
       <div className="flex gap-4 sm:gap-5">
         {typeof index === "number" && (
@@ -238,7 +238,7 @@ export function PostRow({
     <button
       type="button"
       onClick={onOpen}
-      className="group w-full text-start rounded-2xl border border-border/70 bg-card p-5 sm:p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-foreground/10 hover:border-primary/40"
+      className="group w-full text-start rounded-2xl bg-foreground/[0.04] p-5 sm:p-6 transition hover:bg-foreground/[0.07]"
     >
       <article className="flex gap-4 sm:gap-5">
         {typeof index === "number" && (
@@ -351,7 +351,7 @@ export function PostView({
       </div>
 
       {/* CTA card */}
-      <footer className="mt-12 rounded-3xl bg-secondary/60 border border-border/60 p-7 text-center">
+      <footer className="mt-12 rounded-3xl bg-foreground/[0.04] p-7 text-center">
         <p className="font-fantasy text-2xl">{tx(enMode, "آماده‌ای آهنگ بعدی را بزنی؟", "Ready to play your next song?")}</p>
         <p className="text-sm text-muted-foreground mt-2 leading-7">
           {tx(enMode, "از آرشیو اکوردها یک آهنگ بردار و بزن.", "Pick a song from the chord archive and play it.")}

@@ -187,7 +187,7 @@ export function LibrarySidebar(p: {
     () => [...new Set(SONGS.flatMap((s) => artistsOfSong(s)))].filter((a) => !p.followedArtists.includes(a)),
     [p.followedArtists]);
 
-  const menuBtn = "flex w-full items-center gap-2.5 rounded-md px-3 py-2 text-start text-sm transition hover:bg-foreground/[0.08]";
+  const menuBtn = "flex w-full items-center gap-2.5 rounded-full px-3 py-2 text-start text-sm transition hover:bg-foreground/[0.08]";
 
   return (
     <div className="gk-library-drop rounded-2xl gk-surface p-4 flex-1 min-h-0 flex flex-col relative transition-shadow"
@@ -214,7 +214,7 @@ export function LibrarySidebar(p: {
       </div>
 
       {sortOpen && (
-        <div data-gk-menu role="menu" aria-label={tx(enMode,"مرتب‌سازی","Sort")} className="absolute end-3 top-12 z-50 w-56 rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
+        <div data-gk-menu role="menu" aria-label={tx(enMode,"مرتب‌سازی","Sort")} className="absolute end-3 top-12 z-50 w-56 rounded-2xl p-1.5 shadow-xl ring-1 ring-foreground/10 backdrop-blur-xl gk-surface">
           {(Object.keys(SORT_LABELS) as SortMode[]).map((s) => (
             <button key={s} type="button" role="menuitemradio" aria-checked={sort === s} onClick={() => applySort(s)} className={menuBtn}>
               <span className="flex-1">{tx(enMode,SORT_LABELS[s],SORT_LABELS_EN[s])}</span>
@@ -349,7 +349,7 @@ export function LibrarySidebar(p: {
       {menu && typeof document !== "undefined" && createPortal(
         <div data-gk-menu role="menu"
           style={{ left: Math.max(8, Math.min(menu.x, window.innerWidth - Math.min(224, window.innerWidth - 16) - 8)), top: Math.max(8, Math.min(menu.y, window.innerHeight - 330)), width: Math.min(224, window.innerWidth - 16) }}
-          className="fixed z-[90] rounded-xl border border-foreground/10 p-1.5 shadow-2xl gk-surface">
+          className="fixed z-[90] rounded-2xl p-1.5 shadow-xl ring-1 ring-foreground/10 backdrop-blur-xl gk-surface">
           {menu.item ? (
             <>
               <button type="button" role="menuitem" className={menuBtn} onClick={() => openItem(menu.item!)}>{tx(enMode,"باز کردن","Open")}</button>

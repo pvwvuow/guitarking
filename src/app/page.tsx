@@ -425,8 +425,15 @@ export default function Home() {
     if (view) window.scrollTo({ top: 0 });
     /* Keep the static page's specific title after hydration (SEO):
        song/artist titles match scripts/generate-seo.ts exactly in FA,
-       instead of reverting to the generic home title. */
-    document.title = view?.startsWith("song:")
+       instead of reverting to the generic home title. view===null is
+       the pre-router mount: never stamp the generic title over the
+       static song/artist title the shell shipped with. Next's head
+       management also re-applies the layout metadata title during
+       hydration, so re-assert the desired title whenever it changes
+       underneath us (observer below) — that was the live bug where
+       clean song URLs ended up with the generic home title. */
+    if (view === null) return;
+    const desiredTitle = view?.startsWith("song:")
       ? (()=>{const sg=getSong(view.slice(5));return sg?(enNames?`${homeEn(sg).title} chords by ${homeEn(sg).artist} | GuitarKing`:`آکورد آهنگ ${sg.title} از ${sg.artist} | گیتارکینگ`):"GuitarKing";})()
       : view?.startsWith("artist:")
         ? (enNames?`${homeArtistEn(view.slice(7))} chords | GuitarKing`:`آکوردهای ${view.slice(7)} | گیتارکینگ`)
@@ -450,7 +457,15 @@ export default function Home() {
               ? tx(enNames,"پیدا نشد | GuitarKing","Not found | GuitarKing")
           : view === "/blog" || view?.startsWith("post:")
             ? tx(enNames,"وبلاگ | GuitarKing","Blog | GuitarKing")
-            : tx(enNames,"گیتارکینگ | GuitarKing","GuitarKing");
+            : tx(enNames,"گیتارکینگ | آکورد گیتار آهنگ‌های فارسی — GuitarKing","GuitarKing | Persian Guitar Chords");
+    const applyTitle = () => { if (document.title !== desiredTitle) document.title = desiredTitle; };
+    applyTitle();
+    const raf = requestAnimationFrame(applyTitle);
+    const timers = [setTimeout(applyTitle, 300), setTimeout(applyTitle, 1200)];
+    const titleEl = document.querySelector("title");
+    const mo = titleEl ? new MutationObserver(applyTitle) : null;
+    if (titleEl && mo) mo.observe(titleEl, { childList: true, characterData: true, subtree: true });
+    return () => { cancelAnimationFrame(raf); timers.forEach(clearTimeout); mo?.disconnect(); };
   }, [view, enNames]);
 
   /* ── scroll reveal ──
@@ -1042,10 +1057,10 @@ export default function Home() {
                     onClick={() => setGenre(g)}
                     aria-pressed={genre === g}
                     className={cn(
-                      "rounded-full px-5 py-2 text-sm border transition-all duration-300",
+                      "rounded-full px-5 py-2 text-sm font-bold transition",
                       genre === g
-                        ? "gk-glass-on -translate-y-0.5"
-                        : "border-border bg-card text-muted-foreground hover:border-primary/40 hover:text-primary hover:-translate-y-0.5"
+                        ? "bg-foreground text-background"
+                        : "bg-foreground/[0.07] text-muted-foreground hover:bg-foreground/[0.12] hover:text-foreground"
                     )}
                   >
                     {enNames?genreEn(g):g}
@@ -1165,8 +1180,8 @@ export default function Home() {
           </div>
         </div>)}
       {keysOpen && (
-        <div role="dialog" aria-modal="true" aria-label={tx(enNames,"کلیدهای میانبر","Keyboard shortcuts")} className="fixed inset-0 z-[70] flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm" onClick={() => setKeysOpen(false)}>
-          <div className="w-full max-w-sm rounded-2xl bg-card p-6 shadow-2xl" onClick={e => e.stopPropagation()}>
+        <div role="dialog" aria-modal="true" aria-label={tx(enNames,"کلیدهای میانبر","Keyboard shortcuts")} className="gk-dialog-overlay fixed inset-0 z-[70] flex items-center justify-center p-4 backdrop-blur-md" onClick={() => setKeysOpen(false)}>
+          <div className="gk-dialog-panel gk-view w-full max-w-sm rounded-[1.75rem] p-6 ring-1 ring-foreground/10 backdrop-blur-xl" onClick={e => e.stopPropagation()}>
             <h3 className="font-black text-lg">{tx(enNames,"کلیدهای میانبر","Keyboard shortcuts")}</h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               {[["Space",tx(enNames,"پخش / توقف","Play / pause")],["← →",tx(enNames,"۵ ثانیه عقب / جلو","5 seconds back / forward")],["↑ ↓",tx(enNames,"صدا","Volume")],["M",tx(enNames,"بی‌صدا","Mute")],["+ −",tx(enNames,"تغییر گام","Transpose")],["0",tx(enNames,"گام اصلی","Original key")],["/",tx(enNames,"جستجو","Search")],["H",tx(enNames,"خانه","Home")],["L",tx(enNames,"کتابخانه / ۱۰ ثانیه جلو در برگه","Library / 10 seconds forward on the sheet")],["T",tx(enNames,"تم روشن / تاریک","Light / dark theme")],["?",tx(enNames,"همین راهنما","This guide")],["Esc",tx(enNames,"بستن","Close")]].map(([k,v]) => (

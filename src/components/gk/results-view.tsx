@@ -232,7 +232,7 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
       {/* stats */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         {stats.map((s) => (
-          <div key={s.label} className="rounded-xl border bg-card/70 p-4">
+          <div key={s.label} className="rounded-2xl bg-foreground/[0.04] p-4">
             <div className="flex items-center gap-2 text-muted-foreground text-xs mb-2">
               <s.icon className="w-4 h-4 text-primary" aria-hidden />
               {s.label}
@@ -337,7 +337,7 @@ export function ResultsView({ result, audioUrl, fileName, onReset }: Props) {
       </div>
 
       {/* all chords in order */}
-      <div className="rounded-xl border bg-card/70">
+      <div className="rounded-2xl bg-foreground/[0.04]">
         <p className="text-sm font-bold px-4 pt-3 pb-2">{tx(en, "همه‌ی آکوردها به ترتیب", "All chords in order")}</p>
         <div ref={listRef} className="relative max-h-96 overflow-y-auto gk-scroll border-t">
           {result.segments.map((sg, i) => {

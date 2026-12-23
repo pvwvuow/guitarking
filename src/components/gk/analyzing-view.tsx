@@ -54,7 +54,7 @@ export function AnalyzingView({ fileName, uploadPct, phase, onCancel }: Props) {
 
   return (
     <div className="w-full max-w-xl mx-auto">
-      <div className="rounded-2xl border bg-card p-8 text-center">
+      <div className="rounded-2xl bg-foreground/[0.04] p-8 text-center">
         <div className="relative mx-auto w-20 h-20 mb-6">
           <div
             className="gk-pick absolute inset-0 bg-gradient-to-br from-primary to-[oklch(0.42_0.19_26)]"

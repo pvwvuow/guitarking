@@ -40,18 +40,12 @@ export default function ErrorPage({ reset }: { error: Error; reset: () => void }
               <span key={i} style={{ height: h, width: "100%", background: "linear-gradient(90deg, transparent, rgba(180,160,140,.45) 16%, rgba(180,160,140,.45) 84%, transparent)" }} />
             ))}
           </div>
-          <span style={{ position: "relative", width: 64, height: 64, borderRadius: "50%", display: "grid", placeItems: "center", background: "color-mix(in oklab, var(--foreground, #f5f2ec) 6%, transparent)", border: "1px solid color-mix(in oklab, var(--foreground, #f5f2ec) 16%, transparent)", boxShadow: "0 0 36px -10px rgba(220,38,38,.65)", backdropFilter: "blur(12px)" }}>
+          <span style={{ position: "relative", width: 64, height: 64, borderRadius: "50%", display: "grid", placeItems: "center", background: "color-mix(in oklab, var(--foreground, #f5f2ec) 6%, transparent)", border: "1px solid color-mix(in oklab, var(--foreground, #f5f2ec) 16%, transparent)", backdropFilter: "blur(12px)" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/emblem.svg" alt="" aria-hidden style={{ width: 32 }} />
           </span>
         </div>
-        <p dir="ltr" style={{ marginTop: 24, fontSize: 10, letterSpacing: ".34em", textTransform: "uppercase", color: "#c9a35f", fontFamily: "Cinzel, serif" }}>Something Broke</p>
-        <h1 style={{ fontFamily: "Gulzar, Vazirmatn, serif", fontSize: 44, lineHeight: 1.9, fontWeight: 400, margin: "4px 0 0" }}>یه مشکلی پیش اومد</h1>
-        <span aria-hidden style={{ display: "flex", alignItems: "center", gap: 10, marginTop: 6 }}>
-          <span style={{ height: 1, width: 40, background: "linear-gradient(to left, rgba(220,38,38,.7), transparent)" }} />
-          <span style={{ width: 6, height: 6, transform: "rotate(45deg)", background: "#dc2626" }} />
-          <span style={{ height: 1, width: 40, background: "linear-gradient(to right, rgba(220,38,38,.7), transparent)" }} />
-        </span>
+        <h1 style={{ fontFamily: "Gulzar, Vazirmatn, serif", fontSize: 36, lineHeight: 1.9, fontWeight: 400, margin: "4px 0 0" }}>یه مشکلی پیش اومد</h1>
         <p style={{ color: muted, lineHeight: 2, marginTop: 14, maxWidth: 448 }}>صفحه رو دوباره بارگذاری کن؛ اگه باز هم نیومد، چند لحظه دیگه برگرد.</p>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 10, marginTop: 26 }}>
           <button onClick={() => { try { sessionStorage.removeItem("gk-error-reloaded-at"); } catch {} reset(); hardReload(); }}

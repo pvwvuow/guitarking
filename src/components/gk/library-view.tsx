@@ -227,7 +227,7 @@ export function LibraryView(p: LibraryViewProps) {
             />
           ))}
           {p.folders.length === 0 && (
-            <EmptyState compact icon={FolderPlus} title={tx(enMode, "هنوز پوشه‌ای نداری", "No folders yet")} body={tx(enMode, "با «پوشه‌ی جدید» یه پلی‌لیست بساز و آکوردهایی که دوست داری رو توش بچین.", "Use “New Folder” to make a playlist and arrange the chords you like in it.")} />
+            <EmptyState compact icon={FolderPlus} title={tx(enMode, "هنوز پوشه‌ای نداری", "No folders yet")} body={tx(enMode, "یه پلی‌لیست بساز و آکوردهایی که دوست داری رو توش بچین.", "Make a playlist and arrange the chords you like in it.")} action={{ label: tx(enMode, "پوشه‌ی جدید", "New Folder"), onClick: () => setDialog("folder") }} />
           )}
         </div>
       )}
@@ -272,7 +272,7 @@ export function LibraryView(p: LibraryViewProps) {
             );
           })}
           {p.followedArtists.length === 0 && (
-            <EmptyState compact icon={UserPlus} title={tx(enMode, "هنوز خواننده‌ای اضافه نکردی", "No singers added yet")} body={tx(enMode, "اسمش رو با «افزودن خواننده» بزن تا اینجا بیاد.", "Use “Add Singer” and type a name to see them here.")} />
+            <EmptyState compact icon={UserPlus} title={tx(enMode, "هنوز خواننده‌ای اضافه نکردی", "No singers added yet")} body={tx(enMode, "خواننده‌ی موردعلاقه‌ت رو اضافه کن تا اینجا بیاد.", "Add a singer you like and they will show up here.")} action={{ label: tx(enMode, "افزودن خواننده", "Add Singer"), onClick: () => setDialog("artist") }} />
           )}
         </div>
       )}
@@ -467,7 +467,7 @@ function FolderDetail(
       </div>
 
       {!isLiked && adding && (
-        <div className="mt-8 rounded-2xl bg-foreground/[0.04] p-4 ring-1 ring-foreground/10">
+        <div className="mt-8 rounded-2xl bg-foreground/[0.04] p-4">
           <h2 className="text-lg font-black">{tx(enMode, "افزودن به این پوشه", "Add to this folder")}</h2>
           <label className="mt-3 flex items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 ring-1 ring-foreground/10 focus-within:ring-primary">
             <Search className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden />
@@ -620,7 +620,7 @@ function LibSongRow({
           <div
             role="menu"
             aria-label={tx(enMode, "افزودن به پوشه", "Add to folder")}
-            className="absolute end-2 top-14 z-20 w-60 rounded-xl bg-[var(--gk-surface)] p-1.5 shadow-2xl ring-1 ring-foreground/15"
+            className="absolute end-2 top-14 z-20 w-60 rounded-2xl bg-[var(--gk-surface)] p-1.5 shadow-xl ring-1 ring-foreground/10 backdrop-blur-xl"
           >
             <p className="px-3 py-2 text-xs font-bold text-muted-foreground">{tx(enMode, "افزودن به پوشه", "Add to folder")}</p>
             {folders.length === 0 && (
@@ -686,7 +686,7 @@ function FolderRow({
       {menu && (
         <>
           <button aria-hidden tabIndex={-1} className="fixed inset-0 z-10 cursor-default" onClick={() => setMenu(false)} />
-          <div role="menu" className="absolute end-2 top-14 z-20 w-52 rounded-xl bg-[var(--gk-surface)] p-1.5 shadow-2xl ring-1 ring-foreground/15">
+          <div role="menu" className="absolute end-2 top-14 z-20 w-52 rounded-2xl bg-[var(--gk-surface)] p-1.5 shadow-xl ring-1 ring-foreground/10 backdrop-blur-xl">
             <button
               role="menuitem"
               onClick={() => { setMenu(false); setName(folder.name); setRenaming(true); }}
@@ -751,7 +751,7 @@ function DialogShell({
         role="dialog"
         aria-modal="true"
         aria-label={title}
-        className="gk-dialog-panel gk-view max-h-[calc(100dvh-2rem)] w-full max-w-sm overflow-y-auto rounded-[2rem] p-5 ring-1 ring-foreground/15 backdrop-blur-xl sm:p-6"
+        className="gk-dialog-panel gk-view max-h-[calc(100dvh-2rem)] w-full max-w-sm overflow-y-auto rounded-[1.75rem] p-5 ring-1 ring-foreground/10 backdrop-blur-xl sm:p-6"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between gap-3">
