@@ -6,6 +6,7 @@
    recent. Everything persists in localStorage via the parent. */
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { artistsOfSong, primaryArtist } from "@/lib/artist-credits";
 import {
   ArrowRight,
   Check,
@@ -39,7 +40,7 @@ const matchSong = (x: SongMeta, q: string) => {
   const tokens = q.split(/\s+/).map(normQ).filter(Boolean);
   if (!tokens.length) return true;
   const en = homeEn(x);
-  const hay = [x.title, x.artist, en.title, en.artist].map(normQ).join(" ");
+  const hay = [x.title, x.artist, ...artistsOfSong(x), en.title, en.artist].map(normQ).join(" ");
   return tokens.every((n) => hay.includes(n) || normQ(x.key) === n);
 };
 
@@ -82,9 +83,11 @@ export function LibraryView(p: LibraryViewProps) {
   const artistGroups = useMemo(() => {
     const map = new Map<string, SongMeta[]>();
     for (const s of p.songs) {
-      const arr = map.get(s.artist);
-      if (arr) arr.push(s);
-      else map.set(s.artist, [s]);
+      for (const name of artistsOfSong(s)) {
+        const arr = map.get(name);
+        if (arr) arr.push(s);
+        else map.set(name, [s]);
+      }
     }
     return map;
   }, [p.songs]);
@@ -484,7 +487,7 @@ function FolderDetail(
                 <div key={song.slug} className="flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
                   <button type="button" onClick={() => p.onOpenSong(song.slug)} aria-label={enMode ? `Open ${homeEn(song).title}` : `باز کردن ${song.title}`} className="shrink-0"><img src={songPoster(song)} alt="" loading="lazy" decoding="async" className="h-11 w-11 rounded object-cover" /></button>
                   <span className="min-w-0 flex-1">
-                    <button type="button" onClick={() => p.onOpenArtist(song.artist)} className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</button>
+                    <button type="button" onClick={() => p.onOpenArtist(primaryArtist(song.artist))} className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</button>
                     <button type="button" onClick={() => p.onOpenSong(song.slug)} className={(enMode?"font-magazine ":"")+"block max-w-full truncate text-start font-bold transition hover:text-primary"}>{enMode?homeEn(song).title:song.title}</button>
                   </span>
                   <button
@@ -580,7 +583,7 @@ function LibSongRow({
         <img src={songPoster(song)} alt="" loading="lazy" decoding="async" className="h-12 w-12 rounded object-cover" />
       </button>
       <span className="min-w-0 flex-1 text-start">
-        <button type="button" onClick={() => onOpenArtist ? onOpenArtist(song.artist) : (window.location.hash = `#/artist/${encodeURIComponent(song.artist)}`)} className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</button>
+        <button type="button" onClick={() => onOpenArtist ? onOpenArtist(primaryArtist(song.artist)) : (window.location.hash = `#/artist/${encodeURIComponent(primaryArtist(song.artist))}`)} className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</button>
         <button type="button" onClick={onOpen} className={(enMode?"font-magazine ":"")+"block max-w-full truncate text-start font-bold transition hover:text-primary"}>{enMode?homeEn(song).title:song.title}</button>
       </span>
       <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">

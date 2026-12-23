@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { primaryArtist } from "@/lib/artist-credits";
 import { songPath } from "@/lib/song-paths";
 import { ArrowLeft, ArrowRight, Clock3 } from "lucide-react";
 import { POSTS, type Post } from "@/lib/posts";
@@ -195,7 +196,7 @@ export function SongPostRow({
             </span>
             {enMode ? dateEn(song.dateFa) : song.dateFa}
             <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
-            <a href={`#/artist/${encodeURIComponent(song.artist)}`} onClick={(e)=>e.stopPropagation()}
+            <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} onClick={(e)=>e.stopPropagation()}
               className={(enMode?"font-magazine-artist text-[10px] ":"")+"inline-flex items-center gap-1 font-bold transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</a>
             <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
             <span className="inline-flex items-center gap-1">

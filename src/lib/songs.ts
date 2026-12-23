@@ -42,7 +42,7 @@ export const EN_NAMES: Record<string, { title: string; artist: string }> = {
   "chape-sineh-mohammad-lotfi": { title: "Chape Sineh", artist: "Mohammad Lotfi" },
   "delam-tange-moein-z": { title: "Delam Tange", artist: "Moein Z" },
   "zakhme-khatereha-reza-bahram": { title: "Zakhme Khatereha", artist: "Reza Bahram" },
-  "khoone-madarbozorghe-masih-arash-ap": { title: "Khoone Madarbozorghe", artist: "Masih & Arash Ap" },
+  "khoone-madarbozorghe-masih-arash-ap": { title: "Khoone Madarbozorghe", artist: "Masih & Arash" },
   "donyaye-dige-asef-aria": { title: "Donyaye Dige", artist: "Asef Aria" },
   "zemestan-alireza-ghorbani": { title: "Zemestan", artist: "Alireza Ghorbani" },
   "farari-sogand": { title: "Farari", artist: "Sogand" },
@@ -152,6 +152,9 @@ export interface SongEntry {
   slug: string;
   title: string;
   artist: string;
+  /** singer categories when the credit names several singers;
+      derived from the credit in artist-credits.ts when absent */
+  artists?: string[];
   genre: "پاپ" | "راک" | "فولک" | "سنتی، تلفیقی";
   dateFa: string;
   isNew?: boolean;
@@ -5904,7 +5907,7 @@ export const SONGS: SongEntry[] = [
 {
  slug: "khoone-madarbozorghe-masih-arash-ap",
  "title": "خونه مادربزرگه",
- "artist": "مسیح و آرش Ap",
+ "artist": "مسیح و آرش",
  "genre": "پاپ",
  "dateFa": "۲۸ آذر ۱۴۰۵",
  "isNew": true,

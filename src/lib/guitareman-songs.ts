@@ -86816,7 +86816,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
  {
   "slug": "to-ke-nisti-pisham-masih-arash-ap",
   "title": "تو که نیستی پیشم",
-  "artist": "مسیح و آرش Ap",
+  "artist": "مسیح و آرش",
   "genre": "پاپ",
   "dateFa": "۲۸ آذر ۱۴۰۵",
   "isNew": false,
@@ -86824,7 +86824,7 @@ export const GUITAREMAN_SONGS: SongEntry[] = [
   "difficulty": "متوسط",
   "poster": "posters/gmc399.svg",
   "source": "editorial",
-  "description": "آکورد گیتار آهنگ تو که نیستی پیشم از مسیح و آرش Ap در گام Gm، ریتم — — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
+  "description": "آکورد گیتار آهنگ تو که نیستی پیشم از مسیح و آرش در گام Gm، ریتم — — برگه‌ی آرشیو گیتارمن، بازنویسی و بازبینی‌شده.",
   "sourceRef": {
    "name": "گیتارمن (کانال تلگرام گیتار من)",
    "url": "https://t.me/Guitareman01"

@@ -1,6 +1,7 @@
 "use client";
 
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
+import { primaryArtist } from "@/lib/artist-credits";
 import {
   ArrowRight,
   Bot,
@@ -671,7 +672,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
           stretches up behind the header/mini-player area, playing or
           idle, so no black strip ever sits above it (Mohammad
           2026-12-18) */}
-      <img src={artistProfile(song.artist)?.background ?? songPoster(song)} alt="" aria-hidden className={"pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] opacity-90 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
+      <img src={(artistProfile(song.artist) ?? artistProfile(primaryArtist(song.artist)))?.background ?? songPoster(song)} alt="" aria-hidden className={"pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] opacity-90 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
       <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
       <div className="mx-auto w-full max-w-5xl px-4">
       {/* back */}
@@ -679,7 +680,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
         <ArrowRight className="w-4 h-4 shrink-0" aria-hidden />
         <button type="button" onClick={onBack} className="transition-colors hover:text-white hover:underline">{tx(enMode, "آکوردها", "Chords")}</button>
         <span aria-hidden className="opacity-50">/</span>
-        <a href={`#/artist/${encodeURIComponent(song.artist)}`} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})} className={(enMode?"font-magazine-artist text-[10px] ":"")+"cursor-grab transition-colors hover:text-white hover:underline"}>{enMode?en.artist:song.artist}</a>
+        <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} className={(enMode?"font-magazine-artist text-[10px] ":"")+"cursor-grab transition-colors hover:text-white hover:underline"}>{enMode?en.artist:song.artist}</a>
         <span aria-hidden className="opacity-50">/</span>
         <span aria-current="page" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="cursor-grab font-bold text-white">{enMode?en.title:song.title}</span>
       </nav>
@@ -692,7 +693,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
             <img draggable={false} src={songPoster(song)} alt={tx(enMode, `پوستر ${song.title}`, `Poster for ${en.title}`)} className="relative block h-full w-full rounded-xl object-cover ring-1 ring-white/25" />
           </div>
           <div className="min-w-0 pb-1 text-start">
-            <a href={`#/artist/${encodeURIComponent(song.artist)}`} draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})} title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} className={(enMode?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline cursor-grab"}>{enMode ? en.artist : song.artist}</a>
+            <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} className={(enMode?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline cursor-grab"}>{enMode ? en.artist : song.artist}</a>
             <h1 draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className={(enMode?"font-magazine italic ":"")+"mt-1 cursor-grab break-words text-[1.7rem] font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl"}>{enMode ? en.title : song.title}</h1>
             <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] text-white/70">
               <span>{tx(enMode,"کلید","Key")} <b className="chord-latin text-sm normal-case tracking-normal text-white">{currentKey}</b></span>

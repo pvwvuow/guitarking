@@ -45,6 +45,7 @@ import {
   type GkFolder,
 } from "@/lib/library";
 import { groupByArtist } from "@/lib/artist-groups";
+import { artistsOfSong, primaryArtist } from "@/lib/artist-credits";
 import { getPost } from "@/lib/posts";
 import { Button } from "@/components/ui/button";
 import { SONGS_META as SONGS, FEATURED_SLUG, getSongMeta as getSong, resolveSlug, type SongMeta } from "@/lib/songs-meta";
@@ -80,7 +81,7 @@ const matchSong = (x: SongMeta, q: string) => {
   const tokens = q.split(/\s+/).map(normQ).filter(Boolean);
   if (!tokens.length) return true;
   const en = homeEn(x);
-  const hay = [x.title, x.artist, en.title, en.artist, x.slug].map(normQ).join(" ");
+  const hay = [x.title, x.artist, ...artistsOfSong(x), en.title, en.artist, x.slug].map(normQ).join(" ");
   const haySkel = [en.title, en.artist, x.slug].map(skelQ).join(" ");
   return tokens.every(
     (n) => hay.includes(n) || normQ(x.key) === n ||
@@ -341,8 +342,12 @@ export default function Home() {
       } else if ((m = h.match(/^#\/artist\/(.+)$/))) {
         let name = m[1];
         try { name = decodeURIComponent(m[1]); } catch { /* malformed % escape: keep raw, no match */ }
-        v = groupByArtist(SONGS).some((g) => g.name === name)
-          ? `artist:${name}`
+        /* old combined-credit artist links land on the first singer */
+        const resolved = primaryArtist(name);
+        if (resolved !== name)
+          window.history.replaceState(null, "", `#/artist/${encodeURIComponent(resolved)}`);
+        v = groupByArtist(SONGS).some((g) => g.name === resolved)
+          ? `artist:${resolved}`
           : "/notfound:artist";
       } else if (h === "#/search" || h.startsWith("#/search?")) { v = "/search";
         const q = new URLSearchParams(h.slice(h.indexOf("?") + 1)).get("q");
@@ -554,7 +559,7 @@ export default function Home() {
   }, []);
 
   const openArtist = useCallback((name: string) => {
-    window.location.hash = `#/artist/${encodeURIComponent(name)}`;
+    window.location.hash = `#/artist/${encodeURIComponent(primaryArtist(name))}`;
   }, []);
 
   const openGenre = useCallback((g: string) => {
@@ -778,7 +783,7 @@ export default function Home() {
             <section className="mx-auto w-full max-w-6xl px-4 pb-14">
               <div className="flex items-center justify-between"><h3 className="flex items-center gap-2 text-xl font-black"><ListMusic className="h-6 w-6 text-primary"/>{tx(enNames,"بعدی در صف","Up next")}</h3>
               <button onClick={()=>toggleLike(song.slug)} className={cn("flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold ring-1 ring-foreground/15",likes.includes(song.slug)?"text-primary":"text-muted-foreground")}><Heart className={cn("h-5 w-5",likes.includes(song.slug)&&"fill-primary")}/>{likes.includes(song.slug)?tx(enNames,"پسندیدی","Liked"):tx(enNames,"بپسند","Like")}</button></div>
-              <div className="mt-4 space-y-1">{[...SONGS.filter(x=>x.slug!==song.slug&&x.artist===song.artist),...SONGS.filter(x=>x.slug!==song.slug&&x.artist!==song.artist)].slice(0,5).map(x=><SongRow key={x.slug} song={x} liked={likes.includes(x.slug)} onLike={()=>toggleLike(x.slug)} onOpen={()=>openSong(x.slug)} onOpenArtist={openArtist}/>)}</div><a href="#/chords" className="mt-3 inline-block text-sm font-bold text-primary hover:underline">{tx(enNames,"دیدن همه‌ی آکوردها ←","See all chords →")}</a>
+              <div className="mt-4 space-y-1">{[...SONGS.filter(x=>x.slug!==song.slug&&artistsOfSong(x).some(a=>artistsOfSong(song).includes(a))),...SONGS.filter(x=>x.slug!==song.slug&&!artistsOfSong(x).some(a=>artistsOfSong(song).includes(a)))].slice(0,5).map(x=><SongRow key={x.slug} song={x} liked={likes.includes(x.slug)} onLike={()=>toggleLike(x.slug)} onOpen={()=>openSong(x.slug)} onOpenArtist={openArtist}/>)}</div><a href="#/chords" className="mt-3 inline-block text-sm font-bold text-primary hover:underline">{tx(enNames,"دیدن همه‌ی آکوردها ←","See all chords →")}</a>
             </section></div>
           );
         })()}
@@ -944,7 +949,7 @@ export default function Home() {
                     <Poster song={featured} className="relative aspect-square w-full rounded-2xl object-cover ring-1 ring-foreground/10 transition group-hover:scale-[1.02] sm:rounded-[1.6rem]"/>
                   </button>
                   <div className="min-w-0 flex-1 py-1">
-                    <p className="px-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:featured.artist})} onClick={()=>openArtist(featured.artist)} className={(enNames?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.22em] opacity-75 transition hover:text-primary hover:underline sm:text-xs"}>{enNames?homeEn(featured).artist:featured.artist}</button></p>
+                    <p className="px-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(featured.artist)})} onClick={()=>openArtist(featured.artist)} className={(enNames?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.22em] opacity-75 transition hover:text-primary hover:underline sm:text-xs"}>{enNames?homeEn(featured).artist:featured.artist}</button></p>
                     <h2 className={(enNames?"font-magazine italic ":"")+"px-1 text-start text-[1.55rem] font-black leading-tight sm:text-5xl"}><button type="button" onClick={()=>openSong(featured.slug)} className="text-start transition hover:text-primary">{enNames?homeEn(featured).title:featured.title}</button></h2>
                     {featuredPick&&<p className="mt-2 px-1 text-[11px] opacity-60">{featuredPick.isCurrentWeek?tx(enNames,`محبوب‌ترین آکورد از میان ${featuredPick.poolSize.toLocaleString("fa-IR")} آهنگ منتشرشده‌ی این هفته`,`Most popular of the ${featuredPick.poolSize} songs published this week`):tx(enNames,"از تازه‌ترین آکوردهای منتشرشده در گیتارکینگ","From the latest chords published on GuitarKing")}</p>}
                     <div className="mt-4 grid grid-cols-2 gap-2 sm:mt-6 sm:flex sm:gap-3">
@@ -965,7 +970,7 @@ export default function Home() {
                         <Poster song={song} className="h-11 w-11 rounded-lg object-cover"/>
                       </button>
                       <span className="min-w-0 flex-1">
-                        <button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})} onClick={()=>openArtist(song.artist)} className={(enNames?"font-magazine-artist ":"text-xs ")+"block max-w-full truncate text-start text-[10px] font-bold opacity-70 transition hover:text-primary hover:underline"}>{enNames?homeEn(song).artist:song.artist}</button>
+                        <button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} onClick={()=>openArtist(song.artist)} className={(enNames?"font-magazine-artist ":"text-xs ")+"block max-w-full truncate text-start text-[10px] font-bold opacity-70 transition hover:text-primary hover:underline"}>{enNames?homeEn(song).artist:song.artist}</button>
                         <button onClick={()=>openSong(song.slug)} className={(enNames?"font-magazine ":"")+"block max-w-full cursor-pointer truncate text-start text-[17px] font-extrabold transition-colors group-hover:text-primary"}>{enNames?homeEn(song).title:song.title}</button>
                       </span>
                       <span className="chord-latin shrink-0 text-xs font-black text-primary">{song.key}</span>
@@ -1184,7 +1189,7 @@ function SongRow({song,liked,onLike,onOpen,onOpenArtist}:{song:SongMeta;liked:bo
   const enMode=useEnNames(); const en=enMode?homeEn(song):null;
   return <div draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="group flex cursor-grab items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
     <button onClick={onOpen} aria-label={tx(enMode,`باز کردن آکورد ${song.title}`,`Open ${homeEn(song).title} chord(s)`)} className="relative shrink-0"><Poster song={song} className="h-12 w-12 rounded object-cover"/></button>
-    <span className="min-w-0 flex-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:song.artist})} onClick={()=>onOpenArtist?onOpenArtist(song.artist):(window.location.hash=`#/artist/${encodeURIComponent(song.artist)}`)} className={(en?"font-magazine-artist text-[10px] font-bold ":"text-xs font-bold ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{en?en.artist:song.artist}</button><button onClick={onOpen} className={(en?"font-magazine text-[17px] ":"")+"block max-w-full truncate text-start font-bold leading-6 transition hover:text-primary"}>{en?en.title:song.title}</button></span>
+    <span className="min-w-0 flex-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} onClick={()=>onOpenArtist?onOpenArtist(primaryArtist(song.artist)):(window.location.hash=`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`)} className={(en?"font-magazine-artist text-[10px] font-bold ":"text-xs font-bold ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{en?en.artist:song.artist}</button><button onClick={onOpen} className={(en?"font-magazine text-[17px] ":"")+"block max-w-full truncate text-start font-bold leading-6 transition hover:text-primary"}>{en?en.title:song.title}</button></span>
     <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">{song.key}</span>
     <button onClick={onLike} aria-label={liked?tx(enMode,`حذف ${song.title} از پسندیده‌ها`,`Remove ${homeEn(song).title} from liked songs`):tx(enMode,`پسندیدن ${song.title}`,`Like ${homeEn(song).title}`)} aria-pressed={liked} className="flex h-11 w-11 items-center justify-center"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-muted-foreground opacity-0 group-hover:opacity-100")}/></button>
   </div>;

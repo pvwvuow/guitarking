@@ -5,6 +5,7 @@
    their Finglish titles live here (homepage test scope only). */
 import { EN_NAMES, type SongMeta } from "./songs-meta";
 import { artistProfile } from "./artists";
+import { artistsOfCredit } from "./artist-credits";
 
 const TG_TITLES: Record<string, string> = {
   "oghianous-farzad-farzin": "Oghianous", "age-donya-dast-e-man-bood-kamran-hooman": "Age Donya Dast-e Man Bood", "behtarini-kamran-hooman": "Behtarini",
@@ -85,7 +86,10 @@ export function homeEn(song: Pick<SongMeta, "slug" | "title" | "artist">): { tit
     title: TG_TITLES[song.slug] ?? (isLatin(en?.title) ? en!.title : song.title),
     artist: isLatin(en?.artist)
       ? en!.artist
-      : (artistProfile(song.artist)?.en ?? song.artist),
+      : (artistProfile(song.artist)?.en ??
+        artistsOfCredit(song.artist)
+          .map((a) => artistProfile(a)?.en ?? a)
+          .join(" & ")),
   };
 }
 

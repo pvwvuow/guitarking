@@ -1,4 +1,5 @@
 import type { SongMeta } from "./songs-meta";
+import { artistsOfSong } from "./artist-credits";
 
 export interface ArtistGroup {
   name: string;
@@ -12,9 +13,12 @@ export interface ArtistGroup {
 export function groupByArtist(songs: SongMeta[]): ArtistGroup[] {
   const map = new Map<string, SongMeta[]>();
   for (const s of songs) {
-    const arr = map.get(s.artist);
-    if (arr) arr.push(s);
-    else map.set(s.artist, [s]);
+    /* a collaboration belongs to EACH singer's category (2026-12-23) */
+    for (const name of artistsOfSong(s)) {
+      const arr = map.get(name);
+      if (arr) arr.push(s);
+      else map.set(name, [s]);
+    }
   }
   return [...map.entries()]
     .map(([name, songs]) => ({

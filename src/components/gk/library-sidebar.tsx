@@ -7,6 +7,7 @@
    localStorage. The … button mirrors right-click for touch/keyboard. */
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { artistsOfSong, primaryArtist } from "@/lib/artist-credits";
 import { createPortal } from "react-dom";
 import {
   ArrowDown, ArrowDownWideNarrow, ArrowUp, Check, FolderPlus, GripVertical, Heart, Library,
@@ -169,7 +170,7 @@ export function LibrarySidebar(p: {
   const openItem = (it: Item) => {
     setMenu(null);
     if (it.kind === "folder") { p.onOpenFolder(it.folder.id); window.location.assign("#/library"); }
-    else if (SONGS.some((s) => s.artist === it.name)) p.onOpenArtist(it.name);
+    else if (SONGS.some((s) => artistsOfSong(s).includes(primaryArtist(it.name)))) p.onOpenArtist(primaryArtist(it.name));
     else { p.onFilter("خواننده‌ها"); window.location.assign("#/library"); }
   };
   const submitAdd = () => {
@@ -177,13 +178,13 @@ export function LibrarySidebar(p: {
     if (adding === "folder") p.onCreateFolder(v);
     else {
       /* EN mode shows Finglish names in the datalist; store the canonical name */
-      const name = [...new Set(SONGS.map((x) => x.artist))].find((a) => a === v || homeArtistEn(a) === v) ?? v;
+      const name = [...new Set(SONGS.flatMap((x) => artistsOfSong(x)))].find((a) => a === v || homeArtistEn(a) === v) ?? primaryArtist(v);
       if (!p.followedArtists.includes(name)) p.onToggleArtist(name);
     }
     setDraft(""); setAdding(null);
   };
   const artistSuggestions = useMemo(
-    () => [...new Set(SONGS.map((s) => s.artist))].filter((a) => !p.followedArtists.includes(a)),
+    () => [...new Set(SONGS.flatMap((s) => artistsOfSong(s)))].filter((a) => !p.followedArtists.includes(a)),
     [p.followedArtists]);
 
   const menuBtn = "flex w-full items-center gap-2.5 rounded-md px-3 py-2 text-start text-sm transition hover:bg-foreground/[0.08]";

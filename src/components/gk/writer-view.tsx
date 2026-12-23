@@ -4,6 +4,7 @@
    حالت فعلی محلی است (بدون کلید Supabase) و همین‌جا صادقانه گفته
    می‌شود؛ نقش فقط از سرور ابری تأیید می‌شود. */
 import { useEffect, useMemo, useState } from "react";
+import { artistsOfSong } from "@/lib/artist-credits";
 import { songPath } from "@/lib/song-paths";
 import { ArrowLeft, ArrowRight, Award, Check, Crown, Eye, ImagePlus, LayoutDashboard, ListMusic, LogOut, PenLine, Plus, Search, Send, ShieldCheck, Trophy, UserRound, X } from "lucide-react";
 import { artistProfile } from "@/lib/artists";
@@ -48,7 +49,7 @@ export function WriterView() {
   const [page, setPage] = useState<"dashboard" | "new" | "fix" | "mine" | "admin" | "board">("dashboard");
   const [step, setStep] = useState(1);
   const [singerQ, setSingerQ] = useState("");
-  const artists = useMemo(() => [...new Set(SONGS.map((x) => x.artist))].sort(), []);
+  const artists = useMemo(() => [...new Set(SONGS.flatMap((x) => artistsOfSong(x)))].sort(), []);
   const [preview, setPreview] = useState(false);
   useEffect(() => {
     const sync = () => { setSt(loadWriterState()); setPreview(isPreviewAsWriter()); };
@@ -65,13 +66,13 @@ export function WriterView() {
     ? st?.users.find((u) => u.id === st.sessionUserId) ?? null : null;
   const songHits = useMemo(() => {
     const q = songQ.trim(); if (!q) return [];
-    return SONGS.filter((s) => s.title.includes(q) || s.artist.includes(q) || s.slug.includes(q.toLowerCase())).slice(0, 6);
+    return SONGS.filter((s) => s.title.includes(q) || s.artist.includes(q) || artistsOfSong(s).some((a) => a.includes(q)) || s.slug.includes(q.toLowerCase())).slice(0, 6);
   }, [songQ]);
   const board = useMemo(() => [...(st?.users ?? [])].sort((a, b) => b.points - a.points).slice(0, 20), [st]);
   const singerHits = useMemo(() => {
     const q = singerQ.trim();
     const pool = q ? artists.filter((a) => a.includes(q)) : artists;
-    return pool.slice(0, 12).map((a) => ({ name: a, count: SONGS.filter((x) => x.artist === a).length }));
+    return pool.slice(0, 12).map((a) => ({ name: a, count: SONGS.filter((x) => artistsOfSong(x).includes(a)).length }));
   }, [singerQ, artists]);
   const duplicate = useMemo(() => {
     if (!newSinger.trim() || !newTitle.trim()) return null;

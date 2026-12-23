@@ -4,6 +4,8 @@
    نه بک‌گراند جدا برای هر آهنگ. فایل‌ها: public/artists/<slug>-*.jpg
    خواننده‌ی جدید؟ اول پروفایلش رو اینجا کامل کن، بعد آکورد جمع کن. */
 
+import { primaryArtist } from "./artist-credits";
+
 export interface ArtistProfile {
   slug: string;
   en: string;
@@ -16,6 +18,15 @@ const p = (slug: string, en: string, bg?: string): ArtistProfile => ({
   en,
   avatar: `artists/${slug}-avatar.svg`,
   background: `artists/${bg ?? `${slug}-bg`}.svg`,
+});
+
+/* split collaboration singer reusing the old combined credit's artwork
+   until a solo profile photo exists (2026-12-23) */
+const q = (slug: string, en: string, asset: string): ArtistProfile => ({
+  slug,
+  en,
+  avatar: `artists/${asset}-avatar.svg`,
+  background: `artists/${asset}-bg.svg`,
 });
 
 export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
@@ -141,8 +152,6 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "حامد محضرنیا": p("hamed-mahzarnia", "Hamed Mahzarnia"),
   "حمید امینی": p("hamid-amini", "Hamid Amini"),
   "علیرضا مهدوی": p("alireza-mahdavi", "Alireza Mahdavi"),
-  "بابک جهانبخش و رضا صادقی": p("babak-jahanbakhsh-reza-sadeghi", "Babak Jahanbakhsh & Reza Sadeghi"),
-  "رامین بی باک و کاروئل": p("ramin-bibak-karoel", "Ramin Bibak & Karoel"),
   /* GuitareMan channel batch 1 (2026-12-18) */
   "رامین بی‌باک": p("ramin-bibak", "Ramin Bibak"),
   "سینا پارسیان": p("sina-parsian", "Sina Parsian"),
@@ -151,15 +160,12 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "رضا عادلی": p("reza-adeli", "Reza Adeli"),
   "سجاد فلاحی": p("sajjad-fallahi", "Sajjad Fallahi"),
   "علی منتظری": p("ali-montazeri", "Ali Montazeri"),
-  "محمد اسماعیلی و حسین تقی زاده": p("mohammad-esmaeili-hossein-taghizadeh", "Mohammad Esmaeili & Hossein Taghizadeh"),
   "علیرضا ادیب": p("alireza-adib", "Alireza Adib"),
   "فرهان صادقی": p("farhan-sadeghi", "Farhan Sadeghi"),
   "Mahsun Kırmızıgül": p("mahsun-kirmizigul", "Mahsun Kırmızıgül"),
   "عارف": p("aref", "Aref"),
   /* GuitareMan channel batch 2 (2026-12-18) */
   "Koray Avcı": p("koray-avci", "Koray Avcı"),
-  "Mustafa Ceceli, Cinare Melikzade": p("mustafa-ceceli-cinare-melikzade", "Mustafa Ceceli & Cinare Melikzade"),
-  "Erol Evgin ft Sıla": p("erol-evgin-sila", "Erol Evgin & Sıla"),
   "مانی رهنما": p("mani-rahnama", "Mani Rahnama"),
   "مسعود ابراهیم خانی": p("masoud-ebrahimkhani", "Masoud Ebrahimkhani"),
   "پیام شیاری": p("payam-shiari", "Payam Shiari"),
@@ -173,19 +179,15 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "فرهام": p("farham", "Farham"),
   "ساسی": p("sasy", "Sasy"),
   "پوریا ابراهیمی": p("pouria-ebrahimi", "Pouria Ebrahimi"),
-  "امین و امید": p("amin-va-omid", "Amin & Omid"),
   "اسفندیار": p("esfandiar", "Esfandiar"),
   /* GuitareMan channel batch 4 (2026-12-18) */
   "ساسی مانکن": p("sasy", "Sasy Mankan"),
   "امین حبیبی": p("amin-habibi", "Amin Habibi"),
-  "علیشمس و میلاد کیانی": p("alishams-milad-kiani", "Alishams & Milad Kiani"),
-  "محسن چاوشی و سینا سرلک": p("mohsen-chavoshi-sina-sarlak", "Mohsen Chavoshi & Sina Sarlak"),
   "محمد اصفهانی": p("mohammad-esfahani", "Mohammad Esfahani"),
   "محمد طاهر": p("mohammad-taher", "Mohammad Taher"),
   "مسعود صابری": p("masoud-saberi", "Masoud Saberi"),
   "ملانی": p("melanie", "Melanie"),
   "مهران فهمی": p("mehran-fahmi", "Mehran Fahmi"),
-  "مهرزاد امیرخانی و شهاب مظفری و آرمان امامی": p("mehrzad-amirkhani-shahab-mozaffari-arman-emami", "Mehrzad Amirkhani, Shahab Mozaffari & Arman Emami"),
   "میلاد فرهودی": p("milad-farhoodi", "Milad Farhoudi"),
   "کیان دارات": p("kian-darat", "Kian Darat"),
   /* GuitareMan channel batch 5 (2026-12-18) */
@@ -195,16 +197,12 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "مجتبی کبیری": p("mojtaba-kabiri", "Mojtaba Kabiri"),
   "مجید خراطها": p("majid-kharatha", "Majid Kharatha"),
   "محسن ابطحی": p("mohsen-abtahi", "Mohsen Abtahi"),
-  "محمدرضا مقدم و مهدی بابلوست": p("mohammadreza-moghaddam-mehdi-babloust", "Mohammadreza Moghaddam & Mehdi Babloust"),
   "محمدرضا هدایتی": p("mohammadreza-hedayati", "Mohammadreza Hedayati"),
-  "مسیح و آرش Ap": p("masih-arash-ap", "Masih & Arash Ap"),
   "مسیحا محسنی": p("masiha-mohseni", "Masiha Mohseni"),
   /* GuitareMan channel batch 6 (2026-12-18) */
   "گروه آریان": p("arian-band", "Arian Band"),
   "فتانه": p("fataneh", "Fataneh"),
-  "امیرعباس گلاب و سیامک عباسی": p("amirabbas-golab-siamak-abbasi", "Amirabbas Golab & Siamak Abbasi"),
   "محمدرضا مقدم": p("mohammadreza-moghaddam", "Mohammadreza Moghadam"),
-  "امیرعباس گلاب و امین قباد": p("amirabbas-golab-amin-ghobad", "Amirabbas Golab & Amin Ghobad"),
   "مسعود سعیدی": p("masoud-saeedi", "Masoud Saeedi"),
   "بهنام صفوی": p("behnam-safavi", "Behnam Safavi"),
   /* GuitareMan channel batch 7 (2026-12-18) */
@@ -221,8 +219,21 @@ export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
   "مهدی قدرتی": p("mehdi-ghodrati", "Mehdi Ghodrati"),
   "علیرضا قرایی‌منش": p("alireza-gharaei-manesh", "Alireza Gharaei Manesh"),
   "ناصر عبداللهی": p("naser-abdollahi", "Naser Abdollahi"),
-  "علیشمس و مهدی جهانی": p("alishams-mehdi-jahani", "Alishams & Mehdi Jahani"),
-  "فریدون آسرایی و فرزاد فرزین": p("fereydoun-asraei-farzad-farzin", "Fereydoun Asraei & Farzad Farzin"),
+  /* split collaboration singers (Mohammad 2026-12-23): each singer has
+     their own category; artwork reuses the old combined credit's files */
+  "کاروئل": q("karoel", "Karoel", "ramin-bibak-karoel"),
+  "محمد اسماعیلی": q("mohammad-esmaeili", "Mohammad Esmaeili", "mohammad-esmaeili-hossein-taghizadeh"),
+  "حسین تقی زاده": q("hossein-taghizadeh", "Hossein Taghizadeh", "mohammad-esmaeili-hossein-taghizadeh"),
+  "Mustafa Ceceli": q("mustafa-ceceli", "Mustafa Ceceli", "mustafa-ceceli-cinare-melikzade"),
+  "Cinare Melikzade": q("cinare-melikzade", "Cinare Melikzade", "mustafa-ceceli-cinare-melikzade"),
+  "Erol Evgin": q("erol-evgin", "Erol Evgin", "erol-evgin-sila"),
+  "Sıla": q("sila", "Sıla", "erol-evgin-sila"),
+  "امین": q("amin", "Amin", "amin-va-omid"),
+  "امید": q("omid", "Omid", "amin-va-omid"),
+  "علیشمس": q("alishams", "Alishams", "alishams-milad-kiani"),
+  "میلاد کیانی": q("milad-kiani", "Milad Kiani", "alishams-milad-kiani"),
+  "آرمان امامی": q("arman-emami", "Arman Emami", "mehrzad-amirkhani-shahab-mozaffari-arman-emami"),
+  "مهدی بابلوست": q("mehdi-babloust", "Mehdi Babloust", "mohammadreza-moghaddam-mehdi-babloust"),
 };
 
 export const artistProfile = (name: string): ArtistProfile | undefined =>
@@ -232,4 +243,6 @@ export const artistProfile = (name: string): ArtistProfile | undefined =>
 export const songPoster = (song: { poster: string; artist: string }): string =>
   song.poster && song.poster !== "emblem.svg"
     ? song.poster
-    : (ARTIST_PROFILES[song.artist]?.avatar ?? song.poster);
+    : (ARTIST_PROFILES[song.artist]?.avatar ??
+      ARTIST_PROFILES[primaryArtist(song.artist)]?.avatar ??
+      song.poster);

@@ -16,6 +16,7 @@
      «برتر این هفته» for a song that was not published this week. */
 
 import type { SongMeta } from "./songs-meta";
+import { artistsOfSong } from "./artist-credits";
 
 export interface FeaturedPick {
   song: SongMeta;
@@ -62,10 +63,11 @@ export function featuredForWeek(songs: SongMeta[], date: Date): FeaturedPick | n
   }
   /* Popularity proxy: artist's catalogue size, stable-hash tie-break. */
   const artistSongs = new Map<string, number>();
-  for (const s of songs) artistSongs.set(s.artist, (artistSongs.get(s.artist) ?? 0) + 1);
+  for (const s of songs) for (const a of artistsOfSong(s)) artistSongs.set(a, (artistSongs.get(a) ?? 0) + 1);
   const pick = [...pool].sort(
     (a, b) =>
-      (artistSongs.get(b.artist) ?? 0) - (artistSongs.get(a.artist) ?? 0) ||
+      Math.max(...artistsOfSong(b).map((x) => artistSongs.get(x) ?? 0)) -
+        Math.max(...artistsOfSong(a).map((x) => artistSongs.get(x) ?? 0)) ||
       hashSlug(a.slug) - hashSlug(b.slug) ||
       a.slug.localeCompare(b.slug),
   )[0];
