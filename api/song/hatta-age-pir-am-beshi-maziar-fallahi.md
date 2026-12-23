@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، F، G، C، E، Dm، Em
 - صفحه: https://gitarking.ir/song/maziar-fallahi/hatta-age-pir-am-beshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/maziar-fallahi/hatta-age-pir-am-beshi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/maziar-fallahi/hatta-age-pir-am-beshi/?transpose=0&sheet=1
 
 ```
 [بند 1]

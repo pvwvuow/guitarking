@@ -3,7 +3,7 @@
 - گام: B
 - آکوردها: C#m، B، A، F#m، E، G#m
 - صفحه: https://gitarking.ir/song/babak-jahanbakhsh/ey-vay/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/ey-vay?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/babak-jahanbakhsh/ey-vay/?transpose=0&sheet=1
 
 ```
 [بند 1]

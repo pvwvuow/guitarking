@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، F#m، A، G#m، B
 - صفحه: https://gitarking.ir/song/hoorosh-band/ye-eshtebah/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hoorosh-band/ye-eshtebah?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hoorosh-band/ye-eshtebah/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، C، Bb، Gm، Am، ↻
 - صفحه: https://gitarking.ir/song/mansour/ay-eshgham/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mansour/ay-eshgham?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mansour/ay-eshgham/?transpose=0&sheet=1
 
 ```
 [بند ۱]

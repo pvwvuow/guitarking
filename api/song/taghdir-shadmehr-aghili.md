@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، Fm، Eb، Gm
 - صفحه: https://gitarking.ir/song/shadmehr-aghili/taghdir/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/taghdir?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shadmehr-aghili/taghdir/?transpose=0&sheet=1
 
 ```
 [ورس ۱]

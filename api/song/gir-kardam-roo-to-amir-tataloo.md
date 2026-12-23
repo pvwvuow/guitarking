@@ -3,7 +3,7 @@
 - گام: F#
 - آکوردها: Bm، G، Em، F#
 - صفحه: https://gitarking.ir/song/amir-tataloo/gir-kardam-roo-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-tataloo/gir-kardam-roo-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amir-tataloo/gir-kardam-roo-to/?transpose=0&sheet=1
 
 ```
 [بند 1]

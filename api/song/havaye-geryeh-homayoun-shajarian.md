@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، G#، A، F#m
 - صفحه: https://gitarking.ir/song/homayoun-shajarian/havaye-geryeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/homayoun-shajarian/havaye-geryeh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/homayoun-shajarian/havaye-geryeh/?transpose=0&sheet=1
 
 ```
 [بند ۱]

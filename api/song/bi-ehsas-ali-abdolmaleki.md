@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، G#m، A، F#m، E، B، ↻
 - صفحه: https://gitarking.ir/song/ali-abdolmaleki/bi-ehsas/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-abdolmaleki/bi-ehsas?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-abdolmaleki/bi-ehsas/?transpose=0&sheet=1
 
 ```
 [بند 1]

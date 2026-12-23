@@ -3,7 +3,7 @@
 - گام: G
 - آکوردها: Am، G، F
 - صفحه: https://gitarking.ir/song/hamid-askari/akhe-to-aziz-e-ghesse-hami/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/akhe-to-aziz-e-ghesse-hami?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hamid-askari/akhe-to-aziz-e-ghesse-hami/?transpose=0&sheet=1
 
 ```
 [بند 1]

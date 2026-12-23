@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Fm، Cm، Bb، Ab
 - صفحه: https://gitarking.ir/song/mahasti/taghat/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mahasti/taghat?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mahasti/taghat/?transpose=0&sheet=1
 
 ```
 [بند ۱]

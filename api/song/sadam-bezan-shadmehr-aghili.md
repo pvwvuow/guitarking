@@ -3,7 +3,7 @@
 - گام: E
 - آکوردها: G#m، E، F#، Eb
 - صفحه: https://gitarking.ir/song/shadmehr-aghili/sadam-bezan/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/sadam-bezan?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shadmehr-aghili/sadam-bezan/?transpose=0&sheet=1
 
 ```
 [بند 1]

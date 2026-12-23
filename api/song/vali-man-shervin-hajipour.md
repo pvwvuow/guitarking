@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، D#m، C#m/E، G#m/A#، E، F#، C#m، D#، B
 - صفحه: https://gitarking.ir/song/shervin-hajipour/vali-man/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shervin-hajipour/vali-man?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shervin-hajipour/vali-man/?transpose=0&sheet=1
 
 ```
 [اینترو]

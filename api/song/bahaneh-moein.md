@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، B، D، A
 - صفحه: https://gitarking.ir/song/moein/bahaneh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/moein/bahaneh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/moein/bahaneh/?transpose=0&sheet=1
 
 ```
 [همخوان]

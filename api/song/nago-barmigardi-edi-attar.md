@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، D#m، C#m، B، D#
 - صفحه: https://gitarking.ir/song/edi-attar/nago-barmigardi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/edi-attar/nago-barmigardi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/edi-attar/nago-barmigardi/?transpose=0&sheet=1
 
 ```
 [بند ۱]

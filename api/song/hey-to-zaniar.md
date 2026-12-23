@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: A#m، Fm
 - صفحه: https://gitarking.ir/song/zaniar/hey-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zaniar/hey-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/zaniar/hey-to/?transpose=0&sheet=1
 
 ```
 [بند 1]

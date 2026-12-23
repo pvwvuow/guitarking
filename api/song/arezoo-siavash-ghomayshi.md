@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: D، C، G، A، Em، Bm، F#m
 - صفحه: https://gitarking.ir/song/siavash-ghomayshi/arezoo/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siavash-ghomayshi/arezoo?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/siavash-ghomayshi/arezoo/?transpose=0&sheet=1
 
 ```
 [بند 1]

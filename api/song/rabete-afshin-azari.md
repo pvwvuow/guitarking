@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، A، C#m، B، F#m، C#، ↻
 - صفحه: https://gitarking.ir/song/afshin-azari/rabete/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/afshin-azari/rabete?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/afshin-azari/rabete/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Ab، Gm، Bb، Fm، Eb
 - صفحه: https://gitarking.ir/song/ehsan-khajeh-amiri/ashegh-ke-beshi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ehsan-khajeh-amiri/ashegh-ke-beshi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ehsan-khajeh-amiri/ashegh-ke-beshi/?transpose=0&sheet=1
 
 ```
 [بند 1]

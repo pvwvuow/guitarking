@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، D#m، C#، F
 - صفحه: https://gitarking.ir/song/puzzle-band/yadam-narafte/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/yadam-narafte?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/puzzle-band/yadam-narafte/?transpose=0&sheet=1
 
 ```
 [بند 1]

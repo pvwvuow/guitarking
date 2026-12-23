@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، Cm، Eb، Bbm، Db، Ab
 - صفحه: https://gitarking.ir/song/reza-sadeghi/man-doost-daram/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/man-doost-daram?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-sadeghi/man-doost-daram/?transpose=0&sheet=1
 
 ```
 [بند ۱]

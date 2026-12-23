@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، G، Em، F، E، Dm
 - صفحه: https://gitarking.ir/song/sina-shabankhani/hesse-man/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-shabankhani/hesse-man?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/sina-shabankhani/hesse-man/?transpose=0&sheet=1
 
 ```
 [بند 1]

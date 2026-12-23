@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Dm، Em، F، G
 - صفحه: https://gitarking.ir/song/siamak-abbasi/behtarin-vaght/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siamak-abbasi/behtarin-vaght?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/siamak-abbasi/behtarin-vaght/?transpose=0&sheet=1
 
 ```
 [بند 1]

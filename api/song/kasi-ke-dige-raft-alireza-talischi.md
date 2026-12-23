@@ -3,7 +3,7 @@
 - گام: A#m
 - آکوردها: A#m، F#، C#، Ab، Fm، D#m
 - صفحه: https://gitarking.ir/song/alireza-talischi/kasi-ke-dige-raft/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-talischi/kasi-ke-dige-raft?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/alireza-talischi/kasi-ke-dige-raft/?transpose=0&sheet=1
 
 ```
 [بند 1]

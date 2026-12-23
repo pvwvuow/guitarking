@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، C، Bb، Am، Gm، ↻
 - صفحه: https://gitarking.ir/song/saheb-esmaeili/leyli-va-farhad/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saheb-esmaeili/leyli-va-farhad?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/saheb-esmaeili/leyli-va-farhad/?transpose=0&sheet=1
 
 ```
 [بند 1]

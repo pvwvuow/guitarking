@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، F، Eb، Cm، Dm، 
 - صفحه: https://gitarking.ir/song/masih-arash/aroome-del/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masih-arash/aroome-del?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/masih-arash/aroome-del/?transpose=0&sheet=1
 
 ```
 [بند ۱]

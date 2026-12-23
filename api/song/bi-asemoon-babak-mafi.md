@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، D، E، Bm، C#m، A
 - صفحه: https://gitarking.ir/song/babak-mafi/bi-asemoon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-mafi/bi-asemoon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/babak-mafi/bi-asemoon/?transpose=0&sheet=1
 
 ```
 [بند 1]

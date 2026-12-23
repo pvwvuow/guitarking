@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، C، Gm، F، Am، Bb
 - صفحه: https://gitarking.ir/song/siavash-ghomayshi/miras/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siavash-ghomayshi/miras?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/siavash-ghomayshi/miras/?transpose=0&sheet=1
 
 ```
 [بند 1]

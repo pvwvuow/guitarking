@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، F#، D#m، E، ↻
 - صفحه: https://gitarking.ir/song/puzzle-band/kar-dadi-dastam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/kar-dadi-dastam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/puzzle-band/kar-dadi-dastam/?transpose=0&sheet=1
 
 ```
 [بند 1]

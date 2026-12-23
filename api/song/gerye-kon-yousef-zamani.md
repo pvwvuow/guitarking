@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Fm، Cm، Db، Bbm، Ab، ↻
 - صفحه: https://gitarking.ir/song/yousef-zamani/gerye-kon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yousef-zamani/gerye-kon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/yousef-zamani/gerye-kon/?transpose=0&sheet=1
 
 ```
 [بند 1]

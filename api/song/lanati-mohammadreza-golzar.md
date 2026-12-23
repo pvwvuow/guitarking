@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، G#m، B، F#m، E
 - صفحه: https://gitarking.ir/song/mohammadreza-golzar/lanati/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammadreza-golzar/lanati?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohammadreza-golzar/lanati/?transpose=0&sheet=1
 
 ```
 [بند 1]

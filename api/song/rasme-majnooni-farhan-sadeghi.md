@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، Eb، Gm، Fm، G
 - صفحه: https://gitarking.ir/song/farhan-sadeghi/rasme-majnooni/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farhan-sadeghi/rasme-majnooni?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/farhan-sadeghi/rasme-majnooni/?transpose=0&sheet=1
 
 ```
 [بند 1]

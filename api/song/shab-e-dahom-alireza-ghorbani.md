@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، Dm، F، G
 - صفحه: https://gitarking.ir/song/alireza-ghorbani/shab-e-dahom/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-ghorbani/shab-e-dahom?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/alireza-ghorbani/shab-e-dahom/?transpose=0&sheet=1
 
 ```
 [بند ۱]

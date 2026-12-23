@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، F#، Fm، G#
 - صفحه: https://gitarking.ir/song/amirabbas-golab/arbab/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirabbas-golab/arbab?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amirabbas-golab/arbab/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، G#m، B، A، F#m
 - صفحه: https://gitarking.ir/song/sina-sarlak/yar-e-ghadimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-sarlak/yar-e-ghadimi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/sina-sarlak/yar-e-ghadimi/?transpose=0&sheet=1
 
 ```
 [بند ۱]

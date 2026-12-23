@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Fm، Bb، Ab، ↻
 - صفحه: https://gitarking.ir/song/ebi/boghz-o-baroon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ebi/boghz-o-baroon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ebi/boghz-o-baroon/?transpose=0&sheet=1
 
 ```
 [بند 1]

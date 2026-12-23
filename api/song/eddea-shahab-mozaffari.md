@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، G، Em، D، Bm، A، ↻
 - صفحه: https://gitarking.ir/song/shahab-mozaffari/eddea/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/eddea?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shahab-mozaffari/eddea/?transpose=0&sheet=1
 
 ```
 [بند 1]

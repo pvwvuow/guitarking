@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، G#m، B، F#m، A، G#، ↻
 - صفحه: https://gitarking.ir/song/babak-jahanbakhsh/paryzad/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/paryzad?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/babak-jahanbakhsh/paryzad/?transpose=0&sheet=1
 
 ```
 [بند 1]

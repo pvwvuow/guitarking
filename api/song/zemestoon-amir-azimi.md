@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Bb، C، F، Am، Gm، ↻
 - صفحه: https://gitarking.ir/song/amir-azimi/zemestoon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-azimi/zemestoon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amir-azimi/zemestoon/?transpose=0&sheet=1
 
 ```
 [بند 1]

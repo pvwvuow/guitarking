@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، G، F#m، A، Em، F#، ↻
 - صفحه: https://gitarking.ir/song/shadmehr-aghili/aghl-o-eshgh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/aghl-o-eshgh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shadmehr-aghili/aghl-o-eshgh/?transpose=0&sheet=1
 
 ```
 [بند 1]

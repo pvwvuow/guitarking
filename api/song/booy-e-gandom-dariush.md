@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Gm، F، C
 - صفحه: https://gitarking.ir/song/dariush/booy-e-gandom/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/dariush/booy-e-gandom?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/dariush/booy-e-gandom/?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]

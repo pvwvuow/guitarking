@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، F#m، G، Em، A
 - صفحه: https://gitarking.ir/song/emo-band/ta-oomadi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/emo-band/ta-oomadi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/emo-band/ta-oomadi/?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Dm، C، Am، Gm، Bb، D
 - صفحه: https://gitarking.ir/song/ahmad-safaei/hess-e-nab/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ahmad-safaei/hess-e-nab?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ahmad-safaei/hess-e-nab/?transpose=0&sheet=1
 
 ```
 [بند 1]

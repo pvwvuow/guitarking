@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: D، Bm، G، A، G7، F#، Em
 - صفحه: https://gitarking.ir/song/shahab-mozaffari/bargard-khooneh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/bargard-khooneh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shahab-mozaffari/bargard-khooneh/?transpose=0&sheet=1
 
 ```
 [بند 1]

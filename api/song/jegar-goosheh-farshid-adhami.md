@@ -3,7 +3,7 @@
 - گام: A#m
 - آکوردها: A#m، F#، G#، C#، Fm
 - صفحه: https://gitarking.ir/song/farshid-adhami/jegar-goosheh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farshid-adhami/jegar-goosheh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/farshid-adhami/jegar-goosheh/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: F#m، A، Bm، E، D، C#m، ↻
 - صفحه: https://gitarking.ir/song/pouya-bayati/omre-lanati/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/pouya-bayati/omre-lanati?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/pouya-bayati/omre-lanati/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، D، Cm، Eb
 - صفحه: https://gitarking.ir/song/aref-alizadeh/yalda/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aref-alizadeh/yalda?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/aref-alizadeh/yalda/?transpose=0&sheet=1
 
 ```
 [برگه]

@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Dm، F، Eb، Cm، Bb
 - صفحه: https://gitarking.ir/song/hamid-hami/yade-man-bash/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-hami/yade-man-bash?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hamid-hami/yade-man-bash/?transpose=0&sheet=1
 
 ```
 [بند 1]

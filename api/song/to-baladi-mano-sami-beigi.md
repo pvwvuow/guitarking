@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m7، F#m7، G#7، F#m، G#، C#m، Cdim، D#dim، B، G#m7، C#، A
 - صفحه: https://gitarking.ir/song/sami-beigi/to-baladi-mano/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sami-beigi/to-baladi-mano?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/sami-beigi/to-baladi-mano/?transpose=0&sheet=1
 
 ```
 [اینترو]

@@ -3,7 +3,7 @@
 - گام: Abm
 - آکوردها: Abm، Cm
 - صفحه: https://gitarking.ir/song/alireza-ghorbani/madar-e-sefr-darajeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-ghorbani/madar-e-sefr-darajeh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/alireza-ghorbani/madar-e-sefr-darajeh/?transpose=0&sheet=1
 
 ```
 [بند ۱]

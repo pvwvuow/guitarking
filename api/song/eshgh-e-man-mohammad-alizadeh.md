@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Fm، G7، G، Ab، Eb، Bb، Gm
 - صفحه: https://gitarking.ir/song/mohammad-alizadeh/eshgh-e-man/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/eshgh-e-man?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohammad-alizadeh/eshgh-e-man/?transpose=0&sheet=1
 
 ```
 [بند 1]

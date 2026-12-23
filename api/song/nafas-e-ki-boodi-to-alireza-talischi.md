@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، C#، Eb، Cm، Bbm
 - صفحه: https://gitarking.ir/song/alireza-talischi/nafas-e-ki-boodi-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-talischi/nafas-e-ki-boodi-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/alireza-talischi/nafas-e-ki-boodi-to/?transpose=0&sheet=1
 
 ```
 [بند 1]

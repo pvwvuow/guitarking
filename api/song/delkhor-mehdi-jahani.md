@@ -3,7 +3,7 @@
 - گام: F
 - آکوردها: F، Gm، Eb
 - صفحه: https://gitarking.ir/song/mehdi-jahani/delkhor/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-jahani/delkhor?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-jahani/delkhor/?transpose=0&sheet=1
 
 ```
 [بند 1]

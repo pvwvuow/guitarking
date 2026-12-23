@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: C، Db، Eb، Fm، Ab
 - صفحه: https://gitarking.ir/song/siavash-ghomayshi/ghame-paeez/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siavash-ghomayshi/ghame-paeez?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/siavash-ghomayshi/ghame-paeez/?transpose=0&sheet=1
 
 ```
 [اینترو]

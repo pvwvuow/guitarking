@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: A، Dm، Bb، Gm، D، C
 - صفحه: https://gitarking.ir/song/ebi/ghesse-ye-eshgh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ebi/ghesse-ye-eshgh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ebi/ghesse-ye-eshgh/?transpose=0&sheet=1
 
 ```
 [بند ۱]

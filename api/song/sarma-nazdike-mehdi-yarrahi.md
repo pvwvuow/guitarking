@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Fm، C، Bb، Eb، Ab، Gm، G
 - صفحه: https://gitarking.ir/song/mehdi-yarrahi/sarma-nazdike/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/sarma-nazdike?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yarrahi/sarma-nazdike/?transpose=0&sheet=1
 
 ```
 [بند 1]

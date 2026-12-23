@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: F#m، C#m، B، G#m، A
 - صفحه: https://gitarking.ir/song/mehdi-yarrahi/paeez/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/paeez?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yarrahi/paeez/?transpose=0&sheet=1
 
 ```
 [بند 1]

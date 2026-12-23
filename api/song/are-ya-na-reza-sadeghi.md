@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، G، F#، Em، F#m، A، D
 - صفحه: https://gitarking.ir/song/reza-sadeghi/are-ya-na/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/are-ya-na?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-sadeghi/are-ya-na/?transpose=0&sheet=1
 
 ```
 [بند 1]

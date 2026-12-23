@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، B، C، Am
 - صفحه: https://gitarking.ir/song/hayedeh/badeh-foroush/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hayedeh/badeh-foroush?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hayedeh/badeh-foroush/?transpose=0&sheet=1
 
 ```
 [همخوان]

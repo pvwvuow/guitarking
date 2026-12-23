@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، C، Am، Gm، Bb
 - صفحه: https://gitarking.ir/song/shahab-mozaffari/eshgh-ye-talghineh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/eshgh-ye-talghineh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shahab-mozaffari/eshgh-ye-talghineh/?transpose=0&sheet=1
 
 ```
 [بند 1]

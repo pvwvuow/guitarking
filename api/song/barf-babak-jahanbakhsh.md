@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، G، B7، C، Bm، D، E، G7، E7، F، Dm
 - صفحه: https://gitarking.ir/song/babak-jahanbakhsh/barf/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/barf?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/babak-jahanbakhsh/barf/?transpose=0&sheet=1
 
 ```
 [همخوان]

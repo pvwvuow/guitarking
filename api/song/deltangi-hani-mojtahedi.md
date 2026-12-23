@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Fm، Bb، G، Ab
 - صفحه: https://gitarking.ir/song/hani-mojtahedi/deltangi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hani-mojtahedi/deltangi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hani-mojtahedi/deltangi/?transpose=0&sheet=1
 
 ```
 [بند ۱]

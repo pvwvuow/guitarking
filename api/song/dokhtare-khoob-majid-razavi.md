@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: C#m، F#m، D، C#m7، A، E، C#7، Bm7، E7، Bm
 - صفحه: https://gitarking.ir/song/majid-razavi/dokhtare-khoob/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/majid-razavi/dokhtare-khoob?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/majid-razavi/dokhtare-khoob/?transpose=0&sheet=1
 
 ```
 [اینترو]

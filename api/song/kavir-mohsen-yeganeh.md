@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، A، Em، F#m
 - صفحه: https://gitarking.ir/song/mohsen-yeganeh/kavir/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-yeganeh/kavir?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohsen-yeganeh/kavir/?transpose=0&sheet=1
 
 ```
 [بند 1]

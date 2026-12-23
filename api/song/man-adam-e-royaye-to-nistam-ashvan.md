@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Em، Bm، C
 - صفحه: https://gitarking.ir/song/ashvan/man-adam-e-royaye-to-nistam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ashvan/man-adam-e-royaye-to-nistam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ashvan/man-adam-e-royaye-to-nistam/?transpose=0&sheet=1
 
 ```
 [بند 1]

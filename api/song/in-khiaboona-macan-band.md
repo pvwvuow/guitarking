@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، B، C#m، G#m، A
 - صفحه: https://gitarking.ir/song/macan-band/in-khiaboona/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/macan-band/in-khiaboona?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/macan-band/in-khiaboona/?transpose=0&sheet=1
 
 ```
 [بند ۱]

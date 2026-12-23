@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Bb، C، F
 - صفحه: https://gitarking.ir/song/kouros/naz-nakon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kouros/naz-nakon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/kouros/naz-nakon/?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]

@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، C#m، Bm، ↻
 - صفحه: https://gitarking.ir/song/macan-band/har-bar-in-daro/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/macan-band/har-bar-in-daro?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/macan-band/har-bar-in-daro/?transpose=0&sheet=1
 
 ```
 [بند 1]

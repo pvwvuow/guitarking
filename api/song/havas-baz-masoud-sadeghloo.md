@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Gm، Dm، Eb، F، Cm
 - صفحه: https://gitarking.ir/song/masoud-sadeghloo/havas-baz/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masoud-sadeghloo/havas-baz?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/masoud-sadeghloo/havas-baz/?transpose=0&sheet=1
 
 ```
 [بند 1]

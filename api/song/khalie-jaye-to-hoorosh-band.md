@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Ab، Bb، Fm، ↻
 - صفحه: https://gitarking.ir/song/hoorosh-band/khalie-jaye-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hoorosh-band/khalie-jaye-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hoorosh-band/khalie-jaye-to/?transpose=0&sheet=1
 
 ```
 [بند ۱]

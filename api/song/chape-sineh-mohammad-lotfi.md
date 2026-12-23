@@ -3,7 +3,7 @@
 - گام: B
 - آکوردها: D#m، D#m7، Emaj7، E، C#m7، F#7، Bmaj7، B، F#
 - صفحه: https://gitarking.ir/song/mohammad-lotfi/chape-sineh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-lotfi/chape-sineh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohammad-lotfi/chape-sineh/?transpose=0&sheet=1
 
 ```
 [بند اول]

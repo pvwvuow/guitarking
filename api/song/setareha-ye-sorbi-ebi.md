@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Ab، Bb، G
 - صفحه: https://gitarking.ir/song/ebi/setareha-ye-sorbi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ebi/setareha-ye-sorbi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ebi/setareha-ye-sorbi/?transpose=0&sheet=1
 
 ```
 [بند ۱]

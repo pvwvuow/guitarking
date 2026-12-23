@@ -3,7 +3,7 @@
 - گام: C
 - آکوردها: Bb، Dm، C، Am
 - صفحه: https://gitarking.ir/song/zaniar/cheshmaye-royayi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zaniar/cheshmaye-royayi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/zaniar/cheshmaye-royayi/?transpose=0&sheet=1
 
 ```
 [بند 1]

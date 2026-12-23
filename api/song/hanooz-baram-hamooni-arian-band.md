@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، A، G، F#m، Em، F#، D، ↻، F#7
 - صفحه: https://gitarking.ir/song/arian-band/hanooz-baram-hamooni/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/arian-band/hanooz-baram-hamooni?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/arian-band/hanooz-baram-hamooni/?transpose=0&sheet=1
 
 ```
 [همخوان]

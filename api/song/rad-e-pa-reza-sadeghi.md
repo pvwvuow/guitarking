@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Em، F، G، Dm، C، E
 - صفحه: https://gitarking.ir/song/reza-sadeghi/rad-e-pa/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/rad-e-pa?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-sadeghi/rad-e-pa/?transpose=0&sheet=1
 
 ```
 [بند 1]

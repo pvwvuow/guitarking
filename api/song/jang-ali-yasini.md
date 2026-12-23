@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، F#m، Bm، E
 - صفحه: https://gitarking.ir/song/ali-yasini/jang/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-yasini/jang?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-yasini/jang/?transpose=0&sheet=1
 
 ```
 [بند ۱]

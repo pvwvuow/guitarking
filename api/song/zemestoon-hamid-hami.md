@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Dm، C7، B، B7، Am، F
 - صفحه: https://gitarking.ir/song/hamid-hami/zemestoon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-hami/zemestoon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hamid-hami/zemestoon/?transpose=0&sheet=1
 
 ```
 [بند 1]

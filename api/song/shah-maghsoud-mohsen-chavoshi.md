@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، Em، Gb، G
 - صفحه: https://gitarking.ir/song/mohsen-chavoshi/shah-maghsoud/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi/shah-maghsoud?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohsen-chavoshi/shah-maghsoud/?transpose=0&sheet=1
 
 ```
 [بند 1]

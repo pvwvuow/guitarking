@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، E، F#m، B، A، ↻
 - صفحه: https://gitarking.ir/song/mohsen-chavoshi/khuzestan/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi/khuzestan?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohsen-chavoshi/khuzestan/?transpose=0&sheet=1
 
 ```
 [بند 1]

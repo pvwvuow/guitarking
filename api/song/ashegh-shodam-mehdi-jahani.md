@@ -3,7 +3,7 @@
 - گام: G
 - آکوردها: Am، G، F، Em
 - صفحه: https://gitarking.ir/song/mehdi-jahani/ashegh-shodam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-jahani/ashegh-shodam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-jahani/ashegh-shodam/?transpose=0&sheet=1
 
 ```
 [بند 1]

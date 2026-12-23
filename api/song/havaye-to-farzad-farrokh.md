@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، A#m، C، B
 - صفحه: https://gitarking.ir/song/farzad-farrokh/havaye-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farrokh/havaye-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/farzad-farrokh/havaye-to/?transpose=0&sheet=1
 
 ```
 [بند 1]

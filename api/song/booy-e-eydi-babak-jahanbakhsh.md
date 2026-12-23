@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Gm، C، Bb، A7، A، Am
 - صفحه: https://gitarking.ir/song/babak-jahanbakhsh/booy-e-eydi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/booy-e-eydi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/babak-jahanbakhsh/booy-e-eydi/?transpose=0&sheet=1
 
 ```
 [بند 1]

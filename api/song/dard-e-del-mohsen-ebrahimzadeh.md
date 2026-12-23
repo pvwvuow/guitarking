@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، E، C#m، D#m، ↻
 - صفحه: https://gitarking.ir/song/mohsen-ebrahimzadeh/dard-e-del/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-ebrahimzadeh/dard-e-del?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohsen-ebrahimzadeh/dard-e-del/?transpose=0&sheet=1
 
 ```
 [بند 1]

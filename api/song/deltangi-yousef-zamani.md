@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، G#m، B، C#
 - صفحه: https://gitarking.ir/song/yousef-zamani/deltangi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/yousef-zamani/deltangi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/yousef-zamani/deltangi/?transpose=0&sheet=1
 
 ```
 [بند 1]

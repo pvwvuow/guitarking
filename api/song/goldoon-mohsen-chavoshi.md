@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: G، F، Am، Dm، E، Em، ↻
 - صفحه: https://gitarking.ir/song/mohsen-chavoshi/goldoon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi/goldoon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohsen-chavoshi/goldoon/?transpose=0&sheet=1
 
 ```
 [بند 1]

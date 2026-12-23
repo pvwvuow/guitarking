@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، A#m، Cm، D#، G#، C#، C
 - صفحه: https://gitarking.ir/song/siamak-abbasi/eshgh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siamak-abbasi/eshgh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/siamak-abbasi/eshgh/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Bb، C، Gm، Am
 - صفحه: https://gitarking.ir/song/behnam-bani/akhmato-va-kon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behnam-bani/akhmato-va-kon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/behnam-bani/akhmato-va-kon/?transpose=0&sheet=1
 
 ```
 [بند ۱]

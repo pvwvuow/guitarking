@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، E، D، Db، ↻
 - صفحه: https://gitarking.ir/song/sirvan-khosravi/paeez/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sirvan-khosravi/paeez?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/sirvan-khosravi/paeez/?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، D، C، G، Am، Bm، ↻
 - صفحه: https://gitarking.ir/song/saman-jalili/man-o-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saman-jalili/man-o-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/saman-jalili/man-o-to/?transpose=0&sheet=1
 
 ```
 [بند 1]

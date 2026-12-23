@@ -3,7 +3,7 @@
 - گام: B
 - آکوردها: B، E، F#، G#m، C#m
 - صفحه: https://gitarking.ir/song/kamran-hooman/behtarini/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kamran-hooman/behtarini?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/kamran-hooman/behtarini/?transpose=0&sheet=1
 
 ```
 [بند 1]

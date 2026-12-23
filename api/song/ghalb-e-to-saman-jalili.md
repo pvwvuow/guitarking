@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Bb، C، Am، F
 - صفحه: https://gitarking.ir/song/saman-jalili/ghalb-e-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saman-jalili/ghalb-e-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/saman-jalili/ghalb-e-to/?transpose=0&sheet=1
 
 ```
 [بند 1]

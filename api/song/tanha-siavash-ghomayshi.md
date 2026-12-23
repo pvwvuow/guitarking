@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، C#، B، Bb، G#m
 - صفحه: https://gitarking.ir/song/siavash-ghomayshi/tanha/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siavash-ghomayshi/tanha?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/siavash-ghomayshi/tanha/?transpose=0&sheet=1
 
 ```
 [بند 1]

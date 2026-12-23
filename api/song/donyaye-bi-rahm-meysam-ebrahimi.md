@@ -3,7 +3,7 @@
 - گام: E
 - آکوردها: G#m، E، D#m، B، F#، C#m
 - صفحه: https://gitarking.ir/song/meysam-ebrahimi/donyaye-bi-rahm/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/donyaye-bi-rahm?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/meysam-ebrahimi/donyaye-bi-rahm/?transpose=0&sheet=1
 
 ```
 [بند 1]

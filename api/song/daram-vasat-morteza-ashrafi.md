@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، F، Dm، Bb، A، C، Am
 - صفحه: https://gitarking.ir/song/morteza-ashrafi/daram-vasat/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/morteza-ashrafi/daram-vasat?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/morteza-ashrafi/daram-vasat/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Em، Am، F، Dm، G، ↻
 - صفحه: https://gitarking.ir/song/majid-kharatha/panjereh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/majid-kharatha/panjereh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/majid-kharatha/panjereh/?transpose=0&sheet=1
 
 ```
 [بند 1]

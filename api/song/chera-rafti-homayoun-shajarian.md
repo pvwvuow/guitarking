@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Gm، A
 - صفحه: https://gitarking.ir/song/homayoun-shajarian/chera-rafti/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/homayoun-shajarian/chera-rafti?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/homayoun-shajarian/chera-rafti/?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]

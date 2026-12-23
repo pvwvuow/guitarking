@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، F، Eb، Dm، Cm
 - صفحه: https://gitarking.ir/song/ilyas-yalcintas/sehrin-yolu/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ilyas-yalcintas/sehrin-yolu?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ilyas-yalcintas/sehrin-yolu/?transpose=0&sheet=1
 
 ```
 [بند 1]

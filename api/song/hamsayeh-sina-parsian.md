@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm7، Bbm7، Db، Eb7، Fm، Cm، Eb، Fm7، Ab
 - صفحه: https://gitarking.ir/song/sina-parsian/hamsayeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-parsian/hamsayeh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/sina-parsian/hamsayeh/?transpose=0&sheet=1
 
 ```
 [اینترو]

@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، G، Fm، Gm
 - صفحه: https://gitarking.ir/song/mehdi-yarrahi/ashoob/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/ashoob?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yarrahi/ashoob/?transpose=0&sheet=1
 
 ```
 [بند ۱]

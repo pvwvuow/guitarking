@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Bb، Gm، A، C
 - صفحه: https://gitarking.ir/song/farzad-farzin/roozaye-tarik/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/roozaye-tarik?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/farzad-farzin/roozaye-tarik/?transpose=0&sheet=1
 
 ```
 [بند 1]

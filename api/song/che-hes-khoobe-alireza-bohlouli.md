@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، G، Fm، Gm، Ab، ↻
 - صفحه: https://gitarking.ir/song/alireza-bohlouli/che-hes-khoobe/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-bohlouli/che-hes-khoobe?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/alireza-bohlouli/che-hes-khoobe/?transpose=0&sheet=1
 
 ```
 [بند 1]

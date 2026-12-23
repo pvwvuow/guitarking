@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: Bbm، Fm، C#، F#، B، D#، D#m، G#m، ↻
 - صفحه: https://gitarking.ir/song/amin-rostami/khoda/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amin-rostami/khoda?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amin-rostami/khoda/?transpose=0&sheet=1
 
 ```
 [بند 1]

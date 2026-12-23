@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، C، Bm، D، ↻
 - صفحه: https://gitarking.ir/song/sina-shabankhani/cheshmaneto-beband/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-shabankhani/cheshmaneto-beband?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/sina-shabankhani/cheshmaneto-beband/?transpose=0&sheet=1
 
 ```
 [همخوان]

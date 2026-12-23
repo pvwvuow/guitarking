@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، G#m، C#، F#، B، A#m
 - صفحه: https://gitarking.ir/song/moein/moamma/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/moein/moamma?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/moein/moamma/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Ab، Gm، Bb، Fm
 - صفحه: https://gitarking.ir/song/ahmad-saeedi/del-e-divooneh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ahmad-saeedi/del-e-divooneh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ahmad-saeedi/del-e-divooneh/?transpose=0&sheet=1
 
 ```
 [بند 1]

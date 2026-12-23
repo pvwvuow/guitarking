@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: C#m، G#m، A، F#m، B، G#
 - صفحه: https://gitarking.ir/song/ashvan/shamharo-roshan-kon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ashvan/shamharo-roshan-kon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ashvan/shamharo-roshan-kon/?transpose=0&sheet=1
 
 ```
 [بند 1]

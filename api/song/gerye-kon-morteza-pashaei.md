@@ -3,7 +3,7 @@
 - گام: C#
 - آکوردها: D#m، B، C#، A#m، G#m، F#، D#7
 - صفحه: https://gitarking.ir/song/morteza-pashaei/gerye-kon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/morteza-pashaei/gerye-kon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/morteza-pashaei/gerye-kon/?transpose=0&sheet=1
 
 ```
 [بند 1]

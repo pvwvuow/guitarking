@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Fm، Gm، Bbm، Cm، Ab، Bb
 - صفحه: https://gitarking.ir/song/ali-lohrasbi/safar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-lohrasbi/safar?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-lohrasbi/safar/?transpose=0&sheet=1
 
 ```
 [بند 1]

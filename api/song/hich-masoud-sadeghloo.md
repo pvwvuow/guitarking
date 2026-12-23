@@ -3,7 +3,7 @@
 - گام: G
 - آکوردها: Bm، G، F#m، A
 - صفحه: https://gitarking.ir/song/masoud-sadeghloo/hich/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masoud-sadeghloo/hich?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/masoud-sadeghloo/hich/?transpose=0&sheet=1
 
 ```
 [بند 1]

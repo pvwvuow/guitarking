@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، C#، D#m، B، F#m، G#m، F#
 - صفحه: https://gitarking.ir/song/roozbeh-bemani/khodam-khastam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roozbeh-bemani/khodam-khastam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/roozbeh-bemani/khodam-khastam/?transpose=0&sheet=1
 
 ```
 [بند ۱]

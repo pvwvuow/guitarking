@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، D، Bm، E، C#m، A، ↻
 - صفحه: https://gitarking.ir/song/mehdi-yarrahi/bi-defa/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/bi-defa?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yarrahi/bi-defa/?transpose=0&sheet=1
 
 ```
 [بند 1]

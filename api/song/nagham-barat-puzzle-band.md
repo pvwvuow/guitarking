@@ -3,7 +3,7 @@
 - گام: F#
 - آکوردها: G#m، F#، E، C#m
 - صفحه: https://gitarking.ir/song/puzzle-band/nagham-barat/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/nagham-barat?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/puzzle-band/nagham-barat/?transpose=0&sheet=1
 
 ```
 [بند 1]

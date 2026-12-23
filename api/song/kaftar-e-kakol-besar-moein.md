@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Cm، Bb
 - صفحه: https://gitarking.ir/song/moein/kaftar-e-kakol-besar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/moein/kaftar-e-kakol-besar?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/moein/kaftar-e-kakol-besar/?transpose=0&sheet=1
 
 ```
 [همخوان]

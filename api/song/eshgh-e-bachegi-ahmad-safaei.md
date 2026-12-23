@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، Bbm، B، C#
 - صفحه: https://gitarking.ir/song/ahmad-safaei/eshgh-e-bachegi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ahmad-safaei/eshgh-e-bachegi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ahmad-safaei/eshgh-e-bachegi/?transpose=0&sheet=1
 
 ```
 [بند 1]

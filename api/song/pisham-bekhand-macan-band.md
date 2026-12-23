@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، Eb، C#، Cm، C، Bbm
 - صفحه: https://gitarking.ir/song/macan-band/pisham-bekhand/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/macan-band/pisham-bekhand?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/macan-band/pisham-bekhand/?transpose=0&sheet=1
 
 ```
 [بند 1]

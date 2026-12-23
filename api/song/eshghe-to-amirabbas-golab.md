@@ -3,7 +3,7 @@
 - گام: —
 - آکوردها: TAB
 - صفحه: https://gitarking.ir/song/amirabbas-golab/eshghe-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirabbas-golab/eshghe-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amirabbas-golab/eshghe-to/?transpose=0&sheet=1
 
 ```
 [تبلچر ملودی (برگه بدون آکورد و شعر)]

@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، B7، ، D، C، A7
 - صفحه: https://gitarking.ir/song/faramarz-aslani/historia-de-un-amor/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/faramarz-aslani/historia-de-un-amor?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/faramarz-aslani/historia-de-un-amor/?transpose=0&sheet=1
 
 ```
 [بند ۱]

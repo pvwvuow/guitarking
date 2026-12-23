@@ -3,7 +3,7 @@
 - گام: F
 - آکوردها: Am، G، Bm، F، Em، C
 - صفحه: https://gitarking.ir/song/mehdi-jahani/man-delam-tange/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-jahani/man-delam-tange?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-jahani/man-delam-tange/?transpose=0&sheet=1
 
 ```
 [بند 1]

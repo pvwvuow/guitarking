@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، Gm، Fm
 - صفحه: https://gitarking.ir/song/seven-band/eddea/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/seven-band/eddea?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/seven-band/eddea/?transpose=0&sheet=1
 
 ```
 [بند ۱]

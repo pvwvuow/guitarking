@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Dm، Cm
 - صفحه: https://gitarking.ir/song/reza-shiri/tamoom-e-donyam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-shiri/tamoom-e-donyam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-shiri/tamoom-e-donyam/?transpose=0&sheet=1
 
 ```
 [بند 1]

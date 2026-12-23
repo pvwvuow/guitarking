@@ -3,7 +3,7 @@
 - گام: C#
 - آکوردها: D#m، C#، G#m، A#m، C، A#، B
 - صفحه: https://gitarking.ir/song/morteza-pashaei/saret-ro-barnagardondi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/morteza-pashaei/saret-ro-barnagardondi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/morteza-pashaei/saret-ro-barnagardondi/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، Ab، F#، Fm، F
 - صفحه: https://gitarking.ir/song/ali-yasini/khandehamo-doost-dasht/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-yasini/khandehamo-doost-dasht?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-yasini/khandehamo-doost-dasht/?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Am، C، Bb، Gm
 - صفحه: https://gitarking.ir/song/roozbeh-bemani/khergheh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roozbeh-bemani/khergheh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/roozbeh-bemani/khergheh/?transpose=0&sheet=1
 
 ```
 [بند 1]

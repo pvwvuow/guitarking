@@ -3,7 +3,7 @@
 - گام: Ebm
 - آکوردها: Ebm، Bbm، B، Db، Abm، Gb
 - صفحه: https://gitarking.ir/song/reza-sadeghi/aroom-boro/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/aroom-boro?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-sadeghi/aroom-boro/?transpose=0&sheet=1
 
 ```
 [آغاز]

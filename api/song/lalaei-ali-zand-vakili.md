@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، Bm، A، E، D، F#m
 - صفحه: https://gitarking.ir/song/ali-zand-vakili/lalaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-zand-vakili/lalaei?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-zand-vakili/lalaei/?transpose=0&sheet=1
 
 ```
 [بند ۱]

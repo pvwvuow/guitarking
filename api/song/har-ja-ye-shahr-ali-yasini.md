@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Bb، Cm، Dm
 - صفحه: https://gitarking.ir/song/ali-yasini/har-ja-ye-shahr/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-yasini/har-ja-ye-shahr?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-yasini/har-ja-ye-shahr/?transpose=0&sheet=1
 
 ```
 [بند ۱]

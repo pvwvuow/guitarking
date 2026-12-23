@@ -3,7 +3,7 @@
 - گام: F
 - آکوردها: Am، F، G، Em، E، Dm
 - صفحه: https://gitarking.ir/song/amirabbas-golab/ezdevaj/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirabbas-golab/ezdevaj?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amirabbas-golab/ezdevaj/?transpose=0&sheet=1
 
 ```
 [بند 1]

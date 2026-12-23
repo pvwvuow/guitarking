@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: F#، Bbm، Ebm7، Ab7، Ab، C#، F7، Ebm، F، Bbm7، Fm7، Fm
 - صفحه: https://gitarking.ir/song/asef-aria/donyaye-dige/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/asef-aria/donyaye-dige?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/asef-aria/donyaye-dige/?transpose=0&sheet=1
 
 ```
 [اینترو]

@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: F#m، G، A، Bm
 - صفحه: https://gitarking.ir/song/mohsen-yeganeh/nashkan-delamo/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-yeganeh/nashkan-delamo?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohsen-yeganeh/nashkan-delamo/?transpose=0&sheet=1
 
 ```
 [ورس]

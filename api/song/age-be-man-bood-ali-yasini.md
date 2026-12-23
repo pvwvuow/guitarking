@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، D، Am، Bm
 - صفحه: https://gitarking.ir/song/ali-yasini/age-be-man-bood/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-yasini/age-be-man-bood?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-yasini/age-be-man-bood/?transpose=0&sheet=1
 
 ```
 [بند 1]

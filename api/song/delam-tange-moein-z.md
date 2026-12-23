@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Em7، F، Dm، Dm7، G، Am، Am7
 - صفحه: https://gitarking.ir/song/moein-z/delam-tange/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/moein-z/delam-tange?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/moein-z/delam-tange/?transpose=0&sheet=1
 
 ```
 [اینترو]

@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، Dm، G، F، A، C، ↻
 - صفحه: https://gitarking.ir/song/roozbeh-bemani/bedoone-tarikh-bedoone-emza/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/roozbeh-bemani/bedoone-tarikh-bedoone-emza?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/roozbeh-bemani/bedoone-tarikh-bedoone-emza/?transpose=0&sheet=1
 
 ```
 [بند 1]

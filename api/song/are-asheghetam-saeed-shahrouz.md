@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، B، A#m، C#، G#m، ↻
 - صفحه: https://gitarking.ir/song/saeed-shahrouz/are-asheghetam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saeed-shahrouz/are-asheghetam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/saeed-shahrouz/are-asheghetam/?transpose=0&sheet=1
 
 ```
 [بند 1]

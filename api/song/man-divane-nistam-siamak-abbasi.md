@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، F#m، Em، G، A
 - صفحه: https://gitarking.ir/song/siamak-abbasi/man-divane-nistam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siamak-abbasi/man-divane-nistam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/siamak-abbasi/man-divane-nistam/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Am، C، Gm، D، Bb
 - صفحه: https://gitarking.ir/song/saheb-esmaeili/sarnevesht/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saheb-esmaeili/sarnevesht?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/saheb-esmaeili/sarnevesht/?transpose=0&sheet=1
 
 ```
 [بند 1]

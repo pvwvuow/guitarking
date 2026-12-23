@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Ab، Bb، Fm، Gm
 - صفحه: https://gitarking.ir/song/mohammad-esfahani/ye-tikke-zamin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-esfahani/ye-tikke-zamin?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohammad-esfahani/ye-tikke-zamin/?transpose=0&sheet=1
 
 ```
 [بند 1]

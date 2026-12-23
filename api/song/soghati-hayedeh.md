@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، E، F#m، G#، A، C#، D
 - صفحه: https://gitarking.ir/song/hayedeh/soghati/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hayedeh/soghati?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hayedeh/soghati/?transpose=0&sheet=1
 
 ```
 [بند ۱ (در پایان تکرار می‌شود)]

@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: F، C، Dm، Bb، Gm، D، ↻
 - صفحه: https://gitarking.ir/song/milad-masoumi/eshghe-ghadimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/milad-masoumi/eshghe-ghadimi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/milad-masoumi/eshghe-ghadimi/?transpose=0&sheet=1
 
 ```
 [بند 1]

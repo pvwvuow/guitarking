@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Gm، Fm، Cm، Ab، Bb
 - صفحه: https://gitarking.ir/song/hamid-hirad/janjal/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-hirad/janjal?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hamid-hirad/janjal/?transpose=0&sheet=1
 
 ```
 [بند ۱]

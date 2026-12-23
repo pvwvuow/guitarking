@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Em، F، G، C، ↻
 - صفحه: https://gitarking.ir/song/zaniar/ama-delam-vasat-tang-mishe/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/zaniar/ama-delam-vasat-tang-mishe?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/zaniar/ama-delam-vasat-tang-mishe/?transpose=0&sheet=1
 
 ```
 [بند 1]

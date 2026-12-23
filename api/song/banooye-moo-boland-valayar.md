@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Dm، Cm، Eb
 - صفحه: https://gitarking.ir/song/valayar/banooye-moo-boland/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/valayar/banooye-moo-boland?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/valayar/banooye-moo-boland/?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Bb، Gm، Am، F
 - صفحه: https://gitarking.ir/song/mehdi-yarrahi/mesl-e-mojasameh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/mesl-e-mojasameh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yarrahi/mesl-e-mojasameh/?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، F#، D#m، Ab، C#
 - صفحه: https://gitarking.ir/song/shadmehr-aghili/faghat-ba-to-eshgham/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/faghat-ba-to-eshgham?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shadmehr-aghili/faghat-ba-to-eshgham/?transpose=0&sheet=1
 
 ```
 [بند 1]

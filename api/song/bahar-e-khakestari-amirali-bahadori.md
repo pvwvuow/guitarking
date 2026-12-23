@@ -3,7 +3,7 @@
 - گام: F
 - آکوردها: Dm، F، C، Am، Bb، Gm
 - صفحه: https://gitarking.ir/song/amirali-bahadori/bahar-e-khakestari/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirali-bahadori/bahar-e-khakestari?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amirali-bahadori/bahar-e-khakestari/?transpose=0&sheet=1
 
 ```
 [بند 1]

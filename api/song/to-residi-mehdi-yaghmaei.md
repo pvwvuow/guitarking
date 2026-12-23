@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، G، F، Dm، Em، C، ↻
 - صفحه: https://gitarking.ir/song/mehdi-yaghmaei/to-residi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yaghmaei/to-residi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yaghmaei/to-residi/?transpose=0&sheet=1
 
 ```
 [بند 1]

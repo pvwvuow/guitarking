@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، A، G، Em، D، Bm
 - صفحه: https://gitarking.ir/song/emo-band/namoond-o-raft/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/emo-band/namoond-o-raft?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/emo-band/namoond-o-raft/?transpose=0&sheet=1
 
 ```
 [بند ۱]

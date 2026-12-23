@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Bm، Am، B، C، D، ↻
 - صفحه: https://gitarking.ir/song/sina-shabankhani/hast-o-nist/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-shabankhani/hast-o-nist?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/sina-shabankhani/hast-o-nist/?transpose=0&sheet=1
 
 ```
 [بند 1]

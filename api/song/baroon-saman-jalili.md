@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Db، Eb، Fm، Bbm
 - صفحه: https://gitarking.ir/song/saman-jalili/baroon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saman-jalili/baroon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/saman-jalili/baroon/?transpose=0&sheet=1
 
 ```
 [بند 1]

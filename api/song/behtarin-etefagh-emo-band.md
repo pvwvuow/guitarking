@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، G#m، A، F#m، B
 - صفحه: https://gitarking.ir/song/emo-band/behtarin-etefagh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/emo-band/behtarin-etefagh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/emo-band/behtarin-etefagh/?transpose=0&sheet=1
 
 ```
 [بند 1]

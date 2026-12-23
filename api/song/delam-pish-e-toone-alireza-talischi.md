@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، F#m، B، G#m
 - صفحه: https://gitarking.ir/song/alireza-talischi/delam-pish-e-toone/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-talischi/delam-pish-e-toone?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/alireza-talischi/delam-pish-e-toone/?transpose=0&sheet=1
 
 ```
 [بند 1]

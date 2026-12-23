@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، B، G#m، F#، Bb، C#
 - صفحه: https://gitarking.ir/song/shadmehr-aghili/ye-ghafas/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/ye-ghafas?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shadmehr-aghili/ye-ghafas/?transpose=0&sheet=1
 
 ```
 [بند 1]

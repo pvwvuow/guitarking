@@ -3,7 +3,7 @@
 - گام: A
 - آکوردها: Bm، F#m، A، D، G، Em
 - صفحه: https://gitarking.ir/song/hamid-askari/vay-az-eshgh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/vay-az-eshgh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hamid-askari/vay-az-eshgh/?transpose=0&sheet=1
 
 ```
 [بند 1]

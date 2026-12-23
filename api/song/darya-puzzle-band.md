@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: D#m، G#m، F#، Bb، C، B، Bbm، F
 - صفحه: https://gitarking.ir/song/puzzle-band/darya/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/darya?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/puzzle-band/darya/?transpose=0&sheet=1
 
 ```
 [بند 1]

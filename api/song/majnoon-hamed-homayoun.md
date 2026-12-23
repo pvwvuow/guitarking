@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Bb، Am، C
 - صفحه: https://gitarking.ir/song/hamed-homayoun/majnoon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamed-homayoun/majnoon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hamed-homayoun/majnoon/?transpose=0&sheet=1
 
 ```
 [بند 1]

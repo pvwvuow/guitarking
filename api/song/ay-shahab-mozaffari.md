@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، F#، E، D#m، C#m
 - صفحه: https://gitarking.ir/song/shahab-mozaffari/ay/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/ay?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shahab-mozaffari/ay/?transpose=0&sheet=1
 
 ```
 [بند 1]

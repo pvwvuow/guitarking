@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، F#m، B، A
 - صفحه: https://gitarking.ir/song/aron-afshar/tabib-e-maher/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aron-afshar/tabib-e-maher?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/aron-afshar/tabib-e-maher/?transpose=0&sheet=1
 
 ```
 [بند ۱]

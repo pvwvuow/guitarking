@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، C، C7، Db، Bbm، Eb، Cm
 - صفحه: https://gitarking.ir/song/hamid-hami/shoghe-tanhaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-hami/shoghe-tanhaei?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hamid-hami/shoghe-tanhaei/?transpose=0&sheet=1
 
 ```
 [بند ۱]

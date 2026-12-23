@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، C، Bb، Gm، A، F
 - صفحه: https://gitarking.ir/song/shahram-shabpareh/mosafer/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahram-shabpareh/mosafer?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shahram-shabpareh/mosafer/?transpose=0&sheet=1
 
 ```
 [همخوان]

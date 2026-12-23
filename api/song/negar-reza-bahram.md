@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، B، A، C#، F#m، C#m، G#
 - صفحه: https://gitarking.ir/song/reza-bahram/negar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-bahram/negar?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-bahram/negar/?transpose=0&sheet=1
 
 ```
 [بند 1]

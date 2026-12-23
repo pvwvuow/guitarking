@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، D، C، Bm، Am
 - صفحه: https://gitarking.ir/song/shadmehr-aghili/ghoroor/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/ghoroor?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shadmehr-aghili/ghoroor/?transpose=0&sheet=1
 
 ```
 [بند 1]

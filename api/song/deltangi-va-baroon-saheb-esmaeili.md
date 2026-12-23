@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Bb، Ab، Fm، Eb، Gm، Bbm، Db، ↻
 - صفحه: https://gitarking.ir/song/saheb-esmaeili/deltangi-va-baroon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saheb-esmaeili/deltangi-va-baroon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/saheb-esmaeili/deltangi-va-baroon/?transpose=0&sheet=1
 
 ```
 [بند 1]

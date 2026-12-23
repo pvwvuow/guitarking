@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، F، Bb، C، Am، Gm، ↻
 - صفحه: https://gitarking.ir/song/ehsan-khajeh-amiri/noosh-daroo/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ehsan-khajeh-amiri/noosh-daroo?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ehsan-khajeh-amiri/noosh-daroo/?transpose=0&sheet=1
 
 ```
 [بند 1]

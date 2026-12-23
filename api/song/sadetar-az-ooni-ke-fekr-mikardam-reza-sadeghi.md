@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Cm، F، Gm
 - صفحه: https://gitarking.ir/song/reza-sadeghi/sadetar-az-ooni-ke-fekr-mikardam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/sadetar-az-ooni-ke-fekr-mikardam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-sadeghi/sadetar-az-ooni-ke-fekr-mikardam/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، G#m، Bb، C#، B، A#m
 - صفحه: https://gitarking.ir/song/sina-shabankhani/amda/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sina-shabankhani/amda?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/sina-shabankhani/amda/?transpose=0&sheet=1
 
 ```
 [بند ۱]

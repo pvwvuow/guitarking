@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، D، C، Am، Bm، A7، ↻
 - صفحه: https://gitarking.ir/song/shahriar/mojezeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahriar/mojezeh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shahriar/mojezeh/?transpose=0&sheet=1
 
 ```
 [بند 1]

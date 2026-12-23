@@ -3,7 +3,7 @@
 - گام: A
 - آکوردها: Dm، Bb، C، A، Gm
 - صفحه: https://gitarking.ir/song/mohsen-chavoshi/bist-hezar-arezoo/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-chavoshi/bist-hezar-arezoo?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohsen-chavoshi/bist-hezar-arezoo/?transpose=0&sheet=1
 
 ```
 [بند 1]

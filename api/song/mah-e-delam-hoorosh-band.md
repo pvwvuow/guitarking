@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: C#m، E، Bm، D، A
 - صفحه: https://gitarking.ir/song/hoorosh-band/mah-e-delam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hoorosh-band/mah-e-delam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hoorosh-band/mah-e-delam/?transpose=0&sheet=1
 
 ```
 [بند 1]

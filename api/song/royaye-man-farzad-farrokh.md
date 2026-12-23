@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، C، B، D
 - صفحه: https://gitarking.ir/song/farzad-farrokh/royaye-man/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farrokh/royaye-man?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/farzad-farrokh/royaye-man/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: A
 - آکوردها: A، C#m، D، E، F#m، Db، Bm
 - صفحه: https://gitarking.ir/song/mehdi-yarrahi/hamin-saat/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/hamin-saat?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yarrahi/hamin-saat/?transpose=0&sheet=1
 
 ```
 [بند 1]

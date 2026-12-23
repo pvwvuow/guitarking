@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Fm، Eb، Cm، Ab، Bb، 
 - صفحه: https://gitarking.ir/song/shadmehr-aghili/kooh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/kooh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shadmehr-aghili/kooh/?transpose=0&sheet=1
 
 ```
 [برگه]

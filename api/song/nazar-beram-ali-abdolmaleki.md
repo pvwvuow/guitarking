@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، G، A، F#m، Em، 
 - صفحه: https://gitarking.ir/song/ali-abdolmaleki/nazar-beram/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-abdolmaleki/nazar-beram?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-abdolmaleki/nazar-beram/?transpose=0&sheet=1
 
 ```
 [بند ۱]

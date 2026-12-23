@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، G، Em، F، Dm
 - صفحه: https://gitarking.ir/song/mahan-bahramkhan/ravan-parish/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mahan-bahramkhan/ravan-parish?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mahan-bahramkhan/ravan-parish/?transpose=0&sheet=1
 
 ```
 [بند 1]

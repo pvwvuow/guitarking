@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، F، E، Em، Dm
 - صفحه: https://gitarking.ir/song/hamid-askari/taghas/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/taghas?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hamid-askari/taghas/?transpose=0&sheet=1
 
 ```
 [اینترو]

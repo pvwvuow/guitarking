@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، C، D، G، Am
 - صفحه: https://gitarking.ir/song/shahrokh/aramesh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahrokh/aramesh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shahrokh/aramesh/?transpose=0&sheet=1
 
 ```
 [بند 1]

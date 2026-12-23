@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Bb، Ab، Gm، Fm، Cm
 - صفحه: https://gitarking.ir/song/babak-jahanbakhsh/kojaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/kojaei?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/babak-jahanbakhsh/kojaei/?transpose=0&sheet=1
 
 ```
 [بند 1]

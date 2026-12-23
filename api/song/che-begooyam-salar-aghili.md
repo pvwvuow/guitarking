@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Gm، Bb، Fm، Ab، Eb
 - صفحه: https://gitarking.ir/song/salar-aghili/che-begooyam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/salar-aghili/che-begooyam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/salar-aghili/che-begooyam/?transpose=0&sheet=1
 
 ```
 [برگه]

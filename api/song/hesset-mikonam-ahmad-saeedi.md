@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: C#m، F#m، G#m، B، A
 - صفحه: https://gitarking.ir/song/ahmad-saeedi/hesset-mikonam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ahmad-saeedi/hesset-mikonam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ahmad-saeedi/hesset-mikonam/?transpose=0&sheet=1
 
 ```
 [بند 1]

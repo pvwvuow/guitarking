@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، G، D، A، F#m
 - صفحه: https://gitarking.ir/song/mehdi-jahani/barf/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-jahani/barf?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-jahani/barf/?transpose=0&sheet=1
 
 ```
 [بند 1]

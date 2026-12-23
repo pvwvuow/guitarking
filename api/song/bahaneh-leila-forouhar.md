@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، Bbm، Db، Eb
 - صفحه: https://gitarking.ir/song/leila-forouhar/bahaneh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/leila-forouhar/bahaneh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/leila-forouhar/bahaneh/?transpose=0&sheet=1
 
 ```
 [همخوان]

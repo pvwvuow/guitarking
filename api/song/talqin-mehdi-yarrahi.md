@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: D#m، Bbm، C#، G#m، B، F#
 - صفحه: https://gitarking.ir/song/mehdi-yarrahi/talqin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/talqin?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yarrahi/talqin/?transpose=0&sheet=1
 
 ```
 [بند 1]

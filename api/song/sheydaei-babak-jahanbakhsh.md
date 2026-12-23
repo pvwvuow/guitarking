@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، G، Em، F#m، A، D، Em7، F#
 - صفحه: https://gitarking.ir/song/babak-jahanbakhsh/sheydaei/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/sheydaei?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/babak-jahanbakhsh/sheydaei/?transpose=0&sheet=1
 
 ```
 [بند 1]

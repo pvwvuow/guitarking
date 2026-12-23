@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: A#m، D#m، G#، C#، B، G#m، A#m7، G#m7، C#7، D#m7
 - صفحه: https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masih-arash-ap/khoone-madarbozorghe?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/masih-arash-ap/khoone-madarbozorghe/?transpose=0&sheet=1
 
 ```
 [اینترو]

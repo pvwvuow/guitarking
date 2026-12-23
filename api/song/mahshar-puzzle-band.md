@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، G#m، C#، B، A#m
 - صفحه: https://gitarking.ir/song/puzzle-band/mahshar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/mahshar?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/puzzle-band/mahshar/?transpose=0&sheet=1
 
 ```
 [بند 1]

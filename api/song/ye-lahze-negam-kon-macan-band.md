@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، Ab، Gb، Fm، ↻
 - صفحه: https://gitarking.ir/song/macan-band/ye-lahze-negam-kon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/macan-band/ye-lahze-negam-kon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/macan-band/ye-lahze-negam-kon/?transpose=0&sheet=1
 
 ```
 [بند 1]

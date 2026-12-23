@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، G، F#m، A، Em، D، ↻
 - صفحه: https://gitarking.ir/song/farzad-farzin/dir-oomadi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/dir-oomadi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/farzad-farzin/dir-oomadi/?transpose=0&sheet=1
 
 ```
 [بند 1]

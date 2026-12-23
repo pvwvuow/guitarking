@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Eb، Gm، F، Cm
 - صفحه: https://gitarking.ir/song/mohammad-setayesh/khodahafez/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-setayesh/khodahafez?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohammad-setayesh/khodahafez/?transpose=0&sheet=1
 
 ```
 [بند ۱]

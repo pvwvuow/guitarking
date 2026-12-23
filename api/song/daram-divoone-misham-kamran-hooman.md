@@ -3,7 +3,7 @@
 - گام: A
 - آکوردها: C#m، A، B، F#m، E، F#m7، G#m، Bb
 - صفحه: https://gitarking.ir/song/kamran-hooman/daram-divoone-misham/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kamran-hooman/daram-divoone-misham?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/kamran-hooman/daram-divoone-misham/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Gm، Ab، Cm، Fm، Eb، Bb
 - صفحه: https://gitarking.ir/song/moein-rahbar/ghose-nakhor/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/moein-rahbar/ghose-nakhor?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/moein-rahbar/ghose-nakhor/?transpose=0&sheet=1
 
 ```
 [بند 1]

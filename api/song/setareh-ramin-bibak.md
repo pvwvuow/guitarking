@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: F#m، G، Bm، A، ↻، D
 - صفحه: https://gitarking.ir/song/ramin-bibak/setareh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ramin-bibak/setareh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ramin-bibak/setareh/?transpose=0&sheet=1
 
 ```
 [بند 1]

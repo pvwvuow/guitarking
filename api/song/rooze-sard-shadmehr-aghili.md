@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: Bbm، D#m، B، G#m، F#، C#، ↻
 - صفحه: https://gitarking.ir/song/shadmehr-aghili/rooze-sard/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/rooze-sard?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shadmehr-aghili/rooze-sard/?transpose=0&sheet=1
 
 ```
 [بند 1]

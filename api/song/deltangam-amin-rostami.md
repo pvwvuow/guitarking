@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Bb، Ab، Fm، Cm
 - صفحه: https://gitarking.ir/song/amin-rostami/deltangam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amin-rostami/deltangam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amin-rostami/deltangam/?transpose=0&sheet=1
 
 ```
 [بند 1]

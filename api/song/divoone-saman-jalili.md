@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: F، Em، Am، G، ↻
 - صفحه: https://gitarking.ir/song/saman-jalili/divoone/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/saman-jalili/divoone?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/saman-jalili/divoone/?transpose=0&sheet=1
 
 ```
 [بند 1]

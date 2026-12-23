@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، F، Em، Dm، G
 - صفحه: https://gitarking.ir/song/masoud-sadeghloo/khatereh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masoud-sadeghloo/khatereh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/masoud-sadeghloo/khatereh/?transpose=0&sheet=1
 
 ```
 [بند ۱]

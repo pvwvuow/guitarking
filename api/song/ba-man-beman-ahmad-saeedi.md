@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، G، A، Em
 - صفحه: https://gitarking.ir/song/ahmad-saeedi/ba-man-beman/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ahmad-saeedi/ba-man-beman?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ahmad-saeedi/ba-man-beman/?transpose=0&sheet=1
 
 ```
 [بند 1]

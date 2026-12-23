@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: Bm، A، G، F#m، Em
 - صفحه: https://gitarking.ir/song/hamid-askari/eshgh-e-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/eshgh-e-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hamid-askari/eshgh-e-to/?transpose=0&sheet=1
 
 ```
 [بند 1]

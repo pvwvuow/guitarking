@@ -3,7 +3,7 @@
 - گام: E
 - آکوردها: E، Abm، A، Gbm، Dbm، B
 - صفحه: https://gitarking.ir/song/ehsan-khajeh-amiri/kojayi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ehsan-khajeh-amiri/kojayi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ehsan-khajeh-amiri/kojayi/?transpose=0&sheet=1
 
 ```
 [بند 1]

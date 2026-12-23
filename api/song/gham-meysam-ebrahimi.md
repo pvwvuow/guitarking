@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، F#m، A، Em، A7، D، G
 - صفحه: https://gitarking.ir/song/meysam-ebrahimi/gham/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/gham?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/meysam-ebrahimi/gham/?transpose=0&sheet=1
 
 ```
 [بند 1]

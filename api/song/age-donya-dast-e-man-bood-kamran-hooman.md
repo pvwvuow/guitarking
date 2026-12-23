@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Eb، Bb، Fm، Gm، Ab
 - صفحه: https://gitarking.ir/song/kamran-hooman/age-donya-dast-e-man-bood/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kamran-hooman/age-donya-dast-e-man-bood?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/kamran-hooman/age-donya-dast-e-man-bood/?transpose=0&sheet=1
 
 ```
 [بند 1]

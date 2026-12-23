@@ -3,7 +3,7 @@
 - گام: G
 - آکوردها: Am، F، Em، G، Dm، C
 - صفحه: https://gitarking.ir/song/masoud-sadeghloo/bargard-dobare/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masoud-sadeghloo/bargard-dobare?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/masoud-sadeghloo/bargard-dobare/?transpose=0&sheet=1
 
 ```
 [بند 1]

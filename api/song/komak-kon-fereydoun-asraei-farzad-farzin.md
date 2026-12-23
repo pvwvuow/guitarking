@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Dm، D، C، Bb، Gm
 - صفحه: https://gitarking.ir/song/fereydoun-asraei-farzad-farzin/komak-kon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/fereydoun-asraei-farzad-farzin/komak-kon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/fereydoun-asraei-farzad-farzin/komak-kon/?transpose=0&sheet=1
 
 ```
 [بند 1]

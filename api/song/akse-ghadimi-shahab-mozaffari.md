@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، Fm، F، Ebm، Ab، Gb
 - صفحه: https://gitarking.ir/song/shahab-mozaffari/akse-ghadimi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/akse-ghadimi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shahab-mozaffari/akse-ghadimi/?transpose=0&sheet=1
 
 ```
 [بند ۱]

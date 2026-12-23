@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Dm، Eb، F، Cm
 - صفحه: https://gitarking.ir/song/reza-sadeghi/amir-e-kaenat/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/amir-e-kaenat?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-sadeghi/amir-e-kaenat/?transpose=0&sheet=1
 
 ```
 [بند 1]

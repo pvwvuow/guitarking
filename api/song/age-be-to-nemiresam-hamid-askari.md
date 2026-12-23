@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: Bm، F#m، G، A
 - صفحه: https://gitarking.ir/song/hamid-askari/age-be-to-nemiresam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/age-be-to-nemiresam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hamid-askari/age-be-to-nemiresam/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: A#m
 - آکوردها: A#m، G#، F#، F
 - صفحه: https://gitarking.ir/song/behnam-bani/sad-sal/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behnam-bani/sad-sal?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/behnam-bani/sad-sal/?transpose=0&sheet=1
 
 ```
 [بند 1]

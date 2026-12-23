@@ -3,7 +3,7 @@
 - گام: D
 - آکوردها: B، Em، Am، C، D
 - صفحه: https://gitarking.ir/song/mehdi-yaghmaei/ashegh-naboodi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yaghmaei/ashegh-naboodi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yaghmaei/ashegh-naboodi/?transpose=0&sheet=1
 
 ```
 [بند 1]

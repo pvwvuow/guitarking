@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، Cm، Db، Eb، Bbm، C، ↻
 - صفحه: https://gitarking.ir/song/reza-sadeghi/asheghiyat/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/asheghiyat?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-sadeghi/asheghiyat/?transpose=0&sheet=1
 
 ```
 [بند 1]

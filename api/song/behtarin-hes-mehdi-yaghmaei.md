@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، F#m، G#، C#m، A، B، E، C#، ↻
 - صفحه: https://gitarking.ir/song/mehdi-yaghmaei/behtarin-hes/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yaghmaei/behtarin-hes?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yaghmaei/behtarin-hes/?transpose=0&sheet=1
 
 ```
 [بند 1]

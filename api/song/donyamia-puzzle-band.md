@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، D#m، F#، E
 - صفحه: https://gitarking.ir/song/puzzle-band/donyamia/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/puzzle-band/donyamia?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/puzzle-band/donyamia/?transpose=0&sheet=1
 
 ```
 [بند 1]

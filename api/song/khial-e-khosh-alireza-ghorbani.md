@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، A، Gm، Bb، C، Am
 - صفحه: https://gitarking.ir/song/alireza-ghorbani/khial-e-khosh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-ghorbani/khial-e-khosh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/alireza-ghorbani/khial-e-khosh/?transpose=0&sheet=1
 
 ```
 [بند ۱]

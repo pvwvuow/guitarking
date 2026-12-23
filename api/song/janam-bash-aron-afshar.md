@@ -3,7 +3,7 @@
 - گام: C#m
 - آکوردها: F#m، C#m، B، A، E، G#
 - صفحه: https://gitarking.ir/song/aron-afshar/janam-bash/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/aron-afshar/janam-bash?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/aron-afshar/janam-bash/?transpose=0&sheet=1
 
 ```
 [بند ۱]

@@ -3,7 +3,7 @@
 - گام: A
 - آکوردها: C#m، E، F#m، A، G#، B
 - صفحه: https://gitarking.ir/song/milad-babaei/oon-manam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/milad-babaei/oon-manam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/milad-babaei/oon-manam/?transpose=0&sheet=1
 
 ```
 [بند 1]

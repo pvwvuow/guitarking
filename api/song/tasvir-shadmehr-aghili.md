@@ -3,7 +3,7 @@
 - گام: Ab
 - آکوردها: Bbm، Ab، D#m، F#، F
 - صفحه: https://gitarking.ir/song/shadmehr-aghili/tasvir/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shadmehr-aghili/tasvir?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shadmehr-aghili/tasvir/?transpose=0&sheet=1
 
 ```
 [بند 1]

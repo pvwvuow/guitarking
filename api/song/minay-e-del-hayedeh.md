@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Fm، F، Eb، Bbm، Db
 - صفحه: https://gitarking.ir/song/hayedeh/minay-e-del/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hayedeh/minay-e-del?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hayedeh/minay-e-del/?transpose=0&sheet=1
 
 ```
 [بند 1]

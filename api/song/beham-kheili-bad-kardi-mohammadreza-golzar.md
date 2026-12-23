@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Dm، Em، G، F، C، ↻
 - صفحه: https://gitarking.ir/song/mohammadreza-golzar/beham-kheili-bad-kardi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammadreza-golzar/beham-kheili-bad-kardi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohammadreza-golzar/beham-kheili-bad-kardi/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: F، G، Em، Dm، Am، A، A7
 - صفحه: https://gitarking.ir/song/amirabbas-golab-amin-ghobad/lanat/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirabbas-golab-amin-ghobad/lanat?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amirabbas-golab-amin-ghobad/lanat/?transpose=0&sheet=1
 
 ```
 [بند 1]

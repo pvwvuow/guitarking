@@ -3,7 +3,7 @@
 - گام: A
 - آکوردها: C#m، A، E، F#m، G#m، C#7، B، G#
 - صفحه: https://gitarking.ir/song/amirali-bahadori/mah-e-asal/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirali-bahadori/mah-e-asal?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amirali-bahadori/mah-e-asal/?transpose=0&sheet=1
 
 ```
 [بند 1]

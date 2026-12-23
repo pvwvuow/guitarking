@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Dm، F، Eb
 - صفحه: https://gitarking.ir/song/shahab-mozaffari/dige-dire/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/dige-dire?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shahab-mozaffari/dige-dire/?transpose=0&sheet=1
 
 ```
 [بند 1]

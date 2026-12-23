@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، Ab، Gb، Fm، F، ↻
 - صفحه: https://gitarking.ir/song/farzad-farrokh/gol-e-ghermez/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farrokh/gol-e-ghermez?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/farzad-farrokh/gol-e-ghermez/?transpose=0&sheet=1
 
 ```
 [بند 1]

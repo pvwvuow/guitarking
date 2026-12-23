@@ -3,7 +3,7 @@
 - گام: Bb
 - آکوردها: Gm، Bb، Eb، F، Am، Cm، Dm
 - صفحه: https://gitarking.ir/song/meysam-ebrahimi/bi-ghararam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/bi-ghararam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/meysam-ebrahimi/bi-ghararam/?transpose=0&sheet=1
 
 ```
 [بند 1]

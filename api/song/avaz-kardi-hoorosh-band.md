@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، F#m، A، ↻
 - صفحه: https://gitarking.ir/song/hoorosh-band/avaz-kardi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hoorosh-band/avaz-kardi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hoorosh-band/avaz-kardi/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Gm، Ab، Bb، Fm، Cm، Eb
 - صفحه: https://gitarking.ir/song/babak-jahanbakhsh/paeez/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-jahanbakhsh/paeez?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/babak-jahanbakhsh/paeez/?transpose=0&sheet=1
 
 ```
 [بند 1]

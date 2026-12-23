@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، C، B7، D
 - صفحه: https://gitarking.ir/song/reza-sadeghi/meshki-rang-e-eshghe/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/meshki-rang-e-eshghe?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-sadeghi/meshki-rang-e-eshghe/?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]

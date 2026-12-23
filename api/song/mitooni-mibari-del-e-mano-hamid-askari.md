@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، D#m، C#m، ↻
 - صفحه: https://gitarking.ir/song/hamid-askari/mitooni-mibari-del-e-mano/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hamid-askari/mitooni-mibari-del-e-mano?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hamid-askari/mitooni-mibari-del-e-mano/?transpose=0&sheet=1
 
 ```
 [بند 1]

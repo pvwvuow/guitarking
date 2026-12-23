@@ -3,7 +3,7 @@
 - گام: Ebm
 - آکوردها: Ebm، Abm، Bb، Db، Ab
 - صفحه: https://gitarking.ir/song/kouros/dokhtare-hamsayeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/kouros/dokhtare-hamsayeh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/kouros/dokhtare-hamsayeh/?transpose=0&sheet=1
 
 ```
 [بند ۱]

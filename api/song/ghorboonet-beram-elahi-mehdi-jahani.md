@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، F، Bb، C، Am
 - صفحه: https://gitarking.ir/song/mehdi-jahani/ghorboonet-beram-elahi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-jahani/ghorboonet-beram-elahi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-jahani/ghorboonet-beram-elahi/?transpose=0&sheet=1
 
 ```
 [بند 1]

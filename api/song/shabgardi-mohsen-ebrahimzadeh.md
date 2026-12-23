@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، C#m، Bm
 - صفحه: https://gitarking.ir/song/mohsen-ebrahimzadeh/shabgardi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohsen-ebrahimzadeh/shabgardi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohsen-ebrahimzadeh/shabgardi/?transpose=0&sheet=1
 
 ```
 [بند 1]

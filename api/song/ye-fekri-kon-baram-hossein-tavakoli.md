@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Fm، Cm، C#، Bbm، Ab، Eb، 
 - صفحه: https://gitarking.ir/song/hossein-tavakoli/ye-fekri-kon-baram/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/hossein-tavakoli/ye-fekri-kon-baram?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/hossein-tavakoli/ye-fekri-kon-baram/?transpose=0&sheet=1
 
 ```
 [بند ۱]

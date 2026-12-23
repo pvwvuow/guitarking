@@ -3,7 +3,7 @@
 - گام: C
 - آکوردها: Am، E، C، A، Dm
 - صفحه: https://gitarking.ir/song/andy/tavallod/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/andy/tavallod?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/andy/tavallod/?transpose=0&sheet=1
 
 ```
 [همخوان (بین بندها تکرار می‌شود)]

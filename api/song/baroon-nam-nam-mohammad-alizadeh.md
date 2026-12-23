@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Em، Dm، G، A
 - صفحه: https://gitarking.ir/song/mohammad-alizadeh/baroon-nam-nam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/baroon-nam-nam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohammad-alizadeh/baroon-nam-nam/?transpose=0&sheet=1
 
 ```
 [بند 1]

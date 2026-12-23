@@ -3,7 +3,7 @@
 - گام: Dm
 - آکوردها: Dm، Am، Gm، Bb، C
 - صفحه: https://gitarking.ir/song/ashvan/dobare-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ashvan/dobare-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ashvan/dobare-to/?transpose=0&sheet=1
 
 ```
 [بند 1]

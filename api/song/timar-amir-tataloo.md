@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: Bm، F#m، Em
 - صفحه: https://gitarking.ir/song/amir-tataloo/timar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-tataloo/timar?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amir-tataloo/timar/?transpose=0&sheet=1
 
 ```
 [بند 1]

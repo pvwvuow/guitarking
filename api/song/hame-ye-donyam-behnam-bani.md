@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Dm، G، F، E
 - صفحه: https://gitarking.ir/song/behnam-bani/hame-ye-donyam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behnam-bani/hame-ye-donyam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/behnam-bani/hame-ye-donyam/?transpose=0&sheet=1
 
 ```
 [بند ۱]

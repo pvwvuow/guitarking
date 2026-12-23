@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: C#، Eb، Fm، Ab، ↻
 - صفحه: https://gitarking.ir/song/arash-ap/ghogha-mikonam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/arash-ap/ghogha-mikonam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/arash-ap/ghogha-mikonam/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Ebm
 - آکوردها: Ebm، Abm، Bb7، B، C#، Bbm، F#، Bb
 - صفحه: https://gitarking.ir/song/morteza-pashaei/hamnafas/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/morteza-pashaei/hamnafas?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/morteza-pashaei/hamnafas/?transpose=0&sheet=1
 
 ```
 [بند 1]

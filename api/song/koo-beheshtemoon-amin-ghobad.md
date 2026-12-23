@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Dm، Em، Fmaj7، G، C/E، F
 - صفحه: https://gitarking.ir/song/amin-ghobad/koo-beheshtemoon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amin-ghobad/koo-beheshtemoon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amin-ghobad/koo-beheshtemoon/?transpose=0&sheet=1
 
 ```
 [اینترو]

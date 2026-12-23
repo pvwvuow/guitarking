@@ -3,7 +3,7 @@
 - گام: Eb
 - آکوردها: Eb، Bbm، Ab، C#، Cm، Fm
 - صفحه: https://gitarking.ir/song/afshin-azari/kheyli-mamnoon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/afshin-azari/kheyli-mamnoon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/afshin-azari/kheyli-mamnoon/?transpose=0&sheet=1
 
 ```
 [بند 1]

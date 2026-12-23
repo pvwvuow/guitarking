@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، Ab، Gb، Fm، ↻، Ebm
 - صفحه: https://gitarking.ir/song/ali-yasini/baad-e-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-yasini/baad-e-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-yasini/baad-e-to/?transpose=0&sheet=1
 
 ```
 [بند ۱]

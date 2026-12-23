@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، F#m، G، Em، A، D، F#
 - صفحه: https://gitarking.ir/song/seven-band/halam-kharabeh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/seven-band/halam-kharabeh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/seven-band/halam-kharabeh/?transpose=0&sheet=1
 
 ```
 [بند 1]

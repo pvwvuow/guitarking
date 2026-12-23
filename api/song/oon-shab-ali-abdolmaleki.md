@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، Em، D، Am، C، ↻، G
 - صفحه: https://gitarking.ir/song/ali-abdolmaleki/oon-shab/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-abdolmaleki/oon-shab?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-abdolmaleki/oon-shab/?transpose=0&sheet=1
 
 ```
 [همخوان]

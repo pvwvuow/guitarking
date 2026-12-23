@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Dm، Bb، C، A
 - صفحه: https://gitarking.ir/song/sattar/hamsafar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/sattar/hamsafar?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/sattar/hamsafar/?transpose=0&sheet=1
 
 ```
 [همخوان]

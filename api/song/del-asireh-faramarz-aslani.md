@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Dm، G، F، E، C
 - صفحه: https://gitarking.ir/song/faramarz-aslani/del-asireh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/faramarz-aslani/del-asireh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/faramarz-aslani/del-asireh/?transpose=0&sheet=1
 
 ```
 [بند ۱ (در پایان تکرار می‌شود)]

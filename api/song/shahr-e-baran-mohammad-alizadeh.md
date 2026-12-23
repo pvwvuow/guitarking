@@ -3,7 +3,7 @@
 - گام: C
 - آکوردها: Dm، C، Gm، Am، F، Bb
 - صفحه: https://gitarking.ir/song/mohammad-alizadeh/shahr-e-baran/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mohammad-alizadeh/shahr-e-baran?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mohammad-alizadeh/shahr-e-baran/?transpose=0&sheet=1
 
 ```
 [بند 1]

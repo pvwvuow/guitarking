@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، D#m، B، C#، ↻
 - صفحه: https://gitarking.ir/song/meysam-ebrahimi/navazesh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/navazesh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/meysam-ebrahimi/navazesh/?transpose=0&sheet=1
 
 ```
 [بند 1]

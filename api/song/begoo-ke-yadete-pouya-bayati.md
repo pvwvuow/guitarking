@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Em، Bm، Am، C، D
 - صفحه: https://gitarking.ir/song/pouya-bayati/begoo-ke-yadete/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/pouya-bayati/begoo-ke-yadete?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/pouya-bayati/begoo-ke-yadete/?transpose=0&sheet=1
 
 ```
 [بند ۱]

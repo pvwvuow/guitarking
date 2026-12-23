@@ -3,7 +3,7 @@
 - گام: Bbm
 - آکوردها: Bbm، Fm، Ab، F#، D#m
 - صفحه: https://gitarking.ir/song/masih-arash/khab-e-khoob/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masih-arash/khab-e-khoob?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/masih-arash/khab-e-khoob/?transpose=0&sheet=1
 
 ```
 [بند 1]

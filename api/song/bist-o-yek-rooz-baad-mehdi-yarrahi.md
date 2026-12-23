@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Bm، G، Am، D، C
 - صفحه: https://gitarking.ir/song/mehdi-yarrahi/bist-o-yek-rooz-baad/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/bist-o-yek-rooz-baad?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yarrahi/bist-o-yek-rooz-baad/?transpose=0&sheet=1
 
 ```
 [بند 1]

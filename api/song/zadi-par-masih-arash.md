@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، Em، Dm
 - صفحه: https://gitarking.ir/song/masih-arash/zadi-par/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masih-arash/zadi-par?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/masih-arash/zadi-par/?transpose=0&sheet=1
 
 ```
 [بند ۱]

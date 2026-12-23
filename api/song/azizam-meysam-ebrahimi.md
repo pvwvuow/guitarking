@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، Bbm، C، C#، Cm، Eb، Ab، ↻
 - صفحه: https://gitarking.ir/song/meysam-ebrahimi/azizam/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/azizam?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/meysam-ebrahimi/azizam/?transpose=0&sheet=1
 
 ```
 [بند 1]

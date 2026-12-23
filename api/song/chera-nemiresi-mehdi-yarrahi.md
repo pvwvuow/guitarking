@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: D#m، G#m، B، E، C#m، D#، C#
 - صفحه: https://gitarking.ir/song/mehdi-yarrahi/chera-nemiresi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/chera-nemiresi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yarrahi/chera-nemiresi/?transpose=0&sheet=1
 
 ```
 [بند 1]

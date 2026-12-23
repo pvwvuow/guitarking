@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: C#m، G#m، E، F#، B، Eb
 - صفحه: https://gitarking.ir/song/mehdi-yarrahi/nafas/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/nafas?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yarrahi/nafas/?transpose=0&sheet=1
 
 ```
 [بند 1]

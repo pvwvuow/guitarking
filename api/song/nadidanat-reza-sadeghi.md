@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، E، C#m، F#، D، A، C#، Bm، ↻
 - صفحه: https://gitarking.ir/song/reza-sadeghi/nadidanat/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-sadeghi/nadidanat?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-sadeghi/nadidanat/?transpose=0&sheet=1
 
 ```
 [بند 1]

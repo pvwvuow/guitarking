@@ -3,7 +3,7 @@
 - گام: F#
 - آکوردها: Bm، Em، G، F#، F#m، A
 - صفحه: https://gitarking.ir/song/amirali/khoone-kharab/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirali/khoone-kharab?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amirali/khoone-kharab/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، G، F، E
 - صفحه: https://gitarking.ir/song/amin-rostami/zendegi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amin-rostami/zendegi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amin-rostami/zendegi/?transpose=0&sheet=1
 
 ```
 [بند 1]

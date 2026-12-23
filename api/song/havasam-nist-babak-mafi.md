@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Em، F، Am، G، Dm، A، ↻
 - صفحه: https://gitarking.ir/song/babak-mafi/havasam-nist/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/babak-mafi/havasam-nist?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/babak-mafi/havasam-nist/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، G#m، F#، C#m، E
 - صفحه: https://gitarking.ir/song/leila-forouhar/del-ey-del/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/leila-forouhar/del-ey-del?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/leila-forouhar/del-ey-del/?transpose=0&sheet=1
 
 ```
 [همخوان]

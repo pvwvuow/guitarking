@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، F، Cm، Dm
 - صفحه: https://gitarking.ir/song/ali-yasini/in-rooza/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-yasini/in-rooza?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-yasini/in-rooza/?transpose=0&sheet=1
 
 ```
 [بند 1]

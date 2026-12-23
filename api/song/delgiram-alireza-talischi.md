@@ -3,7 +3,7 @@
 - گام: A#
 - آکوردها: Dm، F، Gm، C، A#، Am
 - صفحه: https://gitarking.ir/song/alireza-talischi/delgiram/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-talischi/delgiram?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/alireza-talischi/delgiram/?transpose=0&sheet=1
 
 ```
 [بند 1]

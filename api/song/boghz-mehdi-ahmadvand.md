@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Fm، C، C#m، Eb، C#، Bbm
 - صفحه: https://gitarking.ir/song/mehdi-ahmadvand/boghz/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/boghz?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-ahmadvand/boghz/?transpose=0&sheet=1
 
 ```
 [بند 1]

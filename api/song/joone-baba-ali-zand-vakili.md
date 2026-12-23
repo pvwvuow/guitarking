@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Cm، Ab، Fm7، Bb7، Eb، Fm، Bb، Gm7
 - صفحه: https://gitarking.ir/song/ali-zand-vakili/joone-baba/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ali-zand-vakili/joone-baba?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ali-zand-vakili/joone-baba/?transpose=0&sheet=1
 
 ```
 [اینترو]

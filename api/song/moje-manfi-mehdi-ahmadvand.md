@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: D، Bm، C، Am، Em
 - صفحه: https://gitarking.ir/song/mehdi-ahmadvand/moje-manfi/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-ahmadvand/moje-manfi?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-ahmadvand/moje-manfi/?transpose=0&sheet=1
 
 ```
 [بند 1]

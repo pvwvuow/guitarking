@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Fm، Gm، Ab، C، Bb، Eb، ↻
 - صفحه: https://gitarking.ir/song/behnam-bani/ashegham-karde/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behnam-bani/ashegham-karde?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/behnam-bani/ashegham-karde/?transpose=0&sheet=1
 
 ```
 [بند ۱]

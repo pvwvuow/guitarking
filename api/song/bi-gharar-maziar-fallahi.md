@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: —
 - صفحه: https://gitarking.ir/song/maziar-fallahi/bi-gharar/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/maziar-fallahi/bi-gharar?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/maziar-fallahi/bi-gharar/?transpose=0&sheet=1
 
 ```
 [ملودی (TAB)]

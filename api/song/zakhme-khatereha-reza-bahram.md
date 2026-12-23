@@ -3,7 +3,7 @@
 - گام: G#m
 - آکوردها: G#m، D#، C#m، E، C#m7، D#7، G#7، G#m7، F#، D#m
 - صفحه: https://gitarking.ir/song/reza-bahram/zakhme-khatereha/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/reza-bahram/zakhme-khatereha?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/reza-bahram/zakhme-khatereha/?transpose=0&sheet=1
 
 ```
 [اینترو]

@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، Ab، Bbm، F#، Ebm
 - صفحه: https://gitarking.ir/song/amin-habibi/bikhab/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amin-habibi/bikhab?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amin-habibi/bikhab/?transpose=0&sheet=1
 
 ```
 [بند 1]

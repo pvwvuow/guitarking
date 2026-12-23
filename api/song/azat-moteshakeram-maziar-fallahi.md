@@ -3,7 +3,7 @@
 - گام: Em
 - آکوردها: Em، Am، D، C، G، Bm
 - صفحه: https://gitarking.ir/song/maziar-fallahi/azat-moteshakeram/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/maziar-fallahi/azat-moteshakeram?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/maziar-fallahi/azat-moteshakeram/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Eb، Gm، Bb، Fm، Ab، ↻
 - صفحه: https://gitarking.ir/song/farzad-farzin/chera-to/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farzad-farzin/chera-to?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/farzad-farzin/chera-to/?transpose=0&sheet=1
 
 ```
 [بند 1]

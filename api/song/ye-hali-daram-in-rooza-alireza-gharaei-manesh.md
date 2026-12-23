@@ -3,7 +3,7 @@
 - گام: A#m
 - آکوردها: A#m، Ab، F#، Fm، D#m، ↻
 - صفحه: https://gitarking.ir/song/alireza-gharaei-manesh/ye-hali-daram-in-rooza/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/alireza-gharaei-manesh/ye-hali-daram-in-rooza?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/alireza-gharaei-manesh/ye-hali-daram-in-rooza/?transpose=0&sheet=1
 
 ```
 [بند 1]

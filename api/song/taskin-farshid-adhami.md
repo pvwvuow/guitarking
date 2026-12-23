@@ -3,7 +3,7 @@
 - گام: Fm
 - آکوردها: Fm، D#m، F#، Bbm، Ab، C#
 - صفحه: https://gitarking.ir/song/farshid-adhami/taskin/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/farshid-adhami/taskin?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/farshid-adhami/taskin/?transpose=0&sheet=1
 
 ```
 [بند 1]

@@ -3,7 +3,7 @@
 - گام: D#m
 - آکوردها: D#m، G#m، B، Bbm، C#، 
 - صفحه: https://gitarking.ir/song/meysam-ebrahimi/aroosak/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/aroosak?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/meysam-ebrahimi/aroosak/?transpose=0&sheet=1
 
 ```
 [برگه]

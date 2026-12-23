@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، A7، Dm، F، Bb، G، Em، E، ↻
 - صفحه: https://gitarking.ir/song/siamak-abbasi/eshghe-door/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/siamak-abbasi/eshghe-door?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/siamak-abbasi/eshghe-door/?transpose=0&sheet=1
 
 ```
 [بند 1]

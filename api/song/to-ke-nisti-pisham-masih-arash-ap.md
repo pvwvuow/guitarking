@@ -3,7 +3,7 @@
 - گام: Gm
 - آکوردها: Gm، Eb، F، Dm، Cm، ↻
 - صفحه: https://gitarking.ir/song/masih-arash-ap/to-ke-nisti-pisham/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/masih-arash-ap/to-ke-nisti-pisham?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/masih-arash-ap/to-ke-nisti-pisham/?transpose=0&sheet=1
 
 ```
 [بند 1]

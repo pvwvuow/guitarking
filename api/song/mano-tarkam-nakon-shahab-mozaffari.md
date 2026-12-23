@@ -3,7 +3,7 @@
 - گام: F#m
 - آکوردها: F#m، D، E، C#m
 - صفحه: https://gitarking.ir/song/shahab-mozaffari/mano-tarkam-nakon/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/shahab-mozaffari/mano-tarkam-nakon?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/shahab-mozaffari/mano-tarkam-nakon/?transpose=0&sheet=1
 
 ```
 [بند 1]

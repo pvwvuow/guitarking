@@ -3,7 +3,7 @@
 - گام: Cm
 - آکوردها: Cm، Gm، Fm، Bb، Eb، C، ↻
 - صفحه: https://gitarking.ir/song/behnam-safavi/che-hal-khoobie/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/behnam-safavi/che-hal-khoobie?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/behnam-safavi/che-hal-khoobie/?transpose=0&sheet=1
 
 ```
 [بند 1]

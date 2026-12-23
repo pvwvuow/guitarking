@@ -3,7 +3,7 @@
 - گام: F#
 - آکوردها: G#m، F#، E، B، Bbm، D#m، C#m
 - صفحه: https://gitarking.ir/song/meysam-ebrahimi/alaghe/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/meysam-ebrahimi/alaghe?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/meysam-ebrahimi/alaghe/?transpose=0&sheet=1
 
 ```
 [بند 1]

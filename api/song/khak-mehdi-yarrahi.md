@@ -3,7 +3,7 @@
 - گام: Bm
 - آکوردها: Bm، Em، G، F#، A، D، ↻
 - صفحه: https://gitarking.ir/song/mehdi-yarrahi/khak/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/mehdi-yarrahi/khak?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/mehdi-yarrahi/khak/?transpose=0&sheet=1
 
 ```
 [بند 1]

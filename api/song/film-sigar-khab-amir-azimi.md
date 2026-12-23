@@ -3,7 +3,7 @@
 - گام: A#m
 - آکوردها: A#m، G#m، B، D#m
 - صفحه: https://gitarking.ir/song/amir-azimi/film-sigar-khab/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amir-azimi/film-sigar-khab?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amir-azimi/film-sigar-khab/?transpose=0&sheet=1
 
 ```
 [بند 1]

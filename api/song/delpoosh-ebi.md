@@ -3,7 +3,7 @@
 - گام: Am
 - آکوردها: Am، F، E، G، F7، Dm، ↻
 - صفحه: https://gitarking.ir/song/ebi/delpoosh/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/ebi/delpoosh?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/ebi/delpoosh/?transpose=0&sheet=1
 
 ```
 [بند 1]

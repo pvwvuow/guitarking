@@ -3,7 +3,7 @@
 - گام: A#m
 - آکوردها: A#m، F#، G#، D#m، F، Fm
 - صفحه: https://gitarking.ir/song/amirabbas-golab/setayesh-2/
-- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/#/song/amirabbas-golab/setayesh-2?transpose=0&sheet=1
+- ساخت برگه A4 در مرورگر (متن کامل + آکورد): https://gitarking.ir/song/amirabbas-golab/setayesh-2/?transpose=0&sheet=1
 
 ```
 [بند 1]
