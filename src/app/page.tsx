@@ -50,6 +50,8 @@ import { getPost } from "@/lib/posts";
 import { Button } from "@/components/ui/button";
 import { SONGS_META as SONGS, FEATURED_SLUG, getSongMeta as getSong, resolveSlug, type SongMeta } from "@/lib/songs-meta";
 import { songPath, slugForPath } from "@/lib/song-paths";
+import { gkGo, goSong, goArtist, songUrl, artistUrl } from "@/lib/nav";
+import { ARTIST_PROFILES } from "@/lib/artists";
 import { featuredForWeek, type FeaturedPick } from "@/lib/featured";
 import type { SongEntry } from "@/lib/songs";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
@@ -143,8 +145,8 @@ const CHORD_CATS: { id: string; fa: string; en: string; test: (s: SongMeta) => b
    it which view to show without a server. pushState does not fire
    hashchange, so dispatch it for the router/analytics listeners. */
 function goHomeClean() {
-  if (window.location.hash) {
-    window.history.pushState(null, "", window.location.pathname + window.location.search);
+  if (window.location.hash || window.location.pathname !== "/") {
+    window.history.pushState(null, "", "/");
     window.dispatchEvent(new Event("hashchange"));
   }
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -320,6 +322,26 @@ export default function Home() {
   useEffect(() => {
     const apply = () => {
       let h = window.location.hash;
+      /* Clean canonical paths (SEO): /song/<artist>/<title>/ and
+         /artist/<slug>/ are final URLs — the static page at that
+         path IS the app shell with unique title/meta/canonical. */
+      const pn = window.location.pathname;
+      let pm: RegExpMatchArray | null;
+      if (!h && (pm = pn.match(/^\/song\/([\w-]+(?:\/[\w-]+)?)\/?$/))) {
+        const resolved = pm[1].includes("/") ? (slugForPath(pm[1]) ?? "") : resolveSlug(pm[1]);
+        if (resolved && getSong(resolved)) {
+          if (songPath(resolved) !== pm[1]) window.history.replaceState(null, "", `/song/${songPath(resolved)}/${window.location.search}`);
+          setView(`song:${resolved}`); setMounted(true); return;
+        }
+        setView("/notfound:song"); setMounted(true); return;
+      }
+      if (!h && (pm = pn.match(/^\/artist\/([\w-]+)\/?$/))) {
+        const name = Object.keys(ARTIST_PROFILES).find((n) => ARTIST_PROFILES[n].slug === pm![1]);
+        if (name && groupByArtist(SONGS).some((g) => g.name === name)) { setView(`artist:${name}`); setMounted(true); return; }
+        setView("/notfound:artist"); setMounted(true); return;
+      }
+      if (!h && /^\/(songs|artists|categories|category)(\/|$)/.test(pn)) { setView("/chords"); setMounted(true); return; }
+      if (!h && pn === "/sources/") { setView("/sources"); setMounted(true); return; }
       /* legacy home links (/#top) land on the clean home URL */
       const wasTop = h === "#top";
       if (wasTop) {
@@ -333,9 +355,10 @@ export default function Home() {
            slugs (title-artist and opaque archive codes) canonicalise */
         const resolved = m[1].includes("/") ? (slugForPath(m[1]) ?? "") : resolveSlug(m[1]);
         if (resolved && getSong(resolved) && songPath(resolved) !== m[1]) {
-          window.history.replaceState(null, "", `#/song/${songPath(resolved)}${m[2] ?? ""}`);
+          window.history.replaceState(null, "", `/song/${songPath(resolved)}/${(m[2] ?? "").replace("?", "?")}`);
           h = window.location.hash;
         }
+        if (resolved && getSong(resolved)) window.history.replaceState(null, "", `/song/${songPath(resolved)}/${m[2] ?? ""}`);
         v = resolved && getSong(resolved) ? `song:${resolved}` : "/notfound:song";
       } else if ((m = h.match(/^#\/post\/([\w-]+)$/))) {
         v = getPost(m[1]) ? `post:${m[1]}` : "/notfound:post";
@@ -345,7 +368,8 @@ export default function Home() {
         /* old combined-credit artist links land on the first singer */
         const resolved = primaryArtist(name);
         if (resolved !== name)
-          window.history.replaceState(null, "", `#/artist/${encodeURIComponent(resolved)}`);
+          window.history.replaceState(null, "", artistUrl(resolved));
+        if (groupByArtist(SONGS).some((g) => g.name === resolved)) window.history.replaceState(null, "", artistUrl(resolved));
         v = groupByArtist(SONGS).some((g) => g.name === resolved)
           ? `artist:${resolved}`
           : "/notfound:artist";
@@ -388,7 +412,8 @@ export default function Home() {
     };
     apply();
     window.addEventListener("hashchange", apply);
-    return () => window.removeEventListener("hashchange", apply);
+    window.addEventListener("popstate", apply);
+    return () => { window.removeEventListener("hashchange", apply); window.removeEventListener("popstate", apply); };
   }, []);
 
   useEffect(() => {
@@ -551,32 +576,32 @@ export default function Home() {
 
   const openSong = useCallback((slug: string) => {
     setRecent(prev=>{const n=[slug,...prev.filter(x=>x!==slug)].slice(0,10);localStorage.setItem("gk-recent",JSON.stringify(n));return n;});
-    window.location.hash = `#/song/${songPath(slug)}`;
+    goSong(slug);
   }, []);
 
   const openPost = useCallback((slug: string) => {
-    window.location.hash = `#/post/${slug}`;
+    gkGo(`/#/post/${slug}`);
   }, []);
 
   const openArtist = useCallback((name: string) => {
-    window.location.hash = `#/artist/${encodeURIComponent(primaryArtist(name))}`;
+    goArtist(name);
   }, []);
 
   const openGenre = useCallback((g: string) => {
     setGenre((GENRES as readonly string[]).includes(g) ? (g as (typeof GENRES)[number]) : "همه");
     setChordsCat(g === "پاپ" ? "pop" : g === "فولک" ? "folk" : g === "راک" ? "rock" : "all");
     setChordsShown(24);
-    window.location.hash = "#/chords";
+    gkGo("/#/chords");
   }, []);
 
   const openKey = useCallback((key: string) => {
     setGenre("همه"); setQuery(key); setSearchShown(12);
-    window.location.hash = "#/search";
+    gkGo("/#/search");
   }, []);
 
   const openLibrary = useCallback((filter: string) => {
     setLibFilter(filter); setOpenFolderId(null);
-    window.location.hash = "#/library";
+    gkGo("/#/library");
   }, []);
 
   const goHome = useCallback(() => { goHomeClean(); }, []);
@@ -587,12 +612,12 @@ export default function Home() {
   }, []);
 
   const goBlog = useCallback(() => {
-    window.location.hash = "#/blog";
+    gkGo("/#/blog");
   }, []);
 
   const goArtists = useCallback(() => {
     /* the artists index lives inside the blog now */
-    window.location.hash = "#/blog";
+    gkGo("/#/blog");
   }, []);
 
   useEffect(() => {
@@ -613,7 +638,7 @@ export default function Home() {
       else if (inSong) return; /* song page owns Space/arrows/J/L/M/+/- */
       else if (e.key.toLowerCase() === "t") toggleTheme();
       else if (e.key.toLowerCase() === "h") goHomeClean();
-      else if (e.key.toLowerCase() === "l") window.location.hash = "#/library";
+      else if (e.key.toLowerCase() === "l") gkGo("/#/library");
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -775,7 +800,7 @@ export default function Home() {
               onLike={() => toggleLike(song.slug)}
               onBack={() => {
                 setGenre("همه"); setChordsShown(24); setChordsCat("all");
-                window.location.hash = "#/chords";
+                gkGo("/#/chords");
               }}
               onOpenGenre={openGenre}
               onPlayDemo={loadDemo}
@@ -1189,7 +1214,7 @@ function SongRow({song,liked,onLike,onOpen,onOpenArtist}:{song:SongMeta;liked:bo
   const enMode=useEnNames(); const en=enMode?homeEn(song):null;
   return <div draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="group flex cursor-grab items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
     <button onClick={onOpen} aria-label={tx(enMode,`باز کردن آکورد ${song.title}`,`Open ${homeEn(song).title} chord(s)`)} className="relative shrink-0"><Poster song={song} className="h-12 w-12 rounded object-cover"/></button>
-    <span className="min-w-0 flex-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} onClick={()=>onOpenArtist?onOpenArtist(primaryArtist(song.artist)):(window.location.hash=`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`)} className={(en?"font-magazine-artist text-[10px] font-bold ":"text-xs font-bold ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{en?en.artist:song.artist}</button><button onClick={onOpen} className={(en?"font-magazine text-[17px] ":"")+"block max-w-full truncate text-start font-bold leading-6 transition hover:text-primary"}>{en?en.title:song.title}</button></span>
+    <span className="min-w-0 flex-1"><a href={artistUrl(song.artist)} draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} onClick={(e)=>{e.preventDefault();onOpenArtist?onOpenArtist(primaryArtist(song.artist)):goArtist(song.artist);}} className={(en?"font-magazine-artist text-[10px] font-bold ":"text-xs font-bold ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{en?en.artist:song.artist}</a><a href={songUrl(song.slug)} onClick={(e)=>{e.preventDefault();onOpen();}} className={(en?"font-magazine text-[17px] ":"")+"block max-w-full truncate text-start font-bold leading-6 transition hover:text-primary"}>{en?en.title:song.title}</a></span>
     <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">{song.key}</span>
     <button onClick={onLike} aria-label={liked?tx(enMode,`حذف ${song.title} از پسندیده‌ها`,`Remove ${homeEn(song).title} from liked songs`):tx(enMode,`پسندیدن ${song.title}`,`Like ${homeEn(song).title}`)} aria-pressed={liked} className="flex h-11 w-11 items-center justify-center"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-muted-foreground opacity-0 group-hover:opacity-100")}/></button>
   </div>;

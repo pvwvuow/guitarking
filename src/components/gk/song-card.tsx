@@ -10,6 +10,7 @@ import { setGkDrag } from "@/lib/library";
 import { homeEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
 import { tx, dateEn } from "@/lib/ui-text";
+import { songUrl, artistUrl, goArtist } from "@/lib/nav";
 
 /* Poster with graceful fallback (initial letter on brand gradient) */
 export function Poster({
@@ -55,9 +56,9 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
   const en = enMode ? homeEn(song) : null;
   return (
     <div draggable title={tx(enMode, "بکش و بنداز تو کتابخانه یا پوشه", "Drag into your library or a playlist")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} style={{ transitionDelay: `${delay}s` }} className="group rv relative flex cursor-grab flex-col active:cursor-grabbing">
-    <button
-      type="button"
-      onClick={onOpen}
+    <a
+      href={songUrl(song.slug)}
+      onClick={(e)=>{e.preventDefault();onOpen();}}
       className="block w-full text-center"
       aria-label={en ? `View chords for ${en.title} by ${en.artist}` : `دیدن اکورد ${song.title} از ${song.artist}`}
     >
@@ -90,13 +91,13 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
         </div>
 
       </div>
-    </button>
+    </a>
     <p className="flex justify-center px-1 pt-3 text-center" dir={en ? "ltr" : "rtl"}>
-      <button type="button" draggable title={tx(enMode, "بکش و بنداز تو کتابخانه", "Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})}
-        onClick={()=>onOpenArtist?onOpenArtist(primaryArtist(song.artist)):(window.location.hash=`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`)}
-        className={(en ? "font-magazine-artist text-[10px] font-bold" : "text-xs") + " w-full text-center text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline"}>{en ? en.artist : song.artist}</button>
+      <a href={artistUrl(song.artist)} draggable title={tx(enMode, "بکش و بنداز تو کتابخانه", "Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})}
+        onClick={(e)=>{e.preventDefault();onOpenArtist?onOpenArtist(primaryArtist(song.artist)):goArtist(song.artist);}}
+        className={(en ? "font-magazine-artist text-[10px] font-bold" : "text-xs") + " w-full text-center text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline"}>{en ? en.artist : song.artist}</a>
     </p>
-    <button type="button" onClick={onOpen} dir={en ? "ltr" : "rtl"} className="px-1 text-center"><h3 className={(en ? "font-magazine font-extrabold text-[19px]" : "font-extrabold text-[17px]") + " w-full text-center leading-7 line-clamp-1 group-hover:text-primary transition-colors"}>{en ? en.title : song.title}</h3></button>
+    <a href={songUrl(song.slug)} onClick={(e)=>{e.preventDefault();onOpen();}} dir={en ? "ltr" : "rtl"} className="px-1 text-center"><h3 className={(en ? "font-magazine font-extrabold text-[19px]" : "font-extrabold text-[17px]") + " w-full text-center leading-7 line-clamp-1 group-hover:text-primary transition-colors"}>{en ? en.title : song.title}</h3></a>
     {onLike&&<button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} aria-pressed={!!liked} onClick={onLike} className="absolute end-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/45 backdrop-blur transition hover:scale-110"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-white")}/></button>}
     </div>
   );

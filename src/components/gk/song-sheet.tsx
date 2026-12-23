@@ -601,7 +601,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
      (no stored sheet image per song/transpose) */
   const autoSheetRef = useRef(false);
   useEffect(() => {
-    const q = window.location.hash.split("?")[1];
+    const q = window.location.search.slice(1) || window.location.hash.split("?")[1];
     if (!q) return;
     const params = new URLSearchParams(q);
     const tr = Number(params.get("transpose"));

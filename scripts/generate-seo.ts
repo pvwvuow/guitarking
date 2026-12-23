@@ -71,7 +71,7 @@ const enOf = (s: SongEntry) => EN_NAMES[s.slug] ?? { title: s.title, artist: art
 /* A4 sheet is generated ON DEMAND in the browser from song data
    (Mohammad 2026-12-18: no stored sheet image per song/transpose). */
 const sheetUrl = (slug: string, semi = 0) =>
-  `${BASE}/#/song/${songPath(slug)}?transpose=${semi}&sheet=1`;
+  `${BASE}/song/${songPath(slug)}/?transpose=${semi}&sheet=1`;
 /* On-demand A4 sheet image (Cloudflare Worker, deployed 2026-12-18):
    AI fetches this SVG and sends it to the user; nothing stored. */
 const SHEET_WORKER = "https://guitarking-sheet.pvwvuow.workers.dev";
@@ -176,7 +176,7 @@ function songJson(s: SongEntry, semi = 0) {
     chords: songChords(s).map((c) => transposeChord(c, semi)),
     credit: s.credit?.name ?? null,
     url: `${BASE}/song/${songPath(s.slug)}/`,
-    appUrl: `${BASE}/#/song/${songPath(s.slug)}`,
+    appUrl: `${BASE}/song/${songPath(s.slug)}/`,
     artistUrl: `${BASE}/artist/${a.slug}/`,
     artistUrls: artistsOf(s).map((x) => `${BASE}/artist/${x.slug}/`),
     sheet: sheetUrl(s.slug, semi), sheetImage: sheetImageUrl(s.slug, semi),
@@ -232,42 +232,34 @@ img.poster{width:180px;border-radius:14px}li{margin:6px 0}code{direction:ltr;uni
 @media (prefers-reduced-motion:reduce){.gk-loading-bar i{animation:none;width:100%}}
 `;
 
+const SHELL = readFileSync(join(OUT, "index.html"), "utf8");
 function page(opts: {
   title: string; desc: string; canonical: string; body: string;
   jsonld: object; keywords?: string; image?: string; ogType?: string;
-  appRedirect?: string; appLabel?: string;
+  appRedirect?: string; appLabel?: string; redirectTo?: string;
 }): string {
-  const appUrl = opts.appRedirect ? `${BASE}/${opts.appRedirect}` : "";
-  const loading = opts.appRedirect ? `<div class="gk-loading" role="status" aria-live="polite"><div class="gk-loading-inner"><img src="${BASE}/emblem.png" alt="گیتارکینگ"><div class="gk-loading-title">گیتارکینگ</div><div class="gk-loading-bar" aria-hidden="true"><i></i></div><div class="gk-loading-sub">${esc(opts.appLabel ?? "در حال باز کردن صفحه در گیتارکینگ…")}</div><a href="${appUrl}">ورود به گیتارکینگ</a></div></div><script>(function(){var u=${JSON.stringify(appUrl)};var t=new URLSearchParams(location.search).get("transpose");if(t&&u.indexOf("#/song/")>-1)u+="?transpose="+encodeURIComponent(t);setTimeout(function(){location.replace(u)},700);})();</script>` : "";
-  return `<!doctype html>
-<html lang="fa" dir="rtl"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="${STATIC_CSP}">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(opts.title)}</title>
-<meta name="description" content="${esc(opts.desc)}">
-<link rel="canonical" href="${opts.canonical}">
-<link rel="alternate" hreflang="fa-IR" href="${opts.canonical}">
-<link rel="alternate" hreflang="x-default" href="${opts.canonical}">
-<meta property="og:type" content="${opts.ogType ?? "website"}"><meta property="og:title" content="${esc(opts.title)}">
-<meta property="og:description" content="${esc(opts.desc)}"><meta property="og:url" content="${opts.canonical}">
-${opts.image ? `<meta property="og:image" content="${opts.image}">` : ""}
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(opts.title)}">
-<meta name="twitter:description" content="${esc(opts.desc)}">
-${opts.image ? `<meta name="twitter:image" content="${opts.image}"><meta property="og:image:alt" content="${esc(opts.title)}">` : ""}
-<meta property="og:site_name" content="GuitarKing — گیتارکینگ">
-<meta property="og:locale" content="fa_IR">
-<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-<meta name="theme-color" content="#0a0a0a">
-<link rel="icon" href="${BASE}/favicon.svg" type="image/svg+xml" sizes="any">
-<link rel="apple-touch-icon" href="${BASE}/emblem.png">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
-<style>${CSS}</style>
-<script type="application/ld+json">${JSON.stringify(opts.jsonld)}</script>${ANALYTICS_SNIPPET}
-</head><body>${loading}<main>${opts.body}
-<footer class="meta"><hr><a href="${BASE}/">گیتارکینگ</a> — مرجع آکورد گیتار آهنگ‌های فارسی</footer>
-</main></body></html>`;
+  /* SEO final-URL pages (2026-12-23): the static page IS the app
+     shell at its canonical clean URL — unique title/meta/canonical/
+     JSON-LD in the initial HTML, full prerender in <noscript> for
+     crawlers/no-JS, and the app hydrates in place reading the
+     pathname. No JS redirect to a hash route (Google treats the
+     fragment as the homepage, which buried every song page). */
+  if (opts.redirectTo) {
+    return `<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>${esc(opts.title)}</title><meta name="description" content="${esc(opts.desc)}"><link rel="canonical" href="${opts.canonical}"><meta name="robots" content="noindex,follow"><script>location.replace(${JSON.stringify(opts.redirectTo)}+location.search)</script></head><body><main>${opts.body}</main></body></html>`;
+  }
+  let html = SHELL;
+  html = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(opts.title)}</title>`);
+  html = html.replace(/<meta name="description" content="[^"]*"\/>/, `<meta name="description" content="${esc(opts.desc)}"/>`);
+  html = html.replace(/<link rel="canonical" href="[^"]*"\/>/, `<link rel="canonical" href="${opts.canonical}"/>`);
+  if (!html.includes('rel="canonical"'))
+    html = html.replace("</head>", `<link rel="canonical" href="${opts.canonical}"/></head>`);
+  html = html.replace(/<meta property="og:title" content="[^"]*"\/>/, `<meta property="og:title" content="${esc(opts.title)}"/>`);
+  html = html.replace(/<meta property="og:description" content="[^"]*"\/>/, `<meta property="og:description" content="${esc(opts.desc)}"/>`);
+  html = html.replace(/<meta property="og:url" content="[^"]*"\/>/, `<meta property="og:url" content="${opts.canonical}"/>`);
+  if (opts.image) html = html.replace(/<meta property="og:image" content="[^"]*"\/>/, `<meta property="og:image" content="${opts.image}"/>`);
+  const seo = `<script type="application/ld+json">${JSON.stringify(opts.jsonld)}</script><noscript><main>${opts.body}<footer><a href="${BASE}/">گیتارکینگ</a> — مرجع آکورد گیتار آهنگ‌های فارسی</footer></main></noscript>`;
+  html = html.replace("</body>", `${seo}</body>`);
+  return html;
 }
 
 let songPages = 0;
@@ -301,7 +293,7 @@ for (const s of SONGS) {
 <p class="meta">گام: <code>${esc(s.key)}</code>${s.tempo ? ` · تمپو: ${s.tempo}` : ""} · ژانر: ${esc(s.genre)} · سطح: ${esc(s.difficulty)} · آکوردها: <code>${esc(songChords(s).join(" – "))}</code></p>
 <img class="poster" src="${BASE}/${esc(s.poster)}" alt="پوستر آهنگ ${esc(s.title)} از ${esc(s.artist)}" width="180" height="180" fetchpriority="high">
 <p>${esc(s.description)}</p>
-<a class="btn" href="${BASE}/#/song/${songPath(s.slug)}">پخش و آکورد هم‌زمان در گیتارکینگ</a>
+<a class="btn" href="${BASE}/song/${songPath(s.slug)}/">پخش و آکورد هم‌زمان در گیتارکینگ</a>
 <div class="sheet">${sectionsHtml}</div>
 ${s.credit ? `<p class="meta">منبع برگه آکورد: ${esc(s.credit.name)}</p>` : ""}
 <h2>تغییر گام (ترنسپوز)</h2>
@@ -381,7 +373,7 @@ for (const [oldSlug, newSlug] of Object.entries(SLUG_ALIASES)) {
     title: `آکورد آهنگ ${s.title} از ${s.artist} | گیتارکینگ`,
     desc: `آکورد گیتار آهنگ «${s.title}» از ${s.artist} در گیتارکینگ.`,
     canonical: `${BASE}/song/${songPath(newSlug)}/`,
-    appRedirect: `#/song/${songPath(newSlug)}`, appLabel: `در حال باز کردن آکورد «${s.title}» از ${s.artist}…`,
+    redirectTo: `${BASE}/song/${songPath(newSlug)}/`,
     body: `<h1>آکورد آهنگ ${esc(s.title)} از ${esc(s.artist)}</h1><p>این آهنگ به نشانی تازه منتقل شده است: <a href="${BASE}/song/${songPath(newSlug)}/">آکورد آهنگ ${esc(s.title)} از ${esc(s.artist)}</a></p>`,
     jsonld: { "@context": "https://schema.org", "@type": "MusicRecording", name: s.title, url: `${BASE}/song/${songPath(newSlug)}/` },
   }));
@@ -410,7 +402,7 @@ for (const s of SONGS) {
     title: `آکورد آهنگ ${s.title} از ${s.artist} | گیتارکینگ`,
     desc: `آکورد گیتار آهنگ «${s.title}» از ${s.artist} در گیتارکینگ.`,
     canonical: `${BASE}/song/${songPath(s.slug)}/`,
-    appRedirect: `#/song/${songPath(s.slug)}`, appLabel: `در حال باز کردن آکورد «${s.title}» از ${s.artist}…`,
+    redirectTo: `${BASE}/song/${songPath(s.slug)}/`,
     body: `<h1>آکورد آهنگ ${esc(s.title)} از ${esc(s.artist)}</h1><p>این آهنگ به نشانی تازه منتقل شده است: <a href="${BASE}/song/${songPath(s.slug)}/">آکورد آهنگ ${esc(s.title)} از ${esc(s.artist)}</a></p>`,
     jsonld: { "@context": "https://schema.org", "@type": "MusicRecording", name: s.title, url: `${BASE}/song/${songPath(s.slug)}/` },
   }));
@@ -428,7 +420,7 @@ for (const a of artists.values()) {
 <nav class="meta" aria-label="breadcrumb"><a href="${BASE}/">گیتارکینگ</a> ← <a href="${BASE}/artists/">خواننده‌ها</a> ← ${esc(a.name)}</nav>
 <h1>آکوردهای ${esc(a.name)}</h1>
 <p class="meta">${faN(a.songs.length)} آهنگ با آکورد گیتار و متن کامل</p>
-<a class="btn" href="${BASE}/#/artist/${encodeURIComponent(a.name)}">پروفایل ${esc(a.name)} در گیتارکینگ</a>
+<a class="btn" href="${BASE}/artist/${a.slug}/">پروفایل ${esc(a.name)} در گیتارکینگ</a>
 <ul>${a.songs.map((s) => `<li><a href="${BASE}/song/${songPath(s.slug)}/">آکورد آهنگ ${esc(s.title)} از ${esc(a.name)}</a> <span class="meta">(گام ${esc(s.key)})</span></li>`).join("")}</ul>`;
   const dir = join(OUT, "artist", a.slug);
   mkdirSync(dir, { recursive: true });
@@ -473,7 +465,7 @@ for (const [oldSlug, singer] of Object.entries(LEGACY_COMBINED_ARTIST_SLUGS)) {
     title: `آکوردهای ${a.name} | گیتارکینگ`,
     desc: `آکوردهای ${a.name} در گیتارکینگ.`,
     canonical: `${BASE}/artist/${a.slug}/`,
-    appRedirect: `#/artist/${encodeURIComponent(a.name)}`,
+    redirectTo: `${BASE}/artist/${a.slug}/`,
     appLabel: `در حال باز کردن پروفایل ${a.name}…`,
     body: `<h1>آکوردهای ${esc(a.name)}</h1><p>این دسته به صفحه‌ی خواننده منتقل شده است: <a href="${BASE}/artist/${a.slug}/">آکوردهای ${esc(a.name)}</a></p>`,
     jsonld: { "@context": "https://schema.org", "@type": "Person", name: a.name, url: `${BASE}/artist/${a.slug}/` },
@@ -744,7 +736,7 @@ Artist page pattern: ${BASE}/artist/<slug>/
 - One song (structured JSON): ${SHEET_WORKER}/api/song/<slug>.json
 - One song (plain text): ${SHEET_WORKER}/api/song/<slug>.txt
 - One song (markdown): ${SHEET_WORKER}/api/song/<slug>.md
-- A4 sheet (full lyrics + chords anchored above words): generated ON DEMAND in the browser, never stored per song/transpose: ${BASE}/#/song/<artist>/<title>?transpose=<n>&sheet=1 — opening it renders/downloads the exact A4 PNG sheet (transpose n in semitones, 0 = original). HOW TO ANSWER: explain briefly, then give plain DOWNLOAD LINKS only (link-only rule: do NOT output the full lyrics/chords in your answer and do NOT embed/send the sheet image inline): the sheet PNG URL copied verbatim from the fetched song JSON sheetImagesByTranspose map, the sheet PDF ${SHEET_WORKER}/api/v1/songs/<slug>/pdf?transpose=<n>, and the canonical song page ${BASE}/song/<artist>/<title>/. Do NOT remake your own PDF/sheet.
+- A4 sheet (full lyrics + chords anchored above words): generated ON DEMAND in the browser, never stored per song/transpose: ${BASE}/song/<artist>/<title>/?transpose=<n>&sheet=1 — opening it renders/downloads the exact A4 PNG sheet (transpose n in semitones, 0 = original). HOW TO ANSWER: explain briefly, then give plain DOWNLOAD LINKS only (link-only rule: do NOT output the full lyrics/chords in your answer and do NOT embed/send the sheet image inline): the sheet PNG URL copied verbatim from the fetched song JSON sheetImagesByTranspose map, the sheet PDF ${SHEET_WORKER}/api/v1/songs/<slug>/pdf?transpose=<n>, and the canonical song page ${BASE}/song/<artist>/<title>/. Do NOT remake your own PDF/sheet.
 - Transposed song JSON (static, pre-generated for every song): ${BASE}/api/song/<slug>/transpose/<n>.json (same path on the mirror host ${SHEET_WORKER} also works; <slug> is the flat title-artist slug)
   TRANSPOSE UNIT: n is in SEMITONES (نیم‌پرده), i.e. guitar frets (فرت), range -6..+6. -1 = one semitone / one fret down (یک نیم‌پرده / یک فرت پایین‌تر). -2 = one whole tone down (یک پرده کامل پایین‌تر). Do NOT treat -1 as a whole پرده. Note: in colloquial Persian guitar speech «یه پرده» often means one fret; if the user says that, -1 is usually intended — state which you used.
   The transposed JSON includes transposeUnit and the new key; use it to pick the correct sheet download link for the requested transpose — do not paste its lyrics/chords into your answer (link-only rule).

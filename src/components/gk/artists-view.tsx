@@ -11,6 +11,7 @@ import { homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 import { EmptyState } from "./state-view";
+import { goArtist } from "@/lib/nav";
 
 
 /* ── single artist page (opened from the blog's artists index) ──────── */
@@ -124,7 +125,7 @@ export function ArtistView({
             song={song}
             delay={i * 0.05}
             onOpen={() => onOpenSong(song.slug)}
-            onOpenArtist={(name) => { window.location.hash = `#/artist/${encodeURIComponent(name)}`; }}
+            onOpenArtist={(name) => { goArtist(name); }}
           />
         ))}
       </div>

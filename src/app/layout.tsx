@@ -8,7 +8,7 @@ const SITE_URL = "https://gitarking.ir/";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "گیتارکینگ | GuitarKing",
+  title: "گیتارکینگ | آکورد گیتار آهنگ‌های فارسی — GuitarKing",
   description:
     `آرشیو آماده‌ی آکورد ${SONG_COUNT_FA} آهنگ فارسی از ${ARTIST_COUNT_FA} خواننده؛ متن و آکورد هر آهنگ با تغییر گام و پخش همزمان، بدون نیاز به آپلود فایل.`,
   keywords: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   manifest: "manifest.webmanifest",
   openGraph: {
-    title: "گیتارکینگ | GuitarKing",
+    title: "گیتارکینگ | آکورد گیتار آهنگ‌های فارسی — GuitarKing",
     description: `آرشیو آماده‌ی آکورد ${SONG_COUNT_FA} آهنگ فارسی از ${ARTIST_COUNT_FA} خواننده، با تغییر گام.`,
     type: "website",
     locale: "fa_IR",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "گیتارکینگ | GuitarKing",
+    title: "گیتارکینگ | آکورد گیتار آهنگ‌های فارسی — GuitarKing",
     description: `آرشیو آماده‌ی آکورد ${SONG_COUNT_FA} آهنگ فارسی از ${ARTIST_COUNT_FA} خواننده، با تغییر گام.`,
     images: ["emblem.png"],
   },

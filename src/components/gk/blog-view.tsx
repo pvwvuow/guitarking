@@ -12,6 +12,7 @@ import { cn } from "@/lib/utils";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
 import { tx, dateEn } from "@/lib/ui-text";
+import { goSong } from "@/lib/nav";
 
 /* post kind is a UI category chip, so it translates; post title/body stay Persian */
 const kindEn = (k: Post["kind"]) => (k === "خبر" ? "News" : k === "آموزش" ? "Tutorial" : k === "یادبود" ? "Tribute" : k);
@@ -86,7 +87,7 @@ export function BlogView({
                     onOpenSong
                       ? () => onOpenSong(it.song.slug)
                       : () =>
-                          (window.location.hash = `#/song/${songPath(it.song.slug)}`)
+                          goSong(it.song.slug)
                   }
                 />
               ) : (

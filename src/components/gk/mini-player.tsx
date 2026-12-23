@@ -25,6 +25,7 @@ import { tx } from "@/lib/ui-text";
 import { fmtTime } from "@/lib/format";
 import { SeekBar } from "./seek-bar";
 import { Slider } from "@/components/ui/slider";
+import { goSong } from "@/lib/nav";
 
 type Dock = "top" | "bottom";
 const DOCK_KEY = "gk-mini-dock";
@@ -70,7 +71,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const onThisSong = currentSlug === song.slug;
   const openSong = () => {
-    if (!onThisSong) window.location.hash = `#/song/${songPath(song.slug)}`;
+    if (!onThisSong) goSong(song.slug);
   };
 
   const clampTop = (y: number) => {
