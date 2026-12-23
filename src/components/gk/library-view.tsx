@@ -248,7 +248,7 @@ export function LibraryView(p: LibraryViewProps) {
                   aria-label={songs.length ? (enMode ? `${homeArtistEn(name)} page` : `صفحه‌ی ${name}`) : (enMode ? homeArtistEn(name) : name)}
                 >
                   {songs[0] ? (
-                    <img src={artistProfile(name)?.avatar ?? songs[0].poster} alt="" loading="lazy" decoding="async" className="h-14 w-14 shrink-0 rounded-full object-cover" />
+                    <img src={artistProfile(name)?.avatar ?? songPoster(songs[0])} alt="" loading="lazy" decoding="async" className="h-14 w-14 shrink-0 rounded-full object-cover" />
                   ) : (
                     <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-foreground/10 font-fantasy text-2xl text-primary">
                       {enMode ? homeArtistEn(name).slice(0, 1) : name.slice(0, 1)}

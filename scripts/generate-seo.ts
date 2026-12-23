@@ -428,7 +428,7 @@ for (const a of artists.values()) {
     title, desc, canonical: `${BASE}/artist/${a.slug}/`, body,
     appRedirect: `#/artist/${encodeURIComponent(a.name)}`, appLabel: `در حال باز کردن پروفایل ${a.name}…`,
     keywords: `آکوردهای ${a.name}، آکورد گیتار ${a.name}، ${a.en} chords`, ogType: "profile",
-    image: ARTIST_PROFILES[a.name] ? `${BASE}/${ARTIST_PROFILES[a.name].avatar}` : undefined,
+    image: ARTIST_PROFILES[a.name] ? `${BASE}${ARTIST_PROFILES[a.name].avatar}` : undefined,
     jsonld: {
       "@context": "https://schema.org",
       "@graph": [

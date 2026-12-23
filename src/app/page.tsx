@@ -423,8 +423,13 @@ export default function Home() {
     document.documentElement.dir = enNames ? "ltr" : "rtl";
     document.documentElement.lang = enNames ? "en" : "fa";
     if (view) window.scrollTo({ top: 0 });
+    /* Keep the static page's specific title after hydration (SEO):
+       song/artist titles match scripts/generate-seo.ts exactly in FA,
+       instead of reverting to the generic home title. */
     document.title = view?.startsWith("song:")
-      ? (()=>{const sg=getSong(view.slice(5));return sg?`${enNames?homeEn(sg).artist:sg.artist} / ${enNames?homeEn(sg).title:sg.title} — ${tx(enNames,"آکورد","Chords")} | GuitarKing`:"GuitarKing";})()
+      ? (()=>{const sg=getSong(view.slice(5));return sg?(enNames?`${homeEn(sg).title} chords by ${homeEn(sg).artist} | GuitarKing`:`آکورد آهنگ ${sg.title} از ${sg.artist} | گیتارکینگ`):"GuitarKing";})()
+      : view?.startsWith("artist:")
+        ? (enNames?`${homeArtistEn(view.slice(7))} chords | GuitarKing`:`آکوردهای ${view.slice(7)} | گیتارکینگ`)
       : view === "/search"
         ? tx(enNames,"جستجو | GuitarKing","Search | GuitarKing")
         : view === "/account"
@@ -677,7 +682,7 @@ export default function Home() {
       <aside className="hidden lg:flex w-72 shrink-0 sticky top-2 h-[calc(100vh-1rem)] flex-col gap-2">
         <div className="rounded-2xl gk-surface p-4">
           <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 px-2 py-1">
-            <img src="emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-9 h-auto" />
+            <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-9 h-auto" />
             <span className="font-display font-bold text-lg">Guitar King</span>
           </a>
           <nav className="mt-4 space-y-1 text-[15px]">
@@ -720,7 +725,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
           <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0">
             { }
-            <img src="emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-8 h-auto" />
+            <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-8 h-auto" />
             <span className="font-display font-bold text-lg tracking-wide">
               Guitar King
             </span>
@@ -960,7 +965,7 @@ export default function Home() {
                 <div aria-hidden className="pointer-events-none absolute inset-x-0 top-24 flex flex-col items-stretch gap-[7px] sm:top-28">
                   {[1,1.4,1.8,2.2,2.7,3.2].map((h,i)=>(<span key={i} className="gk-string w-full" style={{height:h}}/>))}
                 </div>
-                <img src="emblem.svg" alt={tx(enNames,"لوگوی گیتارکینگ","Guitar King logo")} className="relative mx-auto w-14 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-20" />
+                <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتارکینگ","Guitar King logo")} className="relative mx-auto w-14 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-20" />
                 <h1 className="font-display relative mt-3 text-[1.65rem] font-black leading-tight tracking-[0.14em] sm:text-5xl">GUITAR KING</h1>
                 <p className={enNames?"font-display relative -mt-1.5 text-lg font-bold leading-tight tracking-[0.22em] text-primary sm:-mt-2 sm:text-2xl":"font-fantasy relative mt-1 text-2xl leading-[1.9] text-primary sm:text-3xl"}>{tx(enNames,"گیتارکینگ برگشته","Guitar King is back")}</p>
               </div>
@@ -1077,7 +1082,7 @@ export default function Home() {
                 <div>
                   <span className="flex items-center gap-2.5">
                     { }
-                    <img src="emblem.svg" alt="" className="w-7 h-auto" aria-hidden />
+                    <img src="/emblem.svg" alt="" className="w-7 h-auto" aria-hidden />
                     <b className="font-display text-base tracking-wide">Guitar King</b>
                   </span>
                   <p className="text-muted-foreground mt-3 leading-7">

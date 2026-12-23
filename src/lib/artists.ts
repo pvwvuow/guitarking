@@ -13,11 +13,17 @@ export interface ArtistProfile {
   background: string;
 }
 
+/* Root-relative asset URL: clean nested URLs (/song/<a>/<t>/,
+   /artist/<slug>/) must not resolve posters/avatars relative to the
+   page path (that 404s every image). Absolute/data/blob URLs pass. */
+export const assetUrl = (path: string): string =>
+  !path || /^(?:[a-z][a-z0-9+.-]*:|\/\/|\/)/i.test(path) ? path : `/${path}`;
+
 const p = (slug: string, en: string, bg?: string): ArtistProfile => ({
   slug,
   en,
-  avatar: `artists/${slug}-avatar.svg`,
-  background: `artists/${bg ?? `${slug}-bg`}.svg`,
+  avatar: `/artists/${slug}-avatar.svg`,
+  background: `/artists/${bg ?? `${slug}-bg`}.svg`,
 });
 
 /* split collaboration singer reusing the old combined credit's artwork
@@ -25,8 +31,8 @@ const p = (slug: string, en: string, bg?: string): ArtistProfile => ({
 const q = (slug: string, en: string, asset: string): ArtistProfile => ({
   slug,
   en,
-  avatar: `artists/${asset}-avatar.svg`,
-  background: `artists/${asset}-bg.svg`,
+  avatar: `/artists/${asset}-avatar.svg`,
+  background: `/artists/${asset}-bg.svg`,
 });
 
 export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
@@ -241,8 +247,10 @@ export const artistProfile = (name: string): ArtistProfile | undefined =>
 
 /** song poster, or the artist's avatar when the song has no real poster */
 export const songPoster = (song: { poster: string; artist: string }): string =>
-  song.poster && song.poster !== "emblem.svg"
-    ? song.poster
-    : (ARTIST_PROFILES[song.artist]?.avatar ??
-      ARTIST_PROFILES[primaryArtist(song.artist)]?.avatar ??
-      song.poster);
+  assetUrl(
+    song.poster && song.poster !== "emblem.svg"
+      ? song.poster
+      : (ARTIST_PROFILES[song.artist]?.avatar ??
+        ARTIST_PROFILES[primaryArtist(song.artist)]?.avatar ??
+        song.poster),
+  );

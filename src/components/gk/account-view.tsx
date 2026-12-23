@@ -136,7 +136,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
           <div aria-hidden className="pointer-events-none absolute inset-x-0 top-1 flex flex-col items-stretch gap-[6px]">
             {[1,1.4,1.8,2.2,2.7,3.2].map((h,i)=>(<span key={i} className="gk-string w-full" style={{height:h}}/>))}
           </div>
-          <img src="emblem.svg" alt={tx(enMode,"لوگوی گیتارکینگ","Guitar King logo")} className="relative mx-auto w-12 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-14" />
+          <img src="/emblem.svg" alt={tx(enMode,"لوگوی گیتارکینگ","Guitar King logo")} className="relative mx-auto w-12 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-14" />
         </div>
         {!cloudUser ? (<>
           <div className="flex items-center justify-between gap-4">

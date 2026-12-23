@@ -35,7 +35,7 @@ export function StatePage({ kind, en = false, onRetry, onHome, compact = false }
           {[1, 1.4, 1.8, 2.2, 2.7, 3.2].map((h, i) => <span key={i} className="gk-string w-full" style={{ height: h }} />)}
         </div>
         <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-foreground/[0.05] ring-1 ring-foreground/15 backdrop-blur-md shadow-[inset_0_1px_0_color-mix(in_oklab,var(--foreground)_12%,transparent),0_0_36px_-10px_oklch(0.545_0.212_26/.65)]">
-          <img src="emblem.svg" alt="" aria-hidden className="w-8" />
+          <img src="/emblem.svg" alt="" aria-hidden className="w-8" />
           <span className="absolute -bottom-1 -end-1 flex h-6 w-6 items-center justify-center rounded-full bg-primary text-white shadow-[0_6px_18px_oklch(0.545_0.212_26/.5)]">
             <Icon className="h-3.5 w-3.5" aria-hidden />
           </span>

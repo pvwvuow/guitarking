@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
-  manifest: "manifest.webmanifest",
+  manifest: "/manifest.webmanifest",
   openGraph: {
     title: "گیتارکینگ | آکورد گیتار آهنگ‌های فارسی — GuitarKing",
     description: `آرشیو آماده‌ی آکورد ${SONG_COUNT_FA} آهنگ فارسی از ${ARTIST_COUNT_FA} خواننده، با تغییر گام.`,
@@ -41,13 +41,13 @@ export const metadata: Metadata = {
     locale: "fa_IR",
     siteName: "GuitarKing",
     url: SITE_URL,
-    images: [{ url: "emblem.png", width: 512, height: 548, alt: "نشان گیتارکینگ — GuitarKing" }],
+    images: [{ url: "/emblem.png", width: 512, height: 548, alt: "نشان گیتارکینگ — GuitarKing" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "گیتارکینگ | آکورد گیتار آهنگ‌های فارسی — GuitarKing",
     description: `آرشیو آماده‌ی آکورد ${SONG_COUNT_FA} آهنگ فارسی از ${ARTIST_COUNT_FA} خواننده، با تغییر گام.`,
-    images: ["emblem.png"],
+    images: ["/emblem.png"],
   },
 };
 
@@ -163,7 +163,7 @@ export default function RootLayout({
         />
       </head>
       <script dangerouslySetInnerHTML={{__html:"try{if(localStorage.getItem('gk-theme')==='light')document.documentElement.classList.add('light')}catch(e){}"}} />
-      <script dangerouslySetInnerHTML={{__html:"(function(){try{var _u=new URL(location.href);if(_u.searchParams.has('gk-reload')){_u.searchParams.delete('gk-reload');history.replaceState(null,'',_u.toString())}}catch(e){}function gkHardReload(key){try{var last=Number(sessionStorage.getItem(key)||0);if(Date.now()-last<20000)return;sessionStorage.setItem(key,String(Date.now()))}catch(e){}var u=new URL(location.href);u.searchParams.set('gk-reload',String(Date.now()));location.replace(u.toString())}function gkChunkErr(m){return /ChunkLoadError|Loading chunk|Failed to fetch dynamically imported module|error loading dynamically imported module/i.test(String(m||''))}addEventListener('error',function(e){if(gkChunkErr(e&&e.message))gkHardReload('gk-chunk-reloaded-at')},true);addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(gkChunkErr(r&&(r.message||r)))gkHardReload('gk-chunk-reloaded-at')});if('serviceWorker' in navigator){var gkHadController=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',function(){if(gkHadController)gkHardReload('gk-sw-reloaded-at')});addEventListener('load',function(){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(r){return r.update()}).catch(function(){})});document.addEventListener('visibilitychange',function(){if(!document.hidden&&navigator.serviceWorker.controller)navigator.serviceWorker.getRegistration().then(function(r){if(r)return r.update()}).catch(function(){})})}})()"}} />
+      <script dangerouslySetInnerHTML={{__html:"(function(){try{var _u=new URL(location.href);if(_u.searchParams.has('gk-reload')){_u.searchParams.delete('gk-reload');history.replaceState(null,'',_u.toString())}}catch(e){}function gkHardReload(key){try{var last=Number(sessionStorage.getItem(key)||0);if(Date.now()-last<20000)return;sessionStorage.setItem(key,String(Date.now()))}catch(e){}var u=new URL(location.href);u.searchParams.set('gk-reload',String(Date.now()));location.replace(u.toString())}function gkChunkErr(m){return /ChunkLoadError|Loading chunk|Failed to fetch dynamically imported module|error loading dynamically imported module/i.test(String(m||''))}addEventListener('error',function(e){if(gkChunkErr(e&&e.message))gkHardReload('gk-chunk-reloaded-at')},true);addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(gkChunkErr(r&&(r.message||r)))gkHardReload('gk-chunk-reloaded-at')});if('serviceWorker' in navigator){var gkHadController=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',function(){if(gkHadController)gkHardReload('gk-sw-reloaded-at')});addEventListener('load',function(){navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).then(function(r){return r.update()}).catch(function(){})});document.addEventListener('visibilitychange',function(){if(!document.hidden&&navigator.serviceWorker.controller)navigator.serviceWorker.getRegistration().then(function(r){if(r)return r.update()}).catch(function(){})})}})()"}} />
       <body className="antialiased bg-background text-foreground min-h-screen">
         {children}
         <Toaster />

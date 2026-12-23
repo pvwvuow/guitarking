@@ -42,7 +42,7 @@ export default function ErrorPage({ reset }: { error: Error; reset: () => void }
           </div>
           <span style={{ position: "relative", width: 64, height: 64, borderRadius: "50%", display: "grid", placeItems: "center", background: "color-mix(in oklab, var(--foreground, #f5f2ec) 6%, transparent)", border: "1px solid color-mix(in oklab, var(--foreground, #f5f2ec) 16%, transparent)", boxShadow: "0 0 36px -10px rgba(220,38,38,.65)", backdropFilter: "blur(12px)" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="emblem.svg" alt="" aria-hidden style={{ width: 32 }} />
+            <img src="/emblem.svg" alt="" aria-hidden style={{ width: 32 }} />
           </span>
         </div>
         <p dir="ltr" style={{ marginTop: 24, fontSize: 10, letterSpacing: ".34em", textTransform: "uppercase", color: "#c9a35f", fontFamily: "Cinzel, serif" }}>Something Broke</p>
