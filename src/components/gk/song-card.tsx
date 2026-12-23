@@ -72,9 +72,9 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
           <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
           {song.isNew && (
-            <span className="absolute left-0 top-0 flex items-center">
+            <span dir="ltr" className="absolute left-0 top-0 flex items-center">
               <span aria-hidden className="h-7 w-7 rounded-br-[1.4rem] bg-primary" />
-              <span className="ms-1.5 text-[10px] font-bold text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.55)]">
+              <span className="ml-1.5 text-[10px] font-bold text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.55)]">
                 {en ? "new" : "جدید"}
               </span>
             </span>
