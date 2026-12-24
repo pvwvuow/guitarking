@@ -676,13 +676,13 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
       <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
       <div className="mx-auto w-full max-w-5xl px-4">
       {/* back */}
-      <nav aria-label={tx(enMode, "مسیر", "Breadcrumb")} className="mt-4 flex flex-wrap items-center gap-2 text-sm text-white/80">
+      <nav aria-label={tx(enMode, "مسیر", "Breadcrumb")} className="gk-breadcrumb mt-4 flex flex-wrap items-center gap-2 text-white/80">
         <ArrowRight className="w-4 h-4 shrink-0" aria-hidden />
         <button type="button" onClick={onBack} className="transition-colors hover:text-white hover:underline">{tx(enMode, "آکوردها", "Chords")}</button>
         <span aria-hidden className="opacity-50">/</span>
-        <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} className={(enMode?"font-magazine-artist text-[10px] ":"")+"cursor-grab transition-colors hover:text-white hover:underline"}>{enMode?en.artist:song.artist}</a>
+        <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} className="cursor-grab transition-colors hover:text-white hover:underline">{enMode?en.artist:song.artist}</a>
         <span aria-hidden className="opacity-50">/</span>
-        <span aria-current="page" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="cursor-grab font-bold text-white">{enMode?en.title:song.title}</span>
+        <span aria-current="page" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="cursor-grab text-white">{enMode?en.title:song.title}</span>
       </nav>
 
       <header className="relative mt-6 text-white">

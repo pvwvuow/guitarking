@@ -143,6 +143,23 @@ body {
 }
 
 /* Latin chord names inside RTL text stay LTR + tabular numerals */
+/* Breadcrumb / back row (Mohammad 2026-12-24): every segment — Chords,
+   artist, title and the slashes — shares ONE font, size and weight in
+   Persian and English alike. No magazine serif, no 10px artist, no bold
+   title. Current page stays pure white, the rest white/80. */
+.gk-breadcrumb,
+.gk-breadcrumb button,
+.gk-breadcrumb a,
+.gk-breadcrumb span {
+  font-family: Vazirmatn, ui-sans-serif, system-ui, "Segoe UI", Tahoma, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: normal;
+  text-transform: none;
+  line-height: 1.6;
+}
+
 .chord-latin {
   direction: ltr;
   unicode-bidi: isolate;
