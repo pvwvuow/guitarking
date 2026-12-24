@@ -470,13 +470,25 @@ export default function Home() {
       : "/");
     const applyTitle = () => {
       if (document.title !== desiredTitle) document.title = desiredTitle;
-      let link = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+      /* Hydration appends a SECOND set of layout metadata (home
+         canonical/og/description) beside the static page's own —
+         rendered DOM had two conflicting canonicals and Google
+         ignored both (live test canonical=None, 2026-12-24).
+         Keep exactly one of each: the first (static page's), with
+         the desired value; drop every duplicate React re-adds. */
+      const dedupe = <T extends Element>(sel: string) => {
+        const els = [...document.querySelectorAll<T>(sel)];
+        els.slice(1).forEach((e) => e.remove());
+        return els[0];
+      };
+      let link = dedupe<HTMLLinkElement>('link[rel="canonical"]');
       if (!link) { link = document.createElement("link"); link.rel = "canonical"; document.head.appendChild(link); }
       if (link.href !== desiredCanonical) link.href = desiredCanonical;
-      const ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
+      const ogUrl = dedupe<HTMLMetaElement>('meta[property="og:url"]');
       if (ogUrl && ogUrl.content !== desiredCanonical) ogUrl.content = desiredCanonical;
-      const ogTitle = document.querySelector<HTMLMetaElement>('meta[property="og:title"]');
+      const ogTitle = dedupe<HTMLMetaElement>('meta[property="og:title"]');
       if (ogTitle && ogTitle.content !== desiredTitle) ogTitle.content = desiredTitle;
+      dedupe<HTMLMetaElement>('meta[name="description"]');
     };
     applyTitle();
     const raf = requestAnimationFrame(applyTitle);

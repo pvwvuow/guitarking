@@ -600,6 +600,8 @@ for (let p = 0; p < songIndexPages; p++) {
      sitemap + every static page (Next strips it from metadata). */
   home = home.replaceAll(`href="${BASE}"`, `href="${BASE}/"`)
              .replaceAll(`content="${BASE}"`, `content="${BASE}/"`);
+  if (!home.includes('rel="canonical"'))
+    home = home.replace("</head>", `<link rel="canonical" href="${BASE}/"/></head>`);
   if (!home.includes("gk-noscript-index")) {
     const headLinks = [
       `<link rel="alternate" type="application/rss+xml" title="GuitarKing new songs" href="${BASE}/feed.xml">`,
@@ -631,6 +633,8 @@ ${aiLinks}
     nf = nf.replace("</head>", '<meta name="robots" content="noindex, follow"></head>');
     nf = nf.replaceAll(`href="${BASE}"`, `href="${BASE}/"`)
            .replaceAll(`content="${BASE}"`, `content="${BASE}/"`);
+    if (!nf.includes('rel="canonical"'))
+      nf = nf.replace("</head>", `<link rel="canonical" href="${BASE}/"/></head>`);
     nf = nf.replace(/<title>[^<]*<\/title>/, "<title>پیدا نشد | گیتارکینگ</title>");
     writeFileSync(nfPath, nf);
   }

@@ -20,7 +20,10 @@ export const metadata: Metadata = {
     "guitar king",
     "گیتارکینگ",
   ],
-  alternates: { canonical: SITE_URL },
+  /* No alternates.canonical: generate-seo.ts stamps each static
+     page's self-canonical into its HTML; a layout canonical makes
+     Next hydration append a second, conflicting home canonical on
+     song/artist pages and Google ignores both. */
   applicationName: "GuitarKing",
   authors: [{ name: "GuitarKing" }],
   creator: "GuitarKing",
