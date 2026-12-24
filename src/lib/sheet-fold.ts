@@ -77,7 +77,14 @@ export function hidesChord(line: SheetSeg[], si: number, _prevChord?: string, ne
   // same-family run in one line: only its first label is drawn
   const run = sevenRun(line, si);
   if (run.mixed && si !== run.start) return true;
-  // End-of-مصرع chord change (Mohammad 2026-12-20, Reza sheet,
+  // End-of-مصرع chord change (Mohammad 2026-12-20, Reza sheet;
+  // reaffirmed 2026-12-24, Plan B «میدونم» — PERMANENT, every song):
+  // a chord struck as the previous بیت/مصرع ends belongs at the END of
+  // that previous line, even when the next line's first word is sung on
+  // it a beat later. Write it as a silent end segment on the previous
+  // line and mark the next line's first segment carry, so the label is
+  // drawn once, at the end of the previous line — never above that
+  // next word. Same for «قفس» and «من اصلا» in Plan B.
   // green vs orange marks — PERMANENT): when the singer stops and the
   // chord changes in the gap, that chord MUST be written at the end of
   // this مصرع (green: dashes alone lose the change). The ONLY exception

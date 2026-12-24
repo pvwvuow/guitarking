@@ -287,12 +287,20 @@ export const SONGS: SongEntry[] = [
        12.853,
        13.534
       ]
+     },
+     {
+      "chord": "C#m",
+      "text": "—",
+      "t": 14.211,
+      "ct": 14.211,
+      "w": []
      }
     ],
     [
      {
       "chord": "C#m",
       "text": "قفس",
+      "carry": true,
       "t": 15.676,
       "ct": 14.211,
       "w": [
@@ -581,12 +589,20 @@ export const SONGS: SongEntry[] = [
        76.297,
        76.538
       ]
+     },
+     {
+      "chord": "C#m",
+      "text": "—",
+      "t": 77.624,
+      "ct": 77.624,
+      "w": []
      }
     ],
     [
      {
       "chord": "C#m",
       "text": "میدونم",
+      "carry": true,
       "t": 78.68,
       "w": [
        78.68
@@ -637,6 +653,7 @@ export const SONGS: SongEntry[] = [
      {
       "chord": "A",
       "text": "من اصلا",
+      "carry": true,
       "t": 85.527,
       "w": [
        85.527,
