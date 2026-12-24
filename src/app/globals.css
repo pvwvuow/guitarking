@@ -616,3 +616,28 @@ body{background:var(--gk-shell)}
 @media (max-width:640px){
   .gk-rays,.gk-spin-slow,.gk-float,.gk-glow{animation:none}
 }
+
+/* Image ghost/skeleton loading (Mohammad 2026-12-24): while a singer
+   photo/poster/avatar/background is still loading (e.g. scrolling),
+   show a shimmering skeleton in the exact same box instead of the alt
+   text. The skeleton is the img's own background, so size/aspect and
+   border-radius match everywhere automatically; the loaded image
+   covers it and fades in via .gk-img-loaded (layout head script). */
+:root{--gk-skel:oklch(0.22 0.008 60);--gk-skel-hi:oklch(0.32 0.01 60)}
+.light{--gk-skel:oklch(0.90 0.006 80);--gk-skel-hi:oklch(0.96 0.004 80)}
+img[src*="artists/"],img[src*="posters/"]{
+  color:transparent;
+  background-color:var(--gk-skel);
+  background-image:linear-gradient(100deg,var(--gk-skel) 40%,var(--gk-skel-hi) 50%,var(--gk-skel) 60%);
+  background-size:200% 100%;
+  animation:gk-skel-shimmer 1.4s ease-in-out infinite;
+}
+img[src*="artists/"].gk-img-loaded,img[src*="posters/"].gk-img-loaded{
+  animation:gk-img-fade .45s ease both;
+  background-image:none;
+}
+@keyframes gk-skel-shimmer{from{background-position:180% 0}to{background-position:-80% 0}}
+@keyframes gk-img-fade{from{opacity:.25}}
+@media (prefers-reduced-motion:reduce){
+  img[src*="artists/"],img[src*="posters/"]{animation:none}
+}
