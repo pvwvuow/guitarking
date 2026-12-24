@@ -432,8 +432,24 @@ export default function Home() {
        hydration, so re-assert the desired title whenever it changes
        underneath us (observer below) — that was the live bug where
        clean song URLs ended up with the generic home title. */
-    if (view === null) return;
-    const desiredTitle = view?.startsWith("song:")
+    /* Static SEO list pages keep their unique generate-seo title after
+       hydration (audit 2026-12-24: categories, songs, artists,
+       category and sources pages all rendered the generic chords/home
+       title). view===null is home OR pre-router mount: preserve the
+       shipped title then, but still run dedupe below — home rendered
+       two og:url tags because this effect used to return early. */
+    const pn0 = window.location.pathname;
+    const staticTitle = window.location.hash ? null
+      : pn0 === "/categories/" ? "دسته‌بندی آکوردها بر اساس ژانر | گیتارکینگ"
+      : pn0 === "/artists/" ? "فهرست خواننده‌ها و آکوردهایشان | گیتارکینگ"
+      : pn0 === "/sources/" ? "منابع و حقوق | گیتارکینگ"
+      : /^\/songs\/$/.test(pn0) ? "فهرست آکورد آهنگ‌های فارسی | گیتارکینگ"
+      : /^\/songs\/page\/(\d+)\/$/.test(pn0) ? `فهرست آکورد آهنگ‌های فارسی — صفحه ${pn0.match(/(\d+)/)![1]} | گیتارکینگ`
+      : /^\/category\/([\w-]+)\/$/.test(pn0) ? `آکورد آهنگ‌های ${({pop:"پاپ",folk:"فولک",rock:"راک",traditional:"سنتی",fusion:"تلفیقی"} as Record<string,string>)[pn0.split("/")[2]] ?? ""} | گیتارکینگ`
+      : null;
+    const desiredTitle = view === null ? document.title
+      : staticTitle && !enNames ? staticTitle
+      : view?.startsWith("song:")
       ? (()=>{const sg=getSong(view.slice(5));return sg?(enNames?`${homeEn(sg).title} chords by ${homeEn(sg).artist} | GuitarKing`:`آکورد آهنگ ${sg.title} از ${sg.artist} | گیتارکینگ`):"GuitarKing";})()
       : view?.startsWith("artist:")
         ? (enNames?`${homeArtistEn(view.slice(7))} chords | GuitarKing`:`آکوردهای ${view.slice(7)} | گیتارکینگ`)
@@ -463,10 +479,12 @@ export default function Home() {
        2026-12-24: rendered canonical = None on clean song URLs,
        while initial HTML was correct). Re-assert canonical +
        og:url/og:title for the current view, exactly like title. */
-    const desiredCanonical = "https://gitarking.ir" + (
+    const desiredCanonical = view === null
+      ? (document.querySelector<HTMLLinkElement>('link[rel="canonical"]')?.href ?? "https://gitarking.ir/")
+      : "https://gitarking.ir" + (
       view?.startsWith("song:") ? songUrl(view.slice(5))
       : view?.startsWith("artist:") ? artistUrl(view.slice(7))
-      : /^\/(songs|artists|categories|category\/[\w-]+|sources)\/$/.test(window.location.pathname) ? window.location.pathname
+      : /^\/(songs(\/page\/\d+)?|artists|categories|category\/[\w-]+|sources)\/$/.test(window.location.pathname) ? window.location.pathname
       : "/");
     const applyTitle = () => {
       if (document.title !== desiredTitle) document.title = desiredTitle;
