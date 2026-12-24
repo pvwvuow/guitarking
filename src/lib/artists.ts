@@ -22,8 +22,8 @@ export const assetUrl = (path: string): string =>
 const p = (slug: string, en: string, bg?: string): ArtistProfile => ({
   slug,
   en,
-  avatar: `/artists/${slug}-avatar.svg?v=2`,
-  background: `/artists/${bg ?? `${slug}-bg`}.svg?v=2`,
+  avatar: `/artists/${slug}-avatar.svg?v=3`,
+  background: `/artists/${bg ?? `${slug}-bg`}.svg?v=3`,
 });
 
 /* split collaboration singer reusing the old combined credit's artwork
@@ -31,8 +31,8 @@ const p = (slug: string, en: string, bg?: string): ArtistProfile => ({
 const q = (slug: string, en: string, asset: string): ArtistProfile => ({
   slug,
   en,
-  avatar: `/artists/${asset}-avatar.svg?v=2`,
-  background: `/artists/${asset}-bg.svg?v=2`,
+  avatar: `/artists/${asset}-avatar.svg?v=3`,
+  background: `/artists/${asset}-bg.svg?v=3`,
 });
 
 export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
