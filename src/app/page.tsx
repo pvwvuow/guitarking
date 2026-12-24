@@ -788,7 +788,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
           <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0">
             { }
-            <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-8 h-auto" />
+            <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} width={32} height={35} className="w-8 h-auto" />
             <span className="font-display font-bold text-lg tracking-wide">
               Guitar King
             </span>
@@ -816,7 +816,7 @@ export default function Home() {
 
       <a href="#main" className="gk-skip">{tx(enNames,"پرش به محتوا","Skip to content")}</a>
       <main id="main" tabIndex={-1} className="flex flex-1 flex-col pb-16 outline-none lg:pb-0">
-        {(!mounted || !fontsReady) && fontGateSkeleton}
+        {(!mounted || !fontsReady) && (<>{fontGateSkeleton}<section className="sr-only" aria-label="درباره گیتارکینگ"><h1>گیتارکینگ — آکورد گیتار آهنگ‌های فارسی</h1><p>گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی است؛ برای هر آهنگ متن ترانه و آکوردها روی کلمه‌ی درست نوشته شده تا هنگام نواختن و خواندن، جای تغییر آکورد را دقیق ببینی. آکورد هر آهنگ را می‌توانی با تغییر گام به کلید دلخواه ببری، با پخش همزمان آهنگ دنبال کنی و برگه‌ی آکورد را برای چاپ یا تمرین ذخیره کنی. در آرشیو گیتارکینگ آکورد صدها آهنگ پاپ و سنتی فارسی از خواننده‌های گوناگون هست و تازه‌ترین آکوردها هر هفته اضافه می‌شوند. اگر دنبال آکورد یک آهنگ خاص هستی، اسم آهنگ یا خواننده را جستجو کن؛ اسم‌ها را فارسی، انگلیسی یا فینگلیش هم می‌توانی بنویسی. صفحه‌ی هر خواننده همه‌ی آکوردهای او را یکجا نشان می‌دهد و با دنبال کردنش از آکوردهای تازه‌اش جا نمی‌مانی. گیتارکینگ آپلودر فایل صوتی نیست و برای استفاده از آکوردها نیازی به فرستادن فایل نداری؛ همه‌ی آکوردها آماده، رایگان و بدون ثبت‌نام در دسترس‌اند. برای کوک کردن گیتار هم تیونر آنلاین گیتارکینگ هست تا پیش از نواختن، سیم‌ها را دقیق کوک کنی.</p><nav><a href="#/chords">همه‌ی آکوردها</a><a href="#/tuner">کوک گیتار</a><a href="https://t.me/gitarking_ir">کانال تلگرام گیتارکینگ</a></nav></section></>)}
         {/* ── analyzer states (replace page content) ── */}
         {fontsReady && (phase === "uploading" || phase === "analyzing") && (
           <div className="py-14">
@@ -1028,7 +1028,7 @@ export default function Home() {
                 <div aria-hidden className="pointer-events-none absolute inset-x-0 top-24 flex flex-col items-stretch gap-[7px] sm:top-28">
                   {[1,1.4,1.8,2.2,2.7,3.2].map((h,i)=>(<span key={i} className="gk-string w-full" style={{height:h}}/>))}
                 </div>
-                <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتارکینگ","Guitar King logo")} className="relative mx-auto w-14 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-20" />
+                <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتارکینگ","Guitar King logo")} width={80} height={88} fetchPriority="high" className="relative mx-auto w-14 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)] sm:w-20" />
                 <h1 className="font-display relative mt-3 text-[1.65rem] font-black leading-tight tracking-[0.14em] sm:text-5xl">GUITAR KING</h1>
                 <p className={enNames?"font-display relative -mt-1.5 text-lg font-bold leading-tight tracking-[0.22em] text-primary sm:-mt-2 sm:text-2xl":"font-fantasy relative mt-1 text-2xl leading-[1.9] text-primary sm:text-3xl"}>{tx(enNames,"گیتارکینگ برگشته","Guitar King is back")}</p>
               </div>
@@ -1039,7 +1039,7 @@ export default function Home() {
                 <div className="mt-3 flex items-center gap-4 sm:gap-7">
                   <button draggable onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:featured.slug})} title={tx(enNames,"بکش و بنداز تو کتابخانه","Drag into your library")} onClick={()=>openSong(featured.slug)} aria-label={tx(enNames,`آکورد ${featured.title}`,`${homeEn(featured).title} chord(s)`)} className="group relative w-28 shrink-0 cursor-grab sm:w-44 md:w-52">
                     <span aria-hidden className="absolute -inset-x-4 -bottom-5 top-1/3 rounded-full blur-2xl" style={{background:"radial-gradient(60% 60% at 50% 65%, oklch(0.545 0.212 26 / 0.35), transparent 78%)"}}/>
-                    <Poster song={featured} className="relative aspect-square w-full rounded-2xl object-cover ring-1 ring-foreground/10 transition group-hover:scale-[1.02] sm:rounded-[1.6rem]"/>
+                    <Poster song={featured} eager className="relative aspect-square w-full rounded-2xl object-cover ring-1 ring-foreground/10 transition group-hover:scale-[1.02] sm:rounded-[1.6rem]"/>
                   </button>
                   <div className="min-w-0 flex-1 py-1">
                     <p className="px-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(featured.artist)})} onClick={()=>openArtist(featured.artist)} className={(enNames?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.22em] opacity-75 transition hover:text-primary hover:underline sm:text-xs"}>{enNames?homeEn(featured).artist:featured.artist}</button></p>
@@ -1261,7 +1261,7 @@ function ArtistOrb({name,poster,big,onOpen}:{name:string;count:number;poster:str
   const enMode=useEnNames();
   return <button type="button" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name})} onClick={onOpen} className="group w-28 shrink-0 cursor-grab text-center">
     <span className="relative mx-auto block w-fit">
-      <img src={artistProfile(name)?.avatar ?? poster} alt={tx(enMode,`آواتار ${name}`,`${homeArtistEn(name)} avatar`)} loading="lazy" decoding="async" className={cn("h-28 w-28 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.04]",big?"border-2 border-primary":"ring-1 ring-foreground/10")}/>
+      <img src={artistProfile(name)?.avatar ?? poster} alt={tx(enMode,`آواتار ${name}`,`${homeArtistEn(name)} avatar`)} width={224} height={224} loading="lazy" decoding="async" className={cn("h-28 w-28 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.04]",big?"border-2 border-primary":"ring-1 ring-foreground/10")}/>
     </span>
     <span dir={enMode?"ltr":undefined} className={(enMode?"font-magazine ":"")+"mt-3 block w-full truncate text-center text-[16px] font-extrabold transition group-hover:text-primary"}>{enMode?homeArtistEn(name):name}</span>
   </button>;
@@ -1270,7 +1270,7 @@ function ArtistOrb({name,poster,big,onOpen}:{name:string;count:number;poster:str
 function ArtistRow({name,poster,onOpen}:{name:string;count:number;poster:string;onOpen:()=>void}){
   const enMode=useEnNames();
   return <button type="button" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name})} onClick={onOpen} aria-label={tx(enMode,`پروفایل ${name}`,`${homeArtistEn(name)} profile`)} className="group flex w-full cursor-grab items-center gap-3 rounded-2xl p-2 text-start transition hover:bg-foreground/[0.07]">
-    <img src={artistProfile(name)?.avatar ?? poster} alt={tx(enMode,`آواتار ${name}`,`${homeArtistEn(name)} avatar`)} loading="lazy" decoding="async" className="h-14 w-14 shrink-0 rounded-full object-cover ring-2 ring-primary/40"/>
+    <img src={artistProfile(name)?.avatar ?? poster} alt={tx(enMode,`آواتار ${name}`,`${homeArtistEn(name)} avatar`)} width={112} height={112} loading="lazy" decoding="async" className="h-14 w-14 shrink-0 rounded-full object-cover ring-2 ring-primary/40"/>
     <span className="min-w-0 flex-1">
       <span dir={enMode?"ltr":undefined} className={(enMode?"font-magazine ":"")+"block truncate text-[17px] font-extrabold transition group-hover:text-primary"}>{enMode?homeArtistEn(name):name}</span>
     </span>
@@ -1314,7 +1314,7 @@ function NavLink({ href, children, onClick }: { href: string; children: React.Re
   );
 }
 
-function Poster({ song, className }: { song: SongMeta; className?: string }) {
+function Poster({ song, className, eager }: { song: SongMeta; className?: string; eager?: boolean }) {
   const enMode = useEnNames();
   const [err, setErr] = useState(false);
   if (err) {
@@ -1336,7 +1336,8 @@ function Poster({ song, className }: { song: SongMeta; className?: string }) {
     <img
       src={songPoster(song)}
       alt={tx(enMode,`پوستر ${song.title} — ${song.artist}`,`${homeEn(song).title} poster — ${homeEn(song).artist}`)}
-      loading="lazy" decoding="async"
+      width={640} height={640}
+      loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : undefined} decoding="async"
       onError={() => setErr(true)}
       className={className}
     />

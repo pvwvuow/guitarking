@@ -104,6 +104,7 @@ const JSON_LD = {
       alternateName: "گیتارکینگ",
       url: SITE_URL,
       logo: SITE_URL + "emblem.png",
+      sameAs: ["https://t.me/gitarking_ir"],
     },
   ],
 };
