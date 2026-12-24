@@ -383,7 +383,7 @@ export const SONGS: SongEntry[] = [
      },
      {
       "chord": "G#m",
-      "text": "فولدره",
+      "text": "فوله",
       "t": 27.648,
       "ct": 27.91,
       "w": [
