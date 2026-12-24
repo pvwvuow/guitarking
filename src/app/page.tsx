@@ -458,14 +458,32 @@ export default function Home() {
           : view === "/blog" || view?.startsWith("post:")
             ? tx(enNames,"وبلاگ | GuitarKing","Blog | GuitarKing")
             : tx(enNames,"گیتارکینگ | آکورد گیتار آهنگ‌های فارسی — GuitarKing","GuitarKing | Persian Guitar Chords");
-    const applyTitle = () => { if (document.title !== desiredTitle) document.title = desiredTitle; };
+    /* Same Next head reconciliation also drops the static page's
+       self-referencing canonical (Search Console live test
+       2026-12-24: rendered canonical = None on clean song URLs,
+       while initial HTML was correct). Re-assert canonical +
+       og:url/og:title for the current view, exactly like title. */
+    const desiredCanonical = "https://gitarking.ir" + (
+      view?.startsWith("song:") ? songUrl(view.slice(5))
+      : view?.startsWith("artist:") ? artistUrl(view.slice(7))
+      : /^\/(songs|artists|categories|category\/[\w-]+|sources)\/$/.test(window.location.pathname) ? window.location.pathname
+      : "/");
+    const applyTitle = () => {
+      if (document.title !== desiredTitle) document.title = desiredTitle;
+      let link = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+      if (!link) { link = document.createElement("link"); link.rel = "canonical"; document.head.appendChild(link); }
+      if (link.href !== desiredCanonical) link.href = desiredCanonical;
+      const ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
+      if (ogUrl && ogUrl.content !== desiredCanonical) ogUrl.content = desiredCanonical;
+      const ogTitle = document.querySelector<HTMLMetaElement>('meta[property="og:title"]');
+      if (ogTitle && ogTitle.content !== desiredTitle) ogTitle.content = desiredTitle;
+    };
     applyTitle();
     const raf = requestAnimationFrame(applyTitle);
     const timers = [setTimeout(applyTitle, 300), setTimeout(applyTitle, 1200)];
-    const titleEl = document.querySelector("title");
-    const mo = titleEl ? new MutationObserver(applyTitle) : null;
-    if (titleEl && mo) mo.observe(titleEl, { childList: true, characterData: true, subtree: true });
-    return () => { cancelAnimationFrame(raf); timers.forEach(clearTimeout); mo?.disconnect(); };
+    const mo = new MutationObserver(applyTitle);
+    mo.observe(document.head, { childList: true, subtree: true, attributes: true, attributeFilter: ["href", "content"] });
+    return () => { cancelAnimationFrame(raf); timers.forEach(clearTimeout); mo.disconnect(); };
   }, [view, enNames]);
 
   /* ── scroll reveal ──
