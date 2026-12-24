@@ -5,7 +5,7 @@
    old caches. Audit 2026-12-22: range requests bypass the worker,
    runtime/static caches are bounded, and offline fallbacks only
    ever read the CURRENT version's caches. */
-const VERSION = "gk-v62";
+const VERSION = "gk-v63";
 const STATIC_CACHE = VERSION + "-static";
 const RUNTIME_CACHE = VERSION + "-runtime";
 const MAX_RUNTIME_ENTRIES = 80;
@@ -67,6 +67,17 @@ self.addEventListener("activate", (event) => {
   );
 });
 
+/* Version handshake (Mohammad 2026-12-24): a stale controller can
+   serve old HTML/JS chunks (old chord sheet) while artist images,
+   fetched network-first, already show the new publish — mixed
+   old/new. The page asks its controller for VERSION and compares
+   with a fresh /sw.js fetch; mismatch forces update + reload. */
+self.addEventListener("message", (event) => {
+  if (event.data && event.data.type === "gk-version" && event.ports[0]) {
+    event.ports[0].postMessage({ version: VERSION });
+  }
+});
+
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET") return;
@@ -81,7 +92,7 @@ self.addEventListener("fetch", (event) => {
   const isHTML = request.mode === "navigate" || (request.headers.get("accept") || "").includes("text/html");
   if (isHTML) {
     event.respondWith(
-      fetch(request.url, { cache: "no-cache", credentials: "same-origin" })
+      fetch(request.url, { cache: "reload", credentials: "same-origin" })
         .then((res) => {
           if (res.ok) putBounded(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES, key, res.clone());
           return res;
@@ -96,7 +107,7 @@ self.addEventListener("fetch", (event) => {
      as offline fallback. */
   if (url.pathname.includes("/artists/")) {
     event.respondWith(
-      fetch(request)
+      fetch(request.url, { cache: "no-cache", credentials: "same-origin" })
         .then((res) => {
           if (res.ok) putBounded(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES, key, res.clone());
           return res;
@@ -123,8 +134,12 @@ self.addEventListener("fetch", (event) => {
     );
     return;
   }
+  /* RSC payloads (.txt) and JSON data carry chord/catalogue data:
+     reload past the HTTP cache so a publish never mixes new images
+     with an old sheet. Other same-URL assets revalidate. */
+  const isData = /\.(txt|json)$/.test(url.pathname) || url.pathname.includes("/api/");
   event.respondWith(
-    fetch(request.url, { cache: "no-cache", credentials: "same-origin" })
+    fetch(request.url, { cache: isData ? "reload" : "no-cache", credentials: "same-origin" })
       .then((res) => {
         if (res.ok) putBounded(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES, key, res.clone());
         return res;
