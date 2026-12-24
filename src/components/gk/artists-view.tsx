@@ -67,7 +67,7 @@ export function ArtistView({
       <header className="relative rv on">
         <div className="flex items-end gap-5 pb-2 pt-[38vh] sm:pt-[44vh]">
         {profile ? (
-          <span className="gk-skeleton relative h-24 w-24 shrink-0 overflow-hidden rounded-full ring-4 ring-black/30 shadow-2xl sm:h-32 sm:w-32"><img src={profile.avatar} alt={enMode ? `${homeArtistEn(group.name)} avatar` : `آواتار ${group.name}`} className="h-full w-full object-cover" /></span>
+          <span className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full ring-4 ring-black/30 shadow-2xl sm:h-32 sm:w-32"><img src={profile.avatar} alt={enMode ? `${homeArtistEn(group.name)} avatar` : `آواتار ${group.name}`} className="h-full w-full rounded-full object-cover" /></span>
         ) : (
         <span className="relative w-20 h-20 sm:w-24 sm:h-24 shrink-0 rounded-full bg-gradient-to-br from-primary/15 via-primary/5 to-[oklch(0.72_0.1_62/0.15)] ring-2 ring-primary/25 flex items-center justify-center shadow-lg shadow-primary/10">
           <span className="font-fantasy text-3xl sm:text-4xl text-primary leading-none pb-3">
