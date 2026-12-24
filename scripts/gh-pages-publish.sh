@@ -57,6 +57,14 @@ cleanup() {
 trap cleanup EXIT
 
 bun run build:pages >"$BUILD_LOG" 2>&1 || { tail -30 "$BUILD_LOG"; exit 1; }
+# Artist backgrounds are SVG wrappers around a photo. Without slice,
+# the SVG letterboxes (meet) inside the wallpaper <img> box and leaves
+# black sides in fullscreen even with object-cover (Mohammad
+# 2026-12-24, Yasin Torki). Force slice, top-anchored so faces stay.
+for f in out/artists/*-bg.svg; do
+  [ -f "$f" ] || continue
+  grep -q 'preserveAspectRatio' "$f" || sed -i 's|<svg |<svg preserveAspectRatio="xMidYMin slice" |' "$f"
+done
 # SYSTEMIC GUARD: verify EVERY referenced asset (dynamic chunks, CSS,
 # sitemap files) exists in out/ and write the publish manifest BEFORE
 # touching gh-pages. Incomplete out/ can never be published.
