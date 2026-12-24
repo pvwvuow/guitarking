@@ -5,7 +5,7 @@
    old caches. Audit 2026-12-22: range requests bypass the worker,
    runtime/static caches are bounded, and offline fallbacks only
    ever read the CURRENT version's caches. */
-const VERSION = "gk-v59";
+const VERSION = "gk-v60";
 const STATIC_CACHE = VERSION + "-static";
 const RUNTIME_CACHE = VERSION + "-runtime";
 const MAX_RUNTIME_ENTRIES = 80;
@@ -52,8 +52,9 @@ function cacheKey(request) {
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(STATIC_CACHE)
-      .then((cache) => Promise.all(["./", "./manifest.webmanifest", "./emblem.svg"].map((u) =>
+      .then((cache) => Promise.allSettled(["./", "./manifest.webmanifest", "./emblem.svg"].map((u) =>
         fetch(u, { cache: "no-cache" }).then((res) => { if (res.ok) return cache.put(u, res); }))))
+      .catch(() => {})
       .then(() => self.skipWaiting())
   );
 });
@@ -80,7 +81,7 @@ self.addEventListener("fetch", (event) => {
   const isHTML = request.mode === "navigate" || (request.headers.get("accept") || "").includes("text/html");
   if (isHTML) {
     event.respondWith(
-      fetch(request, { cache: "no-cache" })
+      fetch(request.url, { cache: "no-cache", credentials: "same-origin" })
         .then((res) => {
           if (res.ok) putBounded(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES, key, res.clone());
           return res;
@@ -123,7 +124,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   event.respondWith(
-    fetch(request, { cache: "no-cache" })
+    fetch(request.url, { cache: "no-cache", credentials: "same-origin" })
       .then((res) => {
         if (res.ok) putBounded(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES, key, res.clone());
         return res;
