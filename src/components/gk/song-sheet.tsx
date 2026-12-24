@@ -450,20 +450,18 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
     const li = fold.alias[e.li] ?? e.li;
     return { li, si: mapChord(flatLines[e.li], e.si, flatLines[li]) };
   };
-  // sheet highlight = exact segment instance, never chord-label
-  // identity: a continuing chord written again on the next مصرع (same
-  // ct) must not light early while the sung word's own label stays
-  // dark (Sami Beigi «هوامو», Mohammad 2026-12-20). chordNow above
-  // still drives the player card's sounding/next chord by the beat.
+  // sheet highlight switches at the chord's own ct, as the previous
+  // line ends and the music falls onto the next line — never waiting
+  // for the lyric t (Plan B «میدونم», Mohammad 2026-12-24). Only a
+  // same-ct continuation copy must not steal the light early (Sami
+  // Beigi «هوامو», 2026-12-20).
   const chordLit = hasSync
     ? pickChordHighlight(timed, { time, active, inGap })
     : null;
   const chordAt = drawnChord(chordLit);
-  // sheet preview fill counts down to the follower's own switch
-  // moment, never the raw chord clock: when ct << t the old fill ran
-  // under the next chord, vanished at ct, and sent the eye back to
-  // the previous chord (Plan B «میدونم», Mohammad 2026-12-24). The
-  // player card above still shows the sounding/next chord by ct.
+  // sheet preview fill counts down to the next chord's ct and
+  // completes exactly into the highlight switch there — never
+  // filling then vanishing/backtracking, never waiting for t.
   const preview = hasSync
     ? pickChordPreview(timed, { time, active, inGap, period })
     : null;
