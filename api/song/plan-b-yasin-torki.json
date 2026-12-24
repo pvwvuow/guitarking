@@ -104,6 +104,10 @@
       {
        "chord": "A",
        "text": "چشای خیسمو نمیباره"
+      },
+      {
+       "chord": "C#m",
+       "text": ""
       }
      ]
     },
@@ -112,7 +116,8 @@
      "segments": [
       {
        "chord": "C#m",
-       "text": "قفس"
+       "text": "قفس",
+       "carry": true
       },
       {
        "chord": "G#m",
@@ -265,6 +270,10 @@
       {
        "chord": "G#m",
        "text": "که میخ تو بکوبم"
+      },
+      {
+       "chord": "C#m",
+       "text": ""
       }
      ]
     },
@@ -273,7 +282,8 @@
      "segments": [
       {
        "chord": "C#m",
-       "text": "میدونم"
+       "text": "میدونم",
+       "carry": true
       },
       {
        "chord": "G#m",
@@ -298,7 +308,8 @@
      "segments": [
       {
        "chord": "A",
-       "text": "من اصلا"
+       "text": "من اصلا",
+       "carry": true
       },
       {
        "chord": "G#m",
