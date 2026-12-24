@@ -1,0 +1,102 @@
+name: SEO and link check (report only)
+
+# Report-only checks. This workflow is separate from publish-pages.yml on
+# purpose: it can never block or break a publish. It runs after a successful
+# publish (checking the site visitors actually see), weekly, on manual
+# dispatch (run it before publishing to check the current live site), and
+# when this workflow itself changes (self-test).
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Publish GuitarKing to gh-pages"]
+    types: [completed]
+  schedule:
+    - cron: "17 5 * * 1"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/seo-check.yml"
+      - ".lighthouserc.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seo-check
+  cancel-in-progress: false
+
+jobs:
+  seo-check:
+    # After a publish, only check when that publish succeeded.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Wait a moment for GitHub Pages to settle
+        if: github.event_name == 'workflow_run'
+        run: sleep 60
+
+      - name: Lychee - every sitemap URL (internal only)
+        id: lychee-sitemap
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # fail: false = report/warn only, never blocks anything.
+          fail: false
+          format: markdown
+          output: lychee-sitemap.md
+          args: >-
+            --no-progress
+            --max-concurrency 8
+            --timeout 20
+            --max-retries 2
+            --accept 200,301,302
+            --include '^https://gitarking\.ir'
+            https://gitarking.ir/sitemap.xml
+
+      - name: Lychee - home page internal links
+        id: lychee-home
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: false
+          format: markdown
+          output: lychee-home.md
+          args: >-
+            --no-progress
+            --max-concurrency 8
+            --timeout 20
+            --max-retries 2
+            --accept 200,301,302
+            --include '^https://gitarking\.ir'
+            https://gitarking.ir/
+
+      - name: Lighthouse - home and one song page
+        id: lighthouse
+        continue-on-error: true
+        uses: treosh/lighthouse-ci-action@v12
+        with:
+          urls: |
+            https://gitarking.ir/
+            https://gitarking.ir/song/ali-zand-vakili/joone-baba/
+          configPath: ./.lighthouserc.json
+          uploadArtifacts: true
+          artifactName: lighthouse-report
+
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "## SEO / link check (report only, never blocks publish)"
+            echo ""
+            echo "- Lychee sitemap step: ${{ steps.lychee-sitemap.outcome }}"
+            echo "- Lychee home step: ${{ steps.lychee-home.outcome }}"
+            echo "- Lighthouse step: ${{ steps.lighthouse.outcome }} (scores are warnings, see the lighthouse-report artifact)"
+            echo ""
+            echo "### Lychee sitemap report"
+            cat lychee-sitemap.md 2>/dev/null || echo "(no report file)"
+            echo ""
+            echo "### Lychee home report"
+            cat lychee-home.md 2>/dev/null || echo "(no report file)"
+          } >> "$GITHUB_STEP_SUMMARY"
