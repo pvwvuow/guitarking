@@ -58,7 +58,7 @@ import {
   wordOffsets,
   type SectionView,
 } from "@/lib/sheet-fold";
-import { pickChordHighlight } from "@/lib/follower-chord";
+import { pickChordHighlight, pickChordPreview } from "@/lib/follower-chord";
 import { ChordDiagram } from "./chord-diagram";
 import { SheetEditor } from "./sheet-editor";
 import { hasWriterAccess, verifyCloudWriter } from "@/lib/writer-db";
@@ -459,10 +459,16 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
     ? pickChordHighlight(timed, { time, active, inGap })
     : null;
   const chordAt = drawnChord(chordLit);
-  const nextAt = drawnChord(chordNext);
-  const toNext = chordNext ? chordNext.ct - time : Infinity;
-  const nextP =
-    chordNext && toNext > 0 && toNext <= 2 * period ? 1 - toNext / (2 * period) : 0;
+  // sheet preview fill counts down to the follower's own switch
+  // moment, never the raw chord clock: when ct << t the old fill ran
+  // under the next chord, vanished at ct, and sent the eye back to
+  // the previous chord (Plan B «میدونم», Mohammad 2026-12-24). The
+  // player card above still shows the sounding/next chord by ct.
+  const preview = hasSync
+    ? pickChordPreview(timed, { time, active, inGap, period })
+    : null;
+  const nextAt = drawnChord(preview?.seg ?? null);
+  const nextP = preview?.progress ?? 0;
 
   // beat pulse (engine beat grid, when the sheet was synced)
   const beatPos = useMemo(

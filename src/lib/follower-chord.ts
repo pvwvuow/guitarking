@@ -106,3 +106,55 @@ export function pickChordHighlight<T extends FollowerSeg>(
   }
   return ev;
 }
+
+/** Next-chord preview fill ("the bar under the next chord").
+    Root cause of Mohammad's 2026-12-24 Plan B report («میدونم»): the
+    preview counted down to the next chord's raw `ct`, while the sheet
+    highlight switches on the lyric clock (`t` of the segment above
+    the sung word). When `ct` falls well before `t` (G#m ct 79.343 vs
+    «عوض شدم» t 79.961), the fill bar ran under the next chord while
+    «میدونم» was still being sung, then vanished at `ct` and the eye
+    was sent back to the previous chord until `t` — fill, disappear,
+    backtrack. Two clocks, two answers.
+
+    Rule: the preview is part of the follower, so it counts down to
+    the exact moment pickChordHighlight will actually light that
+    instance — never to a raw chord-clock event the sheet will not
+    honour. A sung segment lights at its `t`; a silent change lights
+    at max(t, ct); in an instrumental gap a different-family chord
+    may light at its `ct` before the lyric resumes. The fill is
+    therefore monotonic: it only ever completes into the highlight,
+    it never fills a chord and then abandons it. */
+export function pickChordPreview<T extends FollowerSeg>(
+  segs: T[],
+  opts: { time: number; active: T | null; inGap: boolean; period: number }
+): { seg: T; progress: number } | null {
+  const { time, active, inGap, period } = opts;
+  if (!segs.length || !(period > 0)) return null;
+  const lit = pickChordHighlight(segs, { time, active, inGap });
+  const chrono = [...segs].sort((a, b) => a.t - b.t || a.li - b.li || a.si - b.si);
+  const transitions: { seg: T; at: number }[] = [];
+  for (const e of chrono) {
+    const resolved = resolveDrawn(chrono, e) as T | null;
+    if (!resolved) continue;
+    if (lit && resolved.li === lit.li && resolved.si === lit.si) continue;
+    let at: number;
+    if (isSilent(e.text)) at = Math.max(e.t, e.ct);
+    else if (
+      inGap &&
+      e.ct > time &&
+      e.ct < e.t &&
+      (!lit || chordFamily(e.chord) !== chordFamily(lit.chord))
+    )
+      at = e.ct;
+    else at = e.t;
+    if (at > time) transitions.push({ seg: resolved, at });
+  }
+  if (!transitions.length) return null;
+  transitions.sort((a, b) => a.at - b.at);
+  const next = transitions[0];
+  const window = 2 * period;
+  const toNext = next.at - time;
+  if (toNext > window) return null;
+  return { seg: next.seg, progress: Math.min(1, Math.max(0, 1 - toNext / window)) };
+}
