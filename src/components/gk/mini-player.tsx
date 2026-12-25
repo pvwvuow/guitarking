@@ -239,23 +239,30 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           <span aria-hidden className="pointer-events-none absolute left-1/2 -bottom-[21px] h-[22px] w-[124px] bg-background/75 backdrop-blur-2xl backdrop-saturate-150"
             style={{ opacity: ease * (merged ? reveal : 1), transform: `translateX(-50%) scaleY(${ease})`, transformOrigin: "top center", filter: "drop-shadow(0 1px 1px rgba(0,0,0,.18)) drop-shadow(0 -1px 0 rgba(255,255,255,.08))", clipPath: "path('M30,0 L94,0 C94,9 106,16 124,22 L0,22 C18,16 30,9 30,0 Z')" }} />
         )}
-        {/* poster with play/pause on it */}
+        {/* poster fully visible; play/pause is its own glass button
+            beside it, never overlaid on the artwork (Mohammad
+            2026-12-25: «این چرا دکمه میفته رو عکس اهنگ؟؟») */}
+        <span
+          style={{width:44-6*ease,height:44-6*ease}}
+          className="relative shrink-0 rounded-full ring-1 ring-foreground/15"
+        >
+          <img src={song.poster} alt="" aria-hidden className="h-full w-full rounded-full object-cover" draggable={false} />
+          {loading && <span aria-hidden className="gk-load-ring pointer-events-none absolute -inset-[3px] rounded-full" />}
+        </span>
         <button
           type="button"
           data-gk-poster
           onClick={() => { if (suppressClickRef.current) { suppressClickRef.current = false; return; } playerToggle(); }}
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
-          style={{width:44-6*ease,height:44-6*ease}} className="group relative shrink-0 rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
+          style={{width:38-4*ease,height:38-4*ease}}
+          className="gk-glass flex shrink-0 items-center justify-center rounded-full text-primary transition hover:scale-105 active:scale-95"
         >
-          <img src={song.poster} alt="" aria-hidden className="h-full w-full rounded-full object-cover" draggable={false} />{loading&&<span aria-hidden className="gk-load-ring pointer-events-none absolute -inset-[3px] rounded-full" />}
-          <span className="gk-glass absolute inset-[3px] flex items-center justify-center rounded-full text-primary transition">
-            {playing ? (
-              <Pause className="h-5 w-5 fill-current" aria-hidden />
-            ) : (
-              <Play className="h-5 w-5 fill-current" aria-hidden />
-            )}
-          </span>
+          {playing ? (
+            <Pause className="h-5 w-5 fill-current" aria-hidden />
+          ) : (
+            <Play className="h-5 w-5 fill-current" aria-hidden />
+          )}
         </button>
 
         {/* title / artist */}
