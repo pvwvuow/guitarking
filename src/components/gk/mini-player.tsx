@@ -72,7 +72,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const [dragY, setDragY] = useState<number | null>(null); // live top px while dragging
   const [bounds, setBounds] = useState<{ left: number; width: number; top: number } | null>(null);
   const wrapRef = useRef<HTMLDivElement>(null);
-  const dragRef = useRef<{ startClientY: number; startTop: number; moved: boolean } | null>(null);
+  const dragRef = useRef<{ startClientY: number; startTop: number; moved: boolean; pointerId: number; captured: boolean } | null>(null);
   const suppressClickRef = useRef(false);
 
 
@@ -146,7 +146,13 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const inset = Math.max(0, (boxW - topW) / 2);
   const barH = 58 + 20 * ease;
   const r = 28 - 4 * ease;
-  const clip = `path('M ${inset + r} 0 L ${boxW - inset - r} 0 Q ${boxW - inset} 0 ${boxW - inset} ${r} C ${boxW - inset} ${barH - 20 * ease}, ${boxW - 4 * ease} ${barH - 10 * ease}, ${boxW} ${barH} L 0 ${barH} C ${4 * ease} ${barH - 10 * ease}, ${inset} ${barH - 20 * ease}, ${inset} ${r} Q ${inset} 0 ${inset + r} 0 Z')`;
+  /* Bottom corners round with the SAME radius while floating (ease 0
+     = a true pill, Mohammad 2026-12-25: it rendered as a grey
+     rectangle because the clip only rounded the top and cut the
+     bottom corners square) and flatten to nothing as the base
+     flares into the nav (ease 1 = the original liquid branch). */
+  const br = r * (1 - ease);
+  const clip = `path('M ${inset + r} 0 L ${boxW - inset - r} 0 Q ${boxW - inset} 0 ${boxW - inset} ${r} C ${boxW - inset} ${barH - 20 * ease - br}, ${boxW - 4 * ease} ${barH - 10 * ease - br}, ${boxW} ${barH - br} Q ${boxW} ${barH} ${boxW - br} ${barH} L ${br} ${barH} Q 0 ${barH} 0 ${barH - br} C ${4 * ease} ${barH - 10 * ease - br}, ${inset} ${barH - 20 * ease - br}, ${inset} ${r} Q ${inset} 0 ${inset + r} 0 Z')`;
   const onThisSong = currentSlug === song.slug;
   const openSong = () => {
     if (!onThisSong) goSong(song.slug);
@@ -169,14 +175,23 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       startClientY: e.clientY,
       startTop: dragY ?? bounds?.top ?? TOP_OFFSET,
       moved: false,
+      pointerId: e.pointerId,
+      captured: false,
     };
-    (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId);
+    /* Do NOT capture yet: capturing on pointerdown retargets the
+       click to this container, so a tap on the poster (the
+       play/pause button) never reached the button and pause did
+       nothing (Mohammad 2026-12-25). Capture only once a real
+       drag starts, below. */
   };
   const onPointerMove = (e: React.PointerEvent) => {
     const d = dragRef.current;
     if (!d) return;
     const dy = e.clientY - d.startClientY;
-    if (Math.abs(dy) > 6) d.moved = true;
+    if (!d.moved && Math.abs(dy) > 6) {
+      d.moved = true;
+      try { (e.currentTarget as HTMLElement).setPointerCapture?.(d.pointerId); d.captured = true; } catch {}
+    }
     if (d.moved) setDragY(clampTop(d.startTop + dy));
   };
   const endDrag = () => {
@@ -245,8 +260,15 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           height: barH,
           clipPath: clip,
           // as it attaches the glass turns near-opaque so the overlap
-          // into the nav shows no seam / ghost band between the bars
+          // into the nav shows no seam / ghost band between the bars;
+          // floating it is exactly the bottom-nav material (65%)
           background: `color-mix(in oklab, var(--background) ${65 + 29 * ease}%, transparent)`,
+          // clip-path clips box-shadow, so the floating shadow rides
+          // a drop-shadow filter that follows the pill/branch shape
+          // and fades out as the branch merges into the nav; the
+          // inset ring/highlight gives the glass its edge
+          boxShadow: "inset 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent), inset 0 1px 0 rgba(255,255,255,.12), inset 0 -1px 0 rgba(0,0,0,.12)",
+          filter: `drop-shadow(0 ${12 * (1 - ease)}px ${20 * (1 - ease)}px rgba(0,0,0,${0.38 * (1 - ease)}))`,
           gap: 10 - 4 * ease,
           paddingTop: 6 - 1 * ease,
           paddingBottom: 6 + 20 * ease,
@@ -259,10 +281,11 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
             : `translateY(0px) scale(${1 - 0.01 * ease})`,
           opacity: merged ? reveal : 1 - 0.03 * ease,
           pointerEvents: merged ? "none" : undefined,
-          transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),height .55s cubic-bezier(.22,1,.36,1),clip-path .55s cubic-bezier(.22,1,.36,1),background .55s ease,padding .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease" : "none",
+          transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),height .55s cubic-bezier(.22,1,.36,1),clip-path .55s cubic-bezier(.22,1,.36,1),background .55s ease,padding .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease,filter .55s ease" : "none",
         }}
         className={
-          "gk-mini-pop isolate  pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1.5 pe-2 ps-1.5 backdrop-blur-2xl backdrop-saturate-150 sm:gap-3 sm:pe-3 " +
+          // exact bottom-nav glass material, shared class (taste law)
+          "gk-mini-pop gk-nav-material isolate pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 py-1.5 pe-2 ps-1.5 sm:gap-3 sm:pe-3 " +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
