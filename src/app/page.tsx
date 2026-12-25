@@ -18,6 +18,10 @@ import {
   Moon,
   TriangleAlert,
   X,
+  Ellipsis,
+  Info,
+  Shield,
+  Mail,
 } from "lucide-react";
 import type { AnalysisResult } from "@/lib/types";
 import dynamic from "next/dynamic";
@@ -179,6 +183,7 @@ export default function Home() {
   const [phase, setPhase] = useState<Phase>("idle");
   /* پنل نویسندگی عمومی نیست: لینکش فقط برای مدیر/نویسنده تأییدشده */
   const [writerAccess, setWriterAccess] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
   /* Stats are never public (Mohammad): #/stats renders only for a
      server-verified admin; everyone else gets the not-found page. */
   const [isAdmin, setIsAdmin] = useState(false);
@@ -1309,13 +1314,38 @@ export default function Home() {
       )}
       {offline&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-foreground/[0.08] px-5 py-2.5 text-sm font-bold ring-1 ring-primary/40 backdrop-blur-xl shadow-2xl lg:bottom-8"><span className="h-1.5 w-1.5 rotate-45 bg-primary" aria-hidden />{tx(enNames,"اتصال قطع شد؛ وقتی وصل شدی ادامه بده","Offline — continue when you reconnect")}</div>}
       {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 gk-glass rounded-full px-5 py-2.5 font-bold shadow-2xl lg:bottom-8">{toast}</div>}
-      {/* ── mobile bottom nav (app feel) ── */}
-      <nav className={cn("fixed inset-x-0 bottom-0 z-50 grid h-16 gk-playerbar backdrop-blur lg:hidden",writerAccess?"grid-cols-7":"grid-cols-6")} aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
-        {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search},{href:"#/chords",label:"آکوردها",labelEn:"Chords",Icon:Music2},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library},{href:"#/blog",label:"وبلاگ",labelEn:"Blog",Icon:Sparkles},...(writerAccess?[{href:"#/writer",label:"نویسنده",labelEn:"Writer",Icon:PenLine}]:[])].map(({href,label,labelEn,Icon})=>(
-          <a key={label} href={href} onClick={(e)=>{if(href==="./"){onHomeClick(e);}else if(href==="#/chords"){setGenre("همه");setChordsShown(24);setChordsCat("all");}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="#/blog"&&view==="/blog")||(href==="#/writer"&&view==="/writer")||(href==="./"&&!view))?"page":undefined} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="#/blog"&&view==="/blog")||(href==="#/writer"&&view==="/writer")||(href==="./"&&!view))?"text-foreground":"text-muted-foreground")}>
+      {/* ── mobile bottom nav: clean 5 (Home/Search/Tuner/Library/More);
+          extras live in the More sheet, same as the app ── */}
+      {moreOpen&&(
+        <div className="fixed inset-0 z-40 overflow-y-auto bg-background/95 px-5 pb-24 pt-8 backdrop-blur-xl lg:hidden" role="dialog" aria-label={tx(enNames,"بیشتر","More")}>
+          <div className="mx-auto max-w-md">
+            <h2 className="text-3xl font-black">{tx(enNames,"بیشتر","More")}</h2>
+            <p className="mt-1 text-sm text-muted-foreground">{tx(enNames,"گیتارکینگ","GuitarKing")}</p>
+            <div className="mt-6 flex flex-col gap-2">
+              {[{href:"#/blog",label:"وبلاگ",labelEn:"Blog",Icon:Sparkles},...(writerAccess?[{href:"#/writer",label:"پنل نویسندگی",labelEn:"Writer panel",Icon:PenLine}]:[]),{href:"/contact/",label:"تماس با ما",labelEn:"Contact",Icon:Mail},{href:"#/about",label:"درباره‌ی گیتارکینگ",labelEn:"About",Icon:Info},{href:"#/privacy",label:"حریم خصوصی",labelEn:"Privacy",Icon:Shield},{href:"#/account",label:"پنل کاربری",labelEn:"Your account",Icon:UserRound}].map(({href,label,labelEn,Icon})=>(
+                <a key={label} href={href} onClick={()=>setMoreOpen(false)} className="flex items-center gap-3 rounded-2xl bg-foreground/[0.06] px-4 py-3.5 font-bold ring-1 ring-foreground/10 backdrop-blur transition hover:ring-primary/50">
+                  <Icon className="h-6 w-6 text-primary" />{enNames?labelEn:label}
+                </a>
+              ))}
+              <button type="button" onClick={toggleTheme} className="flex items-center gap-3 rounded-2xl bg-foreground/[0.06] px-4 py-3.5 text-start font-bold ring-1 ring-foreground/10 backdrop-blur transition hover:ring-primary/50">
+                {theme==="dark"?<Sun className="h-6 w-6 text-primary" />:<Moon className="h-6 w-6 text-primary" />}{theme==="dark"?tx(enNames,"حالت روشن","Light mode"):tx(enNames,"حالت تاریک","Dark mode")}
+              </button>
+              <button type="button" onClick={()=>setEnNames(!enNames)} aria-pressed={enNames} className="flex items-center gap-3 rounded-2xl bg-foreground/[0.06] px-4 py-3.5 text-start font-bold ring-1 ring-foreground/10 backdrop-blur transition hover:ring-primary/50">
+                <span className="flex h-6 w-6 items-center justify-center text-xs font-black text-primary">{enNames?"فا":"EN"}</span>{enNames?"Names in Persian":"اسم‌ها فینگلیش (EN)"}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+      <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-5 gk-playerbar backdrop-blur lg:hidden" aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
+        {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:!view&&!moreOpen},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search,active:view==="/search"&&!moreOpen},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:view==="/tuner"&&!moreOpen},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library,active:view==="/library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>(
+          <a key={label} href={href} onClick={(e)=>{setMoreOpen(false);if(href==="./"){onHomeClick(e);}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={active?"page":undefined} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",active?"text-foreground":"text-muted-foreground")}>
             <Icon className="h-6 w-6" />{enNames?labelEn:label}
           </a>
         ))}
+        <button type="button" onClick={()=>setMoreOpen(!moreOpen)} aria-expanded={moreOpen} aria-current={moreOpen?"page":undefined} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",moreOpen?"text-foreground":"text-muted-foreground")}>
+          <Ellipsis className="h-6 w-6" />{tx(enNames,"بیشتر","More")}
+        </button>
       </nav>
     </div>
   );
