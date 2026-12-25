@@ -18,7 +18,8 @@ import {
   Moon,
   TriangleAlert,
   X,
-  Ellipsis,
+  LayoutGrid,
+  ChevronLeft,
   Info,
   Shield,
   Mail,
@@ -1314,38 +1315,72 @@ export default function Home() {
       )}
       {offline&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-foreground/[0.08] px-5 py-2.5 text-sm font-bold ring-1 ring-primary/40 backdrop-blur-xl shadow-2xl lg:bottom-8"><span className="h-1.5 w-1.5 rotate-45 bg-primary" aria-hidden />{tx(enNames,"اتصال قطع شد؛ وقتی وصل شدی ادامه بده","Offline — continue when you reconnect")}</div>}
       {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 gk-glass rounded-full px-5 py-2.5 font-bold shadow-2xl lg:bottom-8">{toast}</div>}
-      {/* ── mobile bottom nav: clean 5 (Home/Search/Tuner/Library/More);
-          extras live in the More sheet, same as the app ── */}
+      {/* ── mobile bottom nav + More: floating glass pill, red active
+          state, no dots anywhere; extras in an organised More sheet ── */}
       {moreOpen&&(
-        <div className="fixed inset-0 z-40 overflow-y-auto bg-background/95 px-5 pb-24 pt-8 backdrop-blur-xl lg:hidden" role="dialog" aria-label={tx(enNames,"بیشتر","More")}>
-          <div className="mx-auto max-w-md">
-            <h2 className="text-3xl font-black">{tx(enNames,"بیشتر","More")}</h2>
-            <p className="mt-1 text-sm text-muted-foreground">{tx(enNames,"گیتارکینگ","GuitarKing")}</p>
-            <div className="mt-6 flex flex-col gap-2">
-              {[{href:"#/blog",label:"وبلاگ",labelEn:"Blog",Icon:Sparkles},...(writerAccess?[{href:"#/writer",label:"پنل نویسندگی",labelEn:"Writer panel",Icon:PenLine}]:[]),{href:"/contact/",label:"تماس با ما",labelEn:"Contact",Icon:Mail},{href:"#/about",label:"درباره‌ی گیتارکینگ",labelEn:"About",Icon:Info},{href:"#/privacy",label:"حریم خصوصی",labelEn:"Privacy",Icon:Shield},{href:"#/account",label:"پنل کاربری",labelEn:"Your account",Icon:UserRound}].map(({href,label,labelEn,Icon})=>(
-                <a key={label} href={href} onClick={()=>setMoreOpen(false)} className="flex items-center gap-3 rounded-2xl bg-foreground/[0.06] px-4 py-3.5 font-bold ring-1 ring-foreground/10 backdrop-blur transition hover:ring-primary/50">
-                  <Icon className="h-6 w-6 text-primary" />{enNames?labelEn:label}
+        <div className="fixed inset-0 z-40 overflow-y-auto bg-background/90 px-5 pb-28 pt-7 backdrop-blur-2xl lg:hidden" role="dialog" aria-modal="true" aria-label={tx(enNames,"بیشتر","More")}>
+          <div className="mx-auto w-full max-w-md">
+            <div className="flex items-center justify-between">
+              <div>
+                <h2 className="text-[28px] font-black leading-tight">{tx(enNames,"بیشتر","More")}</h2>
+                <p className="mt-0.5 text-[13px] font-bold text-muted-foreground">{tx(enNames,"گیتارکینگ","GuitarKing")}</p>
+              </div>
+              <button type="button" onClick={()=>setMoreOpen(false)} aria-label={tx(enNames,"بستن","Close")} className="flex h-11 w-11 items-center justify-center rounded-full bg-foreground/[0.06] ring-1 ring-foreground/10 backdrop-blur transition active:scale-95"><X className="h-5 w-5" /></button>
+            </div>
+            <a href="#/account" onClick={()=>setMoreOpen(false)} className="mt-6 flex items-center gap-3.5 rounded-[26px] bg-foreground/[0.06] p-4 ring-1 ring-foreground/10 backdrop-blur transition active:scale-[0.99]">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary ring-1 ring-primary/25"><UserRound className="h-6 w-6" /></span>
+              <span className="min-w-0 flex-1">
+                <span className="block truncate text-[16px] font-black">{tx(enNames,"پنل کاربری","Your account")}</span>
+                <span className="block truncate text-[13px] font-bold text-muted-foreground">{tx(enNames,"ورود، کتابخانه و همگام‌سازی","Sign in, library and sync")}</span>
+              </span>
+              <ChevronLeft className="h-5 w-5 shrink-0 text-muted-foreground rtl:rotate-0 ltr:rotate-180" />
+            </a>
+            <p className="mb-2 mt-7 px-1 text-[12px] font-black tracking-wide text-muted-foreground">{tx(enNames,"گیتارکینگ","GuitarKing")}</p>
+            <div className="overflow-hidden rounded-[26px] bg-foreground/[0.05] ring-1 ring-foreground/10 backdrop-blur">
+              {[{href:"#/blog",label:"وبلاگ",labelEn:"Blog",sub:"آموزش و نکته‌های گیتار",subEn:"Guitar lessons and tips",Icon:Sparkles},...(writerAccess?[{href:"#/writer",label:"پنل نویسندگی",labelEn:"Writer panel",sub:"ویرایش آکوردها",subEn:"Edit chords",Icon:PenLine}]:[]),{href:"/contact/",label:"تماس با ما",labelEn:"Contact",sub:"درخواست آکورد و گزارش خطا",subEn:"Chord requests and corrections",Icon:Mail},{href:"#/about",label:"درباره‌ی گیتارکینگ",labelEn:"About",sub:"گیتارکینگ چیست؟",subEn:"What is GuitarKing?",Icon:Info},{href:"#/privacy",label:"حریم خصوصی",labelEn:"Privacy",sub:"داده‌های تو چطور نگهداری می‌شود",subEn:"How your data is kept",Icon:Shield}].map(({href,label,labelEn,sub,subEn,Icon},i)=>(
+                <a key={label} href={href} onClick={()=>setMoreOpen(false)} className={cn("flex min-h-[64px] items-center gap-3.5 px-4 py-3 transition active:bg-foreground/[0.06]",i>0&&"border-t border-foreground/[0.07]")}>
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/12 text-primary"><Icon className="h-5 w-5" /></span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-[15px] font-black">{enNames?labelEn:label}</span>
+                    <span className="block truncate text-[12.5px] font-bold text-muted-foreground">{enNames?subEn:sub}</span>
+                  </span>
+                  <ChevronLeft className="h-5 w-5 shrink-0 text-muted-foreground ltr:rotate-180" />
                 </a>
               ))}
-              <button type="button" onClick={toggleTheme} className="flex items-center gap-3 rounded-2xl bg-foreground/[0.06] px-4 py-3.5 text-start font-bold ring-1 ring-foreground/10 backdrop-blur transition hover:ring-primary/50">
-                {theme==="dark"?<Sun className="h-6 w-6 text-primary" />:<Moon className="h-6 w-6 text-primary" />}{theme==="dark"?tx(enNames,"حالت روشن","Light mode"):tx(enNames,"حالت تاریک","Dark mode")}
-              </button>
-              <button type="button" onClick={()=>setEnNames(!enNames)} aria-pressed={enNames} className="flex items-center gap-3 rounded-2xl bg-foreground/[0.06] px-4 py-3.5 text-start font-bold ring-1 ring-foreground/10 backdrop-blur transition hover:ring-primary/50">
-                <span className="flex h-6 w-6 items-center justify-center text-xs font-black text-primary">{enNames?"فا":"EN"}</span>{enNames?"Names in Persian":"اسم‌ها فینگلیش (EN)"}
-              </button>
+            </div>
+            <p className="mb-2 mt-7 px-1 text-[12px] font-black tracking-wide text-muted-foreground">{tx(enNames,"تنظیمات","Settings")}</p>
+            <div className="flex flex-col gap-2.5">
+              <div className="flex items-center gap-3.5 rounded-[26px] bg-foreground/[0.05] p-3 ring-1 ring-foreground/10 backdrop-blur">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/12 text-primary">{theme==="dark"?<Moon className="h-5 w-5" />:<Sun className="h-5 w-5" />}</span>
+                <span className="flex-1 text-[15px] font-black">{tx(enNames,"ظاهر","Appearance")}</span>
+                <span className="flex rounded-full bg-foreground/[0.07] p-1 ring-1 ring-foreground/10">
+                  <button type="button" onClick={()=>{if(theme!=="dark")toggleTheme();}} aria-pressed={theme==="dark"} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",theme==="dark"?"bg-primary text-primary-foreground shadow":"text-muted-foreground")}>{tx(enNames,"تاریک","Dark")}</button>
+                  <button type="button" onClick={()=>{if(theme!=="light")toggleTheme();}} aria-pressed={theme==="light"} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",theme==="light"?"bg-primary text-primary-foreground shadow":"text-muted-foreground")}>{tx(enNames,"روشن","Light")}</button>
+                </span>
+              </div>
+              <div className="flex items-center gap-3.5 rounded-[26px] bg-foreground/[0.05] p-3 ring-1 ring-foreground/10 backdrop-blur">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/12 text-[12px] font-black text-primary">{enNames?"EN":"فا"}</span>
+                <span className="flex-1 text-[15px] font-black">{tx(enNames,"اسم خواننده‌ها","Artist names")}</span>
+                <span className="flex rounded-full bg-foreground/[0.07] p-1 ring-1 ring-foreground/10">
+                  <button type="button" onClick={()=>setEnNames(false)} aria-pressed={!enNames} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",!enNames?"bg-primary text-primary-foreground shadow":"text-muted-foreground")}>فارسی</button>
+                  <button type="button" onClick={()=>setEnNames(true)} aria-pressed={enNames} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",enNames?"bg-primary text-primary-foreground shadow":"text-muted-foreground")}>EN</button>
+                </span>
+              </div>
             </div>
           </div>
         </div>
       )}
-      <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-5 gk-playerbar backdrop-blur lg:hidden" aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
-        {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:!view&&!moreOpen},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search,active:view==="/search"&&!moreOpen},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:view==="/tuner"&&!moreOpen},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library,active:view==="/library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>(
-          <a key={label} href={href} onClick={(e)=>{setMoreOpen(false);if(href==="./"){onHomeClick(e);}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={active?"page":undefined} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",active?"text-foreground":"text-muted-foreground")}>
-            <Icon className="h-6 w-6" />{enNames?labelEn:label}
-          </a>
-        ))}
-        <button type="button" onClick={()=>setMoreOpen(!moreOpen)} aria-expanded={moreOpen} aria-current={moreOpen?"page":undefined} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",moreOpen?"text-foreground":"text-muted-foreground")}>
-          <Ellipsis className="h-6 w-6" />{tx(enNames,"بیشتر","More")}
-        </button>
+      <nav className="fixed inset-x-3 bottom-3 z-50 lg:hidden" style={{paddingBottom:"env(safe-area-inset-bottom)"}} aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
+        <div className="mx-auto grid h-[68px] max-w-md grid-cols-5 items-center rounded-full bg-background/75 px-1.5 shadow-2xl shadow-black/30 ring-1 ring-foreground/10 backdrop-blur-2xl">
+          {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:!view&&!moreOpen},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search,active:view==="/search"&&!moreOpen},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:view==="/tuner"&&!moreOpen},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library,active:view==="/library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>(
+            <a key={label} href={href} onClick={(e)=>{setMoreOpen(false);if(href==="./"){onHomeClick(e);}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={active?"page":undefined} className={cn("flex h-[54px] flex-col items-center justify-center gap-0.5 rounded-full text-[11px] font-black transition active:scale-95",active?"bg-primary/15 text-primary":"text-muted-foreground")}>
+              <Icon className="h-[22px] w-[22px]" strokeWidth={active?2.4:2} />{enNames?labelEn:label}
+            </a>
+          ))}
+          <button type="button" onClick={()=>setMoreOpen(!moreOpen)} aria-expanded={moreOpen} aria-current={moreOpen?"page":undefined} className={cn("flex h-[54px] flex-col items-center justify-center gap-0.5 rounded-full text-[11px] font-black transition active:scale-95",moreOpen?"bg-primary/15 text-primary":"text-muted-foreground")}>
+            <LayoutGrid className="h-[22px] w-[22px]" strokeWidth={moreOpen?2.4:2} />{tx(enNames,"بیشتر","More")}
+          </button>
+        </div>
       </nav>
     </div>
   );
