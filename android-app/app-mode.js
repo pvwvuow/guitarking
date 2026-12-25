@@ -4,6 +4,7 @@
 (function () {
   if (window.__gkAppMode) return;
   window.__gkAppMode = true;
+  try { var sp = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.SplashScreen; if (sp && sp.hide) sp.hide({ fadeOutDuration: 250 }); } catch (e) {}
 
   /* Status bar follows the site theme: dark bar + light icons in dark
      mode, white bar + dark icons in light mode. Native insets keep the

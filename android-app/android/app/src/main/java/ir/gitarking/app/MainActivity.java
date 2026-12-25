@@ -3,6 +3,8 @@ package ir.gitarking.app;
 import android.graphics.Color;
 import android.graphics.drawable.ColorDrawable;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
 import android.view.View;
 import android.view.Window;
 import android.webkit.WebView;
@@ -35,6 +37,15 @@ public class MainActivity extends BridgeActivity {
         super.onCreate(savedInstanceState);
         setupSystemBars();
         appModeJs = readAsset("app-mode.js");
+
+        // Splash stays until the site actually loads (auto-hide at 1.2s left a
+        // blank screen); app-mode.js hides it on load, this is the fallback.
+        new Handler(Looper.getMainLooper()).postDelayed(() -> {
+            try {
+                getBridge().getWebView().evaluateJavascript(
+                    "window.Capacitor&&Capacitor.Plugins.SplashScreen&&Capacitor.Plugins.SplashScreen.hide({fadeOutDuration:250})", null);
+            } catch (Exception ignored) {}
+        }, 10000);
 
         getBridge().addWebViewListener(new WebViewListener() {
             @Override
