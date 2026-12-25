@@ -646,3 +646,7 @@ img[src*="artists/"].gk-img-loaded,img[src*="posters/"].gk-img-loaded{
 /* loading ring around player poster (Mohammad 2026-12-25) */
 .gk-load-ring{border:2.5px solid color-mix(in oklab,var(--primary) 22%,transparent);border-top-color:var(--primary);animation:gk-spin .8s linear infinite}
 @keyframes gk-spin{to{transform:rotate(360deg)}}
+
+/* nav-bar glass material (Mohammad favourite) for buttons */
+.gk-nav-glass{background:color-mix(in oklab,var(--background) 65%,transparent);border:1px solid color-mix(in oklab,var(--foreground) 10%,transparent);-webkit-backdrop-filter:blur(40px) saturate(1.5);backdrop-filter:blur(40px) saturate(1.5);box-shadow:0 20px 44px -14px rgba(0,0,0,.5),0 4px 14px -6px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.09),inset 0 -1px 0 rgba(0,0,0,.12);color:var(--foreground);transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.gk-nav-glass:active{transform:scale(.97)}

@@ -136,14 +136,14 @@ export function LibraryView(p: LibraryViewProps) {
           <button
             type="button"
             onClick={() => setDialog("folder")}
-            className="gk-btn gk-btn-red flex flex-1 items-center justify-center gap-2 whitespace-nowrap px-3 py-2.5 text-sm font-bold sm:flex-none sm:px-5"
+            className="gk-btn gk-nav-glass flex flex-1 items-center justify-center gap-2 whitespace-nowrap px-3 py-2.5 text-sm font-bold sm:flex-none sm:px-5"
           >
             <FolderPlus className="h-5 w-5" aria-hidden /> {tx(enMode, "پوشه‌ی جدید", "New Folder")}
           </button>
           <button
             type="button"
             onClick={() => setDialog("artist")}
-            className="flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-full px-3 py-2.5 text-sm font-bold ring-1 ring-foreground/20 transition hover:ring-primary/60 hover:text-primary sm:flex-none sm:px-5"
+            className="gk-btn gk-nav-glass flex flex-1 items-center justify-center gap-2 whitespace-nowrap px-3 py-2.5 text-sm font-bold hover:text-primary sm:flex-none sm:px-5"
           >
             <UserPlus className="h-5 w-5" aria-hidden /> {tx(enMode, "افزودن خواننده", "Add Singer")}
           </button>
