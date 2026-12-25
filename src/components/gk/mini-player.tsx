@@ -124,7 +124,11 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const onPointerDown = (e: React.PointerEvent) => {
     if (mode === "semi") setSemiTick((n) => n + 1);
-    if ((e.target as HTMLElement).closest("button,input,[role='slider']")) return;
+    /* poster button included: a swipe starting on it drags the player
+       and its click is suppressed on release (see endDrag), so a
+       swipe-up never pauses the song; other controls stay excluded */
+    const btn = (e.target as HTMLElement).closest("button,input,[role='slider']");
+    if (btn && !btn.hasAttribute("data-gk-poster")) return;
     dragRef.current = {
       startClientY: e.clientY,
       startTop: dragY ?? bounds?.top ?? TOP_OFFSET,
@@ -224,15 +228,20 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         {/* concave fillets: same glass as nav+branch, melting the branch
             sides into the nav top edge like one liquid piece */}
         {ease > 0.4 && (!merged || reveal > 0.02) && (<>
-          <span aria-hidden className="pointer-events-none absolute -left-[23px] bottom-[3px] h-[24px] w-[24px] backdrop-blur-2xl backdrop-saturate-150"
-            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), backgroundImage: "radial-gradient(circle 24px at 0 0, transparent 22.6px, color-mix(in oklab, var(--foreground) 10%, transparent) 23.4px, color-mix(in oklab, var(--background) 65%, transparent) 24px)" }} />
-          <span aria-hidden className="pointer-events-none absolute -right-[23px] bottom-[3px] h-[24px] w-[24px] backdrop-blur-2xl backdrop-saturate-150"
-            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), backgroundImage: "radial-gradient(circle 24px at 100% 0, transparent 22.6px, color-mix(in oklab, var(--foreground) 10%, transparent) 23.4px, color-mix(in oklab, var(--background) 65%, transparent) 24px)" }} />
+          {/* wings run 16px BELOW the branch bottom, i.e. well inside
+              the nav pill (nav z-50 covers the overlap), so the glass
+              is continuous branch -> fillet -> nav with no transparent
+              cut-out/gap at the sides (Mohammad's screenshot, v90) */}
+          <span aria-hidden className="pointer-events-none absolute -left-[27px] -bottom-[16px] h-[44px] w-[28px] backdrop-blur-2xl backdrop-saturate-150"
+            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), WebkitMaskImage: "radial-gradient(circle 28px at 0 0, transparent 27px, black 28px)", maskImage: "radial-gradient(circle 28px at 0 0, transparent 27px, black 28px)", backgroundImage: "radial-gradient(circle 28px at 0 0, transparent 26.4px, color-mix(in oklab, var(--foreground) 10%, transparent) 27.3px, color-mix(in oklab, var(--background) 65%, transparent) 28px)" }} />
+          <span aria-hidden className="pointer-events-none absolute -right-[27px] -bottom-[16px] h-[44px] w-[28px] backdrop-blur-2xl backdrop-saturate-150"
+            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), WebkitMaskImage: "radial-gradient(circle 28px at 100% 0, transparent 27px, black 28px)", maskImage: "radial-gradient(circle 28px at 100% 0, transparent 27px, black 28px)", backgroundImage: "radial-gradient(circle 28px at 100% 0, transparent 26.4px, color-mix(in oklab, var(--foreground) 10%, transparent) 27.3px, color-mix(in oklab, var(--background) 65%, transparent) 28px)" }} />
         </>)}
         {/* poster with play/pause on it */}
         <button
           type="button"
-          onClick={playerToggle}
+          data-gk-poster
+          onClick={() => { if (suppressClickRef.current) { suppressClickRef.current = false; return; } playerToggle(); }}
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           style={{width:44-4*ease,height:44-4*ease}} className="group relative shrink-0 overflow-hidden rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
@@ -400,14 +409,16 @@ export function MergedHomeButton({ enMode, onHome }: { enMode: boolean; onHome: 
   // learns the gesture that brings the player back
   const [hint, setHint] = useState(true);
   useEffect(() => { const t = window.setTimeout(() => setHint(false), 2800); return () => window.clearTimeout(t); }, []);
-  const holdRef = useRef<{ timer: number; held: boolean } | null>(null);
+  const holdRef = useRef<{ timer: number; held: boolean; startY: number; swiped: boolean } | null>(null);
   const Icon = playing ? Pause : Play;
   return (
     <button type="button"
       aria-label={playing ? tx(enMode, "توقف آهنگ (نگه دار برای خانه)", "Pause (hold for Home)") : tx(enMode, "پخش آهنگ (نگه دار برای خانه)", "Play (hold for Home)")}
       title={tx(enMode, "بزن: پخش/توقف — نگه دار: خانه", "Tap: play/pause — hold: Home")}
-      onPointerDown={() => { const h = { timer: 0, held: false }; holdRef.current = h; h.timer = window.setTimeout(() => { h.held = true; onHome(); }, 480); }}
-      onPointerUp={() => { const h = holdRef.current; if (h) window.clearTimeout(h.timer); if (h && !h.held) playerToggle(); holdRef.current = null; }}
+      onPointerDown={(e) => { const h = { timer: 0, held: false, startY: e.clientY, swiped: false }; holdRef.current = h; h.timer = window.setTimeout(() => { if (!h.swiped) { h.held = true; onHome(); } }, 480); }}
+      onPointerMove={(e) => { const h = holdRef.current; if (h && Math.abs(e.clientY - h.startY) > 10) { h.swiped = true; window.clearTimeout(h.timer); } }}
+      onPointerUp={() => { const h = holdRef.current; if (h) window.clearTimeout(h.timer); if (h && !h.held && !h.swiped) playerToggle(); holdRef.current = null; }}
+      onPointerCancel={() => { const h = holdRef.current; if (h) window.clearTimeout(h.timer); holdRef.current = null; }}
       onPointerLeave={() => { const h = holdRef.current; if (h) window.clearTimeout(h.timer); }}
       onContextMenu={(e) => e.preventDefault()}
       className="relative flex h-[56px] touch-none select-none flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] font-black leading-none tracking-tight text-primary transition-all duration-300 active:scale-[.96]">
