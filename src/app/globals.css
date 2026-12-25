@@ -470,7 +470,7 @@ html.light .gk-sidebar-add {
 
 /* app shelves / chips / view transitions */
 .gk-noscroll{scrollbar-width:none}.gk-noscroll::-webkit-scrollbar{display:none}
-.gk-shelf{cursor:grab;scrollbar-width:thin;scrollbar-color:oklch(.55 .22 25/.55) transparent;overscroll-behavior-x:contain;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;scroll-padding-inline:1rem}
+.gk-shelf{cursor:grab;scrollbar-width:thin;scrollbar-color:oklch(.55 .22 25/.55) transparent;overflow-y:hidden;overscroll-behavior:contain;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;scroll-padding-inline:1rem}
 .gk-shelf::-webkit-scrollbar{height:6px}.gk-shelf::-webkit-scrollbar-thumb{background:oklch(.55 .22 25/.55);border-radius:99px}.gk-shelf::-webkit-scrollbar-track{background:transparent}
 /* custom drag ghost + library drop halo — minimal, subtle fantasy glow */
 [draggable] img{-webkit-user-drag:none;user-select:none}
