@@ -393,8 +393,10 @@ export function MergedSeekBar({ enMode }: { enMode: boolean }) {
 /** Home slot while merged: tap = play/pause, hold (480ms) = go Home. */
 export function MergedHomeButton({ enMode, onHome }: { enMode: boolean; onHome: () => void }) {
   const { playing } = usePlayer();
-  // brief swipe-up hint beside the play button right after merging,
-  // so the user learns the gesture that brings the player back
+  // brief swipe-up hint written INSIDE the nav pill right after
+  // merging (it takes the play label's place for ~2.8s, same type as
+  // every nav label, no floating pill above the bar), so the user
+  // learns the gesture that brings the player back
   const [hint, setHint] = useState(true);
   useEffect(() => { const t = window.setTimeout(() => setHint(false), 2800); return () => window.clearTimeout(t); }, []);
   const holdRef = useRef<{ timer: number; held: boolean } | null>(null);
@@ -408,9 +410,17 @@ export function MergedHomeButton({ enMode, onHome }: { enMode: boolean; onHome: 
       onPointerLeave={() => { const h = holdRef.current; if (h) window.clearTimeout(h.timer); }}
       onContextMenu={(e) => e.preventDefault()}
       className="relative flex h-[56px] touch-none select-none flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] font-black leading-none tracking-tight text-primary transition-all duration-300 active:scale-[.96]">
-      <span aria-hidden className="pointer-events-none absolute -top-[30px] left-1/2 flex -translate-x-1/2 items-center gap-0.5 whitespace-nowrap rounded-full bg-background/70 px-2 py-1 text-[10px] font-bold text-foreground/85 ring-1 ring-foreground/10 backdrop-blur-xl transition-all duration-500" style={{ opacity: hint ? 1 : 0, transform: `translate(-50%, ${hint ? 0 : 6}px)` }}><ChevronUp className="h-3.5 w-3.5 animate-bounce text-primary" />{tx(enMode, "بکش بالا", "Swipe up")}</span>
       <Icon className="h-[21px] w-[21px] fill-current" strokeWidth={2.2} />
-      {playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
+      {/* label slot inside the nav surface: hint crossfades with the
+          play/pause label in place, nothing floats above the bar */}
+      <span aria-hidden className="relative block h-[13px] w-full">
+        <span className="absolute inset-0 flex items-center justify-center gap-px whitespace-nowrap text-foreground/80 transition-all duration-500" style={{ opacity: hint ? 1 : 0, transform: `translateY(${hint ? 0 : 4}px)` }}>
+          <ChevronUp className="h-3 w-3 animate-bounce text-primary" strokeWidth={2.6} />{tx(enMode, "بکش بالا", "Swipe up")}
+        </span>
+        <span className="absolute inset-0 flex items-center justify-center whitespace-nowrap transition-all duration-500" style={{ opacity: hint ? 0 : 1, transform: `translateY(${hint ? -4 : 0}px)` }}>
+          {playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
+        </span>
+      </span>
     </button>
   );
 }
