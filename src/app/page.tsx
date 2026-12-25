@@ -827,7 +827,12 @@ export default function Home() {
             </span>
           </a>
           <a href="#/search" className="hidden md:flex flex-1 max-w-md mx-auto items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>{tx(enNames,"دنبال چه آکوردی می‌گردی؟","What chord are you looking for?")}</a>
-          {/* no section links here: sidebar (desktop) / bottom nav (mobile) own navigation — Mohammad 2026-12-25, no duplication */}
+          {/* Mohammad 2026-12-25: three text links back on top (Chords/Blog/Contact), not the full duplicated set */}
+          <nav className="hidden shrink-0 items-center gap-1 lg:flex" aria-label={tx(enNames,"پیوندهای اصلی","Main links")}>
+            {[{href:"#/chords",fa:"آکوردها",en:"Chords",active:view==="/chords"},{href:"#/blog",fa:"وبلاگ",en:"Blog",active:view==="/blog"||!!view?.startsWith("post:")},{href:"/contact/",fa:"تماس",en:"Contact",active:view==="/contact"}].map(l=>(
+              <a key={l.href} href={l.href} aria-current={l.active?"page":undefined} onClick={l.href==="#/chords"?()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}:undefined} className={"rounded-full px-4 py-2.5 text-sm font-bold backdrop-blur transition hover:bg-foreground/[0.08] hover:text-primary "+(l.active?"bg-foreground/[0.08] text-primary ring-1 ring-primary/40":"text-muted-foreground")}>{tx(enNames,l.fa,l.en)}</a>
+            ))}
+          </nav>
           <div className="ms-auto flex shrink-0 items-center gap-2">
             <a href="#/account" aria-label={tx(enNames,"پنل کاربری","Your account")} title={tx(enNames,"پنل کاربری","Your account")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><UserRound className="h-5 w-5"/></a>
             <button type="button" onClick={()=>setEnNames(!enNames)} aria-pressed={enNames} aria-label={enNames?"Names in Persian":"اسم‌ها فینگلیش"} title={enNames?"Names in Persian":"اسم‌ها فینگلیش (EN)"} className="flex h-11 min-w-11 items-center justify-center rounded-full px-3 text-xs font-black ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><span className="text-primary">{enNames?"EN":"فا"}</span></button>
@@ -1338,6 +1343,47 @@ function TrustView({ kind, en }: { kind: "about" | "contact" | "privacy"; en: bo
   const title = kind === "about" ? tx(en, "درباره‌ی گیتارکینگ", "About GuitarKing")
     : kind === "contact" ? tx(en, "تماس با گیتارکینگ", "Contact GuitarKing")
     : tx(en, "حریم خصوصی", "Privacy");
+  if (kind === "contact") {
+    const purposes = [
+      { fa: "درخواست آکورد", en: "Request a chord", dfa: "آهنگی که آکوردش را می‌خواهی بگو؛ اسم آهنگ و خواننده کافی است.", den: "Tell us the song you want chords for — title and artist are enough.", msg: "سلام گیتارکینگ، درخواست آکورد دارم: " },
+      { fa: "گزارش خطای آکورد", en: "Report a wrong chord", dfa: "جای دقیق خطا را بگو؛ کدام آهنگ، کدام مصرع، و آکورد درست به گوشت چیست.", den: "Point to the exact spot: which song, which line, and what your ear hears instead.", msg: "سلام گیتارکینگ، یک خطای آکورد دیدم: " },
+      { fa: "حذف یا اصلاح محتوا", en: "Removal or correction", dfa: "اگر صاحب اثر هستی و حذف یا اصلاح می‌خواهی، لینک صفحه و توضیح کوتاه بفرست.", den: "If you own the work and want it removed or corrected, send the page link and a short note.", msg: "سلام گیتارکینگ، درخواست حذف/اصلاح محتوا دارم: " },
+    ];
+    return (
+      <section className="gk-view mx-auto w-full max-w-4xl px-4 py-10 sm:py-14">
+        <div className="relative overflow-hidden rounded-[2rem] px-6 py-12 text-center ring-1 ring-foreground/10 backdrop-blur sm:px-10" style={{background:"radial-gradient(70% 90% at 50% 0%, oklch(0.545 0.212 26 / 0.22), transparent 70%)"}}>
+          <img src="/emblem.svg" alt="" width={64} height={70} className="relative mx-auto w-14 drop-shadow-[0_10px_24px_oklch(0.545_0.212_26/0.45)]" aria-hidden />
+          <h1 className="relative mt-5 font-fantasy text-3xl sm:text-5xl">{title}</h1>
+          <p className="relative mx-auto mt-4 max-w-xl leading-8 text-muted-foreground">{tx(en,"سریع‌ترین راه رسیدن به ما تلگرام است؛ درخواست آکورد، گزارش خطا یا حذف محتوا را همان‌جا بفرست. تازه‌ترین آکوردها هم در کانال منتشر می‌شوند.","Telegram is the fastest way to reach us — send chord requests, corrections or removal requests there. New chords are announced on the channel too.")}</p>
+          <a href="https://t.me/gitarking_ir" target="_blank" rel="noopener noreferrer" className="relative mt-7 inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3 font-black text-white shadow-[0_12px_32px_-10px_oklch(0.545_0.212_26/0.7)] transition hover:brightness-110">
+            <svg viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5 -translate-x-px translate-y-px" aria-hidden="true"><path d="M21.9 4.4 18.8 19c-.23 1.03-.85 1.28-1.72.8l-4.76-3.51-2.3 2.21c-.25.26-.47.47-.96.47l.35-4.96 9.03-8.16c.39-.35-.09-.54-.61-.2L7.68 12.68 2.87 11.18c-1.05-.33-1.07-1.05.22-1.55l18.8-7.25c.87-.32 1.63.2 1.01 2.02Z"/></svg>
+            <span dir="ltr">@gitarking_ir</span>
+          </a>
+          <p className="relative mt-4 text-sm text-muted-foreground">{tx(en,"معمولاً در چند روز کاری پاسخ می‌دهیم؛ درخواست‌های آکورد به صف انتشار اضافه می‌شوند و تضمین زمان ندارند.","We usually reply within a few working days; chord requests join the publishing queue with no guaranteed date.")}</p>
+        </div>
+        <div className="mt-6 grid gap-4 sm:grid-cols-3">
+          {purposes.map(x=>(
+            <article key={x.en} className="flex flex-col rounded-[1.5rem] bg-foreground/[0.04] p-5 ring-1 ring-foreground/10 backdrop-blur transition hover:ring-primary/40">
+              <h2 className="font-black">{tx(en,x.fa,x.en)}</h2>
+              <p className="mt-2 flex-1 text-sm leading-7 text-muted-foreground">{tx(en,x.dfa,x.den)}</p>
+              <a href={"https://t.me/share/url?url="+encodeURIComponent("https://gitarking.ir/contact/")+"&text="+encodeURIComponent(x.msg)} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex w-fit items-center rounded-full px-4 py-2 text-sm font-bold ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/60">{tx(en,"نوشتن در تلگرام","Write on Telegram")}</a>
+            </article>
+          ))}
+        </div>
+        <div className="mt-6 space-y-3 rounded-[1.5rem] bg-foreground/[0.04] p-5 text-sm leading-7 ring-1 ring-foreground/10 backdrop-blur sm:p-6">
+          <h2 className="font-black">{tx(en,"پیش از پیام دادن","Before you write")}</h2>
+          <p className="text-muted-foreground">{tx(en,"گیتارکینگ آپلودر فایل صوتی نیست؛ فایل آهنگ نفرست، اسم آهنگ و خواننده کافی است. رمز حسابت را هرگز برای کسی ننویس — ما هیچ‌وقت رمز نمی‌خواهیم.","GuitarKing is not an audio uploader — don't send audio files, the song and artist names are enough. Never send your password to anyone; we never ask for it.")}</p>
+          <p className="text-muted-foreground">{tx(en,"ایمیل و شماره تلفن عمومی نداریم؛ تنها راه تماس همین تلگرام است تا پیامت گم نشود.","We have no public email or phone number; Telegram is the one contact route so your message doesn't get lost.")}</p>
+        </div>
+        <div className="mt-8 flex flex-wrap justify-center gap-2">
+          <a className={pill} href="/about/">{tx(en,"درباره‌ی ما","About us")}</a>
+          <a className={pill} href="/privacy/">{tx(en,"حریم خصوصی","Privacy")}</a>
+          <a className={pill} href="/sources/">{tx(en,"منابع و حقوق","Sources & rights")}</a>
+        </div>
+        <p className="mt-8 text-center text-sm text-muted-foreground">{tx(en,"آخرین به‌روزرسانی: ","Last updated: ")}<time dateTime="2026-12-25">{tx(en,"۴ دی ۱۴۰۵","25 December 2026")}</time></p>
+      </section>
+    );
+  }
   return (
     <section className="gk-view mx-auto w-full max-w-3xl px-4 py-10">
       <h1 className="font-fantasy text-3xl sm:text-4xl">{title}</h1>
