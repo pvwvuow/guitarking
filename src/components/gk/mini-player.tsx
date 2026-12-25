@@ -34,7 +34,7 @@ const TOP_OFFSET = 72; // just under the 64px header
 
 export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const enMode = useEnNames();
-  const { song, playing, time, duration, volume, muted, error } = usePlayer();
+  const { song, playing, time, duration, volume, muted, error, loading } = usePlayer();
   const mode = usePlayerDockMode();
   const { reveal, active: revealActive } = usePlayerReveal();
   const setMode = (next: PlayerDockMode) => {
@@ -69,7 +69,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       // narrow curved neck (below) bridges that gap into the pill;
       // float-bottom: fully floating with a clear gap above the nav
       const bottomGap = window.innerWidth < 1024
-        ? 16 + navH + (mode === "float-bottom" ? 14 : 7)
+        ? 16 + navH + (mode === "float-bottom" ? 14 : -12)
         : 14;
       const top =
         mode === "float-top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
@@ -169,13 +169,13 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   return (
     <div
       ref={wrapRef}
-      className="pointer-events-none fixed z-40 bg-transparent px-3 sm:px-4"
+      className="pointer-events-none fixed z-[45] bg-transparent px-3 sm:px-4"
       dir={enMode ? "ltr" : "rtl"}
       style={{
         left: bounds?.left ?? 0,
         width: bounds?.width ?? "100%",
         top: dragY ?? bounds?.top ?? TOP_OFFSET,
-        zIndex: 40,
+        zIndex: 45,
         transition: dragY === null ? "top .5s cubic-bezier(.22,1,.36,1)" : "none",
       }}
     >
@@ -233,8 +233,8 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
             sides, bridging the last few px into the nav pill (nav z-50
             covers its foot, so the join has no seam or cut-out) */}
         {ease > 0.05 && (!merged || reveal > 0.02) && (
-          <span aria-hidden className="pointer-events-none absolute left-1/2 -bottom-[13px] h-[14px] w-[76px] bg-background/65 backdrop-blur-2xl backdrop-saturate-150"
-            style={{ opacity: ease * (merged ? reveal : 1), transform: `translateX(-50%) scaleY(${ease})`, transformOrigin: "top center", clipPath: "path('M0,0 C12,0 17,3 19,7 L21,14 L55,14 L57,7 C59,3 64,0 76,0 Z')" }} />
+          <span aria-hidden className="pointer-events-none absolute left-1/2 -bottom-[18px] h-[20px] w-[92px] bg-background/80 ring-1 ring-foreground/10 backdrop-blur-2xl backdrop-saturate-150"
+            style={{ opacity: ease * (merged ? reveal : 1), transform: `translateX(-50%) scaleY(${ease})`, transformOrigin: "top center", clipPath: "path('M0,0 C14,0 20,4 23,10 L26,20 L66,20 L69,10 C72,4 78,0 92,0 Z')" }} />
         )}
         {/* poster with play/pause on it */}
         <button
@@ -243,10 +243,10 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           onClick={() => { if (suppressClickRef.current) { suppressClickRef.current = false; return; } playerToggle(); }}
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
-          style={{width:44-12*ease,height:44-12*ease}} className="group relative shrink-0 overflow-hidden rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
+          style={{width:44-12*ease,height:44-12*ease}} className="group relative shrink-0 rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
         >
-          <img src={song.poster} alt="" aria-hidden className="h-full w-full object-cover" draggable={false} />
-          <span className="absolute inset-0 flex items-center justify-center bg-black/45 text-white transition group-hover:bg-black/60">
+          <img src={song.poster} alt="" aria-hidden className="h-full w-full rounded-full object-cover" draggable={false} />{loading&&<span aria-hidden className="gk-load-ring pointer-events-none absolute -inset-[3px] rounded-full" />}
+          <span className="gk-glass absolute inset-[3px] flex items-center justify-center rounded-full text-primary transition">
             {playing ? (
               <Pause className="h-5 w-5 fill-current" aria-hidden />
             ) : (

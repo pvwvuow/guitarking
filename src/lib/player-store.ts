@@ -27,6 +27,7 @@ export interface PlayerState {
   muted: boolean;
   rate: number;
   error: boolean;
+  loading: boolean;
 }
 
 const VOLUME_KEY = "gk-volume";
@@ -42,6 +43,7 @@ let state: PlayerState = {
   muted: false,
   rate: 1,
   error: false,
+  loading: false,
 };
 
 const listeners = new Set<() => void>();
@@ -79,14 +81,16 @@ function ensureAudio(): HTMLAudioElement {
   a.muted = state.muted;
   a.playbackRate = state.rate;
   a.addEventListener("play", () => {
-    emit({ playing: true, error: false });
+    emit({ playing: true, error: false, loading: false });
     cancelAnimationFrame(raf);
     raf = requestAnimationFrame(loop);
   });
-  a.addEventListener("playing", () => emit({ playing: true, error: false }));
+  a.addEventListener("playing", () => emit({ playing: true, error: false, loading: false }));
+  const loadOn=()=>{ if(state.song) emit({loading:true}); };
+  a.addEventListener("loadstart",loadOn); a.addEventListener("waiting",loadOn); a.addEventListener("stalled",loadOn);
   a.addEventListener("pause", () => {
     cancelAnimationFrame(raf);
-    emit({ playing: false, time: a.currentTime });
+    emit({ playing: false, loading:false, time: a.currentTime });
   });
   a.addEventListener("ended", () => {
     cancelAnimationFrame(raf);
@@ -97,7 +101,7 @@ function ensureAudio(): HTMLAudioElement {
     emit({ duration: Number.isFinite(a.duration) ? a.duration : 0 });
   a.addEventListener("loadedmetadata", meta);
   a.addEventListener("durationchange", meta);
-  a.addEventListener("canplay", () => emit({ error: false }));
+  a.addEventListener("canplay", () => emit({ error: false, loading:false }));
   a.addEventListener("error", () => {
     // only a real network/format failure counts — an aborted load
     // (switching songs mid-load) also fires error on some browsers
@@ -144,7 +148,7 @@ export function playerToggleSong(song: PlayerSong) {
     return;
   }
   retried = false;
-  emit({ song, playing: false, time: 0, duration: 0, error: false });
+  emit({ song, playing: false, time: 0, duration: 0, error: false, loading: true });
   a.src = song.audio;
   a.volume = state.volume;
   a.muted = state.muted;
@@ -208,7 +212,7 @@ export function playerClose() {
     audio.load();
   }
   cancelAnimationFrame(raf);
-  emit({ song: null, playing: false, time: 0, duration: 0, error: false });
+  emit({ song: null, playing: false, time: 0, duration: 0, error: false, loading: false });
 }
 
 function subscribe(l: () => void) {

@@ -642,3 +642,7 @@ img[src*="artists/"].gk-img-loaded,img[src*="posters/"].gk-img-loaded{
 @media (prefers-reduced-motion:reduce){
   img[src*="artists/"],img[src*="posters/"]{animation:none}
 }
+
+/* loading ring around player poster (Mohammad 2026-12-25) */
+.gk-load-ring{border:2.5px solid color-mix(in oklab,var(--primary) 22%,transparent);border-top-color:var(--primary);animation:gk-spin .8s linear infinite}
+@keyframes gk-spin{to{transform:rotate(360deg)}}
