@@ -988,16 +988,21 @@ export default function Home() {
       <header className={"sticky top-0 z-40 bg-transparent backdrop-blur-md lg:backdrop-blur-xl lg:rounded-t-2xl transition-colors duration-300 " + (headerOnWall ? "text-white" : "text-foreground")}
         style={headerOnWall ? ({ "--foreground": "oklch(0.96 0.004 85)", "--muted-foreground": "oklch(0.88 0.008 85)" } as React.CSSProperties) : undefined}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
-          <a href="/" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0 lg:hidden">
+          <a href="/" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0">
             { }
             <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} width={32} height={35} className="w-8 h-auto" style={(theme === "light" && !headerOnWall) ? { filter: "brightness(.38) saturate(1.6)" } : undefined} />
             <span className="font-display font-bold text-lg tracking-wide">
               Guitar King
             </span>
           </a>
-          <a href="#/search" onClick={onTabClick("search")} className="hidden md:flex lg:hidden flex-1 max-w-md items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>{tx(enNames,"دنبال چه آکوردی می‌گردی؟","What chord are you looking for?")}</a>
+          <a href="#/search" onClick={onTabClick("search")} className="hidden md:flex flex-1 max-w-md items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>{tx(enNames,"دنبال چه آکوردی می‌گردی؟","What chord are you looking for?")}</a>
+          <nav className="hidden xl:flex items-center gap-6 text-sm font-medium">
+            <NavLink href="#/chords" onClick={onTabClick("chords")}>{tx(enNames,"آکوردها","Chords")}</NavLink>
+            <NavLink href="#/blog" onClick={onTabClick("blog")}>{tx(enNames,"وبلاگ","Blog")}</NavLink>
+            <NavLink href="/contact/">{tx(enNames,"تماس","Contact")}</NavLink>
+          </nav>
           <div className="ms-auto flex shrink-0 items-center gap-2">
-            <a href="#/account" aria-label={tx(enNames,"پنل کاربری","Your account")} title={tx(enNames,"پنل کاربری","Your account")} className="flex lg:hidden h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><UserRound className="h-5 w-5"/></a>
+            <a href="#/account" aria-label={tx(enNames,"پنل کاربری","Your account")} title={tx(enNames,"پنل کاربری","Your account")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><UserRound className="h-5 w-5"/></a>
             <button type="button" onClick={()=>setEnNames(!enNames)} aria-pressed={enNames} aria-label={enNames?"Names in Persian":"اسم‌ها فینگلیش"} title={enNames?"Names in Persian":"اسم‌ها فینگلیش (EN)"} className="flex h-11 min-w-11 items-center justify-center rounded-full px-3 text-xs font-black text-current ring-1 ring-foreground/15 transition hover:ring-foreground/30"><span className="text-current">{enNames?"EN":"فا"}</span></button>
             <a href="https://t.me/gitarking_ir" target="_blank" rel="noopener noreferrer" aria-label={tx(enNames,"کانال تلگرام گیتارکینگ","GuitarKing on Telegram")} title={tx(enNames,"کانال تلگرام گیتارکینگ","GuitarKing on Telegram")} className="flex h-11 w-11 items-center justify-center rounded-full bg-foreground/[0.05] ring-1 ring-foreground/[0.15] backdrop-blur-md shadow-[inset_0_1px_0_color-mix(in_oklab,var(--foreground)_12%,transparent),0_0_24px_-12px_oklch(0.545_0.212_26/.6)] transition hover:text-primary hover:ring-primary/50"><svg viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5 -translate-x-px translate-y-px" aria-hidden="true"><path d="M21.9 4.4 18.8 19c-.23 1.03-.85 1.28-1.72.8l-4.76-3.51-2.3 2.21c-.25.26-.47.47-.96.47l.35-4.96 9.03-8.16c.39-.35-.09-.54-.61-.2L7.68 12.68 2.87 11.18c-1.05-.33-1.07-1.05.22-1.55l18.8-7.25c.87-.32 1.63.2 1.01 2.02Z"/></svg></a>
             <button type="button" onClick={toggleTheme} aria-label={theme==="dark"?tx(enNames,"حالت روشن","Light mode"):tx(enNames,"حالت تاریک","Dark mode")} title={theme==="dark"?tx(enNames,"حالت روشن","Light mode"):tx(enNames,"حالت تاریک","Dark mode")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50">{theme==="dark"?<Sun className="h-5 w-5"/>:<Moon className="h-5 w-5"/>}</button>
@@ -1683,3 +1688,14 @@ function Poster({ song, className, eager }: { song: SongMeta; className?: string
   );
 }
 
+function NavLink({ href, children, onClick }: { href: string; children: React.ReactNode; onClick?: (e: React.MouseEvent) => void }) {
+  return (
+    <a
+      href={href}
+      onClick={onClick}
+      className="relative hover:text-primary transition-colors after:absolute after:-bottom-2 after:right-1/2 after:translate-x-1/2 after:w-1.5 after:h-1.5 after:bg-primary after:rotate-45 after:scale-0 hover:after:scale-100 after:transition-transform"
+    >
+      {children}
+    </a>
+  );
+}
