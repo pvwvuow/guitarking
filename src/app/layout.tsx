@@ -65,17 +65,19 @@ export const viewport: Viewport = {
    tag. Next's static export needs inline script/style, hence
    'unsafe-inline' there; everything else is locked to self plus the
    font CDNs and the external audio hosts actually used by songs.
+   Yektanet ads: script/style from cdn.yektanet.com; ad images, media,
+   XHR/beacons (audience.*) and any ad iframe from *.yektanet.com.
    frame-ancestors / X-Frame-Options cannot be set via meta — that
    needs a real host or CDN in front. */
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://gc.zgo.at https://static.cloudflareinsights.com https://cloud.umami.is https://challenges.cloudflare.com",
-  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net",
+  "script-src 'self' 'unsafe-inline' https://gc.zgo.at https://static.cloudflareinsights.com https://cloud.umami.is https://challenges.cloudflare.com https://cdn.yektanet.com",
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://cdn.yektanet.com",
   "font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net",
-  "img-src 'self' data: blob: https://*.goatcounter.com",
-  "media-src 'self' blob: https://dl.gisomusic.com https://dl.mahanmusic.net https://dl.hamavayetaraneh.com https://dl.rozmusic.com https://dl.uptune.ir https://media.tebyan.net https://dl.musicdel.ir",
-  "connect-src 'self' https://*.goatcounter.com https://cloudflareinsights.com https://cloud.umami.is https://guitarking-sheet.pvwvuow.workers.dev https://guitarking-auth.pvwvuow.workers.dev https://*.supabase.co wss://*.supabase.co",
-  "frame-src https://challenges.cloudflare.com",
+  "img-src 'self' data: blob: https://*.goatcounter.com https://*.yektanet.com",
+  "media-src 'self' blob: https://dl.gisomusic.com https://dl.mahanmusic.net https://dl.hamavayetaraneh.com https://dl.rozmusic.com https://dl.uptune.ir https://media.tebyan.net https://dl.musicdel.ir https://*.yektanet.com",
+  "connect-src 'self' https://*.goatcounter.com https://cloudflareinsights.com https://cloud.umami.is https://guitarking-sheet.pvwvuow.workers.dev https://guitarking-auth.pvwvuow.workers.dev https://*.supabase.co wss://*.supabase.co https://*.yektanet.com",
+  "frame-src https://challenges.cloudflare.com https://*.yektanet.com",
   "manifest-src 'self'",
   "worker-src 'self' blob:",
   "object-src 'none'",
