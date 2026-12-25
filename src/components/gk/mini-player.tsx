@@ -65,14 +65,13 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       const panel = wrap.parentElement?.getBoundingClientRect();
       const h = wrap.offsetHeight || 56;
       const navH = document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72;
-      // semi: branch sits fully ABOVE the nav (10px clear) so title/
-      // artist are never covered by the nav pill; only its narrow
-      // concave-curved neck crosses that gap and dives into the nav,
-      // making the connection curve visible from outside (Mohammad
-      // 2026-12-25: it fell too low, info hidden, no external curve).
+      // semi: the player bar ITSELF descends and attaches to the nav:
+      // its flared base overlaps 26px INTO the nav pill, same glass,
+      // no gap and no separate piece between the bars (Mohammad
+      // 2026-12-25: too high, ghost colour between the bars).
       // float-bottom: fully floating with a clear gap above the nav
       const bottomGap = window.innerWidth < 1024
-        ? 16 + navH + (mode === "float-bottom" ? 14 : 22)
+        ? 16 + navH + (mode === "float-bottom" ? 14 : -26)
         : 14;
       const top =
         mode === "float-top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
@@ -114,10 +113,18 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const vw = typeof window !== "undefined" ? window.innerWidth : 400;
   const branchW = Math.min(324, vw - 56);
   const navW = Math.min(448, vw - 32); // bottom nav pill width (inset-x-4, max-w-md)
-  const pillW = Math.min(1024, vw - 24) + (branchW - Math.min(1024, vw - 24)) * ease;
-  const skirtW = pillW + (navW - pillW) * ease; // base flares to full nav width
-  const skirtInset = Math.max(0, (skirtW - pillW) / 2);
   const floatW = Math.min(1024, vw - 24);
+  // The player element ITSELF morphs: its box widens to nav width
+  // while its top stays branch-narrow, and a clip-path on the bar
+  // flares its own underside out in concave liquid curves to the
+  // full nav width at the base (green sketch). No separate skirt /
+  // ghost piece between the bars.
+  const boxW = floatW + (navW - floatW) * ease;
+  const topW = floatW + (branchW - floatW) * ease;
+  const inset = Math.max(0, (boxW - topW) / 2);
+  const barH = 58 + 20 * ease;
+  const r = 28 - 4 * ease;
+  const clip = `path('M ${inset + r} 0 L ${boxW - inset - r} 0 Q ${boxW - inset} 0 ${boxW - inset} ${r} C ${boxW - inset} ${barH - 20 * ease}, ${boxW - 4 * ease} ${barH - 10 * ease}, ${boxW} ${barH} L 0 ${barH} C ${4 * ease} ${barH - 10 * ease}, ${inset} ${barH - 20 * ease}, ${inset} ${r} Q ${inset} 0 ${inset + r} 0 Z')`;
   const onThisSong = currentSlug === song.slug;
   const openSong = () => {
     if (!onThisSong) goSong(song.slug);
@@ -125,7 +132,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const clampTop = (y: number) => {
     const h = wrapRef.current?.offsetHeight || 56;
-    const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) + 22 : 14;
+    const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) - 26 : 14;
     return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap));
   };
 
@@ -212,16 +219,17 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           if (e.key === "Enter" && e.target === e.currentTarget) openSong();
         }}
         style={{
-          maxWidth: floatW + (branchW - floatW) * ease,
-          // semi: the player bar ITSELF morphs — slimmer, bottom corners
-          // flare out in a wide elliptical curve toward the nav, and a
-          // small narrow neck of the same glass grows from its underside
-          // into the nav pill. No separate pieces beside it (Mohammad
-          // 2026-12-25: the old side fillets were big and misshapen).
-          borderRadius: `${28 - 4 * ease}px ${28 - 4 * ease}px ${28 + 62 * ease}px ${28 + 62 * ease}px / ${28 - 4 * ease}px ${28 - 4 * ease}px ${28 - 10 * ease}px ${28 - 10 * ease}px`,
+          maxWidth: boxW,
+          height: barH,
+          clipPath: clip,
+          // as it attaches the glass turns near-opaque so the overlap
+          // into the nav shows no seam / ghost band between the bars
+          background: `color-mix(in oklab, var(--background) ${65 + 29 * ease}%, transparent)`,
           gap: 10 - 4 * ease,
           paddingTop: 6 - 1 * ease,
-          paddingBottom: 6 - 1 * ease,
+          paddingBottom: 6 + 20 * ease,
+          paddingInlineStart: 6 + inset,
+          paddingInlineEnd: 8 + inset,
           // merged: sunk into the nav; while the finger drags up on the
           // nav, `reveal` grows it back out progressively, finger-linked
           transform: merged
@@ -229,22 +237,13 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
             : `translateY(0px) scale(${1 - 0.01 * ease})`,
           opacity: merged ? reveal : 1 - 0.03 * ease,
           pointerEvents: merged ? "none" : undefined,
-          transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),border-radius .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease" : "none",
+          transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),height .55s cubic-bezier(.22,1,.36,1),clip-path .55s cubic-bezier(.22,1,.36,1),background .55s ease,padding .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease" : "none",
         }}
         className={
-          "gk-mini-pop isolate  pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1.5 pe-2 ps-1.5 ring-1 ring-foreground/10 shadow-[0_20px_44px_-14px_rgba(0,0,0,.5),0_4px_14px_-6px_rgba(0,0,0,.28),inset_0_1px_0_rgba(255,255,255,.09)] backdrop-blur-2xl backdrop-saturate-150 sm:gap-3 sm:pe-3 " +
+          "gk-mini-pop isolate  pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1.5 pe-2 ps-1.5 backdrop-blur-2xl backdrop-saturate-150 sm:gap-3 sm:pe-3 " +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
-        {/* liquid flare (Mohammad 2026-12-25, green sketch): as the
-            player nears the nav its underside spreads wide and melts
-            into the nav top — full nav width at the base, concave
-            curves, NO gap and no separate pieces. Same glass. */}
-        {ease > 0.03 && (!merged || reveal > 0.02) && (
-          <span aria-hidden className="pointer-events-none absolute left-1/2 -bottom-[44px] -z-10 h-[52px] bg-background/65 backdrop-blur-2xl backdrop-saturate-150"
-            style={{ width: skirtW, opacity: ease * (merged ? reveal : 1), transform: `translateX(-50%) scaleY(${0.35 + 0.65 * ease})`, transformOrigin: "top center",
-              clipPath: `path('M ${skirtInset + 14} 0 C ${skirtInset + 4} 24, ${skirtInset * 0.3} 42, 0 52 L ${skirtW} 52 C ${skirtW - skirtInset * 0.3} 42, ${skirtW - skirtInset - 4} 24, ${skirtW - skirtInset - 14} 0 Z')` }} />
-        )}
         {/* the poster IS the play/pause button (Mohammad 2026-12-25):
             no separate black button; icon sits on the artwork */}
         <button
