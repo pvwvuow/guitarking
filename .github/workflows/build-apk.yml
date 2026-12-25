@@ -1,0 +1,64 @@
+name: Build GuitarKing APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['android-app/**', '.github/workflows/build-apk.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: oven-sh/setup-bun@v2
+      - name: Build site static export
+        run: |
+          bun install --frozen-lockfile || bun install
+          bun run build:pages
+          du -sh out
+      - name: Bundle site into app www
+        run: |
+          rm -rf android-app/www && mkdir -p android-app/www
+          cp -r out/. android-app/www/
+          rm -rf android-app/www/.well-known android-app/www/sitemap.xml android-app/www/sitemap_index.xml android-app/www/robots.txt android-app/www/llms.txt android-app/www/llms-full.txt
+          cd android-app && node scripts/inject-app-mode.mjs && du -sh www
+      - name: Install app deps, generate icon/splash, sync Capacitor
+        working-directory: android-app
+        run: |
+          npm ci || npm install
+          mkdir -p resources
+          curl -sL https://gitarking.ir/icon-maskable-512.png -o resources/icon.png
+          curl -sL https://gitarking.ir/icon-512.png -o resources/splash.png
+          npx capacitor-assets generate --android --iconBackgroundColor '#0a0a0a' --iconBackgroundColorDark '#0a0a0a' --splashBackgroundColor '#0a0a0a' --splashBackgroundColorDark '#0a0a0a'
+          npx cap sync android
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+      - name: Build debug APK
+        working-directory: android-app/android
+        run: gradle assembleDebug --stacktrace
+      - name: Prepare APK artifact
+        run: |
+          cp android-app/android/app/build/outputs/apk/debug/app-debug.apk GuitarKing-1.0.0-test.apk
+          ls -lh GuitarKing-1.0.0-test.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GuitarKing-APK
+          path: GuitarKing-1.0.0-test.apk
+      - name: Publish test release
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete v1.0.0-test --yes --cleanup-tag || true
+          gh release create v1.0.0-test GuitarKing-1.0.0-test.apk \
+            --title "GuitarKing 1.0.0 (test build)" \
+            --notes "Bundled Capacitor app, debug-signed test build. Catalogue/chords offline; audio, account and ads need network."
