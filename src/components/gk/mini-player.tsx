@@ -160,7 +160,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         }}
         className={
           "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1.5 pe-2 ps-1.5 shadow-[0_20px_44px_-14px_rgba(0,0,0,.5),0_4px_14px_-6px_rgba(0,0,0,.28),inset_0_1px_0_rgba(255,255,255,.09),inset_0_-1px_0_rgba(0,0,0,.12)] backdrop-blur-2xl backdrop-saturate-150 transition-[max-width,border-radius] duration-500 sm:gap-3 sm:pe-3 " +
-          (dockedBottom ? "max-w-md ring-1 ring-foreground/10 rounded-t-[28px] rounded-b-none border-b border-foreground/10 shadow-[0_-18px_40px_-18px_rgba(0,0,0,.45),inset_0_1px_0_rgba(255,255,255,.09)] " : max-w-5xl ring-1 ring-foreground/10 rounded-full ") +
+          (dockedBottom ? "max-w-md ring-1 ring-foreground/10 rounded-t-[28px] rounded-b-none border-b border-foreground/10 shadow-[0_-18px_40px_-18px_rgba(0,0,0,.45),inset_0_1px_0_rgba(255,255,255,.09)] " : "max-w-5xl ring-1 ring-foreground/10 rounded-full ") +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
