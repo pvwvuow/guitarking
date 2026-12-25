@@ -170,7 +170,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           onClick={playerToggle}
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
-          className="group relative h-11 w-11 shrink-0 overflow-hidden rounded-full ring-1 ring-foreground/15 transition hover:ring-primary/70"
+          className="group relative h-11 w-11 shrink-0 overflow-hidden rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
         >
           <img src={song.poster} alt="" aria-hidden className="h-full w-full object-cover" draggable={false} />
           <span className="absolute inset-0 flex items-center justify-center bg-black/45 text-white transition group-hover:bg-black/60">
