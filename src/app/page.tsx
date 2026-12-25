@@ -796,21 +796,15 @@ export default function Home() {
       {/* ── header (mobile / app bar) ── */}
       <header className={"sticky top-0 z-40 bg-transparent backdrop-blur-md lg:backdrop-blur-xl lg:rounded-t-2xl " + (view?.startsWith("song:") || view?.startsWith("artist:") ? "text-white" : "text-foreground")}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
-          <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0">
+          <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0 lg:hidden">
             { }
             <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} width={32} height={35} className="w-8 h-auto" />
             <span className="font-display font-bold text-lg tracking-wide">
               Guitar King
             </span>
           </a>
-          <a href="#/search" className="hidden md:flex flex-1 max-w-md items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>{tx(enNames,"دنبال چه آکوردی می‌گردی؟","What chord are you looking for?")}</a>
-          <nav className="hidden xl:flex items-center gap-6 text-sm font-medium">
-            <NavLink href="./" onClick={onHomeClick}>{tx(enNames,"خانه","Home")}</NavLink>
-            <NavLink href="#/chords" onClick={()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}}>{tx(enNames,"آکوردها","Chords")}</NavLink>
-            <NavLink href="#/tuner">{tx(enNames,"کوک گیتار","Tuner")}</NavLink>
-            {writerAccess && <NavLink href="#/writer">{tx(enNames,"نویسندگی","Writers")}</NavLink>}
-            <NavLink href="#/blog">{tx(enNames,"وبلاگ","Blog")}</NavLink>
-          </nav>
+          <a href="#/search" className="hidden md:flex flex-1 max-w-md mx-auto items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>{tx(enNames,"دنبال چه آکوردی می‌گردی؟","What chord are you looking for?")}</a>
+          {/* no section links here: sidebar (desktop) / bottom nav (mobile) own navigation — Mohammad 2026-12-25, no duplication */}
           <div className="ms-auto flex shrink-0 items-center gap-2">
             <a href="#/account" aria-label={tx(enNames,"پنل کاربری","Your account")} title={tx(enNames,"پنل کاربری","Your account")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><UserRound className="h-5 w-5"/></a>
             <button type="button" onClick={()=>setEnNames(!enNames)} aria-pressed={enNames} aria-label={enNames?"Names in Persian":"اسم‌ها فینگلیش"} title={enNames?"Names in Persian":"اسم‌ها فینگلیش (EN)"} className="flex h-11 min-w-11 items-center justify-center rounded-full px-3 text-xs font-black ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><span className="text-primary">{enNames?"EN":"فا"}</span></button>
@@ -1284,9 +1278,9 @@ export default function Home() {
       {offline&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-foreground/[0.08] px-5 py-2.5 text-sm font-bold ring-1 ring-primary/40 backdrop-blur-xl shadow-2xl lg:bottom-8"><span className="h-1.5 w-1.5 rotate-45 bg-primary" aria-hidden />{tx(enNames,"اتصال قطع شد؛ وقتی وصل شدی ادامه بده","Offline — continue when you reconnect")}</div>}
       {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 gk-glass rounded-full px-5 py-2.5 font-bold shadow-2xl lg:bottom-8">{toast}</div>}
       {/* ── mobile bottom nav (app feel) ── */}
-      <nav className="fixed inset-x-0 bottom-0 z-50 grid h-16 grid-cols-5 gk-playerbar backdrop-blur lg:hidden" aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
-        {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search},{href:"#/chords",label:"آکوردها",labelEn:"Chords",Icon:Music2},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library}].map(({href,label,labelEn,Icon})=>(
-          <a key={label} href={href} onClick={(e)=>{if(href==="./"){onHomeClick(e);}else if(href==="#/chords"){setGenre("همه");setChordsShown(24);setChordsCat("all");}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="./"&&!view))?"page":undefined} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="./"&&!view))?"text-foreground":"text-muted-foreground")}>
+      <nav className={cn("fixed inset-x-0 bottom-0 z-50 grid h-16 gk-playerbar backdrop-blur lg:hidden",writerAccess?"grid-cols-7":"grid-cols-6")} aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
+        {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search},{href:"#/chords",label:"آکوردها",labelEn:"Chords",Icon:Music2},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library},{href:"#/blog",label:"وبلاگ",labelEn:"Blog",Icon:Sparkles},...(writerAccess?[{href:"#/writer",label:"نویسنده",labelEn:"Writer",Icon:PenLine}]:[])].map(({href,label,labelEn,Icon})=>(
+          <a key={label} href={href} onClick={(e)=>{if(href==="./"){onHomeClick(e);}else if(href==="#/chords"){setGenre("همه");setChordsShown(24);setChordsCat("all");}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="#/blog"&&view==="/blog")||(href==="#/writer"&&view==="/writer")||(href==="./"&&!view))?"page":undefined} className={cn("flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold",((href==="#/search"&&view==="/search")||(href==="#/chords"&&view==="/chords")||(href==="#/library"&&view==="/library")||(href==="#/tuner"&&view==="/tuner")||(href==="#/blog"&&view==="/blog")||(href==="#/writer"&&view==="/writer")||(href==="./"&&!view))?"text-foreground":"text-muted-foreground")}>
             <Icon className="h-6 w-6" />{enNames?labelEn:label}
           </a>
         ))}
@@ -1382,17 +1376,6 @@ function Shelf({title,songs,likes,onLike,onOpen,more,onMore,onOpenArtist}:{title
   return <section className="mx-auto w-full max-w-6xl px-4 pt-9"><div className="flex items-end justify-between"><h2 className="text-2xl font-black">{onMore?<button type="button" onClick={onMore} className="transition hover:text-primary hover:underline">{title}</button>:more?<a href={more} className="transition hover:text-primary hover:underline">{title}</a>:title}</h2><span className="flex items-center gap-2">{(more||onMore)&&(more?<a href={more} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</a>:<button type="button" onClick={onMore} className="text-sm font-bold text-muted-foreground hover:underline">{tx(enMode,"دیدن همه","See all")}</button>)}{backBtn}{fwdBtn}</span></div>
   <div ref={ref} className="gk-shelf -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-2">{songs.map(song=>(
     <div key={song.slug} className="w-40 shrink-0 sm:w-44"><SongCard song={song} delay={0} liked={likes.includes(song.slug)} onLike={()=>onLike(song.slug)} onOpen={()=>onOpen(song.slug)} onOpenArtist={onOpenArtist}/></div>))}</div></section>;
-}
-function NavLink({ href, children, onClick }: { href: string; children: React.ReactNode; onClick?: (e: React.MouseEvent) => void }) {
-  return (
-    <a
-      href={href}
-      onClick={onClick}
-      className="relative hover:text-primary transition-colors after:absolute after:-bottom-2 after:right-1/2 after:translate-x-1/2 after:w-1.5 after:h-1.5 after:bg-primary after:rotate-45 after:scale-0 hover:after:scale-100 after:transition-transform"
-    >
-      {children}
-    </a>
-  );
 }
 
 function Poster({ song, className, eager }: { song: SongMeta; className?: string; eager?: boolean }) {
