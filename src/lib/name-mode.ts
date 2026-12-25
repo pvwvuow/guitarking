@@ -30,6 +30,13 @@ function subscribeEnNames(onChange: () => void): () => void {
     window.removeEventListener("storage", onChange);
   };
 }
+/* Initial language before first paint (Mohammad 2026-12-25): the
+   layout inline script stamps data-gk-lang from localStorage before
+   React hydrates, and the hydration snapshot reads it — so an EN
+   user never sees a Persian flash while loading. */
+function initialEnNames(): boolean {
+  try { return document.documentElement.dataset.gkLang === "en"; } catch { return false; }
+}
 export function useEnNames(): boolean {
-  return useSyncExternalStore(subscribeEnNames, readEnNames, () => false);
+  return useSyncExternalStore(subscribeEnNames, readEnNames, initialEnNames);
 }

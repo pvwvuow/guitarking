@@ -679,3 +679,7 @@ img[src*="artists/"].gk-img-loaded,img[src*="posters/"].gk-img-loaded{
 .gk-action-bar button:hover{background:color-mix(in oklab,currentColor 12%,transparent)}
 .gk-action-divider{border-color:color-mix(in oklab,currentColor 18%,transparent)}
 
+
+/* EN initial language: static HTML ships Persian; hide it until
+   hydration renders English so EN users see no Persian flash. */
+html.gk-prelang body { visibility: hidden; }
