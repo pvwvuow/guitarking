@@ -63,6 +63,7 @@ import { featuredForWeek, type FeaturedPick } from "@/lib/featured";
 import type { SongEntry } from "@/lib/songs";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames, setEnNames } from "@/lib/name-mode";
+import { useMobileWallpaper, setMobileWallpaper } from "@/lib/wallpaper-mode";
 import { tx, genreEn } from "@/lib/ui-text";
 import { cloudWriter, hasWriterAccess, verifyCloudWriter } from "@/lib/writer-db";
 import demoAnalysis from "@/data/demo-song.json";
@@ -297,6 +298,7 @@ export default function Home() {
     return () => { live = false; clearTimeout(ceiling); };
   }, []);
   const enNames = useEnNames();
+  const mobileWallpaper = useMobileWallpaper();
   const [theme, setTheme] = useState<"dark"|"light">("dark");
   useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);
   const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");return n;});},[]);
@@ -1399,6 +1401,14 @@ export default function Home() {
                 <span className="flex gk-glass rounded-full p-1">
                   <button type="button" onClick={()=>setEnNames(false)} aria-pressed={!enNames} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",!enNames?"gk-glass-on":"text-muted-foreground")}>فارسی</button>
                   <button type="button" onClick={()=>setEnNames(true)} aria-pressed={enNames} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",enNames?"gk-glass-on":"text-muted-foreground")}>EN</button>
+                </span>
+              </div>
+              <div className="flex items-center gap-3.5 border-t border-foreground/[0.07] px-4 py-3.5">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center gk-glass rounded-full text-[12px] font-black">{mobileWallpaper?"روشن":"خاموش"}</span>
+                <span className="flex-1 text-[15px] font-black">{tx(enNames,"پس‌زمینه خواننده در موبایل","Singer background on mobile")}</span>
+                <span className="flex gk-glass rounded-full p-1">
+                  <button type="button" onClick={()=>setMobileWallpaper(false)} aria-pressed={!mobileWallpaper} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",!mobileWallpaper?"gk-glass-on":"text-muted-foreground")}>{tx(enNames,"خاموش","Off")}</button>
+                  <button type="button" onClick={()=>setMobileWallpaper(true)} aria-pressed={mobileWallpaper} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",mobileWallpaper?"gk-glass-on":"text-muted-foreground")}>{tx(enNames,"روشن","On")}</button>
                 </span>
               </div>
             </div>

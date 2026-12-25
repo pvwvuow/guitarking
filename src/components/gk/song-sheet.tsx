@@ -67,6 +67,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { homeEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
+import { useMobileWallpaper } from "@/lib/wallpaper-mode";
 import { tx, genreEn } from "@/lib/ui-text";
 
 interface Props {
@@ -232,6 +233,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
     return () => window.removeEventListener("gk-writer-change", check);
   }, []);
   const enMode = useEnNames(); const en = homeEn(song);
+  const mobileWallpaper = useMobileWallpaper();
   const num = (n: number) => (enMode ? String(n) : faNum(n));
   const [semi, setSemi] = useState(0);
   const [exporting, setExporting] = useState(false);
@@ -676,20 +678,20 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
           stretches up behind the header/mini-player area, playing or
           idle, so no black strip ever sits above it (Mohammad
           2026-12-18) */}
-      <img src={(artistProfile(song.artist) ?? artistProfile(primaryArtist(song.artist)))?.background ?? songPoster(song)} alt="" aria-hidden className={"pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] opacity-90 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
-      <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
+      <img src={(artistProfile(song.artist) ?? artistProfile(primaryArtist(song.artist)))?.background ?? songPoster(song)} alt="" aria-hidden className={(mobileWallpaper?"":"hidden lg:block ")+"pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] opacity-90 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
+      <div aria-hidden className={(mobileWallpaper?"":"hidden lg:block ")+"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
       <div className="mx-auto w-full max-w-5xl px-4">
       {/* back */}
-      <nav aria-label={tx(enMode, "مسیر", "Breadcrumb")} className="gk-breadcrumb mt-4 flex flex-wrap items-center gap-2 text-white/80">
+      <nav aria-label={tx(enMode, "مسیر", "Breadcrumb")} className={cn("gk-breadcrumb mt-4 flex flex-wrap items-center gap-2",mobileWallpaper?"text-white/80":"text-muted-foreground lg:text-white/80")}>
         <ArrowRight className="w-4 h-4 shrink-0" aria-hidden />
-        <button type="button" onClick={onBack} className="transition-colors hover:text-white hover:underline">{tx(enMode, "آکوردها", "Chords")}</button>
+        <button type="button" onClick={onBack} className={cn("transition-colors hover:underline",mobileWallpaper?"hover:text-white":"hover:text-foreground lg:hover:text-white")}>{tx(enMode, "آکوردها", "Chords")}</button>
         <span aria-hidden className="opacity-50">/</span>
-        <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} className="cursor-grab transition-colors hover:text-white hover:underline">{enMode?en.artist:song.artist}</a>
+        <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} className={cn("cursor-grab transition-colors hover:underline",mobileWallpaper?"hover:text-white":"hover:text-foreground lg:hover:text-white")}>{enMode?en.artist:song.artist}</a>
         <span aria-hidden className="opacity-50">/</span>
-        <span aria-current="page" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="cursor-grab text-white">{enMode?en.title:song.title}</span>
+        <span aria-current="page" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className={cn("cursor-grab",mobileWallpaper?"text-white":"text-foreground lg:text-white")}>{enMode?en.title:song.title}</span>
       </nav>
 
-      <header className="relative mt-6 text-white">
+      <header className={cn("relative mt-6",mobileWallpaper?"text-white":"text-foreground lg:text-white")}>
         {/* corner header (Mohammad 2026-12-17): poster at the side,
             English artist / title / key beside it, actions underneath */}
         <div dir={enMode?"ltr":"rtl"} className="flex items-end gap-5 sm:gap-7">
@@ -697,11 +699,11 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
             <img draggable={false} src={songPoster(song)} alt={tx(enMode, `پوستر ${song.title}`, `Poster for ${en.title}`)} className="relative block h-full w-full rounded-xl object-cover ring-1 ring-white/25" />
           </div>
           <div className="min-w-0 pb-1 text-start">
-            <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} className={(enMode?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.28em] text-white/70 drop-shadow transition hover:text-white hover:underline cursor-grab"}>{enMode ? en.artist : song.artist}</a>
-            <h1 draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className={(enMode?"font-magazine italic ":"")+"mt-1 cursor-grab break-words text-[1.7rem] font-black leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,.8)] sm:text-6xl"}>{enMode ? en.title : song.title}</h1>
-            <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] text-white/70">
-              <span>{tx(enMode,"کلید","Key")} <b className="chord-latin text-sm normal-case tracking-normal text-white">{currentKey}</b></span>
-              {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className="chord-latin text-sm tracking-normal text-white">{song.tempo}</b> BPM</span></> : null}
+            <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} className={(enMode?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.28em] transition hover:underline cursor-grab "+(mobileWallpaper?"text-white/70 drop-shadow hover:text-white":"text-muted-foreground hover:text-foreground lg:text-white/70 lg:drop-shadow lg:hover:text-white")+""}>{enMode ? en.artist : song.artist}</a>
+            <h1 draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className={(enMode?"font-magazine italic ":"")+"mt-1 cursor-grab break-words text-[1.7rem] font-black leading-tight sm:text-6xl "+(mobileWallpaper?"drop-shadow-[0_4px_24px_rgba(0,0,0,.8)]":"lg:drop-shadow-[0_4px_24px_rgba(0,0,0,.8)]")+""}>{enMode ? en.title : song.title}</h1>
+            <p className={"mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] "+(mobileWallpaper?"text-white/70":"text-muted-foreground lg:text-white/70")}>
+              <span>{tx(enMode,"کلید","Key")} <b className={"chord-latin text-sm normal-case tracking-normal "+(mobileWallpaper?"text-white":"text-foreground lg:text-white")}>{currentKey}</b></span>
+              {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className={"chord-latin text-sm tracking-normal "+(mobileWallpaper?"text-white":"text-foreground lg:text-white")}>{song.tempo}</b> BPM</span></> : null}
               {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" />{onOpenGenre ? <button type="button" onClick={() => onOpenGenre(song.genre!)} className="transition hover:text-white hover:underline">{enMode ? genreEn(song.genre) : song.genre}</button> : <span>{enMode ? genreEn(song.genre) : song.genre}</span>}</> : null}
             </p>
             {exportErr && <p className="mt-2 text-xs font-bold text-red-300">{tx(enMode, "ساخت عکس ناموفق بود، دوباره امتحان کن", "Image export failed, try again")}</p>}
