@@ -2,4 +2,4 @@
 :HL["https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@700;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap","style"]
-0:{"buildId":"ZQjfgmv75nuE2HKZ81kgt","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"RSxK_1oybECfb4iz1Inlh","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
