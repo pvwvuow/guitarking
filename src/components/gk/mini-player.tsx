@@ -53,7 +53,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       if (!wrap) return;
       const panel = wrap.parentElement?.getBoundingClientRect();
       const h = wrap.offsetHeight || 56;
-      const bottomGap = window.innerWidth < 1024 ? 76 : 14; // above mobile nav
+      const bottomGap = window.innerWidth < 1024 ? 70 : 14; // docked: overlaps nav top (16+72) by 18px, merged look
       const top =
         dock === "top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
       setBounds({
@@ -69,6 +69,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   if (!song) return null;
 
+  const dockedBottom = dock === "bottom" && dragY === null && typeof window !== "undefined" && window.innerWidth < 1024;
   const onThisSong = currentSlug === song.slug;
   const openSong = () => {
     if (!onThisSong) goSong(song.slug);
@@ -76,7 +77,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const clampTop = (y: number) => {
     const h = wrapRef.current?.offsetHeight || 56;
-    const bottomGap = window.innerWidth < 1024 ? 76 : 14;
+    const bottomGap = window.innerWidth < 1024 ? 70 : 14;
     return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap));
   };
 
@@ -117,7 +118,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   return (
     <div
       ref={wrapRef}
-      className="pointer-events-none fixed z-40 bg-transparent px-3 sm:px-4"
+      className={"pointer-events-none fixed z-40 bg-transparent " + (dockedBottom ? "px-4" : "px-3 sm:px-4")}
       dir={enMode ? "ltr" : "rtl"}
       style={{
         left: bounds?.left ?? 0,
@@ -152,10 +153,15 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           if (e.key === "Enter" && e.target === e.currentTarget) openSong();
         }}
         className={
-          "gk-mini-pop pointer-events-auto mx-auto flex w-full max-w-5xl touch-none select-none items-center gap-2.5 rounded-full bg-black/35 py-1.5 pe-2 ps-1.5 ring-1 ring-white/20 shadow-[0_18px_40px_-18px_rgba(0,0,0,.75)] backdrop-blur-xl sm:gap-3 sm:pe-3 " +
+          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-black/35 py-1.5 pe-2 ps-1.5 ring-1 ring-white/20 shadow-[0_18px_40px_-18px_rgba(0,0,0,.75)] backdrop-blur-xl transition-[max-width,border-radius] duration-500 sm:gap-3 sm:pe-3 " +
+          (dockedBottom ? "max-w-md rounded-t-[32px] rounded-b-[18px] " : "max-w-5xl rounded-full ") +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
+        {dockedBottom && (
+          <span aria-hidden className="pointer-events-none absolute -bottom-[17px] left-1/2 h-[18px] w-28 -translate-x-1/2 bg-black/35 backdrop-blur-xl"
+            style={{clipPath:"path('M0 0 H112 L96 18 H16 Z')", WebkitMaskImage:"radial-gradient(circle 18px at 0 18px, transparent 17px, black 18px), radial-gradient(circle 18px at 112px 18px, transparent 17px, black 18px)", WebkitMaskComposite:"source-in", maskComposite:"intersect"}} />
+        )}
         {/* poster with play/pause on it */}
         <button
           type="button"
