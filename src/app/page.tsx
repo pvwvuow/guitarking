@@ -1228,40 +1228,7 @@ export default function Home() {
             </section>
             <Ornament />
 
-            {/* about */}
-            <section id="about" className="mx-auto w-full max-w-3xl px-4 pt-20 text-center rv">
-              <h2 className="font-fantasy text-3xl sm:text-4xl">{tx(enNames,"درباره‌ی گیتار کینگ","About Guitar King")}</h2>
-              <p className="text-muted-foreground mt-4 leading-8">
-                {tx(enNames,"ما برای گیتاریست‌ها اکورد می‌نویسیم. هر آهنگی که منتشر شود، اکوردش را با گوشِ گیتارکینگ اینجا پیدا می‌کنی؛ ساده، سریع و همیشه رایگان.","We write chords for guitarists. For every song released, you will find its chords here by Guitar King's ear. Simple, fast and always free.")}
-              </p>
-            </section>
-
             <YektanetAd id="pos-article-display-125062" className="mx-auto w-full max-w-6xl px-4" />
-
-            {/* FAQ: question-led headings with direct answers */}
-            <section id="faq" className="mx-auto w-full max-w-3xl px-4 pt-20 rv">
-              <h2 className="font-fantasy text-center text-3xl sm:text-4xl">{tx(enNames,"سؤال‌های پرتکرار","Frequently asked questions")}</h2>
-              <div className="mt-8">
-                {[
-                  [tx(enNames,"آکورد یک آهنگ را چطور پیدا کنم؟","How do I find a song's chords?"),
-                   tx(enNames,"اسم آهنگ یا خواننده را در جستجو بنویس؛ فارسی، انگلیسی و فینگلیش هر سه کار می‌کنند. صفحه‌ی هر خواننده هم همه‌ی آکوردهای او را یکجا نشان می‌دهد.","Search the song or artist name — Persian, English and Finglish all work. Each artist page also lists all of their chords in one place.")],
-                  [tx(enNames,"تغییر گام (ترنسپوز) چطور کار می‌کند؟","How does transpose work?"),
-                   tx(enNames,"در صفحه‌ی هر آهنگ با دکمه‌های تغییر گام، همه‌ی آکوردها را نیم‌پرده به نیم‌پرده بالا یا پایین ببر تا با صدایت جور شود؛ یک قدم یعنی یک نیم‌پرده، یعنی یک فرت.","On any song page, shift every chord up or down a semitone at a time until it fits your voice; one step is one semitone, one fret.")],
-                  [tx(enNames,"گیتارم را چطور کوک کنم؟","How do I tune my guitar?"),
-                   tx(enNames,"تیونر آنلاین گیتارکینگ با میکروفون گوشی یا کامپیوتر هر شش سیم را دقیق کوک می‌کند؛ پیش از نواختن هر آهنگ اول کوک کن.","The GuitarKing online tuner uses your phone or computer microphone to tune all six strings precisely; tune before you play.")],
-                  [tx(enNames,"استفاده از گیتارکینگ رایگان است؟","Is GuitarKing free?"),
-                   tx(enNames,"بله، همه‌ی آکوردها رایگان و بدون ثبت‌نام در دسترس‌اند و برگه‌ی آکورد هر آهنگ را می‌توانی برای چاپ و تمرین ذخیره کنی.","Yes — every chord sheet is free with no sign-up, and you can save any sheet for printing and practice.")],
-                ].map(([q, a]) => (
-                  <div key={q} className="border-b border-foreground/[0.08] py-5">
-                    <h3 className="text-lg font-black">{q}</h3>
-                    <p className="mt-2 leading-8 text-muted-foreground">{a}</p>
-                  </div>
-                ))}
-              </div>
-              <p className="mt-6 text-center text-sm text-muted-foreground">
-                {tx(enNames,"آخرین به‌روزرسانی: ","Last updated: ")}<time dateTime="2026-12-25">{tx(enNames,"۴ دی ۱۴۰۵","25 December 2026")}</time>
-              </p>
-            </section>
 
             {/* footer */}
             <footer className="mt-20 border-t bg-secondary/50">
