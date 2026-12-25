@@ -65,10 +65,11 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       const panel = wrap.parentElement?.getBoundingClientRect();
       const h = wrap.offsetHeight || 56;
       const navH = document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72;
-      // semi/merged: branch tucked 14px behind the nav pill (lower curve hidden);
+      // semi/merged: branch sits high on the nav, only its bottom edge
+      // (4px) tucked behind the pill so it reads attached, not sunk;
       // float-bottom: fully floating with a clear gap above the nav
       const bottomGap = window.innerWidth < 1024
-        ? 16 + navH + (mode === "float-bottom" ? 14 : -14)
+        ? 16 + navH + (mode === "float-bottom" ? 14 : -4)
         : 14;
       const top =
         mode === "float-top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
@@ -102,7 +103,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const navTop = typeof window !== "undefined" ? window.innerHeight - 16 - (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) : 0;
   const curTop = dragY ?? bounds?.top ?? TOP_OFFSET;
   const curH = wrapRef.current?.offsetHeight || 52;
-  const gap = navTop - (curTop + curH) + 10; // px until tucked position
+  const gap = navTop - (curTop + curH) + 4; // px until tucked position
   const attachRaw = typeof window !== "undefined" && window.innerWidth < 1024 ? Math.min(1, Math.max(0, 1 - gap / 130)) : 0;
   // settled floating = full pill; settled semi/merged = branch; dragging morphs by proximity
   const attach = dragY !== null ? attachRaw : mode === "semi" || mode === "merged" ? 1 : 0;
@@ -117,7 +118,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const clampTop = (y: number) => {
     const h = wrapRef.current?.offsetHeight || 56;
-    const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) - 14 : 14;
+    const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) - 4 : 14;
     return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap));
   };
 
@@ -205,28 +206,28 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           // top corners echo the nav pill radius, bottom corners flatten
           // away behind it; concave fillet wings (below) melt the sides
           // into the nav top edge, no seam, no notch, no double border
-          borderRadius: `${28 + 8 * ease}px ${28 + 8 * ease}px ${28 - 24 * ease}px ${28 - 24 * ease}px`,
+          borderRadius: `${28 + 6 * ease}px ${28 + 6 * ease}px ${28 - 16 * ease}px ${28 - 16 * ease}px`,
           // merged: sunk into the nav; while the finger drags up on the
           // nav, `reveal` grows it back out progressively, finger-linked
           transform: merged
             ? `translateY(${46 * (1 - reveal)}px) scale(${0.82 + 0.18 * reveal})`
-            : `translateY(${6 * ease}px) scale(${1 - 0.015 * ease})`,
+            : `translateY(0px) scale(${1 - 0.01 * ease})`,
           opacity: merged ? reveal : 1 - 0.03 * ease,
           pointerEvents: merged ? "none" : undefined,
           transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),border-radius .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease" : "none",
         }}
         className={
-          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1 pe-2 ps-1.5 ring-1 ring-foreground/10 shadow-[0_20px_44px_-14px_rgba(0,0,0,.5),0_4px_14px_-6px_rgba(0,0,0,.28),inset_0_1px_0_rgba(255,255,255,.09)] backdrop-blur-2xl backdrop-saturate-150 sm:gap-3 sm:pe-3 " +
+          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1.5 pe-2 ps-1.5 ring-1 ring-foreground/10 shadow-[0_20px_44px_-14px_rgba(0,0,0,.5),0_4px_14px_-6px_rgba(0,0,0,.28),inset_0_1px_0_rgba(255,255,255,.09)] backdrop-blur-2xl backdrop-saturate-150 sm:gap-3 sm:pe-3 " +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
         {/* concave fillets: same glass as nav+branch, melting the branch
             sides into the nav top edge like one liquid piece */}
         {ease > 0.4 && (!merged || reveal > 0.02) && (<>
-          <span aria-hidden className="pointer-events-none absolute -left-[27px] bottom-[13px] h-[28px] w-[28px] backdrop-blur-2xl backdrop-saturate-150"
-            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), backgroundImage: "radial-gradient(circle 28px at 0 0, transparent 26.6px, color-mix(in oklab, var(--foreground) 10%, transparent) 27.4px, color-mix(in oklab, var(--background) 65%, transparent) 28px)" }} />
-          <span aria-hidden className="pointer-events-none absolute -right-[27px] bottom-[13px] h-[28px] w-[28px] backdrop-blur-2xl backdrop-saturate-150"
-            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), backgroundImage: "radial-gradient(circle 28px at 100% 0, transparent 26.6px, color-mix(in oklab, var(--foreground) 10%, transparent) 27.4px, color-mix(in oklab, var(--background) 65%, transparent) 28px)" }} />
+          <span aria-hidden className="pointer-events-none absolute -left-[23px] bottom-[3px] h-[24px] w-[24px] backdrop-blur-2xl backdrop-saturate-150"
+            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), backgroundImage: "radial-gradient(circle 24px at 0 0, transparent 22.6px, color-mix(in oklab, var(--foreground) 10%, transparent) 23.4px, color-mix(in oklab, var(--background) 65%, transparent) 24px)" }} />
+          <span aria-hidden className="pointer-events-none absolute -right-[23px] bottom-[3px] h-[24px] w-[24px] backdrop-blur-2xl backdrop-saturate-150"
+            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), backgroundImage: "radial-gradient(circle 24px at 100% 0, transparent 22.6px, color-mix(in oklab, var(--foreground) 10%, transparent) 23.4px, color-mix(in oklab, var(--background) 65%, transparent) 24px)" }} />
         </>)}
         {/* poster with play/pause on it */}
         <button
@@ -234,7 +235,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           onClick={playerToggle}
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
-          style={{width:44-8*ease,height:44-8*ease}} className="group relative shrink-0 overflow-hidden rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
+          style={{width:44-4*ease,height:44-4*ease}} className="group relative shrink-0 overflow-hidden rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
         >
           <img src={song.poster} alt="" aria-hidden className="h-full w-full object-cover" draggable={false} />
           <span className="absolute inset-0 flex items-center justify-center bg-black/45 text-white transition group-hover:bg-black/60">
