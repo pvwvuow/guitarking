@@ -435,7 +435,7 @@ export function MergedSeekBar({ enMode }: { enMode: boolean }) {
           <path d={path} className="stroke-primary" strokeWidth="2.2" pathLength={100}
             strokeDasharray={`${pct} 100`} style={{ filter: "drop-shadow(0 0 5px rgba(220,38,38,.45))" }} />
         </g>
-        <circle cx={hx} cy={hy} r="3.1" className="fill-background stroke-primary" strokeWidth="1.4" style={{ filter: "drop-shadow(0 1px 3px rgba(0,0,0,.4))" }} /><circle cx={hx} cy={hy} r="1.5" className="fill-primary" />
+        <circle cx={hx} cy={hy} r="3" className="fill-primary" style={{ filter: "drop-shadow(0 1px 3px rgba(0,0,0,.4))" }} />
       </svg>
     </div>
   );
