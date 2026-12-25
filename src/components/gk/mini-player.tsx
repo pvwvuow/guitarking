@@ -153,13 +153,13 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           if (e.key === "Enter" && e.target === e.currentTarget) openSong();
         }}
         className={
-          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-black/35 py-1.5 pe-2 ps-1.5 ring-1 ring-white/20 shadow-[0_18px_40px_-18px_rgba(0,0,0,.75)] backdrop-blur-xl transition-[max-width,border-radius] duration-500 sm:gap-3 sm:pe-3 " +
+          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1.5 pe-2 ps-1.5 ring-1 ring-foreground/10 shadow-[0_20px_44px_-14px_rgba(0,0,0,.5),0_4px_14px_-6px_rgba(0,0,0,.28),inset_0_1px_0_rgba(255,255,255,.09),inset_0_-1px_0_rgba(0,0,0,.12)] backdrop-blur-2xl backdrop-saturate-150 transition-[max-width,border-radius] duration-500 sm:gap-3 sm:pe-3 " +
           (dockedBottom ? "max-w-md rounded-t-[32px] rounded-b-[18px] " : "max-w-5xl rounded-full ") +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
         {dockedBottom && (
-          <span aria-hidden className="pointer-events-none absolute -bottom-[17px] left-1/2 h-[18px] w-28 -translate-x-1/2 bg-black/35 backdrop-blur-xl"
+          <span aria-hidden className="pointer-events-none absolute -bottom-[17px] left-1/2 h-[18px] w-28 -translate-x-1/2 bg-background/65 backdrop-blur-2xl backdrop-saturate-150"
             style={{clipPath:"path('M0 0 H112 L96 18 H16 Z')", WebkitMaskImage:"radial-gradient(circle 18px at 0 18px, transparent 17px, black 18px), radial-gradient(circle 18px at 112px 18px, transparent 17px, black 18px)", WebkitMaskComposite:"source-in", maskComposite:"intersect"}} />
         )}
         {/* poster with play/pause on it */}
@@ -168,7 +168,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           onClick={playerToggle}
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
-          className="group relative h-11 w-11 shrink-0 overflow-hidden rounded-full ring-1 ring-white/30 transition hover:ring-primary/70"
+          className="group relative h-11 w-11 shrink-0 overflow-hidden rounded-full ring-1 ring-foreground/15 transition hover:ring-primary/70"
         >
           <img src={song.poster} alt="" aria-hidden className="h-full w-full object-cover" draggable={false} />
           <span className="absolute inset-0 flex items-center justify-center bg-black/45 text-white transition group-hover:bg-black/60">
@@ -182,10 +182,10 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
         {/* title / artist */}
         <span className="min-w-0 shrink basis-24 sm:basis-44">
-          <span className={(enMode ? "font-magazine italic " : "") + "block truncate text-sm font-black leading-5 text-white"}>
+          <span className={(enMode ? "font-magazine italic " : "") + "block truncate text-sm font-black leading-5 text-foreground"}>
             {enMode ? song.titleEn : song.title}
           </span>
-          <span className="block truncate text-[11px] font-bold leading-4 text-white/65">
+          <span className="block truncate text-[11px] font-bold leading-4 text-muted-foreground">
             {error
               ? tx(enMode, "فایل صوتی لود نشد؛ دوباره پخش را بزن", "Audio did not load; press play again")
               : enMode
@@ -195,7 +195,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         </span>
 
         {/* seek */}
-        <span className="chord-latin shrink-0 text-[10px] tabular-nums text-white/75 sm:text-[11px]" dir="ltr">
+        <span className="chord-latin shrink-0 text-[10px] tabular-nums text-muted-foreground sm:text-[11px]" dir="ltr">
           {fmtTime(time)} / {fmtTime(duration)}
         </span>
         <div className="min-w-0 flex-1" dir="ltr">
@@ -204,17 +204,17 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
             duration={duration}
             onSeek={playerSeek}
             label={tx(enMode, "جلو و عقب بردن آهنگ", "Seek through the song")}
-            trackClassName="bg-white/20"
+            trackClassName="bg-foreground/20"
           />
         </div>
 
         {/* volume */}
-        <div className="hidden shrink-0 items-center gap-1.5 border-s border-white/15 ps-2 md:flex">
+        <div className="hidden shrink-0 items-center gap-1.5 border-s border-foreground/10 ps-2 md:flex">
           <button
             type="button"
             onClick={playerToggleMute}
             aria-label={muted || volume === 0 ? tx(enMode, "صدا را روشن کن", "Unmute") : tx(enMode, "صدا را قطع کن", "Mute")}
-            className="flex h-8 w-8 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"
+            className="flex h-8 w-8 items-center justify-center rounded-full text-foreground transition-colors hover:bg-foreground/10"
           >
             {muted || volume === 0 ? (
               <VolumeX className="h-4.5 w-4.5" aria-hidden />
@@ -241,7 +241,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           onClick={playerClose}
           aria-label={tx(enMode, "بستن پخش‌کننده", "Close player")}
           title={tx(enMode, "بستن پخش‌کننده", "Close player")}
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-white/80 transition-colors hover:bg-white/10 hover:text-white"
+          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-foreground/10 hover:text-foreground"
         >
           <X className="h-4.5 w-4.5" aria-hidden />
         </button>
