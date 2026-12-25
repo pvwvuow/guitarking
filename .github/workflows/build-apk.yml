@@ -20,7 +20,26 @@ jobs:
           npm ci || npm install
           mkdir -p resources
           curl -sL https://gitarking.ir/icon-maskable-512.png -o resources/icon.png
-          curl -sL https://gitarking.ir/icon-512.png -o resources/splash.png
+          curl -sL https://gitarking.ir/emblem.png -o /tmp/emblem.png
+          pip install --quiet pillow
+          python3 - <<'PYEOF'
+          from PIL import Image, ImageDraw
+          # Proper splash: brand-black canvas, centred emblem, thin red line.
+          # (Before, splash.png was the white-background icon itself, so light
+          # mode showed a giant cropped logo on white and dark a tiny one.)
+          emblem = Image.open('/tmp/emblem.png').convert('RGBA')
+          for name in ('resources/splash.png', 'resources/splash-dark.png'):
+              canvas = Image.new('RGBA', (2732, 2732), (10, 10, 10, 255))
+              w = 980
+              h = int(emblem.height * w / emblem.width)
+              logo = emblem.resize((w, h), Image.LANCZOS)
+              x, y = (2732 - w) // 2, (2732 - h) // 2 - 90
+              canvas.alpha_composite(logo, (x, y))
+              d = ImageDraw.Draw(canvas)
+              ly = y + h + 110
+              d.rectangle([2732//2 - 220, ly, 2732//2 + 220, ly + 7], fill=(220, 38, 38, 255))
+              canvas.convert('RGB').save(name)
+          PYEOF
           npx capacitor-assets generate --android --iconBackgroundColor '#0a0a0a' --iconBackgroundColorDark '#0a0a0a' --splashBackgroundColor '#0a0a0a' --splashBackgroundColorDark '#0a0a0a'
           npx cap sync android
       - uses: actions/setup-java@v4
