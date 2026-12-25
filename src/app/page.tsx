@@ -158,12 +158,20 @@ function goHomeClean() {
 }
 
 
-/* Yektanet placement: collapses to nothing (no empty box / black space)
-   until the ad script actually fills it; keyed by route at call sites so
-   SPA navigation remounts a fresh div for the script to scan. */
+/* Yektanet placement. Two root causes kept it empty live (gk-v72..v77):
+   1) The container only mounts after hydration + the font gate, i.e.
+      AFTER the head rg.complete.js already scanned the DOM once, and
+      SPA remounts are never rescanned. So on mount, if still empty,
+      re-execute the rg script now that the div exists.
+   2) The wrapper was h-0/overflow-hidden until filled — a zero-height
+      hidden slot the ad script can treat as unavailable (chicken-and-
+      egg). Keep it visible with a small reserved height while waiting,
+      then collapse only after a grace period with no fill, so no empty
+      black space remains if there is genuinely no ad. */
 function YektanetAd({ id, className = "" }: { id: string; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const [filled, setFilled] = useState(false);
+  const [gaveUp, setGaveUp] = useState(false);
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
@@ -171,10 +179,23 @@ function YektanetAd({ id, className = "" }: { id: string; className?: string }) 
     check();
     const mo = new MutationObserver(check);
     mo.observe(el, { childList: true, subtree: true });
-    return () => mo.disconnect();
+    const rescan = window.setTimeout(() => {
+      if (el.childNodes.length > 0) return;
+      const r = new Date();
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = "https://cdn.yektanet.com/rg_woebegone/scripts_v3/GKPLKj7T/rg.complete.js?v=" +
+        r.getFullYear().toString() + "0" + r.getMonth() + "0" + r.getDate() + "0" + r.getHours();
+      document.head.appendChild(s);
+    }, 600);
+    const collapse = window.setTimeout(() => {
+      if (el.childNodes.length === 0) setGaveUp(true);
+    }, 10000);
+    return () => { mo.disconnect(); window.clearTimeout(rescan); window.clearTimeout(collapse); };
   }, [id]);
+  if (gaveUp && !filled) return null;
   return (
-    <div aria-label="تبلیغات" className={(filled ? "my-10 " : "h-0 overflow-hidden ") + className}>
+    <div aria-label="تبلیغات" className={(filled ? "my-10 " : "my-10 min-h-[90px] ") + className}>
       <div id={id} ref={ref} />
     </div>
   );
