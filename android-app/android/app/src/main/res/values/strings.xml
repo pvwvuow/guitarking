@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">گیتارکینگ</string>
+    <string name="title_activity_main">گیتارکینگ</string>
+    <string name="package_name">ir.gitarking.app</string>
+    <string name="custom_url_scheme">ir.gitarking.app</string>
+</resources>
