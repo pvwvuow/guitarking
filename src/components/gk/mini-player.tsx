@@ -65,11 +65,14 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       const panel = wrap.parentElement?.getBoundingClientRect();
       const h = wrap.offsetHeight || 56;
       const navH = document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72;
-      // semi/merged: slim branch floats 7px above the nav; its own
-      // narrow curved neck (below) bridges that gap into the pill;
+      // semi: branch sits fully ABOVE the nav (10px clear) so title/
+      // artist are never covered by the nav pill; only its narrow
+      // concave-curved neck crosses that gap and dives into the nav,
+      // making the connection curve visible from outside (Mohammad
+      // 2026-12-25: it fell too low, info hidden, no external curve).
       // float-bottom: fully floating with a clear gap above the nav
       const bottomGap = window.innerWidth < 1024
-        ? 16 + navH + (mode === "float-bottom" ? 14 : -12)
+        ? 16 + navH + (mode === "float-bottom" ? 14 : 10)
         : 14;
       const top =
         mode === "float-top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
@@ -109,7 +112,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const attach = dragY !== null ? attachRaw : mode === "semi" || mode === "merged" ? 1 : 0;
   const ease = attach * attach * (3 - 2 * attach);
   const vw = typeof window !== "undefined" ? window.innerWidth : 400;
-  const branchW = Math.min(292, vw - 84);
+  const branchW = Math.min(324, vw - 56);
   const floatW = Math.min(1024, vw - 24);
   const onThisSong = currentSlug === song.slug;
   const openSong = () => {
@@ -118,7 +121,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const clampTop = (y: number) => {
     const h = wrapRef.current?.offsetHeight || 56;
-    const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) - 4 : 14;
+    const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) + 10 : 14;
     return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap));
   };
 
@@ -213,8 +216,8 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           // 2026-12-25: the old side fillets were big and misshapen).
           borderRadius: `${28 - 4 * ease}px ${28 - 4 * ease}px ${28 + 62 * ease}px ${28 + 62 * ease}px / ${28 - 4 * ease}px ${28 - 4 * ease}px ${28 - 10 * ease}px ${28 - 10 * ease}px`,
           gap: 10 - 4 * ease,
-          paddingTop: 6 - 2 * ease,
-          paddingBottom: 6 - 2 * ease,
+          paddingTop: 6 - 1 * ease,
+          paddingBottom: 6 - 1 * ease,
           // merged: sunk into the nav; while the finger drags up on the
           // nav, `reveal` grows it back out progressively, finger-linked
           transform: merged
@@ -233,8 +236,8 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
             sides, bridging the last few px into the nav pill (nav z-50
             covers its foot, so the join has no seam or cut-out) */}
         {ease > 0.05 && (!merged || reveal > 0.02) && (
-          <span aria-hidden className="pointer-events-none absolute left-1/2 -bottom-[18px] h-[20px] w-[92px] bg-background/80 ring-1 ring-foreground/10 backdrop-blur-2xl backdrop-saturate-150"
-            style={{ opacity: ease * (merged ? reveal : 1), transform: `translateX(-50%) scaleY(${ease})`, transformOrigin: "top center", clipPath: "path('M0,0 C14,0 20,4 23,10 L26,20 L66,20 L69,10 C72,4 78,0 92,0 Z')" }} />
+          <span aria-hidden className="pointer-events-none absolute left-1/2 -bottom-[21px] h-[22px] w-[124px] bg-background/75 backdrop-blur-2xl backdrop-saturate-150"
+            style={{ opacity: ease * (merged ? reveal : 1), transform: `translateX(-50%) scaleY(${ease})`, transformOrigin: "top center", filter: "drop-shadow(0 1px 1px rgba(0,0,0,.18)) drop-shadow(0 -1px 0 rgba(255,255,255,.08))", clipPath: "path('M30,0 L94,0 C94,9 106,16 124,22 L0,22 C18,16 30,9 30,0 Z')" }} />
         )}
         {/* poster with play/pause on it */}
         <button
@@ -243,7 +246,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           onClick={() => { if (suppressClickRef.current) { suppressClickRef.current = false; return; } playerToggle(); }}
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
-          style={{width:44-12*ease,height:44-12*ease}} className="group relative shrink-0 rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
+          style={{width:44-6*ease,height:44-6*ease}} className="group relative shrink-0 rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
         >
           <img src={song.poster} alt="" aria-hidden className="h-full w-full rounded-full object-cover" draggable={false} />{loading&&<span aria-hidden className="gk-load-ring pointer-events-none absolute -inset-[3px] rounded-full" />}
           <span className="gk-glass absolute inset-[3px] flex items-center justify-center rounded-full text-primary transition">
@@ -257,7 +260,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
         {/* title / artist */}
         <span className="min-w-0 flex-1 basis-24 sm:basis-44">
-          <span style={{fontSize:14-1.5*ease}} className={(enMode ? "font-magazine italic " : "") + "block truncate font-black leading-5 text-foreground"}>
+          <span style={{fontSize:14-0.5*ease}} className={(enMode ? "font-magazine italic " : "") + "block truncate font-black leading-5 text-foreground"}>
             {enMode ? song.titleEn : song.title}
           </span>
           <span className="block truncate text-[11px] font-bold leading-4 text-muted-foreground">
