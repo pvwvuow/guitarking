@@ -510,6 +510,7 @@ body.gk-dragging .gk-drop-hint{opacity:1}
 /* popup/menu panel: same glass design, but enough theme surface behind
    text/icons to stay readable over wallpaper, light page and dark page
    alike (Mohammad 2026-12-25). Design unchanged, contrast fixed. */
+.gk-err{color:oklch(0.74 0.17 25)}html.light .gk-err{color:oklch(0.5 0.2 25)}.gk-ok{color:oklch(0.78 0.16 160)}html.light .gk-ok{color:oklch(0.45 0.14 160)}
 .gk-menu-panel{background:color-mix(in oklab,var(--gk-surface) 92%,transparent);color:var(--foreground);border:1px solid color-mix(in oklab,var(--foreground) 16%,transparent);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4)}
 .gk-surface-blur{background:color-mix(in oklab,var(--gk-surface) 90%,transparent)}
 /* ambient backdrop behind the transparent header (all pages) */

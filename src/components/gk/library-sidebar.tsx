@@ -365,14 +365,14 @@ export function LibrarySidebar(p: {
                     onClick={() => { setRenaming(menu.item!.id); setMenu(null); }}>
                     <Pencil className="h-4 w-4" />{tx(enMode,"تغییر اسم","Rename")}
                   </button>
-                  <button type="button" role="menuitem" className={cn(menuBtn, "text-red-400")}
+                  <button type="button" role="menuitem" className={cn(menuBtn, "gk-err")}
                     onClick={() => { p.onDeleteFolder((menu.item as { folder: GkFolder }).folder.id); setMenu(null); }}>
                     <Trash2 className="h-4 w-4" />{tx(enMode,"حذف پوشه","Delete folder")}
                   </button>
                 </>
               )}
               {menu.item.kind === "artist" && (
-                <button type="button" role="menuitem" className={cn(menuBtn, "text-red-400")}
+                <button type="button" role="menuitem" className={cn(menuBtn, "gk-err")}
                   onClick={() => { p.onToggleArtist((menu.item as { name: string }).name); setMenu(null); }}>
                   <UserMinus className="h-4 w-4" />{tx(enMode,"حذف از کتابخانه","Remove from library")}
                 </button>

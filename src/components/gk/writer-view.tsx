@@ -390,7 +390,7 @@ export function WriterView() {
                               const r = new FileReader(); r.onload = () => setPoster(String(r.result)); r.readAsDataURL(f); }} />
                         </label>
                         <p className="mt-2 text-sm text-muted-foreground">{tx(en, "پوستر رسمی خود آهنگ را بگذار؛ مربعی بهتر دیده می‌شود.", "Use the song's official poster; square looks best.")}</p>
-                        {poster && <button onClick={() => setPoster("")} className={`${pill} mt-2 hover:text-red-400`}>{tx(en, "حذف پوستر", "Remove poster")}</button>}
+                        {poster && <button onClick={() => setPoster("")} className={`${pill} mt-2 gk-err`}>{tx(en, "حذف پوستر", "Remove poster")}</button>}
                       </div>
                     </div>
                     <div className="mt-7 flex items-center gap-5">

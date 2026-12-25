@@ -82,12 +82,12 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
           )}
 
           {/* key chip — bottom-right, glassy */}
-          <span className="absolute bottom-3 right-3 rounded-lg bg-black/35 backdrop-blur-md text-white chord-latin text-xs font-black px-2.5 py-1 ring-1 ring-white/25">
+          <span className="absolute bottom-3 right-3 rounded-lg bg-black/55 backdrop-blur-md text-white chord-latin text-xs font-black px-2.5 py-1 ring-1 ring-white/25">
             {song.key}
           </span>
           {/* date — bottom-left on the cover (Mohammad) */}
           {song.dateFa && (
-            <span dir={en ? "ltr" : "rtl"} className="absolute bottom-3 left-3 rounded-lg bg-black/35 backdrop-blur-md text-white/90 text-[10px] font-bold px-2 py-1 ring-1 ring-white/20">
+            <span dir={en ? "ltr" : "rtl"} className="absolute bottom-3 left-3 rounded-lg bg-black/55 backdrop-blur-md text-white/90 text-[10px] font-bold px-2 py-1 ring-1 ring-white/20">
               {en ? dateEn(song.dateFa) : song.dateFa}
             </span>
           )}

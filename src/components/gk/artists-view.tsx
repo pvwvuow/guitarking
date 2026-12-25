@@ -65,7 +65,7 @@ export function ArtistView({
       </button>
 
       <header className="relative rv on">
-        <div className="flex items-end gap-5 pb-2 pt-[38vh] sm:pt-[44vh]">
+        <div className={"flex items-end gap-5 pb-2 "+(profile?"pt-[38vh] sm:pt-[44vh]":"pt-10")}>
         {profile ? (
           <span className="relative h-24 w-24 shrink-0 overflow-hidden rounded-full ring-4 ring-black/30 shadow-2xl sm:h-32 sm:w-32"><img src={profile.avatar} alt={enMode ? `${homeArtistEn(group.name)} avatar` : `آواتار ${group.name}`} className="h-full w-full rounded-full object-cover" /></span>
         ) : (
@@ -90,7 +90,7 @@ export function ArtistView({
                   : tx(enMode, "اضافه به کتابخانه‌ت", "Add to your library")}
                 className={followed
                   ? "inline-flex shrink-0 items-center gap-1.5 rounded-full border border-red-400/60 bg-red-600/25 px-4 py-1.5 text-sm font-bold text-white shadow-[0_6px_24px_rgba(220,38,38,.35)] backdrop-blur-md transition hover:bg-red-600/40 active:scale-95"
-                  : "inline-flex shrink-0 items-center gap-1.5 rounded-full border border-foreground/20 bg-black/55 px-4 py-1.5 text-sm font-bold text-white backdrop-blur-md transition hover:border-red-400/60 hover:bg-red-600/25 active:scale-95"}
+                  : "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm font-bold backdrop-blur-md transition hover:border-red-400/60 hover:bg-red-600/25 active:scale-95 "+(profile?"border-foreground/20 bg-black/55 text-white":"border-foreground/15 bg-foreground/[0.07] text-foreground")}
               >
                 {followed ? <Check className="h-4 w-4" aria-hidden /> : <Plus className="h-4 w-4" aria-hidden />}
                 {followed ? tx(enMode, "دنبال می‌کنی", "Following") : tx(enMode, "دنبال کردن", "Follow")}
@@ -98,15 +98,15 @@ export function ArtistView({
             )}
           </div>
           <div className="flex flex-wrap gap-2 mt-2 text-xs">
-            <span className="chord-latin rounded-full border border-foreground/20 bg-black/55 px-3 py-1 text-white/90 backdrop-blur-md">
+            <span className={"chord-latin rounded-full border px-3 py-1 backdrop-blur-md "+(profile?"border-foreground/20 bg-black/55 text-white/90":"border-foreground/15 bg-foreground/[0.07] text-foreground")}>
               {enMode ? `${group.songs.length} chord sheet${group.songs.length === 1 ? "" : "s"}` : `${group.songs.length} برگه‌ی اکورد`}
             </span>
             {group.keys.map((k) => onOpenKey ? (
-              <button key={k} type="button" onClick={() => onOpenKey(k)} title={tx(enMode, `آکوردهای گام ${k}`, `Chords in key ${k}`)} className="chord-latin rounded-full bg-black/55 text-red-300 backdrop-blur-md font-bold px-3 py-1 transition hover:bg-black/55 hover:text-white">
+              <button key={k} type="button" onClick={() => onOpenKey(k)} title={tx(enMode, `آکوردهای گام ${k}`, `Chords in key ${k}`)} className={"chord-latin rounded-full backdrop-blur-md font-bold px-3 py-1 transition "+(profile?"bg-black/55 text-red-300 hover:text-white":"bg-foreground/[0.07] text-primary hover:bg-foreground/[0.12]")}>
                 {k}
               </button>
             ) : (
-              <span key={k} className="chord-latin rounded-full bg-black/55 text-red-300 backdrop-blur-md font-bold px-3 py-1">{k}</span>
+              <span key={k} className={"chord-latin rounded-full backdrop-blur-md font-bold px-3 py-1 "+(profile?"bg-black/55 text-red-300":"bg-foreground/[0.07] text-primary")}>{k}</span>
             ))}
           </div>
         </div>

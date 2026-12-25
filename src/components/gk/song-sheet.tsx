@@ -706,7 +706,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
             <div role="menu" className="gk-menu-panel absolute end-0 top-full z-20 mt-2 w-52 overflow-hidden rounded-3xl p-1.5 shadow-[0_24px_48px_-16px_rgba(0,0,0,.55)]">
               <button type="button" role="menuitem" onClick={async () => { setMenuOpen(false); const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { throw new Error("no-share"); } } catch (err) { if ((err as Error)?.name === "AbortError") return; try { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } catch {} } }}
                 className="flex w-full items-center gap-2.5 rounded-full px-3.5 py-2.5 text-start text-sm font-bold transition hover:bg-foreground/10">
-                {shared ? <Check className="h-4.5 w-4.5 text-emerald-400" /> : <Share2 className="h-4.5 w-4.5" />}
+                {shared ? <Check className="h-4.5 w-4.5 gk-ok" /> : <Share2 className="h-4.5 w-4.5" />}
                 {shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک‌گذاری", "Share")}
               </button>
               {canEdit && (
@@ -738,10 +738,10 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
             <p className={"mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] "+(mobileWallpaper?"text-white/70":"text-muted-foreground lg:text-white/70")}>
               <span>{tx(enMode,"کلید","Key")} <b className={"chord-latin text-sm normal-case tracking-normal "+(mobileWallpaper?"text-white":"text-foreground lg:text-white")}>{currentKey}</b></span>
               {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className={"chord-latin text-sm tracking-normal "+(mobileWallpaper?"text-white":"text-foreground lg:text-white")}>{song.tempo}</b> BPM</span></> : null}
-              {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" />{onOpenGenre ? <button type="button" onClick={() => onOpenGenre(song.genre!)} className="transition hover:text-white hover:underline">{enMode ? genreEn(song.genre) : song.genre}</button> : <span>{enMode ? genreEn(song.genre) : song.genre}</span>}</> : null}
+              {song.genre ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" />{onOpenGenre ? <button type="button" onClick={() => onOpenGenre(song.genre!)} className={cn("transition hover:underline",mobileWallpaper?"hover:text-white":"hover:text-foreground lg:hover:text-white")}>{enMode ? genreEn(song.genre) : song.genre}</button> : <span>{enMode ? genreEn(song.genre) : song.genre}</span>}</> : null}
             </p>
-            {exportErr && <p className="mt-2 text-xs font-bold text-red-300">{tx(enMode, "ساخت عکس ناموفق بود، دوباره امتحان کن", "Image export failed, try again")}</p>}
-            {audioErr && <p className="mt-2 text-xs font-bold text-red-300">{tx(enMode, "فایل صوتی لود نشد؛ اتصال اینترنت را چک کن و دوباره پخش را بزن", "The audio file did not load; check your connection and press play again")}</p>}
+            {exportErr && <p className="mt-2 text-xs font-bold gk-err">{tx(enMode, "ساخت عکس ناموفق بود، دوباره امتحان کن", "Image export failed, try again")}</p>}
+            {audioErr && <p className="mt-2 text-xs font-bold gk-err">{tx(enMode, "فایل صوتی لود نشد؛ اتصال اینترنت را چک کن و دوباره پخش را بزن", "The audio file did not load; check your connection and press play again")}</p>}
           </div>
         </div>
             {/* actions sit at the poster's side (left in EN, right in FA),

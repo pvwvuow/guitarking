@@ -1100,7 +1100,7 @@ export default function Home() {
           return (
           <section className="gk-view mx-auto w-full max-w-6xl px-4 py-8" aria-labelledby="chords-h">
             {/* header: overline + Nastaliq title + red hairline, like home */}
-            <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">Chord Archive</p>
+            <p className="gk-overline text-[10px] text-[var(--gold)]">Chord Archive</p>
             <h1 id="chords-h" className="font-fantasy mt-1 text-5xl leading-[1.9]">{tx(enNames,"آکوردها","Chords")}</h1>
             <p className="text-muted-foreground">{tx(enNames,`${SONGS.length} آکورد از ${ARTIST_GROUPS.length} خواننده · از خواننده یا دسته شروع کن`,`${SONGS.length} chords by ${ARTIST_GROUPS.length} singers · start from a singer or a category`)}</p>
             <div className="gk-rule mt-4" aria-hidden />
@@ -1205,7 +1205,7 @@ export default function Home() {
                   <div className="min-w-0 flex-1 py-1">
                     <p className="px-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(featured.artist)})} onClick={()=>openArtist(featured.artist)} className={(enNames?"font-magazine-artist ":"")+"-my-2 inline-block py-2 text-[11px] font-black uppercase tracking-[0.22em] opacity-75 transition hover:text-primary hover:underline sm:text-xs"}>{enNames?homeEn(featured).artist:featured.artist}</button></p>
                     <h2 className={(enNames?"font-magazine italic ":"")+"px-1 text-start text-[1.55rem] font-black leading-tight sm:text-5xl"}><button type="button" onClick={()=>openSong(featured.slug)} className="text-start transition hover:text-primary">{enNames?homeEn(featured).title:featured.title}</button></h2>
-                    {featuredPick&&<p className="mt-2 px-1 text-[11px] opacity-60">{featuredPick.isCurrentWeek?tx(enNames,`محبوب‌ترین آکورد از میان ${featuredPick.poolSize.toLocaleString("fa-IR")} آهنگ منتشرشده‌ی این هفته`,`Most popular of the ${featuredPick.poolSize} songs published this week`):tx(enNames,"از تازه‌ترین آکوردهای منتشرشده در گیتارکینگ","From the latest chords published on GuitarKing")}</p>}
+                    {featuredPick&&<p className="mt-2 px-1 text-[11px] opacity-80">{featuredPick.isCurrentWeek?tx(enNames,`محبوب‌ترین آکورد از میان ${featuredPick.poolSize.toLocaleString("fa-IR")} آهنگ منتشرشده‌ی این هفته`,`Most popular of the ${featuredPick.poolSize} songs published this week`):tx(enNames,"از تازه‌ترین آکوردهای منتشرشده در گیتارکینگ","From the latest chords published on GuitarKing")}</p>}
                     <div className="mt-4 grid grid-cols-2 gap-2 sm:mt-6 sm:flex sm:gap-3">
                       <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red w-full gap-1.5 whitespace-nowrap px-2 text-[13px] sm:w-auto sm:gap-2 sm:px-5 sm:text-sm"><Play className="h-4 w-4 fill-current"/>{tx(enNames,"باز کردن آکورد","Open chords")}</Button>
                       <a href="#/chords" className="min-w-0"><Button variant="outline" className="gk-btn w-full whitespace-nowrap px-2 text-[13px] sm:w-auto sm:px-5 sm:text-sm">{tx(enNames,"همه‌ی آکوردها","All chords")}</Button></a>
@@ -1224,7 +1224,7 @@ export default function Home() {
                         <Poster song={song} className="h-11 w-11 rounded-lg object-cover"/>
                       </button>
                       <span className="min-w-0 flex-1">
-                        <button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} onClick={()=>openArtist(song.artist)} className={(enNames?"font-magazine-artist ":"text-xs ")+"-my-1.5 block max-w-full truncate py-1.5 text-start text-[11px] font-bold opacity-70 transition hover:text-primary hover:underline"}>{enNames?homeEn(song).artist:song.artist}</button>
+                        <button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} onClick={()=>openArtist(song.artist)} className={(enNames?"font-magazine-artist ":"text-xs ")+"-my-1.5 block max-w-full truncate py-1.5 text-start text-[11px] font-bold opacity-85 transition hover:text-primary hover:underline"}>{enNames?homeEn(song).artist:song.artist}</button>
                         <button onClick={()=>openSong(song.slug)} className={(enNames?"font-magazine ":"")+"block max-w-full cursor-pointer truncate text-start text-[17px] font-extrabold transition-colors group-hover:text-primary"}>{enNames?homeEn(song).title:song.title}</button>
                       </span>
                       <span className="chord-latin shrink-0 text-xs font-black text-primary">{song.key}</span>
@@ -1239,7 +1239,7 @@ export default function Home() {
               <div className="rv">
                 <div className="flex items-end justify-between gap-4 flex-wrap">
                   <div>
-                    <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">
+                    <p className="gk-overline text-[10px] text-[var(--gold)]">
                       Latest Chords
                     </p>
                     <div className="flex items-center gap-4 flex-wrap">
@@ -1418,14 +1418,14 @@ export default function Home() {
                   <span className="block truncate text-[15.5px] font-black leading-snug">{tx(enNames,"پنل کاربری","Your account")}</span>
                   <span className="block truncate text-[12px] font-bold text-muted-foreground">{tx(enNames,"ورود، کتابخانه و همگام‌سازی","Sign in, library and sync")}</span>
                 </span>
-                <ChevronLeft className="h-[18px] w-[18px] shrink-0 text-muted-foreground/60 ltr:rotate-180" />
+                <ChevronLeft className="h-[18px] w-[18px] shrink-0 text-muted-foreground ltr:rotate-180" />
               </a>
               <div aria-hidden className="mx-4 my-1.5 h-px bg-foreground/[0.07]" />
               {[{href:"#/blog",label:"وبلاگ",labelEn:"Blog",Icon:Sparkles},{href:"/contact/",label:"تماس با ما",labelEn:"Contact",Icon:Mail},{href:"#/about",label:"درباره‌ی گیتارکینگ",labelEn:"About",Icon:Info},{href:"#/privacy",label:"حریم خصوصی",labelEn:"Privacy",Icon:Shield},...(writerAccess?[{href:"#/writer",label:"پنل نویسندگی",labelEn:"Writer panel",Icon:PenLine}]:[])].map(({href,label,labelEn,Icon},i)=>(
                 <a key={label} href={href} onClick={()=>{setTab("more");setMoreOpen(false);}} style={{animationDelay:`${40+i*35}ms`}} className="gk-more-in flex items-center gap-3.5 rounded-full px-4 py-[13px] transition hover:bg-foreground/[0.05] active:scale-[0.99]">
                   <Icon className="h-5 w-5 shrink-0 text-primary" strokeWidth={2} />
                   <span className="min-w-0 flex-1 truncate text-[15px] font-bold">{enNames?labelEn:label}</span>
-                  <ChevronLeft className="h-[18px] w-[18px] shrink-0 text-muted-foreground/50 ltr:rotate-180" />
+                  <ChevronLeft className="h-[18px] w-[18px] shrink-0 text-muted-foreground ltr:rotate-180" />
                 </a>
               ))}
               <a href="https://t.me/gitarking_ir" target="_blank" rel="noopener noreferrer" style={{animationDelay:"220ms"}} className="gk-more-in flex items-center gap-3.5 rounded-full px-4 py-[13px] transition hover:bg-foreground/[0.05] active:scale-[0.99]">
@@ -1455,7 +1455,7 @@ export default function Home() {
                 </div>
               ))}
             </div>
-            <p className="mt-7 text-center text-[11px] font-bold tracking-wide text-muted-foreground/60">{tx(enNames,"گیتارکینگ","GUITARKING")}</p>
+            <p className="mt-7 text-center text-[11px] font-bold tracking-wide text-muted-foreground">{tx(enNames,"گیتارکینگ","GUITARKING")}</p>
           </div>
         </div>
       )}

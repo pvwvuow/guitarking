@@ -54,7 +54,7 @@ export function BlogView({
       </button>
 
       <header className="mt-8 text-center rv on">
-        <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">
+        <p className="gk-overline text-[10px] text-[var(--gold)]">
           Guitar King Blog
         </p>
         <h1 className="font-fantasy text-4xl sm:text-5xl mt-2">{tx(enMode, "وبلاگ گیتار کینگ", "Guitar King Blog")}</h1>
@@ -125,7 +125,7 @@ export function ArtistsSidebar({
       aria-label={tx(enMode, "فهرست خواننده‌ها", "Artists index")}
       className="rounded-2xl bg-foreground/[0.04] p-4 sm:p-5"
     >
-      <p className="gk-overline text-[10px] text-[oklch(0.72_0.1_62)]">
+      <p className="gk-overline text-[10px] text-[var(--gold)]">
         Artists Index
       </p>
       <h2 className="font-fantasy text-2xl leading-relaxed mt-1.5">
@@ -148,13 +148,13 @@ export function ArtistsSidebar({
                 {enMode?homeArtistEn(g.name):g.name}
               </span>
               <span
-                className="shrink-0 chord-latin text-[10px] font-bold text-muted-foreground/50 group-hover:text-primary transition-colors"
+                className="shrink-0 chord-latin text-[10px] font-bold text-muted-foreground group-hover:text-primary transition-colors"
                 aria-hidden
               >
                 {g.songs.length}
               </span>
               <ArrowLeft
-                className="hidden w-3.5 h-3.5 shrink-0 text-muted-foreground/30 group-hover:text-primary group-hover:-translate-x-0.5 transition-all lg:block"
+                className="hidden w-3.5 h-3.5 shrink-0 text-muted-foreground group-hover:text-primary group-hover:-translate-x-0.5 transition-all lg:block"
                 aria-hidden
               />
             </a>
@@ -196,10 +196,10 @@ export function SongPostRow({
               {tx(enMode, "اکوردها", "Chords")}
             </span>
             {enMode ? dateEn(song.dateFa) : song.dateFa}
-            <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
+            <i className="w-1 h-1 bg-[var(--gold)] rotate-45 inline-block" aria-hidden />
             <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} onClick={(e)=>e.stopPropagation()}
               className={(enMode?"font-magazine-artist text-[10px] ":"")+"inline-flex items-center gap-1 font-bold transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</a>
-            <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
+            <i className="w-1 h-1 bg-[var(--gold)] rotate-45 inline-block" aria-hidden />
             <span className="inline-flex items-center gap-1">
               {tx(enMode, "گام", "Key")} <b className="chord-latin">{song.key}</b>
             </span>
@@ -243,7 +243,7 @@ export function PostRow({
       <article className="flex gap-4 sm:gap-5">
         {typeof index === "number" && (
           <span
-            className="chord-latin shrink-0 w-10 h-10 rounded-xl bg-secondary text-foreground/40 group-hover:bg-foreground/15 font-black text-sm flex items-center justify-center transition-colors duration-300"
+            className="chord-latin shrink-0 w-10 h-10 rounded-xl bg-secondary text-muted-foreground group-hover:bg-foreground/15 font-black text-sm flex items-center justify-center transition-colors duration-300"
             aria-hidden
           >
             {String(index).padStart(2, "0")}
@@ -257,7 +257,7 @@ export function PostRow({
               {enMode ? kindEn(post.kind) : post.kind}
             </span>
             {enMode ? dateEn(post.dateFa) : post.dateFa}
-            <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
+            <i className="w-1 h-1 bg-[var(--gold)] rotate-45 inline-block" aria-hidden />
             <span className="inline-flex items-center gap-1">
               <Clock3 className="w-3.5 h-3.5" aria-hidden />
               <span className="chord-latin">{post.minutes}</span> {tx(enMode, "دقیقه خواندن", "min read")}
@@ -324,7 +324,7 @@ export function PostView({
             {enMode ? kindEn(post.kind) : post.kind}
           </span>
           {enMode ? dateEn(post.dateFa) : post.dateFa}
-          <i className="w-1 h-1 bg-[oklch(0.72_0.1_62)] rotate-45 inline-block" aria-hidden />
+          <i className="w-1 h-1 bg-[var(--gold)] rotate-45 inline-block" aria-hidden />
           <span className="inline-flex items-center gap-1">
             <Clock3 className="w-3.5 h-3.5" aria-hidden />
             <span className="chord-latin">{post.minutes}</span> {tx(enMode, "دقیقه خواندن", "min read")}
