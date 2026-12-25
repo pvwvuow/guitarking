@@ -14,18 +14,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - uses: oven-sh/setup-bun@v2
-      - name: Build site static export
-        run: |
-          bun install --frozen-lockfile || bun install
-          bun run build:pages
-          du -sh out
-      - name: Bundle site into app www
-        run: |
-          rm -rf android-app/www && mkdir -p android-app/www
-          cp -r out/. android-app/www/
-          rm -rf android-app/www/.well-known android-app/www/sitemap.xml android-app/www/sitemap_index.xml android-app/www/robots.txt android-app/www/llms.txt android-app/www/llms-full.txt
-          cd android-app && node scripts/inject-app-mode.mjs && du -sh www
       - name: Install app deps, generate icon/splash, sync Capacitor
         working-directory: android-app
         run: |
@@ -61,4 +49,4 @@ jobs:
           gh release delete v1.0.0-test --yes --cleanup-tag || true
           gh release create v1.0.0-test GuitarKing-1.0.0-test.apk \
             --title "GuitarKing 1.0.0 (test build)" \
-            --notes "Bundled Capacitor app, debug-signed test build. Catalogue/chords offline; audio, account and ads need network."
+            --notes "Online Capacitor shell loading gitarking.ir; no bundled catalogue. Debug-signed test build."
