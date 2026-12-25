@@ -152,6 +152,29 @@ function goHomeClean() {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+
+/* Yektanet placement: collapses to nothing (no empty box / black space)
+   until the ad script actually fills it; keyed by route at call sites so
+   SPA navigation remounts a fresh div for the script to scan. */
+function YektanetAd({ id, className = "" }: { id: string; className?: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [filled, setFilled] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const check = () => setFilled(el.childNodes.length > 0);
+    check();
+    const mo = new MutationObserver(check);
+    mo.observe(el, { childList: true, subtree: true });
+    return () => mo.disconnect();
+  }, [id]);
+  return (
+    <div aria-label="تبلیغات" className={(filled ? "my-10 " : "h-0 overflow-hidden ") + className}>
+      <div id={id} ref={ref} />
+    </div>
+  );
+}
+
 export default function Home() {
   const [phase, setPhase] = useState<Phase>("idle");
   /* پنل نویسندگی عمومی نیست: لینکش فقط برای مدیر/نویسنده تأییدشده */
@@ -877,11 +900,14 @@ export default function Home() {
               onOpenGenre={openGenre}
               onPlayDemo={loadDemo}
             />
+            <YektanetAd key={"native-"+song.slug} id="pos-article-display-125062" className="mx-auto w-full max-w-6xl px-4" />
             <section className="mx-auto w-full max-w-6xl px-4 pb-14">
               <div className="flex items-center justify-between"><h3 className="flex items-center gap-2 text-xl font-black"><ListMusic className="h-6 w-6 text-primary"/>{tx(enNames,"بعدی در صف","Up next")}</h3>
               <button onClick={()=>toggleLike(song.slug)} className={cn("flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold ring-1 ring-foreground/15",likes.includes(song.slug)?"text-primary":"text-muted-foreground")}><Heart className={cn("h-5 w-5",likes.includes(song.slug)&&"fill-primary")}/>{likes.includes(song.slug)?tx(enNames,"پسندیدی","Liked"):tx(enNames,"بپسند","Like")}</button></div>
               <div className="mt-4 space-y-1">{[...SONGS.filter(x=>x.slug!==song.slug&&artistsOfSong(x).some(a=>artistsOfSong(song).includes(a))),...SONGS.filter(x=>x.slug!==song.slug&&!artistsOfSong(x).some(a=>artistsOfSong(song).includes(a)))].slice(0,5).map(x=><SongRow key={x.slug} song={x} liked={likes.includes(x.slug)} onLike={()=>toggleLike(x.slug)} onOpen={()=>openSong(x.slug)} onOpenArtist={openArtist}/>)}</div><a href="#/chords" className="mt-3 inline-block text-sm font-bold text-primary hover:underline">{tx(enNames,"دیدن همه‌ی آکوردها ←","See all chords →")}</a>
-            </section></div>
+            </section>
+            <YektanetAd key={"banner-"+song.slug} id="pos-banner-display-22222" className="mx-auto w-full max-w-[300px] px-0" />
+            </div>
           );
         })()}
 
@@ -1146,6 +1172,8 @@ export default function Home() {
                 {tx(enNames,"ما برای گیتاریست‌ها اکورد می‌نویسیم. هر آهنگی که منتشر شود، اکوردش را با گوشِ گیتارکینگ اینجا پیدا می‌کنی؛ ساده، سریع و همیشه رایگان.","We write chords for guitarists. For every song released, you will find its chords here by Guitar King's ear. Simple, fast and always free.")}
               </p>
             </section>
+
+            <YektanetAd id="pos-article-display-125062" className="mx-auto w-full max-w-6xl px-4" />
 
             {/* FAQ: question-led headings with direct answers */}
             <section id="faq" className="mx-auto w-full max-w-3xl px-4 pt-20 rv">
