@@ -43,7 +43,8 @@ const WriterView = dynamic(() => import("@/components/gk/writer-view").then(m =>
 const StatsView = dynamic(() => import("@/components/gk/stats-view").then(m => m.StatsView), { ssr: false, loading: () => <StatsSkeleton /> });
 const SourcesView = dynamic(() => import("@/components/gk/sources-view").then(m => m.SourcesView), { ssr: false, loading: () => <SourcesSkeleton /> });
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
-import { MiniPlayer } from "@/components/gk/mini-player";
+import { MiniPlayer, MergedHomeButton, MergedSeekBar } from "@/components/gk/mini-player";
+import { setPlayerDockMode, usePlayerDockMode } from "@/lib/player-dock";
 import { artistProfile, songPoster } from "@/lib/artists";
 import {
   loadFolders, saveFolders, loadFollowedArtists, saveFollowedArtists, newFolderId, setGkDrag,
@@ -206,6 +207,11 @@ export default function Home() {
   /* پنل نویسندگی عمومی نیست: لینکش فقط برای مدیر/نویسنده تأییدشده */
   const [writerAccess, setWriterAccess] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
+  /* merged mini-player: nav top edge = seek bar, Home = play/pause */
+  const dockMode = usePlayerDockMode();
+  const mergedPlayer = dockMode === "merged";
+  const navSwipeRef = useRef<{ y: number; t: number } | null>(null);
+  const navSuppressClickRef = useRef(false);
   /* Stats are never public (Mohammad): #/stats renders only for a
      server-verified admin; everyone else gets the not-found page. */
   const [isAdmin, setIsAdmin] = useState(false);
@@ -1391,13 +1397,27 @@ export default function Home() {
           </div>
         </div>
       )}
-      <nav className="fixed inset-x-4 bottom-4 z-50 lg:hidden" style={{paddingBottom:"env(safe-area-inset-bottom)"}} aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
-        <div className="gk-bottom-nav mx-auto grid h-[72px] max-w-md grid-cols-5 items-center gap-1 rounded-full bg-background/65 px-2 ring-1 ring-foreground/10 backdrop-blur-2xl backdrop-saturate-150" style={{boxShadow:"0 20px 44px -14px rgba(0,0,0,.5), 0 4px 14px -6px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.09), inset 0 -1px 0 rgba(0,0,0,.12)"}}>
-          {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:!view&&!moreOpen},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search,active:view==="/search"&&!moreOpen},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:view==="/tuner"&&!moreOpen},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library,active:view==="/library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>(
+      <nav className="fixed inset-x-4 bottom-4 z-50 lg:hidden" style={{paddingBottom:"env(safe-area-inset-bottom)"}} aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}
+        onPointerDown={(e)=>{ if(mergedPlayer) navSwipeRef.current={y:e.clientY,t:Date.now()}; }}
+        onPointerUp={(e)=>{ const st=navSwipeRef.current; navSwipeRef.current=null; if(!st||!mergedPlayer) return; const dy=e.clientY-st.y;
+          /* small upward flick: semi branch reappears for a few seconds;
+             a further/longer pull up: fully floating again */
+          if(dy<-26){ navSuppressClickRef.current=true; setPlayerDockMode(dy<-95?"float-bottom":"semi"); } }}
+        onClickCapture={(e)=>{ if(navSuppressClickRef.current){ navSuppressClickRef.current=false; e.preventDefault(); e.stopPropagation(); } }}
+        onPointerCancel={()=>{navSwipeRef.current=null;}}>
+        <div className="gk-bottom-nav relative mx-auto grid h-[72px] max-w-md grid-cols-5 items-center gap-1 rounded-full bg-background/65 px-2 ring-1 ring-foreground/10 backdrop-blur-2xl backdrop-saturate-150" style={{boxShadow:"0 20px 44px -14px rgba(0,0,0,.5), 0 4px 14px -6px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.09), inset 0 -1px 0 rgba(0,0,0,.12)"}}>
+          {mergedPlayer && <MergedSeekBar enMode={enNames} />}
+          {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:!view&&!moreOpen},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search,active:view==="/search"&&!moreOpen},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:view==="/tuner"&&!moreOpen},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library,active:view==="/library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>{
+            const isHome = href==="./";
+            if(isHome && mergedPlayer){
+              return <MergedHomeButton key={label} enMode={enNames} onHome={()=>{setMoreOpen(false);onHomeClick({preventDefault:()=>{},button:0} as React.MouseEvent);}} />;
+            }
+            return (
             <a key={label} href={href} onClick={(e)=>{setMoreOpen(false);if(href==="./"){onHomeClick(e);}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={active?"page":undefined} className={cn("flex h-[56px] flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] leading-none tracking-tight transition-all duration-300 active:scale-[.96]",active?"font-black text-primary":"font-bold text-muted-foreground/85")}>
               <Icon className={cn("h-[21px] w-[21px] transition-transform duration-300",active&&"-translate-y-px")} strokeWidth={active?2.4:1.9} />{enNames?labelEn:label}
             </a>
-          ))}
+            );
+          })}
           <button type="button" onClick={()=>setMoreOpen(!moreOpen)} aria-expanded={moreOpen} aria-current={moreOpen?"page":undefined} className={cn("flex h-[56px] flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] leading-none tracking-tight transition-all duration-300 active:scale-[.96]",moreOpen?"font-black text-primary":"font-bold text-muted-foreground/85")}>
             <LayoutGrid className={cn("h-[21px] w-[21px] transition-transform duration-300",moreOpen&&"-translate-y-px drop-shadow-[0_2px_8px_rgba(220,38,38,.45)]")} strokeWidth={moreOpen?2.4:1.9} />{tx(enNames,"بیشتر","More")}
           </button>
