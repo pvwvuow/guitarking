@@ -34,3 +34,26 @@ function subscribe(fn: () => void) {
 export function usePlayerDockMode(): PlayerDockMode {
   return useSyncExternalStore(subscribe, getPlayerDockMode, () => "float-top" as PlayerDockMode);
 }
+
+/** Finger-linked reveal while merged: 0 = hidden inside the nav,
+    1 = semi branch fully shown. The nav updates it live as the finger
+    drags up, so the player grows out following the finger instead of
+    popping in on release. `active` = finger currently down. */
+let reveal = 0;
+let revealActive = false;
+const revealListeners = new Set<() => void>();
+export function setPlayerReveal(next: number, active: boolean) {
+  const v = Math.min(1, Math.max(0, next));
+  if (v === reveal && active === revealActive) return;
+  reveal = v; revealActive = active;
+  revealListeners.forEach((fn) => fn());
+}
+function subscribeReveal(fn: () => void) {
+  revealListeners.add(fn);
+  return () => { revealListeners.delete(fn); };
+}
+export function usePlayerReveal(): { reveal: number; active: boolean } {
+  const v = useSyncExternalStore(subscribeReveal, () => reveal, () => 0);
+  const a = useSyncExternalStore(subscribeReveal, () => revealActive, () => false);
+  return { reveal: v, active: a };
+}

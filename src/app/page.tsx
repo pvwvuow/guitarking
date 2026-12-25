@@ -44,7 +44,7 @@ const StatsView = dynamic(() => import("@/components/gk/stats-view").then(m => m
 const SourcesView = dynamic(() => import("@/components/gk/sources-view").then(m => m.SourcesView), { ssr: false, loading: () => <SourcesSkeleton /> });
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
 import { MiniPlayer, MergedHomeButton, MergedSeekBar } from "@/components/gk/mini-player";
-import { setPlayerDockMode, usePlayerDockMode } from "@/lib/player-dock";
+import { setPlayerDockMode, setPlayerReveal, usePlayerDockMode } from "@/lib/player-dock";
 import { artistProfile, songPoster } from "@/lib/artists";
 import {
   loadFolders, saveFolders, loadFollowedArtists, saveFollowedArtists, newFolderId, setGkDrag,
@@ -1399,12 +1399,17 @@ export default function Home() {
       )}
       <nav className="fixed inset-x-4 bottom-4 z-50 lg:hidden" style={{paddingBottom:"env(safe-area-inset-bottom)"}} aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}
         onPointerDown={(e)=>{ if(mergedPlayer) navSwipeRef.current={y:e.clientY,t:Date.now()}; }}
+        onPointerMove={(e)=>{ const st=navSwipeRef.current; if(!st||!mergedPlayer) return;
+          /* finger-linked reveal: player grows out of the nav following
+             the finger, progressively, in both directions */
+          setPlayerReveal(Math.max(0,-(e.clientY-st.y))/72,true); }}
         onPointerUp={(e)=>{ const st=navSwipeRef.current; navSwipeRef.current=null; if(!st||!mergedPlayer) return; const dy=e.clientY-st.y;
+          setPlayerReveal(0,false);
           /* small upward flick: semi branch reappears for a few seconds;
              a further/longer pull up: fully floating again */
           if(dy<-26){ navSuppressClickRef.current=true; setPlayerDockMode(dy<-95?"float-bottom":"semi"); } }}
         onClickCapture={(e)=>{ if(navSuppressClickRef.current){ navSuppressClickRef.current=false; e.preventDefault(); e.stopPropagation(); } }}
-        onPointerCancel={()=>{navSwipeRef.current=null;}}>
+        onPointerCancel={()=>{navSwipeRef.current=null; setPlayerReveal(0,false);}}>
         <div className="gk-bottom-nav relative mx-auto grid h-[72px] max-w-md grid-cols-5 items-center gap-1 rounded-full bg-background/65 px-2 ring-1 ring-foreground/10 backdrop-blur-2xl backdrop-saturate-150" style={{boxShadow:"0 20px 44px -14px rgba(0,0,0,.5), 0 4px 14px -6px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.09), inset 0 -1px 0 rgba(0,0,0,.12)"}}>
           {mergedPlayer && <MergedSeekBar enMode={enNames} />}
           {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:!view&&!moreOpen},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search,active:view==="/search"&&!moreOpen},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:view==="/tuner"&&!moreOpen},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library,active:view==="/library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>{

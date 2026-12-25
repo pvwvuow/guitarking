@@ -11,7 +11,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { songPath } from "@/lib/song-paths";
-import { Pause, Play, Volume1, Volume2, VolumeX, X } from "lucide-react";
+import { ChevronUp, Pause, Play, Volume1, Volume2, VolumeX, X } from "lucide-react";
 import {
   playerClose,
   playerSeek,
@@ -26,7 +26,7 @@ import { fmtTime } from "@/lib/format";
 import { SeekBar } from "./seek-bar";
 import { Slider } from "@/components/ui/slider";
 import { goSong } from "@/lib/nav";
-import { setPlayerDockMode, usePlayerDockMode, type PlayerDockMode } from "@/lib/player-dock";
+import { setPlayerDockMode, setPlayerReveal, usePlayerDockMode, usePlayerReveal, type PlayerDockMode } from "@/lib/player-dock";
 
 const DOCK_KEY = "gk-mini-dock";
 const SEMI_MS = 3200; // semi-docked branch shows a few seconds, then merges into the nav
@@ -36,6 +36,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const enMode = useEnNames();
   const { song, playing, time, duration, volume, muted, error } = usePlayer();
   const mode = usePlayerDockMode();
+  const { reveal, active: revealActive } = usePlayerReveal();
   const setMode = (next: PlayerDockMode) => {
     setPlayerDockMode(next);
     try { window.localStorage.setItem(DOCK_KEY, next === "float-top" ? "top" : "bottom"); } catch {}
@@ -92,6 +93,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     return () => window.clearTimeout(t);
   }, [mode, song, dragY, semiTick]);
   useEffect(() => { if (!song && mode === "merged") setPlayerDockMode("float-bottom"); }, [song, mode]);
+  useEffect(() => { if (mode !== "merged") setPlayerReveal(0, false); }, [mode]);
 
   if (!song) return null;
 
@@ -106,7 +108,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const attach = dragY !== null ? attachRaw : mode === "semi" || mode === "merged" ? 1 : 0;
   const ease = attach * attach * (3 - 2 * attach);
   const vw = typeof window !== "undefined" ? window.innerWidth : 400;
-  const branchW = Math.min(330, vw - 84);
+  const branchW = Math.min(360, vw - 56);
   const floatW = Math.min(1024, vw - 24);
   const onThisSong = currentSlug === song.slug;
   const openSong = () => {
@@ -199,24 +201,33 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         }}
         style={{
           maxWidth: floatW + (branchW - floatW) * ease,
-          // semi: bottom corners flatten into the nav (lower curve not visible)
-          // and a semicircular notch is sliced out of the junction centre
-          borderRadius: `${28 + 4 * ease}px ${28 + 4 * ease}px ${28 - 24 * ease}px ${28 - 24 * ease}px`,
-          WebkitMaskImage: ease > 0.55 && !merged ? "radial-gradient(circle 15px at 50% calc(100% + 1px), transparent 14px, black 15px)" : undefined,
-          maskImage: ease > 0.55 && !merged ? "radial-gradient(circle 15px at 50% calc(100% + 1px), transparent 14px, black 15px)" : undefined,
-          // merged: the branch sinks down into the nav pill and fades out
+          // semi: one organic piece growing out of the nav — same glass,
+          // top corners echo the nav pill radius, bottom corners flatten
+          // away behind it; concave fillet wings (below) melt the sides
+          // into the nav top edge, no seam, no notch, no double border
+          borderRadius: `${28 + 8 * ease}px ${28 + 8 * ease}px ${28 - 24 * ease}px ${28 - 24 * ease}px`,
+          // merged: sunk into the nav; while the finger drags up on the
+          // nav, `reveal` grows it back out progressively, finger-linked
           transform: merged
-            ? "translateY(44px) scale(.8)"
+            ? `translateY(${46 * (1 - reveal)}px) scale(${0.82 + 0.18 * reveal})`
             : `translateY(${6 * ease}px) scale(${1 - 0.015 * ease})`,
-          opacity: merged ? 0 : 1 - 0.03 * ease,
+          opacity: merged ? reveal : 1 - 0.03 * ease,
           pointerEvents: merged ? "none" : undefined,
-          transition: dragY === null ? "max-width .55s cubic-bezier(.22,1,.36,1),border-radius .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease" : "none",
+          transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),border-radius .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease" : "none",
         }}
         className={
-          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1 pe-2 ps-1.5 ring-1 ring-foreground/10 shadow-[0_16px_36px_-14px_rgba(0,0,0,.5),inset_0_1px_0_rgba(255,255,255,.09)] backdrop-blur-2xl backdrop-saturate-150 sm:gap-3 sm:pe-3 " +
+          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1 pe-2 ps-1.5 ring-1 ring-foreground/10 shadow-[0_20px_44px_-14px_rgba(0,0,0,.5),0_4px_14px_-6px_rgba(0,0,0,.28),inset_0_1px_0_rgba(255,255,255,.09)] backdrop-blur-2xl backdrop-saturate-150 sm:gap-3 sm:pe-3 " +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
+        {/* concave fillets: same glass as nav+branch, melting the branch
+            sides into the nav top edge like one liquid piece */}
+        {ease > 0.4 && (!merged || reveal > 0.02) && (<>
+          <span aria-hidden className="pointer-events-none absolute -left-[27px] bottom-[13px] h-[28px] w-[28px] backdrop-blur-2xl backdrop-saturate-150"
+            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), backgroundImage: "radial-gradient(circle 28px at 0 0, transparent 26.6px, color-mix(in oklab, var(--foreground) 10%, transparent) 27.4px, color-mix(in oklab, var(--background) 65%, transparent) 28px)" }} />
+          <span aria-hidden className="pointer-events-none absolute -right-[27px] bottom-[13px] h-[28px] w-[28px] backdrop-blur-2xl backdrop-saturate-150"
+            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), backgroundImage: "radial-gradient(circle 28px at 100% 0, transparent 26.6px, color-mix(in oklab, var(--foreground) 10%, transparent) 27.4px, color-mix(in oklab, var(--background) 65%, transparent) 28px)" }} />
+        </>)}
         {/* poster with play/pause on it */}
         <button
           type="button"
@@ -382,6 +393,10 @@ export function MergedSeekBar({ enMode }: { enMode: boolean }) {
 /** Home slot while merged: tap = play/pause, hold (480ms) = go Home. */
 export function MergedHomeButton({ enMode, onHome }: { enMode: boolean; onHome: () => void }) {
   const { playing } = usePlayer();
+  // brief swipe-up hint beside the play button right after merging,
+  // so the user learns the gesture that brings the player back
+  const [hint, setHint] = useState(true);
+  useEffect(() => { const t = window.setTimeout(() => setHint(false), 2800); return () => window.clearTimeout(t); }, []);
   const holdRef = useRef<{ timer: number; held: boolean } | null>(null);
   const Icon = playing ? Pause : Play;
   return (
@@ -392,7 +407,8 @@ export function MergedHomeButton({ enMode, onHome }: { enMode: boolean; onHome: 
       onPointerUp={() => { const h = holdRef.current; if (h) window.clearTimeout(h.timer); if (h && !h.held) playerToggle(); holdRef.current = null; }}
       onPointerLeave={() => { const h = holdRef.current; if (h) window.clearTimeout(h.timer); }}
       onContextMenu={(e) => e.preventDefault()}
-      className="flex h-[56px] touch-none select-none flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] font-black leading-none tracking-tight text-primary transition-all duration-300 active:scale-[.96]">
+      className="relative flex h-[56px] touch-none select-none flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] font-black leading-none tracking-tight text-primary transition-all duration-300 active:scale-[.96]">
+      <span aria-hidden className="pointer-events-none absolute -top-[30px] left-1/2 flex -translate-x-1/2 items-center gap-0.5 whitespace-nowrap rounded-full bg-background/70 px-2 py-1 text-[10px] font-bold text-foreground/85 ring-1 ring-foreground/10 backdrop-blur-xl transition-all duration-500" style={{ opacity: hint ? 1 : 0, transform: `translate(-50%, ${hint ? 0 : 6}px)` }}><ChevronUp className="h-3.5 w-3.5 animate-bounce text-primary" />{tx(enMode, "بکش بالا", "Swipe up")}</span>
       <Icon className="h-[21px] w-[21px] fill-current" strokeWidth={2.2} />
       {playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
     </button>
