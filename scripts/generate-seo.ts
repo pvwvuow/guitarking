@@ -257,7 +257,7 @@ function page(opts: {
   html = html.replace(/<meta property="og:description" content="[^"]*"\/>/, `<meta property="og:description" content="${esc(opts.desc)}"/>`);
   html = html.replace(/<meta property="og:url" content="[^"]*"\/>/, `<meta property="og:url" content="${opts.canonical}"/>`);
   if (opts.image) html = html.replace(/<meta property="og:image" content="[^"]*"\/>/, `<meta property="og:image" content="${opts.image}"/>`);
-  const seo = `<script type="application/ld+json">${JSON.stringify(opts.jsonld)}</script><noscript><main>${opts.body}<footer><a href="${BASE}/">گیتارکینگ</a> — مرجع آکورد گیتار آهنگ‌های فارسی</footer></main></noscript>`;
+  const seo = `<script type="application/ld+json">${JSON.stringify(opts.jsonld)}</script><noscript><main>${opts.body}<footer><a href="${BASE}/">گیتارکینگ</a> — مرجع آکورد گیتار آهنگ‌های فارسی · <a href="${BASE}/about/">درباره‌ی ما</a> · <a href="${BASE}/contact/">تماس با ما</a> · <a href="${BASE}/privacy/">حریم خصوصی</a> · <a href="https://t.me/gitarking_ir">کانال تلگرام</a></footer></main></noscript>`;
   html = html.replace("</body>", `${seo}</body>`);
   return html;
 }
@@ -496,6 +496,29 @@ const genreSlug = (g:string)=>GENRE_SLUGS[g] ?? slugify(g);
   mkdirSync(join(OUT,"sources"),{recursive:true});
   writeFileSync(join(OUT,"sources","index.html"),page({title:"منابع و حقوق | گیتارکینگ",desc:"منابع و حقوق پوسترها، والپیپرها، فایل‌های صوتی، متن‌ها و آکوردهای گیتارکینگ و راه درخواست حذف یا اصلاح.",canonical:`${BASE}/sources/`,body:sbody,appRedirect:"#/sources",appLabel:"در حال باز کردن منابع و حقوق…",keywords:"منابع گیتارکینگ، حقوق، کپی‌رایت",jsonld:{"@context":"https://schema.org","@type":"WebPage",name:"منابع و حقوق گیتارکینگ",url:`${BASE}/sources/`,inLanguage:"fa-IR"}}));
   sitemap.push(`${BASE}/sources/`);
+  const trust: [string, string, string, string][] = [
+    ["about", "درباره‌ی گیتارکینگ | گیتارکینگ",
+     "گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی با تغییر گام، پخش همزمان و تیونر آنلاین؛ رایگان و بدون ثبت‌نام.",
+     `<h1>درباره‌ی گیتارکینگ</h1><p>گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی است؛ برای هر آهنگ متن ترانه و آکوردها روی کلمه‌ی درست نوشته شده تا هنگام نواختن و خواندن، جای تغییر آکورد را دقیق ببینی. آکورد هر آهنگ را می‌توانی با تغییر گام به کلید دلخواه ببری، با پخش همزمان آهنگ دنبال کنی و برگه‌ی آکورد را برای چاپ یا تمرین ذخیره کنی.</p><p>بیشتر آکوردها با موتور تشخیص آکورد خود گیتارکینگ از روی صدای آهنگ نوشته و دستی بازبینی می‌شوند. بخشی از آرشیو قدیمی از آرشیو شخصی ما و بخشی با اجازه‌ی صاحب «گیتارمن» از آرشیو گیتارمن آمده و با همان اعتبار مشخص شده است. گیتارکینگ آپلودر فایل صوتی نیست؛ همه‌ی آکوردها آماده، رایگان و بدون ثبت‌نام در دسترس‌اند.</p><p>آخرین به‌روزرسانی: <time datetime="2026-12-25">۴ دی ۱۴۰۵</time></p>`],
+    ["contact", "تماس با گیتارکینگ | گیتارکینگ",
+     "تماس با گیتارکینگ از راه کانال تلگرام برای درخواست آکورد، گزارش خطا و درخواست حذف یا اصلاح.",
+     `<h1>تماس با گیتارکینگ</h1><p>برای درخواست آکورد یک آهنگ، گزارش خطای آکورد، یا درخواست حذف و اصلاح، از <a href="https://t.me/gitarking_ir">کانال تلگرام گیتارکینگ</a> با ما در تماس باش. تازه‌ترین آکوردها هم همان‌جا منتشر می‌شوند.</p><p>آخرین به‌روزرسانی: <time datetime="2026-12-25">۴ دی ۱۴۰۵</time></p>`],
+    ["privacy", "حریم خصوصی | گیتارکینگ",
+     "حریم خصوصی گیتارکینگ: بدون حساب هیچ داده شخصی‌ای ذخیره نمی‌شود؛ آمار بازدید بدون کوکی و ردیابی شخصی است.",
+     `<h1>حریم خصوصی گیتارکینگ</h1><p>بدون حساب کاربری هیچ داده شخصی‌ای از تو ذخیره نمی‌شود؛ کتابخانه و تنظیمات فقط در مرورگر خودت است. با ساخت حساب، نام، ایمیل، رمز (فقط به‌صورت هش) و داده کتابخانه‌ات روی سرور ابری گیتارکینگ (Cloudflare) ذخیره می‌شود تا بین دستگاه‌ها همگام شود؛ به هیچ‌کس فروخته یا داده نمی‌شود.</p><p>آمار بازدید با GoatCounter و بدون کوکی و ردیابی شخصی است. تلاش‌های ورود و ثبت‌نام (آی‌پی و ایمیل) در یک لاگ امنیتی حداکثر ۲۴ ساعت نگه داشته می‌شود. حذف حساب و داده‌ها از صفحه‌ی <a href="${BASE}/sources/">منابع و حقوق</a> درخواست داده می‌شود؛ رمزت را هرگز برای کسی ننویس.</p><p>آخرین به‌روزرسانی: <time datetime="2026-12-25">۴ دی ۱۴۰۵</time></p>`],
+  ];
+  for (const [slug, title, desc, body] of trust) {
+    mkdirSync(join(OUT, slug), { recursive: true });
+    writeFileSync(join(OUT, slug, "index.html"), page({ title, desc, canonical: `${BASE}/${slug}/`, body,
+      appRedirect: `#/${slug}`, appLabel: "در حال باز کردن گیتارکینگ…",
+      keywords: "گیتارکینگ، آکورد گیتار آهنگ فارسی",
+      jsonld: { "@context": "https://schema.org", "@type": slug === "about" ? "AboutPage" : slug === "contact" ? "ContactPage" : "WebPage",
+        name: title, url: `${BASE}/${slug}/`, inLanguage: "fa-IR", dateModified: "2026-12-25",
+        publisher: { "@type": "Organization", name: "GuitarKing", alternateName: "گیتارکینگ", url: `${BASE}/`,
+          logo: `${BASE}/emblem.png`, sameAs: ["https://t.me/gitarking_ir"],
+          contactPoint: { "@type": "ContactPoint", contactType: "customer support", url: "https://t.me/gitarking_ir", availableLanguage: ["fa", "en"] } } } }));
+    sitemap.push(`${BASE}/${slug}/`);
+  }
 }
 
 // machine-readable indexes

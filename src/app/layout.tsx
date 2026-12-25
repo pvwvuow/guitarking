@@ -96,6 +96,7 @@ const JSON_LD = {
       description:
         `آرشیو آماده‌ی آکورد ${SONG_COUNT_FA} آهنگ فارسی از ${ARTIST_COUNT_FA} خواننده با تغییر گام و پخش همزمان؛ آپلودر فایل صوتی نیست.`,
       publisher: { "@id": SITE_URL + "#org" },
+      dateModified: "2026-12-25",
     },
     {
       "@type": "Organization",
@@ -103,8 +104,16 @@ const JSON_LD = {
       name: "GuitarKing",
       alternateName: "گیتارکینگ",
       url: SITE_URL,
-      logo: SITE_URL + "emblem.png",
+      logo: { "@type": "ImageObject", url: SITE_URL + "emblem.png", width: 512, height: 548 },
+      description:
+        `آرشیو آماده‌ی آکورد ${SONG_COUNT_FA} آهنگ فارسی از ${ARTIST_COUNT_FA} خواننده با تغییر گام، پخش همزمان و تیونر آنلاین گیتار.`,
       sameAs: ["https://t.me/gitarking_ir"],
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "customer support",
+        url: "https://t.me/gitarking_ir",
+        availableLanguage: ["fa", "en"],
+      },
     },
   ],
 };

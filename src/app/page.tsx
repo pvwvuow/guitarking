@@ -342,6 +342,7 @@ export default function Home() {
       }
       if (!h && /^\/(songs|artists|categories|category)(\/|$)/.test(pn)) { setView("/chords"); setMounted(true); return; }
       if (!h && pn === "/sources/") { setView("/sources"); setMounted(true); return; }
+      if (!h && /^\/(about|contact|privacy)\/$/.test(pn)) { setView(pn.slice(0, -1)); setMounted(true); return; }
       /* legacy home links (/#top) land on the clean home URL */
       const wasTop = h === "#top";
       if (wasTop) {
@@ -385,6 +386,7 @@ export default function Home() {
       } else if (h === "#/writer") { v = "/writer";
       } else if (h === "#/stats") { v = "/stats";
       } else if (h === "#/sources") { v = "/sources";
+      } else if (h === "#/about" || h === "#/contact" || h === "#/privacy") { v = h.slice(1);
       } else if (h === "#/upload") { v = "/notfound:page"; /* upload temporarily removed (Mohammad 2026-12-18) */
       } else if (h === "#/guitareman") { v = "post:guitareman";
       } else if (h === "#/blog" || h === "#/artists") {
@@ -443,6 +445,9 @@ export default function Home() {
       : pn0 === "/categories/" ? "دسته‌بندی آکوردها بر اساس ژانر | گیتارکینگ"
       : pn0 === "/artists/" ? "فهرست خواننده‌ها و آکوردهایشان | گیتارکینگ"
       : pn0 === "/sources/" ? "منابع و حقوق | گیتارکینگ"
+      : pn0 === "/about/" ? "درباره‌ی گیتارکینگ | گیتارکینگ"
+      : pn0 === "/contact/" ? "تماس با گیتارکینگ | گیتارکینگ"
+      : pn0 === "/privacy/" ? "حریم خصوصی | گیتارکینگ"
       : /^\/songs\/$/.test(pn0) ? "فهرست آکورد آهنگ‌های فارسی | گیتارکینگ"
       : /^\/songs\/page\/(\d+)\/$/.test(pn0) ? `فهرست آکورد آهنگ‌های فارسی — صفحه ${pn0.match(/(\d+)/)![1]} | گیتارکینگ`
       : /^\/category\/([\w-]+)\/$/.test(pn0) ? `آکورد آهنگ‌های ${({pop:"پاپ",folk:"فولک",rock:"راک",traditional:"سنتی",fusion:"تلفیقی"} as Record<string,string>)[pn0.split("/")[2]] ?? ""} | گیتارکینگ`
@@ -471,6 +476,12 @@ export default function Home() {
               ? tx(enNames,"آپلود آهنگ | GuitarKing","Upload a song | GuitarKing")
             : view?.startsWith("/notfound")
               ? tx(enNames,"پیدا نشد | GuitarKing","Not found | GuitarKing")
+          : view === "/about"
+            ? tx(enNames,"درباره‌ی گیتارکینگ | گیتارکینگ","About | GuitarKing")
+          : view === "/contact"
+            ? tx(enNames,"تماس با گیتارکینگ | گیتارکینگ","Contact | GuitarKing")
+          : view === "/privacy"
+            ? tx(enNames,"حریم خصوصی | گیتارکینگ","Privacy | GuitarKing")
           : view === "/blog" || view?.startsWith("post:")
             ? tx(enNames,"وبلاگ | GuitarKing","Blog | GuitarKing")
             : tx(enNames,"گیتارکینگ | آکورد گیتار آهنگ‌های فارسی — GuitarKing","GuitarKing | Persian Guitar Chords");
@@ -484,7 +495,7 @@ export default function Home() {
       : "https://gitarking.ir" + (
       view?.startsWith("song:") ? songUrl(view.slice(5))
       : view?.startsWith("artist:") ? artistUrl(view.slice(7))
-      : /^\/(songs(\/page\/\d+)?|artists|categories|category\/[\w-]+|sources)\/$/.test(window.location.pathname) ? window.location.pathname
+      : /^\/(songs(\/page\/\d+)?|artists|categories|category\/[\w-]+|sources|about|contact|privacy)\/$/.test(window.location.pathname) ? window.location.pathname
       : "/");
     const applyTitle = () => {
       if (document.title !== desiredTitle) document.title = desiredTitle;
@@ -745,7 +756,7 @@ export default function Home() {
       <aside className="hidden lg:flex w-72 shrink-0 sticky top-2 h-[calc(100vh-1rem)] flex-col gap-2">
         <div className="rounded-2xl gk-surface p-4">
           <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 px-2 py-1">
-            <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} className="w-9 h-auto" />
+            <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} width={36} height={40} className="w-9 h-auto" />
             <span className="font-display font-bold text-lg">Guitar King</span>
           </a>
           <nav className="mt-4 space-y-1 text-[15px]">
@@ -816,7 +827,7 @@ export default function Home() {
 
       <a href="#main" className="gk-skip">{tx(enNames,"پرش به محتوا","Skip to content")}</a>
       <main id="main" tabIndex={-1} className="flex flex-1 flex-col pb-16 outline-none lg:pb-0">
-        {(!mounted || !fontsReady) && (<>{fontGateSkeleton}<section className="sr-only" aria-label="درباره گیتارکینگ"><h1>گیتارکینگ — آکورد گیتار آهنگ‌های فارسی</h1><p>گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی است؛ برای هر آهنگ متن ترانه و آکوردها روی کلمه‌ی درست نوشته شده تا هنگام نواختن و خواندن، جای تغییر آکورد را دقیق ببینی. آکورد هر آهنگ را می‌توانی با تغییر گام به کلید دلخواه ببری، با پخش همزمان آهنگ دنبال کنی و برگه‌ی آکورد را برای چاپ یا تمرین ذخیره کنی. در آرشیو گیتارکینگ آکورد صدها آهنگ پاپ و سنتی فارسی از خواننده‌های گوناگون هست و تازه‌ترین آکوردها هر هفته اضافه می‌شوند. اگر دنبال آکورد یک آهنگ خاص هستی، اسم آهنگ یا خواننده را جستجو کن؛ اسم‌ها را فارسی، انگلیسی یا فینگلیش هم می‌توانی بنویسی. صفحه‌ی هر خواننده همه‌ی آکوردهای او را یکجا نشان می‌دهد و با دنبال کردنش از آکوردهای تازه‌اش جا نمی‌مانی. گیتارکینگ آپلودر فایل صوتی نیست و برای استفاده از آکوردها نیازی به فرستادن فایل نداری؛ همه‌ی آکوردها آماده، رایگان و بدون ثبت‌نام در دسترس‌اند. برای کوک کردن گیتار هم تیونر آنلاین گیتارکینگ هست تا پیش از نواختن، سیم‌ها را دقیق کوک کنی.</p><nav><a href="#/chords">همه‌ی آکوردها</a><a href="#/tuner">کوک گیتار</a><a href="https://t.me/gitarking_ir">کانال تلگرام گیتارکینگ</a></nav></section></>)}
+        {(!mounted || !fontsReady) && (<>{fontGateSkeleton}<section className="sr-only" aria-label="درباره گیتارکینگ"><h1>گیتارکینگ — آکورد گیتار آهنگ‌های فارسی</h1><p>گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی است؛ برای هر آهنگ متن ترانه و آکوردها روی کلمه‌ی درست نوشته شده تا هنگام نواختن و خواندن، جای تغییر آکورد را دقیق ببینی. آکورد هر آهنگ را می‌توانی با تغییر گام به کلید دلخواه ببری، با پخش همزمان آهنگ دنبال کنی و برگه‌ی آکورد را برای چاپ یا تمرین ذخیره کنی. در آرشیو گیتارکینگ آکورد صدها آهنگ پاپ و سنتی فارسی از خواننده‌های گوناگون هست و تازه‌ترین آکوردها هر هفته اضافه می‌شوند. اگر دنبال آکورد یک آهنگ خاص هستی، اسم آهنگ یا خواننده را جستجو کن؛ اسم‌ها را فارسی، انگلیسی یا فینگلیش هم می‌توانی بنویسی. صفحه‌ی هر خواننده همه‌ی آکوردهای او را یکجا نشان می‌دهد و با دنبال کردنش از آکوردهای تازه‌اش جا نمی‌مانی. گیتارکینگ آپلودر فایل صوتی نیست و برای استفاده از آکوردها نیازی به فرستادن فایل نداری؛ همه‌ی آکوردها آماده، رایگان و بدون ثبت‌نام در دسترس‌اند. برای کوک کردن گیتار هم تیونر آنلاین گیتارکینگ هست تا پیش از نواختن، سیم‌ها را دقیق کوک کنی.</p><h2>آکورد یک آهنگ را چطور پیدا کنم؟</h2><p>اسم آهنگ یا خواننده را در جستجوی گیتارکینگ بنویس؛ فارسی، انگلیسی و فینگلیش هر سه کار می‌کنند. صفحه‌ی هر خواننده هم همه‌ی آکوردهای او را یکجا دارد.</p><h2>تغییر گام (ترنسپوز) چطور کار می‌کند؟</h2><p>در صفحه‌ی هر آهنگ با دکمه‌های تغییر گام، همه‌ی آکوردها را نیم‌پرده به نیم‌پرده بالا یا پایین ببر تا با صدایت جور شود؛ یک قدم یعنی یک نیم‌پرده، یعنی یک فرت.</p><h2>گیتارم را چطور کوک کنم؟</h2><p>تیونر آنلاین گیتارکینگ با میکروفون گوشی یا کامپیوتر هر شش سیم را دقیق کوک می‌کند؛ پیش از نواختن هر آهنگ اول کوک کن.</p><h2>استفاده از گیتارکینگ رایگان است؟</h2><p>بله، همه‌ی آکوردها رایگان و بدون ثبت‌نام در دسترس‌اند و برگه‌ی آکورد هر آهنگ را می‌توانی برای چاپ و تمرین ذخیره کنی.</p><p>آخرین به‌روزرسانی: <time dateTime="2026-12-25">۴ دی ۱۴۰۵</time></p><nav><a href="#/chords">همه‌ی آکوردها</a><a href="#/tuner">کوک گیتار</a><a href="/about/">درباره‌ی گیتارکینگ</a><a href="/contact/">تماس با ما</a><a href="/privacy/">حریم خصوصی</a><a href="https://t.me/gitarking_ir">کانال تلگرام گیتارکینگ</a></nav></section></>)}
         {/* ── analyzer states (replace page content) ── */}
         {fontsReady && (phase === "uploading" || phase === "analyzing") && (
           <div className="py-14">
@@ -905,6 +916,10 @@ export default function Home() {
         {fontsReady && phase === "idle" && view === "/stats" && (
           isAdmin ? <StatsView /> : <StatePage kind="page" en={enNames} onHome={onHomeClick} />
         )}
+        {fontsReady && phase === "idle" && (view === "/about" || view === "/contact" || view === "/privacy") && (
+          <TrustView kind={view.slice(1) as "about" | "contact" | "privacy"} en={enNames} />
+        )}
+
         {fontsReady && phase === "idle" && view === "/sources" && (
           <SourcesView />
         )}
@@ -1139,13 +1154,38 @@ export default function Home() {
               </p>
             </section>
 
+            {/* FAQ: question-led headings with direct answers */}
+            <section id="faq" className="mx-auto w-full max-w-3xl px-4 pt-20 rv">
+              <h2 className="font-fantasy text-center text-3xl sm:text-4xl">{tx(enNames,"سؤال‌های پرتکرار","Frequently asked questions")}</h2>
+              <div className="mt-8">
+                {[
+                  [tx(enNames,"آکورد یک آهنگ را چطور پیدا کنم؟","How do I find a song's chords?"),
+                   tx(enNames,"اسم آهنگ یا خواننده را در جستجو بنویس؛ فارسی، انگلیسی و فینگلیش هر سه کار می‌کنند. صفحه‌ی هر خواننده هم همه‌ی آکوردهای او را یکجا نشان می‌دهد.","Search the song or artist name — Persian, English and Finglish all work. Each artist page also lists all of their chords in one place.")],
+                  [tx(enNames,"تغییر گام (ترنسپوز) چطور کار می‌کند؟","How does transpose work?"),
+                   tx(enNames,"در صفحه‌ی هر آهنگ با دکمه‌های تغییر گام، همه‌ی آکوردها را نیم‌پرده به نیم‌پرده بالا یا پایین ببر تا با صدایت جور شود؛ یک قدم یعنی یک نیم‌پرده، یعنی یک فرت.","On any song page, shift every chord up or down a semitone at a time until it fits your voice; one step is one semitone, one fret.")],
+                  [tx(enNames,"گیتارم را چطور کوک کنم؟","How do I tune my guitar?"),
+                   tx(enNames,"تیونر آنلاین گیتارکینگ با میکروفون گوشی یا کامپیوتر هر شش سیم را دقیق کوک می‌کند؛ پیش از نواختن هر آهنگ اول کوک کن.","The GuitarKing online tuner uses your phone or computer microphone to tune all six strings precisely; tune before you play.")],
+                  [tx(enNames,"استفاده از گیتارکینگ رایگان است؟","Is GuitarKing free?"),
+                   tx(enNames,"بله، همه‌ی آکوردها رایگان و بدون ثبت‌نام در دسترس‌اند و برگه‌ی آکورد هر آهنگ را می‌توانی برای چاپ و تمرین ذخیره کنی.","Yes — every chord sheet is free with no sign-up, and you can save any sheet for printing and practice.")],
+                ].map(([q, a]) => (
+                  <div key={q} className="border-b border-foreground/[0.08] py-5">
+                    <h3 className="text-lg font-black">{q}</h3>
+                    <p className="mt-2 leading-8 text-muted-foreground">{a}</p>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-6 text-center text-sm text-muted-foreground">
+                {tx(enNames,"آخرین به‌روزرسانی: ","Last updated: ")}<time dateTime="2026-12-25">{tx(enNames,"۴ دی ۱۴۰۵","25 December 2026")}</time>
+              </p>
+            </section>
+
             {/* footer */}
             <footer className="mt-20 border-t bg-secondary/50">
               <div className="max-w-6xl mx-auto px-4 py-10 grid sm:grid-cols-3 gap-8 text-sm">
                 <div>
                   <span className="flex items-center gap-2.5">
                     { }
-                    <img src="/emblem.svg" alt="" className="w-7 h-auto" aria-hidden />
+                    <img src="/emblem.svg" alt="" width={28} height={31} className="w-7 h-auto" aria-hidden />
                     <b className="font-display text-base tracking-wide">Guitar King</b>
                   </span>
                   <p className="text-muted-foreground mt-3 leading-7">
@@ -1160,7 +1200,10 @@ export default function Home() {
                     <li><a href="#/blog" className="hover:text-primary transition-colors">{tx(enNames,"وبلاگ و فهرست خواننده‌ها","Blog & artist index")}</a></li>
                     <li><a href="#/sources" className="hover:text-primary transition-colors">{tx(enNames,"منابع و حقوق","Sources & rights")}</a></li>
                     <li><a href="#/guitareman" className="hover:text-primary transition-colors">{tx(enNames,"یادبود گیتارمن","GuitareMan tribute")}</a></li>
-                    <li><a href="#about" className="hover:text-primary transition-colors">{tx(enNames,"درباره‌ی ما","About us")}</a></li>
+                    <li><a href="/about/" className="hover:text-primary transition-colors">{tx(enNames,"درباره‌ی ما","About us")}</a></li>
+                    <li><a href="/contact/" className="hover:text-primary transition-colors">{tx(enNames,"تماس با ما","Contact us")}</a></li>
+                    <li><a href="/privacy/" className="hover:text-primary transition-colors">{tx(enNames,"حریم خصوصی","Privacy")}</a></li>
+                    <li><a href="https://t.me/gitarking_ir" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">{tx(enNames,"کانال تلگرام","Telegram channel")}</a></li>
                   </ul>
                 </div>
                 <div>
@@ -1250,6 +1293,45 @@ export default function Home() {
         ))}
       </nav>
     </div>
+  );
+}
+
+/* ── trust pages: about / contact / privacy (real content, no fake
+   phone or email; contact is the Telegram channel) ── */
+function TrustView({ kind, en }: { kind: "about" | "contact" | "privacy"; en: boolean }) {
+  const pill = "inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-bold ring-1 ring-foreground/15 backdrop-blur transition hover:ring-primary/60";
+  const body = kind === "about" ? [
+    tx(en, "گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی است؛ برای هر آهنگ متن ترانه و آکوردها روی کلمه‌ی درست نوشته شده تا هنگام نواختن و خواندن، جای تغییر آکورد را دقیق ببینی. آکورد هر آهنگ را می‌توانی با تغییر گام به کلید دلخواه ببری، با پخش همزمان آهنگ دنبال کنی و برگه‌ی آکورد را برای چاپ یا تمرین ذخیره کنی.",
+           "GuitarKing is a ready archive of guitar chords for Persian songs; lyrics and chords are anchored above the exact word so you see precisely where each change falls. Transpose any song to your key, play along with the recording, and save the chord sheet for printing and practice."),
+    tx(en, "بیشتر آکوردها با موتور تشخیص آکورد خود گیتارکینگ از روی صدای آهنگ نوشته و دستی بازبینی می‌شوند. بخشی از آرشیو قدیمی از آرشیو شخصی ما و بخشی با اجازه‌ی صاحب «گیتارمن» از آرشیو گیتارمن آمده و با همان اعتبار مشخص شده است. گیتارکینگ آپلودر فایل صوتی نیست؛ همه‌ی آکوردها آماده، رایگان و بدون ثبت‌نام در دسترس‌اند.",
+           "Most chords are written by GuitarKing's own chord-detection engine from the audio and reviewed by hand. Part of the old archive is ours, and part comes from the GuitareMan archive with its owner's permission, credited as such. GuitarKing is not an audio uploader; every sheet is ready, free and needs no sign-up."),
+  ] : kind === "contact" ? [
+    tx(en, "برای درخواست آکورد یک آهنگ، گزارش خطای آکورد، یا درخواست حذف و اصلاح، از کانال تلگرام گیتارکینگ با ما در تماس باش. تازه‌ترین آکوردها هم همان‌جا منتشر می‌شوند.",
+           "For a chord request, a chord correction, or a removal/correction request, reach us through the GuitarKing Telegram channel. New chords are announced there too."),
+  ] : [
+    tx(en, "بدون حساب کاربری هیچ داده شخصی‌ای از تو ذخیره نمی‌شود؛ کتابخانه و تنظیمات فقط در مرورگر خودت است. با ساخت حساب، نام، ایمیل، رمز (فقط به‌صورت هش) و داده کتابخانه‌ات روی سرور ابری گیتارکینگ (Cloudflare) ذخیره می‌شود تا بین دستگاه‌ها همگام شود؛ به هیچ‌کس فروخته یا داده نمی‌شود.",
+           "Without an account no personal data is stored; your library and settings live only in your browser. With an account, your name, email, password (hashed only) and library data are stored on GuitarKing's cloud server (Cloudflare) to sync across devices; never sold or shared."),
+    tx(en, "آمار بازدید با GoatCounter و بدون کوکی و ردیابی شخصی است. برای جلوگیری از حمله و اسپم، تلاش‌های ورود و ثبت‌نام (آی‌پی و ایمیل) در یک لاگ امنیتی روی سرور ثبت می‌شود و حداکثر ۲۴ ساعت نگه داشته می‌شود. حذف حساب و داده‌ها از صفحه‌ی منابع و حقوق درخواست داده می‌شود؛ رمزت را هرگز برای کسی ننویس.",
+           "Visit stats use GoatCounter with no cookies or personal tracking. Login/registration attempts (IP and email) are kept in a server security log for at most 24 hours. Account and data deletion is requested from the Sources & rights page; never send your password to anyone."),
+  ];
+  const title = kind === "about" ? tx(en, "درباره‌ی گیتارکینگ", "About GuitarKing")
+    : kind === "contact" ? tx(en, "تماس با گیتارکینگ", "Contact GuitarKing")
+    : tx(en, "حریم خصوصی", "Privacy");
+  return (
+    <section className="gk-view mx-auto w-full max-w-3xl px-4 py-10">
+      <h1 className="font-fantasy text-3xl sm:text-4xl">{title}</h1>
+      {body.map((p, i) => <p key={i} className="mt-5 leading-8 text-muted-foreground">{p}</p>)}
+      <div className="mt-8 flex flex-wrap gap-2">
+        <a className={pill} href="https://t.me/gitarking_ir" target="_blank" rel="noopener noreferrer">{tx(en, "کانال تلگرام گیتارکینگ", "GuitarKing on Telegram")}</a>
+        <a className={pill} href="/about/">{tx(en, "درباره‌ی ما", "About us")}</a>
+        <a className={pill} href="/contact/">{tx(en, "تماس با ما", "Contact us")}</a>
+        <a className={pill} href="/privacy/">{tx(en, "حریم خصوصی", "Privacy")}</a>
+        <a className={pill} href="/sources/">{tx(en, "منابع و حقوق", "Sources & rights")}</a>
+      </div>
+      <p className="mt-8 text-sm text-muted-foreground">
+        {tx(en, "آخرین به‌روزرسانی: ", "Last updated: ")}<time dateTime="2026-12-25">{tx(en, "۴ دی ۱۴۰۵", "25 December 2026")}</time>
+      </p>
+    </section>
   );
 }
 
