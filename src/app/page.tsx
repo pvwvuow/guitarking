@@ -302,6 +302,24 @@ export default function Home() {
   const [theme, setTheme] = useState<"dark"|"light">("dark");
   useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);
   const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");return n;});},[]);
+  /* header sits over the singer wallpaper only near the top of song/artist
+     pages; once scrolled past it, the surface behind is the theme page.
+     Track that so the WHOLE header (logo, search, nav, buttons) flips
+     together — white-on-light / dark-on-wallpaper both unreadable
+     (Mohammad 2026-12-25 screenshots). */
+  const [headerOnWall,setHeaderOnWall]=useState(false);
+  useEffect(()=>{
+    const sync=()=>{
+      const isSong=view?.startsWith("song:"), isArtist=view?.startsWith("artist:");
+      if(!isSong&&!isArtist){setHeaderOnWall(false);return;}
+      const desktop=window.innerWidth>=1024;
+      if(!desktop&&!mobileWallpaper){setHeaderOnWall(false);return;}
+      const wallH=isArtist?Math.max(window.innerHeight*0.96,740):Math.max(window.innerHeight*0.64,560);
+      setHeaderOnWall(window.scrollY<wallH-300);
+    };
+    sync();window.addEventListener("scroll",sync,{passive:true});window.addEventListener("resize",sync);
+    return ()=>{window.removeEventListener("scroll",sync);window.removeEventListener("resize",sync);};
+  },[view,mobileWallpaper]);
   useEffect(()=>{/* shelves: wheel + drag + buttons, logical position so RTL/LTR both work */
     const rafs=new WeakMap<HTMLElement,number>(); const targets=new WeakMap<HTMLElement,number>();
     const sign=(el:HTMLElement)=>getComputedStyle(el).direction==="rtl"?-1:1;
@@ -857,12 +875,12 @@ export default function Home() {
           dark surface is really behind it — dark theme, desktop singer
           wallpaper, or mobile wallpaper switched on. Light theme with
           wallpaper hidden gets dark icons/logo, always readable. */}
-      <header className={"sticky top-0 z-40 bg-transparent backdrop-blur-md lg:backdrop-blur-xl lg:rounded-t-2xl " + ((view?.startsWith("song:") || view?.startsWith("artist:")) && (theme === "dark" || mobileWallpaper) ? "text-white" : "text-foreground") + ((view?.startsWith("song:") || view?.startsWith("artist:")) ? " lg:text-white" : "")}
-        style={((view?.startsWith("song:") || view?.startsWith("artist:")) && theme === "light" && mobileWallpaper) ? ({ "--foreground": "oklch(0.96 0.004 85)" } as React.CSSProperties) : undefined}>
+      <header className={"sticky top-0 z-40 backdrop-blur-md lg:backdrop-blur-xl lg:rounded-t-2xl transition-colors duration-300 " + (headerOnWall ? "bg-black/25 text-white" : "bg-background/70 text-foreground")}
+        style={headerOnWall ? ({ "--foreground": "oklch(0.96 0.004 85)", "--muted-foreground": "oklch(0.88 0.008 85)" } as React.CSSProperties) : undefined}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
           <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0">
             { }
-            <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} width={32} height={35} className="w-8 h-auto" style={((view?.startsWith("song:") || view?.startsWith("artist:")) && theme === "light" && !mobileWallpaper) ? { filter: "brightness(.38) saturate(1.6)" } : undefined} />
+            <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} width={32} height={35} className="w-8 h-auto" style={(theme === "light" && !headerOnWall) ? { filter: "brightness(.38) saturate(1.6)" } : undefined} />
             <span className="font-display font-bold text-lg tracking-wide">
               Guitar King
             </span>

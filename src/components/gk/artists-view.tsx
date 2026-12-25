@@ -58,7 +58,7 @@ export function ArtistView({
       <button
         type="button"
         onClick={onBack}
-        className="mt-6 inline-flex items-center gap-2 text-sm text-white/85 drop-shadow transition-colors hover:text-white"
+        className={"mt-6 inline-flex items-center gap-2 text-sm transition-colors "+(profile?"text-white/85 drop-shadow hover:text-white":"text-muted-foreground hover:text-foreground")}
       >
         <ArrowRight className="w-4 h-4" aria-hidden />
         {tx(enMode, "بازگشت به فهرست خواننده‌ها", "Back to artists index")}
@@ -77,7 +77,7 @@ export function ArtistView({
         )}
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-            <h1 className={(enMode?"font-magazine italic ":"font-fantasy leading-[1.9] ")+"text-3xl sm:text-4xl text-white drop-shadow-[0_2px_16px_rgba(0,0,0,.8)]"}>
+            <h1 className={(enMode?"font-magazine italic ":"font-fantasy leading-[1.9] ")+"text-3xl sm:text-4xl "+(profile?"text-white drop-shadow-[0_2px_16px_rgba(0,0,0,.8)]":"text-foreground")}>
               {enMode?homeArtistEn(group.name):group.name}
             </h1>
             {onToggleFollow && (
@@ -90,7 +90,7 @@ export function ArtistView({
                   : tx(enMode, "اضافه به کتابخانه‌ت", "Add to your library")}
                 className={followed
                   ? "inline-flex shrink-0 items-center gap-1.5 rounded-full border border-red-400/60 bg-red-600/25 px-4 py-1.5 text-sm font-bold text-white shadow-[0_6px_24px_rgba(220,38,38,.35)] backdrop-blur-md transition hover:bg-red-600/40 active:scale-95"
-                  : "inline-flex shrink-0 items-center gap-1.5 rounded-full border border-white/25 bg-black/35 px-4 py-1.5 text-sm font-bold text-white backdrop-blur-md transition hover:border-red-400/60 hover:bg-red-600/25 active:scale-95"}
+                  : "inline-flex shrink-0 items-center gap-1.5 rounded-full border border-foreground/20 bg-black/55 px-4 py-1.5 text-sm font-bold text-white backdrop-blur-md transition hover:border-red-400/60 hover:bg-red-600/25 active:scale-95"}
               >
                 {followed ? <Check className="h-4 w-4" aria-hidden /> : <Plus className="h-4 w-4" aria-hidden />}
                 {followed ? tx(enMode, "دنبال می‌کنی", "Following") : tx(enMode, "دنبال کردن", "Follow")}
@@ -98,15 +98,15 @@ export function ArtistView({
             )}
           </div>
           <div className="flex flex-wrap gap-2 mt-2 text-xs">
-            <span className="chord-latin rounded-full border border-white/25 bg-black/30 px-3 py-1 text-white/90 backdrop-blur-md">
+            <span className="chord-latin rounded-full border border-foreground/20 bg-black/55 px-3 py-1 text-white/90 backdrop-blur-md">
               {enMode ? `${group.songs.length} chord sheet${group.songs.length === 1 ? "" : "s"}` : `${group.songs.length} برگه‌ی اکورد`}
             </span>
             {group.keys.map((k) => onOpenKey ? (
-              <button key={k} type="button" onClick={() => onOpenKey(k)} title={tx(enMode, `آکوردهای گام ${k}`, `Chords in key ${k}`)} className="chord-latin rounded-full bg-black/35 text-red-300 backdrop-blur-md font-bold px-3 py-1 transition hover:bg-black/55 hover:text-white">
+              <button key={k} type="button" onClick={() => onOpenKey(k)} title={tx(enMode, `آکوردهای گام ${k}`, `Chords in key ${k}`)} className="chord-latin rounded-full bg-black/55 text-red-300 backdrop-blur-md font-bold px-3 py-1 transition hover:bg-black/55 hover:text-white">
                 {k}
               </button>
             ) : (
-              <span key={k} className="chord-latin rounded-full bg-black/35 text-red-300 backdrop-blur-md font-bold px-3 py-1">{k}</span>
+              <span key={k} className="chord-latin rounded-full bg-black/55 text-red-300 backdrop-blur-md font-bold px-3 py-1">{k}</span>
             ))}
           </div>
         </div>

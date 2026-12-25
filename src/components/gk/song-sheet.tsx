@@ -747,7 +747,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
             {/* actions sit at the poster's side (left in EN, right in FA),
                 starting under the poster itself — the page container is RTL,
                 so EN needs explicit physical margins or the pill sticks right */}
-            <div dir={enMode?"ltr":"rtl"} className="gk-noscroll relative z-10 mx-auto mt-4 flex w-fit max-w-full items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full bg-black/25 p-1 ring-1 ring-white/20 backdrop-blur-md">
+            <div dir={enMode?"ltr":"rtl"} className="gk-noscroll relative z-10 mx-auto mt-4 flex w-fit max-w-full items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full bg-black/55 p-1 ring-1 ring-white/25 backdrop-blur-md">
               {song.audio && (
                 <button type="button" onClick={toggle} aria-label={playing ? tx(enMode, "توقف", "Stop") : tx(enMode, "پخش و دنبال کردن برگه", "Play and follow the sheet")} title="Space" className="gk-play flex h-10 items-center gap-1.5 rounded-full ps-3 pe-4 sm:ps-4 sm:pe-5 text-sm font-bold">
                   {playing ? <Pause className="h-5 w-5 fill-current" /> : <Play className="h-5 w-5 fill-current" />}
