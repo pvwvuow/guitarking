@@ -19,6 +19,8 @@ import {
   Check,
   Sparkles,
   PenLine,
+  MoreVertical,
+  Flag,
 } from "lucide-react";
 import type { SheetSeg, SongEntry } from "@/lib/songs";
 import { songChords } from "@/lib/songs";
@@ -239,6 +241,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
   const [exporting, setExporting] = useState(false);
   const [exportErr, setExportErr] = useState(false);
   const [shared, setShared] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const [folded, setFolded] = useState(true);
   const [follow, setFollow] = useState(true);
   const [syncOffset, setSyncOffset] = useState(0);
@@ -680,7 +683,38 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
           2026-12-18) */}
       <img src={(artistProfile(song.artist) ?? artistProfile(primaryArtist(song.artist)))?.background ?? songPoster(song)} alt="" aria-hidden className={(mobileWallpaper?"":"hidden lg:block ")+"pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] opacity-90 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
       <div aria-hidden className={(mobileWallpaper?"":"hidden lg:block ")+"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
-      <div className="mx-auto w-full max-w-5xl px-4">
+      <div className="relative mx-auto w-full max-w-5xl px-4">
+      {/* three-dot menu, top-right of the page on every surface
+          (Mohammad 2026-12-25): Share / Edit / Report problem */}
+      <div className="absolute right-4 top-3 z-20" dir={enMode ? "ltr" : "rtl"}>
+        <button type="button" onClick={() => setMenuOpen((v) => !v)} aria-haspopup="menu" aria-expanded={menuOpen}
+          aria-label={tx(enMode, "گزینه‌های بیشتر", "More options")} title={tx(enMode, "گزینه‌های بیشتر", "More options")}
+          className={"gk-glass flex h-10 w-10 items-center justify-center rounded-full transition hover:scale-105 active:scale-95 " + (mobileWallpaper ? "text-white" : "text-foreground lg:text-white")}>
+          <MoreVertical className="h-5 w-5" aria-hidden />
+        </button>
+        {menuOpen && (
+          <>
+            <button type="button" aria-hidden tabIndex={-1} onClick={() => setMenuOpen(false)} className="fixed inset-0 z-10 cursor-default" />
+            <div role="menu" className="gk-glass absolute right-0 z-20 mt-2 w-52 overflow-hidden rounded-3xl p-1.5 text-foreground shadow-[0_24px_48px_-16px_rgba(0,0,0,.55)]">
+              <button type="button" role="menuitem" onClick={async () => { setMenuOpen(false); const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { throw new Error("no-share"); } } catch (err) { if ((err as Error)?.name === "AbortError") return; try { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } catch {} } }}
+                className="flex w-full items-center gap-2.5 rounded-full px-3.5 py-2.5 text-start text-sm font-bold transition hover:bg-foreground/10">
+                {shared ? <Check className="h-4.5 w-4.5 text-emerald-400" /> : <Share2 className="h-4.5 w-4.5" />}
+                {shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک‌گذاری", "Share")}
+              </button>
+              {canEdit && (
+                <button type="button" role="menuitem" onClick={async () => { setMenuOpen(false); const u = await verifyCloudWriter(); if (u) setEditing(true); else setCanEdit(false); }}
+                  className="flex w-full items-center gap-2.5 rounded-full px-3.5 py-2.5 text-start text-sm font-bold transition hover:bg-foreground/10">
+                  <PenLine className="h-4.5 w-4.5" />{tx(enMode, "ویرایش آکورد", "Edit chords")}
+                </button>
+              )}
+              <a role="menuitem" href="/contact/" onClick={() => setMenuOpen(false)}
+                className="flex w-full items-center gap-2.5 rounded-full px-3.5 py-2.5 text-start text-sm font-bold transition hover:bg-foreground/10">
+                <Flag className="h-4.5 w-4.5" />{tx(enMode, "گزارش مشکل", "Report a problem")}
+              </a>
+            </div>
+          </>
+        )}
+      </div>
       {/* back */}
       <nav aria-label={tx(enMode, "مسیر", "Breadcrumb")} className={cn("gk-breadcrumb mt-4 flex flex-wrap items-center gap-2",mobileWallpaper?"text-white/80":"text-muted-foreground lg:text-white/80")}>
         <ArrowRight className="w-4 h-4 shrink-0" aria-hidden />
@@ -713,7 +747,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
             {/* actions sit at the poster's side (left in EN, right in FA),
                 starting under the poster itself — the page container is RTL,
                 so EN needs explicit physical margins or the pill sticks right */}
-            <div dir={enMode?"ltr":"rtl"} className={"gk-noscroll relative z-10 mt-4 flex w-fit max-w-full items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full bg-black/25 p-1 ring-1 ring-white/20 backdrop-blur-md " + (enMode ? "ml-3 mr-auto sm:ml-8" : "mr-3 ml-auto sm:mr-8")}>
+            <div dir={enMode?"ltr":"rtl"} className="gk-noscroll relative z-10 mx-auto mt-4 flex w-fit max-w-full items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full bg-black/25 p-1 ring-1 ring-white/20 backdrop-blur-md">
               {song.audio && (
                 <button type="button" onClick={toggle} aria-label={playing ? tx(enMode, "توقف", "Stop") : tx(enMode, "پخش و دنبال کردن برگه", "Play and follow the sheet")} title="Space" className="gk-play flex h-10 items-center gap-1.5 rounded-full ps-3 pe-4 sm:ps-4 sm:pe-5 text-sm font-bold">
                   {playing ? <Pause className="h-5 w-5 fill-current" /> : <Play className="h-5 w-5 fill-current" />}
@@ -724,8 +758,6 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                 {exporting ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : <ImageDown className="h-4.5 w-4.5" />}
                 {exporting ? tx(enMode, "در حال ساخت…", "Making…") : <><span className="sm:hidden">{tx(enMode, "دانلود عکس", "Download")}</span><span className="hidden sm:inline">{tx(enMode, "دانلود عکس آکورد", "Download chord image")}</span></>}
               </button>
-              {canEdit && <button type="button" onClick={async () => { const u = await verifyCloudWriter(); if (u) setEditing(true); else setCanEdit(false); }} className="flex h-10 items-center gap-1.5 rounded-full px-2.5 text-sm sm:px-4 font-bold text-white transition-colors hover:bg-white/10"><PenLine className="h-4.5 w-4.5" /><span className="sm:hidden">{tx(enMode, "ویرایش", "Edit")}</span><span className="hidden sm:inline">{tx(enMode, "ویرایش آکورد", "Edit chords")}</span></button>}
-              <button type="button" aria-label={tx(enMode, "اشتراک", "Share")} title={shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک", "Share")} onClick={async () => { const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { throw new Error("no-share"); } } catch (err) { if ((err as Error)?.name === "AbortError") return; try { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } catch {} } }} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10">{shared ? <Check className="h-5 w-5 text-emerald-300" /> : <Share2 className="h-5 w-5" />}</button>
               {song.audio && <button type="button" onClick={playerCycleRate} aria-label={tx(enMode, "سرعت پخش", "Playback speed")} title={tx(enMode, "سرعت پخش برای تمرین", "Playback speed for practice")} className="chord-latin flex h-10 min-w-11 items-center justify-center rounded-full px-1 text-sm font-black text-white transition-colors hover:bg-white/10">{player.rate}×</button>}
               {onLike && <button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} title={tx(enMode, "پسندیدن", "Like")} onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
               <div className="flex h-10 items-center gap-0.5 border-s border-white/15 ps-1.5" title={tx(enMode, "تغییر گام (+ / −)", "Transpose (+ / −)")}>

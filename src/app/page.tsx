@@ -853,11 +853,16 @@ export default function Home() {
         <div aria-hidden className="gk-ambient pointer-events-none absolute inset-x-0 top-0 -z-10 h-[440px]" />
       )}
       {/* ── header (mobile / app bar) ── */}
-      <header className={"sticky top-0 z-40 bg-transparent backdrop-blur-md lg:backdrop-blur-xl lg:rounded-t-2xl " + (view?.startsWith("song:") || view?.startsWith("artist:") ? "text-white" : "text-foreground")}>
+      {/* smart header contrast (Mohammad 2026-12-25): white only when a
+          dark surface is really behind it — dark theme, desktop singer
+          wallpaper, or mobile wallpaper switched on. Light theme with
+          wallpaper hidden gets dark icons/logo, always readable. */}
+      <header className={"sticky top-0 z-40 bg-transparent backdrop-blur-md lg:backdrop-blur-xl lg:rounded-t-2xl " + ((view?.startsWith("song:") || view?.startsWith("artist:")) && (theme === "dark" || mobileWallpaper) ? "text-white" : "text-foreground") + ((view?.startsWith("song:") || view?.startsWith("artist:")) ? " lg:text-white" : "")}
+        style={((view?.startsWith("song:") || view?.startsWith("artist:")) && theme === "light" && mobileWallpaper) ? ({ "--foreground": "oklch(0.96 0.004 85)" } as React.CSSProperties) : undefined}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
           <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0">
             { }
-            <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} width={32} height={35} className="w-8 h-auto" />
+            <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} width={32} height={35} className="w-8 h-auto" style={((view?.startsWith("song:") || view?.startsWith("artist:")) && theme === "light" && !mobileWallpaper) ? { filter: "brightness(.38) saturate(1.6)" } : undefined} />
             <span className="font-display font-bold text-lg tracking-wide">
               Guitar King
             </span>

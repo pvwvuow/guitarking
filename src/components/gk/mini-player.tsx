@@ -72,7 +72,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       // 2026-12-25: it fell too low, info hidden, no external curve).
       // float-bottom: fully floating with a clear gap above the nav
       const bottomGap = window.innerWidth < 1024
-        ? 16 + navH + (mode === "float-bottom" ? 14 : 10)
+        ? 16 + navH + (mode === "float-bottom" ? 14 : 22)
         : 14;
       const top =
         mode === "float-top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
@@ -113,6 +113,10 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const ease = attach * attach * (3 - 2 * attach);
   const vw = typeof window !== "undefined" ? window.innerWidth : 400;
   const branchW = Math.min(324, vw - 56);
+  const navW = Math.min(448, vw - 32); // bottom nav pill width (inset-x-4, max-w-md)
+  const pillW = Math.min(1024, vw - 24) + (branchW - Math.min(1024, vw - 24)) * ease;
+  const skirtW = pillW + (navW - pillW) * ease; // base flares to full nav width
+  const skirtInset = Math.max(0, (skirtW - pillW) / 2);
   const floatW = Math.min(1024, vw - 24);
   const onThisSong = currentSlug === song.slug;
   const openSong = () => {
@@ -121,7 +125,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const clampTop = (y: number) => {
     const h = wrapRef.current?.offsetHeight || 56;
-    const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) + 10 : 14;
+    const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) + 22 : 14;
     return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap));
   };
 
@@ -228,41 +232,35 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),border-radius .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease" : "none",
         }}
         className={
-          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1.5 pe-2 ps-1.5 ring-1 ring-foreground/10 shadow-[0_20px_44px_-14px_rgba(0,0,0,.5),0_4px_14px_-6px_rgba(0,0,0,.28),inset_0_1px_0_rgba(255,255,255,.09)] backdrop-blur-2xl backdrop-saturate-150 sm:gap-3 sm:pe-3 " +
+          "gk-mini-pop isolate  pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1.5 pe-2 ps-1.5 ring-1 ring-foreground/10 shadow-[0_20px_44px_-14px_rgba(0,0,0,.5),0_4px_14px_-6px_rgba(0,0,0,.28),inset_0_1px_0_rgba(255,255,255,.09)] backdrop-blur-2xl backdrop-saturate-150 sm:gap-3 sm:pe-3 " +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
-        {/* narrow neck: part of the bar itself, same glass, waist-curved
-            sides, bridging the last few px into the nav pill (nav z-50
-            covers its foot, so the join has no seam or cut-out) */}
-        {ease > 0.05 && (!merged || reveal > 0.02) && (
-          <span aria-hidden className="pointer-events-none absolute left-1/2 -bottom-[21px] h-[22px] w-[124px] bg-background/75 backdrop-blur-2xl backdrop-saturate-150"
-            style={{ opacity: ease * (merged ? reveal : 1), transform: `translateX(-50%) scaleY(${ease})`, transformOrigin: "top center", filter: "drop-shadow(0 1px 1px rgba(0,0,0,.18)) drop-shadow(0 -1px 0 rgba(255,255,255,.08))", clipPath: "path('M30,0 L94,0 C94,9 106,16 124,22 L0,22 C18,16 30,9 30,0 Z')" }} />
+        {/* liquid flare (Mohammad 2026-12-25, green sketch): as the
+            player nears the nav its underside spreads wide and melts
+            into the nav top — full nav width at the base, concave
+            curves, NO gap and no separate pieces. Same glass. */}
+        {ease > 0.03 && (!merged || reveal > 0.02) && (
+          <span aria-hidden className="pointer-events-none absolute left-1/2 -bottom-[44px] -z-10 h-[52px] bg-background/65 backdrop-blur-2xl backdrop-saturate-150"
+            style={{ width: skirtW, opacity: ease * (merged ? reveal : 1), transform: `translateX(-50%) scaleY(${0.35 + 0.65 * ease})`, transformOrigin: "top center",
+              clipPath: `path('M ${skirtInset + 14} 0 C ${skirtInset + 4} 24, ${skirtInset * 0.3} 42, 0 52 L ${skirtW} 52 C ${skirtW - skirtInset * 0.3} 42, ${skirtW - skirtInset - 4} 24, ${skirtW - skirtInset - 14} 0 Z')` }} />
         )}
-        {/* poster fully visible; play/pause is its own glass button
-            beside it, never overlaid on the artwork (Mohammad
-            2026-12-25: «این چرا دکمه میفته رو عکس اهنگ؟؟») */}
-        <span
-          style={{width:44-6*ease,height:44-6*ease}}
-          className="relative shrink-0 rounded-full ring-1 ring-foreground/15"
-        >
-          <img src={song.poster} alt="" aria-hidden className="h-full w-full rounded-full object-cover" draggable={false} />
-          {loading && <span aria-hidden className="gk-load-ring pointer-events-none absolute -inset-[3px] rounded-full" />}
-        </span>
+        {/* the poster IS the play/pause button (Mohammad 2026-12-25):
+            no separate black button; icon sits on the artwork */}
         <button
           type="button"
           data-gk-poster
           onClick={() => { if (suppressClickRef.current) { suppressClickRef.current = false; return; } playerToggle(); }}
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
-          style={{width:38-4*ease,height:38-4*ease}}
-          className="gk-glass flex shrink-0 items-center justify-center rounded-full text-primary transition hover:scale-105 active:scale-95"
+          style={{width:44-6*ease,height:44-6*ease}}
+          className="relative shrink-0 rounded-full ring-1 ring-foreground/15 transition hover:scale-105 active:scale-95"
         >
-          {playing ? (
-            <Pause className="h-5 w-5 fill-current" aria-hidden />
-          ) : (
-            <Play className="h-5 w-5 fill-current" aria-hidden />
-          )}
+          <img src={song.poster} alt="" aria-hidden className="h-full w-full rounded-full object-cover" draggable={false} />
+          <span aria-hidden className="absolute inset-0 flex items-center justify-center rounded-full bg-black/25 text-white">
+            {playing ? <Pause className="h-5 w-5 fill-current drop-shadow" /> : <Play className="h-5 w-5 translate-x-px fill-current drop-shadow" />}
+          </span>
+          {loading && <span aria-hidden className="gk-load-ring pointer-events-none absolute -inset-[3px] rounded-full" />}
         </button>
 
         {/* title / artist */}
