@@ -81,6 +81,9 @@ public class MainActivity extends BridgeActivity {
      * starts below the status bar and ends above the navigation bar.
      * Light mode recolours the status bar via the StatusBar plugin from
      * app-mode.js; the insets keep the layout overlap-free either way.
+     * The keyboard (IME) inset is included in the bottom padding:
+     * edge-to-edge windows do not resize for the keyboard by themselves,
+     * so without it the keyboard covered the bottom nav and search field.
      */
     private void setupSystemBars() {
         Window window = getWindow();
@@ -96,7 +99,9 @@ public class MainActivity extends BridgeActivity {
         View content = findViewById(android.R.id.content);
         ViewCompat.setOnApplyWindowInsetsListener(content, (view, windowInsets) -> {
             Insets bars = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars());
-            view.setPadding(bars.left, bars.top, bars.right, bars.bottom);
+            Insets ime = windowInsets.getInsets(WindowInsetsCompat.Type.ime());
+            view.setPadding(bars.left, bars.top, bars.right,
+                Math.max(bars.bottom, ime.bottom));
             return WindowInsetsCompat.CONSUMED;
         });
         ViewCompat.requestApplyInsets(content);

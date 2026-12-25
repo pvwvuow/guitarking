@@ -1,6 +1,76 @@
-// GuitarKing app shell: the site itself now ships the clean mobile
-// bottom nav + More sheet, so no injection is needed (the old injected
-// nav caused the ugly three-dots bar). Keep only the back-button hook.
+/* GuitarKing Android app-mode (injected by MainActivity after page load).
+   The website already ships the mobile bottom nav
+   (خانه، جستجو، کوک، کتابخانه، بیشتر) and the More page, so this script
+   must NOT add any UI of its own — the old version injected a duplicate
+   three-dot More button over the finished nav. Its only jobs:
+   1. hide the native splash as soon as the site is actually up
+      (the asset used to be a stub, so the splash sat for the full
+      10s native fallback — the "app is broken/slow" glitch);
+   2. keep the native status bar in sync with the site theme;
+   3. let Android Back close More/search/dialogs before history/exit. */
 (function () {
-  window.__gkCloseMore = function () { return false; };
+  "use strict";
+  document.documentElement.dataset.gkApp = "1";
+
+  function plugins() {
+    return (window.Capacitor && window.Capacitor.Plugins) || null;
+  }
+
+  function hideSplash() {
+    try {
+      var p = plugins();
+      if (p && p.SplashScreen) p.SplashScreen.hide({ fadeOutDuration: 250 });
+    } catch (e) { /* native 10s fallback still applies */ }
+  }
+
+  function syncStatusBar() {
+    try {
+      var p = plugins();
+      if (!p || !p.StatusBar) return;
+      var light = document.documentElement.classList.contains("light");
+      /* Capacitor Style: DARK = dark icons for light backgrounds. */
+      p.StatusBar.setStyle({ style: light ? "DARK" : "LIGHT" });
+      p.StatusBar.setBackgroundColor({ color: light ? "#ffffff" : "#0a0a0a" });
+    } catch (e) { /* bars stay brand black with light icons */ }
+  }
+
+  hideSplash();
+  syncStatusBar();
+  window.addEventListener("load", function () {
+    hideSplash();
+    syncStatusBar();
+  });
+  setTimeout(hideSplash, 800);
+
+  /* Theme toggle flips the .light class on <html>; follow it live. */
+  try {
+    new MutationObserver(syncStatusBar).observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["class"],
+    });
+  } catch (e) { /* older WebView: load-time sync still ran */ }
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) syncStatusBar();
+  });
+
+  /* Android Back: close the topmost overlay first. Returns true when
+     something was closed so MainActivity does not also navigate. */
+  window.__gkCloseMore = function () {
+    var dialog = document.querySelector('[role="dialog"][aria-modal="true"]');
+    if (dialog) {
+      var closeBtn = dialog.querySelector(
+        'button[aria-label="بستن"], button[aria-label="Close"]'
+      );
+      if (closeBtn) {
+        closeBtn.click();
+        return true;
+      }
+    }
+    var expanded = document.querySelector('button[aria-expanded="true"]');
+    if (expanded) {
+      expanded.click();
+      return true;
+    }
+    return false;
+  };
 })();

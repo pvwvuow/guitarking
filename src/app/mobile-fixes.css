@@ -1,0 +1,120 @@
+/* ── GuitarKing mobile glitch fixes (gk-v125, 2026-12-25) ─────────────
+   Mohammad: «نسخه موبایل نرم افزار خرابه کلی گلیچ داره». This sheet is
+   imported after globals.css and only patches mobile behaviour; the
+   desktop design is untouched. Keep fixes here until they are folded
+   into the components themselves. */
+
+/* No sideways page drift from shelves, glows or wide chips, and no
+   scroll chaining into pull-to-refresh while a sheet is open. */
+html,
+body {
+  overflow-x: clip;
+}
+body {
+  overscroll-behavior-y: contain;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+button,
+a,
+[role="button"] {
+  touch-action: manipulation;
+}
+img {
+  -webkit-user-drag: none;
+}
+
+/* Horizontal shelves keep their scroll to themselves. */
+[class*="overflow-x-auto"] {
+  overscroll-behavior-x: contain;
+}
+
+/* While More / search / any modal dialog is open the page behind it
+   must not scroll (background scroll chaining felt like a glitch). */
+body:has([role="dialog"][aria-modal="true"]) {
+  overflow: hidden;
+}
+
+/* Persian toast centring: start-1/2 + -translate-x-1/2 is only centred
+   in LTR; in RTL the pill sat a full width off-centre and could clip. */
+[role="status"].fixed:dir(rtl) {
+  translate: 50% 0;
+  transform: none;
+}
+
+@media (max-width: 1023.98px) {
+  /* Bottom nav is 72px + 16px float + safe area; pb-16 let the footer
+     and last rows hide underneath it. */
+  #main {
+    padding-bottom: calc(7.5rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  /* Toasts / offline pill: clear the floating nav and safe area, and
+     wrap instead of overflowing small screens. */
+  [role="status"].fixed {
+    bottom: calc(6.75rem + env(safe-area-inset-bottom, 0px));
+    max-width: calc(100vw - 2rem);
+    white-space: normal;
+    text-align: center;
+  }
+
+  /* iOS Safari/PWA zooms the whole page when a focused field is under
+     16px; several fields are text-sm. */
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+
+@media (max-width: 430px) {
+  /* Header: logo + four 44px controls cramped/overflowed at 320–390px. */
+  header > div {
+    padding-inline: 0.75rem;
+    gap: 0.5rem;
+  }
+  header nav {
+    gap: 0.35rem !important;
+  }
+}
+
+@media (max-width: 380px) {
+  /* Keep the emblem, drop the wordmark before the controls squeeze. */
+  header .font-display {
+    display: none;
+  }
+}
+
+@media (hover: none) {
+  /* Song-row heart was opacity-0 until hover: invisible yet tappable
+     on touch. Show it softly; desktop keeps the hover reveal. */
+  main .group button[aria-pressed] svg {
+    opacity: 0.75;
+  }
+  /* Long-press on posters/cards must not start native drag/callout
+     mid-scroll in the WebView. */
+  [draggable="true"] {
+    -webkit-user-drag: none;
+    -webkit-touch-callout: none;
+  }
+  img {
+    -webkit-touch-callout: none;
+  }
+  /* Hover zooms stick after a tap on touch screens. */
+  .group:hover [class*="group-hover:scale-"] {
+    transform: none !important;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Same glass material, cheaper blur radius: 40px backdrop blur over
+     scrolling posters janked low-end phones. */
+  .gk-nav-material {
+    backdrop-filter: blur(24px) saturate(1.5);
+    -webkit-backdrop-filter: blur(24px) saturate(1.5);
+  }
+}

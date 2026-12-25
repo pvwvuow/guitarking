@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import "./mobile-fixes.css";
 import { Toaster } from "@/components/ui/toaster";
 import { Analytics } from "@/components/gk/analytics";
 import { SONG_COUNT_FA, ARTIST_COUNT_FA } from "@/lib/catalogue-counts";
@@ -55,6 +56,12 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  /* viewport-fit=cover: without it env(safe-area-inset-bottom) is 0 on
+     notched phones/PWA and the floating bottom nav sat on the home
+     indicator (mobile glitch audit gk-v125). */
+  viewportFit: "cover",
   themeColor: [
     { media: "(prefers-color-scheme: dark)", color: "#0a0a0a" },
     { media: "(prefers-color-scheme: light)", color: "#ffffff" },
