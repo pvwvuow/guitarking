@@ -1421,7 +1421,7 @@ export default function Home() {
           if(dy<-26){ navSuppressClickRef.current=true; setPlayerDockMode(dy<-95?"float-bottom":"semi"); } }}
         onClickCapture={(e)=>{ if(navSuppressClickRef.current){ navSuppressClickRef.current=false; e.preventDefault(); e.stopPropagation(); } }}
         onPointerCancel={()=>{navSwipeRef.current=null; setPlayerReveal(0,false);}}>
-        <div className="gk-bottom-nav relative mx-auto grid h-[72px] max-w-md grid-cols-5 items-center gap-1 rounded-full bg-background/65 px-2 ring-1 ring-foreground/10 backdrop-blur-2xl backdrop-saturate-150" style={{boxShadow:"0 20px 44px -14px rgba(0,0,0,.5), 0 4px 14px -6px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.09), inset 0 -1px 0 rgba(0,0,0,.12)"}}>
+        <div className="gk-bottom-nav gk-nav-material relative mx-auto grid h-[72px] max-w-md grid-cols-5 items-center gap-1 rounded-full px-2">
           {mergedPlayer && <MergedSeekBar enMode={enNames} />}
           {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:!view&&!moreOpen},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search,active:view==="/search"&&!moreOpen},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:view==="/tuner"&&!moreOpen},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library,active:view==="/library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>{
             const isHome = href==="./";
