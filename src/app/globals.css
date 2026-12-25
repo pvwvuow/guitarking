@@ -659,3 +659,14 @@ img[src*="artists/"].gk-img-loaded,img[src*="posters/"].gk-img-loaded{
 .gk-nav-glass{background:linear-gradient(180deg,color-mix(in oklab,var(--background) 42%,rgba(255,255,255,.28)),color-mix(in oklab,var(--background) 72%,transparent));border:1px solid color-mix(in oklab,var(--foreground) 14%,transparent);border-top-color:rgba(255,255,255,.45);-webkit-backdrop-filter:blur(40px) saturate(1.5);backdrop-filter:blur(40px) saturate(1.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -8px 14px -10px rgba(0,0,0,.18);color:var(--foreground);transform:translateY(0);transition:transform .18s cubic-bezier(.2,.7,.2,1),box-shadow .18s ease}
 .gk-nav-glass:hover{transform:translateY(-1.5px);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -8px 14px -10px rgba(0,0,0,.18)}
 .gk-nav-glass:active{transform:translateY(1px) scale(.98);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+/* song action bar: theme glass — light theme gets light glass with dark
+   text, dark theme dark glass; over singer wallpaper (desktop always,
+   mobile when enabled) it stays dark glass with white text
+   (Mohammad 2026-12-25: bar was not designed for light theme) */
+.gk-action-bar{color:var(--foreground);background:linear-gradient(180deg,color-mix(in oklab,var(--background) 52%,rgba(255,255,255,.38)),color-mix(in oklab,var(--background) 78%,transparent));border:1px solid color-mix(in oklab,var(--foreground) 14%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -8px 14px -10px rgba(0,0,0,.18);-webkit-backdrop-filter:blur(24px) saturate(1.5);backdrop-filter:blur(24px) saturate(1.5)}
+.gk-action-bar button{color:inherit}
+.gk-action-bar button:not(.gk-play):hover{background:color-mix(in oklab,currentColor 12%,transparent)}
+.gk-action-divider{border-color:color-mix(in oklab,currentColor 18%,transparent)}
+.gk-action-bar-wall{--foreground:#fff;color:#fff;background:rgba(0,0,0,.55);border-color:rgba(255,255,255,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+@media (min-width:1024px){.gk-action-bar{--foreground:#fff;color:#fff;background:rgba(0,0,0,.55);border-color:rgba(255,255,255,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}}
+

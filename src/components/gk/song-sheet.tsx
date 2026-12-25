@@ -747,23 +747,23 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
             {/* actions sit at the poster's side (left in EN, right in FA),
                 starting under the poster itself — the page container is RTL,
                 so EN needs explicit physical margins or the pill sticks right */}
-            <div dir={enMode?"ltr":"rtl"} className="gk-noscroll relative z-10 mx-auto mt-4 flex w-fit max-w-full items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full bg-black/55 p-1 ring-1 ring-white/25 backdrop-blur-md">
+            <div dir={enMode?"ltr":"rtl"} className={"gk-action-bar gk-noscroll relative z-10 mx-auto mt-4 flex w-fit max-w-full items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full p-1 backdrop-blur-md"+(mobileWallpaper?" gk-action-bar-wall":"")}>
               {song.audio && (
                 <button type="button" onClick={toggle} aria-label={playing ? tx(enMode, "توقف", "Stop") : tx(enMode, "پخش و دنبال کردن برگه", "Play and follow the sheet")} title="Space" className="gk-play flex h-10 items-center gap-1.5 rounded-full ps-3 pe-4 sm:ps-4 sm:pe-5 text-sm font-bold">
                   {playing ? <Pause className="h-5 w-5 fill-current" /> : <Play className="h-5 w-5 fill-current" />}
                   {playing ? tx(enMode, "توقف", "Stop") : <><span className="sm:hidden">{tx(enMode, "پخش", "Play")}</span><span className="hidden sm:inline">{tx(enMode, "پخش و دنبال کردن", "Play and follow")}</span></>}
                 </button>
               )}
-              <button type="button" onClick={handleExport} disabled={exporting} className="flex h-10 items-center gap-1.5 rounded-full px-2.5 text-sm sm:px-4 font-bold text-white transition-colors hover:bg-white/10 disabled:opacity-60">
+              <button type="button" onClick={handleExport} disabled={exporting} className="flex h-10 items-center gap-1.5 rounded-full px-2.5 text-sm sm:px-4 font-bold transition-colors disabled:opacity-60">
                 {exporting ? <Loader2 className="h-4.5 w-4.5 animate-spin" /> : <ImageDown className="h-4.5 w-4.5" />}
                 {exporting ? tx(enMode, "در حال ساخت…", "Making…") : <><span className="sm:hidden">{tx(enMode, "دانلود عکس", "Download")}</span><span className="hidden sm:inline">{tx(enMode, "دانلود عکس آکورد", "Download chord image")}</span></>}
               </button>
-              {song.audio && <button type="button" onClick={playerCycleRate} aria-label={tx(enMode, "سرعت پخش", "Playback speed")} title={tx(enMode, "سرعت پخش برای تمرین", "Playback speed for practice")} className="chord-latin flex h-10 min-w-11 items-center justify-center rounded-full px-1 text-sm font-black text-white transition-colors hover:bg-white/10">{player.rate}×</button>}
-              {onLike && <button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} title={tx(enMode, "پسندیدن", "Like")} onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
-              <div className="flex h-10 items-center gap-0.5 border-s border-white/15 ps-1.5" title={tx(enMode, "تغییر گام (+ / −)", "Transpose (+ / −)")}>
-                <button type="button" aria-label={tx(enMode, "نیم‌پرده پایین", "Half step down")} onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Minus className="h-4 w-4" /></button>
-                <button type="button" onClick={() => setSemi(0)} title={tx(enMode, "گام اصلی (0)", "Original key (0)")} className="chord-latin min-w-9 text-center sm:min-w-11 text-base font-black text-white">{currentKey}</button>
-                <button type="button" aria-label={tx(enMode, "نیم‌پرده بالا", "Half step up")} onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="flex h-8 w-8 items-center justify-center rounded-full text-white/80 transition hover:bg-white/15 hover:text-white"><Plus className="h-4 w-4" /></button>
+              {song.audio && <button type="button" onClick={playerCycleRate} aria-label={tx(enMode, "سرعت پخش", "Playback speed")} title={tx(enMode, "سرعت پخش برای تمرین", "Playback speed for practice")} className="chord-latin flex h-10 min-w-11 items-center justify-center rounded-full px-1 text-sm font-black transition-colors">{player.rate}×</button>}
+              {onLike && <button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} title={tx(enMode, "پسندیدن", "Like")} onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full transition-colors"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
+              <div className="flex h-10 items-center gap-0.5 gk-action-divider border-s ps-1.5" title={tx(enMode, "تغییر گام (+ / −)", "Transpose (+ / −)")}>
+                <button type="button" aria-label={tx(enMode, "نیم‌پرده پایین", "Half step down")} onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-8 w-8 items-center justify-center rounded-full opacity-80 transition hover:opacity-100"><Minus className="h-4 w-4" /></button>
+                <button type="button" onClick={() => setSemi(0)} title={tx(enMode, "گام اصلی (0)", "Original key (0)")} className="chord-latin min-w-9 text-center sm:min-w-11 text-base font-black">{currentKey}</button>
+                <button type="button" aria-label={tx(enMode, "نیم‌پرده بالا", "Half step up")} onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="flex h-8 w-8 items-center justify-center rounded-full opacity-80 transition hover:opacity-100"><Plus className="h-4 w-4" /></button>
               </div>
             </div>
       </header>
