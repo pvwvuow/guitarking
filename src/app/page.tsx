@@ -206,12 +206,6 @@ export default function Home() {
   /* پنل نویسندگی عمومی نیست: لینکش فقط برای مدیر/نویسنده تأییدشده */
   const [writerAccess, setWriterAccess] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
-  const [playerMerged, setPlayerMerged] = useState(false);
-  useEffect(() => {
-    const onMerged = (e: Event) => setPlayerMerged(!!(e as CustomEvent).detail);
-    window.addEventListener("gk-mini-merged", onMerged);
-    return () => window.removeEventListener("gk-mini-merged", onMerged);
-  }, []);
   /* Stats are never public (Mohammad): #/stats renders only for a
      server-verified admin; everyone else gets the not-found page. */
   const [isAdmin, setIsAdmin] = useState(false);
@@ -1398,7 +1392,7 @@ export default function Home() {
         </div>
       )}
       <nav className="fixed inset-x-4 bottom-4 z-50 lg:hidden" style={{paddingBottom:"env(safe-area-inset-bottom)"}} aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}>
-        <div className={cn("gk-bottom-nav mx-auto grid h-[72px] max-w-md grid-cols-5 items-center gap-1 bg-background/65 px-2 ring-1 ring-foreground/10 backdrop-blur-2xl backdrop-saturate-150 transition-[border-radius] duration-500",playerMerged?"rounded-t-none rounded-b-[28px]":"rounded-full")} style={{boxShadow:playerMerged?"0 20px 44px -14px rgba(0,0,0,.5), 0 4px 14px -6px rgba(0,0,0,.28), inset 0 -1px 0 rgba(0,0,0,.12)":"0 20px 44px -14px rgba(0,0,0,.5), 0 4px 14px -6px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.09), inset 0 -1px 0 rgba(0,0,0,.12)"}}>
+        <div className="gk-bottom-nav mx-auto grid h-[72px] max-w-md grid-cols-5 items-center gap-1 rounded-full bg-background/65 px-2 ring-1 ring-foreground/10 backdrop-blur-2xl backdrop-saturate-150" style={{boxShadow:"0 20px 44px -14px rgba(0,0,0,.5), 0 4px 14px -6px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.09), inset 0 -1px 0 rgba(0,0,0,.12)"}}>
           {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:!view&&!moreOpen},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search,active:view==="/search"&&!moreOpen},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:view==="/tuner"&&!moreOpen},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library,active:view==="/library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>(
             <a key={label} href={href} onClick={(e)=>{setMoreOpen(false);if(href==="./"){onHomeClick(e);}else if(href==="#/library"){setLibFilter("همه");setOpenFolderId(null);}else if(href==="#/search"){setQuery("");setGenre("همه");setSearchShown(12);}}} aria-current={active?"page":undefined} className={cn("flex h-[56px] flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] leading-none tracking-tight transition-all duration-300 active:scale-[.96]",active?"font-black text-primary":"font-bold text-muted-foreground/85")}>
               <Icon className={cn("h-[21px] w-[21px] transition-transform duration-300",active&&"-translate-y-px")} strokeWidth={active?2.4:1.9} />{enNames?labelEn:label}

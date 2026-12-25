@@ -44,11 +44,6 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const dragRef = useRef<{ startClientY: number; startTop: number; moved: boolean } | null>(null);
   const suppressClickRef = useRef(false);
 
-  // tell the bottom nav when we are docked onto it (merged container)
-  useEffect(() => {
-    const merged = !!song && dock === "bottom" && dragY === null && window.innerWidth < 1024;
-    window.dispatchEvent(new CustomEvent("gk-mini-merged", { detail: merged }));
-  }, [song, dock, dragY]);
 
   // keep the floating bar aligned with the app panel (not the sidebar)
   // and recompute its docked top on resize
@@ -59,7 +54,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       if (!wrap) return;
       const panel = wrap.parentElement?.getBoundingClientRect();
       const h = wrap.offsetHeight || 56;
-      const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) : 14; // docked flush on nav: one merged container
+      const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) - 10 : 14; // small branch tucked 10px behind the nav pill
       const top =
         dock === "top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
       setBounds({
@@ -76,6 +71,16 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   if (!song) return null;
 
   const dockedBottom = dock === "bottom" && dragY === null && typeof window !== "undefined" && window.innerWidth < 1024;
+  // gradual morph: 0 floating -> 1 docked branch, as it nears the nav
+  const navTop = typeof window !== "undefined" ? window.innerHeight - 16 - (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) : 0;
+  const curTop = dragY ?? bounds?.top ?? TOP_OFFSET;
+  const curH = wrapRef.current?.offsetHeight || 52;
+  const gap = navTop - (curTop + curH) + 10; // px until tucked position
+  const attach = typeof window !== "undefined" && window.innerWidth < 1024 ? Math.min(1, Math.max(0, 1 - gap / 130)) : 0;
+  const ease = attach * attach * (3 - 2 * attach);
+  const vw = typeof window !== "undefined" ? window.innerWidth : 400;
+  const branchW = Math.min(330, vw - 84);
+  const floatW = Math.min(1024, vw - 24);
   const onThisSong = currentSlug === song.slug;
   const openSong = () => {
     if (!onThisSong) goSong(song.slug);
@@ -83,7 +88,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const clampTop = (y: number) => {
     const h = wrapRef.current?.offsetHeight || 56;
-    const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) : 14;
+    const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) - 10 : 14;
     return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap));
   };
 
@@ -124,7 +129,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   return (
     <div
       ref={wrapRef}
-      className={"pointer-events-none fixed z-40 bg-transparent " + (dockedBottom ? "px-4" : "px-3 sm:px-4")}
+      className="pointer-events-none fixed z-40 bg-transparent px-3 sm:px-4"
       dir={enMode ? "ltr" : "rtl"}
       style={{
         left: bounds?.left ?? 0,
@@ -158,9 +163,15 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         onKeyDown={(e) => {
           if (e.key === "Enter" && e.target === e.currentTarget) openSong();
         }}
+        style={{
+          maxWidth: floatW + (branchW - floatW) * ease,
+          borderRadius: `${28 + 4 * ease}px ${28 + 4 * ease}px ${28 - 10 * ease}px ${28 - 10 * ease}px`,
+          transform: `translateY(${6 * ease}px) scale(${1 - 0.015 * ease})`,
+          opacity: 1 - 0.03 * ease,
+          transition: dragY === null ? "max-width .5s cubic-bezier(.22,1,.36,1),border-radius .5s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1),opacity .5s" : "none",
+        }}
         className={
-          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1.5 pe-2 ps-1.5 shadow-[0_20px_44px_-14px_rgba(0,0,0,.5),0_4px_14px_-6px_rgba(0,0,0,.28),inset_0_1px_0_rgba(255,255,255,.09),inset_0_-1px_0_rgba(0,0,0,.12)] backdrop-blur-2xl backdrop-saturate-150 transition-[max-width,border-radius] duration-500 sm:gap-3 sm:pe-3 " +
-          (dockedBottom ? "max-w-md ring-1 ring-foreground/10 rounded-t-[28px] rounded-b-none border-b border-foreground/10 shadow-[0_-18px_40px_-18px_rgba(0,0,0,.45),inset_0_1px_0_rgba(255,255,255,.09)] " : "max-w-5xl ring-1 ring-foreground/10 rounded-full ") +
+          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1 pe-2 ps-1.5 ring-1 ring-foreground/10 shadow-[0_16px_36px_-14px_rgba(0,0,0,.5),inset_0_1px_0_rgba(255,255,255,.09)] backdrop-blur-2xl backdrop-saturate-150 sm:gap-3 sm:pe-3 " +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
@@ -170,7 +181,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           onClick={playerToggle}
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
-          className="group relative h-11 w-11 shrink-0 overflow-hidden rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
+          style={{width:44-8*ease,height:44-8*ease}} className="group relative shrink-0 overflow-hidden rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
         >
           <img src={song.poster} alt="" aria-hidden className="h-full w-full object-cover" draggable={false} />
           <span className="absolute inset-0 flex items-center justify-center bg-black/45 text-white transition group-hover:bg-black/60">
@@ -197,7 +208,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         </span>
 
         {/* seek */}
-        <span className="chord-latin shrink-0 text-[10px] tabular-nums text-muted-foreground sm:text-[11px]" dir="ltr">
+        <span style={{opacity:1-ease}} className={(ease>0.6?"hidden ":"")+"chord-latin shrink-0 text-[10px] tabular-nums text-muted-foreground sm:text-[11px]"} dir="ltr">
           {fmtTime(time)} / {fmtTime(duration)}
         </span>
         <div className="min-w-0 flex-1" dir="ltr">
