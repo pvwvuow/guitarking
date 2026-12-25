@@ -9,7 +9,7 @@
     player store, so it survives scrolling and page changes. Poster
     carries play/pause; clicking the bar elsewhere opens the song. */
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { songPath } from "@/lib/song-paths";
 import { Pause, Play, Volume1, Volume2, VolumeX, X } from "lucide-react";
 import {
@@ -309,26 +309,72 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     components so the per-frame player clock re-renders only these,
     never the whole page. */
 
-/** The nav pill's entire top edge line is the seek bar: drag/tap to seek. */
+/** The nav pill's top contour IS the seek bar: the track follows the
+    pill's own curve, curving down and tapering/fading into the glass at
+    both rounded ends — no straight line sitting on top of the nav.
+    Drag/tap along the top edge to seek. */
 export function MergedSeekBar({ enMode }: { enMode: boolean }) {
   const { time, duration } = usePlayer();
   const pct = duration > 0 ? Math.min(100, (time / duration) * 100) : 0;
+  const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
+  const boxRef = useRef<HTMLDivElement>(null);
+  const [w, setW] = useState(448);
+  useEffect(() => {
+    const el = boxRef.current; if (!el) return;
+    const ro = new ResizeObserver(() => setW(el.clientWidth || 448));
+    ro.observe(el); setW(el.clientWidth || 448);
+    return () => ro.disconnect();
+  }, []);
+  /* Pill geometry (page.tsx): h-[72px] rounded-full => radius 36.
+     Stroke rides 1.6px inside the pill edge so it reads as part of the
+     glass rim, arcing down both ends to the pill's mid-height. */
+  const R = 36, r = R - 1.6, arc = (Math.PI / 2) * r, straight = Math.max(0, w - 2 * R);
+  const total = 2 * arc + straight;
+  const d = (pct / 100) * total;
+  let hx = R, hy = R - r;
+  if (d < arc) { const a = d / r; hx = R - r * Math.cos(a); hy = R - r * Math.sin(a); }
+  else if (d <= arc + straight) { hx = R + (d - arc); hy = R - r; }
+  else { const a = (d - arc - straight) / r; hx = w - R + r * Math.sin(a); hy = R - r * Math.cos(a); }
+  const path = `M ${R - r} ${R} A ${r} ${r} 0 0 1 ${R} ${R - r} L ${w - R} ${R - r} A ${r} ${r} 0 0 1 ${w - R + r} ${R}`;
   const seek = (e: React.PointerEvent<HTMLDivElement>) => {
-    const r = e.currentTarget.getBoundingClientRect();
-    const ratio = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
-    if (duration > 0) playerSeek(ratio * duration);
+    const rect = e.currentTarget.getBoundingClientRect();
+    const x = Math.min(rect.width, Math.max(0, e.clientX - rect.left));
+    /* Invert the contour: x -> arc-length along the curved top edge. */
+    let dist: number;
+    if (x < R) dist = r * Math.acos(Math.min(1, Math.max(-1, (R - x) / r)));
+    else if (x > w - R) dist = arc + straight + r * Math.asin(Math.min(1, Math.max(-1, (x - (w - R)) / r)));
+    else dist = arc + (x - R);
+    if (duration > 0) playerSeek(Math.min(1, Math.max(0, dist / total)) * duration);
   };
   return (
-    <div role="slider" aria-label={tx(enMode, "جلو و عقب بردن آهنگ", "Seek through the song")}
+    <div ref={boxRef} role="slider" aria-label={tx(enMode, "جلو و عقب بردن آهنگ", "Seek through the song")}
       aria-valuemin={0} aria-valuemax={Math.round(duration || 0)} aria-valuenow={Math.round(time || 0)} tabIndex={0} dir="ltr"
       onKeyDown={(e) => { if (e.key === "ArrowRight") playerSeek(Math.min(duration, time + 5)); if (e.key === "ArrowLeft") playerSeek(Math.max(0, time - 5)); }}
       onPointerDown={(e) => { e.stopPropagation(); (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId); seek(e); }}
       onPointerMove={(e) => { if (e.buttons > 0) seek(e); }}
-      className="absolute inset-x-5 -top-[7px] z-10 flex h-[16px] cursor-pointer touch-none items-center">
-      <span className="relative h-[3px] w-full rounded-full bg-foreground/20">
-        <span className="absolute inset-y-0 left-0 rounded-full bg-primary" style={{ width: `${pct}%` }} />
-        <span className="absolute top-1/2 h-[9px] w-[9px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary shadow" style={{ left: `${pct}%` }} />
-      </span>
+      className="absolute inset-x-0 top-0 z-10 h-[18px] cursor-pointer touch-none">
+      <svg aria-hidden className="pointer-events-none absolute left-0 top-0 overflow-visible" width={w} height={2 * R} viewBox={`0 0 ${w} ${2 * R}`}>
+        <defs>
+          {/* Ends taper into the glass instead of stopping as a line. */}
+          <linearGradient id={`gk-seek-fade-${uid}`} x1="0" y1="0" x2={w} y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stopColor="#fff" stopOpacity="0" />
+            <stop offset="0.07" stopColor="#fff" stopOpacity="0.45" />
+            <stop offset="0.16" stopColor="#fff" stopOpacity="1" />
+            <stop offset="0.84" stopColor="#fff" stopOpacity="1" />
+            <stop offset="0.93" stopColor="#fff" stopOpacity="0.45" />
+            <stop offset="1" stopColor="#fff" stopOpacity="0" />
+          </linearGradient>
+          <mask id={`gk-seek-mask-${uid}`} maskUnits="userSpaceOnUse" x="0" y="0" width={w} height={2 * R}>
+            <rect x="0" y="0" width={w} height={2 * R} fill={`url(#gk-seek-fade-${uid})`} />
+          </mask>
+        </defs>
+        <g mask={`url(#gk-seek-mask-${uid})`} fill="none" strokeLinecap="round">
+          <path d={path} className="stroke-foreground/20" strokeWidth="3" />
+          <path d={path} className="stroke-primary" strokeWidth="3" pathLength={100}
+            strokeDasharray={`${pct} 100`} style={{ filter: "drop-shadow(0 0 5px rgba(220,38,38,.45))" }} />
+        </g>
+        <circle cx={hx} cy={hy} r="4.5" className="fill-primary" style={{ filter: "drop-shadow(0 1px 4px rgba(0,0,0,.45))" }} />
+      </svg>
     </div>
   );
 }
