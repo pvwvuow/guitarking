@@ -351,6 +351,41 @@ body {
     0 0 26px -14px oklch(0.545 0.212 26 / 0.65);
 }
 
+/* ── top-bar action buttons · real glass buttons ─────────────────
+   Mohammad 2026-12-25: account / language / Telegram / theme (and
+   the search pill) must look like actual glass buttons, same glass
+   language as the approved bottom-nav pill: translucent surface,
+   backdrop blur + saturate, hairline border, top-light inset,
+   soft depth shadow, hover lift, press squash. Foreground-tinted
+   so it stays readable in dark, light and over song wallpaper
+   (header text turns white there). No red focus border — the
+   global neutral focus ring applies. */
+.gk-topbtn {
+  background: color-mix(in oklab, var(--foreground) 9%, transparent);
+  border: 1px solid color-mix(in oklab, var(--foreground) 18%, transparent);
+  -webkit-backdrop-filter: blur(18px) saturate(1.5);
+  backdrop-filter: blur(18px) saturate(1.5);
+  box-shadow: inset 0 1px 0 color-mix(in oklab, var(--foreground) 16%, transparent),
+    inset 0 -1px 0 oklch(0 0 0 / 0.14),
+    0 10px 24px -12px oklch(0 0 0 / 0.55);
+  transition: transform 0.22s cubic-bezier(0.2, 0.7, 0.2, 1),
+    background-color 0.22s ease, border-color 0.22s ease,
+    box-shadow 0.22s ease, color 0.22s ease;
+}
+.gk-topbtn:hover {
+  background: color-mix(in oklab, var(--foreground) 16%, transparent);
+  border-color: color-mix(in oklab, var(--foreground) 32%, transparent);
+  transform: translateY(-1px);
+  box-shadow: inset 0 1px 0 color-mix(in oklab, var(--foreground) 22%, transparent),
+    inset 0 -1px 0 oklch(0 0 0 / 0.14),
+    0 14px 28px -12px oklch(0 0 0 / 0.6),
+    0 0 22px -12px oklch(0.545 0.212 26 / 0.55);
+}
+.gk-topbtn:active {
+  transform: translateY(0) scale(0.94);
+  background: color-mix(in oklab, var(--foreground) 20%, transparent);
+}
+
 /* ── library popups · glass panel, both themes ───────────────────
    Mohammad 2026-12-19: the folder/singer popups were designed for
    dark only; in light mode the near-transparent dark-tinted panel
