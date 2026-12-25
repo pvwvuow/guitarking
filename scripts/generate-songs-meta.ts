@@ -98,6 +98,7 @@ export interface SongMeta {
   tempo?: number;
   difficulty: "آسان" | "متوسط" | "سخت";
   dateFa: string;
+  /** derived at load: flagged new AND published <7 days ago (isSongNew) */
   isNew?: boolean;
   poster: string;
   credit?: { name: string };
@@ -109,12 +110,32 @@ type Row = [string, string, string, string[], SongMeta["genre"], string, number,
 
 const ROWS: Row[] = ${JSON.stringify(rows)};
 
+/* NEW badge lifetime (Mohammad 2026-12-25): a song tagged new keeps
+   the badge for 7 calendar days from its GuitarKing publish date
+   (publishedAt, a Tehran date), then the badge and the تازه‌ها
+   category drop it on their own — nobody has to clear isNew by hand.
+   A flagged song with no recorded publish date is not shown as new:
+   every publish must add its seo/song-dates.json entry. */
+export const NEW_BADGE_DAYS = 7;
+const TEHRAN_OFFSET_MS = (3 * 60 + 30) * 60_000;
+const tehranDay = (ms: number) => Math.floor((ms + TEHRAN_OFFSET_MS) / 86_400_000);
+export function isSongNew(
+  song: Pick<SongMeta, "publishedAt">,
+  now: Date = new Date(),
+): boolean {
+  if (!song.publishedAt) return false;
+  const published = Date.parse(song.publishedAt + "T12:00:00+03:30");
+  if (Number.isNaN(published)) return false;
+  const ageDays = tehranDay(now.getTime()) - tehranDay(published);
+  return ageDays >= 0 && ageDays < NEW_BADGE_DAYS;
+}
+
 export const SONGS_META: SongMeta[] = ROWS.map(
   ([slug, title, artist, artists, genre, key, tempo, difficulty, dateFa, isNew, poster, credit, publishedAt]) => ({
     slug, title, artist, artists, genre, key,
     tempo: tempo || undefined,
     difficulty, dateFa,
-    isNew: isNew ? true : undefined,
+    isNew: isNew && isSongNew({ publishedAt: publishedAt || undefined }) ? true : undefined,
     poster,
     credit: credit ? { name: credit } : undefined,
     publishedAt: publishedAt || undefined,
