@@ -875,7 +875,7 @@ export default function Home() {
           dark surface is really behind it — dark theme, desktop singer
           wallpaper, or mobile wallpaper switched on. Light theme with
           wallpaper hidden gets dark icons/logo, always readable. */}
-      <header className={"sticky top-0 z-40 backdrop-blur-md lg:backdrop-blur-xl lg:rounded-t-2xl transition-colors duration-300 " + (headerOnWall ? "bg-black/25 text-white" : "bg-background/70 text-foreground")}
+      <header className={"sticky top-0 z-40 bg-transparent backdrop-blur-md lg:backdrop-blur-xl lg:rounded-t-2xl transition-colors duration-300 " + (headerOnWall ? "text-white" : "text-foreground")}
         style={headerOnWall ? ({ "--foreground": "oklch(0.96 0.004 85)", "--muted-foreground": "oklch(0.88 0.008 85)" } as React.CSSProperties) : undefined}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
           <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0">
