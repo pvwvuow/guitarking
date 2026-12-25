@@ -1,6 +1,8 @@
 node_modules/
 site/
-www/
+www/*
+!www/index.html
+!www/error.html
 *.apk
 *.aab
 *.keystore
