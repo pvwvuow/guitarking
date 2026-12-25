@@ -44,6 +44,12 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const dragRef = useRef<{ startClientY: number; startTop: number; moved: boolean } | null>(null);
   const suppressClickRef = useRef(false);
 
+  // tell the bottom nav when we are docked onto it (merged container)
+  useEffect(() => {
+    const merged = !!song && dock === "bottom" && dragY === null && window.innerWidth < 1024;
+    window.dispatchEvent(new CustomEvent("gk-mini-merged", { detail: merged }));
+  }, [song, dock, dragY]);
+
   // keep the floating bar aligned with the app panel (not the sidebar)
   // and recompute its docked top on resize
   useEffect(() => {
@@ -53,7 +59,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       if (!wrap) return;
       const panel = wrap.parentElement?.getBoundingClientRect();
       const h = wrap.offsetHeight || 56;
-      const bottomGap = window.innerWidth < 1024 ? 70 : 14; // docked: overlaps nav top (16+72) by 18px, merged look
+      const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) : 14; // docked flush on nav: one merged container
       const top =
         dock === "top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
       setBounds({
@@ -77,7 +83,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const clampTop = (y: number) => {
     const h = wrapRef.current?.offsetHeight || 56;
-    const bottomGap = window.innerWidth < 1024 ? 70 : 14;
+    const bottomGap = window.innerWidth < 1024 ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) : 14;
     return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap));
   };
 
@@ -153,15 +159,11 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           if (e.key === "Enter" && e.target === e.currentTarget) openSong();
         }}
         className={
-          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1.5 pe-2 ps-1.5 ring-1 ring-foreground/10 shadow-[0_20px_44px_-14px_rgba(0,0,0,.5),0_4px_14px_-6px_rgba(0,0,0,.28),inset_0_1px_0_rgba(255,255,255,.09),inset_0_-1px_0_rgba(0,0,0,.12)] backdrop-blur-2xl backdrop-saturate-150 transition-[max-width,border-radius] duration-500 sm:gap-3 sm:pe-3 " +
-          (dockedBottom ? "max-w-md rounded-t-[32px] rounded-b-[18px] " : "max-w-5xl rounded-full ") +
+          "gk-mini-pop pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 bg-background/65 py-1.5 pe-2 ps-1.5 shadow-[0_20px_44px_-14px_rgba(0,0,0,.5),0_4px_14px_-6px_rgba(0,0,0,.28),inset_0_1px_0_rgba(255,255,255,.09),inset_0_-1px_0_rgba(0,0,0,.12)] backdrop-blur-2xl backdrop-saturate-150 transition-[max-width,border-radius] duration-500 sm:gap-3 sm:pe-3 " +
+          (dockedBottom ? "max-w-md ring-1 ring-foreground/10 rounded-t-[28px] rounded-b-none border-b border-foreground/10 shadow-[0_-18px_40px_-18px_rgba(0,0,0,.45),inset_0_1px_0_rgba(255,255,255,.09)] " : max-w-5xl ring-1 ring-foreground/10 rounded-full ") +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
-        {dockedBottom && (
-          <span aria-hidden className="pointer-events-none absolute -bottom-[17px] left-1/2 h-[18px] w-28 -translate-x-1/2 bg-background/65 backdrop-blur-2xl backdrop-saturate-150"
-            style={{clipPath:"path('M0 0 H112 L96 18 H16 Z')", WebkitMaskImage:"radial-gradient(circle 18px at 0 18px, transparent 17px, black 18px), radial-gradient(circle 18px at 112px 18px, transparent 17px, black 18px)", WebkitMaskComposite:"source-in", maskComposite:"intersect"}} />
-        )}
         {/* poster with play/pause on it */}
         <button
           type="button"
