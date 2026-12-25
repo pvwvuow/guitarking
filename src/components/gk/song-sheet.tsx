@@ -684,18 +684,26 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
       <img src={(artistProfile(song.artist) ?? artistProfile(primaryArtist(song.artist)))?.background ?? songPoster(song)} alt="" aria-hidden className={(mobileWallpaper?"":"hidden lg:block ")+"pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] opacity-90 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
       <div aria-hidden className={(mobileWallpaper?"":"hidden lg:block ")+"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(64vh+4rem)] min-h-[560px]"} />
       <div className="relative mx-auto w-full max-w-5xl px-4">
+      {/* back */}
+      <nav aria-label={tx(enMode, "مسیر", "Breadcrumb")} className={cn("gk-breadcrumb mt-4 flex flex-wrap items-center gap-2",mobileWallpaper?"text-white/80":"text-muted-foreground lg:text-white/80")}>
+        <ArrowRight className="w-4 h-4 shrink-0" aria-hidden />
+        <button type="button" onClick={onBack} className={cn("transition-colors hover:underline",mobileWallpaper?"hover:text-white":"hover:text-foreground lg:hover:text-white")}>{tx(enMode, "آکوردها", "Chords")}</button>
+        <span aria-hidden className="opacity-50">/</span>
+        <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} className={cn("cursor-grab transition-colors hover:underline",mobileWallpaper?"hover:text-white":"hover:text-foreground lg:hover:text-white")}>{enMode?en.artist:song.artist}</a>
+        <span aria-hidden className="opacity-50">/</span>
+        <span aria-current="page" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className={cn("cursor-grab",mobileWallpaper?"text-white":"text-foreground lg:text-white")}>{enMode?en.title:song.title}</span>
       {/* three-dot menu, top-right of the page on every surface
           (Mohammad 2026-12-25): Share / Edit / Report problem */}
-      <div className="absolute right-4 top-3 z-20" dir={enMode ? "ltr" : "rtl"}>
+      <div className="relative z-20 ms-auto flex shrink-0 items-center" dir={enMode ? "ltr" : "rtl"}>
         <button type="button" onClick={() => setMenuOpen((v) => !v)} aria-haspopup="menu" aria-expanded={menuOpen}
           aria-label={tx(enMode, "گزینه‌های بیشتر", "More options")} title={tx(enMode, "گزینه‌های بیشتر", "More options")}
-          className={"gk-glass flex h-10 w-10 items-center justify-center rounded-full transition hover:scale-105 active:scale-95 " + (mobileWallpaper ? "text-white" : "text-foreground lg:text-white")}>
+          className={"flex h-6 w-6 items-center justify-center transition hover:opacity-70 active:scale-95 " + (mobileWallpaper ? "text-white" : "text-foreground lg:text-white")}>
           <MoreVertical className="h-5 w-5" aria-hidden />
         </button>
         {menuOpen && (
           <>
             <button type="button" aria-hidden tabIndex={-1} onClick={() => setMenuOpen(false)} className="fixed inset-0 z-10 cursor-default" />
-            <div role="menu" className="gk-menu-panel absolute right-0 z-20 mt-2 w-52 overflow-hidden rounded-3xl p-1.5 shadow-[0_24px_48px_-16px_rgba(0,0,0,.55)]">
+            <div role="menu" className="gk-menu-panel absolute end-0 top-full z-20 mt-2 w-52 overflow-hidden rounded-3xl p-1.5 shadow-[0_24px_48px_-16px_rgba(0,0,0,.55)]">
               <button type="button" role="menuitem" onClick={async () => { setMenuOpen(false); const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { throw new Error("no-share"); } } catch (err) { if ((err as Error)?.name === "AbortError") return; try { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } catch {} } }}
                 className="flex w-full items-center gap-2.5 rounded-full px-3.5 py-2.5 text-start text-sm font-bold transition hover:bg-foreground/10">
                 {shared ? <Check className="h-4.5 w-4.5 text-emerald-400" /> : <Share2 className="h-4.5 w-4.5" />}
@@ -715,14 +723,6 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
           </>
         )}
       </div>
-      {/* back */}
-      <nav aria-label={tx(enMode, "مسیر", "Breadcrumb")} className={cn("gk-breadcrumb mt-4 flex flex-wrap items-center gap-2",mobileWallpaper?"text-white/80":"text-muted-foreground lg:text-white/80")}>
-        <ArrowRight className="w-4 h-4 shrink-0" aria-hidden />
-        <button type="button" onClick={onBack} className={cn("transition-colors hover:underline",mobileWallpaper?"hover:text-white":"hover:text-foreground lg:hover:text-white")}>{tx(enMode, "آکوردها", "Chords")}</button>
-        <span aria-hidden className="opacity-50">/</span>
-        <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} className={cn("cursor-grab transition-colors hover:underline",mobileWallpaper?"hover:text-white":"hover:text-foreground lg:hover:text-white")}>{enMode?en.artist:song.artist}</a>
-        <span aria-hidden className="opacity-50">/</span>
-        <span aria-current="page" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className={cn("cursor-grab",mobileWallpaper?"text-white":"text-foreground lg:text-white")}>{enMode?en.title:song.title}</span>
       </nav>
 
       <header className={cn("relative mt-6",mobileWallpaper?"text-white":"text-foreground lg:text-white")}>
