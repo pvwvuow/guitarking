@@ -695,7 +695,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
         {menuOpen && (
           <>
             <button type="button" aria-hidden tabIndex={-1} onClick={() => setMenuOpen(false)} className="fixed inset-0 z-10 cursor-default" />
-            <div role="menu" className="gk-glass absolute right-0 z-20 mt-2 w-52 overflow-hidden rounded-3xl p-1.5 text-foreground shadow-[0_24px_48px_-16px_rgba(0,0,0,.55)]">
+            <div role="menu" className="gk-menu-panel absolute right-0 z-20 mt-2 w-52 overflow-hidden rounded-3xl p-1.5 shadow-[0_24px_48px_-16px_rgba(0,0,0,.55)]">
               <button type="button" role="menuitem" onClick={async () => { setMenuOpen(false); const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { throw new Error("no-share"); } } catch (err) { if ((err as Error)?.name === "AbortError") return; try { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } catch {} } }}
                 className="flex w-full items-center gap-2.5 rounded-full px-3.5 py-2.5 text-start text-sm font-bold transition hover:bg-foreground/10">
                 {shared ? <Check className="h-4.5 w-4.5 text-emerald-400" /> : <Share2 className="h-4.5 w-4.5" />}

@@ -503,6 +503,10 @@ body.gk-dragging .gk-drop-hint{opacity:1}
 /* shell surfaces (theme-aware) */
 .gk-shell{background:var(--gk-shell)}
 .gk-surface{background:var(--gk-surface)}
+/* popup/menu panel: same glass design, but enough theme surface behind
+   text/icons to stay readable over wallpaper, light page and dark page
+   alike (Mohammad 2026-12-25). Design unchanged, contrast fixed. */
+.gk-menu-panel{background:color-mix(in oklab,var(--gk-surface) 92%,transparent);color:var(--foreground);border:1px solid color-mix(in oklab,var(--foreground) 16%,transparent);-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4)}
 .gk-surface-blur{background:color-mix(in oklab,var(--gk-surface) 90%,transparent)}
 /* ambient backdrop behind the transparent header (all pages) */
 .gk-ambient{background:radial-gradient(90% 320px at 50% -60px,oklch(0.545 0.212 26/.34),transparent 70%),linear-gradient(180deg,oklch(0.3 0.1 27/.85),transparent 88%)}
