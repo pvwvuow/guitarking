@@ -1125,8 +1125,8 @@ export default function Home() {
                     <h2 className={(enNames?"font-magazine italic ":"")+"px-1 text-start text-[1.55rem] font-black leading-tight sm:text-5xl"}><button type="button" onClick={()=>openSong(featured.slug)} className="text-start transition hover:text-primary">{enNames?homeEn(featured).title:featured.title}</button></h2>
                     {featuredPick&&<p className="mt-2 px-1 text-[11px] opacity-60">{featuredPick.isCurrentWeek?tx(enNames,`محبوب‌ترین آکورد از میان ${featuredPick.poolSize.toLocaleString("fa-IR")} آهنگ منتشرشده‌ی این هفته`,`Most popular of the ${featuredPick.poolSize} songs published this week`):tx(enNames,"از تازه‌ترین آکوردهای منتشرشده در گیتارکینگ","From the latest chords published on GuitarKing")}</p>}
                     <div className="mt-4 grid grid-cols-2 gap-2 sm:mt-6 sm:flex sm:gap-3">
-                      <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red w-full gap-1.5 whitespace-nowrap px-2 text-[13px] sm:w-auto sm:gap-2 sm:px-5 sm:text-sm"><Play className="h-4 w-4 fill-current"/>{tx(enNames,"باز کردن آکورد","Open chords")}</Button>
-                      <a href="#/chords" className="min-w-0"><Button variant="outline" className="gk-btn w-full whitespace-nowrap px-2 text-[13px] sm:w-auto sm:px-5 sm:text-sm">{tx(enNames,"همه‌ی آکوردها","All chords")}</Button></a>
+                      <Button onClick={()=>openSong(featured.slug)} className="gk-nav-glass w-full gap-1.5 whitespace-nowrap rounded-full px-2 text-[13px] font-black shadow-none sm:w-auto sm:gap-2 sm:px-5 sm:text-sm"><Play className="h-4 w-4 fill-current"/>{tx(enNames,"باز کردن آکورد","Open chords")}</Button>
+                      <a href="#/chords" className="min-w-0"><Button variant="outline" className="gk-nav-glass w-full whitespace-nowrap rounded-full px-2 text-[13px] font-black shadow-none sm:w-auto sm:px-5 sm:text-sm">{tx(enNames,"همه‌ی آکوردها","All chords")}</Button></a>
                     </div>
                   </div>
                 </div>
