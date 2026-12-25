@@ -1359,7 +1359,7 @@ export default function Home() {
               </div>
               <button type="button" onClick={()=>setMoreOpen(false)} aria-label={tx(enNames,"بستن","Close")} className="mb-1 flex h-10 w-10 items-center justify-center rounded-full gk-glass transition active:scale-95"><X className="h-5 w-5" /></button>
             </div>
-            <a href="#/account" onClick={()=>setMoreOpen(false)} className="mt-5 flex items-center gap-3.5 rounded-full gk-glass py-2.5 pe-5 ps-2.5 transition active:scale-[0.99]" style={{boxShadow:"inset 0 1px 0 rgba(255,255,255,.08)"}}>
+            <a href="#/account" onClick={()=>setMoreOpen(false)} className="gk-nav-glass mt-5 flex items-center gap-3.5 rounded-full py-2.5 pe-5 ps-2.5 active:scale-[0.99]">
               <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full gk-glass-on text-primary"><UserRound className="h-6 w-6" /></span>
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-[16px] font-black leading-snug">{tx(enNames,"پنل کاربری","Your account")}</span>
@@ -1367,27 +1367,29 @@ export default function Home() {
               </span>
               <ChevronLeft className="h-5 w-5 shrink-0 text-muted-foreground ltr:rotate-180" />
             </a>
-            <div className="mt-3 grid grid-cols-2 gap-2.5">
+            <div className="mt-3 flex flex-col gap-2.5">
               {[{href:"#/blog",label:"وبلاگ",labelEn:"Blog",sub:"آموزش و نکته‌های گیتار",subEn:"Lessons and tips",Icon:Sparkles},{href:"/contact/",label:"تماس با ما",labelEn:"Contact",sub:"درخواست آکورد و گزارش خطا",subEn:"Requests and corrections",Icon:Mail},{href:"#/about",label:"درباره‌ی گیتارکینگ",labelEn:"About",sub:"گیتارکینگ چیست؟",subEn:"What is GuitarKing?",Icon:Info},{href:"#/privacy",label:"حریم خصوصی",labelEn:"Privacy",sub:"داده‌های تو چطور نگهداری می‌شود",subEn:"How your data is kept",Icon:Shield},...(writerAccess?[{href:"#/writer",label:"پنل نویسندگی",labelEn:"Writer panel",sub:"ویرایش آکوردها",subEn:"Edit chords",Icon:PenLine}]:[])].map(({href,label,labelEn,sub,subEn,Icon})=>(
-                <a key={label} href={href} onClick={()=>setMoreOpen(false)} className="flex min-h-[104px] flex-col justify-between gk-glass rounded-[24px] p-4 transition active:scale-[0.98] active:bg-foreground/[0.08]">
-                  <Icon className="h-[22px] w-[22px] text-primary" strokeWidth={2.1} />
-                  <span>
-                    <span className="block text-[15px] font-black leading-snug">{enNames?labelEn:label}</span>
-                    <span className="mt-0.5 block text-[11.5px] font-bold leading-snug text-muted-foreground">{enNames?subEn:sub}</span>
+                <a key={label} href={href} onClick={()=>setMoreOpen(false)} className="gk-nav-glass flex items-center gap-3.5 rounded-full py-2.5 pe-5 ps-2.5 active:scale-[0.99]">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full gk-glass-on text-primary"><Icon className="h-5 w-5" strokeWidth={2.1} /></span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-[15.5px] font-black leading-snug">{enNames?labelEn:label}</span>
+                    <span className="block truncate text-[12px] font-bold text-muted-foreground">{enNames?subEn:sub}</span>
                   </span>
+                  <ChevronLeft className="h-5 w-5 shrink-0 text-muted-foreground ltr:rotate-180" />
                 </a>
               ))}
-              <a href="https://t.me/gitarking_ir" target="_blank" rel="noopener noreferrer" className={cn("flex min-h-[104px] flex-col justify-between gk-glass-on rounded-[24px] p-4 transition active:scale-[0.98]",writerAccess&&"col-span-2 min-h-[76px] flex-row items-center")}>
-                <Send className="h-[22px] w-[22px] -scale-x-100 text-primary" strokeWidth={2.1} />
-                <span>
-                  <span className="block text-[15px] font-black leading-snug">{tx(enNames,"کانال تلگرام","Telegram channel")}</span>
-                  <span className="mt-0.5 block text-[11.5px] font-bold leading-snug text-muted-foreground" dir="ltr">@gitarking_ir</span>
+              <a href="https://t.me/gitarking_ir" target="_blank" rel="noopener noreferrer" className="gk-nav-glass flex items-center gap-3.5 rounded-full py-2.5 pe-5 ps-2.5 active:scale-[0.99]">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full gk-glass-on text-primary"><Send className="h-5 w-5 -scale-x-100" strokeWidth={2.1} /></span>
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-[15.5px] font-black leading-snug">{tx(enNames,"کانال تلگرام","Telegram channel")}</span>
+                  <span className="block truncate text-[12px] font-bold text-muted-foreground" dir="ltr">@gitarking_ir</span>
                 </span>
+                <ChevronLeft className="h-5 w-5 shrink-0 text-muted-foreground ltr:rotate-180" />
               </a>
             </div>
-            <p className="mb-2 mt-7 px-1 text-[12px] font-black tracking-wide text-muted-foreground">{tx(enNames,"تنظیمات","Settings")}</p>
-            <div className="gk-glass overflow-hidden rounded-[24px]">
-              <div className="flex items-center gap-3.5 px-4 py-3.5">
+            <p className="mb-2.5 mt-7 px-2 text-[12px] font-black tracking-wide text-muted-foreground">{tx(enNames,"تنظیمات","Settings")}</p>
+            <div className="flex flex-col gap-2.5">
+              <div className="gk-nav-glass flex items-center gap-3 rounded-full py-2 pe-2 ps-3">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center gk-glass rounded-full">{theme==="dark"?<Moon className="h-[18px] w-[18px]" />:<Sun className="h-[18px] w-[18px]" />}</span>
                 <span className="flex-1 text-[15px] font-black">{tx(enNames,"ظاهر","Appearance")}</span>
                 <span className="flex gk-glass rounded-full p-1">
@@ -1395,7 +1397,7 @@ export default function Home() {
                   <button type="button" onClick={()=>{if(theme!=="light")toggleTheme();}} aria-pressed={theme==="light"} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",theme==="light"?"gk-glass-on":"text-muted-foreground")}>{tx(enNames,"روشن","Light")}</button>
                 </span>
               </div>
-              <div className="flex items-center gap-3.5 border-t border-foreground/[0.07] px-4 py-3.5">
+              <div className="gk-nav-glass flex items-center gap-3 rounded-full py-2 pe-2 ps-3">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center gk-glass rounded-full text-[12px] font-black">{enNames?"EN":"فا"}</span>
                 <span className="flex-1 text-[15px] font-black">{tx(enNames,"اسم خواننده‌ها","Artist names")}</span>
                 <span className="flex gk-glass rounded-full p-1">
@@ -1403,9 +1405,9 @@ export default function Home() {
                   <button type="button" onClick={()=>setEnNames(true)} aria-pressed={enNames} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",enNames?"gk-glass-on":"text-muted-foreground")}>EN</button>
                 </span>
               </div>
-              <div className="flex items-center gap-3.5 border-t border-foreground/[0.07] px-4 py-3.5">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center gk-glass rounded-full text-[12px] font-black">{mobileWallpaper?"روشن":"خاموش"}</span>
-                <span className="flex-1 text-[15px] font-black">{tx(enNames,"پس‌زمینه خواننده در موبایل","Singer background on mobile")}</span>
+              <div className="gk-nav-glass flex items-center gap-3 rounded-full py-2 pe-2 ps-3">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center gk-glass rounded-full text-[11px] font-black">{mobileWallpaper?"روشن":"خاموش"}</span>
+                <span className="min-w-0 flex-1 text-[14px] font-black leading-snug">{tx(enNames,"پس‌زمینه خواننده در موبایل","Singer background on mobile")}</span>
                 <span className="flex gk-glass rounded-full p-1">
                   <button type="button" onClick={()=>setMobileWallpaper(false)} aria-pressed={!mobileWallpaper} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",!mobileWallpaper?"gk-glass-on":"text-muted-foreground")}>{tx(enNames,"خاموش","Off")}</button>
                   <button type="button" onClick={()=>setMobileWallpaper(true)} aria-pressed={mobileWallpaper} className={cn("rounded-full px-3.5 py-1.5 text-[13px] font-black transition",mobileWallpaper?"gk-glass-on":"text-muted-foreground")}>{tx(enNames,"روشن","On")}</button>
