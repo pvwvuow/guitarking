@@ -1,8 +1,17 @@
 package ir.gitarking.app;
 
+import android.graphics.Color;
+import android.graphics.drawable.ColorDrawable;
 import android.os.Bundle;
+import android.view.View;
+import android.view.Window;
 import android.webkit.WebView;
 import androidx.activity.OnBackPressedCallback;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 import com.getcapacitor.BridgeActivity;
 import com.getcapacitor.WebViewListener;
 import java.io.BufferedReader;
@@ -24,6 +33,7 @@ public class MainActivity extends BridgeActivity {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        setupSystemBars();
         appModeJs = readAsset("app-mode.js");
 
         getBridge().addWebViewListener(new WebViewListener() {
@@ -49,6 +59,36 @@ public class MainActivity extends BridgeActivity {
                     });
             }
         });
+    }
+
+    /**
+     * Clean native system bars (Mohammad 2026-12-25: the phone status bar
+     * overlapped/mixed with the app page). Capacitor overlays the WebView
+     * under the status bar by default and Android 15 enforces edge-to-edge,
+     * so: draw edge-to-edge, paint both bars brand black with light icons,
+     * and pad the content by the system-bar insets so the web page always
+     * starts below the status bar and ends above the navigation bar.
+     * Light mode recolours the status bar via the StatusBar plugin from
+     * app-mode.js; the insets keep the layout overlap-free either way.
+     */
+    private void setupSystemBars() {
+        Window window = getWindow();
+        int brandBlack = Color.rgb(10, 10, 10); // #0a0a0a
+        window.setBackgroundDrawable(new ColorDrawable(brandBlack));
+        window.setStatusBarColor(brandBlack);
+        window.setNavigationBarColor(brandBlack);
+        WindowInsetsControllerCompat controller =
+            WindowCompat.getInsetsController(window, window.getDecorView());
+        controller.setAppearanceLightStatusBars(false);     // light icons on black
+        controller.setAppearanceLightNavigationBars(false);
+        WindowCompat.setDecorFitsSystemWindows(window, false);
+        View content = findViewById(android.R.id.content);
+        ViewCompat.setOnApplyWindowInsetsListener(content, (view, windowInsets) -> {
+            Insets bars = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars());
+            view.setPadding(bars.left, bars.top, bars.right, bars.bottom);
+            return WindowInsetsCompat.CONSUMED;
+        });
+        ViewCompat.requestApplyInsets(content);
     }
 
     private String readAsset(String name) {

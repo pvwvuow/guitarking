@@ -4,6 +4,21 @@
 (function () {
   if (window.__gkAppMode) return;
   window.__gkAppMode = true;
+
+  /* Status bar follows the site theme: dark bar + light icons in dark
+     mode, white bar + dark icons in light mode. Native insets keep the
+     web content below the status bar, so it never overlaps the page. */
+  function syncStatusBar() {
+    try {
+      var sb = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.StatusBar;
+      if (!sb) return;
+      var light = document.documentElement.classList.contains('light');
+      if (sb.setStyle) sb.setStyle({ style: light ? 'LIGHT' : 'DARK' });
+      if (sb.setBackgroundColor) sb.setBackgroundColor({ color: light ? '#ffffff' : '#0a0a0a' });
+    } catch (e) {}
+  }
+  syncStatusBar();
+  new MutationObserver(syncStatusBar).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   var writerAccess = false;
 
   function el(tag, css, text) {
