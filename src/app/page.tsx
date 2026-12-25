@@ -359,7 +359,13 @@ export default function Home() {
       const isSong=view?.startsWith("song:"), isArtist=view?.startsWith("artist:");
       if(!isSong&&!isArtist){setHeaderOnWall(false);return;}
       const desktop=window.innerWidth>=1024;
-      if(!desktop&&!mobileWallpaper){setHeaderOnWall(false);return;}
+      /* Artist hero is ALWAYS a dark wallpaper/gradient (the mobile
+         wallpaper setting only hides the SONG page wallpaper), so the
+         header over it must be white even on mobile with that setting
+         off — otherwise logo/icons are dark-on-dark (Mohammad
+         2026-12-25 artist screenshot). Song page: only when its
+         wallpaper is actually shown. */
+      if(isSong&&!desktop&&!mobileWallpaper){setHeaderOnWall(false);return;}
       const wallH=isArtist?Math.max(window.innerHeight*0.96,740):Math.max(window.innerHeight*0.64,560);
       setHeaderOnWall(window.scrollY<wallH-300);
     };
