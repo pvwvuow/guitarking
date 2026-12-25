@@ -475,7 +475,7 @@ for (const [oldSlug, singer] of Object.entries(LEGACY_COMBINED_ARTIST_SLUGS)) {
 /* ---- Genre category pages (دسته‌بندی‌ها) + sources page ---- */
 const GENRE_SLUGS: Record<string,string> = {"پاپ":"pop","فولک":"folk","راک":"rock","سنتی، تلفیقی":"traditional","سنتی":"traditional","تلفیقی":"fusion"};
 const genreMap = new Map<string, SongEntry[]>();
-for (const s of SONGS) for (const g of String(s.genre).split("،").map(x=>x.trim()).filter(Boolean)) {
+for (const s of SONGS) { const g = String(s.genre).trim(); if (!g) continue;
   if (!genreMap.has(g)) genreMap.set(g, []); genreMap.get(g)!.push(s);
 }
 const genreSlug = (g:string)=>GENRE_SLUGS[g] ?? slugify(g);
@@ -518,6 +518,36 @@ const genreSlug = (g:string)=>GENRE_SLUGS[g] ?? slugify(g);
           logo: `${BASE}/emblem.png`, sameAs: ["https://t.me/gitarking_ir"],
           contactPoint: { "@type": "ContactPoint", contactType: "customer support", url: "https://t.me/gitarking_ir", availableLanguage: ["fa", "en"] } } } }));
     sitemap.push(`${BASE}/${slug}/`);
+  }
+}
+
+/* Guessable alias URLs (audit 2026-12-25): /blog/, /genre/<slug>/ and
+   friends must not 404 — alias pages redirect into the app view with
+   the filter preserved. Not in the sitemap (canonical is the target). */
+{
+  const aliases: [string, string, string][] = [
+    ["blog", "#/blog", "وبلاگ گیتارکینگ"],
+    ["genre/pop", "#/chords?cat=pop", "آکورد آهنگ‌های پاپ"],
+    ["genre/folk", "#/chords?cat=folk", "آکورد آهنگ‌های فولک"],
+    ["genre/rock", "#/chords?cat=rock", "آکورد آهنگ‌های راک"],
+    ["genre/traditional", "#/chords?cat=traditional", "آکورد آهنگ‌های سنتی، تلفیقی"],
+    ["genre/fusion", "#/chords?cat=traditional", "آکورد آهنگ‌های سنتی، تلفیقی"],
+    ["tuner", "#/tuner", "تیونر آنلاین گیتار"],
+    ["library", "#/library", "کتابخانه‌ی تو"],
+    ["search", "#/search", "جستجوی آکورد"],
+    ["chords", "#/chords", "همه‌ی آکوردها"],
+  ];
+  for (const [slug, target, label] of aliases) {
+    mkdirSync(join(OUT, slug), { recursive: true });
+    writeFileSync(join(OUT, slug, "index.html"), page({
+      title: `${label} | گیتارکینگ`,
+      desc: `${label} در گیتارکینگ — آکورد گیتار آهنگ‌های فارسی با تغییر گام و پخش همزمان.`,
+      canonical: `${BASE}/${slug}/`,
+      body: `<h1>${label}</h1><p><a href="${BASE}/${target}">باز کردن در گیتارکینگ</a></p>`,
+      appRedirect: target, appLabel: "در حال باز کردن گیتارکینگ…",
+      keywords: "گیتارکینگ، آکورد گیتار آهنگ فارسی",
+      jsonld: { "@context": "https://schema.org", "@type": "WebPage", name: label, url: `${BASE}/${slug}/`, inLanguage: "fa-IR" },
+    }));
   }
 }
 
@@ -664,7 +694,7 @@ ${aiLinks}
   /* security.txt (RFC 9116): no personal email is published. */
   mkdirSync(join(OUT, ".well-known"), { recursive: true });
   writeFileSync(join(OUT, ".well-known", "security.txt"),
-    `Contact: https://github.com/pvwvuow/guitarking/issues\nPreferred-Languages: fa, en\nCanonical: ${BASE}/.well-known/security.txt\nExpires: 2027-12-22T00:00:00.000Z\n`);
+    `Contact: https://gitarking.ir/contact/\nPreferred-Languages: fa, en\nCanonical: ${BASE}/.well-known/security.txt\nExpires: 2027-12-22T00:00:00.000Z\n`);
 }
 
 /* Honest lastmod: only URLs with a known significant-change

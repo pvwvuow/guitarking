@@ -120,6 +120,7 @@ export function ArtistsSidebar({
   groups: ReturnType<typeof groupByArtist>;
 }) {
   const enMode = useEnNames();
+  const [shownArtists, setShownArtists] = useState(24);
   return (
     <nav
       aria-label={tx(enMode, "فهرست خواننده‌ها", "Artists index")}
@@ -137,7 +138,7 @@ export function ArtistsSidebar({
 
       {/* one simple column · names only */}
       <ul className="mt-3 grid max-h-64 grid-cols-2 gap-x-4 overflow-y-auto overscroll-contain border-t border-border/60 ps-1 lg:mt-4 lg:block lg:max-h-none lg:overflow-visible lg:divide-y lg:divide-border/60 lg:ps-0">
-        {groups.map((g) => (
+        {groups.slice(0, shownArtists).map((g) => (
           <li key={g.name}>
             <a
               href={`#/artist/${encodeURIComponent(g.name)}`}
@@ -160,6 +161,11 @@ export function ArtistsSidebar({
             </a>
           </li>
         ))}
+      {groups.length > shownArtists && (
+        <button type="button" onClick={() => setShownArtists((n) => n + 48)} className="mt-3 text-sm font-bold text-muted-foreground transition hover:text-primary hover:underline">
+          {tx(enMode, `نمایش خواننده‌های بیشتر (${groups.length - shownArtists} تای دیگه)`, `Show more singers (${groups.length - shownArtists} more)`)}
+        </button>
+      )}
       </ul>
     </nav>
   );

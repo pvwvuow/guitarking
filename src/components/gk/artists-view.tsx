@@ -23,6 +23,8 @@ export function ArtistView({
   onOpenKey,
   followed = false,
   onToggleFollow,
+  likes = [],
+  onLike,
 }: {
   group: ArtistGroup;
   onOpenSong: (slug: string) => void;
@@ -31,6 +33,8 @@ export function ArtistView({
   /** singer is in the user's library (followed artists) */
   followed?: boolean;
   onToggleFollow?: (name: string) => void;
+  likes?: string[];
+  onLike?: (slug: string) => void;
 }) {
   const profile = artistProfile(group.name);
   const enMode = useEnNames();
@@ -125,6 +129,8 @@ export function ArtistView({
             song={song}
             delay={i * 0.05}
             onOpen={() => onOpenSong(song.slug)}
+            liked={likes.includes(song.slug)}
+            onLike={onLike ? () => onLike(song.slug) : undefined}
             onOpenArtist={(name) => { goArtist(name); }}
           />
         ))}

@@ -32,6 +32,7 @@ import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 import { EmptyState } from "./state-view";
+import { songUrl } from "@/lib/nav";
 
 const normQ = (v: string) =>
   v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/آ/g, "ا")
@@ -70,7 +71,7 @@ const FILTER_EN: Record<string, string> = { "همه": "All", "پلی‌لیست�
 export function LibraryView(p: LibraryViewProps) {
   const enMode = useEnNames();
   const [query, setQuery] = useState("");
-  const [allShown, setAllShown] = useState(24);
+  const [allShown, setAllShown] = useState(0);
   const [dialog, setDialog] = useState<null | "folder" | "artist">(null);
   const [toast, setToast] = useState("");
   const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -280,8 +281,13 @@ export function LibraryView(p: LibraryViewProps) {
       {/* all songs, add-to-folder from here */}
       {showSongs && (
         <div className="mt-8">
-          <h2 className="mb-2 text-xl font-black">{tx(enMode, "همه‌ی آکوردها", "All Chords")}</h2>
-          <SongList list={songsShown.slice(0, allShown)} empty={tx(enMode, "چیزی پیدا نشد.", "Nothing found.")} {...p} showToast={showToast} />
+          <div className="mb-2 flex items-center justify-between gap-3">
+            <h2 className="text-xl font-black">{tx(enMode, "همه‌ی آکوردها", "All Chords")}</h2>
+            <button type="button" aria-expanded={allShown>0||!!q} onClick={() => setAllShown((n) => n>0?0:24)} className="shrink-0 text-sm font-bold text-muted-foreground transition hover:text-primary hover:underline">
+              {allShown>0?tx(enMode,"بستن فهرست","Close list"):tx(enMode,`نمایش همه‌ی ${p.songs.length} آکورد`,`Show all ${p.songs.length} chords`)}
+            </button>
+          </div>
+          {(allShown>0||!!q)&&<SongList list={songsShown.slice(0, q?Math.max(allShown,24):allShown)} empty={tx(enMode, "چیزی پیدا نشد.", "Nothing found.")} {...p} showToast={showToast} />}
           {songsShown.length > allShown && (
             <div className="mt-6 text-center">
               <button type="button" onClick={() => setAllShown((n) => n + 48)} className="gk-btn gk-btn-red px-6 py-2.5 text-sm font-bold">
@@ -577,14 +583,20 @@ function LibSongRow({
 }) {
   const enMode = useEnNames(); const en = enMode ? homeEn(song) : null;
   const [menu, setMenu] = useState(false);
+  useEffect(() => {
+    if (!menu) return;
+    const onEsc = (e: KeyboardEvent) => { if (e.key === "Escape") setMenu(false); };
+    window.addEventListener("keydown", onEsc);
+    return () => window.removeEventListener("keydown", onEsc);
+  }, [menu]);
   return (
     <div className="group relative flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
-      <button onClick={onOpen} aria-label={enMode ? `Open the ${homeEn(song).title} chord sheet` : `باز کردن آکورد ${song.title}`} className="relative shrink-0">
+      <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} aria-label={enMode ? `Open the ${homeEn(song).title} chord sheet` : `باز کردن آکورد ${song.title}`} className="relative shrink-0">
         <img src={songPoster(song)} alt="" loading="lazy" decoding="async" className="h-12 w-12 rounded object-cover" />
-      </button>
+      </a>
       <span className="min-w-0 flex-1 text-start">
         <button type="button" onClick={() => onOpenArtist ? onOpenArtist(primaryArtist(song.artist)) : (window.location.hash = `#/artist/${encodeURIComponent(primaryArtist(song.artist))}`)} className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</button>
-        <button type="button" onClick={onOpen} className={(enMode?"font-magazine ":"")+"block max-w-full truncate text-start font-bold transition hover:text-primary"}>{enMode?homeEn(song).title:song.title}</button>
+        <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} className={(enMode?"font-magazine ":"")+"block max-w-full truncate text-start font-bold transition hover:text-primary"}>{enMode?homeEn(song).title:song.title}</a>
       </span>
       <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">
         {song.key}
@@ -595,7 +607,7 @@ function LibSongRow({
         aria-pressed={liked}
         className="flex h-11 w-11 items-center justify-center"
       >
-        <Heart className={cn("h-5 w-5", liked ? "fill-primary text-primary" : "text-muted-foreground opacity-0 group-hover:opacity-100")} />
+        <Heart className={cn("h-5 w-5", liked ? "fill-primary text-primary" : "text-muted-foreground opacity-45 group-hover:opacity-100 group-focus-within:opacity-100")} />
       </button>
       {onRemove && (
         <button
@@ -664,6 +676,12 @@ function FolderRow({
 }) {
   const enMode = useEnNames();
   const [menu, setMenu] = useState(false);
+  useEffect(() => {
+    if (!menu) return;
+    const onEsc = (e: KeyboardEvent) => { if (e.key === "Escape") setMenu(false); };
+    window.addEventListener("keydown", onEsc);
+    return () => window.removeEventListener("keydown", onEsc);
+  }, [menu]);
   const [renaming, setRenaming] = useState(false);
   const [name, setName] = useState(folder.name);
   return (

@@ -237,11 +237,25 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
   const enMode = useEnNames(); const en = homeEn(song);
   const mobileWallpaper = useMobileWallpaper();
   const num = (n: number) => (enMode ? String(n) : faNum(n));
-  const [semi, setSemi] = useState(0);
+  const [semi, setSemi] = useState(() => {
+    try {
+      const q = window.location.search.slice(1) || window.location.hash.split("?")[1] || "";
+      const tr = Number(new URLSearchParams(q).get("transpose"));
+      return Number.isFinite(tr) ? Math.max(-6, Math.min(6, Math.trunc(tr))) : 0;
+    } catch { return 0; }
+  });
   const [exporting, setExporting] = useState(false);
   const [exportErr, setExportErr] = useState(false);
   const [shared, setShared] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onEsc = (e: KeyboardEvent) => {
+      if (e.key === "Escape") { setMenuOpen(false); document.getElementById("gk-song-menu-btn")?.focus(); }
+    };
+    window.addEventListener("keydown", onEsc);
+    return () => window.removeEventListener("keydown", onEsc);
+  }, [menuOpen]);
   const [folded, setFolded] = useState(true);
   const [follow, setFollow] = useState(true);
   const [syncOffset, setSyncOffset] = useState(0);
@@ -372,20 +386,21 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
     const onKey = (e: KeyboardEvent) => {
       const el = e.target as HTMLElement;
       if (el.closest("input,textarea,select,[contenteditable]")) return;
+      if (menuOpen || editing || document.querySelector('[role="dialog"][aria-modal="true"]')) return;
       /* Space/arrows belong to the focused control (button/slider) */
       if (el.closest("button,a,[role='slider']") && ["Space","ArrowRight","ArrowLeft","ArrowUp","ArrowDown"].includes(e.code)) return;
       if (e.metaKey || e.ctrlKey || e.altKey) return;
-      if ((e.code === "Space" || e.key.toLowerCase() === "k") && song.audio) { e.preventDefault(); toggle(); }
-      else if (e.key === "ArrowRight") { e.preventDefault(); seek(clock + 5); }
-      else if (e.key === "ArrowLeft") { e.preventDefault(); seek(clock - 5); }
-      else if (e.key.toLowerCase() === "l") seek(clock + 10);
-      else if (e.key.toLowerCase() === "j") seek(clock - 10);
-      else if (e.key === "ArrowUp") { e.preventDefault(); changeVolume(volume + 0.1); }
-      else if (e.key === "ArrowDown") { e.preventDefault(); changeVolume(volume - 0.1); }
-      else if (e.key.toLowerCase() === "m") playerToggleMute();
-      else if (e.key === "+" || e.key === "=") setSemi(v => Math.min(v + 1, 6));
-      else if (e.key === "-" || e.key === "_") setSemi(v => Math.max(v - 1, -6));
-      else if (e.key === "0") setSemi(0);
+      if ((e.code === "Space" || e.code === "KeyK") && song.audio) { e.preventDefault(); toggle(); }
+      else if (e.code === "ArrowRight") { e.preventDefault(); seek(clock + 5); }
+      else if (e.code === "ArrowLeft") { e.preventDefault(); seek(clock - 5); }
+      else if (e.code === "KeyL") seek(clock + 10);
+      else if (e.code === "KeyJ") seek(clock - 10);
+      else if (e.code === "ArrowUp") { e.preventDefault(); changeVolume(volume + 0.1); }
+      else if (e.code === "ArrowDown") { e.preventDefault(); changeVolume(volume - 0.1); }
+      else if (e.code === "KeyM") playerToggleMute();
+      else if (e.code === "Equal" || e.code === "NumpadAdd") setSemi(v => Math.min(v + 1, 6));
+      else if (e.code === "Minus" || e.code === "NumpadSubtract") setSemi(v => Math.max(v - 1, -6));
+      else if (e.code === "Digit0" || e.code === "Numpad0") setSemi(0);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -615,7 +630,6 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
     const params = new URLSearchParams(q);
     const tr = Number(params.get("transpose"));
     const semi0 = Number.isFinite(tr) ? Math.max(-6, Math.min(6, Math.trunc(tr))) : 0;
-    if (params.has("transpose")) setSemi(semi0);
     if (params.get("sheet") === "1" && !autoSheetRef.current) {
       autoSheetRef.current = true;
       setExporting(true);
@@ -695,7 +709,8 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
       {/* three-dot menu, top-right of the page on every surface
           (Mohammad 2026-12-25): Share / Edit / Report problem */}
       <div className="relative z-20 ms-auto flex shrink-0 items-center" dir={enMode ? "ltr" : "rtl"}>
-        <button type="button" onClick={() => setMenuOpen((v) => !v)} aria-haspopup="menu" aria-expanded={menuOpen}
+        <button type="button" id="gk-song-menu-btn" onClick={() => setMenuOpen((v) => !v)} aria-haspopup="menu" aria-expanded={menuOpen}
+          onKeyDown={(e) => { if (e.key === "Escape" && menuOpen) { setMenuOpen(false); } }}
           aria-label={tx(enMode, "گزینه‌های بیشتر", "More options")} title={tx(enMode, "گزینه‌های بیشتر", "More options")}
           className={"flex h-6 w-6 items-center justify-center transition hover:opacity-70 active:scale-95 " + (mobileWallpaper ? "text-white" : "text-foreground lg:text-white")}>
           <MoreVertical className="h-5 w-5" aria-hidden />
@@ -704,7 +719,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
           <>
             <button type="button" aria-hidden tabIndex={-1} onClick={() => setMenuOpen(false)} className="fixed inset-0 z-10 cursor-default" />
             <div role="menu" className="gk-menu-panel absolute end-0 top-full z-20 mt-2 w-52 overflow-hidden rounded-3xl p-1.5 shadow-[0_24px_48px_-16px_rgba(0,0,0,.55)]">
-              <button type="button" role="menuitem" onClick={async () => { setMenuOpen(false); const url = window.location.href; try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { throw new Error("no-share"); } } catch (err) { if ((err as Error)?.name === "AbortError") return; try { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } catch {} } }}
+              <button type="button" role="menuitem" onClick={async () => { setMenuOpen(false); const url = (() => { const u = new URL(window.location.href); if (semi !== 0) u.searchParams.set("transpose", String(semi)); else u.searchParams.delete("transpose"); return u.toString(); })(); try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { throw new Error("no-share"); } } catch (err) { if ((err as Error)?.name === "AbortError") return; try { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } catch {} } }}
                 className="flex w-full items-center gap-2.5 rounded-full px-3.5 py-2.5 text-start text-sm font-bold transition hover:bg-foreground/10">
                 {shared ? <Check className="h-4.5 w-4.5 gk-ok" /> : <Share2 className="h-4.5 w-4.5" />}
                 {shared ? tx(enMode, "لینک کپی شد", "Link copied") : tx(enMode, "اشتراک‌گذاری", "Share")}
@@ -759,11 +774,11 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                 {exporting ? tx(enMode, "در حال ساخت…", "Making…") : <><span className="sm:hidden">{tx(enMode, "دانلود عکس", "Download")}</span><span className="hidden sm:inline">{tx(enMode, "دانلود عکس آکورد", "Download chord image")}</span></>}
               </button>
               {song.audio && <button type="button" onClick={playerCycleRate} aria-label={tx(enMode, "سرعت پخش", "Playback speed")} title={tx(enMode, "سرعت پخش برای تمرین", "Playback speed for practice")} className="chord-latin flex h-10 min-w-11 items-center justify-center rounded-full px-1 text-sm font-black transition-colors">{player.rate}×</button>}
-              {onLike && <button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} title={tx(enMode, "پسندیدن", "Like")} onClick={onLike} className="flex h-10 w-10 items-center justify-center rounded-full transition-colors"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
+              {onLike && <button type="button" aria-pressed={!!liked} aria-label={liked ? tx(enMode, `حذف ${song.title} از پسندیده‌ها`, `Remove ${en.title} from liked songs`) : tx(enMode, `پسندیدن ${song.title}`, `Like ${en.title}`)} title={liked ? tx(enMode, "پسندیدی", "Liked") : tx(enMode, "پسندیدن", "Like")} onClick={(e) => { onLike(); if (e.detail > 0) e.currentTarget.blur(); }} className="flex h-10 w-10 items-center justify-center rounded-full transition-colors"><Heart className={cn("h-5 w-5", liked && "fill-primary text-primary")} /></button>}
               <div className="flex h-10 items-center gap-0.5 gk-action-divider border-s ps-1.5" title={tx(enMode, "تغییر گام (+ / −)", "Transpose (+ / −)")}>
-                <button type="button" aria-label={tx(enMode, "نیم‌پرده پایین", "Half step down")} onClick={() => setSemi((v) => Math.max(v - 1, -6))} className="flex h-8 w-8 items-center justify-center rounded-full opacity-80 transition hover:opacity-100"><Minus className="h-4 w-4" /></button>
-                <button type="button" onClick={() => setSemi(0)} title={tx(enMode, "گام اصلی (0)", "Original key (0)")} className="chord-latin min-w-9 text-center sm:min-w-11 text-base font-black">{currentKey}</button>
-                <button type="button" aria-label={tx(enMode, "نیم‌پرده بالا", "Half step up")} onClick={() => setSemi((v) => Math.min(v + 1, 6))} className="flex h-8 w-8 items-center justify-center rounded-full opacity-80 transition hover:opacity-100"><Plus className="h-4 w-4" /></button>
+                <button type="button" disabled={semi <= -6} aria-label={tx(enMode, `نیم‌پرده پایین، گام فعلی ${currentKey}`, `Half step down, current key ${currentKey}`)} onClick={(e) => { setSemi((v) => Math.max(v - 1, -6)); if (e.detail > 0) e.currentTarget.blur(); }} className="flex h-8 w-8 items-center justify-center rounded-full opacity-80 transition hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-current disabled:opacity-30"><Minus className="h-4 w-4" /></button>
+                <button type="button" onClick={(e) => { setSemi(0); if (e.detail > 0) e.currentTarget.blur(); }} aria-label={tx(enMode, `گام فعلی ${currentKey}، برگشت به گام اصلی ${song.key}`, `Current key ${currentKey}, reset to original key ${song.key}`)} title={tx(enMode, "گام اصلی (0)", "Original key (0)")} className="chord-latin min-w-9 text-center sm:min-w-11 text-base font-black rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-current"><span aria-live="polite">{currentKey}</span></button>
+                <button type="button" disabled={semi >= 6} aria-label={tx(enMode, `نیم‌پرده بالا، گام فعلی ${currentKey}`, `Half step up, current key ${currentKey}`)} onClick={(e) => { setSemi((v) => Math.min(v + 1, 6)); if (e.detail > 0) e.currentTarget.blur(); }} className="flex h-8 w-8 items-center justify-center rounded-full opacity-80 transition hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-current disabled:opacity-30"><Plus className="h-4 w-4" /></button>
               </div>
             </div>
       </header>

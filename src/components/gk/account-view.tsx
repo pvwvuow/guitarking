@@ -59,7 +59,17 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
       if (localStorage.getItem("gk-token")) { try { setCloudUser(await gkAuth.me()); } catch {} }
     }).catch(()=>setMsg(tx(enMode,"لینک تأیید معتبر نیست یا منقضی شده؛ از حسابت دوباره بفرست","Verification link is invalid or expired; resend it from your account")));
   },[]);
-  const syncDown = async () => { try { const d:any = await gkAuth.pull(); if (d && d.app==="guitarking") { importUserData(JSON.stringify(d)); } } catch {} };
+  const syncDown = async () => { try { const d:any = await gkAuth.pull(); if (d && d.app==="guitarking") {
+      const arr=(k:string)=>{try{const v=JSON.parse(localStorage.getItem(k)||"[]");return Array.isArray(v)?v:[];}catch{return[];}};
+      for (const k of ["gk-likes","gk-recent","gk-followed-artists"]) {
+        const local=arr(k), cloud=Array.isArray(d[k])?d[k]:[];
+        d[k]=[...new Set([...local,...cloud])];
+      }
+      const localFolders=arr("gk-folders"), cloudFolders=Array.isArray(d["gk-folders"])?d["gk-folders"]:[];
+      const byId=new Map(cloudFolders.map((f:any)=>[f.id,f]));
+      for (const f of localFolders) if (!byId.has(f.id)) byId.set(f.id,f);
+      d["gk-folders"]=[...byId.values()];
+      importUserData(JSON.stringify(d)); } } catch {} };
   const syncUp = async () => { try { await gkAuth.push(JSON.parse(exportUserData())); } catch {} };
   const errMsg = (e:any) =>
     e.message==="email_exists"?tx(enMode,"این ایمیل قبلاً ثبت شده؛ وارد شو","Email already registered; sign in")
@@ -68,7 +78,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
     :e.message==="rate_limited"?tx(enMode,"تلاش‌ها زیاد شد؛ کمی بعد دوباره بیا","Too many attempts; try again later")
     :e.message==="invalid_token"?tx(enMode,"لینک معتبر نیست یا منقضی شده؛ دوباره درخواست بده","Link is invalid or expired; request a new one")
     :tx(enMode,"خطا؛ رمز حداقل ۸ حرف و ایمیل درست باشد","Error; password at least 8 chars, valid email");
-  const doAuth = async () => { setBusy(true); setMsg("");
+  const doAuth = async () => { if (busy) return; setBusy(true); setMsg("");
     try {
       if (mode==="forgot") {
         const d:any = await gkAuth.forgotPassword(email.trim(), captchaToken);
@@ -81,7 +91,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
         setMsg(tx(enMode,"رمز تازه ساخته شد ✓ با رمز جدید وارد شو","New password set ✓ sign in with it"));
       } else if (mode==="register") {
         const r = await gkAuth.register(name.trim(), email.trim(), password, captchaToken);
-        setCloudUser(r.user); setName(r.user.name); setEmail(r.user.email);
+        setCloudUser(r.user); setName(r.user.name); setEmail(r.user.email); setPassword(""); setShowPw(false);
         saveProfile({name:r.user.name,email:r.user.email,createdAt:Date.now()});
         await syncUp();
         setMsg(r.verificationEmailSent
@@ -89,7 +99,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
           : tx(enMode,"حسابت ساخته شد ✓ ارسال ایمیل هنوز فعال نیست، تأیید ایمیل بعداً انجام می‌شود","Account created ✓ email sending is not enabled yet, verification comes later"));
       } else {
         const u = await gkAuth.login(email.trim(), password, captchaToken);
-        setCloudUser(u); setName(u.name); setEmail(u.email);
+        setCloudUser(u); setName(u.name); setEmail(u.email); setPassword(""); setShowPw(false);
         saveProfile({name:u.name,email:u.email,createdAt:Date.now()});
         await syncDown();
         setMsg(tx(enMode,"وارد حسابت شدی ✓ داده‌ها همگام شد","Signed in ✓ data synced")); setTimeout(()=>location.reload(),900);
@@ -103,7 +113,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
         :tx(enMode,"ارسال ایمیل هنوز روی گیتارکینگ فعال نیست","Email sending is not enabled on GuitarKing yet"));
     } catch(e:any){ setMsg(errMsg(e)); }
     setBusy(false); };
-  const doLogout = async () => { await syncUp(); await gkAuth.logout(); setCloudUser(null); setMsg(tx(enMode,"خارج شدی","Signed out")); };
+  const doLogout = async () => { await syncUp(); await gkAuth.logout(); setCloudUser(null); setPassword(""); setShowPw(false); setMsg(tx(enMode,"خارج شدی","Signed out")); };
   useEffect(() => { const check=()=>setWriterAccess(hasWriterAccess());
     window.addEventListener("gk-writer-change",check);
     if(localStorage.getItem("gk-token")) verifyCloudWriter().then(check).catch(()=>{});
@@ -152,7 +162,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
             <nav className="flex shrink-0 items-center gap-5" role="tablist">
               {(["login","register"] as const).map(m=>(
                 <button key={m} type="button" role="tab" aria-selected={mode===m} aria-pressed={mode===m}
-                  onClick={()=>setMode(m)} className={`${nav} ${mode===m?"text-primary":"text-muted-foreground"}`}>
+                  onClick={()=>{setMode(m);setPassword("");setShowPw(false);}} className={`${nav} ${mode===m?"text-primary":"text-muted-foreground"}`}>
                   {m==="login"?tx(enMode,"ورود","Sign in"):tx(enMode,"ثبت‌نام","Register")}
                 </button>))}
             </nav>
@@ -166,9 +176,9 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
               <input aria-label={tx(enMode,"ایمیل","Email")} value={email} onChange={e=>setEmail(e.target.value)} type="email" dir="ltr" autoComplete="email" placeholder="you@example.com" className={`${field} text-left`}/></label>)}
             {mode!=="forgot"&&(
             <div className={pill}><Lock className="h-5 w-5 shrink-0 text-muted-foreground" />
-              <input aria-label={tx(enMode,"رمز عبور","Password")} value={password} onChange={e=>setPassword(e.target.value)} type={showPw?"text":"password"} dir="ltr" autoComplete={mode==="register"?"new-password":"current-password"}
-                onKeyDown={e=>{if(e.key==="Enter")doAuth();}} placeholder="••••••••" className={`${field} text-left`}/>
-              <button type="button" onClick={()=>setShowPw(v=>!v)} aria-label={tx(enMode,"نشان دادن رمز","Show password")}
+              <input aria-label={tx(enMode,"رمز عبور","Password")} value={password} onChange={e=>setPassword(e.target.value)} type={showPw?"text":"password"} dir="ltr" autoComplete={mode==="register"||mode==="reset"?"new-password":"current-password"}
+                onKeyDown={e=>{if(e.key==="Enter")doAuth();}} placeholder={tx(enMode,"رمز عبور","Password")} className={`${field} text-left`}/>
+              <button type="button" aria-pressed={showPw} onMouseDown={e=>e.preventDefault()} onClick={()=>setShowPw(v=>!v)} aria-label={showPw?tx(enMode,"پنهان کردن رمز","Hide password"):tx(enMode,"نشان دادن رمز","Show password")}
                 className="shrink-0 text-muted-foreground transition hover:text-primary">{showPw?<EyeOff className="h-5 w-5"/>:<Eye className="h-5 w-5"/>}</button>
             </div>)}
             {siteKey&&mode!=="reset"&&(
@@ -179,13 +189,13 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
               className="flex h-11 flex-1 items-center justify-center rounded-full bg-primary/15 text-sm font-black text-primary ring-1 ring-primary/40 backdrop-blur-md transition hover:bg-primary/25 hover:ring-primary/60 disabled:opacity-40">
               {busy?"…":mode==="login"?tx(enMode,"ورود","Sign in"):mode==="register"?tx(enMode,"ساخت حساب","Create account"):mode==="forgot"?tx(enMode,"فرستادن لینک بازیابی","Send reset link"):tx(enMode,"ساخت رمز تازه","Set new password")}
             </button>
-            <button type="button" onClick={()=>setMode(mode==="login"?"register":"login")} className={`${nav} shrink-0 text-muted-foreground`}>
+            <button type="button" onClick={()=>{setMode(mode==="login"?"register":"login");setPassword("");setShowPw(false);}} className={`${nav} shrink-0 text-muted-foreground`}>
               {mode==="login"?tx(enMode,"حساب نداری؟ ثبت‌نام","No account? Register"):tx(enMode,"حساب داری؟ ورود","Have an account? Sign in")}
             </button>
           </div>
           {mode==="login"&&(
             <div className="mt-4 text-center">
-              <button type="button" onClick={()=>setMode("forgot")} className={`${nav} text-muted-foreground`}>
+              <button type="button" onClick={()=>{setMode("forgot");setPassword("");setShowPw(false);}} className={`${nav} text-muted-foreground`}>
                 {tx(enMode,"رمزت را فراموش کردی؟","Forgot your password?")}
               </button>
             </div>)}

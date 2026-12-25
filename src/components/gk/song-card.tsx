@@ -59,7 +59,7 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
     <div draggable title={tx(enMode, "بکش و بنداز تو کتابخانه یا پوشه", "Drag into your library or a playlist")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} style={{ transitionDelay: `${delay}s` }} className="group rv relative flex cursor-grab flex-col active:cursor-grabbing">
     <a
       href={songUrl(song.slug)}
-      onClick={(e)=>{e.preventDefault();onOpen();}}
+      onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}}
       className="block w-full text-center"
       aria-label={en ? `View chords for ${en.title} by ${en.artist}` : `دیدن اکورد ${song.title} از ${song.artist}`}
     >
@@ -98,11 +98,11 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
     </a>
     <p className="flex justify-center px-1 pt-3 text-center" dir={en ? "ltr" : "rtl"}>
       <a href={artistUrl(song.artist)} draggable title={tx(enMode, "بکش و بنداز تو کتابخانه", "Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})}
-        onClick={(e)=>{e.preventDefault();onOpenArtist?onOpenArtist(primaryArtist(song.artist)):goArtist(song.artist);}}
+        onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpenArtist?onOpenArtist(primaryArtist(song.artist)):goArtist(song.artist);}}
         className={(en ? "font-magazine-artist text-[11px] font-bold" : "text-xs") + " -my-1.5 block w-full py-1.5 text-center text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline"}>{en ? en.artist : song.artist}</a>
     </p>
-    <a href={songUrl(song.slug)} onClick={(e)=>{e.preventDefault();onOpen();}} dir={en ? "ltr" : "rtl"} className="px-1 text-center"><h3 className={(en ? "font-magazine font-extrabold text-[19px]" : "font-extrabold text-[17px]") + " w-full text-center leading-7 line-clamp-1 group-hover:text-primary transition-colors"}>{en ? en.title : song.title}</h3></a>
-    {onLike&&<button type="button" aria-label={tx(enMode, "پسندیدن", "Like")} aria-pressed={!!liked} onClick={onLike} className="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/45 backdrop-blur transition hover:scale-110"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-white")}/></button>}
+    <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} dir={en ? "ltr" : "rtl"} className="px-1 text-center"><h3 className={(en ? "font-magazine font-extrabold text-[19px]" : "font-extrabold text-[17px]") + " w-full text-center leading-7 line-clamp-1 group-hover:text-primary transition-colors"}>{en ? en.title : song.title}</h3></a>
+    {onLike&&<button type="button" aria-label={liked?tx(enMode,`حذف ${song.title} از پسندیده‌ها`,`Remove ${homeEn(song).title} from liked songs`):tx(enMode,`پسندیدن ${song.title}`,`Like ${homeEn(song).title}`)} aria-pressed={!!liked} onClick={onLike} className="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/45 backdrop-blur transition hover:scale-110"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-white")}/></button>}
     </div>
   );
 }

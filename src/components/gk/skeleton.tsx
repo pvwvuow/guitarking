@@ -44,7 +44,7 @@ const ChordLines = ({ n = 7 }: { n?: number }) => (
   </div>
 );
 const Shell = ({ children, label = "در حال بارگذاری" }: { children: React.ReactNode; label?: string }) => (
-  <section aria-busy="true" aria-label={label} className="mx-auto w-full max-w-6xl px-4 pb-16">{children}</section>
+  <section role="status" aria-busy="true" aria-label={label} className="mx-auto w-full max-w-6xl px-4 pb-16"><span className="sr-only">{label}</span>{children}</section>
 );
 
 export function HomeSkeleton() {
@@ -69,7 +69,7 @@ export function HomeSkeleton() {
 }
 export function SongSkeleton() {
   return (
-    <div aria-busy="true" aria-label="در حال بارگذاری آکورد" className="relative overflow-hidden pb-16">
+    <div role="status" aria-busy="true" aria-label="در حال بارگذاری آکورد" className="relative overflow-hidden pb-16">
       <Sk className="absolute inset-x-0 top-0 h-[54vh] min-h-[430px] w-full rounded-none [mask-image:linear-gradient(to_bottom,black_42%,transparent_100%)]" />
       <div className="relative mx-auto w-full max-w-5xl px-4">
         <Sk className="mt-4 h-4 w-28" />
