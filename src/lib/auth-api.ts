@@ -12,7 +12,7 @@ export function clearWriterAccess(){
  try{window.dispatchEvent(new Event("gk-writer-change"));}catch{}
 }
 async function call(path:string,body?:unknown){const t=localStorage.getItem("gk-token");
- const r=await fetch(API+path,{method:body?"POST":"GET",headers:{"content-type":"application/json",...(t?{authorization:"Bearer "+t}:{})},body:body?JSON.stringify(body):undefined});
+ const r=await fetch(API+path,{method:body?"POST":"GET",signal:AbortSignal.timeout(10000),headers:{"content-type":"application/json",...(t?{authorization:"Bearer "+t}:{})},body:body?JSON.stringify(body):undefined});
  const d=await r.json().catch(()=>({})); if(!r.ok){const e:any=new Error(d.error||"network");e.status=r.status;throw e;} return d;}
 export type GkUser={id:string;name:string;email:string;role:string;emailVerified?:boolean};
 export const gkAuth={

@@ -130,7 +130,7 @@ export function LibraryView(p: LibraryViewProps) {
           <p className="whitespace-nowrap text-xs font-bold">{tx(enMode, "کتابخانه‌ی تو", "Your Library")}</p>
           <h1 id="library-h" className="whitespace-nowrap font-fantasy text-[32px] leading-tight sm:text-5xl sm:leading-[1.4]">{tx(enMode, "آکوردهای من", "My Chords")}</h1>
           <p className="mt-1 whitespace-nowrap text-[13px] text-muted-foreground sm:text-sm">
-            {enMode ? `${p.folders.length} folders · ${p.followedArtists.length} singers · ${p.likes.length} liked` : `${p.folders.length} پوشه · ${p.followedArtists.length} خواننده · ${p.likes.length} پسندیده`}
+            {enMode ? `${p.folders.length} folders · ${p.followedArtists.length} singers · ${likedSongs.length} liked` : `${p.folders.length} پوشه · ${p.followedArtists.length} خواننده · ${likedSongs.length} پسندیده`}
           </p>
         </div>
         <div className="flex w-full gap-2 sm:w-auto sm:flex-wrap">

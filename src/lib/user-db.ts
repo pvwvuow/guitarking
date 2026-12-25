@@ -45,13 +45,16 @@ export function importUserData(json: string): boolean {
       "gk-name-mode": (v) => v === "en" || v === "fa",
       "gk-sync-offset": (v) => typeof v === "string" && Number.isFinite(Number(v)),
     };
+    /* validate EVERYTHING before touching storage: a corrupt key late
+       in the file must not leave earlier keys replaced/cleared */
+    for (const k of USER_KEYS) {
+      if (k in data && !valid[k]?.(data[k])) return false;
+    }
     /* restore = replace, not merge: keys absent from the backup are
        cleared so deleted folders/likes do not resurrect */
     for (const k of USER_KEYS) {
-      if (k in data && valid[k]?.(data[k])) {
+      if (k in data) {
         localStorage.setItem(k, typeof data[k] === "string" ? data[k] : JSON.stringify(data[k]));
-      } else if (k in data) {
-        return false;
       } else {
         localStorage.removeItem(k);
       }

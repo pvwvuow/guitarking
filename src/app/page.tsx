@@ -324,7 +324,7 @@ export default function Home() {
   useEffect(() => {
     let live = true;
     const reveal = () => { if (live) setFontsReady(true); };
-    const ceiling = setTimeout(reveal, 8000);
+    const ceiling = setTimeout(reveal, 2500);
     if (!document.fonts?.load) { reveal(); return () => { live = false; clearTimeout(ceiling); }; }
     const fa = "گیتارکینگ آکورد ۱۲۳";
     const en = "GuitarKing Chords 123";
@@ -476,6 +476,12 @@ export default function Home() {
   useEffect(() => {
     const apply = () => {
       let h = window.location.hash;
+      /* bare hash anchors clicked from a clean /song/…/ or /artist/…/
+         page would otherwise leave /song/<a>/<t>/#/chords in the URL */
+      if (h.startsWith("#/") && window.location.pathname !== "/")
+        window.history.replaceState(null, "", "/" + h);
+      if (h === "#main" && /^\/(song|artist)\//.test(window.location.pathname)) h = "";
+      setSearchOpen(false); setMoreOpen(false); setKeysOpen(false);
       /* Clean canonical paths (SEO): /song/<artist>/<title>/ and
          /artist/<slug>/ are final URLs — the static page at that
          path IS the app shell with unique title/meta/canonical. */
@@ -494,7 +500,12 @@ export default function Home() {
         if (name && groupByArtist(SONGS).some((g) => g.name === name)) { setView(`artist:${name}`); setMounted(true); return; }
         setView("/notfound:artist"); setMounted(true); return;
       }
-      if (!h && /^\/(songs|categories|category)(\/|$)/.test(pn)) { setView("/chords"); setMounted(true); return; }
+      if (!h && (pm = pn.match(/^\/category\/([\w-]+)\/?$/))) {
+        const cat = pm[1] === "fusion" ? "traditional" : pm[1];
+        if (CHORD_CATS.some((c) => c.id === cat)) setChordsCat(cat);
+        setView("/chords"); setMounted(true); return;
+      }
+      if (!h && /^\/(songs|categories)(\/|$)/.test(pn)) { setView("/chords"); setMounted(true); return; }
       if (!h && /^\/(blog|artists)\/?$/.test(pn)) { setView("/blog"); setMounted(true); return; }
       if (!h && (pm = pn.match(/^\/genre\/([\w-]+)\/?$/))) {
         const cat = pm[1] === "fusion" ? "traditional" : pm[1];
@@ -930,12 +941,12 @@ export default function Home() {
       {/* ── Spotify-like sidebar (desktop) ── */}
       <aside className="hidden lg:flex w-72 shrink-0 sticky top-2 h-[calc(100vh-1rem)] flex-col gap-2">
         <div className="rounded-2xl gk-surface p-4">
-          <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 px-2 py-1">
+          <a href="/" onClick={onHomeClick} className="flex items-center gap-2.5 px-2 py-1">
             <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} width={36} height={40} className="w-9 h-auto" />
             <span className="font-display font-bold text-lg">Guitar King</span>
           </a>
           <nav className="mt-4 space-y-1 text-[15px]">
-            <a className="gk-navitem" href="./" onClick={onHomeClick}><HomeIcon className="w-6 h-6" />{tx(enNames,"خانه","Home")}</a>
+            <a className="gk-navitem" href="/" onClick={onHomeClick}><HomeIcon className="w-6 h-6" />{tx(enNames,"خانه","Home")}</a>
             <a className="gk-navitem" href="#/search" onClick={onTabClick("search")}><Search className="w-6 h-6" />{tx(enNames,"جستجو","Search")}</a>
             <a className="gk-navitem" href="#/chords" onClick={onTabClick("chords")}><Music2 className="w-6 h-6" />{tx(enNames,"آکوردها","Chords")}</a>
             <a className="gk-navitem" href="#/library" onClick={onTabClick("library")}><Library className="w-6 h-6" />{tx(enNames,"کتابخانه‌ی تو","Your library")}</a>
@@ -977,7 +988,7 @@ export default function Home() {
       <header className={"sticky top-0 z-40 bg-transparent backdrop-blur-md lg:backdrop-blur-xl lg:rounded-t-2xl transition-colors duration-300 " + (headerOnWall ? "text-white" : "text-foreground")}
         style={headerOnWall ? ({ "--foreground": "oklch(0.96 0.004 85)", "--muted-foreground": "oklch(0.88 0.008 85)" } as React.CSSProperties) : undefined}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
-          <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0 lg:hidden">
+          <a href="/" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0 lg:hidden">
             { }
             <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} width={32} height={35} className="w-8 h-auto" style={(theme === "light" && !headerOnWall) ? { filter: "brightness(.38) saturate(1.6)" } : undefined} />
             <span className="font-display font-bold text-lg tracking-wide">

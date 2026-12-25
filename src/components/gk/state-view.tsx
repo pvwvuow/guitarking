@@ -53,7 +53,7 @@ export function StatePage({ kind, en = false, onRetry, onHome, compact = false }
         ) : (
           <a href="#/chords" className={pillRed}><Music2 className="h-4 w-4" aria-hidden />{tx(en, "همه‌ی آکوردها", "All chords")}</a>
         )}
-        <a href="./" onClick={onHome} className={pillGlass}><Home className="h-4 w-4" aria-hidden />{tx(en, "خانه", "Home")}</a>
+        <a href="/" onClick={onHome} className={pillGlass}><Home className="h-4 w-4" aria-hidden />{tx(en, "خانه", "Home")}</a>
         {(kind === "song" || kind === "page") && (
           <a href="#/search" className={pillGlass}><SearchX className="h-4 w-4" aria-hidden />{tx(en, "جستجو", "Search")}</a>
         )}
