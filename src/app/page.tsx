@@ -819,19 +819,18 @@ export default function Home() {
       {/* ── header (mobile / app bar) ── */}
       <header className={"sticky top-0 z-40 bg-transparent backdrop-blur-md lg:backdrop-blur-xl lg:rounded-t-2xl " + (view?.startsWith("song:") || view?.startsWith("artist:") ? "text-white" : "text-foreground")}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
-          <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0 lg:hidden">
+          <a href="./" onClick={onHomeClick} className="flex items-center gap-2.5 shrink-0">
             { }
             <img src="/emblem.svg" alt={tx(enNames,"لوگوی گیتار کینگ","Guitar King logo")} width={32} height={35} className="w-8 h-auto" />
             <span className="font-display font-bold text-lg tracking-wide">
               Guitar King
             </span>
           </a>
-          <a href="#/search" className="hidden md:flex flex-1 max-w-md mx-auto items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>{tx(enNames,"دنبال چه آکوردی می‌گردی؟","What chord are you looking for?")}</a>
-          {/* Mohammad 2026-12-25: three text links back on top (Chords/Blog/Contact), not the full duplicated set */}
-          <nav className="hidden shrink-0 items-center gap-1 lg:flex" aria-label={tx(enNames,"پیوندهای اصلی","Main links")}>
-            {[{href:"#/chords",fa:"آکوردها",en:"Chords",active:view==="/chords"},{href:"#/blog",fa:"وبلاگ",en:"Blog",active:view==="/blog"||!!view?.startsWith("post:")},{href:"/contact/",fa:"تماس",en:"Contact",active:view==="/contact"}].map(l=>(
-              <a key={l.href} href={l.href} aria-current={l.active?"page":undefined} onClick={l.href==="#/chords"?()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}:undefined} className={"rounded-full px-4 py-2.5 text-sm font-bold backdrop-blur transition hover:bg-foreground/[0.08] hover:text-primary "+(l.active?"bg-foreground/[0.08] text-primary ring-1 ring-primary/40":"text-muted-foreground")}>{tx(enNames,l.fa,l.en)}</a>
-            ))}
+          <a href="#/search" className="hidden md:flex flex-1 max-w-md items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>{tx(enNames,"دنبال چه آکوردی می‌گردی؟","What chord are you looking for?")}</a>
+          <nav className="hidden xl:flex items-center gap-6 text-sm font-medium">
+            <NavLink href="#/chords" onClick={()=>{setGenre("همه");setChordsShown(24);setChordsCat("all");}}>{tx(enNames,"آکوردها","Chords")}</NavLink>
+            <NavLink href="#/blog">{tx(enNames,"وبلاگ","Blog")}</NavLink>
+            <NavLink href="/contact/">{tx(enNames,"تماس","Contact")}</NavLink>
           </nav>
           <div className="ms-auto flex shrink-0 items-center gap-2">
             <a href="#/account" aria-label={tx(enNames,"پنل کاربری","Your account")} title={tx(enNames,"پنل کاربری","Your account")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><UserRound className="h-5 w-5"/></a>
@@ -1482,3 +1481,14 @@ function Poster({ song, className, eager }: { song: SongMeta; className?: string
   );
 }
 
+function NavLink({ href, children, onClick }: { href: string; children: React.ReactNode; onClick?: (e: React.MouseEvent) => void }) {
+  return (
+    <a
+      href={href}
+      onClick={onClick}
+      className="relative hover:text-primary transition-colors after:absolute after:-bottom-2 after:right-1/2 after:translate-x-1/2 after:w-1.5 after:h-1.5 after:bg-primary after:rotate-45 after:scale-0 hover:after:scale-100 after:transition-transform"
+    >
+      {children}
+    </a>
+  );
+}
