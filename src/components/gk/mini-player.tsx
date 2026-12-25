@@ -26,7 +26,7 @@ import { fmtTime } from "@/lib/format";
 import { SeekBar } from "./seek-bar";
 import { Slider } from "@/components/ui/slider";
 import { goSong } from "@/lib/nav";
-import { setPlayerDockMode, setPlayerReveal, usePlayerDockMode, usePlayerReveal, type PlayerDockMode } from "@/lib/player-dock";
+import { getPlayerDockMode, isDesktopViewport, PLAYER_DESKTOP_MIN, setPlayerDockMode, setPlayerReveal, usePlayerDockMode, usePlayerReveal, type PlayerDockMode } from "@/lib/player-dock";
 
 const DOCK_KEY = "gk-mini-dock";
 const SEMI_MS = 3200; // semi-docked branch shows a few seconds, then merges into the nav
@@ -35,7 +35,28 @@ const TOP_OFFSET = 72; // just under the 64px header
 export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const enMode = useEnNames();
   const { song, playing, time, duration, volume, muted, error, loading } = usePlayer();
-  const mode = usePlayerDockMode();
+  const rawMode = usePlayerDockMode();
+  /* Desktop (>= lg) never docks: no semi branch, no merged nav, no
+     curved morph — the bar only floats and drags up/down. Track the
+     breakpoint live so resizing/zooming from the mobile layout to
+     desktop while semi/merged drops straight back to floating
+     instead of keeping the mobile docked shape on desktop. */
+  const [isDesktop, setIsDesktop] = useState(isDesktopViewport);
+  useEffect(() => {
+    const mq = window.matchMedia(`(min-width: ${PLAYER_DESKTOP_MIN}px)`);
+    const apply = () => {
+      setIsDesktop(mq.matches);
+      if (mq.matches && (getPlayerDockMode() === "semi" || getPlayerDockMode() === "merged")) {
+        setPlayerDockMode("float-bottom");
+        setPlayerReveal(0, false);
+        try { window.localStorage.setItem(DOCK_KEY, "bottom"); } catch {}
+      }
+    };
+    apply();
+    mq.addEventListener("change", apply);
+    return () => mq.removeEventListener("change", apply);
+  }, []);
+  const mode: PlayerDockMode = isDesktop && (rawMode === "semi" || rawMode === "merged") ? "float-bottom" : rawMode;
   const { reveal, active: revealActive } = usePlayerReveal();
   const setMode = (next: PlayerDockMode) => {
     setPlayerDockMode(next);
@@ -70,7 +91,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       // no gap and no separate piece between the bars (Mohammad
       // 2026-12-25: too high, ghost colour between the bars).
       // float-bottom: fully floating with a clear gap above the nav
-      const bottomGap = window.innerWidth < 1024
+      const bottomGap = !isDesktop
         ? 16 + navH + (mode === "float-bottom" ? 14 : -26)
         : 14;
       const top =
@@ -84,7 +105,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     measure();
     window.addEventListener("resize", measure);
     return () => window.removeEventListener("resize", measure);
-  }, [song, mode]);
+  }, [song, mode, isDesktop]);
 
   // semi-docked for a few seconds, then fully merge into the nav.
   // Any touch on the branch restarts the countdown (see onPointerDown).
@@ -108,7 +129,8 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const gap = navTop - (curTop + curH) + 4; // px until tucked position
   const attachRaw = typeof window !== "undefined" && window.innerWidth < 1024 ? Math.min(1, Math.max(0, 1 - gap / 130)) : 0;
   // settled floating = full pill; settled semi/merged = branch; dragging morphs by proximity
-  const attach = dragY !== null ? attachRaw : mode === "semi" || mode === "merged" ? 1 : 0;
+  // desktop: attach is always 0 — plain floating pill, no dock morph at all
+  const attach = isDesktop ? 0 : dragY !== null ? attachRaw : mode === "semi" || mode === "merged" ? 1 : 0;
   const ease = attach * attach * (3 - 2 * attach);
   const vw = typeof window !== "undefined" ? window.innerWidth : 400;
   const branchW = Math.min(324, vw - 56);
@@ -168,7 +190,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     const h = wrapRef.current?.offsetHeight || 56;
     const dy = (dragY ?? d.startTop) - d.startTop;
     const mid = (dragY ?? TOP_OFFSET) + h / 2;
-    const mobile = window.innerWidth < 1024;
+    const mobile = !isDesktop;
     if (mode === "semi" && dy < -60) {
       setMode("float-bottom"); // dragged up further: fully floating again
     } else if (mid > window.innerHeight / 2) {
