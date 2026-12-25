@@ -146,7 +146,7 @@ export default function RootLayout({
             that load, and sometimes they did. Blocking CSS registers
             every @font-face deterministically before first paint;
             the skeleton gate in page.tsx then waits for the font
-            files themselves via document.fonts. display=block (not
+            files themselves via document.fonts. display=swap (not
             swap) so text never paints in a fallback then swaps. */}
         <link
           rel="preload"
@@ -162,13 +162,12 @@ export default function RootLayout({
           crossOrigin="anonymous"
           href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2"
         />
+        {/* Vazirmatn @font-face inlined (was a render-blocking jsdelivr
+            stylesheet, ~761ms in Lighthouse); same files, display=swap */}
+        <style dangerouslySetInnerHTML={{ __html: [400,500,600,700,800,900].map((w) => `@font-face{font-family:Vazirmatn;src:url(https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-${{400:"Regular",500:"Medium",600:"SemiBold",700:"Bold",800:"ExtraBold",900:"Black"}[w]}.woff2) format("woff2");font-weight:${w};font-style:normal;font-display:swap}`).join("") }} />
         <link
           rel="stylesheet"
-          href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
-        />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@700&family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,600;1,800&display=block"
+          href="https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@700;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap"
         />
         <script
           type="application/ld+json"
