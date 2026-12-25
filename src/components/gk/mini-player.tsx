@@ -65,11 +65,11 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       const panel = wrap.parentElement?.getBoundingClientRect();
       const h = wrap.offsetHeight || 56;
       const navH = document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72;
-      // semi/merged: branch sits high on the nav, only its bottom edge
-      // (4px) tucked behind the pill so it reads attached, not sunk;
+      // semi/merged: slim branch floats 7px above the nav; its own
+      // narrow curved neck (below) bridges that gap into the pill;
       // float-bottom: fully floating with a clear gap above the nav
       const bottomGap = window.innerWidth < 1024
-        ? 16 + navH + (mode === "float-bottom" ? 14 : -4)
+        ? 16 + navH + (mode === "float-bottom" ? 14 : 7)
         : 14;
       const top =
         mode === "float-top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
@@ -109,7 +109,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const attach = dragY !== null ? attachRaw : mode === "semi" || mode === "merged" ? 1 : 0;
   const ease = attach * attach * (3 - 2 * attach);
   const vw = typeof window !== "undefined" ? window.innerWidth : 400;
-  const branchW = Math.min(360, vw - 56);
+  const branchW = Math.min(292, vw - 84);
   const floatW = Math.min(1024, vw - 24);
   const onThisSong = currentSlug === song.slug;
   const openSong = () => {
@@ -206,11 +206,15 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         }}
         style={{
           maxWidth: floatW + (branchW - floatW) * ease,
-          // semi: one organic piece growing out of the nav — same glass,
-          // top corners echo the nav pill radius, bottom corners flatten
-          // away behind it; concave fillet wings (below) melt the sides
-          // into the nav top edge, no seam, no notch, no double border
-          borderRadius: `${28 + 6 * ease}px ${28 + 6 * ease}px ${28 - 16 * ease}px ${28 - 16 * ease}px`,
+          // semi: the player bar ITSELF morphs — slimmer, bottom corners
+          // flare out in a wide elliptical curve toward the nav, and a
+          // small narrow neck of the same glass grows from its underside
+          // into the nav pill. No separate pieces beside it (Mohammad
+          // 2026-12-25: the old side fillets were big and misshapen).
+          borderRadius: `${28 - 4 * ease}px ${28 - 4 * ease}px ${28 + 62 * ease}px ${28 + 62 * ease}px / ${28 - 4 * ease}px ${28 - 4 * ease}px ${28 - 10 * ease}px ${28 - 10 * ease}px`,
+          gap: 10 - 4 * ease,
+          paddingTop: 6 - 2 * ease,
+          paddingBottom: 6 - 2 * ease,
           // merged: sunk into the nav; while the finger drags up on the
           // nav, `reveal` grows it back out progressively, finger-linked
           transform: merged
@@ -225,18 +229,13 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
-        {/* concave fillets: same glass as nav+branch, melting the branch
-            sides into the nav top edge like one liquid piece */}
-        {ease > 0.4 && (!merged || reveal > 0.02) && (<>
-          {/* wings run 16px BELOW the branch bottom, i.e. well inside
-              the nav pill (nav z-50 covers the overlap), so the glass
-              is continuous branch -> fillet -> nav with no transparent
-              cut-out/gap at the sides (Mohammad's screenshot, v90) */}
-          <span aria-hidden className="pointer-events-none absolute -left-[27px] -bottom-[16px] h-[44px] w-[28px] backdrop-blur-2xl backdrop-saturate-150"
-            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), WebkitMaskImage: "radial-gradient(circle 28px at 0 0, transparent 27px, black 28px)", maskImage: "radial-gradient(circle 28px at 0 0, transparent 27px, black 28px)", backgroundImage: "radial-gradient(circle 28px at 0 0, transparent 26.4px, color-mix(in oklab, var(--foreground) 10%, transparent) 27.3px, color-mix(in oklab, var(--background) 65%, transparent) 28px)" }} />
-          <span aria-hidden className="pointer-events-none absolute -right-[27px] -bottom-[16px] h-[44px] w-[28px] backdrop-blur-2xl backdrop-saturate-150"
-            style={{ opacity: ((ease - 0.4) / 0.6) * (merged ? reveal : 1), WebkitMaskImage: "radial-gradient(circle 28px at 100% 0, transparent 27px, black 28px)", maskImage: "radial-gradient(circle 28px at 100% 0, transparent 27px, black 28px)", backgroundImage: "radial-gradient(circle 28px at 100% 0, transparent 26.4px, color-mix(in oklab, var(--foreground) 10%, transparent) 27.3px, color-mix(in oklab, var(--background) 65%, transparent) 28px)" }} />
-        </>)}
+        {/* narrow neck: part of the bar itself, same glass, waist-curved
+            sides, bridging the last few px into the nav pill (nav z-50
+            covers its foot, so the join has no seam or cut-out) */}
+        {ease > 0.05 && (!merged || reveal > 0.02) && (
+          <span aria-hidden className="pointer-events-none absolute left-1/2 -bottom-[13px] h-[14px] w-[76px] bg-background/65 backdrop-blur-2xl backdrop-saturate-150"
+            style={{ opacity: ease * (merged ? reveal : 1), transform: `translateX(-50%) scaleY(${ease})`, transformOrigin: "top center", clipPath: "path('M0,0 C12,0 17,3 19,7 L21,14 L55,14 L57,7 C59,3 64,0 76,0 Z')" }} />
+        )}
         {/* poster with play/pause on it */}
         <button
           type="button"
@@ -244,7 +243,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           onClick={() => { if (suppressClickRef.current) { suppressClickRef.current = false; return; } playerToggle(); }}
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
-          style={{width:44-4*ease,height:44-4*ease}} className="group relative shrink-0 overflow-hidden rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
+          style={{width:44-12*ease,height:44-12*ease}} className="group relative shrink-0 overflow-hidden rounded-full ring-1 ring-foreground/15 transition hover:ring-foreground/35"
         >
           <img src={song.poster} alt="" aria-hidden className="h-full w-full object-cover" draggable={false} />
           <span className="absolute inset-0 flex items-center justify-center bg-black/45 text-white transition group-hover:bg-black/60">
@@ -257,8 +256,8 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         </button>
 
         {/* title / artist */}
-        <span className="min-w-0 shrink basis-24 sm:basis-44">
-          <span className={(enMode ? "font-magazine italic " : "") + "block truncate text-sm font-black leading-5 text-foreground"}>
+        <span className="min-w-0 flex-1 basis-24 sm:basis-44">
+          <span style={{fontSize:14-1.5*ease}} className={(enMode ? "font-magazine italic " : "") + "block truncate font-black leading-5 text-foreground"}>
             {enMode ? song.titleEn : song.title}
           </span>
           <span className="block truncate text-[11px] font-bold leading-4 text-muted-foreground">
@@ -274,7 +273,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         <span style={{opacity:1-ease}} className={(ease>0.6?"hidden ":"")+"chord-latin shrink-0 text-[10px] tabular-nums text-muted-foreground sm:text-[11px]"} dir="ltr">
           {fmtTime(time)} / {fmtTime(duration)}
         </span>
-        <div className="min-w-0 flex-1" dir="ltr">
+        <div className="min-w-0 overflow-hidden" dir="ltr" style={{ flexGrow: 1 - ease, flexBasis: 0, opacity: 1 - ease, display: ease > 0.85 ? "none" : undefined }}>
           <SeekBar
             time={time}
             duration={duration}
@@ -317,7 +316,8 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           onClick={playerClose}
           aria-label={tx(enMode, "بستن پخش‌کننده", "Close player")}
           title={tx(enMode, "بستن پخش‌کننده", "Close player")}
-          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-foreground/10 hover:text-foreground"
+          style={{ width: 32 - 6 * ease, height: 32 - 6 * ease }}
+          className="flex shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-foreground/10 hover:text-foreground"
         >
           <X className="h-4.5 w-4.5" aria-hidden />
         </button>
