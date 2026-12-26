@@ -73,6 +73,41 @@ const DEMO_SONG = demoAnalysis as unknown as AnalysisResult;
 const DEMO_NAME = "Amin Ghobad - Koo Beheshtemoon.mp3";
 const DEMO_URL = "demo/koo-beheshtemoon.mp3";
 
+/* canonical URL of a static path; alias paths point at their real page */
+function RelatedSongs({ song, en }: { song: SongMeta; en: boolean }) {
+  const artist = primaryArtist(song.artist);
+  const related = SONGS.filter((s) => s.slug !== song.slug && artistsOfSong(s).includes(artist)).slice(0, 12);
+  const link = "hover:text-primary hover:underline";
+  return (
+    <nav aria-label={tx(en, "آکوردهای مرتبط", "Related chords")} className="mx-auto w-full max-w-6xl px-4 py-8 text-sm">
+      {related.length > 0 && (<>
+        <h2 className="font-black">{tx(en, `آکوردهای دیگر ${artist}`, `More chords by ${homeArtistEn(artist)}`)}</h2>
+        <ul className="mt-3 grid gap-x-6 gap-y-2 text-muted-foreground sm:grid-cols-2 lg:grid-cols-3">
+          {related.map((s) => (
+            <li key={s.slug}>
+              <a className={link} href={songUrl(s.slug)} onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return; e.preventDefault(); goSong(s.slug); }}>
+                {tx(en, `آکورد آهنگ ${s.title}`, `${homeEn(s).title} chords`)}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </>)}
+      <p className="mt-5 flex flex-wrap gap-x-5 gap-y-2 font-bold">
+        <a className={link} href={artistUrl(artist)}>{tx(en, `همه‌ی آکوردهای ${artist}`, `All chords by ${homeArtistEn(artist)}`)}</a>
+        <a className={link} href="/songs/">{tx(en, "فهرست آهنگ‌ها", "All songs")}</a>
+        <a className={link} href="/artists/">{tx(en, "فهرست خواننده‌ها", "All artists")}</a>
+      </p>
+    </nav>
+  );
+}
+
+const canonicalPath = (pn: string) => {
+  const genre = pn.match(/^\/genre\/([\w-]+)\/$/);
+  if (genre) return `/category/${genre[1] === "fusion" ? "traditional" : genre[1]}/`;
+  if (pn === "/chords/") return "/songs/";
+  return /^\/(songs(\/page\/\d+)?|artists|categories|category\/[\w-]+|sources|about|contact|privacy|blog|tuner|search|library)\/$/.test(pn) ? pn : "/";
+};
+
 /* GitHub Pages (static) build: no server behind /api/analyze.
    NEXT_PUBLIC_STATIC is set only by `bun run build:pages`. */
 const STATIC_DEPLOY = process.env.NEXT_PUBLIC_STATIC === "1";
@@ -345,6 +380,34 @@ export default function Home() {
     return () => { live = false; clearTimeout(ceiling); };
   }, []);
   const enNames = useEnNames();
+  /* The static pages ship their content as real HTML (#gk-prerender,
+     scripts/generate-seo.ts). Remove it only once the live view has its
+     own heading, so a slow or failed chunk never leaves an empty page.
+     Directory pages keep their link list (it is their content). */
+  const prerenderUrl = useRef<string | null>(null);
+  useEffect(() => {
+    const el = document.getElementById("gk-prerender");
+    const main = document.getElementById("main");
+    if (!el || !main || !mounted || !fontsReady) return;
+    const url = window.location.pathname + window.location.hash;
+    prerenderUrl.current ??= url;
+    if (url !== prerenderUrl.current) { el.remove(); return; }
+    const directory = /^\/(songs(\/page\/\d+)?|artists|categories|category\/[\w-]+|blog)\/$/.test(url);
+    const handOver = () => {
+      if (!main.querySelector("h1")) return false;
+      if (!directory) el.remove();
+      else el.querySelectorAll("h1").forEach((h) => {
+        const h2 = document.createElement("h2");
+        h2.append(...h.childNodes);
+        h.replaceWith(h2);
+      });
+      return true;
+    };
+    if (handOver()) return;
+    const mo = new MutationObserver(() => { if (handOver()) mo.disconnect(); });
+    mo.observe(main, { childList: true, subtree: true });
+    return () => mo.disconnect();
+  }, [view, mounted, fontsReady]);
   const mobileWallpaper = useMobileWallpaper();
   const [theme, setTheme] = useState<"dark"|"light">("dark");
   useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);
@@ -507,6 +570,8 @@ export default function Home() {
       }
       if (!h && /^\/(songs|categories)(\/|$)/.test(pn)) { setView("/chords"); setMounted(true); return; }
       if (!h && /^\/(blog|artists)\/?$/.test(pn)) { setView("/blog"); setMounted(true); return; }
+      if (!h && (pm = pn.match(/^\/blog\/([\w-]+)\/?$/))) { setView(getPost(pm[1]) ? `post:${pm[1]}` : "/notfound:post"); setMounted(true); return; }
+      if (!h && (pm = pn.match(/^\/(tuner|chords|search|library)\/?$/))) { setView(`/${pm[1]}`); setMounted(true); return; }
       if (!h && (pm = pn.match(/^\/genre\/([\w-]+)\/?$/))) {
         const cat = pm[1] === "fusion" ? "traditional" : pm[1];
         if (CHORD_CATS.some((c) => c.id === cat)) setChordsCat(cat);
@@ -628,6 +693,9 @@ export default function Home() {
       : pn0 === "/about/" ? "درباره‌ی گیتارکینگ | گیتارکینگ"
       : pn0 === "/contact/" ? "تماس با گیتارکینگ | گیتارکینگ"
       : pn0 === "/privacy/" ? "حریم خصوصی | گیتارکینگ"
+      : pn0 === "/tuner/" ? "تیونر آنلاین گیتار؛ کوک گیتار با میکروفون | گیتارکینگ"
+      : pn0 === "/blog/" ? "وبلاگ گیتارکینگ؛ آموزش گیتار و آکورد"
+      : view?.startsWith("post:") && getPost(view.slice(5)) ? `${getPost(view.slice(5))!.title} | گیتارکینگ`
       : /^\/songs\/$/.test(pn0) ? "فهرست آکورد آهنگ‌های فارسی | گیتارکینگ"
       : /^\/songs\/page\/(\d+)\/$/.test(pn0) ? `فهرست آکورد آهنگ‌های فارسی — صفحه ${pn0.match(/(\d+)/)![1]} | گیتارکینگ`
       : /^\/category\/([\w-]+)\/$/.test(pn0) ? `آکورد آهنگ‌های ${({pop:"پاپ",folk:"فولک",rock:"راک",traditional:"سنتی",fusion:"تلفیقی"} as Record<string,string>)[pn0.split("/")[2]] ?? ""} | گیتارکینگ`
@@ -675,8 +743,8 @@ export default function Home() {
       : "https://gitarking.ir" + (
       view?.startsWith("song:") ? songUrl(view.slice(5))
       : view?.startsWith("artist:") ? artistUrl(view.slice(7))
-      : /^\/(songs(\/page\/\d+)?|artists|categories|category\/[\w-]+|sources|about|contact|privacy)\/$/.test(window.location.pathname) ? window.location.pathname
-      : "/");
+      : view?.startsWith("post:") ? `/blog/${view.slice(5)}/`
+      : canonicalPath(window.location.pathname));
     const applyTitle = () => {
       if (document.title !== desiredTitle) document.title = desiredTitle;
       /* Hydration appends a SECOND set of layout metadata (home
@@ -839,7 +907,7 @@ export default function Home() {
   }, []);
 
   const openPost = useCallback((slug: string) => {
-    gkGo(`/#/post/${slug}`);
+    gkGo(`/blog/${slug}/`);
   }, []);
 
   const openArtist = useCallback((name: string) => {
@@ -1015,7 +1083,7 @@ export default function Home() {
       <MiniPlayer currentSlug={view?.startsWith("song:") ? view.slice(5) : null} />
 
       <main id="main" tabIndex={-1} className="flex flex-1 flex-col pb-16 outline-none lg:pb-0">
-        {(!mounted || !fontsReady) && fontGateSkeleton}{!view && (<section className="sr-only" aria-label="درباره گیتارکینگ"><h1>گیتارکینگ — آکورد گیتار آهنگ‌های فارسی</h1><p>گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی است؛ برای هر آهنگ متن ترانه و آکوردها روی کلمه‌ی درست نوشته شده تا هنگام نواختن و خواندن، جای تغییر آکورد را دقیق ببینی. آکورد هر آهنگ را می‌توانی با تغییر گام به کلید دلخواه ببری، با پخش همزمان آهنگ دنبال کنی و برگه‌ی آکورد را برای چاپ یا تمرین ذخیره کنی. در آرشیو گیتارکینگ آکورد صدها آهنگ پاپ و سنتی فارسی از خواننده‌های گوناگون هست و تازه‌ترین آکوردها هر هفته اضافه می‌شوند. اگر دنبال آکورد یک آهنگ خاص هستی، اسم آهنگ یا خواننده را جستجو کن؛ اسم‌ها را فارسی، انگلیسی یا فینگلیش هم می‌توانی بنویسی. صفحه‌ی هر خواننده همه‌ی آکوردهای او را یکجا نشان می‌دهد و با دنبال کردنش از آکوردهای تازه‌اش جا نمی‌مانی. گیتارکینگ آپلودر فایل صوتی نیست و برای استفاده از آکوردها نیازی به فرستادن فایل نداری؛ همه‌ی آکوردها آماده، رایگان و بدون ثبت‌نام در دسترس‌اند. برای کوک کردن گیتار هم تیونر آنلاین گیتارکینگ هست تا پیش از نواختن، سیم‌ها را دقیق کوک کنی.</p><h2>آکورد یک آهنگ را چطور پیدا کنم؟</h2><p>اسم آهنگ یا خواننده را در جستجوی گیتارکینگ بنویس؛ فارسی، انگلیسی و فینگلیش هر سه کار می‌کنند. صفحه‌ی هر خواننده هم همه‌ی آکوردهای او را یکجا دارد.</p><h2>تغییر گام (ترنسپوز) چطور کار می‌کند؟</h2><p>در صفحه‌ی هر آهنگ با دکمه‌های تغییر گام، همه‌ی آکوردها را نیم‌پرده به نیم‌پرده بالا یا پایین ببر تا با صدایت جور شود؛ یک قدم یعنی یک نیم‌پرده، یعنی یک فرت.</p><h2>گیتارم را چطور کوک کنم؟</h2><p>تیونر آنلاین گیتارکینگ با میکروفون گوشی یا کامپیوتر هر شش سیم را دقیق کوک می‌کند؛ پیش از نواختن هر آهنگ اول کوک کن.</p><h2>استفاده از گیتارکینگ رایگان است؟</h2><p>بله، همه‌ی آکوردها رایگان و بدون ثبت‌نام در دسترس‌اند و برگه‌ی آکورد هر آهنگ را می‌توانی برای چاپ و تمرین ذخیره کنی.</p><p>آخرین به‌روزرسانی: <time dateTime="2026-12-25">۴ دی ۱۴۰۵</time></p><nav><a href="#/chords">همه‌ی آکوردها</a><a href="#/tuner">کوک گیتار</a><a href="/about/">درباره‌ی گیتارکینگ</a><a href="/contact/">تماس با ما</a><a href="/privacy/">حریم خصوصی</a><a href="https://t.me/gitarking_ir">کانال تلگرام گیتارکینگ</a></nav></section>)}
+        {(!mounted || !fontsReady) && fontGateSkeleton}{mounted && !view && (<section className="sr-only" aria-label="درباره گیتارکینگ"><h1>گیتارکینگ — آکورد گیتار آهنگ‌های فارسی</h1><p>گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی است؛ برای هر آهنگ متن ترانه و آکوردها روی کلمه‌ی درست نوشته شده تا هنگام نواختن و خواندن، جای تغییر آکورد را دقیق ببینی. آکورد هر آهنگ را می‌توانی با تغییر گام به کلید دلخواه ببری، با پخش همزمان آهنگ دنبال کنی و برگه‌ی آکورد را برای چاپ یا تمرین ذخیره کنی. در آرشیو گیتارکینگ آکورد صدها آهنگ پاپ و سنتی فارسی از خواننده‌های گوناگون هست و تازه‌ترین آکوردها هر هفته اضافه می‌شوند. اگر دنبال آکورد یک آهنگ خاص هستی، اسم آهنگ یا خواننده را جستجو کن؛ اسم‌ها را فارسی، انگلیسی یا فینگلیش هم می‌توانی بنویسی. صفحه‌ی هر خواننده همه‌ی آکوردهای او را یکجا نشان می‌دهد و با دنبال کردنش از آکوردهای تازه‌اش جا نمی‌مانی. گیتارکینگ آپلودر فایل صوتی نیست و برای استفاده از آکوردها نیازی به فرستادن فایل نداری؛ همه‌ی آکوردها آماده، رایگان و بدون ثبت‌نام در دسترس‌اند. برای کوک کردن گیتار هم تیونر آنلاین گیتارکینگ هست تا پیش از نواختن، سیم‌ها را دقیق کوک کنی.</p><h2>آکورد یک آهنگ را چطور پیدا کنم؟</h2><p>اسم آهنگ یا خواننده را در جستجوی گیتارکینگ بنویس؛ فارسی، انگلیسی و فینگلیش هر سه کار می‌کنند. صفحه‌ی هر خواننده هم همه‌ی آکوردهای او را یکجا دارد.</p><h2>تغییر گام (ترنسپوز) چطور کار می‌کند؟</h2><p>در صفحه‌ی هر آهنگ با دکمه‌های تغییر گام، همه‌ی آکوردها را نیم‌پرده به نیم‌پرده بالا یا پایین ببر تا با صدایت جور شود؛ یک قدم یعنی یک نیم‌پرده، یعنی یک فرت.</p><h2>گیتارم را چطور کوک کنم؟</h2><p>تیونر آنلاین گیتارکینگ با میکروفون گوشی یا کامپیوتر هر شش سیم را دقیق کوک می‌کند؛ پیش از نواختن هر آهنگ اول کوک کن.</p><h2>استفاده از گیتارکینگ رایگان است؟</h2><p>بله، همه‌ی آکوردها رایگان و بدون ثبت‌نام در دسترس‌اند و برگه‌ی آکورد هر آهنگ را می‌توانی برای چاپ و تمرین ذخیره کنی.</p><p>آخرین به‌روزرسانی: <time dateTime="2026-12-25">۴ دی ۱۴۰۵</time></p><nav><a href="#/chords">همه‌ی آکوردها</a><a href="#/tuner">کوک گیتار</a><a href="/about/">درباره‌ی گیتارکینگ</a><a href="/contact/">تماس با ما</a><a href="/privacy/">حریم خصوصی</a><a href="https://t.me/gitarking_ir">کانال تلگرام گیتارکینگ</a></nav></section>)}
         {/* ── analyzer states (replace page content) ── */}
         {fontsReady && (phase === "uploading" || phase === "analyzing") && (
           <div className="py-14">
@@ -1072,6 +1140,7 @@ export default function Home() {
               onOpenGenre={openGenre}
               onPlayDemo={loadDemo}
             />
+            <RelatedSongs song={meta} en={enNames} />
             <YektanetAd key={"native-"+song.slug} id="pos-article-display-125062" className="mx-auto w-full max-w-6xl px-4" />
             <section className="mx-auto w-full max-w-6xl px-4 pb-14">
               <div className="flex items-center justify-between"><h3 className="flex items-center gap-2 text-xl font-black"><ListMusic className="h-6 w-6 text-primary"/>{tx(enNames,"بعدی در صف","Up next")}</h3>
@@ -1355,7 +1424,10 @@ export default function Home() {
                   <p className="font-bold mb-2.5 text-foreground">{tx(enNames,"بخش‌ها","Sections")}</p>
                   <ul className="space-y-1.5 text-muted-foreground">
                     <li><a href="#/chords" className="hover:text-primary transition-colors">{tx(enNames,"آرشیو اکوردها","Chord archive")}</a></li>
-                    <li><a href="#/tuner" className="hover:text-primary transition-colors">{tx(enNames,"کوک گیتار","Guitar tuner")}</a></li>
+                    <li><a href="/songs/" className="hover:text-primary transition-colors">{tx(enNames,"فهرست آکورد همه‌ی آهنگ‌ها","All songs")}</a></li>
+                    <li><a href="/artists/" className="hover:text-primary transition-colors">{tx(enNames,"فهرست خواننده‌ها","All artists")}</a></li>
+                    <li><a href="/categories/" className="hover:text-primary transition-colors">{tx(enNames,"دسته‌بندی آکوردها","Categories")}</a></li>
+                    <li><a href="/tuner/" className="hover:text-primary transition-colors">{tx(enNames,"کوک گیتار","Guitar tuner")}</a></li>
                     <li><a href="#/blog" className="hover:text-primary transition-colors">{tx(enNames,"وبلاگ و فهرست خواننده‌ها","Blog & artist index")}</a></li>
                     <li><a href="#/sources" className="hover:text-primary transition-colors">{tx(enNames,"منابع و حقوق","Sources & rights")}</a></li>
                     <li><a href="#/guitareman" className="hover:text-primary transition-colors">{tx(enNames,"یادبود گیتارمن","GuitareMan tribute")}</a></li>

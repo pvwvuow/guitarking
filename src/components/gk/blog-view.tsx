@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils";
 import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
 import { tx, dateEn } from "@/lib/ui-text";
-import { goSong } from "@/lib/nav";
+import { goSong, gkGo, artistUrl, goArtist } from "@/lib/nav";
 
 /* post kind is a UI category chip, so it translates; post title/body stay Persian */
 const kindEn = (k: Post["kind"]) => (k === "خبر" ? "News" : k === "آموزش" ? "Tutorial" : k === "یادبود" ? "Tribute" : k);
@@ -67,7 +67,7 @@ export function BlogView({
       {/* posts + singers index — the list lives on the right, sticks while scrolling */}
       <div className="mt-8 flex flex-col gap-8 lg:mt-10 lg:flex-row-reverse lg:items-start lg:gap-10">
         <div className="min-w-0 flex-1 rv on">
-          <a href="#/post/guitareman" className="group mb-4 flex items-center gap-4 rounded-2xl bg-foreground/[0.04] p-5 transition hover:bg-foreground/[0.07]">
+          <a href="/blog/guitareman/" onClick={(e)=>{e.preventDefault();gkGo("/blog/guitareman/");}} className="group mb-4 flex items-center gap-4 rounded-2xl bg-foreground/[0.04] p-5 transition hover:bg-foreground/[0.07]">
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xl" aria-hidden>🎸</span>
             <span className="min-w-0">
               <span className="block text-[11px] font-bold text-primary">{tx(enMode, "یادبود", "Tribute")}</span>
@@ -141,7 +141,8 @@ export function ArtistsSidebar({
         {groups.slice(0, shownArtists).map((g) => (
           <li key={g.name}>
             <a
-              href={`#/artist/${encodeURIComponent(g.name)}`}
+              href={artistUrl(g.name)}
+              onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0)return;e.preventDefault();goArtist(g.name);}}
               aria-label={enMode ? `View chord sheets by ${homeArtistEn(g.name)}` : `دیدن برگه‌های ${g.name}`}
               className="group flex min-h-11 items-center gap-2 py-2 lg:gap-2.5 lg:py-2.5"
             >
@@ -203,7 +204,7 @@ export function SongPostRow({
             </span>
             {enMode ? dateEn(song.dateFa) : song.dateFa}
             <i className="w-1 h-1 bg-[var(--gold)] rotate-45 inline-block" aria-hidden />
-            <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} onClick={(e)=>e.stopPropagation()}
+            <a href={artistUrl(song.artist)} onClick={(e)=>{e.stopPropagation();if(e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0)return;e.preventDefault();goArtist(song.artist);}}
               className={(enMode?"font-magazine-artist text-[10px] ":"")+"inline-flex items-center gap-1 font-bold transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</a>
             <i className="w-1 h-1 bg-[var(--gold)] rotate-45 inline-block" aria-hidden />
             <span className="inline-flex items-center gap-1">
