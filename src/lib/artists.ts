@@ -36,6 +36,7 @@ const q = (slug: string, en: string, asset: string): ArtistProfile => ({
 });
 
 export const ARTIST_PROFILES: Record<string, ArtistProfile> = {
+  "باران": p("baran", "Baran"),
   "یاسین ترکی": p("yasin-torki", "Yasin Torki"),
   "معین زد": p("moein-z", "Moein Z", "moein-z-bg-v2"),
   "آصف آریا": p("asef-aria", "Asef Aria"),
