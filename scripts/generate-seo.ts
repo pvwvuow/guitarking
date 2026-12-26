@@ -22,6 +22,7 @@ import { GOATCOUNTER_CODE, CLOUDFLARE_ANALYTICS_TOKEN, UMAMI_WEBSITE_ID } from "
 import { mkdirSync, writeFileSync, existsSync, readFileSync } from "fs";
 import { join } from "path";
 import SONG_DATES from "../seo/song-dates.json";
+import { POSTS } from "../src/lib/posts";
 import MIGRATED_SLUGS from "../seo/migrated-2026-12-20.json";
 
 const OUT = join(process.cwd(), "out");
@@ -236,12 +237,13 @@ const SHELL = readFileSync(join(OUT, "index.html"), "utf8");
 function page(opts: {
   title: string; desc: string; canonical: string; body: string;
   jsonld: object; keywords?: string; image?: string; ogType?: string;
-  appRedirect?: string; appLabel?: string; redirectTo?: string;
+  appRedirect?: string; appLabel?: string; redirectTo?: string; noindex?: boolean;
 }): string {
   /* SEO final-URL pages (2026-12-23): the static page IS the app
      shell at its canonical clean URL — unique title/meta/canonical/
-     JSON-LD in the initial HTML, full prerender in <noscript> for
-     crawlers/no-JS, and the app hydrates in place reading the
+     JSON-LD in the initial HTML, full prerender as real HTML
+     (#gk-prerender, not <noscript>: Google ignores noscript when it
+     renders) and the app hydrates in place reading the
      pathname. No JS redirect to a hash route (Google treats the
      fragment as the homepage, which buried every song page). */
   if (opts.redirectTo) {
@@ -256,10 +258,32 @@ function page(opts: {
   html = html.replace(/<meta property="og:title" content="[^"]*"\/>/, `<meta property="og:title" content="${esc(opts.title)}"/>`);
   html = html.replace(/<meta property="og:description" content="[^"]*"\/>/, `<meta property="og:description" content="${esc(opts.desc)}"/>`);
   html = html.replace(/<meta property="og:url" content="[^"]*"\/>/, `<meta property="og:url" content="${opts.canonical}"/>`);
-  if (opts.image) html = html.replace(/<meta property="og:image" content="[^"]*"\/>/, `<meta property="og:image" content="${opts.image}"/>`);
-  const seo = `<script type="application/ld+json">${JSON.stringify(opts.jsonld)}</script><noscript><main>${opts.body}<footer><a href="${BASE}/">گیتارکینگ</a> — مرجع آکورد گیتار آهنگ‌های فارسی · <a href="${BASE}/about/">درباره‌ی ما</a> · <a href="${BASE}/contact/">تماس با ما</a> · <a href="${BASE}/privacy/">حریم خصوصی</a> · <a href="https://t.me/gitarking_ir">کانال تلگرام</a></footer></main></noscript>`;
-  html = html.replace("</body>", `${seo}</body>`);
+  /* Twitter tags were left as the home page's on every subpage */
+  html = html.replace(/<meta name="twitter:title" content="[^"]*"\/>/, `<meta name="twitter:title" content="${esc(opts.title)}"/>`);
+  html = html.replace(/<meta name="twitter:description" content="[^"]*"\/>/, `<meta name="twitter:description" content="${esc(opts.desc)}"/>`);
+  if (opts.ogType) html = html.replace(/<meta property="og:type" content="[^"]*"\/>/, `<meta property="og:type" content="${opts.ogType}"/>`);
+  /* social networks cannot show SVG: only raster posters replace the emblem */
+  if (opts.image && /\.(jpe?g|png|webp)$/i.test(opts.image)) {
+    html = html.replace(/<meta property="og:image" content="[^"]*"\/>/, `<meta property="og:image" content="${opts.image}"/>`)
+      .replace(/<meta name="twitter:image" content="[^"]*"\/>/, `<meta name="twitter:image" content="${opts.image}"/>`)
+      .replace(/<meta property="og:image:(width|height)" content="[^"]*"\/>/g, "")
+      .replace(/<meta property="og:image:alt" content="[^"]*"\/>/, `<meta property="og:image:alt" content="${esc(opts.title)}"/>`);
+  } else {
+    html = html.replace(/<meta name="twitter:card" content="[^"]*"\/>/, `<meta name="twitter:card" content="summary"/>`);
+  }
+  if (opts.noindex) {
+    html = html.replace(/<meta name="(?:robots|googlebot)"[^>]*>/g, "");
+    html = html.replace("</head>", `<meta name="robots" content="noindex, follow"/></head>`);
+  }
+  const seo = `<script type="application/ld+json">${JSON.stringify(opts.jsonld)}</script>${prerender(opts.body)}`;
+  html = html.replace("</body>", () => `${seo}</body>`);
   return html;
+}
+
+/* Initial-HTML content of a page. It sits below the app shell and the
+   app removes it once the live view has rendered (src/app/page.tsx). */
+function prerender(body: string): string {
+  return `<div id="gk-prerender" dir="rtl" lang="fa" style="max-width:760px;margin:0 auto;padding:24px 18px;line-height:2;overflow-wrap:anywhere"><style>#gk-prerender h1{font-size:24px;font-weight:800}#gk-prerender h2{font-size:19px;font-weight:700;margin-top:18px}#gk-prerender a{text-decoration:underline}#gk-prerender ul{list-style:disc;padding-inline-start:22px}#gk-prerender .chords{direction:ltr;text-align:right;font-weight:700}#gk-prerender img{max-width:180px}</style>${body}<footer><a href="${BASE}/">گیتارکینگ</a> — مرجع آکورد گیتار آهنگ‌های فارسی · <a href="${BASE}/songs/">آهنگ‌ها</a> · <a href="${BASE}/artists/">خواننده‌ها</a> · <a href="${BASE}/categories/">دسته‌بندی‌ها</a> · <a href="${BASE}/tuner/">تیونر گیتار</a> · <a href="${BASE}/blog/">وبلاگ</a> · <a href="${BASE}/about/">درباره‌ی ما</a> · <a href="${BASE}/contact/">تماس با ما</a> · <a href="${BASE}/privacy/">حریم خصوصی</a> · <a href="https://t.me/gitarking_ir">کانال تلگرام</a></footer></div>`;
 }
 
 let songPages = 0;
@@ -526,13 +550,11 @@ const genreSlug = (g:string)=>GENRE_SLUGS[g] ?? slugify(g);
    the filter preserved. Not in the sitemap (canonical is the target). */
 {
   const aliases: [string, string, string][] = [
-    ["blog", "#/blog", "وبلاگ گیتارکینگ"],
     ["genre/pop", "#/chords?cat=pop", "آکورد آهنگ‌های پاپ"],
     ["genre/folk", "#/chords?cat=folk", "آکورد آهنگ‌های فولک"],
     ["genre/rock", "#/chords?cat=rock", "آکورد آهنگ‌های راک"],
     ["genre/traditional", "#/chords?cat=traditional", "آکورد آهنگ‌های سنتی، تلفیقی"],
     ["genre/fusion", "#/chords?cat=traditional", "آکورد آهنگ‌های سنتی، تلفیقی"],
-    ["tuner", "#/tuner", "تیونر آنلاین گیتار"],
     ["library", "#/library", "کتابخانه‌ی تو"],
     ["search", "#/search", "جستجوی آکورد"],
     ["chords", "#/chords", "همه‌ی آکوردها"],
@@ -542,12 +564,46 @@ const genreSlug = (g:string)=>GENRE_SLUGS[g] ?? slugify(g);
     writeFileSync(join(OUT, slug, "index.html"), page({
       title: `${label} | گیتارکینگ`,
       desc: `${label} در گیتارکینگ — آکورد گیتار آهنگ‌های فارسی با تغییر گام و پخش همزمان.`,
-      canonical: `${BASE}/${slug}/`,
+      /* duplicates point at their real page; private app views stay out of the index */
+      canonical: slug.startsWith("genre/") ? `${BASE}/category/${slug === "genre/fusion" ? "traditional" : slug.slice(6)}/`
+        : slug === "chords" ? `${BASE}/songs/` : `${BASE}/${slug}/`,
+      noindex: slug === "library" || slug === "search",
       body: `<h1>${label}</h1><p><a href="${BASE}/${target}">باز کردن در گیتارکینگ</a></p>`,
       appRedirect: target, appLabel: "در حال باز کردن گیتارکینگ…",
       keywords: "گیتارکینگ، آکورد گیتار آهنگ فارسی",
       jsonld: { "@context": "https://schema.org", "@type": "WebPage", name: label, url: `${BASE}/${slug}/`, inLanguage: "fa-IR" },
     }));
+  }
+}
+
+/* Tuner and blog posts are real content people search for; they were
+   hash-only / thin redirect stubs and missing from the sitemap. */
+{
+  const write = (path: string, opts: Omit<Parameters<typeof page>[0], "canonical">) => {
+    const url = `${BASE}/${path}/`;
+    mkdirSync(join(OUT, path), { recursive: true });
+    writeFileSync(join(OUT, path, "index.html"), page({ ...opts, canonical: url }));
+    sitemap.push(url);
+  };
+  write("tuner", {
+    title: "تیونر آنلاین گیتار؛ کوک گیتار با میکروفون | گیتارکینگ",
+    desc: "تیونر آنلاین و رایگان گیتار: هر شش سیم را با میکروفون گوشی یا کامپیوتر کوک کن، بدون نصب برنامه.",
+    body: `<h1>تیونر آنلاین گیتار</h1><p>با میکروفون گوشی یا کامپیوتر هر شش سیم گیتار را دقیق کوک کن؛ بدون نصب برنامه و رایگان.</p><h2>کوک استاندارد گیتار</h2><ul><li>سیم ۶: می (E2)</li><li>سیم ۵: لا (A2)</li><li>سیم ۴: ر (D3)</li><li>سیم ۳: سل (G3)</li><li>سیم ۲: سی (B3)</li><li>سیم ۱: می (E4)</li></ul><p>اجازه‌ی میکروفون را بده، یک سیم را تنها بزن و پیچ کوک را بچرخان تا نشانگر روی نت درست بایستد.</p>`,
+    jsonld: { "@context": "https://schema.org", "@type": "WebApplication", name: "تیونر آنلاین گیتار", url: `${BASE}/tuner/`, applicationCategory: "MusicApplication", operatingSystem: "Any", inLanguage: "fa-IR", offers: { "@type": "Offer", price: "0", priceCurrency: "IRR" } },
+  });
+  write("blog", {
+    title: "وبلاگ گیتارکینگ؛ آموزش گیتار و آکورد",
+    desc: "مقاله‌های آموزش گیتار و خبرهای آکوردهای تازه در وبلاگ گیتارکینگ.",
+    body: `<h1>وبلاگ گیتارکینگ</h1><ul>${POSTS.map((p) => `<li><a href="${BASE}/blog/${p.slug}/">${esc(p.title)}</a><br>${esc(p.excerpt)}</li>`).join("")}</ul>`,
+    jsonld: { "@context": "https://schema.org", "@type": "Blog", name: "وبلاگ گیتارکینگ", url: `${BASE}/blog/`, inLanguage: "fa-IR" },
+  });
+  for (const p of POSTS) {
+    write(`blog/${p.slug}`, {
+      title: `${p.title} | گیتارکینگ`, desc: p.excerpt, ogType: "article",
+      image: p.cover ? `${BASE}${p.cover}` : undefined,
+      body: `<article><h1>${esc(p.title)}</h1>${p.body.map((t) => `<p>${esc(t)}</p>`).join("")}<p><a href="${BASE}/blog/">همه‌ی نوشته‌ها</a></p></article>`,
+      jsonld: { "@context": "https://schema.org", "@type": "BlogPosting", headline: p.title, description: p.excerpt, url: `${BASE}/blog/${p.slug}/`, inLanguage: "fa-IR", author: { "@type": "Organization", name: "GuitarKing", url: `${BASE}/` } },
+    });
   }
 }
 
@@ -606,7 +662,7 @@ for (let p = 0; p < songIndexPages; p++) {
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), page({
     title: `فهرست آکورد آهنگ‌های فارسی${p ? ` — صفحه ${p + 1}` : ""} | گیتارکینگ`,
-    desc: `فهرست کامل آکورد گیتار ${SONGS.length} آهنگ فارسی از ${artists.size} خواننده در گیتارکینگ، با متن کامل و تغییر گام.`,
+    desc: `فهرست کامل آکورد گیتار ${SONGS.length} آهنگ فارسی از ${artists.size} خواننده در گیتارکینگ، با متن کامل و تغییر گام.${p ? ` صفحه ${p + 1} از ${songIndexPages}.` : ""}`,
     canonical: url, body, appRedirect: "#/chords", appLabel: "در حال باز کردن همه‌ی آکوردها…",
     keywords: "فهرست آکورد آهنگ فارسی، آکورد گیتار، گیتارکینگ",
     jsonld: {
@@ -655,7 +711,7 @@ for (let p = 0; p < songIndexPages; p++) {
              .replaceAll(`content="${BASE}"`, `content="${BASE}/"`);
   if (!home.includes('rel="canonical"'))
     home = home.replace("</head>", `<link rel="canonical" href="${BASE}/"/></head>`);
-  if (!home.includes("gk-noscript-index")) {
+  if (!home.includes('id="gk-prerender"')) {
     const headLinks = [
       `<link rel="alternate" type="application/rss+xml" title="GuitarKing new songs" href="${BASE}/feed.xml">`,
       `<link rel="alternate" type="text/plain" title="GuitarKing llms.txt" href="${BASE}/llms.txt">`,
@@ -665,15 +721,13 @@ for (let p = 0; p < songIndexPages; p++) {
     home = home.replace("</head>", `${headLinks}</head>`);
     const aiLinks = `<p>برای هوش مصنوعی و جستجو: <a href="${BASE}/llms.txt">llms.txt</a> · <a href="${BASE}/llms-full.txt">llms-full.txt</a> · <a href="${BASE}/api/songs.json">api/songs.json</a> · <a href="${BASE}/api/artists.json">api/artists.json</a> · <a href="${BASE}/sitemap.xml">sitemap.xml</a></p>
 <p>مثال: <a href="${BASE}/song/babak-jahanbakhsh/atre-moohat/">آکورد آهنگ عطر موهات از بابک جهانبخش</a> — واحد ترنسپوز نیم‌پرده (یک فرت) است: ‎-۱ یعنی یک نیم‌پرده/یک فرت پایین‌تر: <a href="${BASE}/api/song/atre-moohat-babak-jahanbakhsh/transpose/-1.json">api/song/atre-moohat-babak-jahanbakhsh/transpose/-1.json</a> و ‎-۲ یعنی یک پرده کامل (whole tone) پایین‌تر: <a href="${BASE}/api/song/atre-moohat-babak-jahanbakhsh/transpose/-2.json">api/song/atre-moohat-babak-jahanbakhsh/transpose/-2.json</a></p>`;
-    const noscript = `<noscript id="gk-noscript-index"><section dir="rtl" lang="fa" style="max-width:760px;margin:0 auto;padding:24px 18px;line-height:2">
-<h1>گیتارکینگ (GuitarKing)</h1>
-<p>آرشیو آماده آکورد ${SONGS.length} آهنگ فارسی از ${artists.size} خواننده، با متن کامل ترانه و تغییر گام. این سایت آپلودر/استخراج‌کننده فایل صوتی نیست؛ آکورد هر آهنگ آماده است. جستجوی تعاملی به جاوااسکریپت نیاز دارد، ولی فهرست کامل بدون جاوااسکریپت اینجاست:</p>
+    const homeBody = `<h1>گیتارکینگ — آکورد گیتار آهنگ‌های فارسی</h1>
+<p>آرشیو آماده آکورد ${SONGS.length} آهنگ فارسی از ${artists.size} خواننده، با متن کامل ترانه و تغییر گام. این سایت آپلودر/استخراج‌کننده فایل صوتی نیست؛ آکورد هر آهنگ آماده است. فهرست کامل آهنگ‌ها و خواننده‌ها:</p>
 <p><a href="${BASE}/songs/">فهرست همه آهنگ‌ها</a> · <a href="${BASE}/artists/">فهرست خواننده‌ها</a></p>
 ${aiLinks}
 <h2>آهنگ‌ها</h2><ul>${sortedSongs.map(songLink).join("")}</ul>
-<h2>خواننده‌ها</h2><ul>${sortedArtists.map(artistLink).join("")}</ul>
-</section></noscript>`;
-    home = home.replace("</body>", `${noscript}</body>`);
+<h2>خواننده‌ها</h2><ul>${sortedArtists.map(artistLink).join("")}</ul>`;
+    home = home.replace("</body>", () => `${prerender(homeBody)}</body>`);
   }
   writeFileSync(homePath, home);
   /* 404 page: exactly one robots meta (noindex), canonical with the
@@ -759,11 +813,17 @@ writeFileSync(join(OUT, "feed.xml"), feedXml);
 writeFileSync(join(OUT, "rss.xml"), feedXml);
 
 const AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web",
-  "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Googlebot",
-  "Bingbot", "Applebot", "Applebot-Extended", "CCBot", "cohere-ai", "Meta-ExternalAgent",
+  "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended",
+  "Applebot", "Applebot-Extended", "CCBot", "cohere-ai", "Meta-ExternalAgent",
   "Bytespider", "Amazonbot", "YouBot", "Diffbot", "Twitterbot", "facebookexternalhit"];
+/* Search engines must index the song PAGES, not the machine-readable
+   api/*.txt|.md|.json twins: site: search 2026-12-26 returned only
+   api txt results, which cannibalise the canonical pages. AI crawlers
+   keep full /api/ access (that is what it exists for). */
 writeFileSync(join(OUT, "robots.txt"),
   AI_BOTS.map((b) => `User-agent: ${b}\nAllow: /\n`).join("\n") +
+  `\nUser-agent: Googlebot\nAllow: /\nDisallow: /api/\n` +
+  `\nUser-agent: Bingbot\nAllow: /\nDisallow: /api/\n` +
   `\nUser-agent: *\nAllow: /\n\nSitemap: ${BASE}/sitemap.xml\n`);
 
 const llmsHead = `# GuitarKing — گیتارکینگ

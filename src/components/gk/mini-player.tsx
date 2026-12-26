@@ -86,12 +86,13 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       const panel = wrap.parentElement?.getBoundingClientRect();
       const h = wrap.offsetHeight || 56;
       const navH = document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72;
-      // Previous design restored (Mohammad 2026-12-25: the clip-path
-      // morph changed the player's shape, dimensions and material):
-      // semi branch sits fully ABOVE the nav, only its concave neck
-      // crosses into the nav. float-bottom floats with a clear gap.
+      // Merge moment restored (Mohammad 2026-12-26: «فقط اون لحظه
+      // ادغام رو به آخرین نسخه برگردون»): semi, the player bar ITSELF
+      // descends and attaches — its flared base overlaps 26px INTO
+      // the nav pill, no gap, no separate neck piece (gk-v110 morph,
+      // gk-v124 grey-rectangle fix). float-bottom keeps a clear gap.
       const bottomGap = !isDesktop
-        ? 16 + navH + (mode === "float-bottom" ? 14 : 22)
+        ? 16 + navH + (mode === "float-bottom" ? 14 : -26)
         : 14;
       const top =
         mode === "float-top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
@@ -134,10 +135,26 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const vw = typeof window !== "undefined" ? window.innerWidth : 400;
   const branchW = Math.min(324, vw - 56);
   const navW = Math.min(448, vw - 32); // bottom nav pill width (inset-x-4, max-w-md)
-  const pillW = Math.min(1024, vw - 24) + (branchW - Math.min(1024, vw - 24)) * ease;
-  const skirtW = pillW + (navW - pillW) * ease; // neck base flares to full nav width
-  const skirtInset = Math.max(0, (skirtW - pillW) / 2);
   const floatW = Math.min(1024, vw - 24);
+  // The player element ITSELF morphs at the merge moment: its box
+  // widens to nav width while its top stays branch-narrow, and a
+  // clip-path on the bar flares its own underside out in concave
+  // liquid curves to the full nav width at the base. No separate
+  // skirt/neck/ghost piece between the bars.
+  const boxW = floatW + (navW - floatW) * ease;
+  const topW = floatW + (branchW - floatW) * ease;
+  const inset = Math.max(0, (boxW - topW) / 2);
+  // Floating height stays exactly the current pill (56px; desktop
+  // ease is always 0, so fixed dimensions top and bottom); only the
+  // attached branch grows taller as it melts into the nav.
+  const barH = 56 + 22 * ease;
+  const r = 28 - 4 * ease;
+  /* Bottom corners round with the SAME radius while floating (ease 0
+     = a true pill; the gk-v110 clip only rounded the top and cut the
+     bottom corners square — the grey rectangle) and flatten to
+     nothing as the base flares into the nav (ease 1). */
+  const br = r * (1 - ease);
+  const clip = `path('M ${inset + r} 0 L ${boxW - inset - r} 0 Q ${boxW - inset} 0 ${boxW - inset} ${r} C ${boxW - inset} ${barH - 20 * ease - br}, ${boxW - 4 * ease} ${barH - 10 * ease - br}, ${boxW} ${barH - br} Q ${boxW} ${barH} ${boxW - br} ${barH} L ${br} ${barH} Q 0 ${barH} 0 ${barH - br} C ${4 * ease} ${barH - 10 * ease - br}, ${inset} ${barH - 20 * ease - br}, ${inset} ${r} Q ${inset} 0 ${inset + r} 0 Z')`;
   const onThisSong = currentSlug === song.slug;
   const openSong = () => {
     if (!onThisSong) goSong(song.slug);
@@ -145,7 +162,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const clampTop = (y: number) => {
     const h = wrapRef.current?.offsetHeight || 56;
-    const bottomGap = !isDesktop ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) + 22 : 14;
+    const bottomGap = !isDesktop ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) - 26 : 14;
     return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap));
   };
 
@@ -241,17 +258,24 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           if (e.key === "Enter" && e.target === e.currentTarget) openSong();
         }}
         style={{
-          maxWidth: floatW + (branchW - floatW) * ease,
-          // Previous pill shape restored: no clip-path on the bar
-          // itself (that made the grey rectangle and changed its
-          // dimensions/material between floating and attached).
-          // Semi: bottom corners flare in a wide elliptical curve
-          // toward the nav; desktop ease is always 0, so the bar is
-          // the identical pill at the top and at the bottom.
-          borderRadius: `${28 - 4 * ease}px ${28 - 4 * ease}px ${28 + 62 * ease}px ${28 + 62 * ease}px / ${28 - 4 * ease}px ${28 - 4 * ease}px ${28 - 10 * ease}px ${28 - 10 * ease}px`,
+          maxWidth: boxW,
+          height: barH,
+          clipPath: clip,
+          background: `color-mix(in oklab, var(--background) ${65 + 29 * ease}%, transparent)`,
+          // Floating, the material is .gk-nav-material exactly (65%).
+          // As it attaches the glass turns near-opaque (gk-v110/v124)
+          // so the 26px overlap into the nav shows no seam/ghost band
+          // where two 65% layers would stack. clip-path clips box-shadow,
+          // so while attached the shadow rides a drop-shadow filter
+          // that follows the branch shape and fades out as it merges
+          // into the nav (gk-v124 form, so floating keeps its shadow).
+          boxShadow: `inset 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent), inset 0 1px 0 rgba(255,255,255,.12), inset 0 -1px 0 rgba(0,0,0,${0.12 * (1 - ease)})`,
+          filter: `drop-shadow(0 ${12 * (1 - ease)}px ${20 * (1 - ease)}px rgba(0,0,0,${0.38 * (1 - ease)}))`,
           gap: 10 - 4 * ease,
           paddingTop: 6 - 1 * ease,
-          paddingBottom: 6 - 1 * ease,
+          paddingBottom: 6 + 20 * ease,
+          paddingInlineStart: 6 + inset,
+          paddingInlineEnd: 8 + inset,
           // merged: sunk into the nav; while the finger drags up on the
           // nav, `reveal` grows it back out progressively, finger-linked
           transform: merged
@@ -259,7 +283,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
             : `translateY(0px) scale(${1 - 0.01 * ease})`,
           opacity: merged ? reveal : 1 - 0.03 * ease,
           pointerEvents: merged ? "none" : undefined,
-          transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),border-radius .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease" : "none",
+          transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),background .55s ease,height .55s cubic-bezier(.22,1,.36,1),clip-path .55s cubic-bezier(.22,1,.36,1),padding .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease,filter .55s ease" : "none",
         }}
         className={
           // Exact bottom-nav glass material in EVERY state (floating,
@@ -269,15 +293,6 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
-        {/* liquid neck (previous design): as the player nears the nav
-            its underside spreads wide and melts into the nav top —
-            full nav width at the base, concave curves. Same exact
-            nav material as the bar and the nav itself. */}
-        {ease > 0.03 && (!merged || reveal > 0.02) && (
-          <span aria-hidden className="gk-nav-material pointer-events-none absolute left-1/2 -bottom-[44px] -z-10 h-[52px]"
-            style={{ width: skirtW, opacity: ease * (merged ? reveal : 1), transform: `translateX(-50%) scaleY(${0.35 + 0.65 * ease})`, transformOrigin: "top center",
-              clipPath: `path('M ${skirtInset + 14} 0 C ${skirtInset + 4} 24, ${skirtInset * 0.3} 42, 0 52 L ${skirtW} 52 C ${skirtW - skirtInset * 0.3} 42, ${skirtW - skirtInset - 4} 24, ${skirtW - skirtInset - 14} 0 Z')` }} />
-        )}
         {/* the poster IS the play/pause button (Mohammad 2026-12-25):
             no separate black button; icon sits on the artwork */}
         <button

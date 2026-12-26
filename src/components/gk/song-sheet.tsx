@@ -2,6 +2,7 @@
 
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { primaryArtist } from "@/lib/artist-credits";
+import { artistUrl, goArtist, gkGo } from "@/lib/nav";
 import {
   ArrowRight,
   Bot,
@@ -703,7 +704,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
         <ArrowRight className="w-4 h-4 shrink-0" aria-hidden />
         <button type="button" onClick={onBack} className={cn("transition-colors hover:underline",mobileWallpaper?"hover:text-white":"hover:text-foreground lg:hover:text-white")}>{tx(enMode, "آکوردها", "Chords")}</button>
         <span aria-hidden className="opacity-50">/</span>
-        <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} className={cn("cursor-grab transition-colors hover:underline",mobileWallpaper?"hover:text-white":"hover:text-foreground lg:hover:text-white")}>{enMode?en.artist:song.artist}</a>
+        <a href={artistUrl(song.artist)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0)return;e.preventDefault();goArtist(song.artist);}} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} className={cn("cursor-grab transition-colors hover:underline",mobileWallpaper?"hover:text-white":"hover:text-foreground lg:hover:text-white")}>{enMode?en.artist:song.artist}</a>
         <span aria-hidden className="opacity-50">/</span>
         <span aria-current="page" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className={cn("cursor-grab",mobileWallpaper?"text-white":"text-foreground lg:text-white")}>{enMode?en.title:song.title}</span>
       {/* three-dot menu, top-right of the page on every surface
@@ -730,7 +731,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                   <PenLine className="h-4.5 w-4.5" />{tx(enMode, "ویرایش آکورد", "Edit chords")}
                 </button>
               )}
-              <a role="menuitem" href="/contact/" onClick={() => setMenuOpen(false)}
+              <a role="menuitem" href="/contact/" onClick={(e) => { setMenuOpen(false); if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return; e.preventDefault(); gkGo("/contact/"); }}
                 className="flex w-full items-center gap-2.5 rounded-full px-3.5 py-2.5 text-start text-sm font-bold transition hover:bg-foreground/10">
                 <Flag className="h-4.5 w-4.5" />{tx(enMode, "گزارش مشکل", "Report a problem")}
               </a>
@@ -748,8 +749,8 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
             <img draggable={false} src={songPoster(song)} alt={tx(enMode, `پوستر ${song.title}`, `Poster for ${en.title}`)} className="relative block h-full w-full rounded-xl object-cover ring-1 ring-white/25" />
           </div>
           <div className="min-w-0 pb-1 text-start">
-            <a href={`#/artist/${encodeURIComponent(primaryArtist(song.artist))}`} draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} className={(enMode?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.28em] transition hover:underline cursor-grab "+(mobileWallpaper?"text-white/70 drop-shadow hover:text-white":"text-muted-foreground hover:text-foreground lg:text-white/70 lg:drop-shadow lg:hover:text-white")+""}>{enMode ? en.artist : song.artist}</a>
-            <h1 draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className={(enMode?"font-magazine italic ":"")+"mt-1 cursor-grab break-words text-[1.7rem] font-black leading-tight sm:text-6xl "+(mobileWallpaper?"drop-shadow-[0_4px_24px_rgba(0,0,0,.8)]":"lg:drop-shadow-[0_4px_24px_rgba(0,0,0,.8)]")+""}>{enMode ? en.title : song.title}</h1>
+            <a href={artistUrl(song.artist)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0)return;e.preventDefault();goArtist(song.artist);}} draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} className={(enMode?"font-magazine-artist ":"")+"text-[11px] font-black uppercase tracking-[0.28em] transition hover:underline cursor-grab "+(mobileWallpaper?"text-white/70 drop-shadow hover:text-white":"text-muted-foreground hover:text-foreground lg:text-white/70 lg:drop-shadow lg:hover:text-white")+""}>{enMode ? en.artist : song.artist}</a>
+            <h1 draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className={(enMode?"font-magazine italic ":"")+"mt-1 cursor-grab break-words text-[1.7rem] font-black leading-tight sm:text-6xl "+(mobileWallpaper?"drop-shadow-[0_4px_24px_rgba(0,0,0,.8)]":"lg:drop-shadow-[0_4px_24px_rgba(0,0,0,.8)]")+""}><span className="sr-only">{tx(enMode,"آکورد آهنگ ","Chords: ")}</span>{enMode ? en.title : song.title}<span className="sr-only">{tx(enMode,` از ${song.artist}`,` by ${en.artist}`)}</span></h1>
             <p className={"mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-bold uppercase tracking-[0.18em] "+(mobileWallpaper?"text-white/70":"text-muted-foreground lg:text-white/70")}>
               <span>{tx(enMode,"کلید","Key")} <b className={"chord-latin text-sm normal-case tracking-normal "+(mobileWallpaper?"text-white":"text-foreground lg:text-white")}>{currentKey}</b></span>
               {song.tempo ? <><i aria-hidden className="h-1 w-1 rotate-45 bg-primary" /><span><b className={"chord-latin text-sm tracking-normal "+(mobileWallpaper?"text-white":"text-foreground lg:text-white")}>{song.tempo}</b> BPM</span></> : null}
