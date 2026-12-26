@@ -216,7 +216,7 @@ function YektanetAd({ id, className = "" }: { id: string; className?: string }) 
   }, [id]);
   if (gaveUp && !filled) return null;
   return (
-    <div aria-label="تبلیغات" className={(filled ? "my-10 " : "my-10 min-h-[90px] ") + className}>
+    <div role="complementary" aria-label="تبلیغات" className={(filled ? "my-10 " : "my-10 min-h-[90px] ") + className}>
       <div id={id} ref={ref} />
     </div>
   );
@@ -372,7 +372,7 @@ export default function Home() {
   useEffect(() => {
     const el = document.getElementById("gk-prerender");
     const main = document.getElementById("main");
-    if (!el || !main || !mounted || !fontsReady) return;
+    if (!el || !main || !mounted) return; /* gk-v135: do not wait for font gate — prerender H1 + app H1 coexisted (duplicate H1 audit) */
     const url = window.location.pathname + window.location.hash;
     prerenderUrl.current ??= url;
     if (url !== prerenderUrl.current) { el.remove(); return; }
@@ -385,7 +385,7 @@ export default function Home() {
     const mo = new MutationObserver(() => { if (handOver()) mo.disconnect(); });
     mo.observe(main, { childList: true, subtree: true });
     return () => mo.disconnect();
-  }, [view, mounted, fontsReady]);
+  }, [view, mounted]);
   const mobileWallpaper = useMobileWallpaper();
   const [theme, setTheme] = useState<"dark"|"light">("dark");
   useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);

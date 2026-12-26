@@ -15,6 +15,16 @@ declare global {
 
 export function Analytics() {
   useEffect(() => {
+    /* gk-v135: defer analytics to idle so it never blocks LCP/TBT */
+    let cleanup: (() => void) | undefined;
+    const start = () => { cleanup = runAnalytics(); };
+    const ric = (window as any).requestIdleCallback as ((cb: () => void, o?: object) => number) | undefined;
+    const id = ric ? ric(start, { timeout: 3000 }) : window.setTimeout(start, 1200);
+    return () => { if (ric && (window as any).cancelIdleCallback) (window as any).cancelIdleCallback(id); else clearTimeout(id as number); cleanup?.(); };
+  }, []);
+  return null;
+}
+function runAnalytics(): (() => void) | undefined {
     if (!analyticsProvider) return;
     if (navigator.doNotTrack === "1") return;
     if (["localhost", "127.0.0.1"].includes(location.hostname)) return;
@@ -55,6 +65,4 @@ export function Analytics() {
     if (analyticsProvider === "umami") {
       add("https://cloud.umami.is/script.js", { "data-website-id": UMAMI_WEBSITE_ID });
     }
-  }, []);
-  return null;
 }
