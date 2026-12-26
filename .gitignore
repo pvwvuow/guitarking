@@ -63,3 +63,18 @@ docs/WRITER_PANEL.md
 public/icon-192.png
 public/icon-512.png
 public/icon-maskable-512.png
+
+# secrets & signing material: never commit (public-repo standard)
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.key
+credentials*.json
+service-account*.json
+signing-key-info.txt
+.wrangler/
