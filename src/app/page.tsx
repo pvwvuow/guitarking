@@ -434,7 +434,9 @@ export default function Home() {
       if(!shelf||maxPos(shelf)<=0)return;
       const unit=e.deltaMode===1?33:e.deltaMode===2?shelf.clientWidth:1;
       const dx=e.deltaX*unit, dy=e.deltaY*unit;
-      const delta=Math.abs(dx)>Math.abs(dy)?dx:dy;
+      /* vertical wheel always scrolls the page; only a horizontal wheel moves the shelf */
+      if(Math.abs(dx)<=Math.abs(dy))return;
+      const delta=dx;
       if(!delta)return;
       const cur=targets.get(shelf)??pos(shelf);
       const next=Math.max(0,Math.min(maxPos(shelf),cur+delta));
