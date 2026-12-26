@@ -62,5 +62,5 @@ G#m  F#m7  G#m
 که هرچی می‌خوامو این بغل داره
 
 [اوترو]
-C#m  G#m  C#m  G#m  F#m7  G#m  C#m  G#m
+C#m  G#m  C#m  G#m  F#m7  G#m  C#m  G#m  C#m
 ```
