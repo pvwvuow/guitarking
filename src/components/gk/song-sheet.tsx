@@ -858,6 +858,9 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                 );
               }
               const rowLive = playing && item.lines.some((l) => l.li === liveLi);
+              const chordOnly = item.lines.every((l) => l.line.every((sg) => isSilent(sg.text)));
+              const prev = sheetItems[ri - 1];
+              const prevChordOnly = !!prev && prev.type !== "card" && prev.lines.every((l) => l.line.every((sg) => isSilent(sg.text)));
               const rowChars = item.lines.reduce((n, l) => n + l.line.reduce((m, sg) => m + sg.text.length + 1, 0), 0);
               /* Readable, near-uniform size on every row (Mohammad
                  2026-12-19): the old formula shrank a long بیت to
@@ -871,7 +874,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
               return (
                 <Fragment key={item.key}>
                 {item.label && (
-                  <div aria-hidden className={cn("mb-2.5 flex items-center gap-4", ri > 0 && "mt-7")}>
+                  <div aria-hidden className={cn("flex items-center gap-4", chordOnly ? "mb-1" : "mb-2.5", ri > 0 && (chordOnly || prevChordOnly ? "mt-3" : "mt-7"))}>
                     <span className="h-px flex-1 bg-gradient-to-l from-transparent via-primary/35 to-primary/5" />
                     <span className="flex items-center gap-2 text-[11px] font-black tracking-wide text-muted-foreground">
                       <i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />{tx(enMode, item.label, sectionLabelEn(item.label))}<i className="h-1.5 w-1.5 rotate-45 bg-primary/70" />
@@ -966,7 +969,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
                                   />
                                 )}
                               </b>
-                              {isLiveLine && words.length ? (
+                              {chordOnly ? null : isLiveLine && words.length ? (
                                 <span className="whitespace-nowrap text-[1em] font-medium leading-7">
                                   {words.map((w, wi) =>
                                     renderWord(w, off[si] + wi, wi === words.length - 1, true)
