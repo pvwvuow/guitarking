@@ -25,12 +25,6 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
 User-agent: Applebot
 Allow: /
 
@@ -63,6 +57,14 @@ Allow: /
 
 User-agent: facebookexternalhit
 Allow: /
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
 
 User-agent: *
 Allow: /
