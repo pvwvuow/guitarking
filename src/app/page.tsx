@@ -1341,7 +1341,10 @@ export default function Home() {
                 </div>
               </div>);})()}
             </section>
-                        {likes.length>0&&<Shelf title={tx(enNames,"پسندیده‌های تو","Your liked songs")} songs={SONGS.filter(x=>likes.includes(x.slug)&&x.slug!==featured?.slug&&!continueSongs.some(c=>c.slug===x.slug))} likes={likes} onLike={toggleLike} onOpen={openSong} onOpenArtist={openArtist} onMore={()=>openLibrary("پسندیده‌ها-detail")}/> }
+                        {/* every liked song, newest like first — never hide one just because
+                            it also sits in Continue or is this week's featured song,
+                            or a fresh heart tap looks like it saved nowhere */}
+                        {likes.length>0&&<Shelf title={tx(enNames,"پسندیده‌های تو","Your liked songs")} songs={likes.map(getSong).filter((x):x is SongMeta=>!!x)} likes={likes} onLike={toggleLike} onOpen={openSong} onOpenArtist={openArtist} onMore={()=>openLibrary("پسندیده‌ها-detail")}/> }
             {/* archive */}
             <section id="archive" className="mx-auto w-full max-w-6xl px-4 pt-16">
               <div className="rv">
