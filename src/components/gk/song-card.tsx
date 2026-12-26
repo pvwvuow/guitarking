@@ -81,22 +81,17 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
             </>
           )}
 
-          {/* key chip — bottom-right, glassy */}
-          <span className="absolute bottom-3 right-3 rounded-lg bg-black/55 backdrop-blur-md text-white chord-latin text-xs font-black px-2.5 py-1 ring-1 ring-white/25">
-            {song.key}
-          </span>
-          {/* date — bottom-left on the cover (Mohammad) */}
-          {song.dateFa && (
-            <span dir={en ? "ltr" : "rtl"} className="absolute bottom-3 left-3 rounded-lg bg-black/55 backdrop-blur-md text-white/90 text-[10px] font-bold px-2 py-1 ring-1 ring-white/20">
-              {en ? dateEn(song.dateFa) : song.dateFa}
-            </span>
-          )}
 
         </div>
 
       </div>
     </a>
-    <p className="flex justify-center px-1 pt-3 text-center" dir={en ? "ltr" : "rtl"}>
+    {/* date + key — below the poster, minimal (Mohammad) */}
+    <div className="flex items-center justify-center gap-2 px-1 pt-2.5" dir={en ? "ltr" : "rtl"}>
+      {song.dateFa && <span className="rounded-full bg-foreground/[0.06] px-2.5 py-0.5 text-[11px] font-semibold tracking-wide text-muted-foreground ring-1 ring-foreground/10">{en ? dateEn(song.dateFa) : song.dateFa}</span>}
+      <span dir="ltr" className="chord-latin rounded-full bg-foreground/[0.06] px-2.5 py-0.5 text-[11px] font-bold text-primary ring-1 ring-foreground/10">{song.key}</span>
+    </div>
+    <p className="flex justify-center px-1 pt-1.5 text-center" dir={en ? "ltr" : "rtl"}>
       <a href={artistUrl(song.artist)} draggable title={tx(enMode, "بکش و بنداز تو کتابخانه", "Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})}
         onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpenArtist?onOpenArtist(primaryArtist(song.artist)):goArtist(song.artist);}}
         className={(en ? "font-magazine-artist text-[11px] font-bold" : "text-xs") + " -my-1.5 block w-full py-1.5 text-center text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline"}>{en ? en.artist : song.artist}</a>
