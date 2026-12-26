@@ -751,9 +751,15 @@ export default function Home() {
          from library/search restores index,follow). */
       const noindex = view === "/library" || view === "/search";
       const robots = dedupe<HTMLMetaElement>('meta[name="robots"]');
-      if (robots) robots.content = noindex ? "noindex, follow" : "index, follow";
+      const robotsVal = noindex ? "noindex, follow" : "index, follow";
+      /* Guarded: assigning the SAME content still fires the head
+         MutationObserver below, which re-runs applyTitle, which
+         assigns again — an infinite microtask loop that froze the
+         main thread on gk-v131 (site stuck loading). */
+      if (robots && robots.content !== robotsVal) robots.content = robotsVal;
       const googlebot = dedupe<HTMLMetaElement>('meta[name="googlebot"]');
-      if (googlebot) googlebot.content = noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1";
+      const googlebotVal = noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1";
+      if (googlebot && googlebot.content !== googlebotVal) googlebot.content = googlebotVal;
     };
     applyTitle();
     const raf = requestAnimationFrame(applyTitle);
