@@ -81,6 +81,7 @@ export function LibrarySidebar(p: {
   const [overEnd, setOverEnd] = useState(false);
   const [dropAfter, setDropAfter] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
+  const rootRef = useRef<HTMLDivElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
 
   /* Dragging a song/artist in from outside the column: the source is not
@@ -108,6 +109,27 @@ export function LibrarySidebar(p: {
     return () => { document.removeEventListener("mousedown", close); document.removeEventListener("keydown", esc); };
   }, [menu, sortOpen]);
 
+  /* Wheel over the library column (Mohammad 2026-12-26): the list is its
+     own scroll box inside a sticky full-height column, so when the list is
+     short (not overflowing) or already at its edge the wheel was trapped
+     and the page would not scroll. Forward those wheels to the page; a
+     list that can still scroll in that direction keeps scrolling itself. */
+  useEffect(() => {
+    const root = rootRef.current; if (!root) return;
+    const onWheel = (e: WheelEvent) => {
+      if (e.ctrlKey || e.deltaY === 0) return;
+      const el = listRef.current;
+      const unit = e.deltaMode === 1 ? 33 : e.deltaMode === 2 ? window.innerHeight : 1;
+      const dy = e.deltaY * unit;
+      const canScrollList = !!el && el.contains(e.target as Node) &&
+        (dy > 0 ? el.scrollTop + el.clientHeight < el.scrollHeight - 1 : el.scrollTop > 0);
+      if (canScrollList) return;
+      e.preventDefault();
+      window.scrollBy({ top: dy });
+    };
+    root.addEventListener("wheel", onWheel, { passive: false });
+    return () => root.removeEventListener("wheel", onWheel);
+  }, []);
   const items = useMemo<Item[]>(() => {
     const all: Item[] = [
       ...p.folders.map((f): Item => ({ id: `folder:${f.id}`, kind: "folder", folder: f, label: f.name, ts: f.createdAt || 0 })),
@@ -190,7 +212,7 @@ export function LibrarySidebar(p: {
   const menuBtn = "flex w-full items-center gap-2.5 rounded-full px-3 py-2 text-start text-sm transition hover:bg-foreground/[0.08]";
 
   return (
-    <div className="gk-library-drop rounded-2xl gk-surface p-4 flex-1 min-h-0 flex flex-col relative transition-shadow"
+    <div ref={rootRef} className="gk-library-drop rounded-2xl gk-surface p-4 flex-1 min-h-0 flex flex-col relative transition-shadow"
       onDragOver={(e)=>{if(isGkDrag(e)){e.preventDefault();e.dataTransfer.dropEffect="copy";}}}
       onDragLeave={(e)=>{if(!e.currentTarget.contains(e.relatedTarget as Node)){setOverId(null);setOverEnd(false);}}}
       onDrop={(e)=>{const d=getGkDrag(e);setDragId(null);setOverId(null);setOverEnd(false);if(!d)return;e.preventDefault();if(d.kind==="song")p.onDropSong?.(d.slug);else p.onDropArtist?.(d.name);}}>
