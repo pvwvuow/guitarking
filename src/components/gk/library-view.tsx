@@ -32,7 +32,7 @@ import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 import { EmptyState } from "./state-view";
-import { songUrl } from "@/lib/nav";
+import { songUrl, artistUrl } from "@/lib/nav";
 
 const normQ = (v: string) =>
   v.toLowerCase().replace(/[يى]/g, "ی").replace(/ك/g, "ک").replace(/آ/g, "ا")
@@ -468,7 +468,7 @@ function FolderDetail(
             body={isLiked
               ? tx(enMode, "روی قلب یه آکورد بزن تا بیاد اینجا.", "Tap the heart on a chord and it will show up here.")
               : tx(enMode, "با «افزودن آکورد» آهنگ‌هایی که دوست داری رو بچین توش.", "Use “Add chord” to arrange the songs you like in it.")}
-            action={{ label: tx(enMode, "همه‌ی آکوردها", "All chords"), href: "#/chords" }} />
+            action={{ label: tx(enMode, "همه‌ی آکوردها", "All chords"), href: "/chords/" }} />
         )}
       </div>
 
@@ -530,7 +530,7 @@ function SongList(
 ) {
   const enMode = useEnNames();
   if (!p.list.length)
-    return <EmptyState icon={ListMusic} title={p.empty} action={{ label: tx(enMode, "همه‌ی آکوردها", "All chords"), href: "#/chords" }} />;
+    return <EmptyState icon={ListMusic} title={p.empty} action={{ label: tx(enMode, "همه‌ی آکوردها", "All chords"), href: "/chords/" }} />;
   return (
     <div className="mt-4">
       {p.list.map((song) => (
@@ -595,7 +595,7 @@ function LibSongRow({
         <img src={songPoster(song)} alt="" loading="lazy" decoding="async" className="h-12 w-12 rounded object-cover" />
       </a>
       <span className="min-w-0 flex-1 text-start">
-        <button type="button" onClick={() => onOpenArtist ? onOpenArtist(primaryArtist(song.artist)) : (window.location.hash = `#/artist/${encodeURIComponent(primaryArtist(song.artist))}`)} className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</button>
+        <button type="button" onClick={() => onOpenArtist ? onOpenArtist(primaryArtist(song.artist)) : window.location.assign(artistUrl(primaryArtist(song.artist)))} className={(enMode?"font-magazine-artist text-[10px] font-bold ":"text-sm ")+"block max-w-full truncate text-start text-muted-foreground transition hover:text-primary hover:underline"}>{enMode?homeEn(song).artist:song.artist}</button>
         <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} className={(enMode?"font-magazine ":"")+"block max-w-full truncate text-start font-bold transition hover:text-primary"}>{enMode?homeEn(song).title:song.title}</a>
       </span>
       <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">

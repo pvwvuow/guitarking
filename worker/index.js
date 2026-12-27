@@ -482,7 +482,7 @@ async function fetchSong(rawSlug,t){
   key:transposeChord(base.key,t),originalKey:base.key,
   chords:(base.chords||[]).map(c=>transposeChord(c,t)),
   sections:transposeSections(base.sections,t),
-  sheet:`${BASE}/#/song/${SONG_PATHS[slug]||slug}?transpose=${t}&sheet=1`,
+  sheet:`${BASE}/song/${SONG_PATHS[slug]||slug}/?transpose=${t}&sheet=1`,
   sheetImage:weservSheet("https://guitarking-sheet.pvwvuow.workers.dev",slug,t)};
 }
 async function fetchSongLegacy(slug,t){const api=t===0?`${BASE}/api/song/${slug}.json`:`${BASE}/api/song/${slug}/transpose/${t}.json`;const r=await fetch(api,{cf:{cacheTtl:3600},headers:{"user-agent":"GuitarKingAPI/1.0"}});if(!r.ok)return null;return r.json();}

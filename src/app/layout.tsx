@@ -45,13 +45,13 @@ export const metadata: Metadata = {
     locale: "fa_IR",
     siteName: "GuitarKing",
     url: SITE_URL,
-    images: [{ url: "/emblem.png", width: 512, height: 548, alt: "نشان گیتارکینگ — GuitarKing" }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "گیتارکینگ — آکورد گیتار آهنگ‌های فارسی" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "گیتارکینگ | آکورد گیتار آهنگ‌های فارسی — GuitarKing",
     description: `آرشیو آماده‌ی آکورد ${SONG_COUNT_FA} آهنگ فارسی از ${ARTIST_COUNT_FA} خواننده، با تغییر گام.`,
-    images: ["/emblem.png"],
+    images: ["/og.png"],
   },
 };
 

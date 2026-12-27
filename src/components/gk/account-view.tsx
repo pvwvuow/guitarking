@@ -33,9 +33,9 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
   const [writerAccess, setWriterAccess] = useState(() => hasWriterAccess());
   const [cloudUser, setCloudUser] = useState<{name:string;email:string;role:string;emailVerified?:boolean}|null>(null);
   const [mode, setMode] = useState<"login"|"register"|"forgot"|"reset">(() =>
-    new URLSearchParams(location.hash.split("?")[1] || "").get("reset") ? "reset" : "login");
+    new URLSearchParams(location.search.slice(1) || location.hash.split("?")[1] || "").get("reset") ? "reset" : "login");
   const [resetToken, setResetToken] = useState(() =>
-    new URLSearchParams(location.hash.split("?")[1] || "").get("reset") || "");
+    new URLSearchParams(location.search.slice(1) || location.hash.split("?")[1] || "").get("reset") || "");
   const [siteKey, setSiteKey] = useState<string|null>(null);
   const [emailConfigured, setEmailConfigured] = useState(false);
   const [captchaToken, setCaptchaToken] = useState<string|null>(null);
@@ -45,14 +45,14 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
   const [checking, setChecking] = useState(() => !!localStorage.getItem("gk-token"));
   useEffect(()=>{ if(localStorage.getItem("gk-token")) gkAuth.me().then(u=>{setCloudUser(u);setName(u.name);setEmail(u.email);}).catch(()=>localStorage.removeItem("gk-token")).finally(()=>setChecking(false)); },[]);
   useEffect(()=>{ gkAuth.config().then(c=>{setSiteKey(c.turnstileSiteKey);setEmailConfigured(c.emailConfigured);}).catch(()=>{}); },[]);
-  /* لینک‌های ایمیل: #/account?verify=… تأیید ایمیل، #/account?reset=… رمز تازه.
+  /* لینک‌های ایمیل: /account/?verify=… تأیید ایمیل، /account/?reset=… رمز تازه. (لینک‌های قدیمی #/account?… هم کار می‌کنند)
      توکن یک‌بارمصرف است؛ بعد از خواندن از نشانی پاک می‌شود. */
   useEffect(()=>{
-    const q = location.hash.split("?")[1]; if (!q) return;
+    const q = location.search.slice(1) || location.hash.split("?")[1]; if (!q) return;
     const params = new URLSearchParams(q);
     const verify = params.get("verify"), reset = params.get("reset");
     if (!verify && !reset) return;
-    history.replaceState(null, "", "#/account");
+    history.replaceState(null, "", "/account/");
     if (reset) return; /* mode/token already initialised from the hash */
     gkAuth.verifyConfirm(verify!).then(async()=>{
       setMsg(tx(enMode,"ایمیلت تأیید شد ✓","Your email is verified ✓"));
@@ -227,7 +227,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
             </div>)}
           <div className="mt-8 flex items-start justify-between">
             {stats.map(s=>(
-              <a key={s.label} href="#/library" onClick={()=>p.onOpenLibrary?.(s.filter)} className="group flex flex-1 flex-col items-center gap-1.5">
+              <a key={s.label} href="/library/" onClick={()=>p.onOpenLibrary?.(s.filter)} className="group flex flex-1 flex-col items-center gap-1.5">
                 <span className={`${circle} group-hover:text-primary group-hover:ring-primary/50`}><s.icon className="h-5 w-5" /></span>
                 <span className="text-base font-black leading-none">{s.value}</span>
                 <span className="text-[11px] text-muted-foreground">{s.label}</span>
@@ -268,7 +268,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
                   <span className="text-[11px] font-medium text-muted-foreground transition group-hover:text-primary">{a.text}</span>
                 </button>))}
               {writerAccess&&(
-                <a href="#/writer" className="group flex flex-col items-center gap-1.5">
+                <a href="/writer/" className="group flex flex-col items-center gap-1.5">
                   <span className={`${circle} group-hover:text-primary group-hover:ring-primary/50`}><PenLine className="h-5 w-5" /></span>
                   <span className="text-[11px] font-medium text-muted-foreground transition group-hover:text-primary">{tx(enMode,"نویسندگی","Writer")}</span>
                 </a>)}

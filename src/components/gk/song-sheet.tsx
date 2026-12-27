@@ -621,7 +621,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
     scrollToRow(activeRow);
   }, [activeRow, playing, follow]);
 
-  /* deep link from AI/static pages: #/song/<slug>?transpose=-2&sheet=1
+  /* deep link from AI/static pages: /song/<artist>/<title>/?transpose=-2&sheet=1
      sets the key and generates the A4 sheet on demand in the browser
      (no stored sheet image per song/transpose) */
   const autoSheetRef = useRef(false);
@@ -1014,15 +1014,15 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
         </div>
         <p className="mt-8 text-center text-[11px] leading-6 text-muted-foreground">
           {song.source === "bot"
-            ? tx(enMode, "اکوردها بر پایه‌ی شنیده‌ی گیتارکینگ است. ", "Chords are based on what GuitarKing heard. ")
-            : tx(enMode, "اکوردها توسط گیتارکینگ نوشته شده. ", "Chords written by GuitarKing. ")}
+            ? tx(enMode, "آکوردها بر پایه‌ی شنیده‌ی گیتارکینگ است. ", "Chords are based on what GuitarKing heard. ")
+            : tx(enMode, "آکوردها توسط گیتارکینگ نوشته شده. ", "Chords written by GuitarKing. ")}
           {!song.officialLyrics && tx(enMode, SEG_NOTE, SEG_NOTE_EN)}
         </p>
         {song.credit && (
           <p className="mt-2 flex items-center justify-center gap-1.5 text-center text-[12px] font-bold text-muted-foreground">
             <Bot className="w-4 h-4 text-primary" aria-hidden />
             {song.credit.profile ? (
-              <a href={song.credit.profile} className="text-primary hover:underline">{song.credit.name}</a>
+              <a href={song.credit.profile.replace("#/post/guitareman","/blog/guitareman/")} className="text-primary hover:underline">{song.credit.name}</a>
             ) : (
               <span className="text-primary">{song.credit.name}</span>
             )}

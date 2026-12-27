@@ -166,9 +166,8 @@ const CHORD_CATS: { id: string; fa: string; en: string; test: (s: SongMeta) => b
 
 /* Home has a clean URL (Mohammad 2026-12-19: «#top چیه تو آدرس؟»):
    no fragment at all — gitarking.ir/ — instead of gitarking.ir/#top.
-   Other views keep hash routing (#/song/…, #/library): the app is a
-   single static page on GitHub Pages, so the fragment is what tells
-   it which view to show without a server. pushState does not fire
+   All views use clean History-API paths (/song/…, /library/); legacy
+   #/… links are canonicalised to the clean path on arrival (gk-v142). pushState does not fire
    hashchange, so dispatch it for the router/analytics listeners. */
 function goHomeClean() {
   if (window.location.hash || window.location.pathname !== "/") {
@@ -233,7 +232,7 @@ export default function Home() {
   const mergedPlayer = dockMode === "merged";
   const navSwipeRef = useRef<{ y: number; t: number } | null>(null);
   const navSuppressClickRef = useRef(false);
-  /* Stats are never public (Mohammad): #/stats renders only for a
+  /* Stats are never public (Mohammad): /stats/ renders only for a
      server-verified admin; everyone else gets the not-found page. */
   const [isAdmin, setIsAdmin] = useState(false);
   useEffect(() => {
@@ -289,7 +288,7 @@ export default function Home() {
      while already in the Home stack -> root Home. Same for every
      tab (Search/Tuner/Library/More, desktop sidebar too). */
   type GkTab = "home"|"search"|"tuner"|"library"|"more"|"chords"|"blog"|"account";
-  const TAB_ROOT: Record<GkTab,string> = {home:"/",search:"/#/search",tuner:"/#/tuner",library:"/#/library",more:"",chords:"/#/chords",blog:"/#/blog",account:"/#/account"};
+  const TAB_ROOT: Record<GkTab,string> = {home:"/",search:"/search/",tuner:"/tuner/",library:"/library/",more:"",chords:"/chords/",blog:"/blog/",account:"/account/"};
   const [activeTab,setActiveTab]=useState<GkTab>("home");
   const activeTabRef=useRef<GkTab>("home");
   const tabUrlRef=useRef<Partial<Record<GkTab,string>>>({});
@@ -472,11 +471,11 @@ export default function Home() {
     if(view==="/search"){const sp=new URLSearchParams();if(query.trim())sp.set("q",query.trim());
       const gSlug:Record<string,string>={"پاپ":"pop","فولک":"folk","راک":"rock","سنتی، تلفیقی":"traditional"};
       if(genre!=="همه"&&gSlug[genre])sp.set("genre",gSlug[genre]);
-      const next="#/search"+(sp.toString()?"?"+sp.toString():"");
-      if(window.location.hash!==next)window.history.replaceState(null,"",next);}
-    else if(view==="/chords"&&window.location.hash.startsWith("#/chords")){
-      const next="#/chords"+(chordsCat!=="all"?"?cat="+chordsCat:"");
-      if(window.location.hash!==next)window.history.replaceState(null,"",next);}
+      const next="/search/"+(sp.toString()?"?"+sp.toString():"");
+      if(window.location.pathname+window.location.search!==next)window.history.replaceState(null,"",next);}
+    else if(view==="/chords"&&window.location.pathname.startsWith("/chords")){
+      const next="/chords/"+(chordsCat!=="all"?"?cat="+chordsCat:"");
+      if(window.location.pathname+window.location.search!==next)window.history.replaceState(null,"",next);}
   },[mounted,view,query,genre,chordsCat]);
   const [toast,setToast]=useState("");
   const toastTimer=useRef<ReturnType<typeof setTimeout>|null>(null);
@@ -509,7 +508,7 @@ export default function Home() {
     return () => { window.removeEventListener("dragover", pd); window.removeEventListener("drop", pd); };
   }, []);
 
-  /* ── hash-based view switching (single-route sandbox) ── */
+  /* ── clean-path view switching; legacy #/… canonicalised ── */
   useEffect(() => {
     const onScroll=()=>{tabScrollRef.current[currentUrl()]=window.scrollY;};
     window.addEventListener("scroll",onScroll,{passive:true});
@@ -551,7 +550,14 @@ export default function Home() {
       if (!h && /^\/(songs|categories)(\/|$)/.test(pn)) { setView("/chords"); setMounted(true); return; }
       if (!h && /^\/(blog|artists)\/?$/.test(pn)) { setView("/blog"); setMounted(true); return; }
       if (!h && (pm = pn.match(/^\/blog\/([\w-]+)\/?$/))) { setView(getPost(pm[1]) ? `post:${pm[1]}` : "/notfound:post"); setMounted(true); return; }
-      if (!h && (pm = pn.match(/^\/(tuner|chords|search|library)\/?$/))) { setView(`/${pm[1]}`); setMounted(true); return; }
+      if (!h && (pm = pn.match(/^\/(tuner|chords|search|library|account|writer|stats)\/?$/))) {
+        const sp = new URLSearchParams(window.location.search);
+        if (pm[1] === "search") { setQuery(sp.get("q") ?? "");
+          const gFa: Record<string,string> = { pop: "پاپ", folk: "فولک", rock: "راک", traditional: "سنتی، تلفیقی" };
+          const g = gFa[sp.get("genre") ?? ""] ?? sp.get("genre") ?? "همه";
+          setGenre((GENRES as readonly string[]).includes(g) ? (g as (typeof GENRES)[number]) : "همه"); }
+        if (pm[1] === "chords") { const cat = sp.get("cat"); setChordsCat(cat && CHORD_CATS.some((c) => c.id === cat) ? cat : "all"); }
+        setView(`/${pm[1]}`); setMounted(true); return; }
       if (!h && (pm = pn.match(/^\/genre\/([\w-]+)\/?$/))) {
         const cat = pm[1] === "fusion" ? "traditional" : pm[1];
         if (CHORD_CATS.some((c) => c.id === cat)) setChordsCat(cat);
@@ -564,6 +570,21 @@ export default function Home() {
       if (wasTop) {
         window.history.replaceState(null, "", window.location.pathname + window.location.search);
         h = "";
+      }
+      /* Legacy #/… inbound links: rewrite to the clean path first,
+         then fall through to the clean-path parser on re-entry. */
+      if (h.startsWith("#/")) {
+        const legacy = h.slice(1);
+        const clean = legacy.startsWith("/post/") ? "/blog/" + legacy.slice(6).replace(/\/?$/, "/")
+          : legacy === "/guitareman" ? "/blog/guitareman/"
+          : legacy === "/artists" || legacy.startsWith("/artists?") ? "/blog/"
+          : legacy.replace(/^\/(search|tuner|library|chords|blog|account|writer|sources|about|contact|privacy|stats)(\?|$)/, "/$1/$2");
+        if (!clean.startsWith("/song/") && !clean.startsWith("/artist/")) {
+          window.history.replaceState(null, "", clean);
+          h = "";
+          apply();
+          return;
+        }
       }
       let v: string | null = null;
       let m: RegExpMatchArray | null;
@@ -631,7 +652,7 @@ export default function Home() {
         );
       }
     };
-    { const h0=window.location.hash;
+    { const h0=window.location.hash || "#"+window.location.pathname.replace(/\/$/,"");
       const t0:GkTab = h0.startsWith("#/search")?"search":h0==="#/tuner"?"tuner":h0==="#/library"?"library":h0.startsWith("#/chords")?"chords":h0.startsWith("#/blog")||h0.startsWith("#/post/")?"blog":h0==="#/account"?"account":"home";
       setTab(t0); tabUrlRef.current[t0]=currentUrl(); }
     apply();
@@ -914,17 +935,17 @@ export default function Home() {
     setGenre((GENRES as readonly string[]).includes(g) ? (g as (typeof GENRES)[number]) : "همه");
     setChordsCat(g === "پاپ" ? "pop" : g === "فولک" ? "folk" : g === "راک" ? "rock" : "all");
     setChordsShown(24);
-    gkGo("/#/chords");
+    gkGo("/chords/");
   }, []);
 
   const openKey = useCallback((key: string) => {
     setGenre("همه"); setQuery(key); setSearchShown(12);
-    gkGo("/#/search");
+    gkGo("/search/");
   }, []);
 
   const openLibrary = useCallback((filter: string) => {
     setLibFilter(filter); setOpenFolderId(null);
-    gkGo("/#/library");
+    gkGo("/library/");
   }, []);
 
   const goHome = useCallback(() => { goTab("home"); }, []);
@@ -935,12 +956,12 @@ export default function Home() {
   }, []);
 
   const goBlog = useCallback(() => {
-    gkGo("/#/blog");
+    gkGo("/blog/");
   }, []);
 
   const goArtists = useCallback(() => {
     /* the artists index lives inside the blog now */
-    gkGo("/#/blog");
+    gkGo("/blog/");
   }, []);
 
   useEffect(() => {
@@ -952,17 +973,17 @@ export default function Home() {
         if (searchOpen) { setSearchOpen(false); return; }
         if (keysOpen) { setKeysOpen(false); return; }
         if (typing) { (el as HTMLElement).blur(); return; }
-        if (window.location.hash.startsWith("#/search")) goHomeClean();
+        if (window.location.pathname.startsWith("/search")) goHomeClean();
         return;
       }
       if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
-      const inSong = window.location.hash.startsWith("#/song/") || window.location.pathname.startsWith("/song/");
+      const inSong = window.location.pathname.startsWith("/song/");
       if (e.key === "?") { e.preventDefault(); setKeysOpen(v => !v); }
       else if (e.key === "/") { e.preventDefault(); setSearchOpen(true); }
       else if (inSong) return; /* song page owns Space/arrows/J/L/M/+/- */
       else if (e.key.toLowerCase() === "t") toggleTheme();
       else if (e.key.toLowerCase() === "h") goHomeClean();
-      else if (e.key.toLowerCase() === "l") gkGo("/#/library");
+      else if (e.key.toLowerCase() === "l") gkGo("/library/");
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -1011,13 +1032,13 @@ export default function Home() {
           </a>
           <nav className="mt-4 space-y-1 text-[15px]">
             <a className="gk-navitem" href="/" onClick={onHomeClick}><HomeIcon className="w-6 h-6" />{tx(enNames,"خانه","Home")}</a>
-            <a className="gk-navitem" href="#/search" onClick={onTabClick("search")}><Search className="w-6 h-6" />{tx(enNames,"جستجو","Search")}</a>
-            <a className="gk-navitem" href="#/chords" onClick={onTabClick("chords")}><Music2 className="w-6 h-6" />{tx(enNames,"آکوردها","Chords")}</a>
-            <a className="gk-navitem" href="#/library" onClick={onTabClick("library")}><Library className="w-6 h-6" />{tx(enNames,"کتابخانه‌ی تو","Your library")}</a>
-            <a className="gk-navitem" href="#/tuner" onClick={onTabClick("tuner")}><Gauge className="w-6 h-6" />{tx(enNames,"کوک گیتار","Tuner")}</a>
-            <a className="gk-navitem" href="#/blog" onClick={onTabClick("blog")}><Sparkles className="w-6 h-6" />{tx(enNames,"وبلاگ","Blog")}</a>
-            {writerAccess && <a className="gk-navitem" href="#/writer"><PenLine className="w-6 h-6" />{tx(enNames,"پنل نویسندگی","Writer panel")}</a>}
-            <a className="gk-navitem" href="#/account" onClick={onTabClick("account")}><UserRound className="w-6 h-6" />{tx(enNames,"پنل کاربری","Your account")}</a>
+            <a className="gk-navitem" href="/search/" onClick={onTabClick("search")}><Search className="w-6 h-6" />{tx(enNames,"جستجو","Search")}</a>
+            <a className="gk-navitem" href="/chords/" onClick={onTabClick("chords")}><Music2 className="w-6 h-6" />{tx(enNames,"آکوردها","Chords")}</a>
+            <a className="gk-navitem" href="/library/" onClick={onTabClick("library")}><Library className="w-6 h-6" />{tx(enNames,"کتابخانه‌ی تو","Your library")}</a>
+            <a className="gk-navitem" href="/tuner/" onClick={onTabClick("tuner")}><Gauge className="w-6 h-6" />{tx(enNames,"کوک گیتار","Tuner")}</a>
+            <a className="gk-navitem" href="/blog/" onClick={onTabClick("blog")}><Sparkles className="w-6 h-6" />{tx(enNames,"وبلاگ","Blog")}</a>
+            {writerAccess && <a className="gk-navitem" href="/writer/"><PenLine className="w-6 h-6" />{tx(enNames,"پنل نویسندگی","Writer panel")}</a>}
+            <a className="gk-navitem" href="/account/" onClick={onTabClick("account")}><UserRound className="w-6 h-6" />{tx(enNames,"پنل کاربری","Your account")}</a>
           </nav>
         </div>
         <LibrarySidebar
@@ -1059,14 +1080,14 @@ export default function Home() {
               Guitar King
             </span>
           </a>
-          <a href="#/search" onClick={onTabClick("search")} className="hidden md:flex flex-1 max-w-md items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>{tx(enNames,"دنبال چه آکوردی می‌گردی؟","What chord are you looking for?")}</a>
+          <a href="/search/" onClick={onTabClick("search")} className="hidden md:flex flex-1 max-w-md items-center gap-2 rounded-full bg-foreground/[0.07] px-4 py-2.5 text-sm text-muted-foreground ring-1 ring-foreground/10 transition hover:bg-foreground/[0.11] hover:text-foreground"><Search className="h-5 w-5"/>{tx(enNames,"دنبال چه آکوردی می‌گردی؟","What chord are you looking for?")}</a>
           <nav className="hidden xl:flex items-center gap-6 text-sm font-medium">
-            <NavLink href="#/chords" onClick={onTabClick("chords")}>{tx(enNames,"آکوردها","Chords")}</NavLink>
-            <NavLink href="#/blog" onClick={onTabClick("blog")}>{tx(enNames,"وبلاگ","Blog")}</NavLink>
+            <NavLink href="/chords/" onClick={onTabClick("chords")}>{tx(enNames,"آکوردها","Chords")}</NavLink>
+            <NavLink href="/blog/" onClick={onTabClick("blog")}>{tx(enNames,"وبلاگ","Blog")}</NavLink>
             <NavLink href="/contact/" onClick={spa("/contact/")}>{tx(enNames,"تماس","Contact")}</NavLink>
           </nav>
           <div className="ms-auto flex shrink-0 items-center gap-2">
-            <a href="#/account" aria-label={tx(enNames,"پنل کاربری","Your account")} title={tx(enNames,"پنل کاربری","Your account")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><UserRound className="h-5 w-5"/></a>
+            <a href="/account/" aria-label={tx(enNames,"پنل کاربری","Your account")} title={tx(enNames,"پنل کاربری","Your account")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><UserRound className="h-5 w-5"/></a>
             <button type="button" onClick={()=>setEnNames(!enNames)} aria-pressed={enNames} aria-label={enNames?"Names in Persian":"اسم‌ها فینگلیش"} title={enNames?"Names in Persian":"اسم‌ها فینگلیش (EN)"} className="flex h-11 min-w-11 items-center justify-center rounded-full px-3 text-xs font-black text-current ring-1 ring-foreground/15 transition hover:ring-foreground/30"><span className="text-current">{enNames?"EN":"فا"}</span></button>
             <a href="https://t.me/gitarking_ir" target="_blank" rel="noopener noreferrer" aria-label={tx(enNames,"کانال تلگرام گیتارکینگ","GuitarKing on Telegram")} title={tx(enNames,"کانال تلگرام گیتارکینگ","GuitarKing on Telegram")} className="flex h-11 w-11 items-center justify-center rounded-full bg-foreground/[0.05] ring-1 ring-foreground/[0.15] backdrop-blur-md shadow-[inset_0_1px_0_color-mix(in_oklab,var(--foreground)_12%,transparent),0_0_24px_-12px_oklch(0.545_0.212_26/.6)] transition hover:text-primary hover:ring-primary/50"><svg viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5 -translate-x-px translate-y-px" aria-hidden="true"><path d="M21.9 4.4 18.8 19c-.23 1.03-.85 1.28-1.72.8l-4.76-3.51-2.3 2.21c-.25.26-.47.47-.96.47l.35-4.96 9.03-8.16c.39-.35-.09-.54-.61-.2L7.68 12.68 2.87 11.18c-1.05-.33-1.07-1.05.22-1.55l18.8-7.25c.87-.32 1.63.2 1.01 2.02Z"/></svg></a>
             <button type="button" onClick={toggleTheme} aria-label={theme==="dark"?tx(enNames,"حالت روشن","Light mode"):tx(enNames,"حالت تاریک","Dark mode")} title={theme==="dark"?tx(enNames,"حالت روشن","Light mode"):tx(enNames,"حالت تاریک","Dark mode")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50">{theme==="dark"?<Sun className="h-5 w-5"/>:<Moon className="h-5 w-5"/>}</button>
@@ -1079,7 +1100,7 @@ export default function Home() {
       <MiniPlayer currentSlug={view?.startsWith("song:") ? view.slice(5) : null} />
 
       <main id="main" tabIndex={-1} className="flex flex-1 flex-col pb-16 outline-none lg:pb-0">
-        {(!mounted || !fontsReady) && fontGateSkeleton}{mounted && !view && (<section className="sr-only" aria-label="درباره گیتارکینگ"><h1>گیتارکینگ — آکورد گیتار آهنگ‌های فارسی</h1><p>گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی است؛ برای هر آهنگ متن ترانه و آکوردها روی کلمه‌ی درست نوشته شده تا هنگام نواختن و خواندن، جای تغییر آکورد را دقیق ببینی. آکورد هر آهنگ را می‌توانی با تغییر گام به کلید دلخواه ببری، با پخش همزمان آهنگ دنبال کنی و برگه‌ی آکورد را برای چاپ یا تمرین ذخیره کنی. در آرشیو گیتارکینگ آکورد صدها آهنگ پاپ و سنتی فارسی از خواننده‌های گوناگون هست و تازه‌ترین آکوردها هر هفته اضافه می‌شوند. اگر دنبال آکورد یک آهنگ خاص هستی، اسم آهنگ یا خواننده را جستجو کن؛ اسم‌ها را فارسی، انگلیسی یا فینگلیش هم می‌توانی بنویسی. صفحه‌ی هر خواننده همه‌ی آکوردهای او را یکجا نشان می‌دهد و با دنبال کردنش از آکوردهای تازه‌اش جا نمی‌مانی. گیتارکینگ آپلودر فایل صوتی نیست و برای استفاده از آکوردها نیازی به فرستادن فایل نداری؛ همه‌ی آکوردها آماده، رایگان و بدون ثبت‌نام در دسترس‌اند. برای کوک کردن گیتار هم تیونر آنلاین گیتارکینگ هست تا پیش از نواختن، سیم‌ها را دقیق کوک کنی.</p><h2>آکورد یک آهنگ را چطور پیدا کنم؟</h2><p>اسم آهنگ یا خواننده را در جستجوی گیتارکینگ بنویس؛ فارسی، انگلیسی و فینگلیش هر سه کار می‌کنند. صفحه‌ی هر خواننده هم همه‌ی آکوردهای او را یکجا دارد.</p><h2>تغییر گام (ترنسپوز) چطور کار می‌کند؟</h2><p>در صفحه‌ی هر آهنگ با دکمه‌های تغییر گام، همه‌ی آکوردها را نیم‌پرده به نیم‌پرده بالا یا پایین ببر تا با صدایت جور شود؛ یک قدم یعنی یک نیم‌پرده، یعنی یک فرت.</p><h2>گیتارم را چطور کوک کنم؟</h2><p>تیونر آنلاین گیتارکینگ با میکروفون گوشی یا کامپیوتر هر شش سیم را دقیق کوک می‌کند؛ پیش از نواختن هر آهنگ اول کوک کن.</p><h2>استفاده از گیتارکینگ رایگان است؟</h2><p>بله، همه‌ی آکوردها رایگان و بدون ثبت‌نام در دسترس‌اند و برگه‌ی آکورد هر آهنگ را می‌توانی برای چاپ و تمرین ذخیره کنی.</p><p>آخرین به‌روزرسانی: <time dateTime="2026-12-25">۴ دی ۱۴۰۵</time></p><nav><a href="#/chords">همه‌ی آکوردها</a><a href="#/tuner">کوک گیتار</a><a href="/about/" onClick={spa("/about/")}>درباره‌ی گیتارکینگ</a><a href="/contact/" onClick={spa("/contact/")}>تماس با ما</a><a href="/privacy/" onClick={spa("/privacy/")}>حریم خصوصی</a><a href="https://t.me/gitarking_ir">کانال تلگرام گیتارکینگ</a></nav></section>)}
+        {(!mounted || !fontsReady) && fontGateSkeleton}{mounted && !view && (<section className="sr-only" aria-label="درباره گیتارکینگ"><h1>گیتارکینگ — آکورد گیتار آهنگ‌های فارسی</h1><p>گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی است؛ برای هر آهنگ متن ترانه و آکوردها روی کلمه‌ی درست نوشته شده تا هنگام نواختن و خواندن، جای تغییر آکورد را دقیق ببینی. آکورد هر آهنگ را می‌توانی با تغییر گام به کلید دلخواه ببری، با پخش همزمان آهنگ دنبال کنی و برگه‌ی آکورد را برای چاپ یا تمرین ذخیره کنی. در آرشیو گیتارکینگ آکورد صدها آهنگ پاپ و سنتی فارسی از خواننده‌های گوناگون هست و تازه‌ترین آکوردها هر هفته اضافه می‌شوند. اگر دنبال آکورد یک آهنگ خاص هستی، اسم آهنگ یا خواننده را جستجو کن؛ اسم‌ها را فارسی، انگلیسی یا فینگلیش هم می‌توانی بنویسی. صفحه‌ی هر خواننده همه‌ی آکوردهای او را یکجا نشان می‌دهد و با دنبال کردنش از آکوردهای تازه‌اش جا نمی‌مانی. گیتارکینگ آپلودر فایل صوتی نیست و برای استفاده از آکوردها نیازی به فرستادن فایل نداری؛ همه‌ی آکوردها آماده، رایگان و بدون ثبت‌نام در دسترس‌اند. برای کوک کردن گیتار هم تیونر آنلاین گیتارکینگ هست تا پیش از نواختن، سیم‌ها را دقیق کوک کنی.</p><h2>آکورد یک آهنگ را چطور پیدا کنم؟</h2><p>اسم آهنگ یا خواننده را در جستجوی گیتارکینگ بنویس؛ فارسی، انگلیسی و فینگلیش هر سه کار می‌کنند. صفحه‌ی هر خواننده هم همه‌ی آکوردهای او را یکجا دارد.</p><h2>تغییر گام (ترنسپوز) چطور کار می‌کند؟</h2><p>در صفحه‌ی هر آهنگ با دکمه‌های تغییر گام، همه‌ی آکوردها را نیم‌پرده به نیم‌پرده بالا یا پایین ببر تا با صدایت جور شود؛ یک قدم یعنی یک نیم‌پرده، یعنی یک فرت.</p><h2>گیتارم را چطور کوک کنم؟</h2><p>تیونر آنلاین گیتارکینگ با میکروفون گوشی یا کامپیوتر هر شش سیم را دقیق کوک می‌کند؛ پیش از نواختن هر آهنگ اول کوک کن.</p><h2>استفاده از گیتارکینگ رایگان است؟</h2><p>بله، همه‌ی آکوردها رایگان و بدون ثبت‌نام در دسترس‌اند و برگه‌ی آکورد هر آهنگ را می‌توانی برای چاپ و تمرین ذخیره کنی.</p><p>آخرین به‌روزرسانی: <time dateTime="2026-12-25">۴ دی ۱۴۰۵</time></p><nav><a href="/chords/">همه‌ی آکوردها</a><a href="/tuner/">کوک گیتار</a><a href="/about/" onClick={spa("/about/")}>درباره‌ی گیتارکینگ</a><a href="/contact/" onClick={spa("/contact/")}>تماس با ما</a><a href="/privacy/" onClick={spa("/privacy/")}>حریم خصوصی</a><a href="https://t.me/gitarking_ir">کانال تلگرام گیتارکینگ</a></nav></section>)}
         {/* ── analyzer states (replace page content) ── */}
         {fontsReady && (phase === "uploading" || phase === "analyzing") && (
           <div className="py-14">
@@ -1131,7 +1152,7 @@ export default function Home() {
               onLike={() => toggleLike(song.slug)}
               onBack={() => {
                 setGenre("همه"); setChordsShown(24); setChordsCat("all");
-                gkGo("/#/chords");
+                gkGo("/chords/");
               }}
               onOpenGenre={openGenre}
               onPlayDemo={loadDemo}
@@ -1140,7 +1161,7 @@ export default function Home() {
             <section className="mx-auto w-full max-w-6xl px-4 pb-14">
               <div className="flex items-center justify-between"><h3 className="flex items-center gap-2 text-xl font-black"><ListMusic className="h-6 w-6 text-primary"/>{tx(enNames,"بعدی در صف","Up next")}</h3>
               <button type="button" onClick={()=>toggleLike(song.slug)} aria-pressed={likes.includes(song.slug)} aria-label={likes.includes(song.slug)?tx(enNames,`حذف ${song.title} از پسندیده‌ها`,`Remove ${homeEn(song).title} from liked songs`):tx(enNames,`پسندیدن ${song.title}`,`Like ${homeEn(song).title}`)} className={cn("flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold ring-1 ring-foreground/15",likes.includes(song.slug)?"text-primary":"text-muted-foreground")}><Heart className={cn("h-5 w-5",likes.includes(song.slug)&&"fill-primary")}/>{likes.includes(song.slug)?tx(enNames,"پسندیدی","Liked"):tx(enNames,"بپسند","Like")}</button></div>
-              <div className="mt-4 space-y-1">{[...SONGS.filter(x=>x.slug!==song.slug&&artistsOfSong(x).some(a=>artistsOfSong(song).includes(a))),...SONGS.filter(x=>x.slug!==song.slug&&!artistsOfSong(x).some(a=>artistsOfSong(song).includes(a)))].slice(0,5).map(x=><SongRow key={x.slug} song={x} liked={likes.includes(x.slug)} onLike={()=>toggleLike(x.slug)} onOpen={()=>openSong(x.slug)} onOpenArtist={openArtist}/>)}</div><a href="#/chords" className="mt-3 inline-block text-sm font-bold text-primary hover:underline">{tx(enNames,"دیدن همه‌ی آکوردها ←","See all chords →")}</a>
+              <div className="mt-4 space-y-1">{[...SONGS.filter(x=>x.slug!==song.slug&&artistsOfSong(x).some(a=>artistsOfSong(song).includes(a))),...SONGS.filter(x=>x.slug!==song.slug&&!artistsOfSong(x).some(a=>artistsOfSong(song).includes(a)))].slice(0,5).map(x=><SongRow key={x.slug} song={x} liked={likes.includes(x.slug)} onLike={()=>toggleLike(x.slug)} onOpen={()=>openSong(x.slug)} onOpenArtist={openArtist}/>)}</div><a href="/chords/" className="mt-3 inline-block text-sm font-bold text-primary hover:underline">{tx(enNames,"دیدن همه‌ی آکوردها ←","See all chords →")}</a>
             </section>
             <YektanetAd key={"banner-"+song.slug} id="pos-banner-display-22222" className="mx-auto w-full max-w-[300px] px-0" />
             </div>
@@ -1317,7 +1338,7 @@ export default function Home() {
                     {featuredPick&&<p className="mt-2 px-1 text-[11px] opacity-80">{featuredPick.isCurrentWeek?tx(enNames,`محبوب‌ترین آکورد از میان ${featuredPick.poolSize.toLocaleString("fa-IR")} آهنگ منتشرشده‌ی این هفته`,`Most popular of the ${featuredPick.poolSize} songs published this week`):tx(enNames,"از تازه‌ترین آکوردهای منتشرشده در گیتارکینگ","From the latest chords published on GuitarKing")}</p>}
                     <div className="mt-4 grid grid-cols-2 gap-2 sm:mt-6 sm:flex sm:gap-3">
                       <Button onClick={()=>openSong(featured.slug)} className="gk-btn gk-btn-red w-full gap-1.5 whitespace-nowrap px-2 text-[13px] sm:w-auto sm:gap-2 sm:px-5 sm:text-sm"><Play className="h-4 w-4 fill-current"/>{tx(enNames,"باز کردن آکورد","Open chords")}</Button>
-                      <a href="#/chords" className="gk-btn inline-flex min-w-0 items-center justify-center whitespace-nowrap px-2 text-[13px] sm:px-5 sm:text-sm">{tx(enNames,"همه‌ی آکوردها","All chords")}</a>
+                      <a href="/chords/" className="gk-btn inline-flex min-w-0 items-center justify-center whitespace-nowrap px-2 text-[13px] sm:px-5 sm:text-sm">{tx(enNames,"همه‌ی آکوردها","All chords")}</a>
                     </div>
                   </div>
                 </div>
@@ -1358,7 +1379,7 @@ export default function Home() {
                         {tx(enNames,"تازه‌ترین آکوردها","Latest chords")}
                       </h2>
                       <a
-                        href="#/chords"
+                        href="/chords/"
                         className="mt-2 inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-primary"
                       >
                         {tx(enNames,"دیدن همه‌ی آکوردها","See all chords")}
@@ -1421,14 +1442,14 @@ export default function Home() {
                 <div>
                   <p className="font-bold mb-2.5 text-foreground">{tx(enNames,"بخش‌ها","Sections")}</p>
                   <ul className="space-y-1.5 text-muted-foreground">
-                    <li><a href="#/chords" className="hover:text-primary transition-colors">{tx(enNames,"آرشیو اکوردها","Chord archive")}</a></li>
+                    <li><a href="/chords/" className="hover:text-primary transition-colors">{tx(enNames,"آرشیو آکوردها","Chord archive")}</a></li>
                     <li><a href="/songs/" onClick={spa("/songs/")} className="hover:text-primary transition-colors">{tx(enNames,"فهرست آکورد همه‌ی آهنگ‌ها","All songs")}</a></li>
                     <li><a href="/artists/" onClick={spa("/artists/")} className="hover:text-primary transition-colors">{tx(enNames,"فهرست خواننده‌ها","All artists")}</a></li>
                     <li><a href="/categories/" onClick={spa("/categories/")} className="hover:text-primary transition-colors">{tx(enNames,"دسته‌بندی آکوردها","Categories")}</a></li>
                     <li><a href="/tuner/" onClick={spa("/tuner/")} className="hover:text-primary transition-colors">{tx(enNames,"کوک گیتار","Guitar tuner")}</a></li>
-                    <li><a href="#/blog" className="hover:text-primary transition-colors">{tx(enNames,"وبلاگ و فهرست خواننده‌ها","Blog & artist index")}</a></li>
-                    <li><a href="#/sources" className="hover:text-primary transition-colors">{tx(enNames,"منابع و حقوق","Sources & rights")}</a></li>
-                    <li><a href="#/guitareman" className="hover:text-primary transition-colors">{tx(enNames,"یادبود گیتارمن","GuitareMan tribute")}</a></li>
+                    <li><a href="/blog/" className="hover:text-primary transition-colors">{tx(enNames,"وبلاگ و فهرست خواننده‌ها","Blog & artist index")}</a></li>
+                    <li><a href="/sources/" className="hover:text-primary transition-colors">{tx(enNames,"منابع و حقوق","Sources & rights")}</a></li>
+                    <li><a href="/blog/guitareman/" className="hover:text-primary transition-colors">{tx(enNames,"یادبود گیتارمن","GuitareMan tribute")}</a></li>
                     <li><a href="/about/" onClick={spa("/about/")} className="hover:text-primary transition-colors">{tx(enNames,"درباره‌ی ما","About us")}</a></li>
                     <li><a href="/contact/" onClick={spa("/contact/")} className="hover:text-primary transition-colors">{tx(enNames,"تماس با ما","Contact us")}</a></li>
                     <li><a href="/privacy/" onClick={spa("/privacy/")} className="hover:text-primary transition-colors">{tx(enNames,"حریم خصوصی","Privacy")}</a></li>
@@ -1441,7 +1462,7 @@ export default function Home() {
                     {GENRES.slice(1).map((g) => (
                       <li key={g}>
                         <a
-                          href={`#/chords?cat=${g==="پاپ"?"pop":g==="فولک"?"folk":g==="راک"?"rock":"traditional"}`}
+                          href={`/chords/?cat=${g==="پاپ"?"pop":g==="فولک"?"folk":g==="راک"?"rock":"traditional"}`}
                           onClick={() => { setGenre(g as (typeof GENRES)[number]); setChordsCat(g==="پاپ"?"pop":g==="فولک"?"folk":g==="راک"?"rock":"traditional"); setChordsShown(24); }}
                           className="hover:text-primary transition-colors"
                         >
@@ -1516,7 +1537,7 @@ export default function Home() {
 
             {/* one quiet glass sheet, exact bottom-nav material */}
             <div className="gk-nav-material gk-more-panel gk-more-in mt-5 overflow-hidden rounded-[28px] p-2">
-              <a href="#/account" onClick={()=>{setTab("more");setMoreOpen(false);}} className="flex items-center gap-3.5 rounded-full py-2 pe-4 ps-2 transition hover:bg-foreground/[0.05] active:scale-[0.99]">
+              <a href="/account/" onClick={()=>{setTab("more");setMoreOpen(false);}} className="flex items-center gap-3.5 rounded-full py-2 pe-4 ps-2 transition hover:bg-foreground/[0.05] active:scale-[0.99]">
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-primary text-white shadow-[0_6px_16px_-6px_rgba(220,38,38,.65)]"><UserRound className="h-[22px] w-[22px]" /></span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-[15.5px] font-black leading-snug">{tx(enNames,"پنل کاربری","Your account")}</span>
@@ -1525,7 +1546,7 @@ export default function Home() {
                 <ChevronLeft className="h-[18px] w-[18px] shrink-0 text-muted-foreground ltr:rotate-180" />
               </a>
               <div aria-hidden className="mx-4 my-1.5 h-px bg-foreground/[0.07]" />
-              {[{href:"#/blog",label:"وبلاگ",labelEn:"Blog",Icon:Sparkles},{href:"/contact/",label:"تماس با ما",labelEn:"Contact",Icon:Mail},{href:"#/about",label:"درباره‌ی گیتارکینگ",labelEn:"About",Icon:Info},{href:"#/privacy",label:"حریم خصوصی",labelEn:"Privacy",Icon:Shield},...(writerAccess?[{href:"#/writer",label:"پنل نویسندگی",labelEn:"Writer panel",Icon:PenLine}]:[])].map(({href,label,labelEn,Icon},i)=>(
+              {[{href:"/blog/",label:"وبلاگ",labelEn:"Blog",Icon:Sparkles},{href:"/contact/",label:"تماس با ما",labelEn:"Contact",Icon:Mail},{href:"/about/",label:"درباره‌ی گیتارکینگ",labelEn:"About",Icon:Info},{href:"/privacy/",label:"حریم خصوصی",labelEn:"Privacy",Icon:Shield},...(writerAccess?[{href:"/writer/",label:"پنل نویسندگی",labelEn:"Writer panel",Icon:PenLine}]:[])].map(({href,label,labelEn,Icon},i)=>(
                 <a key={label} href={href} onClick={()=>{setTab("more");setMoreOpen(false);}} style={{animationDelay:`${40+i*35}ms`}} className="gk-more-in flex items-center gap-3.5 rounded-full px-4 py-[13px] transition hover:bg-foreground/[0.05] active:scale-[0.99]">
                   <Icon className="h-5 w-5 shrink-0 text-primary" strokeWidth={2} />
                   <span className="min-w-0 flex-1 truncate text-[15px] font-bold">{enNames?labelEn:label}</span>
@@ -1578,13 +1599,13 @@ export default function Home() {
         onPointerCancel={()=>{navSwipeRef.current=null; setPlayerReveal(0,false);}}>
         <div className="gk-bottom-nav gk-nav-material relative mx-auto grid h-[72px] max-w-md grid-cols-5 items-center gap-1 rounded-full px-2">
           {mergedPlayer && <MergedSeekBar enMode={enNames} />}
-          {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:activeTab==="home"&&!moreOpen},{href:"#/search",label:"جستجو",labelEn:"Search",Icon:Search,active:activeTab==="search"&&!moreOpen},{href:"#/tuner",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:activeTab==="tuner"&&!moreOpen},{href:"#/library",label:"کتابخانه",labelEn:"Library",Icon:Library,active:activeTab==="library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>{
+          {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:activeTab==="home"&&!moreOpen},{href:"/search/",label:"جستجو",labelEn:"Search",Icon:Search,active:activeTab==="search"&&!moreOpen},{href:"/tuner/",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:activeTab==="tuner"&&!moreOpen},{href:"/library/",label:"کتابخانه",labelEn:"Library",Icon:Library,active:activeTab==="library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>{
             const isHome = href==="./";
             if(isHome && mergedPlayer){
               return <MergedHomeButton key={label} enMode={enNames} onHome={()=>{setMoreOpen(false);onHomeClick({preventDefault:()=>{},button:0} as React.MouseEvent);}} />;
             }
             return (
-            <a key={label} href={href} onClick={onTabClick(href==="./"?"home":href==="#/search"?"search":href==="#/tuner"?"tuner":"library")} aria-current={active?"page":undefined} className={cn("flex h-[56px] flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] leading-none tracking-tight transition-all duration-300 active:scale-[.96]",active?"font-black text-primary":"font-bold text-muted-foreground/85")}>
+            <a key={label} href={href} onClick={onTabClick(href==="./"?"home":href==="/search/"?"search":href==="/tuner/"?"tuner":"library")} aria-current={active?"page":undefined} className={cn("flex h-[56px] flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] leading-none tracking-tight transition-all duration-300 active:scale-[.96]",active?"font-black text-primary":"font-bold text-muted-foreground/85")}>
               <Icon className={cn("h-[21px] w-[21px] transition-transform duration-300",active&&"-translate-y-px")} strokeWidth={active?2.4:1.9} />{enNames?labelEn:label}
             </a>
             );

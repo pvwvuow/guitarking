@@ -27,3 +27,19 @@ async function make(size, heightFrac, background, out) {
 await make(192, 480 / 512, { r: 0, g: 0, b: 0, alpha: 0 }, "icon-192.png");
 await make(512, 480 / 512, { r: 0, g: 0, b: 0, alpha: 0 }, "icon-512.png");
 await make(512, 384 / 512, { r: 10, g: 10, b: 10, alpha: 1 }, "icon-maskable-512.png");
+
+/* OG share image 1200x630 (audit 2026-12-27): emblem centred on
+   brand black with a red base bar, generated at build time. */
+{
+  const h = 520, w = Math.round((h * 512) / 548);
+  const img = await sharp(emblem).resize(w, h).png().toBuffer();
+  const bar = await sharp({ create: { width: 1200, height: 12, channels: 4, background: { r: 225, g: 17, b: 17, alpha: 1 } } }).png().toBuffer();
+  await sharp({ create: { width: 1200, height: 630, channels: 4, background: { r: 10, g: 10, b: 10, alpha: 1 } } })
+    .composite([
+      { input: img, left: Math.round((1200 - w) / 2), top: Math.round((630 - h) / 2) },
+      { input: bar, left: 0, top: 618 },
+    ])
+    .png({ compressionLevel: 9 })
+    .toFile(join(PUB, "og.png"));
+  console.log("icon: og.png 1200x630");
+}

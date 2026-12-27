@@ -120,7 +120,7 @@ export function ArtistView({
       <Ornament className="mt-8" />
 
       {group.songs.length === 0 && (
-        <EmptyState icon={Music2} title={tx(enMode, "از این خواننده هنوز آکوردی نداریم", "No chords by this singer yet")} body={tx(enMode, "تازه‌ها که بیان، همین‌جا می‌بینیشون.", "New sheets will show up right here.")} action={{ label: tx(enMode, "همه‌ی آکوردها", "All chords"), href: "#/chords" }} />
+        <EmptyState icon={Music2} title={tx(enMode, "از این خواننده هنوز آکوردی نداریم", "No chords by this singer yet")} body={tx(enMode, "تازه‌ها که بیان، همین‌جا می‌بینیشون.", "New sheets will show up right here.")} action={{ label: tx(enMode, "همه‌ی آکوردها", "All chords"), href: "/chords/" }} />
       )}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-8 mt-10">
         {group.songs.map((song, i) => (

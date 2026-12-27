@@ -47,15 +47,15 @@ export function StatePage({ kind, en = false, onRetry, onHome, compact = false }
         {kind === "error" && onRetry ? (
           <button type="button" onClick={onRetry} className={pillRed}>{tx(en, "بارگذاری دوباره", "Reload")}</button>
         ) : kind === "artist" ? (
-          <a href="#/chords" className={pillRed}><UserRoundX className="h-4 w-4" aria-hidden />{tx(en, "خواننده‌ها و آکوردها", "Singers & chords")}</a>
+          <a href="/chords/" className={pillRed}><UserRoundX className="h-4 w-4" aria-hidden />{tx(en, "خواننده‌ها و آکوردها", "Singers & chords")}</a>
         ) : kind === "post" ? (
-          <a href="#/blog" className={pillRed}><PenLine className="h-4 w-4" aria-hidden />{tx(en, "وبلاگ", "Blog")}</a>
+          <a href="/blog/" className={pillRed}><PenLine className="h-4 w-4" aria-hidden />{tx(en, "وبلاگ", "Blog")}</a>
         ) : (
-          <a href="#/chords" className={pillRed}><Music2 className="h-4 w-4" aria-hidden />{tx(en, "همه‌ی آکوردها", "All chords")}</a>
+          <a href="/chords/" className={pillRed}><Music2 className="h-4 w-4" aria-hidden />{tx(en, "همه‌ی آکوردها", "All chords")}</a>
         )}
         <a href="/" onClick={onHome} className={pillGlass}><Home className="h-4 w-4" aria-hidden />{tx(en, "خانه", "Home")}</a>
         {(kind === "song" || kind === "page") && (
-          <a href="#/search" className={pillGlass}><SearchX className="h-4 w-4" aria-hidden />{tx(en, "جستجو", "Search")}</a>
+          <a href="/search/" className={pillGlass}><SearchX className="h-4 w-4" aria-hidden />{tx(en, "جستجو", "Search")}</a>
         )}
       </div>
     </section>

@@ -455,7 +455,7 @@ export function WriterView() {
                   {songHits.map((s) => <button key={s.slug} onClick={() => { setSlug(s.slug); setSongQ(`${s.artist} / ${s.title}`); }}
                     className={`${pill} ${slug === s.slug ? pillOn : ""}`}>{s.artist} / {s.title}</button>)}
                 </div>}
-                {slug && <a href={`#/song/${songPath(slug)}`} className={`${pill} mt-3 inline-flex items-center gap-2`}>
+                {slug && <a href={`/song/${songPath(slug)}/`} className={`${pill} mt-3 inline-flex items-center gap-2`}>
                   <PenLine className="h-4 w-4" />{tx(en, "باز کردن صفحه آهنگ و ویرایش برگه", "Open song page & edit sheet")}</a>}
                 <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
                   {((effRole === "admin" ? ["chord", "lyric", "key", "tempo", "other"] : ["chord", "key", "tempo", "other"]) as ProposalField[]).map((f) => (

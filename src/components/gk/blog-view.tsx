@@ -365,7 +365,7 @@ export function PostView({
         </p>
         <div className="flex flex-wrap gap-3 justify-center mt-5">
           <a
-            href="#/chords"
+            href="/chords/"
             className="gk-btn gk-btn-red text-sm px-6 py-2.5"
           >
             {tx(enMode, "آرشیو اکوردها", "Chord archive")}

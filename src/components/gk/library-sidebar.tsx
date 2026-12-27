@@ -191,9 +191,9 @@ export function LibrarySidebar(p: {
   };
   const openItem = (it: Item) => {
     setMenu(null);
-    if (it.kind === "folder") { p.onOpenFolder(it.folder.id); window.location.assign("#/library"); }
+    if (it.kind === "folder") { p.onOpenFolder(it.folder.id); window.location.assign("/library/"); }
     else if (SONGS.some((s) => artistsOfSong(s).includes(primaryArtist(it.name)))) p.onOpenArtist(primaryArtist(it.name));
-    else { p.onFilter("خواننده‌ها"); window.location.assign("#/library"); }
+    else { p.onFilter("خواننده‌ها"); window.location.assign("/library/"); }
   };
   const submitAdd = () => {
     const v = draft.trim(); if (!v) return;
@@ -218,7 +218,7 @@ export function LibrarySidebar(p: {
       onDrop={(e)=>{const d=getGkDrag(e);setDragId(null);setOverId(null);setOverEnd(false);if(!d)return;e.preventDefault();if(d.kind==="song")p.onDropSong?.(d.slug);else p.onDropArtist?.(d.name);}}>
       <div className="gk-drop-hint pointer-events-none absolute inset-x-3 top-14 z-40 rounded-full bg-primary/15 px-3 py-1.5 text-center text-xs font-bold text-foreground ring-1 ring-primary/40 backdrop-blur">{tx(enMode,"بنداز اینجا تو کتابخانه ↓","Drop here into your library ↓")}</div>
       <div className="flex items-center justify-between px-2">
-        <a href="#/library" onClick={() => p.onFilter("همه")} className="font-bold text-muted-foreground flex items-center gap-2 transition hover:text-foreground">
+        <a href="/library/" onClick={() => p.onFilter("همه")} className="font-bold text-muted-foreground flex items-center gap-2 transition hover:text-foreground">
           <Library className="w-5 h-5" />{tx(enMode,"کتابخانه‌ی تو","Your library")}
         </a>
         <span className="flex items-center gap-1">
@@ -248,7 +248,7 @@ export function LibrarySidebar(p: {
 
       <div className="mt-2 flex gap-2 px-1">
         {(["همه", "پلی‌لیست‌ها", "خواننده‌ها"] as const).map((f) => (
-          <button key={f} type="button" onClick={() => { p.onFilter(f); window.location.assign("#/library"); }}
+          <button key={f} type="button" onClick={() => { p.onFilter(f); window.location.assign("/library/"); }}
             className={cn("gk-chip !px-3 !py-1.5 text-xs", p.libFilter === f && "gk-chip-on")}>{tx(enMode,f,f==="همه"?"All":f==="پلی‌لیست‌ها"?"Playlists":"Artists")}</button>
         ))}
       </div>
@@ -277,7 +277,7 @@ export function LibrarySidebar(p: {
 
       <div ref={listRef} className="mt-2 min-h-24 flex-1 overflow-y-auto gk-scroll space-y-1 pe-1"
         onDragOver={(e) => { e.preventDefault(); autoScroll(e.clientY); if (isGkDrag(e)) e.dataTransfer.dropEffect = "copy"; }}>
-        <a href="#/library" onClick={() => p.onFilter("پسندیده‌ها-detail")}
+        <a href="/library/" onClick={() => p.onFilter("پسندیده‌ها-detail")}
           onDragOver={(e) => { if (isGkDrag(e)) { e.preventDefault(); e.stopPropagation(); } }}
           onDrop={(e) => { const d = getGkDrag(e); if (d?.kind === "song") { e.preventDefault(); e.stopPropagation(); p.onDropSong?.(d.slug); } }}
           className="flex items-center gap-3 rounded-lg p-2 hover:bg-foreground/[0.06]">

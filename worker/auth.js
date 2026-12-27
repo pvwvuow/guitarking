@@ -109,7 +109,7 @@ async function issueToken(db,env,user,purpose){
  await db.prepare("DELETE FROM auth_tokens WHERE user_id=? AND purpose=?").bind(user.id,purpose).run();
  await db.prepare("INSERT INTO auth_tokens(token_hash,user_id,purpose,expires,created) VALUES(?,?,?,?,?)")
   .bind(await sha(token),user.id,purpose,Date.now()+ttl,Date.now()).run();
- const link=appUrl(env)+"/#/account?"+(purpose==="verify"?"verify=":"reset=")+token;
+ const link=appUrl(env)+"/account/?"+(purpose==="verify"?"verify=":"reset=")+token;
  const subject=purpose==="verify"
   ?"تأیید ایمیل گیتارکینگ / Verify your GuitarKing email"
   :"بازیابی رمز گیتارکینگ / Reset your GuitarKing password";
