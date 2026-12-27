@@ -1,16 +1,20 @@
 "use client";
 
-/** Floating mini-player: fixed overlay, NO band/strip behind it and it
-    takes no space in the page flow (content is never pushed down).
-    Drag it vertically (pointer/touch, anywhere on the pill except the
-    controls): pull it down and release and it drops/snaps floating at
-    the bottom; pull it up and it snaps back under the header. The
-    chosen dock persists in localStorage. Audio lives in the global
-    player store, so it survives scrolling and page changes. Poster
-    carries play/pause; clicking the bar elsewhere opens the song. */
+/** Floating mini-player (rebuilt gk-v145, Mohammad 2026-12-27):
+    ONE fixed pill in EVERY state — 56px tall, 28px radius (full
+    semicircles both ends), 94% glass material — desktop top,
+    desktop bottom, mobile floating and mobile docked above the
+    nav look identical. No clip-path morph, no ease, no fade/scale/
+    disappear: the old morph changed the shape as it neared the nav
+    («یه شکل بالا، یه شکل دیگه پایین») and merged mobile sank the
+    player into the nav until it vanished («موبایل خرابه خرابه»).
+    Drag vertically: release in the lower half docks it (desktop:
+    definite offset above the bottom edge, whole pill visible;
+    mobile: clean dock just above the nav pill), upper half snaps
+    back under the header. Dock choice persists in localStorage.
+    Poster carries play/pause; clicking elsewhere opens the song. */
 
 import { useEffect, useId, useRef, useState } from "react";
-import { songPath } from "@/lib/song-paths";
 import { ChevronUp, Pause, Play, Volume1, Volume2, VolumeX, X } from "lucide-react";
 import {
   playerClose,
@@ -26,151 +30,91 @@ import { fmtTime } from "@/lib/format";
 import { SeekBar } from "./seek-bar";
 import { Slider } from "@/components/ui/slider";
 import { goSong } from "@/lib/nav";
-import { getPlayerDockMode, isDesktopViewport, PLAYER_DESKTOP_MIN, setPlayerDockMode, setPlayerReveal, usePlayerDockMode, usePlayerReveal, type PlayerDockMode } from "@/lib/player-dock";
+import { isDesktopViewport, PLAYER_DESKTOP_MIN, setPlayerDockMode, setPlayerReveal, usePlayerDockMode, type PlayerDockMode } from "@/lib/player-dock";
 
 const DOCK_KEY = "gk-mini-dock";
-const SEMI_MS = 3200; // semi-docked branch shows a few seconds, then merges into the nav
 const TOP_OFFSET = 72; // just under the 64px header
+const PILL_H = 56;
+const PILL_R = 28; // full semicircles
+const DESKTOP_BOTTOM_GAP = 18; // definite: whole pill + shadow visible
+const MOBILE_NAV_GAP = 10; // clean dock above the nav pill
 
 export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const enMode = useEnNames();
   const { song, playing, time, duration, volume, muted, error, loading } = usePlayer();
   const rawMode = usePlayerDockMode();
-  /* Desktop (>= lg) never docks: no semi branch, no merged nav, no
-     curved morph — the bar only floats and drags up/down. Track the
-     breakpoint live so resizing/zooming from the mobile layout to
-     desktop while semi/merged drops straight back to floating
-     instead of keeping the mobile docked shape on desktop. */
   const [isDesktop, setIsDesktop] = useState(isDesktopViewport);
   useEffect(() => {
     const mq = window.matchMedia(`(min-width: ${PLAYER_DESKTOP_MIN}px)`);
-    const apply = () => {
-      setIsDesktop(mq.matches);
-      if (mq.matches && (getPlayerDockMode() === "semi" || getPlayerDockMode() === "merged")) {
-        setPlayerDockMode("float-bottom");
-        setPlayerReveal(0, false);
-        try { window.localStorage.setItem(DOCK_KEY, "bottom"); } catch {}
-      }
-    };
+    const apply = () => setIsDesktop(mq.matches);
     apply();
     mq.addEventListener("change", apply);
     return () => mq.removeEventListener("change", apply);
   }, []);
-  const mode: PlayerDockMode = isDesktop && (rawMode === "semi" || rawMode === "merged") ? "float-bottom" : rawMode;
-  const { reveal, active: revealActive } = usePlayerReveal();
+  /* semi/merged are retired: any legacy/stale semi/merged state (old
+     localStorage, nav swipe) resolves to the clean bottom dock, so
+     the pill never morphs, fades or disappears into the nav. */
+  const mode: PlayerDockMode = rawMode === "float-top" ? "float-top" : "float-bottom";
+  useEffect(() => {
+    if (rawMode === "semi" || rawMode === "merged") {
+      setPlayerDockMode("float-bottom");
+      setPlayerReveal(0, false);
+    }
+  }, [rawMode]);
   const setMode = (next: PlayerDockMode) => {
     setPlayerDockMode(next);
     try { window.localStorage.setItem(DOCK_KEY, next === "float-top" ? "top" : "bottom"); } catch {}
   };
-  // first mount: restore the saved dock (bottom on mobile starts semi, then merges)
+  // first mount: restore the saved dock
   useEffect(() => {
     let saved = "top";
     try { saved = window.localStorage.getItem(DOCK_KEY) || "top"; } catch {}
-    if (saved === "bottom") setPlayerDockMode(window.innerWidth < 1024 ? "semi" : "float-bottom");
+    if (saved === "bottom") setPlayerDockMode("float-bottom");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-  const [dragY, setDragY] = useState<number | null>(null); // live top px while dragging
+  const [dragY, setDragY] = useState<number | null>(null);
   const [bounds, setBounds] = useState<{ left: number; width: number; top: number } | null>(null);
   const wrapRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<{ startClientY: number; startTop: number; moved: boolean; pointerId: number; captured: boolean } | null>(null);
   const suppressClickRef = useRef(false);
 
+  const bottomGap = () => {
+    if (isDesktop) return DESKTOP_BOTTOM_GAP;
+    const navH = document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72;
+    return 16 + navH + MOBILE_NAV_GAP;
+  };
 
-  // keep the floating bar aligned with the app panel (not the sidebar)
-  // and recompute its docked top on resize
+  // keep the pill aligned with the app panel; docked top from the
+  // FIXED pill height (never wrap.offsetHeight, which clipped the
+  // bottom semicircle on desktop)
   useEffect(() => {
     if (!song) return;
     const measure = () => {
       const wrap = wrapRef.current;
       if (!wrap) return;
       const panel = wrap.parentElement?.getBoundingClientRect();
-      const h = wrap.offsetHeight || 56;
-      const navH = document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72;
-      // Merge moment restored (Mohammad 2026-12-26: «فقط اون لحظه
-      // ادغام رو به آخرین نسخه برگردون»): semi, the player bar ITSELF
-      // descends and attaches — its flared base overlaps 26px INTO
-      // the nav pill, no gap, no separate neck piece (gk-v110 morph,
-      // gk-v124 grey-rectangle fix). float-bottom keeps a clear gap.
-      const bottomGap = !isDesktop
-        ? 16 + navH + (mode === "float-bottom" ? 14 : -26)
-        : 14;
-      const top =
-        mode === "float-top" ? TOP_OFFSET : Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap);
-      setBounds({
-        left: panel ? panel.left : 0,
-        width: panel ? panel.width : window.innerWidth,
-        top,
-      });
+      const top = mode === "float-top"
+        ? TOP_OFFSET
+        : Math.max(TOP_OFFSET, window.innerHeight - PILL_H - bottomGap());
+      setBounds({ left: panel ? panel.left : 0, width: panel ? panel.width : window.innerWidth, top });
     };
     measure();
     window.addEventListener("resize", measure);
     return () => window.removeEventListener("resize", measure);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [song, mode, isDesktop]);
-
-  // semi-docked for a few seconds, then fully merge into the nav.
-  // Any touch on the branch restarts the countdown (see onPointerDown).
-  const [semiTick, setSemiTick] = useState(0);
-  useEffect(() => {
-    if (mode !== "semi" || !song || dragY !== null) return;
-    if (window.innerWidth >= 1024) { setPlayerDockMode("float-bottom"); return; }
-    const t = window.setTimeout(() => setPlayerDockMode("merged"), SEMI_MS);
-    return () => window.clearTimeout(t);
-  }, [mode, song, dragY, semiTick]);
-  useEffect(() => { if (!song && mode === "merged") setPlayerDockMode("float-bottom"); }, [song, mode]);
-  useEffect(() => { if (mode !== "merged") setPlayerReveal(0, false); }, [mode]);
 
   if (!song) return null;
 
-  const merged = mode === "merged" && dragY === null;
-  // gradual morph: 0 floating -> 1 docked branch, as it nears the nav
-  const navTop = typeof window !== "undefined" ? window.innerHeight - 16 - (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) : 0;
-  const curTop = dragY ?? bounds?.top ?? TOP_OFFSET;
-  const curH = wrapRef.current?.offsetHeight || 52;
-  const gap = navTop - (curTop + curH) + 4; // px until tucked position
-  const attachRaw = typeof window !== "undefined" && window.innerWidth < 1024 ? Math.min(1, Math.max(0, 1 - gap / 130)) : 0;
-  // settled floating = full pill; settled semi/merged = branch; dragging morphs by proximity
-  // desktop: attach is always 0 — plain floating pill, no dock morph at all
-  const attach = isDesktop ? 0 : dragY !== null ? attachRaw : mode === "semi" || mode === "merged" ? 1 : 0;
-  const ease = attach * attach * (3 - 2 * attach);
   const vw = typeof window !== "undefined" ? window.innerWidth : 400;
-  const branchW = Math.min(324, vw - 56);
-  const navW = Math.min(448, vw - 32); // bottom nav pill width (inset-x-4, max-w-md)
-  const floatW = Math.min(1024, vw - 24);
-  // The player element ITSELF morphs at the merge moment: its box
-  // widens to nav width while its top stays branch-narrow, and a
-  // clip-path on the bar flares its own underside out in concave
-  // liquid curves to the full nav width at the base. No separate
-  // skirt/neck/ghost piece between the bars.
-  const boxW = floatW + (navW - floatW) * ease;
-  const topW = floatW + (branchW - floatW) * ease;
-  const inset = Math.max(0, (boxW - topW) / 2);
-  // Floating height stays exactly the current pill (56px; desktop
-  // ease is always 0, so fixed dimensions top and bottom); only the
-  // attached branch grows taller as it melts into the nav.
-  const barH = 56 + 22 * ease;
-  const r = 28 - 4 * ease;
-  /* Bottom corners round with the SAME radius while floating (ease 0
-     = a true pill; the gk-v110 clip only rounded the top and cut the
-     bottom corners square — the grey rectangle) and flatten to
-     nothing as the base flares into the nav (ease 1). */
-  const br = r * (1 - ease);
-  const clip = `path('M ${inset + r} 0 L ${boxW - inset - r} 0 Q ${boxW - inset} 0 ${boxW - inset} ${r} C ${boxW - inset} ${barH - 20 * ease - br}, ${boxW - 4 * ease} ${barH - 10 * ease - br}, ${boxW} ${barH - br} Q ${boxW} ${barH} ${boxW - br} ${barH} L ${br} ${barH} Q 0 ${barH} 0 ${barH - br} C ${4 * ease} ${barH - 10 * ease - br}, ${inset} ${barH - 20 * ease - br}, ${inset} ${r} Q ${inset} 0 ${inset + r} 0 Z')`;
+  const pillW = Math.min(1024, vw - 24);
   const onThisSong = currentSlug === song.slug;
-  const openSong = () => {
-    if (!onThisSong) goSong(song.slug);
-  };
+  const openSong = () => { if (!onThisSong) goSong(song.slug); };
 
-  const clampTop = (y: number) => {
-    const h = wrapRef.current?.offsetHeight || 56;
-    const bottomGap = !isDesktop ? 16 + (document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72) - 26 : 14;
-    return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - h - bottomGap));
-  };
+  const clampTop = (y: number) =>
+    Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - PILL_H - bottomGap()));
 
   const onPointerDown = (e: React.PointerEvent) => {
-    if (mode === "semi") setSemiTick((n) => n + 1);
-    /* poster button included: a swipe starting on it drags the player
-       and its click is suppressed on release (see endDrag), so a
-       swipe-up never pauses the song; other controls stay excluded */
     const btn = (e.target as HTMLElement).closest("button,input,[role='slider']");
     if (btn && !btn.hasAttribute("data-gk-poster")) return;
     dragRef.current = {
@@ -180,11 +124,6 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       pointerId: e.pointerId,
       captured: false,
     };
-    /* Do NOT capture yet: capturing on pointerdown retargets the
-       click to this container, so a tap on the poster (the
-       play/pause button) never reached the button and pause did
-       nothing (Mohammad 2026-12-25). Capture only once a real
-       drag starts, below. */
   };
   const onPointerMove = (e: React.PointerEvent) => {
     const d = dragRef.current;
@@ -199,24 +138,11 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const endDrag = () => {
     const d = dragRef.current;
     dragRef.current = null;
-    if (!d || !d.moved) {
-      setDragY(null);
-      return;
-    }
+    if (!d || !d.moved) { setDragY(null); return; }
     suppressClickRef.current = true;
-    const h = wrapRef.current?.offsetHeight || 56;
-    const dy = (dragY ?? d.startTop) - d.startTop;
-    const mid = (dragY ?? TOP_OFFSET) + h / 2;
-    const mobile = !isDesktop;
-    if (mode === "semi" && dy < -60) {
-      setMode("float-bottom"); // dragged up further: fully floating again
-    } else if (mid > window.innerHeight / 2) {
-      setMode(mobile ? "semi" : "float-bottom"); // dropped down: semi, then auto-merge
-      setSemiTick((n) => n + 1);
-    } else {
-      setMode("float-top");
-    }
-    setDragY(null); // transition animates the drop/snap to the dock
+    const mid = (dragY ?? TOP_OFFSET) + PILL_H / 2;
+    setMode(mid > window.innerHeight / 2 ? "float-bottom" : "float-top");
+    setDragY(null);
   };
 
   return (
@@ -236,78 +162,42 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         key={song.slug}
         role={onThisSong ? undefined : "button"}
         tabIndex={onThisSong ? undefined : 0}
-        aria-label={
-          onThisSong
-            ? undefined
-            : tx(enMode, `رفتن به برگه‌ی آکورد ${song.title}`, `Open the chord sheet for ${song.titleEn}`)
-        }
+        aria-label={onThisSong ? undefined : tx(enMode, `رفتن به برگه‌ی آکورد ${song.title}`, `Open the chord sheet for ${song.titleEn}`)}
         title={tx(enMode, "بکش بالا یا پایین تا جاش عوض بشه", "Drag up or down to move the player")}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
         onClick={(e) => {
-          if (suppressClickRef.current) {
-            suppressClickRef.current = false;
-            return;
-          }
+          if (suppressClickRef.current) { suppressClickRef.current = false; return; }
           if ((e.target as HTMLElement).closest("button,input,[role='slider']")) return;
           openSong();
         }}
-        onKeyDown={(e) => {
-          if (e.key === "Enter" && e.target === e.currentTarget) openSong();
-        }}
+        onKeyDown={(e) => { if (e.key === "Enter" && e.target === e.currentTarget) openSong(); }}
         style={{
-          maxWidth: boxW,
-          height: barH,
-          clipPath: clip,
-          // ONE material in EVERY state (Mohammad 2026-12-27: merged
-          // is correct, floating must look exactly the same — brought
-          // down or floating, mobile or desktop, its appearance must
-          // not change). The merged/attached form is the reference:
-          // near-opaque 94% glass (gk-v110/v124, so the 26px overlap
-          // into the nav shows no seam/ghost band), inset ring +
-          // top highlight. Floating used to render
-          // 65% with its own drop-shadow, so over a dark page the
-          // pill dissolved and only the controls floated.
+          maxWidth: pillW,
+          height: PILL_H,
+          borderRadius: PILL_R,
           background: "color-mix(in oklab, var(--background) 94%, transparent)",
-          boxShadow: "inset 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent), inset 0 1px 0 rgba(255,255,255,.12)",
-          // The nav pill reads as a pill because of its two-layer
-          // drop shadow; clip-path clips box-shadow, so the floating
-          // player carries the same shadow as drop-shadow filters.
-          // It fades out only as the branch melts into the nav, so
-          // the approved merged state is untouched.
-          filter: `drop-shadow(0 ${18 * (1 - ease)}px ${22 * (1 - ease)}px rgba(0,0,0,${0.5 * (1 - ease)})) drop-shadow(0 ${4 * (1 - ease)}px ${7 * (1 - ease)}px rgba(0,0,0,${0.28 * (1 - ease)}))`,
-          gap: 10 - 4 * ease,
-          paddingTop: 6 - 1 * ease,
-          paddingBottom: 6 + 20 * ease,
-          paddingInlineStart: 6 + inset,
-          paddingInlineEnd: 8 + inset,
-          // merged: sunk into the nav; while the finger drags up on the
-          // nav, `reveal` grows it back out progressively, finger-linked
-          transform: merged
-            ? `translateY(${46 * (1 - reveal)}px) scale(${0.82 + 0.18 * reveal})`
-            : "translateY(0px)",
-          opacity: merged ? reveal : 1,
-          pointerEvents: merged ? "none" : undefined,
-          transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),height .55s cubic-bezier(.22,1,.36,1),clip-path .55s cubic-bezier(.22,1,.36,1),padding .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease,filter .55s ease" : "none",
+          boxShadow: "inset 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent), inset 0 1px 0 rgba(255,255,255,.12), 0 18px 22px rgba(0,0,0,.5), 0 4px 7px rgba(0,0,0,.28)",
+          gap: 10,
+          paddingTop: 6,
+          paddingBottom: 6,
+          paddingInlineStart: 6,
+          paddingInlineEnd: 8,
         }}
         className={
-          // Bottom-nav glass family (shared class: blur/saturate);
-          // the inline material above is constant in every state.
           "gk-mini-pop gk-nav-material isolate pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 py-1.5 pe-2 ps-1.5 sm:gap-3 sm:pe-3 " +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
-        {/* the poster IS the play/pause button (Mohammad 2026-12-25):
-            no separate black button; icon sits on the artwork */}
         <button
           type="button"
           data-gk-poster
           onClick={() => { if (suppressClickRef.current) { suppressClickRef.current = false; return; } playerToggle(); }}
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
-          style={{width:44-6*ease,height:44-6*ease}}
+          style={{ width: 44, height: 44 }}
           className="relative shrink-0 rounded-full ring-1 ring-foreground/15 transition hover:scale-105 active:scale-95"
         >
           <img src={song.poster} alt="" aria-hidden className="h-full w-full rounded-full object-cover" draggable={false} />
@@ -317,25 +207,21 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           {loading && <span aria-hidden className="gk-load-ring pointer-events-none absolute -inset-[3px] rounded-full" />}
         </button>
 
-        {/* title / artist */}
         <span className="min-w-0 flex-1 basis-24 sm:basis-44">
-          <span style={{fontSize:14-0.5*ease}} className={(enMode ? "font-magazine italic " : "") + "block truncate font-black leading-5 text-foreground"}>
+          <span style={{ fontSize: 14 }} className={(enMode ? "font-magazine italic " : "") + "block truncate font-black leading-5 text-foreground"}>
             {enMode ? song.titleEn : song.title}
           </span>
           <span className="block truncate text-[11px] font-bold leading-4 text-muted-foreground">
             {error
               ? tx(enMode, "فایل صوتی لود نشد؛ دوباره پخش را بزن", "Audio did not load; press play again")
-              : enMode
-                ? song.artistEn
-                : song.artist}
+              : enMode ? song.artistEn : song.artist}
           </span>
         </span>
 
-        {/* seek */}
-        <span style={{opacity:1-ease}} className={(ease>0.6?"hidden ":"")+"chord-latin shrink-0 text-[10px] tabular-nums text-muted-foreground sm:text-[11px]"} dir="ltr">
+        <span className="chord-latin shrink-0 text-[10px] tabular-nums text-muted-foreground sm:text-[11px]" dir="ltr">
           {fmtTime(time)} / {fmtTime(duration)}
         </span>
-        <div className="min-w-0 overflow-hidden" dir="ltr" style={{ flexGrow: 1 - ease, flexBasis: 0, opacity: 1 - ease, display: ease > 0.85 ? "none" : undefined }}>
+        <div className="min-w-0 overflow-hidden" dir="ltr" style={{ flexGrow: 1, flexBasis: 0 }}>
           <SeekBar
             time={time}
             duration={duration}
@@ -345,7 +231,6 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           />
         </div>
 
-        {/* volume */}
         <div className="hidden shrink-0 items-center gap-1.5 border-s border-foreground/10 ps-2 md:flex">
           <button
             type="button"
@@ -353,13 +238,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
             aria-label={muted || volume === 0 ? tx(enMode, "صدا را روشن کن", "Unmute") : tx(enMode, "صدا را قطع کن", "Mute")}
             className="flex h-8 w-8 items-center justify-center rounded-full text-foreground transition-colors hover:bg-foreground/10"
           >
-            {muted || volume === 0 ? (
-              <VolumeX className="h-4.5 w-4.5" aria-hidden />
-            ) : volume < 0.5 ? (
-              <Volume1 className="h-4.5 w-4.5" aria-hidden />
-            ) : (
-              <Volume2 className="h-4.5 w-4.5" aria-hidden />
-            )}
+            {muted || volume === 0 ? <VolumeX className="h-4.5 w-4.5" aria-hidden /> : volume < 0.5 ? <Volume1 className="h-4.5 w-4.5" aria-hidden /> : <Volume2 className="h-4.5 w-4.5" aria-hidden />}
           </button>
           <div className="w-20" dir="ltr">
             <Slider
@@ -372,13 +251,12 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           </div>
         </div>
 
-        {/* close */}
         <button
           type="button"
           onClick={playerClose}
           aria-label={tx(enMode, "بستن پخش‌کننده", "Close player")}
           title={tx(enMode, "بستن پخش‌کننده", "Close player")}
-          style={{ width: 32 - 6 * ease, height: 32 - 6 * ease }}
+          style={{ width: 32, height: 32 }}
           className="flex shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-foreground/10 hover:text-foreground"
         >
           <X className="h-4.5 w-4.5" aria-hidden />
@@ -388,7 +266,9 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   );
 }
 
-/** Merged state, rendered inside the bottom nav (page.tsx). Isolated
+/** Legacy merged-state exports (page.tsx imports). Since gk-v145
+    semi/merged resolve to the clean bottom dock in MiniPlayer, so
+    these are not rendered; kept only for import compatibility. Isolated
     components so the per-frame player clock re-renders only these,
     never the whole page. */
 
