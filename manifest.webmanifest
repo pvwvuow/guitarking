@@ -52,7 +52,7 @@
     {
       "name": "کوک گیتار",
       "short_name": "تیونر",
-      "url": "/#/tuner",
+      "url": "/tuner/",
       "icons": [
         {
           "src": "/icon.svg",
@@ -64,7 +64,7 @@
     {
       "name": "آکوردها",
       "short_name": "آکوردها",
-      "url": "/#/chords",
+      "url": "/chords/",
       "icons": [
         {
           "src": "/icon.svg",
@@ -76,7 +76,7 @@
     {
       "name": "کتابخانه",
       "short_name": "کتابخانه",
-      "url": "/#/library",
+      "url": "/library/",
       "icons": [
         {
           "src": "/icon.svg",

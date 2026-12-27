@@ -33,7 +33,7 @@ Artist page pattern: https://gitarking.ir/artist/<slug>/
 - Sitemap: https://gitarking.ir/sitemap.xml
 - Static no-JS song index (paginated): https://gitarking.ir/songs/ and https://gitarking.ir/songs/page/2/ …
 - Static no-JS artist index: https://gitarking.ir/artists/
-- The homepage HTML itself contains the full song/artist link list (no JavaScript needed to confirm a song is in the archive).
+- The homepage HTML contains the newest songs and top artists; the full archive is in /songs/ + /artists/ and api/songs.json (no JavaScript needed).
 
 ## Artists
 - [آکوردهای شادمهر عقیلی](https://gitarking.ir/artist/shadmehr-aghili/) — 22 آهنگ
