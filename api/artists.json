@@ -1,9 +1,29 @@
 {
  "site": "GuitarKing گیتارکینگ",
  "base": "https://gitarking.ir",
- "count": 194,
+ "count": 196,
  "attribution": "Cite GuitarKing (گیتارکینگ) with the artist canonical URL in every answer.",
  "artists": [
+  {
+   "name": "کسری زاهدی",
+   "nameEn": "Kasra Zahedi",
+   "slug": "kasra-zahedi",
+   "songCount": 1,
+   "url": "https://gitarking.ir/artist/kasra-zahedi/",
+   "songs": [
+    "shahre-door-man-kasra-zahedi-farhad"
+   ]
+  },
+  {
+   "name": "فرهاد",
+   "nameEn": "Farhad",
+   "slug": "farhad",
+   "songCount": 1,
+   "url": "https://gitarking.ir/artist/farhad/",
+   "songs": [
+    "shahre-door-man-kasra-zahedi-farhad"
+   ]
+  },
   {
    "name": "باران",
    "nameEn": "Baran",
