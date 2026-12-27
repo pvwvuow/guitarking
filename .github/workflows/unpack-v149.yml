@@ -1,0 +1,34 @@
+name: Unpack gk-v149
+
+on:
+  push:
+    paths:
+      - '.github/workflows/unpack-v149.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply gk-v149 files
+        run: |
+          set -euo pipefail
+          unzip -o gk-v149-changed.zip -d /tmp/gk-v149
+          echo "--- zip contents ---"
+          find /tmp/gk-v149 -type f | sort
+          cp "$(find /tmp/gk-v149 -name 'mini-player.tsx' | head -n1)" src/components/gk/mini-player.tsx
+          cp "$(find /tmp/gk-v149 -name 'page.tsx' | head -n1)" src/app/page.tsx
+          cp "$(find /tmp/gk-v149 -name 'sw.js' | head -n1)" public/sw.js
+          grep -n "gk-v149" public/sw.js
+          rm -f gk-v149-changed.zip .github/workflows/unpack-v149.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "gk-v149: mini-player updates"
+          git push origin main
