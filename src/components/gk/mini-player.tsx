@@ -251,8 +251,16 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     if ((e.target as HTMLElement).closest("[data-gk-volume]")) return;
     const onSeek = !!(e.target as HTMLElement).closest("input[type='range']");
     /* capture immediately (gk-v150): waiting for 6px let the native
-       seek range / button claim the touch and cancel the drag */
-    try { (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId); } catch {}
+       seek range / button claim the touch and cancel the drag.
+       Capture to the actual control under the pointer, NOT the pill
+       (gk-v155): capturing to the pill retargets pointerup/click to
+       the pill, so on desktop (mouse) the poster play/pause and the
+       close X onClick never fired — button animation played, nothing
+       happened (Mohammad: «دکمه رو می‌زنم انیمیشنش می‌خوره ولی هیچ
+       عملی انجام نمی‌ده»). Touch taps still worked, which hid it.
+       Window-level move/up tracking below is unaffected. */
+    const capEl = (e.target as HTMLElement).closest("button,input,[role='slider']") as HTMLElement | null;
+    try { (capEl ?? (e.currentTarget as HTMLElement)).setPointerCapture?.(e.pointerId); } catch {}
     const startTop = bounds?.top ?? TOP_OFFSET;
     const move = (ev: PointerEvent) => {
       const d = dragRef.current;
