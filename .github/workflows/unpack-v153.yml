@@ -1,0 +1,31 @@
+name: Unpack gk-v153
+on:
+  push:
+    paths:
+      - '.github/workflows/unpack-v153.yml'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Unpack gk-v153
+        run: |
+          set -e
+          unzip -o gk-v153-changed.zip -d /tmp/gk-v153
+          find /tmp/gk-v153 -type f | sort
+          mkdir -p src/components/gk src/lib src/app public
+          if [ -f /tmp/gk-v153/src/components/gk/mini-player.tsx ]; then cp /tmp/gk-v153/src/components/gk/mini-player.tsx src/components/gk/mini-player.tsx; else cp "$(find /tmp/gk-v153 -name mini-player.tsx | head -1)" src/components/gk/mini-player.tsx; fi
+          if [ -f /tmp/gk-v153/src/lib/player-dock.ts ]; then cp /tmp/gk-v153/src/lib/player-dock.ts src/lib/player-dock.ts; else cp "$(find /tmp/gk-v153 -name player-dock.ts | head -1)" src/lib/player-dock.ts; fi
+          if [ -f /tmp/gk-v153/src/app/page.tsx ]; then cp /tmp/gk-v153/src/app/page.tsx src/app/page.tsx; else cp "$(find /tmp/gk-v153 -path '*/src/app/page.tsx' | head -1)" src/app/page.tsx; fi
+          if [ -f /tmp/gk-v153/public/sw.js ]; then cp /tmp/gk-v153/public/sw.js public/sw.js; else cp "$(find /tmp/gk-v153 -name sw.js | head -1)" public/sw.js; fi
+          grep -o 'gk-v153' public/sw.js | head -1
+          rm -f gk-v153-changed.zip .github/workflows/unpack-v153.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Apply gk-v153'
+          git push
