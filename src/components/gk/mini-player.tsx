@@ -179,7 +179,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           height: PILL_H,
           borderRadius: PILL_R,
           background: "color-mix(in oklab, var(--background) 94%, transparent)",
-          boxShadow: "inset 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent), inset 0 1px 0 rgba(255,255,255,.12), 0 18px 22px rgba(0,0,0,.5), 0 4px 7px rgba(0,0,0,.28)",
+          boxShadow: "inset 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent), inset 0 1px 0 rgba(255,255,255,.12)",
           gap: 10,
           paddingTop: 6,
           paddingBottom: 6,
