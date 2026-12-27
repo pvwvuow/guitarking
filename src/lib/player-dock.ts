@@ -1,11 +1,13 @@
 "use client";
 
 /** Shared mini-player dock state machine (mobile web / PWA / app):
-    floating -> drag down -> semi (branch on the nav, a few seconds)
-    -> merged (inside the nav: top-edge seek bar, Home = play/pause)
-    -> small swipe up on the nav -> semi again -> drag up further
-    -> floating. The mini-player owns transitions; the bottom nav
-    reads this store and sends swipe intents back through it. */
+    float-top -> drag down -> float-bottom (merged flush on the nav)
+    -> drag down further / swipe off -> merged (hidden inside the nav:
+    top-edge seek bar, Home = play/pause) -> swipe up on the nav ->
+    float-bottom again, longer pull -> float-top. "semi" is a retired
+    legacy value that resolves to float-bottom. The mini-player owns
+    transitions; the bottom nav reads this store and sends swipe
+    intents back through it. */
 
 import { useSyncExternalStore } from "react";
 

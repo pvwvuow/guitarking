@@ -1,17 +1,16 @@
 "use client";
 
-/** Floating mini-player (rebuilt gk-v145, Mohammad 2026-12-27):
-    ONE fixed pill in EVERY state — 56px tall, 28px radius (full
-    semicircles both ends), 94% glass material — desktop top,
-    desktop bottom, mobile floating and mobile docked above the
-    nav look identical. No clip-path morph, no ease, no fade/scale/
-    disappear: the old morph changed the shape as it neared the nav
-    («یه شکل بالا، یه شکل دیگه پایین») and merged mobile sank the
-    player into the nav until it vanished («موبایل خرابه خرابه»).
-    Drag vertically: release in the lower half docks it (desktop:
-    definite offset above the bottom edge, whole pill visible;
-    mobile: clean dock just above the nav pill), upper half snaps
-    back under the header. Dock choice persists in localStorage.
+/** Floating mini-player (rebuilt gk-v145, merge fixed gk-v148,
+    Mohammad 2026-12-27): ONE fixed pill — 56px tall, 28px radius
+    (full semicircles both ends), 94% glass, no shadow — desktop
+    top/bottom and mobile floating identical. Mobile brought down
+    merges flush into the bottom nav (same measured rect, square
+    bottom corners, nav material); dragging it down further (or a
+    sideways swipe-off) hides it INTO the nav — nav top edge becomes
+    the seek bar and Home becomes play/pause — and a swipe up on the
+    nav brings it back. Drag decisions read the pointer ref, never
+    stale state, and window-level move/up listeners mean a fast or
+    off-element release can never leave it stuck mid-drag.
     Poster carries play/pause; clicking elsewhere opens the song. */
 
 import { useEffect, useId, useRef, useState } from "react";
@@ -30,14 +29,14 @@ import { fmtTime } from "@/lib/format";
 import { SeekBar } from "./seek-bar";
 import { Slider } from "@/components/ui/slider";
 import { goSong } from "@/lib/nav";
-import { isDesktopViewport, PLAYER_DESKTOP_MIN, setPlayerDockMode, setPlayerReveal, usePlayerDockMode, type PlayerDockMode } from "@/lib/player-dock";
+import { isDesktopViewport, PLAYER_DESKTOP_MIN, setPlayerDockMode, usePlayerDockMode, type PlayerDockMode } from "@/lib/player-dock";
 
 const DOCK_KEY = "gk-mini-dock";
 const TOP_OFFSET = 72; // just under the 64px header
 const PILL_H = 56;
 const PILL_R = 28; // full semicircles
 const DESKTOP_BOTTOM_GAP = 18; // definite: whole pill + shadow visible
-const MOBILE_NAV_GAP = 0; // gk-v147: merged flush into the nav, no gap (Mohammad: «متصل نمیشه حالت ادغام این با navigation bar اصلی»)
+const HIDE_OVERSHOOT = 72; // how far below the dock a drag may pull before it hides into the nav
 
 export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const enMode = useEnNames();
@@ -51,118 +50,178 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     mq.addEventListener("change", apply);
     return () => mq.removeEventListener("change", apply);
   }, []);
-  /* semi/merged are retired: any legacy/stale semi/merged state (old
-     localStorage, nav swipe) resolves to the clean bottom dock, so
-     the pill never morphs, fades or disappears into the nav. */
-  const mode: PlayerDockMode = rawMode === "float-top" ? "float-top" : "float-bottom";
+  /* semi is retired (resolves to the merged dock); merged is the
+     REAL hidden-into-nav state again (gk-v148: in v147 it was
+     converted straight back to float-bottom, so the player could
+     never hide and nav swipe-up was dead code). Desktop has no nav,
+     so merged there resolves to the bottom dock. */
+  const mode: PlayerDockMode =
+    rawMode === "float-top" ? "float-top"
+    : rawMode === "merged" && !isDesktop ? "merged"
+    : "float-bottom";
   useEffect(() => {
-    if (rawMode === "semi" || rawMode === "merged") {
+    if (rawMode === "semi" || (rawMode === "merged" && isDesktop) || (!song && rawMode === "merged")) {
       setPlayerDockMode("float-bottom");
-      setPlayerReveal(0, false);
     }
-  }, [rawMode]);
+  }, [rawMode, isDesktop, song]);
   const setMode = (next: PlayerDockMode) => {
     setPlayerDockMode(next);
     try { window.localStorage.setItem(DOCK_KEY, next === "float-top" ? "top" : "bottom"); } catch {}
   };
-  // first mount: restore the saved dock
+  // first mount: restore the saved dock (never restore hidden)
   useEffect(() => {
     let saved = "top";
     try { saved = window.localStorage.getItem(DOCK_KEY) || "top"; } catch {}
     if (saved === "bottom") setPlayerDockMode("float-bottom");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-  const [dragY, setDragY] = useState<number | null>(null);
+  const [drag, setDrag] = useState<{ top: number; x: number } | null>(null);
   const [bounds, setBounds] = useState<{ left: number; width: number; top: number } | null>(null);
   const wrapRef = useRef<HTMLDivElement>(null);
-  const dragRef = useRef<{ startClientY: number; startTop: number; moved: boolean; pointerId: number; captured: boolean } | null>(null);
+  const dragRef = useRef<{
+    pointerId: number; startClientX: number; startClientY: number;
+    lastClientX: number; lastClientY: number; startTop: number;
+    startMode: PlayerDockMode; moved: boolean; captured: boolean;
+    samples: { t: number; y: number }[];
+    cleanup: () => void;
+  } | null>(null);
   const suppressClickRef = useRef(false);
+  const suppressTimerRef = useRef(0);
 
-  const bottomGap = () => {
-    if (isDesktop) return DESKTOP_BOTTOM_GAP;
-    const navH = document.querySelector(".gk-bottom-nav")?.getBoundingClientRect().height || 72;
-    return 16 + navH + MOBILE_NAV_GAP;
+  const navRect = () => document.querySelector(".gk-bottom-nav")?.getBoundingClientRect() ?? null;
+  const dockTop = () => {
+    if (isDesktop) return Math.max(TOP_OFFSET, window.innerHeight - PILL_H - DESKTOP_BOTTOM_GAP);
+    const nav = navRect();
+    /* measured nav rect, safe-area included: merged pill bottom is
+       EXACTLY the nav top, same left/width — no padding arithmetic
+       that can drift off-centre (Mohammad: «مرکز صفحه نیست») */
+    return nav ? nav.top - PILL_H : Math.max(TOP_OFFSET, window.innerHeight - PILL_H - 88);
   };
 
-  // keep the pill aligned with the app panel; docked top from the
-  // FIXED pill height (never wrap.offsetHeight, which clipped the
-  // bottom semicircle on desktop)
+  // position: desktop keeps panel alignment; mobile floating is
+  // viewport-centred, merged/hidden copy the nav rect exactly
   useEffect(() => {
     if (!song) return;
     const measure = () => {
       const wrap = wrapRef.current;
       if (!wrap) return;
-      const panel = wrap.parentElement?.getBoundingClientRect();
-      const top = mode === "float-top"
-        ? TOP_OFFSET
-        : Math.max(TOP_OFFSET, window.innerHeight - PILL_H - bottomGap());
-      setBounds({ left: panel ? panel.left : 0, width: panel ? panel.width : window.innerWidth, top });
+      if (isDesktop) {
+        const panel = wrap.parentElement?.getBoundingClientRect();
+        const width = Math.min(1024, (panel ? panel.width : window.innerWidth) - 24);
+        const left = (panel ? panel.left : 0) + ((panel ? panel.width : window.innerWidth) - width) / 2;
+        setBounds({ left, width, top: mode === "float-top" ? TOP_OFFSET : dockTop() });
+      } else if (mode === "float-top") {
+        const width = window.innerWidth - 24;
+        setBounds({ left: 12, width, top: TOP_OFFSET });
+      } else {
+        const nav = navRect();
+        if (nav) setBounds({ left: nav.left, width: nav.width, top: nav.top - PILL_H });
+        else { const width = Math.min(448, window.innerWidth - 32); setBounds({ left: (window.innerWidth - width) / 2, width, top: dockTop() }); }
+      }
     };
     measure();
     window.addEventListener("resize", measure);
-    return () => window.removeEventListener("resize", measure);
+    window.visualViewport?.addEventListener("resize", measure);
+    return () => { window.removeEventListener("resize", measure); window.visualViewport?.removeEventListener("resize", measure); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [song, mode, isDesktop]);
 
   if (!song) return null;
 
-  const vw = typeof window !== "undefined" ? window.innerWidth : 400;
-  /* gk-v147 merged dock (mobile, brought down, not dragging): the
-     player attaches flush to the top of the bottom nav as ONE unit —
-     same width as the nav pill (max-w-md, inset-x-4), same glass
-     material, square bottom corners, and a filler skirt behind the
-     nav's curved top so no notch/gap shows at the sides. Floating
-     and desktop keep the approved fixed pill untouched. */
-  const merged = !isDesktop && mode === "float-bottom" && dragY === null;
-  const pillW = merged ? Math.min(448, vw - 32) : Math.min(1024, vw - 24);
+  const hidden = mode === "merged";
+  const merged = !isDesktop && mode !== "float-top" && drag === null;
   const onThisSong = currentSlug === song.slug;
   const openSong = () => { if (!onThisSong) goSong(song.slug); };
 
-  const clampTop = (y: number) =>
-    Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, window.innerHeight - PILL_H - bottomGap()));
-
-  const onPointerDown = (e: React.PointerEvent) => {
-    const btn = (e.target as HTMLElement).closest("button,input,[role='slider']");
-    if (btn && !btn.hasAttribute("data-gk-poster")) return;
-    dragRef.current = {
-      startClientY: e.clientY,
-      startTop: dragY ?? bounds?.top ?? TOP_OFFSET,
-      moved: false,
-      pointerId: e.pointerId,
-      captured: false,
-    };
+  const clampTop = (y: number, startMode: PlayerDockMode) => {
+    const max = dockTop() + (!isDesktop && startMode !== "float-top" ? HIDE_OVERSHOOT : 0);
+    return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, max));
   };
-  const onPointerMove = (e: React.PointerEvent) => {
+
+  const endDrag = (cancelled = false) => {
     const d = dragRef.current;
     if (!d) return;
-    const dy = e.clientY - d.startClientY;
-    if (!d.moved && Math.abs(dy) > 6) {
-      d.moved = true;
-      try { (e.currentTarget as HTMLElement).setPointerCapture?.(d.pointerId); d.captured = true; } catch {}
-    }
-    if (d.moved) setDragY(clampTop(d.startTop + dy));
-  };
-  const endDrag = () => {
-    const d = dragRef.current;
     dragRef.current = null;
-    if (!d || !d.moved) { setDragY(null); return; }
+    d.cleanup();
+    setDrag(null);
+    if (!d.moved) return;
+    /* a drag must not turn into a click, but the suppression must
+       also never eat the NEXT genuine tap (v147 left the flag set
+       when no click followed, so the poster felt stuck) */
     suppressClickRef.current = true;
-    const mid = (dragY ?? TOP_OFFSET) + PILL_H / 2;
+    window.clearTimeout(suppressTimerRef.current);
+    suppressTimerRef.current = window.setTimeout(() => { suppressClickRef.current = false; }, 350);
+    if (cancelled) { setMode(d.startMode === "merged" ? "float-bottom" : d.startMode); return; }
+    const dx = d.lastClientX - d.startClientX;
+    const dy = d.lastClientY - d.startClientY;
+    const now = performance.now();
+    const old = d.samples.find((sm) => now - sm.t <= 120) ?? d.samples[0];
+    const vy = old && now > old.t ? (d.lastClientY - old.y) / (now - old.t) : 0; // px/ms
+    if (!isDesktop && Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.4) { setMode("merged"); return; } // swipe off -> hide into nav
+    if (!isDesktop && d.startMode !== "float-top" && (dy > 36 || (vy > 0.5 && dy > 18))) { setMode("merged"); return; } // pull down from dock -> hide
+    if (dy < -80 || (vy < -0.5 && dy < -30)) { setMode("float-top"); return; }
+    if (dy > 80 || (vy > 0.5 && dy > 30)) { setMode("float-bottom"); return; }
+    const mid = clampTop(d.startTop + dy, d.startMode) + PILL_H / 2;
     setMode(mid > window.innerHeight / 2 ? "float-bottom" : "float-top");
-    setDragY(null);
+  };
+
+  const onPointerDown = (e: React.PointerEvent) => {
+    if (hidden || dragRef.current) return;
+    const btn = (e.target as HTMLElement).closest("button,input,[role='slider']");
+    if (btn && !btn.hasAttribute("data-gk-poster")) return;
+    const startTop = bounds?.top ?? TOP_OFFSET;
+    const move = (ev: PointerEvent) => {
+      const d = dragRef.current;
+      if (!d || ev.pointerId !== d.pointerId) return;
+      d.lastClientX = ev.clientX; d.lastClientY = ev.clientY;
+      const now = performance.now();
+      d.samples.push({ t: now, y: ev.clientY });
+      while (d.samples.length > 2 && now - d.samples[0].t > 160) d.samples.shift();
+      const dx = ev.clientX - d.startClientX, dy = ev.clientY - d.startClientY;
+      if (!d.moved && Math.hypot(dx, dy) > 6) {
+        d.moved = true;
+        try { wrapRef.current?.firstElementChild?.setPointerCapture?.(d.pointerId); d.captured = true; } catch {}
+      }
+      if (d.moved) {
+        const sideways = !isDesktop && Math.abs(dx) > Math.abs(dy) * 1.4;
+        setDrag({ top: clampTop(d.startTop + dy, d.startMode), x: sideways ? dx : 0 });
+      }
+    };
+    const up = (ev: PointerEvent) => { if (dragRef.current && ev.pointerId === dragRef.current.pointerId) endDrag(false); };
+    const cancel = (ev: PointerEvent) => { if (dragRef.current && ev.pointerId === dragRef.current.pointerId) endDrag(true); };
+    /* window-level tracking: the finger may leave the pill (or the
+       pill may move out from under it) mid-drag; v147 only listened
+       on the pill, so fast drags were lost and it stuck («گیر میکنه») */
+    window.addEventListener("pointermove", move, { passive: false });
+    window.addEventListener("pointerup", up);
+    window.addEventListener("pointercancel", cancel);
+    dragRef.current = {
+      pointerId: e.pointerId, startClientX: e.clientX, startClientY: e.clientY,
+      lastClientX: e.clientX, lastClientY: e.clientY, startTop,
+      startMode: mode, moved: false, captured: false,
+      samples: [{ t: performance.now(), y: e.clientY }],
+      cleanup: () => {
+        window.removeEventListener("pointermove", move);
+        window.removeEventListener("pointerup", up);
+        window.removeEventListener("pointercancel", cancel);
+      },
+    };
   };
 
   return (
     <div
       ref={wrapRef}
-      className="pointer-events-none fixed z-[45] bg-transparent px-3 sm:px-4"
+      className="pointer-events-none fixed z-[45] bg-transparent"
       dir={enMode ? "ltr" : "rtl"}
+      aria-hidden={hidden || undefined}
       style={{
         left: bounds?.left ?? 0,
         width: bounds?.width ?? "100%",
-        top: dragY ?? bounds?.top ?? TOP_OFFSET,
+        top: drag?.top ?? bounds?.top ?? TOP_OFFSET,
         zIndex: 45,
-        transition: dragY === null ? "top .5s cubic-bezier(.22,1,.36,1)" : "none",
+        /* left/width/top animate together from measured rects, so the
+           pill stays centred on the nav through the whole merge */
+        transition: drag === null ? "top .5s cubic-bezier(.22,1,.36,1), left .5s cubic-bezier(.22,1,.36,1), width .5s cubic-bezier(.22,1,.36,1)" : "none",
       }}
     >
       <div
@@ -172,9 +231,6 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         aria-label={onThisSong ? undefined : tx(enMode, `رفتن به برگه‌ی آکورد ${song.title}`, `Open the chord sheet for ${song.titleEn}`)}
         title={tx(enMode, "بکش بالا یا پایین تا جاش عوض بشه", "Drag up or down to move the player")}
         onPointerDown={onPointerDown}
-        onPointerMove={onPointerMove}
-        onPointerUp={endDrag}
-        onPointerCancel={endDrag}
         onClick={(e) => {
           if (suppressClickRef.current) { suppressClickRef.current = false; return; }
           if ((e.target as HTMLElement).closest("button,input,[role='slider']")) return;
@@ -182,8 +238,10 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         }}
         onKeyDown={(e) => { if (e.key === "Enter" && e.target === e.currentTarget) openSong(); }}
         style={{
-          maxWidth: pillW,
           height: PILL_H,
+          transform: hidden ? `translateY(${PILL_H + 16}px)` : drag && drag.x ? `translateX(${drag.x}px)` : undefined,
+          opacity: hidden ? 0 : drag && drag.x ? Math.max(0.35, 1 - Math.abs(drag.x) / 260) : 1,
+          pointerEvents: hidden ? "none" : undefined,
           borderRadius: merged ? "28px 28px 0 0" : PILL_R,
           background: merged
             ? "color-mix(in oklab, var(--background) 65%, transparent)"
@@ -191,7 +249,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           boxShadow: merged
             ? "inset 0 1px 0 rgba(255,255,255,.09), inset 1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent), inset -1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent)"
             : "inset 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent), inset 0 1px 0 rgba(255,255,255,.12)",
-          transition: "border-radius .5s cubic-bezier(.22,1,.36,1), max-width .5s cubic-bezier(.22,1,.36,1), background .5s",
+          transition: drag === null ? "border-radius .5s cubic-bezier(.22,1,.36,1), background .5s, transform .5s cubic-bezier(.22,1,.36,1), opacity .4s" : "border-radius .25s, background .25s",
           gap: 10,
           paddingTop: 6,
           paddingBottom: 6,
@@ -200,7 +258,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         }}
         className={
           "gk-mini-pop gk-nav-material isolate pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 py-1.5 pe-2 ps-1.5 sm:gap-3 sm:pe-3 " +
-          (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
+          (drag !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
         {merged && (
@@ -285,11 +343,9 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   );
 }
 
-/** Legacy merged-state exports (page.tsx imports). Since gk-v145
-    semi/merged resolve to the clean bottom dock in MiniPlayer, so
-    these are not rendered; kept only for import compatibility. Isolated
-    components so the per-frame player clock re-renders only these,
-    never the whole page. */
+/** Merged (hidden-into-nav) exports (page.tsx imports), live again
+    in gk-v148. Isolated components so the per-frame player clock
+    re-renders only these, never the whole page. */
 
 /** The nav pill's top contour IS the seek bar: the track follows the
     pill's own curve, curving down and tapering/fading into the glass at
