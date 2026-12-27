@@ -46,7 +46,6 @@ const SourcesView = dynamic(() => import("@/components/gk/sources-view").then(m 
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
 import { MiniPlayer, MergedHomeButton, MergedSeekBar } from "@/components/gk/mini-player";
 import { setPlayerDockMode, usePlayerDockMode } from "@/lib/player-dock";
-import { usePlayerHasSong } from "@/lib/player-store";
 import { artistProfile, songPoster } from "@/lib/artists";
 import {
   loadFolders, saveFolders, loadFollowedArtists, saveFollowedArtists, newFolderId, setGkDrag,
@@ -231,11 +230,6 @@ export default function Home() {
   /* merged mini-player: nav top edge = seek bar, Home = play/pause */
   const dockMode = usePlayerDockMode();
   const mergedPlayer = dockMode === "merged";
-  const playerHasSong = usePlayerHasSong();
-  /* player docked visible on nav: ONE unified surface (gk-v150) —
-     nav top corners flatten so no arc/highlight seam shows between
-     player bar and nav («جنس اتصال همجنس نوار پلیر بشه») */
-  const playerDockedVisible = playerHasSong && dockMode === "float-bottom";
   const navSwipeRef = useRef<{ y: number; t: number } | null>(null);
   const navSuppressClickRef = useRef(false);
   /* Stats are never public (Mohammad): /stats/ renders only for a
@@ -1601,7 +1595,7 @@ export default function Home() {
           else if(dockMode==="float-bottom" && dy>36){ navSuppressClickRef.current=true; setPlayerDockMode("merged"); } }}
         onClickCapture={(e)=>{ if(navSuppressClickRef.current){ navSuppressClickRef.current=false; e.preventDefault(); e.stopPropagation(); } }}
         onPointerCancel={()=>{navSwipeRef.current=null;}}>
-        <div className={"gk-bottom-nav gk-nav-material relative mx-auto grid h-[72px] max-w-md grid-cols-5 items-center gap-1 px-2 transition-[border-radius] duration-500 " + (playerDockedVisible ? "rounded-b-[36px] rounded-t-none" : "rounded-full")}>
+        <div className="gk-bottom-nav gk-nav-material relative mx-auto grid h-[72px] max-w-md grid-cols-5 items-center gap-1 rounded-full px-2">
           {mergedPlayer && <MergedSeekBar enMode={enNames} />}
           {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:activeTab==="home"&&!moreOpen},{href:"/search/",label:"جستجو",labelEn:"Search",Icon:Search,active:activeTab==="search"&&!moreOpen},{href:"/tuner/",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:activeTab==="tuner"&&!moreOpen},{href:"/library/",label:"کتابخانه",labelEn:"Library",Icon:Library,active:activeTab==="library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>{
             const isHome = href==="./";

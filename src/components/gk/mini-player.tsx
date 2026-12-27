@@ -36,7 +36,8 @@ const TOP_OFFSET = 72; // just under the 64px header
 const PILL_H = 56;
 const PILL_R = 28; // full semicircles
 const DESKTOP_BOTTOM_GAP = 18; // definite: whole pill + shadow visible
-const HIDE_OVERSHOOT = 72; // how far below the dock a drag may pull before it hides into the nav
+const HIDE_OVERSHOOT = 72;
+const AUTO_HIDE_MS = 3200; // old semi behaviour: docked player showed a few seconds, then merged into the nav
 
 export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const enMode = useEnNames();
@@ -135,6 +136,16 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     return () => { cancelAnimationFrame(raf); ro?.disconnect(); window.removeEventListener("resize", measure); window.removeEventListener("orientationchange", measure); window.visualViewport?.removeEventListener("resize", measure); window.visualViewport?.removeEventListener("scroll", measure); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [song, mode, isDesktop]);
+
+  /* Restore old hide (pre-v145 semi): brought down to the nav, the
+     player shows briefly, then disappears INTO the nav by itself —
+     only the seek bar stays on the nav top edge and Home becomes
+     play/pause. Any drag cancels/restarts the countdown. */
+  useEffect(() => {
+    if (isDesktop || !song || mode !== "float-bottom" || drag !== null) return;
+    const t = window.setTimeout(() => setPlayerDockMode("merged"), AUTO_HIDE_MS);
+    return () => window.clearTimeout(t);
+  }, [isDesktop, song, mode, drag]);
 
   if (!song) return null;
 
