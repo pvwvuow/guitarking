@@ -1,0 +1,37 @@
+name: Unpack gk-v148
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply gk-v148 changed files
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/gk148
+          mkdir -p /tmp/gk148
+          unzip -o gk-v148-changed.zip -d /tmp/gk148
+          find /tmp/gk148 -type f | sort
+          apply() {
+            src=$(find /tmp/gk148 -type f -path "*/$2" | head -n 1)
+            if [ -z "$src" ]; then src=$(find /tmp/gk148 -type f -name "$1" | head -n 1); fi
+            test -n "$src"
+            mkdir -p "$(dirname "$2")"
+            cp "$src" "$2"
+            echo "Applied $src -> $2"
+          }
+          apply mini-player.tsx src/components/gk/mini-player.tsx
+          apply page.tsx src/app/page.tsx
+          apply player-dock.ts src/lib/player-dock.ts
+          apply sw.js public/sw.js
+          grep -q "gk-v148" public/sw.js
+          rm -f gk-v148-changed.zip .github/workflows/unpack-v148.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "gk-v148: player dock and mini-player updates"
+          git push
