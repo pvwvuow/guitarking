@@ -1,0 +1,23 @@
+name: unpack-v155
+on:
+  push:
+    paths:
+      - '.github/workflows/unpack-v155.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply gk-v155 changed files
+        run: |
+          set -e
+          unzip -o gk-v155-changed.zip
+          rm -f gk-v155-changed.zip .github/workflows/unpack-v155.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Apply gk-v155: fix desktop mini-player poster and close controls"
+          git push
