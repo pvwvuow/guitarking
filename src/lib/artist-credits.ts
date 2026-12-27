@@ -11,6 +11,7 @@ export const PERMANENT_DUOS = ["کامران و هومن", "مسیح و آرش"]
 
 /** display credit -> the individual singer categories it belongs to */
 export const COMBINED_CREDITS: Record<string, string[]> = {
+  "کسری زاهدی و فرهاد": ["کسری زاهدی", "فرهاد"],
   "بابک جهانبخش و رضا صادقی": ["بابک جهانبخش", "رضا صادقی"],
   "رامین بی باک و کاروئل": ["رامین بی باک", "کاروئل"],
   "محمد اسماعیلی و حسین تقی زاده": ["محمد اسماعیلی", "حسین تقی زاده"],
