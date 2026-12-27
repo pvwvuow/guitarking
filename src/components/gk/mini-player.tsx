@@ -261,16 +261,23 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           maxWidth: boxW,
           height: barH,
           clipPath: clip,
-          background: `color-mix(in oklab, var(--background) ${65 + 29 * ease}%, transparent)`,
-          // Floating, the material is .gk-nav-material exactly (65%).
-          // As it attaches the glass turns near-opaque (gk-v110/v124)
-          // so the 26px overlap into the nav shows no seam/ghost band
-          // where two 65% layers would stack. clip-path clips box-shadow,
-          // so while attached the shadow rides a drop-shadow filter
-          // that follows the branch shape and fades out as it merges
-          // into the nav (gk-v124 form, so floating keeps its shadow).
-          boxShadow: `inset 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent), inset 0 1px 0 rgba(255,255,255,.12), inset 0 -1px 0 rgba(0,0,0,${0.12 * (1 - ease)})`,
-          filter: `drop-shadow(0 ${12 * (1 - ease)}px ${20 * (1 - ease)}px rgba(0,0,0,${0.38 * (1 - ease)}))`,
+          // ONE material in EVERY state (Mohammad 2026-12-27: merged
+          // is correct, floating must look exactly the same — brought
+          // down or floating, mobile or desktop, its appearance must
+          // not change). The merged/attached form is the reference:
+          // near-opaque 94% glass (gk-v110/v124, so the 26px overlap
+          // into the nav shows no seam/ghost band), inset ring +
+          // top highlight. Floating used to render
+          // 65% with its own drop-shadow, so over a dark page the
+          // pill dissolved and only the controls floated.
+          background: "color-mix(in oklab, var(--background) 94%, transparent)",
+          boxShadow: "inset 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent), inset 0 1px 0 rgba(255,255,255,.12)",
+          // The nav pill reads as a pill because of its two-layer
+          // drop shadow; clip-path clips box-shadow, so the floating
+          // player carries the same shadow as drop-shadow filters.
+          // It fades out only as the branch melts into the nav, so
+          // the approved merged state is untouched.
+          filter: `drop-shadow(0 ${18 * (1 - ease)}px ${22 * (1 - ease)}px rgba(0,0,0,${0.5 * (1 - ease)})) drop-shadow(0 ${4 * (1 - ease)}px ${7 * (1 - ease)}px rgba(0,0,0,${0.28 * (1 - ease)}))`,
           gap: 10 - 4 * ease,
           paddingTop: 6 - 1 * ease,
           paddingBottom: 6 + 20 * ease,
@@ -280,15 +287,14 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           // nav, `reveal` grows it back out progressively, finger-linked
           transform: merged
             ? `translateY(${46 * (1 - reveal)}px) scale(${0.82 + 0.18 * reveal})`
-            : `translateY(0px) scale(${1 - 0.01 * ease})`,
-          opacity: merged ? reveal : 1 - 0.03 * ease,
+            : "translateY(0px)",
+          opacity: merged ? reveal : 1,
           pointerEvents: merged ? "none" : undefined,
-          transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),background .55s ease,height .55s cubic-bezier(.22,1,.36,1),clip-path .55s cubic-bezier(.22,1,.36,1),padding .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease,filter .55s ease" : "none",
+          transition: dragY === null && !revealActive ? "max-width .55s cubic-bezier(.22,1,.36,1),height .55s cubic-bezier(.22,1,.36,1),clip-path .55s cubic-bezier(.22,1,.36,1),padding .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1),opacity .45s ease,filter .55s ease" : "none",
         }}
         className={
-          // Exact bottom-nav glass material in EVERY state (floating,
-          // semi, merged): shared class only, no inline background,
-          // opacity or shadow overrides on top of it.
+          // Bottom-nav glass family (shared class: blur/saturate);
+          // the inline material above is constant in every state.
           "gk-mini-pop gk-nav-material isolate pointer-events-auto relative mx-auto flex w-full touch-none select-none items-center gap-2.5 py-1.5 pe-2 ps-1.5 sm:gap-3 sm:pe-3 " +
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
