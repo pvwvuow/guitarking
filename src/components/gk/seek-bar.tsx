@@ -25,7 +25,7 @@ export function SeekBar({
     <input
       type="range"
       dir="ltr"
-      className={`gk-seek block h-1.5 w-full cursor-pointer appearance-none rounded-full ${trackClassName}`}
+      className={`gk-seek block h-1.5 touch-none w-full cursor-pointer appearance-none rounded-full ${trackClassName}`}
       style={{
         backgroundImage: `linear-gradient(to right, var(--primary) ${pct}%, transparent ${pct}%)`,
       }}

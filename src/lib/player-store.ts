@@ -229,3 +229,13 @@ export function usePlayer(): PlayerState {
     () => state
   );
 }
+
+/** Boolean-only selector: page nav shape depends on a song existing,
+    but must not re-render on the per-frame clock. */
+export function usePlayerHasSong(): boolean {
+  return useSyncExternalStore(
+    (fn) => { listeners.add(fn); return () => { listeners.delete(fn); }; },
+    () => state.song !== null,
+    () => false,
+  );
+}

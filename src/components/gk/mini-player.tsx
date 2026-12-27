@@ -162,9 +162,18 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     suppressClickRef.current = true;
     window.clearTimeout(suppressTimerRef.current);
     suppressTimerRef.current = window.setTimeout(() => { suppressClickRef.current = false; }, 350);
-    if (cancelled) { setMode(d.startMode === "merged" ? "float-bottom" : d.startMode); return; }
     const dx = d.lastClientX - d.startClientX;
     const dy = d.lastClientY - d.startClientY;
+    /* gk-v150: a real phone fires pointercancel mid-drag (native
+       range/button gesture takeover) — v149 reset to the dock on
+       cancel, so hide NEVER happened on the phone even though the
+       finger had already pulled past the threshold. A cancelled
+       drag that already earned the hide still hides. */
+    if (cancelled) {
+      if (!isDesktop && d.startMode !== "float-top" && dy > 20) { setMode("merged"); return; }
+      if (!isDesktop && Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) { setMode("merged"); return; }
+      setMode(d.startMode === "merged" ? "float-bottom" : d.startMode); return;
+    }
     const now = performance.now();
     const old = d.samples.find((sm) => now - sm.t <= 120) ?? d.samples[0];
     const vy = old && now > old.t ? (d.lastClientY - old.y) / (now - old.t) : 0; // px/ms
@@ -188,6 +197,9 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
        volume slider keeps its own gesture. */
     if ((e.target as HTMLElement).closest("[data-gk-volume]")) return;
     const onSeek = !!(e.target as HTMLElement).closest("input[type='range']");
+    /* capture immediately (gk-v150): waiting for 6px let the native
+       seek range / button claim the touch and cancel the drag */
+    try { (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId); } catch {}
     const startTop = bounds?.top ?? TOP_OFFSET;
     const move = (ev: PointerEvent) => {
       const d = dragRef.current;
@@ -202,6 +214,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         try { wrapRef.current?.firstElementChild?.setPointerCapture?.(d.pointerId); d.captured = true; } catch {}
       }
       if (d.moved) {
+        ev.preventDefault();
         const sideways = !isDesktop && Math.abs(dx) > Math.abs(dy) * 1.4;
         setDrag({ top: clampTop(d.startTop + dy, d.startMode), x: sideways ? dx : 0 });
       }
@@ -243,6 +256,22 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         transition: drag === null ? "top .5s cubic-bezier(.22,1,.36,1), left .5s cubic-bezier(.22,1,.36,1), width .5s cubic-bezier(.22,1,.36,1)" : "none",
       }}
     >
+      {merged && (
+        /* Connection filler behind the nav's top curve (gk-v150):
+           SIBLING of the player, never its child. Inside the player
+           (isolate + its own backdrop-filter) the filler's
+           backdrop-filter sampled only the player's backdrop root,
+           so page content stayed sharp through the seam — exactly
+           Mohammad's «جنس اتصال خرابه» in v149 despite the same
+           class. As a sibling in the plain wrapper it blurs the
+           page with the identical gk-nav-material as player + nav. */
+        <span aria-hidden className="gk-nav-material pointer-events-none absolute inset-x-0 block h-9"
+          style={{
+            top: PILL_H - 1,
+            background: "color-mix(in oklab, var(--background) 65%, transparent)",
+            boxShadow: "inset 1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent), inset -1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent)",
+          }} />
+      )}
       <div
         key={song.slug}
         role={onThisSong ? undefined : "button"}
@@ -280,20 +309,6 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           (drag !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
-        {merged && (
-          /* Connection filler behind the nav's top curve: SAME
-             material as the player bar (gk-nav-material = 65% glass
-             + backdrop blur/saturate, incl. the mobile blur radius),
-             not a flat translucent strip — Mohammad's screenshot
-             showed page content sharp through the seam while the
-             player and nav blurred it. Inline shadow keeps only the
-             side rims, no outer shadow. */
-          <span aria-hidden className="gk-nav-material pointer-events-none absolute inset-x-0 top-full -z-10 block h-9"
-            style={{
-              background: "color-mix(in oklab, var(--background) 65%, transparent)",
-              boxShadow: "inset 1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent), inset -1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent)",
-            }} />
-        )}
         <button
           type="button"
           data-gk-poster
@@ -301,7 +316,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           aria-label={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           title={playing ? tx(enMode, "توقف", "Pause") : tx(enMode, "پخش", "Play")}
           style={{ width: 44, height: 44 }}
-          className="relative shrink-0 rounded-full ring-1 ring-foreground/15 transition hover:scale-105 active:scale-95"
+          className="relative shrink-0 touch-none rounded-full ring-1 ring-foreground/15 transition hover:scale-105 active:scale-95"
         >
           <img src={song.poster} alt="" aria-hidden className="h-full w-full rounded-full object-cover" draggable={false} />
           <span aria-hidden className="absolute inset-0 flex items-center justify-center rounded-full bg-black/25 text-white">
@@ -360,7 +375,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           aria-label={tx(enMode, "بستن پخش‌کننده", "Close player")}
           title={tx(enMode, "بستن پخش‌کننده", "Close player")}
           style={{ width: 32, height: 32 }}
-          className="flex shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-foreground/10 hover:text-foreground"
+          className="flex shrink-0 touch-none items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-foreground/10 hover:text-foreground"
         >
           <X className="h-4.5 w-4.5" aria-hidden />
         </button>
