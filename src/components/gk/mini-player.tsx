@@ -59,9 +59,10 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const mode: PlayerDockMode =
     rawMode === "float-top" ? "float-top"
     : rawMode === "merged" && !isDesktop ? "merged"
+    : rawMode === "float-above" && !isDesktop ? "float-above"
     : "float-bottom";
   useEffect(() => {
-    if (rawMode === "semi" || (rawMode === "merged" && isDesktop) || (!song && rawMode === "merged")) {
+    if (rawMode === "semi" || ((rawMode === "merged" || rawMode === "float-above") && isDesktop) || (!song && rawMode === "merged")) {
       setPlayerDockMode("float-bottom");
     }
   }, [rawMode, isDesktop, song]);
@@ -114,6 +115,12 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       } else if (mode === "float-top") {
         const width = window.innerWidth - 24;
         setBounds({ left: 12, width, top: TOP_OFFSET });
+      } else if (mode === "float-above") {
+        /* detached floating pill: same width/left as float-top,
+           hovering 10px above the nav, full pill radius, 94% glass */
+        const nav = navRect();
+        const width = window.innerWidth - 24;
+        setBounds({ left: 12, width, top: nav ? nav.top - PILL_H - 10 : dockTop() - 10 });
       } else {
         const nav = navRect();
         if (nav) setBounds({ left: nav.left, width: nav.width, top: nav.top - PILL_H });
@@ -150,7 +157,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   if (!song) return null;
 
   const hidden = mode === "merged";
-  const merged = !isDesktop && mode !== "float-top" && drag === null;
+  const merged = !isDesktop && (mode === "float-bottom" || mode === "merged") && drag === null;
   const onThisSong = currentSlug === song.slug;
   const openSong = () => { if (!onThisSong) goSong(song.slug); };
 
@@ -181,7 +188,12 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
        finger had already pulled past the threshold. A cancelled
        drag that already earned the hide still hides. */
     if (cancelled) {
-      if (!isDesktop && d.startMode !== "float-top" && dy > 20) { setMode("merged"); return; }
+      /* gk-v153: a cancelled upward pull must still detach — v150
+         fixed cancelled-hide but a cancelled detach fell back to the
+         dock, which on a real phone read as «جدا نمیشه» */
+      if (!isDesktop && (d.startMode === "float-bottom" || d.startMode === "float-above") && dy < -200) { setMode("float-top"); return; }
+      if (!isDesktop && d.startMode === "float-bottom" && dy < -32) { setMode("float-above"); return; }
+      if (!isDesktop && d.startMode === "float-bottom" && dy > 20) { setMode("merged"); return; }
       if (!isDesktop && Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) { setMode("merged"); return; }
       setMode(d.startMode === "merged" ? "float-bottom" : d.startMode); return;
     }
@@ -190,7 +202,18 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     const vy = old && now > old.t ? (d.lastClientY - old.y) / (now - old.t) : 0; // px/ms
     if (!isDesktop && Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.4) { setMode("merged"); return; } // swipe off -> hide into nav
     if (!isDesktop && clampTop(d.startTop + dy, d.startMode) > dockTop() + 28) { setMode("merged"); return; } // pulled past the dock (any start) -> hide
-    if (!isDesktop && d.startMode !== "float-top" && (dy > 28 || (vy > 0.5 && dy > 14))) { setMode("merged"); return; } // pull down from dock -> hide
+    if (!isDesktop && d.startMode === "float-bottom" && (dy > 28 || (vy > 0.5 && dy > 14))) { setMode("merged"); return; } // pull down from dock -> hide
+    /* gk-v153 detach: pull up from the dock separates the pill to
+       float-above; only a long pull goes all the way to float-top.
+       Before, dy in (-80,-6) hit the mid-screen rule below and
+       snapped back docked — no detached state existed. */
+    if (!isDesktop && d.startMode === "float-bottom" && (dy < -200 || clampTop(d.startTop + dy, d.startMode) < window.innerHeight * 0.32)) { setMode("float-top"); return; }
+    if (!isDesktop && d.startMode === "float-bottom" && (dy < -32 || (vy < -0.5 && dy < -16))) { setMode("float-above"); return; }
+    if (!isDesktop && d.startMode === "float-above") {
+      if (dy < -80 || (vy < -0.5 && dy < -30)) { setMode("float-top"); return; }
+      if (dy > 24 || (vy > 0.5 && dy > 14) || clampTop(d.startTop + dy, d.startMode) >= dockTop() - 4) { setMode("float-bottom"); return; } // released at the dock line -> docks
+      setMode("float-above"); return; // small wiggle: stays detached
+    }
     if (dy < -80 || (vy < -0.5 && dy < -30)) { setMode("float-top"); return; }
     if (dy > 80 || (vy > 0.5 && dy > 30)) { setMode("float-bottom"); return; }
     const mid = clampTop(d.startTop + dy, d.startMode) + PILL_H / 2;

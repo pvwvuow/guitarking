@@ -1591,7 +1591,7 @@ export default function Home() {
              back, a longer pull floats it to the top; merged visible ->
              swipe up floats it, swipe down hides it into the nav */
           if(mergedPlayer && dy<-26){ navSuppressClickRef.current=true; setPlayerDockMode(dy<-140?"float-top":"float-bottom"); }
-          else if(dockMode==="float-bottom" && dy<-60){ navSuppressClickRef.current=true; setPlayerDockMode("float-top"); }
+          else if(dockMode==="float-bottom" && dy<-40){ navSuppressClickRef.current=true; setPlayerDockMode(dy<-160?"float-top":"float-above"); }
           else if(dockMode==="float-bottom" && dy>36){ navSuppressClickRef.current=true; setPlayerDockMode("merged"); } }}
         onClickCapture={(e)=>{ if(navSuppressClickRef.current){ navSuppressClickRef.current=false; e.preventDefault(); e.stopPropagation(); } }}
         onPointerCancel={()=>{navSwipeRef.current=null;}}>

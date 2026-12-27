@@ -4,14 +4,19 @@
     float-top -> drag down -> float-bottom (merged flush on the nav)
     -> drag down further / swipe off -> merged (hidden inside the nav:
     top-edge seek bar, Home = play/pause) -> swipe up on the nav ->
-    float-bottom again, longer pull -> float-top. "semi" is a retired
+    float-bottom again. From float-bottom a pull UP detaches to
+    float-above (gk-v153: floating pill just above the nav — before
+    this there was no detached state, so any pull under the float-top
+    threshold snapped straight back into the nav and Mohammad could
+    not separate it: «در حالت ادغام شده اگه بخوام جداش کنم جدا
+    نمیشه»); a longer pull goes float-top, dragging back down docks. "semi" is a retired
     legacy value that resolves to float-bottom. The mini-player owns
     transitions; the bottom nav reads this store and sends swipe
     intents back through it. */
 
 import { useSyncExternalStore } from "react";
 
-export type PlayerDockMode = "float-top" | "float-bottom" | "semi" | "merged";
+export type PlayerDockMode = "float-top" | "float-bottom" | "float-above" | "semi" | "merged";
 
 /** Desktop (Tailwind lg and up) has no bottom nav to dock into:
     the player only floats and moves up/down there. Semi/merged are
@@ -31,7 +36,7 @@ export function getPlayerDockMode(): PlayerDockMode {
 }
 
 export function setPlayerDockMode(next: PlayerDockMode) {
-  if ((next === "semi" || next === "merged") && isDesktopViewport()) next = "float-bottom";
+  if ((next === "semi" || next === "merged" || next === "float-above") && isDesktopViewport()) next = "float-bottom";
   if (mode === next) return;
   mode = next;
   listeners.forEach((fn) => fn());
