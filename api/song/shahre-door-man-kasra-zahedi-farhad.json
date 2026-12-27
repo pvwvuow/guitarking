@@ -109,7 +109,12 @@
       },
       {
        "chord": "Fm",
-       "text": "ای ماه خفته من"
+       "text": "ای"
+      },
+      {
+       "chord": "Fm",
+       "text": "ماه خفته من",
+       "carry": true
       }
      ]
     },
@@ -118,7 +123,12 @@
      "segments": [
       {
        "chord": "Eb",
-       "text": "ای حرف نگفته"
+       "text": "ای"
+      },
+      {
+       "chord": "Eb",
+       "text": "حرف نگفته",
+       "carry": true
       },
       {
        "chord": "Bbm",
@@ -149,7 +159,12 @@
      "segments": [
       {
        "chord": "Eb",
-       "text": "گلبرگ نچیده من"
+       "text": "گلبرگ"
+      },
+      {
+       "chord": "Eb",
+       "text": "نچیده من",
+       "carry": true
       },
       {
        "chord": "Bbm",
@@ -167,11 +182,21 @@
      "segments": [
       {
        "chord": "Fm",
-       "text": "شهر دور من"
+       "text": "شهر"
+      },
+      {
+       "chord": "Fm",
+       "text": "دور من",
+       "carry": true
       },
       {
        "chord": "Eb",
-       "text": "کی رسم به تو"
+       "text": "کی"
+      },
+      {
+       "chord": "Eb",
+       "text": "رسم به تو",
+       "carry": true
       }
      ]
     },
@@ -202,11 +227,21 @@
      "segments": [
       {
        "chord": "Fm",
-       "text": "شهر دور من"
+       "text": "شهر"
+      },
+      {
+       "chord": "Fm",
+       "text": "دور من",
+       "carry": true
       },
       {
        "chord": "Eb",
-       "text": "کی رسم به تو"
+       "text": "کی"
+      },
+      {
+       "chord": "Eb",
+       "text": "رسم به تو",
+       "carry": true
       }
      ]
     },
@@ -325,7 +360,12 @@
       },
       {
        "chord": "Bbm",
-       "text": "تشنه بوییدن"
+       "text": "تشنه"
+      },
+      {
+       "chord": "Bbm",
+       "text": "بوییدن",
+       "carry": true
       },
       {
        "chord": "Eb",
@@ -347,11 +387,21 @@
      "segments": [
       {
        "chord": "Fm",
-       "text": "شهر دور من"
+       "text": "شهر"
+      },
+      {
+       "chord": "Fm",
+       "text": "دور من",
+       "carry": true
       },
       {
        "chord": "Eb",
-       "text": "کی رسم به تو"
+       "text": "کی"
+      },
+      {
+       "chord": "Eb",
+       "text": "رسم به تو",
+       "carry": true
       }
      ]
     },
@@ -382,11 +432,21 @@
      "segments": [
       {
        "chord": "Fm",
-       "text": "شهر دور من"
+       "text": "شهر"
+      },
+      {
+       "chord": "Fm",
+       "text": "دور من",
+       "carry": true
       },
       {
        "chord": "Eb",
-       "text": "کی رسم به تو"
+       "text": "کی"
+      },
+      {
+       "chord": "Eb",
+       "text": "رسم به تو",
+       "carry": true
       }
      ]
     },
