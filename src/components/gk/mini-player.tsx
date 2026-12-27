@@ -81,7 +81,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const dragRef = useRef<{
     pointerId: number; startClientX: number; startClientY: number;
     lastClientX: number; lastClientY: number; startTop: number;
-    startMode: PlayerDockMode; moved: boolean; captured: boolean;
+    startMode: PlayerDockMode; moved: boolean; captured: boolean; onSeek: boolean; startTime: number;
     samples: { t: number; y: number }[];
     cleanup: () => void;
   } | null>(null);
@@ -120,9 +120,19 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
       }
     };
     measure();
+    /* gk-v149 exact centering: bounds were measured once per
+       mode/song change, so a nav that mounted/shifted afterwards
+       (fonts, safe-area, URL bar, rotation) left the merged pill
+       off-centre on the phone. Keep copying the live nav rect. */
+    const navEl = document.querySelector(".gk-bottom-nav");
+    const ro = navEl ? new ResizeObserver(measure) : null;
+    if (navEl && ro) ro.observe(navEl);
+    const raf = requestAnimationFrame(measure);
     window.addEventListener("resize", measure);
+    window.addEventListener("orientationchange", measure);
     window.visualViewport?.addEventListener("resize", measure);
-    return () => { window.removeEventListener("resize", measure); window.visualViewport?.removeEventListener("resize", measure); };
+    window.visualViewport?.addEventListener("scroll", measure);
+    return () => { cancelAnimationFrame(raf); ro?.disconnect(); window.removeEventListener("resize", measure); window.removeEventListener("orientationchange", measure); window.visualViewport?.removeEventListener("resize", measure); window.visualViewport?.removeEventListener("scroll", measure); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [song, mode, isDesktop]);
 
@@ -134,7 +144,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const openSong = () => { if (!onThisSong) goSong(song.slug); };
 
   const clampTop = (y: number, startMode: PlayerDockMode) => {
-    const max = dockTop() + (!isDesktop && startMode !== "float-top" ? HIDE_OVERSHOOT : 0);
+    const max = dockTop() + (!isDesktop ? HIDE_OVERSHOOT : 0); // overshoot allowed from ANY start: one long pull top->past dock hides (Mohammad: brings it down, it sticks, never hides)
     return Math.min(Math.max(y, TOP_OFFSET), Math.max(TOP_OFFSET, max));
   };
 
@@ -148,6 +158,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     /* a drag must not turn into a click, but the suppression must
        also never eat the NEXT genuine tap (v147 left the flag set
        when no click followed, so the poster felt stuck) */
+    if (d.onSeek) playerSeek(d.startTime); // drag must not scrub
     suppressClickRef.current = true;
     window.clearTimeout(suppressTimerRef.current);
     suppressTimerRef.current = window.setTimeout(() => { suppressClickRef.current = false; }, 350);
@@ -157,8 +168,9 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     const now = performance.now();
     const old = d.samples.find((sm) => now - sm.t <= 120) ?? d.samples[0];
     const vy = old && now > old.t ? (d.lastClientY - old.y) / (now - old.t) : 0; // px/ms
-    if (!isDesktop && Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.4) { setMode("merged"); return; } // swipe off -> hide into nav
-    if (!isDesktop && d.startMode !== "float-top" && (dy > 36 || (vy > 0.5 && dy > 18))) { setMode("merged"); return; } // pull down from dock -> hide
+    if (!isDesktop && Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.4) { setMode("merged"); return; } // swipe off -> hide into nav
+    if (!isDesktop && clampTop(d.startTop + dy, d.startMode) > dockTop() + 28) { setMode("merged"); return; } // pulled past the dock (any start) -> hide
+    if (!isDesktop && d.startMode !== "float-top" && (dy > 28 || (vy > 0.5 && dy > 14))) { setMode("merged"); return; } // pull down from dock -> hide
     if (dy < -80 || (vy < -0.5 && dy < -30)) { setMode("float-top"); return; }
     if (dy > 80 || (vy > 0.5 && dy > 30)) { setMode("float-bottom"); return; }
     const mid = clampTop(d.startTop + dy, d.startMode) + PILL_H / 2;
@@ -167,8 +179,15 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
 
   const onPointerDown = (e: React.PointerEvent) => {
     if (hidden || dragRef.current) return;
-    const btn = (e.target as HTMLElement).closest("button,input,[role='slider']");
-    if (btn && !btn.hasAttribute("data-gk-poster")) return;
+    /* WHOLE pill is the drag handle (gk-v149): v148 excluded
+       button/input, so a touch starting on the seek bar (centre of
+       the pill, where a thumb naturally lands) or close button
+       never started a drag and hide "did not work" on the phone.
+       Tap actions still fire via click; a moved drag suppresses
+       the click and restores the seek position. Only the desktop
+       volume slider keeps its own gesture. */
+    if ((e.target as HTMLElement).closest("[data-gk-volume]")) return;
+    const onSeek = !!(e.target as HTMLElement).closest("input[type='range']");
     const startTop = bounds?.top ?? TOP_OFFSET;
     const move = (ev: PointerEvent) => {
       const d = dragRef.current;
@@ -198,7 +217,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     dragRef.current = {
       pointerId: e.pointerId, startClientX: e.clientX, startClientY: e.clientY,
       lastClientX: e.clientX, lastClientY: e.clientY, startTop,
-      startMode: mode, moved: false, captured: false,
+      startMode: mode, moved: false, captured: false, onSeek, startTime: time,
       samples: [{ t: performance.now(), y: e.clientY }],
       cleanup: () => {
         window.removeEventListener("pointermove", move);
@@ -262,7 +281,14 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         }
       >
         {merged && (
-          <span aria-hidden className="pointer-events-none absolute inset-x-0 top-full -z-10 block h-9"
+          /* Connection filler behind the nav's top curve: SAME
+             material as the player bar (gk-nav-material = 65% glass
+             + backdrop blur/saturate, incl. the mobile blur radius),
+             not a flat translucent strip — Mohammad's screenshot
+             showed page content sharp through the seam while the
+             player and nav blurred it. Inline shadow keeps only the
+             side rims, no outer shadow. */
+          <span aria-hidden className="gk-nav-material pointer-events-none absolute inset-x-0 top-full -z-10 block h-9"
             style={{
               background: "color-mix(in oklab, var(--background) 65%, transparent)",
               boxShadow: "inset 1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent), inset -1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent)",
@@ -308,7 +334,7 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           />
         </div>
 
-        <div className="hidden shrink-0 items-center gap-1.5 border-s border-foreground/10 ps-2 md:flex">
+        <div data-gk-volume className="hidden shrink-0 items-center gap-1.5 border-s border-foreground/10 ps-2 md:flex">
           <button
             type="button"
             onClick={playerToggleMute}

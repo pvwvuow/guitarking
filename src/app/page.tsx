@@ -1584,7 +1584,7 @@ export default function Home() {
           </div>
         </div>
       )}
-      <nav className="fixed inset-x-4 bottom-4 z-50 lg:hidden" style={{paddingBottom:"env(safe-area-inset-bottom)",touchAction:"pan-x"}} aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}
+      <nav className="fixed inset-x-4 bottom-4 z-50 lg:hidden" style={{paddingBottom:"env(safe-area-inset-bottom)",touchAction:"none"}} aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}
         onPointerDown={(e)=>{ if(mergedPlayer||dockMode==="float-bottom") navSwipeRef.current={y:e.clientY,t:Date.now()}; }}
         onPointerUp={(e)=>{ const st=navSwipeRef.current; navSwipeRef.current=null; if(!st) return; const dy=e.clientY-st.y;
           /* gk-v148: hidden in nav -> swipe up brings the merged player
