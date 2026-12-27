@@ -1,0 +1,28 @@
+name: Unpack gk-v154
+on:
+  push:
+    paths:
+      - '.github/workflows/unpack-v154.yml'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply v154 files
+        run: |
+          set -e
+          unzip -o gk-v154-changed.zip -d /tmp/gk-v154
+          find /tmp/gk-v154 -type f | sort
+          mkdir -p src/app src/components/gk src/lib public
+          cp "$(find /tmp/gk-v154 -name page.tsx | head -1)" src/app/page.tsx
+          cp "$(find /tmp/gk-v154 -name mini-player.tsx | head -1)" src/components/gk/mini-player.tsx
+          cp "$(find /tmp/gk-v154 -name player-store.ts | head -1)" src/lib/player-store.ts
+          cp "$(find /tmp/gk-v154 -name sw.js | head -1)" public/sw.js
+          rm -f gk-v154-changed.zip .github/workflows/unpack-v154.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Apply gk-v154 changed files"
+          git push
