@@ -281,6 +281,16 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
             top: PILL_H - 1,
             background: "color-mix(in oklab, var(--background) 65%, transparent)",
             boxShadow: "inset 1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent), inset -1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent)",
+            /* gk-v152: the filler belongs to the DOCKED player only.
+               `merged` is also true in the hidden state, so the
+               filler stayed at full opacity after auto-hide and its
+               two inset side lines remained visible left/right of
+               the navbar (Mohammad: «دوتا خط سمت چپ و راست
+               نویگیشن بار همچنان visible هن»). Fade it out with
+               the player and take it fully out of rendering. */
+            opacity: hidden ? 0 : 1,
+            visibility: hidden ? "hidden" : "visible",
+            transition: hidden ? "opacity .4s, visibility 0s linear .4s" : "opacity .4s, visibility 0s",
           }} />
       )}
       <div
