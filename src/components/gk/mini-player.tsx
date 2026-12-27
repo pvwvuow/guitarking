@@ -17,6 +17,8 @@ import { useEffect, useId, useRef, useState } from "react";
 import { ChevronUp, Pause, Play, Volume1, Volume2, VolumeX, X } from "lucide-react";
 import {
   playerClose,
+  playerRestore,
+  readSavedPlayer,
   playerSeek,
   playerSetVolume,
   playerToggle,
@@ -29,6 +31,8 @@ import { fmtTime } from "@/lib/format";
 import { SeekBar } from "./seek-bar";
 import { Slider } from "@/components/ui/slider";
 import { goSong } from "@/lib/nav";
+import { getSongMeta } from "@/lib/songs-meta";
+import { songPoster } from "@/lib/artists";
 import { isDesktopViewport, PLAYER_DESKTOP_MIN, setPlayerDockMode, usePlayerDockMode, type PlayerDockMode } from "@/lib/player-dock";
 
 const DOCK_KEY = "gk-mini-dock";
@@ -70,8 +74,23 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
     setPlayerDockMode(next);
     try { window.localStorage.setItem(DOCK_KEY, next === "float-top" ? "top" : "bottom"); } catch {}
   };
-  // first mount: restore the saved dock (never restore hidden)
+  // first mount: restore the saved song + dock (gk-v154). A song
+  // that was playing/paused before reload or app close comes back
+  // PAUSED behind the nav (merged/hidden: seek bar on the nav edge,
+  // Home = play) at its saved position — never autoplay, swipe up
+  // or tap play resumes. Desktop has no nav: saved dock as before.
+  // A slug no longer in the catalogue is dropped, no broken player.
   useEffect(() => {
+    const savedPlayer = readSavedPlayer();
+    if (savedPlayer) {
+      const meta = getSongMeta(savedPlayer.song.slug);
+      if (meta) {
+        playerRestore({ ...savedPlayer, song: { ...savedPlayer.song, slug: meta.slug, title: meta.title, artist: meta.artist, poster: songPoster(meta) } });
+        if (!isDesktopViewport()) { setPlayerDockMode("merged"); return; }
+      } else {
+        try { window.localStorage.removeItem("gk-player-state"); } catch {}
+      }
+    }
     let saved = "top";
     try { saved = window.localStorage.getItem(DOCK_KEY) || "top"; } catch {}
     if (saved === "bottom") setPlayerDockMode("float-bottom");

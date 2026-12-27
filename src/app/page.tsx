@@ -46,6 +46,7 @@ const SourcesView = dynamic(() => import("@/components/gk/sources-view").then(m 
 import { LibrarySidebar } from "@/components/gk/library-sidebar";
 import { MiniPlayer, MergedHomeButton, MergedSeekBar } from "@/components/gk/mini-player";
 import { setPlayerDockMode, usePlayerDockMode } from "@/lib/player-dock";
+import { usePlayerHasSong, usePlayerLongPaused } from "@/lib/player-store";
 import { artistProfile, songPoster } from "@/lib/artists";
 import {
   loadFolders, saveFolders, loadFollowedArtists, saveFollowedArtists, newFolderId, setGkDrag,
@@ -230,6 +231,12 @@ export default function Home() {
   /* merged mini-player: nav top edge = seek bar, Home = play/pause */
   const dockMode = usePlayerDockMode();
   const mergedPlayer = dockMode === "merged";
+  /* gk-v154: paused 60s -> Home icon returns to its slot (playing
+     always keeps pause/play there); swipe-up on the nav still
+     brings the player back either way (nav handlers below key off
+     mergedPlayer, untouched). */
+  const longPaused = usePlayerLongPaused();
+  const playerHasSong = usePlayerHasSong();
   const navSwipeRef = useRef<{ y: number; t: number } | null>(null);
   const navSuppressClickRef = useRef(false);
   /* Stats are never public (Mohammad): /stats/ renders only for a
@@ -397,6 +404,7 @@ export default function Home() {
   const [headerOnWall,setHeaderOnWall]=useState(false);
   useEffect(()=>{
     const sync=()=>{
+      if(moreOpen){setHeaderOnWall(false);return;} // More page bg is the theme surface (gk-v154)
       const isSong=view?.startsWith("song:"), isArtist=view?.startsWith("artist:");
       if(!isSong&&!isArtist){setHeaderOnWall(false);return;}
       const desktop=window.innerWidth>=1024;
@@ -412,7 +420,7 @@ export default function Home() {
     };
     sync();window.addEventListener("scroll",sync,{passive:true});window.addEventListener("resize",sync);
     return ()=>{window.removeEventListener("scroll",sync);window.removeEventListener("resize",sync);};
-  },[view,mobileWallpaper]);
+  },[view,mobileWallpaper,moreOpen]);
   useEffect(()=>{/* shelves: wheel + drag + buttons, logical position so RTL/LTR both work */
     const rafs=new WeakMap<HTMLElement,number>(); const targets=new WeakMap<HTMLElement,number>();
     const sign=(el:HTMLElement)=>getComputedStyle(el).direction==="rtl"?-1:1;
@@ -969,9 +977,9 @@ export default function Home() {
       const el = e.target as HTMLElement;
       const typing = !!el.closest("input,textarea,select,[contenteditable]");
       if (e.key === "Escape") {
-        if (moreOpen) { setMoreOpen(false); return; }
-        if (searchOpen) { setSearchOpen(false); return; }
         if (keysOpen) { setKeysOpen(false); return; }
+        if (searchOpen) { setSearchOpen(false); return; }
+        if (moreOpen) { setMoreOpen(false); return; }
         if (typing) { (el as HTMLElement).blur(); return; }
         if (window.location.pathname.startsWith("/search")) goHomeClean();
         return;
@@ -1491,45 +1499,21 @@ export default function Home() {
           </>
         )}
       </main>
-      </div>
-     </div>
-      {searchOpen && (
-        <div role="dialog" aria-modal="true" aria-label={tx(enNames,"جستجو","Search")} className="gk-view fixed inset-0 z-[65] overflow-y-auto bg-background/97 backdrop-blur-xl">
-          <div className="mx-auto max-w-2xl px-4 pb-24 pt-5">
-            <div className="flex items-center gap-3">
-              <label className="flex flex-1 items-center gap-3 rounded-full bg-foreground/[0.08] px-5 py-3.5 ring-1 ring-foreground/10 focus-within:ring-2 focus-within:ring-primary">
-                <Search className="h-6 w-6 shrink-0 text-primary"/>
-                <input autoFocus aria-label={tx(enNames,"جستجوی آهنگ، خواننده یا کلید","Search song, artist or key")} value={query} onChange={e=>setQuery(e.target.value)} onKeyDown={e=>{if(e.key==="Enter"&&query.trim()){const singer=artistResults(query.trim(),genre)[0];const exact=singer&&(normQ(singer.name)===normQ(query.trim())||normQ(homeArtistEn(singer.name))===normQ(query.trim()));if(exact){setSearchOpen(false);openArtist(singer.name);return;}const first=SONGS.find(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,query.trim()));if(first){setSearchOpen(false);openSong(first.slug);}else if(singer){setSearchOpen(false);openArtist(singer.name);}}}} placeholder={tx(enNames,"آهنگ، خواننده یا کلید… مثلا Em","Song, artist or key… e.g. Em")} className="gk-search-input w-full min-w-0 bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
-              </label>
-              <button type="button" onClick={()=>setSearchOpen(false)} aria-label={tx(enNames,"بستن جستجو","Close search")} className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full ring-1 ring-foreground/15"><X className="h-6 w-6"/></button>
-            </div>
-            <div className="mt-4 flex gap-2 overflow-x-auto gk-shelf pb-1">{GENRES.map(g=><button key={g} onClick={()=>setGenre(g)} className={cn("gk-chip shrink-0",genre===g&&"gk-chip-on")}>{enNames?genreEn(g):g}</button>)}</div>
-            {(()=>{const q=query.trim();const list=SONGS.filter(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,q));const singers=q?artistResults(q,genre):[];return (list.length||singers.length)?<>
-              {singers.length>0&&<div className="mt-6"><h3 className="font-fantasy text-2xl">{tx(enNames,"خواننده‌ها","Singers")}</h3><div className="mt-2 space-y-1">{singers.map(g=><ArtistRow key={g.name} name={g.name} count={g.songs.length} poster={songPoster(g.songs[0])} onOpen={()=>{setSearchOpen(false);openArtist(g.name);}}/>)}</div></div>}
-              {list.length>0&&<><h3 className="mt-6 font-fantasy text-2xl">{tx(enNames,"آهنگ‌ها","Songs")}</h3><div className="mt-2 space-y-1">{list.slice(0,searchShown).map(song=><SongRow key={song.slug} song={song} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>{setSearchOpen(false);openSong(song.slug);}} onOpenArtist={(n)=>{setSearchOpen(false);openArtist(n);}}/>)}</div>{list.length>searchShown&&<div className="mt-5 text-center"><button type="button" onClick={()=>setSearchShown(n=>n+24)} className="gk-btn gk-btn-red px-6 py-2.5 text-sm font-bold">{tx(enNames,`نمایش بیشتر (${list.length-searchShown} تای دیگه)`,`Show more (${list.length-searchShown} more)`)}</button></div>}</>}
-            </>:<EmptyState title={tx(enNames,"چیزی پیدا نشد","Nothing found")} body={tx(enNames,"یه اسم دیگه امتحان کن؛ فینگلیش هم می‌تونی بنویسی.","Try another name — Finglish works too.")} />;})()}
-          </div>
-        </div>)}
-      {keysOpen && (
-        <div role="dialog" aria-modal="true" aria-label={tx(enNames,"کلیدهای میانبر","Keyboard shortcuts")} className="gk-dialog-overlay fixed inset-0 z-[70] flex items-center justify-center p-4 backdrop-blur-md" onClick={() => setKeysOpen(false)}>
-          <div className="gk-dialog-panel gk-view w-full max-w-sm rounded-[1.75rem] p-6 ring-1 ring-foreground/10 backdrop-blur-xl" onClick={e => e.stopPropagation()}>
-            <h3 className="font-black text-lg">{tx(enNames,"کلیدهای میانبر","Keyboard shortcuts")}</h3>
-            <ul className="mt-4 space-y-2.5 text-sm">
-              {[["Space",tx(enNames,"پخش / توقف","Play / pause")],["← →",tx(enNames,"۵ ثانیه عقب / جلو","5 seconds back / forward")],["↑ ↓",tx(enNames,"صدا","Volume")],["M",tx(enNames,"بی‌صدا","Mute")],["+ −",tx(enNames,"تغییر گام","Transpose")],["0",tx(enNames,"گام اصلی","Original key")],["/",tx(enNames,"جستجو","Search")],["H",tx(enNames,"خانه","Home")],["L",tx(enNames,"کتابخانه / ۱۰ ثانیه جلو در برگه","Library / 10 seconds forward on the sheet")],["T",tx(enNames,"تم روشن / تاریک","Light / dark theme")],["?",tx(enNames,"همین راهنما","This guide")],["Esc",tx(enNames,"بستن","Close")]].map(([k,v]) => (
-                <li key={k} className="flex items-center justify-between"><span>{v}</span><span className="gk-kbd">{k}</span></li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      )}
-      {offline&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-foreground/[0.08] px-5 py-2.5 text-sm font-bold ring-1 ring-primary/40 backdrop-blur-xl shadow-2xl lg:bottom-8"><span className="h-1.5 w-1.5 rotate-45 bg-primary" aria-hidden />{tx(enNames,"اتصال قطع شد؛ وقتی وصل شدی ادامه بده","Offline — continue when you reconnect")}</div>}
-      {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 gk-glass rounded-full px-5 py-2.5 font-bold shadow-2xl lg:bottom-8">{toast}</div>}
-      {/* ── mobile bottom nav + More: floating glass pill, red active
-          state, no dots anywhere; extras in an organised More sheet ── */}
+      {/* gk-v154: More is a NORMAL page, not an overlay over
+          everything. It used to sit OUTSIDE the isolate panel
+          (z-40, later in DOM), so it covered the header and the
+          mini-player (both confined inside the panel's stacking
+          context) and every popup rendered inside the panel fell
+          underneath it (Mohammad: «صفحه more باید مثل صفحه عادی
+          باشه»). Inside the panel at z-30 it covers only page
+          content: header z-40, player z-45, dialogs z-70, search
+          z-65, toast z-100 and the bottom nav z-50 all stay above
+          it, exactly like every other page. pt clears the 64px
+          sticky header. */}
       {moreOpen&&(
-        <div className="gk-view fixed inset-0 z-40 overflow-y-auto overflow-x-hidden bg-background lg:hidden" role="dialog" aria-modal="true" aria-label={tx(enNames,"بیشتر","More")}>
+        <div className="gk-view fixed inset-0 z-30 overflow-y-auto overflow-x-hidden bg-background lg:hidden" role="region" aria-label={tx(enNames,"بیشتر","More")}>
           <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-56 bg-[radial-gradient(110%_100%_at_50%_0%,oklch(0.545_0.212_26/0.20),transparent_72%)]" />
-          <div className="relative mx-auto w-full max-w-md px-5 pb-32 pt-7">
+          <div className={"relative mx-auto w-full max-w-md px-5 pb-32 " + (playerHasSong && dockMode === "float-top" ? "pt-[140px]" : "pt-[92px]")}>
             <div className="flex items-center justify-between px-1">
               <h2 className="font-fantasy text-[28px] leading-[1.4]">{tx(enNames,"بیشتر","More")}</h2>
               <button type="button" onClick={()=>setMoreOpen(false)} aria-label={tx(enNames,"بستن","Close")} className="gk-nav-material gk-more-panel flex h-10 w-10 items-center justify-center rounded-full transition active:scale-95"><X className="h-[18px] w-[18px]" /></button>
@@ -1584,6 +1568,41 @@ export default function Home() {
           </div>
         </div>
       )}
+      </div>
+     </div>
+      {searchOpen && (
+        <div role="dialog" aria-modal="true" aria-label={tx(enNames,"جستجو","Search")} className="gk-view fixed inset-0 z-[65] overflow-y-auto bg-background/97 backdrop-blur-xl">
+          <div className="mx-auto max-w-2xl px-4 pb-24 pt-5">
+            <div className="flex items-center gap-3">
+              <label className="flex flex-1 items-center gap-3 rounded-full bg-foreground/[0.08] px-5 py-3.5 ring-1 ring-foreground/10 focus-within:ring-2 focus-within:ring-primary">
+                <Search className="h-6 w-6 shrink-0 text-primary"/>
+                <input autoFocus aria-label={tx(enNames,"جستجوی آهنگ، خواننده یا کلید","Search song, artist or key")} value={query} onChange={e=>setQuery(e.target.value)} onKeyDown={e=>{if(e.key==="Enter"&&query.trim()){const singer=artistResults(query.trim(),genre)[0];const exact=singer&&(normQ(singer.name)===normQ(query.trim())||normQ(homeArtistEn(singer.name))===normQ(query.trim()));if(exact){setSearchOpen(false);openArtist(singer.name);return;}const first=SONGS.find(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,query.trim()));if(first){setSearchOpen(false);openSong(first.slug);}else if(singer){setSearchOpen(false);openArtist(singer.name);}}}} placeholder={tx(enNames,"آهنگ، خواننده یا کلید… مثلا Em","Song, artist or key… e.g. Em")} className="gk-search-input w-full min-w-0 bg-transparent text-lg outline-none placeholder:text-muted-foreground"/>
+              </label>
+              <button type="button" onClick={()=>setSearchOpen(false)} aria-label={tx(enNames,"بستن جستجو","Close search")} className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full ring-1 ring-foreground/15"><X className="h-6 w-6"/></button>
+            </div>
+            <div className="mt-4 flex gap-2 overflow-x-auto gk-shelf pb-1">{GENRES.map(g=><button key={g} onClick={()=>setGenre(g)} className={cn("gk-chip shrink-0",genre===g&&"gk-chip-on")}>{enNames?genreEn(g):g}</button>)}</div>
+            {(()=>{const q=query.trim();const list=SONGS.filter(x=>(genre==="همه"||x.genre===genre)&&matchSong(x,q));const singers=q?artistResults(q,genre):[];return (list.length||singers.length)?<>
+              {singers.length>0&&<div className="mt-6"><h3 className="font-fantasy text-2xl">{tx(enNames,"خواننده‌ها","Singers")}</h3><div className="mt-2 space-y-1">{singers.map(g=><ArtistRow key={g.name} name={g.name} count={g.songs.length} poster={songPoster(g.songs[0])} onOpen={()=>{setSearchOpen(false);openArtist(g.name);}}/>)}</div></div>}
+              {list.length>0&&<><h3 className="mt-6 font-fantasy text-2xl">{tx(enNames,"آهنگ‌ها","Songs")}</h3><div className="mt-2 space-y-1">{list.slice(0,searchShown).map(song=><SongRow key={song.slug} song={song} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>{setSearchOpen(false);openSong(song.slug);}} onOpenArtist={(n)=>{setSearchOpen(false);openArtist(n);}}/>)}</div>{list.length>searchShown&&<div className="mt-5 text-center"><button type="button" onClick={()=>setSearchShown(n=>n+24)} className="gk-btn gk-btn-red px-6 py-2.5 text-sm font-bold">{tx(enNames,`نمایش بیشتر (${list.length-searchShown} تای دیگه)`,`Show more (${list.length-searchShown} more)`)}</button></div>}</>}
+            </>:<EmptyState title={tx(enNames,"چیزی پیدا نشد","Nothing found")} body={tx(enNames,"یه اسم دیگه امتحان کن؛ فینگلیش هم می‌تونی بنویسی.","Try another name — Finglish works too.")} />;})()}
+          </div>
+        </div>)}
+      {keysOpen && (
+        <div role="dialog" aria-modal="true" aria-label={tx(enNames,"کلیدهای میانبر","Keyboard shortcuts")} className="gk-dialog-overlay fixed inset-0 z-[70] flex items-center justify-center p-4 backdrop-blur-md" onClick={() => setKeysOpen(false)}>
+          <div className="gk-dialog-panel gk-view w-full max-w-sm rounded-[1.75rem] p-6 ring-1 ring-foreground/10 backdrop-blur-xl" onClick={e => e.stopPropagation()}>
+            <h3 className="font-black text-lg">{tx(enNames,"کلیدهای میانبر","Keyboard shortcuts")}</h3>
+            <ul className="mt-4 space-y-2.5 text-sm">
+              {[["Space",tx(enNames,"پخش / توقف","Play / pause")],["← →",tx(enNames,"۵ ثانیه عقب / جلو","5 seconds back / forward")],["↑ ↓",tx(enNames,"صدا","Volume")],["M",tx(enNames,"بی‌صدا","Mute")],["+ −",tx(enNames,"تغییر گام","Transpose")],["0",tx(enNames,"گام اصلی","Original key")],["/",tx(enNames,"جستجو","Search")],["H",tx(enNames,"خانه","Home")],["L",tx(enNames,"کتابخانه / ۱۰ ثانیه جلو در برگه","Library / 10 seconds forward on the sheet")],["T",tx(enNames,"تم روشن / تاریک","Light / dark theme")],["?",tx(enNames,"همین راهنما","This guide")],["Esc",tx(enNames,"بستن","Close")]].map(([k,v]) => (
+                <li key={k} className="flex items-center justify-between"><span>{v}</span><span className="gk-kbd">{k}</span></li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      )}
+      {offline&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-foreground/[0.08] px-5 py-2.5 text-sm font-bold ring-1 ring-primary/40 backdrop-blur-xl shadow-2xl lg:bottom-8"><span className="h-1.5 w-1.5 rotate-45 bg-primary" aria-hidden />{tx(enNames,"اتصال قطع شد؛ وقتی وصل شدی ادامه بده","Offline — continue when you reconnect")}</div>}
+      {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 gk-glass rounded-full px-5 py-2.5 font-bold shadow-2xl lg:bottom-8">{toast}</div>}
+      {/* ── mobile bottom nav + More: floating glass pill, red active
+          state, no dots anywhere; extras in an organised More sheet ── */}
       <nav className="fixed inset-x-4 bottom-4 z-50 lg:hidden" style={{paddingBottom:"env(safe-area-inset-bottom)",touchAction:"none"}} aria-label={tx(enNames,"ناوبری اصلی","Main navigation")}
         onPointerDown={(e)=>{ if(mergedPlayer||dockMode==="float-bottom") navSwipeRef.current={y:e.clientY,t:Date.now()}; }}
         onPointerUp={(e)=>{ const st=navSwipeRef.current; navSwipeRef.current=null; if(!st) return; const dy=e.clientY-st.y;
@@ -1599,7 +1618,7 @@ export default function Home() {
           {mergedPlayer && <MergedSeekBar enMode={enNames} />}
           {[{href:"./",label:"خانه",labelEn:"Home",Icon:HomeIcon,active:activeTab==="home"&&!moreOpen},{href:"/search/",label:"جستجو",labelEn:"Search",Icon:Search,active:activeTab==="search"&&!moreOpen},{href:"/tuner/",label:"کوک",labelEn:"Tuner",Icon:Gauge,active:activeTab==="tuner"&&!moreOpen},{href:"/library/",label:"کتابخانه",labelEn:"Library",Icon:Library,active:activeTab==="library"&&!moreOpen}].map(({href,label,labelEn,Icon,active})=>{
             const isHome = href==="./";
-            if(isHome && mergedPlayer){
+            if(isHome && mergedPlayer && !longPaused){
               return <MergedHomeButton key={label} enMode={enNames} onHome={()=>{setMoreOpen(false);onHomeClick({preventDefault:()=>{},button:0} as React.MouseEvent);}} />;
             }
             return (

@@ -6,7 +6,7 @@
     and the sticky mini-player both subscribe to this store; only they
     re-render on the per-frame clock, not the whole page. */
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 
 export interface PlayerSong {
   slug: string;
@@ -28,10 +28,17 @@ export interface PlayerState {
   rate: number;
   error: boolean;
   loading: boolean;
+  /** epoch ms when playback last paused (null while playing / no song) */
+  pausedAt: number | null;
 }
 
 const VOLUME_KEY = "gk-volume";
 const RATE_KEY = "gk-rate";
+const PLAYER_KEY = "gk-player-state";
+/** Paused this long -> the nav Home slot becomes Home again
+    (Mohammad 2026-12-27: while PLAYING the slot always stays
+    pause/play; 60s paused returns Home, swipe-up still works). */
+export const LONG_PAUSE_MS = 60_000;
 export const PLAYER_RATES = [1, 0.75, 0.5, 1.25];
 
 let state: PlayerState = {
@@ -44,6 +51,7 @@ let state: PlayerState = {
   rate: 1,
   error: false,
   loading: false,
+  pausedAt: null,
 };
 
 const listeners = new Set<() => void>();
@@ -56,9 +64,77 @@ function emit(patch: Partial<PlayerState>) {
   listeners.forEach((l) => l());
 }
 
+/* Persistence (gk-v154, Mohammad: «ریلود می‌کنم یا اپ رو می‌بندم
+   دوباره میام، موزیک بسته شده؛ نباید بسته بشه، باید پشت نویگیشن
+   بار حالت هاید بمونه»): song + position + paused-since survive
+   reload / app close in localStorage (PWA included). Restored
+   paused behind the nav, never autoplayed. */
+let lastSave = 0;
+function savePlayer(force = false) {
+  if (!state.song) return;
+  const now = Date.now();
+  if (!force && now - lastSave < 2000) return;
+  lastSave = now;
+  try {
+    window.localStorage.setItem(PLAYER_KEY, JSON.stringify({
+      song: state.song,
+      time: audio ? audio.currentTime : state.time,
+      duration: state.duration,
+      playing: state.playing,
+      pausedAt: state.pausedAt,
+      savedAt: now,
+    }));
+  } catch { /* private mode */ }
+}
+function clearSavedPlayer() {
+  try { window.localStorage.removeItem(PLAYER_KEY); } catch { /* private mode */ }
+}
+export interface SavedPlayer {
+  song: PlayerSong; time: number; duration: number;
+  pausedAt: number; savedAt: number;
+}
+export function readSavedPlayer(): SavedPlayer | null {
+  try {
+    const raw = window.localStorage.getItem(PLAYER_KEY);
+    if (!raw) return null;
+    const d = JSON.parse(raw);
+    const song = d?.song;
+    if (!song || typeof song.slug !== "string" || typeof song.audio !== "string" || !song.audio) return null;
+    const time = Number(d.time), duration = Number(d.duration);
+    return {
+      song,
+      time: Number.isFinite(time) && time > 0 ? time : 0,
+      duration: Number.isFinite(duration) && duration > 0 ? duration : 0,
+      // was playing when the app closed -> paused since it was saved
+      pausedAt: Number(d.pausedAt) > 0 ? Number(d.pausedAt) : (Number(d.savedAt) > 0 ? Number(d.savedAt) : Date.now()),
+      savedAt: Number(d.savedAt) || Date.now(),
+    };
+  } catch { return null; }
+}
+/** Restore a saved song paused at its position (no autoplay). */
+export function playerRestore(saved: SavedPlayer) {
+  if (state.song) return;
+  const a = ensureAudio();
+  retried = false;
+  emit({ song: saved.song, playing: false, time: saved.time, duration: saved.duration, error: false, loading: false, pausedAt: saved.pausedAt });
+  a.preload = "metadata";
+  a.src = saved.song.audio;
+  a.volume = state.volume; a.muted = state.muted; a.playbackRate = state.rate;
+  const seek = () => {
+    try {
+      const dur = Number.isFinite(a.duration) && a.duration > 0 ? a.duration : saved.duration;
+      a.currentTime = dur > 0 ? Math.min(saved.time, Math.max(0, dur - 0.25)) : saved.time;
+    } catch { /* not seekable yet; play() retry path handles it */ }
+    emit({ time: a.currentTime, duration: Number.isFinite(a.duration) ? a.duration : saved.duration });
+  };
+  if (a.readyState >= 1) seek();
+  else a.addEventListener("loadedmetadata", seek, { once: true });
+}
+
 function loop() {
   if (!audio) return;
   emit({ time: audio.currentTime });
+  savePlayer();
   if (!audio.paused && !audio.ended) raf = requestAnimationFrame(loop);
 }
 
@@ -81,7 +157,8 @@ function ensureAudio(): HTMLAudioElement {
   a.muted = state.muted;
   a.playbackRate = state.rate;
   a.addEventListener("play", () => {
-    emit({ playing: true, error: false, loading: false });
+    emit({ playing: true, error: false, loading: false, pausedAt: null });
+    savePlayer(true);
     cancelAnimationFrame(raf);
     raf = requestAnimationFrame(loop);
   });
@@ -90,13 +167,23 @@ function ensureAudio(): HTMLAudioElement {
   a.addEventListener("loadstart",loadOn); a.addEventListener("waiting",loadOn); a.addEventListener("stalled",loadOn);
   a.addEventListener("pause", () => {
     cancelAnimationFrame(raf);
-    emit({ playing: false, loading:false, time: a.currentTime });
+    /* a load failure also fires pause with currentTime 0 — never let
+       it overwrite a restored position / paused-since (gk-v154) */
+    if (a.error) { emit({ playing: false, loading: false }); return; }
+    if (!a.ended) {
+      emit({ playing: false, loading:false, time: a.currentTime, pausedAt: Date.now() });
+      savePlayer(true);
+    }
   });
   a.addEventListener("ended", () => {
     cancelAnimationFrame(raf);
-    emit({ playing: false, time: a.currentTime });
+    emit({ playing: false, time: a.currentTime, pausedAt: Date.now() });
+    clearSavedPlayer(); // finished song does not come back on reload
   });
-  a.addEventListener("seeked", () => emit({ time: a.currentTime }));
+  a.addEventListener("seeked", () => { emit({ time: a.currentTime }); savePlayer(true); });
+  const saveOnHide = () => savePlayer(true);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") saveOnHide(); });
+  window.addEventListener("pagehide", saveOnHide);
   const meta = () =>
     emit({ duration: Number.isFinite(a.duration) ? a.duration : 0 });
   a.addEventListener("loadedmetadata", meta);
@@ -148,7 +235,8 @@ export function playerToggleSong(song: PlayerSong) {
     return;
   }
   retried = false;
-  emit({ song, playing: false, time: 0, duration: 0, error: false, loading: true });
+  emit({ song, playing: false, time: 0, duration: 0, error: false, loading: true, pausedAt: null });
+  savePlayer(true);
   a.src = song.audio;
   a.volume = state.volume;
   a.muted = state.muted;
@@ -212,7 +300,8 @@ export function playerClose() {
     audio.load();
   }
   cancelAnimationFrame(raf);
-  emit({ song: null, playing: false, time: 0, duration: 0, error: false, loading: false });
+  clearSavedPlayer();
+  emit({ song: null, playing: false, time: 0, duration: 0, error: false, loading: false, pausedAt: null });
 }
 
 function subscribe(l: () => void) {
@@ -238,4 +327,24 @@ export function usePlayerHasSong(): boolean {
     () => state.song !== null,
     () => false,
   );
+}
+
+/** True once the current song has been paused for LONG_PAUSE_MS.
+    Playing always returns false (slot stays pause/play). */
+export function usePlayerLongPaused(): boolean {
+  const key = useSyncExternalStore(
+    subscribe,
+    () => `${state.playing ? 1 : 0}:${state.pausedAt ?? 0}:${state.song?.slug ?? ""}`,
+    () => "0:0:",
+  );
+  const [, setTick] = useState(0);
+  const [playingStr, pausedAtStr, slug] = key.split(":");
+  const pausedAt = Number(pausedAtStr) || 0;
+  const longPaused = !!slug && playingStr === "0" && pausedAt > 0 && Date.now() - pausedAt >= LONG_PAUSE_MS;
+  useEffect(() => {
+    if (!slug || playingStr !== "0" || !pausedAt || longPaused) return;
+    const t = window.setTimeout(() => setTick((n) => n + 1), Math.max(0, pausedAt + LONG_PAUSE_MS - Date.now()) + 50);
+    return () => window.clearTimeout(t);
+  }, [slug, playingStr, pausedAt, longPaused]);
+  return longPaused;
 }
