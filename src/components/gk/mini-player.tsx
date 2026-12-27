@@ -37,7 +37,7 @@ const TOP_OFFSET = 72; // just under the 64px header
 const PILL_H = 56;
 const PILL_R = 28; // full semicircles
 const DESKTOP_BOTTOM_GAP = 18; // definite: whole pill + shadow visible
-const MOBILE_NAV_GAP = 10; // clean dock above the nav pill
+const MOBILE_NAV_GAP = 0; // gk-v147: merged flush into the nav, no gap (Mohammad: «متصل نمیشه حالت ادغام این با navigation bar اصلی»)
 
 export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   const enMode = useEnNames();
@@ -107,7 +107,14 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
   if (!song) return null;
 
   const vw = typeof window !== "undefined" ? window.innerWidth : 400;
-  const pillW = Math.min(1024, vw - 24);
+  /* gk-v147 merged dock (mobile, brought down, not dragging): the
+     player attaches flush to the top of the bottom nav as ONE unit —
+     same width as the nav pill (max-w-md, inset-x-4), same glass
+     material, square bottom corners, and a filler skirt behind the
+     nav's curved top so no notch/gap shows at the sides. Floating
+     and desktop keep the approved fixed pill untouched. */
+  const merged = !isDesktop && mode === "float-bottom" && dragY === null;
+  const pillW = merged ? Math.min(448, vw - 32) : Math.min(1024, vw - 24);
   const onThisSong = currentSlug === song.slug;
   const openSong = () => { if (!onThisSong) goSong(song.slug); };
 
@@ -177,9 +184,14 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
         style={{
           maxWidth: pillW,
           height: PILL_H,
-          borderRadius: PILL_R,
-          background: "color-mix(in oklab, var(--background) 94%, transparent)",
-          boxShadow: "inset 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent), inset 0 1px 0 rgba(255,255,255,.12)",
+          borderRadius: merged ? "28px 28px 0 0" : PILL_R,
+          background: merged
+            ? "color-mix(in oklab, var(--background) 65%, transparent)"
+            : "color-mix(in oklab, var(--background) 94%, transparent)",
+          boxShadow: merged
+            ? "inset 0 1px 0 rgba(255,255,255,.09), inset 1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent), inset -1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent)"
+            : "inset 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent), inset 0 1px 0 rgba(255,255,255,.12)",
+          transition: "border-radius .5s cubic-bezier(.22,1,.36,1), max-width .5s cubic-bezier(.22,1,.36,1), background .5s",
           gap: 10,
           paddingTop: 6,
           paddingBottom: 6,
@@ -191,6 +203,13 @@ export function MiniPlayer({ currentSlug }: { currentSlug: string | null }) {
           (dragY !== null ? "cursor-grabbing " : "cursor-grab ")
         }
       >
+        {merged && (
+          <span aria-hidden className="pointer-events-none absolute inset-x-0 top-full -z-10 block h-9"
+            style={{
+              background: "color-mix(in oklab, var(--background) 65%, transparent)",
+              boxShadow: "inset 1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent), inset -1px 0 0 color-mix(in oklab, var(--foreground) 14%, transparent)",
+            }} />
+        )}
         <button
           type="button"
           data-gk-poster
