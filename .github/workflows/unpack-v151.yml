@@ -1,0 +1,28 @@
+name: unpack-v151
+on:
+  push:
+    paths:
+      - '.github/workflows/unpack-v151.yml'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply gk-v151 files
+        run: |
+          set -e
+          mkdir -p /tmp/gk
+          unzip -o gk-v151-changed.zip -d /tmp/gk
+          find /tmp/gk -type f | sort
+          cp "$(find /tmp/gk -name 'mini-player.tsx' | head -1)" src/components/gk/mini-player.tsx
+          cp "$(find /tmp/gk -name 'page.tsx' | head -1)" src/app/page.tsx
+          cp "$(find /tmp/gk -name 'sw.js' | head -1)" public/sw.js
+          grep -o 'gk-v151' public/sw.js | head -1
+          rm -f gk-v151-changed.zip .github/workflows/unpack-v151.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Apply gk-v151'
+          git push
