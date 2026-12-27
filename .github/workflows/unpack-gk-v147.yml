@@ -1,0 +1,42 @@
+name: unpack-gk-v147
+on:
+  push:
+    paths:
+      - '.github/workflows/unpack-gk-v147.yml'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack gk-v147 changed files
+        run: |
+          set -euo pipefail
+          test -f gk-v147-changed.zip
+          rm -rf /tmp/gk147
+          mkdir -p /tmp/gk147
+          unzip -q gk-v147-changed.zip -d /tmp/gk147
+          python3 - <<'PY'
+          import os, sys
+          allowed = {'public/sw.js', 'src/components/gk/mini-player.tsx', 'src/lib/songs.ts'}
+          root = '/tmp/gk147'
+          files = sorted(os.path.relpath(os.path.join(d, f), root) for d, _, fs in os.walk(root) for f in fs)
+          print('ZIP FILES:', files)
+          if set(files) != allowed:
+              print('Unexpected zip contents')
+              sys.exit(1)
+          PY
+          grep -q "gk-v147" /tmp/gk147/public/sw.js
+          mkdir -p public src/components/gk src/lib
+          cp /tmp/gk147/public/sw.js public/sw.js
+          cp /tmp/gk147/src/components/gk/mini-player.tsx src/components/gk/mini-player.tsx
+          cp /tmp/gk147/src/lib/songs.ts src/lib/songs.ts
+          rm -f gk-v147-changed.zip .github/workflows/unpack-gk-v147.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public/sw.js src/components/gk/mini-player.tsx src/lib/songs.ts gk-v147-changed.zip .github/workflows/unpack-gk-v147.yml
+          git status --short
+          git diff --cached --stat
+          git commit -m "gk-v147 player merge nav + Kasra follower fix"
+          git push
