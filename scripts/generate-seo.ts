@@ -247,7 +247,7 @@ function page(opts: {
      pathname. No JS redirect to a hash route (Google treats the
      fragment as the homepage, which buried every song page). */
   if (opts.redirectTo) {
-    return `<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>${esc(opts.title)}</title><meta name="description" content="${esc(opts.desc)}"><link rel="canonical" href="${opts.canonical}"><meta name="robots" content="noindex,follow"><script>location.replace(${JSON.stringify(opts.redirectTo)}+location.search)</script></head><body><main>${opts.body}</main></body></html>`;
+    return `<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>${esc(opts.title)}</title><meta name="description" content="${esc(opts.desc)}"><link rel="canonical" href="${opts.canonical}"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=${opts.redirectTo}"><script>location.replace(${JSON.stringify(opts.redirectTo)}+location.search)</script></head><body><main>${opts.body}</main></body></html>`;
   }
   let html = SHELL;
   html = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(opts.title)}</title>`);
