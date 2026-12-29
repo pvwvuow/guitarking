@@ -291,8 +291,12 @@ const sitemap: string[] = [`${BASE}/`];
 for (const s of SONGS) {
   const a = artistOf(s);
   const en = enOf(s);
-  const title = `آکورد آهنگ ${s.title} از ${s.artist} | گیتارکینگ`;
-  const desc = `آکورد گیتار آهنگ «${s.title}» از ${s.artist} با متن کامل ترانه، گام ${s.key}، آکوردهای ${songChords(s).join("، ")} و امکان تغییر گام (ترنسپوز) در گیتارکینگ.`;
+  const fullTitle = `آکورد آهنگ ${s.title} از ${s.artist}`;
+  /* search results cut long titles/descriptions: drop the brand suffix and list at most 5 chords */
+  const title = fullTitle.length > 56 ? fullTitle : `${fullTitle} | گیتارکینگ`;
+  const allChords = songChords(s);
+  const chordText = allChords.slice(0, 5).join("، ") + (allChords.length > 5 ? " و…" : "");
+  const desc = `آکورد گیتار آهنگ «${s.title}» از ${s.artist} با متن کامل ترانه، گام ${s.key}، آکوردهای ${chordText} و امکان تغییر گام (ترنسپوز) در گیتارکینگ.`;
   const keywords = [
     `آکورد آهنگ ${s.title} از ${s.artist}`, `آکورد ${s.title} ${s.artist}`,
     `آکورد گیتار ${s.title}`, `متن و آکورد ${s.title}`, `آکوردهای ${s.artist}`,
@@ -436,10 +440,10 @@ for (const s of SONGS) {
 let artistPages = 0;
 for (const a of artists.values()) {
   const title = `آکوردهای ${a.name} | گیتارکینگ`;
-  const listed = a.songs.slice(0, 6).map((s) => s.title).join("، ");
+  const listed = a.songs.slice(0, 4).map((s) => s.title).join("، ");
   const desc = a.songs.length === 1
     ? `آکورد گیتار یک آهنگ از ${a.name} با متن کامل ترانه و تغییر گام در گیتارکینگ: ${listed}.`
-    : `مجموعه آکورد گیتار ${faN(a.songs.length)} آهنگ از ${a.name} با متن کامل ترانه و تغییر گام در گیتارکینگ: ${listed}${a.songs.length > 6 ? " و بیشتر" : ""}.`;
+    : `مجموعه آکورد گیتار ${faN(a.songs.length)} آهنگ از ${a.name} با متن کامل ترانه و تغییر گام در گیتارکینگ: ${listed}${a.songs.length > 4 ? " و بیشتر" : ""}.`;
   const body = `
 <nav class="meta" aria-label="breadcrumb"><a href="${BASE}/">گیتارکینگ</a> ← <a href="${BASE}/artists/">خواننده‌ها</a> ← ${esc(a.name)}</nav>
 <h1>آکوردهای ${esc(a.name)}</h1>
