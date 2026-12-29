@@ -170,7 +170,7 @@ export interface SongEntry {
   /** singer categories when the credit names several singers;
       derived from the credit in artist-credits.ts when absent */
   artists?: string[];
-  genre: "پاپ" | "راک" | "فولک" | "سنتی، تلفیقی";
+  genre: "پاپ" | "راک" | "فولک" | "سنتی، تلفیقی" | "رپ";
   dateFa: string;
   isNew?: boolean;
   key: string;
