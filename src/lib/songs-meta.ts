@@ -11,7 +11,7 @@ export interface SongMeta {
   artist: string;
   /** singer categories (a collaboration lists every singer) */
   artists?: string[];
-  genre: "پاپ" | "راک" | "فولک" | "سنتی، تلفیقی";
+  genre: "پاپ" | "راک" | "فولک" | "سنتی، تلفیقی" | "رپ";
   key: string;
   tempo?: number;
   difficulty: "آسان" | "متوسط" | "سخت";
