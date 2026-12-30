@@ -3,8 +3,9 @@
    at build time (audit 2026-12-22: SVG-only icons fail some install
    prompts). Generated, not committed: snapshot pushes are text-only
    and the emblem is the single source. Proportions mirror
-   public/icon.svg (480/512) and public/icon-maskable.svg (384/512
-   on #0a0a0a). Runs as part of build:pages. */
+   public/icon.svg (420/512) and public/icon-maskable.svg (360/512
+   on #0a0a0a): emblem inside the standard maskable safe zone,
+   never touching the edges (480/512 cropped under round masks). Runs as part of build:pages. */
 import sharp from "sharp";
 import { join } from "path";
 
@@ -24,9 +25,9 @@ async function make(size, heightFrac, background, out) {
   console.log("icon:", out, `${size}x${size}`);
 }
 
-await make(192, 480 / 512, { r: 0, g: 0, b: 0, alpha: 0 }, "icon-192.png");
-await make(512, 480 / 512, { r: 0, g: 0, b: 0, alpha: 0 }, "icon-512.png");
-await make(512, 384 / 512, { r: 10, g: 10, b: 10, alpha: 1 }, "icon-maskable-512.png");
+await make(192, 420 / 512, { r: 0, g: 0, b: 0, alpha: 0 }, "icon-192.png");
+await make(512, 420 / 512, { r: 0, g: 0, b: 0, alpha: 0 }, "icon-512.png");
+await make(512, 360 / 512, { r: 10, g: 10, b: 10, alpha: 1 }, "icon-maskable-512.png");
 
 /* OG share image 1200x630 (audit 2026-12-27): emblem centred on
    brand black with a red base bar, generated at build time. */
