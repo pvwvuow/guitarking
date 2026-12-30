@@ -28,8 +28,9 @@
       var p = plugins();
       if (!p || !p.StatusBar) return;
       var light = document.documentElement.classList.contains("light");
-      /* Capacitor Style: DARK = dark icons for light backgrounds. */
-      p.StatusBar.setStyle({ style: light ? "DARK" : "LIGHT" });
+      /* Capacitor Style names the BACKGROUND: LIGHT = dark icons on a light bar,
+         DARK = light icons on a dark bar. */
+      p.StatusBar.setStyle({ style: light ? "LIGHT" : "DARK" });
       p.StatusBar.setBackgroundColor({ color: light ? "#ffffff" : "#0a0a0a" });
     } catch (e) { /* bars stay brand black with light icons */ }
   }
