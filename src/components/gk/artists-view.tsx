@@ -42,6 +42,13 @@ export function ArtistView({
      the singer photo itself still loads — shimmer in its exact shape
      until it lands, then fade (Mohammad: artist had no skeleton) */
   const [wallLoadedFor, setWallLoadedFor] = useState<string | null>(null);
+  /* mobile perf: render first 12 cards only; artists with many songs
+     were decoding every poster up front (Mohammad: artist page heavy) */
+  const [shown, setShown] = useState(12);
+  useEffect(() => { setShown(12); }, [group.name]);
+  const displayName = enMode ? homeArtistEn(group.name) : group.name;
+  /* one line always: shrink font as the name gets longer */
+  const nameVw = Math.max(4.6, Math.min(9, 118 / Math.max(displayName.length, 1)));
   const wallReady = !!profile && wallLoadedFor === profile.background;
   return (
     <div className="relative isolate overflow-x-clip pb-16">
@@ -53,8 +60,8 @@ export function ArtistView({
           {/* wallpaper always stretches up behind the header/
               mini-player area, playing or idle, so no black strip
               ever sits above it (Mohammad 2026-12-18) */}
-          {!wallReady && <div aria-hidden className="gk-skeleton pointer-events-none absolute inset-x-0 -top-16 -z-10 h-[calc(96vh+4rem)] min-h-[740px] w-full rounded-none [mask-image:linear-gradient(to_bottom,black_60%,transparent_100%)]" />}
-          <img src={profile.background} alt="" aria-hidden onLoad={() => setWallLoadedFor(profile.background)} onError={() => setWallLoadedFor(profile.background)} decoding="async" fetchPriority="high" className={`pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] -top-16 h-[calc(96vh+4rem)] min-h-[740px] transition-opacity duration-700 ${wallReady ? "opacity-95" : "opacity-0"}`} />
+          {!wallReady && <div aria-hidden className="gk-skeleton gk-artist-wall pointer-events-none absolute inset-x-0 -top-16 -z-10 h-[calc(96vh+4rem)] min-h-[740px] w-full rounded-none [mask-image:linear-gradient(to_bottom,black_60%,transparent_100%)]" />}
+          <img src={profile.background} alt="" aria-hidden onLoad={() => setWallLoadedFor(profile.background)} onError={() => setWallLoadedFor(profile.background)} decoding="async" fetchPriority="high" className={`pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img gk-artist-wall object-cover object-[center_18%] -top-16 h-[calc(96vh+4rem)] min-h-[740px] transition-opacity duration-700 ${wallReady ? "opacity-95" : "opacity-0"}`} />
           <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(96vh+4rem)] min-h-[740px]"} />
         </>
       )}
@@ -79,40 +86,29 @@ export function ArtistView({
           </span>
         </span>
         )}
-        <div className="min-w-0">
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-            <h1 className={(enMode?"font-magazine italic ":"font-fantasy leading-[1.9] ")+"text-3xl sm:text-4xl "+(profile?"text-white drop-shadow-[0_2px_16px_rgba(0,0,0,.8)]":"text-foreground")}>
-              {enMode?homeArtistEn(group.name):group.name}
-            </h1>
-            {onToggleFollow && (
-              <button
-                type="button"
-                aria-pressed={followed}
-                onClick={() => onToggleFollow(group.name)}
-                title={followed
-                  ? tx(enMode, "حذف از کتابخانه‌ت", "Remove from your library")
-                  : tx(enMode, "اضافه به کتابخانه‌ت", "Add to your library")}
-                className={followed
-                  ? "inline-flex shrink-0 items-center gap-1.5 rounded-full border border-red-400/60 bg-red-600/25 px-4 py-1.5 text-sm font-bold text-white shadow-[0_6px_24px_rgba(220,38,38,.35)] backdrop-blur-md transition hover:bg-red-600/40 active:scale-95"
-                  : "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm font-bold backdrop-blur-md transition hover:border-red-400/60 hover:bg-red-600/25 active:scale-95 "+(profile?"border-foreground/20 bg-black/55 text-white":"border-foreground/15 bg-foreground/[0.07] text-foreground")}
-              >
-                {followed ? <Check className="h-4 w-4" aria-hidden /> : <Plus className="h-4 w-4" aria-hidden />}
-                {followed ? tx(enMode, "دنبال می‌کنی", "Following") : tx(enMode, "دنبال کردن", "Follow")}
-              </button>
-            )}
-          </div>
-          <div className="flex flex-wrap gap-2 mt-2 text-xs">
-            <span className={"chord-latin rounded-full border px-3 py-1 backdrop-blur-md "+(profile?"border-foreground/20 bg-black/55 text-white/90":"border-foreground/15 bg-foreground/[0.07] text-foreground")}>
-              {enMode ? `${group.songs.length} chord sheet${group.songs.length === 1 ? "" : "s"}` : `${group.songs.length} برگه‌ی اکورد`}
-            </span>
-            {group.keys.map((k) => onOpenKey ? (
-              <button key={k} type="button" onClick={() => onOpenKey(k)} title={tx(enMode, `آکوردهای گام ${k}`, `Chords in key ${k}`)} className={"chord-latin rounded-full backdrop-blur-md font-bold px-3 py-1 transition "+(profile?"bg-black/55 text-red-300 hover:text-white":"bg-foreground/[0.07] text-primary hover:bg-foreground/[0.12]")}>
-                {k}
-              </button>
-            ) : (
-              <span key={k} className={"chord-latin rounded-full backdrop-blur-md font-bold px-3 py-1 "+(profile?"bg-black/55 text-red-300":"bg-foreground/[0.07] text-primary")}>{k}</span>
-            ))}
-          </div>
+        <div className="min-w-0 flex-1">
+          <h1 style={{ fontSize: `clamp(19px, ${nameVw}vw, 38px)` }} className={(enMode?"font-magazine italic ":"font-fantasy leading-[1.9] ")+"gk-artist-name whitespace-nowrap "+(profile?"text-white drop-shadow-[0_2px_16px_rgba(0,0,0,.8)]":"text-foreground")}>
+            {displayName}
+          </h1>
+          <p className={"mt-1 text-sm font-semibold "+(profile?"text-white/90 drop-shadow-[0_1px_8px_rgba(0,0,0,.8)]":"text-muted-foreground")}>
+            {enMode ? `${group.songs.length} chord sheet${group.songs.length === 1 ? "" : "s"}` : `${group.songs.length} برگه‌ی آکورد`}
+          </p>
+          {onToggleFollow && (
+            <button
+              type="button"
+              aria-pressed={followed}
+              onClick={() => onToggleFollow(group.name)}
+              title={followed
+                ? tx(enMode, "حذف از کتابخانه‌ت", "Remove from your library")
+                : tx(enMode, "اضافه به کتابخانه‌ت", "Add to your library")}
+              className={(followed
+                ? "mt-3 inline-flex shrink-0 items-center gap-1.5 rounded-full border border-red-400/60 bg-red-600/25 px-4 py-1.5 text-sm font-bold text-white shadow-[0_6px_24px_rgba(220,38,38,.35)] transition hover:bg-red-600/40 active:scale-95"
+                : "mt-3 inline-flex shrink-0 items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm font-bold transition hover:border-red-400/60 hover:bg-red-600/25 active:scale-95 "+(profile?"border-foreground/20 bg-black/55 text-white":"border-foreground/15 bg-foreground/[0.07] text-foreground"))}
+            >
+              {followed ? <Check className="h-4 w-4" aria-hidden /> : <Plus className="h-4 w-4" aria-hidden />}
+              {followed ? tx(enMode, "دنبال می‌کنی", "Following") : tx(enMode, "دنبال کردن", "Follow")}
+            </button>
+          )}
         </div>
         </div>
       </header>
@@ -123,7 +119,7 @@ export function ArtistView({
         <EmptyState icon={Music2} title={tx(enMode, "از این خواننده هنوز آکوردی نداریم", "No chords by this singer yet")} body={tx(enMode, "تازه‌ها که بیان، همین‌جا می‌بینیشون.", "New sheets will show up right here.")} action={{ label: tx(enMode, "همه‌ی آکوردها", "All chords"), href: "/chords/" }} />
       )}
       <div className="gk-card-grid grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-8 mt-10">
-        {group.songs.map((song, i) => (
+        {group.songs.slice(0, shown).map((song, i) => (
           <SongCard
             key={song.slug}
             song={song}
@@ -135,6 +131,13 @@ export function ArtistView({
           />
         ))}
       </div>
+      {shown < group.songs.length && (
+        <div className="mt-10 text-center">
+          <button type="button" onClick={() => setShown(n => n + 12)} className="gk-btn gk-btn-red px-6 py-2.5 text-sm font-bold">
+            {tx(enMode, `نمایش بیشتر (${group.songs.length - shown} تای دیگه)`, `Show more (${group.songs.length - shown} more)`)}
+          </button>
+        </div>
+      )}
       </div>
     </div>
   );

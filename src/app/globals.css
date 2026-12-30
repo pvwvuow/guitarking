@@ -731,3 +731,18 @@ img[src*="artists/"],img[src*="posters/"]{animation-iteration-count:3}
   .backdrop-blur-md{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
   .backdrop-blur-xl{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 }
+
+/* gk-v164 artist page mobile perf: the full-screen masked wallpaper
+   repainted on every scroll frame; on phones the scrim gradient alone
+   gives the same fade, so drop the mask, stop the full-screen skeleton
+   shimmer, and soften the big name shadow. Desktop unchanged. */
+@media (max-width:640px){
+  .gk-artist-wall{-webkit-mask-image:none;mask-image:none}
+  .gk-artist-wall.gk-skeleton::after{animation:none}
+  .gk-artist-name{filter:drop-shadow(0 1px 6px rgba(0,0,0,.75))}
+}
+
+/* app mode (Capacitor shell / installed PWA): no website footer with
+   its link columns below the artists — the app has its own nav/More */
+html[data-gk-app="1"] footer{display:none}
+@media (display-mode:standalone){footer{display:none}}

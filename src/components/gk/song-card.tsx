@@ -97,7 +97,7 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
         className={(en ? "font-magazine-artist text-[11px] font-bold" : "text-xs") + " -my-1.5 block w-full py-1.5 text-center text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline"}>{en ? en.artist : song.artist}</a>
     </p>
     <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} dir={en ? "ltr" : "rtl"} className="px-1 text-center"><h3 className={(en ? "font-magazine font-extrabold text-[19px]" : "font-extrabold text-[17px]") + " w-full text-center leading-7 line-clamp-1 group-hover:text-primary transition-colors"}>{en ? en.title : song.title}</h3></a>
-    {onLike&&<button type="button" aria-label={liked?tx(enMode,`حذف ${song.title} از پسندیده‌ها`,`Remove ${homeEn(song).title} from liked songs`):tx(enMode,`پسندیدن ${song.title}`,`Like ${homeEn(song).title}`)} aria-pressed={!!liked} onClick={onLike} className="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/45 backdrop-blur transition hover:scale-110"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-white")}/></button>}
+    {onLike&&<button type="button" aria-label={liked?tx(enMode,`حذف ${song.title} از پسندیده‌ها`,`Remove ${homeEn(song).title} from liked songs`):tx(enMode,`پسندیدن ${song.title}`,`Like ${homeEn(song).title}`)} aria-pressed={!!liked} onClick={onLike} className="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/55 transition hover:scale-110"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-white")}/></button>}
     </div>
   );
 }
