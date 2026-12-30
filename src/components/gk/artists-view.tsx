@@ -54,11 +54,11 @@ export function ArtistView({
               mini-player area, playing or idle, so no black strip
               ever sits above it (Mohammad 2026-12-18) */}
           {!wallReady && <div aria-hidden className="gk-skeleton pointer-events-none absolute inset-x-0 -top-16 -z-10 h-[calc(96vh+4rem)] min-h-[740px] w-full rounded-none [mask-image:linear-gradient(to_bottom,black_60%,transparent_100%)]" />}
-          <img src={profile.background} alt="" aria-hidden onLoad={() => setWallLoadedFor(profile.background)} onError={() => setWallLoadedFor(profile.background)} className={`pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] -top-16 h-[calc(96vh+4rem)] min-h-[740px] transition-opacity duration-700 ${wallReady ? "opacity-95" : "opacity-0"}`} />
+          <img src={profile.background} alt="" aria-hidden onLoad={() => setWallLoadedFor(profile.background)} onError={() => setWallLoadedFor(profile.background)} decoding="async" fetchPriority="high" className={`pointer-events-none absolute inset-x-0 -z-10 w-full gk-wall-img object-cover object-[center_18%] -top-16 h-[calc(96vh+4rem)] min-h-[740px] transition-opacity duration-700 ${wallReady ? "opacity-95" : "opacity-0"}`} />
           <div aria-hidden className={"gk-wall-scrim pointer-events-none absolute inset-x-0 -z-10 -top-16 h-[calc(96vh+4rem)] min-h-[740px]"} />
         </>
       )}
-      <div className="mx-auto w-full max-w-6xl px-4">
+      <div className="gk-stagger mx-auto w-full max-w-6xl px-4">
       <button
         type="button"
         onClick={onBack}
@@ -122,7 +122,7 @@ export function ArtistView({
       {group.songs.length === 0 && (
         <EmptyState icon={Music2} title={tx(enMode, "از این خواننده هنوز آکوردی نداریم", "No chords by this singer yet")} body={tx(enMode, "تازه‌ها که بیان، همین‌جا می‌بینیشون.", "New sheets will show up right here.")} action={{ label: tx(enMode, "همه‌ی آکوردها", "All chords"), href: "/chords/" }} />
       )}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-8 mt-10">
+      <div className="gk-card-grid grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-8 mt-10">
         {group.songs.map((song, i) => (
           <SongCard
             key={song.slug}

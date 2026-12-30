@@ -816,13 +816,15 @@ export default function Home() {
       (es) => es.forEach((e) => { if (e.isIntersecting) { reveal(e.target); io.unobserve(e.target); } }),
       { threshold: 0.04, rootMargin: "80px 0px" }
     );
-    const scan = () => document.querySelectorAll(".rv:not(.on)").forEach((el) => {
-      const r = el.getBoundingClientRect();
-      if (r.top < window.innerHeight + 80 && r.bottom > -80) reveal(el);
-      else io.observe(el);
-    });
+    const scan = (root: ParentNode = document) => root.querySelectorAll(".rv:not(.on)").forEach((el) => io.observe(el));
     scan();
-    const mo = new MutationObserver(() => requestAnimationFrame(scan));
+    const mo = new MutationObserver((muts) => {
+      for (const m of muts) for (const n of m.addedNodes) {
+        if (!(n instanceof Element)) continue;
+        if (n.classList.contains("rv") && !n.classList.contains("on")) io.observe(n);
+        if (n.querySelector?.(".rv")) scan(n);
+      }
+    });
     mo.observe(document.body, { childList: true, subtree: true });
     const fallback = setTimeout(() => document.querySelectorAll(".rv:not(.on)").forEach((el) => {
       const r = el.getBoundingClientRect();
@@ -1419,7 +1421,7 @@ export default function Home() {
               {filtered.length === 0 && (
                 <EmptyState icon={Music2} title={tx(enNames,"در این سبک هنوز آکوردی نیست","No chords in this genre yet")} body={tx(enNames,"سبک دیگه‌ای رو امتحان کن.","Try another genre.")} />
               )}
-              <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-8 mt-9">
+              <div className="gk-card-grid grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-8 mt-9">
                 {filtered.slice(0,8).map((song, i) => (
                   <SongCard key={song.slug} song={song} delay={i*0.05} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>openSong(song.slug)} onOpenArtist={openArtist}/>
                 ))}

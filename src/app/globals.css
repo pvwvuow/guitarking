@@ -691,3 +691,43 @@ html.gk-prelang body { visibility: hidden; }
 @keyframes gk-more-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 .gk-more-in{animation:gk-more-in .38s cubic-bezier(.2,.7,.2,1) both}
 @media (prefers-reduced-motion:reduce){.gk-more-in{animation:none}}
+
+/* gk-v162 (Mohammad 2026-12-30): the More page's gentle staggered
+   section entrance, system-wide. Same keyframes/timing as .gk-more-in,
+   applied to each page's top-level sections; delays cap at 280ms so
+   nothing ever feels slow to arrive. Player/navbar are outside <main>
+   and untouched. */
+main#main>.gk-view>*:not(.gk-more-in),
+main#main>section:not(.sr-only),
+main#main>footer,
+#top>*,
+#archive>*,
+.gk-stagger>*{animation:gk-more-in .38s cubic-bezier(.2,.7,.2,1) both}
+main#main>.gk-view>*:nth-child(2),main#main>section:nth-of-type(2),#top>*:nth-child(2),#archive>*:nth-child(2),.gk-stagger>*:nth-child(2){animation-delay:40ms}
+main#main>.gk-view>*:nth-child(3),main#main>section:nth-of-type(3),#top>*:nth-child(3),#archive>*:nth-child(3),.gk-stagger>*:nth-child(3){animation-delay:80ms}
+main#main>.gk-view>*:nth-child(4),main#main>section:nth-of-type(4),#archive>*:nth-child(4),.gk-stagger>*:nth-child(4){animation-delay:120ms}
+main#main>.gk-view>*:nth-child(5),main#main>section:nth-of-type(5),#archive>*:nth-child(5),.gk-stagger>*:nth-child(5){animation-delay:160ms}
+main#main>.gk-view>*:nth-child(6),.gk-stagger>*:nth-child(6){animation-delay:200ms}
+main#main>.gk-view>*:nth-child(7),.gk-stagger>*:nth-child(7){animation-delay:240ms}
+main#main>.gk-view>*:nth-child(n+8),.gk-stagger>*:nth-child(n+8){animation-delay:280ms}
+@media (prefers-reduced-motion:reduce){
+  main#main>.gk-view>*,main#main>section,main#main>footer,#top>*,#archive>*,.gk-stagger>*{animation:none}
+}
+
+/* gk-v162 mobile performance: below-fold sections/cards/shelf items
+   skip layout+paint until near the viewport (content-visibility);
+   intrinsic sizes keep scrollbar/scroll position stable. No visual
+   change. */
+#archive,main#main>footer{content-visibility:auto;contain-intrinsic-size:auto 900px}
+.gk-card-grid>*{content-visibility:auto;contain-intrinsic-size:auto 340px}
+.gk-shelf>*{content-visibility:auto;contain-intrinsic-size:auto 128px}
+/* image skeleton shimmer was infinite paint on every poster/avatar;
+   three passes then it rests (loaded images already stop it) */
+img[src*="artists/"],img[src*="posters/"]{animation-iteration-count:3}
+/* many small backdrop blurs over wallpapers are the priciest mobile
+   paint; a smaller radius reads the same at phone size. Nav/player
+   material (.gk-nav-material, blur 40) is deliberately NOT touched. */
+@media (max-width:640px){
+  .backdrop-blur-md{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .backdrop-blur-xl{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+}
