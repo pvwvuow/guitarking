@@ -19,25 +19,38 @@ jobs:
         run: |
           npm ci || npm install
           mkdir -p resources
-          curl -sL https://gitarking.ir/icon-maskable-512.png -o resources/icon.png
           curl -sL https://gitarking.ir/emblem.png -o /tmp/emblem.png
           pip install --quiet pillow
           python3 - <<'PYEOF'
           from PIL import Image, ImageDraw
-          # Proper splash: brand-black canvas, centred emblem, thin red line.
-          # (Before, splash.png was the white-background icon itself, so light
-          # mode showed a giant cropped logo on white and dark a tiny one.)
+          # Existing emblem only, standard display sizes (2026-12-30):
+          # icon source is the emblem itself at 1024, NOT the already-padded
+          # maskable PWA icon (that double padding made the launcher icon
+          # tiny). Adaptive foreground keeps the emblem inside the safe
+          # zone; legacy icon fills more of the square.
           emblem = Image.open('/tmp/emblem.png').convert('RGBA')
+          def centred(canvas, target_h):
+              w = int(emblem.width * target_h / emblem.height)
+              logo = emblem.resize((w, target_h), Image.LANCZOS)
+              canvas.alpha_composite(logo, ((canvas.width - w) // 2, (canvas.height - target_h) // 2))
+              return canvas
+          centred(Image.new('RGBA', (1024, 1024), (10, 10, 10, 255)), 840).convert('RGB').save('resources/icon.png')
+          centred(Image.new('RGBA', (1024, 1024), (0, 0, 0, 0)), 700).save('resources/icon-foreground.png')
+          Image.new('RGB', (1024, 1024), (10, 10, 10)).save('resources/icon-background.png')
+          # Splash: 2732 square source, emblem ~620 wide so after the
+          # portrait centre-crop it spans about half the screen width,
+          # centred, thin red line under it. (980 wide filled ~80% of
+          # the phone width and looked oversized/cropped.)
           for name in ('resources/splash.png', 'resources/splash-dark.png'):
               canvas = Image.new('RGBA', (2732, 2732), (10, 10, 10, 255))
-              w = 980
+              w = 620
               h = int(emblem.height * w / emblem.width)
               logo = emblem.resize((w, h), Image.LANCZOS)
-              x, y = (2732 - w) // 2, (2732 - h) // 2 - 90
+              x, y = (2732 - w) // 2, (2732 - h) // 2 - 70
               canvas.alpha_composite(logo, (x, y))
               d = ImageDraw.Draw(canvas)
-              ly = y + h + 110
-              d.rectangle([2732//2 - 220, ly, 2732//2 + 220, ly + 7], fill=(220, 38, 38, 255))
+              ly = y + h + 90
+              d.rectangle([2732//2 - 160, ly, 2732//2 + 160, ly + 7], fill=(220, 38, 38, 255))
               canvas.convert('RGB').save(name)
           PYEOF
           npx capacitor-assets generate --android --iconBackgroundColor '#0a0a0a' --iconBackgroundColorDark '#0a0a0a' --splashBackgroundColor '#0a0a0a' --splashBackgroundColorDark '#0a0a0a'
