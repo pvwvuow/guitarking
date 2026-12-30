@@ -2,9 +2,10 @@
 /* پنل کاربری گیتارکینگ — دقیقاً مثل نوار اصلی سایت (Mohammad 2026-12-19):
    قرمز تیره، ورودی قرص شیشه‌ای مثل جست‌وجوی هدر، دکمه آیکن دایره‌ای
    شیشه‌ای مثل آیکن‌های هدر، نوشته ناوبری تخت. مینیمال و حرفه‌ای. */
-import { useEffect, useRef, useState } from "react";
-import { BadgeCheck, Check, Cloud, Download, Eye, EyeOff, FolderOpen, Heart, History, Lock, LogOut, Mail, MailWarning, PenLine, RefreshCw, Trash2, Upload, UserRound, Users } from "lucide-react";
-import { loadProfile, saveProfile, exportUserData, importUserData, wipeUserData, userDataBytes } from "@/lib/user-db";
+import { useEffect, useState } from "react";
+import { BadgeCheck, Check, Cloud, Eye, EyeOff, FolderOpen, Heart, History, Lock, LogOut, Mail, MailWarning, PenLine, Trash2, UserRound, Users } from "lucide-react";
+import { loadProfile, saveProfile, wipeUserData, userDataBytes } from "@/lib/user-db";
+import { syncNow } from "@/lib/cloud-sync";
 import { useEnNames } from "@/lib/name-mode";
 import { tx } from "@/lib/ui-text";
 import { cloudWriter, hasWriterAccess, verifyCloudWriter } from "@/lib/writer-db";
@@ -59,18 +60,6 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
       if (localStorage.getItem("gk-token")) { try { setCloudUser(await gkAuth.me()); } catch {} }
     }).catch(()=>setMsg(tx(enMode,"لینک تأیید معتبر نیست یا منقضی شده؛ از حسابت دوباره بفرست","Verification link is invalid or expired; resend it from your account")));
   },[]);
-  const syncDown = async () => { try { const d:any = await gkAuth.pull(); if (d && d.app==="guitarking") {
-      const arr=(k:string)=>{try{const v=JSON.parse(localStorage.getItem(k)||"[]");return Array.isArray(v)?v:[];}catch{return[];}};
-      for (const k of ["gk-likes","gk-recent","gk-followed-artists"]) {
-        const local=arr(k), cloud=Array.isArray(d[k])?d[k]:[];
-        d[k]=[...new Set([...local,...cloud])];
-      }
-      const localFolders=arr("gk-folders"), cloudFolders=Array.isArray(d["gk-folders"])?d["gk-folders"]:[];
-      const byId=new Map(cloudFolders.map((f:any)=>[f.id,f]));
-      for (const f of localFolders) if (!byId.has(f.id)) byId.set(f.id,f);
-      d["gk-folders"]=[...byId.values()];
-      importUserData(JSON.stringify(d)); } } catch {} };
-  const syncUp = async () => { try { await gkAuth.push(JSON.parse(exportUserData())); } catch {} };
   const errMsg = (e:any) =>
     e.message==="email_exists"?tx(enMode,"این ایمیل قبلاً ثبت شده؛ وارد شو","Email already registered; sign in")
     :e.message==="bad_credentials"?tx(enMode,"ایمیل یا رمز اشتباه است","Wrong email or password")
@@ -93,7 +82,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
         const r = await gkAuth.register(name.trim(), email.trim(), password, captchaToken);
         setCloudUser(r.user); setName(r.user.name); setEmail(r.user.email); setPassword(""); setShowPw(false);
         saveProfile({name:r.user.name,email:r.user.email,createdAt:Date.now()});
-        await syncUp();
+        await syncNow();
         setMsg(r.verificationEmailSent
           ? tx(enMode,"حسابت ساخته شد ✓ لینک تأیید ایمیل فرستاده شد","Account created ✓ verification email sent")
           : tx(enMode,"حسابت ساخته شد ✓ ارسال ایمیل هنوز فعال نیست، تأیید ایمیل بعداً انجام می‌شود","Account created ✓ email sending is not enabled yet, verification comes later"));
@@ -101,7 +90,7 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
         const u = await gkAuth.login(email.trim(), password, captchaToken);
         setCloudUser(u); setName(u.name); setEmail(u.email); setPassword(""); setShowPw(false);
         saveProfile({name:u.name,email:u.email,createdAt:Date.now()});
-        await syncDown();
+        await syncNow();
         setMsg(tx(enMode,"وارد حسابت شدی ✓ داده‌ها همگام شد","Signed in ✓ data synced")); setTimeout(()=>location.reload(),900);
       }
     } catch(e:any){ setMsg(errMsg(e)); }
@@ -113,23 +102,12 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
         :tx(enMode,"ارسال ایمیل هنوز روی گیتارکینگ فعال نیست","Email sending is not enabled on GuitarKing yet"));
     } catch(e:any){ setMsg(errMsg(e)); }
     setBusy(false); };
-  const doLogout = async () => { await syncUp(); await gkAuth.logout(); setCloudUser(null); setPassword(""); setShowPw(false); setMsg(tx(enMode,"خارج شدی","Signed out")); };
+  const doLogout = async () => { await syncNow(); await gkAuth.logout(); setCloudUser(null); setPassword(""); setShowPw(false); setMsg(tx(enMode,"خارج شدی","Signed out")); };
   useEffect(() => { const check=()=>setWriterAccess(hasWriterAccess());
     window.addEventListener("gk-writer-change",check);
     if(localStorage.getItem("gk-token")) verifyCloudWriter().then(check).catch(()=>{});
     return ()=>window.removeEventListener("gk-writer-change",check); }, []);
-  const fileRef = useRef<HTMLInputElement>(null);
   const save = () => { saveProfile({ name: name.trim(), email: email.trim(), createdAt: loadProfile().createdAt }); setMsg(tx(enMode, "پروفایل ذخیره شد ✓", "Profile saved ✓")); };
-  const download = () => {
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([exportUserData()], { type: "application/json" }));
-    a.download = "guitarking-backup.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
-    setMsg(tx(enMode, "فایل پشتیبان دانلود شد ✓", "Backup file downloaded ✓"));
-  };
-  const restore = async (f: File) => {
-    if (importUserData(await f.text())) { setMsg(tx(enMode, "پشتیبان برگشت؛ صفحه تازه می‌شود…", "Backup restored; refreshing the page…")); setTimeout(() => location.reload(), 700); }
-    else setMsg(tx(enMode, "این فایل پشتیبان گیتارکینگ نیست.", "This is not a GuitarKing backup file."));
-  };
   const stats = [
     { icon: Heart, label: tx(enMode, "پسندیده‌ها", "Liked"), value: p.likes, filter: "پسندیده‌ها-detail" },
     { icon: FolderOpen, label: tx(enMode, "پوشه‌ها", "Folders"), value: p.folders, filter: "پلی‌لیست‌ها" },
@@ -248,18 +226,6 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
             <p className={label}>{tx(enMode,"حساب و داده‌ها","Account & data")}</p>
             <div className="mt-4 flex flex-wrap gap-x-5 gap-y-4">
               {[
-                { icon: RefreshCw, text: tx(enMode,"همگام‌سازی","Sync"), fn: async()=>{await syncUp();setMsg(tx(enMode,"ذخیره شد ✓","Saved ✓"));} },
-                { icon: Download, text: tx(enMode,"پشتیبان","Backup"), fn: download },
-              ].map(a=>(
-                <button key={a.text} type="button" onClick={a.fn} className="group flex flex-col items-center gap-1.5">
-                  <span className={`${circle} group-hover:text-primary group-hover:ring-primary/50`}><a.icon className="h-5 w-5" /></span>
-                  <span className="text-[11px] font-medium text-muted-foreground transition group-hover:text-primary">{a.text}</span>
-                </button>))}
-              <button type="button" onClick={() => fileRef.current?.click()} className="group flex flex-col items-center gap-1.5">
-                <span className={`${circle} group-hover:text-primary group-hover:ring-primary/50`}><Upload className="h-5 w-5" /></span>
-                <span className="text-[11px] font-medium text-muted-foreground transition group-hover:text-primary">{tx(enMode,"برگرداندن","Restore")}</span>
-              </button>
-              {[
                 { icon: LogOut, text: tx(enMode,"خروج","Sign out"), fn: doLogout },
                 { icon: Trash2, text: tx(enMode,"پاک کردن","Erase"), fn: ()=>{ if(confirm(tx(enMode,"همه داده‌های این مرورگر پاک شود؟","Erase all data in this browser?"))) { wipeUserData(); location.reload(); } } },
               ].map(a=>(
@@ -273,7 +239,6 @@ export function AccountView(p: { likes: number; recent: number; folders: number;
                   <span className="text-[11px] font-medium text-muted-foreground transition group-hover:text-primary">{tx(enMode,"نویسندگی","Writer")}</span>
                 </a>)}
             </div>
-            <input ref={fileRef} type="file" accept="application/json" className="hidden" onChange={e=>{const f=e.target.files?.[0];if(f)restore(f);}}/>
           </div>
         </>)}
         {msg&&<p role="status" className="mt-8 text-center text-[13px] font-bold text-primary">{msg}</p>}

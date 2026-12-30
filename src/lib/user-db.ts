@@ -6,9 +6,13 @@
 
 export interface GkProfile { name: string; email: string; createdAt: number; }
 export const PROFILE_KEY = "gk-profile";
+/* Every account-bound key. Device-only state stays out on purpose:
+   gk-token / gk-writer-v1 (session+role), gk-player-state (this
+   device's playback), gk-sheet-overrides (writer local edit). */
 export const USER_KEYS = [
   "gk-profile","gk-likes","gk-recent","gk-folders","gk-followed-artists",
   "gk-library-order","gk-library-pins","gk-library-sort","gk-theme","gk-name-mode","gk-sync-offset",
+  "gk-mobile-wallpaper","gk-volume","gk-rate","gk-tuner",
 ] as const;
 
 export function loadProfile(): GkProfile {
@@ -44,6 +48,10 @@ export function importUserData(json: string): boolean {
       "gk-theme": (v) => v === "dark" || v === "light",
       "gk-name-mode": (v) => v === "en" || v === "fa",
       "gk-sync-offset": (v) => typeof v === "string" && Number.isFinite(Number(v)),
+      "gk-mobile-wallpaper": (v) => v === "on" || v === "off",
+      "gk-volume": (v) => typeof v === "string" && Number.isFinite(Number(v)),
+      "gk-rate": (v) => typeof v === "string" && Number.isFinite(Number(v)),
+      "gk-tuner": (v) => !!v && typeof v === "object",
     };
     /* validate EVERYTHING before touching storage: a corrupt key late
        in the file must not leave earlier keys replaced/cleared */
