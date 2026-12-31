@@ -100,8 +100,9 @@ public class MainActivity extends BridgeActivity {
     private void setupSystemBars() {
         Window window = getWindow();
         int brandBlack = Color.rgb(10, 10, 10); // #0a0a0a
+        int heroRed = Color.rgb(98, 10, 11); // #620a0b = page-top hero red (gk-v180)
         window.setBackgroundDrawable(new ColorDrawable(brandBlack));
-        window.setStatusBarColor(brandBlack);
+        window.setStatusBarColor(heroRed);
         window.setNavigationBarColor(brandBlack);
         WindowInsetsControllerCompat controller =
             WindowCompat.getInsetsController(window, window.getDecorView());

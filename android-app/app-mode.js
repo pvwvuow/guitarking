@@ -31,7 +31,7 @@
       /* Capacitor Style names the BACKGROUND: LIGHT = dark icons on a light bar,
          DARK = light icons on a dark bar. */
       p.StatusBar.setStyle({ style: light ? "LIGHT" : "DARK" });
-      p.StatusBar.setBackgroundColor({ color: light ? "#ffffff" : "#0a0a0a" });
+      p.StatusBar.setBackgroundColor({ color: light ? "#fbfaf8" : "#620a0b" });
     } catch (e) { /* bars stay brand black with light icons */ }
   }
 

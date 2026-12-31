@@ -447,8 +447,8 @@ export default function Home() {
   }, [view, mounted]);
   const mobileWallpaper = useMobileWallpaper();
   const [theme, setTheme] = useState<"dark"|"light">("dark");
-  useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");document.querySelector('meta[name="theme-color"]')?.setAttribute("content",th==="light"?"#ffffff":"#0a0a0a");},[]);
-  const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");document.querySelector('meta[name="theme-color"]')?.setAttribute("content",n==="light"?"#ffffff":"#0a0a0a");return n;});},[]);
+  useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");document.querySelector('meta[name="theme-color"]')?.setAttribute("content",th==="light"?"#fbfaf8":"#620a0b");},[]);
+  const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");document.querySelector('meta[name="theme-color"]')?.setAttribute("content",n==="light"?"#fbfaf8":"#620a0b");return n;});},[]);
   /* header sits over the singer wallpaper only near the top of song/artist
      pages; once scrolled past it, the surface behind is the theme page.
      Track that so the WHOLE header (logo, search, nav, buttons) flips
@@ -1465,7 +1465,7 @@ export default function Home() {
                 </div>
                 <div className="gk-rule mt-5" aria-hidden />
               </div>
-              <div className="flex flex-wrap gap-2 justify-center mt-6 rv">
+              <div className="gk-shelf -mx-4 mt-6 flex flex-nowrap gap-2 overflow-x-auto px-4 pb-1 rv" role="group" aria-label={tx(enNames,"فیلتر سبک","Genre filter")}>
                 {GENRES.map((g) => (
                   <button
                     key={g}
@@ -1473,7 +1473,7 @@ export default function Home() {
                     onClick={() => setGenre(g)}
                     aria-pressed={genre === g}
                     className={cn(
-                      "rounded-full px-5 py-2 text-sm font-bold transition",
+                      "shrink-0 whitespace-nowrap rounded-full px-5 py-2 text-sm font-bold transition",
                       genre === g
                         ? "bg-foreground text-background"
                         : "bg-foreground/[0.07] text-muted-foreground hover:bg-foreground/[0.12] hover:text-foreground"
