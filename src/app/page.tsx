@@ -1734,7 +1734,7 @@ export default function Home() {
             }
             return (
             <a key={label} href={href} {...(href==="/library/"?{"data-gk-library-drop":""}:{})} onDragOver={href==="/library/"?(e)=>{if(isGkDrag(e)){e.preventDefault();e.currentTarget.classList.add("gk-drop-over");}}:undefined} onDragLeave={href==="/library/"?(e)=>e.currentTarget.classList.remove("gk-drop-over"):undefined} onDrop={href==="/library/"?(e)=>{e.preventDefault();e.currentTarget.classList.remove("gk-drop-over");const p=getGkDrag(e);if(p){setDropFolderName("");setDropChoice(p);}}:undefined} onClick={onTabClick(href==="./"?"home":href==="/search/"?"search":href==="/tuner/"?"tuner":"library")} aria-current={active?"page":undefined} className={cn("flex h-[56px] flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] leading-none tracking-tight transition-all duration-300 active:scale-[.96]",active?"font-black text-primary":"font-bold text-muted-foreground/85")}>
-              <span className="flex items-center justify-center"><Icon className={cn("h-[21px] w-[21px] transition-transform duration-300",active&&"-translate-y-px")} strokeWidth={active?2.4:1.9} />{href==="/library/"&&<span className="gk-drop-add" aria-hidden>Add</span>}</span>{enNames?labelEn:label}
+              <span className="flex items-center justify-center"><Icon className={cn("h-[21px] w-[21px] transition-transform duration-300",active&&"-translate-y-px")} strokeWidth={active?2.4:1.9} />{href==="/library/"&&<span className="gk-drop-add" aria-hidden>+</span>}</span>{enNames?labelEn:label}
             </a>
             );
           })}

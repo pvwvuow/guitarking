@@ -87,10 +87,9 @@ export function setGkDrag(e: React.DragEvent, payload: GkDragPayload) {
     const title = payload.kind === "artist" ? payload.name
       : (altTitle || src.querySelector("h3")?.textContent?.trim() || src.textContent?.trim()
         || (src.getAttribute("aria-label") || "").replace(/^(?:دیدن اکورد|آکورد)\s*/, "").split(" از ")[0]
-        || texts[0] || payload.slug).slice(0, 32);
-    const artist = payload.kind === "song"
-      ? (altArtist || texts.find((t) => t !== title && t.length < 40 && !/^(کلید|BPM|[A-G][#b]?m?)$/.test(t)) || "")
-      : "";
+        || texts[0] || payload.slug).slice(0, 20);
+    /* gk-v175 (Mohammad: «نوشته علکی زیادی شلوغ میکنه»): ghost is
+       poster + short title only — no artist/meta line. */
     const ghost = document.createElement("div");
     ghost.className = `gk-drag-ghost ${payload.kind === "artist" ? "gk-drag-artist" : "gk-drag-song"}`;
     /* build via DOM, never innerHTML: img.src is page data and must
@@ -103,12 +102,10 @@ export function setGkDrag(e: React.DragEvent, payload: GkDragPayload) {
     }
     const gspan = document.createElement("span");
     gspan.appendChild(document.createElement("strong"));
-    if (artist) gspan.appendChild(document.createElement("small"));
     ghost.appendChild(gspan);
     ghost.querySelector("strong")!.textContent = title;
-    if (artist) ghost.querySelector("small")!.textContent = artist.slice(0, 32);
     document.body.appendChild(ghost);
-    const place = (x: number, y: number) => { ghost.style.transform = `translate(${x - 28}px, ${y - 28}px)`; };
+    const place = (x: number, y: number) => { ghost.style.transform = `translate3d(${x}px,${y}px,0) translate(-50%,-50%) scale(.92)`; };
     place(e.clientX, e.clientY);
     const blank = document.createElement("img");
     blank.src = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
@@ -200,7 +197,7 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
     if(raf)cancelAnimationFrame(raf);raf=0;dropRect=null;
     document.querySelectorAll(".gk-drag-ghost").forEach(g=>g.remove());ghost=null;
     document.querySelectorAll("[data-gk-library-drop]").forEach(el=>{
-      el.classList.remove("gk-drop-ready","gk-drop-over");});
+      el.classList.remove("gk-drop-ready","gk-drop-over","gk-drop-near");});
     setReady(false);setOver(false);dragging=false;start=null;beginAt=0;restoreDraggable();};
   /* gk-v174: 3s was too short — holding the finger still while
      deciding where to drop fires no pointermove, so the failsafe
@@ -208,11 +205,13 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
      truly stuck ghost eventually cleans itself up. */
   const armFailsafe=()=>{if(failsafeTimer)clearTimeout(failsafeTimer);
     failsafeTimer=setTimeout(()=>{if(dragging||start)cleanup();},10000);};
-  const place=(x:number,y:number)=>{if(ghost)ghost.style.transform=`translate3d(${x-28}px,${y-28}px,0)`;};
+  const place=(x:number,y:number)=>{if(ghost)ghost.style.transform=`translate3d(${x}px,${y}px,0) translate(-50%,-50%) scale(.92)`;};
   /* rect cached once at drag start: no layout read per pointermove */
   const checkOver=(x:number,y:number)=>{const r=dropRect;if(!r){setOver(false);return;}
     const pad=22,hit=x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad;
-    if(hit!==over)setOver(hit);};
+    if(hit!==over)setOver(hit);
+    const near=!hit&&x>=r.left-90&&x<=r.right+90&&y>=r.top-90&&y<=r.bottom+90;
+    const el=dropEl();if(el&&el.classList.contains("gk-drop-near")!==near)el.classList.toggle("gk-drop-near",near);};
   const frame=()=>{raf=0;place(lastX,lastY);checkOver(lastX,lastY);};
   const begin=()=>{
     if(!start||dragging)return;dragging=true;beginAt=Date.now();
@@ -225,7 +224,7 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
     const img=el.querySelector("img")||el.closest("[data-gk-drag]")?.querySelector("img");
     if(img){const gi=document.createElement("img");gi.src=(img as HTMLImageElement).src;gi.alt="";gi.draggable=false;ghost.appendChild(gi);}
     const span=document.createElement("span"),strong=document.createElement("strong");
-    strong.textContent=(payload.kind==="artist"?payload.name:(el.querySelector("h3")?.textContent?.trim()||el.textContent?.trim()||payload.slug)).slice(0,32);
+    strong.textContent=(payload.kind==="artist"?payload.name:(el.querySelector("h3")?.textContent?.trim()||el.textContent?.trim()||payload.slug)).slice(0,20);
     span.appendChild(strong);ghost.appendChild(span);document.body.appendChild(ghost);
     dropRect=dropEl()?.getBoundingClientRect()||null;
     lastX=start.x;lastY=start.y;place(lastX,lastY);checkOver(lastX,lastY);
