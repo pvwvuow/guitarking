@@ -61,13 +61,15 @@ import { groupByArtist } from "@/lib/artist-groups";
 import { artistsOfSong, primaryArtist } from "@/lib/artist-credits";
 import { getPost } from "@/lib/posts";
 import { Button } from "@/components/ui/button";
-import { SONGS_META as SONGS, FEATURED_SLUG, getSongMeta as getSong, resolveSlug, type SongMeta } from "@/lib/songs-meta";
+import type { SongMeta } from "@/lib/songs-meta";
+import { HOME_SONGS, HOME_ARTISTS, FEATURED_SLUG, FEATURED_ARTIST_COUNTS } from "@/lib/home-meta";
+import { resolveSlug } from "@/lib/slug-aliases";
 import { songPath, slugForPath } from "@/lib/song-paths";
 import { gkGo, goSong, goArtist, songUrl, artistUrl } from "@/lib/nav";
 import { ARTIST_PROFILES } from "@/lib/artists";
 import { featuredForWeek, type FeaturedPick } from "@/lib/featured";
 import type { SongEntry } from "@/lib/songs";
-import { homeEn, homeArtistEn } from "@/lib/home-en";
+import { homeEn, homeArtistEn, setFullEnNames } from "@/lib/home-en";
 import { useEnNames, setEnNames } from "@/lib/name-mode";
 import { useMobileWallpaper, setMobileWallpaper } from "@/lib/wallpaper-mode";
 import { tx, genreEn } from "@/lib/ui-text";
@@ -98,7 +100,14 @@ const spa = (url: string) => (e: React.MouseEvent) => {
 const STATIC_DEPLOY = process.env.NEXT_PUBLIC_STATIC === "1";
 
 type Phase = "idle" | "uploading" | "analyzing" | "done" | "error";
-const GENRES = ["همه", ...Array.from(new Set(SONGS.map((x) => x.genre)))] as const;
+const GENRES = ["همه", "رپ", "پاپ", "سنتی، تلفیقی", "راک", "فولک"] as const;
+/* gk-v168 perf: initial bundle carries only the home subset; the full
+   820-song catalogue chunk loads after first paint (idle / first
+   search-or-view interaction) and swaps in via loadCatalog(). */
+let SONGS: SongMeta[] = HOME_SONGS;
+let catalogLoaded = false;
+let catalogPromise: Promise<void> | null = null;
+const getSong = (slug: string) => SONGS.find((s) => s.slug === resolveSlug(slug));
 
 
 /** search match: Persian/Arabic letters, ZWNJ and English names all count */
@@ -123,10 +132,11 @@ const matchSong = (x: SongMeta, q: string) => {
    Persian, English or Finglish — returns the singer's own profile
    first, not only their songs. Finglish spellings vary (Shadmehr /
    Shadmhr), so long Latin tokens also match on a consonant skeleton. */
-const ARTIST_GROUPS = groupByArtist(SONGS);
-const ARTISTS_BY_COUNT = [...ARTIST_GROUPS].sort(
-  (a, b) => b.songs.length - a.songs.length || a.name.localeCompare(b.name, "fa")
-);
+let ARTIST_GROUPS = groupByArtist(SONGS);
+let ARTISTS_BY_COUNT = HOME_ARTISTS.map(([name, count, rep]) => {
+  const song = HOME_SONGS.find((s) => s.slug === rep) ?? HOME_SONGS[0];
+  return { name, songs: Array.from({ length: count }, () => song), keys: [song.key] };
+});
 const skel = (v: string) => normQ(v).replace(/[aeiou]/g, "");
 const matchArtist = (name: string, q: string) => {
   const tokens = q.split(/\s+/).map(normQ).filter(Boolean);
@@ -355,39 +365,47 @@ export default function Home() {
   useEffect(() => {
     let live = true;
     const reveal = () => { if (live) setFontsReady(true); };
-    const ceiling = setTimeout(reveal, 2500);
+    const ceiling = setTimeout(reveal, 900);
     if (!document.fonts?.load) { reveal(); return () => { live = false; clearTimeout(ceiling); }; }
     const fa = "گیتارکینگ آکورد ۱۲۳";
     const en = "GuitarKing Chords 123";
     /* Critical faces only (Lighthouse 2026-12-25: 671KB fonts, 13
        requests): other weights/families load on demand via swap. */
-    const specs: Array<[string, string]> = [
-      ...[400, 700, 900].map((w): [string, string] => [`${w} 16px Vazirmatn`, fa]),
-      [`400 16px Gulzar`, fa],
-      [`900 16px Cinzel`, en],
-    ];
+    /* gk-v168: gate only on Vazirmatn (body/hero). Gulzar/Cinzel are
+       decorative; they swap in when ready instead of holding LCP. */
+    const specs: Array<[string, string]> = [400, 700, 900].map(
+      (w): [string, string] => [`${w} 16px Vazirmatn`, fa]
+    );
+    void en;
     /* font CSS is render-blocking (layout.tsx), so every @font-face
        is already registered when this runs — no stylesheet race to
        wait out. Load each face explicitly; the gate lifts only
        after all of them settle, every load the same way. */
-    /* gk-v167: decorative font CSS loads async (layout.tsx); wait
-       for it to register its @font-face rules before loading faces,
-       otherwise document.fonts.load resolves on the fallback. */
-    const decor = document.getElementById("gk-decor-fonts") as HTMLLinkElement | null;
-    const decorReady = !decor || decor.rel === "stylesheet"
-      ? Promise.resolve()
-      : new Promise<void>((resolve) => {
-          const done = () => resolve();
-          decor.addEventListener("load", done, { once: true });
-          decor.addEventListener("error", done, { once: true });
-          setTimeout(done, 2000);
-        });
-    decorReady
-      .then(() => Promise.allSettled(specs.map(([spec, text]) => document.fonts.load(spec, text))))
-      .then(() => document.fonts.ready)
+    Promise.allSettled(specs.map(([spec, text]) => document.fonts.load(spec, text)))
       .then(reveal, reveal);
     return () => { live = false; clearTimeout(ceiling); };
   }, []);
+  const [, setCatalogTick] = useState(0);
+  useEffect(() => {
+    const loadCatalog = () => {
+      if (catalogLoaded || catalogPromise) return;
+      catalogPromise = import("@/lib/songs-meta").then((m) => {
+        SONGS = m.SONGS_META;
+        ARTIST_GROUPS = groupByArtist(SONGS);
+        ARTISTS_BY_COUNT = [...ARTIST_GROUPS].sort(
+          (a, b) => b.songs.length - a.songs.length || a.name.localeCompare(b.name, "fa")
+        );
+        setFullEnNames(m.EN_NAMES);
+        catalogLoaded = true;
+        setCatalogTick((t) => t + 1);
+      }).catch(() => { catalogPromise = null; });
+    };
+    /* any non-home view or open search needs the full catalogue now */
+    if (view || searchOpen) { loadCatalog(); return; }
+    let idle = 0; const timer = setTimeout(loadCatalog, 1800);
+    if ("requestIdleCallback" in window) idle = window.requestIdleCallback(loadCatalog, { timeout: 1800 });
+    return () => { clearTimeout(timer); if (idle) window.cancelIdleCallback(idle); };
+  }, [view, searchOpen]);
   const enNames = useEnNames();
   /* The static pages ship their content as real HTML (#gk-prerender,
      scripts/generate-seo.ts). Remove it only once the live view has its
@@ -1028,7 +1046,7 @@ export default function Home() {
      never freezes one week's pick; the old hardcoded song is only the
      first-paint fallback. */
   const [featuredPick, setFeaturedPick] = useState<FeaturedPick | null>(null);
-  useEffect(() => { setFeaturedPick(featuredForWeek(SONGS, new Date())); }, []);
+  useEffect(() => { setFeaturedPick(featuredForWeek(SONGS, new Date(), catalogLoaded ? undefined : FEATURED_ARTIST_COUNTS)); }, []);
   const featured = featuredPick?.song ?? getSong(FEATURED_SLUG);
   const byNewest = (list: SongMeta[]) => [...list].sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""));
   const filtered = byNewest(genre === "همه" ? SONGS : SONGS.filter((s) => s.genre === genre));

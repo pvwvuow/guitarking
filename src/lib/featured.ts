@@ -51,7 +51,7 @@ function publishWeek(publishedAt: string): number {
   return persianWeekIndex(new Date(`${publishedAt}T12:00:00+03:30`));
 }
 
-export function featuredForWeek(songs: SongMeta[], date: Date): FeaturedPick | null {
+export function featuredForWeek(songs: SongMeta[], date: Date, artistCounts?: Record<string, number>): FeaturedPick | null {
   const dated = songs.filter((s) => s.publishedAt);
   if (!dated.length) return null;
   const thisWeek = persianWeekIndex(date);
@@ -62,8 +62,8 @@ export function featuredForWeek(songs: SongMeta[], date: Date): FeaturedPick | n
     pool = dated.filter((s) => publishWeek(s.publishedAt!) === latestWeek);
   }
   /* Popularity proxy: artist's catalogue size, stable-hash tie-break. */
-  const artistSongs = new Map<string, number>();
-  for (const s of songs) for (const a of artistsOfSong(s)) artistSongs.set(a, (artistSongs.get(a) ?? 0) + 1);
+  const artistSongs = new Map<string, number>(Object.entries(artistCounts ?? {}));
+  if (!artistCounts) for (const s of songs) for (const a of artistsOfSong(s)) artistSongs.set(a, (artistSongs.get(a) ?? 0) + 1);
   const pick = [...pool].sort(
     (a, b) =>
       Math.max(...artistsOfSong(b).map((x) => artistSongs.get(x) ?? 0)) -

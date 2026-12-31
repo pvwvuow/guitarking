@@ -3,7 +3,11 @@
    Revert: remove the enNames/homeEn usages in page.tsx + song-card.tsx
    and delete this file. Telegram titles had no English name yet, so
    their Finglish titles live here (homepage test scope only). */
-import { EN_NAMES, type SongMeta } from "./songs-meta";
+import type { SongMeta } from "./songs-meta";
+import { HOME_EN } from "./home-meta";
+/* gk-v168: full EN_NAMES arrive with the lazy catalogue chunk */
+let EN_NAMES: Record<string, { title: string; artist: string }> = HOME_EN;
+export function setFullEnNames(full: Record<string, { title: string; artist: string }>) { EN_NAMES = full; }
 import { artistProfile } from "./artists";
 import { artistsOfCredit } from "./artist-credits";
 
