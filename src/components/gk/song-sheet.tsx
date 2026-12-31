@@ -249,13 +249,16 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
   const [exportErr, setExportErr] = useState(false);
   const [shared, setShared] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!menuOpen) return;
     const onEsc = (e: KeyboardEvent) => {
       if (e.key === "Escape") { setMenuOpen(false); document.getElementById("gk-song-menu-btn")?.focus(); }
     };
+    const onDown = (e: PointerEvent) => { if (!menuRef.current?.contains(e.target as Node)) setMenuOpen(false); };
     window.addEventListener("keydown", onEsc);
-    return () => window.removeEventListener("keydown", onEsc);
+    document.addEventListener("pointerdown", onDown);
+    return () => { window.removeEventListener("keydown", onEsc); document.removeEventListener("pointerdown", onDown); };
   }, [menuOpen]);
   const [folded, setFolded] = useState(true);
   const [follow, setFollow] = useState(true);
@@ -709,7 +712,7 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
         <span aria-current="page" draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className={cn("cursor-grab",mobileWallpaper?"text-white":"text-foreground lg:text-white")}>{enMode?en.title:song.title}</span>
       {/* three-dot menu, top-right of the page on every surface
           (Mohammad 2026-12-25): Share / Edit / Report problem */}
-      <div className="relative z-20 ms-auto flex shrink-0 items-center" dir={enMode ? "ltr" : "rtl"}>
+      <div ref={menuRef} className="relative z-20 ms-auto flex shrink-0 items-center" dir={enMode ? "ltr" : "rtl"}>
         <button type="button" id="gk-song-menu-btn" onClick={() => setMenuOpen((v) => !v)} aria-haspopup="menu" aria-expanded={menuOpen}
           onKeyDown={(e) => { if (e.key === "Escape" && menuOpen) { setMenuOpen(false); } }}
           aria-label={tx(enMode, "گزینه‌های بیشتر", "More options")} title={tx(enMode, "گزینه‌های بیشتر", "More options")}
@@ -718,7 +721,6 @@ export function SongSheet({ song: baseSong, onBack, onOpenGenre, onPlayDemo, lik
         </button>
         {menuOpen && (
           <>
-            <button type="button" aria-hidden tabIndex={-1} onClick={() => setMenuOpen(false)} className="fixed inset-0 z-10 cursor-default" />
             <div role="menu" className="gk-menu-panel absolute end-0 top-full z-20 mt-2 w-52 overflow-hidden rounded-3xl p-1.5 shadow-[0_24px_48px_-16px_rgba(0,0,0,.55)]">
               <button type="button" role="menuitem" onClick={async () => { setMenuOpen(false); const url = (() => { const u = new URL(window.location.href); if (semi !== 0) u.searchParams.set("transpose", String(semi)); else u.searchParams.delete("transpose"); return u.toString(); })(); try { if (navigator.share) { await navigator.share({ title: enMode ? `${en.artist} / ${en.title}` : `${song.artist} / ${song.title}`, url }); } else { throw new Error("no-share"); } } catch (err) { if ((err as Error)?.name === "AbortError") return; try { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2000); } catch {} } }}
                 className="flex w-full items-center gap-2.5 rounded-full px-3.5 py-2.5 text-start text-sm font-bold transition hover:bg-foreground/10">

@@ -100,13 +100,13 @@ export function LibrarySidebar(p: {
   }, []);
   useEffect(() => {
     if (!menu && !sortOpen) return;
-    const close = (e: MouseEvent) => {
+    const close = (e: PointerEvent) => {
       if (!(e.target as HTMLElement).closest?.("[data-gk-menu]")) { setMenu(null); setSortOpen(false); }
     };
     const esc = (e: KeyboardEvent) => { if (e.key === "Escape") { setMenu(null); setSortOpen(false); } };
-    document.addEventListener("mousedown", close);
+    document.addEventListener("pointerdown", close);
     document.addEventListener("keydown", esc);
-    return () => { document.removeEventListener("mousedown", close); document.removeEventListener("keydown", esc); };
+    return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("keydown", esc); };
   }, [menu, sortOpen]);
 
   /* Wheel over the library column (Mohammad 2026-12-26): the list is its
@@ -286,7 +286,7 @@ export function LibrarySidebar(p: {
           </span>
           <span className="min-w-0">
             <span className="block truncate font-bold">{tx(enMode,"پسندیده‌ها","Liked songs")}</span>
-            <span className="block text-xs text-muted-foreground">{tx(enMode,`پلی‌لیست · ${p.likesCount} آکورد`,`Playlist · ${p.likesCount} chord(s)`)}</span>
+            <span className="block text-xs text-muted-foreground">{tx(enMode,`پلی‌لیست · ${p.likesCount} آکورد`,`Playlist · ${p.likesCount} chords`)}</span>
           </span>
           <Pin className="ms-auto h-3.5 w-3.5 shrink-0 text-primary" aria-label={tx(enMode,"پین‌شده","Pinned")} />
         </a>
@@ -336,7 +336,7 @@ export function LibrarySidebar(p: {
                   <span className={(enMode&&it.kind==="artist"?"font-magazine ":"")+"block truncate font-bold"}>{enMode&&it.kind==="artist"?homeArtistEn(it.name):it.label}</span>
                 )}
                 <span className="block text-xs text-muted-foreground">
-                  {it.kind === "folder" ? tx(enMode,`پلی‌لیست · ${it.folder.songs.length} آکورد`,`Playlist · ${it.folder.songs.length} chord(s)`) : tx(enMode,"خواننده","Artist")}
+                  {it.kind === "folder" ? tx(enMode,`پلی‌لیست · ${it.folder.songs.length} آکورد`,`Playlist · ${it.folder.songs.length} chords`) : tx(enMode,"خواننده","Artist")}
                 </span>
               </span>
             </button>

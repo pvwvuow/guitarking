@@ -1042,6 +1042,7 @@ export default function Home() {
       const el = e.target as HTMLElement;
       const typing = !!el.closest("input,textarea,select,[contenteditable]");
       if (e.key === "Escape") {
+        if (dropChoice) { setDropChoice(null); return; }
         if (keysOpen) { setKeysOpen(false); return; }
         if (searchOpen) { setSearchOpen(false); return; }
         if (moreOpen) { setMoreOpen(false); return; }
@@ -1060,7 +1061,7 @@ export default function Home() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [toggleTheme, searchOpen, keysOpen, moreOpen]);
+  }, [toggleTheme, searchOpen, keysOpen, moreOpen, dropChoice]);
 
   /* weekly top song: popular pick from chords published this Persian week
      (src/lib/featured.ts). Computed after mount so the static prerender
@@ -1350,7 +1351,7 @@ export default function Home() {
 
             <div className="mt-10 flex items-end justify-between gap-4">
               <h2 className="font-fantasy text-3xl leading-[1.9]">{enNames?cat.en:cat.fa}</h2>
-              <span className="shrink-0 text-sm text-muted-foreground">{tx(enNames,`${catSongs.length} آکورد`,`${catSongs.length} chord(s)`)}</span>
+              <span className="shrink-0 text-sm text-muted-foreground">{tx(enNames,`${catSongs.length} آکورد`,`${catSongs.length} chords`)}</span>
             </div>
             <div className="mt-4 grid grid-cols-2 gap-x-5 gap-y-8 lg:grid-cols-4">
               {catSongs.slice(0,chordsShown).map((song,i)=><SongCard key={song.slug} song={song} delay={Math.min(i,8)*0.05} liked={likes.includes(song.slug)} onLike={()=>toggleLike(song.slug)} onOpen={()=>openSong(song.slug)} onOpenArtist={openArtist}/>)}
@@ -1401,7 +1402,7 @@ export default function Home() {
               <div className="mx-auto max-w-6xl px-4 pb-2 pt-5 sm:pt-8">
                 <p className="text-xs font-black opacity-70">{new Date().getHours()<12?tx(enNames,"صبح بخیر","Good morning"):new Date().getHours()<18?tx(enNames,"ظهر بخیر","Good afternoon"):tx(enNames,"عصر بخیر","Good evening")} · {featuredPick&&!featuredPick.isCurrentWeek?tx(enNames,"تازه‌ترین آهنگ‌ها","Latest songs"):tx(enNames,"آهنگ برتر هفته","This week's top song")}</p>
                 <div className="mt-3 flex items-center gap-4 sm:gap-7">
-                  <a href={songUrl(featured.slug)} draggable data-gk-drag={JSON.stringify({kind:"song",slug:featured.slug})} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:featured.slug})} title={tx(enNames,"بکش و بنداز تو کتابخانه","Drag into your library")} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();openSong(featured.slug);}} aria-label={tx(enNames,`آکورد ${featured.title}`,`${homeEn(featured).title} chord(s)`)} className="group relative block w-28 shrink-0 cursor-grab sm:w-44 md:w-52">
+                  <a href={songUrl(featured.slug)} draggable data-gk-drag={JSON.stringify({kind:"song",slug:featured.slug})} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:featured.slug})} title={tx(enNames,"بکش و بنداز تو کتابخانه","Drag into your library")} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();openSong(featured.slug);}} aria-label={tx(enNames,`آکورد ${featured.title}`,`${homeEn(featured).title} chords`)} className="group relative block w-28 shrink-0 cursor-grab sm:w-44 md:w-52">
                     <span aria-hidden className="absolute -inset-x-4 -bottom-5 top-1/3 rounded-full blur-2xl" style={{background:"radial-gradient(60% 60% at 50% 65%, oklch(0.545 0.212 26 / 0.35), transparent 78%)"}}/>
                     <Poster song={featured} eager className="relative aspect-square w-full rounded-2xl object-cover ring-1 ring-foreground/10 transition group-hover:scale-[1.02] sm:rounded-[1.6rem]"/>
                   </a>
@@ -1423,7 +1424,7 @@ export default function Home() {
                   {uniq.map(song=>(
                     <div key={song.slug} draggable title={tx(enNames,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} data-gk-drag={JSON.stringify({kind:"song",slug:song.slug})} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})}
                       className="group flex min-h-14 cursor-grab items-center gap-3 border-b border-foreground/[0.08] px-2 py-2 active:cursor-grabbing">
-                      <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();openSong(song.slug);}} aria-label={tx(enNames,`آکورد ${song.title}`,`${homeEn(song).title} chord(s)`)} className="relative shrink-0 cursor-pointer">
+                      <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();openSong(song.slug);}} aria-label={tx(enNames,`آکورد ${song.title}`,`${homeEn(song).title} chords`)} className="relative shrink-0 cursor-pointer">
                         <Poster song={song} className="h-11 w-11 rounded-lg object-cover"/>
                       </a>
                       <span className="min-w-0 flex-1">
@@ -1540,7 +1541,7 @@ export default function Home() {
                           onClick={() => { setGenre(g as (typeof GENRES)[number]); setChordsCat(g==="پاپ"?"pop":g==="فولک"?"folk":g==="راک"?"rock":"traditional"); setChordsShown(24); }}
                           className="hover:text-primary transition-colors"
                         >
-                          {tx(enNames,`اکوردهای ${g}`,`${genreEn(g)} chord(s)`)}
+                          {tx(enNames,`اکوردهای ${g}`,`${genreEn(g)} chords`)}
                         </a>
                       </li>
                     ))}
@@ -1855,7 +1856,7 @@ function ArtistRow({name,poster,onOpen}:{name:string;count:number;poster:string;
 function SongRow({song,liked,onLike,onOpen,onOpenArtist}:{song:SongMeta;liked:boolean;onLike:()=>void;onOpen:()=>void;onOpenArtist?:(n:string)=>void}){
   const enMode=useEnNames(); const en=enMode?homeEn(song):null;
   return <div draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} data-gk-drag={JSON.stringify({kind:"song",slug:song.slug})} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="group flex cursor-grab items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
-    <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} aria-label={tx(enMode,`باز کردن آکورد ${song.title}`,`Open ${homeEn(song).title} chord(s)`)} className="relative shrink-0"><Poster song={song} className="h-12 w-12 rounded object-cover"/></a>
+    <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} aria-label={tx(enMode,`باز کردن آکورد ${song.title}`,`Open ${homeEn(song).title} chords`)} className="relative shrink-0"><Poster song={song} className="h-12 w-12 rounded object-cover"/></a>
     <span className="min-w-0 flex-1"><a href={artistUrl(song.artist)} draggable data-gk-drag={JSON.stringify({kind:"artist",name:primaryArtist(song.artist)})} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpenArtist?onOpenArtist(primaryArtist(song.artist)):goArtist(song.artist);}} className={(en?"font-magazine-artist text-[11px] font-bold ":"text-xs font-bold ")+"-my-1.5 block max-w-full truncate py-1.5 text-start text-muted-foreground transition hover:text-primary hover:underline"}>{en?en.artist:song.artist}</a><a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} className={(en?"font-magazine text-[17px] ":"")+"block max-w-full truncate text-start font-bold leading-6 transition hover:text-primary"}>{en?en.title:song.title}</a></span>
     <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">{song.key}</span>
     <button onClick={onLike} aria-label={liked?tx(enMode,`حذف ${song.title} از پسندیده‌ها`,`Remove ${homeEn(song).title} from liked songs`):tx(enMode,`پسندیدن ${song.title}`,`Like ${homeEn(song).title}`)} aria-pressed={liked} className="flex h-11 w-11 items-center justify-center"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-muted-foreground opacity-45 group-hover:opacity-100 group-focus-within:opacity-100")}/></button>

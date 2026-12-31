@@ -215,7 +215,7 @@ export function LibraryView(p: LibraryViewProps) {
             </span>
             <span className="min-w-0 flex-1">
               <span className="block truncate font-bold">{tx(enMode, "پسندیده‌ها", "Liked")}</span>
-              <span className="block text-sm text-muted-foreground">{enMode ? `Playlist · ${likedSongs.length} chord(s)` : `پلی‌لیست · ${likedSongs.length} آکورد`}</span>
+              <span className="block text-sm text-muted-foreground">{enMode ? `Playlist · ${likedSongs.length} chords` : `پلی‌لیست · ${likedSongs.length} آکورد`}</span>
             </span>
           </button>
           {foldersShown.map((f) => (
@@ -258,7 +258,7 @@ export function LibraryView(p: LibraryViewProps) {
                   <span className="min-w-0">
                     <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeArtistEn(name):name}</span>
                     <span className="block text-sm text-muted-foreground">
-                      {enMode ? `Singer · ${songs.length ? `${songs.length} chord(s)` : "no chords yet"}` : `خواننده · ${songs.length ? `${songs.length} آکورد` : "هنوز آکوردی ازش نداریم"}`}
+                      {enMode ? `Singer · ${songs.length ? `${songs.length} chords` : "no chords yet"}` : `خواننده · ${songs.length ? `${songs.length} آکورد` : "هنوز آکوردی ازش نداریم"}`}
                     </span>
                   </span>
                 </button>
@@ -390,7 +390,7 @@ function FolderDetail(
               {isLiked ? tx(enMode, "پسندیده‌ها", "Liked") : p.folder!.name}
             </h1>
           )}
-          <p className="text-sm text-muted-foreground">{enMode ? `${songs.length} chord(s)` : `${songs.length} آکورد`}</p>
+          <p className="text-sm text-muted-foreground">{enMode ? `${songs.length} chords` : `${songs.length} آکورد`}</p>
         </div>
         <div className="flex w-full flex-wrap gap-2 sm:w-auto">
           {songs[0] && (
@@ -583,14 +583,17 @@ function LibSongRow({
 }) {
   const enMode = useEnNames(); const en = enMode ? homeEn(song) : null;
   const [menu, setMenu] = useState(false);
+  const rowRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!menu) return;
     const onEsc = (e: KeyboardEvent) => { if (e.key === "Escape") setMenu(false); };
+    const onDown = (e: PointerEvent) => { if (!rowRef.current?.contains(e.target as Node)) setMenu(false); };
     window.addEventListener("keydown", onEsc);
-    return () => window.removeEventListener("keydown", onEsc);
+    document.addEventListener("pointerdown", onDown);
+    return () => { window.removeEventListener("keydown", onEsc); document.removeEventListener("pointerdown", onDown); };
   }, [menu]);
   return (
-    <div className="group relative flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
+    <div ref={rowRef} className="group relative flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
       <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} aria-label={enMode ? `Open the ${homeEn(song).title} chord sheet` : `باز کردن آکورد ${song.title}`} className="relative shrink-0">
         <img src={songPoster(song)} alt="" loading="lazy" decoding="async" className="h-12 w-12 rounded object-cover" />
       </a>
@@ -628,7 +631,6 @@ function LibSongRow({
       </button>
       {menu && (
         <>
-          <button aria-hidden tabIndex={-1} className="fixed inset-0 z-10 cursor-default" onClick={() => setMenu(false)} />
           <div
             role="menu"
             aria-label={tx(enMode, "افزودن به پوشه", "Add to folder")}
@@ -676,21 +678,24 @@ function FolderRow({
 }) {
   const enMode = useEnNames();
   const [menu, setMenu] = useState(false);
+  const rowRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!menu) return;
     const onEsc = (e: KeyboardEvent) => { if (e.key === "Escape") setMenu(false); };
+    const onDown = (e: PointerEvent) => { if (!rowRef.current?.contains(e.target as Node)) setMenu(false); };
     window.addEventListener("keydown", onEsc);
-    return () => window.removeEventListener("keydown", onEsc);
+    document.addEventListener("pointerdown", onDown);
+    return () => { window.removeEventListener("keydown", onEsc); document.removeEventListener("pointerdown", onDown); };
   }, [menu]);
   const [renaming, setRenaming] = useState(false);
   const [name, setName] = useState(folder.name);
   return (
-    <div className="group relative flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
+    <div ref={rowRef} className="group relative flex items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
       <button onClick={onOpen} className="flex min-w-0 flex-1 items-center gap-3 text-start" aria-label={enMode ? `Open folder ${folder.name}` : `باز کردن پوشه‌ی ${folder.name}`}>
         <FolderCover folder={folder} className="h-14 w-14 rounded-md" />
         <span className="min-w-0">
           <span className="block truncate font-bold">{folder.name}</span>
-          <span className="block text-sm text-muted-foreground">{enMode ? `Playlist · ${folder.songs.length} chord(s)` : `پلی‌لیست · ${folder.songs.length} آکورد`}</span>
+          <span className="block text-sm text-muted-foreground">{enMode ? `Playlist · ${folder.songs.length} chords` : `پلی‌لیست · ${folder.songs.length} آکورد`}</span>
         </span>
       </button>
       <button
@@ -703,7 +708,6 @@ function FolderRow({
       </button>
       {menu && (
         <>
-          <button aria-hidden tabIndex={-1} className="fixed inset-0 z-10 cursor-default" onClick={() => setMenu(false)} />
           <div role="menu" className="absolute end-2 top-14 z-20 w-52 rounded-2xl bg-[var(--gk-surface)] p-1.5 shadow-xl ring-1 ring-foreground/10 backdrop-blur-xl">
             <button
               role="menuitem"
@@ -896,7 +900,7 @@ function AddArtistDialog({
             </span>
             <span className="min-w-0 flex-1">
               <span className={(enMode?"font-magazine ":"")+"block truncate font-bold"}>{enMode?homeArtistEn(a):a}</span>
-              <span className="block text-xs text-muted-foreground">{enMode ? `Singer · ${counts.get(a) ?? 0} chord(s)` : `خواننده · ${counts.get(a) ?? 0} آکورد`}</span>
+              <span className="block text-xs text-muted-foreground">{enMode ? `Singer · ${counts.get(a) ?? 0} chords` : `خواننده · ${counts.get(a) ?? 0} آکورد`}</span>
             </span>
             <span className="gk-dialog-soft flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-foreground/[0.05] text-muted-foreground ring-1 ring-foreground/10"><Plus className="h-4 w-4" aria-hidden /></span>
           </button>
