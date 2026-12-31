@@ -173,13 +173,37 @@ export default function RootLayout({
           crossOrigin="anonymous"
           href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2"
         />
+        {/* gk-v167 perf: Black is waited on by the font gate and used
+            by the hero/headings, but was only discovered after JS ran;
+            preload it with Regular/Bold so the gate lifts sooner. */}
+        <link
+          rel="preload"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+          href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Black.woff2"
+        />
+        <link rel="preload" as="image" href="/emblem.svg" fetchPriority="high" />
         {/* Vazirmatn @font-face inlined (was a render-blocking jsdelivr
             stylesheet, ~761ms in Lighthouse); same files, display=swap */}
         <style dangerouslySetInnerHTML={{ __html: [400,500,600,700,800,900].map((w) => `@font-face{font-family:Vazirmatn;src:url(https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-${{400:"Regular",500:"Medium",600:"SemiBold",700:"Bold",800:"ExtraBold",900:"Black"}[w]}.woff2) format("woff2");font-weight:${w};font-style:normal;font-display:swap}`).join("") }} />
+        {/* gk-v167 perf: decorative families (Gulzar/Cinzel/Playfair)
+            load async so their CSS no longer blocks first paint; the
+            font gate in page.tsx waits for this sheet (id below)
+            before revealing content, so no fallback-font swap. */}
         <link
-          rel="stylesheet"
+          id="gk-decor-fonts"
+          rel="preload"
+          as="style"
           href="https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@700;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap"
         />
+        <script dangerouslySetInnerHTML={{ __html: "(function(){var l=document.getElementById('gk-decor-fonts');if(!l)return;var swap=function(){l.rel='stylesheet'};l.addEventListener('load',swap,{once:true});if(l.sheet)swap()})()" }} />
+        <noscript>
+          <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@700;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap"
+          />
+        </noscript>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}

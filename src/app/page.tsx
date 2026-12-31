@@ -43,8 +43,13 @@ const TunerView = dynamic(() => import("@/components/gk/tuner-view").then(m => m
 const WriterView = dynamic(() => import("@/components/gk/writer-view").then(m => m.WriterView), { ssr: false, loading: () => <WriterSkeleton /> });
 const StatsView = dynamic(() => import("@/components/gk/stats-view").then(m => m.StatsView), { ssr: false, loading: () => <StatsSkeleton /> });
 const SourcesView = dynamic(() => import("@/components/gk/sources-view").then(m => m.SourcesView), { ssr: false, loading: () => <SourcesSkeleton /> });
-import { LibrarySidebar } from "@/components/gk/library-sidebar";
-import { MiniPlayer, MergedHomeButton, MergedSeekBar } from "@/components/gk/mini-player";
+/* gk-v167 perf: player + desktop library sidebar are not needed for
+   first paint/LCP on mobile; split them out of the initial bundle.
+   They still mount automatically right after hydration. */
+const LibrarySidebar = dynamic(() => import("@/components/gk/library-sidebar").then(m => m.LibrarySidebar), { ssr: false });
+const MiniPlayer = dynamic(() => import("@/components/gk/mini-player").then(m => m.MiniPlayer), { ssr: false });
+const MergedHomeButton = dynamic(() => import("@/components/gk/mini-player").then(m => m.MergedHomeButton), { ssr: false });
+const MergedSeekBar = dynamic(() => import("@/components/gk/mini-player").then(m => m.MergedSeekBar), { ssr: false });
 import { setPlayerDockMode, usePlayerDockMode } from "@/lib/player-dock";
 import { usePlayerHasSong, usePlayerLongPaused } from "@/lib/player-store";
 import { artistProfile, songPoster } from "@/lib/artists";
@@ -66,11 +71,8 @@ import { homeEn, homeArtistEn } from "@/lib/home-en";
 import { useEnNames, setEnNames } from "@/lib/name-mode";
 import { useMobileWallpaper, setMobileWallpaper } from "@/lib/wallpaper-mode";
 import { tx, genreEn } from "@/lib/ui-text";
-import { cloudWriter, hasWriterAccess, verifyCloudWriter } from "@/lib/writer-db";
-import demoAnalysis from "@/data/demo-song.json";
 import { cn } from "@/lib/utils";
 
-const DEMO_SONG = demoAnalysis as unknown as AnalysisResult;
 const DEMO_NAME = "Amin Ghobad - Koo Beheshtemoon.mp3";
 const DEMO_URL = "demo/koo-beheshtemoon.mp3";
 
@@ -243,16 +245,22 @@ export default function Home() {
      server-verified admin; everyone else gets the not-found page. */
   const [isAdmin, setIsAdmin] = useState(false);
   useEffect(() => {
-    const check = () => { setWriterAccess(hasWriterAccess()); setIsAdmin(hasWriterAccess() && cloudWriter()?.role === "admin"); };
-    check();
-    /* Role comes only from server /auth/me (deduped); nothing
-       forgeable in localStorage is trusted for writer/admin UI. */
-    if (localStorage.getItem("gk-token")) verifyCloudWriter().then(check).catch(() => {});
-    window.addEventListener("hashchange", check);
-    window.addEventListener("focus", check);
-    window.addEventListener("storage", check);
-    window.addEventListener("gk-writer-change", check);
-    return () => { window.removeEventListener("hashchange", check); window.removeEventListener("focus", check); window.removeEventListener("storage", check); window.removeEventListener("gk-writer-change", check); };
+    /* gk-v167 perf: writer-db is admin-only; load it off the initial
+       bundle. Role still comes only from server /auth/me (deduped);
+       nothing forgeable in localStorage is trusted for writer UI. */
+    let live = true;
+    let check: (() => void) | undefined;
+    import("@/lib/writer-db").then(({ cloudWriter, hasWriterAccess, verifyCloudWriter }) => {
+      if (!live) return;
+      check = () => { setWriterAccess(hasWriterAccess()); setIsAdmin(hasWriterAccess() && cloudWriter()?.role === "admin"); };
+      check();
+      if (localStorage.getItem("gk-token")) verifyCloudWriter().then(check).catch(() => {});
+      window.addEventListener("hashchange", check);
+      window.addEventListener("focus", check);
+      window.addEventListener("storage", check);
+      window.addEventListener("gk-writer-change", check);
+    }).catch(() => {});
+    return () => { live = false; if (check) { window.removeEventListener("hashchange", check); window.removeEventListener("focus", check); window.removeEventListener("storage", check); window.removeEventListener("gk-writer-change", check); } };
   }, []);
   const [uploadPct, setUploadPct] = useState(0);
   const [result, setResult] = useState<AnalysisResult | null>(null);
@@ -362,7 +370,20 @@ export default function Home() {
        is already registered when this runs — no stylesheet race to
        wait out. Load each face explicitly; the gate lifts only
        after all of them settle, every load the same way. */
-    Promise.allSettled(specs.map(([spec, text]) => document.fonts.load(spec, text)))
+    /* gk-v167: decorative font CSS loads async (layout.tsx); wait
+       for it to register its @font-face rules before loading faces,
+       otherwise document.fonts.load resolves on the fallback. */
+    const decor = document.getElementById("gk-decor-fonts") as HTMLLinkElement | null;
+    const decorReady = !decor || decor.rel === "stylesheet"
+      ? Promise.resolve()
+      : new Promise<void>((resolve) => {
+          const done = () => resolve();
+          decor.addEventListener("load", done, { once: true });
+          decor.addEventListener("error", done, { once: true });
+          setTimeout(done, 2000);
+        });
+    decorReady
+      .then(() => Promise.allSettled(specs.map(([spec, text]) => document.fonts.load(spec, text))))
       .then(() => document.fonts.ready)
       .then(reveal, reveal);
     return () => { live = false; clearTimeout(ceiling); };
@@ -910,8 +931,11 @@ export default function Home() {
       if (old) URL.revokeObjectURL(old);
       return DEMO_URL;
     });
-    setResult(DEMO_SONG);
-    setPhase("done");
+    /* gk-v167 perf: demo analysis JSON loads only on demand. */
+    import("@/data/demo-song.json").then((m) => {
+      setResult(m.default as unknown as AnalysisResult);
+      setPhase("done");
+    }).catch(() => setError("demo"));
   }, []);
 
   const reset = useCallback(() => {
