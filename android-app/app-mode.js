@@ -35,13 +35,30 @@
     } catch (e) { /* bars stay brand black with light icons */ }
   }
 
-  hideSplash();
-  syncStatusBar();
-  window.addEventListener("load", function () {
+  /* gk-v185 ONE GK: native splash is the only GK. Keep it up until the
+     homepage signals ready/painted (gk-app-ready), never hide on load
+     alone — that exposed the black WebView, then the web boot showed a
+     second GK. Hard cap so a stuck page can never trap the splash. */
+  var splashHidden = false;
+  function hideSplashOnce() {
+    if (splashHidden) return;
+    splashHidden = true;
     hideSplash();
-    syncStatusBar();
+  }
+  function maybeHideSplash() {
+    if (window.__gkAppReady) hideSplashOnce();
+  }
+  window.addEventListener("gk-app-ready", function () {
+    requestAnimationFrame(function () { requestAnimationFrame(hideSplashOnce); });
   });
-  setTimeout(hideSplash, 800);
+  var splashPoll = setInterval(function () {
+    maybeHideSplash();
+    if (splashHidden) clearInterval(splashPoll);
+  }, 150);
+  setTimeout(function () { clearInterval(splashPoll); hideSplashOnce(); }, 6000);
+  maybeHideSplash();
+  syncStatusBar();
+  window.addEventListener("load", syncStatusBar);
 
   /* Theme toggle flips the .light class on <html>; follow it live. */
   try {

@@ -48,6 +48,9 @@ public class MainActivity extends BridgeActivity {
                     getBridge().getWebView().getSettings(), false);
             }
         } catch (Exception ignored) {}
+        // gk-v185: WebView paints brand black (same as splash bg) before
+        // first page paint — never a white/black flash gap under splash.
+        try { getBridge().getWebView().setBackgroundColor(Color.rgb(10, 10, 10)); } catch (Exception ignored) {}
         appModeJs = readAsset("app-mode.js");
 
         // Splash stays until the site actually loads (auto-hide at 1.2s left a
@@ -57,7 +60,7 @@ public class MainActivity extends BridgeActivity {
                 getBridge().getWebView().evaluateJavascript(
                     "window.Capacitor&&Capacitor.Plugins.SplashScreen&&Capacitor.Plugins.SplashScreen.hide({fadeOutDuration:250})", null);
             } catch (Exception ignored) {}
-        }, 10000);
+        }, 12000);
 
         getBridge().addWebViewListener(new WebViewListener() {
             @Override
