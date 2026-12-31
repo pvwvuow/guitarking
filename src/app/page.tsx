@@ -1669,7 +1669,7 @@ export default function Home() {
       {offline&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-foreground/[0.08] px-5 py-2.5 text-sm font-bold ring-1 ring-primary/40 backdrop-blur-xl shadow-2xl lg:bottom-8"><span className="h-1.5 w-1.5 rotate-45 bg-primary" aria-hidden />{tx(enNames,"اتصال قطع شد؛ وقتی وصل شدی ادامه بده","Offline — continue when you reconnect")}</div>}
 
       {dropChoice&&(
-        <div className="fixed inset-0 z-[110] flex items-end justify-center bg-black/40 p-4 pb-24 backdrop-blur-sm sm:items-center sm:pb-4" role="dialog" aria-modal="true" onClick={()=>setDropChoice(null)}>
+        <div className="fixed inset-0 z-[110] flex items-center justify-center bg-black/40 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" onClick={()=>setDropChoice(null)}>
           <div className="gk-nav-material gk-drop-panel w-full max-w-sm rounded-[2rem] p-5" onClick={(e)=>e.stopPropagation()}>
             <div className="flex items-center gap-3.5 px-1">
               {dropChoice.kind==="song"&&getSong(dropChoice.slug)&&<img src={songPoster(getSong(dropChoice.slug)!)} alt="" className="h-14 w-14 shrink-0 rounded-2xl object-cover" draggable={false}/>}

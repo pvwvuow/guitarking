@@ -63,6 +63,12 @@ export function setGkDrag(e: React.DragEvent, payload: GkDragPayload) {
      dragstart bubbles to the card and its song payload/ghost overwrite
      the artist's, so dragging the singer dragged the song too. */
   e.stopPropagation();
+  /* gk-v176 root cause (Mohammad: two ghosts, one stuck): on mobile
+     the long-press ALSO starts native HTML5 drag, so this handler
+     built a second ghost that never got dragover coords and sat
+     stuck while the touch ghost followed the finger. Touch drag
+     owns the gesture — native drag must not create anything. */
+  if (document.body.classList.contains("gk-touch-dragging")) { e.preventDefault(); return; }
   e.dataTransfer.effectAllowed = "copy";
   e.dataTransfer.setData(GK_DRAG, JSON.stringify(payload));
   e.dataTransfer.setData("text/plain", payload.kind === "song" ? payload.slug : payload.name);
@@ -90,6 +96,7 @@ export function setGkDrag(e: React.DragEvent, payload: GkDragPayload) {
         || texts[0] || payload.slug).slice(0, 20);
     /* gk-v175 (Mohammad: «نوشته علکی زیادی شلوغ میکنه»): ghost is
        poster + short title only — no artist/meta line. */
+    document.querySelectorAll(".gk-drag-ghost").forEach((g) => g.remove());
     const ghost = document.createElement("div");
     ghost.className = `gk-drag-ghost ${payload.kind === "artist" ? "gk-drag-artist" : "gk-drag-song"}`;
     /* build via DOM, never innerHTML: img.src is page data and must
@@ -163,7 +170,12 @@ export const isGkDrag = (e: React.DragEvent) => e.dataTransfer.types.includes(GK
    callout are suppressed, the press is 300ms with 18px drift room,
    and the ready state is re-asserted on the drop element itself on
    every move (not only via a body class a re-render could strand). */
+let gkTouchDragInstalled=false;
 export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
+  /* singleton: a second install (re-render/StrictMode) would create
+     a second ghost per drag */
+  if(gkTouchDragInstalled)return ()=>{};
+  gkTouchDragInstalled=true;
   let timer:ReturnType<typeof setTimeout>|null=null;
   let start:{x:number;y:number;el:HTMLElement;payload:GkDragPayload;id:number;t:number}|null=null;
   let ghost:HTMLElement|null=null, dragging=false, over=false;
@@ -219,6 +231,7 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
     const {el,payload}=start;
     try{navigator.vibrate?.(12);}catch{}
     setReady(true);
+    document.querySelectorAll(".gk-drag-ghost").forEach(g=>g.remove());
     ghost=document.createElement("div");
     ghost.className=`gk-drag-ghost ${payload.kind==="artist"?"gk-drag-artist":"gk-drag-song"}`;
     const img=el.querySelector("img")||el.closest("[data-gk-drag]")?.querySelector("img");
@@ -331,7 +344,7 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
      every drag almost the instant it started («درجا دیس درگ
      میشه»). Suppress the menu, never end the drag for it. */
   const blockMenu=(e:Event)=>{if(start&&(e.target as HTMLElement).closest?.("[data-gk-drag]"))e.preventDefault();};
-  const blockNativeDrag=(e:Event)=>{if(start)e.preventDefault();};
+  const blockNativeDrag=(e:Event)=>{if(start){e.preventDefault();e.stopPropagation();}};
   document.addEventListener("pointerdown",down,true);
   document.addEventListener("pointermove",move,{capture:true,passive:false});
   document.addEventListener("pointerup",up,true);
@@ -348,7 +361,7 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
   document.addEventListener("touchcancel",touchCancel,true);
   document.addEventListener("contextmenu",blockMenu,true);
   document.addEventListener("dragstart",blockNativeDrag,true);
-  return ()=>{cleanup();
+  return ()=>{gkTouchDragInstalled=false;cleanup();
     document.removeEventListener("pointerdown",down,true);
     document.removeEventListener("pointermove",move,true);
     document.removeEventListener("pointerup",up,true);
