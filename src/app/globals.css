@@ -483,9 +483,9 @@ html.light .gk-sidebar-add {
 .gk-shelf::-webkit-scrollbar{height:6px}.gk-shelf::-webkit-scrollbar-thumb{background:oklch(.55 .22 25/.55);border-radius:99px}.gk-shelf::-webkit-scrollbar-track{background:transparent}
 /* custom drag ghost + library drop halo — minimal, subtle fantasy glow */
 [draggable] img{-webkit-user-drag:none;user-select:none}
-.gk-drag-ghost{direction:rtl;position:fixed;left:0;top:0;z-index:9999;display:flex;align-items:center;gap:10px;pointer-events:none;will-change:transform}
-.gk-drag-ghost img{width:56px;height:56px;object-fit:cover;border-radius:14px;display:block;box-shadow:0 0 0 1px oklch(.6 .24 25/.35),0 0 18px oklch(.6 .24 25/.28),0 10px 24px rgb(0 0 0/.35)}
-.gk-drag-ghost span{display:flex;flex-direction:column;gap:1px;color:#fff;white-space:nowrap;text-shadow:0 1px 8px rgb(0 0 0/.8),0 0 14px oklch(.6 .24 25/.35)}
+.gk-drag-ghost{direction:rtl;position:fixed;left:0;top:0;z-index:9999;display:flex;align-items:center;gap:10px;pointer-events:none;will-change:transform;transform:translate3d(-100px,-100px,0);backface-visibility:hidden;contain:layout style}
+.gk-drag-ghost img{width:52px;height:52px;object-fit:cover;border-radius:13px;display:block;box-shadow:0 6px 16px rgb(0 0 0/.35)}
+.gk-drag-ghost span{display:flex;flex-direction:column;gap:1px;color:#fff;white-space:nowrap;text-shadow:0 1px 6px rgb(0 0 0/.75)}
 .gk-drag-ghost strong{font-size:15px;font-weight:900;line-height:1.25}
 .gk-drag-ghost small{font-size:12px;font-weight:700;opacity:.82;line-height:1.25}
 .gk-drag-artist img{border-radius:999px!important}
@@ -778,3 +778,5 @@ body.gk-dragging [data-gk-library-drop] .gk-drop-add,[data-gk-library-drop].gk-d
 .gk-drop-row:hover,.gk-drop-row:active{background:color-mix(in oklab,var(--foreground) 6%,transparent)}
 .gk-drop-row+.gk-drop-row,.gk-drop-sep{border-top:1px solid color-mix(in oklab,var(--foreground) 9%,transparent)}
 .gk-drop-ic{display:flex;height:38px;width:38px;flex-shrink:0;align-items:center;justify-content:center;border-radius:999px;background:color-mix(in oklab,var(--primary) 13%,transparent);color:var(--primary)}
+/* gk-v172 drag perf: pause decorative animation paint while dragging */
+body.gk-touch-dragging .gk-skeleton::after,body.gk-touch-dragging img[src*="artists/"],body.gk-touch-dragging img[src*="posters/"]{animation:none!important}

@@ -157,18 +157,22 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
   let ghost:HTMLElement|null=null, dragging=false, over=false;
   let disabled:HTMLElement[]=[];
   let cancelTimer:ReturnType<typeof setTimeout>|null=null;
-  const dropEl=()=>document.querySelector<HTMLElement>("[data-gk-library-drop]");
+  let dropCached:HTMLElement|null=null, dropRect:DOMRect|null=null;
+  let raf=0, lastX=0, lastY=0;
+  const dropEl=()=>dropCached&&dropCached.isConnected?dropCached:(dropCached=document.querySelector<HTMLElement>("[data-gk-library-drop]"));
   const setOver=(v:boolean)=>{over=v;dropEl()?.classList.toggle("gk-drop-over",v);};
   const setReady=(v:boolean)=>{document.body.classList.toggle("gk-dragging",v);
     document.body.classList.toggle("gk-touch-dragging",v);
     dropEl()?.classList.toggle("gk-drop-ready",v);};
   const restoreDraggable=()=>{disabled.forEach(el=>{el.draggable=true;});disabled=[];};
-  const cleanup=()=>{if(timer)clearTimeout(timer);timer=null;if(cancelTimer)clearTimeout(cancelTimer);cancelTimer=null;ghost?.remove();ghost=null;
+  const cleanup=()=>{if(timer)clearTimeout(timer);timer=null;if(cancelTimer)clearTimeout(cancelTimer);cancelTimer=null;if(raf)cancelAnimationFrame(raf);raf=0;dropRect=null;ghost?.remove();ghost=null;
     setReady(false);setOver(false);dragging=false;start=null;restoreDraggable();};
-  const place=(x:number,y:number)=>{if(ghost)ghost.style.transform=`translate(${x-28}px,${y-28}px)`;};
-  const checkOver=(x:number,y:number)=>{const el=dropEl();if(!el){setOver(false);return;}
-    const r=el.getBoundingClientRect(),pad=22;
-    setOver(x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad);};
+  const place=(x:number,y:number)=>{if(ghost)ghost.style.transform=`translate3d(${x-28}px,${y-28}px,0)`;};
+  /* rect cached once at drag start: no layout read per pointermove */
+  const checkOver=(x:number,y:number)=>{const r=dropRect;if(!r){setOver(false);return;}
+    const pad=22,hit=x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad;
+    if(hit!==over)setOver(hit);};
+  const frame=()=>{raf=0;place(lastX,lastY);checkOver(lastX,lastY);};
   const begin=()=>{
     if(!start||dragging)return;dragging=true;
     const {el,payload}=start;
@@ -181,7 +185,8 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
     const span=document.createElement("span"),strong=document.createElement("strong");
     strong.textContent=(payload.kind==="artist"?payload.name:(el.querySelector("h3")?.textContent?.trim()||el.textContent?.trim()||payload.slug)).slice(0,32);
     span.appendChild(strong);ghost.appendChild(span);document.body.appendChild(ghost);
-    place(start.x,start.y);checkOver(start.x,start.y);
+    dropRect=dropEl()?.getBoundingClientRect()||null;
+    lastX=start.x;lastY=start.y;place(lastX,lastY);checkOver(lastX,lastY);
   };
   const down=(e:PointerEvent)=>{
     if(e.pointerType==="mouse"||dragging||start)return;
@@ -209,13 +214,15 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
     }
     e.preventDefault();
     if(cancelTimer){clearTimeout(cancelTimer);cancelTimer=null;}
-    /* re-assert every move: highlight must survive any re-render */
+    /* re-assert if a re-render stranded it (cheap class check only) */
     if(!document.body.classList.contains("gk-dragging"))setReady(true);
-    dropEl()?.classList.add("gk-drop-ready");
-    place(e.clientX,e.clientY);checkOver(e.clientX,e.clientY);
+    /* rAF-throttle: transform-only ghost, at most one paint per frame */
+    lastX=e.clientX;lastY=e.clientY;
+    if(!raf)raf=requestAnimationFrame(frame);
   };
   const up=(e:PointerEvent)=>{
     if(!start||e.pointerId!==start.id)return;
+    if(dragging){lastX=e.clientX;lastY=e.clientY;checkOver(lastX,lastY);}
     const was=dragging,payload=start.payload,hit=over;
     cleanup();
     if(was){const sup=(ev:Event)=>{ev.preventDefault();ev.stopPropagation();};
