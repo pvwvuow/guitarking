@@ -5,7 +5,7 @@
    old caches. Audit 2026-12-22: range requests bypass the worker,
    runtime/static caches are bounded, and offline fallbacks only
    ever read the CURRENT version's caches. */
-const VERSION = "gk-v182";
+const VERSION = "gk-v183";
 const STATIC_CACHE = VERSION + "-static";
 const RUNTIME_CACHE = VERSION + "-runtime";
 const MAX_RUNTIME_ENTRIES = 80;
@@ -97,7 +97,16 @@ self.addEventListener("fetch", (event) => {
           if (res.ok) putBounded(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES, key, res.clone());
           return res;
         })
-        .catch(async () => (await matchCurrent(key)) || (await matchCurrent("./")))
+        /* gk-v183: one transient fetch failure must not read as
+           "offline" (Capacitor then traps the app on error.html
+           while the user HAS internet). Retry once past caches,
+           then cached copy, then a last network attempt. */
+        .catch(() => fetch(request.url, { cache: "no-store", credentials: "same-origin" }))
+        .then((res) => {
+          if (res && res.ok) putBounded(RUNTIME_CACHE, MAX_RUNTIME_ENTRIES, key, res.clone());
+          return res;
+        })
+        .catch(async () => (await matchCurrent(key)) || (await matchCurrent("./")) || fetch(request))
     );
     return;
   }
