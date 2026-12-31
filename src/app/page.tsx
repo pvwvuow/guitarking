@@ -1669,35 +1669,44 @@ export default function Home() {
       {offline&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-foreground/[0.08] px-5 py-2.5 text-sm font-bold ring-1 ring-primary/40 backdrop-blur-xl shadow-2xl lg:bottom-8"><span className="h-1.5 w-1.5 rotate-45 bg-primary" aria-hidden />{tx(enNames,"اتصال قطع شد؛ وقتی وصل شدی ادامه بده","Offline — continue when you reconnect")}</div>}
 
       {dropChoice&&(
-        <div className="fixed inset-0 z-[110] flex items-center justify-center bg-black/45 p-5 backdrop-blur-sm" role="dialog" aria-modal="true" onClick={()=>setDropChoice(null)}>
-          <div className="gk-nav-material w-full max-w-sm rounded-[1.8rem] p-5" onClick={(e)=>e.stopPropagation()}>
-            <div className="flex items-start justify-between gap-3">
-              <h2 className="text-lg font-black">{dropChoice.kind==="song"
-                ? tx(enNames,`«${getSong(dropChoice.slug)?.title||dropChoice.slug}» کجا بره؟`,`Add “${getSong(dropChoice.slug)?homeEn(getSong(dropChoice.slug)!).title:dropChoice.slug}” to…`)
-                : tx(enNames,`${dropChoice.name} رو دنبال کنی؟`,`Follow ${homeArtistEn(dropChoice.name)}?`)}</h2>
-              <button type="button" aria-label={tx(enNames,"بستن","Close")} onClick={()=>setDropChoice(null)} className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full ring-1 ring-foreground/15"><X className="h-5 w-5"/></button>
+        <div className="fixed inset-0 z-[110] flex items-end justify-center bg-black/40 p-4 pb-24 backdrop-blur-sm sm:items-center sm:pb-4" role="dialog" aria-modal="true" onClick={()=>setDropChoice(null)}>
+          <div className="gk-nav-material gk-drop-panel w-full max-w-sm rounded-[2rem] p-5" onClick={(e)=>e.stopPropagation()}>
+            <div className="flex items-center gap-3.5 px-1">
+              {dropChoice.kind==="song"&&getSong(dropChoice.slug)&&<img src={songPoster(getSong(dropChoice.slug)!)} alt="" className="h-14 w-14 shrink-0 rounded-2xl object-cover" draggable={false}/>}
+              {dropChoice.kind==="artist"&&<span className="gk-drop-ic !h-14 !w-14"><Library className="h-6 w-6"/></span>}
+              <div className="min-w-0 flex-1">
+                <h2 className="truncate text-[17px] font-black leading-6">{dropChoice.kind==="song"
+                  ? (enNames?homeEn(getSong(dropChoice.slug)||{title:dropChoice.slug,artist:""} as SongMeta).title:(getSong(dropChoice.slug)?.title||dropChoice.slug))
+                  : (enNames?homeArtistEn(dropChoice.name):dropChoice.name)}</h2>
+                <p className="truncate text-[13px] font-bold text-muted-foreground">{dropChoice.kind==="song"
+                  ? tx(enNames,`از ${getSong(dropChoice.slug)?.artist||""} — کجا بره؟`,`by ${getSong(dropChoice.slug)?homeEn(getSong(dropChoice.slug)!).artist:""} — add to…`)
+                  : tx(enNames,"خواننده رو دنبال کنی؟","Follow this artist?")}</p>
+              </div>
+              <button type="button" aria-label={tx(enNames,"بستن","Close")} onClick={()=>setDropChoice(null)} className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-muted-foreground transition hover:bg-foreground/[0.07] hover:text-foreground"><X className="h-5 w-5"/></button>
             </div>
-            <div className="mt-4 space-y-2">
-              <button type="button" className="flex w-full items-center gap-3 rounded-full px-4 py-3 text-start font-bold ring-1 ring-primary/50 transition hover:bg-primary/10"
+            <div className="mt-3">
+              <button type="button" className="gk-drop-row"
                 onClick={()=>{if(dropChoice.kind==="song")dropSong(dropChoice.slug);else dropArtist(dropChoice.name);setDropChoice(null);}}>
-                <Heart className="h-5 w-5 fill-primary text-primary"/>
-                {dropChoice.kind==="song"?tx(enNames,"پسندیده‌ها (Favorite)","Favorites"):tx(enNames,"دنبال کردن خواننده","Follow artist")}
+                <span className="gk-drop-ic"><Heart className="h-5 w-5 fill-primary"/></span>
+                <span className="flex-1">{dropChoice.kind==="song"?tx(enNames,"پسندیده‌ها","Favorites"):tx(enNames,"دنبال کردن خواننده","Follow artist")}</span>
+                <span className="text-xs font-black text-primary">Add</span>
               </button>
               {dropChoice.kind==="song"&&folders.map(f=>(
-                <button key={f.id} type="button" className="flex w-full items-center gap-3 rounded-full px-4 py-3 text-start font-bold ring-1 ring-foreground/15 transition hover:ring-primary/50"
+                <button key={f.id} type="button" className="gk-drop-row"
                   onClick={()=>{dropSong(dropChoice.slug,f.id);setDropChoice(null);}}>
-                  <ListMusic className="h-5 w-5 text-primary"/>{f.name}
-                  <span className="ms-auto text-xs text-muted-foreground">{f.songs.length}</span>
+                  <span className="gk-drop-ic"><ListMusic className="h-5 w-5"/></span>
+                  <span className="min-w-0 flex-1 truncate">{f.name}</span>
+                  <span className="text-xs font-bold text-muted-foreground">{f.songs.length}</span>
                 </button>
               ))}
               {dropChoice.kind==="song"&&(
-                <form className="flex items-center gap-2 pt-1" onSubmit={(e)=>{e.preventDefault();const name=dropFolderName.trim();if(!name)return;const f=createFolder(name);dropSong(dropChoice.slug,f.id);setDropChoice(null);}}>
-                  <input value={dropFolderName} onChange={(e)=>setDropFolderName(e.target.value)} placeholder={tx(enNames,"اسم فولدر جدید","New folder name")}
-                    className="min-w-0 flex-1 rounded-full bg-foreground/[0.06] px-4 py-3 font-bold outline-none ring-1 ring-foreground/15 focus:ring-primary/60"/>
-                  <button type="submit" disabled={!dropFolderName.trim()} className="gk-btn gk-btn-red shrink-0 px-5 py-3 text-sm font-black disabled:opacity-40">{tx(enNames,"بساز","Create")}</button>
+                <form className="gk-drop-sep flex items-center gap-2.5 px-1.5 pb-1 pt-3.5" onSubmit={(e)=>{e.preventDefault();const name=dropFolderName.trim();if(!name)return;const f=createFolder(name);dropSong(dropChoice.slug,f.id);setDropChoice(null);}}>
+                  <input value={dropFolderName} onChange={(e)=>setDropFolderName(e.target.value)} placeholder={tx(enNames,"فولدر جدید…","New folder…")}
+                    className="min-w-0 flex-1 rounded-full bg-foreground/[0.06] px-4 py-2.5 font-bold outline-none placeholder:text-muted-foreground/70 focus:bg-foreground/[0.09]"/>
+                  <button type="submit" disabled={!dropFolderName.trim()} className="shrink-0 rounded-full bg-primary px-5 py-2.5 text-sm font-black text-white transition hover:brightness-110 disabled:opacity-35">{tx(enNames,"بساز","Create")}</button>
                 </form>
               )}
-              {dropChoice.kind==="artist"&&<p className="px-1 pt-1 text-sm text-muted-foreground">{tx(enNames,"فولدرها برای آهنگ‌هان؛ خواننده با دنبال کردن میاد تو کتابخونه‌ت.","Folders hold songs; following puts the artist in your library.")}</p>}
+              {dropChoice.kind==="artist"&&<p className="px-1.5 pb-1 pt-3 text-[13px] font-bold leading-6 text-muted-foreground">{tx(enNames,"فولدرها برای آهنگ‌هان؛ خواننده با دنبال کردن میاد تو کتابخونه‌ت.","Folders hold songs; following puts the artist in your library.")}</p>}
             </div>
           </div>
         </div>
@@ -1725,7 +1734,7 @@ export default function Home() {
             }
             return (
             <a key={label} href={href} {...(href==="/library/"?{"data-gk-library-drop":""}:{})} onDragOver={href==="/library/"?(e)=>{if(isGkDrag(e)){e.preventDefault();e.currentTarget.classList.add("gk-drop-over");}}:undefined} onDragLeave={href==="/library/"?(e)=>e.currentTarget.classList.remove("gk-drop-over"):undefined} onDrop={href==="/library/"?(e)=>{e.preventDefault();e.currentTarget.classList.remove("gk-drop-over");const p=getGkDrag(e);if(p){setDropFolderName("");setDropChoice(p);}}:undefined} onClick={onTabClick(href==="./"?"home":href==="/search/"?"search":href==="/tuner/"?"tuner":"library")} aria-current={active?"page":undefined} className={cn("flex h-[56px] flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] leading-none tracking-tight transition-all duration-300 active:scale-[.96]",active?"font-black text-primary":"font-bold text-muted-foreground/85")}>
-              <Icon className={cn("h-[21px] w-[21px] transition-transform duration-300",active&&"-translate-y-px")} strokeWidth={active?2.4:1.9} />{enNames?labelEn:label}
+              <span className="flex items-center justify-center"><Icon className={cn("h-[21px] w-[21px] transition-transform duration-300",active&&"-translate-y-px")} strokeWidth={active?2.4:1.9} />{href==="/library/"&&<span className="gk-drop-add" aria-hidden>Add</span>}</span>{enNames?labelEn:label}
             </a>
             );
           })}

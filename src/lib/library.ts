@@ -135,46 +135,84 @@ export function getGkDrag(e: React.DragEvent): GkDragPayload | null {
 export const isGkDrag = (e: React.DragEvent) => e.dataTransfer.types.includes(GK_DRAG);
 
 /* ── موبایل: درگ لمسی با نگه‌داشتن (HTML5 drag روی تاچ کار نمی‌کند) ──
-   Long-press (380ms, حرکت کم) روی هر عنصر data-gk-drag درگ را شروع
-   می‌کند؛ اسکرول عادی دست‌نخورده می‌ماند. مقصد: آیتم Library نوبار
-   پایین [data-gk-library-drop] که حین درگ روشن می‌شود. */
+   Long-press روی هر عنصر data-gk-drag درگ را شروع می‌کند؛ اسکرول عادی
+   دست‌نخورده می‌ماند. مقصد: آیتم Library نوبار پایین
+   [data-gk-library-drop] که حین درگ قرمز می‌شود و کنارش «Add» می‌آید.
+
+   gk-v172 root cause (Mohammad: «خیلی اوقات لایبری روشن نمیشه»): the
+   cards are draggable=true for desktop HTML5 drag, and on Android a
+   long-press/move on them starts the browser's NATIVE drag (or the
+   long-press callout/context menu), which fires pointercancel — our
+   cancel handler then cleaned up and removed the highlight before it
+   was ever seen. A small finger drift (>10px) during the 380ms wait
+   also aborted the press, so a natural grab often never started.
+   Fixes: native draggable is disabled on the pressed element and its
+   draggable ancestors for the duration of the touch, context menu /
+   callout are suppressed, the press is 300ms with 18px drift room,
+   and the ready state is re-asserted on the drop element itself on
+   every move (not only via a body class a re-render could strand). */
 export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
   let timer:ReturnType<typeof setTimeout>|null=null;
-  let start:{x:number;y:number;el:HTMLElement;payload:GkDragPayload;id:number}|null=null;
+  let start:{x:number;y:number;el:HTMLElement;payload:GkDragPayload;id:number;t:number}|null=null;
   let ghost:HTMLElement|null=null, dragging=false, over=false;
+  let disabled:HTMLElement[]=[];
+  let cancelTimer:ReturnType<typeof setTimeout>|null=null;
   const dropEl=()=>document.querySelector<HTMLElement>("[data-gk-library-drop]");
   const setOver=(v:boolean)=>{over=v;dropEl()?.classList.toggle("gk-drop-over",v);};
-  const cleanup=()=>{if(timer)clearTimeout(timer);timer=null;ghost?.remove();ghost=null;
-    document.body.classList.remove("gk-dragging","gk-touch-dragging");setOver(false);dragging=false;start=null;};
+  const setReady=(v:boolean)=>{document.body.classList.toggle("gk-dragging",v);
+    document.body.classList.toggle("gk-touch-dragging",v);
+    dropEl()?.classList.toggle("gk-drop-ready",v);};
+  const restoreDraggable=()=>{disabled.forEach(el=>{el.draggable=true;});disabled=[];};
+  const cleanup=()=>{if(timer)clearTimeout(timer);timer=null;if(cancelTimer)clearTimeout(cancelTimer);cancelTimer=null;ghost?.remove();ghost=null;
+    setReady(false);setOver(false);dragging=false;start=null;restoreDraggable();};
   const place=(x:number,y:number)=>{if(ghost)ghost.style.transform=`translate(${x-28}px,${y-28}px)`;};
   const checkOver=(x:number,y:number)=>{const el=dropEl();if(!el){setOver(false);return;}
-    const r=el.getBoundingClientRect(),pad=18;
+    const r=el.getBoundingClientRect(),pad=22;
     setOver(x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad);};
+  const begin=()=>{
+    if(!start||dragging)return;dragging=true;
+    const {el,payload}=start;
+    try{navigator.vibrate?.(12);}catch{}
+    setReady(true);
+    ghost=document.createElement("div");
+    ghost.className=`gk-drag-ghost ${payload.kind==="artist"?"gk-drag-artist":"gk-drag-song"}`;
+    const img=el.querySelector("img")||el.closest("[data-gk-drag]")?.querySelector("img");
+    if(img){const gi=document.createElement("img");gi.src=(img as HTMLImageElement).src;gi.alt="";gi.draggable=false;ghost.appendChild(gi);}
+    const span=document.createElement("span"),strong=document.createElement("strong");
+    strong.textContent=(payload.kind==="artist"?payload.name:(el.querySelector("h3")?.textContent?.trim()||el.textContent?.trim()||payload.slug)).slice(0,32);
+    span.appendChild(strong);ghost.appendChild(span);document.body.appendChild(ghost);
+    place(start.x,start.y);checkOver(start.x,start.y);
+  };
   const down=(e:PointerEvent)=>{
-    if(e.pointerType==="mouse"||dragging)return;
+    if(e.pointerType==="mouse"||dragging||start)return;
     const el=(e.target as HTMLElement).closest<HTMLElement>("[data-gk-drag]");
     if(!el)return;
     let payload:GkDragPayload;try{payload=JSON.parse(el.dataset.gkDrag||"");}catch{return;}
     if(!payload?.kind)return;
-    start={x:e.clientX,y:e.clientY,el,payload,id:e.pointerId};
-    timer=setTimeout(()=>{
-      if(!start)return;dragging=true;
-      try{navigator.vibrate?.(12);}catch{}
-      document.body.classList.add("gk-dragging","gk-touch-dragging");
-      ghost=document.createElement("div");
-      ghost.className=`gk-drag-ghost ${payload.kind==="artist"?"gk-drag-artist":"gk-drag-song"}`;
-      const img=el.querySelector("img");
-      if(img){const gi=document.createElement("img");gi.src=(img as HTMLImageElement).src;gi.alt="";gi.draggable=false;ghost.appendChild(gi);}
-      const span=document.createElement("span"),strong=document.createElement("strong");
-      strong.textContent=(payload.kind==="artist"?payload.name:(el.querySelector("h3")?.textContent?.trim()||el.textContent?.trim()||payload.slug)).slice(0,32);
-      span.appendChild(strong);ghost.appendChild(span);document.body.appendChild(ghost);
-      place(start.x,start.y);checkOver(start.x,start.y);
-    },380);
+    start={x:e.clientX,y:e.clientY,el,payload,id:e.pointerId,t:Date.now()};
+    /* kill native HTML5 drag + callout for this touch (see above) */
+    disabled=[];
+    for(let n:HTMLElement|null=el;n&&n!==document.body;n=n.parentElement){
+      if(n.draggable){n.draggable=false;disabled.push(n);}
+    }
+    timer=setTimeout(begin,300);
   };
   const move=(e:PointerEvent)=>{
     if(!start||e.pointerId!==start.id)return;
-    if(!dragging){if(Math.hypot(e.clientX-start.x,e.clientY-start.y)>10)cleanup();return;}
-    e.preventDefault();place(e.clientX,e.clientY);checkOver(e.clientX,e.clientY);
+    if(!dragging){
+      const dx=e.clientX-start.x,dy=e.clientY-start.y;
+      /* held a beat and now pulling down toward the nav: that is a
+         grab, not a scroll — start now instead of aborting */
+      if(Date.now()-start.t>170&&dy>14&&dy>Math.abs(dx)*1.2){begin();}
+      else if(Math.hypot(dx,dy)>18){cleanup();return;}
+      else return;
+    }
+    e.preventDefault();
+    if(cancelTimer){clearTimeout(cancelTimer);cancelTimer=null;}
+    /* re-assert every move: highlight must survive any re-render */
+    if(!document.body.classList.contains("gk-dragging"))setReady(true);
+    dropEl()?.classList.add("gk-drop-ready");
+    place(e.clientX,e.clientY);checkOver(e.clientX,e.clientY);
   };
   const up=(e:PointerEvent)=>{
     if(!start||e.pointerId!==start.id)return;
@@ -184,17 +222,32 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
       document.addEventListener("click",sup,true);setTimeout(()=>document.removeEventListener("click",sup,true),350);
       if(hit)onDrop(payload);}
   };
-  const cancel=()=>cleanup();
+  const cancel=(e:PointerEvent)=>{
+    if(!start||e.pointerId!==start.id)return;
+    /* pointercancel after the drag has begun is the browser trying to
+       take the gesture (scroll/native drag); the finger is still down,
+       so keep dragging — pointerup will finish it. Only a cancel
+       during the press wait aborts. */
+    if(!dragging){cleanup();return;}
+    if(cancelTimer)clearTimeout(cancelTimer);
+    cancelTimer=setTimeout(()=>{if(dragging)cleanup();},700);
+  };
   const blockScroll=(e:TouchEvent)=>{if(dragging)e.preventDefault();};
+  const blockMenu=(e:Event)=>{if(start&&(e.target as HTMLElement).closest?.("[data-gk-drag]"))e.preventDefault();};
+  const blockNativeDrag=(e:Event)=>{if(start)e.preventDefault();};
   document.addEventListener("pointerdown",down,true);
   document.addEventListener("pointermove",move,{capture:true,passive:false});
   document.addEventListener("pointerup",up,true);
   document.addEventListener("pointercancel",cancel,true);
   document.addEventListener("touchmove",blockScroll,{passive:false});
+  document.addEventListener("contextmenu",blockMenu,true);
+  document.addEventListener("dragstart",blockNativeDrag,true);
   return ()=>{cleanup();
     document.removeEventListener("pointerdown",down,true);
     document.removeEventListener("pointermove",move,true);
     document.removeEventListener("pointerup",up,true);
     document.removeEventListener("pointercancel",cancel,true);
-    document.removeEventListener("touchmove",blockScroll);};
+    document.removeEventListener("touchmove",blockScroll);
+    document.removeEventListener("contextmenu",blockMenu,true);
+    document.removeEventListener("dragstart",blockNativeDrag,true);};
 }

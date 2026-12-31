@@ -756,8 +756,25 @@ html[data-gk-app="1"] footer{display:none}
 /* gk-v169 perf: skip rendering below-fold home sections until near viewport */
 .gk-cv{content-visibility:auto;contain-intrinsic-size:auto 720px}
 
-/* gk-v171 mobile drag-to-library: Library nav item lights up as the
-   drop target while a song/artist is being dragged (touch or HTML5). */
-body.gk-dragging [data-gk-library-drop]{color:var(--primary)!important;box-shadow:inset 0 0 0 1.5px color-mix(in oklab,var(--primary) 65%,transparent),0 0 22px color-mix(in oklab,var(--primary) 45%,transparent);background:color-mix(in oklab,var(--primary) 14%,transparent)}
-body.gk-dragging [data-gk-library-drop] svg{transform:translateY(-2px) scale(1.18)}
-[data-gk-library-drop].gk-drop-over{transform:scale(1.1);background:color-mix(in oklab,var(--primary) 30%,transparent)!important;box-shadow:inset 0 0 0 2px var(--primary),0 0 34px color-mix(in oklab,var(--primary) 70%,transparent)!important}
+/* gk-v172 mobile drag-to-library (Mohammad 2026-12-31): NO border/glow
+   highlight. While dragging, the Library icon itself turns red and a
+   red «Add» appears beside it; over the target both grow a touch.
+   The Add label lives in the nav item at zero width, so the pill's
+   curve and the other items never move. */
+[data-gk-drag]{-webkit-touch-callout:none}
+[data-gk-library-drop] .gk-drop-add{display:inline-block;max-width:0;opacity:0;overflow:hidden;white-space:nowrap;color:var(--primary);font-size:11.5px;font-weight:900;letter-spacing:.02em;line-height:1;transition:max-width .28s cubic-bezier(.2,.8,.2,1),opacity .2s ease,margin .28s cubic-bezier(.2,.8,.2,1)}
+body.gk-dragging [data-gk-library-drop],[data-gk-library-drop].gk-drop-ready{color:var(--primary)!important}
+body.gk-dragging [data-gk-library-drop] svg,[data-gk-library-drop].gk-drop-ready svg{color:var(--primary);transform:scale(1.14)}
+body.gk-dragging [data-gk-library-drop] .gk-drop-add,[data-gk-library-drop].gk-drop-ready .gk-drop-add{max-width:2.4em;opacity:1;margin-inline-start:5px}
+[data-gk-library-drop].gk-drop-over svg{transform:scale(1.3)}
+[data-gk-library-drop].gk-drop-over .gk-drop-add{font-size:13px}
+/* drop popup: exactly the bottom-nav box — same matte glass material
+   (.gk-nav-material), same pill language, no rings/double borders.
+   Options are quiet rows separated by hairlines inside the one box. */
+.gk-drop-panel{animation:gk-drop-in .34s cubic-bezier(.2,.8,.2,1) both}
+@keyframes gk-drop-in{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.gk-drop-panel{animation:none}}
+.gk-drop-row{display:flex;width:100%;align-items:center;gap:12px;padding:13px 6px;text-align:start;font-weight:800;transition:background .18s ease;border-radius:18px}
+.gk-drop-row:hover,.gk-drop-row:active{background:color-mix(in oklab,var(--foreground) 6%,transparent)}
+.gk-drop-row+.gk-drop-row,.gk-drop-sep{border-top:1px solid color-mix(in oklab,var(--foreground) 9%,transparent)}
+.gk-drop-ic{display:flex;height:38px;width:38px;flex-shrink:0;align-items:center;justify-content:center;border-radius:999px;background:color-mix(in oklab,var(--primary) 13%,transparent);color:var(--primary)}
