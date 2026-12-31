@@ -385,6 +385,20 @@ export default function Home() {
       .then(reveal, reveal);
     return () => { live = false; clearTimeout(ceiling); };
   }, []);
+  /* gk-v170 perf: below-hero home sections (liked shelf, archive grid,
+     artists, ad, footer) mount at idle, not in the first render long
+     task. Placeholder reserves height so no CLS; content/features same. */
+  const [belowReady, setBelowReady] = useState(false);
+  useEffect(() => {
+    if (!mounted || view || belowReady) return;
+    let idle = 0;
+    const go = () => setBelowReady(true);
+    const timer = setTimeout(go, 900);
+    if ("requestIdleCallback" in window) idle = window.requestIdleCallback(go, { timeout: 900 });
+    const onScroll = () => { if (window.scrollY > 240) go(); };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => { clearTimeout(timer); if (idle) window.cancelIdleCallback(idle); window.removeEventListener("scroll", onScroll); };
+  }, [mounted, view, belowReady]);
   const [, setCatalogTick] = useState(0);
   useEffect(() => {
     const loadCatalog = () => {
@@ -1152,7 +1166,7 @@ export default function Home() {
       <MiniPlayer currentSlug={view?.startsWith("song:") ? view.slice(5) : null} />
 
       <main id="main" tabIndex={-1} className="flex flex-1 flex-col pb-16 outline-none lg:pb-0">
-        {(!mounted || !fontsReady) && fontGateSkeleton}{mounted && !view && (<section className="sr-only" aria-label="درباره گیتارکینگ"><h1>گیتارکینگ — آکورد گیتار آهنگ‌های فارسی</h1><p>گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی است؛ برای هر آهنگ متن ترانه و آکوردها روی کلمه‌ی درست نوشته شده تا هنگام نواختن و خواندن، جای تغییر آکورد را دقیق ببینی. آکورد هر آهنگ را می‌توانی با تغییر گام به کلید دلخواه ببری، با پخش همزمان آهنگ دنبال کنی و برگه‌ی آکورد را برای چاپ یا تمرین ذخیره کنی. در آرشیو گیتارکینگ آکورد صدها آهنگ پاپ و سنتی فارسی از خواننده‌های گوناگون هست و تازه‌ترین آکوردها هر هفته اضافه می‌شوند. اگر دنبال آکورد یک آهنگ خاص هستی، اسم آهنگ یا خواننده را جستجو کن؛ اسم‌ها را فارسی، انگلیسی یا فینگلیش هم می‌توانی بنویسی. صفحه‌ی هر خواننده همه‌ی آکوردهای او را یکجا نشان می‌دهد و با دنبال کردنش از آکوردهای تازه‌اش جا نمی‌مانی. گیتارکینگ آپلودر فایل صوتی نیست و برای استفاده از آکوردها نیازی به فرستادن فایل نداری؛ همه‌ی آکوردها آماده، رایگان و بدون ثبت‌نام در دسترس‌اند. برای کوک کردن گیتار هم تیونر آنلاین گیتارکینگ هست تا پیش از نواختن، سیم‌ها را دقیق کوک کنی.</p><h2>آکورد یک آهنگ را چطور پیدا کنم؟</h2><p>اسم آهنگ یا خواننده را در جستجوی گیتارکینگ بنویس؛ فارسی، انگلیسی و فینگلیش هر سه کار می‌کنند. صفحه‌ی هر خواننده هم همه‌ی آکوردهای او را یکجا دارد.</p><h2>تغییر گام (ترنسپوز) چطور کار می‌کند؟</h2><p>در صفحه‌ی هر آهنگ با دکمه‌های تغییر گام، همه‌ی آکوردها را نیم‌پرده به نیم‌پرده بالا یا پایین ببر تا با صدایت جور شود؛ یک قدم یعنی یک نیم‌پرده، یعنی یک فرت.</p><h2>گیتارم را چطور کوک کنم؟</h2><p>تیونر آنلاین گیتارکینگ با میکروفون گوشی یا کامپیوتر هر شش سیم را دقیق کوک می‌کند؛ پیش از نواختن هر آهنگ اول کوک کن.</p><h2>استفاده از گیتارکینگ رایگان است؟</h2><p>بله، همه‌ی آکوردها رایگان و بدون ثبت‌نام در دسترس‌اند و برگه‌ی آکورد هر آهنگ را می‌توانی برای چاپ و تمرین ذخیره کنی.</p><p>آخرین به‌روزرسانی: <time dateTime="2026-12-25">۴ دی ۱۴۰۵</time></p><nav><a href="/chords/">همه‌ی آکوردها</a><a href="/tuner/">کوک گیتار</a><a href="/about/" onClick={spa("/about/")}>درباره‌ی گیتارکینگ</a><a href="/contact/" onClick={spa("/contact/")}>تماس با ما</a><a href="/privacy/" onClick={spa("/privacy/")}>حریم خصوصی</a><a href="https://t.me/gitarking_ir">کانال تلگرام گیتارکینگ</a></nav></section>)}
+        {(!mounted || (!fontsReady && (view || phase !== "idle"))) && fontGateSkeleton}{mounted && !view && (<section className="sr-only" aria-label="درباره گیتارکینگ"><h1>گیتارکینگ — آکورد گیتار آهنگ‌های فارسی</h1><p>گیتارکینگ آرشیو آماده‌ی آکورد گیتار آهنگ‌های فارسی است؛ برای هر آهنگ متن ترانه و آکوردها روی کلمه‌ی درست نوشته شده تا هنگام نواختن و خواندن، جای تغییر آکورد را دقیق ببینی. آکورد هر آهنگ را می‌توانی با تغییر گام به کلید دلخواه ببری، با پخش همزمان آهنگ دنبال کنی و برگه‌ی آکورد را برای چاپ یا تمرین ذخیره کنی. در آرشیو گیتارکینگ آکورد صدها آهنگ پاپ و سنتی فارسی از خواننده‌های گوناگون هست و تازه‌ترین آکوردها هر هفته اضافه می‌شوند. اگر دنبال آکورد یک آهنگ خاص هستی، اسم آهنگ یا خواننده را جستجو کن؛ اسم‌ها را فارسی، انگلیسی یا فینگلیش هم می‌توانی بنویسی. صفحه‌ی هر خواننده همه‌ی آکوردهای او را یکجا نشان می‌دهد و با دنبال کردنش از آکوردهای تازه‌اش جا نمی‌مانی. گیتارکینگ آپلودر فایل صوتی نیست و برای استفاده از آکوردها نیازی به فرستادن فایل نداری؛ همه‌ی آکوردها آماده، رایگان و بدون ثبت‌نام در دسترس‌اند. برای کوک کردن گیتار هم تیونر آنلاین گیتارکینگ هست تا پیش از نواختن، سیم‌ها را دقیق کوک کنی.</p><h2>آکورد یک آهنگ را چطور پیدا کنم؟</h2><p>اسم آهنگ یا خواننده را در جستجوی گیتارکینگ بنویس؛ فارسی، انگلیسی و فینگلیش هر سه کار می‌کنند. صفحه‌ی هر خواننده هم همه‌ی آکوردهای او را یکجا دارد.</p><h2>تغییر گام (ترنسپوز) چطور کار می‌کند؟</h2><p>در صفحه‌ی هر آهنگ با دکمه‌های تغییر گام، همه‌ی آکوردها را نیم‌پرده به نیم‌پرده بالا یا پایین ببر تا با صدایت جور شود؛ یک قدم یعنی یک نیم‌پرده، یعنی یک فرت.</p><h2>گیتارم را چطور کوک کنم؟</h2><p>تیونر آنلاین گیتارکینگ با میکروفون گوشی یا کامپیوتر هر شش سیم را دقیق کوک می‌کند؛ پیش از نواختن هر آهنگ اول کوک کن.</p><h2>استفاده از گیتارکینگ رایگان است؟</h2><p>بله، همه‌ی آکوردها رایگان و بدون ثبت‌نام در دسترس‌اند و برگه‌ی آکورد هر آهنگ را می‌توانی برای چاپ و تمرین ذخیره کنی.</p><p>آخرین به‌روزرسانی: <time dateTime="2026-12-25">۴ دی ۱۴۰۵</time></p><nav><a href="/chords/">همه‌ی آکوردها</a><a href="/tuner/">کوک گیتار</a><a href="/about/" onClick={spa("/about/")}>درباره‌ی گیتارکینگ</a><a href="/contact/" onClick={spa("/contact/")}>تماس با ما</a><a href="/privacy/" onClick={spa("/privacy/")}>حریم خصوصی</a><a href="https://t.me/gitarking_ir">کانال تلگرام گیتارکینگ</a></nav></section>)}
         {/* ── analyzer states (replace page content) ── */}
         {fontsReady && (phase === "uploading" || phase === "analyzing") && (
           <div className="py-14">
@@ -1362,7 +1376,7 @@ export default function Home() {
         )}
 
         {/* ── home ── */}
-        {mounted && fontsReady && phase === "idle" && !view && (
+        {mounted && phase === "idle" && !view && (
           <>
             {/* main: featured chord leads, then continue where you left off */}
             <section id="top" className="gk-hero relative -mt-16 overflow-hidden">
@@ -1414,6 +1428,7 @@ export default function Home() {
                 </div>
               </div>);})()}
             </section>
+            {belowReady ? (<>
                         {/* every liked song, newest like first — never hide one just because
                             it also sits in Continue or is this week's featured song,
                             or a fresh heart tap looks like it saved nowhere */}
@@ -1540,6 +1555,7 @@ export default function Home() {
                 </div>
               </div>
             </footer>
+            </>) : (<div id="archive" aria-hidden className="mx-auto w-full max-w-6xl px-4" style={{minHeight:1800}} />)}
           </>
         )}
       </main>

@@ -159,13 +159,7 @@ export default function RootLayout({
             the skeleton gate in page.tsx then waits for the font
             files themselves via document.fonts. display=swap (not
             swap) so text never paints in a fallback then swaps. */}
-        <link
-          rel="preload"
-          as="font"
-          type="font/woff2"
-          crossOrigin="anonymous"
-          href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2"
-        />
+        {/* gk-v170 perf: preload only Vazirmatn Black (900, hero); Regular swaps in. */}
         {/* gk-v167 perf: Black is waited on by the font gate and used
             by the hero/headings, but was only discovered after JS ran;
             preload it with Regular/Bold so the gate lifts sooner. */}
