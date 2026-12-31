@@ -166,13 +166,6 @@ export default function RootLayout({
           crossOrigin="anonymous"
           href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2"
         />
-        <link
-          rel="preload"
-          as="font"
-          type="font/woff2"
-          crossOrigin="anonymous"
-          href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Bold.woff2"
-        />
         {/* gk-v167 perf: Black is waited on by the font gate and used
             by the hero/headings, but was only discovered after JS ran;
             preload it with Regular/Bold so the gate lifts sooner. */}
@@ -197,7 +190,7 @@ export default function RootLayout({
           as="style"
           href="https://fonts.googleapis.com/css2?family=Gulzar&family=Cinzel:wght@700;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap"
         />
-        <script dangerouslySetInnerHTML={{ __html: "(function(){var l=document.getElementById('gk-decor-fonts');if(!l)return;var swap=function(){l.rel='stylesheet'};l.addEventListener('load',swap,{once:true});if(l.sheet)swap()})()" }} />
+        <script dangerouslySetInnerHTML={{ __html: "(function(){var l=document.getElementById('gk-decor-fonts');if(!l)return;var swap=function(){l.rel='stylesheet'};var idle=function(){if(window.requestIdleCallback)requestIdleCallback(swap,{timeout:2500});else setTimeout(swap,800)};if(document.readyState==='complete')idle();else addEventListener('load',idle,{once:true})})()" }} />
         <noscript>
           <link
             rel="stylesheet"

@@ -752,3 +752,6 @@ img[src*="artists/"],img[src*="posters/"]{animation-iteration-count:3}
    its link columns below the artists — the app has its own nav/More */
 html[data-gk-app="1"] footer{display:none}
 @media (display-mode:standalone){footer{display:none}}
+
+/* gk-v169 perf: skip rendering below-fold home sections until near viewport */
+.gk-cv{content-visibility:auto;contain-intrinsic-size:auto 720px}

@@ -373,7 +373,7 @@ export default function Home() {
        requests): other weights/families load on demand via swap. */
     /* gk-v168: gate only on Vazirmatn (body/hero). Gulzar/Cinzel are
        decorative; they swap in when ready instead of holding LCP. */
-    const specs: Array<[string, string]> = [400, 700, 900].map(
+    const specs: Array<[string, string]> = [400, 900].map(
       (w): [string, string] => [`${w} 16px Vazirmatn`, fa]
     );
     void en;
@@ -1419,7 +1419,7 @@ export default function Home() {
                             or a fresh heart tap looks like it saved nowhere */}
                         {likes.length>0&&<Shelf title={tx(enNames,"پسندیده‌های تو","Your liked songs")} songs={likes.map(getSong).filter((x):x is SongMeta=>!!x)} likes={likes} onLike={toggleLike} onOpen={openSong} onOpenArtist={openArtist} onMore={()=>openLibrary("پسندیده‌ها-detail")}/> }
             {/* archive */}
-            <section id="archive" className="mx-auto w-full max-w-6xl px-4 pt-16">
+            <section id="archive" className="gk-cv mx-auto w-full max-w-6xl px-4 pt-16">
               <div className="rv">
                 <div className="flex items-end justify-between gap-4 flex-wrap">
                   <div>
@@ -1470,8 +1470,8 @@ export default function Home() {
               </div>
             </section>
 
-            <section className="mx-auto w-full max-w-6xl px-4 pt-16"><h2 className="font-fantasy text-4xl">{tx(enNames,"خواننده‌ها","Artists")}</h2>
-              <div className="gk-shelf -mx-4 mt-2 flex items-start gap-5 overflow-x-auto px-4 pb-2 pt-2">{ARTISTS_BY_COUNT.slice(0,30).map((g,i)=>(
+            <section className="gk-cv mx-auto w-full max-w-6xl px-4 pt-16"><h2 className="font-fantasy text-4xl">{tx(enNames,"خواننده‌ها","Artists")}</h2>
+              <div className="gk-shelf -mx-4 mt-2 flex items-start gap-5 overflow-x-auto px-4 pb-2 pt-2">{ARTISTS_BY_COUNT.slice(0,20).map((g,i)=>(
                 <ArtistOrb key={g.name} name={g.name} count={g.songs.length} poster={songPoster(g.songs[0])} big={i<3} onOpen={()=>openArtist(g.name)}/>))}</div>
             </section>
             <Ornament />
@@ -1479,7 +1479,7 @@ export default function Home() {
             <YektanetAd id="pos-article-display-125062" className="mx-auto w-full max-w-6xl px-4" />
 
             {/* footer */}
-            <footer className="mt-20 border-t bg-secondary/50 text-foreground">
+            <footer className="gk-cv mt-20 border-t bg-secondary/50 text-foreground">
               <div className="max-w-6xl mx-auto px-4 py-10 grid sm:grid-cols-3 gap-8 text-sm">
                 <div>
                   <span className="flex items-center gap-2.5">
