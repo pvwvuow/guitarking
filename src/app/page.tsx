@@ -54,8 +54,8 @@ import { setPlayerDockMode, usePlayerDockMode } from "@/lib/player-dock";
 import { usePlayerHasSong, usePlayerLongPaused } from "@/lib/player-store";
 import { artistProfile, songPoster } from "@/lib/artists";
 import {
-  loadFolders, saveFolders, loadFollowedArtists, saveFollowedArtists, newFolderId, setGkDrag,
-  type GkFolder,
+  loadFolders, saveFolders, loadFollowedArtists, saveFollowedArtists, newFolderId, setGkDrag, getGkDrag, isGkDrag, installGkTouchDrag,
+  type GkFolder, type GkDragPayload,
 } from "@/lib/library";
 import { groupByArtist } from "@/lib/artist-groups";
 import { artistsOfSong, primaryArtist } from "@/lib/artist-credits";
@@ -559,6 +559,13 @@ export default function Home() {
       ? tx(enNames,`${name} از کتابخانه‌ت حذف شد`,`${homeArtistEn(name)} removed from your library`)
       : tx(enNames,`${name} به کتابخانه‌ت اضافه شد ✓`,`${homeArtistEn(name)} added to your library ✓`));
   },[followedArtists,toggleArtist,showToast,enNames]);
+  /* gk-v171 mobile drag-to-library (Mohammad): drop on the bottom-nav
+     Library item opens a chooser — Favorite / folder / new folder.
+     Folders hold songs; an artist drop = follow (favorite), folders
+     are song-only in the data model. */
+  const [dropChoice,setDropChoice]=useState<GkDragPayload|null>(null);
+  const [dropFolderName,setDropFolderName]=useState("");
+  useEffect(()=>installGkTouchDrag((p)=>{setDropFolderName("");setDropChoice(p);}),[]);
   const xhrRef = useRef<XMLHttpRequest | null>(null);
 
   /* dropping a file outside the zone must not open it / lose the app */
@@ -1394,12 +1401,12 @@ export default function Home() {
               <div className="mx-auto max-w-6xl px-4 pb-2 pt-5 sm:pt-8">
                 <p className="text-xs font-black opacity-70">{new Date().getHours()<12?tx(enNames,"صبح بخیر","Good morning"):new Date().getHours()<18?tx(enNames,"ظهر بخیر","Good afternoon"):tx(enNames,"عصر بخیر","Good evening")} · {featuredPick&&!featuredPick.isCurrentWeek?tx(enNames,"تازه‌ترین آهنگ‌ها","Latest songs"):tx(enNames,"آهنگ برتر هفته","This week's top song")}</p>
                 <div className="mt-3 flex items-center gap-4 sm:gap-7">
-                  <a href={songUrl(featured.slug)} draggable onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:featured.slug})} title={tx(enNames,"بکش و بنداز تو کتابخانه","Drag into your library")} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();openSong(featured.slug);}} aria-label={tx(enNames,`آکورد ${featured.title}`,`${homeEn(featured).title} chord(s)`)} className="group relative block w-28 shrink-0 cursor-grab sm:w-44 md:w-52">
+                  <a href={songUrl(featured.slug)} draggable data-gk-drag={JSON.stringify({kind:"song",slug:featured.slug})} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:featured.slug})} title={tx(enNames,"بکش و بنداز تو کتابخانه","Drag into your library")} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();openSong(featured.slug);}} aria-label={tx(enNames,`آکورد ${featured.title}`,`${homeEn(featured).title} chord(s)`)} className="group relative block w-28 shrink-0 cursor-grab sm:w-44 md:w-52">
                     <span aria-hidden className="absolute -inset-x-4 -bottom-5 top-1/3 rounded-full blur-2xl" style={{background:"radial-gradient(60% 60% at 50% 65%, oklch(0.545 0.212 26 / 0.35), transparent 78%)"}}/>
                     <Poster song={featured} eager className="relative aspect-square w-full rounded-2xl object-cover ring-1 ring-foreground/10 transition group-hover:scale-[1.02] sm:rounded-[1.6rem]"/>
                   </a>
                   <div className="min-w-0 flex-1 py-1">
-                    <p className="px-1"><button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(featured.artist)})} onClick={()=>openArtist(featured.artist)} className={(enNames?"font-magazine-artist ":"")+"-my-2 inline-block py-2 text-[11px] font-black uppercase tracking-[0.22em] opacity-75 transition hover:text-primary hover:underline sm:text-xs"}>{enNames?homeEn(featured).artist:featured.artist}</button></p>
+                    <p className="px-1"><button draggable data-gk-drag={JSON.stringify({kind:"artist",name:primaryArtist(featured.artist)})} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(featured.artist)})} onClick={()=>openArtist(featured.artist)} className={(enNames?"font-magazine-artist ":"")+"-my-2 inline-block py-2 text-[11px] font-black uppercase tracking-[0.22em] opacity-75 transition hover:text-primary hover:underline sm:text-xs"}>{enNames?homeEn(featured).artist:featured.artist}</button></p>
                     <h2 className={(enNames?"font-magazine italic ":"")+"px-1 text-start text-[1.55rem] font-black leading-tight sm:text-5xl"}><a href={songUrl(featured.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();openSong(featured.slug);}} className="text-start transition hover:text-primary">{enNames?homeEn(featured).title:featured.title}</a></h2>
                     {featuredPick&&<p className="mt-2 whitespace-nowrap px-1 text-[clamp(9px,2.55vw,11px)] leading-5 opacity-80">{featuredPick.isCurrentWeek?tx(enNames,`محبوب‌ترین آکورد از میان ${featuredPick.poolSize.toLocaleString("fa-IR")} آهنگ منتشرشده‌ی این هفته`,`Most popular of the ${featuredPick.poolSize} songs published this week`):tx(enNames,"از تازه‌ترین آکوردهای منتشرشده در گیتارکینگ","From the latest chords published on GuitarKing")}</p>}
                     <div className="mt-5 grid grid-cols-2 items-stretch gap-2.5 sm:mt-6 sm:flex sm:gap-3">
@@ -1414,13 +1421,13 @@ export default function Home() {
                 <h2 className="text-base font-black">{tx(enNames,"ادامه بده","Continue")}</h2>
                 <div className="mt-2 grid grid-cols-1 gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
                   {uniq.map(song=>(
-                    <div key={song.slug} draggable title={tx(enNames,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})}
+                    <div key={song.slug} draggable title={tx(enNames,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} data-gk-drag={JSON.stringify({kind:"song",slug:song.slug})} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})}
                       className="group flex min-h-14 cursor-grab items-center gap-3 border-b border-foreground/[0.08] px-2 py-2 active:cursor-grabbing">
                       <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();openSong(song.slug);}} aria-label={tx(enNames,`آکورد ${song.title}`,`${homeEn(song).title} chord(s)`)} className="relative shrink-0 cursor-pointer">
                         <Poster song={song} className="h-11 w-11 rounded-lg object-cover"/>
                       </a>
                       <span className="min-w-0 flex-1">
-                        <button draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} onClick={()=>openArtist(song.artist)} className={(enNames?"font-magazine-artist ":"text-xs ")+"-my-1.5 block max-w-full truncate py-1.5 text-start text-[11px] font-bold opacity-85 transition hover:text-primary hover:underline"}>{enNames?homeEn(song).artist:song.artist}</button>
+                        <button draggable data-gk-drag={JSON.stringify({kind:"artist",name:primaryArtist(song.artist)})} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} onClick={()=>openArtist(song.artist)} className={(enNames?"font-magazine-artist ":"text-xs ")+"-my-1.5 block max-w-full truncate py-1.5 text-start text-[11px] font-bold opacity-85 transition hover:text-primary hover:underline"}>{enNames?homeEn(song).artist:song.artist}</button>
                         <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();openSong(song.slug);}} className={(enNames?"font-magazine ":"")+"block max-w-full cursor-pointer truncate text-start text-[17px] font-extrabold transition-colors group-hover:text-primary"}>{enNames?homeEn(song).title:song.title}</a>
                       </span>
                       <span className="chord-latin shrink-0 text-xs font-black text-primary">{song.key}</span>
@@ -1660,6 +1667,41 @@ export default function Home() {
         </div>
       )}
       {offline&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-foreground/[0.08] px-5 py-2.5 text-sm font-bold ring-1 ring-primary/40 backdrop-blur-xl shadow-2xl lg:bottom-8"><span className="h-1.5 w-1.5 rotate-45 bg-primary" aria-hidden />{tx(enNames,"اتصال قطع شد؛ وقتی وصل شدی ادامه بده","Offline — continue when you reconnect")}</div>}
+
+      {dropChoice&&(
+        <div className="fixed inset-0 z-[110] flex items-center justify-center bg-black/45 p-5 backdrop-blur-sm" role="dialog" aria-modal="true" onClick={()=>setDropChoice(null)}>
+          <div className="gk-nav-material w-full max-w-sm rounded-[1.8rem] p-5" onClick={(e)=>e.stopPropagation()}>
+            <div className="flex items-start justify-between gap-3">
+              <h2 className="text-lg font-black">{dropChoice.kind==="song"
+                ? tx(enNames,`«${getSong(dropChoice.slug)?.title||dropChoice.slug}» کجا بره؟`,`Add “${getSong(dropChoice.slug)?homeEn(getSong(dropChoice.slug)!).title:dropChoice.slug}” to…`)
+                : tx(enNames,`${dropChoice.name} رو دنبال کنی؟`,`Follow ${homeArtistEn(dropChoice.name)}?`)}</h2>
+              <button type="button" aria-label={tx(enNames,"بستن","Close")} onClick={()=>setDropChoice(null)} className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full ring-1 ring-foreground/15"><X className="h-5 w-5"/></button>
+            </div>
+            <div className="mt-4 space-y-2">
+              <button type="button" className="flex w-full items-center gap-3 rounded-full px-4 py-3 text-start font-bold ring-1 ring-primary/50 transition hover:bg-primary/10"
+                onClick={()=>{if(dropChoice.kind==="song")dropSong(dropChoice.slug);else dropArtist(dropChoice.name);setDropChoice(null);}}>
+                <Heart className="h-5 w-5 fill-primary text-primary"/>
+                {dropChoice.kind==="song"?tx(enNames,"پسندیده‌ها (Favorite)","Favorites"):tx(enNames,"دنبال کردن خواننده","Follow artist")}
+              </button>
+              {dropChoice.kind==="song"&&folders.map(f=>(
+                <button key={f.id} type="button" className="flex w-full items-center gap-3 rounded-full px-4 py-3 text-start font-bold ring-1 ring-foreground/15 transition hover:ring-primary/50"
+                  onClick={()=>{dropSong(dropChoice.slug,f.id);setDropChoice(null);}}>
+                  <ListMusic className="h-5 w-5 text-primary"/>{f.name}
+                  <span className="ms-auto text-xs text-muted-foreground">{f.songs.length}</span>
+                </button>
+              ))}
+              {dropChoice.kind==="song"&&(
+                <form className="flex items-center gap-2 pt-1" onSubmit={(e)=>{e.preventDefault();const name=dropFolderName.trim();if(!name)return;const f=createFolder(name);dropSong(dropChoice.slug,f.id);setDropChoice(null);}}>
+                  <input value={dropFolderName} onChange={(e)=>setDropFolderName(e.target.value)} placeholder={tx(enNames,"اسم فولدر جدید","New folder name")}
+                    className="min-w-0 flex-1 rounded-full bg-foreground/[0.06] px-4 py-3 font-bold outline-none ring-1 ring-foreground/15 focus:ring-primary/60"/>
+                  <button type="submit" disabled={!dropFolderName.trim()} className="gk-btn gk-btn-red shrink-0 px-5 py-3 text-sm font-black disabled:opacity-40">{tx(enNames,"بساز","Create")}</button>
+                </form>
+              )}
+              {dropChoice.kind==="artist"&&<p className="px-1 pt-1 text-sm text-muted-foreground">{tx(enNames,"فولدرها برای آهنگ‌هان؛ خواننده با دنبال کردن میاد تو کتابخونه‌ت.","Folders hold songs; following puts the artist in your library.")}</p>}
+            </div>
+          </div>
+        </div>
+      )}
       {toast&&<div role="status" className="fixed bottom-24 left-1/2 z-[100] -translate-x-1/2 gk-glass rounded-full px-5 py-2.5 font-bold shadow-2xl lg:bottom-8">{toast}</div>}
       {/* ── mobile bottom nav + More: floating glass pill, red active
           state, no dots anywhere; extras in an organised More sheet ── */}
@@ -1682,7 +1724,7 @@ export default function Home() {
               return <MergedHomeButton key={label} enMode={enNames} onHome={()=>{setMoreOpen(false);onHomeClick({preventDefault:()=>{},button:0} as React.MouseEvent);}} />;
             }
             return (
-            <a key={label} href={href} onClick={onTabClick(href==="./"?"home":href==="/search/"?"search":href==="/tuner/"?"tuner":"library")} aria-current={active?"page":undefined} className={cn("flex h-[56px] flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] leading-none tracking-tight transition-all duration-300 active:scale-[.96]",active?"font-black text-primary":"font-bold text-muted-foreground/85")}>
+            <a key={label} href={href} {...(href==="/library/"?{"data-gk-library-drop":""}:{})} onDragOver={href==="/library/"?(e)=>{if(isGkDrag(e)){e.preventDefault();e.currentTarget.classList.add("gk-drop-over");}}:undefined} onDragLeave={href==="/library/"?(e)=>e.currentTarget.classList.remove("gk-drop-over"):undefined} onDrop={href==="/library/"?(e)=>{e.preventDefault();e.currentTarget.classList.remove("gk-drop-over");const p=getGkDrag(e);if(p){setDropFolderName("");setDropChoice(p);}}:undefined} onClick={onTabClick(href==="./"?"home":href==="/search/"?"search":href==="/tuner/"?"tuner":"library")} aria-current={active?"page":undefined} className={cn("flex h-[56px] flex-col items-center justify-center gap-[3px] rounded-full text-[10.5px] leading-none tracking-tight transition-all duration-300 active:scale-[.96]",active?"font-black text-primary":"font-bold text-muted-foreground/85")}>
               <Icon className={cn("h-[21px] w-[21px] transition-transform duration-300",active&&"-translate-y-px")} strokeWidth={active?2.4:1.9} />{enNames?labelEn:label}
             </a>
             );
@@ -1782,7 +1824,7 @@ function TrustView({ kind, en }: { kind: "about" | "contact" | "privacy"; en: bo
 /* singer orb: circular avatar and name only; draggable to library */
 function ArtistOrb({name,poster,big,onOpen}:{name:string;count:number;poster:string;big?:boolean;onOpen:()=>void}){
   const enMode=useEnNames();
-  return <a href={artistUrl(name)} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name})} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} className="group block w-28 shrink-0 cursor-grab text-center">
+  return <a href={artistUrl(name)} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} data-gk-drag={JSON.stringify({kind:"artist",name})} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name})} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} className="group block w-28 shrink-0 cursor-grab text-center">
     <span className="relative mx-auto block w-fit">
       <img src={artistProfile(name)?.avatar ?? poster} alt={tx(enMode,`آواتار ${name}`,`${homeArtistEn(name)} avatar`)} width={224} height={224} loading="lazy" decoding="async" className={cn("h-28 w-28 rounded-full object-cover shadow-2xl transition group-hover:scale-[1.04]",big?"border-2 border-primary":"ring-1 ring-foreground/10")}/>
     </span>
@@ -1792,7 +1834,7 @@ function ArtistOrb({name,poster,big,onOpen}:{name:string;count:number;poster:str
 /* singer profile result row (search + full singer grid) */
 function ArtistRow({name,poster,onOpen}:{name:string;count:number;poster:string;onOpen:()=>void}){
   const enMode=useEnNames();
-  return <a href={artistUrl(name)} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name})} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} aria-label={tx(enMode,`پروفایل ${name}`,`${homeArtistEn(name)} profile`)} className="group flex w-full cursor-grab items-center gap-3 rounded-2xl p-2 text-start transition hover:bg-foreground/[0.07]">
+  return <a href={artistUrl(name)} draggable title={tx(enMode,"بکش و بنداز تو کتابخانه","Drag into your library")} data-gk-drag={JSON.stringify({kind:"artist",name})} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name})} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} aria-label={tx(enMode,`پروفایل ${name}`,`${homeArtistEn(name)} profile`)} className="group flex w-full cursor-grab items-center gap-3 rounded-2xl p-2 text-start transition hover:bg-foreground/[0.07]">
     <img src={artistProfile(name)?.avatar ?? poster} alt={tx(enMode,`آواتار ${name}`,`${homeArtistEn(name)} avatar`)} width={112} height={112} loading="lazy" decoding="async" className="h-14 w-14 shrink-0 rounded-full object-cover ring-2 ring-primary/40"/>
     <span className="min-w-0 flex-1">
       <span dir={enMode?"ltr":undefined} className={(enMode?"font-magazine ":"")+"block truncate text-[17px] font-extrabold transition group-hover:text-primary"}>{enMode?homeArtistEn(name):name}</span>
@@ -1803,9 +1845,9 @@ function ArtistRow({name,poster,onOpen}:{name:string;count:number;poster:string;
 
 function SongRow({song,liked,onLike,onOpen,onOpenArtist}:{song:SongMeta;liked:boolean;onLike:()=>void;onOpen:()=>void;onOpenArtist?:(n:string)=>void}){
   const enMode=useEnNames(); const en=enMode?homeEn(song):null;
-  return <div draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="group flex cursor-grab items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
+  return <div draggable title={tx(enMode,"بکش و بنداز تو کتابخانه یا پوشه","Drag into your library or a folder")} data-gk-drag={JSON.stringify({kind:"song",slug:song.slug})} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} className="group flex cursor-grab items-center gap-3 rounded-lg p-2 transition hover:bg-foreground/[0.07]">
     <a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} aria-label={tx(enMode,`باز کردن آکورد ${song.title}`,`Open ${homeEn(song).title} chord(s)`)} className="relative shrink-0"><Poster song={song} className="h-12 w-12 rounded object-cover"/></a>
-    <span className="min-w-0 flex-1"><a href={artistUrl(song.artist)} draggable onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpenArtist?onOpenArtist(primaryArtist(song.artist)):goArtist(song.artist);}} className={(en?"font-magazine-artist text-[11px] font-bold ":"text-xs font-bold ")+"-my-1.5 block max-w-full truncate py-1.5 text-start text-muted-foreground transition hover:text-primary hover:underline"}>{en?en.artist:song.artist}</a><a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} className={(en?"font-magazine text-[17px] ":"")+"block max-w-full truncate text-start font-bold leading-6 transition hover:text-primary"}>{en?en.title:song.title}</a></span>
+    <span className="min-w-0 flex-1"><a href={artistUrl(song.artist)} draggable data-gk-drag={JSON.stringify({kind:"artist",name:primaryArtist(song.artist)})} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpenArtist?onOpenArtist(primaryArtist(song.artist)):goArtist(song.artist);}} className={(en?"font-magazine-artist text-[11px] font-bold ":"text-xs font-bold ")+"-my-1.5 block max-w-full truncate py-1.5 text-start text-muted-foreground transition hover:text-primary hover:underline"}>{en?en.artist:song.artist}</a><a href={songUrl(song.slug)} onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}} className={(en?"font-magazine text-[17px] ":"")+"block max-w-full truncate text-start font-bold leading-6 transition hover:text-primary"}>{en?en.title:song.title}</a></span>
     <span className="chord-latin hidden rounded bg-foreground/10 px-2 py-0.5 text-xs font-black text-primary sm:block">{song.key}</span>
     <button onClick={onLike} aria-label={liked?tx(enMode,`حذف ${song.title} از پسندیده‌ها`,`Remove ${homeEn(song).title} from liked songs`):tx(enMode,`پسندیدن ${song.title}`,`Like ${homeEn(song).title}`)} aria-pressed={liked} className="flex h-11 w-11 items-center justify-center"><Heart className={cn("h-5 w-5",liked?"fill-primary text-primary":"text-muted-foreground opacity-45 group-hover:opacity-100 group-focus-within:opacity-100")}/></button>
   </div>;

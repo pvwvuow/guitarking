@@ -755,3 +755,9 @@ html[data-gk-app="1"] footer{display:none}
 
 /* gk-v169 perf: skip rendering below-fold home sections until near viewport */
 .gk-cv{content-visibility:auto;contain-intrinsic-size:auto 720px}
+
+/* gk-v171 mobile drag-to-library: Library nav item lights up as the
+   drop target while a song/artist is being dragged (touch or HTML5). */
+body.gk-dragging [data-gk-library-drop]{color:var(--primary)!important;box-shadow:inset 0 0 0 1.5px color-mix(in oklab,var(--primary) 65%,transparent),0 0 22px color-mix(in oklab,var(--primary) 45%,transparent);background:color-mix(in oklab,var(--primary) 14%,transparent)}
+body.gk-dragging [data-gk-library-drop] svg{transform:translateY(-2px) scale(1.18)}
+[data-gk-library-drop].gk-drop-over{transform:scale(1.1);background:color-mix(in oklab,var(--primary) 30%,transparent)!important;box-shadow:inset 0 0 0 2px var(--primary),0 0 34px color-mix(in oklab,var(--primary) 70%,transparent)!important}

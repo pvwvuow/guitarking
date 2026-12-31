@@ -133,3 +133,68 @@ export function getGkDrag(e: React.DragEvent): GkDragPayload | null {
   try { const v = JSON.parse(e.dataTransfer.getData(GK_DRAG)); return v?.kind ? v : null; } catch { return null; }
 }
 export const isGkDrag = (e: React.DragEvent) => e.dataTransfer.types.includes(GK_DRAG);
+
+/* ── موبایل: درگ لمسی با نگه‌داشتن (HTML5 drag روی تاچ کار نمی‌کند) ──
+   Long-press (380ms, حرکت کم) روی هر عنصر data-gk-drag درگ را شروع
+   می‌کند؛ اسکرول عادی دست‌نخورده می‌ماند. مقصد: آیتم Library نوبار
+   پایین [data-gk-library-drop] که حین درگ روشن می‌شود. */
+export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
+  let timer:ReturnType<typeof setTimeout>|null=null;
+  let start:{x:number;y:number;el:HTMLElement;payload:GkDragPayload;id:number}|null=null;
+  let ghost:HTMLElement|null=null, dragging=false, over=false;
+  const dropEl=()=>document.querySelector<HTMLElement>("[data-gk-library-drop]");
+  const setOver=(v:boolean)=>{over=v;dropEl()?.classList.toggle("gk-drop-over",v);};
+  const cleanup=()=>{if(timer)clearTimeout(timer);timer=null;ghost?.remove();ghost=null;
+    document.body.classList.remove("gk-dragging","gk-touch-dragging");setOver(false);dragging=false;start=null;};
+  const place=(x:number,y:number)=>{if(ghost)ghost.style.transform=`translate(${x-28}px,${y-28}px)`;};
+  const checkOver=(x:number,y:number)=>{const el=dropEl();if(!el){setOver(false);return;}
+    const r=el.getBoundingClientRect(),pad=18;
+    setOver(x>=r.left-pad&&x<=r.right+pad&&y>=r.top-pad&&y<=r.bottom+pad);};
+  const down=(e:PointerEvent)=>{
+    if(e.pointerType==="mouse"||dragging)return;
+    const el=(e.target as HTMLElement).closest<HTMLElement>("[data-gk-drag]");
+    if(!el)return;
+    let payload:GkDragPayload;try{payload=JSON.parse(el.dataset.gkDrag||"");}catch{return;}
+    if(!payload?.kind)return;
+    start={x:e.clientX,y:e.clientY,el,payload,id:e.pointerId};
+    timer=setTimeout(()=>{
+      if(!start)return;dragging=true;
+      try{navigator.vibrate?.(12);}catch{}
+      document.body.classList.add("gk-dragging","gk-touch-dragging");
+      ghost=document.createElement("div");
+      ghost.className=`gk-drag-ghost ${payload.kind==="artist"?"gk-drag-artist":"gk-drag-song"}`;
+      const img=el.querySelector("img");
+      if(img){const gi=document.createElement("img");gi.src=(img as HTMLImageElement).src;gi.alt="";gi.draggable=false;ghost.appendChild(gi);}
+      const span=document.createElement("span"),strong=document.createElement("strong");
+      strong.textContent=(payload.kind==="artist"?payload.name:(el.querySelector("h3")?.textContent?.trim()||el.textContent?.trim()||payload.slug)).slice(0,32);
+      span.appendChild(strong);ghost.appendChild(span);document.body.appendChild(ghost);
+      place(start.x,start.y);checkOver(start.x,start.y);
+    },380);
+  };
+  const move=(e:PointerEvent)=>{
+    if(!start||e.pointerId!==start.id)return;
+    if(!dragging){if(Math.hypot(e.clientX-start.x,e.clientY-start.y)>10)cleanup();return;}
+    e.preventDefault();place(e.clientX,e.clientY);checkOver(e.clientX,e.clientY);
+  };
+  const up=(e:PointerEvent)=>{
+    if(!start||e.pointerId!==start.id)return;
+    const was=dragging,payload=start.payload,hit=over;
+    cleanup();
+    if(was){const sup=(ev:Event)=>{ev.preventDefault();ev.stopPropagation();};
+      document.addEventListener("click",sup,true);setTimeout(()=>document.removeEventListener("click",sup,true),350);
+      if(hit)onDrop(payload);}
+  };
+  const cancel=()=>cleanup();
+  const blockScroll=(e:TouchEvent)=>{if(dragging)e.preventDefault();};
+  document.addEventListener("pointerdown",down,true);
+  document.addEventListener("pointermove",move,{capture:true,passive:false});
+  document.addEventListener("pointerup",up,true);
+  document.addEventListener("pointercancel",cancel,true);
+  document.addEventListener("touchmove",blockScroll,{passive:false});
+  return ()=>{cleanup();
+    document.removeEventListener("pointerdown",down,true);
+    document.removeEventListener("pointermove",move,true);
+    document.removeEventListener("pointerup",up,true);
+    document.removeEventListener("pointercancel",cancel,true);
+    document.removeEventListener("touchmove",blockScroll);};
+}

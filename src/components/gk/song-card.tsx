@@ -56,7 +56,7 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
   const enMode = useEnNames();
   const en = enMode ? homeEn(song) : null;
   return (
-    <div draggable title={tx(enMode, "بکش و بنداز تو کتابخانه یا پوشه", "Drag into your library or a playlist")} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} style={{ transitionDelay: `${delay}s` }} className="group rv relative flex cursor-grab flex-col active:cursor-grabbing">
+    <div draggable title={tx(enMode, "بکش و بنداز تو کتابخانه یا پوشه", "Drag into your library or a playlist")} data-gk-drag={JSON.stringify({kind:"song",slug:song.slug})} onDragStart={(e)=>setGkDrag(e,{kind:"song",slug:song.slug})} style={{ transitionDelay: `${delay}s` }} className="group rv relative flex cursor-grab flex-col active:cursor-grabbing">
     <a
       href={songUrl(song.slug)}
       onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpen();}}
@@ -92,7 +92,7 @@ export function SongCard({song,onOpen,delay,liked,onLike,onOpenArtist,}:{song:So
       {song.dateFa && <span className="text-[11px] text-muted-foreground" dir={en ? "ltr" : "rtl"}>{en ? dateEn(song.dateFa) : song.dateFa}</span>}
     </div>
     <p className="flex justify-center px-1 pt-1.5 text-center" dir={en ? "ltr" : "rtl"}>
-      <a href={artistUrl(song.artist)} draggable title={tx(enMode, "بکش و بنداز تو کتابخانه", "Drag into your library")} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})}
+      <a href={artistUrl(song.artist)} draggable title={tx(enMode, "بکش و بنداز تو کتابخانه", "Drag into your library")} data-gk-drag={JSON.stringify({kind:"artist",name:primaryArtist(song.artist)})} onDragStart={(e)=>setGkDrag(e,{kind:"artist",name:primaryArtist(song.artist)})}
         onClick={(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();onOpenArtist?onOpenArtist(primaryArtist(song.artist)):goArtist(song.artist);}}
         className={(en ? "font-magazine-artist text-[11px] font-bold" : "text-xs") + " -my-1.5 block w-full py-1.5 text-center text-muted-foreground line-clamp-1 transition hover:text-primary hover:underline"}>{en ? en.artist : song.artist}</a>
     </p>
