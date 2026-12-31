@@ -735,7 +735,7 @@ export default function Home() {
        lyric/blog-body containers pin dir="rtl" themselves. */
     document.documentElement.dir = enNames ? "ltr" : "rtl";
     document.documentElement.lang = enNames ? "en" : "fa";
-    document.documentElement.classList.remove("gk-prelang");
+    document.documentElement.classList.remove("gk-prelang"); (window as unknown as { __gkAppReady?: boolean }).__gkAppReady = true; window.dispatchEvent(new Event("gk-app-ready"));
     if (view) { const rs=restoreScrollRef.current; restoreScrollRef.current=null;
       if(rs!==null){ requestAnimationFrame(()=>window.scrollTo({top:rs})); setTimeout(()=>window.scrollTo({top:rs}),350); }
       else window.scrollTo({ top: 0 }); }
