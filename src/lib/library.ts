@@ -173,7 +173,7 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
   let disabled:HTMLElement[]=[];
   let cancelTimer:ReturnType<typeof setTimeout>|null=null;
   let failsafeTimer:ReturnType<typeof setTimeout>|null=null;
-  let cancelAt=0;
+  let cancelAt=0, beginAt=0;
   let dropCached:HTMLElement|null=null, dropRect:DOMRect|null=null;
   let raf=0, lastX=0, lastY=0;
   const dropEl=()=>dropCached&&dropCached.isConnected?dropCached:(dropCached=document.querySelector<HTMLElement>("[data-gk-library-drop]"));
@@ -201,13 +201,13 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
     document.querySelectorAll(".gk-drag-ghost").forEach(g=>g.remove());ghost=null;
     document.querySelectorAll("[data-gk-library-drop]").forEach(el=>{
       el.classList.remove("gk-drop-ready","gk-drop-over");});
-    setReady(false);setOver(false);dragging=false;start=null;restoreDraggable();};
-  /* no pointer activity for 3s while dragging = the up/cancel was
-     lost (notification shade, app switch, gesture takeover): force
-     cleanup instead of leaving the ghost floating. Real movement
-     re-arms it, so a normal drag is never cut short. */
+    setReady(false);setOver(false);dragging=false;start=null;beginAt=0;restoreDraggable();};
+  /* gk-v174: 3s was too short — holding the finger still while
+     deciding where to drop fires no pointermove, so the failsafe
+     killed a live drag. 10s of total silence still guarantees a
+     truly stuck ghost eventually cleans itself up. */
   const armFailsafe=()=>{if(failsafeTimer)clearTimeout(failsafeTimer);
-    failsafeTimer=setTimeout(()=>{if(dragging||start)cleanup();},3000);};
+    failsafeTimer=setTimeout(()=>{if(dragging||start)cleanup();},10000);};
   const place=(x:number,y:number)=>{if(ghost)ghost.style.transform=`translate3d(${x-28}px,${y-28}px,0)`;};
   /* rect cached once at drag start: no layout read per pointermove */
   const checkOver=(x:number,y:number)=>{const r=dropRect;if(!r){setOver(false);return;}
@@ -215,7 +215,7 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
     if(hit!==over)setOver(hit);};
   const frame=()=>{raf=0;place(lastX,lastY);checkOver(lastX,lastY);};
   const begin=()=>{
-    if(!start||dragging)return;dragging=true;
+    if(!start||dragging)return;dragging=true;beginAt=Date.now();
     try{
     const {el,payload}=start;
     try{navigator.vibrate?.(12);}catch{}
@@ -262,12 +262,15 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
     }
     e.preventDefault();
     armFailsafe();
-    /* movement after a pointercancel proves the finger is still
-       driving, but only extends the watchdog up to a hard cap from
-       the first cancel — it can no longer postpone cleanup forever */
-    if(cancelTimer&&Date.now()-cancelAt>1500){cleanup();return;}
+    /* gk-v174 root cause: the 1.5s hard cap after a pointercancel
+       killed the drag mid-gesture («درجا دیس درگ میشه») — Android
+       fires pointercancel at long-press/native-drag takeover while
+       the finger is still down and moving. Movement proves the
+       finger is alive, so it re-arms the watchdog with NO cap;
+       cleanup only happens if events actually stop for 900ms,
+       which is exactly the stuck-ghost case. */
     if(cancelTimer){clearTimeout(cancelTimer);
-      cancelTimer=setTimeout(()=>{if(dragging)cleanup();},700);}
+      cancelTimer=setTimeout(()=>{if(dragging)cleanup();},900);}
     /* re-assert if a re-render stranded it (cheap class check only) */
     if(!document.body.classList.contains("gk-dragging"))setReady(true);
     /* rAF-throttle: transform-only ghost, at most one paint per frame */
@@ -285,10 +288,11 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
   };
   const up=(e:PointerEvent)=>{
     if(!start)return;
-    /* accept ANY pointerup while a drag is active: Android can
-       deliver the release under a different pointerId than the
-       press, and ignoring it stranded the ghost (gk-v173) */
-    if(dragging||e.pointerId===start.id)finish(e.clientX,e.clientY);
+    /* gk-v174: only the dragging finger ends the drag. Accepting
+       ANY pointerup (gk-v173) let a second finger's tap or a stray
+       synthetic up cancel the drag instantly. A genuinely lost up
+       is still covered by the inactivity failsafe. */
+    if(e.pointerId===start.id)finish(e.clientX,e.clientY);
   };
   const cancel=(e:PointerEvent)=>{
     if(!start)return;
@@ -299,7 +303,10 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
        extend this only to the 1.5s cap in `move`, then cleanup. */
     if(!cancelAt)cancelAt=Date.now();
     if(cancelTimer)clearTimeout(cancelTimer);
-    cancelTimer=setTimeout(()=>{if(dragging)cleanup();},700);
+    /* grace: early cancel noise right after begin gets longer;
+       continued movement re-arms this in `move` */
+    const grace=Date.now()-beginAt<600?1600:900;
+    cancelTimer=setTimeout(()=>{if(dragging)cleanup();},grace);
   };
   /* touch events as a second net: some Android WebViews end the
      gesture with touchend/touchcancel and no pointerup at all */
@@ -308,15 +315,23 @@ export function installGkTouchDrag(onDrop:(p:GkDragPayload)=>void){
     const t=e.changedTouches[0];
     finish(t?t.clientX:lastX,t?t.clientY:lastY);
   };
-  const touchCancel=()=>{if(start)cleanup();};
+  /* gk-v174: touchcancel fires for scroll takeover/long-press
+     noise while the finger is still down — instant cleanup here
+     was another instant-cancel path. Same watchdog as
+     pointercancel: movement keeps the drag, silence cleans it. */
+  const touchCancel=()=>{if(!start)return;
+    if(!dragging){cleanup();return;}
+    if(cancelTimer)clearTimeout(cancelTimer);
+    cancelTimer=setTimeout(()=>{if(dragging)cleanup();},900);};
   const abort=()=>{if(start||dragging)cleanup();};
   const onVis=()=>{if(document.hidden)abort();};
   const onKey=(e:KeyboardEvent)=>{if(e.key==="Escape")abort();};
   const blockScroll=(e:TouchEvent)=>{if(dragging)e.preventDefault();};
-  const blockMenu=(e:Event)=>{if(start&&(e.target as HTMLElement).closest?.("[data-gk-drag]")){e.preventDefault();
-    /* a context menu that still fired mid-drag means the browser
-       took the gesture: end the drag instead of stranding it */
-    if(dragging)cleanup();}};
+  /* gk-v174 root cause: long-press fires contextmenu ~500ms in,
+     i.e. ~200ms AFTER our 300ms begin — cleaning up here killed
+     every drag almost the instant it started («درجا دیس درگ
+     میشه»). Suppress the menu, never end the drag for it. */
+  const blockMenu=(e:Event)=>{if(start&&(e.target as HTMLElement).closest?.("[data-gk-drag]"))e.preventDefault();};
   const blockNativeDrag=(e:Event)=>{if(start)e.preventDefault();};
   document.addEventListener("pointerdown",down,true);
   document.addEventListener("pointermove",move,{capture:true,passive:false});
