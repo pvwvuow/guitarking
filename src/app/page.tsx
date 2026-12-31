@@ -394,8 +394,8 @@ export default function Home() {
   }, [view, mounted]);
   const mobileWallpaper = useMobileWallpaper();
   const [theme, setTheme] = useState<"dark"|"light">("dark");
-  useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");},[]);
-  const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");return n;});},[]);
+  useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");document.querySelector('meta[name="theme-color"]')?.setAttribute("content",th==="light"?"#ffffff":"#0a0a0a");},[]);
+  const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");document.querySelector('meta[name="theme-color"]')?.setAttribute("content",n==="light"?"#ffffff":"#0a0a0a");return n;});},[]);
   /* header sits over the singer wallpaper only near the top of song/artist
      pages; once scrolled past it, the surface behind is the theme page.
      Track that so the WHOLE header (logo, search, nav, buttons) flips

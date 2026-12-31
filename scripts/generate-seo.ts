@@ -213,7 +213,7 @@ const STATIC_CSP = [
   "base-uri 'self'",
   "form-action 'self'",
 ].join("; ");
-const CSS = `body{font-family:Vazirmatn,Tahoma,sans-serif;background:#0b0b0f;color:#f3f3f5;margin:0;line-height:2}
+const CSS = `:root{color-scheme:light dark}body{font-family:Vazirmatn,Tahoma,sans-serif;background:#0b0b0f;color:#f3f3f5;margin:0;line-height:2}
 main{max-width:760px;margin:0 auto;padding:24px 18px 64px}a{color:#ff5a5a;text-decoration:none}
 h1{font-size:28px;line-height:1.6}.meta{color:#b9b9c4}.btn{display:inline-block;background:#e11;color:#fff;
 padding:10px 22px;border-radius:999px;margin:14px 0}.sheet{background:#14141b;border:1px solid #26262f;

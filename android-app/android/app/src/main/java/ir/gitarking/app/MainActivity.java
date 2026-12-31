@@ -14,6 +14,8 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.core.view.WindowInsetsControllerCompat;
+import androidx.webkit.WebSettingsCompat;
+import androidx.webkit.WebViewFeature;
 import com.getcapacitor.BridgeActivity;
 import com.getcapacitor.WebViewListener;
 import java.io.BufferedReader;
@@ -36,6 +38,16 @@ public class MainActivity extends BridgeActivity {
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setupSystemBars();
+        // gk-v165: never let Android algorithmic darkening invert the
+        // page. With the phone in dark mode + DayNight app theme, the
+        // WebView auto-darkened GuitarKing's LIGHT theme (Mohammad
+        // 2026-12-31). The site's own chosen theme is the only source.
+        try {
+            if (WebViewFeature.isFeatureSupported(WebViewFeature.ALGORITHMIC_DARKENING)) {
+                WebSettingsCompat.setAlgorithmicDarkeningAllowed(
+                    getBridge().getWebView().getSettings(), false);
+            }
+        } catch (Exception ignored) {}
         appModeJs = readAsset("app-mode.js");
 
         // Splash stays until the site actually loads (auto-hide at 1.2s left a
