@@ -16,6 +16,7 @@ import {
   UserRound,
   Sun,
   Moon,
+  MonitorSmartphone,
   TriangleAlert,
   X,
   LayoutGrid,
@@ -446,9 +447,40 @@ export default function Home() {
     return () => mo.disconnect();
   }, [view, mounted]);
   const mobileWallpaper = useMobileWallpaper();
-  const [theme, setTheme] = useState<"dark"|"light">("dark");
-  useEffect(()=>{const th=localStorage.getItem("gk-theme")==="light"?"light":"dark";setTheme(th);document.documentElement.classList.toggle("light",th==="light");document.querySelector('meta[name="theme-color"]')?.setAttribute("content",th==="light"?"#fbfaf8":"#620a0b");},[]);
-  const toggleTheme=useCallback(()=>{setTheme(prev=>{const n=prev==="dark"?"light":"dark";localStorage.setItem("gk-theme",n);document.documentElement.classList.toggle("light",n==="light");document.querySelector('meta[name="theme-color"]')?.setAttribute("content",n==="light"?"#fbfaf8":"#620a0b");return n;});},[]);
+  /* gk-v184: three-state theme (Mohammad 2026-12-31). Pref auto|light|dark;
+     auto follows the phone, explicit light stays TRUE light even when the
+     phone is in dark mode (only-light color-scheme + narrowed meta stop
+     Android algorithmic darkening greying it), explicit dark stays dark.
+     Existing saved light/dark keep meaning; unset/invalid = auto. */
+  const [theme, setTheme] = useState<"auto"|"dark"|"light">("auto");
+  const [resolvedTheme, setResolvedTheme] = useState<"dark"|"light">("dark");
+  const applyTheme=useCallback((pref:"auto"|"dark"|"light")=>{
+    const sysDark=typeof window!=="undefined"&&window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const resolved=pref==="auto"?(sysDark?"dark":"light"):pref;
+    setTheme(pref); setResolvedTheme(resolved);
+    const de=document.documentElement;
+    de.dataset.gkTheme=pref; de.dataset.gkResolvedTheme=resolved;
+    de.classList.toggle("light",resolved==="light");
+    de.style.colorScheme="only "+resolved;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content",resolved==="light"?"#fbfaf8":"#620a0b");
+    document.querySelector('meta[name="color-scheme"]')?.setAttribute("content",pref==="auto"?"light dark":"only "+resolved);
+    return resolved;
+  },[]);
+  useEffect(()=>{
+    const saved=localStorage.getItem("gk-theme");
+    applyTheme(saved==="light"||saved==="dark"||saved==="auto"?saved:"auto");
+    const mq=window.matchMedia("(prefers-color-scheme: dark)");
+    const onSys=()=>{const s=localStorage.getItem("gk-theme");if(s!=="light"&&s!=="dark")applyTheme("auto");};
+    mq.addEventListener?.("change",onSys);
+    return ()=>mq.removeEventListener?.("change",onSys);
+  },[applyTheme]);
+  const setThemePref=useCallback((pref:"auto"|"dark"|"light")=>{
+    localStorage.setItem("gk-theme",pref); applyTheme(pref);
+  },[applyTheme]);
+  /* header/keyboard toggle cycles auto -> light -> dark -> auto */
+  const toggleTheme=useCallback(()=>{
+    setThemePref(theme==="auto"?"light":theme==="light"?"dark":"auto");
+  },[theme,setThemePref]);
   /* header sits over the singer wallpaper only near the top of song/artist
      pages; once scrolled past it, the surface behind is the theme page.
      Track that so the WHOLE header (logo, search, nav, buttons) flips
@@ -1164,7 +1196,7 @@ export default function Home() {
             <a href="/account/" aria-label={tx(enNames,"پنل کاربری","Your account")} title={tx(enNames,"پنل کاربری","Your account")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50"><UserRound className="h-5 w-5"/></a>
             <button type="button" onClick={()=>setEnNames(!enNames)} aria-pressed={enNames} aria-label={enNames?"Names in Persian":"اسم‌ها فینگلیش"} title={enNames?"Names in Persian":"اسم‌ها فینگلیش (EN)"} className="flex h-11 min-w-11 items-center justify-center rounded-full px-3 text-xs font-black text-current ring-1 ring-foreground/15 transition hover:ring-foreground/30"><span className="text-current">{enNames?"EN":"فا"}</span></button>
             <a href="https://t.me/gitarking_ir" target="_blank" rel="noopener noreferrer" aria-label={tx(enNames,"کانال تلگرام گیتارکینگ","GuitarKing on Telegram")} title={tx(enNames,"کانال تلگرام گیتارکینگ","GuitarKing on Telegram")} className="flex h-11 w-11 items-center justify-center rounded-full bg-foreground/[0.05] ring-1 ring-foreground/[0.15] backdrop-blur-md shadow-[inset_0_1px_0_color-mix(in_oklab,var(--foreground)_12%,transparent),0_0_24px_-12px_oklch(0.545_0.212_26/.6)] transition hover:text-primary hover:ring-primary/50"><svg viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5 -translate-x-px translate-y-px" aria-hidden="true"><path d="M21.9 4.4 18.8 19c-.23 1.03-.85 1.28-1.72.8l-4.76-3.51-2.3 2.21c-.25.26-.47.47-.96.47l.35-4.96 9.03-8.16c.39-.35-.09-.54-.61-.2L7.68 12.68 2.87 11.18c-1.05-.33-1.07-1.05.22-1.55l18.8-7.25c.87-.32 1.63.2 1.01 2.02Z"/></svg></a>
-            <button type="button" onClick={toggleTheme} aria-label={theme==="dark"?tx(enNames,"حالت روشن","Light mode"):tx(enNames,"حالت تاریک","Dark mode")} title={theme==="dark"?tx(enNames,"حالت روشن","Light mode"):tx(enNames,"حالت تاریک","Dark mode")} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50">{theme==="dark"?<Sun className="h-5 w-5"/>:<Moon className="h-5 w-5"/>}</button>
+            <button type="button" onClick={toggleTheme} aria-label={tx(enNames,"ظاهر: ","Appearance: ")+(theme==="auto"?tx(enNames,"خودکار","Auto"):theme==="light"?tx(enNames,"روشن","Light"):tx(enNames,"تاریک","Dark"))} title={tx(enNames,"ظاهر: ","Appearance: ")+(theme==="auto"?tx(enNames,"خودکار","Auto"):theme==="light"?tx(enNames,"روشن","Light"):tx(enNames,"تاریک","Dark"))} className="flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-foreground/15 transition hover:text-primary hover:ring-primary/50">{theme==="auto"?<MonitorSmartphone className="h-5 w-5"/>:resolvedTheme==="dark"?<Moon className="h-5 w-5"/>:<Sun className="h-5 w-5"/>}</button>
           </div>
         </div>
       </header>
@@ -1507,7 +1539,7 @@ export default function Home() {
                 <div>
                   <span className="flex items-center gap-2.5">
                     { }
-                    <img src="/emblem.svg" alt="" width={28} height={31} className="w-7 h-auto" aria-hidden style={theme==="light"?{filter:"brightness(.38) saturate(1.6)"}:undefined} />
+                    <img src="/emblem.svg" alt="" width={28} height={31} className="w-7 h-auto" aria-hidden style={resolvedTheme==="light"?{filter:"brightness(.38) saturate(1.6)"}:undefined} />
                     <b className="font-display text-base tracking-wide text-foreground">Guitar King</b>
                   </span>
                   <p className="text-muted-foreground mt-3 leading-7">
@@ -1614,7 +1646,7 @@ export default function Home() {
 
             <div className="gk-nav-material gk-more-panel gk-more-in mt-3 overflow-hidden rounded-[28px] p-2" style={{animationDelay:"120ms"}}>
               {[
-                {label:tx(enNames,"ظاهر","Appearance"),Icon:theme==="dark"?Moon:Sun,options:[{text:tx(enNames,"تاریک","Dark"),active:theme==="dark",onClick:()=>{if(theme!=="dark")toggleTheme();}},{text:tx(enNames,"روشن","Light"),active:theme==="light",onClick:()=>{if(theme!=="light")toggleTheme();}}]},
+                {label:tx(enNames,"ظاهر","Appearance"),Icon:theme==="auto"?MonitorSmartphone:resolvedTheme==="dark"?Moon:Sun,options:[{text:tx(enNames,"خودکار","Auto"),active:theme==="auto",onClick:()=>setThemePref("auto")},{text:tx(enNames,"روشن","Light"),active:theme==="light",onClick:()=>setThemePref("light")},{text:tx(enNames,"تاریک","Dark"),active:theme==="dark",onClick:()=>setThemePref("dark")}]},
                 {label:tx(enNames,"اسم خواننده‌ها","Artist names"),Icon:null,options:[{text:"فارسی",active:!enNames,onClick:()=>setEnNames(false)},{text:"EN",active:enNames,onClick:()=>setEnNames(true)}]},
                 {label:tx(enNames,"پس‌زمینه خواننده","Singer background"),Icon:null,options:[{text:tx(enNames,"خاموش","Off"),active:!mobileWallpaper,onClick:()=>setMobileWallpaper(false)},{text:tx(enNames,"روشن","On"),active:mobileWallpaper,onClick:()=>setMobileWallpaper(true)}]},
               ].map(({label,Icon,options},i)=>(

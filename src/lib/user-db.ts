@@ -45,7 +45,7 @@ export function importUserData(json: string): boolean {
       "gk-library-order": strArr, "gk-library-pins": strArr,
       "gk-folders": (v) => Array.isArray(v) && v.every((f) => f && typeof f.id === "string" && typeof f.name === "string" && strArr(f.songs)),
       "gk-library-sort": (v) => ["custom", "name", "recent", "type"].includes(v as string),
-      "gk-theme": (v) => v === "dark" || v === "light",
+      "gk-theme": (v) => v === "dark" || v === "light" || v === "auto",
       "gk-name-mode": (v) => v === "en" || v === "fa",
       "gk-sync-offset": (v) => typeof v === "string" && Number.isFinite(Number(v)),
       "gk-mobile-wallpaper": (v) => v === "on" || v === "off",
